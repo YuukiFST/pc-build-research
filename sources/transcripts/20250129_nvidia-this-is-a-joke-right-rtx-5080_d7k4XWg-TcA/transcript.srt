@@ -1,0 +1,300 @@
+1
+00:00:00,040 --> 00:00:05,319
+the new RTX 80 is launching tomorrow so let's take a look at how fast this thing really
+
+2
+00:00:05,319 --> 00:00:10,440
+is we've already taken a look at the 5090 and that definitely set the tone for what
+
+3
+00:00:10,440 --> 00:00:15,519
+to expect I mean this generation is not looking like a massive jump at all especially
+
+4
+00:00:15,519 --> 00:00:19,880
+in terms of the performance vers power curve it's maybe the smallest jump we've seen
+
+5
+00:00:19,880 --> 00:00:26,920
+in the last decade as for the 5080 it's a $1,000 GPU $200 less than the 480 but the
+
+6
+00:00:26,920 --> 00:00:31,359
+same price as the 480 super which launched a little bit later on on for that you get
+
+7
+00:00:31,359 --> 00:00:37,840
+slightly more shaders slightly smaller silicon process same vram capacity at 16 GB although
+
+8
+00:00:37,840 --> 00:00:43,360
+it is higher bandwidth at gddr 7 as a little refresher let's go back to the 3080 and
+
+9
+00:00:43,360 --> 00:00:47,640
+the 4080 and see what kind of gains we were getting there in the 12 games that I tested
+
+10
+00:00:47,640 --> 00:00:53,520
+there was quite a bit of variance anywhere from 96% down to 10% but on average the 4080
+
+11
+00:00:53,520 --> 00:01:00,840
+was a 36% generational leap as for the new 80 that number is now 14 %
+
+12
+00:01:00,840 --> 00:01:08,119
+in fact it's 6% in stalker 2 5% in Black Ops 6 and just 4% in cyberp
+
+13
+00:01:08,119 --> 00:01:15,080
+Punk at most I saw a 23% uplift in f124 and 21% in the new God of War if you thought
+
+14
+00:01:15,080 --> 00:01:21,360
+these gains were bad let's swap out the 4080 for the 4080 super after all the 80 is
+
+15
+00:01:21,360 --> 00:01:26,759
+1,000 bucks the 480 super was 1,000 bucks the average Improvement now drops to just
+
+16
+00:01:26,759 --> 00:01:33,119
+9% in some games the performance is literally Al identical which just blows my mind
+
+17
+00:01:33,119 --> 00:01:38,280
+I have no idea how Nvidia thought this was okay one good thing I guess is that the new
+
+18
+00:01:38,280 --> 00:01:43,000
+5080 is actually pretty low power in comparison to these other cards uh the listed TDP
+
+19
+00:01:43,000 --> 00:01:48,719
+has gone up to 360 wats but it actually pulls way lower than that on average I was seeing
+
+20
+00:01:48,719 --> 00:01:54,520
+273 watts in most cases this would be a good thing but here it actually just makes the
+
+21
+00:01:54,520 --> 00:02:00,719
+5080 look weak I would much rather this be a full 320 watt card like the 4080 super
+
+22
+00:02:00,719 --> 00:02:05,719
+and at least see a bit more performance the benefit of it being a lower power GPU though
+
+23
+00:02:05,719 --> 00:02:10,200
+does mean some pretty good temperatures this Founders Edition uses the exact same coer
+
+24
+00:02:10,200 --> 00:02:15,200
+from the 90 as far as I can see after 30 minutes at full load it was topping out at
+
+25
+00:02:15,200 --> 00:02:21,000
+just 65° on an Open Bench and that was with higher than average power drawer and a pretty
+
+26
+00:02:21,000 --> 00:02:26,640
+warm room temperature of 25° C so some of the aftermarket Mammoth triple slot cards
+
+27
+00:02:26,640 --> 00:02:31,200
+I'd imagine will easily sit in the low 60s with this thing even being in a closed case
+
+28
+00:02:31,200 --> 00:02:36,280
+it's funny actually my VR racing Sim behind me has a 4080 in it and I was genuinely
+
+29
+00:02:36,280 --> 00:02:41,480
+planning to upgrade that to the new 80 but as you can now see that would be completely
+
+30
+00:02:41,480 --> 00:02:46,000
+pointless if you're coming from something like a 3080 or under though it would be a
+
+31
+00:02:46,000 --> 00:02:49,760
+meaningful upgrade I mean you're definitely getting some more frames between a 3080
+
+32
+00:02:49,760 --> 00:02:55,080
+and a 5080 it's like 70% uplift on average in some games you'll see over double the
+
+33
+00:02:55,080 --> 00:02:59,680
+performance while seeing less power draw as well Black Ops 6 is a bit of a weird one
+
+34
+00:02:59,680 --> 00:03:04,519
+there I did retest that as well today even on the 4080 though it does seem to underperform
+
+35
+00:03:04,519 --> 00:03:10,840
+for some reason and for those wondering 80 versus 90 it's a $1,000 difference in MSRP
+
+36
+00:03:10,840 --> 00:03:15,640
+probably even more than that in the real world and we're looking at a 50% jump in frame
+
+37
+00:03:15,640 --> 00:03:20,720
+rate on average but yeah 5080 man it is pretty disappointing for a bit more context
+
+38
+00:03:20,720 --> 00:03:26,640
+the past 80 tier gpus like the 3080 and the 4080 they were faster than the flagships
+
+39
+00:03:26,640 --> 00:03:33,959
+of the previous generation so 380 versus 28 80ti 4080 versus 3090 they cleared them
+
+40
+00:03:33,959 --> 00:03:40,319
+pretty easily this new 5080 though has no chance of beating a 4090 even if you go back
+
+41
+00:03:40,319 --> 00:03:48,000
+as far as the 2080 the 1080 the GTX 980 they were all faster than the previous flagships
+
+42
+00:03:48,000 --> 00:03:53,480
+here though I mean this thing is looking more like a 5070 quick mention on dlss 4 multiframe
+
+43
+00:03:53,480 --> 00:03:59,280
+gen it's the new exclusive feature on these gpus and it is very polarizing to say the
+
+44
+00:03:59,280 --> 00:04:03,720
+least I've seen some completely you know varied opinions on this from you know it's
+
+45
+00:04:03,720 --> 00:04:09,159
+the future of gaming to never mention it ever again in a review I'm somewhere in the
+
+46
+00:04:09,159 --> 00:04:14,560
+middle I tested it out in my 90 review and actually I had a you know better than expected
+
+47
+00:04:14,560 --> 00:04:20,639
+experience the additional smoothness gained for me far outweighed the visual artifacting
+
+48
+00:04:20,639 --> 00:04:25,400
+that I was seeing most of the time being able to go from 80 frames per second up to
+
+49
+00:04:25,400 --> 00:04:29,960
+240 250 frames per second is something that I would look forward to switch switching
+
+50
+00:04:29,960 --> 00:04:35,680
+on in some games but then when I went to use it on the 880 with the exact same settings
+
+51
+00:04:35,680 --> 00:04:41,479
+my experience was far worse and that's because the starting frame rate was much lower
+
+52
+00:04:41,479 --> 00:04:46,759
+instead of the starting frame rate being like 75 80 frames per second on the 90 it was
+
+53
+00:04:46,759 --> 00:04:53,039
+more like 50 55 FPS on the 580 and since the frame rate is lower that means the time
+
+54
+00:04:53,039 --> 00:04:58,039
+delay between frames is greater which means more visual artifacting and it also means
+
+55
+00:04:58,039 --> 00:05:04,120
+greater latency so yeah if your starting frame rate is like 50 40 maybe even 30 FPS
+
+56
+00:05:04,120 --> 00:05:08,120
+I think that's going to be pretty unbearable but if you give it an input frame rate
+
+57
+00:05:08,120 --> 00:05:13,720
+of like 80ish FPS you know being able to boost up to that 250 260 FPS range with frame
+
+58
+00:05:13,720 --> 00:05:20,000
+gen you can now fully saturate a 4K 240 HZ monitor yeah that is a nice little bonus
+
+59
+00:05:20,000 --> 00:05:23,880
+feature it is never something that I would recommend for competitive games though let's
+
+60
+00:05:23,880 --> 00:05:28,000
+be totally clear about that I feel like that just goes without saying I know the frame
+
+61
+00:05:28,000 --> 00:05:33,400
+rates look super enticing but the frames are delayed most importantly and introducing
+
+62
+00:05:33,400 --> 00:05:37,520
+any chance of like artifacting or ghosting is just plainly a bad idea in that style
+
+63
+00:05:37,520 --> 00:05:41,919
+of game in those games just set everything to the absolute lowest settings and if you
+
+64
+00:05:41,919 --> 00:05:46,479
+need more frames after that you can drop your render resolution as well for single player
+
+65
+00:05:46,479 --> 00:05:50,319
+games though where I want to load up the graphics maybe kick back with a controller
+
+66
+00:05:50,319 --> 00:05:55,880
+and just enjoy the story yeah I don't find frame gen that offensive just make sure that
+
+67
+00:05:55,880 --> 00:06:00,360
+you're feeding it an input frame rate I mean at least above 60 frames per second I know
+
+68
+00:06:00,360 --> 00:06:04,800
+nvidia's marketing around it has also been super aggressive which is not the best but
+
+69
+00:06:04,800 --> 00:06:09,120
+now the truth is out there so we can all see it for what it is so if a 4080 super and
+
+70
+00:06:09,120 --> 00:06:14,319
+a 80 are sitting on the Shelf at the exact same price of course you'll go with the 80
+
+71
+00:06:14,319 --> 00:06:18,759
+but what's more likely to happen in the real world is that the 4080 super is going to
+
+72
+00:06:18,759 --> 00:06:24,199
+be a little bit cheaper or maybe you'll be able to find a used 4090 for a little bit
+
+73
+00:06:24,199 --> 00:06:29,039
+more and in those cases I would prefer to go with those other two options instead so
+
+74
+00:06:29,039 --> 00:06:33,560
+yeah definitely not a GPU that you'll just want to throw your money at definitely consider
+
+75
+00:06:33,560 --> 00:06:35,539
+your other options
+

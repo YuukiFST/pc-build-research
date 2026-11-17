@@ -48,3 +48,8 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 42 | RX 9070 XT review | Vex | 2025-03-21 | [note](42-vex-rx-9070-xt-review.md) |
 | 43 | Ryzen 5 7600X3D review | Gamers Nexus | 2024-11-08 | [note](43-gn-7600x3d-review.md) |
 | 44 | Ryzen 5 9600X vs 7600X | Hardware Unboxed | 2025-09-08 | [note](44-hub-9600x-vs-7600x.md) |
+| 45 | Best and worst setup upgrades for low latency | optimum | 2026-06-04 | [note](45-optimum-best-and-worst-setup-upgrades.md) |
+| 46 | Z890 roundup, 50 boards | Hardware Unboxed | 2025-01-28 | [note](46-hub-z890-roundup-50-boards.md) |
+| 47 | RX 9070 XT review | optimum | 2025-03-05 | [note](47-optimum-rx-9070-xt-review.md) |
+| 48 | RTX 5070 Ti review | optimum | 2025-02-19 | [note](48-optimum-rtx-5070-ti-review.md) |
+| 49 | RTX 5080 review | optimum | 2025-01-29 | [note](49-optimum-rtx-5080-review.md) |

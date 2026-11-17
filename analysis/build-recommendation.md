@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 44.
+Updated 2026-11-17, based on videos 01 to 49.
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
 > Hardware prices change over time and by region, so check current local prices before buying.
@@ -76,7 +76,11 @@ Brazilian prices have not been collected yet.
 - RX 9070 XT vs RX 9070: about 9-12% faster for about 9% more money at MSRP; the XT draws about 86 W more (video 41).
 - RX 9070 XT vs RTX 5070 Ti: about equal in native raster; the 5070 Ti wins heavy RT by 41-110% (video 42, one tester; the creator wants to retest a 1% low result).
 - RTX 5060: performs like an RTX 3070 / 4060 Ti, 8GB on PCIe x8; the RX 9070 is 75-96% faster where quoted (video 29).
-- No GPU video so far reports temperatures under load; for a 40°C room the 9070's lower draw means less heat in the room (inference).
+- RX 9070 XT vs RTX 5070 Ti at 1440p: matches it in F1 24, Horizon Zero Dawn, Hellblade 2, Starfield and Cyberpunk for US$150 less; the 5070 Ti wins Cyberpunk RT Overdrive by a wide margin and has better DLSS and efficiency (videos 47, 48). Agrees with videos 41 and 42.
+- RX 9070 XT vs RTX 5070: 15% faster on average with 16GB vs 12GB, for US$50 more; RX 9070 vs RTX 5070: about 5-10% ahead, but optimum would pay the US$50 for the XT (video 47).
+- **Power disagreement:** optimum puts the 9070-series Red Devil cards "around the 300 W mark", read at the wall and in software (video 47); GN measured 224 W for the RX 9070 and 310 W for the RX 9070 XT at the cables (video 41). GN's measurement is the more direct one.
+- Frame generation: use it only above about 60 FPS input and never in competitive games (video 49), so compare GPUs on native frame rates.
+- No AMD GPU video so far reports temperatures under load; the RTX 5070 Ti runs in the low 60s °C at 21°C ambient (video 48) and the RTX 5080 peaks at 65°C at 25°C ambient (video 49). For a 40°C room the 9070's lower draw means less heat in the room (inference).
 - Avoid list in November 2026 (video 23): RTX 5050 (US$400), RTX 5060 (US$440), RTX 5060 Ti 16GB, RTX 5070 (US$900), RTX 5070 Ti (US$1,350), RTX 5080 (US$2,000).
 
 ### CPU: Ryzen 5 7500F or 7600
@@ -98,6 +102,7 @@ Brazilian prices have not been collected yet.
 - The 7600 draws 88 W all-core (PPT), ties the 7600X at 1080p, and PBO adds 2-4% in productivity and about nothing in games (video 34).
   GN calls the Wraith Stealth box cooler "just not that good" and recommends an aftermarket cooler for PBO or a cramped case (video 34).
 - Intel does not change the pick: the 265K trails the 14700K by 8% in games and HUB's cost per frame favors the 7700X by 35% (video 38), and GN recommends the 7800X3D or 5700X3D for gaming over it (video 37); the 14700K reaches 284 W all-core (video 39); the 270K Plus is about 3% over the 9700X in games while drawing 35-58% more, and the creator would pay US$80 more for a 7800X3D on AM5 (video 40).
+- Z890 boards start at US$190 (ASRock Z890 Pro-A, no Wi-Fi) or US$210-230 with Wi-Fi in January 2025; none overheated with a 285K at 239-289 W (video 46). An ASRock B850M Pro RS cost US$130 ten months later (video 27).
 
 - The Ryzen 5 7600X delivers over 70% of a 9800X3D's performance for under half the price; the 9800X3D costs 67% more per frame (video 03).
 - A 9060 XT-class GPU cannot use a top CPU at 1080p ultra or at 1440p (video 03).
@@ -127,6 +132,18 @@ Brazilian prices have not been collected yet.
   These are 2020 prices and BIOS; a 5700X3D needs a newer BIOS (general knowledge).
 
 **Avoid:** Ryzen 5 5500 (PCIe 3.0, games like a 3600, worsens Nvidia overhead) (video 01).
+
+### Latency and competitive play
+
+Video 45 (optimum, June 2026) ranks parts by how much they improve responsiveness: GPU, monitor refresh rate, analog keyboard, mouse, CPU; mousepad, headphones and RAM last.
+It speaks the ranking and claims; the latency and FPS charts are on screen only.
+
+- **GPU first:** a faster GPU lowers latency even at low settings and even when the CPU caps the frame rate, because each frame renders faster and the displayed frame is more recent (video 45). This supports spending most of the budget on the GPU.
+- **CPU sets the frame-rate ceiling** in CPU-bound esports: in CS2 a Ryzen 5 3600 gains nothing from an RTX 3060 to an RTX 5090, and a 9850X3D with an RTX 5070 beats a 5800X3D or 7500X3D with an RTX 5090 in FPS (video 45). For competitive high-refresh play, the X3D option matters more.
+- Bottleneck check: GPU usage below about 90% in a game with no frame cap means the CPU is the limit (video 45).
+- **Monitor:** below 240 Hz "you really are missing out"; 360 Hz is the point of diminishing returns; 540 Hz still looks smoother (50% more frames than 360 Hz), though the single-frame latency gain is under 1 ms (video 45). The build has no monitor pick yet.
+- **RAM:** "grab a 32 gig 6000 MHz kit and call it a day" on AM5 (video 45), which matches the build.
+- Frame generation adds latency: never use it in competitive games (video 49).
 
 ### Cooler: Phantom Spirit 120 SE, not the box cooler
 
@@ -193,6 +210,8 @@ Brazilian prices have not been collected yet.
 - [ ] ASRock B850M Challenger WiFi (mATX, US$130): no thermal data yet (video 21); video 27 measured an ATX B850 Challenger WiFi.
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given the disagreement between videos 21 and 27.
 - [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429.
-- [ ] GPU temperatures under load: no video yet.
+- [ ] AMD GPU temperatures under load: no video yet (Nvidia data in videos 48, 49).
+- [ ] Monitor: no video tests monitors yet; video 45 gives only the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns).
+- [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [ ] Power supply and case: no videos yet (GPU power data in video 41).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

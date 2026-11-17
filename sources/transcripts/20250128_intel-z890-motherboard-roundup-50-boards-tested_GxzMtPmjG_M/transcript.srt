@@ -1,0 +1,2264 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:10,360 --> 00:00:17,039
+over the past few months I've spent an unimaginable amount of time testing z90 motherboards
+
+3
+00:00:17,039 --> 00:00:21,119
+which in hindsight may not have been the best use of my time because I'm not really
+
+4
+00:00:21,119 --> 00:00:26,920
+sure how many of you even want z890 motherboard testing and buying advice and all that
+
+5
+00:00:26,920 --> 00:00:33,320
+sort of stuff but I suppose for those of you who do you're welcome so on hand for testing
+
+6
+00:00:33,320 --> 00:00:38,879
+I've managed to acquire 50 z890 motherboards actually I think I have a few more than
+
+7
+00:00:38,879 --> 00:00:44,079
+that but some of them are the Wi-Fi you know non-wifi versions of the same board and
+
+8
+00:00:44,079 --> 00:00:47,280
+if this looks like a lot of motherboards well it is but this isn't even all of them
+
+9
+00:00:47,280 --> 00:00:53,120
+I couldn't fit all of the boxes on the desk here uh while also seeing me so there's
+
+10
+00:00:53,120 --> 00:00:59,160
+a lot of boards probably too many z890 motherboards but you know because I'm not a sane
+
+11
+00:00:59,160 --> 00:01:05,239
+person uh I just thought you know let's test them all install each and every one of
+
+12
+00:01:05,239 --> 00:01:10,479
+these motherboards into a case attach thermal probes to the rear side of them install
+
+13
+00:01:10,479 --> 00:01:15,960
+the necessary hardware and then run a series of tests which takes about a day per board
+
+14
+00:01:15,960 --> 00:01:20,840
+to complete so it's been a lot of fun I guess you could say and now it's time to present
+
+15
+00:01:20,840 --> 00:01:26,360
+all the data uh which is going to take a lot of time uh because of the sheer number
+
+16
+00:01:26,360 --> 00:01:31,720
+of products that I will be covering in this single video uh I'm just going to go briefly
+
+17
+00:01:31,720 --> 00:01:36,439
+over each model and then we'll eventually get to all the data that we have and then
+
+18
+00:01:36,439 --> 00:01:42,500
+make a few picks select a few standout models so anyway let's get into
+
+19
+00:01:43,190 --> 00:01:44,690
+[Music]
+
+20
+00:01:51,360 --> 00:01:58,439
+it okay so the most affordable Asus z890 motherboard is the prime z890 m-
+
+21
+00:01:58,439 --> 00:02:04,680
+plus WiFi and it's coming in at $230 us so quite a high price tag for what is really
+
+22
+00:02:04,680 --> 00:02:09,879
+a very basic motherboard though to be fair it has all Essentials you're getting 10 80
+
+23
+00:02:09,879 --> 00:02:16,319
+amp power stages for the vcore large vrm heat sinks a pre-installed oo Shield four PCI
+
+24
+00:02:16,319 --> 00:02:23,480
+slots on an mhx board 3 m.2 slots Wi-Fi 7 2.5 GB Lan 20 GBS per second
+
+25
+00:02:23,480 --> 00:02:30,200
+USB and eight USB ports on the rear IO now the most affordable ATX z890 mother board
+
+26
+00:02:30,200 --> 00:02:35,640
+from Asus is the prime z890 DP WiFi and it's essentially a beefed up version of the
+
+27
+00:02:35,640 --> 00:02:42,400
+z890 m- plus and for just $10 more it includes some nice upgrades for example the vrm
+
+28
+00:02:42,400 --> 00:02:49,000
+Now features 14 80 amp power stages there's an extra m.2 slot at four the primary m.2
+
+29
+00:02:49,000 --> 00:02:54,680
+gets a heat sink the primary PCI time 16 slot gets an easy release mechanism though
+
+30
+00:02:54,680 --> 00:03:00,560
+there are two fewer USB 5 gbits per second ports on the rear IO so the rear I is very
+
+31
+00:03:00,560 --> 00:03:07,799
+disappointing given the price then for an additional $10 taking us to $250 there's the
+
+32
+00:03:07,799 --> 00:03:14,319
+z890 a YW gaming WiFi W odd name and I'm not exactly sure what the deal is there but
+
+33
+00:03:14,319 --> 00:03:18,400
+I suppose it doesn't really matter this is a great looking board with a mostly White
+
+34
+00:03:18,400 --> 00:03:24,959
+theme though be aware the vrm is slightly downgraded from the z890 DP wifi with 128m
+
+35
+00:03:24,959 --> 00:03:30,599
+power stages for the Vore and you're also only getting Wi-Fi 6 on the plus side though
+
+36
+00:03:30,599 --> 00:03:35,360
+all m.2 slots now feature heat sinks and the rear IO has been upgraded with an additional
+
+37
+00:03:35,360 --> 00:03:42,200
+two 10 GBS per second USB ports so a bit of an odd configuration overall I'd say now
+
+38
+00:03:42,200 --> 00:03:47,799
+the Asus tough gaming z890 dpro Wi-Fi looks very serious that it also gets a pretty
+
+39
+00:03:47,799 --> 00:03:55,239
+serious price tag at $290 us it's a silver SL whiteboard and this one jumps up to 1680
+
+40
+00:03:55,239 --> 00:04:00,519
+amp power stages for the VOR and it's lited in heat sinks covering most of the B Bo
+
+41
+00:04:00,519 --> 00:04:08,040
+there's five PCI slots in total and four m.2 slots along with Wi-Fi 7 and 2.5 GB Lan
+
+42
+00:04:08,040 --> 00:04:11,879
+the I/O panel is more respectable and really what you'd expect to see on a board with
+
+43
+00:04:11,879 --> 00:04:17,440
+a flagship chipset so there's no USB 2 ports here just half a dozen USB 10 gbits per
+
+44
+00:04:17,440 --> 00:04:23,360
+second ports with two Thunderbolt 4 USB type- C ports and the Black version of the tough
+
+45
+00:04:23,360 --> 00:04:28,000
+gaming is the plus model and it does away with the massive heat sink over the m.2 ports
+
+46
+00:04:28,000 --> 00:04:33,840
+leaving the second Port naked while ports 3 and four get a long heat sink and the chipset
+
+47
+00:04:33,840 --> 00:04:37,479
+also has its own heat sink other than that though they're the same motherboard and they
+
+48
+00:04:37,479 --> 00:04:39,300
+both cost
+
+49
+00:04:39,720 --> 00:04:46,840
+$290 now we're stepping up to the most affordable Rog stricks model the $370
+
+50
+00:04:46,840 --> 00:04:54,320
+z890 dagaming WiFi so an almost 30% jump up in price now for that extra money
+
+51
+00:04:54,320 --> 00:04:58,880
+you are getting a cooler looking board not that the looks are all that important but
+
+52
+00:04:58,880 --> 00:05:05,000
+it does look cool so whatever the vrm has been upgraded with 90 AMP power stages but
+
+53
+00:05:05,000 --> 00:05:10,039
+there's still 16 of them which is plenty of power delivery the board also includes 5
+
+54
+00:05:10,039 --> 00:05:17,240
+m.2 slots two PCI time 16 expansion slots Wi-Fi 7 and 2.5 GB Lan there's 8
+
+55
+00:05:17,240 --> 00:05:23,240
+USB 10 GBS per second ports in total on the rear IO three of which are type- C and two
+
+56
+00:05:23,240 --> 00:05:28,520
+support Thunderbolt there's also numerous easy release mechanisms on this motherboard
+
+57
+00:05:28,520 --> 00:05:35,759
+for stuff like M do two ports Wi-Fi antenna and PCI slots jumping into the $400 US price
+
+58
+00:05:35,759 --> 00:05:42,960
+ranges the Rog STS is at 890 F gaming Wi-Fi at $430 us and this one upgrades those 16
+
+59
+00:05:42,960 --> 00:05:49,600
+vcore power stages to 110 amp models for even greater power delivery and now we are
+
+60
+00:05:49,600 --> 00:05:55,520
+well into Overkill territory the io has also been upgraded with four more USB ports
+
+61
+00:05:55,520 --> 00:06:02,479
+2 USB 2.0 and 2 USB 5 GB per second port ports while an additional 10 GB per second
+
+62
+00:06:02,479 --> 00:06:09,000
+USB port has been converted into a type-c providing four type-c ports in total other
+
+63
+00:06:09,000 --> 00:06:15,000
+than that the F and a gaming are very similar So based on that I'm not sure the F gaming
+
+64
+00:06:15,000 --> 00:06:17,020
+is worth the additional
+
+65
+00:06:17,080 --> 00:06:24,400
+$50 then for another $40 you'll find the Rog stxs z890 E gaming Wi-Fi at
+
+66
+00:06:24,400 --> 00:06:31,720
+$470 us and this is a beefy motherboard it packs1 18 110 out power stages
+
+67
+00:06:31,720 --> 00:06:38,800
+an insane 7 m.2 slots three of which are PCI 5.0 compliant there's two pcie slots and
+
+68
+00:06:38,800 --> 00:06:43,400
+when compared to the F gaming the oo has been upgraded with an additional three 10 gbits
+
+69
+00:06:43,400 --> 00:06:49,199
+per second ports so it drops the USB 2.0 ports though the total number of USB ports
+
+70
+00:06:49,199 --> 00:06:56,319
+does remain the same at 14 of course Asus has a productivity Focus board and the pro
+
+71
+00:06:56,319 --> 00:07:03,639
+art z890 Creator Wi-Fi cost 4 $90 the vrm is sufficient with 1690
+
+72
+00:07:03,639 --> 00:07:09,120
+amp power stages and there's plenty of heat sinks here on board you'll find five m.2
+
+73
+00:07:09,120 --> 00:07:15,879
+slots one of which is PCI 5.0 compliant there's three spaced out PCI * 16 slots and
+
+74
+00:07:15,879 --> 00:07:22,280
+there's a reasonable amount of connectivity on the rear IO with 10 USB ports in total
+
+75
+00:07:22,280 --> 00:07:27,639
+however the crucial feature here is the 10 gbit Lan a musthave feature for most professional
+
+76
+00:07:27,639 --> 00:07:33,919
+users and the other professional feature are the two pciu 5.0 * 16 slots which can be
+
+77
+00:07:33,919 --> 00:07:40,639
+run in a Time 8/ Time 8 configuration for dual graphics cards now things get crazy with
+
+78
+00:07:40,639 --> 00:07:47,919
+the Rog Maximus range and we'll start with the z890 hero which costs a cool $660
+
+79
+00:07:47,919 --> 00:07:54,680
+us Maximus might mean greatest or largest but in the context here it means Overkill
+
+80
+00:07:54,680 --> 00:07:58,300
+extreme Overkill it seems as there are
+
+81
+00:07:58,440 --> 00:08:06,120
+22 110 amp power stages just for the VOR you're also getting 5 GB Lan along with 2.5
+
+82
+00:08:06,120 --> 00:08:13,199
+GB Lan and Wifi 7 when compared to the r STX z890 daming Wi-Fi
+
+83
+00:08:13,199 --> 00:08:20,720
+there is one less m.2 slot but all six are PCI 5.0 so twice as many PCI
+
+84
+00:08:20,720 --> 00:08:27,840
+5.0 M do2s the rear IO USB support has also been downgraded with just three USB type-c
+
+85
+00:08:27,840 --> 00:08:33,719
+ports and just four GBS per second type A ports rather than seven that you get on the
+
+86
+00:08:33,719 --> 00:08:39,000
+stxs model So based on that I feel it'll beit difficult for most to justify spending
+
+87
+00:08:39,000 --> 00:08:44,360
+$170 more on the hero when compared to the E gaming as you're really not getting that
+
+88
+00:08:44,360 --> 00:08:51,440
+much for a 35% premium the Rog Maximus z890 Apex is an extreme overclocking
+
+89
+00:08:51,440 --> 00:08:55,839
+Focus motherboard with just two dim slots which allows for the highest possible memory
+
+90
+00:08:55,839 --> 00:09:01,720
+speeds to be achieved there's six m.2 slots in total two of which are found on the Rog
+
+91
+00:09:01,720 --> 00:09:08,800
+dim 2 card and then there's the same 22 110 power stage vehicle found on the hero while
+
+92
+00:09:08,800 --> 00:09:14,440
+there's 5 gbit Lan and Wi-Fi 7 overall connectivity on the rear IO isn't anything special
+
+93
+00:09:14,440 --> 00:09:20,040
+there's 11 USB ports in total but again this is an OC Focus product so that probably
+
+94
+00:09:20,040 --> 00:09:24,160
+doesn't matter and if you're looking at getting the absolute most you can out of a core
+
+95
+00:09:24,160 --> 00:09:31,519
+Ultra processor and money is not an issue then the $715 Apex is going to work well speaking
+
+96
+00:09:31,519 --> 00:09:38,760
+of money if you've got it to burn then the Rog Maximus z890 extreme is the $970 motherboard
+
+97
+00:09:38,760 --> 00:09:44,399
+that you're looking for if 22 110 amp power stages weren't enough well I've got good
+
+98
+00:09:44,399 --> 00:09:51,640
+news the extreme packs 24 there's six m.2 slots three rpci 5.0 compliant
+
+99
+00:09:51,640 --> 00:09:59,000
+2 PCI 5.0 time 16 slots one wide for time 16 and the other times 4 bandwidth WiFi 7
+
+100
+00:09:59,000 --> 00:10:05,800
+two 2.5 and 10 GB Lan though the io configuration isn't anything crazy 10 USB ports
+
+101
+00:10:05,800 --> 00:10:12,120
+in total five of which are type- C ports but two of them do support Thunderbolt 5 this
+
+102
+00:10:12,120 --> 00:10:17,120
+means 80 gbits per second throughput for the Thunderbolt 5 devices and 40 gbits per
+
+103
+00:10:17,120 --> 00:10:23,360
+second for USB 4 devices so if you're after Thunderbolt 5 support the Maximus z890 extreme
+
+104
+00:10:23,360 --> 00:10:25,980
+might make sense at almost
+
+105
+00:10:26,360 --> 00:10:33,440
+$1,000 then finally we have the Rog stricks z890 dasi gaming which is a $450 Mini
+
+106
+00:10:33,440 --> 00:10:39,839
+ITX motherboard the vcore features 10 110 amp power stages and the vrm heat sink does
+
+107
+00:10:39,839 --> 00:10:46,320
+utilize active cooling via a small fan there's of course just a single PCI 5.0 * 16
+
+108
+00:10:46,320 --> 00:10:52,240
+slot but Asus has managed to include two m.2 slots along with two Sat ports you're also
+
+109
+00:10:52,240 --> 00:10:58,519
+getting Wi-Fi 7 and 2.5 GB Lan along with nine USB ports on the rear IO panel there's
+
+110
+00:10:58,519 --> 00:11:04,000
+three more Vi the front connectors and then three on the Rog FPS card oh an additional
+
+111
+00:11:04,000 --> 00:11:11,440
+two on the Rog STS Hive 2 so overall an awesome mini RX motherboard the only real downsides
+
+112
+00:11:11,440 --> 00:11:15,880
+here are the fact that it supports just two m.2 devices and of course the price which
+
+113
+00:11:15,880 --> 00:11:17,899
+is very
+
+114
+00:11:18,780 --> 00:11:20,280
+[Music]
+
+115
+00:11:26,760 --> 00:11:34,639
+high the most affordable MSI z890 motherboard is the pro z890 DP WiFi and at $240
+
+116
+00:11:34,639 --> 00:11:41,639
+it competes directly with the Asus Prime z890 DP WiFi the vrm is considerably worse
+
+117
+00:11:41,639 --> 00:11:46,720
+though despite also using 14 power stages and this is because instead of 80 amp models
+
+118
+00:11:46,720 --> 00:11:52,000
+MSI has used lower capacity 55 amp rated power stages so it'll be interesting to see
+
+119
+00:11:52,000 --> 00:11:56,040
+how they compare an our thermal testing apart from that though they are very similar
+
+120
+00:11:56,040 --> 00:12:03,200
+motherboards as the pro z890 - P WiFi includes four m.2 slots four pcie slots WiFi
+
+121
+00:12:03,200 --> 00:12:10,440
+7 though MSI has upgraded from 2.5 to 5 gbit landan the rear IO configuration is almost
+
+122
+00:12:10,440 --> 00:12:16,880
+identical MSI has just included an additional USB type-c port so if msi's vrm is up
+
+123
+00:12:16,880 --> 00:12:22,880
+to the task the pro z890 DP WiFi could prove to be the better board though they are
+
+124
+00:12:22,880 --> 00:12:27,800
+very similar overall now if you're willing to spend a little bit more money with MSI
+
+125
+00:12:27,800 --> 00:12:33,720
+they have the z890 gaming plus Wi-Fi for $270 and for that extra $30 there aren't that
+
+126
+00:12:33,720 --> 00:12:39,120
+many upgrades if I'm honest for example the Vore vrm Remains the Same with 1455 amp
+
+127
+00:12:39,120 --> 00:12:44,639
+power stages the PCI slot and m.2 configuration Remains the Same though there is much
+
+128
+00:12:44,639 --> 00:12:50,680
+more cooling for the M do2s the board still features 5 GB Lan and Wi-Fi 7 though both
+
+129
+00:12:50,680 --> 00:12:56,279
+have been upgraded from real Tech to killer controllers the USB and rear IO configuration
+
+130
+00:12:56,279 --> 00:13:00,680
+remains exactly the same so really you're just getting a more aggressive looking motherboard
+
+131
+00:13:00,680 --> 00:13:05,360
+with a few more heat sinks so for most the upgrade probably isn't going to be worth
+
+132
+00:13:05,360 --> 00:13:11,480
+it then we have the z890 tomahawk WiFi and can I just say MSI does an excellent job
+
+133
+00:13:11,480 --> 00:13:15,360
+with their motherboard names they're all quite distinct from one another though I don't
+
+134
+00:13:15,360 --> 00:13:20,800
+particularly like the mag MPG and mega acronyms so I guess nothing's perfect anyway
+
+135
+00:13:20,800 --> 00:13:26,680
+the tomahawk is a great looking board and this model comes with 1690 amp power stages
+
+136
+00:13:26,680 --> 00:13:31,880
+for the VOR so we're back into Overkill territory for the vrm and of course we're also
+
+137
+00:13:31,880 --> 00:13:38,560
+getting massive heat sinks other features include Wi-Fi 7 5 gbit Lan 3 pcie slots 4
+
+138
+00:13:38,560 --> 00:13:44,959
+m.2 slots dual Thunderbolt 40 gbits per second ports and 10 USB ports on the rear IO
+
+139
+00:13:44,959 --> 00:13:49,959
+all of which are 5 gbits per second or better so a well stocked motherboard that should
+
+140
+00:13:49,959 --> 00:13:57,279
+compete very well at this price point now the pro z890 a wifi isn't a board I expected
+
+141
+00:13:57,279 --> 00:14:03,040
+to find at the same 29 $ price point as the tomahawk but this appears to be how MSI
+
+142
+00:14:03,040 --> 00:14:07,880
+has positioned this model specs wise it makes sense though you're getting the same 1690
+
+143
+00:14:07,880 --> 00:14:14,839
+amp vcore vrm there's three PCI time 16 slots 4 m.2 slots dual Thunderbolt four ports
+
+144
+00:14:14,839 --> 00:14:22,079
+5 GB Lan Wi-Fi 7 and 10 USB ports on the rear iio all of which are 5 gbits per second
+
+145
+00:14:22,079 --> 00:14:29,160
+or better jumping up from $290 all the way to $370 we find the z890
+
+146
+00:14:29,160 --> 00:14:35,440
+Edge TI WiFi a white themed motherboard with a massive toolfree heat sink covering multiple
+
+147
+00:14:35,440 --> 00:14:43,160
+m.2 slots as well as the chipset MSI has again gone with a 1690 amp power stage VOR
+
+148
+00:14:43,160 --> 00:14:48,440
+and for good measure they've slapped a massive heat sink on it there's three PCI slots
+
+149
+00:14:48,440 --> 00:14:54,079
+five m.2 slots though just one of them is PCI 5.0 compliant and then there's Wi-Fi 7
+
+150
+00:14:54,079 --> 00:15:01,079
+and 5 GB Lan the rear iio receives an additional two USB ports though one is USB to
+
+151
+00:15:01,079 --> 00:15:06,000
+so for an extra $80 you aren't getting that much at least in terms of specs so it'll
+
+152
+00:15:06,000 --> 00:15:11,560
+come down to how much value you place on the upgraded heat sinks and LED lighting then
+
+153
+00:15:11,560 --> 00:15:17,800
+we see that pricing goes to the Moon with the z890 carbon WiFi $500 for this one so
+
+154
+00:15:17,800 --> 00:15:24,079
+what are you getting msi's gone wild with the vrm packing out the vcore portion with
+
+155
+00:15:24,079 --> 00:15:30,800
+2110 amp power stages so again complete and out Overkill there there's three PCI * 16
+
+156
+00:15:30,800 --> 00:15:36,759
+slots wide for time 16 * 8 and time 4 bandwidth which can be configured As Time 8 *
+
+157
+00:15:36,759 --> 00:15:43,680
+4 * 4 when all three are in use there's five m.2 slots just one of which is PCI 5.0
+
+158
+00:15:43,680 --> 00:15:50,519
+compliant but MSI has packed out the rear iio which I love to see there's 13 USB ports
+
+159
+00:15:50,519 --> 00:15:57,680
+in total all of which are 10 GBS per second or better there's 2.5 plus 5 GB land so
+
+160
+00:15:57,680 --> 00:16:04,680
+dual L ports there along with bar flashback clear seos and smart buttons still despite
+
+161
+00:16:04,680 --> 00:16:10,480
+all of that this model does cost $210 more than the tomahawk and for that you're getting
+
+162
+00:16:10,480 --> 00:16:17,600
+a very similar PCI configuration the same audio solution just an extra m.2 slot and
+
+163
+00:16:17,600 --> 00:16:22,519
+an additional lamp port in fact the biggest upgrade is the USB support on the rear IO
+
+164
+00:16:22,519 --> 00:16:27,560
+panel so you really have to be in desperate need of many USB 10 gbits per second ports
+
+165
+00:16:27,560 --> 00:16:32,699
+for the carbon Wi-Fi make sense but still it is a great looking motherboard
+
+166
+00:16:32,720 --> 00:16:39,759
+overall okay so now we're at $650 with the z89 ace so another $150
+
+167
+00:16:39,759 --> 00:16:46,880
+over the already arguably overpriced carbon WiFi this model comes with 24 110 amp power
+
+168
+00:16:46,880 --> 00:16:53,319
+stages powering the VOR so I guess sure why not the ace supports 3 PCI time 16 slots
+
+169
+00:16:53,319 --> 00:16:59,480
+that can be run in a Time 8 * 8 configuration or the same time 8 * 4 * 4 configuration
+
+170
+00:16:59,480 --> 00:17:04,319
+as the carbon when all three ports are in use the audio has been upgraded to the alc
+
+171
+00:17:04,319 --> 00:17:11,400
+482 codec with the ESS 9219 Q combo deck there's still 5 m.2 slots though two of
+
+172
+00:17:11,400 --> 00:17:17,919
+them now support the PCI 5.0 spec and the big upgrade here is the 10 GB land support
+
+173
+00:17:17,919 --> 00:17:24,319
+there's also 15 USB ports on the rear IO and all are still 10 GBS per second or better
+
+174
+00:17:24,319 --> 00:17:29,880
+so you'd really have to want the 10 GB Lan to spend the extra money though if you were
+
+175
+00:17:29,880 --> 00:17:34,679
+to add this feature to the carbon using a pcie card you could do so for as little as
+
+176
+00:17:34,679 --> 00:17:40,640
+$60 and you could easily snag a good quality one for $100 and that's an arguably better
+
+177
+00:17:40,640 --> 00:17:46,280
+deal as you get to keep the 2.5 and 5 GB land connections already on the carbon so I
+
+178
+00:17:46,280 --> 00:17:53,320
+guess keep that in mind then we have the z890 UniFi DX msi's answer to the Rog
+
+179
+00:17:53,320 --> 00:17:59,179
+Maximus z890 Apex and it's ever so slightly cheaper at $700
+
+180
+00:17:59,320 --> 00:18:04,240
+as an overclocking Focus board there are just two dim slots and whereas Asus went with
+
+181
+00:18:04,240 --> 00:18:11,520
+22 110 amp power stages for the vcore MSI has opted for 20 so a very small difference
+
+182
+00:18:11,520 --> 00:18:15,799
+there MSI has thrown a back plate on the board though but apart from that the cooling
+
+183
+00:18:15,799 --> 00:18:20,840
+configurations are quite similar I'd say overall the UniFi X is a bit more well-rounded
+
+184
+00:18:20,840 --> 00:18:25,440
+the io configuration for example is much better you're not only getting more USB ports
+
+185
+00:18:25,440 --> 00:18:31,000
+but there's also more highspeed ports MSI is also included Legacy PS2 ports for both
+
+186
+00:18:31,000 --> 00:18:36,440
+the keyboard and mouse whereas Asus only offer a single combo Port the PCI slot m.2
+
+187
+00:18:36,440 --> 00:18:40,280
+slot configurations though were very similar and overall they're both greatl looking
+
+188
+00:18:40,280 --> 00:18:44,760
+motherboards for overclockers so it'll come down to whichever overclocks the best and
+
+189
+00:18:44,760 --> 00:18:48,360
+I really don't have an answer for you on that one or I suppose which one you prefer
+
+190
+00:18:48,360 --> 00:18:54,520
+the look of the Asus board is white themed or MSI is gone with a black theme finally
+
+191
+00:18:54,520 --> 00:19:02,120
+from MSI we have the z890 I Edge TI WiFi a mini ITX motherboard that cost $370
+
+192
+00:19:02,120 --> 00:19:06,960
+which is considerably more affordable than the Asus Mini ITX offering interestingly
+
+193
+00:19:06,960 --> 00:19:12,960
+you're getting the same vcore vrm as the Asus board with 10 110 amp power stages where
+
+194
+00:19:12,960 --> 00:19:18,919
+MSI managed to blow Asus out of the water is with the m.2 support offering twice as
+
+195
+00:19:18,919 --> 00:19:23,760
+many slots with four in total and this is an important feature on a miniitx board as
+
+196
+00:19:23,760 --> 00:19:29,400
+you can't simply expand m.2 storage using a pcie slot as there's just one and that's
+
+197
+00:19:29,400 --> 00:19:34,240
+typically used to install your graphics card so for this feature alone I'd be more likely
+
+198
+00:19:34,240 --> 00:19:39,919
+to purchase the MSI model MSI also includes a significantly better IO configuration
+
+199
+00:19:39,919 --> 00:19:46,440
+with no USB 2.0 or even 5 GBS per second ports in sight rather you get eight 10 GBS
+
+200
+00:19:46,440 --> 00:19:52,400
+per second ports with two Thunderbolt ports and not only that but on the $450 Rog STX
+
+201
+00:19:52,400 --> 00:19:59,480
+is 890i gaming Asus only offers 2.5 GB landan whereas MSI includes 5 gbit
+
+202
+00:19:59,480 --> 00:20:04,960
+land which like the m.2 ports isn't something you can really upgrade on a Mini ITX motherboard
+
+203
+00:20:04,960 --> 00:20:11,799
+so in my opinion the z890 I Edge TI Wi-Fi is a considerably better product at a considerably
+
+204
+00:20:11,799 --> 00:20:13,299
+lower
+
+205
+00:20:14,700 --> 00:20:16,200
+[Music]
+
+206
+00:20:22,960 --> 00:20:28,280
+price okay time for the gigabyte range we'll start with the most affordable option and
+
+207
+00:20:28,280 --> 00:20:36,120
+the cheap cheapest z890 motherboard yet the z890 ud WiFi 6E which can be had for
+
+208
+00:20:36,120 --> 00:20:42,520
+$210 as the name suggests this model drops Wi-Fi 7 for Wi-Fi 6E though you do get 2.5
+
+209
+00:20:42,520 --> 00:20:49,919
+GB Lan there's 3 m.2 slots four sat ports and four pciu * 16 slots wide 4 * 16
+
+210
+00:20:49,919 --> 00:20:56,280
+* 4 * 4 * 1 bandwidth the vrm is also quite basic though should be adequate with a dozen
+
+211
+00:20:56,280 --> 00:21:01,600
+60 amp power stages on the VOR sadly though this board doesn't include a pre-installed
+
+212
+00:21:01,600 --> 00:21:07,280
+IO Shield though the io configuration itself's decent with 10 USB ports and total four
+
+213
+00:21:07,280 --> 00:21:14,960
+of which are the old 2.0 spec for $240 there's the z890 M orus Elite Wi-Fi 7
+
+214
+00:21:14,960 --> 00:21:19,440
+and this is a Micro ATX motherboard and despite the more entry-level price tag it looks
+
+215
+00:21:19,440 --> 00:21:24,840
+reasonably highend especially when compared to the likes of the Asus Prime z890 M plus
+
+216
+00:21:24,840 --> 00:21:30,360
+Wi-Fi which comes at a similar price now gigabytes gone with a dozen 60 amp power stages
+
+217
+00:21:30,360 --> 00:21:34,960
+for the vcore portion of the vrm and there's plenty of heat sinks on this model not
+
+218
+00:21:34,960 --> 00:21:40,679
+just covering the vrm but also three m.2 slots the m.2 heat sinks also feature toolfree
+
+219
+00:21:40,679 --> 00:21:45,880
+designs and the primary PCI time 16 slot gets an easy release button neither of which
+
+220
+00:21:45,880 --> 00:21:50,679
+can be found on the Asus model the io Shield is pre-installed and the configuration
+
+221
+00:21:50,679 --> 00:21:56,200
+is fairly standard for this price point though there are 10 USB ports in total also
+
+222
+00:21:56,200 --> 00:22:03,440
+retailing for $240 we finally gigabyte z890 Eagle Wi-Fi 7 an ATX model
+
+223
+00:22:03,440 --> 00:22:08,320
+this time using 1460 amp power stages for the vehicle again gigabyte has managed to
+
+224
+00:22:08,320 --> 00:22:13,760
+include heat sinks for all four m.2 slots and two free heat sinks at that whereas MSI
+
+225
+00:22:13,760 --> 00:22:19,600
+and Asus only featured a single heat sink on the primary slot then over at the rear
+
+226
+00:22:19,600 --> 00:22:25,600
+IO we again find 10 USB ports in total one of which is a USB 4 Port rather than Thunderbolt
+
+227
+00:22:25,600 --> 00:22:31,600
+4 which for this particular board I prefer as Thunderbolt 4 support on the MSI Pro z90
+
+228
+00:22:31,600 --> 00:22:38,640
+DP Wi-Fi limits USB 4 devices to 20 GB per second and I feel more PC users will
+
+229
+00:22:38,640 --> 00:22:43,720
+adopt USB 4 devices than they will Thunderbolt for so I really like what the eagle is
+
+230
+00:22:43,720 --> 00:22:45,779
+offering here at
+
+231
+00:22:46,120 --> 00:22:53,080
+$240 then for an additional $20 there's the z890 gaming X wifi for $260 and this model
+
+232
+00:22:53,080 --> 00:22:58,840
+increases the Vore vrm up to 1660 amp power stages and you're also getting a better
+
+233
+00:22:58,840 --> 00:23:03,919
+looking board with a nicer looking heat sink and LED lighting combo if that's important
+
+234
+00:23:03,919 --> 00:23:08,360
+to you other than that though they're almost the exact same board both use the same
+
+235
+00:23:08,360 --> 00:23:15,000
+audio and networking with 2.5 GB Lan and Wi-Fi 7 four m.2 slots the same PCI configuration
+
+236
+00:23:15,000 --> 00:23:20,360
+and the rear iio is almost identical though the gaming X does drop one of the 3.5 mm
+
+237
+00:23:20,360 --> 00:23:26,600
+audio jacks for optical air adding another $20 to your budget will get you the z890
+
+238
+00:23:26,600 --> 00:23:32,559
+orus elite WiFi 7 for2 $80 and now we're getting 1680 amp power sedges for the Vore
+
+239
+00:23:32,559 --> 00:23:39,080
+portion of the vrm like the $240 micro HX version the orus elite Wi-Fi 7 looks like
+
+240
+00:23:39,080 --> 00:23:44,080
+a high-end motherboard and it really gives msi's Tomahawk a run for its money there's
+
+241
+00:23:44,080 --> 00:23:49,840
+four m.2 slots in total all are covered by toolfree heat sinks and there's also an easy
+
+242
+00:23:49,840 --> 00:23:55,640
+access mechanism for the primary pcie slot but the rear I configuration isn't nearly
+
+243
+00:23:55,640 --> 00:24:01,000
+as good as the tomahawk there's just a single Thunder Vol four port and two 10 GBS per
+
+244
+00:24:01,000 --> 00:24:07,240
+second ports 3 5 GBS per second ports and four USB 2.0 ports so a big downgrade in that
+
+245
+00:24:07,240 --> 00:24:12,600
+regard and for me I feel like the tomahawk is a more well-rounded product for an extra
+
+246
+00:24:12,600 --> 00:24:19,559
+$50 there's the z890 oros elite X ice at $330 which places it in a bit of a unique price
+
+247
+00:24:19,559 --> 00:24:26,080
+range firstly as an ice board this is an all white/silver design and it really is an
+
+248
+00:24:26,080 --> 00:24:30,559
+all white/silver design which includes like the onboard connectors and I have to say
+
+249
+00:24:30,559 --> 00:24:35,760
+it does look pretty amazing gigabytes again gone with 1680 amp power stages for the
+
+250
+00:24:35,760 --> 00:24:41,679
+vehicle and the board is covered in heat sinks in total there's 5 m.2 slots three PCI
+
+251
+00:24:41,679 --> 00:24:46,919
+slots and around at the rear iio you're getting 11 USB ports though just a single Thunderbolt
+
+252
+00:24:46,919 --> 00:24:52,480
+4 port and no other type-c connectors again the configuration here is a bit underwhelming
+
+253
+00:24:52,480 --> 00:24:59,320
+and worse than what MSI offers on their cheaper Tomahawk model like Asus gab does have
+
+254
+00:24:59,320 --> 00:25:06,399
+a productivity SLC creativity model and it's called the Rog and it costs $350 so a lot
+
+255
+00:25:06,399 --> 00:25:13,480
+less than the almost $500 Asus Pro art z890 Creator this model again uses 16 80
+
+256
+00:25:13,480 --> 00:25:19,600
+amp power stages for the Vore there's five m.2 slots and three PCI time 16 slots which
+
+257
+00:25:19,600 --> 00:25:26,080
+run in a Time 8/ Time 8 configuration when both slots are occupied now the Rog is a
+
+258
+00:25:26,080 --> 00:25:30,919
+lot more affordable than the proart Creator because it doesn't feature 10 GB Lan in
+
+259
+00:25:30,919 --> 00:25:36,360
+fact it doesn't even get 5 GB Lan which is very disappointing in my opinion just jeel
+
+260
+00:25:36,360 --> 00:25:41,640
+2.5 GB landan is on offer here the rear oo is also very underwhelming with just nine
+
+261
+00:25:41,640 --> 00:25:47,279
+USB ports in total and just a single Thunderbolt four port which is the only type-c
+
+262
+00:25:47,279 --> 00:25:52,480
+connector so while much cheaper than the Asus model the iio is still disappointing when
+
+263
+00:25:52,480 --> 00:25:57,440
+compared to much cheaper models like MSI Tomahawk also as a side note gigabyte will
+
+264
+00:25:57,440 --> 00:26:03,080
+have a much higher end Creator Focus z890 motherboard called the aod which includes
+
+265
+00:26:03,080 --> 00:26:10,520
+better USB support dual Thunderbolt 5 connectors and crucially not one but two 10 GBS
+
+266
+00:26:10,520 --> 00:26:15,960
+per second land connectors but sadly this model isn't ready yet so we can't test it
+
+267
+00:26:15,960 --> 00:26:22,640
+now getting us to $400 is the z890 Aus Pro ice another white silver model and again
+
+268
+00:26:22,640 --> 00:26:29,120
+using a 168 a power stage configuration for the VOR vrm so the same VR as the elite
+
+269
+00:26:29,120 --> 00:26:34,720
+X just $70 more expensive so what are you getting here the wide networking has been
+
+270
+00:26:34,720 --> 00:26:40,880
+upgraded from 2.5 to 5 gbit and the Wi-Fi 7 support now comes from an Intel chip rather
+
+271
+00:26:40,880 --> 00:26:46,080
+than mediatech the m.2 and PCI slot configuration Remains the Same with the only other
+
+272
+00:26:46,080 --> 00:26:50,840
+noteworthy upgrade seen on the io panel where you'll find an additional Thunderbolt
+
+273
+00:26:50,840 --> 00:26:57,039
+four port that's it so to recap you're getting faster wired networking possibly better
+
+274
+00:26:57,039 --> 00:27:02,960
+quality Wi-Fi and an extra Thunderbolt four port all for an additional $70 it's hard
+
+275
+00:27:02,960 --> 00:27:08,919
+to know if that's worth it or not now for a big jump up in price we have the z890 Aus
+
+276
+00:27:08,919 --> 00:27:15,000
+Master at $560 which is another unique price point that positions this board between
+
+277
+00:27:15,000 --> 00:27:22,279
+msi's carbon and msi's Ace the master packs 18 110 a power stages for the VOR so
+
+278
+00:27:22,279 --> 00:27:27,080
+again nice and Overkill there for the vrm and of course you're also getting some truly
+
+279
+00:27:27,080 --> 00:27:34,799
+massive heat sinks there's five m.2 slots two of which are 5.0 compliant and three pcie
+
+280
+00:27:34,799 --> 00:27:41,080
+slots arounded the io panel there's 14 USB ports in total two of which are Thunderbolt
+
+281
+00:27:41,080 --> 00:27:46,720
+4 ports there's 4 10 GBS per second ports and four 5 GBS per second ports along with
+
+282
+00:27:46,720 --> 00:27:52,600
+two USB 2.0 ports this configuration isn't as good as the cheaper MSI carbon but it's
+
+283
+00:27:52,600 --> 00:27:57,440
+still certainly acceptable where the master is most impressive and really matches the
+
+284
+00:27:57,440 --> 00:28:04,200
+more expensive MSI Ace model is with its wide networking including 10 gbit Lan so overall
+
+285
+00:28:04,200 --> 00:28:09,399
+the price and specifications of the master see positioned quite well things do get out
+
+286
+00:28:09,399 --> 00:28:16,679
+of hand though with the z890 AI top a $1,000 motherboard this model includes
+
+287
+00:28:16,679 --> 00:28:22,399
+1680 amp power stages for the vle which is quite reasonable it's not extreme Overkill
+
+288
+00:28:22,399 --> 00:28:26,799
+certainly sufficient more than sufficient probably but they haven't gone wild with the
+
+289
+00:28:26,799 --> 00:28:34,519
+vrm there's also three PCI time 16 slots 4 m.2 slots jeel 10 GB Lan
+
+290
+00:28:34,519 --> 00:28:41,559
+jeel Thunderbolt 5 and the thing's just massive measuring 30.5 CM by
+
+291
+00:28:41,559 --> 00:28:48,679
+28.5 CM making it an extended ATX motherboard and a rather big one at that gigabyte
+
+292
+00:28:48,679 --> 00:28:53,880
+has made use of all of this space by including truly massive heat syns on basically
+
+293
+00:28:53,880 --> 00:28:59,159
+everything the io isn't nearly as stacked though as you might expect with just 10 USB
+
+294
+00:28:59,159 --> 00:29:05,559
+ports in total and two audio jacks two of the USB ports are limited to 5 gbits per second
+
+295
+00:29:05,559 --> 00:29:10,279
+but of course there are two Thunderbolt 5 ports offering 80 gbits per second transfer
+
+296
+00:29:10,279 --> 00:29:16,320
+speeds for Thunderbolt 5 devices and 40 gbits per second transfer speeds for USB 4 devices
+
+297
+00:29:16,320 --> 00:29:21,960
+and then there's the two 10 gbit land connectors the AI top is certainly a unique motherboard
+
+298
+00:29:21,960 --> 00:29:27,279
+and while insanely expensive if you want dual 10 GB Lan and Thunderbolt 5 it's one of
+
+299
+00:29:27,279 --> 00:29:32,679
+the few boards offering these features so perhaps the price isn't that insane now if
+
+300
+00:29:32,679 --> 00:29:37,519
+the AI Top's what you're interested in but the workstation look just isn't for you might
+
+301
+00:29:37,519 --> 00:29:44,679
+I introduce you to the z890 orus master AI top for $1,300 this model packs
+
+302
+00:29:44,679 --> 00:29:51,159
+20 110 amp stages for the Vore vrm but alarmingly drops the Thunderbolt 5 support for
+
+303
+00:29:51,159 --> 00:29:56,519
+Thunderbolt 4 effectively harving the available bandwidth thankfully the dual 10 GB
+
+304
+00:29:56,519 --> 00:30:01,640
+land functionality remains and the PCI configuration's very similar and there's still
+
+305
+00:30:01,640 --> 00:30:07,880
+four m.2 slots just one of which is 5.0 compliant arounded the io you're getting two
+
+306
+00:30:07,880 --> 00:30:13,519
+more USB ports and now the slowest Port is 10 gbits per second but of course Thunderbolt
+
+307
+00:30:13,519 --> 00:30:18,279
+5 has been swapped out for Thunderbolt 4 I'm not really sure why this board costs an
+
+308
+00:30:18,279 --> 00:30:24,960
+additional $300 so I feel the cheaper more simplistic looking AI top is the way to go
+
+309
+00:30:24,960 --> 00:30:32,559
+but wait there's more a lot more money to be spent as we have the $1900 z890
+
+310
+00:30:32,559 --> 00:30:39,640
+orus extreme AI top insane I know this is the I want all the things model and
+
+311
+00:30:39,640 --> 00:30:46,799
+all the things you shall have there's 22 110 amp power stages for the vcor Dual Thunderbolt
+
+312
+00:30:46,799 --> 00:30:54,120
+5 on the io plus a single Thunderbolt 4 header on board dual 10 GB Lan Wi-Fi 7 dual
+
+313
+00:30:54,120 --> 00:30:58,059
+PCI 5.0 * 16 slots for multi-gpus
+
+314
+00:30:58,080 --> 00:31:04,360
+insane onboard audio and heat sinks for days and boy oh boy are there a lot of heat
+
+315
+00:31:04,360 --> 00:31:10,679
+sinks here your memory even gets its own active cooling with RGB effects of course the
+
+316
+00:31:10,679 --> 00:31:16,139
+io is stacked with highspeed USB the board is absolutely
+
+317
+00:31:16,159 --> 00:31:21,279
+insane then finally getting back down Earth we have the last gigabyte model their mini
+
+318
+00:31:21,279 --> 00:31:28,360
+ITX offering called the z890 I orus Ultra and it cost $350 so $20 less
+
+319
+00:31:28,360 --> 00:31:34,600
+than the excellent MSI Z 890i Edge TI WiFi gigabyte has the weakest power delivery though
+
+320
+00:31:34,600 --> 00:31:40,799
+815 amp power stages of the VOR should still be sufficient for even the core Ultra 9
+
+321
+00:31:40,799 --> 00:31:46,840
+285k unfortunately though like Asus gigaby has only managed to squeeze in two m.2 slots
+
+322
+00:31:46,840 --> 00:31:52,639
+whereas MSI found a way to cram in four gigabyte has also only included 2.5 gbit Lan
+
+323
+00:31:52,639 --> 00:31:58,320
+whereas MSI provided 5 gbit Lan though both boards do feature Wi-Fi 7 support the rear
+
+324
+00:31:58,320 --> 00:32:03,639
+iio was also quite disappointing just six USB ports in total which includes a single
+
+325
+00:32:03,639 --> 00:32:09,480
+Thunderbolt four port whereas MSI included 10 ports with two Thunderbolt for ports so
+
+326
+00:32:09,480 --> 00:32:14,799
+while I feel the z890 I orus Ultra is better value than the MSI mini ITX board for just
+
+327
+00:32:14,799 --> 00:32:19,919
+$20 less than what MSI is offering I feel like MSI does have the better value product
+
+328
+00:32:19,919 --> 00:32:21,419
+here
+
+329
+00:32:22,030 --> 00:32:23,530
+[Music]
+
+330
+00:32:31,120 --> 00:32:36,639
+as is often the case azrox managed to outbid MSI gigabyte and Asus for the most affordable
+
+331
+00:32:36,639 --> 00:32:43,559
+motherboard as their z890 pro- a comes in at just $190 which is $20 less than gigabyt
+
+332
+00:32:43,559 --> 00:32:50,039
+z890 UD WiFi 6E and ASO achieved this by removing the wireless networking alog together
+
+333
+00:32:50,039 --> 00:32:55,919
+but you are still getting 2.5 gbit Lan they've also included a rather solid 16 60 amp
+
+334
+00:32:55,919 --> 00:33:03,519
+power stage vcore vrm there's three pcie slots four m.2 slots and four sat ports
+
+335
+00:33:03,519 --> 00:33:07,840
+then around at the io panel there's a very basic configuration which I guess you'd expect
+
+336
+00:33:07,840 --> 00:33:12,519
+to see given the price it includes a thunderbolt 4 Port which is essentially good for
+
+337
+00:33:12,519 --> 00:33:18,880
+40 GBS per second using either USB 4 or Thunderbolt 4 devices there's a single 20 GBS
+
+338
+00:33:18,880 --> 00:33:24,080
+per second port a single 10 gbits per second port and 25 GB per second ports along with
+
+339
+00:33:24,080 --> 00:33:29,760
+four USB 2.0 ports so really quite a good configuration given the price so for those
+
+340
+00:33:29,760 --> 00:33:35,360
+of you looking at a z890 motherboard and don't need Wi-Fi the z890 pro- a it's going
+
+341
+00:33:35,360 --> 00:33:42,120
+to be hard to beat now there are a few versions of asrock's z890 pro RS and we've got
+
+342
+00:33:42,120 --> 00:33:48,639
+all of them there's the base model for $220 and then there's the z890 prior S WiFi for
+
+343
+00:33:48,639 --> 00:33:54,840
+another $10 so $230 and that's available in either a black or white version now the
+
+344
+00:33:54,840 --> 00:34:02,000
+$220 non-wifi model includes a 16 60 aamp power stage vcore vrm and then it
+
+345
+00:34:02,000 --> 00:34:08,399
+includes the same audio and wide networking as the pro- a it also has the same PCI configuration
+
+346
+00:34:08,399 --> 00:34:14,560
+the same storage with four M do2s and four sat ports along with the same IO though the
+
+347
+00:34:14,560 --> 00:34:20,040
+pro RS comes with a pre-installed IO Shield so the primary upgrades here include bigger
+
+348
+00:34:20,040 --> 00:34:27,240
+vrm heat sinks heat sinks for three of the 4 m.2 slots basic RGB lighting and a pre-installed
+
+349
+00:34:27,240 --> 00:34:32,200
+IO Shield so hard to say if that's worth the extra $30 or not then for an additional
+
+350
+00:34:32,200 --> 00:34:39,320
+$10 you get the wifi 6E module with the z890 pro RS WiFi and there's the optional
+
+351
+00:34:39,320 --> 00:34:43,879
+White Version which apparently goes for the same price when compared to the gigabyte
+
+352
+00:34:43,879 --> 00:34:51,159
+z890 UD Wi-Fi 6E the pr RS Wi-Fi features a more powerful vrm an extra m.2
+
+353
+00:34:51,159 --> 00:34:55,599
+slot and cooling for three of the 4 M do2s whereas the gigabyte board only provides
+
+354
+00:34:55,599 --> 00:35:01,119
+cooling for a single slot the PRS Wi-Fi also features two Thunderbolt four ports on
+
+355
+00:35:01,119 --> 00:35:05,480
+the rear IO whereas the gigabyte board includes just a single port so I think for the
+
+356
+00:35:05,480 --> 00:35:10,520
+extra $20 the prior S Wi-Fi makes sense but of course that'll depend on the features
+
+357
+00:35:10,520 --> 00:35:15,960
+that you use and require now things start to get more serious with the z890 live mixer
+
+358
+00:35:15,960 --> 00:35:22,240
+Wi-Fi at $240 because with this model you're getting 1880 amp power stages for the Vore
+
+359
+00:35:22,240 --> 00:35:27,280
+making this the most powerful vrm you can get at this price point asrock's also included
+
+360
+00:35:27,280 --> 00:35:34,480
+2 .5 GB Lan Wi-Fi 7 3 PCI slots and four m.2 slots but where the live mixer
+
+361
+00:35:34,480 --> 00:35:40,800
+really excels is over on the rear IO where you'll find a grand total of 14 USB ports
+
+362
+00:35:40,800 --> 00:35:46,440
+and none of which are USB 2.0's so you're getting two Thunderbolt 4 ports which as Ro
+
+363
+00:35:46,440 --> 00:35:52,079
+says will throughput 40 gbits per second using either USB 4 or Thunderbolt 4 devices
+
+364
+00:35:52,079 --> 00:35:58,160
+there's two 10 GBS per second ports and then 10 5 GBS per second ports this configuration
+
+365
+00:35:58,160 --> 00:36:03,319
+blows all other $240 Boards out of the water making the live mixer the most compelling
+
+366
+00:36:03,319 --> 00:36:09,920
+z890 board in this price range now the most affordable microatx z890 motherboard from
+
+367
+00:36:09,920 --> 00:36:17,040
+azck is the z890 m Rip Tide WiFi for $260 and this model uses 1680 amp power stages
+
+368
+00:36:17,040 --> 00:36:22,079
+to power the vcore portion of the vrm and cooling it are two large heat sinks there's
+
+369
+00:36:22,079 --> 00:36:28,359
+2.5 GB Lan Wi-Fi 6E and just a single pcie slot so that's worth being aware of of there
+
+370
+00:36:28,359 --> 00:36:33,520
+are also three m.2 slots and four SATA ports though around at the rear iio you will
+
+371
+00:36:33,520 --> 00:36:38,920
+find two Thunderbolt four ports along with two 10 GBS per second ports four 5 GBS per
+
+372
+00:36:38,920 --> 00:36:45,119
+second ports and two USB 2.0 ports so a decent configuration there overall it's a decent
+
+373
+00:36:45,119 --> 00:36:50,040
+offering and depending on what you're after might be better than the gigabyte z890 M
+
+374
+00:36:50,040 --> 00:36:57,240
+or a elite Wi-Fi 7 next stop is the z890 lightning WiFi for $270 this model
+
+375
+00:36:57,240 --> 00:37:02,880
+featur is 1880 amp power stages for the vcor and cooling them as some large heat sinks
+
+376
+00:37:02,880 --> 00:37:07,240
+there's also a heat sink for most of the m.2 slots of which there are four in total
+
+377
+00:37:07,240 --> 00:37:12,760
+along with four SATA ports this model also includes 2.5 GB L and Wi-Fi 7 along with
+
+378
+00:37:12,760 --> 00:37:18,040
+three PCI slots and then the rear IO is pretty basic there's two Thunderbolt 4 ports
+
+379
+00:37:18,040 --> 00:37:25,359
+two 10 GBS per second ports four 5 gbits per second ports and then two USB 2.0 ports
+
+380
+00:37:25,359 --> 00:37:32,560
+then for $290 we find the Z8 90 steel Legend Wi-Fi and this is a mostly silver SL white
+
+381
+00:37:32,560 --> 00:37:37,520
+design though there are a number of black connectors anyway azck has gone with an 1880
+
+382
+00:37:37,520 --> 00:37:44,560
+amp power stage vcore vrm 2.5 GB Lan Wi-Fi 7 three pcie slots 4M do2s and four
+
+383
+00:37:44,560 --> 00:37:49,960
+sarda ports then around at the io panel there's again 10 USB ports in total and we have
+
+384
+00:37:49,960 --> 00:37:54,839
+the same configuration as the lightning Wi-Fi in fact for the most part the lightning
+
+385
+00:37:54,839 --> 00:37:59,319
+and steel Legend are the same motherboards the lightning is essentially the Black Version
+
+386
+00:37:59,319 --> 00:38:04,119
+and the steel Legend the mostly White Version so hard to say if it's worth paying a
+
+387
+00:38:04,119 --> 00:38:11,359
+$50 premium over the live mixer priced at $300 is the Rip Tide WiFi and this is a strong
+
+388
+00:38:11,359 --> 00:38:17,839
+competitor to msi's Tomahawk the riptide features an 1880 amp power stage vcore vrm
+
+389
+00:38:17,839 --> 00:38:24,960
+2.5 GB Lan WiFi 7 3 PCI slots and five m.2 slots then around
+
+390
+00:38:24,960 --> 00:38:30,839
+at the io panel you'll find two Thunderbolt for ports two 10 GBS per second ports four
+
+391
+00:38:30,839 --> 00:38:36,720
+5 GBS per second ports and then two USB 2.0 ports so this is a similar spec board to
+
+392
+00:38:36,720 --> 00:38:43,599
+that of the MSI Tomahawk then at $350 we have the z890 Nova WiFi and this model gets
+
+393
+00:38:43,599 --> 00:38:50,740
+the full heat sink coverage treatment for all M do2s and of course a big old vrm packing
+
+394
+00:38:50,800 --> 00:38:57,000
+2110 amp power stages for the VOR you're also getting two wide land connections one
+
+395
+00:38:57,000 --> 00:39:03,839
+2. .5 gbit and the other 5 gbit along with Wi-Fi 7 there's two PCI slots and an incredible
+
+396
+00:39:03,839 --> 00:39:09,520
+6 m.2 slots all of which feature cooling then around at the rear IO you'll find two
+
+397
+00:39:09,520 --> 00:39:15,599
+Thunderbolt four ports four 10 GBS per second ports four GB per second ports and 2 USB
+
+398
+00:39:15,599 --> 00:39:23,079
+2.0 ports now jumping up to $400 we have the z890 taichi light a No Frills highend offering
+
+399
+00:39:23,079 --> 00:39:31,000
+packing a 20 110 power stage VOR vrm dual wide lamp with 2.5 and 5 GB connections
+
+400
+00:39:31,000 --> 00:39:37,839
+Wi-Fi 7 2 PCI slots and 6 m.2 slots then around at the io panel there's two Thunderbolt
+
+401
+00:39:37,839 --> 00:39:45,000
+4 ports four 10 GBS per second USB ports four 5 GBS per second ports and two USB 2.0
+
+402
+00:39:45,000 --> 00:39:50,200
+ports so the same configuration as the Nova in fact the ti G light and Nova are essentially
+
+403
+00:39:50,200 --> 00:39:55,119
+the same board the TA CH light just appears to be a worse version so I'm not quite sure
+
+404
+00:39:55,119 --> 00:40:01,040
+about the pricing here the IO configuration is also identical on both boards but whereas
+
+405
+00:40:01,040 --> 00:40:06,359
+the Nova features a single large toolfree heat sink over the M do2s the taii light heat
+
+406
+00:40:06,359 --> 00:40:11,440
+sink is smaller covering just three of the m.2 slots which leaves two of them naked
+
+407
+00:40:11,440 --> 00:40:15,880
+and the heat sink doesn't feature a tool-free design the Nova also features an easy
+
+408
+00:40:15,880 --> 00:40:21,040
+release mechanism for the primary PCI slot whereas the TA CH light uses the traditional
+
+409
+00:40:21,040 --> 00:40:25,800
+and more difficult to reach release mechanism so I really can't tell you why the TA
+
+410
+00:40:25,800 --> 00:40:31,319
+G light costs $50 more more than the Nova but it gets even more confusing because the
+
+411
+00:40:31,319 --> 00:40:37,200
+standard z890 Tai Chi cost another $100 at $500 and in terms of specifications it's
+
+412
+00:40:37,200 --> 00:40:43,599
+the same board as the TA Chi light just with a few extra RGB effects and toolfree Design
+
+413
+00:40:43,599 --> 00:40:48,319
+Elements seriously though the taii and Nova are basically the same product the taii
+
+414
+00:40:48,319 --> 00:40:55,119
+just costs a little over 40% more like Asus and MSI azero also has their own overclocking
+
+415
+00:40:55,119 --> 00:41:01,599
+Focus motherboard called the Tai Chi ocf and it costs $600 which is at least $100 cheaper
+
+416
+00:41:01,599 --> 00:41:08,079
+than competing boards asrock's included 22110 power stages for the vcor so a small upgrade
+
+417
+00:41:08,079 --> 00:41:13,160
+over the Tai CH and of course this is a dual dim board which helps a lot with memory
+
+418
+00:41:13,160 --> 00:41:18,400
+overclocking the io is fairly basic given this is an OC Focus product and along with
+
+419
+00:41:18,400 --> 00:41:25,800
+the 8 USB ports there are two PS2 ports then there's the insane z890 tight cheet Aqua
+
+420
+00:41:25,800 --> 00:41:31,720
+for $1,000 and this is a very cool looking motherboard with some very unique features
+
+421
+00:41:31,720 --> 00:41:36,119
+firstly as the name suggests the board supports water cooling with water blocks for
+
+422
+00:41:36,119 --> 00:41:43,079
+both the vrm and primary m.2 slot using a detachable heat sink design powering the vcor
+
+423
+00:41:43,079 --> 00:41:50,119
+vrm are 28 110 amp power stages so again like all other high-end
+
+424
+00:41:50,119 --> 00:41:56,480
+z890 motherboards power delivery has been taken to the extreme and Beyond asrock's also
+
+425
+00:41:56,480 --> 00:42:03,839
+thrown in 10 GB Lan along with 5 GB Lan Wi-Fi 7 2 PCI time 16 slots and 6 m.2
+
+426
+00:42:03,839 --> 00:42:10,160
+slots then one of the most unique aspects of the Tai Chi Aqua is the rear IO where you
+
+427
+00:42:10,160 --> 00:42:17,160
+won't find a single type a USB port rather there are eight USB type-c ports two Thunderbolt
+
+428
+00:42:17,160 --> 00:42:22,920
+four ports along with four 10 GBS per second ports and four 5 gbits per second ports
+
+429
+00:42:22,920 --> 00:42:26,640
+and I have to say it's a shame they couldn't make 10 GBS per second the minimum spec
+
+430
+00:42:26,640 --> 00:42:31,640
+here it's also worth noting that azrock includes a USB 2.0 bracket for connecting basic
+
+431
+00:42:31,640 --> 00:42:38,599
+USB devices such as your keyboard and mouse finally from azrock we have the z890 I noova
+
+432
+00:42:38,599 --> 00:42:46,040
+Wi-Fi for $300 which is $70 less than msi's z890 I Edge TI WiFi asrock's
+
+433
+00:42:46,040 --> 00:42:50,520
+managed to include a more powerful vrm packing a dozen 110 amp power stages for the
+
+434
+00:42:50,520 --> 00:42:55,839
+vehicle which is two more than that of the MSI model you're also getting 5 GB Lan and
+
+435
+00:42:55,839 --> 00:43:02,040
+Wi-Fi 7 and thanks azrock were able to include three m.2 slots so one less than MSI
+
+436
+00:43:02,040 --> 00:43:07,720
+but one more than gigabyte and Asus the reio isn't quite as stacked as the MSI model
+
+437
+00:43:07,720 --> 00:43:11,839
+but for $70 less I think what we're getting here is pretty great in terms of value there's
+
+438
+00:43:11,839 --> 00:43:18,040
+dual Thunderbolt four ports and 6 10 GBS per second USB ports so while spec-wise the
+
+439
+00:43:18,040 --> 00:43:24,920
+z890 I NOA Wi-Fi isn't quite as good as MSI z890 ITI Wi-Fi in terms of value I think
+
+440
+00:43:24,920 --> 00:43:30,359
+it's just as good then randomly I've ended up with a single colorful motherboard the
+
+441
+00:43:30,359 --> 00:43:37,000
+AME z890 flow v20 which is a white/ silver motherboard with the most wavy heat sink
+
+442
+00:43:37,000 --> 00:43:43,280
+you've probably ever seen on a motherboard I guess you could say they flow anyway I
+
+443
+00:43:43,280 --> 00:43:48,040
+have no idea how much it costs but I can tell you it uses 2090 amp power stages for
+
+444
+00:43:48,040 --> 00:43:54,839
+the VOR there are also two PCI time 16 slots with the second slot wide for x 4 bandwidth
+
+445
+00:43:54,839 --> 00:44:02,160
+Wi-Fi 7 2.5 GB L and five m.2 slots but just the primary slot is 5.0 compliant
+
+446
+00:44:02,160 --> 00:44:08,200
+and then arounded the Oo we find four USB 2.0 ports 4 10 GBS per second USB ports and
+
+447
+00:44:08,200 --> 00:44:14,359
+four USB 4 type-c 40 GBS per second ports so no Thunderbolt on this board but you are
+
+448
+00:44:14,359 --> 00:44:21,720
+getting USB 4 I've also acquired a single Maxon motherboard the icraft z890 Arctic
+
+449
+00:44:21,720 --> 00:44:26,680
+which is a mostly white silver board though there are some random black highlights so
+
+450
+00:44:26,680 --> 00:44:31,240
+I'm not really sure what direction we're taking here anyway once again I have no pricing
+
+451
+00:44:31,240 --> 00:44:35,720
+info for this model but it is an interesting looking board the VC cor is powered by
+
+452
+00:44:35,720 --> 00:44:41,240
+1650 amp power stages which is a sensible configuration for a z890 motherboard now the
+
+453
+00:44:41,240 --> 00:44:46,160
+interesting aspect of this board is that includes four PCI * 16 slots which support
+
+454
+00:44:46,160 --> 00:44:53,400
+lane splitting so you can run in a Time 8 * 8 or a * 8 * 4 Time 4 configuration there's
+
+455
+00:44:53,400 --> 00:45:00,839
+also 4 m.2 slots Wi-Fi 7 5 GB l and Max Sun's gone with USB 4 support over Thunderbolt
+
+456
+00:45:00,839 --> 00:45:05,440
+so around on the rear iio you're getting an impressive 9 USB 10 GB per second ports
+
+457
+00:45:05,440 --> 00:45:12,160
+and two USB 4 40 GBS per second ports okay so time for some testing and given the fact
+
+458
+00:45:12,160 --> 00:45:17,599
+that I had 50 motherboards to test for this single video it was going to take some time
+
+459
+00:45:17,599 --> 00:45:22,720
+a lot of time therefore I decided to create two test systems to have the amount of time
+
+460
+00:45:22,720 --> 00:45:27,160
+it would take to prepare all of the results for this video therefore thermal take came
+
+461
+00:45:27,160 --> 00:45:31,960
+to the rescue and supplied me with the necessary parts to make two identical test systems
+
+462
+00:45:31,960 --> 00:45:38,240
+so a big thank you to them for that for testing I'm using the thermal take CTE E550
+
+463
+00:45:38,240 --> 00:45:45,839
+TG midtower case tough Power irgb Plus 1650 W titanium power supply
+
+464
+00:45:45,839 --> 00:45:53,040
+th420 V2 argb sync all-in-one liquid cooler and a 32 GB kit of tough Ram
+
+465
+00:45:53,040 --> 00:45:59,480
+XG RGB D5 memory now be aware that both test systems were cross referenced to ensure
+
+466
+00:45:59,480 --> 00:46:04,599
+they were giving us the same data and we did the same with the pair of retail 285k CPUs
+
+467
+00:46:04,599 --> 00:46:09,400
+that we used for this testing then for recording temperatures I'm using a digital thermometer
+
+468
+00:46:09,400 --> 00:46:14,440
+with kype thermocouples and I'll be reporting the peak PCB temperature also I'm not
+
+469
+00:46:14,440 --> 00:46:19,400
+reporting delta T over ambient instead I maintain a room temperature of 21° and to ensure
+
+470
+00:46:19,400 --> 00:46:24,640
+a consistent ambient temperature a thermocouple is positioned next to each test system
+
+471
+00:46:24,640 --> 00:46:30,119
+as for the stress test I'm using the Intel core Ultra 9 285k and for load cinebench
+
+472
+00:46:30,119 --> 00:46:35,599
+2024 which was looped for an hour at which point I'm reporting the maximum PCB temperature
+
+473
+00:46:35,599 --> 00:46:41,280
+again recorded using kype Thermo couples now the main goal of this testing is to see
+
+474
+00:46:41,280 --> 00:46:48,359
+if any boards throttle the core Ultra 's frequency all run excessively hot so over 100°
+
+475
+00:46:48,359 --> 00:46:53,119
+thankfully all z890 motherboards tested ran well within safe limits which isn't surprising
+
+476
+00:46:53,119 --> 00:46:59,200
+given all boards featured rather Bey vrms most well with in Overkill territory I should
+
+477
+00:46:59,200 --> 00:47:04,359
+also note that it doesn't really matter if one board runs at say 52° and another at
+
+478
+00:47:04,359 --> 00:47:08,559
+70° both are well within safe limits and there should be no noticeable difference for
+
+479
+00:47:08,559 --> 00:47:13,680
+the user anyway feel free to pause take a closer look at this data but the main takeaway
+
+480
+00:47:13,680 --> 00:47:18,800
+here being that all Bs performed well and there's no vrm thermal concerns while running
+
+481
+00:47:18,800 --> 00:47:24,319
+the 285k here's a look at the average operating frequency for the Pees measured during
+
+482
+00:47:24,319 --> 00:47:28,920
+the 1H hour long stress test and the good news is boards again performed well within
+
+483
+00:47:28,920 --> 00:47:34,160
+a tight 3% frequency tolerance between the lowest and highest sustained clock speeds
+
+484
+00:47:34,160 --> 00:47:37,520
+so this means performance shouldn't deviate all that much and we'll look at that in
+
+485
+00:47:37,520 --> 00:47:42,720
+a second before that though here's a look at power consumption across the EPS 12vt rails
+
+486
+00:47:42,720 --> 00:47:48,160
+and please note the Asus models colored red don't receive all of their power to the
+
+487
+00:47:48,160 --> 00:47:54,359
+CPU via the EPS 12vt rails instead a few power stages are fed via the 24 pin ATX power
+
+488
+00:47:54,359 --> 00:47:59,319
+cable so that's why the EPS 12volt reading is lower for those boards the vast majority
+
+489
+00:47:59,319 --> 00:48:06,400
+of boards saw the 285k consumed between 239 and 262 Watts so up to a 23 watt
+
+490
+00:48:06,400 --> 00:48:12,680
+discrepancy there or as much as a 10% fluctuation that said the gigabyte Eagle averaged
+
+491
+00:48:12,680 --> 00:48:19,800
+268 watts and the MSI z890 I edti push consumption to 289 wats which
+
+492
+00:48:19,800 --> 00:48:24,240
+would explain the higher than expected vrm temperature I'm not exactly sure why this
+
+493
+00:48:24,240 --> 00:48:28,480
+was the case for the MSI board I did use the latest F available at the time of testing
+
+494
+00:48:28,480 --> 00:48:35,760
+which was 7e 33v 1 A1 now this isn't really important or even relevant data but I collected
+
+495
+00:48:35,760 --> 00:48:39,760
+it for all of the boards so I might as well share it with you just in case someone's
+
+496
+00:48:39,760 --> 00:48:44,920
+interested the peak operating temperature of the chipset after the hourong stress test
+
+497
+00:48:44,920 --> 00:48:49,599
+and be aware this data hasn't been collected using kype thermocouples rather I'm reading
+
+498
+00:48:49,599 --> 00:48:54,920
+the information out of Hardware info so I can't be sure of its accuracy now once the
+
+499
+00:48:54,920 --> 00:48:59,400
+1hour long stress test was completed and all relevant data had been logged I instantly
+
+500
+00:48:59,400 --> 00:49:04,440
+ran a 10-minute Loop test three times and recorded the average result so this data is
+
+501
+00:49:04,440 --> 00:49:09,359
+based on motherboard performance when running the vrm at its Pig temperature from the
+
+502
+00:49:09,359 --> 00:49:14,200
+lowest to the highest score there's a 6% performance discrepancy and if we ignore the
+
+503
+00:49:14,200 --> 00:49:19,599
+gigabyte UD which was a small outlier that margin comes down to just 5% so a very tight
+
+504
+00:49:19,599 --> 00:49:25,079
+grouping of results boot Time Performance is something some of you care about and once
+
+505
+00:49:25,079 --> 00:49:30,000
+the initial memory training is done all z890 motherboards boot very quickly this data
+
+506
+00:49:30,000 --> 00:49:34,680
+is based on a three-run average and this typically saw boards take anywhere from 18
+
+507
+00:49:34,680 --> 00:49:39,200
+to 21 seconds and this is the time it takes to hit the Windows desktop from the time
+
+508
+00:49:39,200 --> 00:49:45,119
+you power on the system memory validation took a very long time to test all 50 boards
+
+509
+00:49:45,119 --> 00:49:50,119
+and I'm only conducting a 1our long stress test so it is quite Limited in that sense
+
+510
+00:49:50,119 --> 00:49:56,760
+all boards passed the Gear 2 validation at 8200 and 8,400 speeds but jumping up to 8,800
+
+511
+00:49:56,760 --> 00:50:02,520
+was challenging and only 15 boards passed the hourong stress test 19 boards failed to
+
+512
+00:50:02,520 --> 00:50:07,599
+post entirely with the rest either crashing loading into Windows or failing during the
+
+513
+00:50:07,599 --> 00:50:12,920
+stress test and I should note that both the core Ultra 9 25k processors used for testing
+
+514
+00:50:12,920 --> 00:50:18,280
+were able to run multiple hours in gear 2 mode with 8800 memory providing the motherboard
+
+515
+00:50:18,280 --> 00:50:23,599
+was capable okay so that's a look at each board individually along with all of the testing
+
+516
+00:50:23,599 --> 00:50:28,480
+data and that confirms well that all of the boards work to a satisfactory level which
+
+517
+00:50:28,480 --> 00:50:33,880
+is a nice piece of mind to have uh we have seen some truly awful motherboards donning
+
+518
+00:50:33,880 --> 00:50:38,920
+Z series Intel chipsets in the past so which models should you be on the lookout for
+
+519
+00:50:38,920 --> 00:50:44,680
+for Budget Builders interested in a z890 motherboard the ack z890 pro- a is hard to
+
+520
+00:50:44,680 --> 00:50:51,040
+go by assuming that you don't need or want Wi-Fi support out of the box at $190 it's
+
+521
+00:50:51,040 --> 00:50:57,200
+the cheaper z890 motherboard and minus Wi-Fi it's got all the basics covered the azero
+
+522
+00:50:57,200 --> 00:51:03,440
+z890 pro RS is also a nice board though the Wi-Fi version is $10 more but can be purchased
+
+523
+00:51:03,440 --> 00:51:09,559
+in either a black or white model gigabyte z890 UD Wi-Fi 6E is also compelling as is
+
+524
+00:51:09,559 --> 00:51:16,720
+the z890 eagle Wi-Fi 7 which is priced alongside MSI Pro res 90- P WiFi the MSI model
+
+525
+00:51:16,720 --> 00:51:22,079
+is a nice board but at $240 it's not the most competitively priced though I do like
+
+526
+00:51:22,079 --> 00:51:26,280
+that you're getting 5 GB networking at this price point still for me the best value
+
+527
+00:51:26,280 --> 00:51:32,960
+board has to be the azrock z890 pro- A and the next best option is the azrock z890 pro
+
+528
+00:51:32,960 --> 00:51:38,839
+RS WiFi as it includes two Thunderbolt four ports on the rear IO and a strong feature
+
+529
+00:51:38,839 --> 00:51:44,160
+set overall those spending up around $300 us have a few nice options to pick from and
+
+530
+00:51:44,160 --> 00:51:51,280
+msi's z890 Tomahawk WiFi is one of the best the gigabyte z890 orus Elite Wii 7's
+
+531
+00:51:51,280 --> 00:51:56,599
+also decent but I feel the tomahawk is a better board overall there's also the Asus
+
+532
+00:51:56,599 --> 00:52:00,880
+tough gaming models but both are inferior to the tomahawk with just a single Thunderbolt
+
+533
+00:52:00,880 --> 00:52:08,079
+4 port and 2.5 GB land for example so for me the best mid-range $ 300ish model is
+
+534
+00:52:08,079 --> 00:52:15,400
+the MSI z890 Tomahawk Wi-Fi the best value microatx model is pretty easy for me
+
+535
+00:52:15,400 --> 00:52:21,760
+the gigabyte z890 M oros Elite Wi-Fi 7 which is considerably better than the Asus Prime
+
+536
+00:52:21,760 --> 00:52:28,440
+z890 m- plus Wi-Fi for roughly the same money the addition of toolfree m.2 heat sinks
+
+537
+00:52:28,440 --> 00:52:34,880
+and PCI easy release mechanisms is nice and it's just a much more premium looking product
+
+538
+00:52:34,880 --> 00:52:41,040
+then the best mini ITX motherboard in my opinion is the MSI z890 I edti WiFi but the
+
+539
+00:52:41,040 --> 00:52:48,400
+ASRock z890 I no Wi-Fi is a close second the Asus Rog STX at 90- I gaming
+
+540
+00:52:48,400 --> 00:52:53,839
+is certainly a nice high-end ITX board but it costs way too much and with Just 2 m.2
+
+541
+00:52:53,839 --> 00:52:58,880
+slots it's very disappointing finally we have the best extreme motherboard and the MSI
+
+542
+00:52:58,880 --> 00:53:03,520
+z890 Godlike is disqualified as it's not ready and therefore we weren't able to test
+
+543
+00:53:03,520 --> 00:53:08,799
+it so MSI misses out there picking the winner here is difficult as there are a number
+
+544
+00:53:08,799 --> 00:53:15,640
+of great extreme options such as the azrock z890 tight sheet Aqua Asus Rog Maximus z890
+
+545
+00:53:15,640 --> 00:53:22,559
+extreme gigabyte z890 AI top or the gigabyte z890 orus extreme AI top really I can't
+
+546
+00:53:22,559 --> 00:53:28,559
+pick the azrox Z 890 taii Aqua is worth it for its liquid cool vrm and m.2 design along
+
+547
+00:53:28,559 --> 00:53:35,400
+with the exclusive USB type-c reio configuration but the gigabyte z890 AI top is impressive
+
+548
+00:53:35,400 --> 00:53:41,720
+and the gigabyte z890 orus extreme AI top is just bonkers the most extreme over-the-top
+
+549
+00:53:41,720 --> 00:53:47,640
+and absurd z890 motherboard is clearly the z890 orus extreme AI top but my favorite
+
+550
+00:53:47,640 --> 00:53:53,480
+option here is actually the more subtle looking z890 AI top for $1,000 us it really
+
+551
+00:53:53,480 --> 00:53:58,880
+has it all minus the RGB lighting which I can certainly do without anyway there's loads
+
+552
+00:53:58,880 --> 00:54:04,400
+of great z890 motherboards I just wish Intel's latest core Ultra Series of processors
+
+553
+00:54:04,400 --> 00:54:10,040
+were a bit more impressive or really a lot more impressive because that would have helped
+
+554
+00:54:10,040 --> 00:54:14,400
+justify the enormous amount of time and effort that went into making this content but
+
+555
+00:54:14,400 --> 00:54:18,319
+anyway if you enjoyed this video consider hitting the like button thanks to those of
+
+556
+00:54:18,319 --> 00:54:22,640
+you who just watched it anyway to support the work we do even if you aren't interested
+
+557
+00:54:22,640 --> 00:54:27,180
+in an Intel z890 motherboard we will have AMD b850
+
+558
+00:54:27,200 --> 00:54:32,319
+board roundups coming I plan on looking at all of those so hopefully that's a series
+
+559
+00:54:32,319 --> 00:54:36,640
+that you guys will be more interested in in general but yeah don't forget to subscribe
+
+560
+00:54:36,640 --> 00:54:40,160
+uh if you want to support our work directly we have the join button or patreon signing
+
+561
+00:54:40,160 --> 00:54:43,200
+up to either one of those we'll give you access to our exclusive Discord server monthly
+
+562
+00:54:43,200 --> 00:54:46,680
+live streams behind the scenes content and some Q&A stuff so check that out if you're
+
+563
+00:54:46,680 --> 00:54:51,000
+interested but if not that's perfectly fine and of course I would like to thank you
+
+564
+00:54:51,000 --> 00:54:56,640
+for watching this content very very appreciated on this one so thank you again I'm your
+
+565
+00:54:56,640 --> 00:54:59,700
+host Steve and I'll see you again next time
+
+566
+00:55:12,370 --> 00:55:13,870
+[Music]
+
