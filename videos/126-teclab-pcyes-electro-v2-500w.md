@@ -50,6 +50,6 @@ The note adds no evidence until the forum conclusions are captured.
 ## Pending
 
 - Forum conclusions not fetched. WebFetch on the Adrenaline thread returned: "The server returned HTTP 403 Forbidden." A retry with curl was not run (blocked by the local permission policy). On 2026-11-17 the thread was opened in the user's Chrome: the live site redirects to `https://www.adrenaline.com.br/forum/threads/...` and shows "Página não encontrada" (page not found); the forum thread no longer exists there.
-- An archived copy (Wayback Machine) was not attempted: both the browser and the fetch tool were blocked by the local permission policy. The user can open `https://web.archive.org/web/2020/https://adrenaline.com.br/forum/threads/teste-da-fonte-pcyes-electro-v2-500w-80plus-white.663538/` by hand and paste the results.
+- Closed on 2026-11-17: the user chose not to pursue the forum results, so this note stays without test data.
 - Facebook conclusions topic not attempted (behind a Facebook login).
 - The video has no captions, so every spoken and on-screen number is missing.
