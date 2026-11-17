@@ -1,0 +1,720 @@
+1
+00:00:00,120 --> 00:00:06,759
+I can't believe it after Nvidia and AMD just completely abandoned the sub $300 price
+
+2
+00:00:06,759 --> 00:00:13,080
+point or gave us intentionally nerfed options Intel has finally done it they released
+
+3
+00:00:13,080 --> 00:00:19,920
+the first good budget GPU in over 5 years it doesn't cut any Corners it's got 12 gigs
+
+4
+00:00:19,920 --> 00:00:24,960
+of vram which means that new games like Indiana Jones will run properly it's relatively
+
+5
+00:00:24,960 --> 00:00:31,119
+efficient and best of all it's got raw performance that beats the RTX 46 handily at
+
+6
+00:00:31,119 --> 00:00:36,960
+both 1080P and 1440p if I had scripted Intel's press conference for this thing it probably
+
+7
+00:00:36,960 --> 00:00:41,840
+would have gone something like this 49 it's been a difficult journey to get here for
+
+8
+00:00:41,840 --> 00:00:46,480
+team blue their first generation had famously buggy drivers with some games running
+
+9
+00:00:46,480 --> 00:00:51,480
+poorly or even not at all which led to such low sales figures that the department has
+
+10
+00:00:51,480 --> 00:00:55,399
+been the subject of near constant speculation that it would be cut but believe it or
+
+11
+00:00:55,399 --> 00:01:01,120
+not they have squashed most of the bugs most of them we'll talk about that later first
+
+12
+00:01:01,120 --> 00:01:07,360
+the tldr last time we asked viewers to consider buying Intel Arc because we were desperate
+
+13
+00:01:07,360 --> 00:01:12,759
+for them to emerge as a disruptor in the GPU duopoly this time we're asking you to consider
+
+14
+00:01:12,759 --> 00:01:17,759
+Intel Arc because it's freaking awesome to the point where I would say that it is the
+
+15
+00:01:17,759 --> 00:01:24,520
+only choice for gamers who want to spend $450 to $700 on a tower or for those folks
+
+16
+00:01:24,520 --> 00:01:31,119
+who have waited so patiently for an upgrade to their faithful GTX 1660 or or 10 series
+
+17
+00:01:31,119 --> 00:01:38,240
+it's time to bag up that old GPU wait wait don't throw me out yet let me out oh
+
+18
+00:01:38,240 --> 00:01:44,280
+no sell to our sponsor Jawa instead why let your old Hardware collect dust when it can
+
+19
+00:01:44,280 --> 00:01:50,040
+collect cash check out Jawa below and get an extra $10 on top of your base offer until
+
+20
+00:01:50,040 --> 00:01:56,159
+the end of this year let's start at 1080p where AMD and Nvidia are more than happy to
+
+21
+00:01:56,159 --> 00:02:02,560
+gou you for the luxury of being able to play First St City in cyberpunk the b580 makes
+
+22
+00:02:02,560 --> 00:02:08,720
+an impressive debut running neck and neck with the 4060 TI 16 gig a card that retails
+
+23
+00:02:08,720 --> 00:02:10,220
+for
+
+24
+00:02:10,480 --> 00:02:18,160
+$450 you heard me this one is 80% more expensive and check out the b 580s direct
+
+25
+00:02:18,160 --> 00:02:25,480
+competition the $300 460 and the $250 RX 7600 they're behind by nearly
+
+26
+00:02:25,480 --> 00:02:30,920
+15% and Intel's lead increases in Red Dead Redemption 2 where they improvements to Vulcan
+
+27
+00:02:30,920 --> 00:02:35,319
+support have lifted The Fortunes of even their last generation cards and brought the
+
+28
+00:02:35,319 --> 00:02:42,480
+b580 in line with the 7700 XT a $400 GPU this kind of utter
+
+29
+00:02:42,480 --> 00:02:47,319
+dominance though isn't across the board in The Last of Us Part One the b580 falls back
+
+30
+00:02:47,319 --> 00:02:53,400
+in line but then even this poor result has them beating Nvidia and amd's current Generation
+
+31
+00:02:53,400 --> 00:02:59,000
+price competitors in f123 AMD takes the lead but they've historically performed really
+
+32
+00:02:59,000 --> 00:03:03,599
+well on the track and in the old but gold shadow of the Tomb Raider the b580 barely
+
+33
+00:03:03,599 --> 00:03:10,920
+inches past the RTX 460 in average FPS and loses in 1% lows which we classify as a loss
+
+34
+00:03:10,920 --> 00:03:17,959
+in returnal the b580 is neck and neck with the 4060 TI and the 6700 XT only taking a
+
+35
+00:03:17,959 --> 00:03:25,080
+clear L from the 7700 XT which again I remind you is a $400 card and then finally in
+
+36
+00:03:25,080 --> 00:03:31,080
+atomic heart the b580 sales lose some of their glorious wind but hey the most expensive
+
+37
+00:03:31,080 --> 00:03:35,080
+card on the charts was bound to win at least one game wasn't it looking at the overall
+
+38
+00:03:35,080 --> 00:03:40,879
+picture Intel you've outdone yourself you've pulled off a commanding generational uplift
+
+39
+00:03:40,879 --> 00:03:48,360
+of 55% and beaten your old Flagship even by more than 20% you've Fallen shy of the 4060
+
+40
+00:03:48,360 --> 00:03:54,319
+TI but the bottom line is if Gamers out there are looking to upgrade their Aging gpus
+
+41
+00:03:54,319 --> 00:03:59,920
+for high refresh rate 1080p gaming you've given us something to finally recommend to
+
+42
+00:03:59,920 --> 00:04:06,879
+them not just point at the least worst thing but to recommend to them this is a truly
+
+43
+00:04:06,879 --> 00:04:11,239
+incredible achievement for Intel and they did a lot to make it happen their new BMG
+
+44
+00:04:11,239 --> 00:04:17,280
+g21 so interestingly they don't call it a GPU leaves no stone unturned in the search
+
+45
+00:04:17,280 --> 00:04:22,759
+for performance improvements they've jumped to a new process node and made several architectural
+
+46
+00:04:22,759 --> 00:04:28,320
+and Driver overhauls that Intel claims gave them a 70% Improvement in performance per
+
+47
+00:04:28,320 --> 00:04:34,080
+core and a 50 % energy improvement over last gen which makes me wonder why did they
+
+48
+00:04:34,080 --> 00:04:41,240
+hold back if 20 xc2 cores is good then 32 cores on a b770
+
+49
+00:04:41,240 --> 00:04:47,520
+would be better speaking of bigger nearly 37% of steam users are gaming at a resolution
+
+50
+00:04:47,520 --> 00:04:53,160
+that is greater than 1080p these days and that number keeps growing as 1440p and 4K
+
+51
+00:04:53,160 --> 00:04:58,960
+monitors continue to come down in price so can Intel compete at 1440p as well the short
+
+52
+00:04:58,960 --> 00:05:06,160
+answer is yes across our suite of benchmarks the b580 overtakes the RX 6700 XT
+
+53
+00:05:06,160 --> 00:05:12,880
+and narrows the Gap with the 4060 TI to just a few perc as for Intel's promised 10%
+
+54
+00:05:12,880 --> 00:05:19,639
+lead over the 4060 well it appears they were actually being modest across our game selection
+
+55
+00:05:19,639 --> 00:05:25,400
+we found a lead of 20% though it is worth noting that this will vary depending on game
+
+56
+00:05:25,400 --> 00:05:30,840
+selection starting with the famously vram hungry The Last of Us Part One the b580 holds
+
+57
+00:05:30,840 --> 00:05:36,440
+its position on our chart embarrassing Nvidia again with the b580 is 1% lows besting
+
+58
+00:05:36,440 --> 00:05:42,000
+the 460s average FPS shadow of the Tomb Raider demonstrates just what an incredible
+
+59
+00:05:42,000 --> 00:05:46,880
+generational leap Intel has pulled off here and it seems like something about returnal
+
+60
+00:05:46,880 --> 00:05:51,120
+really likes Intel because all of our team blue cards get a nice little bump in the
+
+61
+00:05:51,120 --> 00:05:55,919
+rankings I'm kind of running out of ways to say Intel's doing well so um in Red Dead
+
+62
+00:05:55,919 --> 00:06:03,120
+Redemption 2 intel did bloy and in cyberp Punk they blomen the competition while making
+
+63
+00:06:03,120 --> 00:06:10,800
+it glaringly obvious just how overdue the 1060 and the 1650 were for a valid modern
+
+64
+00:06:10,800 --> 00:06:16,880
+1440p upgrade with strong if not mind-blowing performance in both atomic heart and f123
+
+65
+00:06:16,880 --> 00:06:21,479
+it's clear that Intel has achieved what they set out to do made a killer value 1080p
+
+66
+00:06:21,479 --> 00:06:27,479
+gaming card that's also capable of 1440p there are some caveats even Intel admits that
+
+67
+00:06:27,479 --> 00:06:32,840
+they don't win in every game and a motherboard with support for resizable bar is mandatory
+
+68
+00:06:32,840 --> 00:06:39,280
+for Arc gpus and the b580 isn't a top-of-the-line Benchmark Buster so if you have a
+
+69
+00:06:39,280 --> 00:06:45,039
+higher tier older card like a 3060 TI you shouldn't feel compelled to upgrade here but
+
+70
+00:06:45,039 --> 00:06:50,800
+as far as downsides go those are pretty minor and there's more to like than just the
+
+71
+00:06:50,800 --> 00:06:56,400
+raw performance let's talk about Ray tracing which is a little more relevant these days
+
+72
+00:06:56,400 --> 00:07:00,440
+all of a sudden than it used to be especially when you consider the games are starting
+
+73
+00:07:00,440 --> 00:07:04,879
+to list rate tracing as a minimum requirement while we didn't have time to develop a
+
+74
+00:07:04,879 --> 00:07:09,319
+test for our boy Indie we did check out the RT performance in a few other games tracing
+
+75
+00:07:09,319 --> 00:07:13,319
+those Rays still results in a significant performance hit but nvidia's mature and well
+
+76
+00:07:13,319 --> 00:07:18,360
+supported RT Tech allows them to beat the b580 in a big way in atomic heart at 1080p
+
+77
+00:07:18,360 --> 00:07:23,599
+in returnal the b580 catches right back up to the 4060 TI but falls back into the pack
+
+78
+00:07:23,599 --> 00:07:29,800
+in f123 overall you can have a solid plus 60 FPS R Trac gaming experience a assuming
+
+79
+00:07:29,800 --> 00:07:33,000
+you're willing to fiddle with the settings just a little bit speaking of which alra
+
+80
+00:07:33,000 --> 00:07:37,639
+settings at 1440p that's beyond the reach of pretty much every card we've tested today
+
+81
+00:07:37,639 --> 00:07:42,680
+the entire lot failing to break 60 FPS average in any title but the extra vram on the
+
+82
+00:07:42,680 --> 00:07:49,039
+b580 earns a a sizable lead over the 4060 in returnal and in f123 even if it can't pull
+
+83
+00:07:49,039 --> 00:07:54,800
+out a win in atomic heart amd's RX 7600 o it's basically crying in the corner trying
+
+84
+00:07:54,800 --> 00:07:58,120
+to figure out why it's even here and if you're wondering where the flagship R tracing
+
+85
+00:07:58,120 --> 00:08:02,919
+title cyber Punk is well uh we had some Intel problems it seems to not like running
+
+86
+00:08:02,919 --> 00:08:08,639
+at Ultra Ray tracing settings on CPUs with 3D vcash but before you start hanging Intel
+
+87
+00:08:08,639 --> 00:08:13,199
+about game compatibility they are aware and they are working on it look Mom we made
+
+88
+00:08:13,199 --> 00:08:18,560
+the patch notes and since the launch of Arc compatibility has massively improved Hardware
+
+89
+00:08:18,560 --> 00:08:24,440
+box recently showed in a test of 250 games that 233 were completely playable there were
+
+90
+00:08:24,440 --> 00:08:29,800
+still issues and some of those were in major titles that took a lot longer to fix than
+
+91
+00:08:29,800 --> 00:08:34,560
+we would have liked but hopefully Intel will continue this upward Trend in compatibility
+
+92
+00:08:34,560 --> 00:08:38,279
+now knowing the price and the 1440p performance numbers you wouldn't expect this to
+
+93
+00:08:38,279 --> 00:08:44,120
+be a 4K gaming card and you'd be right it's not a 4K card even in low settings in cyberpunk
+
+94
+00:08:44,120 --> 00:08:50,080
+we don't see great frame rates at least not natively but Intel's got some more tricks
+
+95
+00:08:50,080 --> 00:08:54,920
+up their sleeves desperate to not completely miss the boat on the AI boom Intel has
+
+96
+00:08:54,920 --> 00:09:00,120
+packed some juicy AI into the b580 in order to up its performance oh I guess if I'm
+
+97
+00:09:00,120 --> 00:09:05,000
+going to talk about AI I might as well dress the part with my tech bro vest from LTT
+
+98
+00:09:05,000 --> 00:09:11,519
+store.com Intel's AI powered render enhancement sauce comes in the form of xs2 xss 2
+
+99
+00:09:11,519 --> 00:09:16,720
+has three main parts an AI upscaler that renders the game at a lower resolution then
+
+100
+00:09:16,720 --> 00:09:22,600
+uses AI to upscale to your display resolution xss frame generation which creates extra
+
+101
+00:09:22,600 --> 00:09:28,000
+frames by interpolating Visual and in-game Vector data and then taking the two frames
+
+102
+00:09:28,000 --> 00:09:32,959
+and making a middle point to enhance animation smoothness and a latency reduction component
+
+103
+00:09:32,959 --> 00:09:37,519
+that helps to cancel out some of the extra latency from the aforementioned frame generation
+
+104
+00:09:37,519 --> 00:09:43,839
+in fewer words they've invented Nvidia dlss Nvidia frame gen and Nvidia reflex and what's
+
+105
+00:09:43,839 --> 00:09:49,200
+nice is that unlike the time that AMD invented Invidia reflex with anti-le plus Intel
+
+106
+00:09:49,200 --> 00:09:53,279
+has implemented this in a way that the game developer bakes it into the game meaning
+
+107
+00:09:53,279 --> 00:09:57,560
+you won't get permaband for turning it on we're not going to be doing a deep dive into
+
+108
+00:09:57,560 --> 00:10:01,200
+image quality at this time but we will'll be looking at performance and we will make
+
+109
+00:10:01,200 --> 00:10:06,519
+some anecdotal remarks about image quality xss has already proven itself to be a solid
+
+110
+00:10:06,519 --> 00:10:11,720
+upscaling technology and xcss 2 successfully builds upon that Foundation when turning
+
+111
+00:10:11,720 --> 00:10:17,000
+on super sampling to its highest quality level in cyberpunk 2077 at 1440p Intel wins
+
+112
+00:10:17,000 --> 00:10:21,440
+an FPS thanks to the raw performance advantage that they already had but their super
+
+113
+00:10:21,440 --> 00:10:26,640
+resolution solution doesn't scale as well Nvidia sees a performance uplift of 42 and
+
+114
+00:10:26,640 --> 00:10:32,880
+32% in the lows and averages respectively while while intel only gets around a 20% boost
+
+115
+00:10:32,880 --> 00:10:38,320
+we see the same Trend at 4K the b580 doesn't gain as much performance from xss as Nvidia
+
+116
+00:10:38,320 --> 00:10:44,360
+does from dlss but wins by just being a more powerful card the 4060 though it doesn't
+
+117
+00:10:44,360 --> 00:10:50,000
+even hit 30 FPS here but the story changes a bit in f124 the only title currently available
+
+118
+00:10:50,000 --> 00:10:55,399
+for us to test XS 2's frame Gem and this is where things get wacky in this game the
+
+119
+00:10:55,399 --> 00:11:01,200
+upscales are better matched but in frame gen it's a blowout Intel is introducing way
+
+120
+00:11:01,200 --> 00:11:06,279
+more generated frames with performance skyrocketing to 70% over the upscale result and
+
+121
+00:11:06,279 --> 00:11:11,160
+double over native rendering and it is almost indistinguishable from native rendering
+
+122
+00:11:11,160 --> 00:11:15,000
+unless you really know what to look for and if you ignore those Tire artifacts that
+
+123
+00:11:15,000 --> 00:11:20,000
+arise from the upscaling not the frame gen it's weird it has doubled the FPS with barely
+
+124
+00:11:20,000 --> 00:11:26,360
+a drop in quality heck you can even get over 100 FPS at 4K with xss turned on granted
+
+125
+00:11:26,360 --> 00:11:30,120
+Intel probably worked pretty closely with the devs to make sure that this launch title
+
+126
+00:11:30,120 --> 00:11:35,399
+would leave a good impression but a good impression is a good impression while Intel
+
+127
+00:11:35,399 --> 00:11:39,839
+pitched this as a gaming card first and formost they did include some other value ads
+
+128
+00:11:39,839 --> 00:11:44,839
+like their enhanced media engine that now supports more codex than Nvidia or AMD in
+
+129
+00:11:44,839 --> 00:11:50,320
+modern av1 encoding we can see a clear generational uplift but Intel can't quite match
+
+130
+00:11:50,320 --> 00:11:54,480
+the speed of nvidia's nank encoder and it's worth noting here by the way that while
+
+131
+00:11:54,480 --> 00:12:01,720
+AMD does compete on this chart it does so by outputting the wrong resolution 1920x 1082
+
+132
+00:12:01,720 --> 00:12:07,959
+and yes that is a hardware level problem yikes in the more ubiquitous h264 the b580
+
+133
+00:12:07,959 --> 00:12:12,360
+snatches the crown although margins are pretty small across the board here now thanks
+
+134
+00:12:12,360 --> 00:12:17,440
+to their Optics rendering blender sees some good old fashioned Nvidia domination at
+
+135
+00:12:17,440 --> 00:12:22,880
+least on the cards that have rt cores and interestingly the b580 performs significantly
+
+136
+00:12:22,880 --> 00:12:28,360
+worse than Intel's last gen cards Intel told us this is expected but didn't really go
+
+137
+00:12:28,360 --> 00:12:33,199
+into why our best guess then is that it's due to the relatively smaller number of XE
+
+138
+00:12:33,199 --> 00:12:38,779
+cores on this card compared to the last gen but that didn't slow it down in gaming
+
+139
+00:12:38,880 --> 00:12:45,160
+so yay gaming moving into our AI testing nvidia's dominant position means that most
+
+140
+00:12:45,160 --> 00:12:49,480
+AI software is developed with Cuda in mind making it easy for folks at home to get up
+
+141
+00:12:49,480 --> 00:12:55,079
+and running quickly the good news is things are getting easier for AMD and Intel users
+
+142
+00:12:55,079 --> 00:12:59,320
+and if you want to run some computer vision large language models or image generation
+
+143
+00:12:59,320 --> 00:13:04,480
+at home you can probably get it working on your non- envidia GPU in a few extra steps
+
+144
+00:13:04,480 --> 00:13:08,839
+and generationally Intel has made a massive leap in performance taking the lead in our
+
+145
+00:13:08,839 --> 00:13:13,839
+stable diffusion image generation Benchmark by a pretty big margin in computer vision
+
+146
+00:13:13,839 --> 00:13:19,639
+it loses to the 460 although just barely so if you can get it running it works great
+
+147
+00:13:19,639 --> 00:13:23,360
+as long as you don't mind using a bunch of power to generate a portrait of your ant
+
+148
+00:13:23,360 --> 00:13:28,639
+as an actual ant speaking of power we haven't even talked about power yet the physical
+
+149
+00:13:28,639 --> 00:13:33,839
+PCB of our card is stinky and Intel takes advantage of this by implementing a new flowthrough
+
+150
+00:13:33,839 --> 00:13:39,160
+cooler design thermals are well under control with the hot spot on the b580 never passing
+
+151
+00:13:39,160 --> 00:13:46,320
+76° in either synthetic or gaming workloads the b580 is targeting a TDP of 190 Watts
+
+152
+00:13:46,320 --> 00:13:53,959
+that's 25 watts more than the RX 7600 and 460 TI and 75 Watts more than the 4060
+
+153
+00:13:53,959 --> 00:13:59,120
+non-ti so it's clear that even with all of their improvements Intel does have a ways
+
+154
+00:13:59,120 --> 00:14:03,680
+to go with Nvidia pulling off a clean Victory when it comes to Performance per watt
+
+155
+00:14:03,680 --> 00:14:08,720
+even if Nvidia doesn't seem to understand what performance per dollar is the b580 uses
+
+156
+00:14:08,720 --> 00:14:14,360
+just one pcie 8 Pin for power so you won't need to upgrade your power supply that is
+
+157
+00:14:14,360 --> 00:14:18,759
+unless you have a power supply that is less than 600 W even though it should only draw
+
+158
+00:14:18,759 --> 00:14:25,519
+a Max of 225 Watts with that power connector we saw some transient spikes up to 241
+
+159
+00:14:25,519 --> 00:14:32,639
+watts in F1 that is significantly higher than Intel's advertised 190 Watts so
+
+160
+00:14:32,639 --> 00:14:37,199
+in conclusion maybe it's just cuz it's been so long since we've seen a great budget
+
+161
+00:14:37,199 --> 00:14:44,360
+card but man I'm excited like how many times have I had to say well you could buy this
+
+162
+00:14:44,360 --> 00:14:49,000
+shiny new thing but it kind of sucks and you'd be way better off going with something
+
+163
+00:14:49,000 --> 00:14:55,199
+last gen or secondhand or just not upgrading at all well not today I mean eBay deals
+
+164
+00:14:55,199 --> 00:15:00,839
+obviously still exist but but this is a new GPU that doesn't suck with modern features
+
+165
+00:15:00,839 --> 00:15:06,480
+and it's worthy of Celebration even if intel is a little late to the party see the thing
+
+166
+00:15:06,480 --> 00:15:12,399
+is AMD and Nvidia are poised to release their next generation of gpus early next year
+
+167
+00:15:12,399 --> 00:15:16,320
+so it isn't out of the question for a couple of companies that have had their stock
+
+168
+00:15:16,320 --> 00:15:23,440
+prices double or 10 uple to make a move to Nuke Arc B series from orbit
+
+169
+00:15:23,440 --> 00:15:27,759
+also the looming thread of tariffs could impact the affordability of these cards but
+
+170
+00:15:27,759 --> 00:15:33,399
+hey it's going to be a pretty sweet ride up until that time it's a great GPU that will
+
+171
+00:15:33,399 --> 00:15:38,600
+give you great performance without destroying your wallet hold on scrap that bulky wallet
+
+172
+00:15:38,600 --> 00:15:43,680
+anyway because a sponsor Ridge is having a holiday sale you can get up to 40% off lots
+
+173
+00:15:43,680 --> 00:15:47,639
+of people here already use rich and I'm going to buy some for people who don't but lonus
+
+174
+00:15:47,639 --> 00:15:52,240
+is paying for it well lus is filming on set I've been hiding under here just as expected
+
+175
+00:15:52,240 --> 00:15:56,600
+his old and buky wallet fell out just like that I cookie shop at rich.com and recycle
+
+176
+00:15:56,600 --> 00:16:03,120
+L's all wallet oh well thank you this is for me thank you now you know how to be popular
+
+177
+00:16:03,120 --> 00:16:07,319
+check out rid's holiday sale we'll have the link in the video description if you guys
+
+178
+00:16:07,319 --> 00:16:12,040
+enjoyed this video go check out our review of the original Arc the benchmarks and graphs
+
+179
+00:16:12,040 --> 00:16:18,600
+aren't really relevant other than to give you the context for how far we have come this
+
+180
+00:16:18,600 --> 00:16:25,019
+is truly a wonderful achievement for Intel and for the world and Canada 249
+

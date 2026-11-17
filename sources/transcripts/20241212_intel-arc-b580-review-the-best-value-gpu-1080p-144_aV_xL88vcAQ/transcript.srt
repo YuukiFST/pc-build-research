@@ -1,0 +1,1096 @@
+1
+00:00:00,540 --> 00:00:02,040
+[Music]
+
+2
+00:00:05,560 --> 00:00:11,440
+today marks a special day for PC Gamers the return of the $250 us graphics card and
+
+3
+00:00:11,440 --> 00:00:15,280
+what we're getting here from Intel looks pretty good that's right it's Intel who is
+
+4
+00:00:15,280 --> 00:00:20,039
+apparently saving PC gaming by delivering a GPU that's faster than both the GeForce
+
+5
+00:00:20,039 --> 00:00:27,119
+RTX 460 and radon RX 7600 while costing less and crucially packing more vram
+
+6
+00:00:27,119 --> 00:00:33,079
+12 GB instead of just eight this new new graphics card is called The Arc b580 it's based
+
+7
+00:00:33,079 --> 00:00:38,680
+on the new xe2 architecture and it's designed for 1440p gaming the highlights of the
+
+8
+00:00:38,680 --> 00:00:45,200
+xe2 architecture include the second generation XE core with sd16 execution offering
+
+9
+00:00:45,200 --> 00:00:50,000
+major efficiency improvements a new and improved rate racing unit offering two times
+
+10
+00:00:50,000 --> 00:00:57,160
+the throughput and second generation xmx engines in terms of specifications the b580
+
+11
+00:00:57,160 --> 00:01:04,600
+has been manufactured using tsmc's 5 n process packing 19.6 billion transistors
+
+12
+00:01:04,600 --> 00:01:12,119
+into a 272 s mm die in total there are 20 XE cores
+
+13
+00:01:12,119 --> 00:01:19,400
+160 XE Vector engines 160 xmx Matrix engines 20 RT units 160
+
+14
+00:01:19,400 --> 00:01:26,439
+tmus and 80 RS the cores come clocked at 2670 MHz but can boost as high
+
+15
+00:01:26,439 --> 00:01:33,520
+as 2,850 MHz the memory subsystem includes 12 GB of gddr6 memory running at 19 GB per
+
+16
+00:01:33,520 --> 00:01:40,799
+second on a 192bit wide memory bus resulting in a memory bandwidth of 456 GB
+
+17
+00:01:40,799 --> 00:01:47,920
+per second the board power rating has been set at 190 wat and it uses a PCI 4.0 *
+
+18
+00:01:47,920 --> 00:01:53,880
+8 interface on hand for testing we have the Intel Arc b580 limited edition graphics
+
+19
+00:01:53,880 --> 00:01:58,759
+card though we do have a few aib models on hand though we can't test those for another
+
+20
+00:01:58,759 --> 00:02:04,520
+24 hours the limited edition model us its Intel signature stealth black design and this
+
+21
+00:02:04,520 --> 00:02:11,319
+is a dual fan model the PCB is very compact so the second fan blows through the card
+
+22
+00:02:11,319 --> 00:02:17,800
+as for testing we're using our updated GPU test system featuring The ryzen 7 9800x 3D
+
+23
+00:02:17,800 --> 00:02:22,640
+so all of the data featured in this video is new it's all up to date and has been collected
+
+24
+00:02:22,640 --> 00:02:28,959
+over the past week there's loads of data to go over so let's get into it we'll start
+
+25
+00:02:28,959 --> 00:02:35,080
+with Star Wars J Survivor and at 1080p the b580 looks quite good beating the RTX 460
+
+26
+00:02:35,080 --> 00:02:42,720
+by a 7% margin and the RX 7600 by a 10% margin it was 5% slower than the 6700
+
+27
+00:02:42,720 --> 00:02:49,879
+XT and 7% slower than the RTX 36 TI though still if we increase the resolution to
+
+28
+00:02:49,879 --> 00:02:55,840
+1440p we're looking at 51 FPS using the maximum in-game quality settings so that's without
+
+29
+00:02:55,840 --> 00:03:01,920
+upscaling enabled and this was enough to match the 6700 X T and that meant it was now
+
+30
+00:03:01,920 --> 00:03:09,000
+16% faster than the 4060 and 19% faster than the 7600 so very impressive
+
+31
+00:03:09,000 --> 00:03:15,519
+margins there next up we have a plague toil requium and here the b580 looks great rendering
+
+32
+00:03:15,519 --> 00:03:22,640
+77 FPS at 1080p this meant it was 18% faster than the 7600 and 20% faster than the
+
+33
+00:03:22,640 --> 00:03:28,400
+4060 and really it wasn't that much slower than the 4060 TI the 1440p results are much
+
+34
+00:03:28,400 --> 00:03:35,879
+the same the b580 was 21% faster than the 7600 and 24% faster than the 4060 performance
+
+35
+00:03:35,879 --> 00:03:40,680
+overall wasn't amazing with just 56 FPS on average but again we are using the highest
+
+36
+00:03:40,680 --> 00:03:45,200
+quality preset and it is possible to enable upscaling to boost the frame rates above
+
+37
+00:03:45,200 --> 00:03:52,319
+60 FPS now cyberpunk 2077 Phantom Liberty hasn't been tested using the highest possible
+
+38
+00:03:52,319 --> 00:03:57,319
+quality preset instead we've gone with the high preset and then disabled upscaling so
+
+39
+00:03:57,319 --> 00:04:00,659
+we're testing at the native 1080p resolution
+
+40
+00:04:00,720 --> 00:04:06,040
+under these conditions the b580 was able to render 90 FPS which is an 11% improvement
+
+41
+00:04:06,040 --> 00:04:13,079
+over the 7600 and 15% over the 4060 that also placed it on power the 6700 XT and
+
+42
+00:04:13,079 --> 00:04:20,239
+360 TI now at 1440p it does even better relative to competing parts and is very close
+
+43
+00:04:20,239 --> 00:04:27,320
+to the 4060 TI rendering 63 FPS that made it 19% faster than the 7600
+
+44
+00:04:27,320 --> 00:04:34,320
+and a massive 29% faster than the 4060 so incredibly impressive results here and a quick
+
+45
+00:04:34,320 --> 00:04:38,800
+side note we're not using the built-in Benchmark for measuring performance in cyberpunk
+
+46
+00:04:38,800 --> 00:04:45,680
+2077 rather we are testing in game another game where Intel's new b580 looks impressive
+
+47
+00:04:45,680 --> 00:04:52,039
+is Dying Light to here we're again looking at 4060 TI like performance delivering 74
+
+48
+00:04:52,039 --> 00:05:00,060
+FPS at 1080p this made it 177% faster than the 460 and 21% faster than the 7600
+
+49
+00:05:00,280 --> 00:05:07,240
+then quite remarkably at 1440p the b580 managed to nudge ahead of the 4060 TI allbe
+
+50
+00:05:07,240 --> 00:05:14,199
+It by a single frame so the same performance overall but for a $250 us graphics card
+
+51
+00:05:14,199 --> 00:05:20,880
+this is very impressive and as a result it was 25% faster than the 4060 and 34% faster
+
+52
+00:05:20,880 --> 00:05:27,960
+than the 7600 so yeah a super result here the b580 did stumble a little
+
+53
+00:05:27,960 --> 00:05:34,000
+in Dragon Age the vard and while it did match the 6700 XT which would normally be really
+
+54
+00:05:34,000 --> 00:05:40,479
+impressive it was 15% slower than the 4060 and we're looking at just 52 FPS on average
+
+55
+00:05:40,479 --> 00:05:45,680
+at 1080p so not great performance overall but similar to what we're seeing from comparable
+
+56
+00:05:45,680 --> 00:05:52,120
+radio on gpus in this title however something a little odd about the b580 is that it
+
+57
+00:05:52,120 --> 00:05:57,160
+often scales very differently across resolutions when compared to the radon and GeForce
+
+58
+00:05:57,160 --> 00:06:02,840
+gpus and we're getting a look of that here increas in the resolution to 1440p only reduced
+
+59
+00:06:02,840 --> 00:06:10,000
+the b580 performance by 177% whereas the RTX 460 saw a 37% performance hit
+
+60
+00:06:10,000 --> 00:06:16,520
+and as a result is now slightly slower than the b580 now a big reason for this is down
+
+61
+00:06:16,520 --> 00:06:23,160
+to vram though that doesn't explain everything as the b580 should scale better at 1080p
+
+62
+00:06:23,160 --> 00:06:30,039
+but at 1440p the RX 7600 does run out of vram resulting in very poor performance the
+
+63
+00:06:30,039 --> 00:06:36,800
+8 GB GeForce gpus they don't suffer as much but the 8 GB 40 62i was still up to 11%
+
+64
+00:06:36,800 --> 00:06:41,960
+slower than the 16 GB model chances are if we played the game beyond the period of time
+
+65
+00:06:41,960 --> 00:06:47,960
+that it takes to run our benchmarks the 8 GB GeForce gpus would suffer more anyway the
+
+66
+00:06:47,960 --> 00:06:53,919
+fact that the b580 has 12 GB of vram it does help it here not only to deliver better
+
+67
+00:06:53,919 --> 00:06:58,800
+average frame rate performance but also more consistent frame times next up we have
+
+68
+00:06:58,800 --> 00:07:04,400
+War Thunder and here the b580 works well though it is only 5% faster than the 7600 and
+
+69
+00:07:04,400 --> 00:07:10,240
+7% faster than the 4060 on the other hand though it was able to match the 7700 XT and
+
+70
+00:07:10,240 --> 00:07:17,360
+360 TI and we see a bit more separation at 1440p as here the b580 is 11% faster than
+
+71
+00:07:17,360 --> 00:07:23,800
+the 7600 and 16% faster than the 4060 so overall great performance from Intel's latest
+
+72
+00:07:23,800 --> 00:07:29,800
+Arc GPU next up we have Spider-Man remastered and I had to triple check this data because
+
+73
+00:07:29,800 --> 00:07:36,440
+the b580 just looked far too good rendering 152 FPS on average at 1080P and our test
+
+74
+00:07:36,440 --> 00:07:42,680
+which is comparable performance to the 4060 TI and we have seen this already but in
+
+75
+00:07:42,680 --> 00:07:48,639
+this example that made it almost 70% faster than the 460 and almost 50% faster than
+
+76
+00:07:48,639 --> 00:07:53,840
+the 7600 and what's interesting about this is that the margins were actually reduced
+
+77
+00:07:53,840 --> 00:08:00,000
+at 1440p and this is the first time we're actually seeing this still even here the B5
+
+78
+00:08:00,000 --> 00:08:07,599
+was 43% faster than the 4060 and 47% faster than the 7600 so amazing results
+
+79
+00:08:07,599 --> 00:08:12,720
+overall the b580 wasn't nearly as impressive in Hogwarts Legacy matching the performance
+
+80
+00:08:12,720 --> 00:08:19,560
+of the 4060 at 1080p with 71 FPS and this meant it was 7% slower than the RX 7600 still
+
+81
+00:08:19,560 --> 00:08:24,520
+performance overall is decent using the high quality preset and the b580 does scale
+
+82
+00:08:24,520 --> 00:08:30,720
+a little bit better at 1440p as it's now able to match the 7600 making it 11% faster
+
+83
+00:08:30,720 --> 00:08:32,379
+than the
+
+84
+00:08:32,399 --> 00:08:39,120
+4060 sadly the Space Marine 2 performance at 1080p isn't great and although 62 FPS on
+
+85
+00:08:39,120 --> 00:08:45,040
+average is very playable it does mean that the b580 is 16% slower than the 4060 and
+
+86
+00:08:45,040 --> 00:08:51,000
+18% slower than the 7600 so very disappointing data in that respect and here we have
+
+87
+00:08:51,000 --> 00:08:56,279
+another example where the b580 drops only a small amount of performance when increasing
+
+88
+00:08:56,279 --> 00:09:01,760
+the resolution to 1440p and as a result in this example it is able to nudge ahead of
+
+89
+00:09:01,760 --> 00:09:08,880
+the RTX 4060 still not amazing performance but given the price it is passable moving
+
+90
+00:09:08,880 --> 00:09:13,760
+on to the Last of Us Part One at 1080p we find pretty strong performance from the b580
+
+91
+00:09:13,760 --> 00:09:19,519
+with 75 FPS on average and that meant it was 10% faster than the 4060 and 14% faster
+
+92
+00:09:19,519 --> 00:09:24,600
+than the 7600 then at 1440p using the ultra quality preset in the section of the game
+
+93
+00:09:24,600 --> 00:09:30,240
+that we use for testing you will run into performance issues with 8 GB of vram although
+
+94
+00:09:30,240 --> 00:09:35,079
+the average frame rate looks fine you will often see horrible frame stuttering which
+
+95
+00:09:35,079 --> 00:09:41,440
+smashes the 1% lows down like what you're seeing here so while the b580 isn't impressive
+
+96
+00:09:41,440 --> 00:09:48,320
+29% faster than the 4060 When comparing the average frame rate it's 110% faster when
+
+97
+00:09:48,320 --> 00:09:54,800
+comparing 1% lows it's also worth noting that with 54 FPS on average the b580 is able
+
+98
+00:09:54,800 --> 00:09:57,019
+to deliver playable
+
+99
+00:09:57,160 --> 00:10:02,320
+performance next up we have Star Wars Outlaws and with the initial review driver we
+
+100
+00:10:02,320 --> 00:10:07,440
+had a lot of stability issues in this title but thankfully before the release intel
+
+101
+00:10:07,440 --> 00:10:12,120
+was able to roll out a new driver which solved these issues and that allowed me to test
+
+102
+00:10:12,120 --> 00:10:18,000
+Outlaws without any problems so with that solved the b580 was 18% faster than both the
+
+103
+00:10:18,000 --> 00:10:24,880
+4060 and 7600 so a great result here though we are only looking at 40 FPS at 1080p so
+
+104
+00:10:24,880 --> 00:10:29,459
+you'd have to lower the quality preset Andor enable upscaling
+
+105
+00:10:29,480 --> 00:10:34,399
+and that being the case 1440p is really out of the question so you will need to lower
+
+106
+00:10:34,399 --> 00:10:38,720
+the quality settings in this title but that was obviously also the case for most of
+
+107
+00:10:38,720 --> 00:10:44,639
+the graphics cards tested here last up we have Starfield and the b580 didn't perform
+
+108
+00:10:44,639 --> 00:10:48,760
+that well here at least in the section of the game that we use for testing Not only
+
+109
+00:10:48,760 --> 00:10:54,200
+was the average frame rate quite low coming in 20% lower than that of the RTX 460 for
+
+110
+00:10:54,200 --> 00:10:58,480
+example but the frame Time Performance was also quite poor and this is the same issue
+
+111
+00:10:58,480 --> 00:11:05,519
+we've seen in the past f with the a770 given what we saw at 1080p 1440p is obviously
+
+112
+00:11:05,519 --> 00:11:09,480
+out of the question not just because of the weak frame Time Performance but also because
+
+113
+00:11:09,480 --> 00:11:15,920
+we're looking at just 30 FPS on average not exactly a great gaming experience okay so
+
+114
+00:11:15,920 --> 00:11:21,360
+here's a look at the 12 game average performance at 1080P and as you can see the b580
+
+115
+00:11:21,360 --> 00:11:26,920
+stacks up quite well delivering on average 7% greater performance than the RTX 4060
+
+116
+00:11:26,920 --> 00:11:33,240
+and 8% greater performance than the RX7 7600 certainly not mindblowing margins by any
+
+117
+00:11:33,240 --> 00:11:38,560
+stretch of the imagination and it is worth noting that the 7600 and 4060 have been out
+
+118
+00:11:38,560 --> 00:11:42,959
+in the wild for a year and a half now and are expected to be replaced sometime within
+
+119
+00:11:42,959 --> 00:11:49,560
+the next 6 months so while the b580 looks good for $250 us it is competing with much
+
+120
+00:11:49,560 --> 00:11:55,240
+older products all of that said it does perform much better relative to the 7600 and
+
+121
+00:11:55,240 --> 00:12:02,279
+4060 at 1440p delivering 14% GR performance than the 460 and 21% greater performance
+
+122
+00:12:02,279 --> 00:12:09,200
+than the 7600 that placed it alongside the RTX 36 tii and just ahead of the 6700 XT
+
+123
+00:12:09,200 --> 00:12:14,120
+which I'd say is pretty great performance for the asking price now in terms of power
+
+124
+00:12:14,120 --> 00:12:19,519
+consumption the b580 isn't amazing but it's also not bad in Star Wars Outlaws for example
+
+125
+00:12:19,519 --> 00:12:26,440
+it consumed 22% more power than the 4060 which worked out to be a 49 watt increase it
+
+126
+00:12:26,440 --> 00:12:31,000
+was 8% faster in this example which helps but of course the GeForce GPU is still more
+
+127
+00:12:31,000 --> 00:12:37,240
+power efficient in Starfield we're looking at just a 16% power increase over the 4060
+
+128
+00:12:37,240 --> 00:12:42,639
+as here the b580 consumed roughly the same amount of power as the RX 7600 though the
+
+129
+00:12:42,639 --> 00:12:50,199
+4060 was also 23% faster in this example so not a good title for the b580 in terms of
+
+130
+00:12:50,199 --> 00:12:54,800
+efficiency then finally we have some power usage numbers in Space Marine 2 and here
+
+131
+00:12:54,800 --> 00:13:01,880
+the b580 consumed 27% more power than the 4060 which equates to a 56 wat increase the
+
+132
+00:13:01,880 --> 00:13:07,279
+b580 was 6% faster though now just quickly before we move on here's a look at how the
+
+133
+00:13:07,279 --> 00:13:13,360
+Intel Arc b580 limited edition graphics card runs under load testing takes place inside
+
+134
+00:13:13,360 --> 00:13:19,320
+an enclosed ATX case with a room temperature of 21° and here the b580 GPU peaked at
+
+135
+00:13:19,320 --> 00:13:26,399
+just 62° with a peak memory temperature of 70° the cor is ran at 2,850
+
+136
+00:13:26,399 --> 00:13:33,519
+MHz and we typically saw a fan speed of between 1250 and 1350 RPM
+
+137
+00:13:33,519 --> 00:13:39,199
+so underload the card ran very cool and quiet okay so it's time to take a look at some
+
+138
+00:13:39,199 --> 00:13:43,800
+R tracing performance and for this we have six games all of which have been carefully
+
+139
+00:13:43,800 --> 00:13:49,079
+selected Tim spent a few months testing the effectiveness of rtfx in a broad range of
+
+140
+00:13:49,079 --> 00:13:55,160
+titles and found games such as Metro Exodus enhanced Allen wake 2 cyberp Punk 2077 Phantom
+
+141
+00:13:55,160 --> 00:14:01,279
+Liberty Marvel's Spider-Man remastered black myth Wukong and Dying Light to stay human
+
+142
+00:14:01,279 --> 00:14:07,079
+were amongst the best to showcase the technology offering what Tim called better overall
+
+143
+00:14:07,079 --> 00:14:12,040
+to transformative visuals now for all of this testing I will be using quality upscaling
+
+144
+00:14:12,040 --> 00:14:17,320
+at 1080P and 1440p so that means dlss for the Nvidia graphics cards that support it
+
+145
+00:14:17,320 --> 00:14:22,240
+and then FSR for the radon gpus and then any GeForce gpus that don't support dlss and
+
+146
+00:14:22,240 --> 00:14:29,680
+then finally we have XS for the arc gpus so let's see how the b580 handles rro in
+
+147
+00:14:29,680 --> 00:14:36,399
+but 53% faster than the 7600 I really expected the b580 to be very crippled in alen
+
+148
+00:14:36,399 --> 00:14:42,199
+Wake 2 to the same degree as the 7600 for example but it managed respectable performance
+
+149
+00:14:42,199 --> 00:14:47,920
+relative to the RTX 4060 of course these settings which we deem transformative can't
+
+150
+00:14:47,920 --> 00:14:53,079
+really be run on these graphics cards even the 4060 was only able to average 30 FPS
+
+151
+00:14:53,079 --> 00:14:58,600
+and that's with quality dlss enabled so while Allen wake 2 is a good example of a game
+
+152
+00:14:58,600 --> 00:15:03,920
+with excellent rate racing it sadly cannot be enjoyed on a current generation Nvidia
+
+153
+00:15:03,920 --> 00:15:10,800
+GPU that costs less than $600 us and that being the case 1440p is obviously completely
+
+154
+00:15:10,800 --> 00:15:16,519
+out of the question but since we have the data here it is even the RTX 470 is Highly
+
+155
+00:15:16,519 --> 00:15:22,440
+Questionable here now for cyberpunk 2077 the minimum acceptable rage racing quality
+
+156
+00:15:22,440 --> 00:15:28,519
+setting is ultra which Tim claimed generally offers better overall image quality while
+
+157
+00:15:28,519 --> 00:15:33,319
+the over overdrive mode is transformative but there's simply no chance you can run the
+
+158
+00:15:33,319 --> 00:15:38,800
+overdrive mode on an RTX 4060 tier product so I've had to settle with the generally
+
+159
+00:15:38,800 --> 00:15:45,959
+better visual option in Ultra rate tracing at 1080p the b580 was actually faster
+
+160
+00:15:45,959 --> 00:15:52,000
+than the RTX 4060 rendering 58 FPS on average and that's a 14% performance boost it's
+
+161
+00:15:52,000 --> 00:15:56,880
+near enough to 60 FPS which some people will be happy with though having to use upscaling
+
+162
+00:15:56,880 --> 00:16:03,199
+at a low resolution such as 1080p is is suboptimal I'd say then at 1440p it's a real
+
+163
+00:16:03,199 --> 00:16:09,560
+struggle but relative to the 4060 the b580 is impressive rendering 41 FPS which made
+
+164
+00:16:09,560 --> 00:16:11,579
+it nearly 60%
+
+165
+00:16:11,639 --> 00:16:16,120
+faster now for testing Marvel's Spider-Man remastered we have maxed out the visuals
+
+166
+00:16:16,120 --> 00:16:21,160
+including the rate tracing options as Tim says this leads to a generally better overall
+
+167
+00:16:21,160 --> 00:16:27,079
+presentation when compared to no rate racing at all oddly however the b580 was the slowest
+
+168
+00:16:27,079 --> 00:16:34,120
+GPU tested here rendering just 67 FPS making it 20% slower than the RTX 460 so
+
+169
+00:16:34,120 --> 00:16:40,040
+a very disappointing result there but if we increase the resolution the b580 sees almost
+
+170
+00:16:40,040 --> 00:16:46,720
+no change in performance as a result is now just 12% slower than the 4060 as unusual
+
+171
+00:16:46,720 --> 00:16:51,519
+as these results are they have been confirmed by Intel and at the point of putting this
+
+172
+00:16:51,519 --> 00:16:56,160
+review together they didn't have an answer for me as to why we're seeing this odds scaling
+
+173
+00:16:56,160 --> 00:17:02,720
+Behavior with the b580 black myth Wukong was unstable on the b580 with the initial review
+
+174
+00:17:02,720 --> 00:17:07,480
+driver but intel was again able to solve this before reviews went live with a new driver
+
+175
+00:17:07,480 --> 00:17:12,520
+update so we were able to complete our testing without any crashes but unfortunately
+
+176
+00:17:12,520 --> 00:17:16,559
+with very high quality raate tracing enabled which Tim claims generally looks better
+
+177
+00:17:16,559 --> 00:17:22,520
+overall none of the sub $400 US gpus were able to deliver acceptable performance so
+
+178
+00:17:22,520 --> 00:17:29,320
+the fact that the 4060 was 84% faster than the b580 is largely irrelevant here and that
+
+179
+00:17:29,320 --> 00:17:32,919
+being the case there's really no need to go over the 1440p results but since I have
+
+180
+00:17:32,919 --> 00:17:38,960
+the data here it is you can have a quick look next we have Dying Light 2 using the high
+
+181
+00:17:38,960 --> 00:17:44,160
+rate tracing preset which we believe generally looks better overall and here the b580
+
+182
+00:17:44,160 --> 00:17:51,280
+was able to average 62 FPS making it 11% faster than the 4060 and 41% faster than the
+
+183
+00:17:51,280 --> 00:17:58,240
+7600 so a great result here for Intel then at 1440p we're looking at 45 FPS which isn't
+
+184
+00:17:58,240 --> 00:18:02,760
+a great experience in my opinion especially given we're already using upscaling still
+
+185
+00:18:02,760 --> 00:18:09,100
+the b580 was 18% faster than the 4060 and 67% faster than the RX
+
+186
+00:18:09,159 --> 00:18:15,000
+7600 now here's the six game average for the rate tracing results at 1080P and on average
+
+187
+00:18:15,000 --> 00:18:22,080
+the b580 was 20% slower than the 4060 but 55% faster than the RX 7600 But
+
+188
+00:18:22,080 --> 00:18:27,840
+a lot of this data has to be taken with a grain of salt because the RTX 460 was unusable
+
+189
+00:18:27,840 --> 00:18:33,440
+in my opinion in some of the games tested even at 1080p games such as Allen wake 2 and
+
+190
+00:18:33,440 --> 00:18:40,600
+black myth Wukong for example then at 144p the b580 was 18% slower than the RTX
+
+191
+00:18:40,600 --> 00:18:47,320
+460 but in games such as Allen wake 2 cyberpunk 2077 Dying Light 2 and black myth Wukong
+
+192
+00:18:47,320 --> 00:18:53,000
+the GeForce GPU was rendering well below 60 FPS on average and that's with quality dlss
+
+193
+00:18:53,000 --> 00:18:56,299
+enabled so not a great experience
+
+194
+00:18:56,600 --> 00:19:02,120
+there okay so now it's time for the all important cost per Frame data and this is where
+
+195
+00:19:02,120 --> 00:19:10,039
+the ark b580 really shines thanks to its $250 us MSRP based on the 1440p
+
+196
+00:19:10,039 --> 00:19:16,799
+data the b580 is coming in at a 24% discount per frame when compared to the RX 7600
+
+197
+00:19:16,799 --> 00:19:23,960
+and 27% when compared to the RTX 460 now prior to the release of the b580 Tim
+
+198
+00:19:23,960 --> 00:19:29,559
+and myself agreed that if intel could achieve a 20% discount relative to the the RTX
+
+199
+00:19:29,559 --> 00:19:35,720
+4060 it would be a success so given we're seeing over a 20% discount here it's looking
+
+200
+00:19:35,720 --> 00:19:42,520
+like the b580 will be a success but first let's take a look at real world retail pricing
+
+201
+00:19:42,520 --> 00:19:49,600
+even at current retail pricing the b580 is still 21% cheaper than the 7600 per frame
+
+202
+00:19:49,600 --> 00:19:56,200
+and the same 27% discount relative to the RTX 460 applies so if you were to go out and
+
+203
+00:19:56,200 --> 00:20:01,640
+buy an arc b580 graphics card at launch you'd be getting yourself a great deal in my
+
+204
+00:20:01,640 --> 00:20:06,679
+opinion I think it's fair to say the b580 is a great value graphics card certainly in
+
+205
+00:20:06,679 --> 00:20:11,000
+the current market and the cost per Frame data clearly shows that it's at least 20%
+
+206
+00:20:11,000 --> 00:20:16,120
+better value than competing parts and only some of that data takes into account the
+
+207
+00:20:16,120 --> 00:20:21,640
+fact that you're getting 50% more vram measuring the value of additional vram can be
+
+208
+00:20:21,640 --> 00:20:26,080
+difficult as short Benchmark passes often don't expose VM capacities that are right
+
+209
+00:20:26,080 --> 00:20:31,360
+on or just over the limmit they also don't out for games that reduce texture quality
+
+210
+00:20:31,360 --> 00:20:35,039
+and in fact in some of those examples the performance can actually increase on models
+
+211
+00:20:35,039 --> 00:20:40,679
+with insufficient vram but what I can tell you is this going from 8 GB to 12 GB of vram
+
+212
+00:20:40,679 --> 00:20:46,919
+is invaluable and it will make the b580 significantly more capable than either the RX
+
+213
+00:20:46,919 --> 00:20:53,679
+7600 or RTX 460 moving forward so if you factored that into the equation the b580 really
+
+214
+00:20:53,679 --> 00:20:58,600
+is significantly better value than anything AMD or Nvidia have to offer right now in
+
+215
+00:20:58,600 --> 00:21:04,039
+in terms of stability the b580 was good not Flawless in our testing but certainly good
+
+216
+00:21:04,039 --> 00:21:09,039
+enough given the price I'm also a lot less concerned with stability and compatibility
+
+217
+00:21:09,039 --> 00:21:13,880
+given the improvements Intel's made over the years and even during the review process
+
+218
+00:21:13,880 --> 00:21:18,880
+most of the issues that we ran into were solved before the reviews were set to go live
+
+219
+00:21:18,880 --> 00:21:24,159
+all of that said you're more likely to run into issues with the b580 than you are with
+
+220
+00:21:24,159 --> 00:21:31,400
+an RX 7600 or RTX 460 which is why we believe a 20% discount is warranted and
+
+221
+00:21:31,400 --> 00:21:36,080
+Intel has certainly delivered that I also don't think power consumption is an issue
+
+222
+00:21:36,080 --> 00:21:42,159
+here using around 50 Watts more than the RTX 4060 is an ideal but it's far from a deal
+
+223
+00:21:42,159 --> 00:21:47,720
+breaker again given the large discount on offer here likewise I'm not too fussed with
+
+224
+00:21:47,720 --> 00:21:53,640
+the rate tracing performance of the b580 Intel have claimed that it is meant to be better
+
+225
+00:21:53,640 --> 00:21:58,919
+than the RTX 4060 and look that could well be the case in titles that don't have use
+
+226
+00:21:58,919 --> 00:22:04,000
+RT effects and there are plenty of those in fact it is really the vast majority but
+
+227
+00:22:04,000 --> 00:22:09,120
+for games that do generally look better with rt and abled or better yet can be considered
+
+228
+00:22:09,120 --> 00:22:15,360
+transformative the RTX 4060 is generally the faster option but it also generally sucks
+
+229
+00:22:15,360 --> 00:22:20,640
+in terms of performance so raid tracing really shouldn't be a priority for really any
+
+230
+00:22:20,640 --> 00:22:25,640
+graphics cards that cost less than $600 us as it stands if you're in the market for
+
+231
+00:22:25,640 --> 00:22:32,559
+a graphics card and want to spend less than $300 us your options are extremely limited
+
+232
+00:22:32,559 --> 00:22:38,080
+and they have been for quite some time for the longest time the RX 6600 has been the
+
+233
+00:22:38,080 --> 00:22:45,320
+go-to option but with just 34 FPS on average at 1440p in our 12 game sample the b580
+
+234
+00:22:45,320 --> 00:22:52,240
+was almost 70% faster so paying around 30% more while getting 50% more vram is well
+
+235
+00:22:52,240 --> 00:22:57,679
+worth it and really you wouldn't entertain the RX 6600 anymore for those of you who
+
+236
+00:22:57,679 --> 00:23:03,679
+want a game at 4 40p the RX 6600 will have to use medium to low quality settings so
+
+237
+00:23:03,679 --> 00:23:09,320
+I feel with the arrival of the b580 AMD really can't charge more than about $130 us
+
+238
+00:23:09,320 --> 00:23:16,440
+for the 6600 likewise to compete with the b580 the RX 7600 needs to drop down to
+
+239
+00:23:16,440 --> 00:23:21,440
+$200 and even then it wouldn't be all that compelling given that it only has 8 GB of
+
+240
+00:23:21,440 --> 00:23:26,919
+vram I think $180 would be a more attractive price point so that's pretty bad news for
+
+241
+00:23:26,919 --> 00:23:33,960
+AMD they need to prices by at least 30% likewise the RTX 4060 needs
+
+242
+00:23:33,960 --> 00:23:40,919
+to drop from the current $300 us asking price down to $200 us at most and I really can't
+
+243
+00:23:40,919 --> 00:23:47,559
+see that happening therefore for entry level gaming the b580 is now the new go-to Option
+
+244
+00:23:47,559 --> 00:23:52,799
+it's really impossible to recommend anything else so great job there Intel they've achieved
+
+245
+00:23:52,799 --> 00:23:57,400
+with their second generation what they failed to do with their first and on that note
+
+246
+00:23:57,400 --> 00:24:03,400
+in my opinion Intel has to fully commit to Arc at this point as in the discreet desktop
+
+247
+00:24:03,400 --> 00:24:08,240
+gpus over the years there's been a lot of talk suggesting Intel will ax discrete desktop
+
+248
+00:24:08,240 --> 00:24:13,480
+gpus after the initial battle mage release so Parts like the b580 and I'm not saying
+
+249
+00:24:13,480 --> 00:24:18,320
+this won't happen but what I am saying is this would be an epic fail on Intel's behalf
+
+250
+00:24:18,320 --> 00:24:22,480
+if they choose to do so in my opinion things with Arc have been heading in the right
+
+251
+00:24:22,480 --> 00:24:28,700
+direction and while they have a long way to go giving up now would be a disaster
+
+252
+00:24:28,880 --> 00:24:35,799
+and on a final note Intel does have the b570 coming in the next month for $220 us and
+
+253
+00:24:35,799 --> 00:24:41,480
+that model packs a 10 GB vram buffer and that being the case I expect that the b580
+
+254
+00:24:41,480 --> 00:24:47,000
+will be worth the small $30 us premium so if you like what you've seen here it's probably
+
+255
+00:24:47,000 --> 00:24:52,480
+not worth waiting on that note the only concern I have right now is availability I've
+
+256
+00:24:52,480 --> 00:24:57,000
+talked with a few retailers and they've all told me that pre-sales for the b580 have
+
+257
+00:24:57,000 --> 00:25:01,559
+been unexpectedly High High selling all of the stock they were able to get their hands
+
+258
+00:25:01,559 --> 00:25:07,480
+on so it seems even prior to the reviews people were excited to get a graphics card
+
+259
+00:25:07,480 --> 00:25:14,640
+that Intel claims is faster than RTX 460 for $250 us with 12 GB of
+
+260
+00:25:14,640 --> 00:25:21,760
+vram so given how good Intel's b580 is availability for at least a few months is probably
+
+261
+00:25:21,760 --> 00:25:26,279
+going to be very limited uh it's what you might call a high class problem though for
+
+262
+00:25:26,279 --> 00:25:31,480
+Intel but for buyers it's going to be quite annoying anyway it's great to finally have
+
+263
+00:25:31,480 --> 00:25:36,480
+a sub $300 us graphics card worth recommending and I'm Keen to see how Intel develops
+
+264
+00:25:36,480 --> 00:25:41,279
+the ark B series also let me know what you think about the b580 in the comment section
+
+265
+00:25:41,279 --> 00:25:45,520
+below I'll be sure to read all of your feedback and if you enjoyed the video don't forget
+
+266
+00:25:45,520 --> 00:25:49,440
+to like also subscribe because we will be doing some big Benchmark comparisons with
+
+267
+00:25:49,440 --> 00:25:54,840
+this GPU probably against the RTX 4060 to start off something like that cuz that's probably
+
+268
+00:25:54,840 --> 00:25:59,840
+one of the more popular entrylevel gpus let's say any anyway more content coming up
+
+269
+00:25:59,840 --> 00:26:03,360
+so make sure you subscribe also you can hit the join button if you want to become a
+
+270
+00:26:03,360 --> 00:26:06,720
+harbor unbox member we also have patreon you'll get access to our exclusive Discord
+
+271
+00:26:06,720 --> 00:26:11,279
+server behind the scenes content monthly live streams and Q&A stuff but anyway that
+
+272
+00:26:11,279 --> 00:26:15,779
+is going to do it for this one I'm your host Steve see you again next time
+
+273
+00:26:17,340 --> 00:26:18,840
+[Music]
+
+274
+00:26:29,300 --> 00:26:30,800
+[Music]
+

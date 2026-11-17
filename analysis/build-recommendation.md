@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 50 and sheet 01 (`sheets/`).
+Updated 2026-11-17, based on videos 01 to 56 and sheet 01 (`sheets/`).
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
 > Hardware prices change over time and by region, so check current local prices before buying.
@@ -11,7 +11,7 @@ The CPU platform, cooler, motherboard and memory are shared; the GPU changes wit
 
 | Resolution | GPU | CPU | Evidence |
 |---|---|---|---|
-| **1080p** | Arc B580 12GB; RX 9060 XT 8GB only if priced near it (Arc B570 10GB to save) | Ryzen 5 7500F / 7600 | Changed in November 2026: the 9060 XT 8GB costs about US$500 and the creator says avoid it (video 23); "top of C tier, overpriced" (video 15). The B580 sits near US$300 (videos 15, 23). In late 2025 the 9060 XT 8GB was the pick at US$270-290 (videos 16, 18) and beats the RTX 5060 (videos 01, 18). 10GB is the floor for 1080p high settings (video 17). |
+| **1080p** | Arc B580 12GB; RX 9060 XT 8GB only if priced near it (Arc B570 10GB to save) | Ryzen 5 7500F / 7600 | Changed in November 2026: the 9060 XT 8GB costs about US$500 and the creator says avoid it (video 23); "top of C tier, overpriced" (video 15). The B580 sits near US$300 (videos 15, 23). In late 2025 the 9060 XT 8GB was the pick at US$270-290 (videos 16, 18) and beats the RTX 5060 (videos 01, 18). 10GB is the floor for 1080p high settings (video 17). B580 launch reviews and the 2025 driver fix: see "Arc B580 in detail" (videos 51-56). |
 | **1440p** | RX 9070 GRE 12GB; RX 9060 XT 16GB if clearly cheaper (Arc B580 to save) | Ryzen 5 7500F / 7600 | Changed in November 2026: the 9060 XT 16GB costs about US$650 (video 23) to US$500-600 (video 15), while the GRE is expected at about US$550 and is the creator's top 1440p pick (videos 15, 23). The 9060 XT 16GB was the best value at US$350-450 (videos 16, 17, 18) and is still "great at MSRP" (video 23). 12GB+ for most 1440p (video 17). |
 | **1440p high refresh** | RX 9070 16GB | Ryzen 5 7500F / 7600; an X3D to chase high FPS | 9070 about 140 FPS at 1440p medium (video 15), 13% faster than the RTX 5070 (video 16), "buy without hesitation" at US$650-700 (video 23). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs 7600X3D / 7500X3D as the better value (video 20); see the CPU section. |
 | **4K** | RX 9070 XT 16GB | Ryzen 5 7500F / 7600 | 16GB+ and 65+ FPS at 4K: 9070 XT is the value pick (videos 16, 17, 18), "the only high-end card worth buying" at about US$800 (video 23). At native 4K the CPU stops limiting the GPU (video 03). |
@@ -69,7 +69,34 @@ Brazilian prices have not been collected yet.
 - 9060 XT 16GB still priced well below a 9070 GRE: buy the 9060 XT 16GB.
 - 9060 XT 16GB costing about as much as a 9070 GRE 12GB (about US$530 in video 15): buy the **9070 GRE**. It has 75% of the 9070 XT's cores and is near 100 FPS at 1440p ultra; it is the creator's new default recommendation (video 15).
 - Tight budget: **Arc B580 12GB** (about US$300). About 60 FPS average at 1440p and beats the 8GB cards at 1440p RT (video 15); similar to an RTX 5060 (video 16). It is about 15-20% slower than the 9060 XT 8GB (video 16).
-- The sources disagree on the B580's CPU driver overhead: still present on slow CPUs in December 2025 (video 18) vs fixed by November 2026 (video 15). With a Ryzen 5 7600 this matters little either way.
+- The sources disagree on the B580's CPU driver overhead: still present on slow CPUs in December 2025 (video 18) vs fixed by November 2026 (video 15). Video 56 (September 2025) reconciles them: driver 7028 removed it in 8 of 10 games on a Ryzen 5 5600, but a Ryzen 5 2600 still loses 9-40% and Horizon Zero Dawn Remastered still loses 21% on the 5600. With a Ryzen 5 7600 this matters little either way.
+- The sources disagree on the B580's gap to the 9060 XT 8GB: 15-20% (video 16) vs 27-34% on the 10-game average, by CPU (video 56).
+
+#### Arc B580 in detail (videos 51-56)
+
+All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of December 2024, against the RTX 4060 (US$300) and RX 7600 (US$250).
+
+| Measure | Result | Source |
+|---|---|---|
+| vs RTX 4060, 1080p | +7% (12 games); -1% (50 games) | videos 53, 55 |
+| vs RTX 4060, 1440p | +14% (12 games); +20% (LTT's games); +5% (50 games) | videos 53, 51, 55 |
+| vs RX 7600 | +8% at 1080p, +21% at 1440p | video 53 |
+| Cost per frame at 1440p | 27% cheaper than the 4060 at launch; about 21% after the 50-game retest | videos 53, 55 |
+| Ray tracing | 18-20% behind the 4060, 55% ahead of the 7600 (6 games, upscaled) | video 53 |
+| VRAM (12GB vs 8GB) | The Last of Us 1440p: +29% avg, +110% 1% lows; Horizon Forbidden West 1440p: +56% avg, +113% 1% lows; 4060 frame-time spikes over 120 ms in Cyberpunk RT | videos 53, 55, 52 |
+| Gaming power | 190 W rated; 141-170 W vs 121-126 W for the 4060; about 50 W over the 4060; about 135 W in Cyberpunk 1440p RT | videos 52, 53, 54 |
+| Transients and PSU | 241 W spike in F1; one 8-pin; LTT recommends 600 W+ | video 51 |
+| Idle power | about 35 W vs 11 W for the 4060 | video 52 |
+| Temperature (Limited Edition) | GPU 62°C, memory 70°C, 2,850 MHz at 21°C ambient, closed case; hotspot never above 76°C (ambient not stated) | videos 53, 51 |
+
+- The lead grows with resolution: it is a 1440p card more than a 1080p one (videos 52, 53, 55).
+  At 1080p even a 9800X3D shows overhead in some games: Dragon Age Veilguard -15%, Space Marine 2 -16% vs the 4060 at 1080p but ahead at 1440p (video 55).
+- Weak games: Gears 5 (-34%), Halo Infinite (-31%), Black Ops 6 and Rainbow Six Siege (-22%), Starfield (bad frame times), Hunt: Showdown (stutter), Skull and Bones (does not load) (videos 52, 55). Competitive shooters favour the 4060 (video 55).
+- Resizable BAR is mandatory (video 51); every AM5 board supports it (general knowledge).
+- Drivers at launch: 2 issues found by GN vs over 40 at the Alchemist launch (video 52); HUB rates stability "good, not flawless" and wants a 20% discount over the 4060/7600 to cover the risk (videos 53, 55).
+- After the fix, HUB calls the choice between a US$250 B580 and a US$270 9060 XT 8GB "difficult", and would pick the B580 if the 9060 XT costs US$300 (video 56). In November 2026 the 9060 XT 8GB costs about US$500 (video 23), so the B580 stays the 1080p pick.
+- Keep a B580 on driver 7028 or newer: the fix is per game (video 56).
+- **40°C ambient:** 62°C at 21°C ambient becomes roughly 80°C at 40°C (inference). The 35 W idle draw adds heat to a hot room (inference from video 52's number).
 - The sources disagree on the 8GB 9060 XT: best sub-US$300 pick in late 2025 (videos 16, 18) vs "top of C tier, overpriced" (video 15) and "basically a 5060 with x16, avoid" at US$500 (video 23) in November 2026.
   The disagreement tracks price, not performance.
 - Budget cards in November 2026 (video 23): Arc A750 about US$200 (the creator's favourite budget card), Arc B570 US$290 (about US$260 on sale), Arc B580 near US$300.
@@ -81,7 +108,7 @@ Brazilian prices have not been collected yet.
 - RX 9070 XT vs RTX 5070: 15% faster on average with 16GB vs 12GB, for US$50 more; RX 9070 vs RTX 5070: about 5-10% ahead, but optimum would pay the US$50 for the XT (video 47).
 - **Power disagreement:** optimum puts the 9070-series Red Devil cards "around the 300 W mark", read at the wall and in software (video 47); GN measured 224 W for the RX 9070 and 310 W for the RX 9070 XT at the cables (video 41). GN's measurement is the more direct one.
 - Frame generation: use it only above about 60 FPS input and never in competitive games (video 49), so compare GPUs on native frame rates.
-- No AMD GPU video so far reports temperatures under load; the RTX 5070 Ti runs in the low 60s °C at 21°C ambient (video 48) and the RTX 5080 peaks at 65°C at 25°C ambient (video 49). For a 40°C room the 9070's lower draw means less heat in the room (inference).
+- No AMD GPU video so far reports temperatures under load; the Arc B580 Limited Edition runs at 62°C at 21°C ambient (video 53); the RTX 5070 Ti runs in the low 60s °C at 21°C ambient (video 48) and the RTX 5080 peaks at 65°C at 25°C ambient (video 49). For a 40°C room the 9070's lower draw means less heat in the room (inference).
 - Avoid list in November 2026 (video 23): RTX 5050 (US$400), RTX 5060 (US$440), RTX 5060 Ti 16GB, RTX 5070 (US$900), RTX 5070 Ti (US$1,350), RTX 5080 (US$2,000).
 
 ### CPU: Ryzen 5 7500F or 7600
@@ -206,7 +233,7 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 
 ### Power supply
 
-- No PSU video yet. GPU board power: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41); Ryzen 5 7600 88 W all-core (video 34).
+- No PSU video yet. GPU board power: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41); Arc B580 141-170 W in games, 241 W transient, 600 W+ PSU recommended (videos 51, 52); Ryzen 5 7600 88 W all-core (video 34).
 - Interim inference: estimated peak draw is about 300-330 W (7600 about 88 W PPT, 9060 XT about 160-200 W, rest about 50 W). A 650 W 80 Plus Gold ATX 3.x unit leaves headroom for heat, transients and upgrades.
 
 ## Not affecting the build
@@ -221,7 +248,8 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - [ ] ASRock B850M Challenger WiFi (mATX, US$130): no thermal data yet (video 21); video 27 measured an ATX B850 Challenger WiFi.
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given the disagreement between videos 21 and 27.
 - [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429.
-- [ ] AMD GPU temperatures under load: no video yet (Nvidia data in videos 48, 49).
+- [ ] AMD GPU temperatures under load: no video yet (Nvidia data in videos 48, 49; Arc B580 Limited Edition in video 53). Partner B580 models are untested here.
+- [ ] Arc B580 overhead on a Ryzen 5 7500F/7600 after driver 7028: video 56 tested only a 5600, 2600 and 9800X3D.
 - [ ] Monitor: no video tests monitors yet; video 45 gives only the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns).
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [ ] Brazilian SSD prices for the sheet 01 picks (1TB-2TB PCIe 4.0 TLC): the sheet has no current prices.

@@ -1,0 +1,1052 @@
+1
+00:00:00,280 --> 00:00:05,080
+okay today we're going to talk about the actual performance of the battl Mage 580 cards
+
+2
+00:00:05,080 --> 00:00:11,799
+or the b580 specifically uh the new Intel Arc gpus this might be one of those instances
+
+3
+00:00:11,799 --> 00:00:17,279
+where it's actually under promise and overd deliver that's not something we're really
+
+4
+00:00:17,279 --> 00:00:23,119
+used to Jaa is the number one online gaming Marketplace to buy and sell new and used
+
+5
+00:00:23,119 --> 00:00:27,320
+gaming gear and get awesome custom PCS at amazing prices Java's mission is to be the
+
+6
+00:00:27,320 --> 00:00:31,000
+community where great gaming gear is sold at reasonable price by putting the market
+
+7
+00:00:31,000 --> 00:00:34,960
+in the hands of Gamers by building the best place for you to discuss buy and sell your
+
+8
+00:00:34,960 --> 00:00:39,120
+PC gear Java is also proud of their GPU and CPU buying program where Jaba will make
+
+9
+00:00:39,120 --> 00:00:43,320
+you a direct offer on your used CPUs and gpus to help immediately offset the cost of
+
+10
+00:00:43,320 --> 00:00:46,680
+your new hardware simply click on the get an offer button and see an instant offer on
+
+11
+00:00:46,680 --> 00:00:51,160
+your components Java's buyer and seller protection policies ensure safe and reliable
+
+12
+00:00:51,160 --> 00:00:55,039
+transactions while verified sellers offer an increased buying experience through prev
+
+13
+00:00:55,039 --> 00:00:59,120
+vetted sellers so you can shop with peace of mind to get started browsing amazing deals
+
+14
+00:00:59,120 --> 00:01:03,039
+and to see all that has to offer from enthusiasts just like you follow the sponsored
+
+15
+00:01:03,039 --> 00:01:07,880
+Link in the description below you know I got to comment on something real quick I know
+
+16
+00:01:07,880 --> 00:01:13,000
+I know Steve's irritated with all of the casters that they've got Road mapped or whatever
+
+17
+00:01:13,000 --> 00:01:16,840
+and have been doing with Intel stuff but as somebody that played a Caster in World of
+
+18
+00:01:16,840 --> 00:01:22,360
+Warcraft for 15 years I'm okay with this all right nerd talk aside uh obviously the
+
+19
+00:01:22,360 --> 00:01:27,640
+Intel architecture um there's already been some deep Dives uh again I'm going to reference
+
+20
+00:01:27,640 --> 00:01:31,040
+this channel Steve does an amazing job of the Deep dive stuff and Tommy Peterson formerly
+
+21
+00:01:31,040 --> 00:01:35,399
+of Nvidia did a full deep dive on the main core architecture changes so I'm going to
+
+22
+00:01:35,399 --> 00:01:39,880
+highly reference that you go watch that video um we'll do some highle stuff here today
+
+23
+00:01:39,880 --> 00:01:44,159
+um as you can say got my test benches and stuff out here in preparation for us to completely
+
+24
+00:01:44,159 --> 00:01:48,399
+revamp our testing Suite everything we do is going to be different it's going to be
+
+25
+00:01:48,399 --> 00:01:52,360
+a little bit deeper a little bit more intentional and a little bit more informational
+
+26
+00:01:52,360 --> 00:01:58,360
+so I'm looking forward to that this is actually the very last GPU uh review cycle that
+
+27
+00:01:58,360 --> 00:02:02,000
+we'll be doing with our current meth ology so I'm looking forward to to changing the
+
+28
+00:02:02,000 --> 00:02:07,119
+way we do things cuz I I do enjoy this sort of stuff and I'm looking forward to seeing
+
+29
+00:02:07,119 --> 00:02:12,680
+how we can improve but speaking of improvements the xc2 architecture uh when we first
+
+30
+00:02:12,680 --> 00:02:16,840
+talked about the charts you know it's one of those things where you get information
+
+31
+00:02:16,840 --> 00:02:21,519
+first and you kind of like take it with a grain of salt because you're just we're so
+
+32
+00:02:21,519 --> 00:02:25,640
+used to being told one thing but it's like oh yeah it's up to 50% more performance in
+
+33
+00:02:25,640 --> 00:02:29,280
+this particular test in this particular circumstance with this particular CPU and if
+
+34
+00:02:29,280 --> 00:02:33,080
+Mercury's in retrograde this is one of those instances where I think Intel has just
+
+35
+00:02:33,080 --> 00:02:38,519
+been quietly in the background kind of kind of like Iron Man in his cave building that
+
+36
+00:02:38,519 --> 00:02:44,280
+very first suit and then uh this is like the Mark I if that makes sense so it is just
+
+37
+00:02:44,280 --> 00:02:48,959
+it's actually pretty in incredible what Intel's been able to do in one generation to
+
+38
+00:02:48,959 --> 00:02:54,480
+the next which gives me hope for like the next 5 years um so the XE architecture is
+
+39
+00:02:54,480 --> 00:02:59,720
+is very different from the way you tend to talk about core architecture when it comes
+
+40
+00:02:59,720 --> 00:03:04,319
+to to gpus they use what's called a render slice and each one of those render slices
+
+41
+00:03:04,319 --> 00:03:07,799
+has a basically like the core the XE core is in there and you got the raate tracing
+
+42
+00:03:07,799 --> 00:03:13,239
+unit in there um you got a few other core architecture stuff that happens in there but
+
+43
+00:03:13,239 --> 00:03:20,000
+basically each like node or tile if you will is made up of four of those slices and
+
+44
+00:03:20,000 --> 00:03:22,959
+each one of those slices has an architecture that takes place in there so it's sort
+
+45
+00:03:22,959 --> 00:03:27,280
+of like a tiling design if you will um which gives me a hope that they might be able
+
+46
+00:03:27,280 --> 00:03:33,439
+to finally start scaling this up out of that lower entry mid-range graphics card if
+
+47
+00:03:33,439 --> 00:03:39,720
+you will I I think we are ready to see a big Arc card um again not going to go into
+
+48
+00:03:39,720 --> 00:03:44,200
+too much detail about that because of the fact that uh I said Tom already did an amazing
+
+49
+00:03:44,200 --> 00:03:48,200
+video uh with Gamers Nexus Channel talking about the improvements that they made but
+
+50
+00:03:48,200 --> 00:03:53,439
+one of the things that they're very very proud of is uh not only the rate tracing improvements
+
+51
+00:03:53,439 --> 00:03:57,879
+that they've been able to really make in one generation to the next but the fact the
+
+52
+00:03:57,879 --> 00:04:04,400
+fact that they've been able to get these improvements with actually having smaller or
+
+53
+00:04:04,400 --> 00:04:09,680
+less render slices as a whole or the amount of tiles is actually less lesser as a whole
+
+54
+00:04:09,680 --> 00:04:16,400
+um and doing it more efficiently so the arc's a770 and a750 cards were 220 watt total
+
+55
+00:04:16,400 --> 00:04:22,280
+TDP cards but the b580 card is actually a 190 wat TDP and the unreleased card that we
+
+56
+00:04:22,280 --> 00:04:27,040
+haven't taken a look at yet is the b570 is a 150 watt card so if you compare the price
+
+57
+00:04:27,040 --> 00:04:32,160
+point that the card exists in like the brackets of of card cards near it at that $249
+
+58
+00:04:32,160 --> 00:04:36,680
+price point of MSRP which is the ark card price uh it's designed to compete with like
+
+59
+00:04:36,680 --> 00:04:43,720
+the RX 7600 from AMD the RTX 460 from Nvidia which is actually $50 more and it's
+
+60
+00:04:43,720 --> 00:04:48,520
+also designed to compete with um realistically its own architecture the first XE cards
+
+61
+00:04:48,520 --> 00:04:54,440
+which are like the a 770 and the a750 although the a770 is out of this price points
+
+62
+00:04:54,440 --> 00:05:00,520
+it's near over $400 for most of its life we included it in the charts because this is
+
+63
+00:05:00,520 --> 00:05:08,120
+what I mean when I say under promise overd deliver there was no mention of b580 versus
+
+64
+00:05:08,120 --> 00:05:13,759
+a770 anywhere in the Press deck but we did it and I'm going to tell you right now it's
+
+65
+00:05:13,759 --> 00:05:17,919
+kind of incredible what it did versus a larger card so when we compare the architectures
+
+66
+00:05:17,919 --> 00:05:25,120
+of XE and xe2 the a770 which is technically still the flagship card uh for Intel
+
+67
+00:05:25,120 --> 00:05:32,160
+for now anyway has 32 XC cores the 750 has 28 and
+
+68
+00:05:32,160 --> 00:05:39,199
+the b580 has 20 and the b570 which isn't here yet has 18 so already it's
+
+69
+00:05:39,199 --> 00:05:44,840
+got a lot of work to do to make up for uh having less cores however it has more core
+
+70
+00:05:44,840 --> 00:05:50,800
+clock so the core clock on this the base core clock anyway uh that is prior to any sort
+
+71
+00:05:50,800 --> 00:05:58,120
+of Auto overclocking which does also exist on the Intel cards uh is a 206
+
+72
+00:05:58,120 --> 00:06:03,840
+2670 I'll tell you right now now on our on our charts everything you saw on the b580
+
+73
+00:06:03,840 --> 00:06:10,199
+was 2850 that's where it went up to out of the box no overclocking no profile changes
+
+74
+00:06:10,199 --> 00:06:17,479
+just out of the box driver installed on the bench and go 2850 locked perfectly straight
+
+75
+00:06:17,479 --> 00:06:24,240
+line no fluctuation no sort of hiccups just literally a flat line the all the all the
+
+76
+00:06:24,240 --> 00:06:28,160
+way across and it did it without ever even hitting its Max TDP I do have a power chart
+
+77
+00:06:28,160 --> 00:06:32,160
+we'll show you a little bit later um but with all that sort of stuff out of the way
+
+78
+00:06:32,160 --> 00:06:37,000
+let's go ahead and just see how the card compares to its neighbors and I'll tell you
+
+79
+00:06:37,000 --> 00:06:43,440
+right now um it's kind of a Smackdown and and not in a way that we actually expected
+
+80
+00:06:43,440 --> 00:06:46,560
+so one thing I want to point out too uh the everything every card that you're going
+
+81
+00:06:46,560 --> 00:06:51,520
+to see on these charts was retested for this particular review with the exception of
+
+82
+00:06:51,520 --> 00:06:56,520
+the 3070 Fe um those numbers are a couple drivers old but I wanted to compare it to
+
+83
+00:06:56,520 --> 00:07:01,759
+the 3070 at least for some numbers that exist because you can find a 3070 down as low
+
+84
+00:07:01,759 --> 00:07:08,479
+as $250 to $300 so it's a relevant card that is older um that I think it should be put
+
+85
+00:07:08,479 --> 00:07:12,400
+on here so that you can have some parody to see whether or not buying a higher tier
+
+86
+00:07:12,400 --> 00:07:17,039
+older card makes sense versus buying a brand new card so that's why the 3070 is on here
+
+87
+00:07:17,039 --> 00:07:22,440
+but the b580 obviously is brand new drivers a770 a750 have their latest drivers same
+
+88
+00:07:22,440 --> 00:07:26,440
+thing with Intel and AMD so when it comes to rate tracing unfortunately the poor little
+
+89
+00:07:26,440 --> 00:07:32,000
+7600 is still all the way down there not really really I mean it's on the chart it's
+
+90
+00:07:32,000 --> 00:07:38,639
+there the for the 4060 actually is being beaten by The Alchemist series cards a770 and
+
+91
+00:07:38,639 --> 00:07:44,800
+a750 but look at the b580 I mean it is it is way the heck out there even versus the
+
+92
+00:07:44,800 --> 00:07:49,319
+4060 that's the card we should really be focusing on when we talk about these benchmarks
+
+93
+00:07:49,319 --> 00:07:55,199
+is the 4060 unfortunately the 7600 with the exception of one title on here is completely
+
+94
+00:07:55,199 --> 00:07:59,280
+irrelevant and when Tom from uh Intel said that I almost said Tom from Nvidia so hard
+
+95
+00:07:59,280 --> 00:08:05,879
+that not say tapped from Nvidia anyway when tapped from Intel said AMD is not even like
+
+96
+00:08:05,879 --> 00:08:11,360
+they're not even a concern it it's holding true in the test we've run so far I'm curious
+
+97
+00:08:11,360 --> 00:08:16,240
+to see how the other reviewers are fairing but the the B 580s rate tracing and P performance
+
+98
+00:08:16,240 --> 00:08:22,360
+uplift from Alchemist to battle mage is nuts the amount of time they spent refining
+
+99
+00:08:22,360 --> 00:08:27,240
+the architecture specifically with rate tracing as well is definitely evident in these
+
+100
+00:08:27,240 --> 00:08:31,840
+RT tests that we run as well 370s on the top though not by a lot but it is on the top
+
+101
+00:08:31,840 --> 00:08:36,719
+so you got to keep that in mind if we move forward to time spy extreme in rasterization
+
+102
+00:08:36,719 --> 00:08:42,640
+performance this is a this is a non-rt test it is raster only the b580 is on top on
+
+103
+00:08:42,640 --> 00:08:49,560
+top by a fair margin so that's really promising and a bit un unexpected considering
+
+104
+00:08:49,560 --> 00:08:54,000
+the fact that the 4060 is actually on the bottom on this chart it's actually just under
+
+105
+00:08:54,000 --> 00:09:00,480
+the 7600 important to note the 4060 also fully retested with the latest driver so I
+
+106
+00:09:00,480 --> 00:09:05,240
+I it is what it is right Borderlands 3 it's the one title where you're going to see
+
+107
+00:09:05,240 --> 00:09:10,360
+the 7600 perform well because Borderlands has always favored AMD cards over Intel in
+
+108
+00:09:10,360 --> 00:09:16,160
+the same kind of price categories the 7600 all the way out there at 116 FPS just behind
+
+109
+00:09:16,160 --> 00:09:22,519
+the 370 at 120 so that shows you how strong that AMD architecture really does perform
+
+110
+00:09:22,519 --> 00:09:29,600
+in this particular title but the b580 is right behind it at 111 again beating the a770
+
+111
+00:09:29,600 --> 00:09:36,820
+and the 4060 and the 750 by a fair margin 93 95 and 97
+
+112
+00:09:37,040 --> 00:09:44,320
+versus so and even in 1440p numbers 81 versus 71 67 and 68 so it's just
+
+113
+00:09:44,320 --> 00:09:50,560
+didn't matter the resolution 1080 or 1440 580 was winning so if we take a look at cyberpunk
+
+114
+00:09:50,560 --> 00:09:57,680
+2077 though um this is a with rt off 370 at the top again with the b580 right
+
+115
+00:09:57,680 --> 00:10:02,720
+on its heels 96 FPS again this is no upscaling this is raw performance this is just
+
+116
+00:10:02,720 --> 00:10:10,399
+raw raster performance no xcss no FSR no dlss obviously it's Intel card
+
+117
+00:10:10,399 --> 00:10:17,000
+just raw performance 96 FPS and 1080p 63 and 1440 right on the heels of the 370 which
+
+118
+00:10:17,000 --> 00:10:24,680
+is arguably a bigger tiered card 7600 right behind that 460 duel 81
+
+119
+00:10:24,680 --> 00:10:27,920
+but look what it's doing to The Alchemist series cards those are the two bottom cards
+
+120
+00:10:27,920 --> 00:10:33,279
+on here so why they they weren't mentioning the a770 in their charts is beyond me maybe
+
+121
+00:10:33,279 --> 00:10:37,440
+they just wanted it to be a pleasant surprise be like hey guess what no we're comparing
+
+122
+00:10:37,440 --> 00:10:42,839
+it to our 750 card but you can compare it to your 400 plus dollar card and actually
+
+123
+00:10:42,839 --> 00:10:46,440
+see some real positivity here look how far things spread out though when you turn on
+
+124
+00:10:46,440 --> 00:10:52,760
+R tracing again no dlss but just rate tracing is on with uh Ultra preset 370 is out
+
+125
+00:10:52,760 --> 00:10:57,760
+at the top no surprise but again uh the b580 comes in second place now these frames
+
+126
+00:10:57,760 --> 00:11:03,639
+are not great like even the 3070 is barely pulling 46 FPS in 1080P the rate tracing
+
+127
+00:11:03,639 --> 00:11:08,880
+in cyberpunk is hard it is it is not an easy game to rate Trace especially when you
+
+128
+00:11:08,880 --> 00:11:12,720
+have all the r tracing categories enabled but really it is just nothing more than a
+
+129
+00:11:12,720 --> 00:11:18,079
+Dynam Dynam dynamometer and it really does force a spread it's actually a very linear
+
+130
+00:11:18,079 --> 00:11:23,480
+spread if you take a look at it though but absolutely hammering even the a770 in the
+
+131
+00:11:23,480 --> 00:11:29,300
+cyberpunk RT test on if we move forward now to Shadow the Tomb Raider no RT
+
+132
+00:11:29,560 --> 00:11:34,320
+second place again although it's it's it's funny how close they are in 1080p versus
+
+133
+00:11:34,320 --> 00:11:41,480
+the 4060 so 580s at 153 4060 is at 152 that's run variance right there I mean they could
+
+134
+00:11:41,480 --> 00:11:47,920
+probably swap places 10 times in 10 tests uh but the 1440p the b580 pulls ahead by 10
+
+135
+00:11:47,920 --> 00:11:55,200
+FPS 97 versus 107 so a fair lead in 1440p resolution now that is where they're truly
+
+136
+00:11:55,200 --> 00:12:01,680
+marketing this card is 1440p um they show even how the up lift and 1440p adoption according
+
+137
+00:12:01,680 --> 00:12:06,000
+to the steam survey is on an uptick 1080p is still the dominant resolution so that's
+
+138
+00:12:06,000 --> 00:12:10,680
+why we have both resolutions on here uh but yeah to see the card beating in higher resolution
+
+139
+00:12:10,680 --> 00:12:17,519
+is is great turn on RT uh which is just RT Shadows but it is on high RT Shadows again
+
+140
+00:12:17,519 --> 00:12:24,079
+second place only one FPS ahead of the 4060 which is exactly how it was in the raster
+
+141
+00:12:24,079 --> 00:12:30,639
+test without the RT Shadows but again the 1440p lead 10 FPS 76 versus 66 on the average
+
+142
+00:12:30,639 --> 00:12:35,079
+and then the two Alchemist cards are just taking up the rear they're like the Caboose
+
+143
+00:12:35,079 --> 00:12:39,760
+in these tests which is kind of sad but kind of good uh if we go a and move forward
+
+144
+00:12:39,760 --> 00:12:46,480
+now to Forza Horizon 5 which is our last uh gaming title on here um very close once
+
+145
+00:12:46,480 --> 00:12:54,320
+again 460 is in second place at 110 FPS and 1080 versus 108 FPS for the 580
+
+146
+00:12:54,320 --> 00:12:58,519
+so again that's run variance we we could probably see those swap places over time they
+
+147
+00:12:58,519 --> 00:13:04,639
+are exactly the same FPS on 1080p use me 1440 at 91 and then the two a series cards
+
+148
+00:13:04,639 --> 00:13:10,480
+are down there as the Cabo's once again now the thing I talked about initially that
+
+149
+00:13:10,480 --> 00:13:18,000
+made this so impressive is not just the fact that it's beating a previous
+
+150
+00:13:18,000 --> 00:13:25,160
+series higher tiered card it's the fact that it's doing it with 12 less XE
+
+151
+00:13:25,160 --> 00:13:32,639
+cores 32 XE cores for the a770 versus 20 for the b580 now it has a clock Advantage
+
+152
+00:13:32,639 --> 00:13:38,240
+it boosts all the way up to 2850 and on average we were seeing the uh Intel cards lower
+
+153
+00:13:38,240 --> 00:13:44,199
+around the 2400 2500 range so clearly the clock uh even if you match those clocks at
+
+154
+00:13:44,199 --> 00:13:49,199
+the same frequency I do firmly believe that the 580 would still beat the 770 handedly
+
+155
+00:13:49,199 --> 00:13:53,240
+because of the architecture improvements that they've made so if we take a look at the
+
+156
+00:13:53,240 --> 00:13:58,120
+chart on here for the xc2 IP improvements for frame analysis uh this is a fortnite frame
+
+157
+00:13:58,120 --> 00:14:04,440
+at 1440p they're comparing the a750 not even the 770 which I still think it would beat
+
+158
+00:14:04,440 --> 00:14:10,240
+versus the b580 uh you can see here API calls executed so that's showing for that one
+
+159
+00:14:10,240 --> 00:14:17,240
+frame there there were over 7,000 calls executed to draw that one frame now every time
+
+160
+00:14:17,240 --> 00:14:21,560
+that the API has to do something there's time to do that so they kind of break down
+
+161
+00:14:21,560 --> 00:14:26,680
+how long it takes for this particular frame to be drawn based on right the the render
+
+162
+00:14:26,680 --> 00:14:31,040
+prepass the render base pass the Deferred lighting the volumetric fog everything it
+
+163
+00:14:31,040 --> 00:14:37,240
+takes to generate that frame has to go through the API for them to make those calls
+
+164
+00:14:37,240 --> 00:14:42,759
+happen faster or executed faster is why you're able to get more frames per second because
+
+165
+00:14:42,759 --> 00:14:47,600
+it's taking less time to actually go through all these all of this math if you will
+
+166
+00:14:47,600 --> 00:14:51,759
+uh to get the frame drawn so not only have they done it's not just a clock level thing
+
+167
+00:14:51,759 --> 00:14:57,560
+where they're like oh hey we added we we added more like Mass to the G the GPU by adding
+
+168
+00:14:57,560 --> 00:15:02,120
+more cores and making making them faster in terms of frequency but we they made them
+
+169
+00:15:02,120 --> 00:15:06,519
+faster in their efficiency at getting stuff done so that's why there's such a huge uplift
+
+170
+00:15:06,519 --> 00:15:10,519
+when it comes to the arc series and I would love to see what this chart actually looks
+
+171
+00:15:10,519 --> 00:15:14,519
+like with the b580 versus the a770 I have a feeling it's going to be a very similar
+
+172
+00:15:14,519 --> 00:15:20,120
+story here but let's talk about power draw because that's what in my opinion makes these
+
+173
+00:15:20,120 --> 00:15:24,759
+cards very very different let's go ahead and start with the 4060 which is the green
+
+174
+00:15:24,759 --> 00:15:32,079
+line the 4060 is arguably the lowest TDP card on the table 115 wat TDP
+
+175
+00:15:32,079 --> 00:15:36,120
+means when the card goes under heavy load it's probably going to bounce off that TDP
+
+176
+00:15:36,120 --> 00:15:41,000
+or that limit very hard and we actually see it overshooting that it's going up to about
+
+177
+00:15:41,000 --> 00:15:46,880
+125 watts but then it shoots all the way down to about 110 watts and then it plays pingpong
+
+178
+00:15:46,880 --> 00:15:52,600
+with the power limit the entire time so I actually double checked this multiple times
+
+179
+00:15:52,600 --> 00:15:57,639
+uh we're using the PMD 2 actually to get these so this is actually a measurement of
+
+180
+00:15:57,639 --> 00:16:03,560
+the uh PCI Express cable as well as any slot power I also want to point out the 4060
+
+181
+00:16:03,560 --> 00:16:09,759
+was the only card actually pulling slot power all the other cards on here the 7600 and
+
+182
+00:16:09,759 --> 00:16:15,639
+all of the the Intel cards were pulling all of their power direct from the PCI Express
+
+183
+00:16:15,639 --> 00:16:19,399
+cables which in my opinion is probably the better way to do it but we noticed that the
+
+184
+00:16:19,399 --> 00:16:24,759
+PCI slot would overshoot that 75 Watts it's kind of maxed out at and then we'd see the
+
+185
+00:16:24,759 --> 00:16:28,560
+PCI go up and then we'd see the slot drop and it was doing this the whole time so that's
+
+186
+00:16:28,560 --> 00:16:35,720
+why it's it's got this weird weird um line drawn for the power draw can't explain
+
+187
+00:16:35,720 --> 00:16:39,920
+what those dips are in there considering the test is running uh with nothing else going
+
+188
+00:16:39,920 --> 00:16:44,319
+on in the background so I'm not entirely sure what those dips are right there uh but
+
+189
+00:16:44,319 --> 00:16:49,519
+if we take a look at the b580 you can see it's the second most efficient card on the
+
+190
+00:16:49,519 --> 00:16:56,000
+table right here now it does say that it's a and 90 watt card however and cyberpunk
+
+191
+00:16:56,000 --> 00:17:03,279
+277 1440p with r tracing enabled it was hovering at like 135 that is
+
+192
+00:17:03,279 --> 00:17:07,360
+just where it stay at you can see a little fluctuation in there but 135 and that's actually
+
+193
+00:17:07,360 --> 00:17:13,000
+very very impressive the red line here is the 7600 as you can see pulling just over
+
+194
+00:17:13,000 --> 00:17:19,720
+160 WTS combined power look at how high the light blue and and the Gray Line are at
+
+195
+00:17:19,720 --> 00:17:25,880
+over 180 Watts the irony here is that the two most power hungry cards on the chart are
+
+196
+00:17:25,880 --> 00:17:30,840
+the two slowest cards across the charts so that doesn't tell you what Intel has been
+
+197
+00:17:30,840 --> 00:17:38,480
+up to over the last couple years since uh Arc has launched this gives me huge huge
+
+198
+00:17:38,480 --> 00:17:43,520
+excitement for what the potential of Intel's larger gpus could be and I feel like the
+
+199
+00:17:43,520 --> 00:17:49,960
+discussion was specifically about um the render slices and the tiling design uh allowing
+
+200
+00:17:49,960 --> 00:17:55,640
+us to sort of get a peak into the future of them scaling that up they were very adamant
+
+201
+00:17:55,640 --> 00:18:01,039
+that they wanted to get the design of the core architecture set first before scaling
+
+202
+00:18:01,039 --> 00:18:05,840
+it bigger and knowing the fact that it's a 190 wat card that even under this load was
+
+203
+00:18:05,840 --> 00:18:11,640
+pulling under 140 Watts gives me a lot of Hope for the efficiency of their larger gpus
+
+204
+00:18:11,640 --> 00:18:16,559
+when they finally do make their way to Market cuz realistically they only have one price
+
+205
+00:18:16,559 --> 00:18:20,080
+point that they're really able to Target especially with their newest cards and that
+
+206
+00:18:20,080 --> 00:18:27,360
+is the 20200 to $250 price point so again if we talk pricing uh the arc
+
+207
+00:18:27,360 --> 00:18:31,000
+it's so light I'm going to weigh it for you in a second here the b580 card this card
+
+208
+00:18:31,000 --> 00:18:38,039
+right here is a MSRP card at $249 that's $50 cheaper than most 460s you're going
+
+209
+00:18:38,039 --> 00:18:43,559
+to find right now you might find one for like $290 but $300 and up and as you saw it
+
+210
+00:18:43,559 --> 00:18:48,159
+was beating the 460 in just about every test we ran now yeah there's a small sample
+
+211
+00:18:48,159 --> 00:18:53,039
+but it's holding true across those samples if it was constantly Trading Places then
+
+212
+00:18:53,039 --> 00:18:56,919
+we'd go we need to run more tests to see how it's doing overall which is what we're
+
+213
+00:18:56,919 --> 00:19:02,200
+going to be doing anyway in the future but it's obvious that it is a very very strong
+
+214
+00:19:02,200 --> 00:19:06,679
+performer at its price point now I'm wondering if ways that they kept the price low
+
+215
+00:19:06,679 --> 00:19:11,080
+and look how small the card is this is it right here this is the whole PCB it's barely
+
+216
+00:19:11,080 --> 00:19:16,600
+longer than the slot the problem is we're so ingrained to think that you need these
+
+217
+00:19:16,600 --> 00:19:23,919
+giant four slot 7B crazy cards to be to be a powerful card but it's obviously
+
+218
+00:19:23,919 --> 00:19:28,080
+not true um but I'm wondering if one of the ways they kept the prices down there's no
+
+219
+00:19:28,080 --> 00:19:32,360
+RGB on there this now the the Intel Arc logo does light up but it's very dim and you
+
+220
+00:19:32,360 --> 00:19:38,200
+need to use the software to do it um but yeah so the 770 right ahe RGB ring ring around
+
+221
+00:19:38,200 --> 00:19:42,360
+the fans that RGB trim it was all really neat um but it did this doesn't have any of
+
+222
+00:19:42,360 --> 00:19:46,760
+that doesn't have any of that fluff and I'm wondering if each one of those little features
+
+223
+00:19:46,760 --> 00:19:50,240
+that they chose not to put on the card allowed them to keep the performance as high
+
+224
+00:19:50,240 --> 00:19:55,000
+as possible without having the price nickel and diamonds way up for all of those features
+
+225
+00:19:55,000 --> 00:20:01,039
+which arguably are secondary to to being important let's go ahead and talk about uh
+
+226
+00:20:01,039 --> 00:20:05,880
+size and weight real quick they it feels like such a tiny dinky card because we're so
+
+227
+00:20:05,880 --> 00:20:10,280
+used to the giant cards that we've seen uh for so long but I'm going to weigh right
+
+228
+00:20:10,280 --> 00:20:14,580
+now the a770 1,84
+
+229
+00:20:15,880 --> 00:20:21,460
+G it's not light um anyway if we go ahead and take the
+
+230
+00:20:22,640 --> 00:20:27,460
+b580 780 so it's like 30%
+
+231
+00:20:27,480 --> 00:20:33,159
+lighter than the a770 and it definitely feels every bit of it but you know what I'm
+
+232
+00:20:33,159 --> 00:20:39,400
+going to tell you right now in my initial announcement video of art coming we talked
+
+233
+00:20:39,400 --> 00:20:46,559
+about it being up to 10% faster than a 4060 at $50 cheaper the real story
+
+234
+00:20:46,559 --> 00:20:52,760
+is it is significantly faster than the a770 at I don't know how much is the a770 right
+
+235
+00:20:52,760 --> 00:20:56,760
+now let me see this is one of those rare instances where a card got way cheaper over
+
+236
+00:20:56,760 --> 00:21:03,280
+time so there was a while there the intel a770 was well over five $400 which was ridiculous
+
+237
+00:21:03,280 --> 00:21:08,799
+uh third third party cards right now like the azrock F uh Phantom is available for $279
+
+238
+00:21:08,799 --> 00:21:15,880
+there's still no reason whatsoever to pay $30 more than the b580 for Less performance
+
+239
+00:21:15,880 --> 00:21:22,880
+that's just dumb so don't buy an a770 buy a f a f580 a B5 I'm not having a stroke I
+
+240
+00:21:22,880 --> 00:21:28,159
+swear buy a b580 card if you're shopping uh Intel so anyway there you go that's the
+
+241
+00:21:28,159 --> 00:21:34,279
+B5 580 by Intel that's the Intel card itself the MSRP um it is going to be available
+
+242
+00:21:34,279 --> 00:21:40,320
+on December 13th so keep that in mind if uh you're interested in getting one I don't
+
+243
+00:21:40,320 --> 00:21:43,720
+know what availability is going to be like the Intel card itself is a limited edition
+
+244
+00:21:43,720 --> 00:21:48,279
+card the add-in partner cards uh which the Embargo lift for those reviews is actually
+
+245
+00:21:48,279 --> 00:21:52,480
+tomorrow um we'll be taking a look at a at a thirdparty card to see how it compares
+
+246
+00:21:52,480 --> 00:21:56,400
+to the limited edition card those tend to be more expensive so if you're interested
+
+247
+00:21:56,400 --> 00:22:01,000
+in this and you like the price point and you were considering like a 40 60 I'd highly
+
+248
+00:22:01,000 --> 00:22:06,200
+recommend a b580 even if you're playing games that use RT to be honest uh but I would
+
+249
+00:22:06,200 --> 00:22:10,919
+also recommend probably not waiting if you want the limited edition C to MSRP because
+
+250
+00:22:10,919 --> 00:22:14,799
+it truly is limited edition Intel does not sell them throughout their entire life it's
+
+251
+00:22:14,799 --> 00:22:18,880
+kind of just during the launch period so with that we'll see you guys tomorrow for the
+
+252
+00:22:18,880 --> 00:22:24,000
+third party cards please comment down below if this is enough to make you start considering
+
+253
+00:22:24,000 --> 00:22:29,480
+Intel because the CPU stuff aside this is a whole different team team although they
+
+254
+00:22:29,480 --> 00:22:34,080
+share a name this is this is not the same team that does the CPU stuff I think we're
+
+255
+00:22:34,080 --> 00:22:40,600
+seeing some incredible improvements come out of the GPU the discret graphics team I
+
+256
+00:22:40,600 --> 00:22:44,720
+really want them to finally start to make something bigger that can compete after like
+
+257
+00:22:44,720 --> 00:22:50,360
+that 70 series card from Nvidia I think if they go after that 60 series and 70 series
+
+258
+00:22:50,360 --> 00:22:56,880
+like buyer demographic that competition three-way competition if based on whatever 8,000
+
+259
+00:22:56,880 --> 00:23:02,200
+series cards come out from AMD it is starting to look like a very hot 2025 in terms
+
+260
+00:23:02,200 --> 00:23:07,760
+of value if these cards can can really stay available at their price points and their
+
+261
+00:23:07,760 --> 00:23:11,200
+msrps all right guys thanks for watching sound off down below though if it's finally
+
+262
+00:23:11,200 --> 00:23:15,600
+enough to make you start considering it or are you just like nope sorry Three's a Crowd
+
+263
+00:23:15,600 --> 00:23:17,820
+you're too late to the party
+

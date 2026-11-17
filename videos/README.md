@@ -54,3 +54,9 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 48 | RTX 5070 Ti review | optimum | 2025-02-19 | [note](48-optimum-rtx-5070-ti-review.md) |
 | 49 | RTX 5080 review | optimum | 2025-01-29 | [note](49-optimum-rtx-5080-review.md) |
 | 50 | GTX 1080 Ti and GTX 1080 revisit and history | Gamers Nexus | 2024-04-06 | [note](50-gn-gtx-1080-ti-revisit-2024.md) |
+| 51 | Arc B580 review | Linus Tech Tips | 2024-12-12 | [note](51-ltt-arc-b580-review.md) |
+| 52 | Arc B580 review | Gamers Nexus | 2024-12-12 | [note](52-gn-arc-b580-review.md) |
+| 53 | Arc B580 review | Hardware Unboxed | 2024-12-12 | [note](53-hub-arc-b580-review.md) |
+| 54 | Arc B580 review | JayzTwoCents | 2024-12-12 | [note](54-jayz-arc-b580-review.md) |
+| 55 | Arc B580 vs RTX 4060, 50 games | Hardware Unboxed | 2025-01-15 | [note](55-hub-b580-vs-rtx-4060-50-games.md) |
+| 56 | Arc B580 CPU overhead fix (driver 7028) | Hardware Unboxed | 2025-09-30 | [note](56-hub-arc-b580-cpu-overhead-fix.md) |
