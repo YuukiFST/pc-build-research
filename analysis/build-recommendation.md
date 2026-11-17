@@ -393,7 +393,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Power supply: Brazilian prices and current warranty for the Pichau Cluster 750W, Gamemax GX700/GX750, Rise Mode Zeus 650 and Gamdias Cyclops 750B (video prices are 2021-2025).
 - [ ] Power supply: only one 50°C hot-box test exists (video 109, on a unit outside the shortlist); no shortlisted unit has a hot-box or 90 V test.
 - [ ] TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93-144. Reading them needs the video frames (no ffmpeg on this machine).
-- [ ] Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen; video 126 (`ltsDyFoKvM0`, PCYes Electro V2 500W): no captions, and its Adrenaline forum results returned HTTP 403 to WebFetch. Try the forum in the user's Chrome.
+- [ ] Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen; video 126 (`ltsDyFoKvM0`, PCYes Electro V2 500W): no captions, and its Adrenaline forum thread is gone (page not found in the user's Chrome, 2026-11-17); only a Wayback Machine copy could hold the results, not checked yet.
 - [ ] Video 144: the line name "Mac One" is as captioned and unconfirmed; check the real brand at KaBuM.
 - [ ] Cases: the 2025 budget cases (Montech X5/X5M, Phanteks G37A, Lancool 4) have no thermal tests here (video 89); Brazilian prices for the Lancool 207 unchecked.
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).
