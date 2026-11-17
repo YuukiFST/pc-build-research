@@ -12,6 +12,11 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 
 ## Workflow for each video
 
+0. **Check for duplicates** before anything else, with the 11-character video ID (the `v=` value):
+   `grep -rl -- "<id>" videos/; ls sources/transcripts | grep -- "<id>"`.
+   Any hit means the video is already recorded: skip it and tell the user which note has it.
+   Also scan the titles in `videos/README.md` for the same channel and topic, since a re-upload carries a new ID; a related earlier video (e.g. an older roundup the new one updates) is not a duplicate, but its note gets cross-linked.
+   Done when every link is either new or reported as already recorded.
 1. **Transcribe.** Run the `youtube-transcript` skill with `--out sources/transcripts`.
    - `no-captions`: rerun with `--lang en` first, since videos that declare no language report `no-captions` even when auto-captions exist (video 18).
      Still none: use the user's pasted text if any, and note in the video note that the official transcript is pending.
