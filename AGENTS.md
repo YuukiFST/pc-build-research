@@ -33,6 +33,8 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 
 ## Evidence rules
 
+- Skip every video from the **PC Builder** channel: it publishes recommendations without benchmarks. Check the channel (`yt-dlp --skip-download --print "%(channel)s"`) before transcribing, and tell the user which links were skipped. Its former notes (17, 20, 21) were removed.
+
 - Every claim in the analysis points to the video that supports it.
   Anything from the agent's own knowledge, not a video, is marked "inference" or "general knowledge".
 - When two videos disagree, record both sides in the analysis instead of silently picking one.

@@ -1,0 +1,672 @@
+1
+00:00:01,400 --> 00:00:03,580
+Nino, Mike.
+
+2
+00:00:06,550 --> 00:00:10,440
+>> [laughter] >> For this video, we're going to test PCI Express standards from the
+
+3
+00:00:10,440 --> 00:00:17,040
+first one, PCI Express 1.1, that was released in 2005 to PCI Express 5 that was set
+
+4
+00:00:17,040 --> 00:00:22,180
+in main boards for the mainstream market in the end of 2021.
+
+5
+00:00:22,600 --> 00:00:28,160
+And believe me, you will be surprised by how well PCI Express 1.1 can still run some
+
+6
+00:00:28,160 --> 00:00:33,440
+games. At least I was. When we're talking about Express bandwidth, we need to consider
+
+7
+00:00:33,440 --> 00:00:37,640
+two things, the PCI Express version and the number of lanes.
+
+8
+00:00:37,640 --> 00:00:42,120
+Usually graphics cards have either eight or 16 lanes with eight lanes being for the
+
+9
+00:00:42,120 --> 00:00:48,320
+lower tier GPUs like the RX 7600 or RTX 4060, 5060 and so on.
+
+10
+00:00:48,320 --> 00:00:54,240
+And AMD actually changed that with the 970 XT though, that features 16 lanes of PCI
+
+11
+00:00:54,240 --> 00:00:58,560
+Express 5. And usually the newer standard will have double the bandwidth of the previous
+
+12
+00:00:58,560 --> 00:01:03,600
+one, meaning that PCI Express 4 with eight lanes has the same bandwidth as PCI Express
+
+13
+00:01:03,600 --> 00:01:10,760
+3 with 16 and PCI Express 5 with eight lanes has the same bandwidth as PCI Express 4
+
+14
+00:01:10,760 --> 00:01:15,960
+with 16. And with newer AMD and Nvidia cards having lots of new features that use bandwidth
+
+15
+00:01:15,960 --> 00:01:22,000
+like ray tracing, path tracing, frame generation, upscaling, and even direct storage,
+
+16
+00:01:22,000 --> 00:01:26,880
+it is logical that the newer standards like PCI Express 5 will perform considerably
+
+17
+00:01:26,880 --> 00:01:29,640
+better in games, like much better.
+
+18
+00:01:29,640 --> 00:01:33,600
+Right? So, let's dive into it right after this sponsor.
+
+19
+00:01:33,600 --> 00:01:39,920
+Today's sponsor is GVG Mall, bringing lots of software deals like Windows 10 and several
+
+20
+00:01:39,920 --> 00:01:44,960
+versions of Windows 11 like home, pro, and even the LTCS enterprise.
+
+21
+00:01:44,960 --> 00:01:49,960
+We also have Office 2021 with a Windows 11 design where you can use my SKG discount
+
+22
+00:01:49,960 --> 00:01:56,760
+code for 30% off, getting your Windows 11 key for $25 and your Windows 10 one for $15.
+
+23
+00:01:56,760 --> 00:02:00,840
+After that, just use your key on your Windows settings and you'll have an activated
+
+24
+00:02:00,840 --> 00:02:02,340
+system.
+
+25
+00:02:04,160 --> 00:02:09,320
+The first game that we test is The Alters at 1440p, where we have scalable results.
+
+26
+00:02:09,320 --> 00:02:13,640
+With the bigger differences being in the 1% lows for both cards, with AMD delivering
+
+27
+00:02:13,640 --> 00:02:17,080
+some inconsistent results. I don't really know why.
+
+28
+00:02:17,080 --> 00:02:22,320
+It is what it is, I guess. At 4K, the scaling gets way more stable with anything besides
+
+29
+00:02:22,320 --> 00:02:25,120
+PCI Express 2 delivering around the same performance.
+
+30
+00:02:25,120 --> 00:02:28,880
+So, PCI Express 3, 4, and 5 deliver around the same.
+
+31
+00:02:28,880 --> 00:02:34,080
+And this happens because the lower the FPS output, the less bandwidth is generally needed.
+
+32
+00:02:34,080 --> 00:02:39,280
+So, when you increase the resolution, you decrease the FPS output, which also decreases
+
+33
+00:02:39,280 --> 00:02:41,420
+the differences seen.
+
+34
+00:02:42,440 --> 00:02:47,120
+Now, we have Battlefield 6 and this is one of those games that really pushes everything.
+
+35
+00:02:47,120 --> 00:02:49,520
+It uses Frostbite engine, after all.
+
+36
+00:02:49,520 --> 00:02:54,680
+At 1440p, we see a good scalability with PCI Express 2 being considerably faster than
+
+37
+00:02:54,680 --> 00:03:00,560
+1.1 with both cards. And even with PCI Express 5 delivering 4% better performance than
+
+38
+00:03:00,560 --> 00:03:07,800
+PCI Express 4 on the RX 970 and 14% better performance on the RTX
+
+39
+00:03:07,800 --> 00:03:14,480
+570, which is awesome. At 4K, the FPS output is reduced and the differences start fading
+
+40
+00:03:14,480 --> 00:03:19,380
+away after PCI Express 3, as expected, I would say.
+
+41
+00:03:21,519 --> 00:03:26,360
+As for Resident Evil Requiem, I will tell you that well, to take the 1% lows with a
+
+42
+00:03:26,360 --> 00:03:31,360
+grain of salt as every new time that I tested, they would be quite different due to
+
+43
+00:03:31,360 --> 00:03:33,480
+due to some stutters here and there.
+
+44
+00:03:33,480 --> 00:03:40,200
+One thing's for sure, with the RX 970, PCI Express 4 and 5 delivered a much smoother
+
+45
+00:03:40,200 --> 00:03:45,560
+experience. And I suppose that is because the game was using direct storage, ray tracing,
+
+46
+00:03:45,560 --> 00:03:49,800
+and upscaling at the same time, which requires a lot of bandwidth.
+
+47
+00:03:49,800 --> 00:03:55,920
+Something that the RTX 570 didn't have because it only has 12 GB of VRAM.
+
+48
+00:03:55,920 --> 00:04:01,880
+And that is why you see the low 1% lows there, and at 4K, the output is lower.
+
+49
+00:04:01,880 --> 00:04:08,720
+So, the RTX 5070 manages to deliver decent performance with the RX 970 now delivering
+
+50
+00:04:08,720 --> 00:04:15,060
+inconsistent 1% lows. This game is really something when it comes to Raccoon City performance.
+
+51
+00:04:16,680 --> 00:04:20,000
+As for Ark Raiders, we have everything scaling as it should.
+
+52
+00:04:20,000 --> 00:04:25,560
+At 1440p, the results are basically all within the margin of error with only lower results
+
+53
+00:04:25,560 --> 00:04:32,080
+being for PCI Express 1.1 that nobody would ever use nowadays, so anyway.
+
+54
+00:04:32,080 --> 00:04:39,280
+At 4K, things get even more stable, and having PCI Express 1.1 or 5 made absolutely
+
+55
+00:04:39,280 --> 00:04:43,020
+no difference in a real-world scenario.
+
+56
+00:04:44,720 --> 00:04:50,800
+Moving to Alan Wake 2, the RX 970 gets a performance boost mostly in the 1% lows with
+
+57
+00:04:50,800 --> 00:04:57,720
+the RTX 5070 following its path with PCI Express 5 being only slightly faster on average.
+
+58
+00:04:57,720 --> 00:05:02,360
+Nothing that would be noticeable in real gameplay, of course, and at 4K, differences
+
+59
+00:05:02,360 --> 00:05:09,740
+just get irrelevant as anything besides PCI Express 1.1 gets around the same performance.
+
+60
+00:05:11,600 --> 00:05:15,800
+Death Stranding is a game that also uses a lot of CPU, RAM, disk.
+
+61
+00:05:15,800 --> 00:05:18,200
+Well, it uses everything quite well.
+
+62
+00:05:18,200 --> 00:05:22,320
+As for the results, they're also quite interesting as even with the game using Direct
+
+63
+00:05:22,320 --> 00:05:29,040
+Storage, anything besides PCI Express 1.1 performs almost the same with both cards having
+
+64
+00:05:29,040 --> 00:05:33,400
+slightly better 1% lows with the newer PCI Express standard.
+
+65
+00:05:33,400 --> 00:05:35,800
+Sorry, I'm even stuttering myself.
+
+66
+00:05:35,800 --> 00:05:42,040
+And that does not change at all at 4K that with lower FPS output, well, we have lower
+
+67
+00:05:42,040 --> 00:05:47,940
+differences, making even PCI Express 1.1 perfectly usable.
+
+68
+00:05:49,120 --> 00:05:51,800
+As for Crimson Desert, we have more of the same.
+
+69
+00:05:51,800 --> 00:05:57,560
+Both cards perform very well even with PCI Express 1.1 with the previous 2.0 suffering
+
+70
+00:05:57,560 --> 00:06:03,560
+a bit on the 1% lows mostly. Well, we can state that anything over PCI Express 3 has
+
+71
+00:06:03,560 --> 00:06:06,560
+enough bandwidth for everything you need.
+
+72
+00:06:06,560 --> 00:06:09,160
+And at 4K, we get more of the same.
+
+73
+00:06:09,160 --> 00:06:15,340
+To be honest, I didn't even think that PCI Express 1.1 would be even usable in 2026,
+
+74
+00:06:15,480 --> 00:06:17,620
+but I guess it is.
+
+75
+00:06:18,960 --> 00:06:25,480
+And now I'm using a scenario to really push the PCI bandwidth, Cyberpunk 2077 with path
+
+76
+00:06:25,480 --> 00:06:30,080
+tracing, upscaling, and frame generation at the same time.
+
+77
+00:06:30,080 --> 00:06:35,320
+And surprisingly, the difference is there, but way smaller than I thought it would be.
+
+78
+00:06:35,320 --> 00:06:40,760
+With the RX 970 getting a bigger boost on the averages after PCI Express 3, and the
+
+79
+00:06:40,760 --> 00:06:46,400
+RTX 570 getting a boost as well, but mostly in the 1% lows.
+
+80
+00:06:46,400 --> 00:06:53,240
+But at 4K, things change. Since the RTX 570 only has 12 GB VRAM, it needs bandwidth
+
+81
+00:06:53,240 --> 00:06:58,080
+to refresh it when it lacks VRAM, so it needs the bandwidth to to refresh the VRAM,
+
+82
+00:06:58,080 --> 00:07:03,960
+and even though it delivers higher averages than the RX 970, it also delivers considerably
+
+83
+00:07:03,960 --> 00:07:08,740
+lower 1% lows because of it. Really interesting.
+
+84
+00:07:09,760 --> 00:07:14,240
+And getting to the final line, we have the averages, and we have PCI Express 3 being
+
+85
+00:07:14,240 --> 00:07:18,360
+the base performance as it is the lowest standard nowadays.
+
+86
+00:07:18,360 --> 00:07:25,440
+And at 1440p, we have the RX 970 getting up to 12% higher 1% lows with PCI Express 4
+
+87
+00:07:25,440 --> 00:07:32,240
+and 5 with the RTX 570 getting up to 3% more on the average, uh well, with PCI Express
+
+88
+00:07:32,240 --> 00:07:37,160
+5, but slightly lower averages, which is odd.
+
+89
+00:07:37,160 --> 00:07:43,880
+At 4K, the RX 970 gets up to 9% more in the 1% lows, 9% more performance, and the RTX
+
+90
+00:07:43,880 --> 00:07:49,160
+5070 now delivers a more constant performance with the results being all within the
+
+91
+00:07:49,160 --> 00:07:54,580
+margin of error. Besides, of course, PCI Express 2 and 1.1.
+
+92
+00:07:58,240 --> 00:08:01,680
+And this was about gaming. But what about productivity?
+
+93
+00:08:01,680 --> 00:08:02,880
+Can I just do the same thing?
+
+94
+00:08:02,880 --> 00:08:06,120
+Can PCI Express matter more or less?
+
+95
+00:08:06,120 --> 00:08:10,800
+Since we need more bandwidth in some case scenarios, will PCI Express version make a
+
+96
+00:08:10,800 --> 00:08:13,640
+lot of difference, for example, in AI workloads?
+
+97
+00:08:13,640 --> 00:08:16,540
+Make a lot of difference in 3D workloads?
+
+98
+00:08:16,600 --> 00:08:18,580
+Let's find out.
+
+99
+00:08:18,800 --> 00:08:23,020
+Our first benchmark is a new addition to our roster, SPECviewperf
+
+100
+00:08:23,160 --> 00:08:25,640
+15, perf from performance, of course.
+
+101
+00:08:25,640 --> 00:08:30,120
+A software more prone to professional workloads, and today we're testing only CATIA
+
+102
+00:08:30,120 --> 00:08:35,880
+and Maya. As for the results, we can see that CATIA only barely just changes with the
+
+103
+00:08:35,880 --> 00:08:43,640
+RX 970, and with the RTX 5070, we only see a 6% increase going from PCI Express 1.1
+
+104
+00:08:43,640 --> 00:08:50,000
+to 5. Although Maya delivers an entirely different result, with the RX 970 having a
+
+105
+00:08:50,000 --> 00:08:57,520
+15% increase from PCI 1.1 to 2, and 19% increase from 2
+
+106
+00:08:57,520 --> 00:09:00,760
+to 3, where the performance stagnates.
+
+107
+00:09:00,760 --> 00:09:06,600
+The performance also stagnates around PCI Express 3 with the RTX 5070, but the difference
+
+108
+00:09:06,600 --> 00:09:08,580
+is way smaller.
+
+109
+00:09:10,320 --> 00:09:15,800
+In terms of the Computer Vision 2.0 benchmark from UL Procyon, we have several AI apps
+
+110
+00:09:15,800 --> 00:09:23,180
+running solely on the GPU, and we have the RTX 5070 completely demolishing the RX 970.
+
+111
+00:09:23,240 --> 00:09:28,760
+As for the PCI Express results, well, both cards benefit up to PCI Express 5, even though
+
+112
+00:09:28,760 --> 00:09:34,860
+the difference is just gets smaller after reaching PCI Express 3, as usual.
+
+113
+00:09:36,000 --> 00:09:42,000
+In terms of text generation with local LLM's, large language models, the RTX 5070 is
+
+114
+00:09:42,000 --> 00:09:48,640
+quite stronger. But, in terms of PCI Express gains, things are a minimal for both GPUs.
+
+115
+00:09:48,640 --> 00:09:53,500
+Almost again non-existent after PCI Express 3.
+
+116
+00:09:54,920 --> 00:10:00,840
+To my surprise, Blender shows better results with the RX 970 that is around 10 seconds
+
+117
+00:10:00,840 --> 00:10:06,400
+faster in rendering in this same specific scenario, Monster Under the Bed, meaning that
+
+118
+00:10:06,400 --> 00:10:12,680
+if we wanted to render a 10-seconds video at 60 frames per second, the RX 970 would
+
+119
+00:10:12,680 --> 00:10:19,840
+take 100 minutes less to render than the RTX 5070, which is quite interesting
+
+120
+00:10:19,840 --> 00:10:23,560
+considering that the Nvidia cards were always way better in Blender.
+
+121
+00:10:23,560 --> 00:10:28,260
+As for the PCI Express results, they're quite irrelevant here.
+
+122
+00:10:30,600 --> 00:10:34,040
+And well, guys, as you saw, there's not nothing really much more to say.
+
+123
+00:10:34,040 --> 00:10:37,300
+PCI Express 1 that was released in 2005
+
+124
+00:10:37,360 --> 00:10:42,400
+is, well, still usable. Of course, nobody will get a PCI Express 4 motherboard to use
+
+125
+00:10:42,400 --> 00:10:48,560
+it with PCI Express 1.1. The point is, you might still getting, for example, let's say,
+
+126
+00:10:48,560 --> 00:10:53,360
+um let's say for example, a motherboard with PCI Express 4, but your CPU might still
+
+127
+00:10:53,360 --> 00:10:56,560
+be a little old and only support PCI Express 3.
+
+128
+00:10:56,560 --> 00:11:01,640
+So, you are still using PCI Express 3 even though your motherboard is PCI Express 4.
+
+129
+00:11:01,640 --> 00:11:05,160
+Or, you have an older GPU that does not support, for example, you have a system that
+
+130
+00:11:05,160 --> 00:11:10,000
+support PCI Express 5, but your GPU just supports PCI Express 4.
+
+131
+00:11:10,000 --> 00:11:13,680
+So, that's it. You'll still be using PCI Express 4, but as you saw, the bandwidth is
+
+132
+00:11:13,680 --> 00:11:18,680
+still more than enough with no issues whatsoever in like 99% of games.
+
+133
+00:11:18,680 --> 00:11:23,160
+And as I stated in the video, the lower the FPS output that you have, well, the lower
+
+134
+00:11:23,160 --> 00:11:26,200
+bandwidth you will need, so you don't really have to worry.
+
+135
+00:11:26,200 --> 00:11:29,839
+Of course, if you're not using take off, ray tracing, and so on, so on.
+
+136
+00:11:29,839 --> 00:11:35,800
+But, if in both scenarios you're using tracing, yeah, lower FPS output, lower bandwidth
+
+137
+00:11:35,800 --> 00:11:41,080
+needed. So, yeah, if you're not pushing super high FPS numbers, even PCI Express 1.1
+
+138
+00:11:41,080 --> 00:11:46,440
+will be fine in most cases. PCI Express 2 as well, and anything from PCI Express 3 and
+
+139
+00:11:46,440 --> 00:11:51,240
+above will deliver almost the same performance with a slight difference in the 1% lows,
+
+140
+00:11:51,240 --> 00:11:53,480
+of course, but overall around the same.
+
+141
+00:11:53,480 --> 00:11:58,240
+And yeah, this is just one of those videos that is indeed in the name of science because,
+
+142
+00:11:58,240 --> 00:12:04,880
+as I stated before, nobody nobody's going to use PCI Express 1.1 or 2 or even 3 nowadays.
+
+143
+00:12:04,880 --> 00:12:07,320
+It's really hard to use PCI Express 3 nowadays.
+
+144
+00:12:07,320 --> 00:12:12,520
+Can happen, but if you're using PCI Express 3, you're also using an older CPU and an
+
+145
+00:12:12,520 --> 00:12:16,120
+older GPU most likely. So, the bandwidth won't be the issue.
+
+146
+00:12:16,120 --> 00:12:19,840
+The issue will be the CPU and the GPU that aren't performing as they should.
+
+147
+00:12:19,840 --> 00:12:24,280
+Nobody is going to use older PCI standards on newer hardware.
+
+148
+00:12:24,280 --> 00:12:28,880
+But again, this was for the name of science since lots and lots of reviews say, "Well,
+
+149
+00:12:28,880 --> 00:12:30,480
+the new PCI Express is coming.
+
+150
+00:12:30,480 --> 00:12:34,360
+Now we have that X storage, we have this, we have that, so we need more bandwidth."
+
+151
+00:12:34,360 --> 00:12:38,120
+Well, we really don't. As stated, as of now, we really don't.
+
+152
+00:12:38,120 --> 00:12:43,680
+Maybe when the common GPU starts having the power of a 5090 or close to that, maybe
+
+153
+00:12:43,680 --> 00:12:46,680
+maybe the PCI Express difference will be there.
+
+154
+00:12:46,680 --> 00:12:51,839
+But as of now, with cards like mid-tier from the newer generation like the RTX 5070
+
+155
+00:12:51,839 --> 00:12:54,040
+and 9070, you're completely fine.
+
+156
+00:12:54,040 --> 00:12:58,680
+And even Hardware Unboxed tested the 5090, and even in most scenarios, since the CPU
+
+157
+00:12:58,680 --> 00:13:03,240
+was fast enough with an 9800X 3D, yeah, there were no issues as well.
+
+158
+00:13:03,240 --> 00:13:07,560
+So, I don't really see any issues, and I believe that you shouldn't as well.
+
+159
+00:13:07,560 --> 00:13:08,920
+That's all for this video, guys.
+
+160
+00:13:08,920 --> 00:13:09,880
+Thank you very much for watching.
+
+161
+00:13:09,880 --> 00:13:14,839
+Don't forget, hit like, subscribe, and share this video, and see you in the next one.
+
+162
+00:13:14,839 --> 00:13:16,339
+Cheers.
+
+163
+00:13:23,039 --> 00:13:24,539
+>> [music]
+
+164
+00:13:28,934 --> 00:13:30,040
+[music] >> Yeah. Hello. Hello.
+
+165
+00:13:30,040 --> 00:13:31,540
+Hello.
+
+166
+00:13:34,174 --> 00:13:35,980
+>> [music] >> Hello. Hello.
+
+167
+00:13:40,724 --> 00:13:42,224
+>> [music]
+
+168
+00:13:52,514 --> 00:13:54,014
+[music]
+

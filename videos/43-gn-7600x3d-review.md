@@ -98,7 +98,7 @@
 ## Relevance to the build
 
 - 7600X3D vs 7800X3D: 7800X3D ahead by 0% (Final Fantasy XIV), 5.4% (Stellaris), 7.2% (F1 24), 9% (Baldur's Gate 3), 19% (Starfield).
-  This supports video 20's case for the 6-core X3D at a lower price, with the caveat that Starfield-type CPU-heavy games favor the 7800X3D (video 19's side).
+  This supports the 6-core X3D at a lower price, with the caveat that Starfield-type CPU-heavy games favor the 7800X3D (video 19's side).
 - 7600X3D vs 7600X: +20% to +35% in games, so an X3D is a real upgrade over the 7600/7600X for high refresh.
 - Power of 34-43 W in games makes it the easiest X3D to cool at 40°C ambient (inference from the wattage; no temperatures are given).
 - Prices are November 2024 US$ and Micro Center only; Brazilian availability must be checked.

@@ -111,6 +111,6 @@ With a 120 W or lower CPU, every board gives the same performance, since the low
 - **Confirms the avoid list:** Gigabyte B850M Eagle WiFi 6E (170 W limit, very hot), Asus Prime B850-Plus WiFi and B850M-K (over 100°C), MSI Pro B850M-P WiFi, Gigabyte B850 Gaming WiFi 6. New avoids: Asus B850 Max Gaming WiFi W and Sapphire Pulse B850M WiFi.
 - **New vs video 14:** ASRock's entry B850M-X class boards have a 160 W hard limit. Video 14 said "avoid for Ryzen 9" with no limit mentioned. Irrelevant for a Ryzen 5 7500F/7600 (65 W class).
 - The Gigabyte B850 Eagle WiFi 6E (ATX, 83°C in video 14) is not discussed individually here.
-- **ASRock B850 Challenger WiFi:** first thermal data, 70°C with no limit, but at an expected US$180. The creator calls it the "B850" Challenger with two full-length x16 slots; whether it is the same board as video 21's "B850M Challenger WiFi" at US$130 is not established by this transcript.
-- **Disagreement on ASRock and X3D:** video 21 believes BIOS 3.50+ fixed the X3D failures; this video (November 2025) says it is unclear and that other CPUs are reported dying too. It matters if the upgrade path includes an X3D chip.
+- **ASRock B850 Challenger WiFi:** first thermal data, 70°C with no limit, but at an expected US$180. The creator calls it the "B850" Challenger with two full-length x16 slots.
+- **ASRock and X3D:** this video (November 2025) says it is unclear whether the X3D failures are fixed and that other CPUs are reported dying too. It matters if the upgrade path includes an X3D chip.
 - At 40°C ambient, the 30+ boards under 80°C keep a margin; the 5 boards at 80-90°C may near 100°C with a Ryzen 9 (inference). With a Ryzen 5 the load is far lower.

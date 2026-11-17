@@ -1,0 +1,948 @@
+1
+00:00:00,360 --> 00:00:01,860
+[Music]
+
+2
+00:00:05,200 --> 00:00:09,280
+For years now, we've been hearing about how six core CPUs should no longer be purchased
+
+3
+00:00:09,280 --> 00:00:13,360
+for gaming. They're just not future proof or, you know, something to that effect.
+
+4
+00:00:13,360 --> 00:00:18,320
+And even in the more extreme examples, we've heard that 8 core CPUs for gaming is no
+
+5
+00:00:18,320 --> 00:00:23,279
+longer a sound investment. Rather, 12 or 16 core models, they will do a much better
+
+6
+00:00:23,279 --> 00:00:25,840
+job of seeing you off into the future.
+
+7
+00:00:25,840 --> 00:00:31,359
+So today we're going to revisit the old classic 6 versus 8 core battle with one of the
+
+8
+00:00:31,359 --> 00:00:36,719
+most demanding scenarios possible Battlefield 6 conquest multiplayer.
+
+9
+00:00:36,719 --> 00:00:38,399
+And the results may surprise you.
+
+10
+00:00:38,399 --> 00:00:42,399
+But before we get to that, today's sponsor spot is brought to you by Asus store and
+
+11
+00:00:42,399 --> 00:00:46,540
+their new locker store 6 Gen 3 AS6806T.
+
+12
+00:00:47,440 --> 00:00:52,780
+Packing a quad core AMD Ryzen CPU with 16 GB of DDR54800
+
+13
+00:00:53,120 --> 00:00:58,640
+ECC memory, it offers easy backups to numerous devices and cloud services.
+
+14
+00:00:58,640 --> 00:01:03,520
+Included is dual 10 GB Ethernet which can be combined in SMB multi- channelannel for
+
+15
+00:01:03,520 --> 00:01:07,920
+up to twice the bandwidth. And in addition to that, there's also 5 GB Ethernet along
+
+16
+00:01:07,920 --> 00:01:13,840
+with two USB4 ports. As for the software, you're not locked down as ASUS Tour NAS devices
+
+17
+00:01:13,840 --> 00:01:18,320
+do not restrict installing thirdparty operating systems and the latest version of Asus
+
+18
+00:01:18,320 --> 00:01:22,720
+Tour data manager packs all the features you could possibly need including Ice Scuzzi.
+
+19
+00:01:22,720 --> 00:01:27,680
+We've populated ours with Seagate Ironwolf 20 TBTE drives and with the health management
+
+20
+00:01:27,680 --> 00:01:30,720
+software we can ensure the drives are running optimally.
+
+21
+00:01:30,720 --> 00:01:35,520
+There's also four M.2 slots supporting PCIe 4.0 for ultra fast storage.
+
+22
+00:01:35,520 --> 00:01:39,520
+So for more information, please check the link in the video description.
+
+23
+00:01:39,520 --> 00:01:43,680
+Okay, so I've been tackling the misconception that many gamers seem to have about CPUs
+
+24
+00:01:43,680 --> 00:01:46,000
+and core count for years now.
+
+25
+00:01:46,000 --> 00:01:50,240
+And despite my best efforts, I'm still seeing many of the same comments surrounding
+
+26
+00:01:50,240 --> 00:01:54,479
+the release of Battlefield 6, or at least, you know, the open beta.
+
+27
+00:01:54,479 --> 00:01:59,360
+For example, Battlefield 6 can heavily utilize 16 core processors, meaning it allows
+
+28
+00:01:59,360 --> 00:02:04,000
+for parallel processing, splitting up the workload into smaller independent tasks or
+
+29
+00:02:04,000 --> 00:02:07,979
+subtasks so that multiple cores can work simultaneously.
+
+30
+00:02:08,000 --> 00:02:13,440
+What this means is if you have a 16 core processor, the game will do a good job of spreading
+
+31
+00:02:13,440 --> 00:02:16,319
+the load across all 16 cores.
+
+32
+00:02:16,319 --> 00:02:21,599
+But what this doesn't mean is that the game requires 16 cores or that a 16 core processor
+
+33
+00:02:21,599 --> 00:02:25,840
+will necessarily be faster than a six core processor, for example.
+
+34
+00:02:25,840 --> 00:02:30,000
+It's merely good news for higher core count CPUs, as it means you'll be getting better
+
+35
+00:02:30,000 --> 00:02:34,879
+performance out of these individual CPUs than you would have if the game say utilized
+
+36
+00:02:34,879 --> 00:02:42,300
+six or eight cores. Now, if for example, the game 100% utilized a 16 core Ryzen 95950X
+
+37
+00:02:42,560 --> 00:02:47,920
+as in all cores maxed out and this resulted in an average frame rate of just over 100
+
+38
+00:02:47,920 --> 00:02:53,440
+FPS, then it stands to reason that 8 core and in particular six core Ryzen processors
+
+39
+00:02:53,440 --> 00:02:58,800
+of the same generation would really struggle, likely limiting performance to well below
+
+40
+00:02:58,800 --> 00:03:04,080
+100 FPS and possibly even suffering from poor frame time performance plagued by stuff
+
+41
+00:03:04,080 --> 00:03:09,440
+like stuttering. But if the game was to spread the load across all 16 of the 5950X's
+
+42
+00:03:09,440 --> 00:03:16,239
+cores, but only saw an overall CPU utilization of say 50%, then it means an 8 core processor
+
+43
+00:03:16,239 --> 00:03:20,879
+should still work well and possibly even a sixcore model of the same generation.
+
+44
+00:03:20,879 --> 00:03:24,560
+And this is more what we're seeing from Battlefield 6.
+
+45
+00:03:24,560 --> 00:03:30,720
+So then Battlefield 6 can utilize 16 cores, but it certainly doesn't require 16 cores.
+
+46
+00:03:30,720 --> 00:03:35,360
+If you to use an older 12 or 16 core processor, the game would run much better than
+
+47
+00:03:35,360 --> 00:03:39,840
+if the core utilization was limited to just six or eight cores.
+
+48
+00:03:39,840 --> 00:03:44,720
+Therefore, as is always the case, at least within reason, a certain number of cores
+
+49
+00:03:44,720 --> 00:03:50,080
+isn't required. It's more about the overall CPU performance than it is individual core
+
+50
+00:03:50,080 --> 00:03:54,480
+count. There are certainly six core CPUs that will deliver better performance than even
+
+51
+00:03:54,480 --> 00:03:59,099
+the 5950X in Battlefield 6, such as the Ryzen 57600X.
+
+52
+00:03:59,280 --> 00:04:03,519
+And this is because the individual cores of the Zen4 processor are much faster than
+
+53
+00:04:03,519 --> 00:04:06,540
+the Zen3 cores of the 5950X.
+
+54
+00:04:06,879 --> 00:04:11,040
+Now, when talking about CPUs of the same generation, adding more cores can certainly
+
+55
+00:04:11,040 --> 00:04:15,120
+be of benefit, especially when there's no latency penalty associated with adding those
+
+56
+00:04:15,120 --> 00:04:20,400
+extra cores. For example, in a CPU demanding game like Battlefield 6, I would always
+
+57
+00:04:20,400 --> 00:04:27,919
+expect the 5800X to be faster than the 5600X as both CPUs use a single CCD.
+
+58
+00:04:27,919 --> 00:04:33,900
+But I wouldn't necessarily expect the 5900X to be faster than a 5600X.
+
+59
+00:04:33,919 --> 00:04:39,040
+And this is due to the latency penalty incurred when communicating between CCDs.
+
+60
+00:04:39,040 --> 00:04:43,919
+So the architectural design also plays a role in this core count discussion, but that's
+
+61
+00:04:43,919 --> 00:04:47,759
+an added layer of complexity that we won't delve into for this content.
+
+62
+00:04:47,759 --> 00:04:53,520
+The point is the 5800X is likely to be faster than the 5600X given there's 33% more
+
+63
+00:04:53,520 --> 00:04:59,280
+cores, but I wouldn't expect it to be 33% faster as the cores won't be fully utilized
+
+64
+00:04:59,280 --> 00:05:03,919
+and there will still be some reliance on the primary thread that will cause a processing
+
+65
+00:05:03,919 --> 00:05:09,120
+bottleneck. But rather than theorize about this, we might as well just take a look.
+
+66
+00:05:09,120 --> 00:05:13,840
+So for testing the same method as previous Battlefield 6 videos, that means I'll be
+
+67
+00:05:13,840 --> 00:05:16,320
+benchmarking the processor simultaneously.
+
+68
+00:05:16,320 --> 00:05:20,880
+So, the benchmark passes were recorded in the same match at the same time with both
+
+69
+00:05:20,880 --> 00:05:23,520
+systems doing very much the same thing.
+
+70
+00:05:23,520 --> 00:05:27,360
+Once again, for the graphics card, both systems are of course fitted with a GeForce
+
+71
+00:05:27,360 --> 00:05:33,600
+RTX 5090. And because this is strictly a CPU benchmark, testing takes place at 1080p,
+
+72
+00:05:33,600 --> 00:05:36,800
+but I've also included some 1440p data.
+
+73
+00:05:36,800 --> 00:05:40,320
+But if you're a gamer and you don't understand why we're not going as high as 4K for
+
+74
+00:05:40,320 --> 00:05:44,080
+a CPU test, well, we do have a lot of videos explaining just that.
+
+75
+00:05:44,080 --> 00:05:49,600
+So, I guess go watch those. And remember when doing so GPU limited, especially heavily
+
+76
+00:05:49,600 --> 00:05:53,680
+GPU limited, CPU testing is super duper dumb.
+
+77
+00:05:53,680 --> 00:05:57,600
+Super duper TI dumb. And of course, this isn't a system benchmark.
+
+78
+00:05:57,600 --> 00:06:00,560
+Again, it is a CPU benchmark.
+
+79
+00:06:00,560 --> 00:06:05,120
+And therefore, this has nothing to do with what resolution you think gamers game at
+
+80
+00:06:05,120 --> 00:06:08,720
+and how that should apply to this CPU testing.
+
+81
+00:06:08,720 --> 00:06:11,919
+Okay, annoying disclaimer once again out of the way.
+
+82
+00:06:11,919 --> 00:06:13,520
+I think we should probably get on with it.
+
+83
+00:06:13,520 --> 00:06:16,060
+So, let's go do it.
+
+84
+00:06:16,080 --> 00:06:19,360
+We'll start with the current generation Zen 5 processors.
+
+85
+00:06:19,360 --> 00:06:25,340
+Here we have the sixcore Ryzen 5 9600X alongside the 8 core 9700X.
+
+86
+00:06:25,600 --> 00:06:32,880
+Both locked at 5.4 GHz, both using DDR56000 CL30 memory and of course the GeForce
+
+87
+00:06:32,880 --> 00:06:35,020
+RTX 5090.
+
+88
+00:06:35,120 --> 00:06:39,680
+This test at 1080p using the low preset ran for just over 2 minutes and much of that
+
+89
+00:06:39,680 --> 00:06:41,759
+time was spent in the action.
+
+90
+00:06:41,759 --> 00:06:48,000
+We saw an average utilization of 80 to 85% for the 9600X and then 60 to 65% for the
+
+91
+00:06:48,000 --> 00:06:55,680
+9700 X. After just over 2 minutes of gameplay, the 9600X averaged 161 FPS
+
+92
+00:06:55,680 --> 00:07:02,560
+and the 9700 X 168 FPS, making the 8 core processor just 4% faster.
+
+93
+00:07:02,560 --> 00:07:05,039
+The 1% lows were even closer here.
+
+94
+00:07:05,039 --> 00:07:10,800
+The 8 core part was just 2 1/2% faster, and both displayed excellent frame time performance.
+
+95
+00:07:10,800 --> 00:07:14,639
+So, it seems to be the case that those playing Battlefield 6 won't be able to tell the
+
+96
+00:07:14,639 --> 00:07:21,039
+difference between these two processors despite the 9700 X packing 33% more cores.
+
+97
+00:07:21,039 --> 00:07:26,000
+Now, to avoid a small portion of gamers having an aneurysm or some other kind of serious
+
+98
+00:07:26,000 --> 00:07:32,000
+medical emergency, I've included some 1440p results because like who games at 1080p
+
+99
+00:07:32,000 --> 00:07:37,680
+with an RTX 5090? That is totally unrealistic or you know, whatever.
+
+100
+00:07:37,680 --> 00:07:40,319
+So, anyway, I'm having too much fun with this.
+
+101
+00:07:40,319 --> 00:07:43,360
+Sorry guys, 1440p with the low preset.
+
+102
+00:07:43,360 --> 00:07:48,479
+Let's get serious here. Now, because these results are still heavily CPUbound, frame
+
+103
+00:07:48,479 --> 00:07:53,360
+rates end up being much the same, and so does the margin between these two processes,
+
+104
+00:07:53,360 --> 00:07:58,000
+as the 9700X was just 4% faster on average.
+
+105
+00:07:58,000 --> 00:08:01,440
+That being the case, let's move on to check out the ultra quality preset.
+
+106
+00:08:01,440 --> 00:08:04,160
+Again, starting with the 1080p resolution data.
+
+107
+00:08:04,160 --> 00:08:08,960
+Now, this might surprise some of you, but as is often the case, the higher quality settings
+
+108
+00:08:08,960 --> 00:08:12,479
+don't just stress the GPU, but also the CPU.
+
+109
+00:08:12,479 --> 00:08:16,000
+And despite the frame rates dropping quite considerably, suggesting that we're more
+
+110
+00:08:16,000 --> 00:08:22,560
+likely to run into a GPU bottleneck, the heavier CPU load actually sees a larger separation
+
+111
+00:08:22,560 --> 00:08:25,599
+between the 6 and 8 core processors.
+
+112
+00:08:25,599 --> 00:08:32,159
+By the end of this test, the 9700 X is seen to be 9% faster than the 9600X with a 10%
+
+113
+00:08:32,159 --> 00:08:37,360
+increase to the 1% lows. Not exactly massive margins by any stretch of the imagination,
+
+114
+00:08:37,360 --> 00:08:42,700
+but they are considerably larger than those seen when using the low preset.
+
+115
+00:08:42,880 --> 00:08:47,200
+Jumping up to 1440p with the ultra preset, we find a very similar thing here.
+
+116
+00:08:47,200 --> 00:08:52,399
+The 9700X ends up delivering 9% greater performance, confirming what we just saw at
+
+117
+00:08:52,399 --> 00:08:59,440
+1080p. So then the 8 core Zen 5 processor is up to 10% faster than the six core model.
+
+118
+00:08:59,440 --> 00:09:04,800
+Not quite in line with the 33% increase in cores or the 50% increase in price, but hey,
+
+119
+00:09:04,800 --> 00:09:06,700
+it is faster.
+
+120
+00:09:06,800 --> 00:09:11,600
+Next up, I thought we would downgrade the core performance with the Zen 3 parts using
+
+121
+00:09:11,600 --> 00:09:16,459
+the Ryzen 7 5800X and Ryzen 5 5600X.
+
+122
+00:09:16,720 --> 00:09:22,320
+Both locked at 4.7 GHz using DDR4 3600 CL14 memory.
+
+123
+00:09:22,320 --> 00:09:26,480
+Now, you would expect the margins between the 6 and 8 core processors to widen a bit
+
+124
+00:09:26,480 --> 00:09:31,360
+here given that we are using weaker cores, or at least that's what I would expect, but
+
+125
+00:09:31,360 --> 00:09:33,519
+we're not really seeing that in this example.
+
+126
+00:09:33,519 --> 00:09:37,600
+And this is because the 5800X was just 5% faster than the 5600X.
+
+127
+00:09:37,600 --> 00:09:41,519
+So, again, both CPUs delivered virtually identical performance, and even the 1% lows
+
+128
+00:09:41,519 --> 00:09:44,399
+and frame time performance was very similar.
+
+129
+00:09:44,399 --> 00:09:48,860
+And this means gamers won't be able to tell the difference between these two CPUs.
+
+130
+00:09:49,279 --> 00:09:53,680
+Increasing the resolution does favor the 8 core model a little bit more, but even so,
+
+131
+00:09:53,680 --> 00:09:58,320
+by the end of our test, it was just 8% faster on average with almost no difference seem
+
+132
+00:09:58,320 --> 00:10:04,160
+when comparing 1% lows. Moreover, quite impressively, both CPUs delivered excellent
+
+133
+00:10:04,160 --> 00:10:08,560
+frame time performance. It's also worth noting that under the same test conditions,
+
+134
+00:10:08,560 --> 00:10:15,420
+the 6core Ryzen 5 7600X is almost 40% faster than the 8 core 5800X.
+
+135
+00:10:15,519 --> 00:10:19,600
+So again, this is more evidence that core count really doesn't matter nearly as much
+
+136
+00:10:19,600 --> 00:10:21,740
+as core performance.
+
+137
+00:10:22,240 --> 00:10:27,120
+Now switching up to the more demanding ultra settings again at 1080p, we find similar
+
+138
+00:10:27,120 --> 00:10:29,600
+margins between these Zen 3 processors.
+
+139
+00:10:29,600 --> 00:10:34,880
+In fact, the 8 core model is now just 6% faster on average with a mere 4% boost to the
+
+140
+00:10:34,880 --> 00:10:40,079
+1% lows. Then at 1440p, we're looking at very similar performance between these two
+
+141
+00:10:40,079 --> 00:10:46,880
+CPUs, both averaging around 90 FPS with between 65 to 70 FPS for the 1% lows.
+
+142
+00:10:46,880 --> 00:10:52,560
+So even here, whether you own the 5600X or 5800X, the performance is going to be much
+
+143
+00:10:52,560 --> 00:10:56,959
+the same. And no gamer, even a professional competitive gamer, would be able to tell
+
+144
+00:10:56,959 --> 00:11:00,380
+which one of these CPUs they're actually using.
+
+145
+00:11:00,720 --> 00:11:03,680
+So what about the rickety old Zen Plus bangers?
+
+146
+00:11:03,680 --> 00:11:07,360
+How are those old dinosaurs getting on in Battlefield 6?
+
+147
+00:11:07,360 --> 00:11:09,600
+Honestly, much better than I expected.
+
+148
+00:11:09,600 --> 00:11:13,600
+And interestingly, it's here where we start to see some real differences between the
+
+149
+00:11:13,600 --> 00:11:17,600
+six and 8 core models, which is what I was expecting to see with Zen 3, but it looks
+
+150
+00:11:17,600 --> 00:11:19,600
+like we've had to go down to Zen Plus.
+
+151
+00:11:19,600 --> 00:11:25,839
+By the end of this 1080p low preset test, the 2700 X was on average 20% faster.
+
+152
+00:11:25,839 --> 00:11:30,800
+That's a substantial performance uplift with 25% stronger 1% lows.
+
+153
+00:11:30,800 --> 00:11:37,519
+Crucially, the 2700 X kept the 1% low figure above 60 FPS, whereas the 2600X dropped
+
+154
+00:11:37,519 --> 00:11:44,560
+to just below 50 FPS. So, a convincing win here for the 7-year-old 8 core processor.
+
+155
+00:11:44,560 --> 00:11:50,320
+In this next test at 1440p, the 2600X does fare much better and is able to keep the
+
+156
+00:11:50,320 --> 00:11:56,560
+1% lows above 60fps. And as a result, the 2700 X was 14% faster when comparing the average
+
+157
+00:11:56,560 --> 00:12:01,920
+frame rate, but this time just 10% faster when looking at those 1% lows.
+
+158
+00:12:01,920 --> 00:12:08,000
+Now, increasing the quality preset to ultra, we see that at 1080p, the 2700 X was 15%
+
+159
+00:12:08,000 --> 00:12:13,040
+faster when comparing the average frame rate and 16% faster when looking at the 1% lows.
+
+160
+00:12:13,040 --> 00:12:18,000
+So, it is quite clear now that the margin between the 6 and 8 core processors is larger
+
+161
+00:12:18,000 --> 00:12:24,399
+using these older chips. Then quite interestingly at 1440p with the ultra preset, we're
+
+162
+00:12:24,399 --> 00:12:30,720
+back to a 20% margin in favor of the 2700 X with 16% stronger 1% lows.
+
+163
+00:12:30,720 --> 00:12:36,480
+So it's fair to say that the 2700 X is around 10 to 20% faster than the 2600X depending
+
+164
+00:12:36,480 --> 00:12:39,040
+on the load. So there you have it.
+
+165
+00:12:39,040 --> 00:12:43,680
+Generally speaking, the performance gains seen when going from 6 to 8 cores is quite
+
+166
+00:12:43,680 --> 00:12:48,720
+small, and you really do have to go back quite far in time to see margins as large as
+
+167
+00:12:48,720 --> 00:12:51,760
+20% in favor of the 8 core model.
+
+168
+00:12:51,760 --> 00:12:58,720
+It's also worth noting that upon release, the 2700 X cost around 45% more than the 2600X.
+
+169
+00:12:58,720 --> 00:13:02,720
+So, even when you consider the up to 20% performance advantage that we're seeing here
+
+170
+00:13:02,720 --> 00:13:07,120
+today, the Ryzen 5 part was still technically much better value.
+
+171
+00:13:07,120 --> 00:13:14,320
+The 2700X was a serious bargain option in late 2019, dropping as low as $200 US, though
+
+172
+00:13:14,320 --> 00:13:21,360
+the Ryzen 5 2600 also bottomed out around $115 US at the same time, making it by
+
+173
+00:13:21,360 --> 00:13:24,079
+far the better value choice for gamers.
+
+174
+00:13:24,079 --> 00:13:28,880
+Having the extra cores with the 2700X certainly was nice if you could afford them, but
+
+175
+00:13:28,880 --> 00:13:32,800
+there's really no denying that in terms of value, the Ryzen 5 series has delivered the
+
+176
+00:13:32,800 --> 00:13:38,480
+goods over the years. The more cause debate has been a thing for a long time now.
+
+177
+00:13:38,480 --> 00:13:42,959
+Certainly a mainstream topic for gamers ever since the release of Ryzen.
+
+178
+00:13:42,959 --> 00:13:46,160
+I remember tackling this subject at least 7 years ago now.
+
+179
+00:13:46,160 --> 00:13:51,279
+Back then some AMD fans were upset that I was still recommending Intel CPUs for those
+
+180
+00:13:51,279 --> 00:13:53,600
+seeking the very best gaming performance.
+
+181
+00:13:53,600 --> 00:13:59,360
+As I claimed that the Core i78700 K was the best of the best, which again I still believe
+
+182
+00:13:59,360 --> 00:14:02,560
+it was. I think most people would agree that it was.
+
+183
+00:14:02,560 --> 00:14:08,079
+Now, the counterargument to this from some viewers cited the fact that the cheaper 2700
+
+184
+00:14:08,079 --> 00:14:14,320
+X packed eight cores with 16 threads, and that's 33% more cores than the 8700 K, and
+
+185
+00:14:14,320 --> 00:14:20,240
+therefore, they claimed it would age better, eventually delivering superior gaming performance.
+
+186
+00:14:20,240 --> 00:14:26,000
+The problem with this being that the individual cores of the 8700 K were just much faster,
+
+187
+00:14:26,000 --> 00:14:30,940
+particularly for gaming, when compared to the Zen Plusbased 2700X.
+
+188
+00:14:31,440 --> 00:14:36,240
+So to try and simulate this alleged future outcome, I got a bit creative and disabled
+
+189
+00:14:36,240 --> 00:14:43,440
+two cores on each processor, creating a four core Core i7 versus sixcore Ryzen 7 comparison,
+
+190
+00:14:43,440 --> 00:14:49,120
+as this allowed games at the time to more heavily utilize each of these CPUs and the
+
+191
+00:14:49,120 --> 00:14:54,320
+end result was the same. The 8700 K still came out on top.
+
+192
+00:14:54,320 --> 00:14:58,639
+And then through further investigation, I found that for the Zen Plus architecture to
+
+193
+00:14:58,639 --> 00:15:04,639
+outpace Coffee Lake for gaming, it would require 100% more cores.
+
+194
+00:15:04,639 --> 00:15:09,519
+And of course, the game would have to be able to utilize 100% of the cores of the Ryzen
+
+195
+00:15:09,519 --> 00:15:14,560
+processor. And this was seen when limiting the 8700 K to just two cores for a comparison
+
+196
+00:15:14,560 --> 00:15:17,899
+with the 2700 X using four cores.
+
+197
+00:15:18,079 --> 00:15:23,199
+So even all the way back then we had demonstrated that cores ain't causees and therefore
+
+198
+00:15:23,199 --> 00:15:29,040
+games don't necessarily require a certain amount of cores but rather processing power.
+
+199
+00:15:29,040 --> 00:15:32,480
+Of course you can get silly with this sort of thing go to the extreme and point to the
+
+200
+00:15:32,480 --> 00:15:36,639
+fact that there's no quad core CPUs anymore and therefore there probably isn't a quad
+
+201
+00:15:36,639 --> 00:15:39,760
+core CPU that can really play Battlefield 6 well.
+
+202
+00:15:39,760 --> 00:15:44,880
+But to my point, if you could take a processor such as the 9800 X3D and disable half
+
+203
+00:15:44,880 --> 00:15:50,959
+the cores, turning it into a Zen 5x3D vcash quad core, it would still be faster than
+
+204
+00:15:50,959 --> 00:15:55,440
+many six and 8 core processors released over the past 5 years.
+
+205
+00:15:55,440 --> 00:16:00,079
+On a similar note, there have been claims made over the years that 8core processors
+
+206
+00:16:00,079 --> 00:16:05,759
+are better for multitasking. So, this means when gaming, you're able to watch a 4K video,
+
+207
+00:16:05,759 --> 00:16:11,279
+chat with teammates on Discord, even stream your gameplay, and receive much better performance
+
+208
+00:16:11,279 --> 00:16:15,279
+with the 8 core processors because it has those extra cores to tackle that additional
+
+209
+00:16:15,279 --> 00:16:20,160
+work. But to my knowledge, despite these claims being quite numerous, the people making
+
+210
+00:16:20,160 --> 00:16:23,040
+them never really had any evidence to point to.
+
+211
+00:16:23,040 --> 00:16:27,120
+So, 3 years ago, I set out to change that with some real world testing.
+
+212
+00:16:27,120 --> 00:16:31,040
+And in the end, I couldn't find any evidence to support those claims.
+
+213
+00:16:31,040 --> 00:16:35,680
+And if you want to check out that video, it was titled, "Does multitasking hurt gaming
+
+214
+00:16:35,680 --> 00:16:41,040
+FPS?" Anyway, wrapping this content up, it was very impressive to see that despite being
+
+215
+00:16:41,040 --> 00:16:46,480
+extremely CPU demanding, Battlefield 6 doesn't run like hot garbage on older, slower
+
+216
+00:16:46,480 --> 00:16:49,519
+CPUs. Sure, the frame rate isn't going to be as high.
+
+217
+00:16:49,519 --> 00:16:54,240
+Of course, that is to be expected, but the frame time performance was very consistent,
+
+218
+00:16:54,240 --> 00:17:00,079
+and the overall experience on something like a Ryzen 7 2700X is remarkably good.
+
+219
+00:17:00,079 --> 00:17:04,000
+certainly still very usable, which I have to say it shocked me a bit.
+
+220
+00:17:04,000 --> 00:17:07,600
+But then of course, you know, I'm an out-ofouch YouTuber who only plays games with a
+
+221
+00:17:07,600 --> 00:17:11,600
+9800 X3D, so perhaps it's really not that surprising after all.
+
+222
+00:17:11,600 --> 00:17:13,839
+And on that note, that is going to do it for this video.
+
+223
+00:17:13,839 --> 00:17:15,199
+If you liked it, you know what to do.
+
+224
+00:17:15,199 --> 00:17:20,480
+Subscribe for more content. We will have a very big Battlefield 6 GPU benchmark and
+
+225
+00:17:20,480 --> 00:17:23,520
+probably CPU benchmark released once the game comes out.
+
+226
+00:17:23,520 --> 00:17:27,360
+So, that'll be what's probably still a few months away, but anyway, we'll do that when
+
+227
+00:17:27,360 --> 00:17:32,080
+the game comes out. Um, uh, in the meantime, we have the join button or Patreon.
+
+228
+00:17:32,080 --> 00:17:33,200
+Sign up to either one of those.
+
+229
+00:17:33,200 --> 00:17:35,200
+We'll give you access to more Harour Unbox goodness.
+
+230
+00:17:35,200 --> 00:17:39,520
+We have an exclusive Discord server for members only, monthly live stream for members
+
+231
+00:17:39,520 --> 00:17:42,320
+only, behind the scenes content, Q&A stuff, a lot of cool things there.
+
+232
+00:17:42,320 --> 00:17:43,760
+So, check that out if you're interested.
+
+233
+00:17:43,760 --> 00:17:45,360
+But if not, that's perfectly fine.
+
+234
+00:17:45,360 --> 00:17:47,360
+And I would like to thank you for watching this video.
+
+235
+00:17:47,360 --> 00:17:50,940
+I'm your host, Steve. See you next time.
+
+236
+00:17:52,100 --> 00:17:53,600
+[Music]
+
+237
+00:18:04,060 --> 00:18:05,560
+[Music]
+

@@ -21,11 +21,8 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 14 | B850 roundup under US$200 | Hardware Unboxed | 2025-08-25 | [note](14-b850-roundup-sub-200.md) |
 | 15 | GPU tier list for 2026 | ScatterVolt | 2026-11-07 | [note](15-scattervolt-gpu-tier-list-2026.md) |
 | 16 | Top 5 GPUs of 2025 | Hardware Unboxed | 2025-11-27 | [note](16-hub-top-5-gpus-2025.md) |
-| 17 | Best GPU for gaming in 2026 | PC Builder | 2026-04-04 | [note](17-pc-builder-best-gpu-2026.md) |
 | 18 | Best value GPUs, December 2025 | Vex | 2025-12-18 | [note](18-vex-best-value-gpus-dec-2025.md) |
 | 19 | Gaming CPU tier list for 2026 | ScatterVolt | 2026-11-15 | [note](19-scattervolt-cpu-tier-list-2026.md) |
-| 20 | Black Friday CPUs 2026 | PC Builder | 2026-11-05 | [note](20-pc-builder-black-friday-cpus-2026.md) |
-| 21 | Best Ryzen motherboards 2026 | PC Builder | 2026-09-17 | [note](21-pc-builder-best-ryzen-motherboard-2026.md) |
 | 22 | 5800X3D vs 14700K on DDR4 | Hardware Unboxed | 2026-07-22 | [note](22-hub-5800x3d-vs-14700k-ddr4.md) |
 | 23 | Black Friday GPUs 2026 | ScatterVolt | 2026-11-02 | [note](23-scattervolt-black-friday-gpus-2026.md) |
 | 24 | X870/X870E roundup, 21 boards | Hardware Unboxed | 2024-10-19 | [note](24-hub-x870-x870e-roundup-21-boards.md) |
@@ -73,3 +70,8 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 67 | Ryzen 9 9950X review | Gamers Nexus | 2024-08-14 | [note](67-gn-9950x-review.md) |
 | 68 | Ryzen 9 9950X review | Hardware Unboxed | 2024-08-14 | [note](68-hub-ryzen-9-9950x-review.md) |
 | 69 | Ryzen 5 5500X3D review | Gamers Nexus | 2025-08-30 | [note](69-gn-5500x3d-review.md) |
+| 70 | RAM capacity, 8GB to 64GB | Ancient Gameplays | 2026-04-17 | [note](70-ag-ram-8gb-to-64gb-2026.md) |
+| 71 | RX 9070 GRE in 55 games at 1440p (numbers on screen only) | Ancient Gameplays | 2026-06-02 | [note](71-ag-rx-9070-gre-55-games-1440p.md) |
+| 72 | 6 vs 8 cores in Battlefield 6 | Hardware Unboxed | 2025-08-27 | [note](72-hub-6-cores-still-enough.md) |
+| 73 | PCIe 1.1 to 5.0 scaling, RX 9070 and RTX 5070 | Ancient Gameplays | 2026-05-24 | [note](73-ag-pcie-1-to-5-scaling.md) |
+| 74 | RAM capacity, 16GB vs 32GB vs 64GB | Hardware Unboxed | 2025-12-30 | [note](74-hub-ram-16gb-vs-32gb-vs-64gb.md) |
