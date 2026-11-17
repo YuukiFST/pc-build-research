@@ -1,0 +1,600 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,640 --> 00:00:10,800
+as the end of 2024 is it's time to round out the best CPUs currently on the market because
+
+3
+00:00:10,800 --> 00:00:14,200
+that's what you do at the end of the year right you get together with your family and
+
+4
+00:00:14,200 --> 00:00:16,139
+you pick your favorite
+
+5
+00:00:16,320 --> 00:00:21,080
+CPUs and that being the case I've spent quite a bit of time working out some answers
+
+6
+00:00:21,080 --> 00:00:25,480
+for you but before we get to that today's sponsor spot is brought to you by hetner a
+
+7
+00:00:25,480 --> 00:00:30,439
+leading host provider and data center operator in Europe by combining new technology
+
+8
+00:00:30,439 --> 00:00:35,800
+affordable pricing and competent in-house support hetnet is a reliable and strong partner
+
+9
+00:00:35,800 --> 00:00:41,200
+for professional infrastructure and has been since 1997 along with their locations across
+
+10
+00:00:41,200 --> 00:00:45,760
+the US and most recently Singapore they also operate their own state-of-the-art centers
+
+11
+00:00:45,760 --> 00:00:52,000
+in Germany and Finland hetner servers are powerful affordable gdpr compliant and are
+
+12
+00:00:52,000 --> 00:00:56,559
+becoming more accessible for personal and business use alongside their Euro payment
+
+13
+00:00:56,559 --> 00:01:00,239
+option they're offering dollar payments for new accounts so to learn more about what
+
+14
+00:01:00,239 --> 00:01:05,400
+hetner has to offer please check the link in the video description Okay so we've got
+
+15
+00:01:05,400 --> 00:01:09,320
+five CPU categories that I've made up and I think they do a good job of covering the
+
+16
+00:01:09,320 --> 00:01:11,780
+market from top to bottom
+
+17
+00:01:11,880 --> 00:01:18,920
+though I have to warn you there is no 5800 X 3D or even 7800 x3d so that's going to
+
+18
+00:01:18,920 --> 00:01:21,780
+get a few dislikes in advance
+
+19
+00:01:23,960 --> 00:01:25,460
+[Music]
+
+20
+00:01:32,119 --> 00:01:36,759
+starting with the cheapest option my recommendation for the entry level CPU depends
+
+21
+00:01:36,759 --> 00:01:41,360
+on whether or not you just upgrading your CPU motherboard and memory opposed to building
+
+22
+00:01:41,360 --> 00:01:46,280
+an entirely new pc as the budgets there are quite different now if you just upgrading
+
+23
+00:01:46,280 --> 00:01:50,040
+your platform the most cost- effective option right now if you want to spend as little
+
+24
+00:01:50,040 --> 00:01:56,439
+as possible is the Intel Core i52400 F so again this is the CPU that I'm recommending
+
+25
+00:01:56,439 --> 00:02:01,479
+for those of you who want to spend as little money as possible and that also means going
+
+26
+00:02:01,479 --> 00:02:08,160
+with ddr4 memory in the past I've recommended the core I3 1200f which currently cost
+
+27
+00:02:08,160 --> 00:02:13,480
+just $75 us but this is a quadcore model and it is really starting to struggle in new
+
+28
+00:02:13,480 --> 00:02:18,680
+games so my advice is to spend a little bit extra on the six core 12400 F which can
+
+29
+00:02:18,680 --> 00:02:20,940
+currently be had for
+
+30
+00:02:21,400 --> 00:02:27,400
+$110 the core i5 12400 F has been one of Intel's most popular Parts over the past few
+
+31
+00:02:27,400 --> 00:02:33,000
+years because it's both very affordable and adequately powerful the other disadvantage
+
+32
+00:02:33,000 --> 00:02:38,200
+here being that you're investing in a dead platform in LJ 1700 and you're really need
+
+33
+00:02:38,200 --> 00:02:43,360
+to stick with the cheaper ddr4 memory for this to make sense all up you can purchase
+
+34
+00:02:43,360 --> 00:02:50,680
+the 12400 f a 32 GB kit of ddr4 memory and an LJ 1700 motherboard for around $250
+
+35
+00:02:50,680 --> 00:02:56,239
+us so that's pretty hard to beat and the only alternative here would be amd's am4 platform
+
+36
+00:02:56,239 --> 00:03:02,640
+which is arguably the best PC platform we've ever seen But the Ry 55600 also costs $110
+
+37
+00:03:02,640 --> 00:03:09,159
+and is slower than the core i5 which is why I recommend the 12400 F also please note
+
+38
+00:03:09,159 --> 00:03:15,200
+there's no point investing any additional money in either Intel's LJ 1700 or amd's am4
+
+39
+00:03:15,200 --> 00:03:19,840
+platforms as I said they're dead platforms at this point so if you have more money to
+
+40
+00:03:19,840 --> 00:03:24,680
+spend you should be looking at a current platform and speaking of which let's look at
+
+41
+00:03:24,680 --> 00:03:26,860
+one of those right now
+
+42
+00:03:28,600 --> 00:03:30,100
+[Music]
+
+43
+00:03:36,959 --> 00:03:41,319
+now for those of you you still have a tight budget and therefore after a cost effective
+
+44
+00:03:41,319 --> 00:03:46,560
+CPU but you're building an entirely new pc and you hope to hold on to that PC for many
+
+45
+00:03:46,560 --> 00:03:51,720
+years to come then I would recommend investing just a little bit more money in the CPU
+
+46
+00:03:51,720 --> 00:03:58,879
+motherboard and memory combo by going with the ryzen 5 7600 firstly the 7600
+
+47
+00:03:58,879 --> 00:04:04,799
+is a subst stantially faster CPU than the core I 512 400f despite also being a six core
+
+48
+00:04:04,799 --> 00:04:10,319
+processor when it comes to gaming it's almost 20% faster that's when arming the core
+
+49
+00:04:10,319 --> 00:04:17,479
+i5 with highspeed ddr5 memory the margins grow to almost 30% if you to use ddr4
+
+50
+00:04:17,479 --> 00:04:24,520
+with the 12400 F of course the ryzen 5 processor did cost a lot more 80% more when comparing
+
+51
+00:04:24,520 --> 00:04:29,479
+just the price of the CPU and then 60% more when including the motherboard and memory
+
+52
+00:04:29,479 --> 00:04:35,600
+price prices but for those building an entire budget PC the 7600 ends up costing just
+
+53
+00:04:35,600 --> 00:04:42,960
+20% more and we're talking about a $730 US budget for the core i5 and $890
+
+54
+00:04:42,960 --> 00:04:48,520
+for the ryzen 5 meaning worst case they offer the same cost per frame you're just getting
+
+55
+00:04:48,520 --> 00:04:54,360
+much more performance with the AMD system not only that but you're buying into a platform
+
+56
+00:04:54,360 --> 00:04:59,160
+that will age better and this is in part thanks to the additional bandwidth that ddr5
+
+57
+00:04:59,160 --> 00:05:04,479
+memory off offers and it will almost certainly provide a solid upgrade path of course
+
+58
+00:05:04,479 --> 00:05:10,240
+you can use ddr5 memory with the 12400 F but that really just hurts the value of that
+
+59
+00:05:10,240 --> 00:05:16,199
+part to the point where it doesn't really make Financial sense so the ryzen 57600 or
+
+60
+00:05:16,199 --> 00:05:22,520
+its cheaper cousin the 7500f over on Aly Express are my budget recommendations for those
+
+61
+00:05:22,520 --> 00:05:28,800
+of you building a new PC or after a modern platform upgrade also be aware if you're
+
+62
+00:05:28,800 --> 00:05:34,240
+looking over on alexpress it's not just the ryzen CPUs that are often cheaper but right
+
+63
+00:05:34,240 --> 00:05:38,539
+now you can also snap up the 12400 f for just $80
+
+64
+00:05:41,600 --> 00:05:43,100
+[Music]
+
+65
+00:05:48,840 --> 00:05:55,960
+us the best value mid-range CPU in my opinion is the ryzen 7 7700 or 7700x I suppose
+
+66
+00:05:55,960 --> 00:06:00,479
+whichever one of those is cheaper in your region and right now they can be had for around
+
+67
+00:06:00,479 --> 00:06:07,560
+$270 us now it is worth noting that in terms of cost per frame the core I 514 600k for
+
+68
+00:06:07,560 --> 00:06:15,039
+$235 is a slightly better value deal and the4 14600 KF at $220 it's better again
+
+69
+00:06:15,039 --> 00:06:19,120
+so those cor I5 models are certainly an option but I'd personally go with the ryzen
+
+70
+00:06:19,120 --> 00:06:24,360
+7 for a few reasons I think first and foremost the LGA platform is as I've said dead
+
+71
+00:06:24,360 --> 00:06:30,000
+there's no real upgrade path for a 14 600k other than you know a 14 900k which really
+
+72
+00:06:30,000 --> 00:06:34,840
+isn't that much faster for gaming but it does cost a lot more and it uses even more
+
+73
+00:06:34,840 --> 00:06:39,560
+power the ryzen 7 already has a decent upgrade path and I foresee a future where the
+
+74
+00:06:39,560 --> 00:06:46,759
+9800 x3d is both plentiful and affordable and we already know it's 30% faster so that's
+
+75
+00:06:46,759 --> 00:06:50,720
+pretty good but there's also potential for future rizing processor on this platform
+
+76
+00:06:50,720 --> 00:06:56,680
+to deliver even more performance so that alone makes it appealing to me but if we focus
+
+77
+00:06:56,680 --> 00:07:02,800
+on the here and now the gaming performance of the 14 600 K and 7700 are very comparable
+
+78
+00:07:02,800 --> 00:07:08,039
+but the 7700 consumes significantly less power and therefore generates a lot less heat
+
+79
+00:07:08,039 --> 00:07:13,520
+so it's pretty much a win-win there for AMD as a side note I'm sure there will be some
+
+80
+00:07:13,520 --> 00:07:19,800
+people questioning why the ryzen 5 7600 X 3D wasn't picked as the best mid-range deal
+
+81
+00:07:19,800 --> 00:07:24,639
+but the reason for this one should be obvious because it's quite simple really the 7600
+
+82
+00:07:24,639 --> 00:07:29,759
+x3d is a Micro Center exclusive so unless you can buy from Micro Center the you can't
+
+83
+00:07:29,759 --> 00:07:35,120
+really get this CPU of course if you can purchase from Micro Center then the 7600 x3d
+
+84
+00:07:35,120 --> 00:07:39,840
+is well worth looking at as you can currently buy it for $300 us and that's a small
+
+85
+00:07:39,840 --> 00:07:47,280
+premium over the ryzen 77700 7700x for what will typically be much better gaming performance
+
+86
+00:07:47,280 --> 00:07:53,800
+finally there's also the new ryzen 59600 x and ryzen 79700 x but for gamers both models
+
+87
+00:07:53,800 --> 00:07:58,440
+represent poor value right now given they are more expensive than the zen4 parts while
+
+88
+00:07:58,440 --> 00:08:01,020
+offering no real performance
+
+89
+00:08:01,150 --> 00:08:02,650
+[Music]
+
+90
+00:08:11,159 --> 00:08:17,280
+Advantage there's really no debating this one the ryzen 7 9800 x3d is hands down the
+
+91
+00:08:17,280 --> 00:08:22,639
+best gaming CPU money can buy right now that said the only problem with the 9800 x3d
+
+92
+00:08:22,639 --> 00:08:28,800
+is availability at $480 us it's not ridiculously expensive despite the fact that it
+
+93
+00:08:28,800 --> 00:08:34,680
+is the very best and because of that a lot of Gamers want it and because of that more
+
+94
+00:08:34,680 --> 00:08:39,599
+than a month after release it's still extremely difficult to get your hands on one the
+
+95
+00:08:39,599 --> 00:08:44,800
+next best thing is the 7800x 3D but that's also mostly out of stock these days and really
+
+96
+00:08:44,800 --> 00:08:50,200
+not worth paying a premium for so just be patient and wait for the 9800 x3d and that's
+
+97
+00:08:50,200 --> 00:08:55,000
+really the state of the PC Hardware Market in late 2024 most products you don't want
+
+98
+00:08:55,000 --> 00:08:59,920
+to buy because they kind of suck and the few that don't suck you can't buy because they're
+
+99
+00:08:59,920 --> 00:09:04,160
+not in stock it's almost like they need to make less products that suck and they'll
+
+100
+00:09:04,160 --> 00:09:10,240
+sell more products but it can't be that simple can it anyway as I said the 9800 x3d
+
+101
+00:09:10,240 --> 00:09:15,519
+is extremely popular right now because it's hands down the best of the best and people
+
+102
+00:09:15,519 --> 00:09:22,279
+do like the best especially Gamers truth be told though as good as the 9800x 3D is not
+
+103
+00:09:22,279 --> 00:09:27,959
+everyone needs it and for many gamers my previous recommendation the ryzen 77700 or
+
+104
+00:09:27,959 --> 00:09:33,920
+7700x will be just as good and probably a lot better in terms of value this is because
+
+105
+00:09:33,920 --> 00:09:39,800
+in many instances gaming performance isn't CPU limited but rather GPU limited so when
+
+106
+00:09:39,800 --> 00:09:45,880
+using a modern powerful CPU such as the ryzen 77700 you're more often they're not going
+
+107
+00:09:45,880 --> 00:09:52,000
+to see your frame rate limited by your GPU well before your CPU there are of course
+
+108
+00:09:52,000 --> 00:09:56,640
+exceptions to this and they mostly apply to competitive Shooters along with some strategy
+
+109
+00:09:56,640 --> 00:10:01,360
+City Builder and turn-based games but for for the most part Gamers will find themselves
+
+110
+00:10:01,360 --> 00:10:06,550
+GPU limited more often than not so do keep that in [Music]
+
+111
+00:10:16,200 --> 00:10:21,680
+mind okay so it's time for the best productivity CPU and there aren't too many options
+
+112
+00:10:21,680 --> 00:10:29,160
+here really it comes down to the ryzen 9 750x the 950x or the core Ultra 9 285k
+
+113
+00:10:29,160 --> 00:10:33,800
+and and frankly all three are excellent productivity CPUs so which one will be best
+
+114
+00:10:33,800 --> 00:10:38,360
+for you does likely come down to your particular workload or workloads so you want to
+
+115
+00:10:38,360 --> 00:10:43,440
+research which one works best for your use case that said it's pretty hard to go past
+
+116
+00:10:43,440 --> 00:10:49,880
+the ryzen 9 795x right now as it is in stock and it's rather cheap at just under $500
+
+117
+00:10:49,880 --> 00:10:56,760
+US meanwhile the 950x which is generally ever so slightly better cost $600 but it's
+
+118
+00:10:56,760 --> 00:11:01,320
+also in stock so you can really have your pick of which one you want there alternatively
+
+119
+00:11:01,320 --> 00:11:07,320
+Intel does have the core Ultra 9 285k or rather technically has it as it's been unavailable
+
+120
+00:11:07,320 --> 00:11:14,279
+ever since release selling just a handful of units at the $630 US MSRP and right now
+
+121
+00:11:14,279 --> 00:11:18,519
+if you want one but you don't want to wait for stock to be replenished you'll have to
+
+122
+00:11:18,519 --> 00:11:25,639
+pay around $800 us so please don't do that the 285k can be faster than the 950x
+
+123
+00:11:25,639 --> 00:11:30,120
+depending on the workload so as I said you'll have to look into that a bit further seek
+
+124
+00:11:30,120 --> 00:11:34,720
+out benchmarks for your particular applications but with the way availability looks
+
+125
+00:11:34,720 --> 00:11:39,360
+right now it might just be easier to get yourself a 950x though do be aware we're also
+
+126
+00:11:39,360 --> 00:11:44,720
+expecting the 950x 3D to arrive next month so that might be worth waiting for and it
+
+127
+00:11:44,720 --> 00:11:49,800
+could also drive down prices of existing parts so there you have it my top five best
+
+128
+00:11:49,800 --> 00:11:55,000
+CPU picks right now there are a lot of CPUs currently on sale significantly more than
+
+129
+00:11:55,000 --> 00:11:59,240
+what was discussed here but you can ignore the vast majority of them as they simply
+
+130
+00:11:59,240 --> 00:12:05,240
+don't make sense for one reason or another or the use case is just too Niche for example
+
+131
+00:12:05,240 --> 00:12:12,000
+I'm often asked if it's worth getting one of amd's apus such as the ryzen 7 8700g ryzen
+
+132
+00:12:12,000 --> 00:12:17,839
+58600 G or maybe even the 8500g but for desktop users especially those of you who plan
+
+133
+00:12:17,839 --> 00:12:23,880
+on using a discrete GPU they don't really make sense mostly because the CPU portion
+
+134
+00:12:23,880 --> 00:12:30,040
+is so weak the 8600 G for example is slightly cheaper than the ryzen 570 600 which is
+
+135
+00:12:30,040 --> 00:12:34,839
+probably why so many of you are interested in it but with half the available L3 cache
+
+136
+00:12:34,839 --> 00:12:42,360
+it's much slower it also only has 16 usable PCI 4.0 Lanes instead of 24 PCI 5.0 Lanes
+
+137
+00:12:42,360 --> 00:12:48,399
+so you end up saving about 10% on the price of the processor but in the process sacrifice
+
+138
+00:12:48,399 --> 00:12:54,399
+a good chunk of performance anyway the point is there are almost countless options which
+
+139
+00:12:54,399 --> 00:12:58,680
+can make CPU upgrades a bit daunting so hopefully this video has helped you narrow down
+
+140
+00:12:58,680 --> 00:13:03,519
+your choice es and if so please do give it a like don't forget to subscribe we also
+
+141
+00:13:03,519 --> 00:13:07,959
+have the join button or patreon if you want to become a haror unbox member you can access
+
+142
+00:13:07,959 --> 00:13:12,519
+our exclusive Discord server for members only and ask about CPU upgrades and all that
+
+143
+00:13:12,519 --> 00:13:17,120
+sort of stuff there and myself Tim the rest of the awesome hard run box Community will
+
+144
+00:13:17,120 --> 00:13:20,839
+answer your questions and interact with you we also have a live stream where we do that
+
+145
+00:13:20,839 --> 00:13:24,839
+with members each month uh what else do we have behind the scenes content Q&A stuff
+
+146
+00:13:24,839 --> 00:13:28,279
+a lot of cool things there so check that out if you're interested but if not that's
+
+147
+00:13:28,279 --> 00:13:31,800
+perfectly fine and I would like to thank you for watching this video I'm your host Steve
+
+148
+00:13:31,800 --> 00:13:33,940
+see you next time
+
+149
+00:13:35,140 --> 00:13:36,640
+[Music]
+
+150
+00:13:47,100 --> 00:13:48,600
+[Music]
+

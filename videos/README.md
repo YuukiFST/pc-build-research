@@ -84,3 +84,12 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 81 | RTX 5070 Ti review | Gamers Nexus | 2025-02-19 | [note](81-gn-rtx-5070-ti-review.md) |
 | 82 | RX 9070 vs RX 9070 XT, 52 games | Hardware Unboxed | 2026-08-11 | [note](82-hub-9070-vs-9070-xt-52-games.md) |
 | 83 | RTX 5070 Ti vs RX 9070 XT, Nvidia CPU overhead | Hardware Unboxed | 2026-10-21 | [note](83-hub-5070-ti-vs-9070-xt-cpu-overhead.md) |
+| 84 | Best CPU coolers of 2024 | Gamers Nexus | 2024-12-16 | [note](84-gn-best-cpu-coolers-2024.md) |
+| 85 | Top 5 CPUs of 2024 | Hardware Unboxed | 2024-12-24 | [note](85-hub-top-5-cpus-2024.md) |
+| 86 | Best CPUs of 2024 | Gamers Nexus | 2024-11-16 | [note](86-gn-best-cpus-2024.md) |
+| 87 | Case airflow optimization | JayzTwoCents | 2023-02-05 | [note](87-jayz-case-airflow-optimization.md) |
+| 88 | Best CPU air coolers of 2023 | Gamers Nexus | 2023-11-26 | [note](88-gn-best-cpu-air-coolers-2023.md) |
+| 89 | Best cases of 2025 so far (Computex previews) | Gamers Nexus | 2025-06-01 | [note](89-gn-best-cases-2025-computex.md) |
+| 90 | Cheap CPU coolers, Deepcool AK400 review | Gamers Nexus | 2022-07-03 | [note](90-gn-deepcool-ak400-cheap-coolers.md) |
+| 91 | Ryzen 9 5900XT review | Hardware Unboxed | 2024-08-04 | [note](91-hub-ryzen-9-5900xt-review.md) |
+| 92 | Best cases of 2024 | Gamers Nexus | 2024-11-21 | [note](92-gn-best-cases-2024.md) |

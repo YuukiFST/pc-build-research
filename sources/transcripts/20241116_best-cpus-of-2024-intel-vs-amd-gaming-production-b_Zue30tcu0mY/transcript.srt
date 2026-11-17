@@ -1,0 +1,1164 @@
+1
+00:00:00,040 --> 00:00:01,540
+[Music]
+
+2
+00:00:01,959 --> 00:00:06,520
+we're looking at the best CPUs for 2024 following what are probably the last launches
+
+3
+00:00:06,520 --> 00:00:10,559
+for the year we've benchmarked most of the major CPUs out right now and have a huge
+
+4
+00:00:10,559 --> 00:00:15,280
+lineup for you today but there's a remaining sort of weird factor from last year and
+
+5
+00:00:15,280 --> 00:00:20,760
+it's becoming a trend prior generation parts now sometimes remain still the best options
+
+6
+00:00:20,760 --> 00:00:25,000
+in some of these categories it's making things interesting because now it's like three
+
+7
+00:00:25,000 --> 00:00:30,560
+generations of older stuff up against new stuff and it wasn't always the case that three
+
+8
+00:00:30,560 --> 00:00:36,200
+generations of Prior Parts existed new in box but with AMD and Intel alike there are
+
+9
+00:00:36,200 --> 00:00:40,960
+actually good older parts available in some categories alongside the brand new stuff
+
+10
+00:00:40,960 --> 00:00:45,879
+like the 9800 x3d So today we're going over the best overall the best gaming CPU which
+
+11
+00:00:45,879 --> 00:00:49,559
+is a very simple category it's just I mean it's either at the top of the chart or it's
+
+12
+00:00:49,559 --> 00:00:54,359
+not the most balanced looking at a number of factors in addition to things like the
+
+13
+00:00:54,359 --> 00:00:59,480
+most efficient and some of the other award categories we have like budget and sub $100
+
+14
+00:00:59,480 --> 00:01:05,239
+CPU and this series is my favorite series to work on every year with the best of roundups
+
+15
+00:01:05,239 --> 00:01:09,439
+so let's get into it we brought you this video with our brand new premium dice sets
+
+16
+00:01:09,439 --> 00:01:14,360
+for tabletop gaming like Dungeons and Dragons magic and other games these include our
+
+17
+00:01:14,360 --> 00:01:20,360
+GN and drct dice that use actual e-w inductors and our snowflake dice with tiny snowflake
+
+18
+00:01:20,360 --> 00:01:24,079
+the cats embedded within the sharp edge resin dice on store.
+
+19
+00:01:24,079 --> 00:01:30,079
+Gamers access.net until November 21st we're donating 10% of all dice sales to cat cat
+
+20
+00:01:30,079 --> 00:01:35,399
+Angels a local small no kill cat shelter that we've been supporting for years your purchases
+
+21
+00:01:35,399 --> 00:01:39,759
+of dice will support us and them and you'll get extremely unique highquality dice with
+
+22
+00:01:39,759 --> 00:01:44,960
+custom wooden boxes and roll trays cards usable in Magic the Gathering games and seven
+
+23
+00:01:44,960 --> 00:01:50,280
+types of dice commonly found in tabletop games the inductor dice used copper color lettering
+
+24
+00:01:50,280 --> 00:01:55,200
+with a blue tint resin and embedded E-Waste inductors while the snowflake diece set
+
+25
+00:01:55,200 --> 00:02:00,719
+includes not only the snowflake Miniatures embedded within but also a snowflake heedless
+
+26
+00:02:00,719 --> 00:02:06,320
+one card that my mom did the art for and I designed the stats for the inductor dice
+
+27
+00:02:06,320 --> 00:02:10,920
+come with a goblin creature token that Andrew on the team did the 3D art for the custom
+
+28
+00:02:10,920 --> 00:02:15,959
+wooden box uses three pieces to keep everything together latches for Transit and etched
+
+29
+00:02:15,959 --> 00:02:21,400
+GN Alchemy logo and an integrated roll tray support our work directly and help produce
+
+30
+00:02:21,400 --> 00:02:26,519
+our Reliance on third-party advertisers by visiting store Gamers nexus.net welcome back
+
+31
+00:02:26,519 --> 00:02:30,239
+to the best of Roundup series we do these every year at the end of the year for multiple
+
+32
+00:02:30,239 --> 00:02:34,560
+different component categories we have best cases coming up and a couple of others too
+
+33
+00:02:34,560 --> 00:02:38,760
+uh we run these to just kind of get a quick recap of everything and help get people
+
+34
+00:02:38,760 --> 00:02:43,200
+up to speed efficiently we know that a lot of you only really check in on computer parts
+
+35
+00:02:43,200 --> 00:02:47,000
+every couple years or so when you build a new system so this series should help you
+
+36
+00:02:47,000 --> 00:02:51,440
+quickly identify what's available what's good and then you can use it as a launching
+
+37
+00:02:51,440 --> 00:02:55,080
+point to dig deeper from there and research the parts that interest you the most for
+
+38
+00:02:55,080 --> 00:02:59,360
+your use case as you find cvws that are interested in this video we'll link their original
+
+39
+00:02:59,360 --> 00:03:04,000
+reviews below there might be newer data available there is in most cases but that'll
+
+40
+00:03:04,000 --> 00:03:08,519
+give you the sort of most in-depth version of what we have to offer for each of those
+
+41
+00:03:08,519 --> 00:03:14,159
+CPUs and then we'll also have the usual links to the retailers they are typically affiliate
+
+42
+00:03:14,159 --> 00:03:18,680
+links in the description below as well as usual these roundups don't go as charts heavy
+
+43
+00:03:18,680 --> 00:03:21,599
+as our reviews so if you want all the charts you should check some of the reviews we
+
+44
+00:03:21,599 --> 00:03:26,239
+have like 40 minute ones out these are meant to be more quick and simple and uh go over
+
+45
+00:03:26,239 --> 00:03:31,840
+the key highlights with some charts to just reinforce the main points as we go so uh
+
+46
+00:03:31,840 --> 00:03:34,640
+there's a lot to get into today we have a written version that'll go up on the website
+
+47
+00:03:34,640 --> 00:03:39,159
+shortly if you want that recap but for now let's get into it the first award category
+
+48
+00:03:39,159 --> 00:03:45,840
+is for the best overall CPU for 2024 this one goes to the AMD ryzen 7 9800 x3d CPU which
+
+49
+00:03:45,840 --> 00:03:49,959
+also takes our best gaming CPU category later we'll save the gaming heavy discussion
+
+50
+00:03:49,959 --> 00:03:55,040
+for this CPU for that category in a little bit the 9800 x2d gets best overall for a
+
+51
+00:03:55,040 --> 00:04:00,200
+few other key reasons first its $480 price makes it a better buy than several of the
+
+52
+00:04:00,200 --> 00:04:05,959
+other high-end CPUs that have come out recently including the Intel 285k at its staggering
+
+53
+00:04:05,959 --> 00:04:12,079
+$630 launch pricing secondly the 9800 XD manages chart topping gaming performance which
+
+54
+00:04:12,079 --> 00:04:16,880
+again will save for our best gaming category while also managing overall acceptable
+
+55
+00:04:16,880 --> 00:04:20,880
+production and workstation application performance it's not the best in these workloads
+
+56
+00:04:20,880 --> 00:04:25,919
+but it's still capable in blender the 9800 XD doesn't benefit from its extra cash but
+
+57
+00:04:25,919 --> 00:04:30,360
+still manages to at least outperform the lower power budget Zen 5 component on that
+
+58
+00:04:30,360 --> 00:04:36,080
+are eight cores and fewer like the 9700x in Photoshop the 9800 X 3D actually is the
+
+59
+00:04:36,080 --> 00:04:41,199
+best and ended up as the top performer here Photoshop likes Zen 5 in general from what
+
+60
+00:04:41,199 --> 00:04:45,840
+we've tested so far and benefits from its architectural changes at least via the Puget
+
+61
+00:04:45,840 --> 00:04:52,400
+suite and that really shows with the 9800 x3d the 9800 x3d is also an excellent overclocker
+
+62
+00:04:52,400 --> 00:04:56,479
+and it's fully unlocked something that wasn't true for the prior x2d Parts it's such
+
+63
+00:04:56,479 --> 00:05:00,720
+a good OC part that we even took it to stream to use liquid nitrogen and overclocked
+
+64
+00:05:00,720 --> 00:05:06,479
+it atus 140° C yielding some ridiculous performance scaling in real games that we might
+
+65
+00:05:06,479 --> 00:05:10,639
+not have expected previously AMD moved to the cache closer to the substrate with the
+
+66
+00:05:10,639 --> 00:05:15,000
+core complex getting cores right against the inside of the integrated heat spreader
+
+67
+00:05:15,000 --> 00:05:19,440
+for this generation this helped improve the thermal situation which also is what gives
+
+68
+00:05:19,440 --> 00:05:24,800
+AMD clock headro amd's N5 is ground up built for x3d this time and it shows it's also
+
+69
+00:05:24,800 --> 00:05:29,360
+a single CCD part which keeps things as simple as possible to set up we already know
+
+70
+00:05:29,360 --> 00:05:34,160
+the 9800 X is the K of gaming but it's these other reasons that make it the best overall
+
+71
+00:05:34,160 --> 00:05:39,919
+CPU for 2024 we can highly recommend this one for new high-end gaming Focus builds especially
+
+72
+00:05:39,919 --> 00:05:44,120
+but it's an overall competent performer where needed in workstation the next award is
+
+73
+00:05:44,120 --> 00:05:47,960
+for the most balanced CPU which is a category we've used for years to ensure credit
+
+74
+00:05:47,960 --> 00:05:52,280
+is given to CPUs that perform well both in workstation or production applications and
+
+75
+00:05:52,280 --> 00:05:57,880
+in gaming this weighs all aspects of GN reviews so it considers price gaming performance
+
+76
+00:05:57,880 --> 00:06:02,360
+efficiency production performance and it's kind of meant for someone who does some gaming
+
+77
+00:06:02,360 --> 00:06:06,160
+but also a good amount of work on their computer maybe you're a video editor and every
+
+78
+00:06:06,160 --> 00:06:11,639
+now and then you play games on the same system we're giving this to the AMD R 979x primarily
+
+79
+00:06:11,639 --> 00:06:16,759
+secondarily to the 14900 K as a runner up now that its price has dropped the 750x lands
+
+80
+00:06:16,759 --> 00:06:21,680
+here because its price has come down so the 950x is more expensive the 14900 K is on
+
+81
+00:06:21,680 --> 00:06:27,120
+here as a secondary Choice rather than sort of tied for first because its poor handling
+
+82
+00:06:27,120 --> 00:06:31,039
+of its instability issues caused us to question the comp's successful resolution of
+
+83
+00:06:31,039 --> 00:06:37,120
+all its problems and second Intel's efficiency is through the floor and its power is
+
+84
+00:06:37,120 --> 00:06:41,400
+through the roof on this part so just can't compete there with the 750x currently the
+
+85
+00:06:41,400 --> 00:06:47,520
+750x has fallen to $480 and under with the 149 herk and now at $440 at the time we're
+
+86
+00:06:47,520 --> 00:06:52,160
+writing this these CPUs both land on this list for their impressive workstation and
+
+87
+00:06:52,160 --> 00:06:56,360
+production application performance balancing good enough gaming with high throughput
+
+88
+00:06:56,360 --> 00:07:01,680
+performance in use cases like file compression and decompression rendering or code compile
+
+89
+00:07:01,680 --> 00:07:06,960
+and Adobe applications like premiere for video editing now the 285k had some impressive
+
+90
+00:07:06,960 --> 00:07:12,199
+results in production but it just has so many other faults and its price is so high
+
+91
+00:07:12,199 --> 00:07:17,759
+that it doesn't get a place here the 9800 x3d is a great CPU but its limited core count
+
+92
+00:07:17,759 --> 00:07:23,280
+is a significant disadvantage in these non-gaming tests We Run The 795x particularly
+
+93
+00:07:23,280 --> 00:07:27,960
+with Eco Mode enabled has some of the best efficiency we've seen in RCP efficiency charts
+
+94
+00:07:27,960 --> 00:07:31,800
+the thread Ripper Parts can outperform due to their incredible performance but for a
+
+95
+00:07:31,800 --> 00:07:37,520
+balance of price and performance The 750x Remains strong the 950x does well in the same
+
+96
+00:07:37,520 --> 00:07:42,199
+categories but it's significantly more expensive at least right now the 149 hric doesn't
+
+97
+00:07:42,199 --> 00:07:45,919
+do well in efficiency it's actually one of the least efficient we've looked at but its
+
+98
+00:07:45,919 --> 00:07:50,479
+gaming performance is a little higher in most places than the 750x and in production
+
+99
+00:07:50,479 --> 00:07:55,560
+tests it tends to trade places with the 7950 x with the new lower price it is worth
+
+100
+00:07:55,560 --> 00:07:59,800
+a second look it's just the used market for these has been turned into a minefield with
+
+101
+00:07:59,800 --> 00:08:04,919
+the stability issue Parts potentially getting dumped secondhand But ultimately the 750x
+
+102
+00:08:04,919 --> 00:08:08,800
+has the advantage of being on a platform that'll live for many more years and you may
+
+103
+00:08:08,800 --> 00:08:14,319
+one day be looking at your own best upgrade CPU category in our 2027 or 2028 Roundup
+
+104
+00:08:14,319 --> 00:08:19,400
+for am5 and that's the advantage AMD holds here next up is the award for the best gaming
+
+105
+00:08:19,400 --> 00:08:23,759
+CPU this one's extremely simple we're strictly looking for the best possible gaming
+
+106
+00:08:23,759 --> 00:08:29,039
+performance and ignoring all other factors including cost this is a numbers based category
+
+107
+00:08:29,039 --> 00:08:34,640
+for rate is pretty simple fortunately the best gaming CPUs these days are often cheaper
+
+108
+00:08:34,640 --> 00:08:40,320
+than their non-gaming Flagship counterparts the AMD ryzen 7 9800 XD gets the award this
+
+109
+00:08:40,320 --> 00:08:46,440
+year and at $480 it's a clean sweep of the gaming charts it isn't even close in some
+
+110
+00:08:46,440 --> 00:08:53,040
+situations to other CPUs surpassing even last year's winner the 7800 x3d by sometimes
+
+111
+00:08:53,040 --> 00:08:58,240
+large margins we have several games in the 16% range a lot of them in the 8 to 10% range
+
+112
+00:08:58,240 --> 00:09:03,360
+but overall very strong uplift let's go by the numbers for this numbers-based award
+
+113
+00:09:03,360 --> 00:09:08,839
+from our 7600 X 3D review you can see how AMD has completely taken over the top of the
+
+114
+00:09:08,839 --> 00:09:15,160
+gaming charts the 9800 x2d has an incredible lead in balers Gate 3 up at 160 FPS average
+
+115
+00:09:15,160 --> 00:09:21,560
+to the 7800 x2d is at 126 we spent some time in our 9800 x2d review explaining and exploring
+
+116
+00:09:21,560 --> 00:09:27,560
+this one because the 26.9% uplift was uncharacteristic ultimately it replicated and
+
+117
+00:09:27,560 --> 00:09:32,640
+we had data to support the finding Dragon's Dogma 2 is a 2024 title that's extremely
+
+118
+00:09:32,640 --> 00:09:38,079
+heavy on the CPU this one had another breakout success where the 9800 xvd doesn't even
+
+119
+00:09:38,079 --> 00:09:42,959
+take a second to identify with how it breaks away from the rest of the stack the CPU
+
+120
+00:09:42,959 --> 00:09:48,279
+holds a 16% lead over the 7800 x3d which was already the best gaming part before that
+
+121
+00:09:48,279 --> 00:09:54,480
+Intel isn't even Clos here f124 also has the 9800 x2d advantaged even though it's becoming
+
+122
+00:09:54,480 --> 00:09:58,839
+limited by other components it still holds a lead here Dawn tril is another like this
+
+123
+00:09:58,839 --> 00:10:04,720
+gains are lower but everpresent Starfield posted an impressive uplift for the 9800 x3d
+
+124
+00:10:04,720 --> 00:10:10,680
+as well jumping to 169 FPS average from 145 on the 7800 x2d which was already a good
+
+125
+00:10:10,680 --> 00:10:16,560
+result frame time pacing is overall strong with the 9800 x2d too there are some categories
+
+126
+00:10:16,560 --> 00:10:21,440
+where its 1% and. 1% lows improve disproportionately from the average which is another
+
+127
+00:10:21,440 --> 00:10:27,240
+great result to see overall the 9800 x3d easily takes our best gaming CPU of the Year
+
+128
+00:10:27,240 --> 00:10:32,600
+award for 2024 following up a strong show in from the 7800 x2d before it next up is
+
+129
+00:10:32,600 --> 00:10:37,120
+the award for best upgrade CPU a category we added 2 years ago this is the best CPU
+
+130
+00:10:37,120 --> 00:10:41,000
+that can drop into a prior generation of motherboards in socket upgrades are great for
+
+131
+00:10:41,000 --> 00:10:45,600
+consumers they reduce wasteful spending on more boards and RAM that might not be needed
+
+132
+00:10:45,600 --> 00:10:50,079
+and they also reduce E-Waste they also keep builds more affordable this year the AMD
+
+133
+00:10:50,079 --> 00:10:56,839
+R 75700 x2d easily secures the award the preceding 5800 x2d got best upgrade last year
+
+134
+00:10:56,839 --> 00:11:01,600
+but it has since largely disappeared as a new inbox purchase and its price has gone
+
+135
+00:11:01,600 --> 00:11:07,079
+up the 5700 x2d has taken its place commonly available between a shockingly low 180
+
+136
+00:11:07,079 --> 00:11:12,800
+bucks to a more typical $230 the 5700 x2d is able to achieve most of the performance
+
+137
+00:11:12,800 --> 00:11:18,079
+of the 5800 x2d CPU when looking at gaming charts typically it's within 10 percentage
+
+138
+00:11:18,079 --> 00:11:23,399
+points often fewer the 5800 xvd benefits from a higher frequency though so there are
+
+139
+00:11:23,399 --> 00:11:28,160
+some situations where you'll see the 5700 x3d dip down the charts one example is Final
+
+140
+00:11:28,160 --> 00:11:33,360
+Fantasy 14 Dawn Trail where in The Benchmark the 5700 XD ran at a frame rate that gave
+
+141
+00:11:33,360 --> 00:11:38,959
+the 5800 XD an advantage of 11% this is one of the highest Deltas we saw in gaming between
+
+142
+00:11:38,959 --> 00:11:45,160
+the two parts the 5600 x2d even outperforms the 5700 x2d in Final Fantasy specifically
+
+143
+00:11:45,160 --> 00:11:50,160
+which sometimes confuses people the 5600 x may have fewer cores but its frequency is
+
+144
+00:11:50,160 --> 00:11:55,880
+300 MHz higher both are 105 watt TDP parts so reducing the core count means that more
+
+145
+00:11:55,880 --> 00:12:00,399
+power budget on the 56 is available for the clocks generally speaking though the 5700
+
+146
+00:12:00,399 --> 00:12:05,600
+x3d is the better perform between the two in balers Gate 3 we saw the 57 x3d just behind
+
+147
+00:12:05,600 --> 00:12:11,320
+the 76 x3d and about 10 FPS behind the 5800 X2 that's an incredible rank for a part
+
+148
+00:12:11,320 --> 00:12:18,959
+that's around $230 especially considering it's outperforming a $630 285k or a $440 4900
+
+149
+00:12:18,959 --> 00:12:22,440
+K depending on when you watch this video because that price keeps changing broadly speaking
+
+150
+00:12:22,440 --> 00:12:27,560
+the 5700x 2D's price is wild and the fact that am4 boards exist in high quantities on
+
+151
+00:12:27,560 --> 00:12:32,760
+the used Market also makes it a good consideration for even a used new build because
+
+152
+00:12:32,760 --> 00:12:37,680
+you might have a lower cost to entry the CPU can sock it into am4 boards if you already
+
+153
+00:12:37,680 --> 00:12:42,440
+have an am4 board from an old ryzen build it's likely that a bios update will allow
+
+154
+00:12:42,440 --> 00:12:47,079
+it to support the 5700 x3d some older boards especially from the first gen of ryzen
+
+155
+00:12:47,079 --> 00:12:51,399
+are spotty on their support so check the motherboard CPU support list to be sure we're
+
+156
+00:12:51,399 --> 00:12:55,839
+going to give a runnerup mention to the 14700 K which is about $350 these days if you're
+
+157
+00:12:55,839 --> 00:13:00,440
+on an alder Lake 12 600k or something this might make sense upgrade to in socket just
+
+158
+00:13:00,440 --> 00:13:03,160
+check to make sure your motherboard's actually compatible with it you need to update
+
+159
+00:13:03,160 --> 00:13:07,839
+BIOS and also make sure the vrm is capable of the higher heat load this is a short one
+
+160
+00:13:07,839 --> 00:13:12,040
+this award is for the most efficient CPU we've tested this year and it goes to amd's
+
+161
+00:13:12,040 --> 00:13:18,079
+somewhat obscure ryzen 57600 x3d this part is sold in micro seters in the US and from
+
+162
+00:13:18,079 --> 00:13:23,279
+what our European viewers have told us sparingly in some European retailers it's not
+
+163
+00:13:23,279 --> 00:13:28,920
+widely available but when it is available it seems to be around $300 in gameing workloads
+
+164
+00:13:28,920 --> 00:13:34,199
+at the 7600 x3d had impressively efficient results its power consumption was just 43
+
+165
+00:13:34,199 --> 00:13:39,519
+watts in our balers Gate 3 test which allowed it to run at 2.7 FPS per watt and outrank
+
+166
+00:13:39,519 --> 00:13:45,440
+even the 9800 xvd and 7800 xvd in efficiency both of which were impressive already in
+
+167
+00:13:45,440 --> 00:13:50,839
+Dawn tril we saw chart breaking results that required us to adjust our chart axis the
+
+168
+00:13:50,839 --> 00:13:57,079
+7600 XD outed everyone for efficiency there the CPU is somewhat rare but it's combination
+
+169
+00:13:57,079 --> 00:14:03,480
+of lower TDP and X3 on Zen 4 is what enables this performance definitely an impressively
+
+170
+00:14:03,480 --> 00:14:07,320
+efficient part and we want to encourage more CPUs like this it's just too bad about
+
+171
+00:14:07,320 --> 00:14:12,279
+the somewhat limited Supply if this CPU were more widely available we probably would
+
+172
+00:14:12,279 --> 00:14:17,920
+have selected it for our best mid-range CPU category as well but we needed something
+
+173
+00:14:17,920 --> 00:14:22,639
+widely available and a little cheaper so speaking of here's that category next the next
+
+174
+00:14:22,639 --> 00:14:27,880
+award is for the best mid-range CPU this lineup is lacking in $150 to $200 parts so
+
+175
+00:14:27,880 --> 00:14:31,759
+far and we're looking for something that that's overall balanced at this price range
+
+176
+00:14:31,759 --> 00:14:37,759
+considerations for this category would include amd's R5 7600 NX at 198 bucks and benefiting
+
+177
+00:14:37,759 --> 00:14:44,880
+from a modern am5 platform Intel's 14400 F I5 CPU or 13400 F neither of which make much
+
+178
+00:14:44,880 --> 00:14:51,399
+sense at their prices and Intel's i7 12700 KF at 190 bucks we're giving this award to
+
+179
+00:14:51,399 --> 00:14:57,720
+the i7 12700 KF which feels weird since it's from 2021 but the modern Market means prior
+
+180
+00:14:57,720 --> 00:15:03,399
+generation parts are persisting longer than typical above $200 and with a gaming only
+
+181
+00:15:03,399 --> 00:15:09,519
+build the 5700 x3d might make more sense but the 12700 KF gives a great balance of workstation
+
+182
+00:15:09,519 --> 00:15:14,440
+performance and gaming performance and it has a big benefit of not being on Intel's
+
+183
+00:15:14,440 --> 00:15:20,199
+plagued architectures this was the one that skated by in gaming the 12700 KF typically
+
+184
+00:15:20,199 --> 00:15:26,560
+lands alongside the Intel 245k which is currently $320 so a big jump up from the 190
+
+185
+00:15:26,560 --> 00:15:33,720
+of the 12700 KF or AMD is50 700x 3D 5600x or 7700x and 9700x
+
+186
+00:15:33,720 --> 00:15:38,120
+parts the 5700x 3D is more gaming focused and tends to be a little more expensive the
+
+187
+00:15:38,120 --> 00:15:44,759
+7700x is frequently more expensive and the 9700x is 320 to 350 bucks if not more depending
+
+188
+00:15:44,759 --> 00:15:51,360
+on where and when you look in production the 12700 KF is similar to an R7 7700x or 9700x
+
+189
+00:15:51,360 --> 00:15:56,720
+in many cases it outperforms most of the x3d parts thanks to its core count and it equates
+
+190
+00:15:56,720 --> 00:16:03,199
+Intel's 14600 K or 45k the 245k does well in our production tests when compared to the
+
+191
+00:16:03,199 --> 00:16:08,279
+12700 KF despite its shortcomings overall just happens to be more expensive it's weird
+
+192
+00:16:08,279 --> 00:16:14,519
+to put a CPU this old on the list and we've already put CPUs around this era from am4
+
+193
+00:16:14,519 --> 00:16:19,680
+on the list but AMD and Intel really haven't had a lot of activity below $200 for a
+
+194
+00:16:19,680 --> 00:16:24,880
+few years now except for things like the 7600 which is just below 200 but it's still
+
+195
+00:16:24,880 --> 00:16:29,440
+technically a prior generation so the Market's changed a bit for how it behaved we'll
+
+196
+00:16:29,440 --> 00:16:33,399
+keep this one short this is for the best high-end desktop CPU for the second year in
+
+197
+00:16:33,399 --> 00:16:37,880
+a row mostly because there aren't any Replacements yet this is going to AMD is threaded
+
+198
+00:16:37,880 --> 00:16:44,319
+for 79 70x we liked the 7980x but its super high core count is more limited in use case
+
+199
+00:16:44,319 --> 00:16:50,440
+if you need 64 cores you probably know it and it's like $5,000 so kind of a different
+
+200
+00:16:50,440 --> 00:16:55,759
+class we found the 79 70x still expensive uh to be an excellent balance at least in
+
+201
+00:16:55,759 --> 00:17:00,440
+production workloads that we use in our office it's a 32 core part it's not as Extreme
+
+202
+00:17:00,440 --> 00:17:05,120
+as the 7980 and it did great in our testing with Adobe Premiere it has a ton of IO capabilities
+
+203
+00:17:05,120 --> 00:17:09,959
+with extra pcie lanes that open up storage options for True sort of localized workstation
+
+204
+00:17:09,959 --> 00:17:13,559
+class computers and along with other threader Parts it had some of the best efficiency
+
+205
+00:17:13,559 --> 00:17:17,360
+results we' presented in those specific production workloads that utilize the cores
+
+206
+00:17:17,360 --> 00:17:22,600
+it also performed especially well in our spec workstation benchmarks previously to the
+
+207
+00:17:22,600 --> 00:17:27,720
+point that the 7950 X wasn't close in some comparisons but for now we'd advise waiting
+
+208
+00:17:27,720 --> 00:17:31,919
+on a purchase in this category in general if you can sounds like the beginning of next
+
+209
+00:17:31,919 --> 00:17:36,880
+year will be pretty busy for everybody and current rumors about a 9950 x3d or possible
+
+210
+00:17:36,880 --> 00:17:42,000
+Replacements in HDT may be a reason to pay attention there as well and hold off next
+
+211
+00:17:42,000 --> 00:17:46,320
+up is the best gaming CPU under $100 this one's pretty self-explanatory this goes to
+
+212
+00:17:46,320 --> 00:17:53,520
+a split because the price is variable the r 55600 the I3 1300f or I3 12100 F all
+
+213
+00:17:53,520 --> 00:17:57,919
+get attention here once again multiple years in the running the I3 1200f from Intel
+
+214
+00:17:57,919 --> 00:18:04,240
+ends up on the list but unlike last year the i31 1300f has also Fallen below $100 the
+
+215
+00:18:04,240 --> 00:18:09,760
+R5 5600 non X ends up on this list as well with all three CPUs taken this category out
+
+216
+00:18:09,760 --> 00:18:15,480
+of these three CPUs the amdr 55600 is the best overall balance and performer in most
+
+217
+00:18:15,480 --> 00:18:20,679
+categories the only reason to exclude it in favor of the i3s is if it's over $100 when
+
+218
+00:18:20,679 --> 00:18:25,880
+you check this that is the criteria here but right now there are OEM CPU only listings
+
+219
+00:18:25,880 --> 00:18:32,640
+for $99.99 which technically qualifies for the list value goes down at its other common
+
+220
+00:18:32,640 --> 00:18:38,760
+Mark of 120 bucks though and it falls off the list at that point the 12100 f is $77
+
+221
+00:18:38,760 --> 00:18:44,400
+which would be crazy if it weren't 2 years old the I3 13100 f is $80 neither of these
+
+222
+00:18:44,400 --> 00:18:49,679
+F SKS have igps which is why they're cheap when we looked at the I3 1300f last year
+
+223
+00:18:49,679 --> 00:18:55,400
+we found that the 1300f frequently outperformed the R5 5500 with a significant percentage
+
+224
+00:18:55,400 --> 00:19:00,120
+Advantage the 5500 in our opinions is not good enough to consider it's slightly more
+
+225
+00:19:00,120 --> 00:19:05,320
+expensive than the 1300f but it's worse and both are on dead platforms anyway for gaming
+
+226
+00:19:05,320 --> 00:19:09,159
+looking at our data from last year when we had all three of these CPUs on the charts
+
+227
+00:19:09,159 --> 00:19:15,720
+the R5 5600 regularly outperformed the 13100 F and 12100 F in fact it was even over
+
+228
+00:19:15,720 --> 00:19:21,039
+the 12400 in some tests if you can find it under $100 the 5600 makes a lot of sense
+
+229
+00:19:21,039 --> 00:19:26,320
+for this category but even a few bucks over it it's not bad but where the I3 12100 F
+
+230
+00:19:26,320 --> 00:19:31,320
+and 13100 f are 20 plus dollar Che cheaper and where the strictest possible budgets
+
+231
+00:19:31,320 --> 00:19:35,960
+exist and you just simply can't go higher for Price they're still capable performers
+
+232
+00:19:35,960 --> 00:19:40,919
+we recently ran the 12100 F again and found that it was capable in every game we tested
+
+233
+00:19:40,919 --> 00:19:45,400
+with one exception of extremely spotty frame times in our balers Gate 3 test the core
+
+234
+00:19:45,400 --> 00:19:49,200
+and thread count is showing its age here it's impressive how much these three CPS are
+
+235
+00:19:49,200 --> 00:19:53,559
+capable of they're still playing games and mostly without major frame pacing issues
+
+236
+00:19:53,559 --> 00:19:57,360
+it's just unfortunate that Intel and AMD haven't really launched anything new into this
+
+237
+00:19:57,360 --> 00:20:01,760
+market for such a long time now the last category is for the biggest disappointment
+
+238
+00:20:01,760 --> 00:20:07,360
+Intel gets this one for the second year running 2022 saw it going to AMD for the 4500
+
+239
+00:20:07,360 --> 00:20:12,960
+so it's been a bit of an upset where Intel has taken the ball from AMD this year's disappointment
+
+240
+00:20:12,960 --> 00:20:18,880
+though puts all other ones into perspective the 13th and 14th gen stability issues this
+
+241
+00:20:18,880 --> 00:20:24,280
+year get the award reminding us that where other disappointments simply suck there's
+
+242
+00:20:24,280 --> 00:20:30,559
+always room to suck more the 13th and 14th gen CPUs experienc a mix of problems including
+
+243
+00:20:30,559 --> 00:20:36,120
+Fab level oxidation defects confirmed by Intel all the way up to wider scale stability
+
+244
+00:20:36,120 --> 00:20:41,200
+issues relating to voltage and micro code Intel fumbled the handling of this and lost
+
+245
+00:20:41,200 --> 00:20:46,000
+consumer confidence dragging its feet on a response and then trying to craft a careful
+
+246
+00:20:46,000 --> 00:20:51,080
+narrative when it finally did respond this was followed up by the ultra 200 series which
+
+247
+00:20:51,080 --> 00:20:55,600
+went back to Simply being a disappointing set of products rather than a truly catastrophic
+
+248
+00:20:55,600 --> 00:21:01,000
+and impressive failure but this industry needs Intel and AMD to both compete head-to-head
+
+249
+00:21:01,000 --> 00:21:05,679
+Intel of the past showed us what happens when the market has only one dominating vendor
+
+250
+00:21:05,679 --> 00:21:11,600
+back in the 14 nanometer Plus+ Plus+ plus days and Nvidia and gpus shows us maybe a
+
+251
+00:21:11,600 --> 00:21:16,960
+glimpse of a similar future it's just not the job of consumers to prop up a company
+
+252
+00:21:16,960 --> 00:21:21,679
+that sells subpar products you don't need to Kickstart Intel or in the case of the disappointment
+
+253
+00:21:21,679 --> 00:21:26,679
+this year with a 13th and 14th gen it's not your job to buy products that had a potential
+
+254
+00:21:26,679 --> 00:21:32,320
+Time Bomb failure baked in in the very least though Intel has at least eventually and
+
+255
+00:21:32,320 --> 00:21:37,720
+finally responded with micro code patches that they say have fixed the issue it's just
+
+256
+00:21:37,720 --> 00:21:42,840
+we won't fully know for a while yet because this is a time-based issue pricing today
+
+257
+00:21:42,840 --> 00:21:47,400
+is the giant variable at the end of all this it moves around all the time and especially
+
+258
+00:21:47,400 --> 00:21:53,120
+as we approach Black Friday which is America's number one holiday it's when we celebrate
+
+259
+00:21:53,120 --> 00:21:59,240
+complete consumerism and Chaos so uh as that approaches of course the prices are going
+
+260
+00:21:59,240 --> 00:22:03,320
+to change here all this is based on the price at the time we wrote the video but hopefully
+
+261
+00:22:03,320 --> 00:22:06,600
+you have enough information here to sort of make some decisions even as those numbers
+
+262
+00:22:06,600 --> 00:22:11,520
+move around it's always a little weird when some of the parts are prior generation components
+
+263
+00:22:11,520 --> 00:22:15,720
+but if they're the best parts for that price or for that use case it doesn't really
+
+264
+00:22:15,720 --> 00:22:22,320
+matter how old they are uh except for one factor which is the potential upgradeability
+
+265
+00:22:22,320 --> 00:22:27,799
+so the older the platform is if you're buying it to am4 today it feels a little bad
+
+266
+00:22:27,799 --> 00:22:32,760
+only because uh it's it's the end of the line I mean if you're buying a 5700 x3d it
+
+267
+00:22:32,760 --> 00:22:37,039
+doesn't get much better than that for am4 except a 5800 x3d and that upgrade wouldn't
+
+268
+00:22:37,039 --> 00:22:43,200
+make sense or 550x or something in production uh so that's the only sort of downside
+
+269
+00:22:43,200 --> 00:22:47,720
+of buying into those older ones that's major other than things like modernized iio support
+
+270
+00:22:47,720 --> 00:22:51,400
+and all that we cover all that in our reviews not going to go over it as in- depth here
+
+271
+00:22:51,400 --> 00:22:56,720
+the biggest area that's lacking right now in CPUs is the sub $100 Market it's just it's
+
+272
+00:22:56,720 --> 00:23:03,120
+aging with the 12100 f the 13100 half the r 55600 is only rarely sub $100 right now
+
+273
+00:23:03,120 --> 00:23:07,720
+when we're checking before of course this video goes live but it would become the go-to
+
+274
+00:23:07,720 --> 00:23:13,480
+choice for us if it ever solidifies in that sub $100 range sub2 200 has better options
+
+275
+00:23:13,480 --> 00:23:17,200
+but it's still mostly older components that's it for this Roundup though hopefully that
+
+276
+00:23:17,200 --> 00:23:21,360
+helps get you up to speed check back for best cases we didn't get to do a full usual
+
+277
+00:23:21,360 --> 00:23:25,240
+best cases Roundup last year because we were overhauling our test methodology but we
+
+278
+00:23:25,240 --> 00:23:28,919
+can this year really excited about that one I'm working on that with Patrick and uh
+
+279
+00:23:28,919 --> 00:23:32,360
+we love working on these in general because they're a ton of fun to work back through
+
+280
+00:23:32,360 --> 00:23:37,480
+the components see how they did and it also helps just remind us that in spite of all
+
+281
+00:23:37,480 --> 00:23:42,799
+of the vendors hardest work assuring us that there will be another disappointment build
+
+282
+00:23:42,799 --> 00:23:47,679
+at the end of the year uh there are parts that are not disappointing and actually did
+
+283
+00:23:47,679 --> 00:23:52,720
+pretty well so it's nice to just have that reminder for the positive launches more of
+
+284
+00:23:52,720 --> 00:23:56,720
+this coming up links to all the reviews are below if you need any more detail on anything
+
+285
+00:23:56,720 --> 00:24:00,600
+the product links are below and and then of course you can support us and the work we
+
+286
+00:24:00,600 --> 00:24:06,400
+do on store. Gamers nexus.net where you can grab some of our brand new dice sets including
+
+287
+00:24:06,400 --> 00:24:12,400
+two variations one with E-Waste inductors inside of the sharp edge resin dice on the
+
+288
+00:24:12,400 --> 00:24:19,240
+store and the other with tiny snowflake the cat inside the resin Dice and each set comes
+
+289
+00:24:19,240 --> 00:24:23,799
+with a custom wooden box we've made check that out on the store it directly funds the
+
+290
+00:24:23,799 --> 00:24:27,440
+work we do into the next year thank you for watching subscribe for more and we'll see
+
+291
+00:24:27,440 --> 00:24:29,460
+you all next time
+

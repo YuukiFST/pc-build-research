@@ -1,0 +1,760 @@
+1
+00:00:00,040 --> 00:00:03,959
+I've talked about fans recently most recently those really cheap antech fans that were
+
+2
+00:00:03,959 --> 00:00:07,480
+and I say cheap I don't mean like build quality although they were kind of cheapish
+
+3
+00:00:07,480 --> 00:00:10,719
+five fans for 20 bucks and I told you guys you need to put them in your case and fill
+
+4
+00:00:10,719 --> 00:00:14,120
+in as many fan slots as possible and then I also said in that video they need to start
+
+5
+00:00:14,120 --> 00:00:17,199
+talking about airflow optimization which is something I don't think I've talked about
+
+6
+00:00:17,199 --> 00:00:23,920
+since like 2015 or 2014 something like that so that's what we're going to do today get
+
+7
+00:00:23,920 --> 00:00:28,000
+amazing prices on the brands you love at Microcenter Microcenter has over 30,000 items
+
+8
+00:00:28,000 --> 00:00:32,880
+in stock including desktops laptops computer components monitors TVs and more not sure
+
+9
+00:00:32,880 --> 00:00:36,360
+which parts to choose for your next build then use microcenter's custom PC Builder to
+
+10
+00:00:36,360 --> 00:00:40,440
+find compatible parts create your parts list add them to your cart and use same day
+
+11
+00:00:40,440 --> 00:00:43,960
+pickup at one of microcenter's 25 locations nationwide and if you're not comfortable
+
+12
+00:00:43,960 --> 00:00:47,280
+building it one of microcenter's professional Builders can build it for you as fast
+
+13
+00:00:47,280 --> 00:00:51,079
+as same day for a fee and if you need ideas for a build then head to Microcenter build
+
+14
+00:00:51,079 --> 00:00:55,239
+showcase for great build inspiration or submit your build for others to see to see everything
+
+15
+00:00:55,239 --> 00:00:59,800
+that Microcenter has to offer click the link in the description below there shouldn't
+
+16
+00:00:59,800 --> 00:01:04,239
+be very long video since uh it's a fairly simple topic but it's one that I get people
+
+17
+00:01:04,239 --> 00:01:07,400
+all the time that will email me little handdrawn diagrams of like where they're putting
+
+18
+00:01:07,400 --> 00:01:11,280
+the fans and the direction they're blowing and asking me will that work and in most
+
+19
+00:01:11,280 --> 00:01:15,600
+instances just about any fan configuration is going to work I would I'd rather have
+
+20
+00:01:15,600 --> 00:01:21,000
+a poorly optimized fan configuration than no fans at all because any sort of air movement
+
+21
+00:01:21,000 --> 00:01:24,240
+whether efficient or inefficient is still better than no air movement at all especially
+
+22
+00:01:24,240 --> 00:01:28,079
+when it comes to cooling your stuff so I'm going to use this case right here and I need
+
+23
+00:01:28,079 --> 00:01:31,119
+to take the side panel off which I should have done before this started this video to
+
+24
+00:01:31,119 --> 00:01:35,960
+kind of demonstrate the idea of not just positive pressure negative pressure and neutral
+
+25
+00:01:35,960 --> 00:01:39,840
+pressure which is um a lot harder to achieve these days than you might think just because
+
+26
+00:01:39,840 --> 00:01:44,719
+of the amount of ventilation that's built into different cases and stuff now but about
+
+27
+00:01:44,719 --> 00:01:51,119
+how you can optimize positive negative and neutral if your fan layout doesn't necessarily
+
+28
+00:01:51,119 --> 00:01:55,640
+support it so what do I mean by that first positive pressure positive pressure means
+
+29
+00:01:55,640 --> 00:02:00,119
+we have more air pressure inside the case than we have outside of it so what's going
+
+30
+00:02:00,119 --> 00:02:06,280
+to happen is as the air is moving in it's going to escape through every cracken crevice
+
+31
+00:02:06,280 --> 00:02:11,360
+that it can that that means is the fans that are moving the air out of the chassis are
+
+32
+00:02:11,360 --> 00:02:15,440
+not moving the air as fast as it's entering now when we say move the air we're referring
+
+33
+00:02:15,440 --> 00:02:21,959
+to cubic foot per uh minute kind of funny people don't like feet they like meters but
+
+34
+00:02:21,959 --> 00:02:26,879
+apparently the official fan measurement is cubic foot per minute let that one sink in
+
+35
+00:02:26,879 --> 00:02:34,160
+world we can you guys can write me or hate mail too to nickj sense.com as nj.com anyway
+
+36
+00:02:34,160 --> 00:02:39,080
+moving forward you can optimize your air flow in a couple of different ways ideally
+
+37
+00:02:39,080 --> 00:02:43,760
+equal exchange of air pressure air in air out is good because what's going to happen
+
+38
+00:02:43,760 --> 00:02:47,879
+is that means your fans are actually directing the air that you want them to go so like
+
+39
+00:02:47,879 --> 00:02:50,800
+we talked about positive pressure means that the fans that are bringing air in which
+
+40
+00:02:50,800 --> 00:02:56,400
+are referred to as intake fans the exhaust fans and I'm I'm highlighting the word exhaust
+
+41
+00:02:56,400 --> 00:03:00,720
+and we're writing it across the screen exhaust because the amount of people I get writing
+
+42
+00:03:00,720 --> 00:03:07,440
+me saying how many outtake fans should I have it's not an outtake it's an exhaust but
+
+43
+00:03:07,440 --> 00:03:10,920
+the exhaust fans are obviously responsible for moving the air out of the chassis but
+
+44
+00:03:10,920 --> 00:03:14,640
+if you have more air coming in than you have air flow for exhaust CFM as I already went
+
+45
+00:03:14,640 --> 00:03:18,360
+on a side rant about then you get what's called positive pressure so where do the extra
+
+46
+00:03:18,360 --> 00:03:23,120
+air go well it's going to go anywhere there's extra places for it to escape so in this
+
+47
+00:03:23,120 --> 00:03:29,000
+case you can see our little IO covers here are ventilated not a lot but ventilation
+
+48
+00:03:29,000 --> 00:03:35,200
+some air will Escape out there um if you don't have all the fans say in the top of your
+
+49
+00:03:35,200 --> 00:03:40,640
+case occupied so you can see in the top here we have uh full vent on top but if we only
+
+50
+00:03:40,640 --> 00:03:45,840
+had say one exhaust fan on the top anywhere that there's not a fan or just a gap is
+
+51
+00:03:45,840 --> 00:03:50,840
+also a place where air will escape that's not necessarily a bad thing because of the
+
+52
+00:03:50,840 --> 00:03:55,319
+fact that positive pressure means you know you're bringing in more air than the case
+
+53
+00:03:55,319 --> 00:04:00,840
+can get rid of in a certain amount of time so you know you fully like just cramed as
+
+54
+00:04:00,840 --> 00:04:04,959
+much air in your system as you can now for optimized cooling you want to be able to
+
+55
+00:04:04,959 --> 00:04:09,400
+exchange the air as fast as possible which means however whatever the volume is of your
+
+56
+00:04:09,400 --> 00:04:14,480
+case you want to take that full volume of air and replace it with cool air as fast as
+
+57
+00:04:14,480 --> 00:04:19,120
+possible if your fans are moving extra slow whether it's positive pressure negative
+
+58
+00:04:19,120 --> 00:04:22,720
+pressure NE neutral pressure if they're moving extra slow the air that's in here has
+
+59
+00:04:22,720 --> 00:04:28,199
+time to heat up as the air heats up your components will heat up with it in a 1:1 ratio
+
+60
+00:04:28,199 --> 00:04:32,960
+so one seat of ambient an ambient in this case being what is the air outside of the
+
+61
+00:04:32,960 --> 00:04:38,520
+component so outside of the CPU outside the GPU outside of the cooler if it comes up
+
+62
+00:04:38,520 --> 00:04:43,240
+one degree inside this case your components and their cooling cap capacity will also
+
+63
+00:04:43,240 --> 00:04:47,000
+increase 1 C it's it's a 1 to one ratio it's kind of neat how that works out so we want
+
+64
+00:04:47,000 --> 00:04:50,320
+to be able to exchange that air as quick as possible now when we talk about air flow
+
+65
+00:04:50,320 --> 00:04:55,280
+optimization realistically if we were able to hook like two leaf blowers up to this
+
+66
+00:04:55,280 --> 00:04:59,280
+that didn't blow warm air because they're compressed air that would be the best because
+
+67
+00:04:59,280 --> 00:05:03,460
+of the fact you'd have a huge exchange of air the problem is it would also be the
+
+68
+00:05:06,240 --> 00:05:10,720
+noisiest so you're going to have to balance based on your noise taste as well that's
+
+69
+00:05:10,720 --> 00:05:16,400
+why more often than not having as many fans in your system but turning at a slower speed
+
+70
+00:05:16,400 --> 00:05:22,440
+will reduce noise but keep the airf flow volume or the CFM or the exchange of air rate
+
+71
+00:05:22,440 --> 00:05:27,840
+higher than if they were running uh less fans at a higher RPM or even the same what
+
+72
+00:05:27,840 --> 00:05:34,360
+is neutral neutral is in between first and second I'm so neutral is when the air that's
+
+73
+00:05:34,360 --> 00:05:40,440
+coming in is entering the system at the same rate the air is able to be exhausted what
+
+74
+00:05:40,440 --> 00:05:44,880
+you get with neutral usually is uh that's kind of the preferred method either positive
+
+75
+00:05:44,880 --> 00:05:48,479
+or neutral now negative pressure is the opposite of positive pressure and that's not
+
+76
+00:05:48,479 --> 00:05:54,440
+just a polarity joke if you have less air entering the case then you have fans removing
+
+77
+00:05:54,440 --> 00:06:00,120
+or exhausting air from the case the air has to still be brought in somewhere those fans
+
+78
+00:06:00,120 --> 00:06:03,960
+can't just say well we're not going to pull air from anywhere um I guess we don't have
+
+79
+00:06:03,960 --> 00:06:08,199
+enough to exhaust you would then create a vacuum and that's not going to happen so what
+
+80
+00:06:08,199 --> 00:06:11,680
+we're going to end up doing here is pulling air in through all those same cracks and
+
+81
+00:06:11,680 --> 00:06:15,639
+crevices at which positive pressure would have pushed the air out negative pressure
+
+82
+00:06:15,639 --> 00:06:20,080
+will pull the air in because it is a slight vacuum that's the only way it can pull air
+
+83
+00:06:20,080 --> 00:06:26,160
+in what you're also going to pull in with that is dust unless your chassis has a filter
+
+84
+00:06:26,160 --> 00:06:32,360
+over every single gap which isn't the case you're going to find a higher dust buildup
+
+85
+00:06:32,360 --> 00:06:38,240
+with negative pressure in your case than positive not only that depending on where those
+
+86
+00:06:38,240 --> 00:06:42,039
+gaps are negative pressure could lead to overall higher temperatures in your volume
+
+87
+00:06:42,039 --> 00:06:46,720
+the Delta is going to be depending on many many factors how big is the case how many
+
+88
+00:06:46,720 --> 00:06:50,599
+fans are in the case how negative is it how big are the gaps that are in there where
+
+89
+00:06:50,599 --> 00:06:55,360
+is that negative error entering and exiting again here's an example you can see this
+
+90
+00:06:55,360 --> 00:06:59,360
+fan right here does not cover all of these gaps so we have this honeycomb Grill down
+
+91
+00:06:59,360 --> 00:07:05,840
+here here which means this fan ideally actually right now it said it's an intake fan
+
+92
+00:07:05,840 --> 00:07:08,560
+I I don't remember how or when we did that but it said it's an intake fan so if it was
+
+93
+00:07:08,560 --> 00:07:12,560
+an exhaust we could potentially be blowing air out pulling it right back in through
+
+94
+00:07:12,560 --> 00:07:17,440
+this vent below it and just having the air circulate in a circle like this now if the
+
+95
+00:07:17,440 --> 00:07:21,520
+air is doing this right if it's just sitting there going out and back in like this in
+
+96
+00:07:21,520 --> 00:07:25,400
+a circle that air is not touching any of the components so that means it's not benefiting
+
+97
+00:07:25,400 --> 00:07:31,039
+you at all all it's doing is uh supplying air from from wherever it can get it because
+
+98
+00:07:31,039 --> 00:07:35,759
+of physics some other things to note when it comes to airflow optimization this chassis
+
+99
+00:07:35,759 --> 00:07:42,599
+as you can see can fit two fans on top either two 120s or 240s and it can fit a 120
+
+100
+00:07:42,599 --> 00:07:48,000
+on the back now that's three fans so let's say we put two 140s on the top and this 120
+
+101
+00:07:48,000 --> 00:07:55,400
+on the back well we've got two 140 intakes now just looking at the fan sizes alone
+
+102
+00:07:55,400 --> 00:08:01,120
+that would mean that potentially this could be a negative pressure setup now even though
+
+103
+00:08:01,120 --> 00:08:06,000
+we do have ventilation on the front we have no ventilation or not ventilation but mesh
+
+104
+00:08:06,000 --> 00:08:09,639
+on the front we do have mesh which is going to slow down the air flow because it's got
+
+105
+00:08:09,639 --> 00:08:14,520
+to overcome the pressure of going and the the pressure drop of going through all these
+
+106
+00:08:14,520 --> 00:08:18,120
+tiny holes and this is why mesh size has been such a discussion point over the last
+
+107
+00:08:18,120 --> 00:08:25,159
+few years when it comes to to case um design you take this off the top now you have
+
+108
+00:08:25,159 --> 00:08:30,639
+a lot more air flow versus the giant slots and you do this micro or this micro leading
+
+109
+00:08:30,639 --> 00:08:36,599
+to a negative uh pressured situation just because you have more fans and more open air
+
+110
+00:08:36,599 --> 00:08:42,800
+flow people often forget about RPM RPM is the true way to balance your air flow in your
+
+111
+00:08:42,800 --> 00:08:48,839
+system not just the number of fans so we know that 140 mm fans move more volume of air
+
+112
+00:08:48,839 --> 00:08:54,360
+they they're they're higher CFM fan RPM per RPM with a 120 just because it's a bigger
+
+113
+00:08:54,360 --> 00:08:59,760
+blade which means a bigger surface area to be able to move the air but we also know
+
+114
+00:08:59,760 --> 00:09:06,279
+about 140s is the fact that they are lesser pressure optimized so what you can do in
+
+115
+00:09:06,279 --> 00:09:11,120
+a situation like this take your fans get fan Splitters if you need them or if you're
+
+116
+00:09:11,120 --> 00:09:15,760
+running any sort of fan that has a controller like lean Lee fans NZXT fans Corsair fans
+
+117
+00:09:15,760 --> 00:09:22,440
+and start playing with the volume optimization through RPM you would want your intake
+
+118
+00:09:22,440 --> 00:09:29,519
+fans running at a higher RPM than your exhaust fans if they're having to overcome all
+
+119
+00:09:29,519 --> 00:09:35,000
+of this mesh and stuff and there's less of them or even the same amount that you have
+
+120
+00:09:35,000 --> 00:09:40,360
+exhaust fans cuz your exhaust fans are pulling air from this open area inside the chassis
+
+121
+00:09:40,360 --> 00:09:45,360
+the intake fans are always going to be under the most resistance some cases are just
+
+122
+00:09:45,360 --> 00:09:49,959
+poorly optimized with air flow at all when it comes to the front of the case solid tempered
+
+123
+00:09:49,959 --> 00:09:53,920
+glass front panels have become a thing with small gaps around them to pull air in if
+
+124
+00:09:53,920 --> 00:09:57,480
+you think about all the directional changes the air has to make it slows down the flow
+
+125
+00:09:57,480 --> 00:10:02,959
+rate you've got the micromesh like stuff like this which you you blow on it you can
+
+126
+00:10:02,959 --> 00:10:06,519
+barely feel any air going through it my lungs can push a lot more pressure than any
+
+127
+00:10:06,519 --> 00:10:10,839
+of these fans can so you're going to have to start playing around the optimization of
+
+128
+00:10:10,839 --> 00:10:18,000
+your air flow based solely on RPM now Jay how how can I do that how how do I optimize
+
+129
+00:10:18,000 --> 00:10:22,959
+it well there's a couple of ways that I've showed in the past that you can do this some
+
+130
+00:10:22,959 --> 00:10:27,519
+folks like it some folks don't it can get messy it won't hurt anything with your system
+
+131
+00:10:27,519 --> 00:10:34,440
+if you don't do this a lot but nothing will hurt using a stick of incense you can get
+
+132
+00:10:34,440 --> 00:10:39,839
+it off of Amazon super super cheap couple of bucks you burn it you hold it in front
+
+133
+00:10:39,839 --> 00:10:44,000
+of your case and you'll see the air enter okay at that point you're seeing the air go
+
+134
+00:10:44,000 --> 00:10:49,160
+in you know you're good sticking inside your case at that point doesn't do anything
+
+135
+00:10:49,160 --> 00:10:53,040
+it doesn't matter the air is going to go where it's going to go what I start to do by
+
+136
+00:10:53,040 --> 00:10:58,160
+checking which optimization I currently have with my fan air flow and I'll even show
+
+137
+00:10:58,160 --> 00:11:03,519
+like an 8-year-old video clip here I start holding it around all the gaps I would hold
+
+138
+00:11:03,519 --> 00:11:09,279
+it right here in the rear where I've got this ventilation if I put my incense stick
+
+139
+00:11:09,279 --> 00:11:14,800
+in front of it and I see it pushing out then I know I have positive pressure if I see
+
+140
+00:11:14,800 --> 00:11:20,880
+it pulling it in I know I have negative pressure if I see it just coming up normally
+
+141
+00:11:20,880 --> 00:11:26,399
+like normal convection then I'll know I've got neutral pressure neutral is ideal slightly
+
+142
+00:11:26,399 --> 00:11:31,680
+positive is best in my opinion but I would start going all over the case if I go underneath
+
+143
+00:11:31,680 --> 00:11:36,639
+like if I hold it in front and I see it going up in there and the system isn't on that
+
+144
+00:11:36,639 --> 00:11:39,360
+tells me we'd probably have negative and the reason why I say system isn't on because
+
+145
+00:11:39,360 --> 00:11:43,560
+the power supply fan facing the bottom would pull air in through there so that's something
+
+146
+00:11:43,560 --> 00:11:48,240
+to keep in mind but I would have the the case all sealed up by the way when I'm doing
+
+147
+00:11:48,240 --> 00:11:53,000
+that side panel has to be on for obvious reasons this case right here would create no
+
+148
+00:11:53,000 --> 00:11:57,279
+pressure it would just be straight up neutral at that point because of the fact that
+
+149
+00:11:57,279 --> 00:12:02,320
+this air is just going to go wherever this there is going to pull from there so incense
+
+150
+00:12:02,320 --> 00:12:08,320
+is a cheap easy way one to make Grom smell nice for a little while and two there's not
+
+151
+00:12:08,320 --> 00:12:14,639
+nearly enough of that burning fuel to get gunked up on your fans or make anything sticky
+
+152
+00:12:14,639 --> 00:12:20,399
+um just ask anyone that is like a habitual Vapor vaping in front of their system how
+
+153
+00:12:20,399 --> 00:12:23,639
+often they replace their fans because believe it or not that Vape juice in the vapor
+
+154
+00:12:23,639 --> 00:12:27,399
+alone will destroy fans pretty quickly but I just want to make this video kind of talking
+
+155
+00:12:27,399 --> 00:12:31,360
+about air flow because of the fact that I I see a lot of discussions taking place whenever
+
+156
+00:12:31,360 --> 00:12:39,040
+we talk about fans but people never talk about RPM RPM is King you can use RPM
+
+157
+00:12:39,040 --> 00:12:44,320
+to overcome any of the issues that you have with your chassis maybe not being as air
+
+158
+00:12:44,320 --> 00:12:51,579
+flow optimized so intake fan should be running as fast as you can audibly
+
+159
+00:12:54,639 --> 00:12:59,880
+stand or come up with f ramps fan curbs obviously so that when they're idle they don't
+
+160
+00:12:59,880 --> 00:13:03,519
+have to do much would you start putting the system under load they increase the air
+
+161
+00:13:03,519 --> 00:13:07,959
+volume coming in then what you do is after you've set your intake fans where you want
+
+162
+00:13:07,959 --> 00:13:12,720
+them that is where you start adjusting the RPM of your exhaust fans to where as you're
+
+163
+00:13:12,720 --> 00:13:16,680
+using your incense you can take it to some of these vents right here that have no fans
+
+164
+00:13:16,680 --> 00:13:23,160
+in front of them and find them slightly pushed out so the the smoke is barely moving
+
+165
+00:13:23,160 --> 00:13:28,279
+away from it but still climbing through convection any air flow even the smallest amount
+
+166
+00:13:28,279 --> 00:13:33,720
+of air flow overcomes convection convection is a very weak Force so if you have even
+
+167
+00:13:33,720 --> 00:13:39,040
+the slightest amount of negative pressure in your case the smoke will go into the vent
+
+168
+00:13:39,040 --> 00:13:42,880
+positive pressure a lot of positive pressure it'll blow out violently from that vent
+
+169
+00:13:42,880 --> 00:13:47,880
+if the Smoke's going in you got to you got to turn up your intake RPM or slow down your
+
+170
+00:13:47,880 --> 00:13:52,360
+exhaust RPM if it's blowing out hard slow down your intakes until it stops and leave
+
+171
+00:13:52,360 --> 00:13:55,800
+your exhaust where they are just slow down your intake unless the exhaust aren't running
+
+172
+00:13:55,800 --> 00:14:00,199
+at all or they're running really low RPM slow down your intake until it starts to become
+
+173
+00:14:00,199 --> 00:14:05,880
+a bit more neutral something we haven't talked about in a while um but definitely Food
+
+174
+00:14:05,880 --> 00:14:11,639
+For Thought now the same thing holds true if your chassis is one of those Le and Lee
+
+175
+00:14:11,639 --> 00:14:16,800
+vertical 011 Dynamic types where the intakes are on the bottom you're just going to
+
+176
+00:14:16,800 --> 00:14:20,440
+have an updraft type of air flow so it's going to pull through the bottom go up and
+
+177
+00:14:20,440 --> 00:14:25,560
+exhaust out the top it's the same exact principles that apply just it's just turned
+
+178
+00:14:25,560 --> 00:14:29,279
+that's the only difference all right guys been a while since we've done a video like
+
+179
+00:14:29,279 --> 00:14:32,920
+this I'm going to go back to these kinds of topics I feel like they help a lot of people
+
+180
+00:14:32,920 --> 00:14:37,880
+it's free stuff you can do with your system unless you have to add more case fans um
+
+181
+00:14:37,880 --> 00:14:41,079
+but there's lots of things you can probably do to optimize your overall performance
+
+182
+00:14:41,079 --> 00:14:44,959
+that you may not even realize is unoptimized until you start playing around like this
+
+183
+00:14:44,959 --> 00:14:51,000
+so I recommend get a stick of incense burn it responsibly be safe with it don't just
+
+184
+00:14:51,000 --> 00:14:54,279
+go weigh it around your house and give it to like your two-year old brother to go start
+
+185
+00:14:54,279 --> 00:15:00,120
+like dancing on furniture near curtains with it that's bad don't do that um make your
+
+186
+00:15:00,120 --> 00:15:04,920
+room smell nice get your case full optimized you might even see some component temperature
+
+187
+00:15:04,920 --> 00:15:08,759
+drop in the process all right guys thanks for watching any more topics like this you'd
+
+188
+00:15:08,759 --> 00:15:13,120
+like to see make sure you comment down below or email me at JC sensa.com tweet me at
+
+189
+00:15:13,120 --> 00:15:16,880
+Twitter at jense or heck you can even Tik to talk me at jense official all right guys
+
+190
+00:15:16,880 --> 00:15:19,019
+we'll see you in the next one
+

@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 83 and sheet 01 (`sheets/`).
+Updated 2026-11-17, based on videos 01 to 92 and sheet 01 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
@@ -38,7 +38,7 @@ Brazilian prices have not been collected yet.
 | Memory | 32GB DDR5-6000 CL30 | — |
 | SSD | **1TB-2TB PCIe 4.0 TLC** from sheet 01's "performance" tier (e.g. WD SN850X, Kingston KC3000, Lexar NM790) | Avoid QLC and variant-lottery models for the system drive (sheet 01) |
 | Power supply | 650 W, 80 Plus Gold, ATX 3.x, from a well-reviewed line (inference, no video yet) | — |
-| Case | Mesh front, 3+ fans | — |
+| Case | **Lian Li Lancool 207** (US$80, 4 fans; ties the best case tested at full fan speed) (video 92) | Antec Flux Pro (about US$180) for better thermals at equal noise (videos 89, 92); Antec C8 ARGB (US$150) for a cooler GPU (video 92) |
 
 ## Evidence by decision
 
@@ -171,6 +171,10 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - PBO on a 9950X adds about 1% in games for 15% more power (video 68), matching the 7600's 2-4% in productivity and about nothing in games (video 34). Leaving PBO off loses nothing in a 40°C room (inference).
 - Moving from a single-CCD chip such as a 7600 to a dual-CCD Ryzen 9 can lose a lot of performance without a fresh Windows install; single-CCD and X3D upgrades need only the chipset driver (video 68). Core parking setup applies only to dual-CCD parts (video 67).
 - HUB names the 7500F, 7600 and 7600X the best-value gaming CPUs in November 2024 (video 66).
+- HUB's December 2024 pick for a new build is the Ryzen 5 7600 or the 7500F from AliExpress: almost 20% faster in games than an i5-12400F on DDR5 and almost 30% on DDR4; a full system costs US$890 vs US$730 (20% more), and cost per frame ties at worst (video 85). The 9600X and 9700X were poor gaming buys at that date's prices (video 85); video 19 (November 2026) accepts the 9600X under US$150, so the verdict tracks price.
+- GN's 2024 awards: 9800X3D best for gaming (US$480; +26.9% over the 7800X3D in Baldur's Gate 3); 7600X3D most efficient (43 W in Baldur's Gate 3); 5700X3D best upgrade (US$180-230, within 10 points of the 5800X3D); Ryzen 5 5500 "not good enough" (video 86). GN's mid-range award went to the 12700KF (US$190) for mixed use, naming the 5700X3D for gaming only (video 86).
+- **Sources disagree on AM4:** HUB calls AM4 and LGA1700 dead platforms in December 2024 (video 85), while videos 31, 33 and 36 treat the 5700X3D as valid after the DDR5 price rise; the dates explain most of it (inference).
+- Ryzen 9 5900XT (August 2024): a slightly slower 5950X for US$10 less; the i7-13700K is 34% faster over 13 games; HUB's AM4 gaming order is 5700X3D, 5800X3D, then 5700X (video 91). Not a gaming pick.
 - Intel does not change the pick: the 9700X trails the 14700K by 3% across 42 games on 24H2 while the 14700K draws 171 W vs 84 W in Baldur's Gate 3 (video 60); the 265K trails the 14700K by 8% in games and HUB's cost per frame favors the 7700X by 35% (video 38), and GN recommends the 7800X3D or 5700X3D for gaming over it (video 37); the 14700K reaches 284 W all-core (video 39); the 270K Plus is about 3% over the 9700X in games while drawing 35-58% more, and the creator would pay US$80 more for a 7800X3D on AM5 (video 40).
 - Z890 boards start at US$190 (ASRock Z890 Pro-A, no Wi-Fi) or US$210-230 with Wi-Fi in January 2025; none overheated with a 285K at 239-289 W (video 46). An ASRock B850M Pro RS cost US$130 ten months later (video 27).
 
@@ -228,6 +232,9 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - Below 90°C AM5 CPUs hold maximum clocks; the cooler does not change FPS (video 07).
 - Arctic Liquid Freezer III 360: 46.7°C over ambient at 200 W, GN's best noise-normalized cooler in February 2024, US$130 (280: US$120) (video 28). The video tests no air coolers.
   A 7500F/7600 draws 88 W (video 34), far below 200 W, so the data does not justify an AIO for this build; the LF III is the AIO to look at if one is ever needed (inference).
+- **Older GN rankings (videos 84, 88, 90):** best overall 2024 ID-Cooling Frozen A720 (US$55, 55.2°C over ambient at 200 W, 1°C ahead of the Peerless Assassin 120); best cheap SE-214-XT (US$15, 58°C over ambient at 123 W, cannot hold 250 W); best at equal noise Liquid Freezer III and Noctua NH-D15 G2 (US$150) (video 84). In 2023 the Thermalright Peerless Assassin (US$34) was best overall at 56°C over ambient at 200 W (video 88). The 2022 Deepcool AK400 (US$35) sat within error of the Assassin Spirit and NH-U12S Redux, 58-59°C over ambient at 123 W (video 90); Deepcool was banned from the US market in 2024 (video 84).
+  None tests the Phantom Spirit 120 SE by name; the Phantom Spirit EVO did not beat the Peerless Assassin 120 and has louder fans (video 84). The Peerless Assassin 120 is the equal alternative if priced lower in Brazil.
+  Single towers sit about 58-60°C over ambient at 123 W (videos 84, 88, 90), roughly 98-100°C in a 40°C room, past AM5's 95°C limit (inference); a 7500F/7600 at 88 W stays below that, but a dual tower keeps the margin.
 - **40°C ambient:** CPU temperature rises with ambient (GN reports "over ambient", video 05). That adds about 15-18°C to lab numbers and erases the box cooler's margin.
   The box cooler (Wraith Stealth) figures are general knowledge, not from the videos.
 
@@ -286,6 +293,15 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - No PSU video yet. GPU board power: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41); Arc B580 141-170 W in games, 241 W transient, 600 W+ PSU recommended (videos 51, 52); Ryzen 5 7600 88 W all-core (video 34).
 - Interim inference: estimated peak draw is about 300-330 W (7600 about 88 W PPT, 9060 XT about 160-200 W, rest about 50 W). A 650 W 80 Plus Gold ATX 3.x unit leaves headroom for heat, transients and upgrades.
 
+### Case and airflow
+
+- **Pick: Lian Li Lancool 207** (US$80, 2x140 front and 2x120 bottom intake under the GPU). At full fan speed it ties the Antec Flux Pro: CPU 38°C / P-cores 42°C, GPU 38.2°C, GPU memory 41°C over ambient, VRM 21°C and RAM 17°C, the best GN has measured. At equal noise (27 dBA at 1 m) the Flux Pro wins; the 207 reads CPU 41 / 45°C there (video 92).
+  Weak points: the tool-less side panel closes only with tidy cables, and the PSU has little clearance above the desk (video 92).
+- Antec C8 ARGB (US$150; about US$100 without fans): excellent GPU, weak CPU in its stock layout. Fractal North / North XL: best overall, price cut by the captions. Avoid the Corsair 6500D/6500X (US$200, later about US$150), worse than the C8 (video 92).
+- 2025 previews without thermal tests: Montech X5 ATX (US$70-75, 3x140 + 1x120), Montech X5M mATX (US$60, 4x120), Phanteks G37A (US$60, 3x120), Lian Li Lancool 4 (US$130, 6 fans), Thermalright TRM10 and Lian Li Vector 100 Mini (US$45, no fans); pre-tariff target prices (video 89). GN says a new case at US$60 or less loses to a used one (video 92).
+- **Airflow rules:** mesh front plus bottom intake over a ventilated shroud wins GN's tests (video 92). Aim for neutral to slightly positive pressure, with intake fans spinning faster than exhaust; check with incense smoke at the panel gaps (video 87).
+- **40°C ambient:** case air temperature passes to the parts 1:1 (video 87). GN's deltas plus 40°C give about 78°C CPU and GPU at full fan speed and about 81°C CPU at 27 dBA, under GN's 200-250 W test load; a 7500F/7600 at 88 W should run lower (inference).
+
 ## Not affecting the build
 
 - RTX Spark laptop: poor for gaming, US$3,499 with performance near a desktop RTX 5060 (video 06).
@@ -309,5 +325,6 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [ ] Brazilian SSD prices for the sheet 01 picks (1TB-2TB PCIe 4.0 TLC): the sheet has no current prices.
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
-- [ ] Power supply and case: no videos yet (GPU power data in video 41).
+- [ ] Power supply: no video yet (GPU power data in video 41).
+- [ ] Cases: the 2025 budget cases (Montech X5/X5M, Phanteks G37A, Lancool 4) have no thermal tests here (video 89); Brazilian prices for the Lancool 207 unchecked.
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

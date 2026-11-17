@@ -1,0 +1,592 @@
+1
+00:00:00,540 --> 00:00:02,040
+[Music]
+
+2
+00:00:05,680 --> 00:00:10,120
+I've said it before and I'll say it again amd's am4 platform will go down as one of
+
+3
+00:00:10,120 --> 00:00:15,599
+the all-time greats but even so there were a few hiccups along the way and some of them
+
+4
+00:00:15,599 --> 00:00:21,880
+have happened fairly recently of course am4 it's still very popular today despite the
+
+5
+00:00:21,880 --> 00:00:27,840
+fact that it has been 2 years now since we got a truly new product on the platform and
+
+6
+00:00:27,840 --> 00:00:32,640
+that product was of course the mighty 50 800x 3D and there I've said it I've got my
+
+7
+00:00:32,640 --> 00:00:37,879
+5800 x3d quota out of the way for this video and something else I need to get of the
+
+8
+00:00:37,879 --> 00:00:43,120
+way today's video is sponsored by gigabytes excellent qdo Le gaming monitors the Aus
+
+9
+00:00:43,120 --> 00:00:50,199
+fo32 u2p is a flagship 32in 4K 240 HZ model the world's first to offer display port
+
+10
+00:00:50,199 --> 00:00:56,559
+2.1 uhb 20 along with the stunning image quality and motion Clarity of OLED the Aus
+
+11
+00:00:56,559 --> 00:01:03,760
+f27 Q3 packs a 27in 144 40 P 360 HZ panel with Lightning Fast Response times
+
+12
+00:01:03,760 --> 00:01:10,360
+and superb smoothness or you might be interested in the super ultra wide Aus Co 49 DQ
+
+13
+00:01:10,360 --> 00:01:17,439
+with its 49in 5120 x1440 panel at 144 Herz all orus OLED monitors come with
+
+14
+00:01:17,439 --> 00:01:24,600
+a great feature set including HDMI 2.1 a KVM switch vrr and OLED care these are fantastic
+
+15
+00:01:24,600 --> 00:01:29,360
+monitors so to learn more about gigabytes qdo Leed range check the link in the description
+
+16
+00:01:29,360 --> 00:01:34,680
+below now a big part of the reason for why am4 is still so popular today is the fact
+
+17
+00:01:34,680 --> 00:01:40,040
+that you can still buy motherboards and CPUs brand new obviously that does help a lot
+
+18
+00:01:40,040 --> 00:01:45,360
+and with AMD producing zen3 based processes for so long now they've been able to bend
+
+19
+00:01:45,360 --> 00:01:50,479
+them to infinity and beyond and the end result being more product skews than anyone
+
+20
+00:01:50,479 --> 00:01:55,479
+can really make sense of anymore the latest editions being the RIS 95900 XT and there's
+
+21
+00:01:55,479 --> 00:02:00,680
+also a ryzen 75800 XT which I may or may not have also purchased but we'll talk about
+
+22
+00:02:00,680 --> 00:02:05,799
+that at a later date but you heard that right these are XT processors and if you're
+
+23
+00:02:05,799 --> 00:02:11,239
+unaware AMD has actually released a range of ryzen 3000 Series XT processors that was
+
+24
+00:02:11,239 --> 00:02:18,640
+back in 2020 and that included the ryzen 5 3600 XT ryzen 7 3800 XT and ryzen 93900
+
+25
+00:02:18,640 --> 00:02:24,480
+XT and they were all a big non-event really but whatever I guess it didn't matter they
+
+26
+00:02:24,480 --> 00:02:29,000
+just provided more options for those interested the same is of course true of the new
+
+27
+00:02:29,000 --> 00:02:36,280
+ryzen 750 800 XT and a ryzon 9 5900 XT neither is particularly exciting or really
+
+28
+00:02:36,280 --> 00:02:42,360
+interesting at all but also they should be relatively inoffensive just parts that might
+
+29
+00:02:42,360 --> 00:02:47,239
+make sense for those of you already on the am4 platform if the price is right of course
+
+30
+00:02:47,239 --> 00:02:53,560
+now I say should be relatively inoffensive because AMD for reasons that will never make
+
+31
+00:02:53,560 --> 00:02:58,879
+sense to anyone outside of AMD I suspect probably most people within AMD they made some
+
+32
+00:02:58,879 --> 00:03:06,000
+rather untrue claims let's say about these new 5000 series XT processors
+
+33
+00:03:06,000 --> 00:03:12,000
+in a slide sent to press which AMD wanted us to then pass on to you the viewer or reader
+
+34
+00:03:12,000 --> 00:03:18,120
+AMD officially claimed that the upcoming zen3 based ryzen 95900 XT was as fast or really
+
+35
+00:03:18,120 --> 00:03:25,239
+a little bit faster than the core i733 700k which would be mindblowing if true
+
+36
+00:03:25,239 --> 00:03:31,599
+because the 13700 K is a mighty impressive gaming processor when it's not crashing but
+
+37
+00:03:31,599 --> 00:03:37,560
+things there just don't add up because as I said the 5900 XT is just an old zen3 based
+
+38
+00:03:37,560 --> 00:03:44,080
+processor and while not terrible for gaming zen3 is World slower than Intel's much new
+
+39
+00:03:44,080 --> 00:03:49,680
+rapto Lake architecture that the core i7 is built upon in fact when you take a closer
+
+40
+00:03:49,680 --> 00:03:55,319
+look at the specs you learn the 5900 XT is nothing more than a 5950 X as in they're
+
+41
+00:03:55,319 --> 00:04:01,879
+the exact same processor with the minor exception of a small and mean small adjustment
+
+42
+00:04:01,879 --> 00:04:08,000
+to the base and boost clocks whereas the 550x can clock as high as 4.9 GHz with a base
+
+43
+00:04:08,000 --> 00:04:15,439
+of 3.4 GHz the 5900 XT clocks to 4.8 GHz with a base of 3.3 GHz
+
+44
+00:04:15,439 --> 00:04:19,919
+other than that though they are the same thing essentially the 5900 XT should be called
+
+45
+00:04:19,919 --> 00:04:26,360
+the 5950 so a nonex version you're still getting two ccds with all the cores active
+
+46
+00:04:26,360 --> 00:04:32,639
+so it's a 16 core 32 thread processor and there's a total of 64 MB of L3 cache so 32
+
+47
+00:04:32,639 --> 00:04:39,720
+MB per CCD and the TDP is still 105 Watts it seems as though AMD wants to
+
+48
+00:04:39,720 --> 00:04:45,320
+address the patchy availability of the 550x by opting for a slightly lower quality silicon
+
+49
+00:04:45,320 --> 00:04:52,240
+to make the 5900 XT I have to imagine that the best selling zen3 silicon is prioritized
+
+50
+00:04:52,240 --> 00:04:59,400
+for use as the 5800 X 3D which currently sells for around $330 us whereas the 550x
+
+51
+00:04:59,400 --> 00:05:06,759
+cost just $360 us given the 5800 x3d only requires a single high quality CCD
+
+52
+00:05:06,759 --> 00:05:12,600
+it stands to reason that AMD is making much more money per CCD with that product so
+
+53
+00:05:12,600 --> 00:05:18,600
+that's fine whatever I guess but what isn't fine are amd's performance claims for the
+
+54
+00:05:18,600 --> 00:05:24,199
+new bin 5900 XT that's because we've known for a long time now as in the moment the
+
+55
+00:05:24,199 --> 00:05:30,319
+core i733 700k arrived that the Intel CPU was far superior for gaming offering over
+
+56
+00:05:30,319 --> 00:05:36,240
+20% greater gaming performance on average when compared to the 5950 X so with the 5900
+
+57
+00:05:36,240 --> 00:05:41,560
+XT having no chance of improving upon the 5950 X's gaming performance how can it hope
+
+58
+00:05:41,560 --> 00:05:48,160
+to match the 13700 K there's no hope unless you seriously rig the testing and I mean
+
+59
+00:05:48,160 --> 00:05:52,720
+you have to be so disingenuous here to the point where it really hurts your credibility
+
+60
+00:05:52,720 --> 00:05:58,039
+moving forward and so naturally this is exactly what AMD opted to do and we exposed
+
+61
+00:05:58,039 --> 00:06:04,240
+it in a video titled why amd's bad benchmarks are bad investigating the LIE rather than
+
+62
+00:06:04,240 --> 00:06:10,039
+test CPU performance AMD avoided that all together and instead tested GPU performance
+
+63
+00:06:10,039 --> 00:06:16,560
+capping the CPUs with a previous generation entry level GPU in the radon RX 6600 the
+
+64
+00:06:16,560 --> 00:06:21,720
+results were hilariously bad shockingly misleading and despite clearly demonstrating
+
+65
+00:06:21,720 --> 00:06:26,280
+this an alarming amount of people called our testing misleading because we were using
+
+66
+00:06:26,280 --> 00:06:33,400
+the ryzen 959 50x and not the upcoming 5900 XT and while I'd normally
+
+67
+00:06:33,400 --> 00:06:38,199
+understand such a position in this example we are talking about the zen3 architecture
+
+68
+00:06:38,199 --> 00:06:43,199
+an architecture that has been out now for years so we really know all there is to know
+
+69
+00:06:43,199 --> 00:06:49,680
+about it and therefore we know that the 595x and 5900 XT really are the same thing with
+
+70
+00:06:49,680 --> 00:06:55,240
+a 2 to 3% discrepancy in clock speeds but I guess there's nothing like having the real
+
+71
+00:06:55,240 --> 00:07:00,419
+deal so I dropped an eyew watering 590 Australian
+
+72
+00:07:00,440 --> 00:07:06,960
+just to get my hands on the 5900 XT which is a 550x which I already had it also works
+
+73
+00:07:06,960 --> 00:07:14,080
+out to be just $10 Aussie less than the 550x so a 2% saving for a 2% reduction in
+
+74
+00:07:14,080 --> 00:07:20,080
+clock speeds so I I guess that makes sense by the way it's the same story over in the
+
+75
+00:07:20,080 --> 00:07:27,319
+US $360 us for the 550x or $10 less for the 5900 XT well actually that's a 3%
+
+76
+00:07:27,319 --> 00:07:32,199
+saving so the Americans are getting a sweeter deal deal there anyway let's load up some
+
+77
+00:07:32,199 --> 00:07:38,080
+benchmarks and we'll see if the 5900 XT is really a 550x like we told you it was but
+
+78
+00:07:38,080 --> 00:07:42,440
+for whatever reason AMD fans didn't accept our trust me bro it's right there in the
+
+79
+00:07:42,440 --> 00:07:43,940
+specs
+
+80
+00:07:44,039 --> 00:07:49,240
+answer okay so under an allcore workload in cinebench the 5900 XT averaged an operating
+
+81
+00:07:49,240 --> 00:07:56,560
+frequency of 3.8 GHz at a package power of 144 wats and run it up to 64° Meanwhile
+
+82
+00:07:56,560 --> 00:08:02,240
+for the single call we saw a peak of 4.95 GHz which is Comfortably higher than the advertised
+
+83
+00:08:02,240 --> 00:08:08,639
+4.8 GHz for comparison the 5950 X averaged an operating frequency of 4 GHz with the
+
+84
+00:08:08,639 --> 00:08:15,000
+same 144 watt package power though it did get as hot as 72° then with just a single
+
+85
+00:08:15,000 --> 00:08:20,400
+core active it reached 5 GHz so very little difference overall as expected based on
+
+86
+00:08:20,400 --> 00:08:26,759
+the advertised specs now benchmarking with cinebench shows the 5900 XT to be 2% slower
+
+87
+00:08:26,759 --> 00:08:32,880
+than the 550x Shocker I know and did make it 8% faster than the 12700 K though it is
+
+88
+00:08:32,880 --> 00:08:38,120
+15% slower than the 13700 K and believe it or not this is about as good as that matchup
+
+89
+00:08:38,120 --> 00:08:44,000
+gets for AMD and that's because the single core performance of the 5900 XT is very weak
+
+90
+00:08:44,000 --> 00:08:50,399
+relative to the 13700 K 21% weaker in this example and that doesn't bode well for gaming
+
+91
+00:08:50,399 --> 00:08:55,279
+performance which we will of course look at in a moment now in terms of power consumption
+
+92
+00:08:55,279 --> 00:09:00,600
+despite clocking a fraction lower the 5900 XT actually used a few more watts in R test
+
+93
+00:09:00,600 --> 00:09:04,600
+so the Assumption here being that silicon quality isn't quite as good as what we see
+
+94
+00:09:04,600 --> 00:09:09,480
+with the 550x that said the difference is so small it's really hard to get an accurate
+
+95
+00:09:09,480 --> 00:09:15,480
+reading on this situation from a sample size of just two either way power usage is very
+
+96
+00:09:15,480 --> 00:09:20,560
+similar in other rendering applications such as blender the 5900 XT isn't a great deal
+
+97
+00:09:20,560 --> 00:09:26,200
+slower than the 13700 K just 10% in this example which is a reasonable margin but also
+
+98
+00:09:26,200 --> 00:09:32,240
+it's not huge testing with Photoshop we see the 59 100 XT matched the 550x making the
+
+99
+00:09:32,240 --> 00:09:37,920
+13700 K 133% faster so pretty consistent with the application data that we've seen so
+
+100
+00:09:37,920 --> 00:09:43,040
+far and it's a similar story when testing with premere again the 5900 XT proves what
+
+101
+00:09:43,040 --> 00:09:49,640
+we already knew it's a 5950 X and that man it was 9% slower than the 13700 K in this
+
+102
+00:09:49,640 --> 00:09:54,920
+test okay let's take a brief look at some of the 13 games tested starting with Boulders
+
+103
+00:09:54,920 --> 00:10:01,560
+Gate 3 here the 5900 XT match the 5950 X exactly with 92 FPS on average and that meant
+
+104
+00:10:01,560 --> 00:10:08,800
+in this example the 13700 K was almost 40% faster in cyberpunk 2077 Phantom Liberty
+
+105
+00:10:08,800 --> 00:10:15,560
+we find even larger margins this time the 13700 K was found to be 47% faster rendering
+
+106
+00:10:15,560 --> 00:10:22,680
+160 FPS on average compared to just 109 FPS though of course the 5900 XT did match the
+
+107
+00:10:22,680 --> 00:10:28,920
+550x the 5900 XT was just a few frames slower than the 5950 X and Counter Strike 2 making
+
+108
+00:10:28,920 --> 00:10:35,160
+the 30 18 700k 27% faster in this example finally here's the Horizon forbidden West
+
+109
+00:10:35,160 --> 00:10:42,680
+data and again the 5900 XT matches the 595x as you'd expect this time making the 13700
+
+110
+00:10:42,680 --> 00:10:44,540
+K 30%
+
+111
+00:10:44,920 --> 00:10:50,440
+faster okay here's the 13 game average and everything is exactly as expected the 5900
+
+112
+00:10:50,440 --> 00:10:55,760
+XT match the 550x basically exactly and that meant it was much slower than the core
+
+113
+00:10:55,760 --> 00:11:02,800
+I 713 700k for gaming and in fact the Intel CPU was 34% faster on average which
+
+114
+00:11:02,800 --> 00:11:09,880
+makes sense as the 13700 K is very much competing with a part such as the Ry 7 7700x
+
+115
+00:11:09,880 --> 00:11:13,880
+at least when it comes to gaming so there you have it I'm sure very few of you will
+
+116
+00:11:13,880 --> 00:11:19,240
+be shocked to learn that the 5900 XT isn't a rival to Intel's 13 700k when it comes
+
+117
+00:11:19,240 --> 00:11:25,920
+to gaming performance despite amd's uh untrue claims and for those of you upset that
+
+118
+00:11:25,920 --> 00:11:32,480
+we called amds bad benchmarks bad prior to actually testing the 500 XT well I hope this
+
+119
+00:11:32,480 --> 00:11:37,680
+has helped put your mind at rest on that issue so bad benchmarks and highly misleading
+
+120
+00:11:37,680 --> 00:11:44,839
+marketing materials aside is the 5900 XT worth considering well unless
+
+121
+00:11:44,839 --> 00:11:51,200
+you were already in the market for a ryzon 9 550x then the 5900 XT it won't really be
+
+122
+00:11:51,200 --> 00:11:57,200
+of interest given that it is the same product the 550x isn't a great gaming CPU it never
+
+123
+00:11:57,200 --> 00:12:02,040
+really was if you're on am4 and you want a good gaming CPU the best value option right
+
+124
+00:12:02,040 --> 00:12:08,360
+now is the 5700 X 3D and if unavailable the 5800 X 3D is the next best thing and then
+
+125
+00:12:08,360 --> 00:12:13,160
+I suppose the next thing in line from that would be the 5700x which will only be a few
+
+126
+00:12:13,160 --> 00:12:18,720
+percents slower than the 5900 XT overall for gaming but it costs almost half as much
+
+127
+00:12:18,720 --> 00:12:24,160
+the 5900 XT only makes sense if productivity is your primary focus but even then you'd
+
+128
+00:12:24,160 --> 00:12:28,480
+already have to be on the am4 platform and that's because for the same money you can
+
+129
+00:12:28,480 --> 00:12:35,920
+buy the rise 9 7900x or for $50 more the x3d version of that chip and as seen in cinebench
+
+130
+00:12:35,920 --> 00:12:43,399
+the newer 12 core part is around 20% faster and it also offers almost 30% greater gaming
+
+131
+00:12:43,399 --> 00:12:49,199
+performance alternatively the core i733 700k is also better value for productivity at
+
+132
+00:12:49,199 --> 00:12:54,800
+$330 and is obviously far better for gaming but sadly right now we cannot recommend
+
+133
+00:12:54,800 --> 00:13:00,480
+any intel 13th or 14th generation processors under any circumstances due to the ongoing
+
+134
+00:13:00,480 --> 00:13:05,320
+stability issues we will likely have a separate video on that subject in the coming
+
+135
+00:13:05,320 --> 00:13:09,760
+days but for now we just can't recommend those parts at the end of the day the 5900
+
+136
+00:13:09,760 --> 00:13:14,320
+XT isn't a terribly useful CPU again if productivity is the focus then you're better
+
+137
+00:13:14,320 --> 00:13:18,160
+off with the zen4 part and if gaming is the focus then you're significantly better off
+
+138
+00:13:18,160 --> 00:13:25,360
+with the zen4 part and this makes the 500 XTA difficult CPU to Market but even so
+
+139
+00:13:25,360 --> 00:13:30,800
+AMD they really couldn't have gone about it any worse worse than they ultimately did
+
+140
+00:13:30,800 --> 00:13:37,040
+they should have just simply said the ryzen 95900 XT is being offered as a more cost
+
+141
+00:13:37,040 --> 00:13:43,399
+effective means of acquiring 16 zen3 cores even if it is only $10 cheaper at least that's
+
+142
+00:13:43,399 --> 00:13:50,680
+the case right now anyway not too much more to say on the 550x I mean 5900 XT
+
+143
+00:13:50,680 --> 00:13:55,240
+if you enjoyed this video give it a like subscribe do all that stuff we also have float
+
+144
+00:13:55,240 --> 00:13:58,880
+plane patreon check that out if you're interested there's some pretty cool perks there
+
+145
+00:13:58,880 --> 00:14:02,360
+and that's really going to do it for this one I'm your host Steve see you again next
+
+146
+00:14:02,360 --> 00:14:03,860
+time
+
+147
+00:14:05,350 --> 00:14:06,850
+[Music]
+
+148
+00:14:17,320 --> 00:14:18,820
+[Music]
+

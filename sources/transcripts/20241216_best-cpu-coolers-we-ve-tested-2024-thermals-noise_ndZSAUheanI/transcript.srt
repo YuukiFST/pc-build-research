@@ -1,0 +1,1288 @@
+1
+00:00:00,040 --> 00:00:01,540
+[Music]
+
+2
+00:00:01,880 --> 00:00:05,279
+today we're rounding up some of the best CPU coolers that we've tested in recent years
+
+3
+00:00:05,279 --> 00:00:10,480
+including liquid and air coolers and this is a continuation of my personal favorite
+
+4
+00:00:10,480 --> 00:00:15,120
+series that we do every year because we get to focus on the things that are good not
+
+5
+00:00:15,120 --> 00:00:20,320
+the things that suck or disappointing lots of those this is just the good things so
+
+6
+00:00:20,320 --> 00:00:24,920
+we got the fun of comparing some of the best CPU coolers this year but there was also
+
+7
+00:00:24,920 --> 00:00:30,240
+some huge news which is that uh if you haven't checked in since last year deep cool
+
+8
+00:00:30,240 --> 00:00:36,120
+got banned just poof vanished gone from the US market you buy it some other places in
+
+9
+00:00:36,120 --> 00:00:41,160
+the world but uh they're gone for us so that means that there is now a power vacuum
+
+10
+00:00:41,160 --> 00:00:46,520
+that has formed where thermal W who had a key competitor from Deep cool is now looking
+
+11
+00:00:46,520 --> 00:00:50,399
+at who's going to fight thermal right and it looks like ID cooling might be one of them
+
+12
+00:00:50,399 --> 00:00:53,960
+they're vying for that position Arctic has gotten really aggressive on their pricing
+
+13
+00:00:53,960 --> 00:00:59,680
+as well uh but ultimately can't say large CPU Cooler manufacturer gets banned was on
+
+14
+00:00:59,680 --> 00:01:04,080
+the bingo card it's really shaking things up and there's some pretty interesting options
+
+15
+00:01:04,080 --> 00:01:08,320
+to look at for coolers as a result of that as well so these tests will include some
+
+16
+00:01:08,320 --> 00:01:14,040
+of the results from our 250 watt and 200 watt LGA 1700 platform that we've added in
+
+17
+00:01:14,040 --> 00:01:20,159
+just for an Intel representation we have 200 watt and 123 watt AMD tests as well and
+
+18
+00:01:20,159 --> 00:01:24,280
+then we're testing both of those at 100% fan speeds for some of them and then noise
+
+19
+00:01:24,280 --> 00:01:27,799
+normalized for the rest we've got all the acoustic testing as well so a lot of stuff
+
+20
+00:01:27,799 --> 00:01:31,880
+to look at today the categories this year include include best overall best budget best
+
+21
+00:01:31,880 --> 00:01:37,000
+value best thermals noise normalized best mechanical design and we'll talk about some
+
+22
+00:01:37,000 --> 00:01:40,640
+runner up options as well we brought you this video with store.
+
+23
+00:01:40,640 --> 00:01:47,280
+Gamers nexus.net and our temporary discount code Puck with a p Puck Gamers Nexus which
+
+24
+00:01:47,280 --> 00:01:52,600
+you can use to get 10% off anything on our store while also thinking about how ndxt
+
+25
+00:01:52,600 --> 00:01:56,240
+must feel about us after the last video use this opportunity to load up on our silicone
+
+26
+00:01:56,240 --> 00:02:00,000
+soldering and project mats which are extremely heat resistant and perfect for solder
+
+27
+00:02:00,000 --> 00:02:04,560
+in art projects model building minis Painting and More with its dedicated small parts
+
+28
+00:02:04,560 --> 00:02:09,479
+sorting trays brush and Pen holders and spool holders for soldering speaking of Mini's
+
+29
+00:02:09,479 --> 00:02:14,280
+painting check out our brand new inductor and snowflake dice sets on the store each
+
+30
+00:02:14,280 --> 00:02:20,200
+featuring seven tabletop gaming dice for DND magic or other games from a D4 to a D20
+
+31
+00:02:20,200 --> 00:02:25,200
+the inductor dice use e-waist inductors that are embedded within sharpedge resin dice
+
+32
+00:02:25,200 --> 00:02:29,480
+with the snowflake dice featuring a miniature snowflake the cat each set comes with
+
+33
+00:02:29,480 --> 00:02:34,239
+a high quality three-part wooden box with integrated roll tray and a card in the style
+
+34
+00:02:34,239 --> 00:02:38,599
+of magic finally consider grabbing one of our highly acclaimed PC Building anti-static
+
+35
+00:02:38,599 --> 00:02:43,120
+mod mats featuring pinout diagrams ethernet wiring maps and disassembly tracking grits
+
+36
+00:02:43,120 --> 00:02:47,480
+our 3dpc themed coaster packs with fans and debug coasters pair excellently with our
+
+37
+00:02:47,480 --> 00:02:51,959
+thermal conductivity super nerdy copper plated stainless steel Mule mugs as well and
+
+38
+00:02:51,959 --> 00:02:56,560
+you can visit store. Gamers nexus.net to grab any of those or other items and support
+
+39
+00:02:56,560 --> 00:03:01,000
+the thousands of tasks we run throughout the year while getting some something in return
+
+40
+00:03:01,000 --> 00:03:06,640
+remember use the code Puck Gamers Nexus for 10% off first up setting the expectations
+
+41
+00:03:06,640 --> 00:03:10,440
+these best up roundups again they're intended to get newcomers up to speed really quickly
+
+42
+00:03:10,440 --> 00:03:13,400
+people who are out of the market for a little while you check out you check back in
+
+43
+00:03:13,400 --> 00:03:17,760
+and you just want a quick recap of how it went this year so we won't go into the same
+
+44
+00:03:17,760 --> 00:03:22,120
+crazy depth that we go into for the individual Standalone reviews and we're going to
+
+45
+00:03:22,120 --> 00:03:26,040
+focus on the highlights if you see a cooler you're really interested in in this list
+
+46
+00:03:26,040 --> 00:03:30,080
+you check out some of the review materials over the past year uh to get the full deep
+
+47
+00:03:30,080 --> 00:03:34,280
+dive on it but we'll give you the the key points here today as always for coolers that
+
+48
+00:03:34,280 --> 00:03:38,080
+have a full review we will link those reviews in the description below we also tested
+
+49
+00:03:38,080 --> 00:03:41,879
+some stuff where we didn't do a breakout review just to shove into this and see how
+
+50
+00:03:41,879 --> 00:03:46,200
+it did and then we'll also have the product links below via the usual affiliate links
+
+51
+00:03:46,200 --> 00:03:49,200
+as well if you're interested in anything all right so we're testing a bit of everything
+
+52
+00:03:49,200 --> 00:03:53,760
+today for the data we have two sets of data from two different methodologies so some
+
+53
+00:03:53,760 --> 00:03:57,920
+of the charts when we talk about noise and noise normalized that's done in our new Hemi
+
+54
+00:03:57,920 --> 00:04:03,319
+anck chamber which we built last year here and we've been running for all of our uh
+
+55
+00:04:03,319 --> 00:04:08,280
+more precise and accurate noise testing and some of the charts it's at 35 DBA instead
+
+56
+00:04:08,280 --> 00:04:13,079
+of the 25 DBA threshold that's in our older open room style so a bit of a difference
+
+57
+00:04:13,079 --> 00:04:17,000
+between how they're tested they're not cross comparable but that gets you the maximum
+
+58
+00:04:17,000 --> 00:04:21,440
+amount of data to work with and uh anything within a given chart is comparable directly
+
+59
+00:04:21,440 --> 00:04:24,800
+as always we can only discuss the coolers we've directly had hands on time with there
+
+60
+00:04:24,800 --> 00:04:28,840
+are hundreds of coolers out there we have a pretty good cross-section of the big options
+
+61
+00:04:28,840 --> 00:04:32,120
+but if you don't see exact what you're looking for we'd encourage you to check other
+
+62
+00:04:32,120 --> 00:04:36,919
+content and expand your research you can however find the full charts on our CPU coolers
+
+63
+00:04:36,919 --> 00:04:41,840
+Mega charts page on Gamers nexus.net which is a free website that is totally free from
+
+64
+00:04:41,840 --> 00:04:46,280
+thirdparty ads we don't have any thirdparty ads at all on there it is funded by you
+
+65
+00:04:46,280 --> 00:04:50,840
+all and the audience we just got done running another 18 cooler tests on 250 watt and
+
+66
+00:04:50,840 --> 00:04:55,880
+200 watt Intel with noise normalized and 100% and those are on that page as well that
+
+67
+00:04:55,880 --> 00:05:00,000
+sets us up let's get into it up first our category for best overall CPU Cooler this
+
+68
+00:05:00,000 --> 00:05:04,160
+year this category requires the pricing to be competitive as it considers the value
+
+69
+00:05:04,160 --> 00:05:08,360
+the build quality and assembly features are considered as are the ease of installation
+
+70
+00:05:08,360 --> 00:05:12,720
+options thermal and acoustic performance and everything else last year we gave this
+
+71
+00:05:12,720 --> 00:05:18,759
+award to the Peerless assassin 120 which is definitely a goat here and remains one this
+
+72
+00:05:18,759 --> 00:05:23,840
+year we're giving it to two thermal right competitors depending on CPU overall the ID
+
+73
+00:05:23,840 --> 00:05:28,919
+cooling a720 gets the award for coolers we've tested this year as the best overall for
+
+74
+00:05:28,919 --> 00:05:34,240
+our Intel Ben specifically however we're giving a tied rank award to the Arctic freezer
+
+75
+00:05:34,240 --> 00:05:39,120
+36 let's start with the Intel results and the freezer 36 since that one is isolated
+
+76
+00:05:39,120 --> 00:05:43,240
+as a winner to just that bench the most heavily weighted element in favor of the freezer
+
+77
+00:05:43,240 --> 00:05:47,840
+36 is its price Arctic said it increased the price within just months of launch but
+
+78
+00:05:47,840 --> 00:05:53,840
+seemingly never did even today the black model that we tested is about $28 an incredible
+
+79
+00:05:53,840 --> 00:05:58,080
+value considering its performance at least on our Intel bench and fiercely competitive
+
+80
+00:05:58,080 --> 00:06:03,000
+with the thermal right Peerless assassin 120 that won our award last year our new Intel
+
+81
+00:06:03,000 --> 00:06:08,960
+250 watt noise normalized charts also include the Peerless assassin 140 which was eliminated
+
+82
+00:06:08,960 --> 00:06:13,680
+because we discovered quality control issues and variants between the two units we have
+
+83
+00:06:13,680 --> 00:06:18,720
+which resulted in a two degre spread across results which is actually huge unfortunately
+
+84
+00:06:18,720 --> 00:06:23,039
+one of the Assassin 140 units that we have just doesn't have good pressure scans or
+
+85
+00:06:23,039 --> 00:06:27,840
+laser scans while the other is fine we may talk about this in a future video if we do
+
+86
+00:06:27,840 --> 00:06:32,039
+a revisit on thermal RS current lineup but we were able to prove the source of the difference
+
+87
+00:06:32,039 --> 00:06:35,440
+as a combination of the cold plate the mounting hardware you can see the two entries
+
+88
+00:06:35,440 --> 00:06:40,000
+here and it's not cuz the white model is better or has better fans or whatever they're
+
+89
+00:06:40,000 --> 00:06:44,280
+the same it's just that the other unit has contact issues anyway that eliminates the
+
+90
+00:06:44,280 --> 00:06:48,960
+new pa40 even if we only had the good of the two entries here of the remaining coolers
+
+91
+00:06:48,960 --> 00:06:55,919
+the freezer 36 is the best performer after no to's D15 G2 HBC which is impressive because
+
+92
+00:06:55,919 --> 00:07:03,039
+the Frieza 36 is $28 the G2 is 150 some of this comes from arctic's Mandate of a
+
+93
+00:07:03,039 --> 00:07:07,360
+contact frame for the Intel version of the freezer 36 so it's not purely like for like
+
+94
+00:07:07,360 --> 00:07:11,520
+but considering that's all included in the price and the kit this is a strong positioning
+
+95
+00:07:11,520 --> 00:07:16,039
+one other note here the D15 2023 model we have here performs a little bit better than
+
+96
+00:07:16,039 --> 00:07:21,080
+our original D15 from a decade ago this as a result of minor tweaks or refinement and
+
+97
+00:07:21,080 --> 00:07:25,560
+Manufacturing processes along the way possibly just age of the fans or something we
+
+98
+00:07:25,560 --> 00:07:29,520
+talk about this in our G2 review if you're on an older D15 from around when it lach
+
+99
+00:07:29,520 --> 00:07:34,199
+punch like a decade ago it's likely has marginally shifted in performance uh on these
+
+100
+00:07:34,199 --> 00:07:39,280
+charts versus the model we're looking at from last year onto the a720 in our Mega charts
+
+101
+00:07:39,280 --> 00:07:44,000
+for 200 watt testing previously the freezer 36 fell behind compared to its Intel results
+
+102
+00:07:44,000 --> 00:07:49,039
+with the frame this reveals our choice that's tied for the category which is the a720
+
+103
+00:07:49,039 --> 00:07:53,080
+the a720 was also among the top two performers on that Intel chart and it's the best
+
+104
+00:07:53,080 --> 00:07:59,680
+performer behind the D15 G2 in the 200 W AMD noise normalized test the combined char
+
+105
+00:07:59,680 --> 00:08:06,120
+topping performance in both our AMD and Intel test benches is what leads the a720 to
+
+106
+00:08:06,120 --> 00:08:11,319
+the best overall rank with its relatively High build quality and moderate price securing
+
+107
+00:08:11,319 --> 00:08:16,759
+the position at $55 with occasional drops to $50 it's competitive with the best like
+
+108
+00:08:16,759 --> 00:08:23,639
+the $150 G2 and it manages a 55.2 degree over ambient result on the 200 watt AMD bench
+
+109
+00:08:23,639 --> 00:08:28,120
+this improves on the goated Peerless Assassin by 1 degree which does have a little bit
+
+110
+00:08:28,120 --> 00:08:33,120
+of an advantage in price this tell results improved on the purus Assassin 120 by 1.6
+
+111
+00:08:33,120 --> 00:08:38,080
+de we recently tested the Phantom Spirit as well but it didn't outperform our Peerless
+
+112
+00:08:38,080 --> 00:08:43,279
+assassin 120 the Phantom Spirit Evo has a slightly smaller Tower than the Assassin and
+
+113
+00:08:43,279 --> 00:08:48,200
+also has a disadvantage with noisier fans found in our chamber testing the spirits fan
+
+114
+00:08:48,200 --> 00:08:53,279
+RPM is higher than the Assassin but that doesn't matter when normalizing for noise overall
+
+115
+00:08:53,279 --> 00:08:57,640
+the a720 we think is surprisingly good build quality the fans are well fitted to the
+
+116
+00:08:57,640 --> 00:09:02,279
+cooler the central fan sinks to benefit vrm cooling as well we like the Simplicity of
+
+117
+00:09:02,279 --> 00:09:06,600
+the blackout model we have and the mounting solution is overall straightforward and
+
+118
+00:09:06,600 --> 00:09:11,560
+the bulked up 7 heat pipe design helps with coverage across the IHS the cap plates are
+
+119
+00:09:11,560 --> 00:09:15,880
+a nice Touch without overdoing The Branding and the central fan also levels out nicely
+
+120
+00:09:15,880 --> 00:09:20,880
+with the top plates and each fan has rubber bumpers on the corners to reduce vibration
+
+121
+00:09:20,880 --> 00:09:27,000
+which benefited it in noise normalizing its biggest downside is size where the 163 mm
+
+122
+00:09:27,000 --> 00:09:32,560
+height makes it about 6 mm taller than the Peerless assassin 120 could limit some cases
+
+123
+00:09:32,560 --> 00:09:36,560
+we think ID Cooling and thermal right are both worth seriously paying attention to in
+
+124
+00:09:36,560 --> 00:09:41,399
+2025 especially with deep coils disappearance from the US and the freezer 36 is also
+
+125
+00:09:41,399 --> 00:09:46,120
+worth really considering if you happen to go Intel our best value award this year goes
+
+126
+00:09:46,120 --> 00:09:51,040
+to the thermal right Frozen prism value is judged by a combination of performance for
+
+127
+00:09:51,040 --> 00:09:56,120
+the price and not just the pure price we have a best budget category as well for what
+
+128
+00:09:56,120 --> 00:10:01,320
+we simply think is one of the best cheap coolers thermal rights Frozen prism is an enigma
+
+129
+00:10:01,320 --> 00:10:03,019
+it's now
+
+130
+00:10:04,040 --> 00:10:09,800
+$527 which is somehow even cheaper than when we reviewed it it's cheap enough that we
+
+131
+00:10:09,800 --> 00:10:13,880
+remain skeptical of whether it may have some sort of defect down the line it seems in
+
+132
+00:10:13,880 --> 00:10:18,279
+some ways too good to be true but it's also philosophically how thermal right has been
+
+133
+00:10:18,279 --> 00:10:22,959
+approaching the market which is to undercut everybody concerns we have might be Gunk
+
+134
+00:10:22,959 --> 00:10:27,720
+build up in the future which we've seen in different brand coolers from uh minimal QC
+
+135
+00:10:27,720 --> 00:10:32,040
+processes but currently we have have no such evidence of any issues like that at this
+
+136
+00:10:32,040 --> 00:10:35,519
+time and we're not going to judge it on something that doesn't exist just because we're
+
+137
+00:10:35,519 --> 00:10:40,040
+skeptical of it so we'll keep an eye out what we do have evidence of though is impressive
+
+138
+00:10:40,040 --> 00:10:44,839
+performance the Frozen prism was a competitive liquid cooler in our testing brute forcing
+
+139
+00:10:44,839 --> 00:10:49,600
+much of its performance with a hugely protruding copper gold plate almost comically
+
+140
+00:10:49,600 --> 00:10:55,040
+so and our laser scans made this protrusion even clearer our pressure Maps show that
+
+141
+00:10:55,040 --> 00:11:00,200
+the cooler leverages this design to Brute Force high pressure dead center which is where
+
+142
+00:11:00,200 --> 00:11:05,360
+the Silicon often sits even on AMD which has less centered silicon than Intel's prior
+
+143
+00:11:05,360 --> 00:11:10,360
+monolithic CPUs the pressure spread wide enough that it'll catch everything in our 200
+
+144
+00:11:10,360 --> 00:11:15,760
+wat heat load thermal benchmarks from the review the Frozen prism 360 ran at 49.7 De
+
+145
+00:11:15,760 --> 00:11:20,320
+C over ambient when noise normalized whereas the best liquid cooler we tested at the
+
+146
+00:11:20,320 --> 00:11:27,040
+time the liquid freezer 3 ran at 46.7 De C over ambient that's a big difference but
+
+147
+00:11:27,040 --> 00:11:31,880
+at the same time achieving such close performance at under $60 was previously unheard
+
+148
+00:11:31,880 --> 00:11:36,440
+of in our prior test bench configuration for Intel using a 250 wat heat load on the
+
+149
+00:11:36,440 --> 00:11:42,120
+12900 KS the thermal right Frozen prism was a chart topper when at 100% fan feed if
+
+150
+00:11:42,120 --> 00:11:46,800
+you look at the 53.2 DBA noise levels attached to that though it was incredibly inefficient
+
+151
+00:11:46,800 --> 00:11:53,000
+compared to the liquid freezer 3360 which ran at 39.8 DBA this is over a 2X increase
+
+152
+00:11:53,000 --> 00:11:57,959
+in perceived noise to the human ear for the Frozen prism yet it only drops a couple
+
+153
+00:11:57,959 --> 00:12:02,560
+degrees so that's an inefficient trade-off and although fan speed could be lowered to
+
+154
+00:12:02,560 --> 00:12:07,360
+compensate for noise it's clear that the cooler isn't some Mastery of thermal and acoustic
+
+155
+00:12:07,360 --> 00:12:13,800
+engineering what it is though is a Mastery of cost engineering the Frozen prism doesn't
+
+156
+00:12:13,800 --> 00:12:18,839
+have any real quality of life features to speak of or anything abnormal it delivers
+
+157
+00:12:18,839 --> 00:12:23,639
+what it promises which is cheap cooling our only criticism of the physical construction
+
+158
+00:12:23,639 --> 00:12:28,160
+Beyond some cheaper plasticky feel of some of the parts was the stiffer tubing this
+
+159
+00:12:28,160 --> 00:12:31,839
+can be worked around or just ignored though once it's installed Thor rate has become
+
+160
+00:12:31,839 --> 00:12:36,120
+known for flooding the market with countless options to the point where it's overwhelming
+
+161
+00:12:36,120 --> 00:12:40,800
+certainly for us to keep track of but even for its own staff to remember at all the
+
+162
+00:12:40,800 --> 00:12:45,560
+trade shows the company is saturating listings and driving price down which is ultra
+
+163
+00:12:45,560 --> 00:12:49,959
+competitive and in some ways good for consumers it's also pretty cut through and it's
+
+164
+00:12:49,959 --> 00:12:54,800
+why we now have name brand coolers also dropping in price following up its success with
+
+165
+00:12:54,800 --> 00:12:59,440
+the Peerless assassin 120 over the last few years thermal R is looking for a re compete
+
+166
+00:12:59,440 --> 00:13:04,160
+in liquid we'll see how the prism ages but so far it's certainly competitive especially
+
+167
+00:13:04,160 --> 00:13:09,639
+in thermals that's why the thermal right Frozen prism 360 gets our best value award
+
+168
+00:13:09,639 --> 00:13:15,000
+the next award is in the same vein but simpler our best budget award goes to the ID
+
+169
+00:13:15,000 --> 00:13:22,240
+cooling SE 214 XT argb and it's challenging the goat thermal right ID
+
+170
+00:13:22,240 --> 00:13:27,720
+cooling is Vine for thermalite strategy last year we praised this cooler for its overall
+
+171
+00:13:27,720 --> 00:13:31,839
+value though it has been shied into the pure budget category with the Frozen prisms
+
+172
+00:13:31,839 --> 00:13:38,959
+addition to our charts the IDC SE 214 XT argb is not only lots of syllables it's
+
+173
+00:13:38,959 --> 00:13:43,779
+also dropped in price since last year somehow it's now
+
+174
+00:13:44,600 --> 00:13:51,160
+$15.19 we normally wouldn't site the pennies here but when 19 cents is over 1% of the
+
+175
+00:13:51,160 --> 00:13:57,920
+total price it suddenly becomes relevant the SC 214 XD argb is a simple four heat pipe
+
+176
+00:13:57,920 --> 00:14:04,079
+cooler that revives the approach of the old hyper 212 it's Dirt Cheap it offers absolutely
+
+177
+00:14:04,079 --> 00:14:09,079
+nothing of any kind of impressive or Innovative ease of installation or other features
+
+178
+00:14:09,079 --> 00:14:15,240
+its Plastics feel like they're from McDonald's toys its cold PL is Spartan and yet somehow
+
+179
+00:14:15,240 --> 00:14:20,759
+the thing can handle moderate heat loads it won't handle a 250 wat CPU and our test
+
+180
+00:14:20,759 --> 00:14:25,560
+Suite with any level of satisfaction it was well past the '90s and thermal throttling
+
+181
+00:14:25,560 --> 00:14:30,440
+but it's good enough for cheaper and lower power CPUs with users on more extreme budgets
+
+182
+00:14:30,440 --> 00:14:34,839
+this would be a good consideration if you're buying a used CPU to save money or maybe
+
+183
+00:14:34,839 --> 00:14:38,440
+you just need something that ticks the good enough box to get some kind of computer
+
+184
+00:14:38,440 --> 00:14:46,120
+back online in our 123 watt heat load on am4 last round the ID cooling SE 214 XD argb
+
+185
+00:14:46,120 --> 00:14:52,759
+held 58° Delta over ambient when at 37.9 DBA this was tested with our old noise methodology
+
+186
+00:14:52,759 --> 00:14:56,920
+not in the chamber that had it more noise efficient for the result than the lower ranked
+
+187
+00:14:56,920 --> 00:15:03,120
+hyper 212 RGB cooler it was bordering on knock to his aged nhu12s the thermalite Assassin
+
+188
+00:15:03,120 --> 00:15:06,600
+Spirit ran at the same noise levels and a little more than one degree cooler and is
+
+189
+00:15:06,600 --> 00:15:13,240
+likewise a cheap cooler itself but at $16.79 for the spirit somehow and this is really
+
+190
+00:15:13,240 --> 00:15:19,240
+weird to say it's almost 11% more expensive what a bizarre world of coolers we live
+
+191
+00:15:19,240 --> 00:15:24,560
+in but it's pretty cool that wasn't intentional in our 14900 KF 200 watt heat load and
+
+192
+00:15:24,560 --> 00:15:29,519
+with 100% fan speeds tested instead in our Hemi anoqui chamber whose construction was
+
+193
+00:15:29,519 --> 00:15:31,279
+funded by purchases from store.
+
+194
+00:15:31,279 --> 00:15:38,199
+Gamers access.net from you all we landed at 60.6 De C delt T that had the SE 214 XT
+
+195
+00:15:38,199 --> 00:15:43,319
+argb as the worst performer on the charge but still somehow capable of holding a stable
+
+196
+00:15:43,319 --> 00:15:48,440
+operating temperature so in other words it's fine the next lowest performer is the scyth
+
+197
+00:15:48,440 --> 00:15:53,480
+fuma 3 with its combination of two fans a massive ndre Improvement showing how big the
+
+198
+00:15:53,480 --> 00:15:58,240
+gulf is between what we've tested so far on this one our 25 DBA noise normalized testing
+
+199
+00:15:58,240 --> 00:16:02,399
+still has it at the bottom of the charts for this heat load but even at this slightly
+
+200
+00:16:02,399 --> 00:16:07,079
+reduced speed it's still capable it holds on and it doesn't thermal throttle we wouldn't
+
+201
+00:16:07,079 --> 00:16:13,720
+call the SE 214 XT good but we do think it's one of the best in its class at its seemingly
+
+202
+00:16:13,720 --> 00:16:18,480
+impossibly cheap price especially considering it has to sit in Freight to ship to wherever
+
+203
+00:16:18,480 --> 00:16:23,120
+it's sold all around the world but if you need a cooler to just get a system going and
+
+204
+00:16:23,120 --> 00:16:27,959
+you're okay with not having any ease of installation or fancy new features at all you
+
+205
+00:16:27,959 --> 00:16:32,720
+just need something that gets you by then this is a good value ID cooling seems poised
+
+206
+00:16:32,720 --> 00:16:36,880
+to challenge thermal right in the future next up is the category that everybody skips
+
+207
+00:16:36,880 --> 00:16:41,480
+to in the time stamps yes we're we're calling you out but it's fine with us because
+
+208
+00:16:41,480 --> 00:16:46,600
+it's the most important category this is for the best noise normalized thermals and
+
+209
+00:16:46,600 --> 00:16:50,800
+because we have both liquid and air coolers in the charts for this Roundup we're signing
+
+210
+00:16:50,800 --> 00:16:55,920
+the ward to one liquid cooler and to one air cooler it's weighted equally between them
+
+211
+00:16:55,920 --> 00:17:00,240
+the Arctic liquid freezer 3 firmly receives the best always normalized thermals award
+
+212
+00:17:00,240 --> 00:17:06,039
+for both overall and for liquid performance but air can't be expected to compete at
+
+213
+00:17:06,039 --> 00:17:10,880
+the same level of liquid and there's a completely viable reason you'd want Air instead
+
+214
+00:17:10,880 --> 00:17:17,559
+so for air coolers it goes to the nocta nhd15 G2 however we do have a runnerup award
+
+215
+00:17:17,559 --> 00:17:23,679
+for the ID cooling a720 which we've listed because it's $100 cheaper than the nhd15
+
+216
+00:17:23,679 --> 00:17:28,640
+G2 but this is a thermal category and it's really just numbers focused so let's focus
+
+217
+00:17:28,640 --> 00:17:32,720
+on the charts starting with the liquid freezer 3 arctic's revision of its liquid freezer
+
+218
+00:17:32,720 --> 00:17:37,760
+2 tried a number of new things it shipped with a mandatory contact frame with its Intel
+
+219
+00:17:37,760 --> 00:17:42,200
+variation this complicates matters in some ways and it's not always for the best we
+
+220
+00:17:42,200 --> 00:17:46,240
+found that arctic's contact frame was worse than other options on the market but its
+
+221
+00:17:46,240 --> 00:17:51,720
+cooler design was such that the other options couldn't be used instead so that was unfortunate
+
+222
+00:17:51,720 --> 00:17:57,080
+it still however was better than the installed ilm from Intel for thermals the liquid
+
+223
+00:17:57,080 --> 00:18:02,320
+freezer 3 is just as impressive as its predecessor and its price is similarly competitive
+
+224
+00:18:02,320 --> 00:18:07,200
+in 200 wat testing on AMD with our older noise normalized approach in the room the liquid
+
+225
+00:18:07,200 --> 00:18:12,159
+freezer 3 was the clear chart topper when we limited pump speed to 70% which helped
+
+226
+00:18:12,159 --> 00:18:16,720
+us reduce noise from the pump and allowed us to use that noise Budget on the fan RPM
+
+227
+00:18:16,720 --> 00:18:21,039
+instead running the pump at 100% And sacrificing some of the noise budget for it it
+
+228
+00:18:21,039 --> 00:18:25,840
+was still tied for second place behind only itself and matched with a cooler that's
+
+229
+00:18:25,840 --> 00:18:31,600
+now banned in the US the next closest non-arctic option is the Trinity performance from
+
+230
+00:18:31,600 --> 00:18:37,280
+lean Lee which is specifically performance focused in its design and our Intel 250 watt
+
+231
+00:18:37,280 --> 00:18:43,080
+heat Lo thermals on a 14900 KF also noise normalized the liquid freezer 3 with its mandatory
+
+232
+00:18:43,080 --> 00:18:47,600
+frame climbs to the top of the chart it's ahead of the Frozen Prism by enough to not
+
+233
+00:18:47,600 --> 00:18:52,880
+be margin of error or test variant it's also ahead of the light Loop 360 and predictably
+
+234
+00:18:52,880 --> 00:18:57,080
+ahead of all the air coolers now if you threw a contact frame on these other coolers
+
+235
+00:18:57,080 --> 00:19:01,760
+as well they'd climb up in the ranks 2o the liquid freezer 3 remains a top recommendation
+
+236
+00:19:01,760 --> 00:19:06,039
+of ours for performance though we do find its contact frame solution frustrating for
+
+237
+00:19:06,039 --> 00:19:09,520
+Intel it's an area where if they rework it they should actually be able to bump up the
+
+238
+00:19:09,520 --> 00:19:13,159
+performance even more by better Distributing the pressure we talk about that in our
+
+239
+00:19:13,159 --> 00:19:18,679
+review though on AMD it's much simpler moving to air coolers the victor of noise normalized
+
+240
+00:19:18,679 --> 00:19:26,240
+for Pure Performance is the nocta nhd15 G2 HBC for Intel 250 wat batch or LBC
+
+241
+00:19:26,240 --> 00:19:31,400
+for AMD previously we found that the GT 2 HBC outperformed even its closest competitor
+
+242
+00:19:31,400 --> 00:19:36,679
+the a720 from ID cooling by a couple degrees and a couple degrees might not sound like
+
+243
+00:19:36,679 --> 00:19:40,240
+a lot but when you look at these charts it's often the difference between the top and
+
+244
+00:19:40,240 --> 00:19:44,080
+the bottom of them so it's impressive and finding more than single degree differences
+
+245
+00:19:44,080 --> 00:19:48,320
+between air coolers this rare noct's work on the high based convexity cooler really
+
+246
+00:19:48,320 --> 00:19:52,919
+works for Intel but it's also the recipient of our best mechanical design category so
+
+247
+00:19:52,919 --> 00:19:57,360
+we'll save all that discussion for a few moments from now on AMD 200 W testing when
+
+248
+00:19:57,360 --> 00:20:03,240
+Noise normalized We also found noct was D15 G2 LBC or its flatter model to be the current
+
+249
+00:20:03,240 --> 00:20:09,000
+best noise normalized air cooler result by pure numbers objectively behind only a stack
+
+250
+00:20:09,000 --> 00:20:13,880
+of liquid coolers as some honorable mentions for runners up here since most Builders
+
+251
+00:20:13,880 --> 00:20:19,400
+are in the market for something cheaper for air cooling the ID cooling Frozen a720 black
+
+252
+00:20:19,400 --> 00:20:25,320
+takes a clean second place in both our Intel and AMD CPU Cooler testing the Frozen a720
+
+253
+00:20:25,320 --> 00:20:29,880
+is well balanced between the two platforms it's a relatively large power so check your
+
+254
+00:20:29,880 --> 00:20:34,360
+clearance of the case cuz it may have clearance issues in some cases but it's $56 price
+
+255
+00:20:34,360 --> 00:20:38,919
+point makes it one of the more affordable competitive coolers and it's $100 below the
+
+256
+00:20:38,919 --> 00:20:44,120
+D15 G2 so definitely worth putting on your radar the next award is for the best mechanical
+
+257
+00:20:44,120 --> 00:20:48,240
+Design This covers the total execution of every physical aspect of the cooler that's
+
+258
+00:20:48,240 --> 00:20:52,960
+pressure distribution laser scans ease of installation features a highly usable design
+
+259
+00:20:52,960 --> 00:20:58,679
+Aesthetics and the cooling itself this year we can easily give it to the nocta NHD 15g
+
+260
+00:20:58,679 --> 00:21:04,919
+2 like last year's winner for the category which was the Assassin 4 noct was nhd15 G2
+
+261
+00:21:04,919 --> 00:21:11,039
+isn't a good value cooler it's $150 which is insane for an air cooler but this category
+
+262
+00:21:11,039 --> 00:21:15,320
+isn't for Value it's one that completely ignores it we can appreciate the engineering
+
+263
+00:21:15,320 --> 00:21:19,320
+for this one it's extremely wellb built and it takes careful consideration of factors
+
+264
+00:21:19,320 --> 00:21:24,039
+often ignored by other cooling solutions the NHD 15 G2 was secretly developing something
+
+265
+00:21:24,039 --> 00:21:28,120
+similar to what we showed with some custommade Scythe cooler cold plates that we had
+
+266
+00:21:28,120 --> 00:21:33,360
+scythe make earlier this year which was trying to gain the cold plate convexity to better
+
+267
+00:21:33,360 --> 00:21:38,240
+match the CPU heat spreader surface concavity or flatness nocta was working on this
+
+268
+00:21:38,240 --> 00:21:44,559
+for years and it launched three models the standard G2 HBC or high base convexity and
+
+269
+00:21:44,559 --> 00:21:50,080
+LBC low base convexity so sorry to our Long Beach City viewers it's not you this time
+
+270
+00:21:50,080 --> 00:21:54,679
+these models subtly modify the convexity or flatness of the cold plate to better pair
+
+271
+00:21:54,679 --> 00:22:00,279
+with deeply deformed Intel 13th 14th or 12th gen CPUs or use the flatter one for the
+
+272
+00:22:00,279 --> 00:22:06,120
+relative flatness of amd's am5 and am4 CPU integrated heat spreaders or IHSS with the
+
+273
+00:22:06,120 --> 00:22:10,799
+LBC standard is meant to work on anything we used our 3D laser scanner that we bought
+
+274
+00:22:10,799 --> 00:22:15,080
+for cooler testing on the D15 G2 and discovered that the names really match the curvature
+
+275
+00:22:15,080 --> 00:22:19,039
+with standard basically in the middle we found that this wasn't a gimmick and that there
+
+276
+00:22:19,039 --> 00:22:23,159
+were actual measurable and repeatable differences in benchmarks whether you'd notice
+
+277
+00:22:23,159 --> 00:22:28,760
+those especially at the price uh maybe not but it's still very impressive KN all also
+
+278
+00:22:28,760 --> 00:22:32,880
+lands on this list for its careful attention to detail on the fans which it Pairs and
+
+279
+00:22:32,880 --> 00:22:38,840
+matches with slight RPM offsets intentionally in order to avoid a potential beat frequency
+
+280
+00:22:38,840 --> 00:22:43,039
+phenomenon that could be annoying for some users we have a whole interview with one
+
+281
+00:22:43,039 --> 00:22:48,960
+of noct's team members to talk about the engineering topics behind this the D15 G2 also
+
+282
+00:22:48,960 --> 00:22:52,480
+had excellent pressure distribution as a combination of its mounting hardware and the
+
+283
+00:22:52,480 --> 00:22:57,120
+cold plate shown in our mix of pressure Maps across am4 and Intel an included washer
+
+284
+00:22:57,120 --> 00:23:01,720
+mod added some further fine tuning and small touches though it was also clearly an attempt
+
+285
+00:23:01,720 --> 00:23:07,200
+to just try and bulk on some value ads with the high price but it was a nice touch thermally
+
+286
+00:23:07,200 --> 00:23:12,080
+the D15 G2 didn't blow away any of the other coolers by Massive margins but it is definitely
+
+287
+00:23:12,080 --> 00:23:16,279
+an improvement and it did improve on some of the best coolers on the market in fact
+
+288
+00:23:16,279 --> 00:23:21,720
+when we ran the tests in several of our charts the D15 G2 was technically the new best
+
+289
+00:23:21,720 --> 00:23:25,799
+now it is a good cooler of course spending $120 more than competition doesn't mean it's
+
+290
+00:23:25,799 --> 00:23:30,279
+suddenly competing with a 360 mm liquid cooler of the same priz but the G2 with the
+
+291
+00:23:30,279 --> 00:23:35,880
+HBC solution and a washer mod on Intel ran at 522 de Delta over ambient in our review
+
+292
+00:23:35,880 --> 00:23:40,080
+results for the 250 wat Intel heat load which was better than coolers like the Peerless
+
+293
+00:23:40,080 --> 00:23:44,559
+Assassin by several degrees and it's impressive but predictably this cooler is behind
+
+294
+00:23:44,559 --> 00:23:48,679
+high performance liquid coolers the physics just won't support beating water and the
+
+295
+00:23:48,679 --> 00:23:52,919
+huge surface area of a radiator being realistic about performance expectations is healthy
+
+296
+00:23:52,919 --> 00:23:57,200
+though and noctua never claims to be better than a 360 mil water cooler we appreciate
+
+297
+00:23:57,200 --> 00:24:01,320
+what nocta has done with its mechanical and thermal engineering this is why we do this
+
+298
+00:24:01,320 --> 00:24:06,000
+it's to look at cool stuff that really try something new and a lot of times these learnings
+
+299
+00:24:06,000 --> 00:24:10,360
+can be applied to the cheaper products later the company may move slowly but at least
+
+300
+00:24:10,360 --> 00:24:14,559
+with this one it moved with purpose as we said in our review this is the type of thing
+
+301
+00:24:14,559 --> 00:24:18,760
+you buy if you have your heart set on it and you can afford it you're buying noct's
+
+302
+00:24:18,760 --> 00:24:23,760
+name with the g2 you are not buying some massive impossible increase in performance
+
+303
+00:24:23,760 --> 00:24:27,559
+but in the very least nocta has shown that its support is good it has already delivered
+
+304
+00:24:27,559 --> 00:24:32,480
+one free update for owners of the G2 with a relatively minor rattle complaint so well
+
+305
+00:24:32,480 --> 00:24:37,440
+done nocta for the nhd15 g2's mechanical engineering all right so that's it for this
+
+306
+00:24:37,440 --> 00:24:41,080
+Roundup really fun as always I love doing this kind of stuff because uh it just lets
+
+307
+00:24:41,080 --> 00:24:45,200
+us look back at the really good stuff in the past year or so in the case of coolers
+
+308
+00:24:45,200 --> 00:24:48,919
+They Don't Really age as long as the mounting hardware carries forward so better stuff
+
+309
+00:24:48,919 --> 00:24:52,679
+comes out which is always good but at the same time you can keep using stuff that's
+
+310
+00:24:52,679 --> 00:24:57,559
+a few years old or in the case the original D15 I me technically like a decade old it's
+
+311
+00:24:57,559 --> 00:25:02,360
+just that they do become a little less efficient over time versus modern competitors
+
+312
+00:25:02,360 --> 00:25:06,960
+at least when you look at price so anyway kind of fun we have best CPUs on the channel
+
+313
+00:25:06,960 --> 00:25:12,000
+already if you want to look up what the best options are for this year uh that includes
+
+314
+00:25:12,000 --> 00:25:16,000
+prior tests as well and we also have best cases online if you want to get caught up
+
+315
+00:25:16,000 --> 00:25:20,080
+on that and that one was particularly exciting because we skipped it for the end of
+
+316
+00:25:20,080 --> 00:25:24,320
+the year last year because we were revamping our methodology and so now we have it back
+
+317
+00:25:24,320 --> 00:25:27,240
+and you should check it out it's really F piece there a lot more coolers we want to
+
+318
+00:25:27,240 --> 00:25:30,679
+test looking forward to doing more checkback as always for that you can go to store.
+
+319
+00:25:30,679 --> 00:25:34,919
+Gamers access.net to support our roundups and our next year of testing directly while
+
+320
+00:25:34,919 --> 00:25:39,679
+getting something cool in return use the code for 10% off and check out the ndxt video
+
+321
+00:25:39,679 --> 00:25:43,679
+if you didn't see it and otherwise subscribe for more thanks for watching we'll see
+
+322
+00:25:43,679 --> 00:25:45,659
+you all next time
+

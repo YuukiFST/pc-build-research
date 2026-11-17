@@ -1,0 +1,1096 @@
+1
+00:00:00,000 --> 00:00:01,500
+[Music]
+
+2
+00:00:01,760 --> 00:00:06,160
+the air cooler market has actually gotten really exciting recently and deep cool and
+
+3
+00:00:06,160 --> 00:00:09,840
+thermal write have been pushing for a lot of that we've reviewed coolers from both of
+
+4
+00:00:09,840 --> 00:00:14,000
+them in the recent past deep cool we had some issues with a few years ago like when
+
+5
+00:00:14,000 --> 00:00:19,520
+we had to cut one of their heat pipes open to prove the marketing bs was in fact bs
+
+6
+00:00:19,520 --> 00:00:25,359
+and not reality uh but they've been on a roll lately with some better stuff so this
+
+7
+00:00:25,359 --> 00:00:30,480
+is the ak620 we already reviewed it 60ish dollar cooler and it was fairly competitive
+
+8
+00:00:30,480 --> 00:00:34,880
+the veteran v5 set off all of this for budget cooler comparisons because it got a ton
+
+9
+00:00:34,880 --> 00:00:40,780
+of momentum at a 30 to 35 price point now we're back looking at the ak-400
+
+10
+00:00:41,120 --> 00:00:46,640
+this is also a deep cool cooler and it's a single tower design a 120 millimeter fan
+
+11
+00:00:46,640 --> 00:00:51,680
+one of them and in this benchmark and review suite today we're gonna be looking at thermals
+
+12
+00:00:51,680 --> 00:00:56,160
+pressure testing and flatness of the cold plate alongside other scientific metrics we've
+
+13
+00:00:56,160 --> 00:01:02,000
+taken for the coolest performance versus these among many others in our charts before
+
+14
+00:01:02,000 --> 00:01:07,439
+that this video is brought to you by leon lee's 011d evo case the 011d evo is a mid
+
+15
+00:01:07,439 --> 00:01:11,760
+tower that tested well previously with us and is most interesting for attention to fine
+
+16
+00:01:11,760 --> 00:01:17,119
+details and its unique features one of those is the easy to use invertible layout the
+
+17
+00:01:17,119 --> 00:01:21,759
+011d evo inversion process is the easiest we've ever worked with on a case allowing
+
+18
+00:01:21,759 --> 00:01:26,799
+it to flip entirely for a unique upside down build or work as a standard layout the
+
+19
+00:01:26,799 --> 00:01:31,840
+011d evo has two chambers for the system and the power supply support for up to nine
+
+20
+00:01:31,840 --> 00:01:36,479
+storage drives and edge to edge glass for a showcase while still offering excellent
+
+21
+00:01:36,479 --> 00:01:40,799
+air flow through side and bottom intakes learn more at the link in the description below
+
+22
+00:01:40,799 --> 00:01:46,399
+so i just got some breaking news as we started filming this that the assassin spirit
+
+23
+00:01:46,399 --> 00:01:51,280
+has vanished from amazon which is very unfortunate because uh we did a lot of our comparisons
+
+24
+00:01:51,280 --> 00:01:55,600
+in this video talking about this one so this cooler not as relevant as it was about
+
+25
+00:01:55,600 --> 00:02:01,280
+24 hours ago now things change fast in this industry unfortunately it looks like thermal
+
+26
+00:02:01,280 --> 00:02:05,920
+write has co-opted its own listing for the assassin spirit and redirected it to something
+
+27
+00:02:05,920 --> 00:02:10,000
+that's calling the assassin king which is more expensive anyway we're gonna focus on
+
+28
+00:02:10,000 --> 00:02:14,720
+the deep cool ak-400 so it doesn't matter too much but this one it's a 35 cooler it
+
+29
+00:02:14,720 --> 00:02:18,319
+seems to be about the standard price these days for an air cooler there are some of
+
+30
+00:02:18,319 --> 00:02:23,520
+the 20 range looks at a few but this is about where the price point is for brands that
+
+31
+00:02:23,520 --> 00:02:28,080
+have some kind of name recognition and then maybe um a good warranty policy or something
+
+32
+00:02:28,080 --> 00:02:32,080
+like that and of course there's more to a cooler than just the thermal performance because
+
+33
+00:02:32,080 --> 00:02:37,760
+you're looking at noise so acoustics type of noise the volume of it of course the efficiency
+
+34
+00:02:37,760 --> 00:02:42,000
+so performance at a given noise level and then things like the warranty and like the
+
+35
+00:02:42,000 --> 00:02:46,080
+ongoing support do you get extra brackets as new sockets come out when am5 comes out
+
+36
+00:02:46,080 --> 00:02:48,879
+will they give you another bracket you just have to look at company history for that
+
+37
+00:02:48,879 --> 00:02:53,680
+so uh for this comparison this cooler the ak-400 there's two versions of them there
+
+38
+00:02:53,680 --> 00:02:59,680
+is white which is obviously right here and the standard color version and these have
+
+39
+00:02:59,680 --> 00:03:05,200
+no other differences besides that so that's all you have to think about uh between the
+
+40
+00:03:05,200 --> 00:03:11,760
+two they support all current socket types lga 1700 and am4 obviously no m5 support but
+
+41
+00:03:11,760 --> 00:03:16,720
+am4 is supported on am5 so it'll be fine one of the things we really want you to pay
+
+42
+00:03:16,720 --> 00:03:20,800
+attention to as we go through the charts is that the difference between something like
+
+43
+00:03:20,800 --> 00:03:27,920
+this the ak-400 and this one the arctic freezer 34 esports duo which actually did really
+
+44
+00:03:27,920 --> 00:03:34,080
+well on our test in previously the differences between them will become much more apparent
+
+45
+00:03:34,080 --> 00:03:39,360
+as the heat load increases so when we go from 68 watts up to 123 watts that's when you'll
+
+46
+00:03:39,360 --> 00:03:43,599
+see these pull apart a little more we're at 68 watts they look kind of all the same
+
+47
+00:03:43,599 --> 00:03:47,200
+just because it's not enough heat really we've got stuff out on the table too like there's
+
+48
+00:03:47,200 --> 00:03:54,080
+this older noctua cooler so this is an nhu 14s we've tested the nhu 12s redox recently
+
+49
+00:03:54,080 --> 00:04:00,879
+there's the ak620 here if you just want sort of a comparison for size of how these line
+
+50
+00:04:00,879 --> 00:04:07,120
+match up this one's sitting on top of plastic and this is the fuma 2 which is probably
+
+51
+00:04:07,120 --> 00:04:12,239
+the most relevant cooler currently to really pay attention to it's more expensive than
+
+52
+00:04:12,239 --> 00:04:18,320
+the ak-400 but this is the best acoustics to thermal sort of ratio we've looked at really
+
+53
+00:04:18,320 --> 00:04:22,320
+any time recently other than liquid coolers that are large so this is a key one to pay
+
+54
+00:04:22,320 --> 00:04:26,940
+attention to in the charts if you can stretch the budget a little more but at 35
+
+55
+00:04:27,440 --> 00:04:33,280
+so this lineup right here will be a main focus and the one that's no longer available
+
+56
+00:04:33,280 --> 00:04:38,540
+unfortunately heat pipes so good that they oppose gravity let's see if they work
+
+57
+00:04:38,800 --> 00:04:44,720
+nope so time to look at the cooler closer first of all it is a separable fan as always
+
+58
+00:04:44,720 --> 00:04:49,600
+it's got clips on it that you can use extras of to attach another fan if you want to
+
+59
+00:04:49,600 --> 00:04:55,759
+buy a second one it's a standard aluminum fin stack here there is a copper cold plate
+
+60
+00:04:55,759 --> 00:05:01,120
+the heat pipes end up being a direct contact style instead of a cold plate that wraps
+
+61
+00:05:01,120 --> 00:05:07,600
+around them all and encompasses them so direct contact for heat pipe the naming so ak-400
+
+62
+00:05:07,600 --> 00:05:11,520
+as far as i can tell is an indicator of how many heat pipes it has because if you look
+
+63
+00:05:11,520 --> 00:05:18,639
+at the ak-600 or 620 rather it does end up having six heat pipes so
+
+64
+00:05:18,639 --> 00:05:23,759
+that seems to be the naming nomenclature here from d coils is heat pipe count in the
+
+65
+00:05:23,759 --> 00:05:29,199
+hundreds i mean not not hundreds of heat pipes but the fourth six that is the hundreds
+
+66
+00:05:29,199 --> 00:05:32,720
+anyway moving on for the actual fin stack they're still doing this sort of interesting
+
+67
+00:05:32,720 --> 00:05:36,960
+checkered pattern that i'm sure in marketing they would argue has some thermal benefit
+
+68
+00:05:36,960 --> 00:05:42,240
+or acoustic benefit or whatever realistically there's no way to actually prove that
+
+69
+00:05:42,240 --> 00:05:47,280
+uh you could maybe simulate in software and get kind of something but for all intents
+
+70
+00:05:47,280 --> 00:05:51,039
+and purposes this is just for looks it's kind of interesting the top has this extra
+
+71
+00:05:51,039 --> 00:05:55,680
+plastic cap if you remove this it gives you an extra maybe two to three millimeters
+
+72
+00:05:55,680 --> 00:05:59,280
+of clearance and the only reason it's not more because it's clearly thicker than three
+
+73
+00:05:59,280 --> 00:06:05,440
+millimeters is because the heat pipes stick up and get encapsulated by the plastic we've
+
+74
+00:06:05,440 --> 00:06:10,240
+done testing in the past on the 620 with this on versus off for both of the towers it
+
+75
+00:06:10,240 --> 00:06:14,400
+did not have a meaningful impact on thermals even though it's sort of uh capping the
+
+76
+00:06:14,400 --> 00:06:18,560
+top of the heat pipe where you have some natural heat rise coming off of it so not a
+
+77
+00:06:18,560 --> 00:06:22,800
+big deal there and it's really the looks are not outweighing the thermal performance
+
+78
+00:06:22,800 --> 00:06:25,600
+so that's good that's what we want to see if you look at the fan at a glancing angle
+
+79
+00:06:25,600 --> 00:06:30,080
+here you'll see that it's a little bit concave so it goes in towards the hub with the
+
+80
+00:06:30,080 --> 00:06:34,479
+blade design and a little bit actually on the outer edge this is another one of the
+
+81
+00:06:34,479 --> 00:06:39,600
+small fan design features where yeah we'll see how it does in thermal testing but it's
+
+82
+00:06:39,600 --> 00:06:44,240
+just a deviation they've done from how some of the other vendors designed their fans
+
+83
+00:06:44,240 --> 00:06:50,319
+the edges here have these blocks of rubber that are wrapped around the plastic border
+
+84
+00:06:50,319 --> 00:06:56,220
+you'll see these on most fans so for example let's grab like a knock to a one
+
+85
+00:06:56,319 --> 00:07:00,160
+standard octo approach is to do these rubber edges that you can replace for different
+
+86
+00:07:00,160 --> 00:07:04,240
+color variants and that is so that at the point of contact where you can clearly see
+
+87
+00:07:04,240 --> 00:07:09,280
+the plastic housing for the fan does not contact the heatsink but the rubber part does
+
+88
+00:07:09,280 --> 00:07:13,360
+that's just to absorb vibration and reduce the noise that would be sort of rattling
+
+89
+00:07:13,360 --> 00:07:19,199
+as a result of that vibration so deepcool is doing some of that here uh that's not it's
+
+90
+00:07:19,199 --> 00:07:24,319
+fairly standard you see right here also on the scythe fema 2 they do it thermal right
+
+91
+00:07:24,319 --> 00:07:29,180
+does it on the assassin spirit that basically doesn't exist now
+
+92
+00:07:29,199 --> 00:07:33,759
+and so it's not special but it is expected and they've done that for the fan type this
+
+93
+00:07:33,759 --> 00:07:41,120
+is a new fan from deepcool this is the fc 120p it's a 0.13 amp fan standard 12 volts
+
+94
+00:07:41,120 --> 00:07:48,400
+spins up to about 1850 rpm max if we take one of the ak620 fans here these were
+
+95
+00:07:48,400 --> 00:07:55,440
+a different model these from the ak620 they're the well-known 120 fans
+
+96
+00:07:55,440 --> 00:08:00,000
+i'm being reminded off-camera that that it's actually lighter but it's the fk 120.
+
+97
+00:08:00,000 --> 00:08:06,800
+sorry my my confusion there so the 120s are the old ones and then the fc 120p is what's
+
+98
+00:08:06,800 --> 00:08:13,280
+on the ak-400 a bit of a difference in rpm uh but you'll see in the charts how they
+
+99
+00:08:13,280 --> 00:08:20,479
+line up thermally so let's do some measurements on this the cooler is about 120 millimeters
+
+100
+00:08:20,479 --> 00:08:25,520
+wide as you'd expect because it has a 120 ml fan for height from the actual bottom edge
+
+101
+00:08:25,520 --> 00:08:27,740
+of the cold plate
+
+102
+00:08:29,199 --> 00:08:33,279
+okay well this doesn't quite reach but we measured it with another device earlier that
+
+103
+00:08:33,279 --> 00:08:39,680
+does reach and it's 155 millimeters so uh you may run into some clearance issues on
+
+104
+00:08:39,680 --> 00:08:44,560
+on mid towers that cap at 150 a lot of the time but uh 155 is your height you'll have
+
+105
+00:08:44,560 --> 00:08:48,959
+to clear again you can take that off for a couple millimeters but you're really stretching
+
+106
+00:08:48,959 --> 00:08:53,760
+if you have to do that and honestly you're throwing away part of the actual value of
+
+107
+00:08:53,760 --> 00:08:58,240
+their version of this heatsink anyway because you can buy a cap this one for cheaper
+
+108
+00:08:58,240 --> 00:09:04,399
+from from almost anyone for width for clearance here you're not going to be in the keep
+
+109
+00:09:04,399 --> 00:09:09,440
+out zone of basically any motherboard i can think of right now for ram so you're good
+
+110
+00:09:09,440 --> 00:09:15,200
+you're far away from the memory socket you won't have to really raise or lower this
+
+111
+00:09:15,200 --> 00:09:22,959
+maybe certain mini itx configurations but if you look at the depth of the actual
+
+112
+00:09:22,959 --> 00:09:28,800
+mounting screw versus the fan it's not much different so you should be good here packaging
+
+113
+00:09:28,800 --> 00:09:33,360
+on these is very simple it ships in this box pretty standard stuff internally they've
+
+114
+00:09:33,360 --> 00:09:38,959
+got a foam block on the bottom with a plastic protector sheet for the cold plate which
+
+115
+00:09:38,959 --> 00:09:43,760
+is again direct contact heat pipes and then they have another one of these foam blocks
+
+116
+00:09:43,760 --> 00:09:50,000
+so they haven't gone overkill with a ton of plastic and waste and they also haven't
+
+117
+00:09:50,000 --> 00:09:53,440
+really skimped on it too much mounting hardware looks like this we're going to talk
+
+118
+00:09:53,440 --> 00:09:59,680
+about the installation in a second and as you can see it comes with some spare fan clips
+
+119
+00:09:59,680 --> 00:10:02,800
+so if you want to add another fan we'll show you what the numbers are on that it's not
+
+120
+00:10:02,800 --> 00:10:08,300
+super worth it but you could do it with their included clips the hardware includes
+
+121
+00:10:08,320 --> 00:10:15,519
+these four bits the uh all of the screws and hardware are included in reusable plastic
+
+122
+00:10:15,519 --> 00:10:19,360
+bags so we like to see that it's less waste overall instead of a bunch of single-use
+
+123
+00:10:19,360 --> 00:10:24,959
+plastic of course that's provided you have a reuse purpose for it and it does come with
+
+124
+00:10:24,959 --> 00:10:31,519
+a physical manual as well uh as of course the online option so this is kind of what
+
+125
+00:10:31,519 --> 00:10:35,440
+the kit looks like let's quickly look at installation and the installation uses the
+
+126
+00:10:35,440 --> 00:10:40,320
+stock am4 back plate after which the four included standoffs are placed over the back
+
+127
+00:10:40,320 --> 00:10:44,720
+plate's own standoffs next the deep quilt bracket gets screwed into the back plate through
+
+128
+00:10:44,720 --> 00:10:49,920
+the standoffs and this utilizes the central four out of eight total holes in that bracket
+
+129
+00:10:49,920 --> 00:10:55,440
+which is designed universally for use on amd and intel for amd the more center of mass
+
+130
+00:10:55,440 --> 00:11:00,800
+screws shifts some of the force further inward and it reflects a little bit in the pressure
+
+131
+00:11:00,800 --> 00:11:05,920
+testing momentarily and also in the wiggle factor is the scientific word for the cooler
+
+132
+00:11:05,920 --> 00:11:10,320
+moving around at this point two cap screws and a mounting plate below the tower get
+
+133
+00:11:10,320 --> 00:11:15,200
+threaded into the screws on the universal bracket and you're pretty much done intel
+
+134
+00:11:15,200 --> 00:11:19,279
+installation is almost the same except it uses an included intel back plate and the
+
+135
+00:11:19,279 --> 00:11:23,519
+retaining screws move to the outer holes instead the system is easy enough and we don't
+
+136
+00:11:23,519 --> 00:11:27,680
+really have too many complaints here from an ease of installation perspective but we
+
+137
+00:11:27,680 --> 00:11:31,120
+did find that it's a little more difficult to restrict the cooler side to side movement
+
+138
+00:11:31,120 --> 00:11:35,760
+when fully mounted than on some competing product designs this can be compensated for
+
+139
+00:11:35,760 --> 00:11:39,519
+it's just something you need to be aware of deepcool's mounting hardware and retention
+
+140
+00:11:39,519 --> 00:11:44,160
+kit are probably among the overall poorest aspects of an otherwise competitive product
+
+141
+00:11:44,160 --> 00:11:48,800
+in the ak-400 and that's something we can show on our first test and here comes that
+
+142
+00:11:48,800 --> 00:11:53,519
+first test it's the coldplate pressure scan this test uses chemically reactive materials
+
+143
+00:11:53,519 --> 00:11:57,440
+and a special nist traceable scanner to measure the distribution of pressure across
+
+144
+00:11:57,440 --> 00:12:02,480
+the cpu's ihs this test evaluates the design of the cold blade and the mounting system
+
+145
+00:12:02,480 --> 00:12:06,160
+but mostly the mounting system and how effectively they work together to hold the cold
+
+146
+00:12:06,160 --> 00:12:10,160
+light to the ihs the test was made possible through all of our supporters at patreon
+
+147
+00:12:10,160 --> 00:12:15,279
+at patreon.com gamersnexus and by those who buy our products on store.gamersnexus.net
+
+148
+00:12:15,279 --> 00:12:21,680
+like our toolkits our mouse mats shirts our modmats especially for pc building and teardowns
+
+149
+00:12:21,680 --> 00:12:25,680
+of components and other items on the gn stores thanks to all of you for making what
+
+150
+00:12:25,680 --> 00:12:32,240
+we do possible the ak-400 mounted to our 3800x shows weak pressure centrally overall
+
+151
+00:12:32,240 --> 00:12:36,880
+and clear outlines for the heat pipes contactor on the outer edge is good but most of
+
+152
+00:12:36,880 --> 00:12:40,399
+the heat generation will be dead center thermal paste will help fill this gap and low
+
+153
+00:12:40,399 --> 00:12:44,320
+pressure doesn't necessarily mean no contact but there is performance left on the table
+
+154
+00:12:44,320 --> 00:12:48,560
+here the 3950x mount shows mostly the same it's lacking pressure essentially and along
+
+155
+00:12:48,560 --> 00:12:52,639
+the edge nearest the i o but we'll need thermal test for more our service flatness testing
+
+156
+00:12:52,639 --> 00:12:57,360
+is next this uses even more specialized testing equipment in our test lab and it tests
+
+157
+00:12:57,360 --> 00:13:03,279
+the actual consistency of the cold plate surface as it mates with the ihs this bonds
+
+158
+00:13:03,279 --> 00:13:07,440
+well with the pressure testing we do to form a full picture of the contact quality the
+
+159
+00:13:07,440 --> 00:13:12,480
+ak-400 has poorly distributed pressure as we saw before which is a result of its somewhat
+
+160
+00:13:12,480 --> 00:13:16,639
+wobbly mounting hardware the flatness is good though it's about the same as everything
+
+161
+00:13:16,639 --> 00:13:20,720
+else on this chart and it doesn't encounter the massive outliers we saw with the assassin
+
+162
+00:13:20,720 --> 00:13:25,120
+spirit or the freezer 34 duo which exceed the bounds of this chart this helps to make
+
+163
+00:13:25,120 --> 00:13:30,079
+up for lacking central pressure on the ak-400 and flatness is especially important when
+
+164
+00:13:30,079 --> 00:13:34,240
+the heat pipes are directly exposed like these are you need those heat pipes to make
+
+165
+00:13:34,240 --> 00:13:39,040
+good contact with the ihs otherwise you just don't have good cooling potential and these
+
+166
+00:13:39,040 --> 00:13:44,959
+two images alone the pressure map and this chart are what make our cooler reviews some
+
+167
+00:13:44,959 --> 00:13:50,399
+of the best ones on the internet because you get the full picture of what really constitutes
+
+168
+00:13:50,399 --> 00:13:53,680
+the thermal performance that we're going to look at now starting off our performance
+
+169
+00:13:53,680 --> 00:13:58,720
+test we're taking a look at a 68 watt heat load with each cooler set to a normalized
+
+170
+00:13:58,720 --> 00:14:04,240
+noise level of 35 dba we explained this in our in-depth testing methodology piece previously
+
+171
+00:14:04,240 --> 00:14:09,440
+but this test is designed to evaluate the efficiency of each cooler and provide an even
+
+172
+00:14:09,440 --> 00:14:14,720
+playing field by using a consistent noise level so we're controlling for noise and disallowing
+
+173
+00:14:14,720 --> 00:14:19,199
+brute force but we'll look at max cooling performance and fan speed next this heat load
+
+174
+00:14:19,199 --> 00:14:25,279
+is representative of r5 i3 and i5 cpus and as a reminder each cooler uses its included
+
+175
+00:14:25,279 --> 00:14:31,120
+fans for all of our tests here here's the chart at 35 dba the ak-400 runs the cpu at
+
+176
+00:14:31,120 --> 00:14:36,079
+39 degrees celsius over ambient this places it with an error of the arctic freezer 34
+
+177
+00:14:36,079 --> 00:14:41,519
+esports duo it's also within error of the noctua nhu 12s redux and the thermal right
+
+178
+00:14:41,519 --> 00:14:46,639
+assassin's spirit that we reviewed fairly highly for its price for context the nh12s
+
+179
+00:14:46,639 --> 00:14:52,240
+redux and the freezer 34 are both about 15 dollars more than the ak-400 at the time
+
+180
+00:14:52,240 --> 00:14:57,199
+of filming following closely behind the vetrub5 is 2 degrees warmer than the ak-400
+
+181
+00:14:57,199 --> 00:15:01,920
+in this test while being the same price but that'll get worse the gap that is as we
+
+182
+00:15:01,920 --> 00:15:06,160
+increase the heat load overall the ak-400 performs within margin of error of the top
+
+183
+00:15:06,160 --> 00:15:10,399
+performing coolers in our data set for this limited set of data on the 3600 we only
+
+184
+00:15:10,399 --> 00:15:14,959
+look at the low end coolers here because it's not much heat and ignoring all other factors
+
+185
+00:15:14,959 --> 00:15:19,279
+like dimensions ease of installation and warranty each of these provides about the same
+
+186
+00:15:19,279 --> 00:15:24,800
+result it's worth noting though that the ak-400s fan is already at 80 here so there's
+
+187
+00:15:24,800 --> 00:15:28,800
+not much room for it to ramp up in the upcoming tests the next test is the same low
+
+188
+00:15:28,800 --> 00:15:33,519
+heat load but with each coolers fans set to 100 this test enables coolers with more
+
+189
+00:15:33,519 --> 00:15:37,839
+powerful or just simply more fans to pull ahead of other coolers although they often
+
+190
+00:15:37,839 --> 00:15:42,639
+do so at the cost of noise it's no longer fully controlled and instead is fully unleashed
+
+191
+00:15:42,639 --> 00:15:48,959
+at 100 fan speed the ak-400 comes in at 38 degrees celsius over ambient at 39 dba when
+
+192
+00:15:48,959 --> 00:15:53,360
+measured with our standardized noise testing practices once again this places it within
+
+193
+00:15:53,360 --> 00:15:59,040
+margin of error of the nhg 12s redox and the spirit 120 each of which is within range
+
+194
+00:15:59,040 --> 00:16:05,199
+of inaudible differences the freezer 34 is technically ahead here but it's also at 42
+
+195
+00:16:05,199 --> 00:16:11,680
+dba so that makes sense and 3 dba is about when people start to notice the volume increase
+
+196
+00:16:11,680 --> 00:16:18,880
+compared to the same priced vetera v5 the ak-400 is 2 degrees cooler and 4 dba quieter
+
+197
+00:16:18,880 --> 00:16:24,160
+a clear winner showing some inefficiencies of the v5 all of this places the ak-400 among
+
+198
+00:16:24,160 --> 00:16:28,320
+the best coolers we've tested for both performance and acoustics with a 68 watt heat
+
+199
+00:16:28,320 --> 00:16:32,320
+load the fuma 2 remains the overall victor here and by an impressive margin it's just
+
+200
+00:16:32,320 --> 00:16:36,320
+you pay extra for that our next benchmark is a 123 watt heat load representative of
+
+201
+00:16:36,320 --> 00:16:43,199
+something like an amdr 7 an intel i5 and some post tau intel i7 or amd r9 cpus we'll
+
+202
+00:16:43,199 --> 00:16:48,720
+start this one noise normalized but we have 100 numbers next including the ak-400 with
+
+203
+00:16:48,720 --> 00:16:54,959
+two fans here's the chart with a 123 watt heat load at 35 dba the ak-400 runs 59 degrees
+
+204
+00:16:54,959 --> 00:16:59,279
+celsius over ambient with this load it's still within margin of error of the noctua
+
+205
+00:16:59,279 --> 00:17:02,320
+nh212s redux and the thermal write spirit 120.
+
+206
+00:17:02,320 --> 00:17:06,799
+however now that we're running hotter than the r5 previously the freezer 34 duo is able
+
+207
+00:17:06,799 --> 00:17:11,439
+to pull ahead and it's two degrees cooler than the ak-400 and that distance will widen
+
+208
+00:17:11,439 --> 00:17:16,880
+soon this allows arctic and advantage as an option just from a pure cooling perspective
+
+209
+00:17:16,880 --> 00:17:21,600
+the gap between the venture v5 and the ak-400 has also grown the ak-400 is now four
+
+210
+00:17:21,600 --> 00:17:26,640
+degrees cooler in this test than the v5 and that's far better at this point four degrees
+
+211
+00:17:26,640 --> 00:17:30,880
+makes a lot of difference when you're running warm like this especially in a case where
+
+212
+00:17:30,880 --> 00:17:35,280
+the ambience is higher 123 watts is slightly more than we typically recommend for a
+
+213
+00:17:35,280 --> 00:17:39,600
+mid-budget cooler like the ak-400 but it's actually serviceable here and it even leaves
+
+214
+00:17:39,600 --> 00:17:44,400
+a little bit of room for overclocking or just lowering the fan speed now each coolers
+
+215
+00:17:44,400 --> 00:17:49,280
+fans are set to 100 speed in this benchmark the deep cool ak-400 runs 58 degrees celsius
+
+216
+00:17:49,280 --> 00:17:52,880
+over ambient it's barely moved because we were near the max fan speed already meaning
+
+217
+00:17:52,880 --> 00:17:57,840
+the ak-400 has more limited headroom at the top end of performance to compensate for
+
+218
+00:17:57,840 --> 00:18:02,640
+higher heat for some context 20 to 22 degrees celsius is the room temperature for all
+
+219
+00:18:02,640 --> 00:18:07,360
+of our tests so it'd be about 80 degrees when you factor that in with ambient and the
+
+220
+00:18:07,360 --> 00:18:12,559
+cpu temperature together it's warm but it's not tj maxx it's not immediately problematic
+
+221
+00:18:12,559 --> 00:18:18,160
+with two fans the ak-400 ran at 55.5 degrees so about two degrees of improvement but
+
+222
+00:18:18,160 --> 00:18:23,840
+also a louder noise level in comparison to other coolers this puts the ak-400 with an
+
+223
+00:18:23,840 --> 00:18:27,440
+error of the nhd 12s redux and the spirit 120.
+
+224
+00:18:27,440 --> 00:18:33,280
+once again the gap between the freezer 34 duo and the ak-400 has grown with the 34 duo
+
+225
+00:18:33,280 --> 00:18:39,200
+now almost four degrees cooler considering the noctua nhu 12s is 15 more than the ak-400
+
+226
+00:18:39,200 --> 00:18:43,840
+and the thermal right assassin's spirit 120 is six dollars less than the ak-400 this
+
+227
+00:18:43,840 --> 00:18:48,080
+places it in a good position for both thermal and acoustic performance compared to similarly
+
+228
+00:18:48,080 --> 00:18:52,240
+priced coolers wrapping this one up is pretty easy so the biggest competitors here to
+
+229
+00:18:52,240 --> 00:18:58,720
+consider first of all just the ak-400 standalone is fine at the least and we're sort
+
+230
+00:18:58,720 --> 00:19:04,799
+of okay with saying yeah this makes sense at 35 it's not really that impressive to us
+
+231
+00:19:04,799 --> 00:19:09,760
+it's just kind of standard that's not a bad thing we're it's certainly a much better
+
+232
+00:19:09,760 --> 00:19:16,000
+result than us saying this is terrible don't buy it and we've said that a lot in fact
+
+233
+00:19:16,000 --> 00:19:21,120
+that is probably most of what i've said for the last 14 years i've been doing this so
+
+234
+00:19:21,120 --> 00:19:27,440
+it's at least in the fine camp which is a very exclusive group of products lately the
+
+235
+00:19:27,440 --> 00:19:33,980
+ones to look at would be the arctic freezer 34 esports duo and
+
+236
+00:19:34,160 --> 00:19:38,080
+to the extent that you can find it maybe your region will be better who knows maybe
+
+237
+00:19:38,080 --> 00:19:41,760
+their inventory will update by the time we post this video the assassin spirit from
+
+238
+00:19:41,760 --> 00:19:45,919
+thermal right would also be worth looking at now between these where you end up with
+
+239
+00:19:45,919 --> 00:19:52,799
+is this cooler is about 15 more than this one at the time of filming this and thermally
+
+240
+00:19:52,799 --> 00:19:59,440
+that has these about equal but the arctic option costs more it has an extra fan fan's
+
+241
+00:19:59,440 --> 00:20:04,320
+not doing a whole lot though so where these two start to deviate then is the heat load
+
+242
+00:20:04,320 --> 00:20:11,760
+going up where this one when we're at 68 watts which is about an r5 an i5 9k cpu
+
+243
+00:20:11,760 --> 00:20:15,679
+stuff like that they're functionally the same there's really no meaningful difference
+
+244
+00:20:15,679 --> 00:20:21,679
+and once you go up to 123 watts and plus so you're in r7 territory your post tao expiry
+
+245
+00:20:21,679 --> 00:20:28,960
+intel i5 k sku territory some i7s when you're in that range the gap between these
+
+246
+00:20:28,960 --> 00:20:35,200
+widens and it favors the arctic freezer 34 duo it's a couple degrees like four sort
+
+247
+00:20:35,200 --> 00:20:40,799
+of at the high end that can start to matter but it's really going to depend on the cpu
+
+248
+00:20:40,799 --> 00:20:45,280
+you're using this is not necessarily a cooler we'd really recommend for that 120 watt
+
+249
+00:20:45,280 --> 00:20:49,760
+range but it is capable and as long as you're using a case that doesn't suffocate the
+
+250
+00:20:49,760 --> 00:20:54,080
+cooler's access to air you'll be fine unless you start overclocking things like that
+
+251
+00:20:54,080 --> 00:20:59,600
+for the spirit so where this one comes in is really pretty simple it is a cheap tower
+
+252
+00:20:59,600 --> 00:21:05,440
+cooler it's cheaper than this ak-400 when you can find it but again it it's vanished
+
+253
+00:21:05,440 --> 00:21:09,360
+we've seen the price change multiple times so just when we were writing the review for
+
+254
+00:21:09,360 --> 00:21:15,360
+the spirit it went from 21 to 30 something dollars and it was all prices in between
+
+255
+00:21:15,360 --> 00:21:19,919
+and that one or so week period it's all over the place part of the reason for that pricing
+
+256
+00:21:19,919 --> 00:21:25,200
+difference is lack of lga 1700 support natively they would ship you a bracket if you
+
+257
+00:21:25,200 --> 00:21:28,960
+bought it but it did not include it and i think that's probably why the pricing was
+
+258
+00:21:28,960 --> 00:21:33,440
+so low for the spirit when it was low so these would be the two to sort of consider
+
+259
+00:21:33,440 --> 00:21:38,640
+deep cool includes all brackets that are currently relevant sockets that exist today
+
+260
+00:21:38,640 --> 00:21:44,080
+with ak-400 so does arctic and then if you want to go higher end the fuma 2 is still
+
+261
+00:21:44,080 --> 00:21:49,440
+a great option for air cooling liquid cooling of course has its own advantages but you're
+
+262
+00:21:49,440 --> 00:21:52,880
+basically doubling the price at that point so this would be the one we'd say to look
+
+263
+00:21:52,880 --> 00:21:57,919
+at if you are really concerned about acoustics noise level type of noise it is far and
+
+264
+00:21:57,919 --> 00:22:01,679
+away the most thermally efficient cooler we've tested where you can bring the noise
+
+265
+00:22:01,679 --> 00:22:05,419
+level down and still get a good thermal result
+
+266
+00:22:05,520 --> 00:22:09,360
+and far quieter than you would get for the same thermals on a single tower or single
+
+267
+00:22:09,360 --> 00:22:15,200
+fan like this one so that's how the stack lines up ak-400 overall pretty good for deep
+
+268
+00:22:15,200 --> 00:22:20,000
+cool and it is competitive with the other stuff here on the table so that's it for this
+
+269
+00:22:20,000 --> 00:22:24,159
+one thanks for watching as always if you want to support this type of in-depth testing
+
+270
+00:22:24,159 --> 00:22:29,120
+go to store.gamersnexus.net and grab one of our coaster packs our mouse mats that are
+
+271
+00:22:29,120 --> 00:22:34,320
+desk sized we have red and black and blue and black with a high resolution print custom
+
+272
+00:22:34,320 --> 00:22:38,159
+rubber undersides and custom border stitching color or you can grab something like a
+
+273
+00:22:38,159 --> 00:22:42,400
+modmat for pc building and electronics tear down subscribe for more as always and thanks
+
+274
+00:22:42,400 --> 00:22:45,100
+for watching we'll see you all next time
+

@@ -11,7 +11,7 @@ Research to pick the best-value gaming PC at 1080p, 1440p and 4K, based on bench
 
 ## Recommended builds
 
-Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the cheaper), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, **1TB-2TB PCIe 4.0 TLC SSD** (e.g. WD SN850X, Kingston KC3000, Lexar NM790), mesh-front case.
+Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the cheaper), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, **1TB-2TB PCIe 4.0 TLC SSD** (e.g. WD SN850X, Kingston KC3000, Lexar NM790), **Lian Li Lancool 207** case (mesh front, bottom intake).
 
 | Resolution | GPU | Alternative |
 |---|---|---|
