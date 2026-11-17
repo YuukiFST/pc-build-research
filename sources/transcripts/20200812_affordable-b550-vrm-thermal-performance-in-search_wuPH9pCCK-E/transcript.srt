@@ -1,0 +1,1084 @@
+1
+00:00:01,000 --> 00:00:02,500
+[Music]
+
+2
+00:00:06,000 --> 00:00:11,280
+welcome back to harbor unboxed today after much delay i'm finally able to bring you
+
+3
+00:00:11,280 --> 00:00:17,039
+part one of our b550 vrm thermal testing in this video we'll be checking out just over
+
+4
+00:00:17,039 --> 00:00:24,000
+half a dozen entry-level micro atx b550 boards priced between 95 and 135 us with models
+
+5
+00:00:24,000 --> 00:00:29,279
+from asus azrock gigabyte and msi please note that i'll automatically be skipping over
+
+6
+00:00:29,279 --> 00:00:35,040
+any b550 board without a vrm heatsink those boards really should only be used with 65
+
+7
+00:00:35,040 --> 00:00:39,920
+watt tdp parts and if you can help it we strongly recommend you avoid any such board
+
+8
+00:00:39,920 --> 00:00:44,640
+at all costs so on hand for testing we have the following and i'll start with the cheapest
+
+9
+00:00:44,640 --> 00:00:51,360
+board and then i'll work my way up we have the gigabyte b550m ds3h at 95 dollars the
+
+10
+00:00:51,360 --> 00:00:58,719
+asrock b550m pro 4 115 dollars the gigabyte b550m oris deleted 110 the msi
+
+11
+00:00:58,719 --> 00:01:05,840
+b550m pro vdh wi-fi 125 the msi b550m bazooka and gigabyte b550m
+
+12
+00:01:05,840 --> 00:01:10,740
+auris pro 130 dollars and finally the asus prime b550m
+
+13
+00:01:10,880 --> 00:01:12,860
+a at 135
+
+14
+00:01:13,200 --> 00:01:17,360
+the prime is the most expensive motherboard here so let's take a closer look on the
+
+15
+00:01:17,360 --> 00:01:23,840
+i o panel there's six usb 3.2 ports two a gen two and four gen one ports the audio is
+
+16
+00:01:23,840 --> 00:01:29,040
+very basic here you're just getting an alc 887 codec and for the wide networking the
+
+17
+00:01:29,040 --> 00:01:35,360
+realtek rtl8118 gigabit controller it also features four starter six gigabits per second
+
+18
+00:01:35,360 --> 00:01:42,000
+ports two m.2 ports that support both nvme and sata ssds a front usb 3.2 header and
+
+19
+00:01:42,000 --> 00:01:48,240
+a single pcie time 16 slot as for the vrm we've got a pretty basic looking four-phase
+
+20
+00:01:48,240 --> 00:01:55,360
+v-core here using vichai sira 14 dp fets on the high side with a pair of shay sir
+
+21
+00:01:55,360 --> 00:02:00,640
+a12 fets on the low side feeding into a single inductor cooling these components is
+
+22
+00:02:00,640 --> 00:02:05,040
+a rather small heat sink with a few fins cut into it so it will be interesting to see
+
+23
+00:02:05,040 --> 00:02:10,479
+how this board handles the ryzen 9 parts then from msi we have two boards the cheapest
+
+24
+00:02:10,479 --> 00:02:16,959
+of which is the msi b550m pro vdh wi-fi which as the name suggests includes wi-fi though
+
+25
+00:02:16,959 --> 00:02:23,040
+it's not wi-fi 6 but rather intel ac3168 but it's still five dollars cheaper than the
+
+26
+00:02:23,040 --> 00:02:29,040
+prime b550ma without any wi-fi msi is also offering half a dozen usb ports on the i
+
+27
+00:02:29,040 --> 00:02:34,560
+o panel though the usb 3.2 gen 2 ports are accessible via an on-board header leaving
+
+28
+00:02:34,560 --> 00:02:40,080
+the io panel with four gen one ports and two usb 2.0 ports the board also includes the
+
+29
+00:02:40,080 --> 00:02:45,040
+same basic real tech audio on gigabit lan there's four sata ports a single pcie times
+
+30
+00:02:45,040 --> 00:02:51,360
+16 slot and two m.2 slots so very similar to the more expensive asus model but where
+
+31
+00:02:51,360 --> 00:02:57,200
+the b550m pro vdh wi-fi shines is in its vrm configuration here you're still getting
+
+32
+00:02:57,200 --> 00:03:03,440
+a four-phase v-core but on the high side there's two on semi-4 c029 fets and on the
+
+33
+00:03:03,440 --> 00:03:09,280
+low side two on the semi four c zero two four end vets so this board should perform
+
+34
+00:03:09,280 --> 00:03:13,519
+better than the asus model the heatsink is also a lot better and should work well in
+
+35
+00:03:13,519 --> 00:03:18,640
+our test system has to be said the pro vdh wi-fi is a very basic looking motherboard
+
+36
+00:03:18,640 --> 00:03:23,760
+so if you're after something a little more flashy a bit more gamerish if you will then
+
+37
+00:03:23,760 --> 00:03:29,200
+the b550m bazooka for five dollars more will no doubt appeal to you the bazooka drops
+
+38
+00:03:29,200 --> 00:03:33,599
+the wi-fi support along with the vga port on the i o panel and as far as i can tell
+
+39
+00:03:33,599 --> 00:03:38,319
+it doesn't really pick up any new features to replace them so it's basically just a
+
+40
+00:03:38,319 --> 00:03:43,440
+flashier version of the pro vdh without a few of the bells and whistles the only advantage
+
+41
+00:03:43,440 --> 00:03:47,840
+the bazooka might have is the larger heat sink which might help with thermals though
+
+42
+00:03:47,840 --> 00:03:52,720
+the fin design of the pro vdh does work very well at least it has in our previous tests
+
+43
+00:03:52,720 --> 00:03:56,640
+and under the heatsink you'll find the exact same varm components so not much more to
+
+44
+00:03:56,640 --> 00:04:03,280
+say here really next up we have the gigabyte b550m ds3h and this is one of the cheapest
+
+45
+00:04:03,280 --> 00:04:08,959
+b550 boards you'll find with an actual heatsink over the v core portion of the vrm at
+
+46
+00:04:08,959 --> 00:04:14,959
+95 us it is very cheap for a b550 board so unsurprisingly it packs basic audio and wired
+
+47
+00:04:14,959 --> 00:04:20,160
+networking from real tech with no form of wireless networking the i o panel features
+
+48
+00:04:20,160 --> 00:04:27,199
+four usb 3.2 gen 1 ports with a pair of usb 2.0 ports so it is quite well stocked
+
+49
+00:04:27,199 --> 00:04:32,880
+in that regard though there is no usb 3.2 gen2 support anywhere on the board there are
+
+50
+00:04:32,880 --> 00:04:37,600
+however two m.2 slots and four sided six gigabits per second ports so overall quite
+
+51
+00:04:37,600 --> 00:04:43,040
+a well-equipped board given the price as for the vrm the v core features five phases
+
+52
+00:04:43,040 --> 00:04:48,639
+each with an on semi four c one zero end fit on the high side and then two on semi four
+
+53
+00:04:48,639 --> 00:04:54,000
+c zero six fets on the low side and each phase feeds into a single inductor this is
+
+54
+00:04:54,000 --> 00:04:59,360
+a similar configuration to the asus prime b550m-a but i believe gigabytes used higher
+
+55
+00:04:59,360 --> 00:05:03,680
+quality components their heatsink is very basic so they will be banking on more efficient
+
+56
+00:05:03,680 --> 00:05:10,240
+mosfets to beat the prime the gigabyte b550m auris elite is basically a fancier version
+
+57
+00:05:10,240 --> 00:05:16,479
+of the ds3h a bit like what the msi bazooka is to the pro vdh wifi the auras elite has
+
+58
+00:05:16,479 --> 00:05:22,000
+the exact same i o configuration as the ds3h but as a bonus it comes with an i o shield
+
+59
+00:05:22,000 --> 00:05:26,320
+pre-installed the exact same audio networking hardware has also been used and we're
+
+60
+00:05:26,320 --> 00:05:31,280
+looking at the exact same board layout as well so two pcie times 16 slots four sided
+
+61
+00:05:31,280 --> 00:05:37,840
+six gigabits per second ports two m.2 slots and a usb 3.1 gen1 front panel header the
+
+62
+00:05:37,840 --> 00:05:41,759
+boards also share the exact same vrm design the only difference being the heatsink used
+
+63
+00:05:41,759 --> 00:05:46,639
+the oso leak gets a much bigger heatsink that extends over the plastic i o cover so
+
+64
+00:05:46,639 --> 00:05:51,120
+it should capture a lot more airflow and therefore enable lower vrm temps all that said
+
+65
+00:05:51,120 --> 00:05:55,120
+you are paying 15 dollars more for a bigger heatsink a pre-installed io shield and just
+
+66
+00:05:55,120 --> 00:05:59,360
+a more aggressive looking board in general for the next step up in terms of features
+
+67
+00:05:59,360 --> 00:06:05,600
+and quality gigabyte offers the b550m aorus pro for a 20 premium over the elite it's
+
+68
+00:06:05,600 --> 00:06:09,639
+a reasonably significant upgrade as well the audio codec has been upgraded from the
+
+69
+00:06:09,639 --> 00:06:16,800
+alc887 to the alc 1220vb codec with 7.1 channel support and you will
+
+70
+00:06:16,800 --> 00:06:21,120
+be able to hear the difference the board still uses a real tech gigabit lan chip but
+
+71
+00:06:21,120 --> 00:06:26,000
+the i o panel has been upgraded quite significantly you're now getting four usb 2.0
+
+72
+00:06:26,000 --> 00:06:33,120
+ports four usb 3.2 gen 1 ports and two usb 3.2 gen 2 ports one of which
+
+73
+00:06:33,120 --> 00:06:38,319
+is a type c the q flash button has also been moved to the i o panel for easier access
+
+74
+00:06:38,319 --> 00:06:43,039
+the other big changes have been made to the vrm the aorus pro packs a 10 phase vcore
+
+75
+00:06:43,039 --> 00:06:49,199
+vrm as it takes five signals from the pwm controller and doubles them using isl 6617a
+
+76
+00:06:49,199 --> 00:06:55,199
+phase doublers each phase features an on semi 4c10 and fed on the high side with an
+
+77
+00:06:55,199 --> 00:07:00,560
+on semi 4c06 fit on the low side this is a significant upgrade from the aurus elite
+
+78
+00:07:00,560 --> 00:07:05,120
+and on top of that gigabyte's thrown in some pretty big heatsinks as well and finally
+
+79
+00:07:05,120 --> 00:07:10,479
+we have the asrock b550m pro4 which shares its vrm with the standard atx version of
+
+80
+00:07:10,479 --> 00:07:16,639
+the pro 4 as well as the cheaper asrock b550 phantom gaming for unfortunately i wasn't
+
+81
+00:07:16,639 --> 00:07:20,560
+able to purchase the phantom gaming 4 in time for this content and since asrock has
+
+82
+00:07:20,560 --> 00:07:25,280
+blacklisted us we aren't able to get it directly from the manufacturer the phantom 4
+
+83
+00:07:25,280 --> 00:07:29,199
+will perform a little bit worse than the pro 4 due to the smaller heatsink but you should
+
+84
+00:07:29,199 --> 00:07:33,360
+be able to use the pro 4 results as a bit of a rough guide as one of the cheapest boards
+
+85
+00:07:33,360 --> 00:07:37,840
+featured in this roundup the pro 4 is surprisingly well stocked asrock's gone with the
+
+86
+00:07:37,840 --> 00:07:42,400
+real tech alc 1200 audio codec which is nice and they're also using realtek for the
+
+87
+00:07:42,400 --> 00:07:48,160
+wide gigabit lan around on the i o panel you also get usb 3.2 gen 2 type c along with
+
+88
+00:07:48,160 --> 00:07:54,560
+a type a gen 2 port as well there's another four usb 3.2 gen1 ports and then two usb
+
+89
+00:07:54,560 --> 00:08:00,160
+2.0 ports and on board there are two m.2 slots six sided six gigabits per second ports
+
+90
+00:08:00,160 --> 00:08:05,280
+and two pcie times 16 slots then topping all that off azrock's gone with a six phase
+
+91
+00:08:05,280 --> 00:08:07,979
+vcore vr i'm using upi's
+
+92
+00:08:08,759 --> 00:08:15,680
+up9505p controller from it three signals are fed into three up1916s phase doublers with
+
+93
+00:08:15,680 --> 00:08:22,800
+each phase featuring sinopower sm4337 fets on the higher side and sinopower sm336
+
+94
+00:08:22,800 --> 00:08:27,120
+fets on the low side this is basically the same vm configuration found on the asrock
+
+95
+00:08:27,120 --> 00:08:33,760
+x570 pro 4 minus two phases so it should work pretty well as rocks also slapped on a
+
+96
+00:08:33,760 --> 00:08:37,680
+massive heatsink for good measure and i have to say this is one of the better looking
+
+97
+00:08:37,680 --> 00:08:43,039
+budget b550 boards so i'm keen to see how it performs but before we get to the graphs
+
+98
+00:08:43,039 --> 00:08:47,440
+let's talk about the test conditions for this testing in any future am4 vrm thermal
+
+99
+00:08:47,440 --> 00:08:51,680
+testing i've built a dedicated system with the help of corsair who sent over their obsidian
+
+100
+00:08:51,680 --> 00:08:58,880
+series 500d mid tower case rm850x power supply iq h150i rgb pro
+
+101
+00:08:58,880 --> 00:09:05,360
+xt all in one liquid cooler and 32 gigabytes of their vengeance rgb pro ddr4 3200 memory
+
+102
+00:09:05,360 --> 00:09:09,839
+the obsidian 500d has been configured with a single rear 120 millimeter exhaust fan
+
+103
+00:09:09,839 --> 00:09:14,160
+and then two top mounted 140 millimeter exhaust fans then in the front of the case we
+
+104
+00:09:14,160 --> 00:09:21,360
+have the h150i 360 millimeter radiator with three 120 millimeter intake fans this
+
+105
+00:09:21,360 --> 00:09:26,080
+is a pretty standard configuration at least for a higher end system the airflow is good
+
+106
+00:09:26,080 --> 00:09:30,480
+and in a 21 degree room i'd say this is an optimal setup for recording temperatures
+
+107
+00:09:30,480 --> 00:09:34,399
+i'm using a digital thermometer with k-type thermocouples and i'll be reporting the
+
+108
+00:09:34,399 --> 00:09:39,600
+peak rear pcb temperature finally i'm not reporting delta t over ambient instead i maintain
+
+109
+00:09:39,600 --> 00:09:44,480
+a room temperature of 21 degrees and to ensure a consistent ambient temperature a thermocouple
+
+110
+00:09:44,480 --> 00:09:49,120
+is positioned next to the test system now for this testing we have four configurations
+
+111
+00:09:49,120 --> 00:09:53,519
+using three different ryzen processors the base configuration which every board should
+
+112
+00:09:53,519 --> 00:09:58,959
+pass with ease sees us use the ryzen 7 3700x it's a low-powered part that only draws
+
+113
+00:09:58,959 --> 00:10:04,000
+about 85 to 90 watts in our blender stress test then we have the ryzen 9 3100x which
+
+114
+00:10:04,000 --> 00:10:08,640
+will be tested completely stock no overclocking for that part and no changes made to
+
+115
+00:10:08,640 --> 00:10:12,959
+the bios other than loading xmp and i should note that all motherboards have been tested
+
+116
+00:10:12,959 --> 00:10:17,600
+with the latest available bios at the time of testing the 3100x configuration pushes
+
+117
+00:10:17,600 --> 00:10:23,600
+cpu load up to 140 watts in our test then we have the ryzen 9 3950x which has been tested
+
+118
+00:10:23,600 --> 00:10:29,760
+twice once stock and then once with a 4.3 gigahertz overclock using 1.375 volts the
+
+119
+00:10:29,760 --> 00:10:34,480
+stock configuration again only pushes cpu usage to around 140 watts but it does so at
+
+120
+00:10:34,480 --> 00:10:39,040
+a lower stock voltage so we are pulling slightly more amperage which will put a little
+
+121
+00:10:39,040 --> 00:10:44,079
+bit more load on the motherboard's vrm finally the 4.3 gigahertz configuration pushes
+
+122
+00:10:44,079 --> 00:10:48,880
+cpu power consumption right up to 200 watts so if this is our most extreme test so to
+
+123
+00:10:48,880 --> 00:10:53,440
+summarize all testing has been conducted in a well ventilated case in a 21 degree room
+
+124
+00:10:53,440 --> 00:10:59,360
+so i consider these conditions to be best case okay so starting with the 3700x results
+
+125
+00:10:59,360 --> 00:11:04,640
+we see that all boards pass this test though some do much more easily than others the
+
+126
+00:11:04,640 --> 00:11:10,240
+msi b550m bazooka for example is the best performer here peaking at just 49 degrees
+
+127
+00:11:10,240 --> 00:11:14,959
+and for those wondering it does copy its varam design from the b450 tomahawk and that
+
+128
+00:11:14,959 --> 00:11:20,880
+means so does the b550m pro vdh wi-fi though i should note that the cheaper pro vdh
+
+129
+00:11:20,880 --> 00:11:25,440
+features a lower profile heatsink which doesn't capture airflow from the top mounted
+
+130
+00:11:25,440 --> 00:11:29,920
+case fans as well as the heatsink on the bazooka hence the slight increase in operating
+
+131
+00:11:29,920 --> 00:11:36,079
+temperature the azroc b550m pro 4 also performs well here and is comparable to the msi
+
+132
+00:11:36,079 --> 00:11:41,920
+boards the gigabyte b550 boards are less impressive peaking at almost 60 degrees and
+
+133
+00:11:41,920 --> 00:11:46,959
+that doesn't make them too much better than the old b350 tomahawk so that's disappointing
+
+134
+00:11:46,959 --> 00:11:51,920
+and a little concerning that said by far the most concerning result can be seen when
+
+135
+00:11:51,920 --> 00:11:58,560
+looking at the asus prime b550m-a quite shockingly this board peaked 70 degrees which
+
+136
+00:11:58,560 --> 00:12:03,760
+granted is a very safe operating temperature but certainly not a good result given we're
+
+137
+00:12:03,760 --> 00:12:09,040
+only using the 3700x i can't imagine this board is going to tackle the ryzen 9 parts
+
+138
+00:12:09,040 --> 00:12:15,120
+very well and speaking of which let's move on to see how the 1300x influences vrm temperatures
+
+139
+00:12:15,120 --> 00:12:19,200
+now this is very interesting and perhaps a little bit puzzling though i think i can
+
+140
+00:12:19,200 --> 00:12:24,240
+explain what we're seeing here the msi b550m bazooka which shares the same vrm design
+
+141
+00:12:24,240 --> 00:12:30,959
+as the b450 tomahawk and b550m pro vdh wi-fi is seen running up to 11 degrees cooler
+
+142
+00:12:30,959 --> 00:12:36,720
+which doesn't seem possible however msi's onboard verum sensor reported the same temperature
+
+143
+00:12:36,720 --> 00:12:42,240
+as my k-type thermocouples and this was the case for all three boards the b550m bazooka
+
+144
+00:12:42,240 --> 00:12:48,720
+b450 tomahawk and b550m pro vdh wi-fi i also didn't change the position of the k-type
+
+145
+00:12:48,720 --> 00:12:53,440
+probes between cpu changes they were all fitted to the identified hotspots and kept
+
+146
+00:12:53,440 --> 00:12:57,760
+in place for the duration of the testing and for those wondering i use eight individual
+
+147
+00:12:57,760 --> 00:13:03,360
+probes i believe the advantage that bazooka has over the pro vdh is the bigger heatsink
+
+148
+00:13:03,360 --> 00:13:08,720
+and the key attribute here is the height the heatsink on the pro vdh stands just 22
+
+149
+00:13:08,720 --> 00:13:14,639
+millimeters tall whereas the bazooka heatsink is 38 millimeters tall and that 73 increase
+
+150
+00:13:14,639 --> 00:13:19,040
+in height makes a massive difference when it comes to capturing airflow in our test
+
+151
+00:13:19,040 --> 00:13:25,519
+system it also weighs 71 more at 178 grams opposed to 104 grams and that means it takes
+
+152
+00:13:25,519 --> 00:13:30,480
+a bit longer to heat soak then when compared to the b450 tomahawk which also uses a
+
+153
+00:13:30,480 --> 00:13:35,120
+large vrm heatsink i believe the advantage the bazooka has is a two ounce thickened
+
+154
+00:13:35,120 --> 00:13:40,800
+copper pcb and more efficient thermal pads that improve the effectiveness of the heatsink
+
+155
+00:13:40,800 --> 00:13:44,800
+on top of that the bazooka uses higher quality inductors which are also cooled via the
+
+156
+00:13:44,800 --> 00:13:50,240
+heatsink and that should see them dump less heat into the pcb another advantage appears
+
+157
+00:13:50,240 --> 00:13:55,279
+to be voltage tuning on average the bazooka ran the ryzen 9 processor at slightly lower
+
+158
+00:13:55,279 --> 00:14:00,560
+voltages when compared to the tomahawk though we are using on-board reporting which
+
+159
+00:14:00,560 --> 00:14:05,440
+isn't always known to be super accurate anyway the end result being amazing thermals
+
+160
+00:14:05,440 --> 00:14:11,360
+for the bazooka setting the benchmark at just 60 degrees the pro vdh wi-fi was the next
+
+161
+00:14:11,360 --> 00:14:18,160
+best b550 board at around 71 degrees followed by the gigabyte b550m rs pro at 74 degrees
+
+162
+00:14:18,160 --> 00:14:24,160
+and the azroc b550m pro 4 at 76 degrees all of which are excellent results the auris
+
+163
+00:14:24,160 --> 00:14:28,959
+elite jumped up to 82 degrees which is still quite a good result though you won't really
+
+164
+00:14:28,959 --> 00:14:35,279
+want to do any serious rhizome overclocking on this board gigabytes b550m ds3h is another
+
+165
+00:14:35,279 --> 00:14:40,800
+board you'll want to keep stock for use with a ryzen 9 processor as it hit 89 degrees
+
+166
+00:14:40,800 --> 00:14:45,839
+which is a pass but not a great result overall though it was a darn sight better than
+
+167
+00:14:45,839 --> 00:14:53,360
+the asus prime b550m-a which hit 103 degrees the same temperature reached by the old
+
+168
+00:14:53,360 --> 00:14:58,560
+and not particularly good b350 tomahawk so that's a disappointing result for the asus
+
+169
+00:14:58,560 --> 00:15:03,120
+board especially given it is the most expensive board here without being the case i'd
+
+170
+00:15:03,120 --> 00:15:08,240
+avoid it entirely for anyone wanting to run a ryzen 9 processor for any serious productivity
+
+171
+00:15:08,240 --> 00:15:09,740
+tasks
+
+172
+00:15:09,760 --> 00:15:15,120
+now slightly increasing the vrm load with the 3950x saw the bazooka temperature rise
+
+173
+00:15:15,120 --> 00:15:20,639
+by 8 degrees and the pro vdh by 5 degrees and i suspect we are starting to load up the
+
+174
+00:15:20,639 --> 00:15:25,199
+larger heatsink a bit more in this test still the bazooka was by far the best board
+
+175
+00:15:25,199 --> 00:15:30,880
+and sub 70 degree temps here is a stellar result the pro vdh also does quite well hitting
+
+176
+00:15:30,880 --> 00:15:36,240
+76 degrees and the azroc b550m pro 4 peaked at 81 degrees which is certainly starting
+
+177
+00:15:36,240 --> 00:15:41,600
+to get quite hot but it's also a safe sustained operating temperature we also said the
+
+178
+00:15:41,600 --> 00:15:46,560
+gigabyte b550m auras pro crept closer to 90 degrees with a peak operating temperature
+
+179
+00:15:46,560 --> 00:15:51,440
+of 86 degrees while the elite was a few degrees hotter at 88 degrees then we have the
+
+180
+00:15:51,440 --> 00:15:57,519
+gigabyte b550m ds3h pushing up to 96 degrees and while the board should survive okay
+
+181
+00:15:57,519 --> 00:16:04,639
+at these temperatures it's not exactly ideal and less than ideal is the asus prime b550m-a
+
+182
+00:16:04,639 --> 00:16:09,519
+at 109 degrees in my opinion that's too hot and i wouldn't want to run this board for
+
+183
+00:16:09,519 --> 00:16:14,399
+core heavy workloads with a ryzen 9 processor it's unlikely anyone's going to buy this
+
+184
+00:16:14,399 --> 00:16:19,600
+budget asus b550 board today for use with a ryzen 9 processor but it is very possible
+
+185
+00:16:19,600 --> 00:16:23,519
+that they'd upgrade to one in the future think secondhand deals in a few years time
+
+186
+00:16:23,519 --> 00:16:28,000
+for example so in that sense it's really just not a good value motherboard even if it
+
+187
+00:16:28,000 --> 00:16:34,720
+was priced at say 110 us for example now say in a few years time you did buy a secondhand
+
+188
+00:16:34,720 --> 00:16:39,839
+3950x and you were like you know what this thing isn't fast enough i really do need
+
+189
+00:16:39,839 --> 00:16:46,000
+to overclock it how hot will these boards run then with the 3950x running all 16 calls
+
+190
+00:16:46,000 --> 00:16:52,399
+at 4.3 gigahertz using 1.375 volts the package power pushes up to 200 watts and that's
+
+191
+00:16:52,399 --> 00:16:57,279
+a serious load for these budget b550 boards please note all boards were tested with
+
+192
+00:16:57,279 --> 00:17:03,040
+the maximum llc and power consumption was monitored throughout the test the only b550
+
+193
+00:17:03,040 --> 00:17:08,959
+board here to keep the peak varum temperature below 100 degrees was the msi b550m bazooka
+
+194
+00:17:08,959 --> 00:17:14,240
+peaking at 94 degrees which relative to the other b550 boards is a great result that
+
+195
+00:17:14,240 --> 00:17:18,240
+said if you're going to overclock the 3950x on this board i'd ensure direct airflow
+
+196
+00:17:18,240 --> 00:17:23,520
+over the vrm heatsink the pro vdh around 10 degrees hotter hitting 104 degrees while
+
+197
+00:17:23,520 --> 00:17:30,240
+the asrock b550m pro 4 peaked 105 degrees so i'd avoid overclocking any ryzen 9 processors
+
+198
+00:17:30,240 --> 00:17:34,799
+on those motherboards and of course the same is obviously true for the much hotter running
+
+199
+00:17:34,799 --> 00:17:40,400
+gigabyte b550 boards though they did pass this test avoiding any kind of cpu throttling
+
+200
+00:17:40,400 --> 00:17:46,480
+or crashes unfortunately the asus prime b550m a didn't throttle the cpu it just crashed
+
+201
+00:17:46,480 --> 00:17:49,840
+out a few minutes into the stress test and i was unable to stabilize the board for this
+
+202
+00:17:49,840 --> 00:17:56,000
+overclock well that brings us to the end of our budget b550 varum thermal testing now
+
+203
+00:17:56,000 --> 00:18:00,080
+it's time to discuss the results normally for these entry-level motherboard tests we
+
+204
+00:18:00,080 --> 00:18:04,960
+end up with at least one board that is just a complete and utter disaster asrock for
+
+205
+00:18:04,960 --> 00:18:09,520
+example they recently claimed that honor with their terrible z490 boards and then before
+
+206
+00:18:09,520 --> 00:18:14,160
+that it was msi's turn with their x570 boards which they did eventually refresh this
+
+207
+00:18:14,160 --> 00:18:18,000
+time around though i'm happy to report that there's no board that was a complete bleep
+
+208
+00:18:18,000 --> 00:18:23,840
+show they all worked right up to the stock ryzen 9 3950x that said some boards were
+
+209
+00:18:23,840 --> 00:18:28,720
+clearly much better than others and the biggest disappointment here was the most expensive
+
+210
+00:18:28,720 --> 00:18:31,860
+board the asus prime b550m
+
+211
+00:18:32,000 --> 00:18:37,460
+a after seeing this board peak at 70 degrees with the ryzen 7 3700x
+
+212
+00:18:37,840 --> 00:18:41,919
+i knew it wasn't going to fare too well with the horizon nine parts and i was right
+
+213
+00:18:41,919 --> 00:18:47,360
+peaking at just over 100 degrees with a 1300x and the board did manage to pass the 3100x
+
+214
+00:18:47,360 --> 00:18:53,760
+test and it also did the same with the 3950x at least stock but the results were pretty
+
+215
+00:18:53,760 --> 00:18:59,520
+horrible really pretty awful and frankly i'd avoid this board at all costs there are
+
+216
+00:18:59,520 --> 00:19:04,400
+much better options at lower price points for those of you who are just gaming the board
+
+217
+00:19:04,400 --> 00:19:09,120
+will work just fine at least in today's games and it'll handle core heavy workloads
+
+218
+00:19:09,120 --> 00:19:15,039
+with any and all 65 watt tdp processors with relative ease still as i said it's just
+
+219
+00:19:15,039 --> 00:19:21,520
+not a good value board and even the non-wi-fi version should be avoided at 135 us at
+
+220
+00:19:21,520 --> 00:19:25,919
+under a hundred dollars it might be worth considering speaking of which the cheapest
+
+221
+00:19:25,919 --> 00:19:31,679
+board featured in this roundup the gigabyte b550m ds3h did quite well given it cost
+
+222
+00:19:31,679 --> 00:19:37,440
+just 95 us it's by no means a great board but it did handle the 3100x quite well and
+
+223
+00:19:37,440 --> 00:19:41,840
+given the price it is hard to knock the results i wouldn't recommend it for anyone running
+
+224
+00:19:41,840 --> 00:19:46,400
+in high ambient environments but for cooler rooms like ours it will work even with the
+
+225
+00:19:46,400 --> 00:19:52,320
+stock 3150x for 20 dollars more the asrock b550m pro 4 drops the vram temps with the
+
+226
+00:19:52,320 --> 00:19:58,400
+3800x down from 89 degrees to a more manageable 76 degrees and you also get a few nice
+
+227
+00:19:58,400 --> 00:20:03,840
+upgrades such as usb 3.2 gen 2 with a type c connector on the i o panel better quality
+
+228
+00:20:03,840 --> 00:20:09,600
+audio and a few extra starter ports so the b550m pro 4 is certainly a nice quality board
+
+229
+00:20:09,600 --> 00:20:15,039
+worth your consideration i'm not quite as impressed with the gigabyte b550m or select
+
+230
+00:20:15,039 --> 00:20:20,080
+norris pro they're decent boards but 110 us the auras elite is outclassed by the asrock
+
+231
+00:20:20,080 --> 00:20:25,840
+b550m pro 4 while the aorus pro wasn't strong enough against the slightly cheaper msi
+
+232
+00:20:25,840 --> 00:20:31,039
+b550m pro vdh wi-fi while the bazooka just blew it out of the water and that brings
+
+233
+00:20:31,039 --> 00:20:36,880
+us to the msi b550m pro vdh wi-fi and bazooka for those of you who intend on upgrading
+
+234
+00:20:36,880 --> 00:20:42,000
+to a ryzen 9 processor in the future i feel the bazooka is the board to get the varam
+
+235
+00:20:42,000 --> 00:20:46,559
+temperatures were amazing and even in a warmer environment this board will have no issue
+
+236
+00:20:46,559 --> 00:20:52,159
+handling the 3950x for cool heavy workloads at the current 130 us asking price it's
+
+237
+00:20:52,159 --> 00:20:58,720
+a great value board and a nice step up from the b450 tomahawk the b550m pro vdh wi-fi
+
+238
+00:20:58,720 --> 00:21:03,600
+is also a great value board and is actually better in terms of features so if you don't
+
+239
+00:21:03,600 --> 00:21:08,720
+require best-in-class vrm thermals this is actually the board to get in my opinion the
+
+240
+00:21:08,720 --> 00:21:14,559
+msi b550m pro vdh wi-fi is the best value motherboard of this bunch followed by the
+
+241
+00:21:14,559 --> 00:21:20,320
+asrock b550m pro 4. however if you've set your starts on overclocking particularly if
+
+242
+00:21:20,320 --> 00:21:26,320
+it's a ryzen 9 processor then i'd get the msi b550m bazooka the gigabyte boards are
+
+243
+00:21:26,320 --> 00:21:31,440
+also decent but they're generally outclassed by the msi and azeroth models that we just
+
+244
+00:21:31,440 --> 00:21:36,799
+mentioned while the asus prime b550m dash a simply can't compete at any level for those
+
+245
+00:21:36,799 --> 00:21:41,200
+of you wondering msi and gigabyte have been very helpful by submitting their entire
+
+246
+00:21:41,200 --> 00:21:46,559
+range of b550 motherboards for our testing while asus has provided most of their b550
+
+247
+00:21:46,559 --> 00:21:51,520
+range with the exception of the sub 150 us boards so that meant we did have to buy the
+
+248
+00:21:51,520 --> 00:21:57,840
+prime b550m-a wi-fi unfortunately the people over at asrock have decided to blacklist
+
+249
+00:21:57,840 --> 00:22:03,120
+hardware unboxed after the z490 content and they've also done the same to gamers nexus
+
+250
+00:22:03,120 --> 00:22:08,080
+so that's forced us to buy any of their b550 boards that we want to use for testing
+
+251
+00:22:08,080 --> 00:22:12,720
+but thanks to our wonderful patreon members we don't need to rely on manufacturer support
+
+252
+00:22:12,720 --> 00:22:17,039
+so there's no hiding a bad board from us thankfully that would seem asrock's engineers
+
+253
+00:22:17,039 --> 00:22:21,440
+look to have done a good job with their b550 motherboards at least the pro 4.
+
+254
+00:22:21,440 --> 00:22:25,600
+we'll look at more soon and that does make the decision from the marketing department
+
+255
+00:22:25,600 --> 00:22:30,080
+to ignore us all the more disappointing this of course won't influence our opinion of
+
+256
+00:22:30,080 --> 00:22:33,919
+azeroth's products but it is disappointing to see our 10 plus year relationship with
+
+257
+00:22:33,919 --> 00:22:39,600
+the company end in this way and that is going to do it for this first round of b550
+
+258
+00:22:39,600 --> 00:22:43,679
+vrm thermal testing i'm hoping to have part two on the channel next week and i plan
+
+259
+00:22:43,679 --> 00:22:50,000
+to look at eight more boards price between 140 and 170 us now if you liked this video
+
+260
+00:22:50,000 --> 00:22:56,640
+well you can do that you can also subscribe and if you'd like to join us over on patreon
+
+261
+00:22:56,640 --> 00:23:00,880
+where you get the opportunity to support our work and let us buy motherboards that don't
+
+262
+00:23:00,880 --> 00:23:04,559
+get sent to us but you also get some pretty cool perks as well we have an exclusive
+
+263
+00:23:04,559 --> 00:23:09,120
+discord chat for patreon members only you can talk about vrm testing if you like you
+
+264
+00:23:09,120 --> 00:23:14,720
+can talk about tim's monitor reviews tech in general anything really check it out if
+
+265
+00:23:14,720 --> 00:23:20,080
+you're interested we have the patreon q a stuff we have a patreon exclusive live stream
+
+266
+00:23:20,080 --> 00:23:24,559
+each month so that's worth checking out some interesting stuff is discussed there usually
+
+267
+00:23:24,559 --> 00:23:28,559
+anyway if you're interested link is in the video description but that is going to do
+
+268
+00:23:28,559 --> 00:23:34,539
+it for this one thank you very much for watching i'm your host steve see you again next
+
+269
+00:23:34,840 --> 00:23:36,340
+time
+
+270
+00:23:38,160 --> 00:23:39,660
+[Music]
+
+271
+00:23:55,120 --> 00:23:56,620
+you
+

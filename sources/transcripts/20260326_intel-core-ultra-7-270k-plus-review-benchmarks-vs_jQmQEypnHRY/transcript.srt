@@ -1,0 +1,916 @@
+1
+00:00:00,000 --> 00:00:04,800
+Having already checked out the Core Ultra 5 250K Plus, which proved to be an excellent
+
+2
+00:00:04,800 --> 00:00:09,600
+CPU delivering the best value productivity performance we've ever seen, it's now time
+
+3
+00:00:09,600 --> 00:00:12,880
+to see what bigger brother has to offer as we take our first look at the Core Ultra
+
+4
+00:00:12,880 --> 00:00:19,500
+7 270K Plus. This is the 8-core model priced at just $300 US.
+
+5
+00:00:24,040 --> 00:00:27,720
+Now, both models were released earlier this week, but given how impressed I was with
+
+6
+00:00:27,720 --> 00:00:32,279
+the initial testing, as well as Intel's updated pricing strategy, I felt each of these
+
+7
+00:00:32,279 --> 00:00:36,840
+models really deserved their own dedicated video, and based on the response we saw from
+
+8
+00:00:36,840 --> 00:00:42,140
+viewers from the 250K Plus review, it seems like most of you also agreed.
+
+9
+00:00:42,160 --> 00:00:46,920
+The 270K Plus does cost 50% more, which is quite a large premium, especially given that
+
+10
+00:00:46,920 --> 00:00:53,360
+you are only getting a 33% increase in cores along with a 20% increase to the L3 cache.
+
+11
+00:00:53,360 --> 00:00:58,200
+That said, it is essentially a 285K with some tweaks under the hood, and that part does
+
+12
+00:00:58,200 --> 00:01:02,040
+come in at over $600 US. At least it did upon release.
+
+13
+00:01:02,040 --> 00:01:06,360
+So, although it might not deliver quite the same value as the 250K Plus, it's still
+
+14
+00:01:06,360 --> 00:01:10,920
+likely going to be a bit of a bargain, particularly for those of you after high-end
+
+15
+00:01:10,920 --> 00:01:14,000
+productivity performance. So, that's exciting.
+
+16
+00:01:14,000 --> 00:01:15,960
+And you know what else is exciting?
+
+17
+00:01:15,960 --> 00:01:19,380
+Today's video is sponsored by the AOC Q27G40ZDF,
+
+18
+00:01:20,640 --> 00:01:24,200
+a highly affordable, high-quality QD-OLED gaming monitor.
+
+19
+00:01:24,200 --> 00:01:29,840
+It's got a 27-in panel, 1440p resolution, and 240 Hz refresh rate, along with all the
+
+20
+00:01:29,840 --> 00:01:34,400
+latest features like full G-Sync compatible support, lightning-fast response times,
+
+21
+00:01:34,400 --> 00:01:36,040
+and a picture-in-picture mode.
+
+22
+00:01:36,040 --> 00:01:39,340
+With the beautiful QD-OLED panel in the Q27G40ZDF,
+
+23
+00:01:40,160 --> 00:01:45,200
+you're getting a brilliant, true HDR experience including deep blacks, per-pixel control,
+
+24
+00:01:45,200 --> 00:01:50,360
+and high peak brightness. AOC are offering all of this for a super low price of below
+
+25
+00:01:50,360 --> 00:01:55,280
+$600 Aussie, making this a great option for your first OLED gaming monitor.
+
+26
+00:01:55,280 --> 00:01:57,880
+To learn more, check the links in the description below.
+
+27
+00:01:57,880 --> 00:02:01,480
+Okay, so before we jump into the blue bar graphs, let's quickly go over the specs.
+
+28
+00:02:01,480 --> 00:02:08,560
+The 270K Plus packs eight P-cores clocked up to 5.5 GHz along with 16 E-cores, which
+
+29
+00:02:08,560 --> 00:02:11,640
+can clock as high as 4.7 GHz.
+
+30
+00:02:11,640 --> 00:02:17,120
+There's 36 MB of L3 cache, and Intel has gone with the same max turbo TDP rating as
+
+31
+00:02:17,120 --> 00:02:24,720
+the 285K, so 250 W. As was the case with the 250K Plus, the big tweaks
+
+32
+00:02:24,720 --> 00:02:30,400
+made to the 270K Plus involve the die-to-die and ring clock frequencies.
+
+33
+00:02:30,400 --> 00:02:36,880
+Intel's increased the die-to-die frequency to 3 GHz, a whopping 900 MHz or 43% increase
+
+34
+00:02:36,880 --> 00:02:38,660
+over the 285K.
+
+35
+00:02:38,720 --> 00:02:43,640
+The ring clock is also been increased by 200 MHz to 3.9 GHz, so these tweaks should
+
+36
+00:02:43,640 --> 00:02:46,300
+help boost performance quite substantially.
+
+37
+00:02:46,400 --> 00:02:50,200
+In addition to that, the official support for DDR5 memory has increased from the up
+
+38
+00:02:50,200 --> 00:02:57,080
+to rating of DDR5 6400 for the original models to DDR5 7200 for these updated Plus versions.
+
+39
+00:02:57,080 --> 00:03:02,940
+And Intel's also building upon their CU-DIMM support by adding C-QU-DIMM or 4R-CU-DIMM
+
+40
+00:03:03,120 --> 00:03:05,940
+to the 200S Plus series.
+
+41
+00:03:06,000 --> 00:03:10,560
+Another important update Intel's made to the 200S Plus processors is the Intel Platform
+
+42
+00:03:10,560 --> 00:03:15,280
+Performance Package, which you can think of as an all-in-one platform driver.
+
+43
+00:03:15,280 --> 00:03:20,680
+This software is essentially for correct scheduling, core parking, idle power, and performance.
+
+44
+00:03:20,680 --> 00:03:24,760
+Given that this is much like AMD's Ryzen chipset driver, we made sure to install it
+
+45
+00:03:24,760 --> 00:03:29,239
+for all of our testing. Speaking of which, for testing the Core Ultra series processors,
+
+46
+00:03:29,239 --> 00:03:34,640
+I've stuck with DDR5 8200 CU-DIMM memory, but I will include some memory scaling data
+
+47
+00:03:34,640 --> 00:03:38,000
+as well with slower, I guess more affordable memory.
+
+48
+00:03:38,000 --> 00:03:41,440
+Hard to say that any type of DDR5 memory is affordable at this point in time, but I
+
+49
+00:03:41,440 --> 00:03:44,320
+guess it is more affordable than the CU-DIMM stuff.
+
+50
+00:03:44,320 --> 00:03:48,660
+So anyway, there's a lot of data to go over, so let's get started.
+
+51
+00:03:48,760 --> 00:03:53,320
+Before we jump into the blue bar graphs, here's a quick look at how the 270K Plus behaves
+
+52
+00:03:53,320 --> 00:03:56,520
+under an all core workload using Cinebench.
+
+53
+00:03:56,520 --> 00:04:02,760
+We saw an average P-core frequency of 5.1 GHz and an average E-core frequency of 4.6
+
+54
+00:04:02,760 --> 00:04:09,200
+GHz, while the ring was clocked at 4 GHz, the data die frequency at 3 GHz, and the uncore
+
+55
+00:04:09,200 --> 00:04:16,359
+at 3.2 GHz. Then, with a 360 mm AIO installed, we saw a peak operating temperature of
+
+56
+00:04:16,359 --> 00:04:17,859
+86°.
+
+57
+00:04:18,640 --> 00:04:23,360
+Okay, starting with the Cinebench multi-thread results, we see just how much of a beast
+
+58
+00:04:23,360 --> 00:04:27,460
+the 270K Plus is for $300,
+
+59
+00:04:27,600 --> 00:04:34,560
+beating the 14900K by a 10% margin and the 265K by a 23% margin.
+
+60
+00:04:34,560 --> 00:04:41,440
+It was also 36% faster than the 250K Plus, while AMD's Ryzen 7 9700X was completely
+
+61
+00:04:41,440 --> 00:04:43,700
+crushed by a
+
+62
+00:04:45,320 --> 00:04:50,680
+And the mighty 9800X 3D, that was beaten by a 77% margin.
+
+63
+00:04:50,680 --> 00:04:55,280
+So, when it comes to core-heavy productivity, AMD's nowhere right now in this price
+
+64
+00:04:55,280 --> 00:05:01,200
+segment. The 270K Plus was also very impressive in the single-thread test, beating the
+
+65
+00:05:01,200 --> 00:05:06,400
+250K Plus by a 4% margin to make it the fastest CPU tested.
+
+66
+00:05:06,400 --> 00:05:13,480
+It was also incredibly fast in the Blender render test, producing 285 samples per minute,
+
+67
+00:05:13,480 --> 00:05:15,460
+making it 121%
+
+68
+00:05:15,760 --> 00:05:17,820
+faster than the 9700X.
+
+69
+00:05:18,960 --> 00:05:24,120
+Now, when it comes to compression performance, the 270K Plus is again very fast, edging
+
+70
+00:05:24,120 --> 00:05:25,860
+out the 14900K,
+
+71
+00:05:25,919 --> 00:05:32,440
+making it 18% faster than the 265K, and 22% faster than the 250K Plus.
+
+72
+00:05:32,440 --> 00:05:38,680
+Then, when compared to the 9700X, the Intel CPU was an impressive 62% faster.
+
+73
+00:05:38,680 --> 00:05:43,880
+It did also slip behind the 14900K for decompression work, though only by a 7% margin.
+
+74
+00:05:43,880 --> 00:05:50,480
+But despite that, it was still 27% faster than the 265K and 37% faster than the 250K
+
+75
+00:05:50,480 --> 00:05:58,500
+Plus. Not only that, but it smoked the 9700X by a whopping 63% margin.
+
+76
+00:05:58,760 --> 00:06:03,240
+Now, as seen in previous testing, the Zen 5 architecture seems to perform better in
+
+77
+00:06:03,240 --> 00:06:06,640
+Photoshop, and this is a lightly threaded workload.
+
+78
+00:06:06,640 --> 00:06:12,240
+As a result, the 270K Plus was 15% slower than the 9700X, coming in just behind the
+
+79
+00:06:12,240 --> 00:06:16,300
+14900K and 7800X 3D.
+
+80
+00:06:16,480 --> 00:06:21,800
+Premiere is a much heavier workload, and although the 270K Plus didn't crush the 9700X,
+
+81
+00:06:21,800 --> 00:06:27,180
+it was 6% faster. So, a small performance advantage seen in this example.
+
+82
+00:06:27,240 --> 00:06:31,080
+Okay, time for the gaming benchmarks, and we'll start with Rainbow Six Siege.
+
+83
+00:06:31,080 --> 00:06:37,520
+The 270K Plus is very competitive with the 9700X here, coming in just 4% slower in both
+
+84
+00:06:37,520 --> 00:06:44,080
+quality preset tests. That also made it 14 to 16% faster than the 250K Plus and over
+
+85
+00:06:44,080 --> 00:06:49,360
+20% faster than the 265K, so a great result here.
+
+86
+00:06:49,360 --> 00:06:54,280
+The Battlefield 6 results though are much more impressive overall because now the 270K
+
+87
+00:06:54,280 --> 00:06:59,800
+Plus is easily able to beat the 9700X, particularly when comparing the 1% lows.
+
+88
+00:06:59,800 --> 00:07:04,400
+For example, using the medium settings, it was 6% faster than the 9700X when comparing
+
+89
+00:07:04,400 --> 00:07:10,160
+the average frame rate, but 30% faster for the 1% lows, so a big performance improvement
+
+90
+00:07:10,160 --> 00:07:14,040
+there. The Ark Raiders results are also very impressive.
+
+91
+00:07:14,040 --> 00:07:20,280
+Here, the 270K Plus was 11% faster than the 9700X when using the medium settings, though
+
+92
+00:07:20,280 --> 00:07:23,680
+just 2% faster with the epic preset.
+
+93
+00:07:23,680 --> 00:07:28,760
+Then, when compared to the 265K, we are seeing up to a 22% performance improvement,
+
+94
+00:07:28,760 --> 00:07:34,480
+which is huge. Moving on to Borderlands 4, which is a mostly GPU limited game, especially
+
+95
+00:07:34,480 --> 00:07:37,640
+when testing with modern CPUs, as we see here.
+
+96
+00:07:37,640 --> 00:07:42,560
+So, given that we are pretty heavily GPU limited, it's unsurprising to find the 270K
+
+97
+00:07:42,560 --> 00:07:45,760
+Plus and 9700X neck and neck.
+
+98
+00:07:45,760 --> 00:07:49,480
+The 270K Plus also performed really well in Marvel Rivals.
+
+99
+00:07:49,480 --> 00:07:55,680
+In fact, I'd say exceptionally well, matching the 9800X 3D using the ultra quality settings,
+
+100
+00:07:55,680 --> 00:08:00,560
+which are of course heavily GPU limited, but even so, it's an impressive result given
+
+101
+00:08:00,560 --> 00:08:05,540
+the 1% lows were still 11% greater than that of the 9700X.
+
+102
+00:08:06,080 --> 00:08:10,920
+Then when using the medium preset, the 270K Plus was on average 6% faster than 9700X
+
+103
+00:08:10,920 --> 00:08:15,440
+and then 17% faster when looking at the 1% lows.
+
+104
+00:08:15,440 --> 00:08:19,440
+Performance in Baldur's Gate 3 is also very strong, matching the average frame rate
+
+105
+00:08:19,440 --> 00:08:23,440
+of the 9700X with slightly better 1% lows.
+
+106
+00:08:23,440 --> 00:08:27,540
+The 270K Plus is also 12% faster than the 265K
+
+107
+00:08:27,560 --> 00:08:32,400
+when comparing the average frame rate and 22% faster for the 1% lows.
+
+108
+00:08:32,400 --> 00:08:36,400
+The Cyberpunk 2077 Phantom Liberty results are a bit mixed.
+
+109
+00:08:36,400 --> 00:08:41,000
+Using the medium preset, the 270K Plus roughly matched the average frame rate of the
+
+110
+00:08:41,000 --> 00:08:45,400
+9700X, but with 12% stronger 1% lows.
+
+111
+00:08:45,400 --> 00:08:49,600
+However, when running the array tracing ultra preset, which generally ends up hitting
+
+112
+00:08:49,600 --> 00:08:55,620
+the GPU limits first, the 270K Plus was still up to 10% faster.
+
+113
+00:08:56,000 --> 00:08:58,280
+The Counter-Strike 2 performance is really impressive.
+
+114
+00:08:58,280 --> 00:09:03,880
+Here, the 270K Plus was only around 8% faster than the 9700X, but when compared to the
+
+115
+00:09:03,880 --> 00:09:05,380
+265K,
+
+116
+00:09:05,440 --> 00:09:10,440
+we are looking at a massive 21% performance improvement, placing it within striking
+
+117
+00:09:10,440 --> 00:09:13,620
+distance of the 7800X 3D.
+
+118
+00:09:13,720 --> 00:09:16,920
+The new Intel CPU was also very impressive in Space Marine 2.
+
+119
+00:09:16,920 --> 00:09:22,520
+Here, the 270K Plus rendered 111 FPS with the medium settings, and that made it a few
+
+120
+00:09:22,520 --> 00:09:27,800
+frames faster than the 9700X, though it was 8% faster when comparing the 1% lows, so
+
+121
+00:09:27,800 --> 00:09:33,400
+that's a good result. In short, we're looking at 14900K like performance in this example,
+
+122
+00:09:33,400 --> 00:09:37,640
+which, you know, is a great result for a 200 series processor given what we saw with
+
+123
+00:09:37,640 --> 00:09:39,700
+the original release.
+
+124
+00:09:39,720 --> 00:09:43,960
+Moving on to Mafia the old country, we're again seeing a very impressive gaming performance
+
+125
+00:09:43,960 --> 00:09:49,480
+from the 270K plus. Here it matched the 14900K, and that made it just 6% slower than
+
+126
+00:09:49,480 --> 00:09:51,060
+the 9800X3D,
+
+127
+00:09:51,160 --> 00:09:54,220
+and 6% faster than the 9700X.
+
+128
+00:09:55,000 --> 00:09:59,080
+The ACC results aren't quite as impressive as some of the games that we've already looked
+
+129
+00:09:59,080 --> 00:10:04,640
+at, coming in 11% slower than 9700X, but for Intel, this is still a good step forward
+
+130
+00:10:04,640 --> 00:10:10,340
+as the 270K plus was a massive 22% faster than the 265K.
+
+131
+00:10:11,520 --> 00:10:15,840
+The Spider-Man 2 results are very impressive, though not as good as what we saw from
+
+132
+00:10:15,840 --> 00:10:21,760
+the 14900K, but still, for a Core Ultra processor, the 270K plus looks great, delivering
+
+133
+00:10:21,760 --> 00:10:27,920
+7% better performance than the 9700X with the medium preset, and 17% better performance
+
+134
+00:10:27,920 --> 00:10:31,060
+using the ultimate ray tracing settings.
+
+135
+00:10:31,160 --> 00:10:34,280
+The Horizon Zero Dawn Remastered data is more competitive.
+
+136
+00:10:34,280 --> 00:10:39,280
+Here the 270K plus and 9700X are basically neck and neck, though we do see slightly
+
+137
+00:10:39,280 --> 00:10:44,500
+better performance from the Intel processor when using the very high quality preset.
+
+138
+00:10:44,640 --> 00:10:49,280
+Finally, we have The Last of Us Part 2 Remastered, and this is another example where
+
+139
+00:10:49,280 --> 00:10:55,560
+the 270K plus easily outclasses the 9700X, delivering 15% better average frame rate
+
+140
+00:10:55,560 --> 00:11:01,480
+performance with a massive 34% increase to the 1% lows, delivering a similar experience
+
+141
+00:11:01,480 --> 00:11:03,460
+to that of the 9800X3D
+
+142
+00:11:03,520 --> 00:11:05,180
+and 14900K.
+
+143
+00:11:06,360 --> 00:11:12,320
+So, here's how the Core Ultra 7 270K plus stacked up across the 14 games tested.
+
+144
+00:11:12,320 --> 00:11:16,660
+Using the medium settings, it was 3% faster than the 9700X,
+
+145
+00:11:16,680 --> 00:11:22,560
+though the 1% lows were 11% stronger, and this was replicated using the ultra quality
+
+146
+00:11:22,560 --> 00:11:28,920
+data. In both examples, we're looking at 14900K like performance, which, yeah, it's
+
+147
+00:11:28,920 --> 00:11:35,080
+not amazing given how old that part is now, but the 270K Plus is much more power efficient
+
+148
+00:11:35,080 --> 00:11:38,360
+and also much cheaper. So, there is that.
+
+149
+00:11:38,360 --> 00:11:40,620
+Then, when compared to the 265K,
+
+150
+00:11:40,640 --> 00:11:45,920
+we're looking at a 13% increase on average with the medium settings and a 12% increase
+
+151
+00:11:45,920 --> 00:11:48,220
+with the ultra settings.
+
+152
+00:11:48,640 --> 00:11:53,600
+Okay, so in terms of power consumption, the 270K Plus doesn't exactly sip power under
+
+153
+00:11:53,600 --> 00:11:58,600
+full load, but it's certainly manageable and much better than previous generation Intel
+
+154
+00:11:58,600 --> 00:12:00,100
+CPUs.
+
+155
+00:12:00,160 --> 00:12:06,280
+For example, the 270K Plus was 10% faster than the 14900K in this test and it managed
+
+156
+00:12:06,280 --> 00:12:09,800
+that while consuming 20% less power.
+
+157
+00:12:09,800 --> 00:12:14,300
+It also consumed 16% more power than the 265K,
+
+158
+00:12:14,360 --> 00:12:19,600
+but it was also 23% faster. So, a small improvement in efficiency there.
+
+159
+00:12:19,600 --> 00:12:22,800
+Power efficiency in Cyberpunk 2077 wasn't great.
+
+160
+00:12:22,800 --> 00:12:31,040
+Here, the 270K Plus consumed 42% more power than the 9700X for up to 12% better performance.
+
+161
+00:12:31,040 --> 00:12:37,080
+And it's a similar story in Space Marine 2, where the 270K Plus consumed 35% more power
+
+162
+00:12:37,080 --> 00:12:39,940
+for up to 10% better performance.
+
+163
+00:12:40,200 --> 00:12:44,080
+And then the worst example can be seen in Spider-Man 2, where the new Intel CPU consumed
+
+164
+00:12:44,080 --> 00:12:50,339
+58% more power than the 9700X for 17% better performance.
+
+165
+00:12:50,720 --> 00:12:54,920
+Lastly, here's a quick look at performance scaling across a few different DDR5 memory
+
+166
+00:12:54,920 --> 00:12:59,400
+speeds, including DDR5 6000, 7200, and 8200.
+
+167
+00:12:59,400 --> 00:13:02,920
+Starting with Horizon Zero Dawn Remastered.
+
+168
+00:13:02,920 --> 00:13:07,280
+In this example, we're seeing just a 3% reduction in performance when going from 8200
+
+169
+00:13:07,280 --> 00:13:11,080
+down to 6000, and this applies to both quality presets.
+
+170
+00:13:11,080 --> 00:13:16,620
+So, in this example, the 270K Plus doesn't appear to be all that memory sensitive.
+
+171
+00:13:16,839 --> 00:13:21,880
+We are seeing a slightly larger 5% hit in Marvel Rivals, though the 1% lows are less
+
+172
+00:13:21,880 --> 00:13:24,080
+affected than the average frame rate.
+
+173
+00:13:24,080 --> 00:13:28,720
+Making this a non-issue for the 270K Plus, at least in this example.
+
+174
+00:13:28,720 --> 00:13:32,400
+Then we have Rainbow Six Siege, and again, the performance decline here is very small,
+
+175
+00:13:32,400 --> 00:13:37,300
+just a 1% performance loss when going from 8,200 down to 6,000.
+
+176
+00:13:37,600 --> 00:13:41,600
+For those looking at buying a CPU right now who are primarily interested in productivity
+
+177
+00:13:41,600 --> 00:13:47,080
+performance, the Core Ultra 7 270K Plus is going to be a great option for $300 US.
+
+178
+00:13:47,080 --> 00:13:50,620
+In core-heavy workloads, we found it to be 121%
+
+179
+00:13:50,800 --> 00:13:56,360
+faster than 9700X and 106% faster in Cinebench R23 multi-thread test.
+
+180
+00:13:56,360 --> 00:14:01,520
+So, needless to say, it is a lot faster than the Ryzen 7 processor.
+
+181
+00:14:01,520 --> 00:14:04,840
+Currently, the 9700X is priced at $300 US.
+
+182
+00:14:04,840 --> 00:14:07,840
+So, this is a very bad match-up for AMD.
+
+183
+00:14:07,840 --> 00:14:12,200
+Realistically, for a similar level of performance on the AM5 socket, you'd require the
+
+184
+00:14:12,200 --> 00:14:19,800
+9950X, which currently costs $520 US, and over 70% premium when compared to the 270K
+
+185
+00:14:19,800 --> 00:14:25,720
+Plus. For gaming, the situation is a lot better for AMD, but even so, the 270K Plus
+
+186
+00:14:25,720 --> 00:14:30,480
+is generally a better choice than the 9700X, providing better frame time performance,
+
+187
+00:14:30,480 --> 00:14:34,440
+and power consumption's really not a huge concern here, either.
+
+188
+00:14:34,440 --> 00:14:40,060
+Of course, if you already have a high-end processor, say a Core i9 14900K,
+
+189
+00:14:40,320 --> 00:14:44,880
+then the 270K Plus isn't really going to be of interest to you, given it is a little
+
+190
+00:14:44,880 --> 00:14:49,440
+bit slower for gaming and only slightly faster for core-heavy productivity.
+
+191
+00:14:49,440 --> 00:14:52,560
+Though, it is quite a bit better in terms of power consumption.
+
+192
+00:14:52,560 --> 00:14:57,440
+Still, after almost 3 years, this isn't what Intel users would have hoped for, especially
+
+193
+00:14:57,440 --> 00:15:00,640
+given it's not even on a compatible socket.
+
+194
+00:15:00,640 --> 00:15:04,720
+And speaking of socket compatibility, this really is the only negative thing I have
+
+195
+00:15:04,720 --> 00:15:10,320
+to say about the 270K Plus. That is the fact that it's being released on a dead platform,
+
+196
+00:15:10,320 --> 00:15:12,839
+which Intel will be replacing soon.
+
+197
+00:15:12,839 --> 00:15:15,660
+So, that's a bit of a buzzkill.
+
+198
+00:15:15,720 --> 00:15:19,839
+The other buzzkill, of course, is DDR5 memory pricing, but that isn't really a flaw
+
+199
+00:15:19,839 --> 00:15:24,200
+with the 270K Plus. It's just unfortunate timing, I guess.
+
+200
+00:15:24,200 --> 00:15:28,000
+It's a flaw you'll run into when buying one of these if you don't already have some
+
+201
+00:15:28,000 --> 00:15:30,260
+DDR5 memory.
+
+202
+00:15:30,320 --> 00:15:35,160
+For productivity, though, the 270K Plus is going to be difficult to pass up for $300
+
+203
+00:15:35,160 --> 00:15:40,680
+US. Gaming, on the other hand, while it is without question better than the 9700X and
+
+204
+00:15:40,680 --> 00:15:44,080
+given the option of those two, I'd go with Intel every time.
+
+205
+00:15:44,080 --> 00:15:48,400
+But, if I were building a new PC or performing an entire platform upgrade specifically
+
+206
+00:15:48,400 --> 00:15:54,540
+for gaming, I'd likely find myself spending a bit more to get something like the 7800X3D,
+
+207
+00:15:54,800 --> 00:15:58,320
+as it can be had for $380 US right now.
+
+208
+00:15:58,320 --> 00:16:03,160
+Not only is it faster for gaming, but it also consumes less than half as much power
+
+209
+00:16:03,160 --> 00:16:08,760
+when gaming. And I think paying $80 US more is worth it for not just those two perks,
+
+210
+00:16:08,760 --> 00:16:14,200
+but also the superior platform support, because we know AM5 is getting at least Zen
+
+211
+00:16:14,200 --> 00:16:18,840
+6 support. Still, the 270K Plus is certainly a great offering.
+
+212
+00:16:18,840 --> 00:16:23,480
+And as I said in my 250K Plus review, it's frustrating that it took Intel 18 months
+
+213
+00:16:23,480 --> 00:16:27,839
+to get the recipe right. Not only have they done a much better job of configuring these
+
+214
+00:16:27,839 --> 00:16:32,400
+CPUs, but they've also priced them appropriately to better reflect their position in
+
+215
+00:16:32,400 --> 00:16:35,920
+the market, which clearly isn't one of dominance.
+
+216
+00:16:35,920 --> 00:16:38,600
+Anyway, that is going to do it for this video.
+
+217
+00:16:38,600 --> 00:16:40,200
+If you liked it, well, you know what to do.
+
+218
+00:16:40,200 --> 00:16:42,560
+You can also subscribe for more content.
+
+219
+00:16:42,560 --> 00:16:45,640
+And we have the like button. No, we have the join button.
+
+220
+00:16:45,640 --> 00:16:48,240
+We have the like button as well, but do that.
+
+221
+00:16:48,240 --> 00:16:50,720
+Then, if you're interested, we have the join button or Patreon.
+
+222
+00:16:50,720 --> 00:16:53,440
+Um the link for the Patreon thing is in the video description.
+
+223
+00:16:53,440 --> 00:16:58,160
+Either one of those will give you access to exclusive perks like our Discord server,
+
+224
+00:16:58,160 --> 00:17:01,440
+monthly live streams, Q&A stuff, and behind-the-scenes content.
+
+225
+00:17:01,440 --> 00:17:03,120
+So, check that out if you're interested.
+
+226
+00:17:03,120 --> 00:17:05,000
+If not, that's perfectly fine.
+
+227
+00:17:05,000 --> 00:17:06,800
+And I would like to thank you for watching this video.
+
+228
+00:17:06,800 --> 00:17:09,900
+I'm your host, Steve. See you next time.
+
+229
+00:17:29,600 --> 00:17:31,100
+>> Mhm.
+

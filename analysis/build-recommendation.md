@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 23.
+Updated 2026-11-17, based on videos 01 to 44 (video 35 pending).
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
 > Hardware prices change over time and by region, so check current local prices before buying.
@@ -16,7 +16,8 @@ The CPU platform, cooler, motherboard and memory are shared; the GPU changes wit
 | **1440p high refresh** | RX 9070 16GB | Ryzen 5 7500F / 7600; an X3D to chase high FPS | 9070 about 140 FPS at 1440p medium (video 15), 13% faster than the RTX 5070 (video 16), "buy without hesitation" at US$650-700 (video 23). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs 7600X3D / 7500X3D as the better value (video 20); see the CPU section. |
 | **4K** | RX 9070 XT 16GB | Ryzen 5 7500F / 7600 | 16GB+ and 65+ FPS at 4K: 9070 XT is the value pick (videos 16, 17, 18), "the only high-end card worth buying" at about US$800 (video 23). At native 4K the CPU stops limiting the GPU (video 03). |
 
-**Power supply by resolution (inference, no video yet):** 650 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build (general knowledge: the 9070 XT draws about 300 W).
+**Power supply by resolution:** 650 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build.
+GPU board power measured by GN: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41). The PSU wattage itself is still an inference; no PSU video yet.
 
 The rest of this file is the evidence behind the shared parts and the 1440p choice the user needs.
 
@@ -71,6 +72,11 @@ Brazilian prices have not been collected yet.
 - The sources disagree on the 8GB 9060 XT: best sub-US$300 pick in late 2025 (videos 16, 18) vs "top of C tier, overpriced" (video 15) and "basically a 5060 with x16, avoid" at US$500 (video 23) in November 2026.
   The disagreement tracks price, not performance.
 - Budget cards in November 2026 (video 23): Arc A750 about US$200 (the creator's favourite budget card), Arc B570 US$290 (about US$260 on sale), Arc B580 near US$300.
+- RX 9070 vs RTX 5070 at launch MSRP (US$550 vs US$549): the 9070 is 0-18% ahead in 4K raster and 6-15% at 1440p/1080p in most games; the 5070 wins heavy RT by 46-57% (Black Myth: Wukong) and its 12GB runs out in Cyberpunk RT at 4K (video 41).
+- RX 9070 XT vs RX 9070: about 9-12% faster for about 9% more money at MSRP; the XT draws about 86 W more (video 41).
+- RX 9070 XT vs RTX 5070 Ti: about equal in native raster; the 5070 Ti wins heavy RT by 41-110% (video 42, one tester; the creator wants to retest a 1% low result).
+- RTX 5060: performs like an RTX 3070 / 4060 Ti, 8GB on PCIe x8; the RX 9070 is 75-96% faster where quoted (video 29).
+- No GPU video so far reports temperatures under load; for a 40°C room the 9070's lower draw means less heat in the room (inference).
 - Avoid list in November 2026 (video 23): RTX 5050 (US$400), RTX 5060 (US$440), RTX 5060 Ti 16GB, RTX 5070 (US$900), RTX 5070 Ti (US$1,350), RTX 5080 (US$2,000).
 
 ### CPU: Ryzen 5 7500F or 7600
@@ -88,6 +94,10 @@ Brazilian prices have not been collected yet.
   This build uses an aftermarket cooler, so the stock cooler adds nothing; the iGPU helps only for troubleshooting without a GPU (general knowledge).
 - The 7500F class shows a mild bottleneck with an RX 9070 / RTX 5070 at 1080p and none at 1440p (video 19).
 - The 9600X is about 10% faster than the 7600 and worth it under US$150 (video 19).
+- The 9600X is 3-6% faster than the 7600X across 12 games, at US$185 like the 7600 in September 2025; the 7600 includes a box cooler, the 9600X does not (video 44).
+- The 7600 draws 88 W all-core (PPT), ties the 7600X at 1080p, and PBO adds 2-4% in productivity and about nothing in games (video 34).
+  GN calls the Wraith Stealth box cooler "just not that good" and recommends an aftermarket cooler for PBO or a cramped case (video 34).
+- Intel does not change the pick: the 265K trails the 14700K by 8% in games and HUB's cost per frame favors the 7700X by 35% (video 38), and GN recommends the 7800X3D or 5700X3D for gaming over it (video 37); the 14700K reaches 284 W all-core (video 39); the 270K Plus is about 3% over the 9700X in games while drawing 35-58% more, and the creator would pay US$80 more for a 7800X3D on AM5 (video 40).
 
 - The Ryzen 5 7600X delivers over 70% of a 9800X3D's performance for under half the price; the 9800X3D costs 67% more per frame (video 03).
 - A 9060 XT-class GPU cannot use a top CPU at 1080p ultra or at 1440p (video 03).
@@ -97,6 +107,10 @@ Brazilian prices have not been collected yet.
 **Which X3D for high refresh (sources disagree):**
 - 7800X3D: top of SS tier, US$330-340, 171 FPS; 9800X3D top of S at about US$420 and 194 FPS (video 19).
 - 7600X3D (US$249) or 7500X3D (US$228) for RX 9070-class GPUs; the 7800X3D/7700X3D costs about US$100 more and is worth it only on sale (video 20).
+- 7800X3D over 7600X3D: 0% (FFXIV), 5.4% (Stellaris), 7.2% (F1 24), 9% (BG3), 19% (Starfield) for US$150-180 more; GN says the 7600X3D gets "most of" the 7800X3D (video 43). Supports video 20, except in CPU-heavy games like Starfield.
+- 9800X3D over 7800X3D: +3.4% to +26.9% per game, about 16% in CPU-heavy titles; worth it only near price parity (video 30).
+- Gaming power: 7600X3D 34-43 W, 7800X3D 43-69 W, 9800X3D 54-99 W (videos 30, 43). Lower draw helps in a 40°C room (inference).
+- ASRock boards and X3D chips: see the motherboard section before planning an X3D upgrade.
 
 **5700X3D (AM4) alternative:**
 - The 5800X3D matches or beats the 7500X3D in BF6 and ARC Raiders and loses in bandwidth-sensitive games (Spider-Man 2 -17%, Marvel Rivals -11 to 14%) (video 02).
@@ -104,6 +118,11 @@ Brazilian prices have not been collected yet.
 - No upgrade path.
 - The 5600X3D matches the 7500F in games for about US$100 more and is an AM4 upgrade only (video 19); a 5600X3D platform costs US$449 (video 20).
 - The 5800X3D (US$350) and Core i7-14700K (US$370) tie on DDR4-3600 at 177 FPS (12-game average); both make sense only for someone who already owns DDR4, not for a new build (video 22).
+- Gaming gap to AM5 is near zero: the 5800X3D is 1% behind the 9600X at medium and level at ultra, and the 5700X3D is 5% behind the 5800X3D (video 31, January 2026). A stock 7500F gives 94% of the 5700X3D; a tuned 7500F is up to 8% ahead and the 7600X 10-12% ahead (video 33). The 5700X3D beats the 7600X in Baldur's Gate 3 and trails in Siege (video 32).
+- The winner flips by game: AM4 X3D in cache-heavy games (BG3, ACC, MSFS), DDR5 in bandwidth-heavy games, and Zen 4 has better 1% lows in several games (videos 31, 33).
+- Every creator recommends AM5 for a new build because of the upgrade path (videos 31, 32, 33), but in June 2026 a cheap AM4 system cost about what the DDR5 alone cost, which makes it "a valid stopgap until RAM prices fall" (video 36).
+- B550 boards for a 5700X3D (2020 tests, Ryzen 9 at 140 W): MSI B550M Pro-VDH WiFi (best value) and ASRock B550M Pro4; MSI B550M Bazooka is the coolest cheap board. Avoid the Asus Prime B550M-A (103-109°C) and the Gigabyte B550M DS3H, which the creator rules out for high ambient (video 25). At US$180: B550 Tomahawk, Gaming Edge WiFi, Aorus Pro; the Aorus Elite runs 7-17°C hotter than the Pro (video 26).
+  These are 2020 prices and BIOS; a 5700X3D needs a newer BIOS (general knowledge).
 
 **Avoid:** Ryzen 5 5500 (PCIe 3.0, games like a 3600, worsens Nvidia overhead) (video 01).
 
@@ -113,6 +132,8 @@ Brazilian prices have not been collected yet.
 - Phantom Spirit 120 EVO: 85°C vs 95°C for the Noctua NH-U12S (US$100) on an i9-14900K at 253 W (video 09).
 - At 38 dB every cooler tested holds a Ryzen 5 7600X at 82°C or less (video 08), in a normal room.
 - Below 90°C AM5 CPUs hold maximum clocks; the cooler does not change FPS (video 07).
+- Arctic Liquid Freezer III 360: 46.7°C over ambient at 200 W, GN's best noise-normalized cooler in February 2024, US$130 (280: US$120) (video 28). The video tests no air coolers.
+  A 7500F/7600 draws 88 W (video 34), far below 200 W, so the data does not justify an AIO for this build; the LF III is the AIO to look at if one is ever needed (inference).
 - **40°C ambient:** CPU temperature rises with ambient (GN reports "over ambient", video 05). That adds about 15-18°C to lab numbers and erases the box cooler's margin.
   The box cooler (Wraith Stealth) figures are general knowledge, not from the videos.
 
@@ -120,7 +141,7 @@ Brazilian prices have not been collected yet.
 
 - AMD ended B650 production; B850 is the default going forward (video 14).
 - ASRock B850 Pro RS: 54°C with a Ryzen 9 9950X. The B850 Pro-A (US$140) has the same 14x 80A VRM and placed at the top (video 14).
-- ASRock B850M Pro RS: 77°C with no power limit (video 14).
+- ASRock B850M Pro RS: 77°C with no power limit (video 14). In November 2025 it costs US$130 and is the creator's "best value B850", running a 9950X with no power limit; the B850 Pro-A "can handle the 9950X with ease" (video 27).
 - **40°C ambient:** tests run at 21°C. The creator says avoid boards over 90°C "especially in a warm climate" (video 10), so the pick stays among boards measured at about 80°C or less.
 - With a Ryzen 5 the VRM barely affects performance, but a board that sustains a Ryzen 9 keeps the upgrade path (videos 11 and 14).
   Video 21 says "virtually any" Ryzen board's VRM suffices for a Ryzen 5 or 7, but that is an opinion with no measurements.
@@ -128,12 +149,17 @@ Brazilian prices have not been collected yet.
   New candidate without thermal data: ASRock B850M Challenger WiFi (US$130, Wi-Fi 7) (video 21).
 - **Disagreement:** video 21 recommends the Gigabyte B850M Eagle WiFi 6E (US$149), which video 14 measured at 91°C even with a 170 W limit.
   The measured data wins for a 40°C room.
-- ASRock Ryzen 9000 X3D failures: the creator believes BIOS 3.50 or later fixed them (video 21). Update the BIOS before installing an X3D.
+- **ASRock and X3D chips (sources disagree):** video 21 believes BIOS 3.50 or later fixed the Ryzen 9000 X3D failures; video 27 recommends ASRock AM5 boards only to buyers who will never use an X3D, because it is unclear the failures are fixed and other CPUs are reportedly dying too.
+  With a 7500F/7600 this does not apply. If the plan includes an X3D upgrade, it weighs against ASRock; update the BIOS before installing one either way.
+- ASRock's entry B850 boards (captions garble the names) have a 160 W hard limit, irrelevant for a Ryzen 5 (video 27).
+- ASRock B850 Challenger WiFi (ATX, two x16 slots): 70°C with no limit, expected US$180 (video 27). The transcript does not show whether it is video 21's B850M Challenger at US$130.
+- X870/X870E: all 20 boards passed at 50-76°C, but the cheapest costs US$200-220, not worth it for this build (video 24).
 
 **Avoid:**
 - Asus Prime B850M-K (128°C) and Prime B850 Plus WiFi (110°C) (video 14).
-- Gigabyte B850 Gaming WiFi 6 (150 W limit, 85°C), Gigabyte B850M Eagle WiFi 6E (91°C) (video 14).
-- MSI Pro B850M-P WiFi (140 W limit, 121°C without it) (video 14).
+- Gigabyte B850 Gaming WiFi 6 (150 W limit, 85°C), Gigabyte B850M Eagle WiFi 6E (91°C) (video 14); both again on the avoid list (video 27).
+- MSI Pro B850M-P WiFi (140 W limit, 121°C without it) (video 14); over 120°C without its limit (video 27).
+- Asus B850 Max Gaming WiFi W (over 100°C) and Sapphire Pulse B850M (150 W hard limit) (video 27).
 - B650: every Asus Prime B650, Gigabyte B650M Gaming WiFi, B650M K, B650M D3HP, B650M C V2, MSI Pro B650M-P/B, ASRock B650M-H/M.2+ (videos 11, 12 and 13).
 
 ### Memory
@@ -151,7 +177,7 @@ Brazilian prices have not been collected yet.
 
 ### Power supply
 
-- No video evidence yet.
+- No PSU video yet. GPU board power: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41); Ryzen 5 7600 88 W all-core (video 34).
 - Interim inference: estimated peak draw is about 300-330 W (7600 about 88 W PPT, 9060 XT about 160-200 W, rest about 50 W). A 650 W 80 Plus Gold ATX 3.x unit leaves headroom for heat, transients and upgrades.
 
 ## Not affecting the build
@@ -161,7 +187,10 @@ Brazilian prices have not been collected yet.
 ## Open items
 
 - [ ] Brazilian prices: Ryzen 5 7500F, 7600, 9600X, 7500X3D/7600X3D/7800X3D, Ryzen 7 5700X3D, Ryzen 5 5600X3D, RX 9060 XT 8GB/16GB, RX 9070 GRE, Arc B580/B570, the listed B850/B650 boards, 32GB DDR5-6000 and 32GB DDR4-3200/3600.
-- [ ] Compare total AM5 cost (7500F/7600 + B850 + DDR5) with AM4 (5700X3D/5600X3D + B550 + DDR4). Video 21 prices two B550 boards (US$89 and US$110), but no video measures B550 VRM thermals.
-- [ ] ASRock B850M Challenger WiFi: no thermal data yet (video 21).
-- [ ] Power supply and case: no videos yet.
+- [ ] Compare total AM5 cost (7500F/7600 + B850 + DDR5) with AM4 (5700X3D/5600X3D + B550 + DDR4) in Brazil. Gaming performance is near parity (videos 31, 33), so price decides; B550 VRM data now exists but is from 2020 (videos 25, 26).
+- [ ] ASRock B850M Challenger WiFi (mATX, US$130): no thermal data yet (video 21); video 27 measured an ATX B850 Challenger WiFi.
+- [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given the disagreement between videos 21 and 27.
+- [ ] Video 35 (`T-FbG2oW0JA`, Ancient Gameplays, R7 5700X3D vs R7 7700X3D vs Core U5 250K, 2026-07-16): transcript download hit HTTP 429 twice; retry later.
+- [ ] GPU temperatures under load: no video yet.
+- [ ] Power supply and case: no videos yet (GPU power data in video 41).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

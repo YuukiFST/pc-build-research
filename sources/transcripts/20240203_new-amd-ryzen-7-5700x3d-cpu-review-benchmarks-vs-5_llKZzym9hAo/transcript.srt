@@ -1,0 +1,1068 @@
+1
+00:00:00,000 --> 00:00:01,500
+[Music]
+
+2
+00:00:02,000 --> 00:00:06,960
+the year is 2024 and we're reviewing a new am4 CPU we thought they were done with the
+
+3
+00:00:06,960 --> 00:00:12,559
+5600 x2d last year but they're not so there's a 5700 x3d we're looking at today this
+
+4
+00:00:12,559 --> 00:00:17,840
+is like a slower 5800 x3d basically easiest way to think about it it's a $250 part the
+
+5
+00:00:17,840 --> 00:00:23,599
+58x 3D is a little more expensive it has to be 300 315 or so so it's just a cheaper
+
+6
+00:00:23,599 --> 00:00:29,560
+lower frequency 5800 X 3D uh and this is alongside a couple am4 parts that AMD is making
+
+7
+00:00:29,560 --> 00:00:35,000
+for 2024 probably this is the actual last time they're launching any we thought that
+
+8
+00:00:35,000 --> 00:00:39,079
+last time too we were proven to be wrong okay so the current CPU pricing landscape looks
+
+9
+00:00:39,079 --> 00:00:46,039
+like this the r 75700 x2d is again 250 bucks or so on new EG the 5800 x2d is 308 to
+
+10
+00:00:46,039 --> 00:00:51,760
+3155 depending on if you're looking at new EG or Amazon new EG notes quote free ddr4
+
+11
+00:00:51,760 --> 00:00:55,520
+uh we're not really counting that today as as value because we're not sure how long
+
+12
+00:00:55,520 --> 00:01:00,800
+it'll last and it's not available everywhere the 14600 K is about $300 these days as
+
+13
+00:01:00,800 --> 00:01:07,560
+well the KF is around 290 and a new am5 platform of course would cost more but the 7800
+
+14
+00:01:07,560 --> 00:01:12,400
+x3d alone would run you about 390 bucks or so so that's the setup for the testing today
+
+15
+00:01:12,400 --> 00:01:16,240
+let's get into a a simple and straightforward review before that this video is brought
+
+16
+00:01:16,240 --> 00:01:21,240
+to you by Squarespace and visiting squarespace.com Gamers Nexus will give you 10% off
+
+17
+00:01:21,240 --> 00:01:25,119
+your first purchase with them we've built a number of our own websites of Squarespace
+
+18
+00:01:25,119 --> 00:01:29,920
+where we list catastrophic PC Hardware failures to inform subscribers of those failures
+
+19
+00:01:29,920 --> 00:01:34,439
+we also built our store website with Squarespace using its built-in e-commerce tools
+
+20
+00:01:34,439 --> 00:01:38,560
+and of course we built a website for our CEO snowflake because she demanded our audience
+
+21
+00:01:38,560 --> 00:01:42,680
+know who really runs the show get to the core of your idea and spend less time on web
+
+22
+00:01:42,680 --> 00:01:47,520
+design by signing up at squarespace.com Gamers access or click the link below the objectives
+
+23
+00:01:47,520 --> 00:01:52,159
+of our review today are mostly focused on comparing it against the 5800 x3d uh that's
+
+24
+00:01:52,159 --> 00:01:56,320
+because we figure most people who are considering a 57 it's probably between the 57
+
+25
+00:01:56,320 --> 00:01:59,680
+and 58 for you that's our primary subject that we're going to be looking at and then
+
+26
+00:01:59,680 --> 00:02:04,000
+you all know we've been good with recommending the 5800 x3d basically since it launched
+
+27
+00:02:04,000 --> 00:02:07,360
+at this point it's been one of the most Competitive Gaming chips of course it faces
+
+28
+00:02:07,360 --> 00:02:12,879
+competition from brand new builds though and for brand new builds it has lost some viability
+
+29
+00:02:12,879 --> 00:02:17,840
+to new platforms the main reason for that is simply because for people who don't already
+
+30
+00:02:17,840 --> 00:02:23,000
+own an am4 motherboard and if you want new like you're not going to try and get something
+
+31
+00:02:23,000 --> 00:02:28,400
+cheap from Facebook Marketplace or something then am5 gives you the same forward looking
+
+32
+00:02:28,400 --> 00:02:33,599
+upgradeability that existing am4 owners are benefiting from today with this launch so
+
+33
+00:02:33,599 --> 00:02:37,040
+for brand new builds a little bit of a different story where it really is worth some
+
+34
+00:02:37,040 --> 00:02:42,640
+extremely careful consideration uh of building on new platforms because you will get
+
+35
+00:02:42,640 --> 00:02:47,840
+marooned on am4 if you buy into it there's still reasons to do to to buy into it we'll
+
+36
+00:02:47,840 --> 00:02:53,319
+talk about that later but this is particularly interesting for existing am4 owners for
+
+37
+00:02:53,319 --> 00:02:58,800
+that reason a lot of these charts have things like 2600 2700x 3600 I think the 5600x
+
+38
+00:02:58,800 --> 00:03:03,200
+make some appearances so there's a lot of older Parts um not every chart contains the
+
+39
+00:03:03,200 --> 00:03:08,560
+same CPUs so you skim through them and see if the one you're on uh is there and then
+
+40
+00:03:08,560 --> 00:03:13,239
+you can start figuring out how much better 57 or 58 would be for you in the x3d class
+
+41
+00:03:13,239 --> 00:03:16,280
+okay the specs will help us understand where to look for performance differences they
+
+42
+00:03:16,280 --> 00:03:22,799
+are both 8 core 16 thread Parts they both have 96 megab of L3 cache TDP is 105 Watts
+
+43
+00:03:22,799 --> 00:03:27,920
+on both so they're mostly the same here the clock is where it's different the 5700 x2d
+
+44
+00:03:27,920 --> 00:03:35,799
+has a maximum 4.1 GHz advertised boost Glock and 3.0 for base the 5800 xpd is at 4.5
+
+45
+00:03:35,799 --> 00:03:41,720
+and 3.4 for base this is a huge Sway and frequency and it's where most of the differences
+
+46
+00:03:41,720 --> 00:03:47,040
+will manifest however it's possible the equalized and high cach will still give the
+
+47
+00:03:47,040 --> 00:03:52,840
+5700 x3d an advantage in some gaming scenarios over otherwise would be direct price
+
+48
+00:03:52,840 --> 00:03:57,560
+competitors to it not over the 5800 XP that's always going to be better but that's just
+
+49
+00:03:57,560 --> 00:04:01,400
+because the cash can help make up for things uh in some applications depends on what
+
+50
+00:04:01,400 --> 00:04:06,720
+you're looking at we've seen games where it's significantly more useful than in uh certain
+
+51
+00:04:06,720 --> 00:04:10,239
+applications like production workloads so production testing today will be extremely
+
+52
+00:04:10,239 --> 00:04:15,799
+short we have blender uh code compile and compression and decompression for file workloads
+
+53
+00:04:15,799 --> 00:04:19,280
+however the focus is really not there it's going to be on gaming that's because x3d
+
+54
+00:04:19,280 --> 00:04:24,520
+CPUs generally speaking for the production test that we run at least they don't tend
+
+55
+00:04:24,520 --> 00:04:29,360
+to show a particularly strong benefit from that additional cash there are workloads
+
+56
+00:04:29,360 --> 00:04:33,600
+where probably would show up that are non-gaming uh but they're not in any of our current
+
+57
+00:04:33,600 --> 00:04:40,840
+test Suite so what that means is a 5700 x3d is going to be worse than a 5800 X non-3d
+
+58
+00:04:40,840 --> 00:04:47,400
+just like the 5800 X 3D is normally worse than the non-3d or very close to it so it's
+
+59
+00:04:47,400 --> 00:04:51,520
+very rare that uh in our production testing the extra cash actually matters and so that's
+
+60
+00:04:51,520 --> 00:04:55,280
+where we're going to focus on the gaming perspective today all right as for why these
+
+61
+00:04:55,280 --> 00:04:59,759
+exist just if you're curious uh we think it's related to the same answer as the 56 00
+
+62
+00:04:59,759 --> 00:05:06,400
+x2d which was a micer exclusive launch so it is likely that since the 5800 x2d has remained
+
+63
+00:05:06,400 --> 00:05:10,560
+a successful seller it's still in the market people are still buying it uh it's likely
+
+64
+00:05:10,560 --> 00:05:14,479
+that the only reason you would make a cheaper version of that as AMD at this point in
+
+65
+00:05:14,479 --> 00:05:19,520
+am for's life cycle is if you're still sitting on a bunch of silicon that doesn't quite
+
+66
+00:05:19,520 --> 00:05:25,160
+clear the specification requirements to hit that say 4 point what or five GHz advertised
+
+67
+00:05:25,160 --> 00:05:31,240
+boost clock and the higher base clock and so one option would be to basically do a down
+
+68
+00:05:31,240 --> 00:05:37,280
+bin a lower spec where you get most of the way there uh still has the extra cash on
+
+69
+00:05:37,280 --> 00:05:41,319
+it and that's how a 5700 x3d might be born it's also possible that they're just from
+
+70
+00:05:41,319 --> 00:05:45,319
+a marketing perspective trying to breathe some additional life into one last push to
+
+71
+00:05:45,319 --> 00:05:49,280
+try and Purge the market of all of these am4 chips that are still out there including
+
+72
+00:05:49,280 --> 00:05:53,720
+the 5800 XD so now they get another kind of marketing round behind it so either one
+
+73
+00:05:53,720 --> 00:05:59,120
+but uh we think it's likely that there is a uh some amount of Supply that just couldn't
+
+74
+00:05:59,120 --> 00:06:04,199
+hit the original spec for the 58 x3d and hence we have the 57 and regardless it exists
+
+75
+00:06:04,199 --> 00:06:07,000
+doesn't really matter why we're testing it we're going to tell you if it's worth it
+
+76
+00:06:07,000 --> 00:06:11,160
+or not so we'll start with the summary charts to get you a rapid recap of all of the
+
+77
+00:06:11,160 --> 00:06:17,319
+data as quickly as possible and this is going to primarily focus on the 57 vers 58 x3d
+
+78
+00:06:17,319 --> 00:06:21,120
+just to establish the Baseline since probably a lot of you are familiar with the 5800
+
+79
+00:06:21,120 --> 00:06:24,759
+x3ds performance in general so we're just going to give you the quick percent differences
+
+80
+00:06:24,759 --> 00:06:29,880
+and new buyers likely will be choosing between these two as well uh especially people
+
+81
+00:06:29,880 --> 00:06:34,080
+who are still on am4 all right let's look at some charts here's a simplified summary
+
+82
+00:06:34,080 --> 00:06:39,720
+chart of the 5700 x2d versus the 5800 x2d this chart shows percent change in the direction
+
+83
+00:06:39,720 --> 00:06:44,120
+of improvement for time-based benchmarks we're showing the time reduction as a percent
+
+84
+00:06:44,120 --> 00:06:48,440
+Improvement here that's because less time is better here it's Improvement overall in
+
+85
+00:06:48,440 --> 00:06:53,039
+gaming especially the change generally hovers around the 6 to 10% range call it about
+
+86
+00:06:53,039 --> 00:06:58,919
+6 to 8% on average some of the lower figures like F1 at 1440p are capped by other components
+
+87
+00:06:58,919 --> 00:07:03,199
+star field remains CPU bound though it just shows less scaling than other titles between
+
+88
+00:07:03,199 --> 00:07:07,919
+these two likely due to less Reliance on pure frequency larger gains appear in games
+
+89
+00:07:07,919 --> 00:07:11,720
+where the frequency is more relevant with Final Fantasy being a great example of that
+
+90
+00:07:11,720 --> 00:07:15,759
+this chart is the relative value comparison our recent 480 super review goes into some
+
+91
+00:07:15,759 --> 00:07:19,879
+of the thought process and methodology Behind These it contained a huge discussion of
+
+92
+00:07:19,879 --> 00:07:23,919
+this style of chart the short version is that we have a lot of reservations about these
+
+93
+00:07:23,919 --> 00:07:28,319
+there are limitations to their usefulness plus they abstract away from the Nuance but
+
+94
+00:07:28,319 --> 00:07:32,759
+for a head-to-head they start to make sense and the audience has really shown that you
+
+95
+00:07:32,759 --> 00:07:37,440
+all want them a number towards the left is indicating a reduction in the amount of money
+
+96
+00:07:37,440 --> 00:07:43,039
+you're spending for the FPS you're getting with the 5700 x3d as compared to the 5800
+
+97
+00:07:43,039 --> 00:07:48,039
+x3d larger reductions are better for Value boiling it all down the relative huge cost
+
+98
+00:07:48,039 --> 00:07:52,960
+reduction of the 57 x3d despite slightly lower performance allows for a significant
+
+99
+00:07:52,960 --> 00:07:59,479
+benefit in value we're seeing a range of 10 to 17% reduction in USD per FPS against
+
+100
+00:07:59,479 --> 00:08:04,280
+the 58 x3d we're still experimenting with these charts we'll be changing the style constantly
+
+101
+00:08:04,280 --> 00:08:08,120
+as we seek discovery of something that we feel represents the whole picture and we make
+
+102
+00:08:08,120 --> 00:08:12,599
+no claims as to it being perfect and in fact we don't think it is but it gives you a
+
+103
+00:08:12,599 --> 00:08:16,840
+pretty good quick snapshot our full performance charts give the Fuller picture so let's
+
+104
+00:08:16,840 --> 00:08:21,400
+get into some of those we'll quickly look at frequency validation of the two parts our
+
+105
+00:08:21,400 --> 00:08:25,879
+recent 8,000 series AP reviews proved exactly why these are necessary as part of the
+
+106
+00:08:25,879 --> 00:08:30,120
+reviews process to ensure company's components are running properly here's an all core
+
+107
+00:08:30,120 --> 00:08:36,200
+frequency chart of the 5700 x3d and 5800 x3d using blender on all threads the 57 x3d
+
+108
+00:08:36,200 --> 00:08:40,599
+boosts to 4 GHz and Hold Steady for the duration of the test it's expected behavior
+
+109
+00:08:40,599 --> 00:08:44,959
+that these CPUs won't hit Peak boost clocks and all core workloads the 5800 x2d ran
+
+110
+00:08:44,959 --> 00:08:50,600
+300 MHz faster here at 4,300 for the test duration that'll be the main reason for performance
+
+111
+00:08:50,600 --> 00:08:54,839
+differences between them in single-threaded workloads the maximum frequency we measured
+
+112
+00:08:54,839 --> 00:09:00,440
+here of Any Given core for the 5700 x2d was commonly 4150 MHz that that's about 50 MHz
+
+113
+00:09:00,440 --> 00:09:06,120
+over advertised that's great to see the 5800 x2d was about 4450 MHz Stellaris is up
+
+114
+00:09:06,120 --> 00:09:09,600
+now this test looks at simulation time rather than frame rate so the differen is in
+
+115
+00:09:09,600 --> 00:09:14,120
+real world time and definitely feels noticeable when waiting for longer simulation processing
+
+116
+00:09:14,120 --> 00:09:18,079
+this is one of the tests that you might notice more than frame rate in a lot of situations
+
+117
+00:09:18,079 --> 00:09:23,360
+the R7 5700 x3d completed simulation in 36.4 seconds on average and that's against the
+
+118
+00:09:23,360 --> 00:09:30,440
+58 x3ds 33 1/2 seconds the result is an 8% time reduction favor in the 5800 x3d
+
+119
+00:09:30,440 --> 00:09:35,079
+here which aligns with the frequency Advantage this game tends to favor higher frequencies
+
+120
+00:09:35,079 --> 00:09:40,000
+more than some other games and we're seeing that here considering the 20 to 21% price
+
+121
+00:09:40,000 --> 00:09:45,519
+reduction against the new EG's current $315 pricing and ignoring the free ddr4 promo
+
+122
+00:09:45,519 --> 00:09:50,839
+for the 58 x2d since we doubt that'll last that's not a bad tradeoff this is actually
+
+123
+00:09:50,839 --> 00:09:56,120
+good value in relation to the 5800 x2d which itself has historically been good value
+
+124
+00:09:56,120 --> 00:10:01,200
+if you went am5 instead the 7800 x2d gives some perspective on the potential ceiling
+
+125
+00:10:01,200 --> 00:10:07,120
+at 29 seconds its time reduction against the 5800 x3d is 133% in this test and 20% against
+
+126
+00:10:07,120 --> 00:10:14,680
+the 5700 x3d the 14600 K completes the simulation in 16% less time than the 5700 x3d
+
+127
+00:10:14,680 --> 00:10:18,680
+so untils 14600 K can definitely compete in some of these titles but the pricing is
+
+128
+00:10:18,680 --> 00:10:22,240
+different we also have some older Parts present you can pause here if you'd like to
+
+129
+00:10:22,240 --> 00:10:29,279
+look at them longer the 2600 the 2700 the 3600 and the 3700x all make appearances
+
+130
+00:10:29,279 --> 00:10:33,320
+so that may be useful if you want to do an in socket upgrade our Starfield results are
+
+131
+00:10:33,320 --> 00:10:37,959
+pretty Barren because the game just got a massive update generally speaking we don't
+
+132
+00:10:37,959 --> 00:10:42,360
+have a chart for this but we did plot it and we saw about a 30% change in performance
+
+133
+00:10:42,360 --> 00:10:46,079
+between the prior game versions We were testing and the brand new game version that
+
+134
+00:10:46,079 --> 00:10:50,839
+just came out so we've wiped the data and all the data on the upcoming chart is brand
+
+135
+00:10:50,839 --> 00:10:56,519
+new as a result and the results are spars but still useful the 5800 x3d roughly equated
+
+136
+00:10:56,519 --> 00:11:01,839
+the 5700 x3d here as evident as well well from the 14900 K and the 7800 x3d there's
+
+137
+00:11:01,839 --> 00:11:06,720
+definitely CPU scaling Headroom so we're not limited on the prior generation x3d CPUs
+
+138
+00:11:06,720 --> 00:11:11,639
+by other components it's it's the CPUs specifically that are limiting us the similarity
+
+139
+00:11:11,639 --> 00:11:15,639
+and performance relates back to a reduction in frequency dependency in this game at
+
+140
+00:11:15,639 --> 00:11:19,959
+least with these updates and given the equivalence of cor specs for the CPUs the difference
+
+141
+00:11:19,959 --> 00:11:26,600
+is only a 3% lead for the 5800 x3d as for the 14600 K that leads the 5700 x3d by about
+
+142
+00:11:26,600 --> 00:11:33,839
+14% or 11% over the 800 x3d at 1080p High the 4900 K and 7800 x3d become constrained
+
+143
+00:11:33,839 --> 00:11:39,240
+by GP requirements despite the 490 the 5800 xud is about a 3% better performance than
+
+144
+00:11:39,240 --> 00:11:45,800
+the 5700 X and neither of them hits the GPU ceiling the 14600 K maintains its 133% lead
+
+145
+00:11:45,800 --> 00:11:51,880
+over the new R7 5700 x3d CPU Final Fantasy 14's up now in Final Fantasy at 1080p the
+
+146
+00:11:51,880 --> 00:11:58,000
+5800 x3d ran at 218 FPS average leading the 5700 x2d by 11% the 7800 x2d gets bound
+
+147
+00:11:58,000 --> 00:12:01,560
+up and this is due to something we've discussed in the past with this specific benchmark
+
+148
+00:12:01,560 --> 00:12:05,680
+and approach which is that there's a GPU driver overhead limitation this particular
+
+149
+00:12:05,680 --> 00:12:09,760
+game where there are differences that emerge between Intel and AMD when handling Nvidia
+
+150
+00:12:09,760 --> 00:12:15,680
+GPU specifically in F1 2023 at 1080p we don't have that problem the r 75700 x2d ran
+
+151
+00:12:15,680 --> 00:12:22,480
+at 410 FPS average establishing about a 40 FPS gap between it and the r 75800 x2d however
+
+152
+00:12:22,480 --> 00:12:29,079
+that 40 FPS Gap amounts to about 10% Advantage for the 5800 xvd here the 7800 xvd on
+
+153
+00:12:29,079 --> 00:12:34,240
+am5 leads by 24% and the 5700 x2d ends up surrounded by some of Intel's newer Parts
+
+154
+00:12:34,240 --> 00:12:39,639
+with the 14900 K and the 14700 K flanking it outperforms the 14600 K meaningfully while
+
+155
+00:12:39,639 --> 00:12:45,279
+being cheaper at the time of writing again at $250 to $300 between the two at 144p the
+
+156
+00:12:45,279 --> 00:12:49,399
+top results get truncated due to the resolution increase this is expected Behavior the
+
+157
+00:12:49,399 --> 00:12:54,680
+5800 x2d now ties with the 7800 x2d with both being limited by other elements of the
+
+158
+00:12:54,680 --> 00:12:59,839
+platform and by the increase in GP workload the 5700 x3d doesn't reach the same Heights
+
+159
+00:12:59,839 --> 00:13:05,199
+but closes the Gap 3% as a result of external limitations this is a good reminder that
+
+160
+00:13:05,199 --> 00:13:10,800
+scenarios not exclusively bound on the CPU will show limited scaling between the high-end
+
+161
+00:13:10,800 --> 00:13:16,000
+CPUs shadow of the Tomb Raider at 1080p the 5700 x2d landed at 301 FPS average allowing
+
+162
+00:13:16,000 --> 00:13:21,519
+the 5800 x2d about a 9% lead that's in line with some of the prior results the 7800
+
+163
+00:13:21,519 --> 00:13:28,079
+x2d leads at 350 FPS average with the 14900 K trailing the 5700 x3d and the 5800 x3d
+
+164
+00:13:28,079 --> 00:13:32,399
+CPUs here their cash is benefiting them in this game balers Gate 3 has also received
+
+165
+00:13:32,399 --> 00:13:37,560
+multiple massive patches since our October data set and we're really happy with what
+
+166
+00:13:37,560 --> 00:13:41,399
+the team at Lan's doing for this because the patches are improving not just the game
+
+167
+00:13:41,399 --> 00:13:45,600
+but the performance we found that the CPU performance was typically around 5% different
+
+168
+00:13:45,600 --> 00:13:52,079
+from previously at the upper bound of the range or it was 1 to 3% of and 2% at the lower
+
+169
+00:13:52,079 --> 00:13:56,839
+it just depended on which CPU it was because of the 5% swing and some relevant scenarios
+
+170
+00:13:56,839 --> 00:14:00,839
+for this test this chart contains only only directly comparable data that has been run
+
+171
+00:14:00,839 --> 00:14:05,399
+on the newest game version and so the data set is very limited as it was only collected
+
+172
+00:14:05,399 --> 00:14:10,279
+this week but it contains the most interesting comparison the 5700 x3d is 105 FPS average
+
+173
+00:14:10,279 --> 00:14:15,759
+yields to the 5800 x3d which itself is at 115 FPS that's about a 9% lead over the new
+
+174
+00:14:15,759 --> 00:14:21,079
+r s that has the 5700 x3d ahead of the 7600 X for performance and about tied with the
+
+175
+00:14:21,079 --> 00:14:28,320
+14600 K 7800 x3d leads the 5700 x3d by 23% of this test with the 14900 K 11% ahead
+
+176
+00:14:28,320 --> 00:14:33,040
+at 40p in medium settings we remain Bound by components other than the GPU this is good
+
+177
+00:14:33,040 --> 00:14:36,880
+news for CPU scaling and means that you'd still see benefit even in this particular
+
+178
+00:14:36,880 --> 00:14:41,399
+workload keep in mind that our balers Gate 3 testing is an act3 and it's in a densely
+
+179
+00:14:41,399 --> 00:14:46,440
+populated market area of the city which increases simulation load on the CPU the 7800
+
+180
+00:14:46,440 --> 00:14:53,360
+x3d is at 130 FPS leads this chart with the 5800 x3d at 111 this leads the 5700 x2d
+
+181
+00:14:53,360 --> 00:14:57,920
+by about 11% and the hierarchy Remains the Same as before Rainbow Six Siege validated
+
+182
+00:14:57,920 --> 00:15:01,839
+as similar on on our AMD rise and passes for the most part but had changed outside of
+
+183
+00:15:01,839 --> 00:15:06,000
+our acceptable tolerances for some Intel CPUs following recent patches and updates since
+
+184
+00:15:06,000 --> 00:15:10,639
+October we're removing the old Intel data as a result of this so Intel is in limited
+
+185
+00:15:10,639 --> 00:15:15,680
+Supply on this particular chart in Rainbow Six Siege at 1080p the 5700 x2d held at 66
+
+186
+00:15:15,680 --> 00:15:22,800
+FPS average with a 58 x3d 7% ahead at 649 the 5700 x3d ends up below the 7600 X
+
+187
+00:15:22,800 --> 00:15:28,680
+and this one and just behind the freshly retested 14600 K but not noticeably for any
+
+188
+00:15:28,680 --> 00:15:32,079
+human we'll quickly look at a few production benchmarks this section will be kept short
+
+189
+00:15:32,079 --> 00:15:36,720
+since it doesn't change as much in blender the 57 x3d completed our frame render 19
+
+190
+00:15:36,720 --> 00:15:42,839
+minutes meaning that the 5800 X reduces the time to render by 4% X CPUs in general don't
+
+191
+00:15:42,839 --> 00:15:46,839
+provide additional value in this test and in fact they typically perform slightly worse
+
+192
+00:15:46,839 --> 00:15:51,720
+than the non x3d counterparts as the frequency is more useful in this test after the
+
+193
+00:15:51,720 --> 00:15:55,920
+core count and the thread count you can see that in the 5800 X result versus the 58x
+
+194
+00:15:55,920 --> 00:16:01,199
+3D and in the 7700x versus the 7800 x3d 7zip file compression is measured in millions
+
+195
+00:16:01,199 --> 00:16:07,120
+of instructions per second the 5700 x3d completed 90k mips with the 58 x3d about 5%
+
+196
+00:16:07,120 --> 00:16:10,680
+ahead of this result the Gap here is smaller than what we saw in most the gaming tests
+
+197
+00:16:10,680 --> 00:16:15,199
+earlier and is within a range where functionally speaking you can think of the 5800
+
+198
+00:16:15,199 --> 00:16:19,959
+x2d and 5700 x2d as the same performance and file compression work file decompression
+
+199
+00:16:19,959 --> 00:16:26,440
+benchmarking the 5700 x2d completed 109,000 mips giving the 58 x3d a lead of 5.7% the
+
+200
+00:16:26,440 --> 00:16:32,120
+7800 x3d pulls 20% ahead here here with the 7700x further still and benefited from the
+
+201
+00:16:32,120 --> 00:16:37,639
+frequency change the 5800 X non-3d leads its x3d counterpart as well finally in chromium
+
+202
+00:16:37,639 --> 00:16:43,480
+code compile the 5700 x3d required 181 minutes to complete the compile the 58 x3d used
+
+203
+00:16:43,480 --> 00:16:49,759
+about 5% less time at 172 minutes and the 14600 K it leads both of these massively with
+
+204
+00:16:49,759 --> 00:16:55,680
+a 106 minute result and 41% time reduction from the 5700 x3ds result predictably the
+
+205
+00:16:55,680 --> 00:16:59,600
+conclusion is that it's a 5800 x3d but a little bit slower almost like the spec sheeet
+
+206
+00:16:59,600 --> 00:17:03,600
+tells us that the way the difference manifests itself tends to be to the tune of about
+
+207
+00:17:03,600 --> 00:17:09,959
+a six to 10% swing between them uh and the price difference is much larger it's uh choose
+
+208
+00:17:09,959 --> 00:17:15,000
+your choose your retailer but at the sort of low end of the price wi it's 20% increase
+
+209
+00:17:15,000 --> 00:17:21,400
+to go from a 5700 x3d at 250 bucks to say about a $300 so 5800 x3d if you're looking
+
+210
+00:17:21,400 --> 00:17:26,000
+at higher price stuff like 315 then obviously the Gap is adjusted for that it's not
+
+211
+00:17:26,000 --> 00:17:31,960
+bad for value for the 5700 x2d now that said if this is truly going to be a last harah
+
+212
+00:17:31,960 --> 00:17:39,799
+for am4 then and if you want to stretch it as lawn as CPU possible
+
+213
+00:17:39,799 --> 00:17:44,299
+even though the 5800 x2d is sort of
+
+214
+00:17:44,320 --> 00:17:47,919
+disproportionately expensive I guess kind of lightly used there but compared to the
+
+215
+00:17:47,919 --> 00:17:53,919
+57 it's still worth considering it if you have an am4 build say you have 2600 3600 you're
+
+216
+00:17:53,919 --> 00:17:58,000
+trying to get one last push out of it you know if your options are going to be limited
+
+217
+00:17:58,000 --> 00:18:03,320
+to the 5,000 series which they will be almost certainly pretty confident in that uh
+
+218
+00:18:03,320 --> 00:18:08,320
+and it's basically going to be 58 57 for your best choices the 58 might be still worth
+
+219
+00:18:08,320 --> 00:18:13,280
+some consideration unless you are uh more budget constrained in which case that's kind
+
+220
+00:18:13,280 --> 00:18:18,880
+of why this is just a some behind the scenes for you this isn't actually the box with
+
+221
+00:18:18,880 --> 00:18:23,960
+that CPU but we're pretending it is because that we didn't get a box with it but that's
+
+222
+00:18:23,960 --> 00:18:28,760
+where something like this comes in with a 5700 x3d for the budget constrainted user
+
+223
+00:18:28,760 --> 00:18:34,039
+what's less clear to us is whether it' make any sense to build a brand new am4 machine
+
+224
+00:18:34,039 --> 00:18:39,400
+with all new parts uh we would lean against it generally speaking and the reasoning
+
+225
+00:18:39,400 --> 00:18:44,480
+is just that if you want all new you're not willing to buy a used motherboard for example
+
+226
+00:18:44,480 --> 00:18:50,200
+you're going to pay all new prices and the price is going to put you under still an
+
+227
+00:18:50,200 --> 00:18:56,720
+am5 platform because am5 plus ddr5 it's an expensive combination but you will get stuck
+
+228
+00:18:56,720 --> 00:19:01,600
+on am4 and remember number two that all the people watching this video who are on am4
+
+229
+00:19:01,600 --> 00:19:06,679
+and who are considering buying one of these for their last upgrade you're you're going
+
+230
+00:19:06,679 --> 00:19:11,159
+to be the one stuck on it as opposed to the one making the same decision as they're
+
+231
+00:19:11,159 --> 00:19:16,120
+making except on am5 in a couple years hopefully if am5 works out the way I'm for it
+
+232
+00:19:16,120 --> 00:19:21,440
+Additionally the 7800 X the 14600 K CPUs like this uh they are strong strong performers
+
+233
+00:19:21,440 --> 00:19:25,840
+and they're competitive with these x3d CPUs especially depending on which application
+
+234
+00:19:25,840 --> 00:19:29,720
+you're looking at and so while we wouldn't NE necessarily recommend someone with an
+
+235
+00:19:29,720 --> 00:19:35,320
+am4 machine that's good go out and buy a all brand new system we would strongly recommend
+
+236
+00:19:35,320 --> 00:19:38,559
+that for those of you who don't have a machine right now so that's kind of where we
+
+237
+00:19:38,559 --> 00:19:44,919
+see it and the 14600 K uh although it's a price sort of alternative to the 57 5800 x3d
+
+238
+00:19:44,919 --> 00:19:48,480
+we're not considering it too much in this head-to-head comparison of the two just CU
+
+239
+00:19:48,480 --> 00:19:53,400
+you can't sock at a 146 and an am4 board so we're a different discussion at that point
+
+240
+00:19:53,400 --> 00:19:57,720
+where uh an upgrade we're just talking the cost of the CPU and that's it you know versus
+
+241
+00:19:57,720 --> 00:20:01,760
+a new buildup obviously it's everything or most of everything at least on the platform
+
+242
+00:20:01,760 --> 00:20:08,720
+side so uh as for the 5700 X3 it's really pretty straightforward we are ultimately happy
+
+243
+00:20:08,720 --> 00:20:12,600
+with the fact that there are still CPUs being launched for a platform that remains valid
+
+244
+00:20:12,600 --> 00:20:18,960
+and usable especially in parts of the world where getting some of the the components
+
+245
+00:20:18,960 --> 00:20:24,559
+kind of handed down we'll say allows for higher-end machines at hopefully more affordable
+
+246
+00:20:24,559 --> 00:20:30,240
+cost um but even for people who are pretty happy with their build right now it gives
+
+247
+00:20:30,240 --> 00:20:34,480
+you one last option to upgrade so it's nice to see a platform being supported for eight
+
+248
+00:20:34,480 --> 00:20:38,280
+years they do need to go away at some point because you need new technologies to come
+
+249
+00:20:38,280 --> 00:20:44,200
+in um but am4 this this lifespan feels pretty good for it so uh that's about seven years
+
+250
+00:20:44,200 --> 00:20:49,159
+of rizon CPUs and they've got the extra year of of the original am4 launch so great
+
+251
+00:20:49,159 --> 00:20:52,960
+for reducing e-w and great for keeping PCS affordable in a market with extremely expensive
+
+252
+00:20:52,960 --> 00:20:58,240
+gpus uh but our conclusion is pretty straightforward so uh the 5800 X3 we think still
+
+253
+00:20:58,240 --> 00:21:03,480
+makes sense it is not invalidated entirely by this this takes a a good chunk out of
+
+254
+00:21:03,480 --> 00:21:08,480
+the um potential sales for people who are really sensitive to the price and that extra
+
+255
+00:21:08,480 --> 00:21:15,240
+50 to $65 matters to you um however we think the 58 XP mostly still makes sense as an
+
+256
+00:21:15,240 --> 00:21:20,720
+option because uh if you really are just trying to get one last drop in it then squeezing
+
+257
+00:21:20,720 --> 00:21:25,640
+everything as possible out of that motherboard is probably worth considering with that
+
+258
+00:21:25,640 --> 00:21:32,360
+price Gap however the 5700x is a better value strictly in the sense that uh it's a lot
+
+259
+00:21:32,360 --> 00:21:36,919
+cheaper and the performance Gap is really not that wide so um other than that aspect
+
+260
+00:21:36,919 --> 00:21:39,880
+of the discussion the only thing to really think about is new builds and we've kind
+
+261
+00:21:39,880 --> 00:21:42,880
+of covered that so that's it for this one thanks for watching as always hopefully that
+
+262
+00:21:42,880 --> 00:21:46,720
+helps you make a decision and go check out some more videos the past go weeks have been
+
+263
+00:21:46,720 --> 00:21:51,440
+insane for reviews and we experimented with some really cool new data and charts we'd
+
+264
+00:21:51,440 --> 00:21:55,720
+recommend checking out the AMD Apu reviews if this topic interests you because we've
+
+265
+00:21:55,720 --> 00:22:00,840
+got some cool stuff some discoveries in there uh and AMD is making some changes so that's
+
+266
+00:22:00,840 --> 00:22:03,159
+it for this one thanks for watching as always subscribe for more go to store.
+
+267
+00:22:03,159 --> 00:22:09,539
+Gamers access.net and use code stap to get 10% off and we'll see you all next time
+

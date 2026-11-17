@@ -1,0 +1,1452 @@
+1
+00:00:00,000 --> 00:00:01,500
+[Music]
+
+2
+00:00:01,959 --> 00:00:06,759
+this is the brand new Arctic liquid friezer 3 and it does this that's the pump cap with
+
+3
+00:00:06,759 --> 00:00:11,880
+the vrm fan in it and they also Force an Intel contact frame and the liquid freezer
+
+4
+00:00:11,880 --> 00:00:16,440
+3 follows up the best cooler overall that we've tested in the last four years which
+
+5
+00:00:16,440 --> 00:00:18,939
+is the liquid freezer
+
+6
+00:00:19,760 --> 00:00:24,920
+2 sequential numbering and in the four years since we crowned it our test capabilities
+
+7
+00:00:24,920 --> 00:00:29,720
+have grown this review features lasers to try and root cause a particular pressure problem
+
+8
+00:00:29,720 --> 00:00:35,440
+we found it features our Hemi an aoic chamber for Acoustics and it features mik complaining
+
+9
+00:00:35,440 --> 00:00:39,059
+about the installation so once those are
+
+10
+00:00:42,120 --> 00:00:47,160
+threaded before that this video is brought to you by montech and the k95 pro case the
+
+11
+00:00:47,160 --> 00:00:51,680
+k95 pro is a dual chamber enclosure with configurable options for storage and power
+
+12
+00:00:51,680 --> 00:00:57,719
+supplies the k95 has a deep 35mm cable channel for management support for dual power
+
+13
+00:00:57,719 --> 00:01:02,199
+supplies if you want it which could be useful for a thread system and ample radiator
+
+14
+00:01:02,199 --> 00:01:06,320
+and fan mounting options scattered around the top back bottom side and front of the
+
+15
+00:01:06,320 --> 00:01:11,320
+case the front also can be mesh or solid with the mesh running a higher paracity for
+
+16
+00:01:11,320 --> 00:01:15,080
+more breathability learn more at the link in the description below for a quick list
+
+17
+00:01:15,080 --> 00:01:19,320
+of the interesting features so first of all the pump cap the top here it looks like
+
+18
+00:01:19,320 --> 00:01:25,320
+a fan but that's actually that's not a fan it's just decoration the actual fan is inside
+
+19
+00:01:25,320 --> 00:01:30,960
+and here it is significantly larger than the prior one which should help for thals next
+
+20
+00:01:30,960 --> 00:01:36,600
+Arctic decided to force AMD offset mounting with its AMD installation kit that's a good
+
+21
+00:01:36,600 --> 00:01:40,640
+thing this means it'll offset the coal plate down on the IHS so you'll actually see
+
+22
+00:01:40,640 --> 00:01:45,320
+a little bit of an AMD IHS sort of showing through when you remove the pump cap that
+
+23
+00:01:45,320 --> 00:01:49,200
+means leaving some surface area on the table but it moves the densest part of the microfins
+
+24
+00:01:49,200 --> 00:01:54,600
+Clos to the chiplets they're also forcing use of a contact frame for Intel this is a
+
+25
+00:01:54,600 --> 00:02:00,600
+huge change now in theory making the frame and being in control of the cold plate which
+
+26
+00:02:00,600 --> 00:02:07,079
+they are should make for the best possible pressure and contact distribution across
+
+27
+00:02:07,079 --> 00:02:12,120
+an IHS that you could get if you buy something like thermal Grizzly or thermal right
+
+28
+00:02:12,120 --> 00:02:16,760
+they're just selling you the frame so being able to mate the cold plate to a particular
+
+29
+00:02:16,760 --> 00:02:21,280
+frame that is a strength that the others don't currently have other than maybe water
+
+30
+00:02:21,280 --> 00:02:26,360
+blocks or thermal Grizzly uh and it's something we hope that Arctic is able to leverage
+
+31
+00:02:26,360 --> 00:02:33,040
+properly spoiler alert it's not perfect this pump cap changes for a couple of reasons
+
+32
+00:02:33,040 --> 00:02:37,280
+first is to change the mounting hardware to be easier to access while also including
+
+33
+00:02:37,280 --> 00:02:41,200
+this leaf spring another change another reason to do it this way is to make the products
+
+34
+00:02:41,200 --> 00:02:46,800
+a lot easier to repair and maintain so for warranty and RMA purposes a user now wouldn't
+
+35
+00:02:46,800 --> 00:02:52,120
+need to disassemble the housing to replace a failed vrm fan instead you'd get a replacement
+
+36
+00:02:52,120 --> 00:02:56,599
+unit and you would need a replacement fan for a failure anyway so the excess plastic
+
+37
+00:02:56,599 --> 00:03:00,280
+isn't too bad and now it can also be done without removing the cooler from the the board
+
+38
+00:03:00,280 --> 00:03:04,440
+which we think is a great maintenance feature the PCB under the pump cap is also meticulously
+
+39
+00:03:04,440 --> 00:03:08,640
+label and has exposed probe points which is great for troubleshooting and advanced users
+
+40
+00:03:08,640 --> 00:03:11,560
+we'll talk more about the construction and our tear down coming up in the next couple
+
+41
+00:03:11,560 --> 00:03:16,000
+days though so subscribe and check back for the teod down actually this is also a change
+
+42
+00:03:16,000 --> 00:03:21,760
+the pump cap lights up now uh and for pricing they have them set at $130 for the liquid
+
+43
+00:03:21,760 --> 00:03:29,159
+freezer 3 360 black that's the main one we're testing today pricing for the argb
+
+44
+00:03:29,159 --> 00:03:35,319
+version the liquid freezer 3 360 is $150 it's $120 for the liquid freezer 3 280 black
+
+45
+00:03:35,319 --> 00:03:42,400
+model 140 for the argb variant and then it's 140 for the liquid freezer 3420 black
+
+46
+00:03:42,400 --> 00:03:47,280
+as well they'll also have a 240 model but generally we try to stay 280 and up for liquid
+
+47
+00:03:47,280 --> 00:03:51,519
+these days arctic's biggest competition right now is probably itself presumably because
+
+48
+00:03:51,519 --> 00:03:57,079
+they're trying to vacate the inventory the liquid freezer 2420 can be had for $92 that's
+
+49
+00:03:57,079 --> 00:04:02,879
+the previous model on Amazon right now the the 280 was at $82 other competition which
+
+50
+00:04:02,879 --> 00:04:08,000
+we tested today includes the Deep cool Mystique coming up and the lean Le Trinity line
+
+51
+00:04:08,000 --> 00:04:12,280
+when they're not busy dealing with RMA issues let's get into the data our thermal testing
+
+52
+00:04:12,280 --> 00:04:16,000
+will start at 200 watts and noise normalized between all the tested coolers we have
+
+53
+00:04:16,000 --> 00:04:21,639
+a few liquid freezer 3 entries on this chart one has the pump speed reduced to 70% with
+
+54
+00:04:21,639 --> 00:04:26,240
+the fan speed slightly increased to still hit the noise normalized Target another is
+
+55
+00:04:26,240 --> 00:04:31,479
+with the pump speed at 100% which meant slightly lower fan speed because the pump is
+
+56
+00:04:31,479 --> 00:04:36,400
+consuming more of that noise budget so to speak finally we have one with the same settings
+
+57
+00:04:36,400 --> 00:04:41,240
+but the vrm fan disabled that one's not shown here that'll be for the vrm fan comparisons
+
+58
+00:04:41,240 --> 00:04:46,560
+and then there's the 280 RGB version of the liquid freezer 3 the liquid freezer 3 360
+
+59
+00:04:46,560 --> 00:04:53,400
+is the new chart leader so it's doing well there it's up at 46.7 De C over ambient and
+
+60
+00:04:53,400 --> 00:04:58,160
+that has it as the technical best technical here because it's only leading the brand
+
+61
+00:04:58,160 --> 00:05:03,680
+new deep cool Mystique 3 60 by margin of error they're basically the same for performance
+
+62
+00:05:03,680 --> 00:05:08,360
+between these you'd buy on other features like looks ease of installation vrm Cooling
+
+63
+00:05:08,360 --> 00:05:13,039
+and most likely the price and the value the new liquid freezer 3 360 outperforms the
+
+64
+00:05:13,039 --> 00:05:18,680
+prior liquid freezer 2420 even when that one had its offset bracket which is an impressive
+
+65
+00:05:18,680 --> 00:05:23,360
+place for Arctic to land the lean Lee Trinity performance is even behind the new liquid
+
+66
+00:05:23,360 --> 00:05:28,240
+freezer 3 and the Mystique coolers and that's a cooler that performed well for a 360
+
+67
+00:05:28,240 --> 00:05:34,560
+as for the 280 model model it held about 50° average and landed alongside the non-offset
+
+68
+00:05:34,560 --> 00:05:39,680
+mounted 420 liquid freezer forcing the offset mount for AMD on the liquid freezer 3
+
+69
+00:05:39,680 --> 00:05:43,560
+was a good choice because the offset mounting always worked well Arctic is doing well
+
+70
+00:05:43,560 --> 00:05:48,440
+for performance as is deep cool with the Mystique and now we need to look at 100% fan
+
+71
+00:05:48,440 --> 00:05:52,720
+speed performance before moving on to vrm thermals 100% fan speed has the liquid freezer
+
+72
+00:05:52,720 --> 00:05:57,720
+3 at about 40 DBA when using our non-chamber methods and test it at 20 in remember that
+
+73
+00:05:57,720 --> 00:06:02,680
+noise is totally relative to how it's tested so what matters is the comparison to other
+
+74
+00:06:02,680 --> 00:06:07,240
+devices in the same test if you hold your phone up with the DBA app in the same room
+
+75
+00:06:07,240 --> 00:06:11,919
+the data is completely meaningless and is not comparable to this data of those at the
+
+76
+00:06:11,919 --> 00:06:17,360
+top of this list Arctic is the most efficient as a result of its high ranking performance
+
+77
+00:06:17,360 --> 00:06:22,400
+while maintaining sometimes significantly lower noise levels that makes sense when considering
+
+78
+00:06:22,400 --> 00:06:27,120
+the noise normalized results being so strong previously the liquid freezer 3360 ran
+
+79
+00:06:27,120 --> 00:06:33,360
+at 45° over ambient while in 40 DBA most of the devices surrounding it run at minimally
+
+80
+00:06:33,360 --> 00:06:39,000
+50 DBA with some even louder than that and as a reminder in Psycho Acoustics every 10
+
+81
+00:06:39,000 --> 00:06:44,840
+DBA increase is roughly a doubling in noise that the human ear perceives not to be confused
+
+82
+00:06:44,840 --> 00:06:49,319
+with acoustic power that's impressive performance for the liquid fuser 3 because anything
+
+83
+00:06:49,319 --> 00:06:54,440
+at 55 DBA in this example would be perceived about two times louder alongside the ga2
+
+84
+00:06:54,440 --> 00:06:59,160
+Trinity series the Mystique is among the newest coolers here these both perform one
+
+85
+00:06:59,160 --> 00:07:04,680
+to 2° better but while running significantly louder the 56 DBA result for the Trinity
+
+86
+00:07:04,680 --> 00:07:09,759
+performance is comparatively deafening when matched against the liquid freezer 3 compared
+
+87
+00:07:09,759 --> 00:07:14,680
+to the prior liquid freezer 2 360 at a similar fan RPM and before the offset Mount the
+
+88
+00:07:14,680 --> 00:07:19,039
+new unit is slightly quieter and also 4° cooler that's an impressive uplift the liquid
+
+89
+00:07:19,039 --> 00:07:25,160
+freezer 3280 runs at 46.6 De over ambient here about tide with the prior 420 cooler
+
+90
+00:07:25,160 --> 00:07:28,680
+and we'll need to do a tear down to fully explore where all these improvements come
+
+91
+00:07:28,680 --> 00:07:33,199
+from that'll be separate video the original day one liquid freezer 2280 ran at almost
+
+92
+00:07:33,199 --> 00:07:38,319
+equal noise levels making it a clean like for- like comparison that one was 50.9 de
+
+93
+00:07:38,319 --> 00:07:42,720
+over ambient without the offset Mount we're back in the lab again testing fpm again
+
+94
+00:07:42,720 --> 00:07:47,560
+we're using a Hotwire anomet to look at the linear feet per minute flow known as fpm
+
+95
+00:07:47,560 --> 00:07:53,360
+or LPM if you prefer of the vrm fan so previously four years ago we verified that liquid
+
+96
+00:07:53,360 --> 00:07:58,440
+freezer 2 was in fact not a gimmick it actually did something the way to test the vrm
+
+97
+00:07:58,440 --> 00:08:02,879
+fan is too fold really there's uh thermals which is the obvious and there's just air
+
+98
+00:08:02,879 --> 00:08:07,759
+flow cuz if the air is flowing over it it's doing something uh so for this testing we
+
+99
+00:08:07,759 --> 00:08:12,759
+position a hot wire anemometer in fixed and carefully noted location so that we get
+
+100
+00:08:12,759 --> 00:08:17,120
+the exact same positioning each time between the liquid freezer 2 and the liquid freezer
+
+101
+00:08:17,120 --> 00:08:22,319
+3 this data is not comparable to the data we collected in 2020 we've slightly repositioned
+
+102
+00:08:22,319 --> 00:08:27,120
+things but everything going on the charts today and in the image it's directly comparable
+
+103
+00:08:27,120 --> 00:08:31,639
+here's a quick and simplified overview map of the motherboard with the pump block overlaid
+
+104
+00:08:31,639 --> 00:08:36,159
+on top of it this shows only the flow of each measurement point with the vrm fan on
+
+105
+00:08:36,159 --> 00:08:41,719
+and the radiator fans off and it compares the liquid freezer 2 and 3 360 options directly
+
+106
+00:08:41,719 --> 00:08:46,200
+the liquid freezer 3 is always the top entry for the text with a two as the bottom this
+
+107
+00:08:46,200 --> 00:08:51,040
+is with each fan at its full speed and the results are directly comparable using our
+
+108
+00:08:51,040 --> 00:08:55,480
+new hot wire anemometer testing updated from the last time as for fan RPM the new fan
+
+109
+00:08:55,480 --> 00:09:01,000
+Max is out at 2500 rpm broad observations are that the liquid a 3 vrm Fan seems to mostly
+
+110
+00:09:01,000 --> 00:09:07,480
+direct its air toward the top right and the mid left the 488 fpm and 425 fpm results
+
+111
+00:09:07,480 --> 00:09:12,440
+are very high and indicate significantly higher flow in these areas than elsewhere where
+
+112
+00:09:12,440 --> 00:09:18,600
+the vrm Fan's air flow stays at around 110 to 165 fpm the original vrm fan more evenly
+
+113
+00:09:18,600 --> 00:09:23,360
+split its air flow between the top right the upper left and the bottom left regions
+
+114
+00:09:23,360 --> 00:09:28,040
+but at significantly lower flow rates than the new fan when both are at 100% speed it
+
+115
+00:09:28,040 --> 00:09:33,440
+also had a weak spot in the top left as a result of the old mounting hardware blocking
+
+116
+00:09:33,440 --> 00:09:37,760
+air flow to this region from the vrm fan and the liquid freezer 3 resolves this overall
+
+117
+00:09:37,760 --> 00:09:42,519
+the liquid freezer 3's air flow is hitting the correct areas the center left is probably
+
+118
+00:09:42,519 --> 00:09:45,800
+the most important that's where a lot of heat builds up because you often have your
+
+119
+00:09:45,800 --> 00:09:50,200
+10 gbit Nick over there too so there's a lot of shared PCB area in that region that
+
+120
+00:09:50,200 --> 00:09:55,040
+heats up and then some extra flow up in the top right helps with any vrm components
+
+121
+00:09:55,040 --> 00:09:59,640
+that are up north of the board especially where the heat sink typically is located one
+
+122
+00:09:59,640 --> 00:10:03,519
+final observation is that the bottom left inductor gets less flow with the new liquid
+
+123
+00:10:03,519 --> 00:10:08,920
+freezer 3 vrm Fan than the older one however uh not shown here but the liquid freezer
+
+124
+00:10:08,920 --> 00:10:14,120
+3's fan can reach a little bit below that whereas the two gets cut off by the chassis
+
+125
+00:10:14,120 --> 00:10:18,120
+this simple chart shows the reduction in temperature so a bigger bar is better and means
+
+126
+00:10:18,120 --> 00:10:24,040
+a larger impact zero would be the performance with the vrm fan off with VM fans at their
+
+127
+00:10:24,040 --> 00:10:29,200
+maximum speeds the new liquid freezer 3 post significantly higher total cooling header
+
+128
+00:10:29,200 --> 00:10:35,360
+for vrm components it manages a 7° reduction on Moss zero which is huge and two 6.3
+
+129
+00:10:35,360 --> 00:10:39,839
+reductions for the other fats this is a clear Improvement for Arctic and the new fan
+
+130
+00:10:39,839 --> 00:10:44,399
+is definitely working we'll quickly do some testing in our Hemi anaco chamber we have
+
+131
+00:10:44,399 --> 00:10:47,720
+a whole separate build video on this in the channel if you're curious about its construction
+
+132
+00:10:47,720 --> 00:10:52,040
+what it costs all that stuff we'll link it below but this testing is again focused on
+
+133
+00:10:52,040 --> 00:10:57,200
+the pump and the VM fan that's cuz those two components changed more significantly so
+
+134
+00:10:57,200 --> 00:11:02,600
+for this testing we're positioning the the mic relatively close to the pump cap for
+
+135
+00:11:02,600 --> 00:11:07,519
+the cooler and that's because we want to really capture the noises of it for comparison
+
+136
+00:11:07,519 --> 00:11:12,680
+purposes we're also toggling off any of the radiator fans during this testing so it's
+
+137
+00:11:12,680 --> 00:11:17,240
+strictly going to look at the liquid freezer 2 pump and vrm fan versus the liquid freezer
+
+138
+00:11:17,240 --> 00:11:21,519
+3 pump and vrm fan here's the chart in this Benchmark you can see that when both fans
+
+139
+00:11:21,519 --> 00:11:25,680
+and pumps are at maximum speed so we're not normalizing for the vrm fan speed we're
+
+140
+00:11:25,680 --> 00:11:30,279
+just letting them run flat out the new pump and fan combo at 100% definitely runs louder
+
+141
+00:11:30,279 --> 00:11:35,160
+in fact the perceived increase to the human ear is nearing two times louder as for frequency
+
+142
+00:11:35,160 --> 00:11:40,040
+spectrum the new pump and fan have a spike around the 5,000 HZ range we'll listen for
+
+143
+00:11:40,040 --> 00:11:45,160
+this in a moment and compared to the predecessor there's a louder bump in the 1800 HZ
+
+144
+00:11:45,160 --> 00:11:49,000
+range to help illustrate what these noises sound like we're going to play back two samples
+
+145
+00:11:49,000 --> 00:11:54,600
+but this is important so first of all the testing is done in this environment with a
+
+146
+00:11:54,600 --> 00:12:00,120
+high quality microphone 10 inches away from the product under test that's not how you're
+
+147
+00:12:00,120 --> 00:12:04,959
+going to use it the noises will sound louder to you in your headphones where I'm going
+
+148
+00:12:04,959 --> 00:12:08,600
+to have to boost the audio as well so it comes through at the same level as my voice
+
+149
+00:12:08,600 --> 00:12:13,600
+here so for demonstration purposes what we're trying to show you is the two types of
+
+150
+00:12:13,600 --> 00:12:19,000
+noise but the volume of them as we're going to play it through your speakers or headphones
+
+151
+00:12:19,000 --> 00:12:23,160
+that will be about equal for the actual noise level difference you can see that the
+
+152
+00:12:23,160 --> 00:12:27,360
+frequency spectrum plot so listen for the type of noise and remember that if all the
+
+153
+00:12:27,360 --> 00:12:31,320
+fans in your system like GPU fans are active you probably won't hear the noises that
+
+154
+00:12:31,320 --> 00:12:35,880
+these make however if it's relatively passive and on desktop you probably will hear
+
+155
+00:12:35,880 --> 00:12:39,560
+the noise that it makes that's how you should draw the distinction otherwise just try
+
+156
+00:12:39,560 --> 00:12:43,399
+to identify which one annoys you more here's the liquid freezer too and these precise
+
+157
+00:12:43,399 --> 00:12:46,459
+Clips are not what we sampled for the
+
+158
+00:12:49,600 --> 00:12:52,940
+plot and here's the liquid freezer
+
+159
+00:12:54,639 --> 00:12:59,160
+3 the three has more pump noise coming through which contributes a lot to the noise
+
+160
+00:12:59,160 --> 00:13:04,519
+difference overall one thing we can't account for in a short test period as in the scale
+
+161
+00:13:04,519 --> 00:13:09,600
+of weeks we're on is how the pump noise settles acoustically though at 100% speeds for
+
+162
+00:13:09,600 --> 00:13:14,920
+the pump and the fan the new one is definitely louder in a demonstrable way versus the
+
+163
+00:13:14,920 --> 00:13:19,360
+original our pressure scans will start with the new Intel LGA 1700 contact frame since
+
+164
+00:13:19,360 --> 00:13:23,720
+it's the most unique aspect of this cooler we conducted four passes for the 360 but
+
+165
+00:13:23,720 --> 00:13:26,800
+we're only going to show two cuz they're all the same uh first on the left we have the
+
+166
+00:13:26,800 --> 00:13:31,560
+Intel stock ilm when using the liquid freezer 2420 the same one we used to debut our
+
+167
+00:13:31,560 --> 00:13:35,639
+contact frame analysis almost 2 years ago now and we can't use the liquid freezer 3
+
+168
+00:13:35,639 --> 00:13:39,800
+here because once again it doesn't have an is mounting option it's only the frame they
+
+169
+00:13:39,800 --> 00:13:44,120
+include the Intel stock ilm was sorely lacking in pressure on the bottom edge of the
+
+170
+00:13:44,120 --> 00:13:49,160
+CPU with the right Edge pointed toward the vrm Intel is weak here overall and has its
+
+171
+00:13:49,160 --> 00:13:53,519
+pressure in the wrong places next the thermal Grizzly frame that sort of validated and
+
+172
+00:13:53,519 --> 00:13:57,959
+created this Market Smooths over the contact across the entirety of the IHS there's
+
+173
+00:13:57,959 --> 00:14:02,360
+some gaps towards the io board side at the top but the distribution is significantly
+
+174
+00:14:02,360 --> 00:14:06,920
+better than the ilm from Intel and is more Central which is where the die is the cheaper
+
+175
+00:14:06,920 --> 00:14:10,680
+thermal right frame is next with the first pass Distributing more pressure across the
+
+176
+00:14:10,680 --> 00:14:15,800
+entire IHS but with some weaker areas a remount improved pressure and produced actually
+
+177
+00:14:15,800 --> 00:14:21,000
+the best scan yet but as we discussed in our review of the thermal right frame its downside
+
+178
+00:14:21,000 --> 00:14:26,399
+is the sometimes less precise installation process that can result in variable outcomes
+
+179
+00:14:26,399 --> 00:14:31,040
+and here's the liquid freezer 3 it's defin ly not as good as the thermal right or thermal
+
+180
+00:14:31,040 --> 00:14:36,000
+Grizzly frames but it is improved over the stock ilm some of that could be contributed
+
+181
+00:14:36,000 --> 00:14:40,320
+by the cold plate too but we can't isolate that variable because there's only one option
+
+182
+00:14:40,320 --> 00:14:45,279
+for mounting which is the included Arctic frame Arctic is lacking pressure on the lawn
+
+183
+00:14:45,279 --> 00:14:50,680
+sides of the CPU and likely due to the cold plate Behavior also has a weak spot of pressure
+
+184
+00:14:50,680 --> 00:14:56,279
+about 8 mm in from the CPU side nearest the vrm and that's oriented right on this image
+
+185
+00:14:56,279 --> 00:15:00,440
+you can see that almost Channel form between between the right edge of the CPU in this
+
+186
+00:15:00,440 --> 00:15:05,040
+shot and the rest of it this consistently appeared including in an entirely different
+
+187
+00:15:05,040 --> 00:15:10,079
+unit with the 280 that leads us to believe that it's a design issue and not a one-off
+
+188
+00:15:10,079 --> 00:15:16,120
+contact is good centrally and it is better than the stock ilm but there's a lot of room
+
+189
+00:15:16,120 --> 00:15:19,839
+for improvement here we're overall disappointed with the outcome of the pressure because
+
+190
+00:15:19,839 --> 00:15:23,360
+if they're designing the whole cooler around this Frame they have the opportunity to
+
+191
+00:15:23,360 --> 00:15:27,360
+make this better than anyone else's and it just isn't but we'll talk more about that
+
+192
+00:15:27,360 --> 00:15:30,920
+disappointment in the conclusion so make sure to listen to that section to try and understand
+
+193
+00:15:30,920 --> 00:15:36,839
+why this pattern was emerging we took the cold plate to our new $60,000 uh laser scanner
+
+194
+00:15:36,839 --> 00:15:43,279
+that produces 3D images of devices we scan we bought this last year and this is certainly
+
+195
+00:15:43,279 --> 00:15:49,399
+more advanced than our old physical needle probing method this machine has a repeatability
+
+196
+00:15:49,399 --> 00:15:53,319
+of less than one micron and we recently used this in our Billet block review of the
+
+197
+00:15:53,319 --> 00:15:57,560
+monoblock you can check that out on the channel for more background the equipment allows
+
+198
+00:15:57,560 --> 00:16:02,160
+us to not only identif identify a problem which we could already do but to try and pinpoint
+
+199
+00:16:02,160 --> 00:16:06,680
+the cause to better understand it to help fund our efforts and Equipment purchases like
+
+200
+00:16:06,680 --> 00:16:10,240
+this as we're still getting the money back on this one please go to store.
+
+201
+00:16:10,240 --> 00:16:15,959
+Gamers access.net and grab a gn15 metal emblem glass featuring a highquality badge we
+
+202
+00:16:15,959 --> 00:16:20,120
+launch that for the 15th anniversary or you can grab a rugged large modmat for your
+
+203
+00:16:20,120 --> 00:16:25,480
+next PC build or one of our memory explosion diagram t-shirts and thanks for your support
+
+204
+00:16:25,480 --> 00:16:29,199
+here's the scan after adjusting the scan lines and the levelness of the cold pl we eventually
+
+205
+00:16:29,199 --> 00:16:34,240
+ended up with this result without magnifying it everything looks relatively flat we
+
+206
+00:16:34,240 --> 00:16:39,279
+have a maximum Point too Delta of 60 microns but an overall good consistency one point
+
+207
+00:16:39,279 --> 00:16:44,160
+to its adjacent neighbor we were hoping this would reveal that channel that we identified
+
+208
+00:16:44,160 --> 00:16:50,079
+in the LGA 1700 mounting pressure map but because we can't conduct the scan while the
+
+209
+00:16:50,079 --> 00:16:55,839
+Cal plate is mounted to an IHS we can only see the unsprung version when magnified 100
+
+210
+00:16:55,839 --> 00:16:59,920
+times you can see the channel very slightly in the cold plate at the weak pressure spots
+
+211
+00:16:59,920 --> 00:17:04,319
+we saw previously this is present on both of the units that we tested for pressure the
+
+212
+00:17:04,319 --> 00:17:09,439
+channel is likely amplifying under the spring load of the mount and we now know that
+
+213
+00:17:09,439 --> 00:17:14,120
+the plate is at least partially responsible for the shortcoming not just the mounting
+
+214
+00:17:14,120 --> 00:17:18,959
+hardware and it likely deres from how it's mounted to the pump block we'll investigate
+
+215
+00:17:18,959 --> 00:17:22,240
+that in our separate tear down video coming up now we're going to move on to the LGA
+
+216
+00:17:22,240 --> 00:17:26,679
+1700 thermals this testing uses a couple of different mounting frames for the liquid
+
+217
+00:17:26,679 --> 00:17:30,480
+freezer 2 which was comp comptible with thermal Grizzly and thermal right and all the
+
+218
+00:17:30,480 --> 00:17:35,640
+others we also test the Mystique with the stock Intel ilm that's the Deep cool solution
+
+219
+00:17:35,640 --> 00:17:40,200
+and then for the liquid freezer 3 it only has one option and that's the Arctic contact
+
+220
+00:17:40,200 --> 00:17:44,559
+frame so we're testing it with that all the testing is done at 100% fan speeds and the
+
+221
+00:17:44,559 --> 00:17:49,240
+noise levels listed the data is not comparable to our previous contact frame testing
+
+222
+00:17:49,240 --> 00:17:52,600
+because we've changed our approach we've changed the power consumption changed some
+
+223
+00:17:52,600 --> 00:17:56,760
+of the voltages that's just because it's been like a year and a half now so let's get
+
+224
+00:17:56,760 --> 00:18:01,600
+into it here's the chart the stock ilms performed the worst for the Arctic test both
+
+225
+00:18:01,600 --> 00:18:08,240
+down at around 63° C over ambient the Mystique also used the Intel stock ilm however
+
+226
+00:18:08,240 --> 00:18:13,640
+at 49 DBA it's able to Brute Force past the limitations and land at the top of the chart
+
+227
+00:18:13,640 --> 00:18:18,720
+anyway the liquid freezer 3 360 with the included Arctic frame had it between two liquid
+
+228
+00:18:18,720 --> 00:18:22,960
+freezer 2420 entries one with the thermal right frame and one with the thermal Grizzly
+
+229
+00:18:22,960 --> 00:18:29,080
+frame these two are within error of each other but are 5 de better than the ilm unfortunately
+
+230
+00:18:29,080 --> 00:18:33,480
+we can't determine how much of the liquid freezer 3's Improvement is from the frame
+
+231
+00:18:33,480 --> 00:18:38,280
+versus the pump and the coal plate changes because again the frame can't be isolated
+
+232
+00:18:38,280 --> 00:18:42,360
+what we can say is that the liquid freezer 3 remains impressively noise efficient at
+
+233
+00:18:42,360 --> 00:18:49,679
+just 40 DBA it's equaling a 45 DBA entry from a significantly larger 420 radiator
+
+234
+00:18:49,679 --> 00:18:55,000
+likewise it's encroaching on the louder Mystique 360 even still deep cool holds a slight
+
+235
+00:18:55,000 --> 00:19:00,200
+Advantage here for thermals against the original 360 with the inm the Improvement is
+
+236
+00:19:00,200 --> 00:19:04,880
+about 5° a noteworthy generational game okay we're going to take a look at the Intel
+
+237
+00:19:04,880 --> 00:19:08,919
+installation first here but before we do that I do want to look at the contact frames
+
+238
+00:19:08,919 --> 00:19:13,640
+and and just point out a few key differences between arctic's frame and uh the other
+
+239
+00:19:13,640 --> 00:19:19,559
+frames on the market so arctic's frame is a lot more like the thermalite frame in the
+
+240
+00:19:19,559 --> 00:19:24,919
+sense that it actually makes contact with the motherboard so if we take a look here
+
+241
+00:19:24,919 --> 00:19:30,039
+the back of the Arctic frame has these two foam pads that will actually be in contact
+
+242
+00:19:30,039 --> 00:19:34,120
+with the motherboard so it makes installation very easy just like the thermalite contact
+
+243
+00:19:34,120 --> 00:19:39,400
+frame and that is in contrast to the thermal Grizzly frame if you want to learn more
+
+244
+00:19:39,400 --> 00:19:43,120
+about those two frames you can look at their respective reviews on our channel so we
+
+245
+00:19:43,120 --> 00:19:47,520
+are going to follow arctic's directives kind of uh step by step just to show you what
+
+246
+00:19:47,520 --> 00:19:52,000
+it would be like for you at home doing this if you don't have a test bench so the first
+
+247
+00:19:52,000 --> 00:19:58,480
+thing they say to do is to place a piece of foam under the motherboard so I I've got
+
+248
+00:19:58,480 --> 00:20:05,120
+a nice piece of anti-static foam I would recommend using something anti-static as well
+
+249
+00:20:05,120 --> 00:20:10,679
+and then we're going to which I've already done we we will place the CPU in the socket
+
+250
+00:20:10,679 --> 00:20:15,760
+and then we're going to remove the stock ilm so the reason they have you put the motherboard
+
+251
+00:20:15,760 --> 00:20:22,000
+down on a piece of foam to support it is the back plate on the other side of this ilm
+
+252
+00:20:22,000 --> 00:20:25,679
+if you did not support it as soon as you took all four of these screws out it would
+
+253
+00:20:25,679 --> 00:20:31,400
+fall off and it makes installing the contact frame uh much more difficult and requiring
+
+254
+00:20:31,400 --> 00:20:32,900
+extra
+
+255
+00:20:34,760 --> 00:20:41,919
+hands and now we're going to place our Arctic contact frame down and they have this
+
+256
+00:20:41,919 --> 00:20:45,840
+contact frame with the marked with the little triangle just like the CPU and of course
+
+257
+00:20:45,840 --> 00:20:51,880
+you want to line those two things up and I'm just going to drop my four screws in so
+
+258
+00:20:51,880 --> 00:20:58,240
+they didn't have any guidance on how heavily to torque these screws um so I would recommend
+
+259
+00:20:58,240 --> 00:21:03,559
+men just going snug just enough to engage that those foam pads on the back of the contact
+
+260
+00:21:03,559 --> 00:21:08,840
+frame so I'm going to rotate this because the tubing on this cooler is actually really
+
+261
+00:21:08,840 --> 00:21:14,880
+stiff and I'll get one side started here all right we got both sides started and now
+
+262
+00:21:14,880 --> 00:21:16,779
+I'm just going to
+
+263
+00:21:17,120 --> 00:21:23,980
+alternate a few turns on each side until I reach a point where they
+
+264
+00:21:25,200 --> 00:21:33,080
+stop and then your final step is just to put on the vrm fan and that goes on
+
+265
+00:21:33,080 --> 00:21:37,760
+uh via magnets so that's very easy to install and you're done so let's take a look at
+
+266
+00:21:37,760 --> 00:21:44,279
+the AMD solution Okay so we've got our AMD board our am5 board here we're going to go
+
+267
+00:21:44,279 --> 00:21:48,100
+ahead and remove our stock brackets that come with the
+
+268
+00:21:48,840 --> 00:21:55,440
+motherboard we going to just place our standoffs there they are just Hollow pieces of
+
+269
+00:21:55,440 --> 00:21:59,840
+plastic there's nothing fancy about them the brackets are are asymmetrical um one is
+
+270
+00:21:59,840 --> 00:22:04,880
+labeled left one is labeled right um left and right respectively is how the motherboard
+
+271
+00:22:04,880 --> 00:22:09,320
+would sit in your compter in a traditional computer so the left is going to go here
+
+272
+00:22:09,320 --> 00:22:13,659
+closer to the vrms away from the
+
+273
+00:22:17,000 --> 00:22:22,900
+RAM and then our right bracket is going closest to the ram
+
+274
+00:22:25,640 --> 00:22:29,059
+here snug those up
+
+275
+00:22:32,720 --> 00:22:40,520
+the reason these are asymmetrical is because Arctic is now forcing the offset uh installation
+
+276
+00:22:40,520 --> 00:22:46,279
+on all AMD users when we reviewed the liquid freezer 2420 um it had two brackets you
+
+277
+00:22:46,279 --> 00:22:51,440
+could do an offset bracket or a traditional bracket that covered the entire IHS the
+
+278
+00:22:51,440 --> 00:22:56,880
+offset bracket in our testing showed uh a temperature reduction so uh I guess Arctic
+
+279
+00:22:56,880 --> 00:23:01,640
+has gone with this the thought that why even bother shipping it with anything else so
+
+280
+00:23:01,640 --> 00:23:08,240
+um that's why these brackets are asymmetrical um I'm going to go ahead and start one
+
+281
+00:23:08,240 --> 00:23:10,820
+side here by
+
+282
+00:23:11,159 --> 00:23:14,340
+hand and then we'll use the
+
+283
+00:23:14,880 --> 00:23:18,380
+screwdriver shove down the other end
+
+284
+00:23:22,360 --> 00:23:29,640
+here so this kind of illustrates and transitions nicely to the one of the criticisms
+
+285
+00:23:29,640 --> 00:23:36,900
+I had of this cooler and it's this leaf spring as cool as it
+
+286
+00:23:38,559 --> 00:23:40,059
+is
+
+287
+00:23:40,440 --> 00:23:47,600
+man it has it makes mounting this on amd's platform very difficult
+
+288
+00:23:47,600 --> 00:23:53,840
+the on the intel on their their contact frame it's actually quite easy and you don't
+
+289
+00:23:53,840 --> 00:23:58,080
+have to compress the spring at all but to get these threaded you have to compress press
+
+290
+00:23:58,080 --> 00:24:05,240
+that spring a little and it's it's kind of tedious to get it threaded so
+
+291
+00:24:05,240 --> 00:24:07,100
+once those are
+
+292
+00:24:08,840 --> 00:24:11,340
+threaded son
+
+293
+00:24:12,360 --> 00:24:16,380
+of dude is this serious right
+
+294
+00:24:17,320 --> 00:24:22,059
+now okay okay now that they're actually
+
+295
+00:24:24,559 --> 00:24:30,299
+threaded we can go ahead and tighten these down until they are snug and stop
+
+296
+00:24:32,480 --> 00:24:39,600
+turning so if we take a look here at the CPU the IHS is almost entirely covered except
+
+297
+00:24:39,600 --> 00:24:44,240
+for these three little legs so you're losing a little bit of surface area but um it's
+
+298
+00:24:44,240 --> 00:24:50,120
+for a good cause the offset will reduce temperatures by moving the cooler part of the
+
+299
+00:24:50,120 --> 00:24:54,919
+cold plate closer to the ccds which is where most of the heat is generated and finally
+
+300
+00:24:54,919 --> 00:25:01,600
+of course you're going to throw on the vrm fan um critiques the AMD installation is
+
+301
+00:25:01,600 --> 00:25:05,880
+a little tedious it can be a little difficult having to compress that leaf spring while
+
+302
+00:25:05,880 --> 00:25:10,559
+you're trying to get the hardware threaded uh is not my favorite feature on a cooler
+
+303
+00:25:10,559 --> 00:25:14,120
+I've spoke about this before uh I like to get things threaded while they're not under
+
+304
+00:25:14,120 --> 00:25:19,960
+tension um Additionally the tubes are very stiff which can make the installation on
+
+305
+00:25:19,960 --> 00:25:25,120
+AMD even more difficult as compared to their Intel installation which was relatively
+
+306
+00:25:25,120 --> 00:25:30,480
+easy and straightforward um and hasslefree so that wraps up the installation segment
+
+307
+00:25:30,480 --> 00:25:33,440
+and now I'm going to throw it back to Steve the conclusion is pretty straightforward
+
+308
+00:25:33,440 --> 00:25:37,399
+so we think that the value and the performance is good overall Arctic however has some
+
+309
+00:25:37,399 --> 00:25:41,320
+key areas where it can improve as it iterates on this product that's sort of how they
+
+310
+00:25:41,320 --> 00:25:45,399
+approach the liquid freezer 2 line where there were small iterative update along the
+
+311
+00:25:45,399 --> 00:25:51,559
+way and hopefully they do that here as well so the base concepts are all working together
+
+312
+00:25:51,559 --> 00:25:56,159
+it's just that the individual Concepts don't always stand out particularly strong on
+
+313
+00:25:56,159 --> 00:26:01,919
+their own and the biggest example of that is the contact frame the price is what impacts
+
+314
+00:26:01,919 --> 00:26:07,760
+value so this has slightly increased for MSRP again we expect competitive sales on these
+
+315
+00:26:07,760 --> 00:26:11,760
+the value remains strongly competitive though in a market flooded with LCD and blaz
+
+316
+00:26:11,760 --> 00:26:17,279
+and coolers that sell closer to $200 these days than where these are so Arctic hasn't
+
+317
+00:26:17,279 --> 00:26:22,720
+forsaken its audience of people who are probably more function first and want the cooling
+
+318
+00:26:22,720 --> 00:26:27,960
+for a good value and that's where the black model comes in at 120 to 130 bucks for the
+
+319
+00:26:27,960 --> 00:26:32,720
+liquid freezer three coolers we think that's good positioning in terms of cooling efficiency
+
+320
+00:26:32,720 --> 00:26:36,720
+at a given noise level our noise normalized testing shows that the liquid freezer 3
+
+321
+00:26:36,720 --> 00:26:41,279
+is currently the best we've ever tested when at 100% fan speed the liquid freezer 3
+
+322
+00:26:41,279 --> 00:26:47,720
+360 was performing the same as coolers that were 10 DBA louder which is a massive change
+
+323
+00:26:47,720 --> 00:26:51,320
+in noise level that's where that phrasing efficiency comes from when we're talking about
+
+324
+00:26:51,320 --> 00:26:55,480
+coolers we do have some disappointments though unfortunately the Intel frame just isn't
+
+325
+00:26:55,480 --> 00:27:00,960
+as good as it could be it's better than the the stock ilm but right now with how this
+
+326
+00:27:00,960 --> 00:27:06,600
+is performing in terms of pressure you would basically be better off if Arctic had shipped
+
+327
+00:27:06,600 --> 00:27:11,480
+this with something compatible with the normal ilm bought a thermal right or thermal
+
+328
+00:27:11,480 --> 00:27:15,679
+Grizzly frame but thermal right frame for seven bucks say and then just mounted the
+
+329
+00:27:15,679 --> 00:27:21,240
+liquid freezer 3 to that unfortunately in some ways anyway this is a required part uh
+
+330
+00:27:21,240 --> 00:27:26,039
+so you don't get to do that but and we don't get to thermally test it in a reasonable
+
+331
+00:27:26,039 --> 00:27:31,600
+way against this one because you have to use Arctic with the way they designed it if
+
+332
+00:27:31,600 --> 00:27:35,360
+it were the best we'd ever seen that'd be a different story but we think Arctic has
+
+333
+00:27:35,360 --> 00:27:40,200
+the capability to improve on this they control the coal plate and they control the frame
+
+334
+00:27:40,200 --> 00:27:44,279
+unlike separate frame only solutions it's at least less overall Hardware than the am4
+
+335
+00:27:44,279 --> 00:27:50,600
+and am5 mounts previously the am51 in particular now the vrm fan is more effective but
+
+336
+00:27:50,600 --> 00:27:55,039
+we found that the combined pump and vrm fan at Max Speed were louder than the predecessor
+
+337
+00:27:55,039 --> 00:27:58,799
+one more side of this that's positive so we review the product not the company but we
+
+338
+00:27:58,799 --> 00:28:03,039
+do consider the company's history because it matters for things like support RMA things
+
+339
+00:28:03,039 --> 00:28:07,880
+like that Arctic is starting to develop a strong Foundation here with the liquid freezer
+
+340
+00:28:07,880 --> 00:28:12,799
+2 line they had two events specifically that come to mind uh one of them is the offset
+
+341
+00:28:12,799 --> 00:28:17,640
+mounting for AMD that wasn't really discovered until later in the the life cycle a little
+
+342
+00:28:17,640 --> 00:28:21,919
+after the launch of the product it was starting to get some wider discussion online
+
+343
+00:28:21,919 --> 00:28:25,399
+and they eventually made an offset Mount they shipped it and they included it with the
+
+344
+00:28:25,399 --> 00:28:29,559
+later liquid freezer 2o so showing willingness to iteratively improve on it and not
+
+345
+00:28:29,559 --> 00:28:32,880
+just go nope that's the product it's staying that way till the next one that's a good
+
+346
+00:28:32,880 --> 00:28:36,159
+thing the second was an issue we covered in a different video where there were batches
+
+347
+00:28:36,159 --> 00:28:42,399
+of liquid freezer twos that uh could have potential Gunk buildup basically and so what
+
+348
+00:28:42,399 --> 00:28:46,840
+Arctic did was it got in front of the issue it actually notified us before we found
+
+349
+00:28:46,840 --> 00:28:51,159
+it on our own that's always a good thing uh and they started shipping out replacement
+
+350
+00:28:51,159 --> 00:28:54,640
+kits so users could either self-repair them or they could send them in for repair if
+
+351
+00:28:54,640 --> 00:28:58,720
+they felt uncomfortable doing it loved the idea of the self repair kit because it's
+
+352
+00:28:58,720 --> 00:29:03,679
+not hard to do it saves massive amounts of time for the end user not waiting for an
+
+353
+00:29:03,679 --> 00:29:08,720
+RMA H it's also just a lot less waste and shipping so they are starting to prove that
+
+354
+00:29:08,720 --> 00:29:13,600
+they'll support it which is important we need to see that continue of course in the
+
+355
+00:29:13,600 --> 00:29:19,240
+very least it's good value it is the most effective for noise normalized cooling performance
+
+356
+00:29:19,240 --> 00:29:23,880
+that we've looked at uh and they have a couple key areas to work on so uh overall I
+
+357
+00:29:23,880 --> 00:29:28,000
+would say that we can recommend the liquid freezer 3 okay that's it for this one thanks
+
+358
+00:29:28,000 --> 00:29:31,880
+for watching as always subscribe for more to support this content please go to store.
+
+359
+00:29:31,880 --> 00:29:37,600
+Gamers access.net grab a PC Building modmat A solder mat one of our t-shirts coaster
+
+360
+00:29:37,600 --> 00:29:42,960
+packs or any of the other items on the store like our 3D emblem glasswar and that directly
+
+361
+00:29:42,960 --> 00:29:47,640
+helps fund our purchasing of cool equipment like we use in this more pressure contact
+
+362
+00:29:47,640 --> 00:29:51,960
+paper and uh it funds all the testing we do thanks for watching we'll see you all next
+
+363
+00:29:51,960 --> 00:29:53,460
+time
+

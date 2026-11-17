@@ -1,0 +1,2024 @@
+1
+00:00:05,759 --> 00:00:10,320
+Well, this content has been in the works now for the better part of a year, but I am
+
+2
+00:00:10,320 --> 00:00:15,280
+finally done. Or at least I've given up waiting for more B850 motherboards to arrive.
+
+3
+00:00:15,280 --> 00:00:18,560
+So, we've capped out at 47 unique motherboards.
+
+4
+00:00:18,560 --> 00:00:22,400
+There is a lot to get through, so I think we should best get started.
+
+5
+00:00:22,400 --> 00:00:25,119
+But actually, before we do, there's a quick thing that we need to do.
+
+6
+00:00:25,119 --> 00:00:30,960
+Um, I'm pointing right now. So, >> this portion of the video has been sponsored by MSI
+
+7
+00:00:30,960 --> 00:00:36,399
+QD OLED gaming monitors. Whether you're after a blazing fast 500Hz display or something
+
+8
+00:00:36,399 --> 00:00:42,879
+with a stunning 4K 240Hz panel, MSI has got you covered with an excellent QD OLED monitor.
+
+9
+00:00:42,879 --> 00:00:48,719
+They've got everything from 27in to 49in formats, both flat and curved, offering perfect
+
+10
+00:00:48,719 --> 00:00:54,320
+blacks, pixel level control, infinite contrast, fantastic accuracy, and up to display
+
+11
+00:00:54,320 --> 00:00:56,960
+HDR true black 500 certification.
+
+12
+00:00:56,960 --> 00:01:01,760
+These vivid displays truly look excellent for immersive HDR gaming while still offering
+
+13
+00:01:01,760 --> 00:01:04,720
+crystal clear motion clarity and zero ghosting.
+
+14
+00:01:04,720 --> 00:01:10,000
+MSI's lineup includes flagship futurep proof features such as up to display port 2.1A
+
+15
+00:01:10,000 --> 00:01:12,880
+connectivity and USBC with power delivery.
+
+16
+00:01:12,880 --> 00:01:17,360
+To learn more and grab an MSI QDL monitor today, check the links in the description
+
+17
+00:01:17,360 --> 00:01:22,960
+below. Okay, so as I said, there are 47 motherboards in total, at least 47 unique motherboards.
+
+18
+00:01:22,960 --> 00:01:27,520
+We have about 50 something boards cuz we have some of the Wi-Fi and then non- Wi-Fi
+
+19
+00:01:27,520 --> 00:01:28,560
+versions of particular models.
+
+20
+00:01:28,560 --> 00:01:33,840
+But anyway, it's 47 motherboards and we have already looked closely at 23 of them in
+
+21
+00:01:33,840 --> 00:01:38,479
+what would be part one of this series where we focused on the sub $200 US models or
+
+22
+00:01:38,479 --> 00:01:42,720
+at least the models we had available at the time that cost $200 US or less.
+
+23
+00:01:42,720 --> 00:01:48,960
+Now, this second part includes 24 more B850 motherboards, most of which are priced over
+
+24
+00:01:48,960 --> 00:01:52,720
+$200 US, though there are some cheaper models that have since arrived, so I'm going
+
+25
+00:01:52,720 --> 00:01:54,399
+to include those boards as well.
+
+26
+00:01:54,399 --> 00:01:59,040
+So, let's get into it. Okay, so first up we're going to start with the ASRock boards,
+
+27
+00:01:59,040 --> 00:02:03,439
+but please note the bulk of the ASRock range was covered in part one as 11 of their
+
+28
+00:02:03,439 --> 00:02:06,880
+boards came in at under $200 US.
+
+29
+00:02:06,880 --> 00:02:13,680
+In fact, ASRock has just a single B850 motherboard priced over $200 US, which is their
+
+30
+00:02:13,680 --> 00:02:18,400
+ATX version of the Steel Legend, but recently they released the B850 Challenger Wi-Fi,
+
+31
+00:02:18,400 --> 00:02:21,760
+but that model is priced under $200 US.
+
+32
+00:02:21,760 --> 00:02:25,760
+though availability is still pretty much non-existent, so we don't know the exact price
+
+33
+00:02:25,760 --> 00:02:30,160
+yet. Anyway, we didn't have the Challenger previously, so I've included it now in part
+
+34
+00:02:30,160 --> 00:02:34,480
+two. And this model is available in either black or white, and the white version is,
+
+35
+00:02:34,480 --> 00:02:40,400
+I believe, ASRock's first all-white motherboard, much like Gigabytes Ice Boards.
+
+36
+00:02:40,400 --> 00:02:45,200
+As for features, it's an interesting board with just two M.2 slots, leaving a huge amount
+
+37
+00:02:45,200 --> 00:02:50,720
+of almost empty space between the primary and secondary PCI 16 slots.
+
+38
+00:02:50,720 --> 00:02:53,840
+Asrock has included two PCIe x1 slots.
+
+39
+00:02:53,840 --> 00:02:57,040
+So if you wanted to add in more M.2 slots, you could.
+
+40
+00:02:57,040 --> 00:03:01,120
+And that means when compared to the Steel Legend or PRS, for example, it's a little
+
+41
+00:03:01,120 --> 00:03:02,959
+more flexible in that regard.
+
+42
+00:03:02,959 --> 00:03:08,400
+You're also getting Wi-Fi 7 and 2.5 GB Ethernet as standard along with a possible 11
+
+43
+00:03:08,400 --> 00:03:14,959
+USB 3.2 ports. The IO panel does feature half a dozen USB 3.2 ports along with four
+
+44
+00:03:14,959 --> 00:03:20,860
+USB 2.0 ports. And I should mention that there is a single USB type-C.
+
+45
+00:03:20,879 --> 00:03:25,440
+Finally, you're getting a dozen 50 amp power stages for the Vcore, so that should be
+
+46
+00:03:25,440 --> 00:03:31,360
+plenty of power delivery. Now, the Steel Edge Wi-Fi is ASRock's flagship B850 motherboard,
+
+47
+00:03:31,360 --> 00:03:35,200
+and it costs $210 US, which seems pretty reasonable.
+
+48
+00:03:35,200 --> 00:03:40,159
+For that money, you're getting 140 amp power stages for the Vcore VRM on an 8 layer
+
+49
+00:03:40,159 --> 00:03:47,280
+PCB, two PCIe 16 slots, a total of four M.2 two slots, a dozen USB 3.2 ports,
+
+50
+00:03:47,280 --> 00:03:53,040
+and eight USB 2.0 ports along with Wi-Fi 7 and 2.5 GB LAN.
+
+51
+00:03:53,040 --> 00:03:57,599
+When compared to the cheaper microATX version, the IO configuration is very similar,
+
+52
+00:03:57,599 --> 00:04:03,519
+though you are getting three extra USB 3.2 ports, one of which is a type-C.
+
+53
+00:04:03,519 --> 00:04:07,599
+So, overall, the Steel Legend is a fine motherboard, though it's not radically different
+
+54
+00:04:07,599 --> 00:04:12,060
+from the cheaper ATX models, such as the Live Mixer, for example.
+
+55
+00:04:12,720 --> 00:04:14,959
+Okay, so time to go over the ASUS motherboards.
+
+56
+00:04:14,959 --> 00:04:19,519
+We have quite a few here as we could only find two Asus B850 motherboards that were
+
+57
+00:04:19,519 --> 00:04:24,160
+priced below $200 US for our previous test, which was part one.
+
+58
+00:04:24,160 --> 00:04:31,199
+That said, the B850 Max gaming Wi-Fi has now dropped to $180 US, but the majority of
+
+59
+00:04:31,199 --> 00:04:34,960
+the range is still priced over $200 US.
+
+60
+00:04:34,960 --> 00:04:41,280
+Anyway, the B850 Max Gaming Wi-Fi W features a very basic VRM using discrete MOSFETs
+
+61
+00:04:41,280 --> 00:04:44,720
+similar to the Prime B850- Plus Wi-Fi.
+
+62
+00:04:44,720 --> 00:04:48,479
+And when compared to that board, you are also getting many of the same features on a
+
+63
+00:04:48,479 --> 00:04:55,759
+six layer PCB. There's the same four PCIe* 16 slots, which is nice, the same three M.2
+
+64
+00:04:55,759 --> 00:05:01,600
+slots, and even the USB configuration is nearly identical with eight USB 3.2 ports and
+
+65
+00:05:01,600 --> 00:05:06,720
+nine USB 2.0 0 ports along with Wi-Fi 6E and 2.5 GB LAN.
+
+66
+00:05:06,720 --> 00:05:10,400
+So, it is quite a well equipped motherboard, though the power delivery isn't anything
+
+67
+00:05:10,400 --> 00:05:15,199
+special at this price point. But, of course, I am interested to see how it performs.
+
+68
+00:05:15,199 --> 00:05:20,960
+Jumping up to $210 US, we have the Tough Gaming B850M Plus Wi-Fi.
+
+69
+00:05:20,960 --> 00:05:25,520
+And this is the first really good B850 motherboard from Asus in my opinion.
+
+70
+00:05:25,520 --> 00:05:31,280
+For power delivery, there's 14 80 amp power stages for the Vcore on an eight layer PCB.
+
+71
+00:05:31,280 --> 00:05:38,080
+Oddly though, there is just a single PCI x6 slot, though Asus has included a PCI X1
+
+72
+00:05:38,080 --> 00:05:43,680
+slot as well. Thankfully, they have managed to squeeze in a trio of M.2 slots and four
+
+73
+00:05:43,680 --> 00:05:49,360
+SATA ports. Then, for connectivity, the board supports a grand total of 10 USB 3.2 ports
+
+74
+00:05:49,360 --> 00:05:54,960
+and half a dozen USB 2.0 ports along with Wi-Fi 6 and 2.5 GB LAN.
+
+75
+00:05:54,960 --> 00:06:01,440
+The Tough Gaming B850M Plus Wi-Fi is very similar to Gigabytes B50M Orus Elite Wi-Fi
+
+76
+00:06:01,440 --> 00:06:05,840
+6E ICE, though this ASUS version does cost $30 more.
+
+77
+00:06:05,840 --> 00:06:10,639
+So, a bit of ASUS tax there. Though, to be fair, their board does have a slightly higher
+
+78
+00:06:10,639 --> 00:06:12,539
+spec VRM.
+
+79
+00:06:12,800 --> 00:06:17,600
+Then, for $10 more, ASUS offers an ATX version of the Tough Gaming, which keeps the
+
+80
+00:06:17,600 --> 00:06:22,720
+same 1480 amp power stages for the Vcore on an 8 layer PCB.
+
+81
+00:06:22,720 --> 00:06:28,720
+There is a second PCI x6 slot now, though everything else remains pretty much the same.
+
+82
+00:06:28,720 --> 00:06:33,759
+In fact, the Tough Gaming B850 plus Wi-Fi is very similar to ASRock's Steel Legend,
+
+83
+00:06:33,759 --> 00:06:35,440
+though it does cost $10 more.
+
+84
+00:06:35,440 --> 00:06:40,800
+A small premium, and ASUS has the bonus of well, not having a history of killing X3D
+
+85
+00:06:40,800 --> 00:06:45,039
+processors, so the extra investment is probably worth it there.
+
+86
+00:06:45,039 --> 00:06:49,039
+Now, the big guns from ASUS start at $230 US.
+
+87
+00:06:49,039 --> 00:06:53,600
+And here we find the ROG Stricks B850A gaming Wi-Fi.
+
+88
+00:06:53,600 --> 00:06:58,160
+A very impressive looking white motherboard, though it's not an all-white design as
+
+89
+00:06:58,160 --> 00:07:01,039
+most of the plastic connectors are still black.
+
+90
+00:07:01,039 --> 00:07:05,280
+Still, either way, it's a good-looking board and we find the same 1480 amp power stages
+
+91
+00:07:05,280 --> 00:07:09,520
+on an 8 layer PCB as we did on the tough gaming models.
+
+92
+00:07:09,520 --> 00:07:14,319
+In fact, when compared to the ATX version of the tough gaming, the ROG Stricks B850A
+
+93
+00:07:14,319 --> 00:07:18,319
+gaming Wi-Fi is remarkably similar in terms of features.
+
+94
+00:07:18,319 --> 00:07:21,280
+But then it does only cost $10 more, so I guess that makes sense.
+
+95
+00:07:21,280 --> 00:07:26,000
+Pretty heavy market segmentation, but that's part for the course with motherboard makers.
+
+96
+00:07:26,000 --> 00:07:30,319
+You're really only getting an extra M.2 slot, though, two less SATA ports with everything
+
+97
+00:07:30,319 --> 00:07:34,880
+else being much the same. I suppose the major upgrades here have been made to the board
+
+98
+00:07:34,880 --> 00:07:38,960
+itself. So stuff like the heat sinks, there are more of them, and they're typically
+
+99
+00:07:38,960 --> 00:07:43,599
+a bit bigger, while the primary M.2 heatsink features a toolf-free design.
+
+100
+00:07:43,599 --> 00:07:46,080
+So that's a nice little upgrade.
+
+101
+00:07:46,080 --> 00:07:53,919
+Then jumping up another $15 to $20 US will find you the ROG Stricks B850F gaming Wi-Fi,
+
+102
+00:07:53,919 --> 00:07:56,479
+a blackboard with a few notable upgrades.
+
+103
+00:07:56,479 --> 00:08:02,240
+The VRM has been extended to 1680 amp power stages, and that's again for the Vcore portion
+
+104
+00:08:02,240 --> 00:08:09,199
+on an 8 layer PCB. There's still four M.2 slots, but two of them are now PCIe 5.0 compliant.
+
+105
+00:08:09,199 --> 00:08:13,360
+And the IO panel is much the same with the only change here being an additional two
+
+106
+00:08:13,360 --> 00:08:19,500
+USB 2.0 ports. Other than that, it is basically a black version of the B850A.
+
+107
+00:08:20,479 --> 00:08:27,599
+Then we have the ROG Stricks B850 e- gaming Wi-Fi, which is a crazy overkill B850 board,
+
+108
+00:08:27,599 --> 00:08:31,680
+and it doesn't really seem to make all that much sense, it has to be said.
+
+109
+00:08:31,680 --> 00:08:36,159
+And that's because at this point, you'd be much better off buying an X870 motherboard.
+
+110
+00:08:36,159 --> 00:08:42,240
+But anyway, it comes with 16 90 A power stages for the Vcore, which is extreme overkill.
+
+111
+00:08:42,240 --> 00:08:49,040
+There's five M.2 two slots, two of which are PCIe 5.0 compliant, and USB 4 is also on
+
+112
+00:08:49,040 --> 00:08:51,839
+offer, though there is just a single port.
+
+113
+00:08:51,839 --> 00:08:54,880
+Also included is Wi-Fi 7 and 5 GB LAN.
+
+114
+00:08:54,880 --> 00:09:01,600
+So, it's a seriously impressive board, but it's also seriously or rather stupidly priced.
+
+115
+00:09:01,600 --> 00:09:06,940
+That's because pricing in the US at the time of making this video was $500,
+
+116
+00:09:07,040 --> 00:09:10,880
+which again makes no sense. And I think this is due to limited availability, or at least
+
+117
+00:09:10,880 --> 00:09:15,279
+I hope it is. Here in Australia, availability does appear to be much better, but even
+
+118
+00:09:15,279 --> 00:09:21,120
+so, the board still costs $600 Australian, which makes it the most expensive B850 motherboard
+
+119
+00:09:21,120 --> 00:09:26,720
+in our market. It's around 20% more costly than the Stricks Mini IITX board, so that
+
+120
+00:09:26,720 --> 00:09:30,320
+would make it at least $420 US.
+
+121
+00:09:30,320 --> 00:09:31,820
+Yikes.
+
+122
+00:09:32,160 --> 00:09:38,080
+Speaking of the Stricks MiniITX board, we also have the ROG Stricks B850 I gaming Wi-Fi
+
+123
+00:09:38,080 --> 00:09:42,160
+on hand. And this model currently cost $350 US.
+
+124
+00:09:42,160 --> 00:09:46,320
+So, it's a very small, very expensive B850 motherboard.
+
+125
+00:09:46,320 --> 00:09:48,640
+In terms of features though, it is pretty well stacked.
+
+126
+00:09:48,640 --> 00:09:54,240
+The Vcore VRM uses 10 90 amp power stages on a 10 layer PCB.
+
+127
+00:09:54,240 --> 00:09:59,920
+Of course, there is just a single PCI 16 slot, but you also get two M.2 two slots, which
+
+128
+00:09:59,920 --> 00:10:03,920
+is decent, though at this point I would have expected at least three.
+
+129
+00:10:03,920 --> 00:10:09,760
+There's also just two SATA ports, eight USB 3.2 ports, four USB 2.0 ports, Wi-Fi 7 and
+
+130
+00:10:09,760 --> 00:10:16,959
+2.5 GB LAN. There's also just six USB 3.2 ports on the IO with two USB 2.0
+
+131
+00:10:16,959 --> 00:10:22,779
+ports. So, I have to say for the money, this miniITX board seems a little bit underwhelming.
+
+132
+00:10:23,040 --> 00:10:27,200
+Now, most of the Gigabyte boards were featured in part one as the bulk of their range
+
+133
+00:10:27,200 --> 00:10:30,160
+is priced at or below $200 US.
+
+134
+00:10:30,160 --> 00:10:35,440
+However, one board that didn't make the cut was the Gigabyte B850 Orus Elite Wi-Fi 7
+
+135
+00:10:35,440 --> 00:10:40,000
+ICE. Though, at the time of making this video, it could be had temporarily for $200
+
+136
+00:10:40,000 --> 00:10:44,480
+US, though it does normally sell for around $240 US, and I suspect that's where it'll
+
+137
+00:10:44,480 --> 00:10:47,680
+be by the time you watch this video, providing you watch the video shortly after it
+
+138
+00:10:47,680 --> 00:10:53,200
+goes live. Anyway, this is a greatl looking board that is very well equipped, packing
+
+139
+00:10:53,200 --> 00:11:00,560
+14 60 amp power stages of the VCore VRM, three PC* 16 slots, three M.2 slots,
+
+140
+00:11:00,560 --> 00:11:08,399
+11 USB 3.2 ports, and eight USB 2.0 ports along with Wi-Fi 7 and 2.5 GB LAN.
+
+141
+00:11:08,399 --> 00:11:13,100
+It's a very solid offering for the money, so I'm keen to see how it performs.
+
+142
+00:11:13,200 --> 00:11:18,640
+Gigabyte also offers a miniITX B850 motherboard, though their model is also quite pricey
+
+143
+00:11:18,640 --> 00:11:24,480
+at $310 US. For power delivery, they've gone with eight 80 amp power stages, which should
+
+144
+00:11:24,480 --> 00:11:29,040
+be ample. And like the ASUS board, it's built on a 10 layer PCB.
+
+145
+00:11:29,040 --> 00:11:35,279
+There's also two M.2 slots and two SATA ports along with eight USB 3.2 and four USB
+
+146
+00:11:35,279 --> 00:11:41,680
+2.0 ports. Wi-Fi 7 and 2.5 GB LAN is also included, though the IO configuration is even
+
+147
+00:11:41,680 --> 00:11:48,480
+weaker than the ASUS model with just five USB 3.2 ports and two USB 2.0 ports.
+
+148
+00:11:48,480 --> 00:11:52,060
+It's pretty barren, especially for the price.
+
+149
+00:11:52,079 --> 00:11:57,440
+Pricing for the ASUS ROG Stricks B850E gaming Wi-Fi was stupid.
+
+150
+00:11:57,440 --> 00:12:02,880
+And while the Gigabyte B850 AI Top is another crazy high-end board using a B series
+
+151
+00:12:02,880 --> 00:12:06,399
+chipset, it's a lot less stupid in my opinion.
+
+152
+00:12:06,399 --> 00:12:09,040
+Firstly, it costs just $320 US.
+
+153
+00:12:09,040 --> 00:12:14,560
+I know, just $320 US, but it ends up, I think, being a bit of a bargain once you consider
+
+154
+00:12:14,560 --> 00:12:17,920
+the feature set. Firstly, the VRM is insane.
+
+155
+00:12:17,920 --> 00:12:22,399
+There are 16 110 amp power stages just for the Vcore.
+
+156
+00:12:22,399 --> 00:12:23,760
+Obviously, that's unnecessary.
+
+157
+00:12:23,760 --> 00:12:26,800
+It's extreme overkill, but I guess sure, we'll take it.
+
+158
+00:12:26,800 --> 00:12:33,440
+And we'll take it because you're also getting not one, but two 10 GB LAN connections.
+
+159
+00:12:33,440 --> 00:12:37,519
+So, dual 10 GB LAN along with Wi-Fi 7.
+
+160
+00:12:37,519 --> 00:12:44,720
+There's also 11 USB 3.2 ports and eight USB 2.0 ports with a grand total of 12 USB ports
+
+161
+00:12:44,720 --> 00:12:50,079
+on the IO panel. There's also three M.2 slots, two of which are 5.0 compliant.
+
+162
+00:12:50,079 --> 00:12:54,399
+So, this is a great option for those after dual 10 GB LAN, though, of course, you can
+
+163
+00:12:54,399 --> 00:12:58,560
+add these features in via adding cards at an additional cost.
+
+164
+00:12:58,560 --> 00:13:04,399
+But just quickly as an example, you can buy an Intel X540 card for as little as $55
+
+165
+00:13:04,399 --> 00:13:09,519
+US, though most models start at around $80 US, like the TPLink TX 401.
+
+166
+00:13:09,519 --> 00:13:13,760
+Also, having it integrated into the board means you can use the PCI slots for adding
+
+167
+00:13:13,760 --> 00:13:15,579
+other devices.
+
+168
+00:13:15,600 --> 00:13:20,800
+Okay, so previously we only had a few MSI boards on hand and very few were available
+
+169
+00:13:20,800 --> 00:13:25,760
+for $200 US or less. So today we're adding nine new boards from MSI.
+
+170
+00:13:25,760 --> 00:13:32,079
+Starting with the Pro B850-P Wi-Fi, which can now be had for $200 US.
+
+171
+00:13:32,079 --> 00:13:35,680
+This model unfortunately though uses discrete MOSFETs from Cinno Power.
+
+172
+00:13:35,680 --> 00:13:40,560
+It's a six-phase configuration, so it won't be the most power efficient in this price
+
+173
+00:13:40,560 --> 00:13:46,959
+range. As for the rest of the features, there are four PCIe x6 slots, three M.2 slots,
+
+174
+00:13:46,959 --> 00:13:53,120
+four SATA ports, a total of nine USB 3.2 ports, and eight USB 2.0 0 ports along with
+
+175
+00:13:53,120 --> 00:13:59,600
+Wi-Fi 7 and 5 GB LAN. So, a pretty weak offering here from MSI has to be said.
+
+176
+00:13:59,600 --> 00:14:04,639
+For less money, the Gigabyte B850M or Elite Wi-Fi 6E ICE is better equipped.
+
+177
+00:14:04,639 --> 00:14:09,600
+It may only be a microATX motherboard, but still the IO is much better.
+
+178
+00:14:09,600 --> 00:14:15,120
+For example, whereas the MSI board features just four USB 3.2 ports on the IO panel,
+
+179
+00:14:15,120 --> 00:14:19,760
+the Gigabyte board packs twice as many with eight, and it also includes the same number
+
+180
+00:14:19,760 --> 00:14:22,540
+of USB 2.0 O ports.
+
+181
+00:14:22,560 --> 00:14:27,760
+Another MSI board we've managed to get our hands on is the B850M Gaming Plus Wi-Fi.
+
+182
+00:14:27,760 --> 00:14:31,680
+And this is an interesting looking board with a bit of an unusual design going on here
+
+183
+00:14:31,680 --> 00:14:35,600
+with some green highlights. It's hard to rate the features of this model without knowing
+
+184
+00:14:35,600 --> 00:14:38,079
+the price. So, I'll just get to the highlights.
+
+185
+00:14:38,079 --> 00:14:44,720
+There are two PCIe* 16 slots, four DIMs, two M.2 slots, four SATA ports, 11 USB 3.2
+
+186
+00:14:44,720 --> 00:14:49,199
+ports, four USB 2.0 ports, Wi-Fi 7, and 5 GB LAN.
+
+187
+00:14:49,199 --> 00:14:54,160
+As for power delivery, MSI has gone with eight 60 amp power stages for the Vcore on
+
+188
+00:14:54,160 --> 00:14:58,399
+a six layer PCB. So, a decent but basic design.
+
+189
+00:14:58,399 --> 00:15:03,600
+And just lastly, the primary M.2 slot features a toolless design, but other than that,
+
+190
+00:15:03,600 --> 00:15:05,820
+it's all pretty basic.
+
+191
+00:15:05,839 --> 00:15:11,680
+Now, very confusingly, MSI has another completely different motherboard called the B850M
+
+192
+00:15:11,680 --> 00:15:15,519
+Gaming Plus Wi-Fi 6E. Did you catch that?
+
+193
+00:15:15,519 --> 00:15:21,360
+We just looked at the B850M Gaming Plus Wi-Fi and now we're checking out the B850M Gaming
+
+194
+00:15:21,360 --> 00:15:28,079
+Plus Wi-Fi 6E. And although the name suggests a change to the Wi-Fi version, it is actually
+
+195
+00:15:28,079 --> 00:15:33,440
+much more than that. In fact, the Wi-Fi 6E version is a completely different product.
+
+196
+00:15:33,440 --> 00:15:38,320
+For starters, the VRM has been massively downgraded using cheap discrete MOSFETs.
+
+197
+00:15:38,320 --> 00:15:41,519
+There's just a single PCI* 16 slot.
+
+198
+00:15:41,519 --> 00:15:47,440
+And while the Wi-Fi has indeed been downgraded from Wi-Fi 7 to Wi-Fi 6E, the wired LAN
+
+199
+00:15:47,440 --> 00:15:51,279
+has also been reduced from 5 GB to just 2.5 GB.
+
+200
+00:15:51,279 --> 00:15:55,759
+The toolless design features are also gone, and the second M.2 slot doesn't get a heat
+
+201
+00:15:55,759 --> 00:16:01,120
+sink. So, the Wi-Fi 6C is a massive downgrade and has no right sharing the Gaming Plus
+
+202
+00:16:01,120 --> 00:16:05,500
+name. MSI really does need to do better than this.
+
+203
+00:16:05,839 --> 00:16:10,639
+Next, we have another unreleased and potentially confusing product, the B850 Tomahawk
+
+204
+00:16:10,639 --> 00:16:17,839
+Wi-Fi. The B850 Tomahawk Max Wi-Fi is already available, but soon there will be a non-Max
+
+205
+00:16:17,839 --> 00:16:22,399
+version because apparently that's needed, and I'm yet to get pricing information for
+
+206
+00:16:22,399 --> 00:16:26,959
+this non-Max version. The Non-Max also doesn't have a product page yet, but I can fill
+
+207
+00:16:26,959 --> 00:16:32,800
+you in on the specs. It receives the same 1480 amp power stages as the Max version.
+
+208
+00:16:32,800 --> 00:16:37,199
+Though instead of eight layers, it uses a cheaper six layer PCB.
+
+209
+00:16:37,199 --> 00:16:40,959
+Also, instead of three PCI* 16 slots, there's just two.
+
+210
+00:16:40,959 --> 00:16:43,199
+One of the M.2 slots has been dropped.
+
+211
+00:16:43,199 --> 00:16:48,639
+So, there are three in total, and there's less USB 3.2 ports with a total of nine.
+
+212
+00:16:48,639 --> 00:16:51,360
+But the IO configuration does remain the same.
+
+213
+00:16:51,360 --> 00:16:55,600
+So, it's still a pretty solid board overall, though, how good it ultimately ends up
+
+214
+00:16:55,600 --> 00:16:58,459
+being will be determined by the price.
+
+215
+00:16:58,639 --> 00:17:04,319
+Now, the Max version of the B850 Tomahawk currently costs $210 US, which seems like
+
+216
+00:17:04,319 --> 00:17:07,280
+a really competitive price for a board of this caliber.
+
+217
+00:17:07,280 --> 00:17:14,799
+There's two M.2 PCIe 5.0 slots with another two 4.0 slots, three PCIe* 16 slots,
+
+218
+00:17:14,799 --> 00:17:20,240
+11 possible USB 3.2 ports, Wi-Fi 7, and 5 GB LAN.
+
+219
+00:17:20,240 --> 00:17:25,520
+As for power delivery, it's the same 14 80 power stages, but this time on an eight layer
+
+220
+00:17:25,520 --> 00:17:31,840
+PCB. So, it's very competitive with Gigabytes B850 Orus Elite Wi-Fi 7 ICE.
+
+221
+00:17:31,840 --> 00:17:38,240
+The MSI B850M Motor Wi-Fi looks very much like a microATX version of the Tomahawk boards.
+
+222
+00:17:38,240 --> 00:17:42,640
+And I'll have to say I'm not opposed to MSI giving it a completely different name.
+
+223
+00:17:42,640 --> 00:17:46,640
+And of course, I would rather they do this than give two very different products almost
+
+224
+00:17:46,640 --> 00:17:52,400
+the same name. So, the Mortar is a fairly expensive B850 microATX motherboard priced
+
+225
+00:17:52,400 --> 00:17:59,280
+at $230 US. It packs a dozen 60 amp power stages for the Vcore and an eight layer PCB.
+
+226
+00:17:59,280 --> 00:18:05,360
+There's just a single PCI x6 slot, though the second x 4 slot can accommodate x 16 length
+
+227
+00:18:05,360 --> 00:18:08,880
+cards at a reduced bandwidth of course, but that's generally the case for all of these
+
+228
+00:18:08,880 --> 00:18:15,840
+boards. There's three M.2 slots, four SATA ports, and a possible dozen USB 3.2 ports,
+
+229
+00:18:15,840 --> 00:18:22,880
+and just four USB 2.0 ports. Of course, this model does include Wi-Fi 7 and 5 GB LAN,
+
+230
+00:18:22,880 --> 00:18:28,720
+so it is better equipped than the Gigabytes B850M Orus Elite Wi-Fi 6E ICE, but at present
+
+231
+00:18:28,720 --> 00:18:34,059
+also costs $40 US more. So, you have to carefully weigh up the features.
+
+232
+00:18:34,080 --> 00:18:39,600
+MSI's flagship B850 motherboard is the Edge TI Wi-Fi, which costs a very reasonable
+
+233
+00:18:39,600 --> 00:18:46,720
+$220 US. So, less than the Gigabyte B850 AI Top and far less than the ASUS ROG
+
+234
+00:18:46,720 --> 00:18:51,919
+Stricks B850 E gaming Wi-Fi. In terms of features though, it's not nearly as impressive
+
+235
+00:18:51,919 --> 00:18:56,080
+as the AI Top. There's just a single 5 GB LAN connection, for example.
+
+236
+00:18:56,080 --> 00:19:01,679
+Four M.2 slots, though the primary slot gets a tool for a heat sink, three PCI 16 slots,
+
+237
+00:19:01,679 --> 00:19:07,280
+11 USB 3.2 ports, and eight USB 2.0 ports along with Wi-Fi 7.
+
+238
+00:19:07,280 --> 00:19:10,080
+Even the IO configuration isn't that impressive.
+
+239
+00:19:10,080 --> 00:19:16,799
+There are three USB type-C ports, but just six USB 3.2 ports in total with four USB
+
+240
+00:19:16,799 --> 00:19:22,320
+2.0 ports. So, while a good quality board overall and probably very competitive given
+
+241
+00:19:22,320 --> 00:19:27,500
+the price, it's also a little lacking in areas such as the IO configuration.
+
+242
+00:19:27,760 --> 00:19:34,240
+MSI does offer a miniITX board, the B850 I edge TI Wi-Fi, and this model costs around
+
+243
+00:19:34,240 --> 00:19:39,120
+$290 US, which is less than the models from ASUS and Gigabyte.
+
+244
+00:19:39,120 --> 00:19:43,679
+In terms of features, the MSI model is well equipped, packing an impressive eight 90
+
+245
+00:19:43,679 --> 00:19:47,280
+amp power stage V core on a 10 layer PCB.
+
+246
+00:19:47,280 --> 00:19:53,600
+There's also two M.2 slots, two SATA ports, and nine USB 3.2 ports along with just two
+
+247
+00:19:53,600 --> 00:19:59,039
+USB 2.0 ports. You're also getting Wi-Fi 7 and 5 GB LAN.
+
+248
+00:19:59,039 --> 00:20:04,160
+The IO configuration is similar to the Gigabyte ITX model with just six USB ports on
+
+249
+00:20:04,160 --> 00:20:09,440
+offer here, though all are the 3.2 twospec with a single type-C.
+
+250
+00:20:09,440 --> 00:20:14,960
+MSI also has what looks to be a slightly more powerful VRM on paper with faster wide
+
+251
+00:20:14,960 --> 00:20:17,600
+network support and the board is a bit cheaper.
+
+252
+00:20:17,600 --> 00:20:23,360
+So MSI is looking like a strong contender for the best miniITX B850 motherboard.
+
+253
+00:20:23,360 --> 00:20:26,400
+That said, the board does have one critical flaw.
+
+254
+00:20:26,400 --> 00:20:31,600
+The primary PCI 5.0 M.2 heatsink, which does feature a fan.
+
+255
+00:20:31,600 --> 00:20:35,440
+It doesn't actually make full contact with the SSD.
+
+256
+00:20:35,440 --> 00:20:39,840
+In fact, despite including a large heat sink with active cooling, as I mentioned, the
+
+257
+00:20:39,840 --> 00:20:44,400
+SSD's controller doesn't receive any cooling at all, as in it doesn't make contact with
+
+258
+00:20:44,400 --> 00:20:49,440
+anything. And funnily enough, the reason for this is because MSI designed it with a
+
+259
+00:20:49,440 --> 00:20:52,159
+fan. Bit of a crazy oversight here.
+
+260
+00:20:52,159 --> 00:20:55,600
+It's hard to imagine how MSI made this mistake.
+
+261
+00:20:55,600 --> 00:21:01,600
+Finally, we have the MSI B850M Power, which is set to cost $260 US.
+
+262
+00:21:01,600 --> 00:21:06,240
+And unlike the other B850 motherboards, this model is geared exclusively towards the
+
+263
+00:21:06,240 --> 00:21:12,000
+overclocking crowd. MSI advertises it as an extreme memory overclocking board with just
+
+264
+00:21:12,000 --> 00:21:16,480
+two DIM slots. So, this is probably going to be more fun than anything for overclockers.
+
+265
+00:21:16,480 --> 00:21:21,280
+Anyway, the board comes with a dozen 60 amp power stages for the Vcore on an eight layer
+
+266
+00:21:21,280 --> 00:21:27,280
+PCB. There's a single PCI* 16 slot, four M.2 ports, which is interesting.
+
+267
+00:21:27,280 --> 00:21:33,200
+Two of which are 5.0 0 compliant, just two SATA ports, but 11 USB 3.2 ports and four
+
+268
+00:21:33,200 --> 00:21:38,400
+USB 2.0 ports. And there's also Wi-Fi 7 and 5 GB LAN.
+
+269
+00:21:38,400 --> 00:21:43,440
+Of course, along with the debug LEDs, you're also getting a debug code, which MSI calls
+
+270
+00:21:43,440 --> 00:21:49,919
+easy dashboard. And this external module also includes a clear cos reset and power button.
+
+271
+00:21:49,919 --> 00:21:54,320
+Overall, it's a unique motherboard that you would expect to pass our VRM thermal testing
+
+272
+00:21:54,320 --> 00:21:56,059
+with ease.
+
+273
+00:21:56,159 --> 00:21:59,440
+Sapphire has now released a lineup of B850 motherboards.
+
+274
+00:21:59,440 --> 00:22:03,360
+Unfortunately, I was able to get my hands on a few of these new products, one of which
+
+275
+00:22:03,360 --> 00:22:08,480
+is the Pulse B850M Wi-Fi. I'm not exactly sure on pricing as the Pulse is yet to go
+
+276
+00:22:08,480 --> 00:22:12,159
+on sale, at least at the time of putting this video together, but I'm expecting it to
+
+277
+00:22:12,159 --> 00:22:14,880
+end up costing around $140 US.
+
+278
+00:22:14,880 --> 00:22:19,840
+And this price makes sense based on its feature set, which I have to say is pretty basic.
+
+279
+00:22:19,840 --> 00:22:25,440
+There's just a single PCIe 16 slot, four DIM slots, two M.2 two slots, four SATA ports,
+
+280
+00:22:25,440 --> 00:22:30,159
+a mere five USB 3.2 ports, which is a little bit crazy, I think.
+
+281
+00:22:30,159 --> 00:22:36,080
+10 USB 2.0 ports, though, and then you get Wi-Fi 6 and 2.5 GB LAN.
+
+282
+00:22:36,080 --> 00:22:38,799
+So, as I said, a very basic motherboard here.
+
+283
+00:22:38,799 --> 00:22:44,080
+The IO includes eight USB ports in total, but just two of them support USB 3.2 speeds
+
+284
+00:22:44,080 --> 00:22:50,159
+with the rest being 2.0. As for the VRM, you're getting seven 60 A power stages for
+
+285
+00:22:50,159 --> 00:22:54,880
+the Vcore, which is perfectly fine, and they're covered by a large heat sink, though
+
+286
+00:22:54,880 --> 00:22:57,520
+there is no pre-installed IO shield.
+
+287
+00:22:57,520 --> 00:23:02,880
+So, if it does indeed become available for $140 US, it will be a decent value offering.
+
+288
+00:23:02,880 --> 00:23:08,880
+I'd say similar to ASRock's B850M Pro RS and cheaper than ASRock's Wi-Fi version of
+
+289
+00:23:08,880 --> 00:23:15,360
+that model. Sapphire has also sent over the Pure B850A Wi-Fi 7, a motherboard that at
+
+290
+00:23:15,360 --> 00:23:18,960
+the time of making this video was still yet to receive a product page.
+
+291
+00:23:18,960 --> 00:23:22,559
+This model is expected to retail for around $190 US.
+
+292
+00:23:22,559 --> 00:23:26,960
+And for that, you're getting a dozen 55 amp power stages for the Vcore on a six layer
+
+293
+00:23:26,960 --> 00:23:33,600
+PCB. Three PCIe* 16 slots, four DIM slots, three M.2 ports, four SATA ports, seven USB
+
+294
+00:23:33,600 --> 00:23:39,520
+3.2 ports, six USB 2.0 ports, Wi-Fi 7, and 2.5 GB LAN.
+
+295
+00:23:39,520 --> 00:23:44,400
+So, it's a decent looking board, but if it does end up costing $190 US, it'll be facing
+
+296
+00:23:44,400 --> 00:23:47,919
+some pretty stiff competition at that price point.
+
+297
+00:23:47,919 --> 00:23:51,919
+Finally, we have the new NZXT N7 B850.
+
+298
+00:23:51,919 --> 00:23:55,840
+A nice simple name for this model, and I have to say, I like it.
+
+299
+00:23:55,840 --> 00:23:58,960
+So, the N7 is actually manufactured by ASRock.
+
+300
+00:23:58,960 --> 00:24:04,000
+And at this point in time, I'm not exactly sure on pricing, but the N7 B850 is a reasonably
+
+301
+00:24:04,000 --> 00:24:09,440
+well equipped motherboard. The VRM is certainly overkill with 16 80 amp power stages
+
+302
+00:24:09,440 --> 00:24:12,480
+for the Vcore on an 8 layer PCB.
+
+303
+00:24:12,480 --> 00:24:19,120
+There's three PCI* 16 slots, three M.2 slots, four SATA ports, up to a dozen USB 3.2
+
+304
+00:24:19,120 --> 00:24:24,880
+ports, eight USB 2.0 ports, Wi-Fi 6E, and 2.5 GB LAN.
+
+305
+00:24:24,880 --> 00:24:29,520
+So based on that, I suspect it'll cost at least $200 US.
+
+306
+00:24:29,520 --> 00:24:32,320
+And the draw card for this board, of course, is the design.
+
+307
+00:24:32,320 --> 00:24:37,520
+It's a unique looking board that's available in either an all black or white black design.
+
+308
+00:24:37,520 --> 00:24:42,159
+And what makes the model unique is the large shroud that covers most of the board, hiding
+
+309
+00:24:42,159 --> 00:24:47,120
+the components beneath. However, as visually appealing as this might be, the shroud
+
+310
+00:24:47,120 --> 00:24:50,400
+is unfortunately constructed from plastic.
+
+311
+00:24:50,400 --> 00:24:54,640
+And as you're probably aware, plastic isn't very thermally conductive.
+
+312
+00:24:54,640 --> 00:24:59,200
+So covering M.2 SSDs with a plastic strip certainly not ideal.
+
+313
+00:24:59,200 --> 00:25:01,200
+In fact, I'd say it's detrimental.
+
+314
+00:25:01,200 --> 00:25:06,320
+So, I'd only recommend installing slower, lower powered SSDs in the second and third
+
+315
+00:25:06,320 --> 00:25:10,559
+M.2 slots on this particular motherboard, unless you remove the plastic and install
+
+316
+00:25:10,559 --> 00:25:15,679
+a proper heat sink, which I guess somewhat does defeat the purpose of buying this board.
+
+317
+00:25:15,679 --> 00:25:21,520
+Thankfully though, the primary PCI 5.0 M.2 slot does feature a proper aluminium heat
+
+318
+00:25:21,520 --> 00:25:26,559
+sink, so you could install a high-speed SSD here, but be cautious of doing so in the
+
+319
+00:25:26,559 --> 00:25:31,840
+second and third slot. Unfortunately, the VRM heat sinks are also largely covered in
+
+320
+00:25:31,840 --> 00:25:34,559
+plastic, which is another poor design choice.
+
+321
+00:25:34,559 --> 00:25:39,279
+Though, the VRM is extreme overkill here, so that probably doesn't really matter.
+
+322
+00:25:39,279 --> 00:25:43,440
+But anyway, a bit of an odd choice here from NZXT, it has to be said.
+
+323
+00:25:43,440 --> 00:25:44,880
+Okay, so time for some testing.
+
+324
+00:25:44,880 --> 00:25:47,520
+And the case used is the Anttech Flux Pro.
+
+325
+00:25:47,520 --> 00:25:51,600
+And for recording temperatures, I'm using a digital thermometer with Ktype thermouples.
+
+326
+00:25:51,600 --> 00:25:54,480
+And I'll be reporting the peak PCB temperature.
+
+327
+00:25:54,480 --> 00:25:56,880
+Finally, I'm not reporting delta T over ambient.
+
+328
+00:25:56,880 --> 00:25:59,440
+Instead, I maintain a room temperature of 21°.
+
+329
+00:25:59,440 --> 00:26:03,840
+And to ensure a consistent ambient temperature, a thermouple is positioned next to the
+
+330
+00:26:03,840 --> 00:26:10,480
+test system. As for the stress test, to create load, I'm using the AMD Ryzen 9 9950X.
+
+331
+00:26:10,480 --> 00:26:15,279
+And the software of choice is Cinebench 2024, which was looped for an hour, at which
+
+332
+00:26:15,279 --> 00:26:18,240
+point I'm reporting the maximum PCB temperature.
+
+333
+00:26:18,240 --> 00:26:21,340
+Again, recorded using Ktype thermouples.
+
+334
+00:26:21,840 --> 00:26:27,360
+Okay, so first up, here's a look at the VRM temperatures after an hourong stress test
+
+335
+00:26:27,360 --> 00:26:30,860
+using the 170W 9950X.
+
+336
+00:26:30,880 --> 00:26:35,760
+So, if the board passes this test, it should be more than capable of handling any AM5
+
+337
+00:26:35,760 --> 00:26:41,200
+processor, even future yet to be released models, unless AMD goes, all Intel 4th gen
+
+338
+00:26:41,200 --> 00:26:43,840
+with the power, but I don't think they'll do that.
+
+339
+00:26:43,840 --> 00:26:48,880
+Anyway, the good news is of the 47 motherboards tested, the vast majority of them received
+
+340
+00:26:48,880 --> 00:26:53,520
+a pass for this test. There were just a handful of boards that I've highlighted in red
+
+341
+00:26:53,520 --> 00:26:58,159
+that failed due to the power limits and then a few in orange or yellow depending on
+
+342
+00:26:58,159 --> 00:27:02,720
+how your screen's calibrated that didn't perform very well and I'd avoid as there are
+
+343
+00:27:02,720 --> 00:27:05,740
+much better options for the same price.
+
+344
+00:27:05,840 --> 00:27:10,880
+Starting from the top though, we have the Gigabyte B850 AI top which pegged at 52° making
+
+345
+00:27:10,880 --> 00:27:12,400
+it the winner of this testing.
+
+346
+00:27:12,400 --> 00:27:17,039
+though it is a trivial win as really all these boards need to do here is pass the test
+
+347
+00:27:17,039 --> 00:27:22,240
+without throttling the CPU and do so while keeping VRM temperatures below 100° and the
+
+348
+00:27:22,240 --> 00:27:24,960
+majority of the boards tested did exactly that.
+
+349
+00:27:24,960 --> 00:27:30,320
+In fact, over 30 boards passed while keeping the peak VRM temperature below 80° while
+
+350
+00:27:30,320 --> 00:27:35,120
+a further five boards reached over 80° but remained below 90°.
+
+351
+00:27:35,120 --> 00:27:39,120
+Because so many boards pass this test, we might as well just cover the boards that failed
+
+352
+00:27:39,120 --> 00:27:41,760
+or at least didn't pass our criteria.
+
+353
+00:27:41,760 --> 00:27:46,240
+The Sapphire Pulse B850M Wi-Fi has a 150 watt hard limit.
+
+354
+00:27:46,240 --> 00:27:50,000
+So that is to say, you cannot remove the limit and therefore despite listing support
+
+355
+00:27:50,000 --> 00:27:54,799
+for 170 W processors, it can't actually provide the full stock performance, which is
+
+356
+00:27:54,799 --> 00:28:00,240
+a little bit concerning. At the 150 W limit, the board did only peak at 70°, so that's
+
+357
+00:28:00,240 --> 00:28:04,159
+nice and cool and a bit annoying that Sapphire has this limit given the board should
+
+358
+00:28:04,159 --> 00:28:07,120
+be able to handle 170 W without a problem.
+
+359
+00:28:07,120 --> 00:28:13,760
+And they also claim that the Pulse B850M Wi-Fi has a robust VRM on the product page.
+
+360
+00:28:13,760 --> 00:28:18,159
+Though I guess to their credit, they did claim that the board is built for the 9700X
+
+361
+00:28:18,159 --> 00:28:25,520
+and 9800X 3D. Though also the 150W limit isn't made clear and general Ryzen 7,8000
+
+362
+00:28:25,520 --> 00:28:28,559
+and 9,000 series support is claimed.
+
+363
+00:28:28,559 --> 00:28:33,679
+So, it's a bit wishy-washy as is often the case with these board makers.
+
+364
+00:28:33,679 --> 00:28:38,480
+Anyway, I'd avoid the Pulse B850M Wi-Fi as there are other budget boards such as the
+
+365
+00:28:38,480 --> 00:28:43,360
+ASRock B850 ProA that can handle the 9950X with ease.
+
+366
+00:28:43,360 --> 00:28:49,279
+The next board you should avoid is the MSI Pro B850 MP Wi-Fi, and this model is much
+
+367
+00:28:49,279 --> 00:28:51,279
+worse than the Sapphire Pulse.
+
+368
+00:28:51,279 --> 00:28:55,679
+For one, it has a 140 watt limit, though it can be removed.
+
+369
+00:28:55,679 --> 00:29:01,600
+But when doing so, the verm temperatures skyrocket to over 120 degrees with the 9950X
+
+370
+00:29:01,600 --> 00:29:05,039
+as the crappy co power discrete MOSFET struggle with that load.
+
+371
+00:29:05,039 --> 00:29:09,659
+And at least in the case of Sapphire, they are using 60 amp power stages.
+
+372
+00:29:09,679 --> 00:29:11,899
+The Gigabyte B850MDS3H
+
+373
+00:29:12,240 --> 00:29:14,320
+also ships with a hard power limit.
+
+374
+00:29:14,320 --> 00:29:17,200
+This time is set to 170 W, which is a lot better.
+
+375
+00:29:17,200 --> 00:29:21,520
+But Gigabyte also claims that the board delivers consistent high powered performance
+
+376
+00:29:21,520 --> 00:29:26,080
+to elevate your overclocking to the next level, which is a little bit rich when you
+
+377
+00:29:26,080 --> 00:29:28,640
+have to enable a hard power limit.
+
+378
+00:29:28,640 --> 00:29:31,520
+The entry-lerock boards are also hard limited.
+
+379
+00:29:31,520 --> 00:29:37,840
+The B850 MA and B850 MX both have a 160 W limit.
+
+380
+00:29:37,840 --> 00:29:42,399
+So again, they will work just fine with 120 W or lower parts, which is most of the Ryzen
+
+381
+00:29:42,399 --> 00:29:47,279
+lineup, it has to be said. So, if you're after the absolute cheapest B850 motherboard
+
+382
+00:29:47,279 --> 00:29:49,520
+possible, they might be an option.
+
+383
+00:29:49,520 --> 00:29:55,440
+But for $10 to $20 more, you can get much better boards such as ASRock's own B850M Pro
+
+384
+00:29:55,440 --> 00:29:56,940
+RS.
+
+385
+00:29:57,120 --> 00:30:01,279
+The Gigabyte B850 Gaming Wi-Fi 6 is another power limited board.
+
+386
+00:30:01,279 --> 00:30:05,520
+This one is capped at 150 W. So, again, there are better boards for the money.
+
+387
+00:30:05,520 --> 00:30:11,120
+And the same applies to the B850M Eagle Wi-Fi 6E, though its power limit is set to 170
+
+388
+00:30:11,120 --> 00:30:14,240
+watts, but even then it did run very hot.
+
+389
+00:30:14,240 --> 00:30:21,520
+The ASUS B850 Max Gaming Wi-Fi W, Asus Prime B850 Plus Wi-Fi, and ASUS Prime
+
+390
+00:30:21,520 --> 00:30:28,080
+B850 MK, they're not power limited, but they're also kind of bad, peaking at over 100°,
+
+391
+00:30:28,080 --> 00:30:31,279
+while competing boards run considerably cooler.
+
+392
+00:30:31,279 --> 00:30:37,440
+And this is because ASUS has gone with cheap discrete MOSFETs for their $150 to $180
+
+393
+00:30:37,440 --> 00:30:41,919
+USB50 options, which is a little bit insane to me.
+
+394
+00:30:41,919 --> 00:30:47,919
+The ASRock B850 Challenger Wi-Fi, for example, is set to cost $180 US, and it peaked
+
+395
+00:30:47,919 --> 00:30:52,799
+at just 70° without any power limits, and it is a much better equipped board than the
+
+396
+00:30:52,799 --> 00:30:55,980
+Asus B850 Max Gaming Wi-Fi.
+
+397
+00:30:56,559 --> 00:31:00,080
+Now, just quickly, here's a look at how each board performed when running a 10-minute
+
+398
+00:31:00,080 --> 00:31:03,360
+loop test right after the 1-hour stress test.
+
+399
+00:31:03,360 --> 00:31:07,840
+Again, the boards with the orange bars are technically a pass, but they did run excessively
+
+400
+00:31:07,840 --> 00:31:12,399
+hot and therefore aren't very competitive, while the red boards failed the test as they
+
+401
+00:31:12,399 --> 00:31:16,480
+throttled the 9950X and as a result, the score was lowered.
+
+402
+00:31:16,480 --> 00:31:20,399
+Looking at the boards that don't have orange or red bars associated with them, there
+
+403
+00:31:20,399 --> 00:31:24,880
+is a mere 5% performance variation between the fastest and slowest board.
+
+404
+00:31:24,880 --> 00:31:27,919
+And the run-to-run variance in this test is at least a few%.
+
+405
+00:31:27,919 --> 00:31:31,520
+So factoring that in, they really are all very similar.
+
+406
+00:31:31,520 --> 00:31:36,480
+Again, I will note that when using a 120 W or lower processor, all tested boards will
+
+407
+00:31:36,480 --> 00:31:40,399
+enable the same level of performance as the lowest power limit here.
+
+408
+00:31:40,399 --> 00:31:46,140
+It's 140 W, and that's seen on the MSI Pro B850MP Wi-Fi.
+
+409
+00:31:46,640 --> 00:31:51,360
+So, as we found in part one covering the more affordable B850 motherboards, the good
+
+410
+00:31:51,360 --> 00:31:54,399
+news is there are plenty of good options to choose from.
+
+411
+00:31:54,399 --> 00:31:58,880
+The only real concerns we have right now is whether or not the ASRock thing has been
+
+412
+00:31:58,880 --> 00:32:03,840
+fixed with the X3D CPUs. It's unclear if that problem has been fully addressed or not
+
+413
+00:32:03,840 --> 00:32:08,720
+and it's difficult to say how common the problem is to begin with, but given it is an
+
+414
+00:32:08,720 --> 00:32:11,279
+ongoing situation and people are reporting problems.
+
+415
+00:32:11,279 --> 00:32:15,760
+I'd only recommend the ASRock AM5 motherboards if you know you're never going to use
+
+416
+00:32:15,760 --> 00:32:19,840
+an X3D CPU. Having said that though, we have had reports that they're killing other
+
+417
+00:32:19,840 --> 00:32:22,880
+CPUs. So, it's a real big mess at the moment.
+
+418
+00:32:22,880 --> 00:32:28,559
+Not really sure what we should do with that one, but anyway, um just be aware of that.
+
+419
+00:32:28,559 --> 00:32:34,240
+I guess this is a real shame because ASRock often offers some of the best value boards
+
+420
+00:32:34,240 --> 00:32:37,360
+and in fact this is the case for the B850 range.
+
+421
+00:32:37,360 --> 00:32:44,320
+For example, the B850M Pro RS can be had for just $130 US right now and it works perfectly
+
+422
+00:32:44,320 --> 00:32:49,200
+well even with the 9950X. It also has a solid feature set.
+
+423
+00:32:49,200 --> 00:32:54,880
+So the X3D issue aside, it's the best value B850 motherboard out there right now.
+
+424
+00:32:54,880 --> 00:33:02,559
+The next best would be the Gigabyte B850M Gaming XY 6E or MSI Pro B850MA Wi-Fi.
+
+425
+00:33:02,559 --> 00:33:06,720
+The Gigabyte board offers excellent VRM performance with a decent feature set.
+
+426
+00:33:06,720 --> 00:33:09,519
+So, at $165 US, it's certainly reasonable.
+
+427
+00:33:09,519 --> 00:33:15,679
+The MSI Pro B850 MA on the other hand costs just slightly more at $170, though it upgrades
+
+428
+00:33:15,679 --> 00:33:21,919
+the wireless networking to Wi-Fi 7, and you also get 5 GB LAN and four more USB 3.2
+
+429
+00:33:21,919 --> 00:33:27,039
+ports. Both are good options, but at current pricing, I think MSI has Gigabyte beat
+
+430
+00:33:27,039 --> 00:33:30,240
+here, but of course, again, check pricing in your region.
+
+431
+00:33:30,240 --> 00:33:35,440
+Now, jumping up to around $200, picking the best ATX motherboard, it's a bit tricky,
+
+432
+00:33:35,440 --> 00:33:37,440
+at least based on current pricing.
+
+433
+00:33:37,440 --> 00:33:41,440
+The MSI Pro B850P Wi-Fi certainly didn't wow me.
+
+434
+00:33:41,440 --> 00:33:46,960
+And for just $10 more, the Tomahawk Max Wi-Fi is a far more impressive product, packing
+
+435
+00:33:46,960 --> 00:33:50,960
+a more robust VRM on an eight layer PCB rather than six.
+
+436
+00:33:50,960 --> 00:33:57,360
+There's also an extra M.2 slot, more USB 3.2 ports, and a better IO configuration.
+
+437
+00:33:57,360 --> 00:34:02,320
+The Tomahawk Max Wi-Fi is also slightly better equipped than the ASUS Tough Gaming B850
+
+438
+00:34:02,320 --> 00:34:06,880
+Plus Wi-Fi, and it's similar to ASRock's B850 Steel Legend Wi-Fi.
+
+439
+00:34:06,880 --> 00:34:10,720
+All three are very good options, but I think MSI is offering the most at this price
+
+440
+00:34:10,720 --> 00:34:17,599
+point with the Tomahawk Max. As for microATX boards at the $200 US price point, there's
+
+441
+00:34:17,599 --> 00:34:23,040
+the ASRock B850M Steel Legend Wi-Fi for $180, though at time of making this video is
+
+442
+00:34:23,040 --> 00:34:30,079
+on sale for $140. Then there's the Gigabyte B850M Orus Elite Wi-Fi 6E ICE for $190.
+
+443
+00:34:30,079 --> 00:34:34,560
+Asus Tough Gaming B850M Plus Wi-Fi for $210.
+
+444
+00:34:34,560 --> 00:34:40,879
+And then the MSI B850M Motorfi for $230 US.
+
+445
+00:34:40,879 --> 00:34:44,480
+Now, the obvious choice here has to be the discounted Steel Legend.
+
+446
+00:34:44,480 --> 00:34:49,040
+And even if we ignore the possible temporary sale price at $180 US, it's probably still
+
+447
+00:34:49,040 --> 00:34:54,159
+the best deal here. Though again, all four options are excellent and very competitive
+
+448
+00:34:54,159 --> 00:34:56,720
+in terms of VRM performance and features.
+
+449
+00:34:56,720 --> 00:34:59,680
+So, naturally, it'll come down to pricing in your region.
+
+450
+00:34:59,680 --> 00:35:05,119
+The MSI B850M Motor Wi-Fi seems a bit too expensive for what it is, I have to say.
+
+451
+00:35:05,119 --> 00:35:11,440
+Though, it is the only model to include 5 GB LAN, two PCIe 5.0 M.2 two slots and it
+
+452
+00:35:11,440 --> 00:35:14,960
+has the most USB 3.2 ports at up to 12.
+
+453
+00:35:14,960 --> 00:35:17,920
+And it also includes Wi-Fi 7 as standard.
+
+454
+00:35:17,920 --> 00:35:20,400
+And I guess it goes without saying, but I'll say it anyway.
+
+455
+00:35:20,400 --> 00:35:26,240
+The Gigabyte B850M or Elite Wi-Fi 6E ICE is the obvious choice for those of you wanting
+
+456
+00:35:26,240 --> 00:35:29,599
+to do a microATX white build.
+
+457
+00:35:29,599 --> 00:35:34,560
+As for the best miniITX B850 motherboard, this will again come down to pricing in your
+
+458
+00:35:34,560 --> 00:35:39,359
+region. But as it stands, looking at retailers such as neweag.com, for example, the
+
+459
+00:35:39,359 --> 00:35:46,160
+ASRock B850i Lightning Wi-Fi is just unbeatable in terms of value at just $200 US.
+
+460
+00:35:46,160 --> 00:35:50,079
+And it delivers the best VR and thermal performance of all the boards tested, though
+
+461
+00:35:50,079 --> 00:35:53,040
+all four options did pass the test with ease.
+
+462
+00:35:53,040 --> 00:36:00,800
+the ASRock B850i Lightning Wi-Fi, MSI MPG B850i Edge TI Wi-Fi, Gigabyte B850i
+
+463
+00:36:00,800 --> 00:36:08,160
+Orus Pro, and ASUS ROG Stricks B850i gaming Wi-Fi all offer two M.2 slots
+
+464
+00:36:08,160 --> 00:36:13,760
+around the same amount of USB 3.2 ports at 7 to 9 and two SATA ports.
+
+465
+00:36:13,760 --> 00:36:18,160
+The ASRock model is the only one to include Wi-Fi 6E, while all other models use the
+
+466
+00:36:18,160 --> 00:36:24,480
+latest Wi-Fi 7 standard. And then it's only MSI who offers 5 GB LAN whereas all other
+
+467
+00:36:24,480 --> 00:36:27,680
+models use the slower 2.5 GB LAN.
+
+468
+00:36:27,680 --> 00:36:33,040
+So if you require faster than 2.5 GB LAN, the MSI model will be the obvious choice.
+
+469
+00:36:33,040 --> 00:36:38,079
+And at $290 US, it's slightly cheaper than the Gigabyte model while having no drawbacks
+
+470
+00:36:38,079 --> 00:36:43,440
+and much cheaper than the ASUS board, which also has no real advantage over the MSI
+
+471
+00:36:43,440 --> 00:36:48,400
+model. So for me, it's really a toss-up between the ASRock Lightning and MSI Edge.
+
+472
+00:36:48,400 --> 00:36:52,079
+It'll really come down to pricing and the features that you require.
+
+473
+00:36:52,079 --> 00:36:56,560
+As for the crazy expensive B850 boards that don't really make sense because once you
+
+474
+00:36:56,560 --> 00:37:01,760
+start getting up around $300 US, X870 Eboards become an option and you get features
+
+475
+00:37:01,760 --> 00:37:07,520
+such as USB 4 as standard. That said, I think the Gigabyte B850 AI top is the best extreme
+
+476
+00:37:07,520 --> 00:37:12,640
+B850 motherboard and it kind of makes sense with features like dual 10 GB LAN because
+
+477
+00:37:12,640 --> 00:37:16,480
+to my knowledge, no X870 motherboard offers that.
+
+478
+00:37:16,480 --> 00:37:20,960
+ASRock does have the X870 Taichi Creator for $320 US.
+
+479
+00:37:20,960 --> 00:37:26,480
+And while it does offer 10 GB LAN, the second port is limited to 5 GB.
+
+480
+00:37:26,480 --> 00:37:32,000
+The Creator does offer an additional M.2 slot though and two USB 4 ports, so that might
+
+481
+00:37:32,000 --> 00:37:33,680
+make it more appealing to you.
+
+482
+00:37:33,680 --> 00:37:38,880
+Either way though, the B850 AI top is a unique high-end B850 motherboard that does a
+
+483
+00:37:38,880 --> 00:37:42,800
+good enough job of justifying the asking price in my opinion.
+
+484
+00:37:42,800 --> 00:37:48,800
+Anyway, that is going to do it for our B850 motherboard coverage, at least for this
+
+485
+00:37:48,800 --> 00:37:52,000
+year. I can't imagine we'll be returning anytime soon.
+
+486
+00:37:52,000 --> 00:37:53,599
+You've got a lot of boards to pick from.
+
+487
+00:37:53,599 --> 00:37:57,599
+I know there's a couple here and there that we weren't able to get in for testing or
+
+488
+00:37:57,599 --> 00:38:00,400
+they weren't ready in time. Whatever the situation was, we did our best.
+
+489
+00:38:00,400 --> 00:38:03,040
+So, there's 47 unique boards to pick from.
+
+490
+00:38:03,040 --> 00:38:05,680
+Hopefully, there'll be one there that suits your needs.
+
+491
+00:38:05,680 --> 00:38:07,760
+And that really is going to do it for this content.
+
+492
+00:38:07,760 --> 00:38:12,000
+If you appreciate all the effort we went to gathering these throughout the year, then
+
+493
+00:38:12,000 --> 00:38:14,880
+I guess a thumbs up would be much appreciated.
+
+494
+00:38:14,880 --> 00:38:20,060
+You can also subscribe because we'll doing we're putting together an updated X870/x870e
+
+495
+00:38:20,960 --> 00:38:22,480
+roundup hopefully in December.
+
+496
+00:38:22,480 --> 00:38:24,240
+There's a lot of insane boards there.
+
+497
+00:38:24,240 --> 00:38:28,480
+So, if you happen to have just a lot of money, you don't know what to do with it.
+
+498
+00:38:28,480 --> 00:38:31,839
+I think that roundup is going to be very interesting for you.
+
+499
+00:38:31,839 --> 00:38:34,160
+Uh there's also the join button on Patreon.
+
+500
+00:38:34,160 --> 00:38:37,839
+you can get access to exclusive Discord server, monthly live streams, Q&A stuff, and
+
+501
+00:38:37,839 --> 00:38:41,599
+behind the scenes content. So, check that out if you're interested, but if not, that's
+
+502
+00:38:41,599 --> 00:38:44,960
+perfectly fine. And I would like to thank you for watching this video.
+
+503
+00:38:44,960 --> 00:38:47,099
+I'm your host, Steve.
+
+504
+00:38:48,000 --> 00:38:50,220
+See you again next time.
+
+505
+00:38:52,481 --> 00:38:53,981
+[music]
+
+506
+00:38:57,067 --> 00:38:58,567
+[music]
+

@@ -1,0 +1,1380 @@
+1
+00:00:00,080 --> 00:00:04,460
+Nvidia didn't sample the 5060, so we bought one while we were in
+
+2
+00:00:06,759 --> 00:00:08,259
+Taiwan.
+
+3
+00:00:09,719 --> 00:00:12,219
+Taiwan Nvidia
+
+4
+00:00:16,830 --> 00:00:18,330
+[Music]
+
+5
+00:00:22,680 --> 00:00:24,180
+GPU.
+
+6
+00:00:24,840 --> 00:00:29,359
+Okay. In fact, even crisis works on here.
+
+7
+00:00:29,359 --> 00:00:32,060
+Okay, so anybody who's a GeForce
+
+8
+00:00:34,520 --> 00:00:37,280
+gamer, there no GeForce gamer in the room.
+
+9
+00:00:37,280 --> 00:00:42,160
+Fortunately, they were in abundant supply in the stores, which told us that very few
+
+10
+00:00:42,160 --> 00:00:45,360
+people were buying them. Today, we're reviewing the RTX 5060.
+
+11
+00:00:45,360 --> 00:00:47,920
+We bought one in Taiwan and we bought one on Newegg.
+
+12
+00:00:47,920 --> 00:00:53,520
+Between them, we paid $330 for the Newegg one, $360 for the one from Taiwan.
+
+13
+00:00:53,520 --> 00:00:58,000
+So, we're ignoring MSRP and we're using the price we actually paid for purposes of this
+
+14
+00:00:58,000 --> 00:01:03,280
+review. This is a post-launch review by Nvidia's Choice, which means we can use real
+
+15
+00:01:03,280 --> 00:01:07,360
+price data rather than what largely turns out to be fake MSRPs anyway.
+
+16
+00:01:07,360 --> 00:01:11,439
+And after what we said recently about our beliefs about Nvidia trying to control the
+
+17
+00:01:11,439 --> 00:01:16,400
+narrative for media, we're probably going to be buying a lot more Nvidia GPUs uh for
+
+18
+00:01:16,400 --> 00:01:21,840
+the future. But that's okay because it'll probably make Jensen happy.
+
+19
+00:01:21,840 --> 00:01:26,220
+Nothing gives me more joy than when you buy everything from Nvidia.
+
+20
+00:01:27,119 --> 00:01:30,659
+I just want you guys to know that.
+
+21
+00:01:31,720 --> 00:01:35,920
+But it gives me tremendous joy if you just buy something from Nvidia.
+
+22
+00:01:35,920 --> 00:01:37,920
+And that's all I want in life.
+
+23
+00:01:37,920 --> 00:01:42,880
+I just want poor Jensen to be happy as quickly as possible.
+
+24
+00:01:42,880 --> 00:01:45,200
+The 5060 is about the same as a 3070.
+
+25
+00:01:45,200 --> 00:01:50,320
+The 5060 Ti 16 GB we tested in these charts is typically between 15 and 25% better than
+
+26
+00:01:50,320 --> 00:01:53,680
+the 5060 across 1080p, 1440p, and 4K.
+
+27
+00:01:53,680 --> 00:01:58,479
+against the 4060 Ti. Typically, the 5060 is either slightly worse or slightly better.
+
+28
+00:01:58,479 --> 00:02:03,040
+They're largely about the same with a swing of about 5% one way or the other.
+
+29
+00:02:03,040 --> 00:02:08,800
+The 5060 is between 6% and 27% better than the 4060 depending on the game tested and
+
+30
+00:02:08,800 --> 00:02:15,680
+the resolution. Commonly about 20%, the 5060 is also about 34% to 49% better than the
+
+31
+00:02:15,680 --> 00:02:19,599
+3060 from 2021. But VRAM is the problem.
+
+32
+00:02:19,599 --> 00:02:24,160
+8 gigabytes becomes limiting at times and will increasingly become a limiter.
+
+33
+00:02:24,160 --> 00:02:29,040
+There are a couple games where Intel's B580 performs at about the level of the new RTX
+
+34
+00:02:29,040 --> 00:02:33,920
+5060. Intel still has a lot of ground to gain though, so it's not fully there yet to
+
+35
+00:02:33,920 --> 00:02:36,480
+take the market share, but it's getting closer.
+
+36
+00:02:36,480 --> 00:02:41,280
+AMD's RX960 XT will launch soon, so we'll have a review of that one within days.
+
+37
+00:02:41,280 --> 00:02:44,800
+And if you're watching this right before that launch, just wait.
+
+38
+00:02:44,800 --> 00:02:46,800
+I just you'll have the data soon.
+
+39
+00:02:46,800 --> 00:02:49,360
+And it appears like the 5060 is not going anywhere.
+
+40
+00:02:49,360 --> 00:02:52,879
+There are plenty of options to get one if you still want a day or two.
+
+41
+00:02:52,879 --> 00:02:58,959
+In this review, we're going to have data going back to the GTX 1060 6 GB from 2016,
+
+42
+00:02:58,959 --> 00:03:04,000
+which means we have had a 33% increase in VRAM in almost 10 years.
+
+43
+00:03:04,000 --> 00:03:06,000
+So, that's good. That's that's great.
+
+44
+00:03:06,000 --> 00:03:07,519
+Let's get into this quick review.
+
+45
+00:03:07,519 --> 00:03:11,680
+Before that, this video is brought to you by Thermalite and the Frozen Prism 360 liquid
+
+46
+00:03:11,680 --> 00:03:15,360
+cooler. Thermal Wright's frozen prism is one of the most affordable liquid coolers on
+
+47
+00:03:15,360 --> 00:03:19,519
+the market and is able to achieve competitive results with a high cold plate convexity
+
+48
+00:03:19,519 --> 00:03:22,879
+that applies pressure essentially to the silicon area based on our testing.
+
+49
+00:03:22,879 --> 00:03:25,280
+This works on both AMD and Intel.
+
+50
+00:03:25,280 --> 00:03:29,440
+We previously benchmarked the frozen prism and found that it's overall competitive for
+
+51
+00:03:29,440 --> 00:03:32,640
+its price point. The cooler comes in a few color variations.
+
+52
+00:03:32,640 --> 00:03:37,200
+It has a blackout option and an RGB option, and it's the cheapest liquid cooler we've
+
+53
+00:03:37,200 --> 00:03:40,400
+tested anytime recently that still hits performance markers.
+
+54
+00:03:40,400 --> 00:03:42,319
+Learn more at the link in the description below.
+
+55
+00:03:42,319 --> 00:03:46,400
+Quick overview on the specs. The 5060 remains readily available online even now.
+
+56
+00:03:46,400 --> 00:03:51,920
+It ranges from $300 to $360 commonly, but as of filming this, we are seeing options
+
+57
+00:03:51,920 --> 00:03:56,640
+at $300 and $320 again because probably they're preempting the 960 XT launch.
+
+58
+00:03:56,640 --> 00:03:58,159
+Those were out of stock when we bought ours.
+
+59
+00:03:58,159 --> 00:04:04,159
+The RTX 5060 has 8 GB of GDDDR7 memory on an anemic 128bit bus.
+
+60
+00:04:04,159 --> 00:04:09,599
+It has 3,840 CUDA cores, theoretically 48 rocks, but who the knows if they're actually
+
+61
+00:04:09,599 --> 00:04:12,799
+there. And it uses GB 206 for this core.
+
+62
+00:04:12,799 --> 00:04:16,400
+It's also on a PCIe 5.0 by8 interface.
+
+63
+00:04:16,400 --> 00:04:18,880
+So, it's populating half of the available lanes.
+
+64
+00:04:18,880 --> 00:04:23,040
+And in fact, on this model, which is called the Gigabyte Eagle OC, which is not really
+
+65
+00:04:23,040 --> 00:04:26,160
+that OC, it's using a halflength slot.
+
+66
+00:04:26,160 --> 00:04:31,680
+So, in the very least, for as many downsides as cutting the length count in half can
+
+67
+00:04:31,680 --> 00:04:36,000
+have for older systems when socketing this into something as an upgrade from years and
+
+68
+00:04:36,000 --> 00:04:40,240
+years ago, the benefit is it's at least not using a full-length slot.
+
+69
+00:04:40,240 --> 00:04:45,120
+This is about as cut down a model as Nvidia could have possibly made while still calling
+
+70
+00:04:45,120 --> 00:04:50,400
+it RTX. In our previous video about Nvidia's shrinkflation, we made this chart showing
+
+71
+00:04:50,400 --> 00:04:56,639
+how Nvidia's modern RTX 4060 is similar to the GTX 750 and Guda Core present relative
+
+72
+00:04:56,639 --> 00:05:02,960
+to the larger configuration. And in fact, its RTX 5070 was similar to an RTX 3050 by
+
+73
+00:05:02,960 --> 00:05:08,639
+this metric. If we were to add the 5060 to this chart, it'd be at 15.6% of the full
+
+74
+00:05:08,639 --> 00:05:12,560
+GB 202 config and 17.6% of the 5090.
+
+75
+00:05:12,560 --> 00:05:19,520
+So, this card is hardly deserving of the GeForce branding, especially GeForce RTX.
+
+76
+00:05:19,520 --> 00:05:23,120
+But, as Jensen Juan said, there no GeForce gamer in the room.
+
+77
+00:05:23,120 --> 00:05:27,440
+That's right. Like vampires, they've sucked the lifeblood out of PC gaming and have
+
+78
+00:05:27,440 --> 00:05:32,880
+successfully damaged the gaming industry, but the core remains the anti-consumer behavior,
+
+79
+00:05:32,880 --> 00:05:35,199
+which just kind of brings everyone down.
+
+80
+00:05:35,199 --> 00:05:40,160
+So, anyway, on that positive note, let's benchmark this video card.
+
+81
+00:05:40,160 --> 00:05:45,840
+Starfield is up now. At 1080p, the RTX 5060 ran at 66 FPS average and improved upon
+
+82
+00:05:45,840 --> 00:05:51,340
+the 3060 Ti by an impressive world rending
+
+83
+00:05:51,479 --> 00:05:55,199
+3.1%. This is the improvement we came here for.
+
+84
+00:05:55,199 --> 00:06:01,440
+This is why we buy GPUs. In just five short years, and one dead add-in board partner
+
+85
+00:06:01,440 --> 00:06:09,240
+later, the EVGA 3060Ti FTW3 has finally been unseated by a new 60class card.
+
+86
+00:06:09,240 --> 00:06:16,319
+Wow, that's exciting. Even more excitingly, the 5060 improves upon the 4060 by 4.1
+
+87
+00:06:16,319 --> 00:06:21,199
+FPS average. That's such a big improvement that it's almost noticeable.
+
+88
+00:06:21,199 --> 00:06:26,080
+This 6.6% uplift isn't just something that you can get with any technology.
+
+89
+00:06:26,080 --> 00:06:30,160
+You have to actively try to produce this little of an improvement.
+
+90
+00:06:30,160 --> 00:06:34,960
+If only we ran all of this through an arbitrary frame multiplier, it'd look impressive.
+
+91
+00:06:34,960 --> 00:06:38,720
+Against the 6T700 XT, uplift is only 13%.
+
+92
+00:06:38,720 --> 00:06:40,960
+Intel is still bested by Nvidia.
+
+93
+00:06:40,960 --> 00:06:47,120
+So the B580 here running at 51 FPS average yielded a 29% advantage to the 5060.
+
+94
+00:06:47,120 --> 00:06:50,960
+However, the ARC GPUs have had issues with frame time pacing in this game.
+
+95
+00:06:50,960 --> 00:06:54,800
+That significantly hurt their viability beyond what the average FPS shows.
+
+96
+00:06:54,800 --> 00:06:57,600
+And you can see that in the 1% and.1% lows.
+
+97
+00:06:57,600 --> 00:07:04,000
+Below that, the 3060 ran at 49 FPS average for a 34% uplift to the 5060, with the 2060
+
+98
+00:07:04,000 --> 00:07:09,840
+yielding a 73% improvement. At 1440p, the 5060 ran at 52 FPS average and slightly trailed
+
+99
+00:07:09,840 --> 00:07:14,080
+the 3070. The lead over prior generations lines up like this.
+
+100
+00:07:14,080 --> 00:07:19,440
+The 4060's 47 FPS average is indistinguishable at a human level, though technically
+
+101
+00:07:19,440 --> 00:07:22,400
+the 5060 is 9% better in average frame rate.
+
+102
+00:07:22,400 --> 00:07:25,280
+The same is true against the 6700 XT.
+
+103
+00:07:25,280 --> 00:07:31,360
+Intel's B580 is down at 41 FPS average and gives the 5060 an advantage of 27%, but again
+
+104
+00:07:31,360 --> 00:07:33,440
+with the frame time pacing issues.
+
+105
+00:07:33,440 --> 00:07:39,440
+The 3060's 38 FPS average establishes a 37% improvement to the 5060 when spanning multiple
+
+106
+00:07:39,440 --> 00:07:44,319
+generations with the B570 and A70 both in a similar spot for the average.
+
+107
+00:07:44,319 --> 00:07:49,520
+Upgrading from an RTX 2060 in this exact test would produce a 72% improvement in average
+
+108
+00:07:49,520 --> 00:07:55,360
+frame rate. But unfortunately for the 5060, the 4060 Ti and 3070 are both superior,
+
+109
+00:07:55,360 --> 00:08:00,720
+and the 3060 Ti is functionally identical in performance to the new 5060, which is just
+
+110
+00:08:00,720 --> 00:08:06,319
+sad. The RTX 3060Ti is almost too good by today's standards.
+
+111
+00:08:06,319 --> 00:08:11,440
+Despite initial mixed reviews years ago, if only we knew how much worse it would get.
+
+112
+00:08:11,440 --> 00:08:16,160
+It caused issues for the 4060 Ti at launch, and now it's causing issues for the 5060.
+
+113
+00:08:16,160 --> 00:08:20,240
+4K has fewer results because none of it really matters anyway.
+
+114
+00:08:20,240 --> 00:08:23,759
+The RTX 5060 ran at 33 FPS average in this test.
+
+115
+00:08:23,759 --> 00:08:25,919
+What we care about is the relative comparison.
+
+116
+00:08:25,919 --> 00:08:31,599
+The 5060 is beaten by the 3070Ti by 17%, which will probably be a relevant number in
+
+117
+00:08:31,599 --> 00:08:35,279
+a day or two. Not going to say why, but it just feels like it.
+
+118
+00:08:35,279 --> 00:08:41,760
+The 5060Ti is just past that marker at 41 FPS average, leading the 5060 by 25%.
+
+119
+00:08:41,760 --> 00:08:45,839
+The 5070 is next in the hierarchy, up at 65% improvement.
+
+120
+00:08:45,839 --> 00:08:51,760
+The 9070 runs at about the level of a 4070Ti, but we'll see where the 9060 XT falls
+
+121
+00:08:51,760 --> 00:08:58,080
+soon. In Dragon Sagma 2 at 1440p, the RTX 5060 ran at 57 FPS average with lows at 45
+
+122
+00:08:58,080 --> 00:09:02,880
+to 47. Proportionally, these are well spaced lows, indicating good frame pacing.
+
+123
+00:09:02,880 --> 00:09:09,120
+The 5060's average equates to the 4060Ti 16 GB from last generation, but with half of
+
+124
+00:09:09,120 --> 00:09:14,320
+the VRAM. The RTX 5060Ti outperforms the 5060 by 22% here.
+
+125
+00:09:14,320 --> 00:09:16,640
+That's the 16 GB model, the Ti.
+
+126
+00:09:16,640 --> 00:09:21,360
+The 9060 XT would be interesting if we were allowed to show it already, but we might
+
+127
+00:09:21,360 --> 00:09:24,480
+not have tested it yet. And if we had, we couldn't show it.
+
+128
+00:09:24,480 --> 00:09:30,000
+We can show the 9070 though, and that's at 106 FPS average with its own consistent frame
+
+129
+00:09:30,000 --> 00:09:33,440
+pacing. The lead over the 5060 is 86%.
+
+130
+00:09:33,440 --> 00:09:36,000
+Pricing is also significantly higher, though.
+
+131
+00:09:36,000 --> 00:09:41,839
+The two generation old 6T700 XT roughly equates the 5060 as does the 3070 from a few
+
+132
+00:09:41,839 --> 00:09:47,760
+generations back. We're seeing sold eBay listings for around $270 to $320 for the 3070,
+
+133
+00:09:47,760 --> 00:09:50,720
+putting it in the same price class as a new 5060.
+
+134
+00:09:50,720 --> 00:09:56,640
+The 3060 Ti ran at 53 FPS average, meaning it achieved 93% of the performance of the
+
+135
+00:09:56,640 --> 00:10:03,200
+5060. The 3060Ti was originally around $400 MSRP and today can be found in sold eBay
+
+136
+00:10:03,200 --> 00:10:08,560
+listings for $150 to $260 with several listings selling around $230.
+
+137
+00:10:08,560 --> 00:10:14,480
+Intel's Arc B580 ran at 44 FPS average in this test, allowing the 5060 a lead of 30%.
+
+138
+00:10:14,480 --> 00:10:20,079
+MSRP is $250 and the cards were commonly in the 400s for a while, but we're seeing regular
+
+139
+00:10:20,079 --> 00:10:24,160
+listings now at $300 new at price par in this game specifically.
+
+140
+00:10:24,160 --> 00:10:26,959
+That makes the 5060 a better buy than the B580.
+
+141
+00:10:26,959 --> 00:10:30,720
+But Intel is at least entering the conversation and it is competitive in some of the
+
+142
+00:10:30,720 --> 00:10:37,600
+other games. Against the last generation 4060, the 5060 leads by 27% at 57 FPS to 45
+
+143
+00:10:37,600 --> 00:10:42,800
+FPS average. Against the 3060 from 2021, the improvement is 45%.
+
+144
+00:10:42,800 --> 00:10:46,800
+It's not great for 4 years versus the 2060 from 2019.
+
+145
+00:10:46,800 --> 00:10:52,320
+Uplift is 87%. AMD's 9060 XT is what we really need to study in a day or so, though.
+
+146
+00:10:52,320 --> 00:10:58,560
+At 1080p, the RTX 5060 ran at 76 FPS average and held lows at 60 to 62 FPS.
+
+147
+00:10:58,560 --> 00:11:04,720
+The 3070 again roughly equates the 5060 with the 3060Ti only marginally behind at 68
+
+148
+00:11:04,720 --> 00:11:12,000
+FPS average. The 6T700 XT ties the 3060 Ti with the 5060 about 12% better than both.
+
+149
+00:11:12,000 --> 00:11:19,320
+Generationally, the 5060 improves on the 4060 by 23%, the 3060 by 48%, the 2060 by
+
+150
+00:11:19,320 --> 00:11:26,800
+91%, and the 1060 by 237%. Although the GTX 1060, this one specifically,
+
+151
+00:11:26,800 --> 00:11:32,800
+had a variant at 6 GB. So, somehow we've only improved on that by 33% capacity.
+
+152
+00:11:32,800 --> 00:11:38,079
+Above the 5060, we have the 4060 Ti at a couple FPS ahead, which is just embarrassing
+
+153
+00:11:38,079 --> 00:11:45,279
+for the 5060. As with the 9060, uh, moving on, the 5060 Ti leads the 5060
+
+154
+00:11:45,279 --> 00:11:51,360
+by 22% with the 5070 leading by 65% and 9070 by 75%.
+
+155
+00:11:51,360 --> 00:11:53,040
+Price on all of these is higher.
+
+156
+00:11:53,040 --> 00:11:57,200
+These latter two are significantly more expensive, of course, so that lead makes sense.
+
+157
+00:11:57,200 --> 00:12:00,399
+Final Fantasy 14 Dawn Trail is up now, first at 4K.
+
+158
+00:12:00,399 --> 00:12:04,800
+This particular set of tests is a weaker showing for the AMD RX90 series.
+
+159
+00:12:04,800 --> 00:12:10,160
+As we've shown in the 9070 XT and 9070 reviews, Nvidia is mostly competing against itself
+
+160
+00:12:10,160 --> 00:12:16,720
+here. The RTX 5060 ran at 47 FPS average when at 4K, landing it below the Intel B580.
+
+161
+00:12:16,720 --> 00:12:20,480
+That's great news for Intel considering this is only their second generation.
+
+162
+00:12:20,480 --> 00:12:24,160
+Lows are the same between them, meaning frame time pacing is the same.
+
+163
+00:12:24,160 --> 00:12:27,200
+Another victory for Intel considering how new it is here.
+
+164
+00:12:27,200 --> 00:12:34,800
+The 5060 Ti leads the 5060 by a poultry 16% with the 4070 28% ahead and the 9070 34%
+
+165
+00:12:34,800 --> 00:12:40,160
+ahead. Again, the 9070 series has not done well in Final Fantasy 14 in this testing
+
+166
+00:12:40,160 --> 00:12:46,240
+and that shows here. The other direction, the 5060's 47 FPS average leads the 460Ti
+
+167
+00:12:46,240 --> 00:12:49,920
+by just 5 FPS with the 6700 XT just behind that.
+
+168
+00:12:49,920 --> 00:12:55,680
+For reference, sold 6700 XT 12 gigabyte listings have the card between 200 and $320
+
+169
+00:12:55,680 --> 00:13:01,760
+commonly in the US. The A770 is just below that, giving the 5060 just a 16% lead.
+
+170
+00:13:01,760 --> 00:13:08,959
+Generationally, the 5060 leads the 4060 by 28%, the 3060 by 41%, the 2060 by 64%,
+
+171
+00:13:08,959 --> 00:13:16,160
+and the 1060 by 191%. 1440p has the 5060 again tied with Intel's B580 again in an embarrassing
+
+172
+00:13:16,160 --> 00:13:20,959
+showing for Nvidia. If Intel keeps at it, the company may have a real chance at disruption.
+
+173
+00:13:20,959 --> 00:13:25,680
+The hard part for Intel will be maintaining competitive prices while often using larger
+
+174
+00:13:25,680 --> 00:13:31,120
+dies to be competitive. The 3060Ti leads the 5060 and another embarrassment for Nvidia
+
+175
+00:13:31,120 --> 00:13:37,200
+at 3% ahead of the 5060. The 3070 and 7700 XT are next in line above, followed by the
+
+176
+00:13:37,200 --> 00:13:44,240
+5060 Ti 16 GB at 19% ahead. The gap over the 5060 increases at 1440p versus 4K
+
+177
+00:13:44,240 --> 00:13:49,360
+based on these numbers. Generationally, the 5060 uplift over the 4060 Ti is just 4%
+
+178
+00:13:49,360 --> 00:13:56,399
+or 21% over the 4060, 39% over the 3060, 56% over the 2060, and 163% over
+
+179
+00:13:56,399 --> 00:14:00,000
+the 1060. All of these numbers are down versus the improvement at 4K.
+
+180
+00:14:00,000 --> 00:14:04,480
+Resident Evil 4 at 4K has the RTX 5060 at 46 FPS average.
+
+181
+00:14:04,480 --> 00:14:07,040
+Again, basically tying the RTX 3070.
+
+182
+00:14:07,040 --> 00:14:08,800
+But there's something worse this time.
+
+183
+00:14:08,800 --> 00:14:13,519
+The A770 also ties the 5060 with the B580 just behind it.
+
+184
+00:14:13,519 --> 00:14:17,040
+The RTX 5060Ti leads the 5060 by 22% here.
+
+185
+00:14:17,040 --> 00:14:22,880
+And we'll have to see if the 9060 XT falls anywhere near this area, just vaguely at
+
+186
+00:14:22,880 --> 00:14:25,199
+all, but we don't know yet, obviously.
+
+187
+00:14:25,199 --> 00:14:29,920
+For now, the 9070 is 96% ahead at a much higher base price.
+
+188
+00:14:29,920 --> 00:14:35,199
+Against older parts, the 5060's 46 FPS average has it basically tied with the 4060 Ti
+
+189
+00:14:35,199 --> 00:14:37,680
+and only 7% ahead of the 3060 Ti.
+
+190
+00:14:37,680 --> 00:14:44,079
+The B570 sits down here too with the 4060 down at 35 FPS average to give the 5060 a
+
+191
+00:14:44,079 --> 00:14:50,560
+lead of 34%. Improvement on the 3060 is 55% with the uplift on the 2060 at 92%.
+
+192
+00:14:50,560 --> 00:14:56,480
+At 1440p, the RTX 5060 ran at 91 FPS average and kept frame time pacing consistent.
+
+193
+00:14:56,480 --> 00:14:59,040
+Not in a remarkable way, but a predictable one.
+
+194
+00:14:59,040 --> 00:15:03,760
+Most of the GPUs tested in this game farewell for frame time pacing, and the 5060 is
+
+195
+00:15:03,760 --> 00:15:09,760
+among them. The 4060 Ti had a result functionally equal to the 5060 with the 6T700 XT
+
+196
+00:15:09,760 --> 00:15:12,399
+slightly ahead of both and in all three metrics.
+
+197
+00:15:12,399 --> 00:15:18,880
+The 3070Ti is next with the 5060 Ti at 112 FPS average and ahead of the 5060 by 24%.
+
+198
+00:15:18,880 --> 00:15:24,720
+Below the 5060, the A770 and B580 both encroach on its rank at about 85 FPS average.
+
+199
+00:15:24,720 --> 00:15:28,959
+Unfortunately for Intel though, frame times are inconsistent on these cards as shown
+
+200
+00:15:28,959 --> 00:15:34,240
+in the low variability for the B580 as compared to the A770 and the 5060.
+
+201
+00:15:34,240 --> 00:15:36,240
+ARC still has ground to gain here.
+
+202
+00:15:36,240 --> 00:15:38,480
+It's just inconsistent in general right now.
+
+203
+00:15:38,480 --> 00:15:45,440
+Versus lowered down GPUs, the 5060 improves upon the 3060 TiFTW3 by 10%, the B570 by
+
+204
+00:15:45,440 --> 00:15:52,000
+24%, the 6600 XT by 28%, 4060 by 31%, and the 2060 by 94%.
+
+205
+00:15:52,000 --> 00:15:56,160
+Blackmmith who call is up next, which is a title that does particularly well with Nvidia
+
+206
+00:15:56,160 --> 00:15:59,199
+devices and disproportionately so in ray tracing later.
+
+207
+00:15:59,199 --> 00:16:02,560
+Predictably 4K is unplayable on the RTX 5060.
+
+208
+00:16:02,560 --> 00:16:05,360
+The 5060 ends up at 25 FPS average.
+
+209
+00:16:05,360 --> 00:16:11,120
+From a relative standpoint, the 5060 Ti has a 23% higher average frame rate, which is
+
+210
+00:16:11,120 --> 00:16:16,320
+consistent with other tests. The 5070 is 59% better here and approaching playability,
+
+211
+00:16:16,320 --> 00:16:21,920
+but isn't there yet. The 9070 is around the same level as the 5070, including in 1%
+
+212
+00:16:21,920 --> 00:16:24,880
+and.1% lows. But let's move on to something more realistic.
+
+213
+00:16:24,880 --> 00:16:30,160
+1440p, the 5060 runs at 46 FPS average with frame time pacing consistent, not different
+
+214
+00:16:30,160 --> 00:16:33,279
+from most other cards in this test with the exception of Intel.
+
+215
+00:16:33,279 --> 00:16:36,959
+The 5060 is about tied with the 3070 and 7700 XT.
+
+216
+00:16:36,959 --> 00:16:42,399
+Realistically, the 4060Ti 16 GB is also at about the same performance as the 5060 here,
+
+217
+00:16:42,399 --> 00:16:48,160
+but with way more VRAM. The 3060Ti's 42 FPS average means that the 5060 has improved
+
+218
+00:16:48,160 --> 00:16:55,040
+upon it by just 9%. Generationally, the 5060 is 25% ahead of the 4060, 47% ahead of
+
+219
+00:16:55,040 --> 00:16:58,079
+the 3060, and 84% ahead of the 2060.
+
+220
+00:16:58,079 --> 00:17:03,759
+At 1080p, the 5060 held a playable 66 FPS average with lows representing consistent
+
+221
+00:17:03,759 --> 00:17:10,799
+frame times. The 7700 XT, 4060 Ti, 16 GB, and 3070 are all indistinguishable in experience
+
+222
+00:17:10,799 --> 00:17:14,000
+for the player. The 3070Ti isn't much different either.
+
+223
+00:17:14,000 --> 00:17:18,720
+The 5060 ends up better than the 3060 Ti by only 13.5%.
+
+224
+00:17:18,720 --> 00:17:23,439
+It improves on the 4060 by 21% and Intel's B580 by 44%.
+
+225
+00:17:23,439 --> 00:17:26,240
+Dynite 2 rasterized is up next at 4K.
+
+226
+00:17:26,240 --> 00:17:31,039
+The 5060 ran at just 32 FPS average and tied the 2080 Ti from 2018.
+
+227
+00:17:31,039 --> 00:17:34,240
+The 5060 Ti leads the 5060 by 21%.
+
+228
+00:17:34,240 --> 00:17:36,960
+And we need to move down resolution to see other cards.
+
+229
+00:17:36,960 --> 00:17:39,200
+1440p adds a lot of devices to the chart.
+
+230
+00:17:39,200 --> 00:17:45,200
+The 5060 is now at 62 FPS average, performing about the same as the 6T700 XT.
+
+231
+00:17:45,200 --> 00:17:51,039
+And again, disappointingly for Nvidia, the 3060 Ti, this was also one of the games where
+
+232
+00:17:51,039 --> 00:17:54,880
+the 3060Ti embarrasses the 4060Ti previously.
+
+233
+00:17:54,880 --> 00:17:58,720
+So, at least we see that trend continuing for one last generation.
+
+234
+00:17:58,720 --> 00:18:01,039
+Hopefully, they could always do another one, I guess.
+
+235
+00:18:01,039 --> 00:18:06,320
+Even Intel's B580 outperforms the 5060 this time in both the average frame rate and
+
+236
+00:18:06,320 --> 00:18:12,480
+the lows. The 5060Ti outperforms the 5060 by 20% here against the 4060 Ti.
+
+237
+00:18:12,480 --> 00:18:18,559
+The 5060 is roughly equivalent again with the uplift over the 4060 at 26% followed by
+
+238
+00:18:18,559 --> 00:18:21,679
+the 3060 at 52% improved to the 5060.
+
+239
+00:18:21,679 --> 00:18:24,240
+Cyberpunk 2077 Phantom Liberty is up now.
+
+240
+00:18:24,240 --> 00:18:30,559
+The last one for rasterization here at 4K and rasterize the 5060 ran at 24.4 FPS average.
+
+241
+00:18:30,559 --> 00:18:33,840
+The only usefulness here is for relative comparison.
+
+242
+00:18:33,840 --> 00:18:37,760
+That's the same as the 3070 and slightly behind the 3070Ti.
+
+243
+00:18:37,760 --> 00:18:43,360
+The 5060Ti is 28% ahead in average frame rate here with the 7800 XT ahead of that.
+
+244
+00:18:43,360 --> 00:18:47,600
+At 1440p, the 5060 hits 55 FPS average in this test.
+
+245
+00:18:47,600 --> 00:18:52,640
+That has it right between the 3070 Ti and the 3070 and experientially the same.
+
+246
+00:18:52,640 --> 00:18:57,679
+The 5060Ti is better in average frame rate by 26% coming down from the 4K lead.
+
+247
+00:18:57,679 --> 00:19:03,200
+At 1080p, the 5060 moves up to 89 FPS average and remains sandwiched by the 3070 and
+
+248
+00:19:03,200 --> 00:19:08,880
+3070 Ti. We haven't rerun the 4060 through this test lately, but the 9060 XT will definitely
+
+249
+00:19:08,880 --> 00:19:10,559
+be an interesting data point to see.
+
+250
+00:19:10,559 --> 00:19:12,640
+Moving on to rateracing testing now.
+
+251
+00:19:12,640 --> 00:19:18,320
+In Blackmith at 4K with upscaling, the RTX 5060 ran at 24 FPS average and roughly tied
+
+252
+00:19:18,320 --> 00:19:23,120
+the 9070, which performs awfully in the specific game with RT.
+
+253
+00:19:23,120 --> 00:19:25,520
+And it's also near the 3070 Ti.
+
+254
+00:19:25,520 --> 00:19:29,760
+This is unplayable and limited VRAM will get the best of it as play time extends as
+
+255
+00:19:29,760 --> 00:19:35,120
+well. So, let's move on. 1440p with upscaling, the RTX 5060 ran at 45 FPS average and
+
+256
+00:19:35,120 --> 00:19:39,360
+again roughly tied the 9070, which isn't good for the 9070.
+
+257
+00:19:39,360 --> 00:19:42,720
+This game continues to be an impossible challenge for AMD.
+
+258
+00:19:42,720 --> 00:19:46,240
+The 5060 Ti leads the 5060 by 20% here.
+
+259
+00:19:46,240 --> 00:19:50,960
+Similar to what we saw in rasterized scenario at 1080p with upscaling, the 5060 now
+
+260
+00:19:50,960 --> 00:19:57,039
+runs at 64 FPS average and is about equal to the 4060Ti 16 gigabyte and to the 3080.
+
+261
+00:19:57,039 --> 00:19:59,440
+This is the original 10 GB model.
+
+262
+00:19:59,440 --> 00:20:06,080
+The 4060 also appears on this chart at 52 FPS average with the 5060 ahead by 23%.
+
+263
+00:20:06,080 --> 00:20:12,480
+The 3060Ti's 48 FPS average means the 5060 improves on the Ampier card by 34%.
+
+264
+00:20:12,480 --> 00:20:16,799
+or 77% ahead of the 3060's 36 FPS average.
+
+265
+00:20:16,799 --> 00:20:22,400
+The B580 isn't particularly competitive here either, down at 34 FPS average and around
+
+266
+00:20:22,400 --> 00:20:28,960
+the 2070. Dragon Stoma 2 with ray tracing and tested at 4K has the 5060 at just 30 FPS
+
+267
+00:20:28,960 --> 00:20:33,360
+average, which we all know humans definitely can't see faster than.
+
+268
+00:20:33,360 --> 00:20:35,600
+That's the limit. That's as much as we can do.
+
+269
+00:20:35,600 --> 00:20:40,880
+It's 30 FPS. And so this card's basically perfect, just like Jensen said.
+
+270
+00:20:40,880 --> 00:20:45,679
+Does that make any sense? And it's perfect.
+
+271
+00:20:45,679 --> 00:20:48,720
+It's completely perfect. It guessed it perfectly.
+
+272
+00:20:48,720 --> 00:20:54,400
+The 5060 Ti leads the 5060 by 18% here, but again, we can't see those frames anyway,
+
+273
+00:20:54,400 --> 00:20:57,840
+so who cares? Let's move on to 1440p for more results we can't see.
+
+274
+00:20:57,840 --> 00:21:03,280
+At 1440p with rate tracing, the RTX 5060's 50 FPS average means you'd be able to run
+
+275
+00:21:03,280 --> 00:21:06,159
+SLI with two eyeballs to see that frame rate.
+
+276
+00:21:06,159 --> 00:21:10,640
+that ties it with the 4060 Ti 16 gigabyte and with the 3070.
+
+277
+00:21:10,640 --> 00:21:15,919
+The 7700 XT seems like a particularly useful landmark for future benchmarks and reviews
+
+278
+00:21:15,919 --> 00:21:18,880
+for reasons we can't particularly explain right now.
+
+279
+00:21:18,880 --> 00:21:21,120
+It just kind of came to us in a vision.
+
+280
+00:21:21,120 --> 00:21:26,720
+And as for the generational improvement, the 5060 posts a 27% improvement over the 4060,
+
+281
+00:21:26,720 --> 00:21:32,320
+which was previously bested by the 3060 Ti, and a 47% improvement over the 3060 non
+
+282
+00:21:32,320 --> 00:21:37,440
+Ti. 1080p brings the 5060 up to 67 FPS average when tested with ray tracing.
+
+283
+00:21:37,440 --> 00:21:42,320
+This has its performance experientially the same as the results for the 4060 Ti and
+
+284
+00:21:42,320 --> 00:21:48,640
+the 3070. With the 3060Ti not that different in experience at 60 fps average, the 6700
+
+285
+00:21:48,640 --> 00:21:51,440
+XT is in the same boat as the 3060 Ti here.
+
+286
+00:21:51,440 --> 00:21:55,919
+And over last gen, the 5060 improves by 23% by name only.
+
+287
+00:21:55,919 --> 00:22:00,799
+That's ignoring Nvidia's name games it plays where a 5060 is basically like a modern
+
+288
+00:22:00,799 --> 00:22:06,640
+30 or 50 class card at best. Dynite 2 with ray tracing and at 1440p upscaled is next.
+
+289
+00:22:06,640 --> 00:22:12,640
+In this one, the 5060 ran at 49 FPS average with the 5060 Ti ahead by 22%.
+
+290
+00:22:12,640 --> 00:22:16,799
+AMD does comparatively better in this one versus its Blackmith performance earlier,
+
+291
+00:22:16,799 --> 00:22:19,120
+but we need to go down to 1080p for more cards.
+
+292
+00:22:19,120 --> 00:22:25,600
+At 1080p upscaled, the 5060 72 FPS average has about the same as the 4060Ti 16 gigabyte,
+
+293
+00:22:25,600 --> 00:22:30,480
+but the 4060 Ti had superior 0.1% lows in this set of test passes.
+
+294
+00:22:30,480 --> 00:22:35,760
+The 5060 is about 9 to 10% better than the B580 and the 3060Ti.
+
+295
+00:22:35,760 --> 00:22:38,880
+So, Intel is doing better here than in some other benchmarks.
+
+296
+00:22:38,880 --> 00:22:43,039
+Its lows are also more consistent than some of its previous performances.
+
+297
+00:22:43,039 --> 00:22:50,559
+against the 4060. The 5060 is 25% improved or 56% improved over the 3060.
+
+298
+00:22:50,559 --> 00:22:54,720
+Andy's direct competitor will be on our chart within days, so we'll check back for that.
+
+299
+00:22:54,720 --> 00:22:59,520
+But for now, the 7800 XT seems like maybe a reasonable comparison and outperforms the
+
+300
+00:22:59,520 --> 00:23:05,360
+5060 by 13%. Resident Evil 4 at 4K is up now, this time ray traced and with upscaling.
+
+301
+00:23:05,360 --> 00:23:11,840
+The 5060 ran at 55 FPS average, again, roughly tying it with a 3070 and 6700 XT.
+
+302
+00:23:11,840 --> 00:23:18,480
+The 5060Ti is again around 22% better than the 5060 in average FPS here with lows improved
+
+303
+00:23:18,480 --> 00:23:23,280
+proportionally. Intel's B580 remains more competitive than Nvidia probably wants it
+
+304
+00:23:23,280 --> 00:23:28,000
+to be, but it still has some ground to gain to directly compete with Nvidia when assuming
+
+305
+00:23:28,000 --> 00:23:31,520
+price parody. And this is all just looking at one chart anyway.
+
+306
+00:23:31,520 --> 00:23:34,640
+It's getting there though. AMD's direct competitor will be on the charts soon enough.
+
+307
+00:23:34,640 --> 00:23:40,480
+At 1440p with upscaling and RT, the RTX 5060's 92 FPS average has it about equal to
+
+308
+00:23:40,480 --> 00:23:46,480
+the 460Ti 16 GB and slightly ahead of the 3070 and 6700 XT.
+
+309
+00:23:46,480 --> 00:23:53,440
+The 560Ti leads by 22%. Again, Intel's B580 is still back far enough that Nvidia has
+
+310
+00:23:53,440 --> 00:23:58,240
+some breathing room as long as Intel doesn't make a big generational gain with Celestial.
+
+311
+00:23:58,240 --> 00:23:59,840
+But that's a huge assumption to make.
+
+312
+00:23:59,840 --> 00:24:01,760
+Nvidia has been at this a long time.
+
+313
+00:24:01,760 --> 00:24:03,039
+and they're very competitive.
+
+314
+00:24:03,039 --> 00:24:08,960
+Against older hardware, the 5060 improves upon the 3060 Ti's 81 FPS average by a little
+
+315
+00:24:08,960 --> 00:24:12,799
+over 10 FPS with the improvement on the 4060 at about 30%.
+
+316
+00:24:12,799 --> 00:24:16,960
+As for power consumption and efficiency data, we have that, but we're going to just
+
+317
+00:24:16,960 --> 00:24:20,480
+put that in the 960 XT review so we have something to compare it to.
+
+318
+00:24:20,480 --> 00:24:24,000
+So, check back for the power data and for power efficiency.
+
+319
+00:24:24,000 --> 00:24:27,240
+And if you're watching this video much later after it's published, it would be in the
+
+320
+00:24:27,240 --> 00:24:30,000
+RX960 XT review that you can find on the channel.
+
+321
+00:24:30,000 --> 00:24:32,799
+So, 960 XT reviews go up tomorrow.
+
+322
+00:24:32,799 --> 00:24:35,760
+No, you should not buy this right now.
+
+323
+00:24:35,760 --> 00:24:40,960
+Wait for the 960 XT review. There is no shortage of supply of these, it appears.
+
+324
+00:24:40,960 --> 00:24:43,440
+And if there is, then it anyway.
+
+325
+00:24:43,440 --> 00:24:46,720
+But the 960 XT when that comes out, we'll have that review.
+
+326
+00:24:46,720 --> 00:24:51,039
+You'll be able to analyze the full market at this price spectrum at that point.
+
+327
+00:24:51,039 --> 00:24:54,640
+And uh that's got an 8 gigabyte and a 16 gigabyte model.
+
+328
+00:24:54,640 --> 00:24:59,600
+Also, the 8 GB model will have all the same complaints, which are that within years,
+
+329
+00:24:59,600 --> 00:25:02,559
+you're going to run into limitations in at least some scenarios.
+
+330
+00:25:02,559 --> 00:25:05,520
+And, you know, it's it's this is it's getting ridiculous.
+
+331
+00:25:05,520 --> 00:25:09,679
+This is like it's beyond product segmentation at this point.
+
+332
+00:25:09,679 --> 00:25:16,799
+And again, my firm belief is that Nvidia is damaging the PC gaming hobby and PC
+
+333
+00:25:16,799 --> 00:25:21,200
+building. Uh, and we explained that in the hardware and box discussion we had on their
+
+334
+00:25:21,200 --> 00:25:26,400
+channel. So, um, anyway, as for this specific card, we'll talk more about its value
+
+335
+00:25:26,400 --> 00:25:31,039
+in the 960 XT review. Nvidia is doing a lot of shady right now.
+
+336
+00:25:31,039 --> 00:25:34,480
+Uh, it is acting in what we believe to be an anti-consumer way.
+
+337
+00:25:34,480 --> 00:25:39,760
+It's doing underhanded things, we think, with its partners, both uh, industry partners
+
+338
+00:25:39,760 --> 00:25:46,320
+and media. And uh yeah, we we just don't I mean like Jensen said, you know, when you're
+
+339
+00:25:46,320 --> 00:25:49,919
+CEO, you have many children, but it's not because we don't love GeForce, but coming
+
+340
+00:25:49,919 --> 00:25:55,440
+down to the hardware itself, we'll have those numbers for you in tomorrow's video.
+
+341
+00:25:55,440 --> 00:25:56,640
+So anyway, that's it for this one.
+
+342
+00:25:56,640 --> 00:25:59,600
+Check back on the channel tomorrow because that's what's really going to matter.
+
+343
+00:25:59,600 --> 00:26:04,159
+Go to store.gamersac.net to support us directly because I mean, if they don't send us
+
+344
+00:26:04,159 --> 00:26:08,000
+cards, it's fine. We'll just buy them in multiple locations if I have to.
+
+345
+00:26:08,000 --> 00:26:13,340
+And uh you can go to patreon.com/gamers nexus to help us out there as well.
+

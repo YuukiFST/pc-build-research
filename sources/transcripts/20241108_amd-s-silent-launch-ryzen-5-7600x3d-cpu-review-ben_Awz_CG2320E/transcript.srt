@@ -1,0 +1,1172 @@
+1
+00:00:00,040 --> 00:00:01,540
+[Music]
+
+2
+00:00:01,880 --> 00:00:06,319
+AMD somewhat secretly launched the CPU we're reviewing today which is the ryzen 5 7600
+
+3
+00:00:06,319 --> 00:00:13,599
+x3d it's new x3d part zen4 six cores 12 threads and it is $300 so uh this is a CPU
+
+4
+00:00:13,599 --> 00:00:18,880
+we bought from Micro Center in Charlotte they mailed it up to us and uh AMD did not
+
+5
+00:00:18,880 --> 00:00:24,359
+email us or as far as we know really anybody about the CPU there was no media activity
+
+6
+00:00:24,359 --> 00:00:29,039
+they didn't do any press events press briefings or press sampling for reviews so it
+
+7
+00:00:29,039 --> 00:00:33,680
+just sort of quiet ly launched out to the market and we had viewers ask a couple weeks
+
+8
+00:00:33,680 --> 00:00:39,879
+ago why we hadn't reviewed it and the answer was we didn't know it existed now we have
+
+9
+00:00:39,879 --> 00:00:44,600
+one though so this is similar to the 5600 xpd launch in that way this runs on Zen 4
+
+10
+00:00:44,600 --> 00:00:50,879
+it's advertised as having a maximum 4.7 GHz boost Glock and 4.1 base TDP is listed as
+
+11
+00:00:50,879 --> 00:00:57,879
+65 watts and the 7600 X has a higher TDP at 105 watts and runs an advertised Max clock
+
+12
+00:00:57,879 --> 00:01:04,839
+of 5.3 GHz or 4. 7 base that make the 7600 X better in some very specific frequency
+
+13
+00:01:04,839 --> 00:01:09,880
+constraint scenarios which can't utilize the extra cash like in our non-gaming test
+
+14
+00:01:09,880 --> 00:01:14,200
+but it'll also make it more power hungry and having the extra cash normally allows better
+
+15
+00:01:14,200 --> 00:01:18,439
+performance in gaming even if the frequencies lower and it tends to be more efficient
+
+16
+00:01:18,439 --> 00:01:23,680
+that make the 7600 in some ways more of a direct comparison by TDP which that one is
+
+17
+00:01:23,680 --> 00:01:29,000
+also 65 Watts so 7600 x2d was a bit of a surprise to us reviewing it today following
+
+18
+00:01:29,000 --> 00:01:33,840
+our 9800 XD review and uh it ended up being one of the most efficient CPUs we've tested
+
+19
+00:01:33,840 --> 00:01:38,280
+because of its combination of lower TDP so the lower uh power budget which it's constrained
+
+20
+00:01:38,280 --> 00:01:44,560
+by AMD and the x3d additional cash let's get into the review before that this video
+
+21
+00:01:44,560 --> 00:01:49,000
+is brought to you by Squarespace and visiting squarespace.com Gamers Nexus will give
+
+22
+00:01:49,000 --> 00:01:53,040
+you 10% off your first purchase with them we've built a number of our own websites with
+
+23
+00:01:53,040 --> 00:01:57,759
+Squarespace where we list catastrophic PC Hardware failures to inform subscribers of
+
+24
+00:01:57,759 --> 00:02:02,640
+those failures we also built our store site with Squarespace using its built-in e-commerce
+
+25
+00:02:02,640 --> 00:02:06,680
+tools and of course we built a website for our CEO snowflake because she demanded our
+
+26
+00:02:06,680 --> 00:02:10,840
+audience know who really runs the show get to the core of your idea and spend less time
+
+27
+00:02:10,840 --> 00:02:15,480
+on web design by signing up at squarespace.com Gamers Nexis or click the link below
+
+28
+00:02:15,480 --> 00:02:20,360
+so technically the CPU is another Micro Center exclusive like the 5600 x2d we're not
+
+29
+00:02:20,360 --> 00:02:25,040
+sure if that'll change we don't know if they'll open it up to a wider Market uh if they'll
+
+30
+00:02:25,040 --> 00:02:28,879
+do any official shipping or anything like that or how many they have but getting into
+
+31
+00:02:28,879 --> 00:02:35,920
+the pricing first so currently the 7600 X non 3D is $224 on New Egg 28 bucks on Amazon
+
+32
+00:02:35,920 --> 00:02:39,599
+at the time we're writing this anyway it's $190 from Micro Center which is probably
+
+33
+00:02:39,599 --> 00:02:44,879
+the more like for like comparison to the $300 76 x3d because you'd have to buy it there
+
+34
+00:02:44,879 --> 00:02:50,440
+other relevant Parts include the 7800 x2d at eight cores and 16 threads priced at 480
+
+35
+00:02:50,440 --> 00:02:56,879
+bucks or so on Amazon 450 on microcender site between the two it's $150 to $180 more
+
+36
+00:02:56,879 --> 00:03:04,159
+expensive to get the R7 7800x X 3D or the new 9800 x3d which is $480 then the
+
+37
+00:03:04,159 --> 00:03:11,280
+7600 x3d R5 Intel's most relevant modern competition might include the $320
+
+38
+00:03:11,280 --> 00:03:16,560
+245k which is their Ultra five line again you can think of that like maybe a5600 k or
+
+39
+00:03:16,560 --> 00:03:24,239
+something it also has the $350 4700k $344 13700 K or oddly
+
+40
+00:03:24,239 --> 00:03:31,400
+the 12900 K which is a 99 CPU at 277 bucks which is from Intel's best architecture right
+
+41
+00:03:31,400 --> 00:03:36,400
+now Alder Lake because it didn't have the problems that we don't need to go over again
+
+42
+00:03:36,400 --> 00:03:41,560
+right this minute uh but at 277 bucks it's been as low as like 120 or something from
+
+43
+00:03:41,560 --> 00:03:46,879
+Best Buy uh that CPU is actually oddly still relevant right now though although we wouldn't
+
+44
+00:03:46,879 --> 00:03:51,640
+recommend buying into a platform that's that's basically done well is done at this point
+
+45
+00:03:51,640 --> 00:03:54,799
+uh but it is something to pay attention to so today's review is going to be kept as
+
+46
+00:03:54,799 --> 00:03:58,720
+simple as possible we're not going to go as crazy in depth as in the 9800 xpd review
+
+47
+00:03:58,720 --> 00:04:03,480
+just letting you know all know up in advance uh we just launched a massive 38 minute
+
+48
+00:04:03,480 --> 00:04:09,239
+deep dive of the 9800 x2d so if you want extra charts with more discussion of the components
+
+49
+00:04:09,239 --> 00:04:14,200
+on it then you should check that review for all of that uh this is however just adding
+
+50
+00:04:14,200 --> 00:04:19,000
+the 76 x2d and just coming off of all that hard work we wanted something a little simpler
+
+51
+00:04:19,000 --> 00:04:23,120
+and straightforward to do and this one's pretty straightforward so uh check out the
+
+52
+00:04:23,120 --> 00:04:27,360
+98x link below if you want the rest but for now let's get into a review of the new 7600
+
+53
+00:04:27,360 --> 00:04:32,759
+x2d which is again $300 so we'll be comparing it to some other $ 300ish CPUs we'll start
+
+54
+00:04:32,759 --> 00:04:36,680
+with a frequency inspection to understand the performance we see later here's an allcore
+
+55
+00:04:36,680 --> 00:04:42,199
+workload the 900 x2d we just reviewed ran at about 50 to 25 MHz average which is an
+
+56
+00:04:42,199 --> 00:04:47,240
+impressive clock to hold for a 3D cache part it's also a flat hold of the frequency
+
+57
+00:04:47,240 --> 00:04:52,280
+thanks to the extra power budget the 7800 x2d fluctuates more due to the power constraints
+
+58
+00:04:52,280 --> 00:04:59,320
+holding around 4850 MHz on average the 7600 x2d comes in below that at 4700 to 4730
+
+59
+00:04:59,320 --> 00:05:05,080
+MH htz also moving up and down through the test for perspective the 7600 X non-3d part
+
+60
+00:05:05,080 --> 00:05:12,560
+ran at about the same clock as the 90x 3D up around 5225 mahz if you see the 7600
+
+61
+00:05:12,560 --> 00:05:18,440
+X outperform the 7600 x3d in some tests that won't be a surprise anything which relies
+
+62
+00:05:18,440 --> 00:05:23,800
+on the cash less than on the higher clocks will see a regression in performance this
+
+63
+00:05:23,800 --> 00:05:28,880
+is less prevalent on Zen 5 with the 900 X2 due to the higher power budget and because
+
+64
+00:05:28,880 --> 00:05:34,479
+the 9700 had a lower power budget but it's common on the 7,000 and the 5000 series this
+
+65
+00:05:34,479 --> 00:05:38,960
+chart is for the maximum single core boost during a cinebench single threaded workload
+
+66
+00:05:38,960 --> 00:05:43,800
+this allows us to see how fast the cores go when unlikely to breach power limits the
+
+67
+00:05:43,800 --> 00:05:49,479
+9800 x2d we just reviewed held the same 5225 MHz clock that we saw in all core testing
+
+68
+00:05:49,479 --> 00:05:54,360
+and did so throughout the Benchmark the 7800 x2d ran faster than its all core workload
+
+69
+00:05:54,360 --> 00:05:59,720
+which is more typical that had it at 50/50 MHz during this test on the fastest core
+
+70
+00:05:59,720 --> 00:06:05,840
+per interval the 7600 XD is far slower than that with a comparatively huge drop to 4750
+
+71
+00:06:05,840 --> 00:06:10,880
+MHz for the fastest single core per interval that's a large reduction that'll likely
+
+72
+00:06:10,880 --> 00:06:16,319
+contribute to losses in certain titles maybe like Final Fantasy more than the core count
+
+73
+00:06:16,319 --> 00:06:23,280
+difference between the 78 and the 76 Wood the 7600 X ran at 5450 MHz for the fastest
+
+74
+00:06:23,280 --> 00:06:28,120
+single core which will also benefit it in lightly threaded scenarios versus the x3d
+
+75
+00:06:28,120 --> 00:06:32,680
+part in situations where the extra cash doesn't contribute much let's move on to some
+
+76
+00:06:32,680 --> 00:06:37,479
+gaming benchmarks for gaming efficiency first we were impressed with the 7600 x2d is
+
+77
+00:06:37,479 --> 00:06:41,840
+efficient performance in balers Gate 3 it's the new most efficient CPU in our testing
+
+78
+00:06:41,840 --> 00:06:46,120
+here our efficiency benchmarks are a combination of both power drawn during the test
+
+79
+00:06:46,120 --> 00:06:50,800
+and the performance output in the test which is FPS in this situation tweaking either
+
+80
+00:06:50,800 --> 00:06:55,800
+of those two dials can improve efficiency since it's a calculation of the two the 7600
+
+81
+00:06:55,800 --> 00:07:01,360
+x2d ended up at 42.8 watts in this test which has it reduced used from the 5700 x2d
+
+82
+00:07:01,360 --> 00:07:07,720
+the 5800 x2d and the 7800 x2d it's among the lowest power drw Parts in this test alongside
+
+83
+00:07:07,720 --> 00:07:14,120
+others like the r 72700 with the 12 watt reduction from the 7800 x2d and with performance
+
+84
+00:07:14,120 --> 00:07:20,599
+similar to the 5700 x2d the 7600 x2d ends up at 2.7 FPS per watt which is an awesome
+
+85
+00:07:20,599 --> 00:07:25,720
+result that we didn't expect to see the 9800 xdd is alongside it at the top roughly
+
+86
+00:07:25,720 --> 00:07:31,919
+tied with the 7800 x2d at 2.3 to 2.4 FPS s per watt this is a strong start and for the
+
+87
+00:07:31,919 --> 00:07:39,319
+7600 non X non x3d that landed at 1.6 FPS per watt which puts it above the
+
+88
+00:07:39,319 --> 00:07:46,159
+5600x below the 5800 X2 and predictably above the 7600 X but it's still below the 7600
+
+89
+00:07:46,159 --> 00:07:51,960
+x2d Final Fantasy 14 Dawn tril also has insanely efficient performance the CPU is once
+
+90
+00:07:51,960 --> 00:07:56,280
+again not the best performer on the charts but it encroaches on the top and manages
+
+91
+00:07:56,280 --> 00:08:01,039
+to do so while at 34 Watts during this benchmark because the power is so much lower
+
+92
+00:08:01,039 --> 00:08:07,080
+overall the efficiency climbs despite a reduction in Max FPS versus better AMD Parts
+
+93
+00:08:07,080 --> 00:08:13,560
+the end result is a 10.3 FPS per watt rating the highest we've seen against 8.3 FPS
+
+94
+00:08:13,560 --> 00:08:18,479
+per watt on the 7800 x2d the 7800 x2d is reaching the upper bound of what it can achieve
+
+95
+00:08:18,479 --> 00:08:23,199
+for performance it's possible that this number increases with the launch of the 5090
+
+96
+00:08:23,199 --> 00:08:28,120
+but for now it's stuck at 8.3 FPS per watt the 7600 X Original Part pulls a little more
+
+97
+00:08:28,120 --> 00:08:33,519
+power and performs far worse Landing it down at 5.6 FPS per watt still ahead of anything
+
+98
+00:08:33,519 --> 00:08:39,919
+Intel has to offer including the 245k at 4.3 but nowhere close to the 7600 x3d in Stellaris
+
+99
+00:08:39,919 --> 00:08:45,120
+the 7600 x2d required 33.1 seconds to complete the simulation this reduces the time
+
+100
+00:08:45,120 --> 00:08:51,839
+required from the 7600 X's 36 second entry by 8% the 9600 X from Zen 5 outperforms the
+
+101
+00:08:51,839 --> 00:08:56,399
+7600 x3d and benefits from the overall zen5 uplift we've seen in this specific game
+
+102
+00:08:56,399 --> 00:09:01,920
+it's pretty consistent now aside from that everything else above the 7600 x2d is significantly
+
+103
+00:09:01,920 --> 00:09:08,760
+more expensive that includes the 285k at 630 bucks but only providing a 1.8% reduction
+
+104
+00:09:08,760 --> 00:09:14,920
+in time required to simulate against the 5700 x3d the 7600 x3d sees a 14% reduction
+
+105
+00:09:14,920 --> 00:09:21,320
+in time required the same is true compared to the 5600 x3d the new 9800 x3d is aided
+
+106
+00:09:21,320 --> 00:09:27,959
+hugely by its architecture and frequency requiring 22% less time than the 7600 x3d the
+
+107
+00:09:27,959 --> 00:09:35,240
+7800 x3d benefits from a 5.4% reduction in time required and overall the 7600 x3d
+
+108
+00:09:35,240 --> 00:09:40,880
+encroaches on the 78 x3d in this game while running significantly lower cost but it
+
+109
+00:09:40,880 --> 00:09:45,920
+can't come close to the 9800 x3d now we don't have the 7600 non X tested for everything
+
+110
+00:09:45,920 --> 00:09:49,440
+today we have it in a couple charts though this is one of them so this one it was at
+
+111
+00:09:49,440 --> 00:09:54,360
+36.9 seconds predictably it's worse than the 7600 X but the gap between them as we saw
+
+112
+00:09:54,360 --> 00:09:59,640
+in our original review of the 7600 NX is pretty small in most situations so we're ever
+
+113
+00:09:59,640 --> 00:10:04,920
+we're missing the 7600 you can take a look at the 7600 X estimate very slightly below
+
+114
+00:10:04,920 --> 00:10:09,240
+that and you get kind of where it lands Dragon's Dogma 2 is up now this is another title
+
+115
+00:10:09,240 --> 00:10:14,279
+where the 9800 x2d saw strong performance in yesterday's review for this game the 9800
+
+116
+00:10:14,279 --> 00:10:21,480
+X2 holds a 21% lead over the 7600 x2d and average FPS at about 129 fps to 106
+
+117
+00:10:21,480 --> 00:10:26,440
+the lows are proportional to the increase in average FPS there's no particularly abnormal
+
+118
+00:10:26,440 --> 00:10:32,240
+advantage to those found on the 9800 x2d there's still good it's just it makes sense
+
+119
+00:10:32,240 --> 00:10:38,040
+considering the average is up too compared to the 5700 x2d is 103 FPS average the 7600
+
+120
+00:10:38,040 --> 00:10:45,160
+x2d holds a small 3.1% lead it's 3.5% ahead of the prior generation 5600 x2d
+
+121
+00:10:45,160 --> 00:10:50,720
+which was also a Micro Center exclusive as for intel key comparisons include the 245k
+
+122
+00:10:50,720 --> 00:10:57,800
+at 95 FPS average and priced similarly to the 7600 x3d this gives the 76 x3d a 12%
+
+123
+00:10:57,800 --> 00:11:03,000
+advantage in average FPS or the new 245k with the lows again proportionally higher the
+
+124
+00:11:03,000 --> 00:11:09,480
+i7 and I9 CPUs from the 13th and 14th series are all roughly tied with the 76 x3d but
+
+125
+00:11:09,480 --> 00:11:15,200
+slightly ahead the 5800 x2d maintains its position at the top of this grouping although
+
+126
+00:11:15,200 --> 00:11:19,480
+it is beaten by the newer CPUs Starfield is up now this was another strong one for the
+
+127
+00:11:19,480 --> 00:11:25,839
+9800 x3d in the review we ran in this one the 7600 x2d ran at 122 FPS average that means
+
+128
+00:11:25,839 --> 00:11:32,800
+the 9800 x2d is 169 FPS result has it about 30 8% ahead of the 7600 x2d which is a significant
+
+129
+00:11:32,800 --> 00:11:38,680
+jaunt the 7800 x2d ran at 145 FPS average offering its own Improvement of 19% over the
+
+130
+00:11:38,680 --> 00:11:44,240
+7600 x2d the 7600 x2d is definitely a lower end part than the two flagships shows through
+
+131
+00:11:44,240 --> 00:11:50,120
+in this game compared to the 5700 x2d though the 76 is technically improved though basically
+
+132
+00:11:50,120 --> 00:11:57,399
+within error at 3.2% uplift the 5600 x2d gives the 7600 x2d a lead of 8.2%
+
+133
+00:11:57,399 --> 00:12:02,200
+widening the Gap in favor of the new Micro Center part Intel showing includes the 245k
+
+134
+00:12:02,200 --> 00:12:06,680
+at about the same frame rate and a similar price it has the 12900 k at a higher frame
+
+135
+00:12:06,680 --> 00:12:12,920
+rate and it has the 13600 K also ahead the 7600 x2d is stunted by a combination of its
+
+136
+00:12:12,920 --> 00:12:17,360
+lower core count and its frequency and it's not able to leverage the cash to the same
+
+137
+00:12:17,360 --> 00:12:22,040
+extent as the higher end AMD x2d Parts it does however still leverage it though if you
+
+138
+00:12:22,040 --> 00:12:28,360
+look at the 76 x3d versus the 7600 X the uplift there is about 20% the previous one
+
+139
+00:12:28,360 --> 00:12:33,560
+being at around 2 FPS average for the non-3d variant in balers Gate 3 the 9800 x2d experienced
+
+140
+00:12:33,560 --> 00:12:37,839
+a large performance boost that we spent several minutes digging into in its review it
+
+141
+00:12:37,839 --> 00:12:44,040
+was an outlier the 7600 x2d is more typical it ran the game at 116 FPS average which
+
+142
+00:12:44,040 --> 00:12:50,720
+allows the 9800 X2 another 38% lead the lows remain impressive on the 9800 x2d followed
+
+143
+00:12:50,720 --> 00:12:55,880
+by the prior 13 series CPUs and 14 series as the next most impressive for Lowe's the
+
+144
+00:12:55,880 --> 00:13:01,000
+7600 x3d is overall fine in this category but its position is predictable within the
+
+145
+00:13:01,000 --> 00:13:07,040
+stack the 7800 x3d posted a 126 FPS average result in balers gate giving it a boost
+
+146
+00:13:07,040 --> 00:13:12,560
+of 9% for the extra $180 or so it doesn't seem worth it if you have a Micro Center near
+
+147
+00:13:12,560 --> 00:13:19,000
+you the 5700 x2d remains pretty close as well with a 111 FPS average that would be indistinguishable
+
+148
+00:13:19,000 --> 00:13:24,279
+more or less from the result of the 7600 x3d the 5700 x3d also benefits from a fiercely
+
+149
+00:13:24,279 --> 00:13:30,199
+competitive price just knowing that it's on am4 still the 245k from in slips down this
+
+150
+00:13:30,199 --> 00:13:37,360
+chart especially with windows 24 H2 it's at 93 FPS average giving the 7600 x2d a 25%
+
+151
+00:13:37,360 --> 00:13:42,800
+lead in average FPS lows are about the same Final Fantasy 14 Dawn Trails next this one
+
+152
+00:13:42,800 --> 00:13:49,839
+has the 7600 x2d at 349 FPS average with lows at 16479 that positions it roughly
+
+153
+00:13:49,839 --> 00:13:55,240
+tied with the 7800 X2 both of which appear to be encountering similar limits the 9800
+
+154
+00:13:55,240 --> 00:14:01,440
+X2 managed to break free of this bind and post a 3 73 FPS result it's good but it's
+
+155
+00:14:01,440 --> 00:14:05,480
+not as impressive as we saw in other tests but this isn't meant to be another review
+
+156
+00:14:05,480 --> 00:14:10,920
+of the 9800 x2d we have 40 minutes of that on the channel already the 7600 x3d boosts
+
+157
+00:14:10,920 --> 00:14:17,839
+over the 7600 X's 259 FPS average by 35% leading the 259 FPS entry by a significant
+
+158
+00:14:17,839 --> 00:14:24,079
+margin x3d in general completely divides this chart forming a rift below the 5600 x2d
+
+159
+00:14:24,079 --> 00:14:29,120
+and everything else Intel's closest competitor on this chart is the 14900 K and things
+
+160
+00:14:29,120 --> 00:14:34,160
+that are in proximity although it's more expensive it's up at 310 FPS average the 7600
+
+161
+00:14:34,160 --> 00:14:40,480
+x2d leads even the former Intel I9 Flagship by 13% its lead over the 5700 x3d is noteworthy
+
+162
+00:14:40,480 --> 00:14:46,519
+at 16% this is because the 5700 x3d is dropping clocks which we know to impact its final
+
+163
+00:14:46,519 --> 00:14:51,360
+fantasy performance it's also why the 5600 x2d runs higher in performance its clocks
+
+164
+00:14:51,360 --> 00:14:55,680
+are typically at least 300 MHz higher this is something that Final Fantasy favors more
+
+165
+00:14:55,680 --> 00:15:00,079
+than the extra two cores remember it's not as simple as just product name bigger therefore
+
+166
+00:15:00,079 --> 00:15:03,959
+better this Behavior has existed in Final Fantasy basically since we started testing
+
+167
+00:15:03,959 --> 00:15:10,699
+it Rainbow Six Siege is up now in this one the 7600 x2d ran at 613 FPS average sorry
+
+168
+00:15:10,759 --> 00:15:17,519
+63.3 FPS average that 0.3 is important because Elite FPS Gamers can see even the difference
+
+169
+00:15:17,519 --> 00:15:22,779
+between 0.798 milliseconds the 613 FPS
+
+170
+00:15:22,920 --> 00:15:30,079
+63.3 FPS result has it up alongside the 9600 X and below the 9700x the 7800 actd ran
+
+171
+00:15:30,079 --> 00:15:35,019
+at 622 FPS average sorry again that's uh
+
+172
+00:15:37,720 --> 00:15:39,220
+622.org
+
+173
+00:15:42,959 --> 00:15:49,920
+this particular game is as for the 5700 x3d the lead from the 7600 x3d is a more noteworthy
+
+174
+00:15:49,920 --> 00:15:56,240
+177% there's also a big jump over the 245k way down at 476 FPS average generally though
+
+175
+00:15:56,240 --> 00:16:01,240
+the top CPUs are mostly the same the 9800 x2d is boosted but not in a huge way like
+
+176
+00:16:01,240 --> 00:16:06,560
+in some other games we're up against the limits in f124 the 7600 x2d ran at about 409
+
+177
+00:16:06,560 --> 00:16:13,759
+FPS average and was flanked by the 5800 x2d and 7800 x2d the 7800 x2d holds a 7.2% lead
+
+178
+00:16:13,759 --> 00:16:16,839
+in average FPS with a big jump in the 1% and.
+
+179
+00:16:16,839 --> 00:16:23,399
+1% lows both are ultimately completely acceptable the 5800 x2d is 391 FPS average gave
+
+180
+00:16:23,399 --> 00:16:30,759
+up a 4.4% lead to the 7600 x3d the Gap against the 7600 X non 3D is massive here
+
+181
+00:16:30,759 --> 00:16:37,839
+at 409 fps to 312 or a 31% uplift for the 7600 x3d that's a big
+
+182
+00:16:37,839 --> 00:16:42,880
+climb when considering the frequency and cash changes discussed earlier Intel's 245k
+
+183
+00:16:42,880 --> 00:16:48,800
+is far down the chart more similar to the 7600 X than the newer x3d variant the 14900
+
+184
+00:16:48,800 --> 00:16:54,040
+K is closer but still behind at 385 FPS average and Total War war hammer 3 the 7600
+
+185
+00:16:54,040 --> 00:16:59,920
+x2d ran at 484 FPS average that has it in the top grouping again but technically behind
+
+186
+00:16:59,920 --> 00:17:06,520
+the 14700 K realistically in average FPS they're the same however the X3 dcbs all have
+
+187
+00:17:06,520 --> 00:17:11,760
+large advantages in frame time consistency and pacing as illustrated by the 1% and.
+
+188
+00:17:11,760 --> 00:17:17,799
+1% loads the 9800 x2d and 7800 x2d are both encountering external limits otherwise and
+
+189
+00:17:17,799 --> 00:17:23,000
+the real takeaway is that Intel continues to get bodied by x3d although in this case
+
+190
+00:17:23,000 --> 00:17:28,640
+there's a game component to it as well the 265k and 285k both suffer from the same impact
+
+191
+00:17:28,640 --> 00:17:34,200
+we saw to the 14900 K and 13900 K where frame time consistency plummets and large frame
+
+192
+00:17:34,200 --> 00:17:38,720
+time spikes pop up more frequently this affects the averaging as well since it drags
+
+193
+00:17:38,720 --> 00:17:45,360
+everything down which leads to the 285k and 265k seeming to perform worse than a lower
+
+194
+00:17:45,360 --> 00:17:52,160
+thread count to 45k this is a repeatable result even the DDR 58600 285k entry has worse
+
+195
+00:17:52,160 --> 00:17:57,799
+lows than the 245k and that's all because of scheduling there are Community mods to
+
+196
+00:17:57,799 --> 00:18:02,240
+try and help with this but we test games as the developers ship and maintain them production
+
+197
+00:18:02,240 --> 00:18:07,320
+workloads are not a big Focus for R5 CPUs so we'll fly through these and hit a few basics
+
+198
+00:18:07,320 --> 00:18:13,039
+in blender 3D rendering on the CPU the 7600 XD required 21.3 minutes to complete a frame
+
+199
+00:18:13,039 --> 00:18:17,400
+of the GN intro animation this is one of the slower results putting it in line with
+
+200
+00:18:17,400 --> 00:18:24,600
+the 5700x 3D the 3700x and the 5800 X the 7600 X itself is faster than the 7600
+
+201
+00:18:24,600 --> 00:18:30,559
+x3d which is not a new or unexpected Behavior while the 9 800 x2d actually outperformed
+
+202
+00:18:30,559 --> 00:18:36,480
+the 9700x generally speaking x2d CPUs are worse in production heavy all cord tasks than
+
+203
+00:18:36,480 --> 00:18:41,159
+the CPUs that they functionally stack the cash on top of that's because the frequency
+
+204
+00:18:41,159 --> 00:18:45,760
+comes down on prior Generations mostly for thermal budget reasons and this is also why
+
+205
+00:18:45,760 --> 00:18:51,200
+zen5 x3d is so interesting so for the 7600 x3d we're back to a situation where it typically
+
+206
+00:18:51,200 --> 00:18:56,080
+make more sense to buy any other CPU on the chart Above It Anyway for heavy workstation
+
+207
+00:18:56,080 --> 00:19:00,320
+use cases that we test if you're building a machine that's gaming focused first and
+
+208
+00:19:00,320 --> 00:19:05,159
+foremost then the 7600 x2d should still be in consideration it's capable of handling
+
+209
+00:19:05,159 --> 00:19:09,159
+production style work on the side but there are better options for a build more purely
+
+210
+00:19:09,159 --> 00:19:14,840
+focused on that kind of work the Sai 600 X2 is beaten by the 12600 K the 5800 X and
+
+211
+00:19:14,840 --> 00:19:20,240
+many other CPUs blender scales cleanly with thread count and that shows here the 285k
+
+212
+00:19:20,240 --> 00:19:25,240
+is also relatively competitive in this particular test as are the 265k and sort of the
+
+213
+00:19:25,240 --> 00:19:31,400
+245k in chromium code compile the 7600 x2d required 208 minutes to complete the compile
+
+214
+00:19:31,400 --> 00:19:38,200
+that has it way down the chart and near the 5800 X and 5800 X 3D the 7600 X 3D is struggling
+
+215
+00:19:38,200 --> 00:19:42,320
+with its thread deficit and just wasn't built to excel at the production applications
+
+216
+00:19:42,320 --> 00:19:48,360
+we test with even the 3700x isn't distant from it the 7600 X benefits from a Time reduction
+
+217
+00:19:48,360 --> 00:19:54,320
+to 198 minutes in this test with the 9600 X and 12600 K ahead of that in 7 zip file
+
+218
+00:19:54,320 --> 00:19:59,480
+compression the 7600 x3d ended up completing about 87,000 mips putting it ahead of the
+
+219
+00:19:59,480 --> 00:20:06,880
+3700x and behind the 5700x 3D the 7600 X is again better at 91,000 miips or improved
+
+220
+00:20:06,880 --> 00:20:12,880
+by 5.2% as with other prezen 5 x3d Parts if doing this kind of work heavily it'd make
+
+221
+00:20:12,880 --> 00:20:17,799
+more sense to buy something else the part is acceptable for its price if gaming is the
+
+222
+00:20:17,799 --> 00:20:23,320
+primary focus decompression is similar the 3700x out matches the 7600 x2d marginally
+
+223
+00:20:23,320 --> 00:20:30,960
+the 7600 x2d is just ahead of the 12600 K now and the 7600 X non 3D runs 8.8% faster
+
+224
+00:20:30,960 --> 00:20:35,919
+the 9800 x3d stood out here as improving on the 9700x again it remains benefited by
+
+225
+00:20:35,919 --> 00:20:40,000
+its higher power budget that enables higher boosting we covered this in the review the
+
+226
+00:20:40,000 --> 00:20:45,600
+16 core Parts like the 950x and 750x have a major advantage in this workload that the
+
+227
+00:20:45,600 --> 00:20:50,720
+7600 x3d can't unlock with a six score configuration Adobe Premiere is tested with the
+
+228
+00:20:50,720 --> 00:20:55,240
+Puget Suite using a mix of raw performance intraframe effects and processing analysis
+
+229
+00:20:55,240 --> 00:21:01,320
+the result is in aggregate points the 7600 x3d scored 7832 points which has the 7600
+
+230
+00:21:01,320 --> 00:21:08,360
+X ahead of it by 4.2% at 8159 next above that is the 12600 K the 245k
+
+231
+00:21:08,360 --> 00:21:13,440
+posted a significant gain over the 7600 x3d here as well against prior Parts the 7600
+
+232
+00:21:13,440 --> 00:21:20,000
+x3d at least improves upon the 5700 x3d and 56x x3d components in a more noticeable
+
+233
+00:21:20,000 --> 00:21:24,880
+way it's just not impressive on a tone and Adobe Photoshop and tested with Puget again
+
+234
+00:21:24,880 --> 00:21:29,360
+the 7600 x3d fell down the charts to 14600 K levels of performance and functionally
+
+235
+00:21:29,360 --> 00:21:34,720
+tied the 245k it's an okay spot to be in but AMD dominates the top half of this chart
+
+236
+00:21:34,720 --> 00:21:39,520
+with other components including the 7600 X the reason for this drop comes down to the
+
+237
+00:21:39,520 --> 00:21:43,559
+loss in frequency which is important to photoshop and its current iteration with this
+
+238
+00:21:43,559 --> 00:21:47,720
+test wrapping this all up it's pretty simple on the positives the efficiency on the
+
+239
+00:21:47,720 --> 00:21:53,120
+7600 X is actually kind of crazy uh extremely good performance from an efficiency standpoint
+
+240
+00:21:53,120 --> 00:21:57,279
+now most people especially in this price class tend to not really be as worried about
+
+241
+00:21:57,279 --> 00:22:01,559
+pure efficiency you might care about power consumption or something like that but when
+
+242
+00:22:01,559 --> 00:22:05,880
+we're talking efficiency you know you can have parts that draw similar power to It ultimately
+
+243
+00:22:05,880 --> 00:22:09,279
+but just produce a worse efficiency number because the performance is maybe a little
+
+244
+00:22:09,279 --> 00:22:13,080
+lower or something so the reason these Zen 4X 3D Parts specifically do pretty well in
+
+245
+00:22:13,080 --> 00:22:17,840
+this category is because they are power constrained which is because of the thermal
+
+246
+00:22:17,840 --> 00:22:22,279
+concerns that AMD had with the prior x3d parts we talked about all that on the Zen 5
+
+247
+00:22:22,279 --> 00:22:27,559
+stuff but short version AMD re architected zen5 ground up to accommodate x3d which allows
+
+248
+00:22:27,559 --> 00:22:31,200
+them to get the core complexes at the top rather than the bottom which helps them with
+
+249
+00:22:31,200 --> 00:22:35,000
+some of the thermal constraints allows them to lift that power budget limit and boost
+
+250
+00:22:35,000 --> 00:22:39,799
+the clocks more at a higher power and therefore it would be a little bit past the peak
+
+251
+00:22:39,799 --> 00:22:44,880
+sort of optimal point on the efficiency curve the VF curve so the 7600 x3d still hits
+
+252
+00:22:44,880 --> 00:22:49,520
+that optimal Point more or less and uh it does well for efficiency it's just that most
+
+253
+00:22:49,520 --> 00:22:54,080
+people don't buy on efficiency in this price class so if we look at the Raw Pure Performance
+
+254
+00:22:54,080 --> 00:22:59,039
+standpoint we get the expected zen4 behaviors the 7600 x2d is definitely superior to
+
+255
+00:22:59,039 --> 00:23:04,760
+the 7600 X or 7600 of course uh which is just a lower performance 7600 X when looking
+
+256
+00:23:04,760 --> 00:23:09,960
+at gaming scenarios it is worse than the 7600 X in non-gaming scenarios that we test
+
+257
+00:23:09,960 --> 00:23:13,880
+for the most part uh right now anyway and that's just because the clock come down it's
+
+258
+00:23:13,880 --> 00:23:17,600
+got less power budget to boost and the extra cash doesn't really help and the applications
+
+259
+00:23:17,600 --> 00:23:22,240
+we test outside of gaming so that's why that shakes up the way it does because an R5
+
+260
+00:23:22,240 --> 00:23:26,679
+like an ultra five is targeted at gaming though that's going to be our key Focus for
+
+261
+00:23:26,679 --> 00:23:32,440
+this uh sort of final analysis so performance achieves most of what a 7800 x3d can offer
+
+262
+00:23:32,440 --> 00:23:39,840
+but it is $150 to $180 less expensive the 9800 x3d is uh in some cases significantly
+
+263
+00:23:39,840 --> 00:23:44,200
+higher in performance we've seen like 30 plus% in a few instances depending on how Unbound
+
+264
+00:23:44,200 --> 00:23:50,120
+or unconstrained it was and in those scenarios the 9800 x2d offers a meaningful uplift
+
+265
+00:23:50,120 --> 00:23:56,480
+it's just that price jump is pretty big so if you are buying on uh a stricter budget
+
+266
+00:23:56,480 --> 00:24:01,520
+and going from 300 to say 480 is either not possible or would take money from elsewhere
+
+267
+00:24:01,520 --> 00:24:05,279
+in the budget let's take that second scenario if it takes money from elsewhere that
+
+268
+00:24:05,279 --> 00:24:10,720
+money probably better goes towards a GPU to unlock more performance in most gaming scenarios
+
+269
+00:24:10,720 --> 00:24:16,000
+uh unless you have a heavier mixture of non-gaming applications what you're still kind
+
+270
+00:24:16,000 --> 00:24:20,240
+of gaming for so there's a lot of caveats in there the 7600 x3's biggest strength is
+
+271
+00:24:20,240 --> 00:24:25,320
+definitely the efficiency uh the gaming is pretty good it does achieve most of other
+
+272
+00:24:25,320 --> 00:24:30,480
+x2d gaming its biggest weakness is that core count where in the games we test the cash
+
+273
+00:24:30,480 --> 00:24:34,880
+makes up for the core deficit most of the time it doesn't really hurt it but in non-gaming
+
+274
+00:24:34,880 --> 00:24:41,000
+scenarios if you regularly do stuff outside of uh gaming task like say rendering intensive
+
+275
+00:24:41,000 --> 00:24:45,960
+applications stuff like Adobe Premiere might utilize the extra cores in some situations
+
+276
+00:24:45,960 --> 00:24:49,740
+those scenarios are where you notice the deficit from the
+
+277
+00:24:58,399 --> 00:25:02,320
+fine here with the extra cash the quick version is for users who are more work intensive
+
+278
+00:25:02,320 --> 00:25:05,600
+we'd say look at other CPUs even in this price class they're going to be better for
+
+279
+00:25:05,600 --> 00:25:10,279
+you uh especially if you you look at our blender charts chromium charts szip compression
+
+280
+00:25:10,279 --> 00:25:14,360
+decompression stuff like that there are way better options at this price point from
+
+281
+00:25:14,360 --> 00:25:19,520
+both Intel and AMD and then if you're gaming focused then the 7600 X 3D makes sense
+
+282
+00:25:19,520 --> 00:25:23,320
+at $300 if you can't stretch up to something else or you want to leave money available
+
+283
+00:25:23,320 --> 00:25:27,880
+for a GPU and of course the biggest downside here is microtuner exclusivity so if it
+
+284
+00:25:27,880 --> 00:25:33,880
+pops up somewhere else great uh but if not then uh it's out of our control so I guess
+
+285
+00:25:33,880 --> 00:25:37,559
+go I don't know yell at AMD or something that's it for this one thanks for watching
+
+286
+00:25:37,559 --> 00:25:42,840
+check out the 9800 XD review if you want all the sort of usual depth and the extra charts
+
+287
+00:25:42,840 --> 00:25:46,960
+we did researching that CP was really fun very interesting part and that's on the channel
+
+288
+00:25:46,960 --> 00:25:52,520
+otherwise check back for more subscribe you can get our new dice sets for tabletop gaming
+
+289
+00:25:52,520 --> 00:25:55,200
+like uh Magic DMD and other games on store.
+
+290
+00:25:55,200 --> 00:25:59,399
+gamas nexus.net it directly supports us and funds our testing effort and they're pretty
+
+291
+00:25:59,399 --> 00:26:05,200
+cool the inductor dice use E-Waste inductors in the resin sharp edge Dice and the snowflake
+
+292
+00:26:05,200 --> 00:26:12,240
+dice have a uh perfectly modeled caricature of my cat and GN CEO snowflake we'll see
+
+293
+00:26:12,240 --> 00:26:14,299
+you all next time
+

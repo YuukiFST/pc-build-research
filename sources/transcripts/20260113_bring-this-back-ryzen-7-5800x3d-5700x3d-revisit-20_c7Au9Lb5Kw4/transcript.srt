@@ -1,0 +1,932 @@
+1
+00:00:06,000 --> 00:00:10,000
+Okay, so I promised you guys I'd get around to updating our gaming benchmarks for the
+
+2
+00:00:10,000 --> 00:00:15,200
+Ryzen 7 5800X 3D. So, here we are to do just that.
+
+3
+00:00:15,200 --> 00:00:20,320
+And for good measure, I've also included the 5700 X3D since that was the most recent
+
+4
+00:00:20,320 --> 00:00:22,480
+version that you could actually purchase.
+
+5
+00:00:22,480 --> 00:00:27,359
+Sadly though, neither chip is currently available as both have reached the end of their
+
+6
+00:00:27,359 --> 00:00:34,079
+production run, which is why I focused on the 5600X, 5700 X, and 5800 XT in my previous
+
+7
+00:00:34,079 --> 00:00:37,120
+video, as you can still actually buy those models.
+
+8
+00:00:37,120 --> 00:00:40,800
+But perhaps there is some hope for those of you wishing to upgrade to a part like the
+
+9
+00:00:40,800 --> 00:00:45,280
+5800X 3D, though admittedly I think it is a very long shot.
+
+10
+00:00:45,280 --> 00:00:50,160
+During the CES trade show, AMD's David McAfee said that they were trying their best
+
+11
+00:00:50,160 --> 00:00:55,600
+to bring back the AM4 ecosystem to satisfy the demands of gamers.
+
+12
+00:00:55,600 --> 00:00:59,600
+So, that's exciting. And you know what else is exciting?
+
+13
+00:00:59,600 --> 00:01:03,840
+Today's sponsor spot is brought to you by Thermal Grizzly and the new Juronaut highperformance
+
+14
+00:01:03,840 --> 00:01:08,720
+thermal paste. Juronaut offers extreme long-term stability combined with outstanding
+
+15
+00:01:08,720 --> 00:01:12,560
+thermal conductivity. And this has been achieved through a specially engineered silicon
+
+16
+00:01:12,560 --> 00:01:17,920
+oil combined with aluminium microp particles and zinc oxide nano particles of various
+
+17
+00:01:17,920 --> 00:01:22,400
+shapes. Duronaut isn't electrically conductive and won't harden over time.
+
+18
+00:01:22,400 --> 00:01:25,119
+For best performance, you'll want to apply a very thin layer.
+
+19
+00:01:25,119 --> 00:01:28,400
+And to help with this, included is the TG Spatula Pro.
+
+20
+00:01:28,400 --> 00:01:32,400
+The spatula's revised design allows for increased pressure during application, making
+
+21
+00:01:32,400 --> 00:01:35,200
+it easy to spread a thin, even layer of Duronaut.
+
+22
+00:01:35,200 --> 00:01:39,020
+So, for more information, please check the link in the video description.
+
+23
+00:01:39,759 --> 00:01:44,560
+Okay, so it's unclear if AMD is actually going to ramp up AM4 processor production,
+
+24
+00:01:44,560 --> 00:01:48,240
+but if David McAfee is to be believed, it is something they're currently looking at
+
+25
+00:01:48,240 --> 00:01:53,200
+doing. He also made the comment to Tom's Hardware that reintroducing AM4 processors
+
+26
+00:01:53,200 --> 00:01:58,399
+would satisfy the demands of gamers that maybe want that significant upgrade in their
+
+27
+00:01:58,399 --> 00:02:02,479
+AM4 platform without having to rebuild their entire system.
+
+28
+00:02:02,479 --> 00:02:06,960
+The term significant upgrade would at least suggest to me that he's talking about a
+
+29
+00:02:06,960 --> 00:02:11,440
+part like the 5800 X3D, but I guess only time will tell on that one.
+
+30
+00:02:11,440 --> 00:02:16,560
+For now though, you can't really buy the 5800X 3D, at least not at a reasonable price.
+
+31
+00:02:16,560 --> 00:02:21,040
+And on that note, if AMD were to bring it back, there's really no guarantee that pricing
+
+32
+00:02:21,040 --> 00:02:22,720
+would be all that impressive.
+
+33
+00:02:22,720 --> 00:02:29,920
+After all, people are regularly spending $450 US or more on a secondhand version,
+
+34
+00:02:29,920 --> 00:02:35,519
+which is pretty shocking given that the original MSRP was $450 US 4 years ago.
+
+35
+00:02:35,519 --> 00:02:40,480
+Now, it's made all the more shocking when you consider that the 5800 X3D pricing dropped
+
+36
+00:02:40,480 --> 00:02:47,040
+as low as $270 US in late 2023 and could be regularly purchased for $320 US throughout
+
+37
+00:02:47,040 --> 00:02:54,239
+its life. So today's update isn't really looking at the 5800 X3D or the 5700 X3D
+
+38
+00:02:54,239 --> 00:03:00,560
+as upgrade options or some kind of way to escape high DDR5 pricing because paying $450
+
+39
+00:03:00,560 --> 00:03:06,720
+US for a secondhand 5800 X3D doesn't really make sense given that you can buy a 9600X
+
+40
+00:03:06,720 --> 00:03:14,720
+for $200 US or the 7500F for $150 US and both should deliver similar gaming performance.
+
+41
+00:03:14,720 --> 00:03:18,800
+Anyway, it's just about time to get into the updated data, but please note, I've also
+
+42
+00:03:18,800 --> 00:03:21,260
+updated our Core i514600K
+
+43
+00:03:21,440 --> 00:03:26,319
+results. My previous configuration ran into some stability issues, and after diagnosing
+
+44
+00:03:26,319 --> 00:03:31,760
+it and swapping out the motherboard, I found that my DDR57200 kit developed some issues.
+
+45
+00:03:31,760 --> 00:03:33,760
+So, I've replaced that with a brand new kit.
+
+46
+00:03:33,760 --> 00:03:38,379
+And thankfully, there was no kind of degradation issues with my processor.
+
+47
+00:03:38,480 --> 00:03:42,319
+I've also gone and added the Core Ultra 9285K as another data point.
+
+48
+00:03:42,319 --> 00:03:46,080
+And it really is just simply there as another reference point along with the Ryzen 7
+
+49
+00:03:46,080 --> 00:03:50,799
+9800X 3D. A lot of you said on the previous video that you would like those flagship
+
+50
+00:03:50,799 --> 00:03:54,560
+CPUs included as a reference point, so I've gone and done that for you.
+
+51
+00:03:54,560 --> 00:03:57,340
+Okay, let's get in the data.
+
+52
+00:03:57,519 --> 00:03:59,200
+Starting with Rainbow Six Siege.
+
+53
+00:03:59,200 --> 00:04:04,000
+And here we see that the 3D Vcash on these older Zen 3 parts isn't providing a significant
+
+54
+00:04:04,000 --> 00:04:05,599
+performance improvement in this title.
+
+55
+00:04:05,599 --> 00:04:12,159
+The 5800 X3D for example, it was just 8% faster than the 5800 XT when using the medium
+
+56
+00:04:12,159 --> 00:04:16,959
+preset. Though that margin did increase to 12% with the Ultra Plus preset.
+
+57
+00:04:16,959 --> 00:04:22,560
+The 5800X 3D did end up coming in 4% slower than the 14600 K, though that is a much
+
+58
+00:04:22,560 --> 00:04:27,680
+newer part, as is the 9600X. And in that particular matchup, the Zen 3 processor was
+
+59
+00:04:27,680 --> 00:04:30,300
+nearly 20% slower.
+
+60
+00:04:30,400 --> 00:04:32,080
+Next up, we have Battlefield 6.
+
+61
+00:04:32,080 --> 00:04:37,280
+And here the 5800X 3D is able to match the 9600X, making it slightly faster than the
+
+62
+00:04:37,280 --> 00:04:39,340
+Core Ultra 5225F
+
+63
+00:04:39,360 --> 00:04:45,360
+and 22 to 27% faster than the 5800 XT, depending on the quality settings used.
+
+64
+00:04:45,360 --> 00:04:50,720
+Meanwhile, the 5700 X3D was also 4 to 6% slower than the 5800 X3D, which is very typical
+
+65
+00:04:50,720 --> 00:04:56,240
+for that part. Again, the 5800 X3D was only slightly slower than the 14600 K, while
+
+66
+00:04:56,240 --> 00:04:59,840
+it trailed the 9800 X3D by a 20% margin.
+
+67
+00:04:59,840 --> 00:05:04,720
+I think that's an impressive result from the old AM4 flagship gaming processor though.
+
+68
+00:05:04,720 --> 00:05:09,600
+Moving on to Arc Raiders. Here we're looking at similar performance for the 5800 X 3D
+
+69
+00:05:09,600 --> 00:05:13,680
+and 5700 X3D when using the medium and epic quality settings.
+
+70
+00:05:13,680 --> 00:05:19,199
+So focusing on the medium data, we see that the 5800 X 3D was able to match the 9600X,
+
+71
+00:05:19,199 --> 00:05:25,660
+making it almost 20% faster than the 14600 K and 24% faster than the 225F.
+
+72
+00:05:25,759 --> 00:05:30,880
+That also made it a massive 47% faster than the 5800 XT.
+
+73
+00:05:30,880 --> 00:05:33,680
+So, the 3D Vcash is huge here.
+
+74
+00:05:33,680 --> 00:05:36,880
+And we see that again with the 9800 X3D.
+
+75
+00:05:36,880 --> 00:05:42,080
+Finally, it was impressive to see the old 5800 X3D coming in just 5% slower than the
+
+76
+00:05:42,080 --> 00:05:43,580
+285K.
+
+77
+00:05:44,400 --> 00:05:50,160
+The 5800 X3D and 5700 X3D weren't quite as impressive in Borderlands 4, though performance
+
+78
+00:05:50,160 --> 00:05:55,280
+overall was still excellent, allowing for over 140 FPS in our test.
+
+79
+00:05:55,280 --> 00:06:00,800
+Using the medium preset, the 5800 X3D was 20% faster than the 5800 XT, while it was
+
+80
+00:06:00,800 --> 00:06:07,199
+8% slower than the 9600X, 11% slower than the 14600 K, and just 13% slower than the
+
+81
+00:06:07,199 --> 00:06:11,740
+9800X 3D, though that part was GPU limited.
+
+82
+00:06:12,639 --> 00:06:17,199
+Marvel rivals lacked memory bandwidth, so the Zen 3 processors are a little more limited
+
+83
+00:06:17,199 --> 00:06:22,560
+here by their DDR4 support. Still performance is far from weak with 178 FPS for the
+
+84
+00:06:22,560 --> 00:06:29,340
+5800 X3D using the medium settings and 168 FPS for the 5700 X3D.
+
+85
+00:06:29,360 --> 00:06:36,400
+That made the 5800 X3D 13% faster than the 225F and just 5% slower than the 9600X.
+
+86
+00:06:36,400 --> 00:06:42,220
+It was also just 6% slower than the 14600 K and 8% slower than the 285K.
+
+87
+00:06:43,199 --> 00:06:49,360
+The Zen 3 X3D parts had no issues with Horizon Zero Dawn Remastered delivering over
+
+88
+00:06:49,360 --> 00:06:56,560
+180 FPS. The 5700 X3D matched the 9600X and 14600K, while the 5800
+
+89
+00:06:56,560 --> 00:07:01,419
+X3D was 5% faster, coming in just behind the 285K.
+
+90
+00:07:01,440 --> 00:07:09,039
+As impressive as the 5800 X3D is, the 9800X 3D was 36% faster throughputting an incredible
+
+91
+00:07:09,039 --> 00:07:14,880
+266 FPS. Then with the very high settings, the margins are similar.
+
+92
+00:07:14,880 --> 00:07:22,000
+Though the 5700 X3D is now found between the 9600X and 14600 K, while the 5800X 3D
+
+93
+00:07:22,000 --> 00:07:25,340
+is slightly faster than the Core i5 processor.
+
+94
+00:07:26,160 --> 00:07:32,720
+Moving on to Cyberpunk 2077. Here, the 5800 X3D and 5700 X3D performed very well with
+
+95
+00:07:32,720 --> 00:07:38,080
+the medium preset, beating everything with the exception of the 9800 X3D, which was
+
+96
+00:07:38,080 --> 00:07:43,819
+significantly faster, boosting performance over the 5800X 3D by 31%.
+
+97
+00:07:43,919 --> 00:07:51,280
+However, the 5800X 3D was 6% faster than the 9600X, 8% faster than the 285K, and
+
+98
+00:07:51,280 --> 00:07:54,460
+15% faster than the 14600K.
+
+99
+00:07:55,840 --> 00:08:00,800
+Then with the ray tracing ultra preset, the results shift a little bit and now the 5800
+
+100
+00:08:00,800 --> 00:08:07,280
+X3D is slightly faster than the 14600K and then slightly slower than the 285K, but with
+
+101
+00:08:07,280 --> 00:08:11,580
+just a few frames in it. So very similar performance overall.
+
+102
+00:08:12,560 --> 00:08:18,639
+You're looking at 285K light performance from the 5800 X 3D and 5700 X3D for that matter
+
+103
+00:08:18,639 --> 00:08:24,080
+in Counterstrike 2. Interestingly, that also meant that the 9600X was 11% faster than
+
+104
+00:08:24,080 --> 00:08:29,919
+the 5800 X3D when using the medium preset, but slightly slower when using the very high
+
+105
+00:08:29,919 --> 00:08:36,240
+preset. Still, performance overall was strong, and both Zen 3x3D parts were considerably
+
+106
+00:08:36,240 --> 00:08:39,500
+faster than the Core i5 14600K.
+
+107
+00:08:40,240 --> 00:08:45,440
+As I'm sure many of you are aware, Space Marine 2 is a very CPU demanding game.
+
+108
+00:08:45,440 --> 00:08:50,160
+So, the medium and ultra results are very similar due to the data being primarily CPU
+
+109
+00:08:50,160 --> 00:08:56,080
+limited. The 5800 X3D stood up well, matching the 285K with the medium settings, making
+
+110
+00:08:56,080 --> 00:09:01,839
+it just a few frames slower than the 14600K and therefore almost 30% faster than the
+
+111
+00:09:01,839 --> 00:09:04,060
+5800 XT.
+
+112
+00:09:04,480 --> 00:09:06,080
+The ultra results are quite similar.
+
+113
+00:09:06,080 --> 00:09:12,480
+The 5800 X 3D is again four to 5 FPS slower than the 285K and 14600K, while the 5700
+
+114
+00:09:12,480 --> 00:09:17,180
+X3D match the 9600X. So, solid performance overall.
+
+115
+00:09:18,320 --> 00:09:23,040
+Performance in The Last of Us Part Two Remastered is also strong, particularly the 1%
+
+116
+00:09:23,040 --> 00:09:29,920
+lows. The average frame rate of both the 5800 X3D and 5700 X3D is similar to the 9600X,
+
+117
+00:09:29,920 --> 00:09:35,279
+but you're looking at much better 1% lows, up to 20% better in the case of the 5800
+
+118
+00:09:35,279 --> 00:09:40,560
+X3D. Performance overall though is right up there with many modern processors.
+
+119
+00:09:40,560 --> 00:09:45,839
+And with 160 fps or better using the maximum in game quality preset, the experience
+
+120
+00:09:45,839 --> 00:09:51,920
+is going to be just as good with the 5800 X3D as it would be with the 9800 X3D for this
+
+121
+00:09:51,920 --> 00:09:53,820
+particular title.
+
+122
+00:09:54,160 --> 00:09:58,320
+From previous testing, we know that Spider-Man 2 really does benefit from increased
+
+123
+00:09:58,320 --> 00:10:04,320
+system memory bandwidth. So DDR4 is holding back the AM4 processors a little bit here.
+
+124
+00:10:04,320 --> 00:10:06,560
+Performance overall still very good though.
+
+125
+00:10:06,560 --> 00:10:12,240
+And when using the medium settings, the 5800 X 3D was 30% faster than the 5800 XT and
+
+126
+00:10:12,240 --> 00:10:14,860
+therefore right up there with the 9600X.
+
+127
+00:10:14,880 --> 00:10:19,279
+They do slip a bit further behind with the ultimate ray tracing preset, but even so,
+
+128
+00:10:19,279 --> 00:10:22,079
+performance overall was quite good.
+
+129
+00:10:22,079 --> 00:10:25,920
+Mafia, the Old Country is another modern game that is memory bandwidth sensitive.
+
+130
+00:10:25,920 --> 00:10:30,320
+So again, this does place the AM4 processors at a bit of a disadvantage as everything
+
+131
+00:10:30,320 --> 00:10:33,519
+else in this graph is leveraging DDR5 memory.
+
+132
+00:10:33,519 --> 00:10:37,519
+Performance overall though was decent and we're still seeing a good uplift over the
+
+133
+00:10:37,519 --> 00:10:43,440
+5800 XT. Here the 5800 X 3D was 24% faster using the medium preset.
+
+134
+00:10:43,440 --> 00:10:49,100
+Though that margin was reduced to 16% with the more GPU limited epic preset.
+
+135
+00:10:49,360 --> 00:10:54,560
+Now a game that isn't system memory bandwidth sensitive at all is ACC, but it is cache
+
+136
+00:10:54,560 --> 00:10:59,120
+bandwidth sensitive. So, the X3D parts do perform exceptionally well in this title,
+
+137
+00:10:59,120 --> 00:11:03,760
+matching or beating modern processors, with the exception, of course, of modern X3D
+
+138
+00:11:03,760 --> 00:11:10,160
+parts like the 9800 X3D. Using the medium preset, the 5800 X3D, for example, was 16%
+
+139
+00:11:10,160 --> 00:11:15,420
+faster than the 14600K and 23% faster than the 285K.
+
+140
+00:11:16,000 --> 00:11:18,160
+Finally, we have Boulders Gate 3.
+
+141
+00:11:18,160 --> 00:11:23,519
+And this is another game that does benefit from the larger L3 cache of the X3D parts.
+
+142
+00:11:23,519 --> 00:11:29,760
+And we see that here is the 5700 X3D and 5800 X3D perform very well, especially given
+
+143
+00:11:29,760 --> 00:11:36,720
+their age. The 5800 X3D was 23% faster than the 9600X when using the medium settings
+
+144
+00:11:36,720 --> 00:11:39,839
+and then 18% faster with the ultra preset.
+
+145
+00:11:39,839 --> 00:11:42,380
+So great performance overall.
+
+146
+00:11:42,560 --> 00:11:47,680
+Okay, so across the 14 games tested using the medium settings, the 5800 X 38D was on
+
+147
+00:11:47,680 --> 00:11:51,279
+average 29% faster than the 5800 XT.
+
+148
+00:11:51,279 --> 00:11:56,079
+So that 3D vcache is certainly still working a treat in modern games.
+
+149
+00:11:56,079 --> 00:12:02,640
+This allowed it to match, or rather just edge out the 14600K by a mere 2% margin while
+
+150
+00:12:02,640 --> 00:12:08,160
+coming in just 1% slower than the 9600X and 2% slower than the 285K.
+
+151
+00:12:08,160 --> 00:12:13,019
+So it's fair to say all four processors did deliver a very similar experience.
+
+152
+00:12:13,040 --> 00:12:18,720
+You could also include the 5700 X3D in that as it was just 5% slower than the 5800 X3
+
+153
+00:12:18,720 --> 00:12:24,940
+on average, making it 16% faster than Intel's latest budget processor, the 225F.
+
+154
+00:12:25,519 --> 00:12:31,440
+Finally, when compared to the 9800 X3D, AMD's current generation flagship was on average
+
+155
+00:12:31,440 --> 00:12:35,120
+35% faster than the 5800X 3D.
+
+156
+00:12:35,120 --> 00:12:41,120
+So, a big uplift there. But with the 5800 X3D already very capable, I believe most owners
+
+157
+00:12:41,120 --> 00:12:44,160
+won't feel all that compelled to upgrade.
+
+158
+00:12:44,160 --> 00:12:48,880
+Now, the Ultra preset testing did knock these older Zen 3 processors down a little bit,
+
+159
+00:12:48,880 --> 00:12:51,279
+but overall the results are much the same.
+
+160
+00:12:51,279 --> 00:12:57,760
+The 5800 X3D, for example, again match the 14600K and 9600X, making it only slightly
+
+161
+00:12:57,760 --> 00:12:59,820
+slower than the 285K.
+
+162
+00:12:59,839 --> 00:13:06,079
+The biggest change can be seen when looking at the 9800 X3D, which is now more GPU limited,
+
+163
+00:13:06,079 --> 00:13:11,519
+reducing the margin over the 5800 X3D from 35% seen with the medium settings down to
+
+164
+00:13:11,519 --> 00:13:13,019
+28%.
+
+165
+00:13:13,600 --> 00:13:18,160
+So, as we've seen over the past few years, the 5800 X3D delivers similar performance
+
+166
+00:13:18,160 --> 00:13:23,839
+to AMD's modern sixcore processors like the 7600X and 9600X.
+
+167
+00:13:23,839 --> 00:13:26,720
+And this latest update, we found that that is still very much the case.
+
+168
+00:13:26,720 --> 00:13:32,720
+And this is good news for those of you with a 5800 X3D or even the 5700 X3D as it means
+
+169
+00:13:32,720 --> 00:13:37,519
+you're still receiving excellent performance that's comparable to that of modern processors.
+
+170
+00:13:37,519 --> 00:13:42,800
+It also means the only real potential upgrade would be to something like a 7800 X3D
+
+171
+00:13:42,800 --> 00:13:48,320
+or of course the 9800 X3D and given the cost that would be involved there generally
+
+172
+00:13:48,320 --> 00:13:54,079
+doesn't make sense. Also helping these Zen 3 XRD processors age well was the Windows
+
+173
+00:13:54,079 --> 00:13:59,839
+11 24H2 update, which I touched on my previous Zen3 update video, but we can look at
+
+174
+00:13:59,839 --> 00:14:04,399
+it again here. Now, this isn't an applesto apples comparison, and I never tested the
+
+175
+00:14:04,399 --> 00:14:11,440
+5800 X3 on 23H2 to compare with 24H2, but we know for a fact that the 24H2 update did
+
+176
+00:14:11,440 --> 00:14:16,000
+boost performance of all Ryzen processors thanks to the Ryzen specific branch prediction
+
+177
+00:14:16,000 --> 00:14:17,500
+optimizations.
+
+178
+00:14:18,240 --> 00:14:22,720
+As some evidence of this though, we can look at the data from my 14th gen Core series
+
+179
+00:14:22,720 --> 00:14:29,740
+review, which of course did include the Core i5 14600 K and conveniently the Ryzen 75800X3D.
+
+180
+00:14:30,720 --> 00:14:34,940
+This 2-year-old data was actually gathered using Windows 1121H2,
+
+181
+00:14:35,120 --> 00:14:37,600
+which performed the same as 23H2.
+
+182
+00:14:37,600 --> 00:14:43,920
+And what we see here across the 12 games tested is that the 14600 K was on average 9%
+
+183
+00:14:43,920 --> 00:14:49,019
+faster than the 5800 X3D when using an RTX 4090.
+
+184
+00:14:49,519 --> 00:14:55,839
+Fast forward to today though and the updated results have the 5800 X3D and 14600 K neck
+
+185
+00:14:55,839 --> 00:15:01,120
+and neck which makes sense given the Windows 11 24H2 update boosted Ryzen performance
+
+186
+00:15:01,120 --> 00:15:06,800
+to the tune of about 10%. Confirmed by other media outlets such as hardware Kucks.
+
+187
+00:15:06,800 --> 00:15:11,600
+And while we're also looking back on older data, one concern some people seem to have
+
+188
+00:15:11,600 --> 00:15:16,880
+with the 5800 X3D when it was first released was that it wouldn't actually age all that
+
+189
+00:15:16,880 --> 00:15:21,839
+well, either because it only had eight cores or because future games would grow too
+
+190
+00:15:21,839 --> 00:15:26,320
+large for the 64 MGB 3D vcache to be effective.
+
+191
+00:15:26,320 --> 00:15:30,959
+I'm not sure what the exact theory was there, but I do recall quite a few people claiming
+
+192
+00:15:30,959 --> 00:15:36,880
+that the 3D vcache was only useful in smaller games that could fit within the cache,
+
+193
+00:15:36,880 --> 00:15:41,600
+which seems like an odd claim, but we certainly saw this come up quite a bit.
+
+194
+00:15:41,600 --> 00:15:46,959
+Whatever the exact claim was, the gist of it being that the 3D V cache wasn't as effective
+
+195
+00:15:46,959 --> 00:15:51,199
+as it was being made out to be, and that future games would expose this.
+
+196
+00:15:51,199 --> 00:15:53,680
+So, let's have a bit of a look back.
+
+197
+00:15:53,680 --> 00:15:59,120
+Our Ryzen 7 5800X 3D review, which was published four years ago now, featured eight
+
+198
+00:15:59,120 --> 00:16:03,600
+games, tested at 1080p using an RTX3090 Ti.
+
+199
+00:16:03,600 --> 00:16:10,880
+And here, the 5800X 3D using the same DDR53200 memory as the 5800X was 23%
+
+200
+00:16:10,880 --> 00:16:14,320
+faster on average. And that's a solid uplift indeed.
+
+201
+00:16:14,320 --> 00:16:20,399
+Today, using the same memory, the 5800 X3D was on average 29% faster than the 5800 XT
+
+202
+00:16:20,399 --> 00:16:25,040
+using the medium settings and 24% faster with the ultra settings.
+
+203
+00:16:25,040 --> 00:16:30,320
+So, it would seem then that 4 years later, very little has changed with this comparison.
+
+204
+00:16:30,320 --> 00:16:36,240
+And I should note that the 5800 XT is just 3% faster than the 5800X on average.
+
+205
+00:16:36,240 --> 00:16:39,040
+So, it won't really affect these results too much.
+
+206
+00:16:39,040 --> 00:16:44,000
+So based on all of that, I think the hype for the 5800 X3D was justified.
+
+207
+00:16:44,000 --> 00:16:48,480
+And as we now approach the 4-year mark, I think at this point it has well and truly
+
+208
+00:16:48,480 --> 00:16:53,839
+been validated. Back when we first tested this CPU and compared it with its competition,
+
+209
+00:16:53,839 --> 00:16:59,680
+parts like the Core i9 12900K, which did launch 5 months prior, but the Core i9 required
+
+210
+00:16:59,680 --> 00:17:04,720
+very expensive DDR5 memory. very expensive at the time and very expensive once again,
+
+211
+00:17:04,720 --> 00:17:10,000
+but it required that memory just to match the 5800 X 3D in a 40 game benchmark.
+
+212
+00:17:10,000 --> 00:17:14,640
+And the processor itself also cost significantly more at $600 US.
+
+213
+00:17:14,640 --> 00:17:19,520
+Though to be fair, the Core i9 was uh a more well-rounded product, let's say, offering
+
+214
+00:17:19,520 --> 00:17:21,439
+much stronger productivity performance.
+
+215
+00:17:21,439 --> 00:17:27,120
+But purely for gaming, I think it's fair to say the 5800 X 3D has proven to be king.
+
+216
+00:17:27,120 --> 00:17:30,240
+And I think that is a good point to end this video.
+
+217
+00:17:30,240 --> 00:17:31,740
+So,
+
+218
+00:17:31,840 --> 00:17:38,080
+I guess fingers crossed that AMD resurrects this product, but I'm not terribly hopeful
+
+219
+00:17:38,080 --> 00:17:40,559
+they Well, I'm hope I hope they will.
+
+220
+00:17:40,559 --> 00:17:44,880
+I'm not confident they will. But anyway, if you like this video, you know what to do.
+
+221
+00:17:44,880 --> 00:17:47,200
+Give it a like. Subscribe for more content.
+
+222
+00:17:47,200 --> 00:17:50,400
+I'm not sure how much more AM4 content we'll do, but I'm sure I'm going to see a lot
+
+223
+00:17:50,400 --> 00:17:53,039
+of comments below asking for other processors to be tested.
+
+224
+00:17:53,039 --> 00:17:55,840
+So, maybe that's something we can do over the coming weeks.
+
+225
+00:17:55,840 --> 00:17:59,039
+But, we do have some other content we want to get on with as well.
+
+226
+00:17:59,039 --> 00:18:03,679
+Uh yeah, join button, Patreon if you want to become a Harbor Unbox member.
+
+227
+00:18:03,679 --> 00:18:07,440
+Uh that will give you access to our exclusive Discord server, monthly live streams,
+
+228
+00:18:07,440 --> 00:18:09,440
+behind the scenes content, and Q&A stuff.
+
+229
+00:18:09,440 --> 00:18:11,120
+So check that out if you're interested.
+
+230
+00:18:11,120 --> 00:18:12,400
+If not, that's perfectly fine.
+
+231
+00:18:12,400 --> 00:18:14,320
+And I would like to thank you for watching this video.
+
+232
+00:18:14,320 --> 00:18:17,740
+I'm your host, Steve. See you again next time.
+
+233
+00:18:28,927 --> 00:18:30,427
+>> [music]
+

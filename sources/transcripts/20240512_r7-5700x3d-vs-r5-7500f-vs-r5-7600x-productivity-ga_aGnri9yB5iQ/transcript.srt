@@ -1,0 +1,804 @@
+1
+00:00:00,040 --> 00:00:04,500
+hello guys anent gameplays I'm Fabio Pisco and welcome to my
+
+2
+00:00:08,480 --> 00:00:13,160
+channel as for this video we finally have a new CPU comparison this time with the ryzen
+
+3
+00:00:13,160 --> 00:00:20,359
+7 5700x 3D versus the ryzen 5 7500f and in the mix just
+
+4
+00:00:20,359 --> 00:00:25,039
+in the name of Science of course because then we have more data I also included the
+
+5
+00:00:25,039 --> 00:00:32,680
+ryzen 5 7600 X so 5700x 3D versus 7 7500f versus 7600
+
+6
+00:00:32,680 --> 00:00:38,879
+x and by the way I want to thank AMD for sending the 7500f I reached out to them um
+
+7
+00:00:38,879 --> 00:00:43,320
+to see if they could send the CPU and they did so thank you very much otherwise I would
+
+8
+00:00:43,320 --> 00:00:47,719
+need to spend more money so it's a win-win situation thank you now back to the topic
+
+9
+00:00:47,719 --> 00:00:54,120
+you might be asking yourself why testing Zen 4 six sces 12 thread CPUs versus the 5700
+
+10
+00:00:54,120 --> 00:01:01,800
+X 3D and the main reason is pricing because both the 7500f and the 76 600 x are currently
+
+11
+00:01:01,800 --> 00:01:07,119
+at lower price CPU versus CPU we are not taking into account of course the platform
+
+12
+00:01:07,119 --> 00:01:13,680
+costs we'll talk about that in the end but CPU versus CPU both the 7600 X and the 75
+
+13
+00:01:13,680 --> 00:01:20,119
+especially the 7500f are way less expensive than the 5700x 3D so in case you're upgrading
+
+14
+00:01:20,119 --> 00:01:25,600
+or making a new build which one should you pick well let's start with the pricing but
+
+15
+00:01:25,600 --> 00:01:32,000
+before today's video sponsor is gvg Mo ging you lots of software deals like Windows
+
+16
+00:01:32,000 --> 00:01:37,720
+10 Windows 11 office 2019 or 2021 with a new windows 11 design and for all of these
+
+17
+00:01:37,720 --> 00:01:43,799
+you can use my skg discount code for 30% off getting a Windows 11 serial key for $22
+
+18
+00:01:43,799 --> 00:01:49,360
+and a windows 101 for only 15 then use the key on your Windows settings and you'll have
+
+19
+00:01:49,360 --> 00:01:51,100
+an activated
+
+20
+00:01:51,240 --> 00:01:58,600
+system now once again pricing starting with American prices we have the 5700x 3D at
+
+21
+00:01:58,600 --> 00:02:03,520
+$229 which is not bad for Next 3D chip but at the same time it is from the previous
+
+22
+00:02:03,520 --> 00:02:10,319
+generation so yeah as for the 7500f well in America you can't actually find it in many
+
+23
+00:02:10,319 --> 00:02:17,840
+stores but you can buy one from eBay and it will cost you like $163 so $80 or $70
+
+24
+00:02:17,840 --> 00:02:25,040
+let's say $70 less than the 5700 X 3D and then we have the 7600 X for
+
+25
+00:02:25,040 --> 00:02:31,720
+$27 if you want that store warranty and still you have it $22 cheaper than the 5700x
+
+26
+00:02:31,720 --> 00:02:38,879
+3D as for the European prices we have the 5700x 3D at € 227 so basically the
+
+27
+00:02:38,879 --> 00:02:44,319
+same price as in America then we have the 7500 F then in Europe we can buy it in most
+
+28
+00:02:44,319 --> 00:02:49,739
+stores in Portuguese ones uh Spanish ones and so on and we have it for
+
+29
+00:02:49,959 --> 00:02:54,819
+€66 and then we have the 7600 X for
+
+30
+00:02:55,080 --> 00:03:02,120
+95 so in between the 7500f and the 5700 X 3D in terms of pricing which
+
+31
+00:03:02,120 --> 00:03:08,140
+one is really faster for both productivity and gaming let's go into it
+
+32
+00:03:09,800 --> 00:03:11,300
+[Music]
+
+33
+00:03:39,280 --> 00:03:44,400
+since more and more reviewers seem to ignore productivity benchmarks for CPUs and especially
+
+34
+00:03:44,400 --> 00:03:51,200
+gpus here we are starting with Photoshop 2024 where the 7,000 series CPUs are just stomping
+
+35
+00:03:51,200 --> 00:03:57,280
+over the 5700 X 3D and I believe this happens as Photoshop loves single core performance
+
+36
+00:03:57,280 --> 00:04:04,519
+in terms of percentages the 7600 X is 26% faster than the 5700 X 3D and even
+
+37
+00:04:04,519 --> 00:04:12,319
+the 7500f is 18% faster at stock and 25% faster when manually overclocked
+
+38
+00:04:12,319 --> 00:04:14,739
+which is a lot for a cheaper
+
+39
+00:04:14,879 --> 00:04:21,639
+CPU with Premier 2024 things are more or less the same as we get both AMD 5 CPUs performing
+
+40
+00:04:21,639 --> 00:04:28,880
+much better with a 7500 F manually overclocked to 5.25 GHz being on par with a 7600
+
+41
+00:04:28,880 --> 00:04:35,919
+X both being 12% faster than the 5700 X 3D even with two cores and four
+
+42
+00:04:35,919 --> 00:04:37,900
+threads less
+
+43
+00:04:38,560 --> 00:04:44,280
+impressive as for blender things are more of the same with even the stock 7500 F being
+
+44
+00:04:44,280 --> 00:04:50,560
+faster than the 5700 X 3D once again even with less scores that's how much difference
+
+45
+00:04:50,560 --> 00:04:57,639
+IPC and frequency make here and of course with the 7600 X being 3% faster than the overclocked
+
+46
+00:04:57,639 --> 00:05:05,120
+7500 F but both the 7500f and 7600 X are basically the same chip just
+
+47
+00:05:05,120 --> 00:05:06,820
+with different
+
+48
+00:05:06,880 --> 00:05:13,039
+binning cin bench r24 is the right Benchmark if we want to compare single and multi-core
+
+49
+00:05:13,039 --> 00:05:17,360
+performances across the board and you can immediately see that even though the 7,000
+
+50
+00:05:17,360 --> 00:05:24,000
+series CPUs have two cores and four threads less they outperform the older 5700 X 3D
+
+51
+00:05:24,000 --> 00:05:31,680
+here with the overclocked 7500 f for example being 31% faster in single core and 8%
+
+52
+00:05:31,680 --> 00:05:38,080
+faster in multi-core which also shows how much the older 5700x 3D would benefit from
+
+53
+00:05:38,080 --> 00:05:39,580
+higher
+
+54
+00:05:39,840 --> 00:05:44,840
+frequencies and to finalize we have seven zip and the results are actually interesting
+
+55
+00:05:44,840 --> 00:05:48,600
+here for compression and decompression it seems the number of cores and threads are
+
+56
+00:05:48,600 --> 00:05:55,520
+still more relevant than the rest as the 5700 X 3D is still the faster CPU in the compression
+
+57
+00:05:55,520 --> 00:06:00,280
+of course because one of the things zen4 brought is better compression per performance
+
+58
+00:06:00,280 --> 00:06:07,199
+as even though the 7600 X is Clos in decompression it is 15% faster in compression it
+
+59
+00:06:07,199 --> 00:06:11,940
+is actually once again quite interesting let's now get to the gaming
+
+60
+00:06:14,030 --> 00:06:15,530
+[Music]
+
+61
+00:06:18,880 --> 00:06:24,120
+benchmarks starting the gaming benchmarks we now have a set Corsa as people kept asking
+
+62
+00:06:24,120 --> 00:06:30,280
+me to test it so here it is and it is in gaming where the 5700 X 3D shines due to the
+
+63
+00:06:30,280 --> 00:06:36,120
+extra L3 cash with it now being virtually on par with the other two CPUs and the 7500
+
+64
+00:06:36,120 --> 00:06:43,599
+F gaining a whooping 13% performance increase from overclocking Which is far from
+
+65
+00:06:43,599 --> 00:06:48,639
+small in Call of Duty modern refer to things are more or less the same with the 57 Andro
+
+66
+00:06:48,639 --> 00:06:54,479
+X 3D still being the fastest CPU but not by anything relevant it is still impressive
+
+67
+00:06:54,479 --> 00:07:01,160
+how the 7500 F matches the 7600 X again as soon as we over clock it and if we count
+
+68
+00:07:01,160 --> 00:07:07,160
+with a sub timing tweaking and overclocking we get a 24% performance increase which
+
+69
+00:07:07,160 --> 00:07:09,740
+once again is just
+
+70
+00:07:10,280 --> 00:07:16,240
+insane involves anti Che testing field now use a source 2 engine and that made the x3d
+
+71
+00:07:16,240 --> 00:07:21,360
+CPUs perform much better in this game but it seems the single core performance still
+
+72
+00:07:21,360 --> 00:07:28,440
+matters a lot as even with way more Kos the 5700 X 3D still gets outperformed by both
+
+73
+00:07:28,440 --> 00:07:35,800
+Zen 4 CPUs with a 7500 F doing once again an exceptional job being 11% faster
+
+74
+00:07:35,800 --> 00:07:40,220
+with less course less threats and less L3
+
+75
+00:07:40,360 --> 00:07:45,599
+cush Hogwarts Legacy is another pretty CPU demanding title and since I test it a lot
+
+76
+00:07:45,599 --> 00:07:51,080
+I know that it requires a lot of course so I really got surprised when I saw the 5700
+
+77
+00:07:51,080 --> 00:07:57,520
+X 3D being outperformed once again in this case by 6% with the only advantage of the
+
+78
+00:07:57,520 --> 00:08:04,900
+7600 being the higher 1% % lows besides that no difference whatsoever from the
+
+79
+00:08:05,440 --> 00:08:11,000
+7500f and Microsoft flight simulator is a game that loves 3D Kash as well and that can
+
+80
+00:08:11,000 --> 00:08:17,080
+be seen here as even with an overclock the 7500 F still delivers less average FPS than
+
+81
+00:08:17,080 --> 00:08:24,039
+the 5700x 3D with the same only losing for the 7600 X that is only 3% faster in the
+
+82
+00:08:24,039 --> 00:08:31,120
+averages but 10% faster in the 1% lows overall I mean great results for all
+
+83
+00:08:31,120 --> 00:08:32,780
+the CPUs
+
+84
+00:08:33,000 --> 00:08:38,399
+here banisher ghost of new Eden is another title that really needs a good CPU to perform
+
+85
+00:08:38,399 --> 00:08:45,240
+well at least in the village parts I mean you need a 7800 x3d to achieve around 140
+
+86
+00:08:45,240 --> 00:08:51,040
+average FPS in this same scene but well we have the three CPUs once again really close
+
+87
+00:08:51,040 --> 00:08:57,160
+to each other with the 5700 X 3D being the fastest one and the overclocked 7500 F being
+
+88
+00:08:57,160 --> 00:09:03,519
+virtually on par with a 7600 X which is really awesome to see but once again it needed
+
+89
+00:09:03,519 --> 00:09:08,160
+that manual overclock to gain the 8% performance it needed to be on part with the other
+
+90
+00:09:08,160 --> 00:09:15,399
+two CPUs but well at least we have the option to do it and it is quite simple actually
+
+91
+00:09:15,399 --> 00:09:19,800
+Hitman 3 is one of the most interesting titles to test due to the heavy physics the
+
+92
+00:09:19,800 --> 00:09:25,480
+game presents in some parts of the Benchmark one more time the 5700 X 3D does an outstanding
+
+93
+00:09:25,480 --> 00:09:32,200
+job performing better than the 7500 F and only slightly below the 7600 F I have to State
+
+94
+00:09:32,200 --> 00:09:39,320
+though that both the 7500 F and 7600 X deliver higher 1% lows that might be due to higher
+
+95
+00:09:39,320 --> 00:09:46,800
+single core performance or simply because of ddr5 who knows and Starfield
+
+96
+00:09:46,800 --> 00:09:52,200
+really surprised me in here I don't really know what to think because I know Starfield
+
+97
+00:09:52,200 --> 00:09:56,959
+loves a lot of CPU cores to perform well at least it needs a lot of CPU cores to perform
+
+98
+00:09:56,959 --> 00:10:03,360
+well but I also know that it likes cas and RAM and in this case we have the 5700 X 3D
+
+99
+00:10:03,360 --> 00:10:09,360
+a CPU with more cores more cach but with less frequency and using the dr4 and we have
+
+100
+00:10:09,360 --> 00:10:14,920
+the CPU performing better than the other six course 12 threats and four CPUs but with
+
+101
+00:10:14,920 --> 00:10:21,399
+lower 1% lows and since the CPU has more cores as well the 1% lows should be higher
+
+102
+00:10:21,399 --> 00:10:27,399
+so that leaves me with the R4 versus ddr5 differences in terms of bandwidth maybe that's
+
+103
+00:10:27,399 --> 00:10:29,660
+what's causing the difference
+
+104
+00:10:30,320 --> 00:10:35,560
+and like Starfield the L of us can stress your CPU a lot with a six course 12 threaded
+
+105
+00:10:35,560 --> 00:10:41,519
+CPU easily going up to 90% usage or more in a CPU bound scenario with a card such as
+
+106
+00:10:41,519 --> 00:10:48,920
+the 7900 xdx and yet the 5700x 3D is just left in the dust
+
+107
+00:10:48,920 --> 00:10:56,079
+with even the 7500 F being 10% faster on average and 37% faster in the 1% lows
+
+108
+00:10:56,079 --> 00:11:00,560
+maybe this game uses some newer instructions or something and that's why do N4 CPUs
+
+109
+00:11:00,560 --> 00:11:07,880
+perform better and even the completely standard 7500f matches the 5700 X 3D
+
+110
+00:11:07,880 --> 00:11:11,579
+I mean really really interesting results
+
+111
+00:11:11,680 --> 00:11:18,279
+here as for Far Cry 6 the game doesn't really take a huge toll on the CPU it is CPU
+
+112
+00:11:18,279 --> 00:11:23,000
+dependent but not CPU heavy if you know what I mean and even with this game performing
+
+113
+00:11:23,000 --> 00:11:30,360
+almost 30% better on the 5700 X 3D versus the normal 5700 X the Z four CPUs
+
+114
+00:11:30,360 --> 00:11:36,440
+are simply faster in terms of averages and 1% lows with a 7500 F once again proving
+
+115
+00:11:36,440 --> 00:11:40,860
+what a massive deal it is especially when manually
+
+116
+00:11:41,240 --> 00:11:46,800
+tweaked as for League of Legends it uses an old game engine and that usually translates
+
+117
+00:11:46,800 --> 00:11:52,480
+to not being able to properly make use of the extra L3 Kash which is the case in this
+
+118
+00:11:52,480 --> 00:11:58,839
+game the 5700 X 3D is completely stomped by the other two CPUs with a 7500f once again
+
+119
+00:11:58,839 --> 00:12:05,480
+performing ing on par with the 7600 X delivering only slightly lower 1% lows and percentage
+
+120
+00:12:05,480 --> 00:12:12,600
+wise the 7600 X is 47% faster than the 5700 X 3D which is
+
+121
+00:12:12,600 --> 00:12:19,100
+definitely something to take in consideration for League of Legends players 47%
+
+122
+00:12:19,680 --> 00:12:25,920
+faster diving into Spider-Man remastered things turn around and the 5700x 3D is now
+
+123
+00:12:25,920 --> 00:12:33,199
+the best performer being 18% faster than the 7500 F and 99% faster than the 7600
+
+124
+00:12:33,199 --> 00:12:39,760
+X it still delivers less FPS in the 1% lows but I believe that is the ddr4 versus ddr5
+
+125
+00:12:39,760 --> 00:12:44,880
+difference in this game and as for the rate racing results well they're pretty even
+
+126
+00:12:44,880 --> 00:12:51,399
+actually way more than I was expecting with the 7600 X being slower than the 5700x 3D
+
+127
+00:12:51,399 --> 00:12:56,079
+at stock but as soon as we use the improved sub timings with a basic tutorial from build
+
+128
+00:12:56,079 --> 00:12:59,260
+Zoid it increased to 127
+
+129
+00:12:59,360 --> 00:13:04,260
+FPS making it slightly faster than the 5700x
+
+130
+00:13:05,040 --> 00:13:11,240
+3D total Warhammer is one of those games people asked me to test so I did and it happens
+
+131
+00:13:11,240 --> 00:13:17,079
+I get GPU bottleneck with the most higher tier CPUs which is the case here it seems
+
+132
+00:13:17,079 --> 00:13:23,360
+with all CPUs performing exactly the same on average but with the 1% low telling a different
+
+133
+00:13:23,360 --> 00:13:29,160
+story with once again the 7,000 series CPUs delivering higher numbers that Translate
+
+134
+00:13:29,160 --> 00:13:30,940
+to a smoother
+
+135
+00:13:31,480 --> 00:13:38,519
+gameplay and finally with the averages the 5700x 3D with 3200 mahz is the base
+
+136
+00:13:38,519 --> 00:13:46,079
+performance while the same but with 3600 mahz is only 2% faster and yet the 7600
+
+137
+00:13:46,079 --> 00:13:53,360
+X is 10 to 12% faster in the games we tested as the static oc2 5.4 GHz can deliver
+
+138
+00:13:53,360 --> 00:13:58,720
+another 2% increase and consider it has less scores in threats considering it has less
+
+139
+00:13:58,720 --> 00:14:05,000
+scores and threat sorry doesn't feature Infinity cache and is cheaper CPU versus CPU
+
+140
+00:14:05,000 --> 00:14:11,240
+only it is actually an interesting results and even more interesting is the 7500 F that
+
+141
+00:14:11,240 --> 00:14:18,360
+can be bought for around $160 almost $70 less than the 5700x 3D and still
+
+142
+00:14:18,360 --> 00:14:24,079
+performs up to 8% faster in case you want to take that little time to twick it which
+
+143
+00:14:24,079 --> 00:14:30,720
+is just awesome even if we consider the absolute stock results it's still delivers 94%
+
+144
+00:14:30,720 --> 00:14:38,459
+of the 5700 X 3D's performance while consuming less power and being cheaper CPU versus
+
+145
+00:14:38,639 --> 00:14:44,360
+CPU and talking about part consumption we have now the power results when running cinebench
+
+146
+00:14:44,360 --> 00:14:49,279
+where we can see that the static overclock on the 7600 X delivers higher performance
+
+147
+00:14:49,279 --> 00:14:54,160
+of course but also delivers higher idle and single Core Power draw while decreasing
+
+148
+00:14:54,160 --> 00:14:59,880
+the multi-core power draw as well so I guess it is a trade as for the 7500 f it has
+
+149
+00:14:59,880 --> 00:15:05,959
+a locked power limit so overclocking it makes it consume way more power in all scenarios
+
+150
+00:15:05,959 --> 00:15:10,320
+which is quite expected as the performance increase in some scenarios is also quite
+
+151
+00:15:10,320 --> 00:15:16,360
+substantial as for the idle power draw well the 5700 X 3D is the most efficient of the
+
+152
+00:15:16,360 --> 00:15:23,920
+three of course consuming only 21 Watts followed by the 24 Watts on the 7500 f stock
+
+153
+00:15:23,920 --> 00:15:29,000
+and the most important thing that I cannot show you here sadly are the CPU temperatures
+
+154
+00:15:29,000 --> 00:15:33,199
+as I don't have a c at home to prevent the room temperatures from floating but that's
+
+155
+00:15:33,199 --> 00:15:38,839
+actually the biggest gain with the 7,000 series when we're talking about static overclocking
+
+156
+00:15:38,839 --> 00:15:44,279
+the 7600 for example the 7600 X had a slight increase in performance and power draw
+
+157
+00:15:44,279 --> 00:15:51,319
+overall but the temperatures got much lower and more stable and even the 7500f got pretty
+
+158
+00:15:51,319 --> 00:15:58,040
+nice temperatures even with an ambient temperature of 24° but well it is what it is
+
+159
+00:15:58,040 --> 00:16:00,180
+let's move to the final
+
+160
+00:16:01,399 --> 00:16:06,160
+thoughts and well I do believe that you guys were at least a bit surprised the same
+
+161
+00:16:06,160 --> 00:16:11,639
+way I was with the 7,000 series CPUs even though they have less scores and less threads
+
+162
+00:16:11,639 --> 00:16:17,040
+we're talking about six scores 12 threads versus eight core 16 threads on the 5700x
+
+163
+00:16:17,040 --> 00:16:22,639
+3D they also have way less L3 cach but they have more IPC and more frequency and as
+
+164
+00:16:22,639 --> 00:16:28,560
+we saw even in that scenario they are overall faster in gaming where the the L3 cash
+
+165
+00:16:28,560 --> 00:16:35,720
+actually uh makes or plays a major role and even there both the 7500f and the 7600
+
+166
+00:16:35,720 --> 00:16:42,160
+X were slightly faster than the 5700 X 3D and if we take in consideration the platform
+
+167
+00:16:42,160 --> 00:16:46,680
+costs if you're getting a cheaper build why not build a new one with an am5 motherboard
+
+168
+00:16:46,680 --> 00:16:50,759
+that will let you upgrade your CPU in the future for a way stronger one so if you're
+
+169
+00:16:50,759 --> 00:16:56,000
+making a new build the 7500 f is the way to go because you get a way way more affordable
+
+170
+00:16:56,000 --> 00:17:02,279
+CPU and at the same time you can overclock it and nearly match the 7600 X performance
+
+171
+00:17:02,279 --> 00:17:06,559
+which is what you want for the cheapest price that you can get or that you can buy it
+
+172
+00:17:06,559 --> 00:17:10,760
+at what I mean is that you can get a really affordable CPU that will perform the same
+
+173
+00:17:10,760 --> 00:17:17,360
+as the 7600 X more or less then when tweaked will perform better than the 5700x 3D that
+
+174
+00:17:17,360 --> 00:17:24,000
+is let's say $70 more expensive so that's a massive deal and those $70 can go for example
+
+175
+00:17:24,000 --> 00:17:30,160
+into an am5 motherboard and you will still have an overall better or equal CPU in terms
+
+176
+00:17:30,160 --> 00:17:36,360
+of gaming and and productivity compared to the 5700x 3D while having the the option
+
+177
+00:17:36,360 --> 00:17:43,480
+to later upgrade to let's say 8,000 9,000 CPUs or maybe even the 10K CPUs if that's
+
+178
+00:17:43,480 --> 00:17:48,200
+even going to be their name so you have future prooof while getting almost the same
+
+179
+00:17:48,200 --> 00:17:53,120
+platform costs unless you are going to a really really old am4 motherboard or really
+
+180
+00:17:53,120 --> 00:17:59,000
+cheap M4 motherboard but overall it will be more or less the same the ryzen 57500 f
+
+181
+00:17:59,000 --> 00:18:05,159
+is the best CPU that you can get right now for the price it's unable for people making
+
+182
+00:18:05,159 --> 00:18:11,919
+new computers assembling new bills the 7500 F and the 7600 non X are the best options
+
+183
+00:18:11,919 --> 00:18:16,880
+you can get for this price but if you already have an am4 system and you just want let's
+
+184
+00:18:16,880 --> 00:18:23,080
+say a cheap upgrade that will still provide you very good FPS numbers then the 5700x
+
+185
+00:18:23,080 --> 00:18:30,480
+3D is well what you want otherwise go with a 7500f 7600 non X
+
+186
+00:18:30,480 --> 00:18:37,240
+or 7600 X that's my opinion because as as you saw in both gaming and productivity they're
+
+187
+00:18:37,240 --> 00:18:40,760
+quite good and well guys that's all for this video thank you very much for watching
+
+188
+00:18:40,760 --> 00:18:44,200
+don't forget hit like subscribe and share this video as that really helps a lot don't
+
+189
+00:18:44,200 --> 00:18:47,520
+forget leave your comment in the comment section and let me know what you think about
+
+190
+00:18:47,520 --> 00:18:53,679
+the productivity results the the gaming benchmarks because I'm also and always looking
+
+191
+00:18:53,679 --> 00:18:58,039
+to improve uh that's why I added for example a setto course and that's why I started
+
+192
+00:18:58,039 --> 00:19:02,640
+making product it benchmarks and I can also tell you that the next GPU benchmarks will
+
+193
+00:19:02,640 --> 00:19:07,200
+also include productivity ones instead of just the gaming side that I will just remove
+
+194
+00:19:07,200 --> 00:19:12,400
+the upscaler which doesn't really make sense for now or at least now I will keep the
+
+195
+00:19:12,400 --> 00:19:18,600
+rasterization rate racing and then or before that productivity benchmarks like blender
+
+196
+00:19:18,600 --> 00:19:24,919
+uh Premiere as well some AI benchmarks too it will be different and interesting I guess
+
+197
+00:19:24,919 --> 00:19:29,820
+thank you very much once again and see you in the next video guys cheers
+
+198
+00:19:32,660 --> 00:19:34,160
+[Music]
+
+199
+00:19:39,280 --> 00:19:41,900
+we got down
+
+200
+00:19:44,030 --> 00:19:45,530
+[Music]
+
+201
+00:19:52,150 --> 00:19:53,650
+[Music]
+

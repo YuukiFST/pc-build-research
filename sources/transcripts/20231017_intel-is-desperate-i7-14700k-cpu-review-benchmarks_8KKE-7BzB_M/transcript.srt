@@ -1,0 +1,1240 @@
+1
+00:00:00,399 --> 00:00:06,960
+making a new product is hard it requires years of development mounting and Engineering
+
+2
+00:00:06,960 --> 00:00:14,160
+Feats new architectures sometimes even new process nodes but here at Intel we need to
+
+3
+00:00:14,160 --> 00:00:21,279
+iterate to make our number bigger so we can sell more things we've learned that bigger
+
+4
+00:00:21,279 --> 00:00:28,519
+number equals big customer and that's why we've Advanced our technology
+
+5
+00:00:28,519 --> 00:00:31,779
+to have the new generation generational
+
+6
+00:00:31,800 --> 00:00:33,300
+Improvement
+
+7
+00:00:33,440 --> 00:00:38,920
+generationally this enables companies everywhere to make bigger number better but without
+
+8
+00:00:38,920 --> 00:00:46,000
+all of the hard work of making the number bigger better our new 14700 K CPU is 1,000
+
+9
+00:00:46,000 --> 00:00:53,120
+bigger than the 13700 K which means it's 7.3% better just in name alone and that
+
+10
+00:00:53,120 --> 00:00:58,079
+is just the beginning our expert mathematicians are still working on it but we hope
+
+11
+00:00:58,079 --> 00:01:03,719
+to soon invent even bigger bigger number for bigger better so bigger customer buy more
+
+12
+00:01:03,719 --> 00:01:09,060
+numbers uh hey Steve x3d is still beating us
+
+13
+00:01:10,360 --> 00:01:17,520
+today we're reviewing the Intel i7 14700 K it's a new CPU coming out with the 14
+
+14
+00:01:17,520 --> 00:01:22,159
+Series this is the run one they all look the same it's okay they perform the same too
+
+15
+00:01:22,159 --> 00:01:28,640
+so Intel's launching the 14 600k 14900 K and 14700 K and the 147 is the only one that
+
+16
+00:01:28,640 --> 00:01:35,320
+has any chance of being even remotely a shakeup from the last generation sorry generation
+
+17
+00:01:35,320 --> 00:01:39,280
+we're going to have to do that a lot today uh because it has changed the core count
+
+18
+00:01:39,280 --> 00:01:46,240
+this series CPU launch is Intel's attempt to buy some more time maybe maybe from investors
+
+19
+00:01:46,240 --> 00:01:51,360
+uh but up until they can launch something that's properly a new architecture and we
+
+20
+00:01:51,360 --> 00:01:57,119
+think that's because amd's x3d caught Intel by surprise even back in the 58 x3d where
+
+21
+00:01:57,119 --> 00:02:01,399
+now they are scrambling to shove anything out the door to try and retain as many gaming
+
+22
+00:02:01,399 --> 00:02:06,880
+customers as they can up until a time at Which Intel has something properly new to launch
+
+23
+00:02:06,880 --> 00:02:13,319
+but the 14,000 series is not actually a generational change despite a generational name
+
+24
+00:02:13,319 --> 00:02:15,560
+change we brought you this video with store.
+
+25
+00:02:15,560 --> 00:02:21,120
+Gamers nexus.net and our affordable GPU tear down 10piece toolkits also our solder and
+
+26
+00:02:21,120 --> 00:02:26,040
+project mats and our large volt mod mats every time you see a GN store ad that means
+
+27
+00:02:26,040 --> 00:02:30,599
+we're further accomplishing our goal of reducing Reliance on PC Hardware advertisers
+
+28
+00:02:30,599 --> 00:02:35,280
+the store just got a fresh restock of tools for your PC Building including the 10piece
+
+29
+00:02:35,280 --> 00:02:40,159
+kits with custom ground hex heads for clearing smds multiple options for Phillips and
+
+30
+00:02:40,159 --> 00:02:44,920
+Allen drives and more our projects in solder mats have also been highly received by
+
+31
+00:02:44,920 --> 00:02:49,040
+the community offering an extremely heat resistant surface that works for random projects
+
+32
+00:02:49,040 --> 00:02:52,959
+or for electronics repair and finally this video is also brought to you by our large
+
+33
+00:02:52,959 --> 00:02:58,480
+volt modmat a Mainstay that's ever popular for its massive anti-static conductive work
+
+34
+00:02:58,480 --> 00:03:02,080
+service and pin out diagrams for PC Building head to store.
+
+35
+00:03:02,080 --> 00:03:06,200
+gamas access.net to support us directly here's the quick recap of what's going on the
+
+36
+00:03:06,200 --> 00:03:11,239
+new CPUs are called Raptor Lake refresh so it's an update on the 13 series but instead
+
+37
+00:03:11,239 --> 00:03:18,400
+of using a name like 13 650k 139 50k 33900 KSS I guess there's
+
+38
+00:03:18,400 --> 00:03:22,480
+already a KS something like that inel just wanted to change the whole number to make
+
+39
+00:03:22,480 --> 00:03:27,440
+it sound better than it is and so that's what they've done now uh this is still socketable
+
+40
+00:03:27,440 --> 00:03:32,879
+in the existing board so z790 will work with it in Theory z690 Board should work with
+
+41
+00:03:32,879 --> 00:03:38,480
+it check the BIOS updates but aside from being socketable on the same boards there are
+
+42
+00:03:38,480 --> 00:03:45,200
+other things that are the same and a lot of those have to do with the CPU itself other
+
+43
+00:03:45,200 --> 00:03:50,560
+than slight clock increases and in the 147 case an actual core change so the new old
+
+44
+00:03:50,560 --> 00:03:58,120
+14700 K climbs from an 8p core 8e core 24 thread configuration to an 8p core 12
+
+45
+00:03:58,120 --> 00:04:05,200
+EC cor and 28 eight thread configuration it has four extra cores in the E capacity
+
+46
+00:04:05,200 --> 00:04:10,519
+even still those are extra cores frequency also climbs Intel says its max turbo frequency
+
+47
+00:04:10,519 --> 00:04:17,600
+is now 5.6 GHz up from 5.4 on the 13700 K sadly this is shy of some of the 6
+
+48
+00:04:17,600 --> 00:04:23,120
+GHz rumors for the 147 that's not going to help it likewise the ecore turbo has climbed
+
+49
+00:04:23,120 --> 00:04:28,240
+100 MHz base clock Remains the Same cash has also increased which makes sense because
+
+50
+00:04:28,240 --> 00:04:32,840
+the core count increased and that carries with it more cash here the official int site
+
+51
+00:04:32,840 --> 00:04:38,960
+claims an increase of 4 megabytes in L2 cash TDP Remains the Same uh it it looks like
+
+52
+00:04:38,960 --> 00:04:44,800
+a desperate launch like a scramble and so for pricing they land at the same MSRP as
+
+53
+00:04:44,800 --> 00:04:49,280
+the 13 series unfortunately for Intel the prices aren't MSRP anymore they've moved a
+
+54
+00:04:49,280 --> 00:04:56,520
+little bit and so the $440 for the 14700 K 45 for the 14700 KF those end up higher
+
+55
+00:04:56,520 --> 00:05:01,800
+than the current 13700 series depending on where you look at them likewise the 14900
+
+56
+00:05:01,800 --> 00:05:06,080
+K is supposed to be a $600 pricing right now at least that's what it was on NewEgg when
+
+57
+00:05:06,080 --> 00:05:10,440
+we checked earlier cuz they're up for pre-order today when we're filming uh but Intel's
+
+58
+00:05:10,440 --> 00:05:15,280
+13900 K can actually regularly be found for far cheaper than that these days in the
+
+59
+00:05:15,280 --> 00:05:22,520
+500s we saw 550 to 570 commonly for the 13900 K and the 13700 K is around $400 now
+
+60
+00:05:22,520 --> 00:05:27,880
+so instantly Intel will struggle to fight its own value proposition but we need to look
+
+61
+00:05:27,880 --> 00:05:31,720
+at the rest of the current landscape for positioning as well so believe it or not the
+
+62
+00:05:31,720 --> 00:05:38,160
+r 75800 x3d is still available uh not everywhere but it is still around we saw it for
+
+63
+00:05:38,160 --> 00:05:44,199
+320 bucks that are listings on newag for 360 the 7800 x3d is another relevant competitor
+
+64
+00:05:44,199 --> 00:05:49,319
+that one is now under $4 on average just the other day we ran a story about how it was
+
+65
+00:05:49,319 --> 00:05:54,080
+350 uh on a couple of retailers so we're going to get into the data for this there's
+
+66
+00:05:54,080 --> 00:05:58,639
+a lot of it we're going to be reviewing all three CPUs uh in separate pieces so the
+
+67
+00:05:58,639 --> 00:06:03,639
+14900 k will follow that one will be particularly interesting for The Thermals and the
+
+68
+00:06:03,639 --> 00:06:09,280
+power consumption and then the 146 I almost said 13 600k it's okay it's the same the
+
+69
+00:06:09,280 --> 00:06:15,199
+14600 K is last um all this data is brand new we just collected it in the past week
+
+70
+00:06:15,199 --> 00:06:19,639
+it is an entirely refreshed test Suite which is awesome we're really excited about it
+
+71
+00:06:19,639 --> 00:06:24,560
+so we have some new games in there like Ballers Gate 3 and Starfield we've kept Stellaris
+
+72
+00:06:24,560 --> 00:06:28,960
+around we've updated cyberpunk to Phantom Liberty lots of cool stuff going on with the
+
+73
+00:06:28,960 --> 00:06:34,440
+test Suite at least so this will be the debut of all that new data uh this is not comparable
+
+74
+00:06:34,440 --> 00:06:40,400
+to Prior data cuz we've updated basically everything and built new os's for this uh
+
+75
+00:06:40,400 --> 00:06:45,039
+but at least it kind of gets us prepped for more CPU launches or whatever in the future
+
+76
+00:06:45,039 --> 00:06:50,720
+now couple other things uh sample size is something that's come up from commonly people
+
+77
+00:06:50,720 --> 00:06:55,919
+who are newer to learning about computer hardware so if you're curious about well but
+
+78
+00:06:55,919 --> 00:06:59,759
+what about sample size it's only one unit we have a whole video on that where we tested
+
+79
+00:06:59,759 --> 00:07:05,479
+68 CPUs and found the variance to commonly be within 1 to 2% unit to unit you should
+
+80
+00:07:05,479 --> 00:07:09,919
+check that out it's a linked below it's an awesome resource with a lot of research that
+
+81
+00:07:09,919 --> 00:07:15,520
+went into it uh you might learn something there but the reason to bring that up is because
+
+82
+00:07:15,520 --> 00:07:22,639
+the variance from 13,000 to 14,000 kind of Falls within that sample size range
+
+83
+00:07:22,639 --> 00:07:26,240
+a lot of the time depending on what you're testing all right let's get started we'll
+
+84
+00:07:26,240 --> 00:07:31,240
+look at Power first and get into games our power consumption tests we start with a chart
+
+85
+00:07:31,240 --> 00:07:35,840
+showing only the Intel i7 series and then we'll look at a comparison we've been fortunate
+
+86
+00:07:35,840 --> 00:07:41,479
+to collect Power data on over 150 CPU configurations over the years so we can just start
+
+87
+00:07:41,479 --> 00:07:46,120
+splitting that into cool different charts this test looks at all core power consumption
+
+88
+00:07:46,120 --> 00:07:51,680
+in a blender workload in an all core workload with the Intel i7 14700 K the new CPU
+
+89
+00:07:51,680 --> 00:07:57,319
+consumes 284 Watts at the EPS 12 volt rails during the test that's power to the CPU
+
+90
+00:07:57,319 --> 00:08:02,800
+and vrm efficiency losses not total system power so this is already a power hungry chip
+
+91
+00:08:02,800 --> 00:08:07,840
+but it's not much different from the 13700 K which itself was around 280 WS the Raptor
+
+92
+00:08:07,840 --> 00:08:13,120
+Lake Generation and the refresh Remains the most power hungry in all core for the i7
+
+93
+00:08:13,120 --> 00:08:17,599
+if we look back further the 12700 K pulled around 158 watts in the same test around
+
+94
+00:08:17,599 --> 00:08:22,120
+the same as the last gen I5 13600 K which will be shown on the next chart going back
+
+95
+00:08:22,120 --> 00:08:27,520
+further the 11 700k was around 126 Watts although various bios versions could push it
+
+96
+00:08:27,520 --> 00:08:33,640
+closer to 200 if out of the guidance but 126 Watts was Intel Guidance the 7700k overclocked
+
+97
+00:08:33,640 --> 00:08:40,159
+pulled about the same or 78 Watts when stock the 8700k was about 84 Watts as a final
+
+98
+00:08:40,159 --> 00:08:44,519
+reference for this one the 4770k which is the or one of the oldest currently on this
+
+99
+00:08:44,519 --> 00:08:50,320
+chart although we have other prior data that one pulled 83 Watts so the 13700 K kicked
+
+100
+00:08:50,320 --> 00:08:54,920
+it into a higher gear and the 147 followed the extra few watts is close enough to call
+
+101
+00:08:54,920 --> 00:08:58,480
+them the same here's a lot of the more recent options including competition the Intel
+
+102
+00:08:58,480 --> 00:09:05,920
+I74 700k outd draws the 750x and it's 263 wat consumption by an impressive 20 watts
+
+103
+00:09:05,920 --> 00:09:10,560
+so it's time to update our cooler benches which is exactly what we're doing right now
+
+104
+00:09:10,560 --> 00:09:14,519
+actually because CPUs are drawing more power so we need a higher heat load to start
+
+105
+00:09:14,519 --> 00:09:18,279
+testing them and that'll be coming up soon so stay tuned to the channel for the updated
+
+106
+00:09:18,279 --> 00:09:24,720
+cooler benches the 14700 K also outd draws the 12900 K and for AMD its most dangerous
+
+107
+00:09:24,720 --> 00:09:31,160
+competitor in gaming would be the 7800 x3d which pulls just 86 Watts for the same workload
+
+108
+00:09:31,160 --> 00:09:36,920
+the 5800 X remains relevant as well plotted around 108 Watts here at the uppermost end
+
+109
+00:09:36,920 --> 00:09:42,120
+the 13900 K ran at 295 Watts when stock on the test platform we used and these numbers
+
+110
+00:09:42,120 --> 00:09:45,920
+come down during gaming of course but they come down fairly uniformly everyone gets
+
+111
+00:09:45,920 --> 00:09:51,200
+a reduction when it's not all core Intel is pushing power hard for all core boosting
+
+112
+00:09:51,200 --> 00:09:55,399
+right now and high-end coolers has become more of a necessity than they were a few Generations
+
+113
+00:09:55,399 --> 00:09:59,880
+ago now for the interesting chart this is Energy Efficiency and it's is calculated by
+
+114
+00:09:59,880 --> 00:10:04,440
+taking our blender render time the time required in minutes and running a simple Watt
+
+115
+00:10:04,440 --> 00:10:08,720
+hours calculation against the power consumption the end result is the energy consumption
+
+116
+00:10:08,720 --> 00:10:13,399
+required to complete the full render so faster is better in isolation but depending
+
+117
+00:10:13,399 --> 00:10:18,519
+on the power draw it may be less energy efficient here's the chart the 14700 K ranked
+
+118
+00:10:18,519 --> 00:10:24,079
+at 37.7 wat hours in this calculation lower is better so that has it less efficient
+
+119
+00:10:24,079 --> 00:10:28,440
+than almost anything else on the chart it's at least improved over the 13700 K dropping
+
+120
+00:10:28,440 --> 00:10:34,160
+from 42 .4 wat hours previously even if the 14 700k is faster than many of these CPUs
+
+121
+00:10:34,160 --> 00:10:38,000
+it's also pulling more power to complete the same work whether that matters to you is
+
+122
+00:10:38,000 --> 00:10:42,360
+a personal choice if you need the fastest thing possible or the fastest sort of within
+
+123
+00:10:42,360 --> 00:10:46,720
+a price range then power is often one of the sacrifices if you're running these all
+
+124
+00:10:46,720 --> 00:10:51,680
+the time though and you're concerned about the power bill or maybe heat gain in a room
+
+125
+00:10:51,680 --> 00:10:56,320
+this is a factor to strongly consider we'll talk about raw performance separately but
+
+126
+00:10:56,320 --> 00:11:01,079
+some high-end competitors would include the 59 50x which is one of the most power efficient
+
+127
+00:11:01,079 --> 00:11:05,800
+CPUs we've ever tested its binning was phenomenal and the voltage requirement was very
+
+128
+00:11:05,800 --> 00:11:10,560
+low to keep it stable the 750x also scores significantly better than the 14700 K in
+
+129
+00:11:10,560 --> 00:11:16,120
+efficiency Intel's all Core Power efficiency is definitely behind amds right now AMD
+
+130
+00:11:16,120 --> 00:11:21,680
+remains impressive here and check out our prior AMD eco mode testing on the 750x to
+
+131
+00:11:21,680 --> 00:11:26,680
+see where it can do even better Rainbow Six Siege is up next this game has insanely
+
+132
+00:11:26,680 --> 00:11:31,680
+High FPS ceilings so it makes for an excellent tool to compare CPUs and that frame rate
+
+133
+00:11:31,680 --> 00:11:37,399
+is actually useful to competitive players the R7 7800x 3D blows way past everything
+
+134
+00:11:37,399 --> 00:11:43,079
+in these charts setting its own ceiling at 717 FPS average it's impressive for the AMD
+
+135
+00:11:43,079 --> 00:11:49,320
+CPU but especially considering it's been $350 on us retailers lately the 5800 X 3D is
+
+136
+00:11:49,320 --> 00:11:54,800
+next in the running at 650 FPS average or so these numbers again are crazy high to even
+
+137
+00:11:54,800 --> 00:11:58,720
+talk about but that's kind of where the performance is these days the lows are relatively
+
+138
+00:11:58,720 --> 00:12:04,600
+cons consistent especially considering how high the FPS is here and the 14700 K is functionally
+
+139
+00:12:04,600 --> 00:12:09,880
+tied and average with the 5800 x3d you'll never notice that difference and if we retested
+
+140
+00:12:09,880 --> 00:12:14,720
+them again they might slightly trade places lows are technically higher for the 147
+
+141
+00:12:14,720 --> 00:12:19,920
+but given the standard deviation of 1% lows can be as high as 10 FPS in this particular
+
+142
+00:12:19,920 --> 00:12:24,440
+game depending on which set of runs it is these end up roughly tied generationally the
+
+143
+00:12:24,440 --> 00:12:31,120
+14700 K is tied with the former Flagship 139900 K it's within 1% of the 7700x which
+
+144
+00:12:31,120 --> 00:12:38,519
+is currently $300 to $330 and it's ahead of the prior 13700 K by less than 2%
+
+145
+00:12:38,519 --> 00:12:45,440
+that is a shockingly disappointing lead for the 14 700k over the 13700 K considering
+
+146
+00:12:45,440 --> 00:12:49,800
+there are actually some differences between the i7s here just from this game you'd want
+
+147
+00:12:49,800 --> 00:12:53,880
+to buy whichever one is cheaper and not worry about the rest between these two users
+
+148
+00:12:53,880 --> 00:12:58,920
+of the R5 3600 would see an uplift in the range of 80% moving to the 147 more so so
+
+149
+00:12:58,920 --> 00:13:03,720
+if you're on older ryzen Generations but then you might as well get a 5800 xpd and keep
+
+150
+00:13:03,720 --> 00:13:09,040
+the same motherboard your cost is way lower there at 144p am5 leads again we're bouncing
+
+151
+00:13:09,040 --> 00:13:14,440
+off of a GPU bind at the very top end restricted by the 490 as evidenced by the reduced
+
+152
+00:13:14,440 --> 00:13:19,839
+maximum frame rate the 14700 K isn't quite there instead ending up in a cluster with
+
+153
+00:13:19,839 --> 00:13:25,600
+the 7700x the 13900 G and the 58x 3D and most of the other high-end CPUs its lead over
+
+154
+00:13:25,600 --> 00:13:31,760
+the 13700 K is once again irrelevant unfort Ely but this goes to show that even at 1440p
+
+155
+00:13:31,760 --> 00:13:36,360
+there can still be scaling with modern high-end video cards most of these are functionally
+
+156
+00:13:36,360 --> 00:13:42,639
+the same though the 7700x for example basically equals the 14700 K F1 2023 is up now
+
+157
+00:13:42,639 --> 00:13:46,600
+the F1 Series has been on our bench for years at this point and is another game that
+
+158
+00:13:46,600 --> 00:13:51,720
+generally scales well across CPUs and gpus alike plus r tracing inclusion makes it a
+
+159
+00:13:51,720 --> 00:13:57,240
+good test candidate for gpus looking at the 1080p results for CPUs the 7800 x2d leads
+
+160
+00:13:57,240 --> 00:14:02,079
+once again it's at 51 11 FPS average here the lows are slightly reduced versus other
+
+161
+00:14:02,079 --> 00:14:08,240
+CPUs but not meaningfully the 5800 X is also in the upper echelon of CPUs here handing
+
+162
+00:14:08,240 --> 00:14:14,480
+on to a Podium finish with a 452 FPS average result the 14700 K results though place
+
+163
+00:14:14,480 --> 00:14:21,600
+it down at 47 FPS average ahead of the 13700 K by 4.4% we've never
+
+164
+00:14:21,600 --> 00:14:27,920
+seen such exciting massive gains in fact we didn't even know numbers went that high
+
+165
+00:14:27,920 --> 00:14:34,480
+the prior one .8% differences that's one thing but 4.4 that's an incredible feat of
+
+166
+00:14:34,480 --> 00:14:41,279
+technology and wow it has been fun Intel is finally back to its full form it hasn't
+
+167
+00:14:41,279 --> 00:14:46,060
+had numbers this single digit since before ryzen launched
+
+168
+00:14:46,360 --> 00:14:52,800
+phenomenal you can literally see it at 1440p the 14700 K is mindblowing technological
+
+169
+00:14:52,800 --> 00:14:59,880
+prow strikes even harder this time we're seeing a 4.19 78609 625 668 4%
+
+170
+00:14:59,880 --> 00:15:05,440
+Improvement and an average FPS over the prior of 13700 K that's almost as many numbers
+
+171
+00:15:05,440 --> 00:15:09,480
+as an AMD mobile CPU name so they're doing something right the results overall on this
+
+172
+00:15:09,480 --> 00:15:13,600
+chart have come down even those which were distant from the GPU bottleneck we see that
+
+173
+00:15:13,600 --> 00:15:18,360
+with the 5800 X which dropped about 20 FPS off the average from its 1080p results the
+
+174
+00:15:18,360 --> 00:15:22,440
+14700 K is functionally at the top of the chart though it's hitting limits as are the
+
+175
+00:15:22,440 --> 00:15:27,800
+7800 x2d the 750x and other nearby neighbors let's move to the next one balers Gate
+
+176
+00:15:27,800 --> 00:15:31,839
+3 is up now this is brand new to our test Suite but we already studied it extensively
+
+177
+00:15:31,839 --> 00:15:36,639
+in our GPU Benchmark video that video goes into detail on things like the GPU busy metrics
+
+178
+00:15:36,639 --> 00:15:41,560
+for balers Gate 3 plus some information on Vulcan versus directx11 where we're testing
+
+179
+00:15:41,560 --> 00:15:45,959
+within balers Gate City things like that the standard deviation run run for all our
+
+180
+00:15:45,959 --> 00:15:53,680
+CPUs averaged out to 0.9 average FPS here 1.4 for the 1% lows and 4.1 for 0.1%
+
+181
+00:15:53,680 --> 00:15:58,800
+lows so Ballers Gate 3 is remarkably consistent and makes for an excellent CPU benchmark
+
+182
+00:15:58,800 --> 00:16:06,240
+at 1080p with Drax 11 the 14700 K ran at 106 FPS average slightly behind the 13900
+
+183
+00:16:06,240 --> 00:16:13,959
+K about 1 to 2% better than the 13700 K the 14700 K multiclassing into more ecores
+
+184
+00:16:13,959 --> 00:16:19,399
+unfortunately didn't benefit it here like a mimic deep in under Mountain the 14700 K
+
+185
+00:16:19,399 --> 00:16:24,199
+looks like the healing potion that Intel needs till you realize you only get to roll
+
+186
+00:16:24,199 --> 00:16:29,680
+one D4 on use and then you have to subtract one it's not a bad CPU at all but it's not
+
+187
+00:16:29,680 --> 00:16:34,040
+a meaningful Improvement especially in this game if you were buying Intel no matter
+
+188
+00:16:34,040 --> 00:16:39,160
+what the choice between the top three Intel performers doesn't matter in this game Benchmark
+
+189
+00:16:39,160 --> 00:16:44,639
+the x3d CPUs meanwhile blow past everything they're really impressive this review has
+
+190
+00:16:44,639 --> 00:16:52,160
+made us more interested once again in those than so far we are in this 14700 k at 1440p
+
+191
+00:16:52,160 --> 00:16:56,959
+the standard deviation is even lower for 1% and 0.1% lows about the same for average
+
+192
+00:16:56,959 --> 00:17:02,519
+FPS the results are slightly impacted but overall we're looking at even scaling we're
+
+193
+00:17:02,519 --> 00:17:07,000
+still effectively completely CPU bound there's nothing new to see here just another
+
+194
+00:17:07,000 --> 00:17:11,439
+1 D4 minus one health potion cyberpunk Phantom Liberty tests are next these are brand
+
+195
+00:17:11,439 --> 00:17:15,520
+new to our test Suite we're not using any R tracing options here that' create a GPU
+
+196
+00:17:15,520 --> 00:17:19,760
+bind in most scenarios and we want to see CPU scaling this game has a specific setting
+
+197
+00:17:19,760 --> 00:17:25,079
+of importance the smt toggle has been updated in recent patches and now should automatically
+
+198
+00:17:25,079 --> 00:17:32,240
+toggle off for some CPU configurations according to cdpr the smt option will flip when
+
+199
+00:17:32,240 --> 00:17:38,880
+core count is under eight cores we have the option of forcing smt on for all CPUs forcing
+
+200
+00:17:38,880 --> 00:17:44,080
+it off or allowing it to follow the behavior that'll result in the best performance
+
+201
+00:17:44,080 --> 00:17:49,120
+as according to the game's native settings configurations we decided to use the smt
+
+202
+00:17:49,120 --> 00:17:54,120
+toggle on auto which actually isn't really that auto it's a dumb toggle it just flips
+
+203
+00:17:54,120 --> 00:17:58,720
+at eight cores this allows each CPU to maximize its performance but in a predi ible
+
+204
+00:17:58,720 --> 00:18:03,039
+way it's not a random Auto and it's also really the way you should be using it here's
+
+205
+00:18:03,039 --> 00:18:06,880
+the chart unfortunately for Intel in this one we just didn't see any scaling with the
+
+206
+00:18:06,880 --> 00:18:11,640
+14700 K the results are within error of each other AMD is pulling far ahead with the
+
+207
+00:18:11,640 --> 00:18:18,679
+7800 x3d again the Gap is 24% here in average FPS but the 7800 x3d is doing
+
+208
+00:18:18,679 --> 00:18:25,600
+well as is the 5800 x3d actually the R7 7700x also leads Intel's new CPU here 1440p
+
+209
+00:18:25,600 --> 00:18:29,919
+has the same lineup we're mostly Bound by the CPU which is good for scaling the top
+
+210
+00:18:29,919 --> 00:18:34,280
+of the results get truncated a little bit with the resolution increase though Final
+
+211
+00:18:34,280 --> 00:18:38,520
+Fantasy remains one of Intel's strongest games so this should be more of a beneficial
+
+212
+00:18:38,520 --> 00:18:44,440
+test for the new CPUs x3d doesn't Trend as high here you'll notice that 5800 x3d and
+
+213
+00:18:44,440 --> 00:18:49,720
+7800 x3d are bound up at effectively the same frame rate the 13900 K leads this chart
+
+214
+00:18:49,720 --> 00:18:53,799
+at least until we run our 14900 K review which will be on the channel within the next
+
+215
+00:18:53,799 --> 00:18:59,840
+24 hours but the 13900 k for now holds a 2.3% lead over the new 14 700k which itself
+
+216
+00:18:59,840 --> 00:19:06,960
+rests near 256 FPS average now for the exciting part that's a staggering and
+
+217
+00:19:06,960 --> 00:19:10,299
+this is a a big number so get ready
+
+218
+00:19:10,720 --> 00:19:16,880
+3.18% difference Improvement better than the 13 700k incredible they've done it we don't
+
+219
+00:19:16,880 --> 00:19:22,620
+know what they've done but we're glad they did now that might not seem like much
+
+220
+00:19:24,120 --> 00:19:30,360
+but moving on if you're choosing between a 13 700k and 14 14700 K and they cost exactly
+
+221
+00:19:30,360 --> 00:19:35,640
+the same then sure the 14700 K is the better CPU but otherwise so far this isn't convincing
+
+222
+00:19:35,640 --> 00:19:41,039
+enough on its own the 1440p results were the same were CPU bound so we still see scaling
+
+223
+00:19:41,039 --> 00:19:45,320
+even at the higher resolution Stellaris is next in this one we're testing simulation
+
+224
+00:19:45,320 --> 00:19:50,720
+time measured in seconds across four test passes this isn't an FPS Benchmark but a Time
+
+225
+00:19:50,720 --> 00:19:55,360
+Benchmark so lower is better unfortunately we're just not seeing the scaling past about
+
+226
+00:19:55,360 --> 00:20:01,280
+30 to 31 seconds for the simulation time everything hits a wall and the jumble at the
+
+227
+00:20:01,280 --> 00:20:05,159
+top doesn't actually mean any CPU is better than the other just that they're all the
+
+228
+00:20:05,159 --> 00:20:10,159
+same we're using a late game state for this so it should be fairly intensive that said
+
+229
+00:20:10,159 --> 00:20:13,840
+we want to experiment with some other ones the game has a lot of potential because it
+
+230
+00:20:13,840 --> 00:20:19,760
+scales great above the 31 second Mark just look at the Gap from the 2700 to the 7700x
+
+231
+00:20:19,760 --> 00:20:23,760
+we want to experiment with some more safe game files so if you have a really late game
+
+232
+00:20:23,760 --> 00:20:28,960
+save with a lot of complexity and if you want to see us continue to use this Tech please
+
+233
+00:20:28,960 --> 00:20:34,320
+email it over to us at tipstips Gamers nexus.net we'll see if we can find some more
+
+234
+00:20:34,320 --> 00:20:39,120
+scaling room in one of those saves for now though the 14700 K and the 13 700k are about
+
+235
+00:20:39,120 --> 00:20:46,280
+the same a Far Far Cry from our staggering world-ending 3% differences we've
+
+236
+00:20:46,280 --> 00:20:51,280
+seen so far speaking of space games time to go to one that needs some work Starfield
+
+237
+00:20:51,280 --> 00:20:55,280
+is new to our CPU test Suite we're testing using the latest version of the game as of
+
+238
+00:20:55,280 --> 00:21:01,600
+October 11th first at 1080p low and then we look at high the 14700 k at 1080p low ran
+
+239
+00:21:01,600 --> 00:21:08,960
+at 126 FPS average posting what was unironically the most exciting result so far 7.6%
+
+240
+00:21:08,960 --> 00:21:15,440
+improvement over the 13700 K that's it we've done it folks we can all go home we got
+
+241
+00:21:15,440 --> 00:21:21,960
+the big gains thank you very much thanks Steve this puts the 14700 K near the 13900
+
+242
+00:21:21,960 --> 00:21:28,400
+K and technically ahead of the 7800 x3d AMD CPUs generally run slower in this game with
+
+243
+00:21:28,400 --> 00:21:33,279
+Intel largely controlling the top half of this chart at 1080p High instead we saw a
+
+244
+00:21:33,279 --> 00:21:37,919
+similar lineup but with a truncated top end for performance nothing that stands out
+
+245
+00:21:37,919 --> 00:21:41,679
+here so we'll move on now we're on to production benchmarks these actually show some
+
+246
+00:21:41,679 --> 00:21:46,840
+double digit improvements not always but at least we see them sometimes it gives us
+
+247
+00:21:46,840 --> 00:21:51,679
+proof that numbers larger than nine exist we didn't know that before we'll start with
+
+248
+00:21:51,679 --> 00:21:57,279
+blender the 3D modeling and animation software the I74 700k finished in 8 minutes here
+
+249
+00:21:57,279 --> 00:22:02,679
+improving upon the 13700 K with a 12% reduction in time required to complete the render
+
+250
+00:22:02,679 --> 00:22:09,360
+that is literally the first time ever anyone has seen a number as large as 12% it's
+
+251
+00:22:09,360 --> 00:22:15,559
+like back in the good old days when Intel would give us Skylake after Sky Lake the 13900
+
+252
+00:22:15,559 --> 00:22:22,279
+K still out does the 14700 K by 9% this is because blender will use every thread given
+
+253
+00:22:22,279 --> 00:22:28,200
+to it all at 100% so we see more scaling amd's closest competitors would be the 7 950x
+
+254
+00:22:28,200 --> 00:22:35,480
+which leads and cost $590 right now that's a 20% reduction against the 14700 k for
+
+255
+00:22:35,480 --> 00:22:42,080
+the performance positioning the 7900x is next and gives up a 7% lead to the 14700 K
+
+256
+00:22:42,080 --> 00:22:46,039
+file compression and decompression are measured in millions of instructions per second
+
+257
+00:22:46,039 --> 00:22:53,760
+or mips in compression the 14700 K completed 171,000 mips so it's 9% ahead of the 13700
+
+258
+00:22:53,760 --> 00:22:59,400
+K here it's still behaving like an overclocked 13700 K despite the extra cores although
+
+259
+00:22:59,400 --> 00:23:03,960
+those at least benefited it in blender but either way the 147 at least does something
+
+260
+00:23:03,960 --> 00:23:10,039
+in production the 7800x is amd's closest price competitor with the 14700 K ahead by
+
+261
+00:23:10,039 --> 00:23:16,039
+4.6% decompression is interesting since the stack shuffles sometimes so here the 14700
+
+262
+00:23:16,039 --> 00:23:23,240
+K gets led by the AMD 550x from a generation prior and by a lot 177%
+
+263
+00:23:23,240 --> 00:23:30,240
+the 14700 K improves over the 13700 K by 12% but it loses it's a last gen AMD and that's
+
+264
+00:23:30,240 --> 00:23:34,240
+not a great position the next chart looks at the best CPUs for Adobe Premiere using
+
+265
+00:23:34,240 --> 00:23:40,720
+Puget bench this is scored in Aggregate and the 14700 K scored 822 points here which
+
+266
+00:23:40,720 --> 00:23:45,779
+means it outperforms the 13700 K by a staggering
+
+267
+00:23:45,840 --> 00:23:51,760
+3.1% we're back to those groundbreaking numbers that Intel allowed us to discover earlier
+
+268
+00:23:51,760 --> 00:23:57,240
+the 750x leads the 14700 K by about 1% here not a ton of difference at the high end
+
+269
+00:23:57,240 --> 00:24:02,880
+in this one Adobe Photoshop had the 14700 k at 1548 points in aggregate functionally
+
+270
+00:24:02,880 --> 00:24:08,960
+tied with the 13900 K and the 7900x the top of the scoring in this one isn't spread
+
+271
+00:24:08,960 --> 00:24:14,279
+out much and then for the lead over the 13700 K that's 3 and 1.5% here so that's it
+
+272
+00:24:14,279 --> 00:24:20,679
+for the 14 700k review this was less of a savior than we thought it might be the seven
+
+273
+00:24:20,679 --> 00:24:25,279
+specifically that core count is what we were really hoping would shake things up a little
+
+274
+00:24:25,279 --> 00:24:29,919
+bit for Intel but in production we had one number that was only like 12% improved over
+
+275
+00:24:29,919 --> 00:24:34,679
+13 700k okay that's not bad the problem is that's really the only place we're seeing
+
+276
+00:24:34,679 --> 00:24:39,799
+it it's a couple production tests at best it's like 9 to 12% but not even always there
+
+277
+00:24:39,799 --> 00:24:44,200
+we had 3% gains in some cases and then a lot of the games are just really unexciting
+
+278
+00:24:44,200 --> 00:24:50,240
+so what this comes down to in terms of buyer advice is if you are selecting a CPU and
+
+279
+00:24:50,240 --> 00:24:55,640
+you've landed on you want the 13700 K specifically you're wondering is this one worth
+
+280
+00:24:55,640 --> 00:25:01,919
+it or or you want the 147 case specifically what you need to look at next is the pricing
+
+281
+00:25:01,919 --> 00:25:08,080
+because if the pricing is higher on the 147 and you're specifically using it only for
+
+282
+00:25:08,080 --> 00:25:12,039
+gaming you're not going to get much use out of the extra let's say 10 to 12% uplift
+
+283
+00:25:12,039 --> 00:25:17,360
+in some other applications then you you're not getting anything for that extra money
+
+284
+00:25:17,360 --> 00:25:22,360
+you should just spend less and get one of the other CPUs if you're going to do something
+
+285
+00:25:22,360 --> 00:25:27,880
+with one of the applications specifically that saw 10 to 12% uplift well okay great
+
+286
+00:25:27,880 --> 00:25:34,880
+I consider it I guess but the problem is really just that the value is overall not there
+
+287
+00:25:34,880 --> 00:25:40,200
+there's plenty of competition both from Intel's own prior generation like the 139k for
+
+288
+00:25:40,200 --> 00:25:47,480
+example uh certainly that's going to drop in price too and amds existing and prior generation
+
+289
+00:25:47,480 --> 00:25:54,120
+so at least the 14700 K moves sometimes and some places but overall the gaming is more
+
+290
+00:25:54,120 --> 00:25:59,279
+or less identical to the 13700 K that means like effectively even though there's a core
+
+291
+00:25:59,279 --> 00:26:05,399
+count change but in terms of actual realized performance in a real gaming scenario what
+
+292
+00:26:05,399 --> 00:26:10,919
+that means is that we could buy a different 13 700k off the shelf and in cases where
+
+293
+00:26:10,919 --> 00:26:12,980
+we're seeing like a 1.8%
+
+294
+00:26:13,159 --> 00:26:18,000
+change that might be the same that the different 13700 K it might be the same as what
+
+295
+00:26:18,000 --> 00:26:25,120
+we're seeing for the 147 here so uh this is just not a strong launch for Intel it
+
+296
+00:26:25,120 --> 00:26:31,919
+comes across as kind of desperate and weak there are uh reminders of the 11th series
+
+297
+00:26:31,919 --> 00:26:37,440
+which genuinely we had forgotten about um there was like one good CPU in that kind of
+
+298
+00:26:37,440 --> 00:26:41,039
+but the rest of them were a waste of sand the weird one with this is it's not even a
+
+299
+00:26:41,039 --> 00:26:46,240
+waste of materials because they probably just would have been 13,000 series CPUs anyway
+
+300
+00:26:46,240 --> 00:26:51,399
+which people have been buying uh they just have a new name now so if you look at these
+
+301
+00:26:51,399 --> 00:26:58,640
+as basically a slightly pre-overclocked 13,000 series CPU then then you won't
+
+302
+00:26:58,640 --> 00:27:03,480
+be disappointed because that's what it is so that's it for the 14700 K review thank
+
+303
+00:27:03,480 --> 00:27:07,279
+you for watching support us directly if you like these videos you should grab one of
+
+304
+00:27:07,279 --> 00:27:12,200
+our mod mats or project and soldering mats on the store the project mats specifically
+
+305
+00:27:12,200 --> 00:27:17,240
+are high heat resistant mats for not only soldering but you could also use them with
+
+306
+00:27:17,240 --> 00:27:22,880
+other projects for example theal on our team tested them out working with a Dremel on
+
+307
+00:27:22,880 --> 00:27:25,880
+some kind of car part or something so anyway check those out on store.
+
+308
+00:27:25,880 --> 00:27:31,399
+Gamers nexus.net it helps support us and our testing directly despite Intel's effort
+
+309
+00:27:31,399 --> 00:27:36,320
+here we actually put a lot in so uh thank you for your support subscribe for more we'll
+
+310
+00:27:36,320 --> 00:27:38,460
+see you all next time
+

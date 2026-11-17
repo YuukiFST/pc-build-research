@@ -1,0 +1,992 @@
+1
+00:00:00,360 --> 00:00:01,860
+[Music]
+
+2
+00:00:05,600 --> 00:00:11,280
+Probably the most controversial product release in the last few years was actually AMD's
+
+3
+00:00:11,280 --> 00:00:16,640
+Zen 5 series, which is certainly not what I was expecting to be the case, but it turned
+
+4
+00:00:16,640 --> 00:00:22,160
+into an absolute cluster. Released in late 2024, we were all excited for AMD's latest
+
+5
+00:00:22,160 --> 00:00:26,560
+offering, the next step on AM5, and everything coming out of the company leading up
+
+6
+00:00:26,560 --> 00:00:28,480
+to the release sounded really great.
+
+7
+00:00:28,480 --> 00:00:34,480
+doubledigit performance gains for games thanks to a 16% IPC increase over Zen 4.
+
+8
+00:00:34,480 --> 00:00:37,200
+Sadly, however, this isn't what we got.
+
+9
+00:00:37,200 --> 00:00:41,440
+But before we get into that, today's sponsor spot is brought to you by UGG and their
+
+10
+00:00:41,440 --> 00:00:46,719
+Mag Flow 2in-1 wireless charger featuring new and improved G2 wireless charging.
+
+11
+00:00:46,719 --> 00:00:51,440
+For a world first, UGG are boasting wireless charge performance with 25 watt of efficient
+
+12
+00:00:51,440 --> 00:00:55,360
+uninterrupted power delivery, and that's a significant improvement over the previous
+
+13
+00:00:55,360 --> 00:01:00,559
+15 W. The Mag Flow integrates Apple's MagSafe magnetic alignment concept to improve
+
+14
+00:01:00,559 --> 00:01:04,879
+charging efficiency and safety while still maintaining compatibility with Android and
+
+15
+00:01:04,879 --> 00:01:07,439
+other wireless charging capable devices.
+
+16
+00:01:07,439 --> 00:01:11,920
+It also supports USBC charging at 5 W, which can be used in conjunction with the two
+
+17
+00:01:11,920 --> 00:01:15,600
+wireless pads for a total of 35 watts of charging power.
+
+18
+00:01:15,600 --> 00:01:20,400
+UG Green has also released a 10,000 milliampour power bank, which works the same way,
+
+19
+00:01:20,400 --> 00:01:24,880
+but rather than a vertical phone charger, it supports an integrated USBC cable.
+
+20
+00:01:24,880 --> 00:01:28,799
+These units are compact, making them the perfect travel companion or great options for
+
+21
+00:01:28,799 --> 00:01:33,200
+a minimalistic desktop. If you'd like to learn more about the UGrain Mag Flow lineup,
+
+22
+00:01:33,200 --> 00:01:35,920
+please check the link in the video description.
+
+23
+00:01:35,920 --> 00:01:41,280
+Okay, so late last year, we were pretty well primed for some good gaming gains on AM5.
+
+24
+00:01:41,280 --> 00:01:44,560
+But unfortunately, Zen 5 arrived and we were left very stumped.
+
+25
+00:01:44,560 --> 00:01:46,399
+A lot of confusion around the results.
+
+26
+00:01:46,399 --> 00:01:52,640
+The 9700 X, for example, was just 1 to 2% faster than the 7700 X, while the 9600X was
+
+27
+00:01:52,640 --> 00:01:57,119
+pretty much the same story, just a few% faster than the 7600 X.
+
+28
+00:01:57,119 --> 00:02:01,280
+Now, look, the margins did vary between review outlets as they often do, and this is
+
+29
+00:02:01,280 --> 00:02:04,479
+because of different test methods used and stuff like that.
+
+30
+00:02:04,479 --> 00:02:09,520
+So, you know, there was some variance there, but really there was a common reoccurring
+
+31
+00:02:09,520 --> 00:02:15,520
+theme, especially for gaming, and that was that Zen 5 offered very little to nothing
+
+32
+00:02:15,520 --> 00:02:17,739
+over Zen 4.
+
+33
+00:02:17,760 --> 00:02:22,879
+AMD themselves didn't seem to be able to work out how much faster Zen 5 should be than
+
+34
+00:02:22,879 --> 00:02:25,840
+Zen 4, and this led to mass confusion.
+
+35
+00:02:25,840 --> 00:02:30,319
+There were even examples where Zen 5 processors were slower for gaming than Zen 4.
+
+36
+00:02:30,319 --> 00:02:35,360
+And while some said this is a mistake and can't be possible, AMD's own review guide
+
+37
+00:02:35,360 --> 00:02:37,599
+showed that it was in fact possible.
+
+38
+00:02:37,599 --> 00:02:42,800
+So that is to say, AMD's own internal testing found examples where the 9700 X was slower
+
+39
+00:02:42,800 --> 00:02:48,319
+than the 7700 X for gaming. In the end, the wild goose chase for the alleged missing
+
+40
+00:02:48,319 --> 00:02:50,800
+Zen 5 performance went all over the place.
+
+41
+00:02:50,800 --> 00:02:54,379
+But this did lead to a few very important discoveries.
+
+42
+00:02:54,480 --> 00:02:59,519
+Firstly, AMD claimed when running Windows 11 in a special administrator mode that this
+
+43
+00:02:59,519 --> 00:03:05,040
+fixed Zen 5. They said this was a Windows 11 bug that could be addressed and would fix
+
+44
+00:03:05,040 --> 00:03:10,159
+Zen 5. Having looked into this particular issue, I found that Zen 5 was indeed faster
+
+45
+00:03:10,159 --> 00:03:15,599
+using the administrator mode, but so was Zen 4, and therefore, this was not a Zen 5
+
+46
+00:03:15,599 --> 00:03:20,640
+specific fix. However, there were examples where Ryzen processors saw a bigger performance
+
+47
+00:03:20,640 --> 00:03:24,159
+uplift relative to competing Intel processors in this mode.
+
+48
+00:03:24,159 --> 00:03:26,159
+So, something pretty odd was going on.
+
+49
+00:03:26,159 --> 00:03:30,159
+And it's also worth noting this administrator mode sidestepped a number of security
+
+50
+00:03:30,159 --> 00:03:35,440
+features. So, it was possible the Intel processors just dealt with those tasks better.
+
+51
+00:03:35,440 --> 00:03:40,640
+AMD then pivoted again, now claiming that there's a bug with the then current Windows
+
+52
+00:03:40,640 --> 00:03:45,840
+11 23H2 build, which they said hurt Zen 5 performance.
+
+53
+00:03:45,840 --> 00:03:50,720
+At the time, there was the upcoming 24H2 build, which featured an updated branch prediction
+
+54
+00:03:50,720 --> 00:03:55,760
+optimization, which was alleged to unlock Zen 5's true performance.
+
+55
+00:03:55,760 --> 00:03:59,439
+So, once we got 24H2, we did some testing, and we found that while there were a number
+
+56
+00:03:59,439 --> 00:04:04,879
+of instances where the 9700 X was dramatically improved over what we saw with 23H2,
+
+57
+00:04:04,879 --> 00:04:08,959
+the same improvements also applied to Zen 4 processors.
+
+58
+00:04:08,959 --> 00:04:12,000
+But crucially, there were real performance gains to be had.
+
+59
+00:04:12,000 --> 00:04:17,919
+And across a wide range of games, I found that on average, the 9700 X was now 10% faster,
+
+60
+00:04:17,919 --> 00:04:24,080
+as was the 7700 X. But this is crucial information because Intel CPU saw no real gains
+
+61
+00:04:24,080 --> 00:04:29,520
+with 24H2. There were some examples, but overall just a few% was gained.
+
+62
+00:04:29,520 --> 00:04:33,520
+And these kinds of gains from a Windows update pretty well unheard of at the time.
+
+63
+00:04:33,520 --> 00:04:38,000
+So there was a lot of confusion even amongst tech media outlets as they scrambled to
+
+64
+00:04:38,000 --> 00:04:42,160
+update their testing. For example, Harbor Conucks, they were one of the first to attempt
+
+65
+00:04:42,160 --> 00:04:46,880
+to verify my findings. But at the time, they concluded the gains were due to testing
+
+66
+00:04:46,880 --> 00:04:52,960
+with VBS enabled versus disabled, which was a really odd conclusion given that it was
+
+67
+00:04:52,960 --> 00:04:57,919
+very well established way back when Windows 11 was first released that the core and
+
+68
+00:04:57,919 --> 00:05:01,919
+memory isolation security settings in Windows 11 could hurt performance.
+
+69
+00:05:01,919 --> 00:05:04,720
+And therefore, we disabled them for testing.
+
+70
+00:05:04,720 --> 00:05:09,199
+And therefore, at the time, I could have confirmed that we always test with VBS disabled
+
+71
+00:05:09,199 --> 00:05:13,440
+and had done so since the very introduction of Windows 11.
+
+72
+00:05:13,440 --> 00:05:17,680
+But the point is, it was very well known at the time that you should never mix VBS enabled
+
+73
+00:05:17,680 --> 00:05:21,840
+and disabled results. You either test with it enabled or with it disabled, but not one
+
+74
+00:05:21,840 --> 00:05:27,919
+and the other. Anyway, Hardware Connect's video titled Unrealistic Expectations: Windows
+
+75
+00:05:27,919 --> 00:05:33,039
+Updates on Ryzen 9000 was released on August 30th, concluding that there weren't any
+
+76
+00:05:33,039 --> 00:05:36,060
+real performance gains to be had with 24H2.
+
+77
+00:05:36,160 --> 00:05:41,199
+Oddly though, just two months later, they posted on X right before Intel's Aerolake
+
+78
+00:05:41,199 --> 00:05:47,520
+release, stating that after retesting CPUs with the 24H2 release, the scheduleuler updates
+
+79
+00:05:47,520 --> 00:05:53,360
+really did help AMD CPUs, claiming up to a 15% performance boost across their entire
+
+80
+00:05:53,360 --> 00:05:57,919
+gaming suite. So, that would mean the 10% average uplift that I showed months prior
+
+81
+00:05:57,919 --> 00:06:02,320
+is something that they now agree to be accurate, and it wasn't simply a goof with the
+
+82
+00:06:02,320 --> 00:06:06,720
+VBS settings. They never really addressed that in their video or pinned a comment.
+
+83
+00:06:06,720 --> 00:06:09,840
+So, I'm not sure what their stance is on that one.
+
+84
+00:06:09,840 --> 00:06:13,840
+Anyway, not to worry. We did get there in the end and Harbor Connect is now seeing accurate
+
+85
+00:06:13,840 --> 00:06:17,520
+data which aligns with our own review data.
+
+86
+00:06:17,520 --> 00:06:23,360
+For example, if we look at the original Ryzen 7 9700X review, which was recorded using
+
+87
+00:06:23,360 --> 00:06:25,740
+Windows 11 23H2,
+
+88
+00:06:25,759 --> 00:06:33,120
+the Core i914 900K was 10% faster than the 9700X and just 6% slower than the 7800X
+
+89
+00:06:33,120 --> 00:06:39,840
+3D. Then fast forward to the Core Ultra 7265K review, and now the 14900K is just half
+
+90
+00:06:39,840 --> 00:06:46,639
+a percent faster than the 9700X and now 14% slower than the 7800 X 3D.
+
+91
+00:06:46,639 --> 00:06:52,560
+So, the 24H2 update went a long way in strengthening Ryzen's position against the competing
+
+92
+00:06:52,560 --> 00:06:59,919
+Intel parts, but what it absolutely didn't do was help Zen 5 relative to Zen 4.
+
+93
+00:06:59,919 --> 00:07:01,759
+So, has anything changed here?
+
+94
+00:07:01,759 --> 00:07:04,720
+I keep seeing comments from people claiming we need to look at this again.
+
+95
+00:07:04,720 --> 00:07:09,680
+Zen 5 has seen further optimizations and as a result is now comfortably ahead of Zen
+
+96
+00:07:09,680 --> 00:07:12,160
+4 for gaming. So, that's interesting.
+
+97
+00:07:12,160 --> 00:07:17,199
+And therefore today we're taking a look at the 7600X and 9600X and comparing them in
+
+98
+00:07:17,199 --> 00:07:23,520
+a dozen games. I've also included the 9800 X 3D for reference just so we know if we're
+
+99
+00:07:23,520 --> 00:07:26,639
+CPU or GPUbound in the testing.
+
+100
+00:07:26,639 --> 00:07:31,280
+And I'm of course using the most upto-ate version of Windows 11 along with the latest
+
+101
+00:07:31,280 --> 00:07:34,880
+BIOS revisions for the AM5 motherboard that I'll be testing with.
+
+102
+00:07:34,880 --> 00:07:40,960
+So let's get into it. First up, we have Marvel Rivals tested using both the medium and
+
+103
+00:07:40,960 --> 00:07:46,160
+ultra presets. And we see when using the medium settings that the 9600X is 5% faster
+
+104
+00:07:46,160 --> 00:07:49,360
+on average and then just 3% faster with ultra.
+
+105
+00:07:49,360 --> 00:07:52,400
+The data was recorded using the built-in benchmark.
+
+106
+00:07:52,400 --> 00:07:56,080
+So, anyone can verify these results providing they have the same hardware.
+
+107
+00:07:56,080 --> 00:08:00,960
+Anyway, 3 to 5% is what we've come to typically expect when comparing Zen 4 and Zen
+
+108
+00:08:00,960 --> 00:08:02,699
+5 processors.
+
+109
+00:08:02,720 --> 00:08:04,639
+Now, this data really shocked me.
+
+110
+00:08:04,639 --> 00:08:08,800
+Previously, Rainbow Six Siege was one of the more favorable titles for Zen 5 and its
+
+111
+00:08:08,800 --> 00:08:14,240
+battle with the previous generation Zen 4 parts, seeing up to a 16% performance increase
+
+112
+00:08:14,240 --> 00:08:19,759
+when looking at the 1% lows, though just a 6% increase for the average frame rate.
+
+113
+00:08:19,759 --> 00:08:25,919
+This time, we found that the 9600X is 17% faster for the average frame rate and 19%
+
+114
+00:08:25,919 --> 00:08:30,240
+faster for the 1% lows when using the medium preset.
+
+115
+00:08:30,240 --> 00:08:35,120
+Switching to the ultra plus preset reduced those margins to 11% for the average frame
+
+116
+00:08:35,120 --> 00:08:37,680
+rate and 13% for the 1% lows.
+
+117
+00:08:37,680 --> 00:08:41,680
+But still, these are some impressive gains for the Zen 5 processor.
+
+118
+00:08:41,680 --> 00:08:45,839
+And it will be interesting to see if we can find any other examples like this.
+
+119
+00:08:45,839 --> 00:08:50,720
+The Assassin's Creed Shadows data is more GPU limited even with the medium preset, but
+
+120
+00:08:50,720 --> 00:08:56,160
+it's not entirely GPU limited as the 9800 X 3D was still 10% faster.
+
+121
+00:08:56,160 --> 00:08:59,200
+So, there should be some headroom there for the CPU.
+
+122
+00:08:59,200 --> 00:09:04,779
+But in this example, we see no performance difference between the 7600X and 9600X.
+
+123
+00:09:05,360 --> 00:09:09,200
+Horizon Zero Dawn Remastered certainly isn't GPU limited.
+
+124
+00:09:09,200 --> 00:09:15,200
+Here, the 9800 X 3D was 44% faster than the 9600X when using the medium preset.
+
+125
+00:09:15,200 --> 00:09:18,720
+And then a massive 53% faster with very high.
+
+126
+00:09:18,720 --> 00:09:24,220
+And again, we see an example where the higher preset proves to be more CPU demanding.
+
+127
+00:09:24,320 --> 00:09:30,800
+However, despite the 9800X 3D being significantly faster, the 9600X is barely any faster
+
+128
+00:09:30,800 --> 00:09:36,640
+than the 7600X. At most, we're looking at just shy of a 2% performance uplift, which
+
+129
+00:09:36,640 --> 00:09:41,360
+is very much in line with most of our data when first comparing these CPUs late last
+
+130
+00:09:41,360 --> 00:09:46,880
+year. Testing with the most up-to-date version of Cyberpunk 2077 Phantom Liberty, we
+
+131
+00:09:46,880 --> 00:09:52,720
+found that the 7600X was a few% faster than the 9600X, which is a bit odd, but as I
+
+132
+00:09:52,720 --> 00:09:57,760
+noted earlier, not entirely unexpected, and AMD themselves have shown examples in games
+
+133
+00:09:57,760 --> 00:10:02,560
+where this can happen. Previously, I found both CPUs to deliver very similar performance
+
+134
+00:10:02,560 --> 00:10:08,140
+in this title, but with this up-to-date testing, the Zen 4 part was a little bit faster.
+
+135
+00:10:08,399 --> 00:10:12,160
+Space Marine 2 is an example of an extremely CPU demanding game.
+
+136
+00:10:12,160 --> 00:10:16,000
+And yet the 9600X wasn't much faster than the 7600X.
+
+137
+00:10:16,000 --> 00:10:20,160
+In fact, when using the ultra preset, performance was near enough to be identical.
+
+138
+00:10:20,160 --> 00:10:24,880
+Though, we did see a 6% improvement for the Zen 5 part when running the medium preset.
+
+139
+00:10:24,880 --> 00:10:27,019
+So, that's something.
+
+140
+00:10:27,040 --> 00:10:31,760
+The Last of Us Part Two Remastered is another CPU heavy single player game, but again,
+
+141
+00:10:31,760 --> 00:10:34,640
+we see very little difference between these two CPUs.
+
+142
+00:10:34,640 --> 00:10:37,760
+In fact, when using the medium preset, we saw no difference.
+
+143
+00:10:37,760 --> 00:10:44,140
+While the 9600X was a mere 2% faster with the very high quality settings.
+
+144
+00:10:44,320 --> 00:10:46,959
+Mafia the Old Country is a new addition to our testing.
+
+145
+00:10:46,959 --> 00:10:52,800
+And here the 9600X and 7600X are again neck andneck with the newer Zen 5 processor just
+
+146
+00:10:52,800 --> 00:10:58,480
+shy of 2% faster at best. And again, we're not GPU limited in any of this testing.
+
+147
+00:10:58,480 --> 00:11:04,160
+Now, ACC was one of the few games that we found previously did favor the Zen 5 architecture,
+
+148
+00:11:04,160 --> 00:11:06,079
+and that's still the case today.
+
+149
+00:11:06,079 --> 00:11:12,320
+In this example, the 9600X was 8% faster than the 7600X with the medium preset and then
+
+150
+00:11:12,320 --> 00:11:17,200
+12% faster when using Epic. Again, suggesting that the higher quality preset is a bit
+
+151
+00:11:17,200 --> 00:11:19,420
+more CPU demanding.
+
+152
+00:11:19,440 --> 00:11:25,839
+The 9600X was 11% faster than the 7600X in Bouldersgate 3 when using the medium settings.
+
+153
+00:11:25,839 --> 00:11:28,000
+So, a good performance uplift there.
+
+154
+00:11:28,000 --> 00:11:32,240
+That margin is however reduced to just 5% when using the ultra settings.
+
+155
+00:11:32,240 --> 00:11:38,880
+And we're by no means GPU limited here as the 9800 X3D was still 82% faster, which is
+
+156
+00:11:38,880 --> 00:11:41,100
+absolutely insane.
+
+157
+00:11:41,519 --> 00:11:46,240
+Now, I know some reviewers use the FPS Heaven Workshop benchmark to test Counter-Strike
+
+158
+00:11:46,240 --> 00:11:50,640
+2 performance, but I'll be honest, it's not very good, so I don't use it.
+
+159
+00:11:50,640 --> 00:11:53,040
+That said, some of you have asked me to test with it.
+
+160
+00:11:53,040 --> 00:11:57,839
+So, I've included the data here just as an example, but I won't use it in our 12 game
+
+161
+00:11:57,839 --> 00:12:02,000
+average as I've also tested the game in a way that I believe is more accurate.
+
+162
+00:12:02,000 --> 00:12:04,480
+So, we'll include that data instead.
+
+163
+00:12:04,480 --> 00:12:09,200
+The frame rates in this workshop benchmark are much higher than what we see in game,
+
+164
+00:12:09,200 --> 00:12:12,240
+which I feel makes this more of a synthetic test.
+
+165
+00:12:12,240 --> 00:12:18,000
+And we see when using the medium preset that the 9600X is 25% faster than the 7600X,
+
+166
+00:12:18,000 --> 00:12:22,560
+which is impressive, but these results also aren't representative of actual gameplay.
+
+167
+00:12:22,560 --> 00:12:26,800
+So, let's move on to see what performance looks like when playing the game.
+
+168
+00:12:26,800 --> 00:12:31,519
+Using a Pro Replay, we find the actual performance you'll see in game when using these
+
+169
+00:12:31,519 --> 00:12:36,880
+hardware configurations. With the medium preset, the 9600X is still a good bit faster
+
+170
+00:12:36,880 --> 00:12:42,079
+than the 7600X, at least when looking at the average frame rate, where we see a 16%
+
+171
+00:12:42,079 --> 00:12:45,920
+uplift, though, just a 5% boost to the 1% lows.
+
+172
+00:12:45,920 --> 00:12:51,120
+Using the very high preset, the average frame rate was 8% higher using the 9600X, but
+
+173
+00:12:51,120 --> 00:12:55,420
+this time we see virtually identical 1% low performance.
+
+174
+00:12:55,680 --> 00:13:00,320
+Now, please note, I'm not including the Counterstrike 2 FPS Heaven Workshop benchmark
+
+175
+00:13:00,320 --> 00:13:06,880
+in this data set. So, across the 12 games that I am including, the 9600X was on average
+
+176
+00:13:06,880 --> 00:13:13,279
+6% faster when using the medium settings and just 3 12% faster with the high/ ultra
+
+177
+00:13:13,279 --> 00:13:17,760
+settings. So, this is pretty well in line with what we found when we first reviewed
+
+178
+00:13:17,760 --> 00:13:20,300
+the Zen 5 processors.
+
+179
+00:13:20,320 --> 00:13:25,040
+Now, a new set of benchmarks I'll be adding to all of our CPU gaming tests is shader
+
+180
+00:13:25,040 --> 00:13:30,720
+compilation time. And for this, I've got three games, starting with Marvel Rivals.
+
+181
+00:13:30,720 --> 00:13:36,800
+In this test, the 9600X is less than a percent faster than the 7600X, both taking just
+
+182
+00:13:36,800 --> 00:13:39,200
+over 5 minutes to complete the test.
+
+183
+00:13:39,200 --> 00:13:45,360
+Whereas the 9800X 3D took 3 1/2 minutes, making it 34% faster, which makes sense.
+
+184
+00:13:45,360 --> 00:13:51,839
+It does have 33% more cores, and this is a coreheavy workload that 100% utilizes all
+
+185
+00:13:51,839 --> 00:13:56,880
+the cores. And we're looking at a similar situation, The Last of Us Part One here.
+
+186
+00:13:56,880 --> 00:14:03,839
+with the 9600X was a mere 3% faster than the 7600X, taking an insane 16 minutes to complete
+
+187
+00:14:03,839 --> 00:14:09,920
+the task. The 9800X 3D was 35% faster, which meant it still took over 10 minutes to
+
+188
+00:14:09,920 --> 00:14:12,060
+compile the shaders.
+
+189
+00:14:12,160 --> 00:14:18,000
+Finally, we have Stalker 2. And here, the 9600X was just 1% faster than the 7600X, making
+
+190
+00:14:18,000 --> 00:14:21,839
+the 9800 X 3D nearly 30% faster in this example.
+
+191
+00:14:21,839 --> 00:14:26,880
+So, when it comes to shader compilation performance, the 9600X is really no better than
+
+192
+00:14:26,880 --> 00:14:28,699
+the 7600X.
+
+193
+00:14:28,800 --> 00:14:33,199
+So, there you have it. In terms of gaming performance, Zen 5 still offers very little
+
+194
+00:14:33,199 --> 00:14:38,800
+over Zen 4, and this is especially true for the nonX3D Vcash models.
+
+195
+00:14:38,800 --> 00:14:44,639
+Now, I called Zen 5 a flop in my day one review, and to this day, I completely stand
+
+196
+00:14:44,639 --> 00:14:49,680
+by that. For those already on AM5, it was an extremely disappointing release.
+
+197
+00:14:49,680 --> 00:14:55,920
+And those who were yet to transition to AM5 didn't really add any incentive to do so.
+
+198
+00:14:55,920 --> 00:14:59,519
+And that's probably why a lot of you have been holding out on AM4.
+
+199
+00:14:59,519 --> 00:15:02,480
+Of course, performance is just one piece of the puzzle.
+
+200
+00:15:02,480 --> 00:15:09,360
+Pricing is equally important, and upon release, the 9700 X was priced at $360 US and
+
+201
+00:15:09,360 --> 00:15:16,399
+the 9600X at $280 US. Meanwhile, comparable Zen 4 models like the 7700
+
+202
+00:15:16,399 --> 00:15:23,519
+that cost just $290 US and it came with a cooler, while the Ryzen 57600 was $180 US.
+
+203
+00:15:23,519 --> 00:15:29,360
+And again, it too came with a box cooler, something neither the 9600X nor the 9700X
+
+204
+00:15:29,360 --> 00:15:36,000
+offered. So given the mega performance gains, paying a nearly 24% premium for the 9700
+
+205
+00:15:36,000 --> 00:15:43,199
+X made no sense, while an almost 60% premium for the 9600X was just pure madness.
+
+206
+00:15:43,199 --> 00:15:47,199
+Since then, pricing has thankfully dropped for the Zen 5 parts, though we have seen
+
+207
+00:15:47,199 --> 00:15:50,800
+Zen 4 go up a little bit as supply starts to run out.
+
+208
+00:15:50,800 --> 00:15:56,880
+The 9700 X can now be have for $300 US, and you can expect to pay the same for a 7700X
+
+209
+00:15:56,880 --> 00:16:02,800
+or $285 for a 7700. So, at that point, you might as well just buy the Zen 5 part.
+
+210
+00:16:02,800 --> 00:16:06,240
+And I did say in my day one review that this would be the case.
+
+211
+00:16:06,240 --> 00:16:11,519
+So, once Zen 5 pricing filtered down to Zen 4, then at that point, you would buy a Zen
+
+212
+00:16:11,519 --> 00:16:13,680
+5. So, we're finally seeing that today.
+
+213
+00:16:13,680 --> 00:16:18,079
+And in fact, this is actually exactly what I said in my review.
+
+214
+00:16:18,079 --> 00:16:20,800
+And making matters worse is that price premium.
+
+215
+00:16:20,800 --> 00:16:27,339
+If the 9700 X was slotting in at the same $290 US asking price as the 7700X,
+
+216
+00:16:27,440 --> 00:16:30,160
+yeah, I guess sure that's fine.
+
+217
+00:16:30,160 --> 00:16:33,519
+It's a small upgrade. Nothing to get excited about.
+
+218
+00:16:33,519 --> 00:16:40,000
+It certainly wouldn't be bad or it'd be a lot less bad, but at a 24% premium, AMD can
+
+219
+00:16:40,000 --> 00:16:44,320
+just keep this thing. I have no interest in the 9700 X at this point in time.
+
+220
+00:16:44,320 --> 00:16:50,160
+Of course, as expected, pricing did settle down, and in fact, the Zen 5 sales were so
+
+221
+00:16:50,160 --> 00:16:55,279
+bad that AMD was forced to start cutting prices just 2 months after release.
+
+222
+00:16:55,279 --> 00:17:01,040
+And by December, it was possible to purchase a 9700 X for $320 US.
+
+223
+00:17:01,040 --> 00:17:05,360
+Though, even then, it still made more sense to pick up the 7700X, which had dropped
+
+224
+00:17:05,360 --> 00:17:09,039
+down to $260 US at the same time.
+
+225
+00:17:09,039 --> 00:17:15,760
+The 9600X can be had for the same $185 US as the 7600, so the nonX version.
+
+226
+00:17:15,760 --> 00:17:18,959
+So, that being the case, you might as well buy the Zen 5 part.
+
+227
+00:17:18,959 --> 00:17:24,160
+So, we are finally now at a point in time where buying Zen 5 makes sense, but it's still
+
+228
+00:17:24,160 --> 00:17:25,919
+far from an exciting upgrade.
+
+229
+00:17:25,919 --> 00:17:30,559
+As we just saw for gaming, you're looking at around a 3 to 6% performance improvement
+
+230
+00:17:30,559 --> 00:17:37,360
+on average. So despite what seemed like endless drama for a period there, a year on,
+
+231
+00:17:37,360 --> 00:17:42,080
+a little over a year on now, very little has changed, or really nothing has changed,
+
+232
+00:17:42,080 --> 00:17:44,960
+at least when comparing Zen 5 to Zen 4.
+
+233
+00:17:44,960 --> 00:17:47,280
+And that is going to do it for this video.
+
+234
+00:17:47,280 --> 00:17:48,559
+If you liked it, you know what to do.
+
+235
+00:17:48,559 --> 00:17:53,200
+Subscribe for more content. We have some more CPUs to add to this data set.
+
+236
+00:17:53,200 --> 00:17:57,520
+7500F, 7400F, 8400F are coming next.
+
+237
+00:17:57,520 --> 00:18:00,320
+And I'm also going to look at start adding the uh Core i5.
+
+238
+00:18:00,320 --> 00:18:04,799
+So, I'll probably start with the really good um popular value option like the Core i5
+
+239
+00:18:04,799 --> 00:18:10,240
+12400F and see how that compares to a similarly priced part like the 8400F.
+
+240
+00:18:10,240 --> 00:18:12,320
+Anyway, that's all to come in the not too distant future.
+
+241
+00:18:12,320 --> 00:18:15,039
+So, make sure you are subscribed for that cuz you won't want to miss it.
+
+242
+00:18:15,039 --> 00:18:18,320
+Also, we have the join button or Patreon if you want to become a Harbor and Box member.
+
+243
+00:18:18,320 --> 00:18:22,160
+Get access to our exclusive Discord server, monthly live streams, Q&A stuff, and behind
+
+244
+00:18:22,160 --> 00:18:25,440
+the scenes content. So, check that out if you're interested.
+
+245
+00:18:25,440 --> 00:18:28,240
+If not, perfectly fine. And I would like to thank you for watching this video.
+
+246
+00:18:28,240 --> 00:18:31,580
+I'm your host, Steve. See you next time.
+
+247
+00:18:32,720 --> 00:18:34,220
+[Music]
+
+248
+00:18:44,680 --> 00:18:46,180
+[Music]
+

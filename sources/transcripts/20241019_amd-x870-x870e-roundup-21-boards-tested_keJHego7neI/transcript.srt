@@ -1,0 +1,1560 @@
+1
+00:00:00,550 --> 00:00:02,050
+[Music]
+
+2
+00:00:05,640 --> 00:00:11,759
+after more than a month of testing I finally completed our full AMD x870 x870 motherboard
+
+3
+00:00:11,759 --> 00:00:17,279
+Roundup and with in-depth testing of 20 models there is a lot to go over but before
+
+4
+00:00:17,279 --> 00:00:22,960
+we do please note the only boards not featured in this Roundup include the MSI Meg x870
+
+5
+00:00:22,960 --> 00:00:28,599
+Godlike because apparently that board's not ready yet as in MSI hasn't actually released
+
+6
+00:00:28,599 --> 00:00:35,200
+it and the same also applies to gabes x870 gaming WiFi 6 then the only other missing
+
+7
+00:00:35,200 --> 00:00:42,600
+board is the Asus Rog stricks x870 DF gaming WiFi which for reasons unknown
+
+8
+00:00:42,600 --> 00:00:47,760
+Asus were unable to supply and I couldn't get my hands on one own time so not wanting
+
+9
+00:00:47,760 --> 00:00:54,020
+to delay this content I've gone ahead without those three models so let's get into
+
+10
+00:00:54,090 --> 00:00:55,590
+[Music]
+
+11
+00:00:56,879 --> 00:01:02,760
+it so let's get one of the more depressing statistics out of the way the azrock x870
+
+12
+00:01:02,760 --> 00:01:09,600
+PRS WiFi is the cheapest x870 motherboard on the market right now and it cost $200 us
+
+13
+00:01:09,600 --> 00:01:16,080
+for the non-wifi model or $210 us for the Wi-Fi version so if you're okay with that
+
+14
+00:01:16,080 --> 00:01:22,720
+let's continue for $210 us you're at least getting a highly robust 1480 amp power stage
+
+15
+00:01:22,720 --> 00:01:30,040
+vrm Wi-Fi 7 and 2.5 GB Lan there's two PCI * 16 slots 3 m.2
+
+16
+00:01:30,040 --> 00:01:36,200
+ports four S ports and a fairly limited range of USB support over on the io panel there
+
+17
+00:01:36,200 --> 00:01:41,119
+are a dozen USB ports which sounds awesome that is Until you realize half of them are
+
+18
+00:01:41,119 --> 00:01:48,479
+USB 2.0 ports which in my opinion for a board priced at or over $200 us is very
+
+19
+00:01:48,479 --> 00:01:54,520
+underwhelming now there are meant to be four USB 3.2 gem1 ports however one of them
+
+20
+00:01:54,520 --> 00:01:59,920
+appears to be a USB 2.0 port in Disguise and if not there is something wrong with our
+
+21
+00:01:59,920 --> 00:02:04,479
+board as I was unable to get this port to average better than 43 mbes per second in
+
+22
+00:02:04,479 --> 00:02:09,920
+our test and I tried multiple things to get it to work all of which failed so this is
+
+23
+00:02:09,920 --> 00:02:16,760
+either a bar level bug a defect with this model or a problem with our individual sample
+
+24
+00:02:16,760 --> 00:02:23,080
+as for General performance the x870 pr RS Wi-Fi was fine peing at just 53° for the vrm
+
+25
+00:02:23,080 --> 00:02:30,239
+it's sustained average clock frequency of 5,100 MHz and scored 2,3 3
+
+26
+00:02:30,239 --> 00:02:35,920
+points which is excellent ECC memory support worked flawlessly but we were unable to
+
+27
+00:02:35,920 --> 00:02:42,000
+boot with our DDR 58000 memory with the 8000 Expo profile loaded and in order to stabilize
+
+28
+00:02:42,000 --> 00:02:49,159
+the system we had to reduce the memory speed to 7400 overall the x870 pro RS Wi-Fi
+
+29
+00:02:49,159 --> 00:02:54,560
+gets the award for the cheapest x870 motherboard but I hope other entry level models
+
+30
+00:02:54,560 --> 00:03:01,800
+are a bit more exciting the azok x870 Rip Tide Wi-Fi is a a $260 us model packing
+
+31
+00:03:01,800 --> 00:03:08,560
+1480 amp power stages for the vcor two full length PCI time 16 slots the primary is
+
+32
+00:03:08,560 --> 00:03:16,080
+PCI 5.0 compliant and wide for time 16 bandwidth while the second slot is 4.0 compliant
+
+33
+00:03:16,080 --> 00:03:23,879
+with just time 4 bandwidth there's a single PCI 5.0 m.2 with two PCI 4.0 M do2s
+
+34
+00:03:23,879 --> 00:03:31,040
+Wi-Fi 7 support and 2.5 gbit Lan now for USB there are 10 3.2 ports in
+
+35
+00:03:31,040 --> 00:03:38,280
+total 8 2.0 ports and of course 2 4.0 ports over on the rear IO there are 11
+
+36
+00:03:38,280 --> 00:03:43,760
+ports in total though not all of them are high speed there are four USB 2.0's which
+
+37
+00:03:43,760 --> 00:03:49,799
+limit you to around 40 mbes per second then there are three USB 3.2 G1 ports with a
+
+38
+00:03:49,799 --> 00:03:57,560
+throughput of about 440 MB perss 2 USB 3.2 ports capable of 940 mbes per second
+
+39
+00:03:57,560 --> 00:04:03,239
+and two USB 4.0 ports it's a decent configuration but also a bit underwhelming for a
+
+40
+00:04:03,239 --> 00:04:05,340
+board priced at
+
+41
+00:04:05,879 --> 00:04:11,400
+$260 now here's a look at the x870 Rip Tide Wi-Fi scorecard it sustained an average
+
+42
+00:04:11,400 --> 00:04:18,680
+clock frequency of 4,990 MHz and this resulted in a cinebench score of 2,239
+
+43
+00:04:18,680 --> 00:04:25,000
+points and across the EPS 12vt rails the CPU consumed 226 watts and despite this the
+
+44
+00:04:25,000 --> 00:04:30,960
+board's vrm peaked it just 54° sadly though using the latest bars revision there's no
+
+45
+00:04:30,960 --> 00:04:35,400
+onboard reporting for vrm temperatures but hopefully azrock can add this in for their
+
+46
+00:04:35,400 --> 00:04:40,320
+users in a future bar revision as for ECC memory support you get full support on the
+
+47
+00:04:40,320 --> 00:04:46,479
+Rip Tide but unfortunately I wasn't able to get our gkill DDR 58000 Expo memory kit
+
+48
+00:04:46,479 --> 00:04:52,360
+stable at 8,000 as it would fail our stress test inside of an hour in fact the maximum
+
+49
+00:04:52,360 --> 00:04:59,039
+stable frequency to pass our hourong stress test was 7600 overall we found no real issues
+
+50
+00:04:59,039 --> 00:05:04,360
+with the ripto it tested really well despite the unstable DDR 58000 support though this
+
+51
+00:05:04,360 --> 00:05:10,840
+is common amongst x870 x870 motherboards and really you are much better off pairing
+
+52
+00:05:10,840 --> 00:05:17,919
+your Zen 5 or zen4 processor with low latency ddr5 6000 memory
+
+53
+00:05:17,919 --> 00:05:22,520
+now typically speaking asrock's steel Legend series offers Great Value so I'm Keen to
+
+54
+00:05:22,520 --> 00:05:30,000
+see what the x870 steel Legend has for us at $260 us actually the x870 steel Legend
+
+55
+00:05:30,000 --> 00:05:36,360
+is the same motherboard as the x870 riptide WiFi which helps explain the price basically
+
+56
+00:05:36,360 --> 00:05:41,039
+the steel Legend is a white silver themed version of the Rip Tide so all of the board
+
+57
+00:05:41,039 --> 00:05:46,160
+features are the same as is the io panel configuration so there's not too much Point
+
+58
+00:05:46,160 --> 00:05:51,440
+going over all of this again that said the USB 3.2 Gen 2 ports tested a little bit better
+
+59
+00:05:51,440 --> 00:05:56,280
+on the steel Legend which is odd as I didn't expect they'd be configured differently
+
+60
+00:05:56,280 --> 00:06:01,120
+but maybe they are the operating behavior of the steel Legend was very similar to that
+
+61
+00:06:01,120 --> 00:06:06,199
+of the riptide the vrm temperature only deviated by a degree and the overall performance
+
+62
+00:06:06,199 --> 00:06:11,599
+was near enough to identical memory support was also the same so unlike the PRS the
+
+63
+00:06:11,599 --> 00:06:17,039
+steel Legend did boot successfully with ddr5 8000 Expo loaded but it would fail our
+
+64
+00:06:17,039 --> 00:06:22,960
+stress test inside of an hour making 7600 the fastest memory speed we could achieve
+
+65
+00:06:22,960 --> 00:06:28,639
+with our kit so like the riptide we found the steel Legend to be a perfectly fine motherboard
+
+66
+00:06:28,639 --> 00:06:35,919
+and I quite like the design of this model the ASRock x870 e Nova Wi-Fi costs $330
+
+67
+00:06:35,919 --> 00:06:42,560
+us and for that price you get a massive 20 110 amp power stages for the vcor and this
+
+68
+00:06:42,560 --> 00:06:48,080
+is of course an x870 motherboard so two chip sets for better connectivity this means
+
+69
+00:06:48,080 --> 00:06:54,800
+there's now five m.2 slots in total one which supports PCI 5.0 and the wide networking
+
+70
+00:06:54,800 --> 00:07:00,560
+has been upgraded to 5 GB as for USB support you'll still find two USB 2.0 ports on
+
+71
+00:07:00,560 --> 00:07:05,280
+the io panel but there are loads of high speed ports here as well there are just three
+
+72
+00:07:05,280 --> 00:07:11,360
+USB 3.2 G1 ports with five Gen 2 ports and of course you do get those two USB 4 ports
+
+73
+00:07:11,360 --> 00:07:17,840
+as well so you don't have to go too far looking for a highspeed USB port as you'd expect
+
+74
+00:07:17,840 --> 00:07:22,639
+vrm thermal performance was excellent peing at just 50° and during our test we saw an
+
+75
+00:07:22,639 --> 00:07:29,520
+average clock frequency of 5,080 MHz with 214 Watts drawn across the 12vt rails and
+
+76
+00:07:29,520 --> 00:07:35,960
+and all of this allowed for a score of 2,268 points you're also getting full ECC memory
+
+77
+00:07:35,960 --> 00:07:41,520
+support with the Nova but again our DDR 58000 Expo kit failed to boot limiting us to
+
+78
+00:07:41,520 --> 00:07:48,599
+a maximum stable memory speed of 7,400 overall the NOA is a solid board and while $330
+
+79
+00:07:48,599 --> 00:07:54,020
+us is certainly a lot of money for a motherboard it is one of the better value x870
+
+80
+00:07:54,159 --> 00:08:00,879
+models now there are two versions of the x870 Tai G the standard Tai G which cost $430
+
+81
+00:08:00,879 --> 00:08:06,840
+us and then the taichi light a sort of cut down version that cost just $380 but it's
+
+82
+00:08:06,840 --> 00:08:11,960
+not cut down in terms of board features or vrm design rather it does away with the flashy
+
+83
+00:08:11,960 --> 00:08:17,319
+stuff quite literally stuff like RGB lighting has gone the fancy heat sinks are gone
+
+84
+00:08:17,319 --> 00:08:21,280
+and so to are some of the tooless features but other than that they are technically
+
+85
+00:08:21,280 --> 00:08:26,159
+the same product around at the io panel you'll find the exact same connectivity and
+
+86
+00:08:26,159 --> 00:08:32,360
+in fact it's really the same IO as the $330 over so disappointingly this Flagship board
+
+87
+00:08:32,360 --> 00:08:39,159
+still includes stuff like USB 2.0 ports in the I/O along with a few USB 3.2 gen 1 ports
+
+88
+00:08:39,159 --> 00:08:44,760
+still there are five USB 3.2 Gen 2 ports and of course those USB 4 ports so there are
+
+89
+00:08:44,760 --> 00:08:49,880
+still plenty of highspeed USB ports but for over $400 US the Tai Che is a little bit
+
+90
+00:08:49,880 --> 00:08:54,800
+lackluster in that regard the board did test fine though with a peak vrm temperature
+
+91
+00:08:54,800 --> 00:09:00,519
+of 52° and interestingly onboard reporting was enabled for this model and working very
+
+92
+00:09:00,519 --> 00:09:05,720
+well as Hardware info reported a VM temperature of 51 degrees which is very close to
+
+93
+00:09:05,720 --> 00:09:10,880
+what we found using our kype Thermo couples and again while you are getting proper ECC
+
+94
+00:09:10,880 --> 00:09:16,519
+support our DDR 58000 Expo kit completely failed it just wouldn't even boot with the
+
+95
+00:09:16,519 --> 00:09:22,959
+8,000 profile loaded and for stability we had to drop it all the way down to 7,400 overall
+
+96
+00:09:22,959 --> 00:09:27,480
+the TA CH and Tai CH light like the Nova or solid boards but for an extra $50 over the
+
+97
+00:09:27,480 --> 00:09:31,640
+Nova the TA CH light doesn't really offer for that much in fact you could argue the
+
+98
+00:09:31,640 --> 00:09:37,200
+Nova is the better board offering additional board features such as easy release RGB
+
+99
+00:09:37,200 --> 00:09:44,519
+lighting if if you're into that an additional PCI slot and an additional m.2 slot
+
+100
+00:09:44,519 --> 00:09:52,079
+the most affordable Asus x870 motherboard is the $250 Prime x870 DP
+
+101
+00:09:52,079 --> 00:09:57,760
+WiFi and it's an interesting board because it's one of the few to include four pcie
+
+102
+00:09:57,760 --> 00:10:02,800
+times 16 slots and Al though just the primary slot is wide for time 16 bandwidth with
+
+103
+00:10:02,800 --> 00:10:07,920
+the rest limited to x 1 bandwidth that's still a unique feature as for the rest of the
+
+104
+00:10:07,920 --> 00:10:13,240
+board you're still getting stuff like 1480 amp power stages for the VOR 4 m.2 slots
+
+105
+00:10:13,240 --> 00:10:20,240
+Wi-Fi 7 and 2.5 GB Lan though the USB support is rather limited that's because the board
+
+106
+00:10:20,240 --> 00:10:25,880
+supports just 14 USB ports in total and 10 of them can be found at the rear IO panel
+
+107
+00:10:25,880 --> 00:10:31,760
+and just a few of them are capable of USB 3.2 gen two speeds or better four of them
+
+108
+00:10:31,760 --> 00:10:38,240
+in fact are USB 2.0 ports with another three limited to USB 3.2 gen 1 speeds there's
+
+109
+00:10:38,240 --> 00:10:44,160
+a single Gen 2 port and of course two USB 4 ports so it's a decent configuration but
+
+110
+00:10:44,160 --> 00:10:51,240
+for $250 us you'd probably expect a bit more USB 3.2 Gen 2 there as for the
+
+111
+00:10:51,240 --> 00:10:56,560
+rest of the board it is very good the vrm picked at just 55° though there is no onboard
+
+112
+00:10:56,560 --> 00:11:03,000
+reporting and this is a common theme for as boards interestingly while there is no ECC
+
+113
+00:11:03,000 --> 00:11:08,800
+support the ECC memory still booted and passed our stress testing but the ECC functionality
+
+114
+00:11:08,800 --> 00:11:16,000
+is disabled our ddr5 8000 memory passed validation though it only worked at 8,000 any
+
+115
+00:11:16,000 --> 00:11:21,880
+speed beyond that was unstable and would crash within our 1our stress test so as I said
+
+116
+00:11:21,880 --> 00:11:27,639
+it's an interesting entry level motherboard from Asus with a unique PCI configuration
+
+117
+00:11:27,639 --> 00:11:32,920
+but other than that it is very basic especially when you consider the price Asus clearly
+
+118
+00:11:32,920 --> 00:11:38,320
+isn't a fan of offering sub $300 x870 motherboards because the next cheapest model is
+
+119
+00:11:38,320 --> 00:11:45,600
+the tough gaming x870 plus Wi-Fi and it costs an eyew watering $310 us
+
+120
+00:11:45,600 --> 00:11:50,240
+but when compared to the x870 DP you're not really getting much more for your extra
+
+121
+00:11:50,240 --> 00:11:56,240
+$60 us you're still getting four m.2 slots though there are now two that are PCI 5.0
+
+122
+00:11:56,240 --> 00:12:01,600
+compliant networking support goes unchanged the vrm gets two extra power stages which
+
+123
+00:12:01,600 --> 00:12:07,200
+isn't really necessary though USB support has been improved the number of USB ports
+
+124
+00:12:07,200 --> 00:12:13,839
+in the io panel remain the same at 10 but whereas the x870 DP featured for USB 2 ports
+
+125
+00:12:13,839 --> 00:12:19,560
+the tough gaming includes just a single Old Slow USB port instead it includes an extra
+
+126
+00:12:19,560 --> 00:12:27,000
+USB 3.2 gen 1 Port and two extra Gen 2 Port so a much better USB configuration overall
+
+127
+00:12:27,000 --> 00:12:31,720
+now despite featuring two additional power stages we still saw a peak vum Hotpot temperature
+
+128
+00:12:31,720 --> 00:12:37,240
+of 55° which is you know still very good overall performance was much the same but when
+
+129
+00:12:37,240 --> 00:12:42,160
+it comes to memory support the tough gaming failed our DDR 58000 stress test and in
+
+130
+00:12:42,160 --> 00:12:47,839
+fact could only pass once we dropped the memory speed as low as 7400 boot Time Performance
+
+131
+00:12:47,839 --> 00:12:53,820
+was excellent at 17 seconds and audio performance was similar to that of the x870
+
+132
+00:12:54,040 --> 00:13:00,279
+DP so the tough gaming x870 plus Wi-Fi is a bit of a mixed bag but the biggest issue
+
+133
+00:13:00,279 --> 00:13:05,639
+here is of course the price at $310 us it is only slightly cheaper than asrock's x870
+
+134
+00:13:05,639 --> 00:13:12,120
+enova Wi-Fi which is by most accounts a much better product with the Asus rogg stricks
+
+135
+00:13:12,120 --> 00:13:19,399
+x870 d a gaming WiFi we're already at taii light money $370 us for this one
+
+136
+00:13:19,399 --> 00:13:23,040
+so you'd expect something pretty amazing I would have thought that said this is still
+
+137
+00:13:23,040 --> 00:13:28,600
+an x870 board so just a single chipset but you do get four m.2 slots two of which are
+
+138
+00:13:28,600 --> 00:13:34,680
+PCI 5.0 compliant and there's support for up to 20 USB ports speaking of which over
+
+139
+00:13:34,680 --> 00:13:40,320
+on the rear IO panel you'll find a dozen USB ports the slowest of which is USB 3.2 gen
+
+140
+00:13:40,320 --> 00:13:47,519
+1 so none of those stinky USB 2.0 ports here there are four USB 3.2 gen 1 ports 6 USB
+
+141
+00:13:47,519 --> 00:13:53,779
+3.2 Gen 2 ports and those two USB 4 ports so a great USB
+
+142
+00:13:53,839 --> 00:13:58,880
+configuration as for the rest of the board the testing was fairly typical the vrm picked
+
+143
+00:13:58,880 --> 00:14:04,040
+it 58° and there is no onboard reporting power consumption was a little on the high
+
+144
+00:14:04,040 --> 00:14:10,920
+side but so was performance with a score of 2,35 points the ECC memory did boot but
+
+145
+00:14:10,920 --> 00:14:17,160
+ECC support was not existent DDR 58000 did fail to boot and would only Boot and complete
+
+146
+00:14:17,160 --> 00:14:23,519
+our stress test once slightly reduced to 7800 so that's what you get from Asus for $37
+
+147
+00:14:23,519 --> 00:14:29,560
+in their x870 range now to something even more expensive and that more expensive board
+
+148
+00:14:29,560 --> 00:14:36,839
+would be the $480 us Asus proart x870 e-c Creator WiFi
+
+149
+00:14:36,839 --> 00:14:43,040
+which can split the cpu's PCI * 16 Lanes between the primary and secondary PCI * 16
+
+150
+00:14:43,040 --> 00:14:50,320
+slots for * 8/ time a configuration there's also a third PCI * 16 slot wide for up to
+
+151
+00:14:50,320 --> 00:14:55,199
+x 4 bandwidth you're also getting 10 gigabit networking support which can be very handy
+
+152
+00:14:55,199 --> 00:15:00,079
+for creators and professionals alike this board is also a beast when it comes to USB
+
+153
+00:15:00,079 --> 00:15:06,320
+support providing seven USB 3.2 Gen 2 ports with no gen 1 ports though there is a single
+
+154
+00:15:06,320 --> 00:15:12,079
+USB 2.0 Port which is used for the bar flashback feature there's also a 20 GBS per second
+
+155
+00:15:12,079 --> 00:15:18,600
+type c along with two 40 GBS per second type c ports which provide that USB 4 support
+
+156
+00:15:18,600 --> 00:15:23,160
+the rest of the board tested fairly well overall performance was good and we saw a peak
+
+157
+00:15:23,160 --> 00:15:29,680
+Hotpot temperature of just 53° sadly however this creater motherboard lacks EC CC memory
+
+158
+00:15:29,680 --> 00:15:37,399
+support and was also unable to survive our DDR 58000 stress test only passing at 7600
+
+159
+00:15:37,399 --> 00:15:43,480
+overall the pro art x870 Creator Wi-Fi is a unique x870 motherboard thanks to the PCI
+
+160
+00:15:43,480 --> 00:15:50,759
+configuration and 10 gigabit networking support the Asus R STX x870 e-
+
+161
+00:15:50,759 --> 00:15:57,560
+gaming Wi-Fi is getting to the pointy end of the Asus x870 lineup at $500 US and you
+
+162
+00:15:57,560 --> 00:16:00,800
+have to wonder how much more expensive these boards can get and of course we'll answer
+
+163
+00:16:00,800 --> 00:16:07,160
+that in a moment for now though we have the x870 e-e a name that's not confusing at
+
+164
+00:16:07,160 --> 00:16:12,199
+all around at the oo panel there's more USB ports than most will know what to do with
+
+165
+00:16:12,199 --> 00:16:18,720
+so just enough for me and my countless devices not only are there 13 ports in total
+
+166
+00:16:18,720 --> 00:16:24,639
+but not one of them is limited to USB 2.0 or even USB 3.2 gen one they're all Gen 2
+
+167
+00:16:24,639 --> 00:16:29,720
+or better meaning they're good for around one gigabytes per second or better lovely
+
+168
+00:16:29,720 --> 00:16:36,000
+stuff the board also tested exceptionally well the vrm peaked at just 60° and anything
+
+169
+00:16:36,000 --> 00:16:42,680
+under 80° is perfectly fine as in as cool as a cucumber in typical Asus fashion there's
+
+170
+00:16:42,680 --> 00:16:49,240
+no ECC support but this time ddr5 8000 did actually work and 8,000 was as far as we
+
+171
+00:16:49,240 --> 00:16:56,199
+could go without compromising stability overall the Rog stricks x870 e- gaming Wi-Fi
+
+172
+00:16:56,199 --> 00:17:02,560
+is certainly a feature Rich board but is it worth $500 US hard to say also hard to imagine
+
+173
+00:17:02,560 --> 00:17:06,880
+spending that much money on a desktop motherboard but people clearly do or they'd stop
+
+174
+00:17:06,880 --> 00:17:11,699
+making them now the tip of the spear is the
+
+175
+00:17:11,760 --> 00:17:19,520
+$700 yep $700 Rog Crosshair x870 hero and for an extra $200
+
+176
+00:17:19,520 --> 00:17:26,720
+over the already alarmingly expensive Rog STX x870 e- gaming Wi-Fi I'm not really sure
+
+177
+00:17:26,720 --> 00:17:33,880
+why the hero costs so much more both pack the same 18 110 amp power stage vcore
+
+178
+00:17:33,880 --> 00:17:40,960
+which is beyond Overkill there's two PCI time 16 slots three PCI 5.0 M do2s with two
+
+179
+00:17:40,960 --> 00:17:48,039
+PCI 4.0 M do2s four sat ports loads of USB ports Wi-Fi 7 but in addition to
+
+180
+00:17:48,039 --> 00:17:55,120
+the 5 gbit Lan the hero also gets a second 2.5 GB Lan Port the rear IO configuration
+
+181
+00:17:55,120 --> 00:17:59,640
+is slightly downgraded for the hero there's three less ports and overall Ro connectivity
+
+182
+00:17:59,640 --> 00:18:05,559
+is a bit slower the hero did test very well though and not only passed with ddr5 8000
+
+183
+00:18:05,559 --> 00:18:12,140
+Expo but with the locked stock timings passed an hourong stress test right up to DDR
+
+184
+00:18:12,520 --> 00:18:17,640
+58300 the key advantage of the hero seems to be the PCI configuration which sees the
+
+185
+00:18:17,640 --> 00:18:24,440
+primary and secondary ports support PCI 5.0 and they can run in a Time 8 * 8 mode though
+
+186
+00:18:24,440 --> 00:18:30,760
+be aware when the second and third m.2 slots are in use the secondary PCI slot is disabled
+
+187
+00:18:30,760 --> 00:18:36,240
+completely as the am5 platform simply doesn't have enough Lanes overall though the hero
+
+188
+00:18:36,240 --> 00:18:41,200
+seems to be more about bragging rights as it doesn't do too much to justify the huge
+
+189
+00:18:41,200 --> 00:18:47,500
+price premium over the already expensive Rog stxs xx70 e-e gaming
+
+190
+00:18:47,640 --> 00:18:54,720
+Wi-Fi finally the last Asus x870 board is the Rog stricks x870 I gaming
+
+191
+00:18:54,720 --> 00:19:00,480
+Wi-Fi the only Mini ITX x870 board to be released relased at this point in time and
+
+192
+00:19:00,480 --> 00:19:06,640
+it costs $450 us so you're getting a bit rolled on the price there probably due to the
+
+193
+00:19:06,640 --> 00:19:11,760
+fact that this is a mini ITX board and it has limited competition or as I said there's
+
+194
+00:19:11,760 --> 00:19:16,600
+no competition right now the USB supports pretty basic considering the price just 10
+
+195
+00:19:16,600 --> 00:19:21,559
+ports on the oo panel and three of them are USB 2.0 thankfully though the rest are USB
+
+196
+00:19:21,559 --> 00:19:27,840
+3.2 Gen 2 or better so that's still seven highspeed ports to pick from this little board
+
+197
+00:19:27,840 --> 00:19:34,720
+did test well the 10 110 amp power stages Pak to just 52° and the board P passed R ddr5
+
+198
+00:19:34,720 --> 00:19:40,120
+8000 Expo test I didn't end up testing audio for this board as the Rog stricks Hive
+
+199
+00:19:40,120 --> 00:19:46,799
+2 only has a single 3.5 mm Audio Mic port and I didn't want to try and loop this back
+
+200
+00:19:46,799 --> 00:19:51,520
+through the case header as the results probably wouldn't be that accurate overall I
+
+201
+00:19:51,520 --> 00:19:59,559
+can confidently say that the Asus Rog stxs x870 I gaming Wi-Fi is very small and very
+
+202
+00:19:59,559 --> 00:20:04,120
+expensive okay time to check out the gigabyte range and we'll start with the cheapest
+
+203
+00:20:04,120 --> 00:20:10,640
+model the x870 eagle WiFi 7 which cost $220 us and despite being an entry level board
+
+204
+00:20:10,640 --> 00:20:15,840
+you're still getting 14 60 amp power stages just for the VOR along with the expected
+
+205
+00:20:15,840 --> 00:20:22,720
+Wi-Fi 7 and 2.5 GB land support in terms of USB it's not that dissimilar to the ASRock
+
+206
+00:20:22,720 --> 00:20:29,320
+prioris though we did find that all ports performed as expected there's also a USB 3.2
+
+207
+00:20:29,320 --> 00:20:35,320
+Gen 2 Port whereas the ASRock board only featured a gen 1 Port ASRock also lacks the
+
+208
+00:20:35,320 --> 00:20:39,840
+Quick Connect feature for the Wii antenna and this is a nice addition to the eagle the
+
+209
+00:20:39,840 --> 00:20:44,440
+eagle did run quite a bit hotter than most of the x870 motherboards we've tested but
+
+210
+00:20:44,440 --> 00:20:50,720
+even at 76° it's still relatively cool for a vrm hotspot temperature so no real issues
+
+211
+00:20:50,720 --> 00:20:56,960
+there that said we did only see an average clock frequency of 4,780 MHz in our test
+
+212
+00:20:56,960 --> 00:21:02,280
+which is the lowest frequency of any board that we tested and this also meant the lowest
+
+213
+00:21:02,280 --> 00:21:08,799
+score of 2,216 points though that only made it 4% slower than the fastest board tested
+
+214
+00:21:08,799 --> 00:21:15,120
+so really not a big difference there DDR 58000 also failed our stress test with 7600
+
+215
+00:21:15,120 --> 00:21:19,640
+being the highest speed we could pass the test with so that's a bit disappointing but
+
+216
+00:21:19,640 --> 00:21:24,059
+not that uncommon as I've said for these x870 x870
+
+217
+00:21:24,200 --> 00:21:30,799
+motherboards overall the x870 eagle WiFi 7 is a very very basic board which is typically
+
+218
+00:21:30,799 --> 00:21:35,679
+what you expect from an entry-level product but I think as far as am5 motherboards go
+
+219
+00:21:35,679 --> 00:21:38,140
+it is very basic at
+
+220
+00:21:38,520 --> 00:21:45,559
+$220 the gigabyte x870 gaming X wifi 7 comes in at $250 us so the same
+
+221
+00:21:45,559 --> 00:21:52,360
+price as the Asus Prime x870 DP Wi-Fi and slightly cheaper than the azck x870 Rip Tide
+
+222
+00:21:52,360 --> 00:21:57,480
+WiFi and x870 steel Legend gigabyte has gone with 60 amp power stages but there are
+
+223
+00:21:57,480 --> 00:22:04,240
+16 of them they've included one less PCI time 16 slot than Asus but one more than azck
+
+224
+00:22:04,240 --> 00:22:09,480
+there's three M do2s so the same as the ASRock board but one less than Asus and USB
+
+225
+00:22:09,480 --> 00:22:14,039
+support is slightly better than Asus but slightly worse than azrock around at the rear
+
+226
+00:22:14,039 --> 00:22:21,039
+iio there are 10 USB ports so the same as the Asus Prime x870 DP Wi-Fi and the general
+
+227
+00:22:21,039 --> 00:22:25,559
+configuration is much the same so they're pretty similar in that regard when it comes
+
+228
+00:22:25,559 --> 00:22:30,279
+to Performance the gaming X wifi 7 is just fine the average operating frequency was
+
+229
+00:22:30,279 --> 00:22:35,320
+good the overall score was good and the memory performance was great passing our stress
+
+230
+00:22:35,320 --> 00:22:41,880
+test using DDR 58000 though it does lack ECC support overall a decent motherboard relative
+
+231
+00:22:41,880 --> 00:22:49,039
+to the other options but again for $250 us it won't exactly blow your socks off now
+
+232
+00:22:49,039 --> 00:22:55,039
+there are two versions of the gigabyte x870 orus Elite Wi-Fi 7 the ice version which
+
+233
+00:22:55,039 --> 00:22:59,559
+we have on hand for testing and then the standard version which is black and doesn't
+
+234
+00:22:59,559 --> 00:23:04,960
+have ice in the name the ice version indicates that this is a white version of the board
+
+235
+00:23:04,960 --> 00:23:10,120
+and other than the color everything else is exactly the same and both versions cost
+
+236
+00:23:10,120 --> 00:23:16,440
+$275 us right now when compared to the gaming X you're getting the same 16 60 amp power
+
+237
+00:23:16,440 --> 00:23:22,480
+stage VOR but the m.2 support has been upgraded to four slots three of which are PCI
+
+238
+00:23:22,480 --> 00:23:28,200
+5.0 compliant other than that though the rest of the features are very similar arounded
+
+239
+00:23:28,200 --> 00:23:34,919
+the Mario panel there are an additional two USB ports two of which are USB 3.2 Gen 2
+
+240
+00:23:34,919 --> 00:23:40,440
+along with an additional USB 3.2 G one port so there are a few upgrades here for that
+
+241
+00:23:40,440 --> 00:23:45,640
+extra $25 personally though I prefer the look of the Aus Elite and I do think it's worth
+
+242
+00:23:45,640 --> 00:23:50,760
+the small premium I also think it's better value than the more expensive Asus tough
+
+243
+00:23:50,760 --> 00:23:58,559
+gaming x870 - plus Wi-Fi the x870 orus elite also tested well averaging 5,040
+
+244
+00:23:58,559 --> 00:24:05,400
+MHz in our stress test for a score of 2,315 points with a peak vrm hotspot temperature
+
+245
+00:24:05,400 --> 00:24:12,600
+of 65° sadly though it does lack ECC memory support and DDR 58000 failed
+
+246
+00:24:12,600 --> 00:24:18,640
+forcing us to lower the memory speed to 7600 in order to pass the hourong stress test
+
+247
+00:24:18,640 --> 00:24:24,679
+overall the x870 orus elite WiFi 7 ice performed well and I particularly like the look
+
+248
+00:24:24,679 --> 00:24:30,919
+of this ice version for those willing to spend a bit more you can get the gigabyte x870
+
+249
+00:24:30,919 --> 00:24:35,880
+e ORS Pro and this model gets upgraded to 80 amp power stages and there's still 16 of
+
+250
+00:24:35,880 --> 00:24:41,440
+them other than that they're again very similar around at the io panel the orus pro
+
+251
+00:24:41,440 --> 00:24:47,520
+drops two of the USB 2.0 ports and adds an additional USB 3.2 Gen 2 Port but that's
+
+252
+00:24:47,520 --> 00:24:52,840
+the extent of the changes here in terms of performance the ORS Pro is again very similar
+
+253
+00:24:52,840 --> 00:24:58,520
+to the orus elite the vrm rang quite a bit cooler at 54° thanks to those upgraded po
+
+254
+00:24:58,520 --> 00:25:03,880
+stages but really the elite was already Overkill there the ORS Pro did fail our memory
+
+255
+00:25:03,880 --> 00:25:08,720
+test multiple times in under an hour so either the elite got lucky or it's slightly
+
+256
+00:25:08,720 --> 00:25:13,360
+better in that regard overall for the extra $20 us you're not really getting much with
+
+257
+00:25:13,360 --> 00:25:19,440
+the ORS Pro certainly nothing I think you'd need over the elite finally we have the
+
+258
+00:25:19,440 --> 00:25:26,760
+gigabyte x870 e orus Master which costs $500 US so the same price as the Asus Rog stxs
+
+259
+00:25:26,760 --> 00:25:33,200
+x870 e- eam Wi-Fi and when compared to the competition it's very similar there are three
+
+260
+00:25:33,200 --> 00:25:39,919
+PCI 5.0 m.2 slots though just four m do2s in total whereas Asus offers five that said
+
+261
+00:25:39,919 --> 00:25:45,200
+there are three PCI time 16 slots whereas the Asus board includes just two and both
+
+262
+00:25:45,200 --> 00:25:51,520
+boards include 5 GB Lan as for the USB configuration on the io panel the master is almost
+
+263
+00:25:51,520 --> 00:25:57,080
+identical to the pro it just includes an additional USB 3.2 Gen 2 port and this means
+
+264
+00:25:57,080 --> 00:26:03,640
+it's not nearly as impr Rive as the Rog striis x870 e- gaming Wi-Fi which offers more
+
+265
+00:26:03,640 --> 00:26:11,360
+than twice as many USB 3.2 Gen 2 ports in terms of performance the ORS master was excellent
+
+266
+00:26:11,360 --> 00:26:16,480
+though I was a little surprised to find the vrm peaking at 62° even so this is well
+
+267
+00:26:16,480 --> 00:26:23,279
+within safe limits and could best be described as an overcure result the CPU also averaged
+
+268
+00:26:23,279 --> 00:26:30,600
+5,022 MHz for a score of 2,289 points oddly this is the only gigabyte x870
+
+269
+00:26:30,600 --> 00:26:37,399
+motherboard to support ECC memory and it also not only passed the ddr5 8000 XO test
+
+270
+00:26:37,399 --> 00:26:42,039
+but with lock timings was able to push the memory to 8200 and still pass an hourong
+
+271
+00:26:42,039 --> 00:26:47,360
+stress test so there is no denying the orus master is an excellent motherboard despite
+
+272
+00:26:47,360 --> 00:26:54,679
+being a bit of a let down when it came to USB support now onto MSI who has just three
+
+273
+00:26:54,679 --> 00:27:01,279
+x870 x870 e motherboards as the god like still isn't ready and I'm really not sure how
+
+274
+00:27:01,279 --> 00:27:06,840
+much this board counts anyway so a very limited lineup from MSI for amd's latest platform
+
+275
+00:27:06,840 --> 00:27:14,480
+there's clearly something very wrong with the MSI AMD relationship anyway the pro x870
+
+276
+00:27:14,480 --> 00:27:21,960
+P WiFi is msi's most entrylevel offering and it costs $230 us pricing it to compete
+
+277
+00:27:21,960 --> 00:27:29,440
+with the gigabyte x870 Eagle Wi-Fi 7 Asus Prime x870 DP Wi-Fi and azrock
+
+278
+00:27:29,440 --> 00:27:36,679
+x870 pro RS WiFi the pro x870 DP Wi-Fi is the only Bard in this price
+
+279
+00:27:36,679 --> 00:27:43,799
+range to offer 5 gbit Lan it also packs four PCI time 16 slots three m.2 slots four
+
+280
+00:27:43,799 --> 00:27:49,760
+S ports and a reasonable degree of USB support around at the rear IO panel there are
+
+281
+00:27:49,760 --> 00:27:56,840
+10 USB ports in total four of which are USB 2.0 ports still there are two USB 3.2
+
+282
+00:27:56,840 --> 00:28:04,679
+G1 ports and two USB 3.2 Gen 2 ports along with a 20 GB per USB 3.2 Port
+
+283
+00:28:04,679 --> 00:28:10,120
+oddly however there's just a single USB 4 Port making this the only x870 motherboard
+
+284
+00:28:10,120 --> 00:28:15,440
+I've come across not to offer two USB 4 ports and this is strange because the official
+
+285
+00:28:15,440 --> 00:28:21,600
+AMD x870 spec calls for two USB 4 ports or at least that's how we've interpreted the
+
+286
+00:28:21,600 --> 00:28:26,880
+information whatever the case though this board has just a single port so that kind
+
+287
+00:28:26,880 --> 00:28:33,159
+of sucks in terms of performance the pro x870 P WiFi worked well enough General performance
+
+288
+00:28:33,159 --> 00:28:38,960
+was excellent vrm thermals were good and it was stable with DDR 58000 memory turned
+
+289
+00:28:38,960 --> 00:28:44,840
+all the way up to 8100 overall the pro x870 DP Wi-Fi is a decent motherboard and depending
+
+290
+00:28:44,840 --> 00:28:49,960
+on what features you prioritize it may or may not be better than the other entry-level
+
+291
+00:28:49,960 --> 00:28:57,240
+boards the MSI mag x870 Tomahawk Wi-Fi is priced at $290 us which is a bit of a unique
+
+292
+00:28:57,240 --> 00:29:02,840
+price point for example it's just $15 more than the gigabyte x870 orus Elite Wi-Fi 7
+
+293
+00:29:02,840 --> 00:29:09,720
+but $20 less than the Asus tough gaming x870 - plus WiFi and then $30 more than the
+
+294
+00:29:09,720 --> 00:29:15,320
+azck x870 steel Legend I wasn't a big fan of the tough gaming so let's compare it with
+
+295
+00:29:15,320 --> 00:29:21,279
+the gigabyte x870 orus Elite WiFi 7 specs wise they're very similar both have massive
+
+296
+00:29:21,279 --> 00:29:28,799
+vrms 1480 amp power stages for the tomahawk the orus elite gets an extra PCI 5.0m 2
+
+297
+00:29:28,799 --> 00:29:35,200
+but they both have four m.2 slots in total both offer four CER ports two USB 4 ports
+
+298
+00:29:35,200 --> 00:29:41,279
+and Wi-Fi 7 but the 2.5 gbit L of the gigabyte board has been upgraded to 5 gbit on
+
+299
+00:29:41,279 --> 00:29:46,919
+the tomahawk around the io panel we find very similar USB configurations the tomahawk
+
+300
+00:29:46,919 --> 00:29:53,200
+swaps out one of the USB 3.2 gen 1 ports found on the Aus Elite for a Gen 2 Port so
+
+301
+00:29:53,200 --> 00:29:59,019
+there are the same number of ports overall just a small alteration to how they're configured
+
+302
+00:29:59,039 --> 00:30:04,880
+as for performance the tomahawk did very well somehow averaging a clock speed of 5,110
+
+303
+00:30:04,880 --> 00:30:10,640
+MHz for a score of 2,36 points which is one of the highest scores we've seen across
+
+304
+00:30:10,640 --> 00:30:17,360
+our testing the vrm piak at just 54° and MSI provided an onboard probe which Howard
+
+305
+00:30:17,360 --> 00:30:23,320
+info was able to read and it reported the same Peak temperature as our kype probes msi's
+
+306
+00:30:23,320 --> 00:30:28,640
+boards don't include ECC memory and the kit we used isn't supported at all as in the
+
+307
+00:30:28,640 --> 00:30:34,919
+system won't even post that said DDR 58000 did work and we could even run up to 8,100
+
+308
+00:30:34,919 --> 00:30:39,039
+overall the tomahawk is a decent motherboard and depending on what you're after it might
+
+309
+00:30:39,039 --> 00:30:46,159
+represent the best value at this price point finally we have the MSI MPG x870
+
+310
+00:30:46,159 --> 00:30:53,279
+carbon Wi-Fi which is a massive Step Up in terms of price at $490 us which places
+
+311
+00:30:53,279 --> 00:31:00,519
+it in direct competition with the gigabyte x870 e orus master and Asus Rog stxs x870
+
+312
+00:31:00,519 --> 00:31:07,760
+e- gaming Wi-Fi while it fetches a $60 us premium over the azck x870 E
+
+313
+00:31:07,760 --> 00:31:13,639
+Tai G in terms of specs these boards are all fairly similar but if you care about USB
+
+314
+00:31:13,639 --> 00:31:20,679
+support it has to be the carbon wifi or Rog STX x870 e- e gaming WiFi both of
+
+315
+00:31:20,679 --> 00:31:27,760
+these boards offer loads of USB 3.2 Gen 2 ports in the io panel and 10 GB per second
+
+316
+00:31:27,760 --> 00:31:32,799
+is is the slowest USB port you'll find at the rear of these boards I really like the
+
+317
+00:31:32,799 --> 00:31:38,440
+buttons for the bar flashback clear seos and the smart button on the MSI board and that
+
+318
+00:31:38,440 --> 00:31:43,760
+additional wide land connection is also quite handy the carbon also tested well sustaining
+
+319
+00:31:43,760 --> 00:31:50,799
+a clock frequency of 5,50 MHz and this allowed it to produce a score of 2,281 points
+
+320
+00:31:50,799 --> 00:31:57,120
+and we also saw a peak vrm temperature of 58° it did fail the ECC memory test but DDR
+
+321
+00:31:57,120 --> 00:32:02,519
+58000 Expo worked and we could even push it up to 8100 overall the carbon is one of
+
+322
+00:32:02,519 --> 00:32:08,840
+the best Flagship x870 motherboards and while I think $500 is too much to spend on an
+
+323
+00:32:08,840 --> 00:32:15,200
+am5 motherboard if you're going to this is a good choice so you've already seen how
+
+324
+00:32:15,200 --> 00:32:19,480
+each of these boards perform but here's a quick look at the data in a single graph and
+
+325
+00:32:19,480 --> 00:32:24,440
+just quickly here are some of the notes for the testing the case used is the antech
+
+326
+00:32:24,440 --> 00:32:29,440
+flux Pro and for recording temperatures I'm using a digitaler with kype thermocouples
+
+327
+00:32:29,440 --> 00:32:34,559
+and I'll be reporting the peak PCB temperature finally I'm not reporting delt T over
+
+328
+00:32:34,559 --> 00:32:40,240
+ambient instead I maintain a room temperature of 21° and to ensure a consistent ambient
+
+329
+00:32:40,240 --> 00:32:45,720
+temperature a thermocouple is positioned next to the test system as for the stress test
+
+330
+00:32:45,720 --> 00:32:53,120
+I'm using the ryzen 9 950x and for load Center bench 2024 which was looped for an hour
+
+331
+00:32:53,120 --> 00:32:58,200
+at which point I'm reporting the maximum PCB temperature again recorded using k type
+
+332
+00:32:58,200 --> 00:33:04,760
+Thermo couples as you can see most of the boards performed in the 50 to 65° range which
+
+333
+00:33:04,760 --> 00:33:11,279
+is very cool and although the gigabyte x870 Eagle looks particularly bad at 76° that's
+
+334
+00:33:11,279 --> 00:33:16,840
+actually still quite a cool operating temperature and is far from being an issue that
+
+335
+00:33:16,840 --> 00:33:21,360
+said though the eagle did sustain the lowest average clock speed during our hourong
+
+336
+00:33:21,360 --> 00:33:29,240
+stress test at 4,780 MHz while the average result across all of the boards test was
+
+337
+00:33:29,240 --> 00:33:36,039
+4,988 MHz so we're 4% below the average with the eagle and 6% slower than the best recorded
+
+338
+00:33:36,039 --> 00:33:41,360
+result most of the boards though were within a 2% variance of one another which is pretty
+
+339
+00:33:41,360 --> 00:33:46,799
+typical as for actual performance the range was even tighter with the best and worst
+
+340
+00:33:46,799 --> 00:33:53,039
+boards only separated by a 4 1 half% margin and again most were within a 2% margin so
+
+341
+00:33:53,039 --> 00:33:57,440
+there are no real performance concerns here for measuring boot Time Performance we're
+
+342
+00:33:57,440 --> 00:34:04,320
+simply loading the ddr5 6000 cl30 Expo profile in the Bios and leaving everything else
+
+343
+00:34:04,320 --> 00:34:08,399
+stock so this should represent the kind of performance you'll see with a clean install
+
+344
+00:34:08,399 --> 00:34:14,040
+of Windows 11 the results are based on a three-run average and appear somewhat random
+
+345
+00:34:14,040 --> 00:34:19,839
+though we are only talking about a sixc deviation between the fastest and slowest boot
+
+346
+00:34:19,839 --> 00:34:25,639
+times now here's a comparison of the maximum stable ddr5 frequency of each board using
+
+347
+00:34:25,639 --> 00:34:30,040
+the latest available bars revisions at the time of testing and all boards were using
+
+348
+00:34:30,040 --> 00:34:37,320
+aesa 1.2.0 do2 of the 20 boards tested just over half of them were unstable using
+
+349
+00:34:37,320 --> 00:34:43,240
+DDR 58000 memory and I suspect with a longer more diverse range of stress tests some
+
+350
+00:34:43,240 --> 00:34:48,879
+of the boards that have passed here might end up failing and granted I am only using
+
+351
+00:34:48,879 --> 00:34:54,800
+a single G skill kit but I know this kit is stable at 8,000 so either some of these
+
+352
+00:34:54,800 --> 00:35:00,760
+boards simply can't do it or they require more work at the bius level back when AMD
+
+353
+00:35:00,760 --> 00:35:05,880
+first rolled out the 600 series chipsets we found a number of boards that weren't stable
+
+354
+00:35:05,880 --> 00:35:12,000
+using ddr5 6000 memory but they did eventually get fixed with updated bar revisions
+
+355
+00:35:12,000 --> 00:35:18,440
+so perhaps this will be the case with these 800 series boards and DDR 58000 in the meantime
+
+356
+00:35:18,440 --> 00:35:22,560
+though this isn't a particularly good look for AMD given they've officially said and
+
+357
+00:35:22,560 --> 00:35:29,880
+I quote DDR 58000 is ideal for an AMD x870 motherboard
+
+358
+00:35:29,880 --> 00:35:34,720
+and I'm sure they're not trying to sell you an expensive x870 motherboard though that
+
+359
+00:35:34,720 --> 00:35:39,280
+wouldn't be it as for the audio testing I'm not going to get into the nitty-gritty if
+
+360
+00:35:39,280 --> 00:35:43,160
+you care about this stuff we're providing the data as an experiment and we might continue
+
+361
+00:35:43,160 --> 00:35:48,480
+to do so in the future for this testing I'm using the right Mark audio analyzer software
+
+362
+00:35:48,480 --> 00:35:55,079
+which requires you to connect the line out to the line in using a short 3.5 mm to 3.5
+
+363
+00:35:55,079 --> 00:36:01,400
+mm high quality audio jack the ow speakers are set to 100% And The lineing is adjusted
+
+364
+00:36:01,400 --> 00:36:05,680
+until the software is happy with the levels the test looks at a number of things including
+
+365
+00:36:05,680 --> 00:36:11,440
+noise levels range harmonic Distortion and stereo cross talk for example and all of
+
+366
+00:36:11,440 --> 00:36:17,800
+the boards did test quite well so there you have it every single x870 x870 e motherboard
+
+367
+00:36:17,800 --> 00:36:23,119
+tested well almost every motherboard some have been announced but are still yet to be
+
+368
+00:36:23,119 --> 00:36:28,880
+released but having tested 20 boards you should have a pretty good idea of which model
+
+369
+00:36:28,880 --> 00:36:34,359
+is for you A lot of these boards are very welld designed and pack great features but
+
+370
+00:36:34,359 --> 00:36:39,040
+they're also hideously expensive there are certainly a number of justifications for
+
+371
+00:36:39,040 --> 00:36:45,040
+why the x870 models cost more you just need to be in need of those new features for
+
+372
+00:36:45,040 --> 00:36:50,960
+the price to be justifiable also as you get closer in Spec with the x670 models the
+
+373
+00:36:50,960 --> 00:36:58,400
+price Gap becomes a lot smaller the MSI x670 Tomahawk Wi-Fi for example cost $250 us
+
+374
+00:36:58,400 --> 00:37:05,160
+and it only offers a single 20 GBS per second USB port on the rear and Wi-Fi 6E ultimately
+
+375
+00:37:05,160 --> 00:37:09,440
+though I'm fine with having more options available but it does seem as though the 600
+
+376
+00:37:09,440 --> 00:37:15,119
+series boards are now being phased out in favor of these more expensive 800 series boards
+
+377
+00:37:15,119 --> 00:37:19,480
+perhaps pricing for the 800 series models will eventually filter down to the same level
+
+378
+00:37:19,480 --> 00:37:25,200
+as the 600 series models they're replacing but also that could just be wishful thinking
+
+379
+00:37:25,200 --> 00:37:30,160
+anyway I'm sure that we'll have more am5 motherboard content in the near future and
+
+380
+00:37:30,160 --> 00:37:35,839
+if you'd like me to produce more of an x870 buying guide where I pick the best models
+
+381
+00:37:35,839 --> 00:37:38,920
+at a few different price points then let me know in the comment section below and perhaps
+
+382
+00:37:38,920 --> 00:37:45,960
+that is something I can do for now though we are done with this one happy happy to
+
+383
+00:37:45,960 --> 00:37:51,200
+be done with this one it has been a mammoth amount of work so if you appreciate it and
+
+384
+00:37:51,200 --> 00:37:55,880
+you want more hard run box goodness then consider hitting the join button or alternatively
+
+385
+00:37:55,880 --> 00:37:59,640
+heading over to patreon to become a member there it'll give you access to stuff like
+
+386
+00:37:59,640 --> 00:38:04,319
+our exclusive Discord server BTS content monthly live streams a lot of cool things there
+
+387
+00:38:04,319 --> 00:38:08,359
+check it out if you're interested if not perfectly fine and I would like to thank you
+
+388
+00:38:08,359 --> 00:38:12,780
+for watching this video I'm your host Steve see you again next time
+
+389
+00:38:15,530 --> 00:38:17,030
+[Music]
+
+390
+00:38:25,910 --> 00:38:27,410
+[Music]
+

@@ -21,7 +21,7 @@ Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the c
 | 4K | RX 9070 XT 16GB | RX 9070 16GB |
 
 Each pick, with the videos that support it, the disagreements between sources and the open items: [`analysis/build-recommendation.md`](analysis/build-recommendation.md).
-Power supply sizing is still an inference (no video yet).
+Power supply sizing is still an inference (no PSU video yet; GPU power draw comes from video 41).
 
 ## Layout
 
@@ -57,3 +57,23 @@ Power supply sizing is still an inference (no video yet).
 | 21 | Best Ryzen motherboards 2026 | PC Builder | 2026-09-17 | [note](videos/21-pc-builder-best-ryzen-motherboard-2026.md) |
 | 22 | 5800X3D vs 14700K on DDR4 | Hardware Unboxed | 2026-07-22 | [note](videos/22-hub-5800x3d-vs-14700k-ddr4.md) |
 | 23 | Black Friday GPUs 2026 | ScatterVolt | 2026-11-02 | [note](videos/23-scattervolt-black-friday-gpus-2026.md) |
+| 24 | X870/X870E roundup, 21 boards | Hardware Unboxed | 2024-10-19 | [note](videos/24-hub-x870-x870e-roundup-21-boards.md) |
+| 25 | Affordable B550 VRM thermals | Hardware Unboxed | 2020-08-12 | [note](videos/25-hub-affordable-b550-vrm-2020.md) |
+| 26 | B550 roundup part 3, US$180-300 | Hardware Unboxed | 2020-08-26 | [note](videos/26-hub-b550-roundup-part3-2020.md) |
+| 27 | 47 B850 boards tested | Hardware Unboxed | 2025-11-06 | [note](videos/27-hub-b850-47-boards-tested.md) |
+| 28 | Arctic Liquid Freezer III 360/280 | Gamers Nexus | 2024-02-20 | [note](videos/28-gn-arctic-liquid-freezer-iii.md) |
+| 29 | RTX 5060 review | Gamers Nexus | 2025-06-03 | [note](videos/29-gn-rtx-5060-review.md) |
+| 30 | Ryzen 7 9800X3D review | Gamers Nexus | 2024-11-06 | [note](videos/30-gn-9800x3d-review.md) |
+| 31 | 5800X3D and 5700X3D revisit 2026 | Hardware Unboxed | 2026-01-13 | [note](videos/31-hub-5800x3d-5700x3d-revisit-2026.md) |
+| 32 | Ryzen 7 5700X3D review | Gamers Nexus | 2024-02-03 | [note](videos/32-gn-5700x3d-review.md) |
+| 33 | 5700X3D vs 7500F vs 7600X | Ancient Gameplays | 2024-05-12 | [note](videos/33-ag-5700x3d-vs-7500f-vs-7600x.md) |
+| 35 | 5700X3D vs 7700X3D vs Core Ultra 5 250K | Ancient Gameplays | 2026-07-16 | transcript pending (HTTP 429) |
+| 36 | 5500X3D vs 7600X vs Core Ultra 5 250K | Ancient Gameplays | 2026-06-13 | [note](videos/36-ag-5500x3d-vs-7600x-vs-250k.md) |
+| 37 | Core Ultra 7 265K review | Gamers Nexus | 2024-10-27 | [note](videos/37-gn-ultra-7-265k-review.md) |
+| 38 | Core Ultra 7 265K review | Hardware Unboxed | 2024-10-25 | [note](videos/38-hub-ultra-7-265k-review.md) |
+| 39 | Core i7-14700K review | Gamers Nexus | 2023-10-17 | [note](videos/39-gn-i7-14700k-review.md) |
+| 40 | Core Ultra 7 270K Plus review | Hardware Unboxed | 2026-03-26 | [note](videos/40-hub-ultra-7-270k-plus-review.md) |
+| 41 | RX 9070 review | Gamers Nexus | 2025-03-06 | [note](videos/41-gn-rx-9070-review.md) |
+| 42 | RX 9070 XT review | Vex | 2025-03-21 | [note](videos/42-vex-rx-9070-xt-review.md) |
+| 43 | Ryzen 5 7600X3D review | Gamers Nexus | 2024-11-08 | [note](videos/43-gn-7600x3d-review.md) |
+| 44 | Ryzen 5 9600X vs 7600X | Hardware Unboxed | 2025-09-08 | [note](videos/44-hub-9600x-vs-7600x.md) |

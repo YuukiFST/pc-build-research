@@ -1,0 +1,1824 @@
+1
+00:00:00,040 --> 00:00:01,540
+[Music]
+
+2
+00:00:01,920 --> 00:00:07,839
+am's ryzen 7 9800 x2d embargo lifts today and we're reviewing it the 9800 x2d is a Zen
+
+3
+00:00:07,839 --> 00:00:13,440
+5 CPU it has extra cash on it and it has some critical changes to the location of that
+
+4
+00:00:13,440 --> 00:00:17,600
+cash that should pretty seriously influence the performance as we talked about in a
+
+5
+00:00:17,600 --> 00:00:23,199
+separate technical video the 9800 x2d has shifted the extra cash under the core complex
+
+6
+00:00:23,199 --> 00:00:27,920
+so it's closer to the substrate this leads to more direct contact from the CPU cores
+
+7
+00:00:27,920 --> 00:00:32,960
+to the IHS lid Underside or integrated heat spreader AMD has also eliminated some of
+
+8
+00:00:32,960 --> 00:00:38,399
+its bonding layers within the CPU which reduces insulation further and it has removed
+
+9
+00:00:38,399 --> 00:00:43,079
+the structural silicon that leveled the top of the cach die to better mate the IHS and
+
+10
+00:00:43,079 --> 00:00:48,239
+prior x3d designs that's because the extra cash die and the core complex die are now
+
+11
+00:00:48,239 --> 00:00:53,960
+the same physical dimensions previously if you looked at a deleted say 7800 x2d or something
+
+12
+00:00:53,960 --> 00:00:58,519
+like that you'd see the chiplet with these two spacers basically on either side of it
+
+13
+00:00:58,519 --> 00:01:02,879
+structural silicon and then the Cash die on top so that has moved to the bottom the
+
+14
+00:01:02,879 --> 00:01:07,000
+Cash die there's no more structural silicon support in those locations and we talk about
+
+15
+00:01:07,000 --> 00:01:10,320
+all that in a different video we'll link that below you should really check it out if
+
+16
+00:01:10,320 --> 00:01:14,479
+you're interested in the technology and more of the technical aspects of this today
+
+17
+00:01:14,479 --> 00:01:19,880
+however we are focused in this video on the performance and the value of the 9800 x2d
+
+18
+00:01:19,880 --> 00:01:24,240
+so this is the review of the part so all of that should help with higher frequencies
+
+19
+00:01:24,240 --> 00:01:28,520
+it should help lower The Thermals and then AMD is able to burn some of that extra power
+
+20
+00:01:28,520 --> 00:01:34,360
+budget it now has to boost the frequency uh and it can choose how much of that extra
+
+21
+00:01:34,360 --> 00:01:39,200
+sort of power in therbal Headroom it wants to eat in order to increase the performance
+
+22
+00:01:39,200 --> 00:01:45,759
+of the CPU the 9800 x2d it's a $480 MSRP part this is for the am5 platform let's get
+
+23
+00:01:45,759 --> 00:01:49,360
+into the review we brought you this video with our brand new inductor and snowflake
+
+24
+00:01:49,360 --> 00:01:54,640
+dice set we just launched these highquality unique tabletop gaming dice for dndd Magic
+
+25
+00:01:54,640 --> 00:01:59,479
+the Gathering and other tabletop games the dice come in two sets inductor which embed
+
+26
+00:01:59,479 --> 00:02:05,039
+actual e-waist inductors within sharp edge resin Dice and snowflake which embed tiny
+
+27
+00:02:05,039 --> 00:02:09,959
+snowflake the cap Miniatures we made modeled off of GN CEO snowflake herself each dice
+
+28
+00:02:09,959 --> 00:02:14,440
+set comes with a custom foil card either snowflake or Goblin token we made a custommade
+
+29
+00:02:14,440 --> 00:02:18,760
+wooden box that we designed in CAD featuring a latched fabric line top that flips to
+
+30
+00:02:18,760 --> 00:02:24,200
+become a roll tray and a lid with an etched GN Alchemy logo featuring PC parts and electrical
+
+31
+00:02:24,200 --> 00:02:28,120
+schematics we even benchmarked our dice to test for probability distribution of the
+
+32
+00:02:28,120 --> 00:02:33,040
+roles to try and achieve reasonable balance despite the embedded cats and inductors
+
+33
+00:02:33,040 --> 00:02:36,680
+and have a separate video coming up featuring wendle of level one text and some pattern
+
+34
+00:02:36,680 --> 00:02:41,159
+recognition for the next few days only we are also choosing a low quantity of autographed
+
+35
+00:02:41,159 --> 00:02:45,800
+snowflake dice purchases at random to receive a rare box autographed by snowflakes paw
+
+36
+00:02:45,800 --> 00:02:50,280
+print in addition to my signature on the signed skew snowflake dice directly support
+
+37
+00:02:50,280 --> 00:02:55,000
+our in-depth technical testing and benchmarking and our independent reviews by going
+
+38
+00:02:55,000 --> 00:02:59,959
+to store. Gamers access.net thanks for your support So to start this out the Intel 200
+
+39
+00:02:59,959 --> 00:03:05,760
+100 series really didn't do well it was a terrible mess of a launch uh they launched
+
+40
+00:03:05,760 --> 00:03:11,080
+something that was functionally incomplete it was not particularly stable in some conditions
+
+41
+00:03:11,080 --> 00:03:15,599
+it had blue screening specific issues that intel was aware of before launch and wasn't
+
+42
+00:03:15,599 --> 00:03:20,920
+able to resolve before launch uh the pricing was absolutely atrocious and so even though
+
+43
+00:03:20,920 --> 00:03:28,400
+Intel improved its efficiency it screwed up everything else so impressively that
+
+44
+00:03:28,400 --> 00:03:33,640
+uh the parts really just ended up being effectively a blunder and at this stage looking
+
+45
+00:03:33,640 --> 00:03:39,480
+at the gaming side of things which is what x3d targets it really is a rip Intel situation
+
+46
+00:03:39,480 --> 00:03:46,519
+that is not just like thumbnail titling stuff I mean in this current lineup and generational
+
+47
+00:03:46,519 --> 00:03:52,760
+battle between AMD and Intel in gaming Intel cannot compete right now it is that simple
+
+48
+00:03:52,760 --> 00:03:58,760
+the cheaper class the 5700 x3d wins uh the upper end today the 9800 x3d wins and we'll
+
+49
+00:03:58,760 --> 00:04:02,480
+show you that in our bench works the only place Intel really kind of stands any kind
+
+50
+00:04:02,480 --> 00:04:06,920
+of Chance is at the lower cheaper end with some of its older stuff but anyway getting
+
+51
+00:04:06,920 --> 00:04:12,280
+ahead of ourselves here so uh the only possible way AMD could screw up this launch would
+
+52
+00:04:12,280 --> 00:04:17,799
+be if the price does not match the performance and if there are better value options
+
+53
+00:04:17,799 --> 00:04:24,800
+that flank uh or subvert the 9800 x3ds viability so uh let's get into the pricing
+
+54
+00:04:24,800 --> 00:04:29,479
+table so 9800 x3ds MSRP is 480 bucks not listed as we write this we're just going to
+
+55
+00:04:29,479 --> 00:04:33,800
+have to to go off of that uh this was all collected in the days leading up to review
+
+56
+00:04:33,800 --> 00:04:38,759
+publication so of course we can't know the actual prices on the day this publishes but
+
+57
+00:04:38,759 --> 00:04:43,320
+we're going off a few days prior assuming that $480 price some of its direct neighbors
+
+58
+00:04:43,320 --> 00:04:49,120
+and competitors include the others on this list the 7800 x2d is $476 now and is out
+
+59
+00:04:49,120 --> 00:04:54,320
+of stock with a listed former price of 450 bucks on New Egg the 7800 X2 has previously
+
+60
+00:04:54,320 --> 00:05:01,360
+been as low as $300 to $330 with drops in August to around $360 some recently lately
+
+61
+00:05:01,360 --> 00:05:06,479
+its price has stabilized higher which is convenient for the timing of the 9800 x2d launch
+
+62
+00:05:06,479 --> 00:05:10,880
+because it makes the 9800 x2d look better insert your conspiracy theories here we have
+
+63
+00:05:10,880 --> 00:05:15,000
+a policy of making comparisons against pricing at the time of review so we'll use that
+
+64
+00:05:15,000 --> 00:05:22,880
+476 to $480 figure today the 5700 x2d is priced at 187 to 230 bucks the 750x
+
+65
+00:05:22,880 --> 00:05:28,240
+is a similar price to the 9800 x3d Landing it at about $500 that'd be the one to pay
+
+66
+00:05:28,240 --> 00:05:33,160
+attention to for non-gaming work loads if you're considering something in am5 but maybe
+
+67
+00:05:33,160 --> 00:05:40,080
+better at production type applications Intel's competition includes the 285k I guess
+
+68
+00:05:40,080 --> 00:05:43,759
+to the extent that you can even call it competition seen as it barely competes with
+
+69
+00:05:43,759 --> 00:05:49,880
+Intel's Own Parts on value the 285k is $630 where it can be found you shouldn't buy
+
+70
+00:05:49,880 --> 00:05:56,199
+it the 265k is $400 the prior generation Parts like the 14900 K have fallen in price
+
+71
+00:05:56,199 --> 00:06:02,199
+lately that's at 440 with the 14700 k at at 347 bucks or so again at the time of writing
+
+72
+00:06:02,199 --> 00:06:06,080
+a little before this video posts so that'll set things up we have a lot to get through
+
+73
+00:06:06,080 --> 00:06:09,800
+today let's get into the benchmarks we'll start with a comparison of frequency against
+
+74
+00:06:09,800 --> 00:06:14,160
+the 7800x 3D this will help explain the performance differences we're going to see today
+
+75
+00:06:14,160 --> 00:06:18,880
+in an allc coure workload with blender we observed the 9800 x2d maintaining an average
+
+76
+00:06:18,880 --> 00:06:24,199
+all core frequency at a fixed 5225 MHz without any dropping the stability and flatness
+
+77
+00:06:24,199 --> 00:06:28,440
+of this frequency is a result of the higher power limit which is allowing the core all
+
+78
+00:06:28,440 --> 00:06:34,039
+the power it needs to maintain this boost the 7800 x3d averaged between 4,800 and 4890
+
+79
+00:06:34,039 --> 00:06:38,840
+MHz during the original review cycle for the same test it's significantly lower and
+
+80
+00:06:38,840 --> 00:06:43,319
+less fixed shown by the line's variability in a single thread comparison with cinebench
+
+81
+00:06:43,319 --> 00:06:48,840
+the 9800 x2d also held a maximum single core boost of 5225 MHz throughout the duration
+
+82
+00:06:48,840 --> 00:06:55,520
+of the test the 7800 x2d held 50/50 MHz in the same test as a maximum single core frequency
+
+83
+00:06:55,520 --> 00:07:00,120
+between these two tests the 9800 x2d holds a significant frequency advantage over its
+
+84
+00:07:00,120 --> 00:07:05,720
+predecessor in both all core and single core workloads we also ran a quick voltage ID
+
+85
+00:07:05,720 --> 00:07:11,560
+comparison just using software this time in blender the 9800 x2d held a VI of 1.18 volts
+
+86
+00:07:11,560 --> 00:07:17,560
+on average with the 7800 x2d at about 1.07 volts the 7800 x2d is power limited and also
+
+87
+00:07:17,560 --> 00:07:22,000
+running lower Glocks which combined to yield a lower viid using the same blender all
+
+88
+00:07:22,000 --> 00:07:27,680
+core workload we measured a TD CPU temperature of approximately 77° C in a 21° celi
+
+89
+00:07:27,680 --> 00:07:32,960
+environment when using a 360 mm liquid freezer 2 at 100% pump and fan speeds CPU die
+
+90
+00:07:32,960 --> 00:07:38,560
+average was similar the L3 cache plotted just over 50° C with the CPU iodi temperatures
+
+91
+00:07:38,560 --> 00:07:44,400
+around 41° with hot spot readings at about 50° the 9800 x2d cannot be directly compared
+
+92
+00:07:44,400 --> 00:07:49,199
+to the 7800 x2d thermally by using internal sensors picked up by software it would be
+
+93
+00:07:49,199 --> 00:07:53,120
+erroneous to do so without accounting for the changes that AMD has made in its sensors
+
+94
+00:07:53,120 --> 00:07:57,240
+the AMD temperature sensors have been relocated within the Silicon for Zen 5 and moved
+
+95
+00:07:57,240 --> 00:08:01,639
+to cooler locations to prevent clock dropping too early we talked about this in our
+
+96
+00:08:01,639 --> 00:08:05,840
+9700x review and provided a controlled comparison so you can better understand why the
+
+97
+00:08:05,840 --> 00:08:10,319
+sensor readout isn't directly comparable between the architectures it can be directly
+
+98
+00:08:10,319 --> 00:08:15,280
+compared to the 9700x though the 9700x pulls less power in this test and so it'll be
+
+99
+00:08:15,280 --> 00:08:20,360
+cooler but it's still helpful to compare the 9700x ran a T die of about 52° Celsius
+
+100
+00:08:20,360 --> 00:08:25,000
+under the same test conditions with the same cooler with PBO maxed out on the 9700x
+
+101
+00:08:25,000 --> 00:08:30,599
+we saw about a 13 watt higher power draw than the 9800x 2D stock this landed the 9700
+
+102
+00:08:30,599 --> 00:08:36,719
+X at about 86° C it isn't perfectly comparable because the power isn't exactly matched
+
+103
+00:08:36,719 --> 00:08:40,680
+and we ultimately don't have an easy way to directly compare the 7800 X thermals from
+
+104
+00:08:40,680 --> 00:08:44,480
+the cash change without solutions that require more time than AMD gives in a review
+
+105
+00:08:44,480 --> 00:08:48,560
+cycle we do have some ideas here though including some power matching between these
+
+106
+00:08:48,560 --> 00:08:53,839
+two uh even still the key takeaway is that for now the 9800 XD is not burning the cores
+
+107
+00:08:53,839 --> 00:08:57,320
+at excessive temperatures even with the Stacked solution and we have more we'd like
+
+108
+00:08:57,320 --> 00:09:01,760
+to do we'll see how the timing pans out though let's get into gaming benchmarks Stellaris
+
+109
+00:09:01,760 --> 00:09:04,839
+is up now we pulled this one forward because the results are so interesting so this
+
+110
+00:09:04,839 --> 00:09:09,279
+is a 4X game it is tested for simulation time rather than frame rate and it's measured
+
+111
+00:09:09,279 --> 00:09:12,480
+in seconds with lower being better if you don't play games like this then what you need
+
+112
+00:09:12,480 --> 00:09:17,040
+to know is that the actual impact from CBU performance has a real world real time impact
+
+113
+00:09:17,040 --> 00:09:20,920
+because you can process the next simulation faster and get on with what you're trying
+
+114
+00:09:20,920 --> 00:09:25,600
+to do so Zen 5 has already shown advantages in this test the 9700x previously scoring
+
+115
+00:09:25,600 --> 00:09:30,120
+the new Top Rank and The Benchmark and outranking all prior CPUs core count has some
+
+116
+00:09:30,120 --> 00:09:35,560
+benefit but Beyond 8 cores for AMD not a ton but IPC and clocks really seem to matter
+
+117
+00:09:35,560 --> 00:09:41,920
+we saw that with zen5 we see it again with the 9800 x3d the 9800 x3d absolutely crushes
+
+118
+00:09:41,920 --> 00:09:48,079
+the prior top result with a 25.8 second entry against the 9700 X's already barrier breaking
+
+119
+00:09:48,079 --> 00:09:53,120
+30.3 second result this previously appeared to be a limitation of the memory which we
+
+120
+00:09:53,120 --> 00:10:00,160
+can see reinforced with the 31.1 second 285k at ddr5 8600 versus the stock result at
+
+121
+00:10:00,160 --> 00:10:06,519
+32.5 seconds the original x3d CPU with the 5800 x3d posted a 35.4 second result against
+
+122
+00:10:06,519 --> 00:10:12,120
+the 40.7 second result of the 5800 X so we're seeing a repeat of that era and that was
+
+123
+00:10:12,120 --> 00:10:18,880
+impressive too the 9800 x2d also reduces the 7800 x2d simulation Time by 17.6% Intel's
+
+124
+00:10:18,880 --> 00:10:23,279
+best showing is the 285k with faster memory but that's not a likee for like comparison
+
+125
+00:10:23,279 --> 00:10:28,760
+because we could boost the memory on AMD also the 285k required a 32 and 1/2 second
+
+126
+00:10:28,760 --> 00:10:34,000
+uh time for simulation with the stock 2 85k to complete the work meaning the 9800 x3d
+
+127
+00:10:34,000 --> 00:10:40,240
+reduces time required by 21% the 7950 x3d shows why we haven't retested it it underperforms
+
+128
+00:10:40,240 --> 00:10:43,760
+overall for all the reasons we explained previously in our review of the part this is
+
+129
+00:10:43,760 --> 00:10:48,360
+why it hasn't been on the chart the 14900 K and 14700 K are effectively tied and within
+
+130
+00:10:48,360 --> 00:10:52,320
+error of each other and removing any limits wouldn't change that much this is a great
+
+131
+00:10:52,320 --> 00:10:57,880
+showing for the 900x 3D Dragons Dogma 2 is up now another of our 2024 titles this game
+
+132
+00:10:57,880 --> 00:11:02,240
+even with all its updates to improve CPU performance is still heavy on CPUs the 9800
+
+133
+00:11:02,240 --> 00:11:08,720
+x2d distances itself from the 7800 x2d with a 16.2% uplift gaining on the original 111
+
+134
+00:11:08,720 --> 00:11:13,720
+FPS average to an impressive 129 FPS average we reran this one multiple times to ensure
+
+135
+00:11:13,720 --> 00:11:17,839
+the result was right but it ended up not even being our biggest gain in the suite the
+
+136
+00:11:17,839 --> 00:11:24,760
+gain on the 14900 K was about 177% up from 10 19.6 FPS average the same is true of the
+
+137
+00:11:24,760 --> 00:11:31,040
+prior 5800 x3d over the 285k we saw 23% uplift frame times were improved in this game
+
+138
+00:11:31,040 --> 00:11:35,720
+but not as much or as disproportionately as we saw in some select titles the Improvement
+
+139
+00:11:35,720 --> 00:11:39,760
+is more or less proportional to the average frame rate so there's no particularly impressive
+
+140
+00:11:39,760 --> 00:11:44,360
+Divergence in the lows in other words it tracks with what we would expect of a 129 FPS
+
+141
+00:11:44,360 --> 00:11:48,959
+average Final Fantasy 14 Dawn Trails up now released this year the 9800 x2d breaks the
+
+142
+00:11:48,959 --> 00:11:53,000
+previous upper bound of the charge let's run through the flagships so the 9800 x2d CP
+
+143
+00:11:53,000 --> 00:11:58,600
+ran at 373 FPS average which has it 5.6% higher frame rate than the 7800 X while costing
+
+144
+00:11:58,600 --> 00:12:03,720
+the same as the current 7800 x3d pricing at the time of writing uh obviously the super
+
+145
+00:12:03,720 --> 00:12:07,639
+low pricing of the past is not available at least right now when we're writing this
+
+146
+00:12:07,639 --> 00:12:13,839
+the 1400k ran at 310 FPS average giving the 9800 x2d a massive uplift of 20.2% this
+
+147
+00:12:13,839 --> 00:12:18,880
+is one of the games where Intel's new a lake CPUs are hugely regressive and impressively
+
+148
+00:12:18,880 --> 00:12:26,000
+bad value so the 285k is 270 FPS average gives the 9800x an overwhelming lead of
+
+149
+00:12:26,000 --> 00:12:31,480
+38.3% higher average frame rate as for the 5800 x2d the lead is 11.8% over the prior
+
+150
+00:12:31,480 --> 00:12:36,320
+AMD gaming Flagship 334 FPS average for some anchors to older Parts the R7 2700 and
+
+151
+00:12:36,320 --> 00:12:42,240
+2600 were around 145 to 150 FPS average with the 2600 benefiting from a frequency Advantage
+
+152
+00:12:42,240 --> 00:12:45,800
+so you're getting potentially multiples here depending on how far back you're upgrading
+
+153
+00:12:45,800 --> 00:12:52,160
+from the 3600 was at 170 FPS average the Intel 1200f is down at 186 for frame times
+
+154
+00:12:52,160 --> 00:12:57,160
+we observed overall similar frame to- frame intervals for the 9800 x2d and 7800 x2d
+
+155
+00:12:57,160 --> 00:13:02,079
+typically they oscillate between 2 Mill seconds and 4 millisecond intervals where 16.66%
+
+156
+00:13:02,079 --> 00:13:08,079
+would be 60 FPS the spikes are what matter though the 9800 x3d in this title had slightly
+
+157
+00:13:08,079 --> 00:13:13,560
+shorter excursions for the mean than the 7800 XD the difference is hardly perceptible
+
+158
+00:13:13,560 --> 00:13:18,320
+but on a technicality the 9800 x2d does deliver more consistent frame times in this
+
+159
+00:13:18,320 --> 00:13:22,680
+title bers Gate 3 from 2023 is up next we want to caveat this one with some transparency
+
+160
+00:13:22,680 --> 00:13:27,959
+and a disclaimer we saw a larger than typical gain in the 9800 x2d versus 7800 x2d for
+
+161
+00:13:27,959 --> 00:13:32,040
+this obviously we decided to clear the data because it made it into the review but we
+
+162
+00:13:32,040 --> 00:13:35,639
+spent a day troubleshooting it we came to the conclusion that there's no evidence to
+
+163
+00:13:35,639 --> 00:13:39,680
+suggest any testing errors any uncharacteristic issues caused by the test or the game
+
+164
+00:13:39,680 --> 00:13:43,000
+itself so we're going to run the data because it's interesting we'd pull it if we had
+
+165
+00:13:43,000 --> 00:13:47,160
+substantiated concerns but we couldn't prove any of the suspicions we had so we checked
+
+166
+00:13:47,160 --> 00:13:50,959
+with two other reviewers in peer review ran Hardware info logging ran the test multiple
+
+167
+00:13:50,959 --> 00:13:56,120
+times on both the 98 and 7800 x2d and came to the same results so then here it is the
+
+168
+00:13:56,120 --> 00:14:03,920
+game has the 9800 x2d way up at 160 PS average leading the 7800 x2d by an obscene 26.9%
+
+169
+00:14:03,920 --> 00:14:09,240
+the 7800 x2d in both our shown data set and our unshown additional tests have it in
+
+170
+00:14:09,240 --> 00:14:13,639
+the 124 to 126 FPS range this was after we double checked it and got the same results
+
+171
+00:14:13,639 --> 00:14:19,639
+each time the 14900 K ran at 105 FPS average giving the 9800 x2d a crushing advantage
+
+172
+00:14:19,639 --> 00:14:26,360
+of 53.2% the 7800 x2d already had a lead over the 14900 K of around 21% depending on
+
+173
+00:14:26,360 --> 00:14:31,759
+which data set we looked at and then the 9800 X also leads the 285 K's 100 FPS average
+
+174
+00:14:31,759 --> 00:14:38,519
+by 60% against the 5800 x2d we're seeing a boost of 33.3% from the prior 120 FPS average
+
+175
+00:14:38,519 --> 00:14:43,440
+balers gate three frame times for the 9800 x2d also improved over the 7800 x2d and this
+
+176
+00:14:43,440 --> 00:14:47,320
+time it wasn't just proportional to the average uplift in the frame time chart here
+
+177
+00:14:47,320 --> 00:14:51,759
+you can see the 9800 x2d maintained a tighter frame to frame interval with reduced amplitude
+
+178
+00:14:51,759 --> 00:14:55,959
+of excursions from any given prior frame there aren't too many huge spikes for either
+
+179
+00:14:55,959 --> 00:15:00,920
+of these really tend to not notice unless it's 12 to 16 millisecond some people can
+
+180
+00:15:00,920 --> 00:15:05,160
+notice 8 millisecond excursions from frame n minus1 but the big thing here is that the
+
+181
+00:15:05,160 --> 00:15:09,880
+9800 XD is just tighter together both of these would be an overall objectively good
+
+182
+00:15:09,880 --> 00:15:14,160
+experience though because this was an outlier we ran Hardware info login against the
+
+183
+00:15:14,160 --> 00:15:19,000
+test as a separate run in this test the 9800 x2d average all core frequency was about
+
+184
+00:15:19,000 --> 00:15:23,839
+5225 MHz which is impressive for all core we think this is why the performance is so
+
+185
+00:15:23,839 --> 00:15:27,120
+disproportionately good there's a much higher power budget so we're not trimming the
+
+186
+00:15:27,120 --> 00:15:31,319
+frequency Peaks and the power consumption itself isn't overall excessive for the game
+
+187
+00:15:31,319 --> 00:15:35,399
+the two combined to allow budget for full boosting and then plotting the 7800 x2d we
+
+188
+00:15:35,399 --> 00:15:39,639
+see a much spikier less predictable average all core frequency that bounces between
+
+189
+00:15:39,639 --> 00:15:45,120
+4500 and 5050 MHz under load the highest single core frequency is also variable this
+
+190
+00:15:45,120 --> 00:15:49,120
+is contributing to the behaviors discovered in the test in Rainbow Six Siege the 9800
+
+191
+00:15:49,120 --> 00:15:55,480
+x2d landed at 643 FPS average and led the 7800x 3D 622 FPS result by 3.4% there are
+
+192
+00:15:55,480 --> 00:16:00,360
+limited gains to be found at a game already over 600 FPS we'd have to re-evaluate this
+
+193
+00:16:00,360 --> 00:16:04,720
+with whatever Flagship Nvidia puts out next to try and find the true CPU ceiling it
+
+194
+00:16:04,720 --> 00:16:08,720
+at least gives perspective that you may not see big differences in heavily bound scenarios
+
+195
+00:16:08,720 --> 00:16:14,839
+the 14900 K ran at 586 FPS average here so the 9800 XD has a 10% Improvement the new
+
+196
+00:16:14,839 --> 00:16:21,360
+X Parts also about 10% over the 285k compared to the 5800 X the 9800 X gains 12% average
+
+197
+00:16:21,360 --> 00:16:26,759
+FPS and we removed some of the other CPUs from this one to make space for APO on results
+
+198
+00:16:26,759 --> 00:16:31,240
+as a reminder APO is now doing little for performance in any of our tests this includes
+
+199
+00:16:31,240 --> 00:16:36,279
+Rainbow 6 which previously saw larger impact the 149 K is about 10 FPS different with
+
+200
+00:16:36,279 --> 00:16:41,560
+APO on the 285k saw change only with an error and run- to run variant so it's irrelevant
+
+201
+00:16:41,560 --> 00:16:47,480
+Starfield is up now a 2023 title in this game the 9800 x2d leads the 7800 x2d by 16%
+
+202
+00:16:47,480 --> 00:16:53,680
+impressing again generationally the new results is 169 FPS average to the 145 of the
+
+203
+00:16:53,680 --> 00:17:00,759
+7800 xvd the 14900 K is led by 24.6% with its 135 FPS result the new
+
+204
+00:17:00,759 --> 00:17:06,919
+285k did a little better than the 4900 K in this game at 143 FPS average that's still
+
+205
+00:17:06,919 --> 00:17:12,559
+an 18% higher average frame rate for the 9800 xpd even with the DDR 58600 memory in
+
+206
+00:17:12,559 --> 00:17:16,640
+gear 2 with the 285k which required blasting the vdm and some other settings tweaks
+
+207
+00:17:16,640 --> 00:17:22,400
+it still caps out at 152 FPS average that was a great result but the 9800 x2d puts things
+
+208
+00:17:22,400 --> 00:17:28,079
+into A New Perspective against the prior AMD 5800 x2d Flagship and it's 128 FPS results
+
+209
+00:17:28,079 --> 00:17:34,400
+the new 9800 x2d has a 31.4% uplift some quick reference older Parts include the 2600
+
+210
+00:17:34,400 --> 00:17:41,760
+at 59 FPS average the 2700 at 66 the 3600 at 70 and the 12100 F at 71 FPS f124
+
+211
+00:17:41,760 --> 00:17:46,799
+is another of the games with a lower boost over the 7800 x2d the 9800 x3d ran at 464
+
+212
+00:17:46,799 --> 00:17:53,360
+FPS average here with a 5.8% Improvement on the 438 result of the 78 x3d the 14900 K
+
+213
+00:17:53,360 --> 00:17:59,919
+ran at 385 FPS average so it's about a 21% uplift for the 9800 x3d the 285 K was massively
+
+214
+00:17:59,919 --> 00:18:06,640
+regressive in this game and was down at 344 FPS that yields a 35% advantage to the 9800x
+
+215
+00:18:06,640 --> 00:18:13,679
+3D against amd's Flagship from the 5000 era the lead is 18.6% over the 391 FPS
+
+216
+00:18:13,679 --> 00:18:18,400
+result of the 5800 x3d Total War Warhammer 3 is one of the older games we test but it's
+
+217
+00:18:18,400 --> 00:18:22,039
+important for perspective on external bottlenecks sometimes GPU sometimes memory depends
+
+218
+00:18:22,039 --> 00:18:26,880
+on which CPU we're looking at the 9800 x2d ran at 490 FPS average which is within error
+
+219
+00:18:26,880 --> 00:18:31,440
+of the 7800 X2 these two Bound by the same bottleneck which in this situation is the
+
+220
+00:18:31,440 --> 00:18:36,919
+GPU there's only a 5% lead over the 1400k due to the same limitation with an 8% advantage
+
+221
+00:18:36,919 --> 00:18:43,360
+over the regressive 285k the 5800 x2d ran at 457 FPS average so another 7% Improvement
+
+222
+00:18:43,360 --> 00:18:49,400
+for the 9800 x2d here the 14600 K with its recent rerun we ran landed it up alongside
+
+223
+00:18:49,400 --> 00:18:55,679
+the 14700 K with both encountering the same bottleneck as the 13700 K and the 7800 x2d
+
+224
+00:18:55,679 --> 00:19:01,200
+sometimes people ask why a 13700 K could be better on a chart 14 700k it isn't here
+
+225
+00:19:01,200 --> 00:19:05,159
+it's just that we actually can't see the Unbound scaling so they look the same this
+
+226
+00:19:05,159 --> 00:19:10,000
+limits the usefulness of this test this game has 0.1% low issues with the I9 CPUs due
+
+227
+00:19:10,000 --> 00:19:13,360
+to their thread count you can see that pretty clearly here we don't task Community FPS
+
+228
+00:19:13,360 --> 00:19:18,080
+mods so it's up to the devs to fix this it is however a real representation of the outof
+
+229
+00:19:18,080 --> 00:19:21,480
+Box performance for these parts we'll now get into efficiency testing then the rest
+
+230
+00:19:21,480 --> 00:19:25,919
+of the Benchmark so this testing looks at CPU performance per watt typically represented
+
+231
+00:19:25,919 --> 00:19:31,159
+as FPS per watt for games which would be frames per jeal or myips per watt in the case
+
+232
+00:19:31,159 --> 00:19:35,280
+of seven zip sometimes we have simulations per wat hour these tests look at a simple
+
+233
+00:19:35,280 --> 00:19:39,320
+formula of the power and Watts drawn on average for the test versus the performance
+
+234
+00:19:39,320 --> 00:19:43,679
+of the task adjusting either of these two parameters will have an impact on the result
+
+235
+00:19:43,679 --> 00:19:49,400
+in seven zip compression the 9800x 3D computed to 1298 mips per watt or millions of
+
+236
+00:19:49,400 --> 00:19:54,559
+instructions per Jewel putting it barely ahead of the 5700 x3d The increased power consumption
+
+237
+00:19:54,559 --> 00:20:00,400
+of the 9800 x3d reduces its efficiency as compared to the lower power of the 9700x at
+
+238
+00:20:00,400 --> 00:20:07,640
+81.6 watts versus 98.4 the 9700x scored 1389 mips per watt the 9800
+
+239
+00:20:07,640 --> 00:20:12,000
+x3d ends up relatively efficient in compression but less efficient than the prior 7800
+
+240
+00:20:12,000 --> 00:20:17,440
+x3d the 7800 x3d wasn't a higher performer but because this is a calculation of both
+
+241
+00:20:17,440 --> 00:20:22,039
+power and performance either one can help to counterbalance a deficit in the other meanwhile
+
+242
+00:20:22,039 --> 00:20:27,559
+Intel's 285k measured at 1051 mips per watt which is improved upon its prior efficiency
+
+243
+00:20:27,559 --> 00:20:32,960
+performance in the 149 00 K which was way down at 672 mips per watt that's with the
+
+244
+00:20:32,960 --> 00:20:39,960
+EPs 12vt and ATX 12vt line measured on the 285k the AMD CPUs do not pull from atx1 12vt
+
+245
+00:20:39,960 --> 00:20:44,679
+in any meaningful way in our testing the pcie slot is isolated when we do pull from
+
+246
+00:20:44,679 --> 00:20:51,679
+ATX 12vt and the fans and RGB LEDs are also isolated or disabled 5vt from IO is also
+
+247
+00:20:51,679 --> 00:20:57,480
+isolated this means that there's some overhead an ATX 12 volt on Intel for the 200 series
+
+248
+00:20:57,480 --> 00:21:01,840
+from the RAM and other small devices but nowhere near enough to meaningfully move that
+
+249
+00:21:01,840 --> 00:21:06,200
+needle closer to AMD decompression efficiency is up now in this one the 9800 xvd ends
+
+250
+00:21:06,200 --> 00:21:11,039
+up at 1482 mips per watt just under the 5600x which is benefited by its 60 wat power
+
+251
+00:21:11,039 --> 00:21:17,960
+reading and above the 750x at 183 Watts the 750x in eco mode is more efficient for its
+
+252
+00:21:17,960 --> 00:21:25,080
+trade in performance down to 133 watts and now at 1936 mips per watt the 750 x2d boosts
+
+253
+00:21:25,080 --> 00:21:29,799
+a little higher in score because its power draw drops even more now at 124 Watts for
+
+254
+00:21:29,799 --> 00:21:35,600
+16 cores the 750x could also be limited to 124 watts and would achieve a similar score
+
+255
+00:21:35,600 --> 00:21:40,320
+the 7800 x2d is more efficient than the 9800 x2d due to its lower power consumption
+
+256
+00:21:40,320 --> 00:21:44,919
+but its performance is also lower the 9800 x2d trades efficiency for more boosting here
+
+257
+00:21:44,919 --> 00:21:48,960
+and this benefits it in gaming as we saw earlier despite costing more power Intel's
+
+258
+00:21:48,960 --> 00:21:53,760
+closest CPU is the 285k toward the bottom of the chart at 162 watts in the same test
+
+259
+00:21:53,760 --> 00:21:58,200
+and 1194 mips per watt moving on to games we'll start with balers Gate 3 balers Gate
+
+260
+00:21:58,200 --> 00:22:03,240
+3 positions the 9800 x2d has a new can of efficiency in the test with a 2.4 FPS per
+
+261
+00:22:03,240 --> 00:22:08,720
+watt result that has it just above the 2.3 of the 7800 x2d the 7800 x2d utilizes about
+
+262
+00:22:08,720 --> 00:22:13,360
+13 Watts lower power as averaged in this test resulting in a smaller Gap than we might
+
+263
+00:22:13,360 --> 00:22:18,279
+otherwise see the 9800 x2d at least maintains amd's trend of x2d Parts becoming the
+
+264
+00:22:18,279 --> 00:22:23,919
+new efficiency leaders in gaming and Intel CPUs first appear with 245k at 1.3 FPS per
+
+265
+00:22:23,919 --> 00:22:29,520
+watt the 285k is below that at 1.1 followed by Intel's last generation Parts Starfield
+
+266
+00:22:29,520 --> 00:22:34,159
+efficiency is up now the 9800 x2d is almost at the top but not quite it performance
+
+267
+00:22:34,159 --> 00:22:37,960
+gains were relatively high in this game but the power consumption increased significantly
+
+268
+00:22:37,960 --> 00:22:45,000
+the 9800 x2d averaged 98.7 Watts for the duration of the test with the 7800 x2d at 69
+
+269
+00:22:45,000 --> 00:22:49,919
+Watts this is what leads the 7800 X2 to a victory in this test despite the performance
+
+270
+00:22:49,919 --> 00:22:55,360
+uplift AMD has lost efficiency here Intel CPUs first appear again at the 285k down at
+
+271
+00:22:55,360 --> 00:22:58,679
+1 FPS per watt the 14900 K is at about 0.
+
+272
+00:22:58,679 --> 00:23:03,559
+7 Stellaris is something of a repeat of that the 9800 x2d pulled 54 Watts on average
+
+273
+00:23:03,559 --> 00:23:08,960
+leading it to a 2.6 simulations per wat hour score the 7800 x2d ended up at 2.7 or about
+
+274
+00:23:08,960 --> 00:23:13,120
+a 4% advantage in efficiency despite a reduction in performance compared to the 9800
+
+275
+00:23:13,120 --> 00:23:18,840
+x2d the 12 wat lower power leads to this discrepancy Intel's closest part is the 245k
+
+276
+00:23:18,840 --> 00:23:25,039
+at 1.9 simulations per wat hour with the 285k at 1.5 Final Fantasy 14 is final for efficiency
+
+277
+00:23:25,039 --> 00:23:30,159
+comparisons in gaming for this one the 9800 x2d ranked at 7 FPS per watt which has it
+
+278
+00:23:30,159 --> 00:23:36,520
+below the 5700 x3d and 7800 x3d the CPU pulls just under 54 Watts on average while the
+
+279
+00:23:36,520 --> 00:23:42,000
+7800 x2d ran at about 43 watts and the 5700 x2d ran at an impressive average of just
+
+280
+00:23:42,000 --> 00:23:47,320
+39 Watts despite higher performance the higher power tips the scale away from the extreme
+
+281
+00:23:47,320 --> 00:23:51,679
+efficiency we've seen in previous x3d Parts it's still relatively high in the ranks
+
+282
+00:23:51,679 --> 00:23:56,480
+above everything Intel and above amd's non x3d Parts but it's clear that AMD favored
+
+283
+00:23:56,480 --> 00:24:01,039
+an increase in power for an increase in performance as it tries to find a balance between
+
+284
+00:24:01,039 --> 00:24:05,000
+the two production benchmarks are next these tests look at a suite of applications outside
+
+285
+00:24:05,000 --> 00:24:10,600
+of gaming the 9800 x2d is ultimately a gaming CPU our non-gaming tests don't regularly
+
+286
+00:24:10,600 --> 00:24:15,039
+show advantages for extra cash but it'll still be advantaged here just from of the power
+
+287
+00:24:15,039 --> 00:24:19,000
+budget boost versus some of the prior AMD CPUs depending on which generation you look
+
+288
+00:24:19,000 --> 00:24:24,360
+at blender is up first for a 3D rendering pass of our intro animation the 9800 XD completed
+
+289
+00:24:24,360 --> 00:24:29,200
+the frame render in 12 1/2 minutes about tied with the Intel 245k although we don't
+
+290
+00:24:29,200 --> 00:24:35,960
+recommend the part the 245k is cheaper at $320 amd's 9800 x2d manages to at least outperform
+
+291
+00:24:35,960 --> 00:24:42,080
+the 9700x with an atypical render time reduction of 16% it's atypical here because prior
+
+292
+00:24:42,080 --> 00:24:47,679
+X 3D parts do not necessarily see such gains such as the 7800 xvd at 15.9 minutes to
+
+293
+00:24:47,679 --> 00:24:52,559
+the better results from both the 7700 and 7700x the reason for the atypical gain is
+
+294
+00:24:52,559 --> 00:24:57,440
+largely the power budget where the 9800 X has more power available out of box to clock
+
+295
+00:24:57,440 --> 00:25:03,440
+up the 137 00k also requires less time the 9800 x2d is improved which is better than
+
+296
+00:25:03,440 --> 00:25:07,640
+we've seen in the past from x3d Parts but there are still far better performers and
+
+297
+00:25:07,640 --> 00:25:12,200
+value options from Intel and AMD alike if applications similar to this are your daily
+
+298
+00:25:12,200 --> 00:25:16,520
+use case szip can be one of the more sensitive to cash but it depends on whether it's
+
+299
+00:25:16,520 --> 00:25:21,440
+compression or decompression in compression testing first the 9800x completed 128,000
+
+300
+00:25:21,440 --> 00:25:27,399
+myips which puts it with an error of the 14600 K and 13600 K it at least posts a 133%
+
+301
+00:25:27,399 --> 00:25:32,520
+jump over the more power power constraint 9700x the lead over the 7800 XD is similar
+
+302
+00:25:32,520 --> 00:25:38,240
+the 7950 XD performance is about the same as the 7950 X and within about 1% Intel's
+
+303
+00:25:38,240 --> 00:25:45,960
+285k has a large lead here about 170,000 mips with ddr5 6000 the gain in our ddr5 8600
+
+304
+00:25:45,960 --> 00:25:51,679
+test was massive in this Benchmark which puts it at nearly 202,000 mips that was pretty
+
+305
+00:25:51,679 --> 00:25:57,039
+cool to see but the 9950 X manages to approach this result with the slower memory meaning
+
+306
+00:25:57,039 --> 00:26:02,720
+an upgrade to its as well would Leap Frog the 285k decompression has the 9800x 3 at
+
+307
+00:26:02,720 --> 00:26:09,080
+146,000 mips it's between the 12900 K and 7700x the 9700x was regressive in this test
+
+308
+00:26:09,080 --> 00:26:15,360
+against both the 7700x and the more like for like power 7700 the 9800x leads the 7800
+
+309
+00:26:15,360 --> 00:26:22,000
+XD by 10.2% and the 9700x by similar again if you're heavily represented by this test
+
+310
+00:26:22,000 --> 00:26:26,399
+You' be better off with a different CPU the 16 core AMD CPUs lead this chart and set
+
+311
+00:26:26,399 --> 00:26:31,640
+that example the 750x has has been below $500 lately so it'd be a price comparable alternative
+
+312
+00:26:31,640 --> 00:26:36,080
+to the 98 x2d that's more suited to this specific benchmark chromium code compiles up
+
+313
+00:26:36,080 --> 00:26:40,799
+now the 9800 x2d requires 130 minutes to complete the compile with our settings putting
+
+314
+00:26:40,799 --> 00:26:47,000
+it at the same level as the 14600 K and Intel 245k the 7900 non X leads the 9800 X2
+
+315
+00:26:47,000 --> 00:26:51,840
+here and benefits from the extra threats the 9800 x2d also benefits from an 18% reduction
+
+316
+00:26:51,840 --> 00:26:57,399
+in time requirement against the 7800 X's 160 minute result likewise it leads the 149
+
+317
+00:26:57,399 --> 00:27:03,000
+minute result of the 9700x still the 12900 K 13700 K and 285k are all advantaged over
+
+318
+00:27:03,000 --> 00:27:08,799
+the 9800x 3D as our AMD own 9950 X and 9900 X Parts Adobe Premier testing is done with
+
+319
+00:27:08,799 --> 00:27:13,880
+the Puget Suite this testing lands the 9800 x3d at 10,50 points and aggregate for the
+
+320
+00:27:13,880 --> 00:27:19,159
+extended test which includes raw intraframe and effects performance the result is between
+
+321
+00:27:19,159 --> 00:27:26,200
+the 13700 K and 9900x above it and the 12900 K and 7800x below it the 9800 X does actually
+
+322
+00:27:26,200 --> 00:27:32,080
+improve on both the 9700x and the 7800 x3d though both of which are around 9100 points
+
+323
+00:27:32,080 --> 00:27:39,279
+in aggregate Intel's 265k outperforms the 9800 x3d by 6.6% with the 7950 X above that
+
+324
+00:27:39,279 --> 00:27:44,640
+the 285k does impressively well in this specific test with the 4900 K alongside it Photoshop
+
+325
+00:27:44,640 --> 00:27:48,840
+also uses the Puget Suite the 9800x 3D does impressively well in this Benchmark with
+
+326
+00:27:48,840 --> 00:27:55,760
+its average score Landing ahead of the 950x and the 9700x alike the 7800 x2d is 10,162
+
+327
+00:27:55,760 --> 00:28:01,120
+point result gives the 9800 x2d a lead of 1% AMD does well on this specific Photoshop
+
+328
+00:28:01,120 --> 00:28:05,840
+test right now and so Intel's first CPUs show up way down the chart with the 14900 K
+
+329
+00:28:05,840 --> 00:28:11,799
+and 14700 K the 285k does about the same as the 13700 K here Intel's 285k was already
+
+330
+00:28:11,799 --> 00:28:16,440
+lowered into the grave when it launched but the 9800x has basically just contributed
+
+331
+00:28:16,440 --> 00:28:20,659
+a significant aquous mixture of
+
+332
+00:28:20,799 --> 00:28:27,940
+hydroxide chloride and pottassium with about 95% water onto the grave
+
+333
+00:28:28,440 --> 00:28:33,519
+this impromptu hydrolysis reaction results in a product that you probably shouldn't
+
+334
+00:28:33,519 --> 00:28:39,320
+buy even more than you already shouldn't have bought the 285k or said more crudely uh
+
+335
+00:28:39,320 --> 00:28:44,360
+they pissed on the grave the 9800 XD is definitely the new gaming King and this time
+
+336
+00:28:44,360 --> 00:28:49,799
+it's priced similarly at least right now when we writing this to the 7800 X the original
+
+337
+00:28:49,799 --> 00:28:56,640
+launch price of the 7800 XD was 450 bucks and even at that price the 9800 xvd is actually
+
+338
+00:28:56,640 --> 00:29:01,240
+a worthwhile Improvement and doesn't feel like stagnation for once this cycle finally
+
+339
+00:29:01,240 --> 00:29:04,799
+we get to two experimental new charts we're trying out these are brought to you by our
+
+340
+00:29:04,799 --> 00:29:08,240
+dice kits which financially support the extra effort it takes to play around with things
+
+341
+00:29:08,240 --> 00:29:11,600
+like this we don't want you to place too much usefulness in these particular charts
+
+342
+00:29:11,600 --> 00:29:15,000
+yet because they are experimental and we can't try new things if we're always trying
+
+343
+00:29:15,000 --> 00:29:21,120
+to perfect them first but this one shows the delta in USD per FPS at various simulated
+
+344
+00:29:21,120 --> 00:29:26,679
+prices for the 7800 x2d the 9800 x2d is fixed at $480 in all these simulations with
+
+345
+00:29:26,679 --> 00:29:31,039
+the 7800 x2d variable based on the number you see in the chart Legend on the right a
+
+346
+00:29:31,039 --> 00:29:37,799
+negative value means the 900 XD is that amount cheaper per FPS than the 7800 x2d positive
+
+347
+00:29:37,799 --> 00:29:43,200
+value means the 9800 x2d is that amount more expensive per FPS than the 7800 x2d at
+
+348
+00:29:43,200 --> 00:29:48,720
+near price parody the 9800 x2d has significant value advantages in Dragon dog with 2
+
+349
+00:29:48,720 --> 00:29:54,279
+balers Gate 3 Starfield and even Phantom Liberty value is functionally the same in F1
+
+350
+00:29:54,279 --> 00:30:00,039
+Rainbow 6 and Final Fantasy it isn't until $420 the price for the 7800 x2d that the
+
+351
+00:30:00,039 --> 00:30:06,320
+Starfield value gains would be mostly eliminated at a $400 7800 x2d versus $480 9800
+
+352
+00:30:06,320 --> 00:30:11,799
+x2d the 7800 x2d starts to make a ton of sense widely speaking as a better value assuming
+
+353
+00:30:11,799 --> 00:30:14,480
+that's how you shop basically if you're trying to pick between the two and the price
+
+354
+00:30:14,480 --> 00:30:18,279
+changes after this review you can use this table to gauge the value this is also an
+
+355
+00:30:18,279 --> 00:30:21,679
+experiment in this one we're showing the percent increase in power consumption for the
+
+356
+00:30:21,679 --> 00:30:26,000
+application in the left axis versus the percent increase in performance the best result
+
+357
+00:30:26,000 --> 00:30:29,519
+would be a larger performance increase than the power increased by percentage although
+
+358
+00:30:29,519 --> 00:30:34,640
+linearity is also good and balers gate and Stellaris with the ladder converted to simulations
+
+359
+00:30:34,640 --> 00:30:38,200
+per hour so that higher is better the percent performance increase is either improved
+
+360
+00:30:38,200 --> 00:30:42,279
+or nearly linear with the percent power increase in Starfield the performance increase
+
+361
+00:30:42,279 --> 00:30:46,840
+costs a substantial power increase we saw the same in Phantom Liberty these are two
+
+362
+00:30:46,840 --> 00:30:51,159
+most power Hungry Games in the suite and fully leverage the power budget seven zip also
+
+363
+00:30:51,159 --> 00:30:55,919
+saw this when Dawn tril is also bottleneck so can't be reliably used even when it's
+
+364
+00:30:55,919 --> 00:31:00,039
+limited though power is higher and the might be past the most efficient point in its
+
+365
+00:31:00,039 --> 00:31:04,760
+curve based on this but results like stillar support that it's still relatively balanced
+
+366
+00:31:04,760 --> 00:31:10,360
+there are some big boosts to performance over the 7800 x3d Stellaris saw the 9800 x3d
+
+367
+00:31:10,360 --> 00:31:14,639
+break through a glass ceiling and Propel to new heights against an already dominant
+
+368
+00:31:14,639 --> 00:31:21,679
+7800 x3d Starfield saw about a 16% Improvement Dragon's Dogma 2 also about 16%
+
+369
+00:31:21,679 --> 00:31:25,960
+in our testing also breaking through what seemed like a ceiling for the game for efficiency
+
+370
+00:31:25,960 --> 00:31:31,720
+the 9800 x2d doesn't manage to hold on to amd's multigeneration history of its new x3d
+
+371
+00:31:31,720 --> 00:31:37,039
+CPU becoming the most efficient in our charts however the CPU is still efficient and
+
+372
+00:31:37,039 --> 00:31:41,399
+we'd still classify it that way overall when considering everything else on the chart
+
+373
+00:31:41,399 --> 00:31:45,480
+production isn't as competitive as other parts so if you're not building a gaming first
+
+374
+00:31:45,480 --> 00:31:50,360
+system you should just buy a different CPU from the 9800 x2d amd's decisions on the
+
+375
+00:31:50,360 --> 00:31:55,679
+engineering side to move things around to move the XD part down to the bottom closer
+
+376
+00:31:55,679 --> 00:32:00,639
+to the substrate get the course closer to the top it better uh that is what has enabled
+
+377
+00:32:00,639 --> 00:32:05,519
+AMD to have more thermal headro so that they can push more power into those cores and
+
+378
+00:32:05,519 --> 00:32:09,919
+it's then able to utilize that extra thermal Headroom to make decisions on where to
+
+379
+00:32:09,919 --> 00:32:17,120
+tune the VF curve volt frequency curve uh to to try and hit a number that is still thermally
+
+380
+00:32:17,120 --> 00:32:21,679
+and and in terms of efficiency acceptable while actually pushing the performance whereas
+
+381
+00:32:21,679 --> 00:32:26,279
+the prior solution for x3d they were dealing with significant thermal constraints and
+
+382
+00:32:26,279 --> 00:32:31,000
+considerations that would not have given that extra budget to play around with to try
+
+383
+00:32:31,000 --> 00:32:35,159
+and fine tune further so uh they have traded some efficiency for a lot of performance
+
+384
+00:32:35,159 --> 00:32:40,000
+and gaming and you can check out our previous video on this part if you want more technical
+
+385
+00:32:40,000 --> 00:32:44,720
+detail on that so Intel isn't anywhere close on the gaming charts so the 285k for whatever
+
+386
+00:32:44,720 --> 00:32:51,960
+reason is some completely insane $630 to the price in gaming scenarios the 9800 x3d
+
+387
+00:32:51,960 --> 00:32:57,559
+entirely invalidates a a 285k purchase we already considered it invalidated in gaming
+
+388
+00:32:57,559 --> 00:33:03,440
+but now it's even further so uh sometimes that difference is 40 to 60% depending on
+
+389
+00:33:03,440 --> 00:33:08,880
+the game if you cut balder's gate out of the data just cuz we we're still a little it's
+
+390
+00:33:08,880 --> 00:33:13,159
+a little weird it's an outlier I mean we did validate it but uh let's just cut it and
+
+391
+00:33:13,159 --> 00:33:17,960
+say it's 40 to 52.3% so that's what the range is if you get rid of that outlier and
+
+392
+00:33:17,960 --> 00:33:23,120
+now we've rolled the die let's just see what Intel got here literally I'm not making
+
+393
+00:33:23,120 --> 00:33:30,639
+this up a one now unintentional but fortuitous self- product placement aside the 285k
+
+394
+00:33:30,639 --> 00:33:35,279
+has beaten there we're seeing 25 to 35% when Unbound for the GPU and ignoring some of
+
+395
+00:33:35,279 --> 00:33:40,200
+those heavier titles that really benefit AMD so it's still beaten heavily uh elsewhere
+
+396
+00:33:40,200 --> 00:33:44,559
+GPU buying scenarios obviously the the differences start uh stopped to matter as much
+
+397
+00:33:44,559 --> 00:33:47,960
+Intel does better in production benchmarks we still wouldn't recommend the ultra 200
+
+398
+00:33:47,960 --> 00:33:53,639
+series broadly but there are some places you can make an argument the 950x and 7950
+
+399
+00:33:53,639 --> 00:34:00,440
+X are also competitive in those with the 14900 K and 14 700k also somewhat competitive
+
+400
+00:34:00,440 --> 00:34:04,960
+in the same production scenarios as compared to the 285k so there are some very limited
+
+401
+00:34:04,960 --> 00:34:09,599
+use cases such as the sort of buzzword creation scenarios as people call it where the
+
+402
+00:34:09,599 --> 00:34:14,679
+285k makes some more sense and you can see that in at least one of the Adobe applications
+
+403
+00:34:14,679 --> 00:34:20,879
+we test via Puget but Intel is marketing the 285k on efficiency and AMD is more efficient
+
+404
+00:34:20,879 --> 00:34:26,240
+in every test we've run the entire last few months have been comically out of control
+
+405
+00:34:26,240 --> 00:34:32,960
+for the CPU launches uh we saw to open up with Zen five for AMD where AMD fumbled the
+
+406
+00:34:32,960 --> 00:34:38,079
+ball and lost five yards until then picked up the ball and started running towards its
+
+407
+00:34:38,079 --> 00:34:43,320
+own goal at which point it tripped over its shoelaces that came unglued because they
+
+408
+00:34:43,320 --> 00:34:47,839
+don't know how to tie them and AMD then picked up the ball and somehow accidentally
+
+409
+00:34:47,839 --> 00:34:53,919
+stumbled across the have reached the end of my knowledge for sports endone is that I
+
+410
+00:34:53,919 --> 00:35:00,839
+think that's the one that fits with this analogy hoop a a golf hole I don't know choose
+
+411
+00:35:00,839 --> 00:35:06,280
+the sports thing somehow though it all worked just like that analogy AMD was set up
+
+412
+00:35:06,280 --> 00:35:11,520
+for a slam dunk on this I've actually that was not intentional on this launch with both
+
+413
+00:35:11,520 --> 00:35:17,560
+its own and Intel's fumbles and they under marketed the performance of the 9800 x2d
+
+414
+00:35:17,560 --> 00:35:21,720
+by our testing which put them in a position where only the price could screw them if
+
+415
+00:35:21,720 --> 00:35:27,720
+they had set it to $600 totally different story even five out of 50 or something uh
+
+416
+00:35:27,720 --> 00:35:31,680
+but Andy seems to have been at least somewhat cognizant of that overall this launch
+
+417
+00:35:31,680 --> 00:35:36,880
+was the most organized out of the last several we've covered so Zen 5 was a disaster
+
+418
+00:35:36,880 --> 00:35:42,720
+Intel 200 was an even bigger disaster and one of the indicators we have that a product
+
+419
+00:35:42,720 --> 00:35:47,280
+is ready for launch is the amount of time a company sort of gives in the review process
+
+420
+00:35:47,280 --> 00:35:53,280
+a couple things here one from a sort of uh cynicism standpoint less time means a lot
+
+421
+00:35:53,280 --> 00:35:57,079
+less time to find problems and when you're being critical and you have limited time
+
+422
+00:35:57,079 --> 00:36:00,480
+you have to be really really careful what you're critical of because there's a lot more
+
+423
+00:36:00,480 --> 00:36:04,319
+underlying complexity you may not have time to explore as a reviewer you really got
+
+424
+00:36:04,319 --> 00:36:10,480
+to pick and choose Intel uh had less than a week on the 200 series for reviewers at
+
+425
+00:36:10,480 --> 00:36:15,200
+least in our situation and Zen 5 was also pretty cramped they they delayed it it was
+
+426
+00:36:15,200 --> 00:36:19,640
+a total mess and then they somehow still were late shipping out the parts so we can
+
+427
+00:36:19,640 --> 00:36:23,720
+work with cramped timelines the concern is always does this reflect anything for the
+
+428
+00:36:23,720 --> 00:36:28,319
+consumer and in the 200 series what we saw was blue screens of death uh some stability
+
+429
+00:36:28,319 --> 00:36:34,680
+concerns issues with anti-che software and these are all bad things where a couple days
+
+430
+00:36:34,680 --> 00:36:38,400
+before launch you're finding that stuff it's just this big red flag of what else is
+
+431
+00:36:38,400 --> 00:36:44,800
+in here and then zen5 where uh AMD seems to have Mist tested its own stuff for the marketing
+
+432
+00:36:44,800 --> 00:36:50,720
+slides and that caused a lot of confusion too so this one was organized they uh sent
+
+433
+00:36:50,720 --> 00:36:56,400
+it out I don't know something like 2 weeks before the actual CPUs shipping and the platform
+
+434
+00:36:56,400 --> 00:37:01,920
+seems mature there have not been any major overhauls mid test cycle it just it arrived
+
+435
+00:37:01,920 --> 00:37:05,720
+and then it was ready to be tested and it stayed that way through the process uh without
+
+436
+00:37:05,720 --> 00:37:10,880
+a lot of Chaos in between so it looks like this is a more confident launch uh with fewer
+
+437
+00:37:10,880 --> 00:37:16,040
+issues to iron out that we would we don't have to worry about if we're not finding problems
+
+438
+00:37:16,040 --> 00:37:20,839
+basically hopefully uh so anyway that's it for the 9800x 3D review you all have the
+
+439
+00:37:20,839 --> 00:37:26,200
+numbers to make the decisions at this point so the 7800 x2d may make more sense in situations
+
+440
+00:37:26,200 --> 00:37:30,200
+where its price Falls this entire thing just to be really clear is predicated on the
+
+441
+00:37:30,200 --> 00:37:34,720
+price the 78 x3d is at the two largest retailers in the us at the time we're writing
+
+442
+00:37:34,720 --> 00:37:42,200
+this which is about 480 bucks if it falls uh to say 400 420 and the threes especially
+
+443
+00:37:42,200 --> 00:37:45,839
+it starts to make sense really consider it but either way the situation is the same
+
+444
+00:37:45,839 --> 00:37:51,240
+in gaming scenarios 70 x3d and 908 X 3D make a lot of sense production scenarios uh
+
+445
+00:37:51,240 --> 00:37:54,960
+like always if you're really heavy and non-gaming you should probably look at other
+
+446
+00:37:54,960 --> 00:38:00,839
+CPUs uh these are still competent in them but they are not competitive by value it's
+
+447
+00:38:00,839 --> 00:38:04,040
+just not what they intend to do they're good enough though if you do a little bit of
+
+448
+00:38:04,040 --> 00:38:09,119
+it sort of as a hobby or or whatever so that's it thanks for watching subscribe for
+
+449
+00:38:09,119 --> 00:38:11,160
+more check out our dice on store.
+
+450
+00:38:11,160 --> 00:38:15,560
+Gamers access.net if you don't know why we did this we have a video explaining it and
+
+451
+00:38:15,560 --> 00:38:19,560
+uh you can grab them on the store we have both sets in stock and shipping now by the
+
+452
+00:38:19,560 --> 00:38:25,160
+way it has been insane the amount that uh you all have picked them up and we're excited
+
+453
+00:38:25,160 --> 00:38:28,680
+for everyone to start receiving them as they ship out so thank you for the support I'm
+
+454
+00:38:28,680 --> 00:38:34,359
+thrilled with the uh reception overall especially to the inductor dice cuz this was
+
+455
+00:38:34,359 --> 00:38:41,200
+that was like my project specifically for 10 months so uh very excited to have it out
+
+456
+00:38:41,200 --> 00:38:43,780
+there we'll see you all next time
+

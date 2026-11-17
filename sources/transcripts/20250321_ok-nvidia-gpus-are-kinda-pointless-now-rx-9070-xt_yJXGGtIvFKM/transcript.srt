@@ -1,0 +1,1452 @@
+1
+00:00:00,080 --> 00:00:04,960
+Guys, do I just want to start this off and say that I absolutely love Nvidia GPUs.
+
+2
+00:00:04,960 --> 00:00:06,460
+Four
+
+3
+00:00:06,839 --> 00:00:09,760
+elephants, one GPU. They are so amazing.
+
+4
+00:00:09,760 --> 00:00:12,320
+I mean, just look in here. Look at the reflections.
+
+5
+00:00:12,320 --> 00:00:14,480
+You can see the ray trace reflections in the game.
+
+6
+00:00:14,480 --> 00:00:16,560
+The ray trace shadows. Everything looks so sharp.
+
+7
+00:00:16,560 --> 00:00:18,640
+You can see these people in the reflections.
+
+8
+00:00:18,640 --> 00:00:24,000
+It looks so cool. And at the same time, we're upscaling from 1080p up to 4K.
+
+9
+00:00:24,000 --> 00:00:26,640
+DLSS upscaling is just a huge, huge feature.
+
+10
+00:00:26,640 --> 00:00:27,680
+Like, look how good it looks.
+
+11
+00:00:27,680 --> 00:00:30,320
+Would you ever complain about how this looks?
+
+12
+00:00:30,320 --> 00:00:33,920
+And all at the same time, we're using these technologies and everything and we're getting
+
+13
+00:00:33,920 --> 00:00:35,739
+a solid
+
+14
+00:00:35,800 --> 00:00:39,980
+100fps or 110 113 FPS.
+
+15
+00:00:42,600 --> 00:00:46,800
+Wait, who the put an AMD GPU in my system?
+
+16
+00:00:46,800 --> 00:00:51,200
+This is not Nvidia. This is not Nvidia.
+
+17
+00:00:51,200 --> 00:00:53,280
+My cat's he he doesn't get it either.
+
+18
+00:00:53,280 --> 00:00:55,600
+What the hell is that? I think he put in my system.
+
+19
+00:00:55,600 --> 00:01:00,239
+He's probably the schemer. that Nvidia markets their graphics cards on.
+
+20
+00:01:00,239 --> 00:01:02,399
+I mean, they rely on the rateracing performance.
+
+21
+00:01:02,399 --> 00:01:04,479
+They rely on the upscaling performance.
+
+22
+00:01:04,479 --> 00:01:10,080
+You know, you see all the Nvidia marketing, but AMD is holding up so so well here on
+
+23
+00:01:10,080 --> 00:01:16,159
+this new GPU. It is so good. I'm so happy that I managed by the grace of Lord Steve,
+
+24
+00:01:16,159 --> 00:01:18,799
+shut the up, to get this 9070 XT.
+
+25
+00:01:18,799 --> 00:01:24,960
+I bought this day one at MSRP of $600 from MicroEnter.
+
+26
+00:01:24,960 --> 00:01:28,540
+It smells awful. I didn't smell it.
+
+27
+00:01:29,439 --> 00:01:32,640
+Smells like my shoes. By the way, it smells okay now.
+
+28
+00:01:32,640 --> 00:01:36,079
+And the more and more that I use it, when I'm not just like benchmarking all the time
+
+29
+00:01:36,079 --> 00:01:40,640
+with this giant spreadsheet, when I've actually been able to play with the graphics
+
+30
+00:01:40,640 --> 00:01:43,280
+card, I've really enjoyed these features.
+
+31
+00:01:43,280 --> 00:01:44,720
+They've been super super nice.
+
+32
+00:01:44,720 --> 00:01:49,920
+I played Space Marine 2 on performance mode upscaling, which is really aggressive upscaling,
+
+33
+00:01:49,920 --> 00:01:54,560
+and I was completely happy with the way that the game looked and the performance I was
+
+34
+00:01:54,560 --> 00:02:00,439
+getting out of the GPU. So, it really got me thinking, what is the point of an Nvidia
+
+35
+00:02:00,439 --> 00:02:07,680
+GPU anymore? Now, guys, we know that AMD has had the best raw gaming performance value,
+
+36
+00:02:07,680 --> 00:02:09,520
+and that still holds true to this day.
+
+37
+00:02:09,520 --> 00:02:16,640
+Like, here is a brief compilation of the 9070 XT beating the $1,000,
+
+38
+00:02:16,640 --> 00:02:22,720
+or more like how it's looking on the market right now, the $1,400 RTX 5080.
+
+39
+00:02:22,720 --> 00:02:26,800
+That's not always the case. I mean, typically the 5080 is quite a bit faster, but I
+
+40
+00:02:26,800 --> 00:02:30,720
+just wanted to show you like this car can present some really, really good value, especially
+
+41
+00:02:30,720 --> 00:02:36,400
+for that price, and you know, I have on RTX 5070 Ti quite a bit.
+
+42
+00:02:36,400 --> 00:02:40,959
+Nvidia only compared this to the 4070 Ti in their official marketing, even though there
+
+43
+00:02:40,959 --> 00:02:46,640
+is a 4070 Ti Super. That should have been the actual comparison to this 5070 Ti, but
+
+44
+00:02:46,640 --> 00:02:52,000
+I honestly think that Nvidia was scared about comparing it to the Ti Super because of
+
+45
+00:02:52,000 --> 00:02:54,879
+how poor the performance uplift is to that card.
+
+46
+00:02:54,879 --> 00:02:59,840
+I mean, in most games, it's only like 10 to 15% faster than the 4070 Ti Super.
+
+47
+00:02:59,840 --> 00:03:01,200
+These are going for about the same price.
+
+48
+00:03:01,200 --> 00:03:03,120
+They had the same amount of VRAM and all that kind of stuff.
+
+49
+00:03:03,120 --> 00:03:07,920
+They're only a year apart. Then stacking on top of this guys, I mean, the freaking prices,
+
+50
+00:03:07,920 --> 00:03:12,519
+this card is like $970 at the lowest price range.
+
+51
+00:03:12,519 --> 00:03:16,879
+$1,000. This is supposed to be a $750 graphics card.
+
+52
+00:03:16,879 --> 00:03:20,159
+The MSRP just does not exist, guys.
+
+53
+00:03:20,159 --> 00:03:23,760
+And well, well, well, look at this.
+
+54
+00:03:23,760 --> 00:03:30,799
+The 9070 XT and raw gaming performance, meaning rasterized performance, not ray tracing.
+
+55
+00:03:30,799 --> 00:03:35,120
+This is the overall average of what I tested, and everything's at native on these tests,
+
+56
+00:03:35,120 --> 00:03:38,400
+so no upscaling and stuff. These cards are close on average.
+
+57
+00:03:38,400 --> 00:03:43,120
+I mean, they're just within a couple percent of each other, but the 1% lows are 23%
+
+58
+00:03:43,120 --> 00:03:49,200
+slower on the 5070 Ti, which means it's stuttering much more in the games, less consistent
+
+59
+00:03:49,200 --> 00:03:51,840
+performance. This isn't like a VRAM related thing.
+
+60
+00:03:51,840 --> 00:03:55,200
+AMD is offering the same 16 GB of memory.
+
+61
+00:03:55,200 --> 00:03:58,159
+is GDR6 instead of GR7 on the 570Ti.
+
+62
+00:03:58,159 --> 00:04:02,560
+So, I'm thinking these stutters that are on the 570Ti are most likely caused by the
+
+63
+00:04:02,560 --> 00:04:08,879
+software on the GPU, aka the driver that everybody claims Nvidia's amazing drivers,
+
+64
+00:04:08,879 --> 00:04:11,439
+right? But we can look in a game like Kingdom Come Deliverance 2.
+
+65
+00:04:11,439 --> 00:04:13,360
+This is an Nvidia favored game.
+
+66
+00:04:13,360 --> 00:04:16,479
+Nvidia GPUs usually trounce AMD ones in this.
+
+67
+00:04:16,479 --> 00:04:20,560
+The 5070 Ti wins on average by 10%.
+
+68
+00:04:20,560 --> 00:04:25,759
+which makes sense, but actually it is a more stuttery experience because it loses by
+
+69
+00:04:25,759 --> 00:04:31,680
+10% in the 1% lows. And in Last of Us Part One, the 5070 Ti is actually slightly ahead
+
+70
+00:04:31,680 --> 00:04:36,400
+on average, but it loses by 18% in the 1% lows.
+
+71
+00:04:36,400 --> 00:04:40,400
+And you can make this out by the spikes on the frame time graph.
+
+72
+00:04:40,400 --> 00:04:46,720
+The 9070 XT is rock solid and is not the only thing that's rock solid, if you know what
+
+73
+00:04:46,720 --> 00:04:48,800
+I'm saying. Here's the thing.
+
+74
+00:04:48,800 --> 00:04:51,759
+Marvel Rivals is the same story.
+
+75
+00:04:51,759 --> 00:04:56,000
+However, they perform virtually identical on average in this game.
+
+76
+00:04:56,000 --> 00:05:01,120
+But again, you look how stuttery the 5070 Ti in this game, and it really doesn't look
+
+77
+00:05:01,120 --> 00:05:06,000
+that good. It's just a common trend that shows up on at least this Nvidia graphics card,
+
+78
+00:05:06,000 --> 00:05:10,639
+this 50 series card. I usually don't have these issues on Nvidia cards, neither with
+
+79
+00:05:10,639 --> 00:05:13,759
+AMD cards. These are on the exact same PC.
+
+80
+00:05:13,759 --> 00:05:16,720
+The launch drivers that were publicly available to everybody.
+
+81
+00:05:16,720 --> 00:05:20,000
+It isn't like some kind of review driver, beta drive.
+
+82
+00:05:20,000 --> 00:05:22,160
+And these are the results that I got with it.
+
+83
+00:05:22,160 --> 00:05:26,320
+Now, it gets me a little bit worried and I might want to retest it at some point because
+
+84
+00:05:26,320 --> 00:05:30,000
+it just seems really bad. But I just wanted to let you know that yes, it's getting all
+
+85
+00:05:30,000 --> 00:05:33,039
+these stutters and stuff and I don't exactly know why it's happening.
+
+86
+00:05:33,039 --> 00:05:38,400
+And the fact that someone like me who tests GPUs all the time, if I didn't catch a mistake
+
+87
+00:05:38,400 --> 00:05:44,880
+on this, that doesn't exactly bode well for the QC problems that are on Nvidia graphics
+
+88
+00:05:44,880 --> 00:05:47,120
+cards at the moment. I'm not going to talk about it anymore.
+
+89
+00:05:47,120 --> 00:05:53,520
+The 5070 Ti, the more important thing is it's 25% more expensive, but it doesn't always
+
+90
+00:05:53,520 --> 00:05:59,199
+even win on average. So, in Cyberpunk at 4K high settings, it's 5% slower.
+
+91
+00:05:59,199 --> 00:06:05,199
+In Black Ops 6, at competitive balanced settings, the 5070Ti is 12% slower.
+
+92
+00:06:05,199 --> 00:06:08,800
+This is a very AMD favorite game, so take that into account, but there's Nvidia favorite
+
+93
+00:06:08,800 --> 00:06:10,240
+games, too, that we already went over.
+
+94
+00:06:10,240 --> 00:06:13,199
+Also, it loses by 12% in Allen Wake 2.
+
+95
+00:06:13,199 --> 00:06:19,360
+Important to note, too, that the 9070 XT is getting very close to 60fps at native 4K.
+
+96
+00:06:19,360 --> 00:06:24,160
+If you turn on a little bit of upscaling, the 9070 XT also stretches its legs as the
+
+97
+00:06:24,160 --> 00:06:26,160
+5070Ti continues to struggle.
+
+98
+00:06:26,160 --> 00:06:30,479
+And in Remnant 2, 5070Ti is 9% slower in that game, too.
+
+99
+00:06:30,479 --> 00:06:35,720
+So, AMD is offering some really, really great value on this 9070 XT compared to the
+
+100
+00:06:35,720 --> 00:06:41,039
+5070Ti. Even in rateracing, the 9070 XT is presenting great value.
+
+101
+00:06:41,039 --> 00:06:45,360
+And let me show you why. In Plague Reququum RT Shadows, it's a pretty light form of
+
+102
+00:06:45,360 --> 00:06:51,360
+ray tracing. At 1440p, the 9070 XT actually wins against the 5070 Ti.
+
+103
+00:06:51,360 --> 00:06:53,680
+And the same story is at 4K as well.
+
+104
+00:06:53,680 --> 00:06:58,720
+We move over to Cyberpunk, which is ray trace reflections in the game at 1440p.
+
+105
+00:06:58,720 --> 00:07:05,280
+The 5070Ti is 23% ahead, which sounds like a lot, but is a lot better than what AMD
+
+106
+00:07:05,280 --> 00:07:06,960
+used to do with rateracing this game.
+
+107
+00:07:06,960 --> 00:07:08,240
+And I'll show you that in just a second.
+
+108
+00:07:08,240 --> 00:07:12,800
+But the 970 XT does actually win if you turn on a little bit of upscaling, but this
+
+109
+00:07:12,800 --> 00:07:18,080
+is using DLSS4, whereas this is still FSR3 on this version of the game.
+
+110
+00:07:18,080 --> 00:07:20,400
+So the 970 XT doesn't look as good.
+
+111
+00:07:20,400 --> 00:07:25,120
+Where things get rough though with rateracing if you make it really, really heavy ray
+
+112
+00:07:25,120 --> 00:07:31,919
+tracing. Like in rateracing Overdrive in Cyberpunk, the 5070Ti leaps 41% ahead of 970
+
+113
+00:07:31,919 --> 00:07:39,120
+XT. In blacksmith Wukong, it is actually running laps around the 970 XT 110%
+
+114
+00:07:39,120 --> 00:07:45,199
+faster. And Allen Wake 2 with 1440p with upscaling, the 5070Ti is actually playable
+
+115
+00:07:45,199 --> 00:07:49,919
+at 57fps whereas the 9070 XT is not.
+
+116
+00:07:49,919 --> 00:07:54,080
+So even though there's only a 30% gap here, the the 5070Ti you can actually play the
+
+117
+00:07:54,080 --> 00:07:56,479
+game on this. And I think that is a pretty big advantage.
+
+118
+00:07:56,479 --> 00:07:59,599
+So, it seems like, and this is a pretty common trend with everything, the more that
+
+119
+00:07:59,599 --> 00:08:04,000
+you load up ray tracing features, the heavier you make it, the 9070 XT will fall more
+
+120
+00:08:04,000 --> 00:08:08,720
+and more behind. It's probably because the overall rate tracing performance on the GPU
+
+121
+00:08:08,720 --> 00:08:13,280
+isn't as strong as a 5070Ti, but it is still a lot faster than the older cards.
+
+122
+00:08:13,280 --> 00:08:18,720
+And that's where we can see that AMD has made a massive, massive leap with rateracing
+
+123
+00:08:18,720 --> 00:08:23,360
+performance. Just look at this GPU against the 7800 XT.
+
+124
+00:08:23,360 --> 00:08:26,639
+This was a $500 GPU that AMD released last gen.
+
+125
+00:08:26,639 --> 00:08:30,400
+It was in 2023. It actually wasn't really that long ago.
+
+126
+00:08:30,400 --> 00:08:36,320
+Normal rasterized gaming performance is a massive 42% faster, which gives you an idea
+
+127
+00:08:36,320 --> 00:08:41,599
+of how far this new GPU does come ahead that for $100 more is 42% faster.
+
+128
+00:08:41,599 --> 00:08:46,959
+That's pretty big. If we hop over to rateracing on the average, it's 92% faster in ray
+
+129
+00:08:46,959 --> 00:08:52,080
+tracing versus their older card, which is similarly speced in Allen Wake 2.
+
+130
+00:08:52,080 --> 00:08:56,959
+If we look at the 7800 XT, could you even call this a rate tracing GPU?
+
+131
+00:08:56,959 --> 00:09:03,519
+I don't really know. Also, the 7800 XT is down bad in Blackmth Wukong.
+
+132
+00:09:03,519 --> 00:09:08,480
+970 XT is actually committing war crimes in this game versus their older card.
+
+133
+00:09:08,480 --> 00:09:16,000
+It had a huge huge blow up. Just ray trace reflections in Cyberpunk destroys the 7800
+
+134
+00:09:16,000 --> 00:09:23,320
+XT. And this does continue cuz the 9070 XT beats even their last generation $1,000
+
+135
+00:09:23,320 --> 00:09:30,399
+flagship, the 7900 XTX GPU. Now, in normal raster performance, the XTX is a
+
+136
+00:09:30,399 --> 00:09:32,240
+little bit ahead, but really not that much.
+
+137
+00:09:32,240 --> 00:09:38,720
+It does have 24 GB of VRAM versus 16 GB on the 970 XT, but uh we'll see how much that
+
+138
+00:09:38,720 --> 00:09:46,000
+actually matters because the Seven XTX is 22% behind in RA tracing on average.
+
+139
+00:09:46,000 --> 00:09:48,240
+And this shows in every single test.
+
+140
+00:09:48,240 --> 00:09:52,240
+The 970 XT is just ahead of their older card.
+
+141
+00:09:52,240 --> 00:09:56,240
+So AMD is bringing their flagship rateracing performance.
+
+142
+00:09:56,240 --> 00:10:00,560
+I mean admittedly their rateracing performance still wasn't very good, but they're bringing
+
+143
+00:10:00,560 --> 00:10:07,040
+that down to $600. And that's what brings me to what GPU we should actually be comparing
+
+144
+00:10:07,040 --> 00:10:11,360
+the 9070 X-T2. This is all striking above its weight class.
+
+145
+00:10:11,360 --> 00:10:17,279
+The 970 XT is only a $600 card at MSRP, which we'll be talking about the prices pretty
+
+146
+00:10:17,279 --> 00:10:20,720
+soon here as well. Yeah, the XTX was $1,000.
+
+147
+00:10:20,720 --> 00:10:27,440
+I mean, the 5070Ti is $750 and generally speaking, it's going for like over $900 on
+
+148
+00:10:27,440 --> 00:10:34,940
+the real market right now. So, what if we compare it to the RTX 4070 Super?
+
+149
+00:10:35,600 --> 00:10:39,839
+Now, this card actually was $600, but that's not the reason I'm comparing it to.
+
+150
+00:10:39,839 --> 00:10:42,959
+And we're not going to talk about the the pricing that we're seeing right now at like
+
+151
+00:10:42,959 --> 00:10:45,600
+$930 for this GPU. Apparently, you can still buy it.
+
+152
+00:10:45,600 --> 00:10:50,640
+And if we look at hardware and boxes data, we can see the 4070 Super is right here with
+
+153
+00:10:50,640 --> 00:10:55,680
+RTX 5070, which is basically a 4070 Super Duper.
+
+154
+00:10:55,680 --> 00:10:56,880
+These cards are basically the same.
+
+155
+00:10:56,880 --> 00:11:03,839
+Now, the 5070 is a $550 GPU. Not really that you could actually buy the 5070 at $550.
+
+156
+00:11:03,839 --> 00:11:09,040
+Now, the reason I show you guys the 4070 Super and not the 4070 Super Duper is because
+
+157
+00:11:09,040 --> 00:11:14,720
+Nvidia actually didn't send me the 5070 because I think I've been on them a lot lately
+
+158
+00:11:14,720 --> 00:11:18,640
+and they didn't put me on the priority and apparently they ran out of cards to send
+
+159
+00:11:18,640 --> 00:11:24,160
+people. So, if you imagine the 4070 Super is basically just a 5070 down there and that
+
+160
+00:11:24,160 --> 00:11:29,519
+means the 9070 XT is technically only 9% more expensive at MSRP.
+
+161
+00:11:29,519 --> 00:11:31,760
+as much as that's really not true at the moment.
+
+162
+00:11:31,760 --> 00:11:37,200
+And everything that I test, well, native, not not with upscaling, but the 970 XT for
+
+163
+00:11:37,200 --> 00:11:42,560
+9% more money is 21% faster overall.
+
+164
+00:11:42,560 --> 00:11:48,720
+And if you break it down, it's 31% faster in rasterized performance, which I think that's
+
+165
+00:11:48,720 --> 00:11:52,800
+the performance most people care about right now, though ray tracing is a little bit
+
+166
+00:11:52,800 --> 00:11:56,959
+more future-looking. Now, they're actually pretty close in terms of rate tracing performance,
+
+167
+00:11:56,959 --> 00:12:02,880
+but we're going to go into that in a second because 43% faster in God of War Ragnarok.
+
+168
+00:12:02,880 --> 00:12:06,720
+How about 45% faster in Horizon Forbidden West?
+
+169
+00:12:06,720 --> 00:12:12,800
+Now, it's only 20% faster at Indiana Jones, but notice that the 1% lows in this game
+
+170
+00:12:12,800 --> 00:12:15,760
+are 40% ahead on the 9070 XT.
+
+171
+00:12:15,760 --> 00:12:21,279
+And that's probably because the 970 XT has 16 gigabytes of VRAM whereas the 4070 Superra
+
+172
+00:12:21,279 --> 00:12:25,680
+or the 5070 if you want to just call it that only has 12 GB of VRAM.
+
+173
+00:12:25,680 --> 00:12:28,240
+Like Nvidia just malnourish this graphics card.
+
+174
+00:12:28,240 --> 00:12:30,000
+It is so anemic at this point in time.
+
+175
+00:12:30,000 --> 00:12:37,279
+Now if we hop over to Last of Us part one, it's a massive 50% and 82% on the uplifts
+
+176
+00:12:37,279 --> 00:12:41,360
+here. Probably mostly because of that VRAMm difference as well.
+
+177
+00:12:41,360 --> 00:12:44,160
+And you can see all the stutters happening on the 4070 Super.
+
+178
+00:12:44,160 --> 00:12:48,639
+Now things can ease up a little bit if you drop the resolution scale by using some upscaling
+
+179
+00:12:48,639 --> 00:12:53,200
+in the game. This game does support DLSS4 and FSR4 which is really really cool to see.
+
+180
+00:12:53,200 --> 00:12:56,320
+97 XT is only 19% faster in this case.
+
+181
+00:12:56,320 --> 00:12:58,240
+So things even out a little bit now.
+
+182
+00:12:58,240 --> 00:13:03,680
+It's 28% faster in the Nvidia favored game Kingdom Come Deliverance 2, which isn't really
+
+183
+00:13:03,680 --> 00:13:06,720
+VRAM limited a ton, though it can get a little bit up there.
+
+184
+00:13:06,720 --> 00:13:12,240
+Now 41% faster in Remnant 2. that game doesn't use that much VRAM and it's just kind
+
+185
+00:13:12,240 --> 00:13:15,839
+of nuts how much the 97 XT just destroys that card in this game.
+
+186
+00:13:15,839 --> 00:13:20,160
+Now, on the ray tracing performance in the later titles, like as we talked about before,
+
+187
+00:13:20,160 --> 00:13:25,600
+Cyberpunk with just reflections, the 970 XT is pretty far ahead actually and a significant
+
+188
+00:13:25,600 --> 00:13:30,240
+improvement just for $50 more dollars on the AMD graphics card here, which is not something
+
+189
+00:13:30,240 --> 00:13:32,320
+we would ever say before. It's really weird.
+
+190
+00:13:32,320 --> 00:13:34,320
+And the same goes for Plague Recquum.
+
+191
+00:13:34,320 --> 00:13:36,079
+Just rate trace shadows in this game.
+
+192
+00:13:36,079 --> 00:13:38,320
+The same thing in Ratchet and Clank Rift Apart.
+
+193
+00:13:38,320 --> 00:13:43,200
+You can get all the way up to 60 fps at native 4K in this test here.
+
+194
+00:13:43,200 --> 00:13:45,360
+Just ignore the 4070 super percentages.
+
+195
+00:13:45,360 --> 00:13:49,279
+I I messed that up. But the weirdness happens when you get over to the heavy ray tracing
+
+196
+00:13:49,279 --> 00:13:52,320
+titles like RT Overdrive in Cyberpunk.
+
+197
+00:13:52,320 --> 00:13:56,160
+The 970 XT actually falls behind the 4070 Super.
+
+198
+00:13:56,160 --> 00:13:59,839
+Hop over to Blacksmith Wukong and this game just loves Nvidia.
+
+199
+00:13:59,839 --> 00:14:02,959
+Like no matter how weak the Nvidia graphics card is.
+
+200
+00:14:02,959 --> 00:14:06,480
+Yeah, even with rateracing, it just the AMD card can't compete.
+
+201
+00:14:06,480 --> 00:14:11,199
+Now in Allen Wakeake 2, they end up getting pretty damn close in this game.
+
+202
+00:14:11,199 --> 00:14:15,600
+The thing about rate tracing on the 5070 or the 4070 Super, whatever the heck you want
+
+203
+00:14:15,600 --> 00:14:18,639
+to call this card, the VRAMm is an issue.
+
+204
+00:14:18,639 --> 00:14:23,199
+That 12 GB when you turn on rate tracing, you get increased VRAM usage.
+
+205
+00:14:23,199 --> 00:14:27,839
+And in games like Indiana Jones, I couldn't even test this game with ray tracing, like
+
+206
+00:14:27,839 --> 00:14:29,760
+the heavier forms of rate tracing.
+
+207
+00:14:29,760 --> 00:14:33,440
+You can't even run this at native 1440p.
+
+208
+00:14:33,440 --> 00:14:38,320
+So, I could only test this with DLSS quality, which still ran terribly cuz it was still
+
+209
+00:14:38,320 --> 00:14:41,440
+VRAMm limited. it just wasn't crashing at that point.
+
+210
+00:14:41,440 --> 00:14:44,720
+And I was able to test it with DLSS performance at 1440p.
+
+211
+00:14:44,720 --> 00:14:51,279
+So basically on the 4070 Super, you could only run this card by upscaling from 720p
+
+212
+00:14:51,279 --> 00:14:56,560
+in this game. And this would be a brand new $550 graphics card that costs more than
+
+213
+00:14:56,560 --> 00:15:02,079
+a PS5. And this means if you want to get out of this 12 GB trap that Nvidia's set everyone
+
+214
+00:15:02,079 --> 00:15:04,240
+in, Tony is scratching my leg.
+
+215
+00:15:04,240 --> 00:15:08,480
+Nvidia is going to make you spend $750 plus, you know, we're seeing the price right
+
+216
+00:15:08,480 --> 00:15:14,720
+now on a 5070, you know, Ti if you want to get 16 GB of VRAM or they're going to release
+
+217
+00:15:14,720 --> 00:15:20,399
+a 5060 Ti that has 16 GB, but that card is going to be weaker and then it won't really
+
+218
+00:15:20,399 --> 00:15:24,720
+justify the more VRAM as much as the 5070 actually does.
+
+219
+00:15:24,720 --> 00:15:28,720
+The AMD graphics card with the more VRAM is just getting more and more useful to this
+
+220
+00:15:28,720 --> 00:15:33,920
+day. And that brings me into FSR4 because the upscaling is a massive component of these
+
+221
+00:15:33,920 --> 00:15:39,120
+GPUs. Once every game is defaulting to turning upscaling on and we see games like Monster
+
+222
+00:15:39,120 --> 00:15:43,339
+Hunter Wilds, god forbid, it runs like total
+
+223
+00:15:43,600 --> 00:15:45,760
+Yeah, you're going to probably have to upscale on that game.
+
+224
+00:15:45,760 --> 00:15:48,240
+Maybe not on this graphics card cuz it's a very fast graphics card.
+
+225
+00:15:48,240 --> 00:15:50,880
+I didn't test it in this game personally cuz it takes forever to benchmark.
+
+226
+00:15:50,880 --> 00:15:54,720
+Just so many games are requiring upscaling to be functional nowadays.
+
+227
+00:15:54,720 --> 00:16:00,240
+So FSR4 is a huge deal. Now, DLSS has been the goat when it comes to upscaling, and
+
+228
+00:16:00,240 --> 00:16:04,560
+the newest DLSS4 Transformer model just looks even better.
+
+229
+00:16:04,560 --> 00:16:11,680
+I want you to tell me by looking at these sidebyside footage, which one is FSR4
+
+230
+00:16:11,680 --> 00:16:15,600
+and which one is DLSS4? We're in Remnant 2 right now.
+
+231
+00:16:15,600 --> 00:16:18,399
+We're at 1440p on the quality mode.
+
+232
+00:16:18,399 --> 00:16:21,839
+So, this is upscaling from about 1080p up to 1440p.
+
+233
+00:16:21,839 --> 00:16:24,560
+I want you to pay attention to the fine detail and stuff.
+
+234
+00:16:24,560 --> 00:16:27,040
+Can you see the difference between these two?
+
+235
+00:16:27,040 --> 00:16:32,880
+I can go ahead and slow it down so you can get a little bit more time to look at these
+
+236
+00:16:32,880 --> 00:16:34,399
+things as they pass by. I mean, shoot.
+
+237
+00:16:34,399 --> 00:16:38,959
+I'll go ahead and zoom in on it and you can really see what the hell is happening here.
+
+238
+00:16:38,959 --> 00:16:41,199
+How about we check this out in Space Marine 2.
+
+239
+00:16:41,199 --> 00:16:45,120
+It supports the LSS4 and FSR4 in this game as well.
+
+240
+00:16:45,120 --> 00:16:49,040
+And if you're struggling to see the difference between these two, like don't worry.
+
+241
+00:16:49,040 --> 00:16:53,000
+If I didn't have these labeled in software, I would be too.
+
+242
+00:16:53,000 --> 00:16:59,120
+FSR4. The reason it can look this good is because it's also using deep learning or AI
+
+243
+00:16:59,120 --> 00:17:03,920
+magic with their upscaler. And it's accelerated by the new AI hardware that's on AMD's
+
+244
+00:17:03,920 --> 00:17:09,039
+brand new GPUs. By the way, if you're wondering, the left side was FSR4 on quality mode
+
+245
+00:17:09,039 --> 00:17:11,679
+this whole time. The right side was DLSS4.
+
+246
+00:17:11,679 --> 00:17:14,000
+Were you right on your predictions and stuff?
+
+247
+00:17:14,000 --> 00:17:16,319
+If you were to see these running in motion, can you tell?
+
+248
+00:17:16,319 --> 00:17:21,600
+Now, I personally find that FSR4 always looks better than DLSS 3.
+
+249
+00:17:21,600 --> 00:17:25,120
+So, the older version of DLSS that a lot of people are still very happy with the image
+
+250
+00:17:25,120 --> 00:17:30,400
+quality on. And then on top of that, I only find that DLSS4 looks better than FSR4 in
+
+251
+00:17:30,400 --> 00:17:36,000
+like very niche cases. Like it it always looks better than FSR4, but not that much that
+
+252
+00:17:36,000 --> 00:17:39,280
+I don't think a lot of people would be able to tell what the hell is happening here
+
+253
+00:17:39,280 --> 00:17:43,039
+and actually be able to register and it matter in real time when you're just playing
+
+254
+00:17:43,039 --> 00:17:48,880
+a game. as I played Space Marine 2 with FSR4 on performance mode on this GPU.
+
+255
+00:17:48,880 --> 00:17:52,720
+Got great performance and thought the game looked absolutely phenomenal as well.
+
+256
+00:17:52,720 --> 00:17:54,960
+But FSR4 does have some flaws.
+
+257
+00:17:54,960 --> 00:17:57,200
+And the first thing is the game support.
+
+258
+00:17:57,200 --> 00:18:01,919
+This is usually done by using the driver, the AMD driver to override the games, which
+
+259
+00:18:01,919 --> 00:18:05,840
+is the same thing that Nvidia is doing with their DLSS4 technology for the most part.
+
+260
+00:18:05,840 --> 00:18:07,280
+But these are the only games that do.
+
+261
+00:18:07,280 --> 00:18:09,200
+Not all of them are the biggest games out.
+
+262
+00:18:09,200 --> 00:18:10,880
+Mostly a bunch of Sony ports.
+
+263
+00:18:10,880 --> 00:18:15,520
+or Marvel Rivals supports FSR4, but I wasn't able to get it running in this game.
+
+264
+00:18:15,520 --> 00:18:19,039
+But what's weird is it apparently told me that I was able to get it running in Stalker
+
+265
+00:18:19,039 --> 00:18:23,679
+2, but Stalker 2 doesn't support FSR4 at the moment.
+
+266
+00:18:23,679 --> 00:18:27,600
+So, I don't even know if the tests that I did in that were actually real or not.
+
+267
+00:18:27,600 --> 00:18:31,840
+The reason why not that many games support FSR4 right now is because of an oversight
+
+268
+00:18:31,840 --> 00:18:36,720
+that AMD made quite a while ago is they didn't really look very forwardlooking with
+
+269
+00:18:36,720 --> 00:18:39,919
+their technology. They had FSR 3, FSR 2, FSR1.
+
+270
+00:18:39,919 --> 00:18:45,120
+they didn't consolidate all these things into a DLL file that you could actually modify
+
+271
+00:18:45,120 --> 00:18:49,600
+in the game files. Whereas Nvidia did that and even Intel did that with their upscaler
+
+272
+00:18:49,600 --> 00:18:55,919
+as well. AMD only with FSR 3.1 which came out in like fall of 2024.
+
+273
+00:18:55,919 --> 00:19:02,240
+Only games that support 3.1 can be upgraded through the driver straight up to FSR4 with
+
+274
+00:19:02,240 --> 00:19:06,400
+no hitches whatsoever. So, also another flaw with FSR4 is that same thing.
+
+275
+00:19:06,400 --> 00:19:11,039
+Like AMD wasn't really looking forward on their other GPUs, and their older GPUs, as
+
+276
+00:19:11,039 --> 00:19:14,000
+far as I can tell, aren't going to support FSR4.
+
+277
+00:19:14,000 --> 00:19:18,080
+The backwards compatibility just isn't there because the older cards don't have enough
+
+278
+00:19:18,080 --> 00:19:19,919
+AI performance in order to do that.
+
+279
+00:19:19,919 --> 00:19:24,400
+Yet, Nvidia will also randomly lock features to their newer graphics cards as well,
+
+280
+00:19:24,400 --> 00:19:28,080
+like multi-frame generation or even DLSS 3 frame generation.
+
+281
+00:19:28,080 --> 00:19:32,400
+Back when 40 series came out, AMD should have probably been working on AO upscaling
+
+282
+00:19:32,400 --> 00:19:36,480
+for quite a while and considered it in their GPU architecture, but they didn't.
+
+283
+00:19:36,480 --> 00:19:38,960
+And we don't know if it's going to come to these older GPUs.
+
+284
+00:19:38,960 --> 00:19:43,840
+And the last problem with FSR4 is actually more major than the other ones that I just
+
+285
+00:19:43,840 --> 00:19:48,480
+mentioned, the FPS or the performance uplift you're actually getting from upscaling.
+
+286
+00:19:48,480 --> 00:19:53,200
+Cuz as we know, upscaling, it ups your FPS and it can also take care of anti-aliasing
+
+287
+00:19:53,200 --> 00:19:55,840
+at the same time in games. And that's usually why we end up using it.
+
+288
+00:19:55,840 --> 00:20:00,720
+through my tests at the 970 XT with quality upscaling compared to native rendering in
+
+289
+00:20:00,720 --> 00:20:07,039
+the game, it only got me 26% more FPS when I was upscaling at 4K.
+
+290
+00:20:07,039 --> 00:20:13,120
+Whereas, if you take a look at the 4070 Super on DLSS4 got me 53% more performance.
+
+291
+00:20:13,120 --> 00:20:16,640
+Now, I will say that this was the 4070 Super and is at 4K.
+
+292
+00:20:16,640 --> 00:20:21,760
+So, the VRAM, it only having 12 GB and then being alleviated with upscaling a little
+
+293
+00:20:21,760 --> 00:20:24,880
+bit maybe could be a reason why it had a higher uplift.
+
+294
+00:20:24,880 --> 00:20:29,840
+But this is generally what I see is you get more percentage increases by using DLSS.
+
+295
+00:20:29,840 --> 00:20:34,880
+Not only does DLSS look better with DLSS4, but it's also getting more performance.
+
+296
+00:20:34,880 --> 00:20:40,159
+And that's kind of a, you know, a one two knockout kind of punch that AMD like I don't
+
+297
+00:20:40,159 --> 00:20:45,200
+doubt that this FSR4 can get better because DLSS got a lot lot better over time.
+
+298
+00:20:45,200 --> 00:20:49,039
+But you're buying it and you're using it for what it is right now and you don't know
+
+299
+00:20:49,039 --> 00:20:51,520
+when those updates are going to come or even if they're going to come in the future
+
+300
+00:20:51,520 --> 00:20:55,440
+at all. Now granted with these tests, this is just a 9070 XT.
+
+301
+00:20:55,440 --> 00:20:59,919
+This is just a 4070 Super. It's just that what I have experienced with the cards, at least
+
+302
+00:20:59,919 --> 00:21:04,159
+so far. Now, on the other side, AMD's video encoders have just been really inefficient
+
+303
+00:21:04,159 --> 00:21:06,320
+and honestly pretty shitty for a while.
+
+304
+00:21:06,320 --> 00:21:11,360
+But with this new generation, they have massively improved their video encoding support.
+
+305
+00:21:11,360 --> 00:21:14,080
+Now, EPOS Fox made a very, very great video about this.
+
+306
+00:21:14,080 --> 00:21:16,159
+If you want to take a look at it, I'll link it in the description.
+
+307
+00:21:16,159 --> 00:21:17,280
+That's what gets me wondering.
+
+308
+00:21:17,280 --> 00:21:20,320
+You know, all these features adding up, the rate tracing performance being improved
+
+309
+00:21:20,320 --> 00:21:24,000
+to a point where you might turn it on like you would never turn it on before on an AMD
+
+310
+00:21:24,000 --> 00:21:26,240
+GPU. FSR4 is doing very very well.
+
+311
+00:21:26,240 --> 00:21:31,200
+You got this better price to performance, better VRAM at that price point as well.
+
+312
+00:21:31,200 --> 00:21:33,440
+The codecs are better for video encoding.
+
+313
+00:21:33,440 --> 00:21:37,200
+The software adrenaline AMD software is really good as well.
+
+314
+00:21:37,200 --> 00:21:40,159
+This AMD GPU, I mean, they kind of cooked with this one.
+
+315
+00:21:40,159 --> 00:21:41,919
+I'm not going to lie. I'm not going to lie.
+
+316
+00:21:41,919 --> 00:21:44,240
+So, what are the downsides to getting this GPU?
+
+317
+00:21:44,240 --> 00:21:48,640
+You know, that mind share. That's the reason why they have to be so aggressive on pricing
+
+318
+00:21:48,640 --> 00:21:52,799
+is because uh people need to look at this GPU over an Nvidia GPU.
+
+319
+00:21:52,799 --> 00:21:56,559
+And right now, Nvidia is eroding a lot of their trust and get a lot of people looking
+
+320
+00:21:56,559 --> 00:21:59,679
+at their GPUs, especially when it holds up so goddamn well.
+
+321
+00:21:59,679 --> 00:22:04,159
+But some of the issues that can crop up with the AMD cards is their software support.
+
+322
+00:22:04,159 --> 00:22:09,039
+Now, the Adrenaline software is good, but if you want to do like AI programming and
+
+323
+00:22:09,039 --> 00:22:13,600
+and things like Blender and stuff for 3D modeling or you're going to run into compatibility
+
+324
+00:22:13,600 --> 00:22:17,840
+problems even today, but for most mainstream things, you're probably not going to have
+
+325
+00:22:17,840 --> 00:22:21,039
+any issues and the average person isn't going to run into anything.
+
+326
+00:22:21,039 --> 00:22:23,120
+I will tell you that. That's my experience.
+
+327
+00:22:23,120 --> 00:22:25,679
+And the other thing is the stock situation.
+
+328
+00:22:25,679 --> 00:22:30,320
+Now, if we do actually look, you still can't really buy a 9070 XT.
+
+329
+00:22:30,320 --> 00:22:32,000
+I mean, I got really, really lucky.
+
+330
+00:22:32,000 --> 00:22:35,679
+I got it for MSRP because I went day one to MicroEnter.
+
+331
+00:22:35,679 --> 00:22:38,799
+MicroEnter just happened to have the entire world stock.
+
+332
+00:22:38,799 --> 00:22:42,480
+Now, what I have heard from AMD, I did ask them and basically they told me what they've
+
+333
+00:22:42,480 --> 00:22:44,000
+been telling everybody in the public.
+
+334
+00:22:44,000 --> 00:22:45,760
+Apparently, this isn't going to be the price.
+
+335
+00:22:45,760 --> 00:22:50,080
+Like, they're not trying to fake the MSRP, but we're still yet to see this happening
+
+336
+00:22:50,080 --> 00:22:54,480
+and then being available at MSRP, but is not apparently their stated goal.
+
+337
+00:22:54,480 --> 00:22:56,720
+And really, with that, it's time will tell.
+
+338
+00:22:56,720 --> 00:23:01,200
+The thing about it and what I think AMD has to fear, and you guys might hate me for
+
+339
+00:23:01,200 --> 00:23:06,320
+saying this, but the 5070 Ti, so that's going for like, you know, stupid stupid money
+
+340
+00:23:06,320 --> 00:23:10,080
+right now. So the 5070 Ti like $1,000 pretty much at the moment.
+
+341
+00:23:10,080 --> 00:23:14,720
+Not really that great. But the thing is that this card does beat the 970 XT in terms
+
+342
+00:23:14,720 --> 00:23:19,840
+of rateracing performance. It usually does beat it in rasterized performance as well.
+
+343
+00:23:19,840 --> 00:23:26,559
+So, you're basically, if it's MSRP versus MSRP, it's only $150 more to get DLSS support,
+
+344
+00:23:26,559 --> 00:23:29,520
+get all the software support, get the better rate tracing.
+
+345
+00:23:29,520 --> 00:23:34,960
+Is if Nvidia does get their prices down to MSRP, and if AMD even gets their price down
+
+346
+00:23:34,960 --> 00:23:40,320
+to MSRP, I'm not sure if the 97 XT is going to sell all that well compared to the Nvidia
+
+347
+00:23:40,320 --> 00:23:43,760
+card. Yeah, AMD might have had a great launch and they sold it very well.
+
+348
+00:23:43,760 --> 00:23:45,120
+How is that going to continue in the future?
+
+349
+00:23:45,120 --> 00:23:47,280
+Are they going to have to discount the 970 XT?
+
+350
+00:23:47,280 --> 00:23:50,799
+I don't even know if they can because I feel like that price is already very very aggressive
+
+351
+00:23:50,799 --> 00:23:55,280
+and same with the 5070. The only real problem with the 5070 of its VRAMm capacity.
+
+352
+00:23:55,280 --> 00:23:59,520
+I mean, the price is actually pretty good and the value for performance isn't really
+
+353
+00:23:59,520 --> 00:24:03,039
+that bad either, especially against AMD's cheaper 9070.
+
+354
+00:24:03,039 --> 00:24:05,200
+Right now, 97 XT, I mean, I really like it.
+
+355
+00:24:05,200 --> 00:24:06,559
+I've been enjoying it quite a bit.
+
+356
+00:24:06,559 --> 00:24:08,000
+Let me know what you guys think on this.
+
+357
+00:24:08,000 --> 00:24:09,919
+I'm going to have a bunch of follow-up videos.
+
+358
+00:24:09,919 --> 00:24:14,000
+I have so many goddamn sidebysides edited and rendered out.
+
+359
+00:24:14,000 --> 00:24:18,240
+Um, I really want to do some longer head-to-head through the test so you guys can see
+
+360
+00:24:18,240 --> 00:24:20,159
+everything that I see. Peace, guys.
+
+361
+00:24:20,159 --> 00:24:24,640
+Have a good one. Tony says, "Peace out." He's shedding all over my desk, so I'm going
+
+362
+00:24:24,640 --> 00:24:28,220
+to have to clean this up. But have a good one.
+
+363
+00:24:29,160 --> 00:24:30,660
+[Music]
+
