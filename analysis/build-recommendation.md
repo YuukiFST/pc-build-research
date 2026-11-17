@@ -1,10 +1,31 @@
-# Budget build recommendation (1080p, 1440p at most)
+# Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 17.
+Updated 2026-11-17, based on videos 01 to 18.
+
+> **Prices:** every price here is the US price quoted in a video on that video's date.
+> Hardware prices change over time and by region, so check current local prices before buying.
+
+## Builds by resolution
+
+The CPU platform, cooler, motherboard and memory are shared; the GPU changes with resolution.
+
+| Resolution | GPU | CPU | Evidence |
+|---|---|---|---|
+| **1080p** | RX 9060 XT 8GB (Arc B570 10GB / B580 12GB to save) | Ryzen 5 7600 | 9060 XT 8GB beats the RTX 5060 (videos 01, 18) and was the best sub-US$300 pick (video 16). 10GB is the floor for 1080p high settings, 8GB for esports (video 17). B570 is the only entry card worth buying (videos 16, 18). |
+| **1440p** | RX 9060 XT 16GB, or RX 9070 GRE 12GB if priced alike (Arc B580 to save) | Ryzen 5 7600 | 12GB+ for most 1440p (video 17). 9060 XT 16GB best value at US$350-450 (videos 16, 17, 18). 9070 GRE near 100 FPS at 1440p ultra (video 15). B580 about 60 FPS at 1440p (video 15). |
+| **1440p high refresh** | RX 9070 16GB | Ryzen 5 7600; an X3D (7800X3D) to chase high FPS | 9070 about 140 FPS at 1440p medium (video 15), 13% faster than the RTX 5070 (video 16). 7800X3D 20-24% over the 5800X3D (video 02). |
+| **4K** | RX 9070 XT 16GB | Ryzen 5 7600 | 16GB+ and 65+ FPS at 4K: 9070 XT is the value pick (videos 16, 17, 18); 9070 also above 60 FPS at 4K ultra (video 15). At native 4K the CPU stops limiting the GPU (video 03). |
+
+**Power supply by resolution (inference, no video yet):** 650 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build (general knowledge: the 9070 XT draws about 300 W).
+
+The rest of this file is the evidence behind the shared parts and the 1440p choice the user needs.
+
+## User build (1080p, 1440p at most, 40°C ambient)
+
 User constraints: plays at 1080p, 1440p at most, in a city where ambient temperature often reaches 40°C.
-US$ prices come from the videos (US market). Brazilian prices have not been collected yet.
+Brazilian prices have not been collected yet.
 
-## Current build
+### Parts
 
 | Part | Pick | Alternative |
 |---|---|---|
@@ -37,6 +58,7 @@ US$ prices come from the videos (US market). Brazilian prices have not been coll
 | Date | 9060 XT 16GB price (US) | Source |
 |---|---|---|
 | Nov 2025 | US$350, best pick in its tier | video 16 |
+| Dec 2025 | US$370 (was 350), "the only card in this range that makes sense" | video 18 |
 | Apr 2026 | US$440, best budget 1440p card | video 17 |
 | Nov 2026 | about US$500-600, "just not worth it" | video 15 |
 
@@ -44,6 +66,7 @@ US$ prices come from the videos (US market). Brazilian prices have not been coll
 - 9060 XT 16GB still priced well below a 9070 GRE: buy the 9060 XT 16GB.
 - 9060 XT 16GB costing about as much as a 9070 GRE 12GB (about US$530 in video 15): buy the **9070 GRE**. It has 75% of the 9070 XT's cores and is near 100 FPS at 1440p ultra; it is the creator's new default recommendation (video 15).
 - Tight budget: **Arc B580 12GB** (about US$300). About 60 FPS average at 1440p and beats the 8GB cards at 1440p RT (video 15); similar to an RTX 5060 (video 16). It is about 15-20% slower than the 9060 XT 8GB (video 16).
+- The sources disagree on the B580's CPU driver overhead: still present on slow CPUs in December 2025 (video 18) vs fixed by November 2026 (video 15). With a Ryzen 5 7600 this matters little either way.
 - The sources disagree on the 8GB 9060 XT: best sub-US$300 pick in late 2025 (video 16) vs "top of C tier, overpriced" in November 2026 (video 15).
 
 ### CPU: Ryzen 5 7600
