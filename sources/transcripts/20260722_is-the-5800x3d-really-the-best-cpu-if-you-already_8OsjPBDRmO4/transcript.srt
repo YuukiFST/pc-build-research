@@ -1,0 +1,996 @@
+1
+00:00:05,600 --> 00:00:12,639
+Having recently covered AMD's re-released Ryzen 7 5800X 3D for $350 US, I
+
+2
+00:00:12,639 --> 00:00:16,560
+concluded this thing simply doesn't make sense for those of you who aren't already on
+
+3
+00:00:16,560 --> 00:00:22,000
+the AM4 platform. It just costs way too much for what it is, and the price nullifies
+
+4
+00:00:22,000 --> 00:00:26,720
+the advantage of the cheaper DDR4 memory for new system builders.
+
+5
+00:00:26,720 --> 00:00:32,239
+But what if you already have DDR4 memory and you just need a CPU motherboard?
+
+6
+00:00:32,239 --> 00:00:36,800
+Does the 5800X 3D 10th Anniversary Edition make sense then?
+
+7
+00:00:36,800 --> 00:00:39,520
+Or should you look to Intel instead?
+
+8
+00:00:39,520 --> 00:00:45,680
+And that's what we'll be exploring in this video as I retest the Core i7 14700 K, but
+
+9
+00:00:45,680 --> 00:00:50,879
+this time with DDR4 memory. Today's sponsor spot is brought to you by ASUS and their
+
+10
+00:00:50,879 --> 00:00:57,199
+new Neo motherboard lineup, including the Tough Gaming X870 Pro Wi-Fi 7 Neo, ROG Stricks
+
+11
+00:00:57,199 --> 00:01:02,320
+B850 Gaming Neo, and ROG Stricks X870EA Gaming Neo.
+
+12
+00:01:02,320 --> 00:01:06,880
+Built for AMD's AM5 platform, the Neo range has been refreshed with upgraded power delivery
+
+13
+00:01:06,880 --> 00:01:10,400
+to ensure maximum stability for the latest Ryzen processors.
+
+14
+00:01:10,400 --> 00:01:14,799
+Asus has also improved the building experience with their easy PC do-it-yourself features,
+
+15
+00:01:14,799 --> 00:01:18,960
+including PCIeQ release, which allows you to remove your graphics card quickly without
+
+16
+00:01:18,960 --> 00:01:20,640
+fighting with the retention clip.
+
+17
+00:01:20,640 --> 00:01:25,200
+The Neo series also includes enhanced AI networking features, intelligent CPU cooling
+
+18
+00:01:25,200 --> 00:01:29,759
+optimization, and redesigned memory pathways to improve signal quality, helping users
+
+19
+00:01:29,759 --> 00:01:32,479
+to get more out of their high-speed DDR5 memory.
+
+20
+00:01:32,479 --> 00:01:36,320
+So whether you're putting together a new system or upgrading your platform, learn more
+
+21
+00:01:36,320 --> 00:01:41,259
+about the ASUS Neo motherboard range via the link in the video description.
+
+22
+00:01:42,079 --> 00:01:47,040
+Okay, so it's been quite a while since I last tested any 13th and 14th gen Intel Core
+
+23
+00:01:47,040 --> 00:01:52,399
+series processors with DDR4 memory because up until late last year, it didn't really
+
+24
+00:01:52,399 --> 00:01:57,200
+make sense as you'd simply pair them with DDR5 given the pricing was much the same and
+
+25
+00:01:57,200 --> 00:02:00,560
+DDR5 generally offered better performance.
+
+26
+00:02:00,560 --> 00:02:04,880
+Not only that, but two years ago now, we made a video explaining why we can no longer
+
+27
+00:02:04,880 --> 00:02:10,640
+recommend Intel's 13th and 14th gen processors due to the very real degradation concerns,
+
+28
+00:02:10,640 --> 00:02:14,560
+which Intel has since acknowledged and apparently addressed.
+
+29
+00:02:14,560 --> 00:02:18,160
+Still, for those of you who were building a new PC or performing a platform upgrade
+
+30
+00:02:18,160 --> 00:02:25,040
+in 2024 or even 2025, investing in Intel's LG700 platform didn't really seem like the
+
+31
+00:02:25,040 --> 00:02:29,599
+wisest of choices. Certainly not when you could get aboard the AM5 train for around
+
+32
+00:02:29,599 --> 00:02:31,500
+the same price.
+
+33
+00:02:31,599 --> 00:02:37,280
+But it's 2026 now and things are more broken than a heavily degraded 14900 K.
+
+34
+00:02:37,280 --> 00:02:41,120
+So why not give the LG 1700 platform another shot?
+
+35
+00:02:41,120 --> 00:02:46,239
+The advantage of Intel's platform is that it can use either DDR4 or DDR5 memory and
+
+36
+00:02:46,239 --> 00:02:49,120
+this is dictated by your choice of motherboard.
+
+37
+00:02:49,120 --> 00:02:55,120
+So given that you can purchase the Core i5 14600K for $250 US right now or the Core
+
+38
+00:02:55,120 --> 00:02:56,620
+i74700K
+
+39
+00:02:56,800 --> 00:03:03,920
+for $370 US, roughly the same price as the 5800X 3D, they might be worth considering.
+
+40
+00:03:03,920 --> 00:03:09,099
+After all, the 14700K offers anywhere from 70 to
+
+41
+00:03:09,200 --> 00:03:13,680
+130% stronger core heavy productivity performance than the 5800X 3D.
+
+42
+00:03:13,680 --> 00:03:18,720
+And although it consumes significantly more power, the Core i7 part is relatively easy
+
+43
+00:03:18,720 --> 00:03:23,819
+to manage. Now, the focus for this testing will be on the Core i74700K.
+
+44
+00:03:24,239 --> 00:03:28,879
+And while I would have liked to also include the 14600K, I've been forced to source
+
+45
+00:03:28,879 --> 00:03:32,480
+a new chip as my current model is having some sort of stability issue.
+
+46
+00:03:32,480 --> 00:03:35,920
+Not exactly sure what's wrong with it, but it can't be used for testing.
+
+47
+00:03:35,920 --> 00:03:39,599
+So, unfortunately, I'll have to wait until I can get a new one.
+
+48
+00:03:39,599 --> 00:03:44,720
+That said though, the 14600 K and 14700 K, they're not massively different when it comes
+
+49
+00:03:44,720 --> 00:03:49,760
+to gaming performance. In past tests, we found the Core i7 model to be about 5 to 9%
+
+50
+00:03:49,760 --> 00:03:54,400
+faster on average using either DDR4 or DDR5 memory.
+
+51
+00:03:54,400 --> 00:03:59,519
+But anyway, I just wanted to explain why the Core i5 14600 K hasn't been included.
+
+52
+00:03:59,519 --> 00:04:04,239
+So, for the DDR4 configurations, I'm using DDR4 3600 CL14 memory.
+
+53
+00:04:04,239 --> 00:04:07,760
+And of course, we are targeting CPU limited gaming scenarios.
+
+54
+00:04:07,760 --> 00:04:11,840
+So, we're testing with a high-end GPU at a low-end resolution.
+
+55
+00:04:11,840 --> 00:04:15,200
+Cue the screeches. Okay, let's get into it.
+
+56
+00:04:15,200 --> 00:04:22,400
+Starting with Rainbow 6 Siege, we see the 14700 K moles the 5800X 3D by a 25% margin
+
+57
+00:04:22,400 --> 00:04:28,960
+when using the medium preset, allowing for 503 FPS opposed to just 401 FPS.
+
+58
+00:04:28,960 --> 00:04:35,120
+This placed the Core i7 processor alongside the 9600X and just 8% slower than the 7800X
+
+59
+00:04:35,120 --> 00:04:39,680
+3D. The same 25% margin is maintained with the Ultra Plus preset.
+
+60
+00:04:39,680 --> 00:04:44,220
+So clearly the Core i7 processor is much faster in this title.
+
+61
+00:04:44,240 --> 00:04:48,960
+Shifting to Marvel rivals, the 14700K finds itself in a much tighter battle against
+
+62
+00:04:48,960 --> 00:04:54,960
+the 5800X 3D. Using the medium preset, the Intel chip edges out a minor victory with
+
+63
+00:04:54,960 --> 00:04:58,780
+180 FPS compared to the older AMD processors
+
+64
+00:04:59,040 --> 00:05:06,160
+178 FPS. This performance locks the 14700 K just behind the 9600X, though it falls noticeably
+
+65
+00:05:06,160 --> 00:05:13,039
+short of the 7800 X3D here. Interestingly, scaling up to the ultra preset slightly widens
+
+66
+00:05:13,039 --> 00:05:18,400
+the 14700 K's lead over the 5800 X3D to a 6% advantage.
+
+67
+00:05:18,400 --> 00:05:23,120
+However, the real surprise in this title is the Core Ultra 5 250K Plus, which flips
+
+68
+00:05:23,120 --> 00:05:28,400
+the script from the previous game and surges to the top of our graph with the ultra
+
+69
+00:05:28,400 --> 00:05:32,860
+settings, outperforming even the 7800X 3D.
+
+70
+00:05:32,960 --> 00:05:38,479
+Moving on, the 14700 K produces solid numbers in Horizon Zero Dawn Remastered, though
+
+71
+00:05:38,479 --> 00:05:40,639
+it sits firmly in the middle of our pack.
+
+72
+00:05:40,639 --> 00:05:46,160
+Testing with the medium preset yields an average of 187 FPS, allowing it to edge past
+
+73
+00:05:46,160 --> 00:05:51,120
+the 9600X while falling short of the 5800 X3D.
+
+74
+00:05:51,120 --> 00:05:54,320
+Stepping up to the very high settings shows a pretty similar story.
+
+75
+00:05:54,320 --> 00:06:00,560
+The 14700 K drops to 160 FPS, keeping it ahead of the 9600X while still trailing the
+
+76
+00:06:00,560 --> 00:06:04,620
+5800 X 3D by about a 4% margin.
+
+77
+00:06:04,960 --> 00:06:10,560
+Now, with BouldersGate 3, the 14700 K sits in a tight cluster amongst the modern mid-range
+
+78
+00:06:10,560 --> 00:06:17,280
+options. Using the medium preset, it produced 141 FPS on average, matching the 9600X
+
+79
+00:06:17,280 --> 00:06:23,280
+and 250K Plus, though it was significantly slower than the 5800 X3D, trailing by an
+
+80
+00:06:23,280 --> 00:06:25,979
+almost 20% margin.
+
+81
+00:06:26,080 --> 00:06:29,120
+And the dynamic stays much the same using the ultra preset.
+
+82
+00:06:29,120 --> 00:06:35,440
+Here, the 14700 K allows for 122 FPS on average, mirroring that of the 9600X and at
+
+83
+00:06:35,440 --> 00:06:42,639
+250K plus once more. In Cyberpunk 2077 Phantom Liberty, using the medium preset, the
+
+84
+00:06:42,639 --> 00:06:49,600
+14700K managed an average of 158 FPS, and that placed it below the 7500F, and it trailed
+
+85
+00:06:49,600 --> 00:06:53,259
+the 5800X 3D by roughly 12%.
+
+86
+00:06:53,520 --> 00:06:58,479
+Then when enabling the intensive ray tracing ultra preset, we see the frame rates compressed
+
+87
+00:06:58,479 --> 00:07:00,880
+due to the increased GPU bottleneck.
+
+88
+00:07:00,880 --> 00:07:08,080
+The 14700 K delivered an average of 109 FPS, landing it in a near tie with the 7500F.
+
+89
+00:07:08,080 --> 00:07:13,440
+Notably, the Core Ultra 5 250K Plus shows a significant architectural advantage over
+
+90
+00:07:13,440 --> 00:07:20,960
+the older Core i7 here, hitting 124 FPS to position itself well ahead of the 14700 K.
+
+91
+00:07:20,960 --> 00:07:26,560
+In Arc Raid, as the 14700 K sits firmly within the middle tiers of our benchmark graph,
+
+92
+00:07:26,560 --> 00:07:32,080
+testing with the medium preset saw it allow for 169 FPS on average, and that allowed
+
+93
+00:07:32,080 --> 00:07:37,680
+it to stay hot on the heels of the 9600X, though it did trail the 5800 X 3D by a wide
+
+94
+00:07:37,680 --> 00:07:40,880
+margin, coming in 17% slower.
+
+95
+00:07:40,880 --> 00:07:45,120
+The margin remains much the same using the Epic preset with static RT enabled.
+
+96
+00:07:45,120 --> 00:07:52,240
+Here, the 14700 K averaged 168 FPS, making it 19% slower than the 5800 X3D, though
+
+97
+00:07:52,240 --> 00:07:55,199
+the 1% low performance was similar.
+
+98
+00:07:55,199 --> 00:08:00,319
+Space Marine 2 provides highly competitive results between the two DDR4 enabled processors.
+
+99
+00:08:00,319 --> 00:08:05,599
+With the medium preset, the Core i7 averaged 102 FPS, placing it just a frame behind
+
+100
+00:08:05,599 --> 00:08:12,080
+the 9600X, while more crucially, it did trail the 5800X 3D, but by just a 4% margin.
+
+101
+00:08:12,080 --> 00:08:16,240
+And the performance profile remains virtually unchanged when moving to the ultra preset.
+
+102
+00:08:16,240 --> 00:08:22,639
+The 14700 K average 96 FPS, locking it in a direct tie with the 9600X, and that meant
+
+103
+00:08:22,639 --> 00:08:26,479
+the 5800X 3D ended up just a few frames ahead.
+
+104
+00:08:26,479 --> 00:08:31,280
+The 14700 K enjoyed an excellent showing in The Last of Us Part Two Remastered, placing
+
+105
+00:08:31,280 --> 00:08:33,039
+it right near the top of our graph.
+
+106
+00:08:33,039 --> 00:08:39,039
+Using the medium settings, it hit 185 FPS on average, outperforming the 7800 X3D by
+
+107
+00:08:39,039 --> 00:08:47,040
+a few frames and comfortably beating out the 5800 X3D's 172 FPS to win by an 8% margin.
+
+108
+00:08:47,040 --> 00:08:50,000
+We also saw a similar thing when using the very high preset.
+
+109
+00:08:50,000 --> 00:08:57,360
+The 14700 K secures a strong 184 FPS average, once again pushing ahead of the 7800X
+
+110
+00:08:57,360 --> 00:09:04,540
+3D. It only gives up the crown to the Core Ultra 5250K Plus, which leads with both configurations.
+
+111
+00:09:04,720 --> 00:09:06,240
+Next up, we have Spider-Man 2.
+
+112
+00:09:06,240 --> 00:09:08,459
+And here, the Core i74700K
+
+113
+00:09:08,640 --> 00:09:10,399
+delivers a very strong showing.
+
+114
+00:09:10,399 --> 00:09:17,440
+Using the medium preset, it outpaced the 5800 X3D by an 11% margin, delivering 203 FPS
+
+115
+00:09:17,440 --> 00:09:24,800
+compared to 183 FPS, while also providing a notable 13% improvement to 1% lows.
+
+116
+00:09:24,800 --> 00:09:29,279
+Then when enabling the very demanding ultra rate tracing preset, the Intel processor
+
+117
+00:09:29,279 --> 00:09:31,120
+stretches its legs even further.
+
+118
+00:09:31,120 --> 00:09:37,600
+Here the 14700K pulled away from the 5800 X3D by a substantial 24% margin, averaging
+
+119
+00:09:37,600 --> 00:09:41,120
+89 FPS compared to just 72 FPS.
+
+120
+00:09:41,120 --> 00:09:46,399
+It also offers a massive 25% uplift in 1% low performance, proving that the Core i7
+
+121
+00:09:46,399 --> 00:09:50,399
+processor is clearly the superior option in this title, particularly once heavy ray
+
+122
+00:09:50,399 --> 00:09:53,420
+tracing workloads are thrown into the mix.
+
+123
+00:09:54,000 --> 00:09:56,160
+Moving on to Mafia the Old Country here.
+
+124
+00:09:56,160 --> 00:10:01,680
+The 14700K continues to hold a comfortable lead over the 3D Vcash Veteran.
+
+125
+00:10:01,680 --> 00:10:07,200
+Testing with the medium preset shows the Core i7 pulling ahead of the 5800 X3D by 6%
+
+126
+00:10:07,200 --> 00:10:12,779
+margin, averaging 115 FPS compared to 108 FPS.
+
+127
+00:10:13,040 --> 00:10:19,200
+The 1% lows also see a minor 8% bump in favor of the Intel processor.
+
+128
+00:10:19,200 --> 00:10:23,440
+Cranking the settings up with the epic preset doesn't really change the dynamic much.
+
+129
+00:10:23,440 --> 00:10:30,560
+The 14700 K drops to 96 FPS, but maintains its lead over the 5800X 3D by a 4% margin.
+
+130
+00:10:30,560 --> 00:10:36,560
+The 1% lows also remain slightly better on the Core i7 at 65 FPS versus 62 FPS, proving
+
+131
+00:10:36,560 --> 00:10:41,040
+it to be the consistently faster performer here, even if it does get outpaced by the
+
+132
+00:10:41,040 --> 00:10:44,320
+newer Core Ultra 5 250K Plus.
+
+133
+00:10:44,320 --> 00:10:49,519
+Moving on to the ACC results, we see a complete flip in the script as this title heavily
+
+134
+00:10:49,519 --> 00:10:52,640
+favors AMD's 3D Vcash technology.
+
+135
+00:10:52,640 --> 00:10:58,959
+Using the medium settings, the 14700 K falls behind the 5800 X3D by a 4% margin, managing
+
+136
+00:10:58,959 --> 00:11:05,440
+216 FPS compared to 226 FPS. The deficit remains very similar when switching over to
+
+137
+00:11:05,440 --> 00:11:12,560
+the Epic preset. Here, the 14700 K registered 170 FPS, leaving it roughly 5% slower
+
+138
+00:11:12,560 --> 00:11:17,500
+than the 5800X 3D's 179 FPS.
+
+139
+00:11:17,920 --> 00:11:20,480
+Finally, the last game tested is Borderlands 4.
+
+140
+00:11:20,480 --> 00:11:25,360
+And here, the 14700 K delivers an exceptionally strong showing, virtually matching the
+
+141
+00:11:25,360 --> 00:11:30,399
+top performers in our graph. Starting with the medium data, the 14700 K outpaced the
+
+142
+00:11:30,399 --> 00:11:37,440
+5800X 3D by a 9% margin, delivering 159 FPS compared to 146 FPS
+
+143
+00:11:37,440 --> 00:11:42,560
+while also providing a notable 13% improvement to the 1% lows.
+
+144
+00:11:42,560 --> 00:11:48,000
+Then when we step up to the demanding badass preset, the field compresses significantly
+
+145
+00:11:48,000 --> 00:11:52,959
+as we are more GPU limited, but the Intel chip maintains its edge over the older Zen
+
+146
+00:11:52,959 --> 00:12:00,160
+3 part here. The 14700K averaged 101 FPS compared to the 5800 X3D's 98
+
+147
+00:12:00,160 --> 00:12:04,480
+FPS, netting it a modest 3% performance advantage.
+
+148
+00:12:04,480 --> 00:12:09,920
+It also holds a 12% lead for the 1% lows, ensuring that the Core i7 remains the faster
+
+149
+00:12:09,920 --> 00:12:15,579
+and smoother option across both of the tested configurations in this title.
+
+150
+00:12:15,760 --> 00:12:18,160
+Now, here we have the 12 game average data.
+
+151
+00:12:18,160 --> 00:12:24,560
+And as you can see, the Core i7 14700K and Ryzen 75800 X3D are neck and neck.
+
+152
+00:12:24,560 --> 00:12:30,560
+Looking at the medium data, the 14700 K and 5800X 3D are locked frame for frame with
+
+153
+00:12:30,560 --> 00:12:37,600
+an average of 177 FPS, while the Intel chip holds a completely negligible one frame
+
+154
+00:12:37,600 --> 00:12:43,500
+margin for the 1% lows at 132 FPS versus 131 FPS.
+
+155
+00:12:43,519 --> 00:12:48,639
+Moving over to the more GPUbound, higher quality preset data, the narrative remains
+
+156
+00:12:48,639 --> 00:12:54,480
+identical. Both processors cross the finish line perfectly tied at 141 FPS on average
+
+157
+00:12:54,480 --> 00:13:01,600
+with the 14700 K offering a negligible improvement to the 1% lows, 106 FPS versus 105
+
+158
+00:13:01,600 --> 00:13:09,200
+FPS for the 5800 X3D. Ultimately, across the entirety of our testing, the Core i7 14700
+
+159
+00:13:09,200 --> 00:13:15,839
+K and Ryzen 7 5800X 3D provided functionally identical overall gaming performance, making
+
+160
+00:13:15,839 --> 00:13:18,639
+it a complete wash between the two overall.
+
+161
+00:13:18,639 --> 00:13:24,480
+So, there you have it. The 14700K and 5800X 3D are very much neck andneck when pairing
+
+162
+00:13:24,480 --> 00:13:28,160
+both of them with DDR4 memory, which really does make perfect sense.
+
+163
+00:13:28,160 --> 00:13:35,200
+In our day one review, the 14700 K was on average 20% faster than the 5800 X3D for gaming,
+
+164
+00:13:35,200 --> 00:13:40,240
+but the Core i7 was paired with DDR5 7200 CL34 memory.
+
+165
+00:13:40,240 --> 00:13:46,560
+We've since found that the 14th gen CPUs are around 16% faster when using DDR5 opposed
+
+166
+00:13:46,560 --> 00:13:53,200
+to DDR4. And we were comparing DDR4 3600 to DDR5 7200.
+
+167
+00:13:53,200 --> 00:14:00,160
+So, based on that rough math alone, the 14700 K and 5800 X3D should be very close when
+
+168
+00:14:00,160 --> 00:14:04,800
+using DDR4 memory. And surprise, surprise, it turns out they are.
+
+169
+00:14:04,800 --> 00:14:11,760
+All three of these tests, the 3-year-old 14700K review, the 2-year-old DDR4 versus DDR5
+
+170
+00:14:11,760 --> 00:14:17,760
+memory testing, and today's 14700K revisit featured some of the same games, but also
+
+171
+00:14:17,760 --> 00:14:22,720
+many different games. And despite that, as I said, the math checks out.
+
+172
+00:14:22,720 --> 00:14:27,279
+So, for those of you with DDR4 memory looking for a CPU to pair with it.
+
+173
+00:14:27,279 --> 00:14:31,199
+If you're looking at primarily gaming, it really doesn't matter too much which of these
+
+174
+00:14:31,199 --> 00:14:36,320
+CPUs you choose, the 14700 K or the 5800X 3D.
+
+175
+00:14:36,320 --> 00:14:39,760
+The overall experience really is going to be much the same.
+
+176
+00:14:39,760 --> 00:14:45,440
+The advantage of the 5800X 3D is that it consumes a lot less power, around 20% less
+
+177
+00:14:45,440 --> 00:14:49,839
+when gaming and much more for productivity, but it's also generally much slower for
+
+178
+00:14:49,839 --> 00:14:53,120
+productivity tasks, so it doesn't really matter too much there.
+
+179
+00:14:53,120 --> 00:14:58,240
+And both CPUs do tend to run quite hot, though neither of them are particularly difficult
+
+180
+00:14:58,240 --> 00:15:02,560
+to keep in check, so I don't believe this to be of a real concern.
+
+181
+00:15:02,560 --> 00:15:08,320
+The 5800X3D has the advantage of being able to deliver the type of performance demonstrated
+
+182
+00:15:08,320 --> 00:15:14,560
+in this video using basically any DDR4 memory kit as the larger L3 cache means that
+
+183
+00:15:14,560 --> 00:15:17,420
+they're not particularly memory sensitive.
+
+184
+00:15:17,519 --> 00:15:22,880
+The 14700K is certainly less memory sensitive than say the 12700K again thanks to its
+
+185
+00:15:22,880 --> 00:15:27,680
+larger caches, but when paired with good quality DDR4 memory like the CL14 kit that
+
+186
+00:15:27,680 --> 00:15:32,079
+I used, it had no problem matching the 5800 X3D.
+
+187
+00:15:32,079 --> 00:15:37,440
+That said, if you are using weaker DDR4 memory, the 5800 X3D could pull slightly ahead,
+
+188
+00:15:37,440 --> 00:15:42,560
+but also if you're willing to tune your memory, the 14700 K will benefit more than the
+
+189
+00:15:42,560 --> 00:15:44,779
+5800 X3D.
+
+190
+00:15:45,440 --> 00:15:49,920
+For a make do DDR4 gaming system, I really don't think you can go wrong with either
+
+191
+00:15:49,920 --> 00:15:54,720
+of these options. If just gaming, I think the 5800 X3D is a little more attractive as
+
+192
+00:15:54,720 --> 00:15:59,360
+it sips power and it really is the ultimate no fuss solution.
+
+193
+00:15:59,360 --> 00:16:03,360
+But if you're interested in productivity performance, particularly coreheavy productivity
+
+194
+00:16:03,360 --> 00:16:08,320
+performance, then the 14700 K is without question the CPU to get.
+
+195
+00:16:08,320 --> 00:16:13,759
+There's also the 14600 K to consider, which will be at most 10% slower than the 14700
+
+196
+00:16:13,759 --> 00:16:19,440
+K for gaming. So, at just $250 US, it is a viable option for gaming and productivity,
+
+197
+00:16:19,440 --> 00:16:24,560
+of course. All of that said, I really think you should only consider these CPUs if you
+
+198
+00:16:24,560 --> 00:16:30,480
+already have DDR4 memory, or in the case of the 5800 X3D, you're already on AM4, which
+
+199
+00:16:30,480 --> 00:16:32,720
+means you'd already have DDR4 memory.
+
+200
+00:16:32,720 --> 00:16:38,320
+So, for gamers, I don't think it's worth buying the 14700 K, DDR4 memory, and an LG
+
+201
+00:16:38,320 --> 00:16:42,240
+1700 motherboard for a new system build or a platform upgrade.
+
+202
+00:16:42,240 --> 00:16:45,279
+The CPU costs $370 US right now.
+
+203
+00:16:45,279 --> 00:16:51,759
+32 GB of DDR4 costs at least $190 for a half decent 3200 kit.
+
+204
+00:16:51,759 --> 00:16:55,199
+And a decent DDR4 motherboard costs $140.
+
+205
+00:16:55,199 --> 00:16:56,720
+Though you are pretty limited there.
+
+206
+00:16:56,720 --> 00:16:59,519
+You're looking at like a B760 model.
+
+207
+00:16:59,519 --> 00:17:03,040
+So anyway, that's $700 for that particular package.
+
+208
+00:17:03,040 --> 00:17:07,360
+But again, if you're after productivity performance, I think it is a pretty sweet deal.
+
+209
+00:17:07,360 --> 00:17:14,000
+though I'd personally much prefer the Intel Core Ultra 7270K Plus for $310.
+
+210
+00:17:14,000 --> 00:17:16,880
+You do need DDR5 memory, which is a bit of a bummer.
+
+211
+00:17:16,880 --> 00:17:21,039
+A 32 GB kit right now that'll set you back at least $400.
+
+212
+00:17:21,039 --> 00:17:24,480
+And then, of course, you will need a Z890 motherboard, or that's probably what you should
+
+213
+00:17:24,480 --> 00:17:29,039
+go with, and you can expect to pay at least $170 for that sort of board.
+
+214
+00:17:29,039 --> 00:17:31,600
+And that takes the total to $880 US.
+
+215
+00:17:31,600 --> 00:17:35,440
+And it's a 26% premium, which I think you could argue is worth it.
+
+216
+00:17:35,440 --> 00:17:40,559
+And again, that's probably the way I would go, but you will also need almost $200 US
+
+217
+00:17:40,559 --> 00:17:44,000
+more on hand. So whether or not that's available to you, I guess it's going to depend
+
+218
+00:17:44,000 --> 00:17:48,960
+on your budget, isn't it? Of course, pricing will vary from one region to the next.
+
+219
+00:17:48,960 --> 00:17:52,960
+And there are also some pretty solid package type deals to be had.
+
+220
+00:17:52,960 --> 00:17:57,679
+Of course, those are also region dependent and they're often only available for a limited
+
+221
+00:17:57,679 --> 00:18:00,640
+time, which is why we don't cover them in this content because by the time you watch
+
+222
+00:18:00,640 --> 00:18:04,559
+this, they're package deals probably not going to be available.
+
+223
+00:18:04,559 --> 00:18:09,280
+So yeah, no point covering say a micro center deal in this video cuz you know could
+
+224
+00:18:09,280 --> 00:18:13,840
+be gone tomorrow. But needless to say, you now have all the benchmark data.
+
+225
+00:18:13,840 --> 00:18:19,440
+So you can evaluate what pricing is available at the time, deals and whatnot, and then
+
+226
+00:18:19,440 --> 00:18:22,640
+work out which one of these best suits your needs.
+
+227
+00:18:22,640 --> 00:18:24,080
+Anyway, I think I'll leave it at this.
+
+228
+00:18:24,080 --> 00:18:30,559
+The 5800X 3D still only makes sense at $350 US for those of you already on AM4.
+
+229
+00:18:30,559 --> 00:18:35,440
+And then the 14700 K, it really only makes sense if you have a stack of DDR4 memory
+
+230
+00:18:35,440 --> 00:18:40,080
+on hand and you're looking for a cost-effective CPU that still offers a lot of performance
+
+231
+00:18:40,080 --> 00:18:42,799
+and you can pair that with a motherboard and you know away you go.
+
+232
+00:18:42,799 --> 00:18:47,039
+The 14700 K does deliver those people a lot of bang for their buck.
+
+233
+00:18:47,039 --> 00:18:51,039
+Again, productivity performance is very impressive even by today's standards.
+
+234
+00:18:51,039 --> 00:18:54,400
+But anyway, that is going to do it for this video.
+
+235
+00:18:54,400 --> 00:18:59,280
+Hopefully you like this updated look at the 14700 K using DDR4 memory and what that
+
+236
+00:18:59,280 --> 00:19:02,559
+could also mean for like a 14600 K because it's not going to be that much slower than
+
+237
+00:19:02,559 --> 00:19:05,919
+this thing for gaming. So although I wasn't able to test it, still going to give you
+
+238
+00:19:05,919 --> 00:19:11,280
+a very good idea of where that CPU sits because they scale pretty similar with DDR4
+
+239
+00:19:11,280 --> 00:19:13,740
+and DDR5 memory.
+
+240
+00:19:14,160 --> 00:19:16,240
+Like I said, that is going to do it for this video.
+
+241
+00:19:16,240 --> 00:19:19,600
+If you liked it, give it a thumbs up, please.
+
+242
+00:19:19,600 --> 00:19:21,600
+Um, subscribe for more content.
+
+243
+00:19:21,600 --> 00:19:24,880
+And if there's any other comparisons or updates you'd like to see us go and revisit,
+
+244
+00:19:24,880 --> 00:19:26,080
+then let us know in the comments section.
+
+245
+00:19:26,080 --> 00:19:31,440
+Or just let us know which one of these CPUs you think is best to pair with DDR4 memory
+
+246
+00:19:31,440 --> 00:19:35,360
+uh moving forward cuz yeah, always interested to get your thoughts on these sorts of
+
+247
+00:19:35,360 --> 00:19:37,520
+things. I'm your host, Steve.
+
+248
+00:19:37,520 --> 00:19:40,940
+Thanks for watching and I'll see you [music] again next time.
+
+249
+00:19:47,528 --> 00:19:49,028
+>> [music]
+

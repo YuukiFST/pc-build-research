@@ -11,13 +11,13 @@ Research to pick the best-value gaming PC at 1080p, 1440p and 4K, based on bench
 
 ## Recommended builds
 
-Shared parts: **Ryzen 5 7600** (AM5), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, mesh-front case.
+Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the cheaper), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, mesh-front case.
 
 | Resolution | GPU | Alternative |
 |---|---|---|
-| 1080p | RX 9060 XT 8GB | Arc B570 10GB / Arc B580 12GB to save money |
-| 1440p | RX 9060 XT 16GB | RX 9070 GRE 12GB when priced about the same; Arc B580 12GB to save money |
-| 1440p high refresh | RX 9070 16GB | Ryzen 7 7800X3D instead of the 7600 to chase high FPS |
+| 1080p | Arc B580 12GB | RX 9060 XT 8GB only if priced near the B580; Arc B570 10GB to save money |
+| 1440p | RX 9070 GRE 12GB | RX 9060 XT 16GB if clearly cheaper than the GRE; Arc B580 12GB to save money |
+| 1440p high refresh | RX 9070 16GB | An X3D instead of the 7500F/7600 to chase high FPS (7800X3D, or 7600X3D/7500X3D for value) |
 | 4K | RX 9070 XT 16GB | RX 9070 16GB |
 
 Each pick, with the videos that support it, the disagreements between sources and the open items: [`analysis/build-recommendation.md`](analysis/build-recommendation.md).
@@ -52,3 +52,8 @@ Power supply sizing is still an inference (no video yet).
 | 16 | Top 5 GPUs of 2025 | Hardware Unboxed | 2025-11-27 | [note](videos/16-hub-top-5-gpus-2025.md) |
 | 17 | Best GPU for gaming in 2026 | PC Builder | 2026-04-04 | [note](videos/17-pc-builder-best-gpu-2026.md) |
 | 18 | Best value GPUs, December 2025 | Vex | 2025-12-18 | [note](videos/18-vex-best-value-gpus-dec-2025.md) |
+| 19 | Gaming CPU tier list for 2026 | ScatterVolt | 2026-11-15 | [note](videos/19-scattervolt-cpu-tier-list-2026.md) |
+| 20 | Black Friday CPUs 2026 | PC Builder | 2026-11-05 | [note](videos/20-pc-builder-black-friday-cpus-2026.md) |
+| 21 | Best Ryzen motherboards 2026 | PC Builder | 2026-09-17 | [note](videos/21-pc-builder-best-ryzen-motherboard-2026.md) |
+| 22 | 5800X3D vs 14700K on DDR4 | Hardware Unboxed | 2026-07-22 | [note](videos/22-hub-5800x3d-vs-14700k-ddr4.md) |
+| 23 | Black Friday GPUs 2026 | ScatterVolt | 2026-11-02 | [note](videos/23-scattervolt-black-friday-gpus-2026.md) |

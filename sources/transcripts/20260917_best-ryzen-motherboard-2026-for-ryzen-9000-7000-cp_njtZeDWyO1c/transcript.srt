@@ -1,0 +1,2400 @@
+1
+00:00:00,080 --> 00:00:04,960
+It's time to update our best Ryzen motherboard 2026 guide for fall 2026.
+
+2
+00:00:04,960 --> 00:00:07,279
+Welcome back to PC Builder. I'm Jason.
+
+3
+00:00:07,279 --> 00:00:11,679
+Now, whether you're building a budget gaming PC with a Ryzen 7600X or the ultimate gaming
+
+4
+00:00:11,679 --> 00:00:16,480
+PC with a Ryzen 9850XD, getting the best Ryzen motherboard in 2026, it's confusing.
+
+5
+00:00:16,480 --> 00:00:18,400
+There's a ton of different motherboard chipsets.
+
+6
+00:00:18,400 --> 00:00:21,439
+It's hard to know what features that you actually need and pricing.
+
+7
+00:00:21,439 --> 00:00:24,800
+It's all over the place. So, we're going to break it all down and make specific product
+
+8
+00:00:24,800 --> 00:00:30,480
+recommendations for the best Ryzen motherboard 2026 Ryzen 9000, 7000, and 5000 series
+
+9
+00:00:30,480 --> 00:00:33,760
+CPUs. If you get value out of this video, please give it a like, of course, subscribe
+
+10
+00:00:33,760 --> 00:00:36,480
+for more cool PC content. Let's jump into it.
+
+11
+00:00:36,480 --> 00:00:40,800
+So, when buying the best Ryzen motherboard in 2026, what chipset should you get?
+
+12
+00:00:40,800 --> 00:00:47,440
+We've got everything from B850 to X870, X870e to B550, B650, A520.
+
+13
+00:00:47,440 --> 00:00:49,440
+The list keeps going. Here's the simple version.
+
+14
+00:00:49,440 --> 00:00:54,480
+Ryzen 7000 and 9000 series CPUs require an AM5 socket motherboard with the pins on the
+
+15
+00:00:54,480 --> 00:00:57,039
+motherboard which are the 600 and 800 series.
+
+16
+00:00:57,039 --> 00:01:02,320
+The best gaming focused motherboards are the B650, B650e and B850 motherboards which
+
+17
+00:01:02,320 --> 00:01:07,920
+generally have between two and three M.2 SSD slots and they also offer an array of rear
+
+18
+00:01:07,920 --> 00:01:09,840
+panel USB and network connectivity.
+
+19
+00:01:09,840 --> 00:01:13,760
+The only real difference between these three chipsets is that B650 motherboards mostly
+
+20
+00:01:13,760 --> 00:01:20,320
+have PCIe Gen 4 GPU slots, while all the B650E and almost every B850 motherboard uses
+
+21
+00:01:20,320 --> 00:01:24,799
+a PCIe Gen 5 GPU slot. Now, PCIe is backwards compatible.
+
+22
+00:01:24,799 --> 00:01:29,680
+So, a PCIe Gen 5 GPU is going to work fine on a PCIe Gen 4 motherboard.
+
+23
+00:01:29,680 --> 00:01:34,960
+And even an RTX 590 runs just fine at PCIe Gen 4 speed, but there's often very little
+
+24
+00:01:34,960 --> 00:01:37,840
+price difference to get a PCIe Gen 5 motherboard.
+
+25
+00:01:37,840 --> 00:01:40,400
+So, you might as well get this feature if you can pick it up for free.
+
+26
+00:01:40,400 --> 00:01:44,320
+For creators or gamers who want an ultra premium motherboard that goes beyond gaming
+
+27
+00:01:44,320 --> 00:01:48,320
+features, we've got the X870 and X870E motherboard chipsets.
+
+28
+00:01:48,320 --> 00:01:52,880
+Well, most of the X670 and X670E motherboards basically vanished from the new market.
+
+29
+00:01:52,880 --> 00:01:56,320
+The primary difference between these motherboards and the B series motherboards are
+
+30
+00:01:56,320 --> 00:02:01,200
+that the X series boards typically have four M.2 two SSD slots, and they offer extra
+
+31
+00:02:01,200 --> 00:02:05,759
+connectivity in the form of additional USB ports, faster USB ports, generally faster
+
+32
+00:02:05,759 --> 00:02:08,879
+wired networking, and more premium looks as well as build quality.
+
+33
+00:02:08,879 --> 00:02:14,080
+The X870 and X870E motherboards, they also offer USB4, which to be honest, it's been
+
+34
+00:02:14,080 --> 00:02:15,920
+pretty useless for desktop PCs.
+
+35
+00:02:15,920 --> 00:02:20,160
+There are also some cheaper cut down X870 motherboards that aren't quite as good as
+
+36
+00:02:20,160 --> 00:02:22,400
+some of the more premium B850 motherboards.
+
+37
+00:02:22,400 --> 00:02:25,040
+So, just make sure that you know what you're getting and why.
+
+38
+00:02:25,040 --> 00:02:29,200
+We also have ultra cheap A620 and B840 motherboard chipsets.
+
+39
+00:02:29,200 --> 00:02:32,800
+Now, these are cut down motherboards with PCIe Gen 4 GPU slots.
+
+40
+00:02:32,800 --> 00:02:35,280
+They do not support precision boost overdrive.
+
+41
+00:02:35,280 --> 00:02:39,920
+That's AMD's one-click auto overclocking utility that we prefer to turn on to increase
+
+42
+00:02:39,920 --> 00:02:44,000
+our performance by up to 5%. Now, for a long time, these motherboards cost about the
+
+43
+00:02:44,000 --> 00:02:47,120
+same as a B650 motherboard. So, they just didn't make any sense.
+
+44
+00:02:47,120 --> 00:02:50,160
+But, I'm happy to report I'm now seeing some ultra cheap ones.
+
+45
+00:02:50,160 --> 00:02:52,480
+So, you can grab that if you need to save every dollar.
+
+46
+00:02:52,480 --> 00:02:57,040
+For a budget build using a Ryzen 5000 series CPU, you want a 500 series motherboard
+
+47
+00:02:57,040 --> 00:03:00,560
+which uses the older AM4 socket which has the pins on the CPU.
+
+48
+00:03:00,560 --> 00:03:03,599
+I recommend a B550 motherboard here as X570.
+
+49
+00:03:03,599 --> 00:03:08,159
+It's almost impossible to find brand new and A520 and B450 motherboards.
+
+50
+00:03:08,159 --> 00:03:12,319
+Those are limited to PCIe Gen 3, which does create issues with a lot of budget graphics
+
+51
+00:03:12,319 --> 00:03:17,440
+cards. Even with a CPU like the Ryzen 5500, it's nice to pick up that PCIe Gen 4 GPU
+
+52
+00:03:17,440 --> 00:03:19,920
+slot if you ever upgrade to the 5800 X3D.
+
+53
+00:03:19,920 --> 00:03:21,519
+But let's talk about BIOS Flashback.
+
+54
+00:03:21,519 --> 00:03:24,800
+This is the feature that allows you to update the BIOS on a motherboard, even if you
+
+55
+00:03:24,800 --> 00:03:27,920
+don't have a compatible CPU. Gigabyte calls this Q Flash Plus.
+
+56
+00:03:27,920 --> 00:03:31,760
+Now, you'll need BIOS Flashback if your motherboard does not come with an updated BIOS
+
+57
+00:03:31,760 --> 00:03:33,280
+that supports your current CPU.
+
+58
+00:03:33,280 --> 00:03:37,440
+This is primarily an issue for the AM5 CPUs released in 2026.
+
+59
+00:03:37,440 --> 00:03:43,599
+And that's specifically the Ryzen 9850 X3D, the Ryzen 7700 X3D, and Ryzen 7500 non-f
+
+60
+00:03:43,599 --> 00:03:48,239
+as most AM5 Ryzen motherboards in 2026 ship with a BIOS that's compatible with all the
+
+61
+00:03:48,239 --> 00:03:54,159
+other Ryzen CPUs. For AM4 owners, you might need BIOS updates for the Ryzen 5500F recently
+
+62
+00:03:54,159 --> 00:03:56,720
+launched. Using BIOS Flashback is super easy to do.
+
+63
+00:03:56,720 --> 00:04:00,239
+We cover how to do this step by step in our how to build a PC guide, and it's linked
+
+64
+00:04:00,239 --> 00:04:01,360
+down in the video description.
+
+65
+00:04:01,360 --> 00:04:03,280
+So, what motherboard is going to be right for you?
+
+66
+00:04:03,280 --> 00:04:04,959
+Well, let's start with motherboard size.
+
+67
+00:04:04,959 --> 00:04:06,480
+There are four sizes to choose from.
+
+68
+00:04:06,480 --> 00:04:10,720
+ATX, that's the full-size motherboard, and MicroATX is a twothird size motherboard.
+
+69
+00:04:10,720 --> 00:04:13,519
+Those two are probably the most popular for regular PC builds.
+
+70
+00:04:13,519 --> 00:04:18,320
+Extended ATX or EATX for short motherboards are the same height as ATX motherboards.
+
+71
+00:04:18,320 --> 00:04:19,519
+They're just a little bit wider.
+
+72
+00:04:19,519 --> 00:04:22,160
+They will still fit into most ATX size PC cases.
+
+73
+00:04:22,160 --> 00:04:25,759
+MiniITX is a small size used in small form factor PC builds.
+
+74
+00:04:25,759 --> 00:04:27,520
+Let's talk about motherboard storage.
+
+75
+00:04:27,520 --> 00:04:32,000
+This is an important motherboard feature, particularly the number of M.2 2 MVME SSD
+
+76
+00:04:32,000 --> 00:04:35,040
+slots that your motherboard comes with and the bandwidth that they run at.
+
+77
+00:04:35,040 --> 00:04:38,400
+Now, older B550 motherboards, they're going to have two M.2 slots.
+
+78
+00:04:38,400 --> 00:04:43,120
+One that runs at PCIe Gen 4 speed and a second that runs at PCIe Gen 3 speed.
+
+79
+00:04:43,120 --> 00:04:49,600
+B650, B650E, and B850 motherboards will have between two and four NVME SSD slots, including
+
+80
+00:04:49,600 --> 00:04:53,040
+that most will support at least one PCIe Gen 5 SSD.
+
+81
+00:04:53,040 --> 00:04:56,080
+Now, I don't recommend PCIe Gen 5 drives for the most users.
+
+82
+00:04:56,080 --> 00:04:57,919
+They're super expensive. They run hot.
+
+83
+00:04:57,919 --> 00:05:01,680
+They often share bandwidth with the main GPU slot, and they also don't provide any extra
+
+84
+00:05:01,680 --> 00:05:05,199
+gaming performance over Gen 3 or Gen 4 M.2 MVME drives.
+
+85
+00:05:05,199 --> 00:05:08,000
+You can check out our best SSD for gaming video for more on that.
+
+86
+00:05:08,000 --> 00:05:12,720
+X870 and X670 motherboards are generally going to have four and sometimes up to five
+
+87
+00:05:12,720 --> 00:05:18,560
+M.2 MVME SSD slots. Some AM5 motherboards with three or more M.2 drives have one of
+
+88
+00:05:18,560 --> 00:05:22,560
+the M.2 slots running only at half bandwidth at PCIe Gen 4.
+
+89
+00:05:22,560 --> 00:05:27,440
+This is usually shown as PCIe 4x2 instead of the regular BY4.
+
+90
+00:05:27,440 --> 00:05:32,400
+To best utilize that M.2 slot, you're going to want to buy a PCIe Gen 4 NVME SSD slot.
+
+91
+00:05:32,400 --> 00:05:35,120
+It's just going to effectively run at PCIe Gen 3 bandwidth.
+
+92
+00:05:35,120 --> 00:05:37,600
+Still quite fast and it's fine for an extra storage drive.
+
+93
+00:05:37,600 --> 00:05:42,560
+Now, rear panel USB connectivity is a big separation point for the budget versus mid-range
+
+94
+00:05:42,560 --> 00:05:44,560
+versus premium and creator motherboards.
+
+95
+00:05:44,560 --> 00:05:48,479
+Both the total number of USB ports as well as the speed of the USB ports themselves.
+
+96
+00:05:48,479 --> 00:05:51,199
+The square USBA connectors are usually colorcoded.
+
+97
+00:05:51,199 --> 00:05:53,520
+The black ones being USB 2.0 speed.
+
+98
+00:05:53,520 --> 00:05:56,000
+Those are good for slower devices like mice and keyboards.
+
+99
+00:05:56,000 --> 00:06:00,080
+USB 3.2 Gen 1 speed. Those are typically colored blue.
+
+100
+00:06:00,080 --> 00:06:04,000
+Then we've got USB 3.2 Gen 2 connections, often colored red.
+
+101
+00:06:04,000 --> 00:06:08,240
+There are also USB type-C connectors, which are smaller but faster connections.
+
+102
+00:06:08,240 --> 00:06:13,759
+Most X870 motherboards also come with at least one USB type-C port running at USB 4
+
+103
+00:06:13,759 --> 00:06:17,360
+speed. That's mostly useless for desktop PCs, at least right now.
+
+104
+00:06:17,360 --> 00:06:19,680
+So, don't spend extra just to get USB 4.
+
+105
+00:06:19,680 --> 00:06:23,680
+Let's talk about network connectivity because every motherboard has at least wired Ethernet.
+
+106
+00:06:23,680 --> 00:06:27,680
+The older motherboards are generally 1 GB connections, while most of the newer 600 and
+
+107
+00:06:27,680 --> 00:06:31,039
+800 series boards do come with at least 2.5 GB speed.
+
+108
+00:06:31,039 --> 00:06:33,120
+Some are faster, but check the specs.
+
+109
+00:06:33,120 --> 00:06:37,600
+Many motherboards also come with Wi-Fi and Bluetooth, either built-in or added in using
+
+110
+00:06:37,600 --> 00:06:42,800
+an M.2 Wi-Fi key. The fastest Wi-Fi speeds right now are Wi-Fi 7 on the latest B850
+
+111
+00:06:42,800 --> 00:06:48,960
+and X870 motherboards. You can also buy a USB, M.2, 2 or PCIe addin card to get Wi-Fi
+
+112
+00:06:48,960 --> 00:06:51,600
+and Bluetooth later. All right, let's talk about motherboard audio.
+
+113
+00:06:51,600 --> 00:06:53,759
+It's in the bottom lefthand corner of the motherboard.
+
+114
+00:06:53,759 --> 00:06:57,440
+It's made up of capacitors, shielding, and a realtech audio codec chip.
+
+115
+00:06:57,440 --> 00:07:01,919
+You use this audio anytime you plug in an analog device with a pole connector that looks
+
+116
+00:07:01,919 --> 00:07:06,319
+like this, either into rear panel audio connectors or the ones in the front panel of
+
+117
+00:07:06,319 --> 00:07:10,960
+your PC case. If instead you're plugging in a sound device with a digital connection
+
+118
+00:07:10,960 --> 00:07:16,319
+like USB or HDMI, then you're bypassing your onboard motherboard audio and you're offloading
+
+119
+00:07:16,319 --> 00:07:18,160
+that to a secondary device instead.
+
+120
+00:07:18,160 --> 00:07:20,160
+Budget audio codecs can sound fine.
+
+121
+00:07:20,160 --> 00:07:23,680
+They're typically in the 800 series, such as the ALC 897.
+
+122
+00:07:23,680 --> 00:07:28,000
+More premium audio codecs have better overall signal to noise ratios and additional
+
+123
+00:07:28,000 --> 00:07:31,919
+audio signal boost for front panel headphones like the ALC 1200.
+
+124
+00:07:31,919 --> 00:07:37,120
+The best audio codecs right now are the ALC 1220 or the newer but similar ALC 4080.
+
+125
+00:07:37,120 --> 00:07:40,960
+Both of which offer additional encoding and decoding support as well as support for
+
+126
+00:07:40,960 --> 00:07:44,479
+high impedance headphones. Finally, we've got a couple other features to consider.
+
+127
+00:07:44,479 --> 00:07:48,479
+Motherboard VRM are the power delivery in the half square around the CPU.
+
+128
+00:07:48,479 --> 00:07:53,280
+This used to be a bigger issue, but for gamers looking to use a Ryzen 5 or 7 CPU, virtually
+
+129
+00:07:53,280 --> 00:07:55,599
+any Ryzen motherboard will have good enough VRM.
+
+130
+00:07:55,599 --> 00:08:00,400
+If you're buying a Ryzen 9950X, 9950X3D, or higher core count CPU, you're going to want
+
+131
+00:08:00,400 --> 00:08:04,560
+to get a motherboard with a strong VRM that won't potentially overheat during heavy
+
+132
+00:08:04,560 --> 00:08:08,160
+allcore workloads, which we'll go over in the creator and ultra premium motherboard
+
+133
+00:08:08,160 --> 00:08:12,080
+section. Speaking of power delivery, every Ryzen motherboard will have between one and
+
+134
+00:08:12,080 --> 00:08:16,160
+two EPS power connectors, usually in the upper leftand corner of the motherboard.
+
+135
+00:08:16,160 --> 00:08:20,319
+For motherboards with two EPS power connectors, while you can technically run it with
+
+136
+00:08:20,319 --> 00:08:23,360
+just one connected, I recommend that you utilize both.
+
+137
+00:08:23,360 --> 00:08:27,120
+So, make sure your PSU supports enough EPS power cables for your motherboard.
+
+138
+00:08:27,120 --> 00:08:32,959
+Some newer motherboards now come with an additional 8pin PCIe GPU connector on the motherboard
+
+139
+00:08:32,959 --> 00:08:36,479
+itself, which is supposed to increase stability during GPU use.
+
+140
+00:08:36,479 --> 00:08:40,640
+If you do want to use this, just make sure that your PSU has enough GPU 8 pin power
+
+141
+00:08:40,640 --> 00:08:42,640
+cables to support it and your GPU.
+
+142
+00:08:42,640 --> 00:08:46,399
+While every motherboard comes with at least troubleshooting LEDs to help if your system
+
+143
+00:08:46,399 --> 00:08:50,320
+doesn't boot correctly, some higherend motherboards do come with postcode readouts which
+
+144
+00:08:50,320 --> 00:08:53,760
+give an actual code that you can look up to help in troubleshooting phase.
+
+145
+00:08:53,760 --> 00:08:57,920
+Personally, I think every mid-range and higher motherboard should have a postcode readout.
+
+146
+00:08:57,920 --> 00:09:02,480
+But unfortunately, this feature is usually price gated behind the more expensive X870
+
+147
+00:09:02,480 --> 00:09:06,640
+motherboards. Finally, one more issue to be aware of is that users reported higher than
+
+148
+00:09:06,640 --> 00:09:12,399
+normal failure rates for Ryzen 9000 series X3D CPUs on ASRock motherboards in 2025.
+
+149
+00:09:12,399 --> 00:09:15,440
+ASRock released a number of BIOS updates to address the issue.
+
+150
+00:09:15,440 --> 00:09:20,720
+I did a whole video in 2026 analyzing the failure data over time, CPU sales, and other
+
+151
+00:09:20,720 --> 00:09:25,120
+reports. Based on my review, I believe that ASRock essentially solved these issues in
+
+152
+00:09:25,120 --> 00:09:29,040
+early 2026 when using a BIOS that is 3.50 50 or later.
+
+153
+00:09:29,040 --> 00:09:33,440
+And they were always fine with Ryzen 7000 series and many 9000 series CPUs.
+
+154
+00:09:33,440 --> 00:09:38,560
+So, I'm going to recommend ASRock motherboards for even the 9800 X3D and 9850 X3D CPUs.
+
+155
+00:09:38,560 --> 00:09:43,120
+But if that makes you uneasy, feel free to buy a motherboard from MSI, ASUS, or Gigabyte
+
+156
+00:09:43,120 --> 00:09:46,640
+instead. If you do go with an ASRock board, just update your BIOS to the latest version
+
+157
+00:09:46,640 --> 00:09:48,240
+as I recommend for all motherboards.
+
+158
+00:09:48,240 --> 00:09:51,600
+All right, let's jump into our product recommendations for best Ryzen motherboard in
+
+159
+00:09:51,600 --> 00:09:54,399
+2026, which are all linked down in the video description.
+
+160
+00:09:54,399 --> 00:09:57,600
+So, check out those for current pricing and availability in your region.
+
+161
+00:09:57,600 --> 00:10:00,959
+We're going to keep this list updated, including adding new motherboards as they come
+
+162
+00:10:00,959 --> 00:10:03,839
+on the market or getting rid of old ones as they leave the market.
+
+163
+00:10:03,839 --> 00:10:06,000
+I've also linked our how to build a PC playlist.
+
+164
+00:10:06,000 --> 00:10:10,880
+It has videos on every PC component from coolers to PSUs to CPU and GPU combos.
+
+165
+00:10:10,880 --> 00:10:14,720
+And we've got our PC build list playlist with individual build guides for many popular
+
+166
+00:10:14,720 --> 00:10:19,120
+Ryzen CPUs. All right, let's jump into the best AM4 motherboard for Ryzen 5000 series
+
+167
+00:10:19,120 --> 00:10:21,360
+CPUs. I'm going to give you two picks here.
+
+168
+00:10:21,360 --> 00:10:24,480
+There's basically two reasons you're going to be buying one of these motherboards in
+
+169
+00:10:24,480 --> 00:10:29,279
+2026. Either you're building kind of a really budget gaming PC with like the Ryzen 5500
+
+170
+00:10:29,279 --> 00:10:34,079
+or just released 5500F or you're going to be upgrading your existing motherboard because
+
+171
+00:10:34,079 --> 00:10:38,399
+you're dropping in a 5800 X3 with 32 gigs of DDR4 RAM.
+
+172
+00:10:38,399 --> 00:10:41,120
+Like, hey, my older motherboard is PCI Gen 3.
+
+173
+00:10:41,120 --> 00:10:46,000
+I want a PCI Gen 4 one. So, I'm going to give you B550 picks here because these are
+
+174
+00:10:46,000 --> 00:10:52,640
+PCIe Gen 4. Even if you go with a 5500, the Ryzen 5500, which is PCI Gen 3 locked, you
+
+175
+00:10:52,640 --> 00:10:53,839
+may want to upgrade in the future.
+
+176
+00:10:53,839 --> 00:10:59,200
+And these motherboards cost just as much as the, you know, more budgetous A520 and B450
+
+177
+00:10:59,200 --> 00:11:02,320
+motherboards. So, with all that out of the way, basically going to give you two picks
+
+178
+00:11:02,320 --> 00:11:07,120
+here. I like on the MicroATX side because my MicroATX is often a little bit cheaper.
+
+179
+00:11:07,120 --> 00:11:10,000
+I like the MS B550M Pro VDH Wi-Fi.
+
+180
+00:11:10,000 --> 00:11:11,760
+I've recommended this board for a long time.
+
+181
+00:11:11,760 --> 00:11:16,399
+It has entry-level audio. It's got two M.2 slots on it, one of which has a heat shield.
+
+182
+00:11:16,399 --> 00:11:18,720
+In terms of the rear panel, USB connectivity.
+
+183
+00:11:18,720 --> 00:11:22,160
+It's got four high-speed USB ports, two USB 2.0 ports.
+
+184
+00:11:22,160 --> 00:11:24,399
+Tons of connectivity for a motherboard at this price range.
+
+185
+00:11:24,399 --> 00:11:28,880
+And it's got Wi-Fi. And for whatever reason, I find a lot of budget builders need Wi-Fi.
+
+186
+00:11:28,880 --> 00:11:32,079
+Maybe they just can't get a wired Ethernet connection to where they're at.
+
+187
+00:11:32,079 --> 00:11:33,920
+So, this is a good one for $89.
+
+188
+00:11:33,920 --> 00:11:39,200
+Just note that it looks like MSI is phasing that one out in favor of a kind of rebranded
+
+189
+00:11:39,200 --> 00:11:42,880
+one. It's the same motherboard except with better looking heat sinks on it.
+
+190
+00:11:42,880 --> 00:11:47,519
+Kind of looks cool, gamer. and they've upgraded the Wi-Fi on this to Wi-Fi 6E.
+
+191
+00:11:47,519 --> 00:11:51,120
+So, if you are somebody who needs better Wi-Fi, maybe spend the extra $10 and pick this
+
+192
+00:11:51,120 --> 00:11:55,200
+one up instead. For those of you who are upgrading your your existing motherboard to
+
+193
+00:11:55,200 --> 00:12:00,000
+with a 5800 X3D and your existing 32 gigs of DDR4 RAM because we got the RAM crisis
+
+194
+00:12:00,000 --> 00:12:03,839
+right now, and you want something that's a little flashier, a little bit more gamey,
+
+195
+00:12:03,839 --> 00:12:07,839
+I would probably go with the Asus Tough Gaming B550- plus Wi-Fi, too.
+
+196
+00:12:07,839 --> 00:12:11,600
+Now, unfortunately, the second version of this motherboard, they've dropped the audio
+
+197
+00:12:11,600 --> 00:12:14,880
+codec down to ALC 897. It's not upgraded audio.
+
+198
+00:12:14,880 --> 00:12:19,760
+However, I will say they've added additional audio capacitors over what you typically
+
+199
+00:12:19,760 --> 00:12:20,959
+find, which is three to four.
+
+200
+00:12:20,959 --> 00:12:23,440
+So, that is nice. It's going to give you a little bit more of a boost.
+
+201
+00:12:23,440 --> 00:12:26,320
+And they've got the full suite of audio connectors here as well.
+
+202
+00:12:26,320 --> 00:12:29,680
+And then in terms of the rear panel USB connectivity, it's really nice.
+
+203
+00:12:29,680 --> 00:12:34,639
+It's got six high-speed USB ports, including a type-C and then two USB 2.0 ports.
+
+204
+00:12:34,639 --> 00:12:37,360
+Both of the M.2s have heat shields to them.
+
+205
+00:12:37,360 --> 00:12:39,760
+It's $110. It's a nice little upgrade board.
+
+206
+00:12:39,760 --> 00:12:44,160
+All right, let's jump into the best cheap AM5 motherboard for Ryzen 7000 and 9000 series
+
+207
+00:12:44,160 --> 00:12:48,480
+CPUs. Especially if you're doing just an ultra cheap build with a Ryzen 7500F, maybe
+
+208
+00:12:48,480 --> 00:12:52,160
+doing a small form factor build where the loss of precision boost overdrive.
+
+209
+00:12:52,160 --> 00:12:55,040
+That's AMD's auto overclocking feature doesn't really matter to you.
+
+210
+00:12:55,040 --> 00:12:58,639
+You can now pick up A620 motherboards cheaper than B650.
+
+211
+00:12:58,639 --> 00:13:02,240
+$89 for the ASRock A620 AM-X Wi-Fi.
+
+212
+00:13:02,240 --> 00:13:04,560
+It's a great motherboard. Comes with Wi-Fi on it.
+
+213
+00:13:04,560 --> 00:13:07,600
+Comes with pretty decent rear panel USB connectivity.
+
+214
+00:13:07,600 --> 00:13:12,160
+Comes with four high-speed USB ports, including a type-C, two USB 2.0 ports.
+
+215
+00:13:12,160 --> 00:13:16,720
+Has two M.2s on it. Neither one have heat sinks, but again, not that big of a deal.
+
+216
+00:13:16,720 --> 00:13:21,920
+Not a lot to say about this. $89 right now with Wi-Fi, and it's pretty dirt cheap.
+
+217
+00:13:21,920 --> 00:13:27,519
+The other cheap option here is the ASRock B850 M-X Wi-Fi revision 2.
+
+218
+00:13:27,519 --> 00:13:31,040
+Now, this one actually has a PCIe Gen 5 GPU slot to it.
+
+219
+00:13:31,040 --> 00:13:35,200
+It has one of the M.2s with a heat shield on it, which is really nice.
+
+220
+00:13:35,200 --> 00:13:39,200
+Heat spreader. And on top of that, it's basically the same motherboard otherwise, except
+
+221
+00:13:39,200 --> 00:13:41,440
+you get the precision boost overdrive here.
+
+222
+00:13:41,440 --> 00:13:46,000
+So, if you don't mind spending $ 20 to $30 more with the Wi-Fi on it, this is a pretty
+
+223
+00:13:46,000 --> 00:13:50,320
+good one to pick up as well. Let's jump into the best budget AM5 motherboard for Ryzen
+
+224
+00:13:50,320 --> 00:13:54,560
+7000 and 9000 series CPUs. So, if you're looking the best budget motherboard for like
+
+225
+00:13:54,560 --> 00:14:00,639
+a Ryzen 9600X, best motherboard for even a Ryzen 7800 X3D, 7700 X3D, these are some
+
+226
+00:14:00,639 --> 00:14:03,600
+great ones. And I'm going to show you my top pick first, but you're looking to spend
+
+227
+00:14:03,600 --> 00:14:07,519
+here about $150 down to $130 in that price range.
+
+228
+00:14:07,519 --> 00:14:09,519
+Don't overspend on any of these motherboards.
+
+229
+00:14:09,519 --> 00:14:13,920
+And check the next category because there's often huge sales right now on premium motherboards
+
+230
+00:14:13,920 --> 00:14:16,720
+with slightly better features or even sometimes way better features.
+
+231
+00:14:16,720 --> 00:14:18,480
+But let me jump into my top pick.
+
+232
+00:14:18,480 --> 00:14:21,760
+That is the MSI Pro B850 M-8 Wi-Fi.
+
+233
+00:14:21,760 --> 00:14:23,199
+Now, why is this my top pick?
+
+234
+00:14:23,199 --> 00:14:28,160
+Number one, MSI has cut the price down to $150, sometimes $140 on sale.
+
+235
+00:14:28,160 --> 00:14:31,680
+That's insane. They initially char try to charge like $180 for this motherboard.
+
+236
+00:14:31,680 --> 00:14:35,279
+Too much, but it does have more like $180 motherboard features.
+
+237
+00:14:35,279 --> 00:14:37,040
+Look at the rear panel USB connectivity.
+
+238
+00:14:37,040 --> 00:14:42,800
+It's insane. Eight highspeed USB ports, two type-C's on there, and 5 GB wired LAN.
+
+239
+00:14:42,800 --> 00:14:44,079
+That is really, really crazy.
+
+240
+00:14:44,079 --> 00:14:47,519
+It's got Wi-Fi 7 on it. This is one of the two boards I'm going to show you that have
+
+241
+00:14:47,519 --> 00:14:50,720
+Wi-Fi 7 on them. So, it's got tons of really good connectivity.
+
+242
+00:14:50,720 --> 00:14:54,399
+I think the styling looks pretty good as long as you don't want like matte black or
+
+243
+00:14:54,399 --> 00:14:55,760
+you're not looking for an all white board.
+
+244
+00:14:55,760 --> 00:14:58,079
+But, I think it'll match just about any color scheme out there.
+
+245
+00:14:58,079 --> 00:15:03,120
+either black or white. It's got a heat shield over the top M.2, two M.2s in total.
+
+246
+00:15:03,120 --> 00:15:05,760
+It's just an overall great motherboard for $150.
+
+247
+00:15:05,760 --> 00:15:08,639
+Now, if you are looking for something a little bit cheaper and you don't mind giving
+
+248
+00:15:08,639 --> 00:15:12,880
+up a little bit of the rear panel USB connectivity, but still getting Wi-Fi 7, let me
+
+249
+00:15:12,880 --> 00:15:16,079
+introduce you to the ASRock B850M Challenger Wi-Fi.
+
+250
+00:15:16,079 --> 00:15:18,240
+There's a non- Wi-Fi version of this motherboard.
+
+251
+00:15:18,240 --> 00:15:20,720
+Often just sells for only like5 or $6 cheaper.
+
+252
+00:15:20,720 --> 00:15:24,000
+I just get the Wi-Fi one. Even if you don't need the Wi-Fi, at least you get Bluetooth
+
+253
+00:15:24,000 --> 00:15:26,000
+and stuff like that. I like this one quite a bit.
+
+254
+00:15:26,000 --> 00:15:31,519
+VRM are pretty decent on it. It's got one heat shield on it on its two M.2s and it's
+
+255
+00:15:31,519 --> 00:15:34,000
+pretty robust looking one. Uh it's all black.
+
+256
+00:15:34,000 --> 00:15:37,839
+I love the styling on this. The Challenger obviously they're ripping off a who's tough
+
+257
+00:15:37,839 --> 00:15:41,440
+here. But I got to tell you, you know, I mean, if you can't beat them, join them, right?
+
+258
+00:15:41,440 --> 00:15:43,279
+Cuz it looks really, really sick.
+
+259
+00:15:43,279 --> 00:15:47,519
+In terms of the rear pedal USB connectivity, good, but not quite as good as the MSI
+
+260
+00:15:47,519 --> 00:15:50,880
+board. Obviously, this is only $130, so you're saving 20 bucks.
+
+261
+00:15:50,880 --> 00:15:55,920
+You're just basically same number of ports except no type-C's on this one and two of
+
+262
+00:15:55,920 --> 00:15:58,240
+the ports drop down to USB 2.0 speed.
+
+263
+00:15:58,240 --> 00:16:00,480
+Otherwise, pretty good. Six high-speed USB ports.
+
+264
+00:16:00,480 --> 00:16:02,399
+Again, those two USB 2.0 ports.
+
+265
+00:16:02,399 --> 00:16:06,320
+2 and 1/2 GB LAN. That's usually more than anybody really needs.
+
+266
+00:16:06,320 --> 00:16:09,279
+Uh especially if that's your Wi-Fi uh connection out there.
+
+267
+00:16:09,279 --> 00:16:11,199
+And like I said, Wi-Fi 7 on it.
+
+268
+00:16:11,199 --> 00:16:14,240
+Pretty good motherboard here for just $130.
+
+269
+00:16:14,240 --> 00:16:17,040
+And then here's a board that's been around for a little while that I do like quite a
+
+270
+00:16:17,040 --> 00:16:20,240
+bit. It's a Gigabyte B850M Eagle Wi-Fi 6E.
+
+271
+00:16:20,240 --> 00:16:22,720
+out Wi-Fi 7 on this. Two M.2s on it.
+
+272
+00:16:22,720 --> 00:16:24,800
+It's got one of them with a heat shield.
+
+273
+00:16:24,800 --> 00:16:26,079
+I think it looks really nice.
+
+274
+00:16:26,079 --> 00:16:27,839
+It's a kind of a triedand-true motherboard.
+
+275
+00:16:27,839 --> 00:16:31,600
+Four high-speed USB ports and four USB 2.0 ports on the back.
+
+276
+00:16:31,600 --> 00:16:34,639
+So, a little bit slower. One of those is a type-C, which is nice.
+
+277
+00:16:34,639 --> 00:16:36,720
+Got the built-in rear IO shield on it.
+
+278
+00:16:36,720 --> 00:16:37,839
+Kind of not much more to say.
+
+279
+00:16:37,839 --> 00:16:41,199
+There is also the Gaming X version of this one.
+
+280
+00:16:41,199 --> 00:16:42,959
+It's basically the same motherboard.
+
+281
+00:16:42,959 --> 00:16:44,880
+It just looks a little bit cooler.
+
+282
+00:16:44,880 --> 00:16:47,600
+Really, that's it. The VRM slightly stronger on this one.
+
+283
+00:16:47,600 --> 00:16:49,680
+160 feels like a little too much to pay.
+
+284
+00:16:49,680 --> 00:16:52,079
+I'd probably stick it out with $149.
+
+285
+00:16:52,079 --> 00:16:53,839
+And there's also an ICE version as well.
+
+286
+00:16:53,839 --> 00:16:55,120
+Let's jump into the best motherboard.
+
+287
+00:16:55,120 --> 00:16:58,959
+Ryzen 7000, 9000 series CPUs in the mid range.
+
+288
+00:16:58,959 --> 00:17:00,800
+So, we're looking for ATX size motherboards.
+
+289
+00:17:00,800 --> 00:17:04,959
+And these are all going to have regular entry audio on them, but they're going to have
+
+290
+00:17:04,959 --> 00:17:10,240
+more USB features. They're going to have obviously more PCIe slots and likely at least
+
+291
+00:17:10,240 --> 00:17:15,360
+three M.2s on them. We're going to start off with a good pick right now as its price.
+
+292
+00:17:15,360 --> 00:17:20,140
+Often this is overpriced and that is the Asus tough gaming B650E-
+
+293
+00:17:20,640 --> 00:17:24,720
+that is a very deceptive name because it shares a name with the more premium Asus tough
+
+294
+00:17:24,720 --> 00:17:28,699
+motherboards. Just note the more premium one is the B650E-
+
+295
+00:17:29,200 --> 00:17:34,000
+Plus. So if you see the Dash Plus that means it's got upgraded audio, upgraded USB features,
+
+296
+00:17:34,000 --> 00:17:38,240
+and other things like that. However, this is a pretty good motherboard and for $145
+
+297
+00:17:38,240 --> 00:17:39,440
+is actually a really good price.
+
+298
+00:17:39,440 --> 00:17:41,919
+Although premium motherboards are going for about the same price.
+
+299
+00:17:41,919 --> 00:17:43,360
+Check the links in the video description.
+
+300
+00:17:43,360 --> 00:17:44,480
+At least at the time of filming.
+
+301
+00:17:44,480 --> 00:17:46,000
+Uh, what do I like about this motherboard?
+
+302
+00:17:46,000 --> 00:17:48,080
+Not only does it look cool, it's the Suzu gaming.
+
+303
+00:17:48,080 --> 00:17:51,840
+It has one M.2 heat sink on it out of three M.2s on it.
+
+304
+00:17:51,840 --> 00:17:57,360
+Uh, it's got pretty decent, not phenomenal rear panel USB connectivity to it, five high-speed
+
+305
+00:17:57,360 --> 00:18:02,400
+USB ports, including a Type-C, Wi-Fi 6E, and it's got 2 and 12 GB LAN to it.
+
+306
+00:18:02,400 --> 00:18:06,320
+I think it looks super nice. And if you're looking for a nicer motherboard, but you
+
+307
+00:18:06,320 --> 00:18:08,880
+don't want to spend a lot of extra money, this is a pretty good pick.
+
+308
+00:18:08,880 --> 00:18:12,640
+Another good standby here is the Gigabyte B850 Eagle Wi-Fi 6E.
+
+309
+00:18:12,640 --> 00:18:14,480
+There used to be a gaming X version.
+
+310
+00:18:14,480 --> 00:18:17,520
+However, at least in the US, there doesn't seem like it's really available.
+
+311
+00:18:17,520 --> 00:18:21,919
+It's like $300 now. But you if it does come back in the market, it's a good alternative
+
+312
+00:18:21,919 --> 00:18:27,520
+as well. And I like the B850 Eagle because not only does it have three M.2s on it, so
+
+313
+00:18:27,520 --> 00:18:31,360
+two thumbs up. It's got one with a heat sink on it and it has pretty decent rear panel
+
+314
+00:18:31,360 --> 00:18:34,960
+USB connectivity. Somewhat similar to the Asus Toughboard.
+
+315
+00:18:34,960 --> 00:18:38,720
+It's got basically five high-speed USB ports, including a type-C here.
+
+316
+00:18:38,720 --> 00:18:43,840
+And it's got four USB 2.0 0 port, so slightly more connectivity uh by a port basically.
+
+317
+00:18:43,840 --> 00:18:47,440
+Wi-Fi 6E on it. It's very, very similar, $150.
+
+318
+00:18:47,440 --> 00:18:49,440
+There is an all-white ICE version as well.
+
+319
+00:18:49,440 --> 00:18:53,360
+Uh MSI's boards are kind of oddly priced right now, but I'm going to pick out what I
+
+320
+00:18:53,360 --> 00:18:57,980
+think is probably the best one right now, and that is the MSI Pro B850-V.
+
+321
+00:18:58,160 --> 00:19:00,400
+This is a relatively new board on the market.
+
+322
+00:19:00,400 --> 00:19:04,559
+I think they're basically just repackaging their - S board with a slightly better heat
+
+323
+00:19:04,559 --> 00:19:07,919
+sink on it. They're going to pair it with Wi-Fi 7, which I really love.
+
+324
+00:19:07,919 --> 00:19:09,840
+This is I love Wi-Fi 7 on it.
+
+325
+00:19:09,840 --> 00:19:12,160
+I'm just going to tell you the rear panel not amazing.
+
+326
+00:19:12,160 --> 00:19:17,520
+Four high-speed USB ports including two type-C's or USB 2.0 ports, but 5 gigabit LAN.
+
+327
+00:19:17,520 --> 00:19:22,320
+So maybe if that sways you. I do like the CMOS clear button as well as a BIOS flashback
+
+328
+00:19:22,320 --> 00:19:24,320
+button is on the back of the motherboard.
+
+329
+00:19:24,320 --> 00:19:26,000
+I think everybody should do that.
+
+330
+00:19:26,000 --> 00:19:29,840
+I don't want to have to use a screwdriver and like underneath the graphics card to clear
+
+331
+00:19:29,840 --> 00:19:33,120
+my CMOS when I need to. I'd love to just p be able to push a button to it.
+
+332
+00:19:33,120 --> 00:19:36,799
+It only has two of the uh audio jacks in the back.
+
+333
+00:19:36,799 --> 00:19:38,080
+That's probably all you need.
+
+334
+00:19:38,080 --> 00:19:39,600
+I think the styling looks nice.
+
+335
+00:19:39,600 --> 00:19:44,240
+$169 is a little steep. I really think this motherboard belongs more like $150.
+
+336
+00:19:44,240 --> 00:19:48,400
+All right, let's jump in the best motherboard for Ryzen 7,000 9000 series CPUs.
+
+337
+00:19:48,400 --> 00:19:51,840
+So, these are going to be premium motherboards, premium gaming motherboards.
+
+338
+00:19:51,840 --> 00:19:57,039
+So, we're looking here for upgraded audio ALC 1200, 1220 or 4080 codecs on them.
+
+339
+00:19:57,039 --> 00:19:59,840
+We want at least three M.2s, all full bandwidth.
+
+340
+00:19:59,840 --> 00:20:03,440
+And we want them all with heat shields, or at least the vast majority of them with heat
+
+341
+00:20:03,440 --> 00:20:06,080
+shields. We want good rear panel USB connectivity.
+
+342
+00:20:06,080 --> 00:20:09,520
+And of course, it has to look amazing, like a gaming motherboard, basically.
+
+343
+00:20:09,520 --> 00:20:12,480
+Let me start off with an insane banger of a deal right now.
+
+344
+00:20:12,480 --> 00:20:14,160
+I don't know how long this is going to last.
+
+345
+00:20:14,160 --> 00:20:17,520
+Typically, this motherboard sells for about $160 to $170.
+
+346
+00:20:17,520 --> 00:20:19,280
+And it is worth it at that price.
+
+347
+00:20:19,280 --> 00:20:23,840
+You, this price may go away, but right now at $132, I would buy nothing other than this,
+
+348
+00:20:23,840 --> 00:20:25,600
+unless you want something much higherend.
+
+349
+00:20:25,600 --> 00:20:28,539
+And that's the Asus Tough Gaming B650E-
+
+350
+00:20:28,880 --> 00:20:31,679
+Plus. Remember, the Dash Plus is the more upgraded version.
+
+351
+00:20:31,679 --> 00:20:34,720
+If it was B650E- that's more mid-range features.
+
+352
+00:20:34,720 --> 00:20:37,520
+So, this have upgraded audio ALC 1220 on it.
+
+353
+00:20:37,520 --> 00:20:40,400
+It's got three M.2s. All of them have heat spreaders on them.
+
+354
+00:20:40,400 --> 00:20:42,799
+It's got pretty insane styling on it.
+
+355
+00:20:42,799 --> 00:20:47,840
+I think ASUS has done an enormous job with his tough gaming styling on the B650E and
+
+356
+00:20:47,840 --> 00:20:52,880
+B850. Remember, it's P B650E, so it does have PCIe Gen 5 GPU slot.
+
+357
+00:20:52,880 --> 00:20:56,640
+You're covered there. In terms of it rear panel USB connectivity, it's got tons of rear
+
+358
+00:20:56,640 --> 00:21:01,840
+panel. It's got four high-speed USB ports, six USB 2.0 0 ports, 2 and 12 GB LAN, and
+
+359
+00:21:01,840 --> 00:21:05,919
+Wi-Fi 6E as long as well as a full suite of audio connectors to it.
+
+360
+00:21:05,919 --> 00:21:07,600
+BIOS Flashback there as well.
+
+361
+00:21:07,600 --> 00:21:12,080
+If you're looking for a great motherboard on the premium side and maximizing value,
+
+362
+00:21:12,080 --> 00:21:16,159
+this is my pick. There is also a B850 version of this motherboard right now at $28.
+
+363
+00:21:16,159 --> 00:21:17,520
+I'd probably give it a hard skip.
+
+364
+00:21:17,520 --> 00:21:22,000
+Often you can find it for more like $180 where there's not that big a gulf between the
+
+365
+00:21:22,000 --> 00:21:26,960
+B650E version and this one. What do you get for the extra money basically or the B850
+
+366
+00:21:26,960 --> 00:21:31,840
+version? You get these ports here that were USB 2.0 on the B650E version.
+
+367
+00:21:31,840 --> 00:21:36,000
+They go to a higher speed and on top of that you pick up Wi-Fi 7 on it.
+
+368
+00:21:36,000 --> 00:21:37,919
+So that is really nice overall.
+
+369
+00:21:37,919 --> 00:21:41,840
+If you're looking for a microATX more premium motherboard, I like the ASRock Phantom
+
+370
+00:21:41,840 --> 00:21:46,000
+Gaming Riptide. Now the good news about this is there's also an all-white version if
+
+371
+00:21:46,000 --> 00:21:48,080
+you're looking for it. It's the Steel Legend version.
+
+372
+00:21:48,080 --> 00:21:50,720
+We'll talk more about that in the all white motherboards in a little bit.
+
+373
+00:21:50,720 --> 00:21:52,880
+But $160, pretty good price point.
+
+374
+00:21:52,880 --> 00:21:55,039
+Often you can find it for more like $150.
+
+375
+00:21:55,039 --> 00:21:59,039
+has pretty good rear panel USB connectivity, four high-speed USB ports, including a
+
+376
+00:21:59,039 --> 00:22:04,559
+type-C, four USB 2.0 ports, two and a half GB LAN, and it's got Wi-Fi 7 on it as well,
+
+377
+00:22:04,559 --> 00:22:08,480
+and it looks pretty nice. It also has three M.2s, two of which have heat spreaders on
+
+378
+00:22:08,480 --> 00:22:12,480
+them. I also really like the ASRock Phantom Gaming X870 Riptide.
+
+379
+00:22:12,480 --> 00:22:15,280
+Now, this has Wi-Fi 7 on it. Only three M.2s.
+
+380
+00:22:15,280 --> 00:22:19,600
+That's why I'm not really considering it a creator motherboard cuz I want to see four
+
+381
+00:22:19,600 --> 00:22:23,919
+M.2s on those. But, it's got insane rear panel USB connectivity to it.
+
+382
+00:22:23,919 --> 00:22:28,880
+Look at this. It basically has four, five, six, seven high-speed USB ports, including
+
+383
+00:22:28,880 --> 00:22:32,159
+two type-C's or USB 2.0 ports on it.
+
+384
+00:22:32,159 --> 00:22:34,720
+Wi-Fi 7, two and a half gigabit LAN to it.
+
+385
+00:22:34,720 --> 00:22:38,240
+There is a B850 version of this motherboard with almost identical features.
+
+386
+00:22:38,240 --> 00:22:40,000
+You can just pick up whichever one suits you.
+
+387
+00:22:40,000 --> 00:22:42,000
+Or maybe this one has slightly better features.
+
+388
+00:22:42,000 --> 00:22:45,520
+All right, let's jump into the B850 MSI Tomahawk.
+
+389
+00:22:45,520 --> 00:22:48,000
+Now, here's my problem with the B850 Tomahawk.
+
+390
+00:22:48,000 --> 00:22:50,000
+I love the motherboard. It's a great motherboard.
+
+391
+00:22:50,000 --> 00:22:54,720
+In fact, it's the only V850 out there with three type C's on the back, which if you're
+
+392
+00:22:54,720 --> 00:22:58,640
+looking for that feature, that is an absolute two thumbs up.
+
+393
+00:22:58,640 --> 00:23:04,000
+And it's got an additional three more high-speed USB ports along with four USB 2.0 ports,
+
+394
+00:23:04,000 --> 00:23:08,720
+5 GB LAN, Wi-Fi 7 on it. There are some new versions of this motherboard.
+
+395
+00:23:08,720 --> 00:23:11,919
+So, the one we're looking at here has the green logoing.
+
+396
+00:23:11,919 --> 00:23:13,440
+I think that looks absolutely fine.
+
+397
+00:23:13,440 --> 00:23:18,400
+However, they've got a newer version that's about $20 more called the B850 Tomach Max
+
+398
+00:23:18,400 --> 00:23:24,000
+Wi-Fi 2 instead that basically replaces that with a more muted kind of white to to black
+
+399
+00:23:24,000 --> 00:23:29,039
+logoing instead for $229. But my big issue with this is right now is the price.
+
+400
+00:23:29,039 --> 00:23:33,679
+When this was down at $180ish dollars, it was a great pickup, but right now it's kind
+
+401
+00:23:33,679 --> 00:23:36,080
+of slamming right into those X870 motherboards.
+
+402
+00:23:36,080 --> 00:23:38,799
+So, check the link in the video description cuz it often does go on sale.
+
+403
+00:23:38,799 --> 00:23:44,159
+Similarly, I love the Gigabyte B850 Aorus Elite Wi-Fi 7 motherboard, especially now
+
+404
+00:23:44,159 --> 00:23:47,440
+that they are coming with upgraded ALC 1220 audio on them.
+
+405
+00:23:47,440 --> 00:23:51,200
+This is the revision two of it, and it's got insane VRMs.
+
+406
+00:23:51,200 --> 00:23:53,280
+It's got crazy good black styling.
+
+407
+00:23:53,280 --> 00:23:57,679
+It's got a lot of the easy building tools that a lot of the other newer B850s come with.
+
+408
+00:23:57,679 --> 00:23:59,679
+Look at that easy lift latch there.
+
+409
+00:23:59,679 --> 00:24:01,919
+It comes with three M.2s on them.
+
+410
+00:24:01,919 --> 00:24:05,840
+And in terms of rear panel USB connectivity, this one's just got it for days.
+
+411
+00:24:05,840 --> 00:24:11,520
+Look at this. We've got basically 2, 6, 7, eight high-speed USB ports, including a type-C,
+
+412
+00:24:11,520 --> 00:24:14,960
+four more USB 2.0 ports. It's got Wi-Fi 7 on it.
+
+413
+00:24:14,960 --> 00:24:19,200
+It's a banger of a motherboard, but my big problem with it is the price right now at
+
+414
+00:24:19,200 --> 00:24:23,120
+the time of filming. $29. This motherboard's gone for as little as $180.
+
+415
+00:24:23,120 --> 00:24:26,320
+I like it. They're better because there are X870 motherboards.
+
+416
+00:24:26,320 --> 00:24:27,919
+It's running slam into right now.
+
+417
+00:24:27,919 --> 00:24:31,039
+Of course, check those links in the video description cuz this is another one that often
+
+418
+00:24:31,039 --> 00:24:34,880
+goes on sale. All right, let's jump into the ultimate gaming and creator motherboards
+
+419
+00:24:34,880 --> 00:24:37,600
+for Ryzen 7000 9000 series CPUs.
+
+420
+00:24:37,600 --> 00:24:38,640
+What are we looking for here?
+
+421
+00:24:38,640 --> 00:24:41,279
+We're looking for four full bandwidth M.2s on them.
+
+422
+00:24:41,279 --> 00:24:45,279
+We're looking for insane rear panel USB connectivity, upgraded audio, and of course,
+
+423
+00:24:45,279 --> 00:24:46,960
+it's got to look absolutely amazing.
+
+424
+00:24:46,960 --> 00:24:49,679
+And we really want to have features like Wi-Fi 7.
+
+425
+00:24:49,679 --> 00:24:52,159
+We don't want to cut any corners at this point.
+
+426
+00:24:52,159 --> 00:24:54,720
+But look at this one. This is a B850 motherboard.
+
+427
+00:24:54,720 --> 00:24:57,440
+Jason, this is B850. What's I want an X870.
+
+428
+00:24:57,440 --> 00:24:59,440
+This is an insane B850 motherboard.
+
+429
+00:24:59,440 --> 00:25:01,600
+better than many X870s out there.
+
+430
+00:25:01,600 --> 00:25:03,919
+This is the Asus Rockstricks B50-F.
+
+431
+00:25:03,919 --> 00:25:07,760
+This motherboard forever has been massively overpriced at like $300.
+
+432
+00:25:07,760 --> 00:25:10,720
+Like, why would you buy it? At $200, it makes way more sense.
+
+433
+00:25:10,720 --> 00:25:13,279
+Four full bandwidth M.2s. It looks insane.
+
+434
+00:25:13,279 --> 00:25:14,960
+Got a great audio section to it.
+
+435
+00:25:14,960 --> 00:25:17,039
+Terms of the rear panel USB connectivity.
+
+436
+00:25:17,039 --> 00:25:19,919
+It has eight high-speed USB ports, two type-C's.
+
+437
+00:25:19,919 --> 00:25:22,480
+Then, it's got four more USB 2.0 ports.
+
+438
+00:25:22,480 --> 00:25:25,279
+The the rear networking 2 and a half GB LAN.
+
+439
+00:25:25,279 --> 00:25:26,799
+That's most that's enough for most people.
+
+440
+00:25:26,799 --> 00:25:29,039
+I wish it was five, but not a big deal.
+
+441
+00:25:29,039 --> 00:25:33,600
+Wi-Fi 7 on it and it looks absolutely incredible.
+
+442
+00:25:33,600 --> 00:25:37,679
+I would easily pick this up over that's why I was kind of dissing the Aoris Elite and
+
+443
+00:25:37,679 --> 00:25:41,840
+the MSI Tomahawk. If this is this price right now, check those links in the video description.
+
+444
+00:25:41,840 --> 00:25:45,520
+I would pick this one up if you are looking for an X870E from ASUS.
+
+445
+00:25:45,520 --> 00:25:48,640
+I would probably go with the Tough Gaming X870E- Plus.
+
+446
+00:25:48,640 --> 00:25:51,279
+The rest of the Stricks lineup is like $300 to $400.
+
+447
+00:25:51,279 --> 00:25:53,039
+That's just crazy high price for me.
+
+448
+00:25:53,039 --> 00:25:56,640
+You can definitely grab one of those if you feel like you want to, but I know a lot
+
+449
+00:25:56,640 --> 00:25:59,120
+of you are struggling to buy the DDR5 RAM.
+
+450
+00:25:59,120 --> 00:26:01,840
+So, I look at something like this for $235.
+
+451
+00:26:01,840 --> 00:26:04,000
+Very, very similar feature set.
+
+452
+00:26:04,000 --> 00:26:06,320
+Look at the rear panel USB connectivity again.
+
+453
+00:26:06,320 --> 00:26:12,720
+So, we've got 5, 6, 7, 8, 9. One additional USB, a high-speed port, still the four USB
+
+454
+00:26:12,720 --> 00:26:17,360
+2.0 ports, 2 and a half GB LAN just like the other one, Wi-Fi 7, just like the Ragsticks
+
+455
+00:26:17,360 --> 00:26:19,919
+motherboard. And it's got the tough gaming styling.
+
+456
+00:26:19,919 --> 00:26:21,840
+Maybe you like the tough gaming sounding a little bit better.
+
+457
+00:26:21,840 --> 00:26:24,240
+that kind of black mat along with upgraded audio.
+
+458
+00:26:24,240 --> 00:26:28,720
+Although I will say the audio section on the stricks board slightly better, more audio
+
+459
+00:26:28,720 --> 00:26:33,200
+capacitors to it. But if you're looking for X870E and you don't want to break the bank,
+
+460
+00:26:33,200 --> 00:26:34,159
+this is a good one to pick up.
+
+461
+00:26:34,159 --> 00:26:38,480
+In the ultra premium category from Gigabyte, I want to show you the Gigabyte X870 Aoris
+
+462
+00:26:38,480 --> 00:26:42,480
+Elite Wi-Fi 7. Note, there is an X870E version of this motherboard.
+
+463
+00:26:42,480 --> 00:26:46,880
+You just basically get one additional USB port and it costs $60 more.
+
+464
+00:26:46,880 --> 00:26:49,520
+Just avoid it. I would go with this one right here.
+
+465
+00:26:49,520 --> 00:26:54,080
+It's insane. Not only does it have upgraded audio, the audio section looks absolutely
+
+466
+00:26:54,080 --> 00:26:58,000
+phenomenal on it. It's got the easy release latches on the M.2 covers to it.
+
+467
+00:26:58,000 --> 00:27:03,279
+Four full bandwidth M.2s. It has what no motherboard we've seen so far has, which is
+
+468
+00:27:03,279 --> 00:27:08,320
+a postcode readout. I think these should be standard on mid-range and higherend motherboards.
+
+469
+00:27:08,320 --> 00:27:11,360
+Motherboard companies clearly disagree with me, even though they don't cost that much
+
+470
+00:27:11,360 --> 00:27:15,760
+to install. And this is great for not only overclockers, but if your motherboard or
+
+471
+00:27:15,760 --> 00:27:20,000
+if your system crashes for some reason, you can find out exactly where it's crashing.
+
+472
+00:27:20,000 --> 00:27:21,679
+It really does help troubleshooting.
+
+473
+00:27:21,679 --> 00:27:23,440
+Again, I think it should be standard equipment.
+
+474
+00:27:23,440 --> 00:27:27,919
+Motherboard companies disagree with me, but for $215, not much more than those B850
+
+475
+00:27:27,919 --> 00:27:28,799
+motherboards we're looking at.
+
+476
+00:27:28,799 --> 00:27:30,480
+Look at the rear panel USB connectivity.
+
+477
+00:27:30,480 --> 00:27:32,640
+I believe it's about the same as the B850.
+
+478
+00:27:32,640 --> 00:27:38,240
+So, you basically get 2 4 6 8 highspeed USB ports, two type-C's on there, but the type-C's
+
+479
+00:27:38,240 --> 00:27:43,200
+are USB four-speed. You get four USB 2.0 ports, Wi-Fi 7, 2 and a half GB LA RAM.
+
+480
+00:27:43,200 --> 00:27:47,200
+I have to tell you, the ones I've shown you thus far, I do like this one quite a bit.
+
+481
+00:27:47,200 --> 00:27:51,360
+If for no other reason that postcode readout from MSI in the ultra premium category,
+
+482
+00:27:51,360 --> 00:27:56,159
+I'd skip over the X870 Tomahawk unless it's the same price as the B850.
+
+483
+00:27:56,159 --> 00:27:58,880
+I'd probably go with the X870 E tomahawk.
+
+484
+00:27:58,880 --> 00:28:03,840
+The reason is the X870 version shares a lot of lanes across things like USB ports to
+
+485
+00:28:03,840 --> 00:28:08,080
+the main M.2 slot. Not a big fan of the way they bifrocated it.
+
+486
+00:28:08,080 --> 00:28:09,360
+I would go with this instead.
+
+487
+00:28:09,360 --> 00:28:11,760
+It's got more PCIe lanes cuz it has two chipsets.
+
+488
+00:28:11,760 --> 00:28:16,799
+Remember, for the X870e versus X870, it's got tons of rear panel USB connectivity.
+
+489
+00:28:16,799 --> 00:28:21,200
+Basically, over the B850 version, what we've improved here is the speed, I believe,
+
+490
+00:28:21,200 --> 00:28:24,399
+of one of the ports, and we picked up two more high-speed USB ports.
+
+491
+00:28:24,399 --> 00:28:27,200
+5 GB LAN is nice. Wi-Fi 7 as well.
+
+492
+00:28:27,200 --> 00:28:32,080
+It would be nice if we had the full suite of audio outputs on an X870E motherboard,
+
+493
+00:28:32,080 --> 00:28:35,440
+but you get what you get. But you do get a postcode readout on this.
+
+494
+00:28:35,440 --> 00:28:37,919
+I like that quite a bit. You get a postcode readout right here.
+
+495
+00:28:37,919 --> 00:28:42,159
+Two thumbs up with that. I like the layout of this quite a bit as well with the singular
+
+496
+00:28:42,159 --> 00:28:44,559
+plates on it. Four full bandwidth M.2s.
+
+497
+00:28:44,559 --> 00:28:48,240
+For $245, I think it's a pretty good deal, especially with that upgraded audio.
+
+498
+00:28:48,240 --> 00:28:52,080
+Then we've got the ASRock Phantom Gaming X870E Nova Wi-Fi.
+
+499
+00:28:52,080 --> 00:28:54,000
+I like this motherboard quite a bit.
+
+500
+00:28:54,000 --> 00:28:55,039
+Let's go through the features.
+
+501
+00:28:55,039 --> 00:29:02,000
+It actually has five M.2s technically, though one of those M.2s is PCIe Gen 3 by two,
+
+502
+00:29:02,000 --> 00:29:04,159
+so it's half bandwidth PCI Gen 3.
+
+503
+00:29:04,159 --> 00:29:08,480
+It'd be fine for a storage drive, but it does have four high-speed uh M.2 drives on
+
+504
+00:29:08,480 --> 00:29:12,640
+there. And in terms of rear panel USB connectivity, it's just got tons of it.
+
+505
+00:29:12,640 --> 00:29:14,960
+Tons and tons of rear panel USB connectivity.
+
+506
+00:29:14,960 --> 00:29:22,240
+It's got four, 5, 6, 7, 8, 9, 10, 10 high-speed USB ports, two USB 4 type-C ports
+
+507
+00:29:22,240 --> 00:29:25,440
+as well, 5 GB LAN on it, Wi-Fi 7.
+
+508
+00:29:25,440 --> 00:29:29,760
+I love the CMOS clear, the BIOS flashback as the other motherboards had as well on the
+
+509
+00:29:29,760 --> 00:29:34,480
+back panel of it. And it's got the postcode readout along with power and reset on the
+
+510
+00:29:34,480 --> 00:29:36,799
+board. If you're an overclocker, you're going to love that quite a bit.
+
+511
+00:29:36,799 --> 00:29:39,039
+The board itself looks really, really sick.
+
+512
+00:29:39,039 --> 00:29:41,899
+And honestly, for $229
+
+513
+00:29:42,000 --> 00:29:43,440
+right now, it's kind of tough to beat.
+
+514
+00:29:43,440 --> 00:29:45,039
+All right, let's jump into color theme boards.
+
+515
+00:29:45,039 --> 00:29:48,240
+We're going to stick with all white motherboards cuz I know a lot of you want to do
+
+516
+00:29:48,240 --> 00:29:50,640
+an all-white build, like an ice build basically.
+
+517
+00:29:50,640 --> 00:29:53,520
+Gigabyte really has this nailed, and I want to show you why.
+
+518
+00:29:53,520 --> 00:29:59,279
+So, you can see this is the Gigabyte B850M Eagle Wi-Fi ICE board for $160.
+
+519
+00:29:59,279 --> 00:30:03,919
+It's identical to their regular Eagle B50M board except it's all white.
+
+520
+00:30:03,919 --> 00:30:06,720
+But here's the thing. You notice how even the connectors are white.
+
+521
+00:30:06,720 --> 00:30:08,880
+Look at how most other folks do these boards.
+
+522
+00:30:08,880 --> 00:30:12,240
+Now, this is changing. They have new models supposedly coming out.
+
+523
+00:30:12,240 --> 00:30:14,559
+But you can see it's black on white for the connectors.
+
+524
+00:30:14,559 --> 00:30:18,559
+So, if you were looking for that like all ice look, you really got to go with Gigabyte
+
+525
+00:30:18,559 --> 00:30:21,120
+except I do have a new board from Asus Tough I want to show you.
+
+526
+00:30:21,120 --> 00:30:23,440
+But let's start off with the Gigabyte B850M Eagle.
+
+527
+00:30:23,440 --> 00:30:27,600
+$160. This is your cheapest option basically to do kind of an all-white ice board.
+
+528
+00:30:27,600 --> 00:30:32,240
+it seemed just a mid-range motherboard though if you want slightly more ATX version
+
+529
+00:30:32,240 --> 00:30:36,080
+of this and pick up the ATX size version of it which is a pretty good motherboard but
+
+530
+00:30:36,080 --> 00:30:41,520
+is $25 $30 more expensive than the regular Eagle motherboard to get the all-white Ice
+
+531
+00:30:41,520 --> 00:30:44,000
+version. I do like it quite a bit for $180.
+
+532
+00:30:44,000 --> 00:30:49,120
+If you want a more premium motherboard I would jump up to the Gigabyte X870 Aoris Elite.
+
+533
+00:30:49,120 --> 00:30:54,480
+Now there's a B850 Aoris Ice as well but it's not much less money than this.
+
+534
+00:30:54,480 --> 00:30:55,760
+So I would go with this one instead.
+
+535
+00:30:55,760 --> 00:31:00,399
+that it's got insane rear panel USB connectivity as did the X870 AORS Elite.
+
+536
+00:31:00,399 --> 00:31:04,080
+It's basically the same motherboard except all white and it looks super sick.
+
+537
+00:31:04,080 --> 00:31:08,320
+But for those of you like Jason, I don't want to buy a Gigabyte motherboard for my all-white
+
+538
+00:31:08,320 --> 00:31:12,240
+build. Asus is finally answering the call here on the other motherboard vendors.
+
+539
+00:31:12,240 --> 00:31:15,260
+We got the ASUS Tough Gaming B850-Pro
+
+540
+00:31:15,279 --> 00:31:21,600
+Wi-Fi 7. Now, this is basically a B850 Tough- Plus motherboard with all white.
+
+541
+00:31:21,600 --> 00:31:26,399
+So, the features are basically identical to the B850 Tough Dash Plus, except it's all
+
+542
+00:31:26,399 --> 00:31:30,320
+white. It looks amazing and they finally doing it right with all white connectors as
+
+543
+00:31:30,320 --> 00:31:36,240
+well. $224. A little pricey compared to the Gigabyte boards for the feature versus feature,
+
+544
+00:31:36,240 --> 00:31:39,120
+but still, if you want an ASUS board, this is a great one to pick up.
+
+545
+00:31:39,120 --> 00:31:44,399
+For those of you looking to do cableless PC builds, we're talking back motherboard connections.
+
+546
+00:31:44,399 --> 00:31:47,600
+I'm going to give you two boards here, and I'm going to tell you why I like them better
+
+547
+00:31:47,600 --> 00:31:50,000
+than any other board like this on the market.
+
+548
+00:31:50,000 --> 00:31:54,399
+For instance, here's the MSI B850 Gaming Plus Wi-Fi PZ.
+
+549
+00:31:54,399 --> 00:31:59,120
+That's their back connector. What's my problem with this one, and sorry, Asus, you too,
+
+550
+00:31:59,120 --> 00:32:03,440
+is that it's just a bunch of plates at different heights that have been slapped on.
+
+551
+00:32:03,440 --> 00:32:08,080
+This board does not look like clean like I want it to look in a cable PC build.
+
+552
+00:32:08,080 --> 00:32:11,760
+And that's why I'm going with a Gigabyte B850 or Stealth Ice.
+
+553
+00:32:11,760 --> 00:32:14,399
+Look, it's just clean. It's all basically one height.
+
+554
+00:32:14,399 --> 00:32:17,840
+I absolutely love it. And it's no longer just an ice whiteboard.
+
+555
+00:32:17,840 --> 00:32:19,519
+They now have it in black as well.
+
+556
+00:32:19,519 --> 00:32:23,360
+These are amazing. There's also basically X870 versions of them as well.
+
+557
+00:32:23,360 --> 00:32:25,120
+They're like $30 or $40 more.
+
+558
+00:32:25,120 --> 00:32:26,399
+I don't think you have to get those.
+
+559
+00:32:26,399 --> 00:32:27,840
+The features are very, very similar.
+
+560
+00:32:27,840 --> 00:32:30,080
+Come with a postcode readout at the top of the board.
+
+561
+00:32:30,080 --> 00:32:32,559
+They have great rear panel USB connectivity.
+
+562
+00:32:32,559 --> 00:32:35,519
+Basically very similar to the B850 Aoris Elite to them.
+
+563
+00:32:35,519 --> 00:32:38,240
+And I think they're great at two about $255 each.
+
+564
+00:32:38,240 --> 00:32:44,000
+Let's jump to the best MiniITX motherboards for Ryzen 7000 and 9000 series CPUs in 2026.
+
+565
+00:32:44,000 --> 00:32:48,720
+And honestly, now that we've got the A620 motherboards hitting the market for MiniITX,
+
+566
+00:32:48,720 --> 00:32:52,240
+I don't think you should buy a B or X series MiniITX motherboard anymore.
+
+567
+00:32:52,240 --> 00:32:55,120
+Let me show you why. Here's the ASRock A620 AI.
+
+568
+00:32:55,120 --> 00:32:59,200
+Now, the only thing you get with a B and X series chipset over this is you're going
+
+569
+00:32:59,200 --> 00:33:01,120
+to get precision boost overdrive.
+
+570
+00:33:01,120 --> 00:33:04,000
+You don't really need it for a miniITX build.
+
+571
+00:33:04,000 --> 00:33:08,240
+In fact, just running it at the the standard power is probably absolutely fine for a
+
+572
+00:33:08,240 --> 00:33:10,320
+small form factor build. And look at this.
+
+573
+00:33:10,320 --> 00:33:13,200
+Watch the rear panel USB connectivity you get with this thing.
+
+574
+00:33:13,200 --> 00:33:17,440
+You get four high-speed USB ports, including a type-C, two USB 2.0 ports.
+
+575
+00:33:17,440 --> 00:33:22,000
+That is the similar connectivity to the B and X series MiniITX motherboards.
+
+576
+00:33:22,000 --> 00:33:25,519
+And I have complained about the lack of connectivity on those boards forever for the
+
+577
+00:33:25,519 --> 00:33:28,000
+pricing. And then you also get Wi-Fi 6E on this.
+
+578
+00:33:28,000 --> 00:33:31,840
+You get two M.2s. Now, one is PCIe Gen 3, but so what?
+
+579
+00:33:31,840 --> 00:33:36,399
+So what? You know, you don't need faster than that for a lot of the gaming applications.
+
+580
+00:33:36,399 --> 00:33:38,240
+It's $131 for this motherboard.
+
+581
+00:33:38,240 --> 00:33:39,600
+You can pick up the Gigabyte one.
+
+582
+00:33:39,600 --> 00:33:41,760
+Very similar features for $149.
+
+583
+00:33:41,760 --> 00:33:43,760
+if you don't want to get ASRock for whatever reason.
+
+584
+00:33:43,760 --> 00:33:48,000
+Basically the same in terms of the rear panel connectivity and the USB connectivity
+
+585
+00:33:48,000 --> 00:33:50,559
+or you could spend a lot more money.
+
+586
+00:33:50,559 --> 00:33:53,600
+This is one of the cheapest ones out there for B850.
+
+587
+00:33:53,600 --> 00:33:55,100
+$271.
+
+588
+00:33:55,279 --> 00:33:58,700
+This is a good motherboard. This is Sus Tough Gaming B850i.
+
+589
+00:33:59,039 --> 00:34:01,760
+But look at the rear panel USB connectivity on this one.
+
+590
+00:34:01,760 --> 00:34:05,919
+Four high-speed USB ports including a type-C and two USB 2.
+
+591
+00:34:05,919 --> 00:34:08,240
+It's the same. It's the same.
+
+592
+00:34:08,240 --> 00:34:11,839
+What am I paying so much money for for it to say Asus tough?
+
+593
+00:34:11,839 --> 00:34:14,720
+Most of the small form factor builds I'm going to put this in, I'm not even going to
+
+594
+00:34:14,720 --> 00:34:17,919
+see the motherboard. It's not like it's going to have a glass case in most of them.
+
+595
+00:34:17,919 --> 00:34:22,879
+So, my strong advice here, pick up the A620 motherboards and save yourself like $150.
+
+596
+00:34:22,879 --> 00:34:25,119
+Remember, everything is linked down in the video description.
+
+597
+00:34:25,119 --> 00:34:29,200
+Check that out for current pricing and availability in your region, including any new
+
+598
+00:34:29,200 --> 00:34:32,000
+motherboards that may have come on the market or things have gone on sale.
+
+599
+00:34:32,000 --> 00:34:35,280
+If you got value out of this video, please give a like, of course, subscribe for more
+
+600
+00:34:35,280 --> 00:34:40,300
+cool PC content, and we'll catch you on the next
+
