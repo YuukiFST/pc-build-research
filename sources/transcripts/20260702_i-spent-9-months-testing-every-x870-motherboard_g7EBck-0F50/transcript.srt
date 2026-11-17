@@ -1,0 +1,4384 @@
+1
+00:00:00,080 --> 00:00:05,660
+After nine months of testing, I have finally completed our full AMD X870/x870
+
+2
+00:00:06,240 --> 00:00:12,559
+motherboard roundup. And with in-depth testing of 53 models, there is a lot to go over.
+
+3
+00:00:12,559 --> 00:00:17,840
+I've tested every single USB port located on the IO panel for all 53 boards.
+
+4
+00:00:17,840 --> 00:00:21,119
+And I've found one board which I believe to have a design flaw.
+
+5
+00:00:21,119 --> 00:00:26,240
+I've also stress tested every single VRM, noting clock speeds and power draw along the
+
+6
+00:00:26,240 --> 00:00:32,000
+way. It has been an incredibly drawn out validation process, but we now have all the
+
+7
+00:00:32,000 --> 00:00:33,500
+data.
+
+8
+00:00:38,000 --> 00:00:41,680
+We've also managed to fit most of the product boxes on the desk here, but there are
+
+9
+00:00:41,680 --> 00:00:44,399
+some behemoths that I just couldn't fit.
+
+10
+00:00:44,399 --> 00:00:47,180
+For example, we do have,
+
+11
+00:00:47,600 --> 00:00:52,700
+one moment, this model, which is extremely heavy.
+
+12
+00:00:53,840 --> 00:01:00,219
+We also have this smaller box, but it's also pretty large and very heavy.
+
+13
+00:01:00,399 --> 00:01:02,300
+And we have
+
+14
+00:01:02,320 --> 00:01:05,600
+this box, which is even heavier and even bigger.
+
+15
+00:01:05,600 --> 00:01:07,100
+So,
+
+16
+00:01:08,000 --> 00:01:10,080
+almost all the boxes are on the desk.
+
+17
+00:01:10,080 --> 00:01:14,000
+Anyway, there was a stupid amount of work that went into this one.
+
+18
+00:01:14,000 --> 00:01:18,240
+Each board takes almost a day to test, but then there's just everything else that goes
+
+19
+00:01:18,240 --> 00:01:23,600
+into creating this content. We're talking about at least 40 hours just to record the
+
+20
+00:01:23,600 --> 00:01:28,560
+B-roll for each motherboard. And then there's days of warp stabilization and editing
+
+21
+00:01:28,560 --> 00:01:33,920
+that goes into it. And we've done all of this at a time when people aren't actually
+
+22
+00:01:33,920 --> 00:01:38,560
+buying motherboards. So that makes total sense.
+
+23
+00:01:38,560 --> 00:01:44,400
+To be fair though, we did start this journey before the DRAM pricing crisis kicked off.
+
+24
+00:01:44,400 --> 00:01:48,240
+So we're not as crazy as first seems.
+
+25
+00:01:48,240 --> 00:01:52,880
+Not quite. Anyway, all of that said, we do need to get paid.
+
+26
+00:01:52,880 --> 00:01:57,840
+So, today's video is brought to you by UG Green and Hongai Star Rail collectible gift
+
+27
+00:01:57,840 --> 00:02:02,880
+box. This complete charging kit is inspired by the new S tier character, Yao Guang.
+
+28
+00:02:02,880 --> 00:02:07,360
+Combining premium products with a unique visual aesthetic for a custom desk setup or
+
+29
+00:02:07,360 --> 00:02:11,520
+travel companion. This box is packed with UG Green products, including a magnetic power
+
+30
+00:02:11,520 --> 00:02:17,040
+bank, 65 watt charger, retractable cable, fine track Apple compatible tracker, and themed
+
+31
+00:02:17,040 --> 00:02:22,400
+collectible accessories. The Mag Flow Air magnetic power bank is ultras slim and features
+
+32
+00:02:22,400 --> 00:02:29,599
+CH2 15W fast wireless charging with a 10,000 MIA capacity, which also has a handy built-in
+
+33
+00:02:29,599 --> 00:02:34,800
+type-C cable. The Nex Odair 65 watt charger is a pocket-size fast charger featuring
+
+34
+00:02:34,800 --> 00:02:38,400
+a foldable plug, compact size, and type-C output.
+
+35
+00:02:38,400 --> 00:02:41,840
+All of these items also fit neatly into the included travel case.
+
+36
+00:02:41,840 --> 00:02:47,519
+As an upgrade, you can opt for the Nexo Pro power bank, which offers 45 W of power output
+
+37
+00:02:47,519 --> 00:02:50,480
+and a smart display for real-time battery monitoring.
+
+38
+00:02:50,480 --> 00:02:54,560
+For more information and the chance to win a gold collectible, please check the links
+
+39
+00:02:54,560 --> 00:02:56,620
+in the video description.
+
+40
+00:02:56,720 --> 00:03:03,680
+The new MSI Mag X870E Gaming Plus Max Wi-Fi is an updated version of the X870E Gaming
+
+41
+00:03:03,680 --> 00:03:08,879
+Plus Wi-Fi. MSI's most affordable X870E motherboard.
+
+42
+00:03:08,879 --> 00:03:14,800
+This new Max version features a 64 MGB BIOS, allowing the board to better support future
+
+43
+00:03:14,800 --> 00:03:21,040
+AM5 processors. By better, I don't mean 32 MGAB boards won't support upcoming CPU generations
+
+44
+00:03:21,040 --> 00:03:26,640
+like Zen6 properly. They will, but like what we've seen with the AM4 platform, as more
+
+45
+00:03:26,640 --> 00:03:30,799
+and more CPUs arrive, the AISA code required to support them gets bigger and bigger.
+
+46
+00:03:30,799 --> 00:03:34,959
+And this means boards with only 32 megabyte capacities for their BIOS will be forced
+
+47
+00:03:34,959 --> 00:03:40,000
+to utilize cut down user interfaces with less graphics and visual aids.
+
+48
+00:03:40,000 --> 00:03:45,200
+By upgrading newer boards to 64 MGB means they won't need to feature stripped down BIOS
+
+49
+00:03:45,200 --> 00:03:49,200
+versions. So, this is the key feature the Max version offers.
+
+50
+00:03:49,200 --> 00:03:53,840
+But MSI also decided to change the board's theme from black to white for this particular
+
+51
+00:03:53,840 --> 00:03:57,280
+model. It's now a white silver board.
+
+52
+00:03:57,280 --> 00:04:02,640
+They've also added in more easy release mechanisms to the primary PCIe slot and Wi-Fi
+
+53
+00:04:02,640 --> 00:04:06,159
+antenna. Beyond that, all other features do remain the same.
+
+54
+00:04:06,159 --> 00:04:11,200
+For example, you're still getting 14 60 amp power stages for the VCore VRM.
+
+55
+00:04:11,200 --> 00:04:16,959
+And we're also looking at the same physical board designer layout for a $20 US premium,
+
+56
+00:04:16,959 --> 00:04:21,120
+bringing the total board cost to $240 US.
+
+57
+00:04:21,120 --> 00:04:24,080
+As for the IO panel, you again get the same layout.
+
+58
+00:04:24,080 --> 00:04:29,280
+And having tested each port, I can confirm USB performance remains the same as the original
+
+59
+00:04:29,280 --> 00:04:36,160
+board. That means there's just a single USB 4 port, one 20 Gbits pers, three 10 Gbits
+
+60
+00:04:36,160 --> 00:04:40,940
+pers, and four slow USB 2.0 ports.
+
+61
+00:04:41,120 --> 00:04:46,720
+Now, in our previous X870 roundup, MSI had just three motherboards on offer, one of
+
+62
+00:04:46,720 --> 00:04:53,600
+which was the MAG X870 Tomahawk Wi-Fi, which is still available today for $220 US.
+
+63
+00:04:53,600 --> 00:04:59,280
+However, since then, MSI has massively expanded and it has to be said complicated the
+
+64
+00:04:59,280 --> 00:05:03,040
+Tomahawk range. That's because there's now three models.
+
+65
+00:05:03,040 --> 00:05:10,800
+the X870E Tomahawk Wi-Fi, the X870E Tomahawk Max Wi-Fi, and the X870E
+
+66
+00:05:10,800 --> 00:05:17,919
+Tomahawk Max Wi-Fi PZ. Focusing on the X870E Tomahawk Wi-Fi for now, though, at
+
+67
+00:05:17,919 --> 00:05:23,600
+$320 US, it costs exactly $100 more than the original X870 version.
+
+68
+00:05:23,600 --> 00:05:27,280
+And on the surface, it's really not clear what you're getting for that money.
+
+69
+00:05:27,280 --> 00:05:29,759
+The IO panel, for example, is identical.
+
+70
+00:05:29,759 --> 00:05:36,080
+Despite having an additional chipset, this new X870e model features the same configuration.
+
+71
+00:05:36,080 --> 00:05:39,039
+The boards themselves also look physically identical.
+
+72
+00:05:39,039 --> 00:05:43,840
+The same amount of PCIe expansion, the same number of M.2 slots.
+
+73
+00:05:43,840 --> 00:05:47,440
+Side by side, you'd be hardressed to spot a difference.
+
+74
+00:05:47,440 --> 00:05:52,400
+Under the heat sinks, you'll also find the exact same VRM design, packing 1480 amp power
+
+75
+00:05:52,400 --> 00:05:58,479
+stages for the Vcore. For that extra $100, you do get a second chipset, and this affords
+
+76
+00:05:58,479 --> 00:06:04,800
+the X870E model more PCIe lanes, meaning less lane sharing takes place.
+
+77
+00:06:04,800 --> 00:06:12,560
+For example, the third PCIe* 16 slot on the X870 model is wide for PCI 4.0* 4 bandwidth,
+
+78
+00:06:12,560 --> 00:06:18,639
+but if you place a device in the third M.2 slot, the PCI bandwidth is half to just X
+
+79
+00:06:18,639 --> 00:06:25,120
+2. This does not happen on the new X870e model as there are four more PCI 4.0 lanes
+
+80
+00:06:25,120 --> 00:06:27,759
+on offer when using the two chipsets.
+
+81
+00:06:27,759 --> 00:06:33,039
+That said, there are still some lane limitations even with the X870E model.
+
+82
+00:06:33,039 --> 00:06:37,840
+For example, the same lane sharing between the USB 4 ports on the IO panel and the second
+
+83
+00:06:37,840 --> 00:06:43,199
+M.2 slot still exists. When using the second M.2 slot, the bandwidth is half from X
+
+84
+00:06:43,199 --> 00:06:47,680
+4 to 2, unless you disable the USB 4 ports.
+
+85
+00:06:47,680 --> 00:06:53,360
+So unless you plan on using all the M.2 slots, the X870e model is only a very small
+
+86
+00:06:53,360 --> 00:06:56,160
+upgrade for the extra $100 US.
+
+87
+00:06:56,160 --> 00:07:01,120
+And for this reason, the updated Max version makes more sense as it should cost just
+
+88
+00:07:01,120 --> 00:07:06,400
+$10 more, but gets the larger 64 MGAB BIOS chip, which is a worthwhile upgrade and helps
+
+89
+00:07:06,400 --> 00:07:14,319
+better justify the price. Then we have the MSI Mag X870E Tomahawk Max Wifi PZ
+
+90
+00:07:14,319 --> 00:07:17,280
+which is another $320 US model.
+
+91
+00:07:17,280 --> 00:07:21,039
+And as the name suggests, this is a project zero board.
+
+92
+00:07:21,039 --> 00:07:26,479
+Essentially, in terms of features, it's identical to the X870 Tomahawk Max Wi-Fi.
+
+93
+00:07:26,479 --> 00:07:31,280
+So you get the same IO configuration and VRM, for example.
+
+94
+00:07:31,280 --> 00:07:36,479
+The board layout for the most part is also the same, and that means the same PCIe and
+
+95
+00:07:36,479 --> 00:07:42,319
+M.2 two configuration, but as a PZ board, this model is specifically designed for a
+
+96
+00:07:42,319 --> 00:07:47,440
+cableless aesthetic by moving most power and peripheral connectors to the back side
+
+97
+00:07:47,440 --> 00:07:52,800
+of the board. MSI's also gone with a white silver design, which looks stunning, and
+
+98
+00:07:52,800 --> 00:07:56,800
+they've dramatically increased the number of heat sinks on this board, resulting in
+
+99
+00:07:56,800 --> 00:08:00,879
+much of the PCB being shielded by aluminum heat sinks.
+
+100
+00:08:00,879 --> 00:08:05,440
+It is a greatl looking board, but in order to use it, you will need an ATX case that
+
+101
+00:08:05,440 --> 00:08:12,960
+supports rear-facing motherboards like the MSI Mag Pano 100RPZ or the MPG
+
+102
+00:08:12,960 --> 00:08:20,000
+Valox 300RPZ, for example. The new MSI X870E Carbon Max Wi-Fi is
+
+103
+00:08:20,000 --> 00:08:25,599
+pretty straightforward. This is the same board as the excellent X870E Carbon Wi-Fi that
+
+104
+00:08:25,599 --> 00:08:27,840
+we looked at in the original roundup.
+
+105
+00:08:27,840 --> 00:08:33,200
+The only change has been the upgraded BIOS that now has a 64 MGB capacity.
+
+106
+00:08:33,200 --> 00:08:36,000
+Other than that though, they are identical.
+
+107
+00:08:36,000 --> 00:08:43,120
+Well, that and the price. The new Max version currently costs $500 US, whereas the original
+
+108
+00:08:43,120 --> 00:08:47,120
+model has dropped down to just $390 US.
+
+109
+00:08:47,120 --> 00:08:50,160
+It is worth noting that the original did start at $500.
+
+110
+00:08:50,160 --> 00:08:55,680
+And while I found it to be one of the best featured models, I felt the $500 US asking
+
+111
+00:08:55,680 --> 00:09:00,480
+price was a bit too much. especially for an AM5 motherboard.
+
+112
+00:09:00,480 --> 00:09:05,040
+The current $390 US asking price though is much more reasonable.
+
+113
+00:09:05,040 --> 00:09:10,480
+And given that I would not buy this newer Max model, it's not worth an extra $110 US
+
+114
+00:09:10,480 --> 00:09:14,399
+in my opinion. That's pretty insane for a BIOS capacity upgrade.
+
+115
+00:09:14,399 --> 00:09:20,240
+It's an almost 30% premium. Chances are once MSI sells the remaining stock of the original
+
+116
+00:09:20,240 --> 00:09:25,440
+model, we will see the max version drop in price, but only time will tell on that one.
+
+117
+00:09:25,440 --> 00:09:31,839
+Just to recap though, this model packs 18 110 amp power stages for the Vcore VRM.
+
+118
+00:09:31,839 --> 00:09:34,160
+So, insane power delivery there.
+
+119
+00:09:34,160 --> 00:09:40,240
+And the IO panel packs 13 USB ports in total, the slowest of which is rated for 10 Gbits
+
+120
+00:09:40,240 --> 00:09:42,300
+pers speeds.
+
+121
+00:09:42,399 --> 00:09:47,279
+Now, a model that we didn't see previously in the AMD 800 series chipset lineup from
+
+122
+00:09:47,279 --> 00:09:54,320
+MSI was their Ace. So, we now have the Meg X870E Ace Max, and this model costs
+
+123
+00:09:54,320 --> 00:10:01,360
+$700 US. So, brace yourself. For power delivery, MSI stocking the same 18 110 amp
+
+124
+00:10:01,360 --> 00:10:05,360
+power stages for the Vcore seen on the cheaper Carbon Max Wi-Fi.
+
+125
+00:10:05,360 --> 00:10:10,959
+So, the key upgrades here have been made to connectivity as the Ace Max gets 10 Gbits
+
+126
+00:10:10,959 --> 00:10:16,160
+per second LAN and upgraded audio with an ALC 4082 codec.
+
+127
+00:10:16,160 --> 00:10:21,600
+The way in which MSI has connected the various PCIe and M.2 devices has also changed.
+
+128
+00:10:21,600 --> 00:10:26,480
+For example, all three PCIe slots are now directly connected to the CPU.
+
+129
+00:10:26,480 --> 00:10:31,600
+Though, for all of them to work at full speed, you would require 28 lanes, and most
+
+130
+00:10:31,600 --> 00:10:38,959
+AM5 CPUs only have 24 lanes available, some of which do need to be used for M.2 devices.
+
+131
+00:10:38,959 --> 00:10:43,920
+Therefore, the primary and secondary PCI slots are configured for lane sharing.
+
+132
+00:10:43,920 --> 00:10:48,160
+So if you're just using the primary slot, you get the full x6 bandwidth.
+
+133
+00:10:48,160 --> 00:10:52,160
+But if you're also using the secondary slot, then the board will split the bandwidth
+
+134
+00:10:52,160 --> 00:10:58,959
+into a x 8/8 configuration. The third slot then shares its bandwidth with the primary
+
+135
+00:10:58,959 --> 00:11:05,120
+M.2 slot. And if you use both of those, the bandwidth is half from x 4 to x 2.
+
+136
+00:11:05,120 --> 00:11:09,680
+The ACE has also been upgraded to five M.2 slots, one more than the carbon.
+
+137
+00:11:09,680 --> 00:11:14,240
+But as I just noted, the primary slot does share bandwidth with the third PCIe slot,
+
+138
+00:11:14,240 --> 00:11:19,279
+while the second M.2 slot still shares bandwidth with the USB 4 ports.
+
+139
+00:11:19,279 --> 00:11:24,160
+So there are more physical connections here, but also more lane sharing, as there simply
+
+140
+00:11:24,160 --> 00:11:27,680
+aren't enough lanes to provide all connections with full bandwidth.
+
+141
+00:11:27,680 --> 00:11:32,560
+The good news is like the Carbon, the Ace has an excellent IO configuration with loads
+
+142
+00:11:32,560 --> 00:11:38,320
+of high-speed USB ports on offer, all capable of at least 1 Gbits pers.
+
+143
+00:11:38,320 --> 00:11:43,519
+The front USB 20 Gbits per second port also has been upgraded to deliver 60 Ws of power
+
+144
+00:11:43,519 --> 00:11:46,640
+compared to 27 watts for the Carbon.
+
+145
+00:11:46,640 --> 00:11:50,640
+So, there are a few good upgrades on offer here, but I'm not sure there's enough to
+
+146
+00:11:50,640 --> 00:11:56,399
+justify spending an additional $200 US, especially given 10 GB LAN adapters have come
+
+147
+00:11:56,399 --> 00:12:00,079
+down considerably in price over the last few years.
+
+148
+00:12:00,079 --> 00:12:04,959
+Moving on to the Extreme X870E godlike, which wasn't ready in time for our previous
+
+149
+00:12:04,959 --> 00:12:11,200
+roundup. And this model comes in at an eyewatering price of $900 US.
+
+150
+00:12:11,200 --> 00:12:13,360
+Yeah, just for a motherboard.
+
+151
+00:12:13,360 --> 00:12:17,360
+It's pretty difficult to beat the Ace, but MSI has tried anyway.
+
+152
+00:12:17,360 --> 00:12:20,560
+The IO panel is bursting with USB ports.
+
+153
+00:12:20,560 --> 00:12:26,079
+There's 15 in total, two more than the Ace, and again, all are 10 GBs per second or
+
+154
+00:12:26,079 --> 00:12:33,120
+better. The board is physically massive as well, scaling up from ATX to EATX, so it's
+
+155
+00:12:33,120 --> 00:12:35,920
+not going to fit in all ATX cases.
+
+156
+00:12:35,920 --> 00:12:41,040
+The PCIe configuration is actually a downgrade from the Ace using a similar configuration
+
+157
+00:12:41,040 --> 00:12:47,120
+to that of the Carbon, but there's now support for seven M.2 devices, five on board
+
+158
+00:12:47,120 --> 00:12:53,120
+with an additional two via the included M.2 Expander Z Slider Gen 5 card.
+
+159
+00:12:53,120 --> 00:12:58,880
+However, when using the expander card, the primary PCI x6 slot will be reduced to x8
+
+160
+00:12:58,880 --> 00:13:04,480
+bandwidth. The VRM is just as insanely overkill as the previous models that we've looked
+
+161
+00:13:04,480 --> 00:13:10,880
+at. Well, even more insane, I should really say, as there are 24 110 amp power stages
+
+162
+00:13:10,880 --> 00:13:14,720
+just for the Vcore VRM. So, yeah, I guess why not?
+
+163
+00:13:14,720 --> 00:13:18,800
+You have to justify the $900 US asking price somehow.
+
+164
+00:13:18,800 --> 00:13:24,399
+Speaking of which, MSI has also included what they call dynamic dashboard 3, which is
+
+165
+00:13:24,399 --> 00:13:30,320
+a 4-in LCD that provides the user with realtime hardware monitoring, troubleshooting,
+
+166
+00:13:30,320 --> 00:13:34,160
+BIOS updates, and personalized display options.
+
+167
+00:13:34,160 --> 00:13:39,440
+Admittedly, it does look very cool, though, I'd say that's really the extent of it.
+
+168
+00:13:39,440 --> 00:13:43,360
+I can't imagine anyone would use this to monitor their systems vitals in real time.
+
+169
+00:13:43,360 --> 00:13:48,320
+It's hardly practical. There is a lot going on here though and it's difficult to cover
+
+170
+00:13:48,320 --> 00:13:53,360
+everything in a roundup type video like the full-size metal back plate for example or
+
+171
+00:13:53,360 --> 00:14:01,199
+the 10 layer PCB easy link easy PCIe release easy magnetic M.2 Shield Frozer 2
+
+172
+00:14:01,199 --> 00:14:05,600
+easy M.2 clip to easy antenna and just so much more.
+
+173
+00:14:05,600 --> 00:14:11,360
+It's an insanely heavily overengineered motherboard that's frankly unnecessary but that's
+
+174
+00:14:11,360 --> 00:14:14,480
+what the Godlike series is all about isn't it?
+
+175
+00:14:14,480 --> 00:14:19,760
+Speaking of which, if the godlike was somehow not enough for you, can I interest you
+
+176
+00:14:19,760 --> 00:14:22,720
+in a godlike X edition motherboard?
+
+177
+00:14:22,720 --> 00:14:28,160
+For when godlike simply isn't godlike enough, you need godlike X.
+
+178
+00:14:28,160 --> 00:14:33,279
+Everyone knows this. In short, the X edition is a limited run collector's version of
+
+179
+00:14:33,279 --> 00:14:38,079
+the original model. Technically, the two boards are virtually identical in terms of
+
+180
+00:14:38,079 --> 00:14:41,519
+hardware specifications, power delivery, and features.
+
+181
+00:14:41,519 --> 00:14:46,880
+The X version was created to celebrate the 10th anniversary of the Godlike series and
+
+182
+00:14:46,880 --> 00:14:51,279
+only 1,000 units were produced worldwide and somehow I got one of them.
+
+183
+00:14:51,279 --> 00:14:58,320
+If you have $1,300 US, you can also have one or an entire mid-range gaming
+
+184
+00:14:58,320 --> 00:15:03,839
+PC instead. Your choice. Anyway, this limited model features a numbered golden place
+
+185
+00:15:03,839 --> 00:15:09,199
+card on the M.2 heat sink. Except mine says godlike hub, Steve, so I'll take that.
+
+186
+00:15:09,199 --> 00:15:12,079
+Makes sense. I am pretty godlike after all.
+
+187
+00:15:12,079 --> 00:15:16,399
+I do not require any feedback from any of you guys in the comment section.
+
+188
+00:15:16,399 --> 00:15:18,560
+Thank you very much. Let's move on.
+
+189
+00:15:18,560 --> 00:15:24,000
+So, you're also getting a collector's stand, a dedicated USB powered display stand for
+
+190
+00:15:24,000 --> 00:15:29,839
+the primary M.2 heat sink. There's also X anniversary branding on the heat sink and
+
+191
+00:15:29,839 --> 00:15:35,920
+a slightly different default color profile for the polychromatic rear IO display.
+
+192
+00:15:35,920 --> 00:15:40,320
+Finally, you get some physical collectibles such as a Black Lucky the Dragon plush key
+
+193
+00:15:40,320 --> 00:15:43,279
+ring. So, that's pretty dope.
+
+194
+00:15:43,279 --> 00:15:47,760
+I think that's the word. Anyway, I think it goes without saying that this model makes
+
+195
+00:15:47,760 --> 00:15:52,399
+no sense in terms of value. Not that the original Godlike ever did.
+
+196
+00:15:52,399 --> 00:15:58,480
+Realistically, the Ace Max is as extreme or godlike as you should really consider going.
+
+197
+00:15:58,480 --> 00:16:02,079
+And if you need 10 GB land, just buy an adding card.
+
+198
+00:16:02,079 --> 00:16:08,240
+Another new model which we just got our hands on is the MSI Meg X870E UniFi XMax.
+
+199
+00:16:08,240 --> 00:16:11,680
+And at the time of putting this content together, it's yet to go on sale.
+
+200
+00:16:11,680 --> 00:16:16,160
+So, I don't have a retail price, but it may be on sale by the time you see this video.
+
+201
+00:16:16,160 --> 00:16:19,440
+This one has taken us quite a bit of time to put together.
+
+202
+00:16:19,440 --> 00:16:23,199
+Anyway, I have the board, so let's go over it and do some testing.
+
+203
+00:16:23,199 --> 00:16:26,560
+So, what is the X870E UniFi X?
+
+204
+00:16:26,560 --> 00:16:30,880
+Well, in short, it's a motherboard designed specifically for extreme overclocking, and
+
+205
+00:16:30,880 --> 00:16:37,980
+it marks the return of the UniFi X series to the AMD platform after a 4-year hiatus.
+
+206
+00:16:38,160 --> 00:16:41,440
+What sets this board apart is its specialized two dim layout.
+
+207
+00:16:41,440 --> 00:16:46,480
+While most high-end boards like the Godlike offer four slots, the UniFi X uses only
+
+208
+00:16:46,480 --> 00:16:52,720
+two, one slot per channel. This design significantly improves signal integrity and reduces
+
+209
+00:16:52,720 --> 00:16:57,360
+latency, allowing users to push DDR5 memory to extreme speeds.
+
+210
+00:16:57,360 --> 00:17:02,320
+Whether or not that is something you need to do with Zen 4 or Zen 5 processors is highly
+
+211
+00:17:02,320 --> 00:17:07,360
+questionable, but if you want to, this board gives you the best shot at it.
+
+212
+00:17:07,360 --> 00:17:13,120
+As an extreme overclocking focus product, it features an RGB free minimalistic all black
+
+213
+00:17:13,120 --> 00:17:18,160
+aesthetic, focusing entirely on performance and build quality rather than lighting.
+
+214
+00:17:18,160 --> 00:17:23,039
+It also includes an external tuning controller, a handheld remote that allows for real-time
+
+215
+00:17:23,039 --> 00:17:28,160
+frequency adjustments, and quick access to clear SMOS and reset buttons without needing
+
+216
+00:17:28,160 --> 00:17:34,640
+to reboot. For the VRM, MSI has gone with 18 110 A power stages for the Vcore, while
+
+217
+00:17:34,640 --> 00:17:37,039
+the rest of the board, it's pretty typical.
+
+218
+00:17:37,039 --> 00:17:41,760
+That said, there are four PCI Express slots with the third and fourth slots using PCI
+
+219
+00:17:41,760 --> 00:17:46,240
+4.0* 4 and PCI 3.0* 4 interfaces.
+
+220
+00:17:46,240 --> 00:17:50,720
+There's also five M.2 two slots, 5 GB LAN, and even Wi-Fi 7.
+
+221
+00:17:50,720 --> 00:17:54,799
+The IO panel is littered with high-speed USB ports, and of course, there's a pair of
+
+222
+00:17:54,799 --> 00:18:01,360
+USB 4 ports. MSI has also included a PS2 keyboard and mouse port, which might seem unusual,
+
+223
+00:18:01,360 --> 00:18:06,400
+though extreme overclockers sometimes disable USB, so having legacy peripheral support
+
+224
+00:18:06,400 --> 00:18:14,320
+makes sense. Another new MSI X870 board is the MSI X870i Edge TI EVO Wi-Fi.
+
+225
+00:18:14,320 --> 00:18:16,640
+A little board with quite a name.
+
+226
+00:18:16,640 --> 00:18:21,120
+This is MSI's first and only X870 MiniITX motherboard.
+
+227
+00:18:21,120 --> 00:18:25,520
+And of course, they don't have an X870E model, as that wouldn't really make sense.
+
+228
+00:18:25,520 --> 00:18:30,160
+And of course, this is why there are no X870 EITX boards.
+
+229
+00:18:30,160 --> 00:18:34,559
+In fact, there are very few X870 ITX motherboards to speak of at all.
+
+230
+00:18:34,559 --> 00:18:37,840
+Asus has just one model. Gigabyte has a single model.
+
+231
+00:18:37,840 --> 00:18:39,760
+ASRock doesn't even make one.
+
+232
+00:18:39,760 --> 00:18:42,400
+And now MSI has a single model.
+
+233
+00:18:42,400 --> 00:18:49,600
+Priced at $400 US, the X870i Edge Ti Evo Wi-Fi costs as much as the Asus
+
+234
+00:18:49,600 --> 00:18:56,720
+ROG Stricks X870i gaming Wi-Fi and about $100 US more than Gigabytes X870i
+
+235
+00:18:56,720 --> 00:19:01,039
+Orus Pro ICE, which I featured in my original roundup.
+
+236
+00:19:01,039 --> 00:19:08,480
+So, in terms of features, the Edge Ti Evo packs eight 110 A power stages for the Vcore.
+
+237
+00:19:08,480 --> 00:19:14,000
+And to ensure no thermal issues, MSI has installed a large heat sink with active cooling.
+
+238
+00:19:14,000 --> 00:19:18,799
+The standout feature of this board is its 5in-1 M.2 expander card.
+
+239
+00:19:18,799 --> 00:19:25,039
+And due to the limited physical space on MiniITX motherboards, MSI uses this daughter
+
+240
+00:19:25,039 --> 00:19:29,360
+board to provide additional connectivity that typically isn't possible in this form
+
+241
+00:19:29,360 --> 00:19:34,480
+factor. This allows the board to support a total of three M.2 2 slots, which is a big
+
+242
+00:19:34,480 --> 00:19:40,160
+deal given the models from Asus and Gigabyte are both limited to just two M.2 slots.
+
+243
+00:19:40,160 --> 00:19:44,880
+It also features a striking silver and white aesthetic, making it ideal for all white
+
+244
+00:19:44,880 --> 00:19:51,039
+builds. You're also getting two USB 4 ports, 5 GB LAN, and Wi-Fi 7.
+
+245
+00:19:51,039 --> 00:19:56,400
+The IO panel is also reasonably well stocked for an X870 motherboard with eight USB
+
+246
+00:19:56,400 --> 00:20:02,799
+ports in total, half a dozen of which are 10 Gbits pers along with two 40 Gbits pers
+
+247
+00:20:02,799 --> 00:20:09,760
+USB 4 ports. Overall, it's an expensive but welle equipped MiniITX motherboard and probably
+
+248
+00:20:09,760 --> 00:20:13,660
+the best equipped of all the X870 offerings.
+
+249
+00:20:13,760 --> 00:20:16,860
+Now, moving on to the new ASRock X870/X870E
+
+250
+00:20:17,520 --> 00:20:21,520
+motherboards. They've been released since our last update, and we'll start with the
+
+251
+00:20:21,520 --> 00:20:28,640
+most affordable version, the X870 Live Mixer Wi-Fi, which can be had for $190 US, making
+
+252
+00:20:28,640 --> 00:20:34,640
+it one of the cheapest models on offer, coming in just $5 to $10 more than the X870
+
+253
+00:20:34,640 --> 00:20:40,720
+Pro RS Wi-Fi. When compared to the Pro RS, the Live Mixer has been upgraded with a more
+
+254
+00:20:40,720 --> 00:20:46,640
+capable VRM, packing 16 80 amp power stages for the vehicle, up from 14.
+
+255
+00:20:46,640 --> 00:20:50,880
+You're also getting 5 GB LAN, upgraded from 2.5 GB.
+
+256
+00:20:50,880 --> 00:20:56,640
+There's now a total of 23 USB ports, up from 19, while M.2 support has been greatly
+
+257
+00:20:56,640 --> 00:21:00,880
+improved with two Gen 5 ports and two Gen 4 ports.
+
+258
+00:21:00,880 --> 00:21:05,520
+Compare that to the Prior RS which was limited to just a single Gen 5 port and then
+
+259
+00:21:05,520 --> 00:21:11,600
+a Gen 4 along with a Gen 3. So, three ports in total, but not the greatest bandwidth.
+
+260
+00:21:11,600 --> 00:21:18,080
+The audio has also been upgraded from the ALC 1220 codec to ALC 4082.
+
+261
+00:21:18,080 --> 00:21:22,720
+The IO panel packs an additional four USB ports for a grand total of 16.
+
+262
+00:21:22,720 --> 00:21:27,760
+And although the number of slow USB 2.0 0 ports remains the same at six, there's four
+
+263
+00:21:27,760 --> 00:21:33,760
+more USB 5 Gbits pers. All of that said though, I should note that outside of the two
+
+264
+00:21:33,760 --> 00:21:38,799
+USB 4 ports, there are no ports faster than 5 Gbits pers.
+
+265
+00:21:38,799 --> 00:21:45,600
+The Live Mixer also squeezes in an extra PCIe x16 slot, and all four M.2 slots feature
+
+266
+00:21:45,600 --> 00:21:49,360
+heat sinks, which is impressive for an entry-level x870 board.
+
+267
+00:21:49,360 --> 00:21:54,400
+It is worth noting that just two SATA ports are on offer, half that of the ProR, but
+
+268
+00:21:54,400 --> 00:21:59,100
+I think most users will find the additional M.2 slots more useful.
+
+269
+00:21:59,280 --> 00:22:04,559
+Next, we have the ASRock X870 Challenger Wi-Fi, which currently costs $200, though,
+
+270
+00:22:04,559 --> 00:22:08,960
+as I understand it, the Challenger series is meant to cost less than the Live Mixer
+
+271
+00:22:08,960 --> 00:22:14,640
+and should be positioned just above the PRS, but below basically everything else.
+
+272
+00:22:14,640 --> 00:22:19,520
+That said, it is a newly released model in the X870 range, so I assume that pricing
+
+273
+00:22:19,520 --> 00:22:24,320
+is yet to settle in. When compared to the Live Mixer, the Challenger gets the same 1680
+
+274
+00:22:24,320 --> 00:22:27,600
+amp power stages for the VCore VRM, so that's good.
+
+275
+00:22:27,600 --> 00:22:32,240
+And the included heat sinks are also very large, so power delivery and cooling are unlikely
+
+276
+00:22:32,240 --> 00:22:34,080
+to be an issue for this model.
+
+277
+00:22:34,080 --> 00:22:37,760
+And of course, we'll be testing that aspect of the board shortly.
+
+278
+00:22:37,760 --> 00:22:40,559
+There are, however, a number of downgrades.
+
+279
+00:22:40,559 --> 00:22:45,600
+For example, there's just a single PCIe 5.0 M.2 two slot whereas the live mixer had
+
+280
+00:22:45,600 --> 00:22:49,200
+two. Though be aware there are four slots in total.
+
+281
+00:22:49,200 --> 00:22:51,360
+The rest just offer less bandwidth.
+
+282
+00:22:51,360 --> 00:22:57,679
+Networking's also been downgraded from 5 GB to 2.5 GB and the audio has been heavily
+
+283
+00:22:57,679 --> 00:23:00,140
+downgraded to the ALC897
+
+284
+00:23:00,159 --> 00:23:06,159
+codec. Then when it comes to the IO configuration, the Challenger is very much a barebones
+
+285
+00:23:06,159 --> 00:23:13,039
+option with just nine USB ports in total, four of which are the old and slow 2.0 spec.
+
+286
+00:23:13,039 --> 00:23:17,679
+And this means the Live Mixer has more high-speed USB ports on offer than the Challenger
+
+287
+00:23:17,679 --> 00:23:22,000
+has USB ports. You're getting just five high-speed ports here.
+
+288
+00:23:22,000 --> 00:23:27,760
+Two of which are the USB 4 ports and then there's a single 5 Gbits pers and then two
+
+289
+00:23:27,760 --> 00:23:33,840
+10 Gbits pers. So although the Live Mixer doesn't offer any 10 Gbits per second ports,
+
+290
+00:23:33,840 --> 00:23:40,000
+you do get eight 5 Gbits pers, which is a much better configuration in my opinion.
+
+291
+00:23:40,000 --> 00:23:45,360
+Finally, the X870 Challenger is available in white or black, but at the current asking
+
+292
+00:23:45,360 --> 00:23:50,880
+price, the board doesn't make any sense, and that's because the PRS model costs $180,
+
+293
+00:23:50,880 --> 00:23:54,559
+and the Live Mixer can be had for as little as $190.
+
+294
+00:23:54,559 --> 00:24:00,620
+So, I'm not really sure where or how ASRock squeezes the Challenger in.
+
+295
+00:24:00,880 --> 00:24:06,400
+Now, currently the most affordable X870E motherboard from ASRock is the Nova Wi-Fi for
+
+296
+00:24:06,400 --> 00:24:13,279
+$250 US, or at least it was. And that's because ASRock has just rolled out the X870E
+
+297
+00:24:13,279 --> 00:24:18,240
+Challenger Wi-Fi. And they tell us this will be their cheapest X870E model.
+
+298
+00:24:18,240 --> 00:24:23,200
+But as it is yet to go on sale, I don't know exactly how cheap it will be, but presumably
+
+299
+00:24:23,200 --> 00:24:28,559
+based on what ASRock has told us, it'll end up being less than $250 US.
+
+300
+00:24:28,559 --> 00:24:35,440
+Now, when compared to the X870 ENOVA, the Challenger's VCore VRM has been heavily downgraded.
+
+301
+00:24:35,440 --> 00:24:41,120
+Though, I don't really view this as an issue given it still packs 1680 amp power stages,
+
+302
+00:24:41,120 --> 00:24:46,140
+which should be overkill even for the new 9950X 3D2.
+
+303
+00:24:46,240 --> 00:24:52,640
+That said, the bigger downgrade here is the move from an 8 layer PCB to just a six layer
+
+304
+00:24:52,640 --> 00:24:58,000
+PCB. ASRock's also cut down on a few other features such as the wide networking which
+
+305
+00:24:58,000 --> 00:25:03,039
+sees the Challenger limited to a 2.5 GB connection, though you are still getting Wi-Fi
+
+306
+00:25:03,039 --> 00:25:10,159
+7. They've also dropped the Realtech ALC 4082 codec for the more mainstream ALC 897
+
+307
+00:25:10,159 --> 00:25:15,120
+codec. The Challenger does offer four M.2 slots, but one of them shares bandwidth with
+
+308
+00:25:15,120 --> 00:25:21,679
+the rear USB 4 ports. Now, whereas the Nova model includes enthusiast quality of life
+
+309
+00:25:21,679 --> 00:25:27,039
+features such as a postcode debug LED, physical power and reset buttons, and a fully
+
+310
+00:25:27,039 --> 00:25:33,840
+toolless M.2 heat sink. The Challenger is more basic, requiring traditional screws for
+
+311
+00:25:33,840 --> 00:25:39,840
+most M.2 slots. Now, in terms of IO configuration, the Challenger is identical to the
+
+312
+00:25:39,840 --> 00:25:44,320
+Nova. So, that is a big win for the Challenger, and it means you're getting a dozen
+
+313
+00:25:44,320 --> 00:25:51,520
+USB ports in total. There's three 5 Gbits pers, five 10 Gbits pers ports,
+
+314
+00:25:51,520 --> 00:25:57,520
+two USB 440 Gbits pers ports, and two USB 2.0 ports.
+
+315
+00:25:57,520 --> 00:26:03,440
+So, a good configuration, especially if it does come in at less than $250 US.
+
+316
+00:26:03,440 --> 00:26:08,000
+And just lastly, I should note this board is available in either an all black or all
+
+317
+00:26:08,000 --> 00:26:09,900
+white design.
+
+318
+00:26:10,000 --> 00:26:15,679
+Next up, we have the Nova, which for our previous roundup was only available as an X870
+
+319
+00:26:15,679 --> 00:26:21,500
+eboard, but we now have the base model X870 version for $240,
+
+320
+00:26:21,520 --> 00:26:24,480
+$50 more than the live mixer.
+
+321
+00:26:24,480 --> 00:26:29,279
+For that extra money, you're getting an upgraded VRM with 1880 amp power stages for
+
+322
+00:26:29,279 --> 00:26:35,760
+the Vcore, BIOS debug LED with power and reset buttons on board, an extra M.2 two slot,
+
+323
+00:26:35,760 --> 00:26:42,720
+an easy release mechanism for the primary PCIe slot, and some fancy RGB lighting effects.
+
+324
+00:26:42,720 --> 00:26:47,120
+The X870 Nova does drop the third PCIe x 16 slot.
+
+325
+00:26:47,120 --> 00:26:54,080
+There's just a single Gen 5 M.2 slot, and there is significantly fewer USB ports located
+
+326
+00:26:54,080 --> 00:26:59,760
+on the IO panel with just 10 opposed to 16 for the live mixer.
+
+327
+00:26:59,760 --> 00:27:05,600
+There's three 5 Gbits pers ports, but now just two 10 Gbits pers along with the two
+
+328
+00:27:05,600 --> 00:27:11,520
+USB 4 ports and then four USB 2.0 ports rather than six.
+
+329
+00:27:11,520 --> 00:27:13,440
+All other features remain the same.
+
+330
+00:27:13,440 --> 00:27:20,159
+For example, you're still getting 5 GB LAN, Wi-Fi 7, and the ALC 4082 audio codec.
+
+331
+00:27:20,159 --> 00:27:24,240
+I'd say the Nova is a better looking board, but in terms of features, I'm not sure it
+
+332
+00:27:24,240 --> 00:27:27,419
+justifies the $50 premium.
+
+333
+00:27:27,760 --> 00:27:34,960
+Now, for $320 US, we have the X870 Taichi Creator, a very expensive X870 motherboard.
+
+334
+00:27:34,960 --> 00:27:40,720
+So, what is going on here? The key upgrade on offer is the networking and PCI bandwidth.
+
+335
+00:27:40,720 --> 00:27:47,520
+The Taichi Creator offers 10 GB LAN and support for dual PCIe 5.0* 16 graphics cards
+
+336
+00:27:47,520 --> 00:27:53,200
+in a x 8* 8 mode, which is essential for multiGPU rendering.
+
+337
+00:27:53,200 --> 00:27:58,480
+ASRock stuck with the same 1880 amp power stage VCore VRM configuration as we saw on
+
+338
+00:27:58,480 --> 00:28:04,320
+the Nova and both boards do feature very large heat sinks on the VRM components.
+
+339
+00:28:04,320 --> 00:28:10,240
+The creator does drop an M.2 slot limiting it to four though like the cheaper live mixer
+
+340
+00:28:10,240 --> 00:28:15,200
+the primary and secondary ports support PCI Express 5.0 bandwidth.
+
+341
+00:28:15,200 --> 00:28:19,200
+The audio has also been upgraded with an integrated DAC.
+
+342
+00:28:19,200 --> 00:28:23,520
+Around at the IO panel, there are a dozen USB ports.
+
+343
+00:28:23,520 --> 00:28:28,640
+But as this is only an X870 motherboard, ASRock's been forced once again to include
+
+344
+00:28:28,640 --> 00:28:32,480
+some USB 2 ports, though just two this time.
+
+345
+00:28:32,480 --> 00:28:34,880
+There are of course two USB 4 ports.
+
+346
+00:28:34,880 --> 00:28:40,960
+And you're also getting two 10 Gbits pers along with six 5 Gbits pers.
+
+347
+00:28:40,960 --> 00:28:42,960
+Though there is a catch here.
+
+348
+00:28:42,960 --> 00:28:47,520
+During my testing, I found a design flaw with this motherboard, which forced ASRock
+
+349
+00:28:47,520 --> 00:28:52,320
+to provide a disclaimer on their specification page, though they've only made a small
+
+350
+00:28:52,320 --> 00:28:58,799
+footnote. ASRock claims this isn't a design flaw and instead was a design choice, but
+
+351
+00:28:58,799 --> 00:29:06,159
+I'm not convinced. The issue I found was with four of the USB 3.2 Gen 1 or 5 Gbits
+
+352
+00:29:06,159 --> 00:29:11,919
+pers, which are ironically labeled ultra USB power.
+
+353
+00:29:11,919 --> 00:29:17,279
+This is humorous to say the least because if you install a USB device that draws more
+
+354
+00:29:17,279 --> 00:29:23,919
+than just 4.5 watt, this will trigger the ports over current protection, rendering them
+
+355
+00:29:23,919 --> 00:29:27,520
+useless until you completely restart the system.
+
+356
+00:29:27,520 --> 00:29:33,360
+Because our portable USB 4 SSD, which we use for all of our speed testing, requires
+
+357
+00:29:33,360 --> 00:29:39,200
+more than 4.5 W, the ports trip and stop working the moment I plug the drive in.
+
+358
+00:29:39,200 --> 00:29:42,240
+And this doesn't just disable the port you installed the device in.
+
+359
+00:29:42,240 --> 00:29:47,279
+It takes out all four USB ports labeled ultra USB power.
+
+360
+00:29:47,279 --> 00:29:53,039
+I should note that I have tested 50 Intel Z890 motherboards, for example, over 50 AMD
+
+361
+00:29:53,039 --> 00:29:58,140
+B850 motherboards, and now over 50 AMD X870/x870
+
+362
+00:29:59,120 --> 00:30:06,080
+motherboards using this exact USB SSD device, sticking it in every single USB port on
+
+363
+00:30:06,080 --> 00:30:08,320
+every single one of these motherboards.
+
+364
+00:30:08,320 --> 00:30:15,200
+And the ASRock X870 Taichi Creator is the only model ever to have an issue like this.
+
+365
+00:30:15,200 --> 00:30:18,320
+So, I'm going to call this a design flaw.
+
+366
+00:30:18,320 --> 00:30:24,399
+ASRock stuffed up big time here, and they can't solve it without a hardware revision.
+
+367
+00:30:24,399 --> 00:30:30,000
+There are eight USB ports on the IO panel that can handle external SSDs, but given this
+
+368
+00:30:30,000 --> 00:30:37,600
+flaw and the $320 US asking price, I would avoid the X870 Taichi Crater.
+
+369
+00:30:37,600 --> 00:30:45,039
+Now, like MSI with their X870E UniFi XM Max, ASRock 2 has their own overclocking focused
+
+370
+00:30:45,039 --> 00:30:49,440
+X870E motherboard, the Taichi OCF.
+
+371
+00:30:49,440 --> 00:30:54,320
+Now, although we're yet to learn the price of the UniFi XM Max, we do know what the
+
+372
+00:30:54,320 --> 00:30:59,919
+Taichi OCF costs, and it's a cool $500 US.
+
+373
+00:30:59,919 --> 00:31:05,919
+For that, you're getting a 22 110 amp power stage VCore VRM, which is four more power
+
+374
+00:31:05,919 --> 00:31:08,880
+stages when compared to the MSI model.
+
+375
+00:31:08,880 --> 00:31:12,880
+There's also an extra M.2 slot because, of course, an overclocking focus motherboard
+
+376
+00:31:12,880 --> 00:31:15,840
+needs half a dozen M.2 slots.
+
+377
+00:31:15,840 --> 00:31:21,600
+And interestingly, ASRock has gone with a dual PCIe 5.0* 16 configuration that supports
+
+378
+00:31:21,600 --> 00:31:25,600
+bandwidth splitting for a X8 mode.
+
+379
+00:31:25,600 --> 00:31:31,120
+Also, as this is an OC board, there are just two DDR5 DIM slots.
+
+380
+00:31:31,120 --> 00:31:35,279
+As for stuff like networking and audio, both models are very similar.
+
+381
+00:31:35,279 --> 00:31:42,960
+So, the Taichi OCF gets 5 GB LAN and Wi-Fi 7 along with the ACL 4082 audio codec.
+
+382
+00:31:42,960 --> 00:31:46,960
+The IO panel is loaded with 10 GBs per second USB ports.
+
+383
+00:31:46,960 --> 00:31:52,159
+There are eight in total and none of them are labeled with ultra USB power, so they
+
+384
+00:31:52,159 --> 00:31:59,440
+all work. There's also two USB 4 ports along with two legacy USB 2.0 ports and
+
+385
+00:31:59,440 --> 00:32:05,519
+a combo PS2 port. An interesting feature is the dual bar support and you can quickly
+
+386
+00:32:05,519 --> 00:32:10,000
+and easily switch between them using a switch on the IO panel.
+
+387
+00:32:10,000 --> 00:32:15,519
+The Taichi OCF is a great looking board, but whether or not it's better than the UniFi
+
+388
+00:32:15,519 --> 00:32:21,200
+XMax, well, we'll have to let the professional overclockers work that one out.
+
+389
+00:32:21,200 --> 00:32:28,080
+Next, we have Gigabytes X870 range, which starts at $170 US for the X870 Eagle.
+
+390
+00:32:28,080 --> 00:32:34,080
+But here we have the X870 Aura Stealth Ice, which is about half a dozen X870 motherboards
+
+391
+00:32:34,080 --> 00:32:38,000
+up the Gigabyte food chain at $300 US.
+
+392
+00:32:38,000 --> 00:32:43,279
+The Aura Stealth Ice can be probably best described as a prettyl looking X870 motherboard.
+
+393
+00:32:43,279 --> 00:32:46,640
+There's nothing really unique about the feature set other than the fact that it's a
+
+394
+00:32:46,640 --> 00:32:52,240
+rear-facing board. So, all the connectors are accessed on the back side of the PCB,
+
+395
+00:32:52,240 --> 00:32:57,200
+but it is a clean looking white board and it does have a 64 mgaby BIOS.
+
+396
+00:32:57,200 --> 00:33:02,880
+The VRM isn't crazy, though it should certainly be up to the task with 16 80 amp power
+
+397
+00:33:02,880 --> 00:33:05,440
+stages for the Vcore portion.
+
+398
+00:33:05,440 --> 00:33:09,519
+Gigabytes also strapped on some large heat sinks, and in fact, most of the board is
+
+399
+00:33:09,519 --> 00:33:14,880
+covered in heat sinks. There's a large, easy to remove heat sink on the primary M.2,
+
+400
+00:33:14,880 --> 00:33:19,919
+while three more M.2s are cooled by a massive heat sink covering almost half of the
+
+401
+00:33:19,919 --> 00:33:24,320
+board. Then on the rear side of the motherboard, you'll find a full-size back plate.
+
+402
+00:33:24,320 --> 00:33:27,200
+Though, it's really more just there for the looks, if I'm honest.
+
+403
+00:33:27,200 --> 00:33:30,399
+And sadly, once installed, you'll never actually see it.
+
+404
+00:33:30,399 --> 00:33:33,600
+And I say it's just there for the looks because there's no thermal pads to help remove
+
+405
+00:33:33,600 --> 00:33:36,000
+built-up heat from the rear side of the PCB.
+
+406
+00:33:36,000 --> 00:33:38,880
+So, a bit of an opportunity missed there.
+
+407
+00:33:38,880 --> 00:33:44,399
+Now, as this is just an X870 board, the rear IO is pretty standard and dare I say it,
+
+408
+00:33:44,399 --> 00:33:46,880
+pretty underwhelming given the price tag.
+
+409
+00:33:46,880 --> 00:33:52,960
+There's a 5 GB LAN connection, easy Wi-Fi antenna connector, two USB 4 ports, three
+
+410
+00:33:52,960 --> 00:34:00,240
+10 Gbits pers, four 5 Gbits pers, and then four slow USB 2.0 ports.
+
+411
+00:34:00,240 --> 00:34:04,640
+As I said, it's a very nice looking board, but you really are paying for the design
+
+412
+00:34:04,640 --> 00:34:10,000
+as there's no crazy or unique features to speak of, like 10 GB LAN, for example.
+
+413
+00:34:10,000 --> 00:34:14,639
+But if you want a clean white board with rear connectors, the X870 or Stealth Ice will
+
+414
+00:34:14,639 --> 00:34:16,780
+fit the bill nicely.
+
+415
+00:34:17,200 --> 00:34:21,599
+Next, we have the X870e Orus Elite X3D ICE.
+
+416
+00:34:21,599 --> 00:34:25,679
+And I've got to say, Gigabyte has one of the most confusing motherboard lineups there
+
+417
+00:34:25,679 --> 00:34:31,839
+is. There's an X870 Orus Elite Wi-Fi 7 Ice, which I looked at in my previous roundup.
+
+418
+00:34:31,839 --> 00:34:36,940
+There's also the X870 Orus Elite Wi-Fi 7 for $275.
+
+419
+00:34:37,280 --> 00:34:42,079
+The X870 Orus Elite X3D for $310 US.
+
+420
+00:34:42,079 --> 00:34:47,679
+X870E Orus Elite 3D, no Wi-Fi in the name for that one, for $360.
+
+421
+00:34:47,679 --> 00:34:52,460
+And then finally, the model that I actually have here, the X870E
+
+422
+00:34:52,800 --> 00:34:59,839
+Elite X3D ICE for $370 US. I have to admit, even as a reviewer, I have
+
+423
+00:34:59,839 --> 00:35:04,400
+a really hard time working at which models I've already tested and which ones I'm yet
+
+424
+00:35:04,400 --> 00:35:06,560
+to test. It's a bit of a mess.
+
+425
+00:35:06,560 --> 00:35:13,599
+These X3D models feature the X3D Turbo Mode 2.0 mode, which is something you almost
+
+426
+00:35:13,599 --> 00:35:18,400
+certainly don't want to use. They also have some other gimmicky stuff like AIdriven
+
+427
+00:35:18,400 --> 00:35:23,200
+firmware, whatever that is, presumably firmware that isn't good.
+
+428
+00:35:23,200 --> 00:35:29,359
+But one useful feature is the 64 MGAB BIOS, which Gigabyte calls a driver BIOS because
+
+429
+00:35:29,359 --> 00:35:34,460
+they have a few essential drivers preloaded onto the board for easier installation.
+
+430
+00:35:34,560 --> 00:35:40,160
+Now, when compared to the standard X870e Elite Ice motherboard, the X3D version has
+
+431
+00:35:40,160 --> 00:35:45,200
+also been upgraded with 80 amp power stages for the Vcore, and there's still 16 in total.
+
+432
+00:35:45,200 --> 00:35:50,880
+Gigabyte has also upgraded the networking from 2.5 GB to 5 GB, and you're now getting
+
+433
+00:35:50,880 --> 00:35:55,359
+Qualcomm Wi-Fi 7 rather than the MediaTek chip.
+
+434
+00:35:55,359 --> 00:36:00,960
+The primary PCI* 16 slot also no longer shares bandwidth with the second and third M.2
+
+435
+00:36:00,960 --> 00:36:06,320
+slots. Instead, the second M.2 two slot now shares bandwidth with the USB 4 ports which
+
+436
+00:36:06,320 --> 00:36:08,880
+I feel is probably a better configuration.
+
+437
+00:36:08,880 --> 00:36:13,920
+Around at the IO panel, Gigabyte has also dumped the four USB 2.0 ports in favor of
+
+438
+00:36:13,920 --> 00:36:18,320
+four more 10 Gbits per second ports which is obviously a much better configuration.
+
+439
+00:36:18,320 --> 00:36:23,839
+And that means there are six 10 Gbits per second ports in total, three 5 Gbits pers,
+
+440
+00:36:23,839 --> 00:36:26,940
+and then two USB 4 ports.
+
+441
+00:36:27,040 --> 00:36:32,480
+Finally, the Elite X3D is available as either a black or white board with the ICE model
+
+442
+00:36:32,480 --> 00:36:36,560
+being the white version. But other than the color, they are identical, though the white
+
+443
+00:36:36,560 --> 00:36:40,560
+version generally costs around $10 US more.
+
+444
+00:36:40,560 --> 00:36:45,280
+For less than a 20% premium, you can upgrade from the Orus Elite to the Orus Pro.
+
+445
+00:36:45,280 --> 00:36:50,960
+And with that, you're going from a six layer PCB to an 8 layer PCB with a massive 18
+
+446
+00:36:50,960 --> 00:36:56,000
+110 A power stage VCore VRM. Other than that, though, they are remarkably similar.
+
+447
+00:36:56,000 --> 00:37:01,040
+The Pro does get a slightly upgraded rear IO with more USB type-C 10 Gbits per second
+
+448
+00:37:01,040 --> 00:37:03,839
+ports, but other than that, again, they are identical.
+
+449
+00:37:03,839 --> 00:37:07,599
+And that means you get the same networking and audio solutions along with the same PCI
+
+450
+00:37:07,599 --> 00:37:10,320
+Express and M.2 configuration.
+
+451
+00:37:10,320 --> 00:37:15,680
+Given the VRM of the Elite should already be overkill really for all users, I don't
+
+452
+00:37:15,680 --> 00:37:20,640
+see much point in spending the extra money on the Pro X3D model.
+
+453
+00:37:20,640 --> 00:37:27,520
+Now, jumping right up to $485 US, we have the very interesting but super expensive X870E
+
+454
+00:37:27,520 --> 00:37:32,880
+Orus X3D wood. This is an interesting and also a bit of an odd model.
+
+455
+00:37:32,880 --> 00:37:37,760
+For example, the VRM has been downgraded to 16 at 60 amp power stages for the Vcore
+
+456
+00:37:37,760 --> 00:37:43,599
+VRM. So, the weakest VRM of these new boards despite costing by far the most, though
+
+457
+00:37:43,599 --> 00:37:46,160
+it is built on an eight layer PCB.
+
+458
+00:37:46,160 --> 00:37:48,640
+The key feature on offer here is the wood.
+
+459
+00:37:48,640 --> 00:37:54,320
+There's some timber inserts on the left side of the board, so that's unique, I guess.
+
+460
+00:37:54,320 --> 00:37:58,400
+Other than the wood and leather pull tabs on the M.2 slots, though, I'm not really sure
+
+461
+00:37:58,400 --> 00:38:03,359
+what's working here to justify the $485 US asking price.
+
+462
+00:38:03,359 --> 00:38:08,960
+Sure, it has dual LAN, but they're 5 GB connections, so that's not exactly amazing at
+
+463
+00:38:08,960 --> 00:38:12,240
+this price point. And even the IO panel is pretty standard.
+
+464
+00:38:12,240 --> 00:38:17,040
+though there is a single 20 Gbits per second port in conjunction with the dual USB 4
+
+465
+00:38:17,040 --> 00:38:19,119
+ports with 11 ports in total.
+
+466
+00:38:19,119 --> 00:38:22,000
+It's decent, but certainly not exceptional.
+
+467
+00:38:22,000 --> 00:38:26,880
+Anyway, if the ability to tell people that your PC's got wood is appealing to you, then
+
+468
+00:38:26,880 --> 00:38:33,359
+the X870 Aero X3D wood might just be worth the $485 US asking price.
+
+469
+00:38:33,359 --> 00:38:39,599
+Now, whereas Gigabyte did have the X870 Orus Master, it's now been replaced by the X870E
+
+470
+00:38:39,599 --> 00:38:46,320
+Orus Master X3D. And there are two versions, the standard black model and then the X870E
+
+471
+00:38:46,320 --> 00:38:49,920
+Orus Master X3D ICE, which we have on hand.
+
+472
+00:38:49,920 --> 00:38:53,920
+They're technically the same product, just a black version and a white version.
+
+473
+00:38:53,920 --> 00:39:00,000
+When compared to the Orus Pro X3D, the Master X3D gets upgraded audio and networking.
+
+474
+00:39:00,000 --> 00:39:04,640
+The audio now includes a DAC while the networking adds a second connection supporting
+
+475
+00:39:04,640 --> 00:39:11,359
+10 GB speeds. The Vcore VRM remains the same though with 18 110 amp power stages, but
+
+476
+00:39:11,359 --> 00:39:15,760
+the primary heat sink has been upgraded to a model with real thinned heat sinks for
+
+477
+00:39:15,760 --> 00:39:19,920
+better thermal dissipation. There are a few design upgrades on offer here.
+
+478
+00:39:19,920 --> 00:39:25,280
+Both the primary and secondary PCIe slots feature easy release mechanisms and the Orus
+
+479
+00:39:25,280 --> 00:39:29,359
+lighting on the IO cover is a little more fancy, but other than that they are very similar
+
+480
+00:39:29,359 --> 00:39:31,760
+in terms of design and appearance.
+
+481
+00:39:31,760 --> 00:39:37,280
+The IO panel has been upgraded by removing all USB ports slower than 10 Gbits pers,
+
+482
+00:39:37,280 --> 00:39:43,920
+meaning there are now eight 10 Gbits pers, a single 20 Gbits pers, and the two USB 4
+
+483
+00:39:43,920 --> 00:39:51,200
+Gbits pers. So, it's not a massive upgrade at a nearly 40% premium over the Pro X3D.
+
+484
+00:39:51,200 --> 00:39:55,680
+So, pretty difficult to justify the asking price in my opinion, unless you really need
+
+485
+00:39:55,680 --> 00:40:00,700
+the 10 GB LAN and for some reason don't want to use an add-in card.
+
+486
+00:40:00,720 --> 00:40:08,000
+Finally, we have the truly insane Gigabyte X870 Orus Extreme X3D AI top priced
+
+487
+00:40:08,000 --> 00:40:14,079
+at $1,000 US. If you thought MSI's godlike X edition was crazy, you might want to sit
+
+488
+00:40:14,079 --> 00:40:20,000
+down for the Orus Extreme X3D AI Top, which I'm going to refer to from this point moving
+
+489
+00:40:20,000 --> 00:40:24,880
+forward as the Orus Extreme. Though, not to be confused with the original Orus Extreme
+
+490
+00:40:24,880 --> 00:40:28,220
+model, which now looks very bland in comparison.
+
+491
+00:40:28,320 --> 00:40:35,280
+This motherboard is somehow even bigger than the Godlike, measuring in at 305 mm long
+
+492
+00:40:35,280 --> 00:40:42,480
+and 285 mm wide. Gigabytes done their best to cram every possible feature into a single
+
+493
+00:40:42,480 --> 00:40:47,599
+motherboard. There are so many features that not all of them come installed.
+
+494
+00:40:47,599 --> 00:40:51,920
+For example, out of the box, the primary M.2 heat sink, it's very small.
+
+495
+00:40:51,920 --> 00:40:57,040
+I guess you could say it comes with a slimline, highly compatible option installed,
+
+496
+00:40:57,040 --> 00:41:02,720
+but in the box is a second massive option that features active cooling along with an
+
+497
+00:41:02,720 --> 00:41:07,839
+8 mm heat pipe. And it even has some RGB lighting for good measure.
+
+498
+00:41:07,839 --> 00:41:13,359
+Then keeping your memory cool is a plastic housing and Gigabyte calls this DDR wind
+
+499
+00:41:13,359 --> 00:41:18,640
+blade. Anyway, it magnetically attaches to the motherboard and this too features active
+
+500
+00:41:18,640 --> 00:41:24,640
+cooling. It's a smoky translucent plastic so any RGB memory will cause it to glow which
+
+501
+00:41:24,640 --> 00:41:30,400
+might look pretty cool. There's also a huge LCD screen over the IO panel, and the entire
+
+502
+00:41:30,400 --> 00:41:34,880
+lower half of the board is covered in an aluminum shroud with a removable section to
+
+503
+00:41:34,880 --> 00:41:40,000
+access the lower PCIe slots. This isn't a rearfacing board, despite the fact that it
+
+504
+00:41:40,000 --> 00:41:45,440
+looks like one. Rather, all the connectors are located at a 90° angle on the top of
+
+505
+00:41:45,440 --> 00:41:49,680
+the board, meaning you access all of them from the side, which is a bit tricky at times,
+
+506
+00:41:49,680 --> 00:41:54,640
+but it makes for a very clean look without the case compatibility issues of the rear-facing
+
+507
+00:41:54,640 --> 00:42:01,680
+models. Now, a massive 24 110 A power stages make up the Vcore VRM, and they're
+
+508
+00:42:01,680 --> 00:42:07,119
+covered in real fin heat sinks, which is absolute extreme overkill, but why not, I guess.
+
+509
+00:42:07,119 --> 00:42:11,280
+The full size rear back plate also features a number of thermal pads to remove heat
+
+510
+00:42:11,280 --> 00:42:13,680
+from the rear side of the PCB.
+
+511
+00:42:13,680 --> 00:42:18,319
+Then, around to the IO, there's a dozen USB ports, all of which are 10 Gbits per second
+
+512
+00:42:18,319 --> 00:42:24,940
+or better, with a single 20 Gbits pers and two 40 Gbits pers USB 4 ports.
+
+513
+00:42:25,119 --> 00:42:28,480
+Next up, we have a motherboard from Colorful.
+
+514
+00:42:28,480 --> 00:42:32,960
+Just a single board. It's the iame X870E Vulcan OC.
+
+515
+00:42:32,960 --> 00:42:35,359
+So, an overclocking focus board then.
+
+516
+00:42:35,359 --> 00:42:38,560
+Unfortunately, at the time of putting this content together, this model is yet to go
+
+517
+00:42:38,560 --> 00:42:41,760
+on sale, so I don't know the actual retail price.
+
+518
+00:42:41,760 --> 00:42:43,119
+It's a pretty good-looking board.
+
+519
+00:42:43,119 --> 00:42:46,720
+It certainly looks close to the quality of boards from the bigger players, though the
+
+520
+00:42:46,720 --> 00:42:49,440
+BIOS isn't nearly as well polished in my opinion.
+
+521
+00:42:49,440 --> 00:42:53,760
+Still, it is functional, though I'm not sure how many overclockers would pick it over
+
+522
+00:42:53,760 --> 00:42:57,359
+models from Asus, Gigabyte, and MSI, for example.
+
+523
+00:42:57,359 --> 00:43:02,400
+Anyway, in terms of features, you're getting 18 110 A power stages for the Vcore, cooled
+
+524
+00:43:02,400 --> 00:43:08,240
+via real fin heat sinks. And in fact, even the primary M.2 heat sink features a real
+
+525
+00:43:08,240 --> 00:43:10,400
+fin heat sink, which is pretty neat.
+
+526
+00:43:10,400 --> 00:43:16,240
+As an OC focus model, there are, of course, just two DDR5 DIM slots, but interestingly,
+
+527
+00:43:16,240 --> 00:43:22,400
+Colorful has also included five M.2 two slots and two PCIe x 16 slots.
+
+528
+00:43:22,400 --> 00:43:27,280
+The rest of the feature set is pretty standard with 5 GB LAN and Wi-Fi 7.
+
+529
+00:43:27,280 --> 00:43:31,440
+The IO configuration is solid, though again I don't know how much this model will cost,
+
+530
+00:43:31,440 --> 00:43:36,240
+but you are getting a dozen USB ports, though two of them are the older and much slower
+
+531
+00:43:36,240 --> 00:43:42,079
+2.0 spec. There's four 5 GB per second ports and another four 10 Gbits pers and then
+
+532
+00:43:42,079 --> 00:43:44,480
+of course the two USB 4 ports.
+
+533
+00:43:44,480 --> 00:43:49,359
+Some other noteworthy features include an LED debug code along with power and reset
+
+534
+00:43:49,359 --> 00:43:54,160
+buttons integrated into an LCD screen for monitoring hardware vitals in real time.
+
+535
+00:43:54,160 --> 00:43:58,780
+Overall, it's a solid looking board that I am keen to test out.
+
+536
+00:43:59,359 --> 00:44:04,960
+Now, for something a little different, we have the Sapphire Nitro Plus X870 EA Phantom
+
+537
+00:44:04,960 --> 00:44:08,800
+Link Polar Edition. Yes, Sapphire is making motherboards now.
+
+538
+00:44:08,800 --> 00:44:16,160
+And at an MSRP of $420 US, this one comes with a very specific and expensive feature.
+
+539
+00:44:16,160 --> 00:44:20,720
+As the Phantom Link name suggests, this board features a proprietary power slot similar
+
+540
+00:44:20,720 --> 00:44:26,079
+to ASUS's BTF hidden power approach designed to deliver high wattage cable-free power
+
+541
+00:44:26,079 --> 00:44:28,880
+directly to a compatible graphics card.
+
+542
+00:44:28,880 --> 00:44:32,960
+Of course, to actually utilize this feature, you will need to pair it with Sapphire's
+
+543
+00:44:32,960 --> 00:44:38,560
+matching Nitro Plus RX970 XT Phantom Link graphics card, which carries a pretty hefty
+
+544
+00:44:38,560 --> 00:44:44,160
+premium of its own. It's a clever idea, though, that results in a very clean build.
+
+545
+00:44:44,160 --> 00:44:48,079
+But if you don't happen to buy the matching GPU, the primary feature of this motherboard
+
+546
+00:44:48,079 --> 00:44:54,079
+is completely useless. Oddly enough, despite eliminating the GPU power cable, Sapphire
+
+547
+00:44:54,079 --> 00:44:58,319
+hasn't moved the motherboard's main power and peripheral connectors to the rear of the
+
+548
+00:44:58,319 --> 00:45:03,520
+board like we saw with the MSI Project Zero or Gigabyte Stealth Ice models, which feels
+
+549
+00:45:03,520 --> 00:45:08,079
+like a bit of a missed opportunity for a truly cable-free aesthetic, but then maybe
+
+550
+00:45:08,079 --> 00:45:11,839
+they like those braided power cables, and a lot of people do like them.
+
+551
+00:45:11,839 --> 00:45:14,560
+So perhaps that's the idea of leaving them there.
+
+552
+00:45:14,560 --> 00:45:18,560
+This feature aside though, the underlying motherboard is actually very well equipped.
+
+553
+00:45:18,560 --> 00:45:24,640
+Sapphire has packed a robust 1690 a power stage setup for the Vcore VRM which should
+
+554
+00:45:24,640 --> 00:45:27,280
+be more than enough for any Ryzen processor.
+
+555
+00:45:27,280 --> 00:45:30,640
+It's built on a higher quality 8 layer PCB.
+
+556
+00:45:30,640 --> 00:45:35,680
+And as the polar edition Monica suggests, it features a silver and white aesthetic shielded
+
+557
+00:45:35,680 --> 00:45:41,440
+by metallic aluminium heat sinks and nitro glow ARGB lighting.
+
+558
+00:45:41,440 --> 00:45:45,839
+For storage, you're looking at a total of four M.2 slots, two of which support full
+
+559
+00:45:45,839 --> 00:45:50,240
+PCI 5.0 0 speeds, while the other two run at Gen 4.
+
+560
+00:45:50,240 --> 00:45:54,960
+Sapphire has also included some excellent enthusiast quality of life features, such
+
+561
+00:45:54,960 --> 00:46:01,200
+as a toolfree M.2 heat sink and a dedicated LED debug code screen along with physical
+
+562
+00:46:01,200 --> 00:46:04,640
+clear cos and bias flashback buttons.
+
+563
+00:46:04,640 --> 00:46:07,359
+Around at the IO panel, the connectivity is very solid.
+
+564
+00:46:07,359 --> 00:46:13,440
+You get a dozen USB ports in total, which includes two of those USB 4 ports, four 10
+
+565
+00:46:13,440 --> 00:46:19,440
+GB per second ports, four 5 GB pers, and then just two of the older, slower USB 2.0
+
+566
+00:46:19,440 --> 00:46:24,960
+ports. Networking's also been upgraded, bypassing the standard 2.5 GB connection for
+
+567
+00:46:24,960 --> 00:46:30,619
+a faster 5 GB LAN paired with the latest Wi-Fi 7 and Bluetooth 5.4.
+
+568
+00:46:30,800 --> 00:46:35,280
+Overall, it's a technically impressive and visually striking motherboard, but it operates
+
+569
+00:46:35,280 --> 00:46:41,440
+in a very niche market. At an expected $420 US, it's not cheap, and you really do have
+
+570
+00:46:41,440 --> 00:46:46,480
+to be committing to the entire Sapphire Phantom Link ecosystem, and that also means
+
+571
+00:46:46,480 --> 00:46:52,720
+dropping an eye watering $1,000 on the matching 9070 XT to make it all worthwhile.
+
+572
+00:46:52,720 --> 00:46:57,280
+If you're just looking for a solid white X870 motherboard and have no interest in hiding
+
+573
+00:46:57,280 --> 00:47:01,980
+your GPU cables, there are far more practical options available.
+
+574
+00:47:02,240 --> 00:47:07,040
+Next up, we have the Sapphire Pure X870A WiFi 7.
+
+575
+00:47:07,040 --> 00:47:13,819
+And at $250 US, it's positioned as a highly competitive budget option in the X870 lineup.
+
+576
+00:47:13,839 --> 00:47:17,200
+Sapphire might be better known for their graphics cards, but they've been making a solid
+
+577
+00:47:17,200 --> 00:47:23,359
+push into the AM5 motherboard space, and this new Pure model features a striking minimalistic
+
+578
+00:47:23,359 --> 00:47:27,040
+silver and white aesthetic that looks great for all white builds.
+
+579
+00:47:27,040 --> 00:47:30,880
+And when it comes to power delivery, Sapphire hasn't compromised to hit this lower price
+
+580
+00:47:30,880 --> 00:47:34,960
+point. You're getting 16 55 amp power stages for the Vcore.
+
+581
+00:47:34,960 --> 00:47:39,760
+And although 55 amp power stages are a bit lower than the 80 or 110 amp monsters that
+
+582
+00:47:39,760 --> 00:47:44,960
+we've seen on the $400 plus motherboards, this setup paired with Sapphire's large brushed
+
+583
+00:47:44,960 --> 00:47:49,920
+metal heat sinks, it should be more than capable of handling a flagship Ryzen 9 processor,
+
+584
+00:47:49,920 --> 00:47:51,500
+for example.
+
+585
+00:47:51,599 --> 00:47:56,160
+The expansion and storage layout is where you start to see how this board hits the $250
+
+586
+00:47:56,160 --> 00:48:02,079
+US MSRP. There are three M.2 two slots in total with the primary slot wired for full
+
+587
+00:48:02,079 --> 00:48:07,839
+PCIe 5.0 bandwidth and the remaining two limited to PCIe 4.0.
+
+588
+00:48:07,839 --> 00:48:11,599
+You also get a reinforced primary PCIe slot.
+
+589
+00:48:11,599 --> 00:48:15,920
+However, one of the biggest drawbacks here is the lack of enthusiast quality of life
+
+590
+00:48:15,920 --> 00:48:22,160
+features. Unlike similar price boards from the likes of ASUS or MSI, there are no easy
+
+591
+00:48:22,160 --> 00:48:25,200
+release mechanisms for the primary PCIe slot.
+
+592
+00:48:25,200 --> 00:48:30,559
+And all of the M.2 Two heat sinks require a traditional screwdriver to remove.
+
+593
+00:48:30,559 --> 00:48:32,079
+Networking support's decent though.
+
+594
+00:48:32,079 --> 00:48:38,559
+The Pure X870A packs a 5 GB LAN connection along with the latest Wi-Fi 7 and Bluetooth
+
+595
+00:48:38,559 --> 00:48:44,079
+5.4. However, to budget for the faster networking, the audio has been heavily downgraded,
+
+596
+00:48:44,079 --> 00:48:48,960
+sticking with the older and cheaper Realtech ALC 897 codec.
+
+597
+00:48:48,960 --> 00:48:53,440
+Around to the IO panel, the configuration is relatively modest but functional.
+
+598
+00:48:53,440 --> 00:48:58,720
+Interestingly, there's only a single 40 Gbits pers USB 4 port here, which is unusual
+
+599
+00:48:58,720 --> 00:49:03,359
+since almost every other X870 board that we've looked at includes two.
+
+600
+00:49:03,359 --> 00:49:09,359
+Complementing it are just seven standard USB typeA ports, one 10 Gbits pers, four 5
+
+601
+00:49:09,359 --> 00:49:13,440
+Gbits per second ports, and two slow USB 2.0 ports.
+
+602
+00:49:13,440 --> 00:49:19,440
+You do get a BIOS flashback button, which is essential, but then no optical audio out.
+
+603
+00:49:19,440 --> 00:49:25,359
+Overall, the Sapphire Pure X870A Wi-Fi makes for an interesting alternative to boards
+
+604
+00:49:25,359 --> 00:49:28,559
+like the ASRock Pro or Live Mixer.
+
+605
+00:49:28,559 --> 00:49:33,119
+You do lose out on toolless features, dual USB 4, and premium audio.
+
+606
+00:49:33,119 --> 00:49:37,359
+So, we will have to see how competitive Sapphire can be on pricing once this board's
+
+607
+00:49:37,359 --> 00:49:38,859
+released.
+
+608
+00:49:38,880 --> 00:49:44,400
+Moving on to ASUS, we have the Tough Gaming X870E plus Wi-Fi 7, which currently sits
+
+609
+00:49:44,400 --> 00:49:51,119
+at around $310 US. As the name implies, this board gives you the full X870E dual chipset
+
+610
+00:49:51,119 --> 00:49:55,920
+experience, meaning more PCIe lanes and less bandwidth sharing than what you'd find
+
+611
+00:49:55,920 --> 00:50:02,000
+on standard X870 boards. Now, for power delivery, ASUS has equipped the TU with 1680
+
+612
+00:50:02,000 --> 00:50:07,119
+amp power stages for the Vcore VRM, all on an 8 layer PCB.
+
+613
+00:50:07,119 --> 00:50:11,280
+On paper, this is certainly more than enough to handle the most high-end Ryzen 9 chips
+
+614
+00:50:11,280 --> 00:50:17,680
+such as the 9950X 3D2. Then when it comes to expansion and storage, you're getting four
+
+615
+00:50:17,680 --> 00:50:24,000
+M.2 slots in total, and two of these are wide for the full PCIe 5.0 bandwidth, and the
+
+616
+00:50:24,000 --> 00:50:30,000
+other two run at PCIe 4.0. It is worth noting, however, that utilizing the second Gen
+
+617
+00:50:30,000 --> 00:50:36,480
+5 M.2 slot will have the bandwidth for your primary graphics card from 16 to 8.
+
+618
+00:50:36,480 --> 00:50:42,400
+You're also getting a reinforced PCI Express slot for your GPU complete with PCIe slot
+
+619
+00:50:42,400 --> 00:50:45,420
+Q release for easy removal.
+
+620
+00:50:45,680 --> 00:50:50,319
+Unfortunately, that's roughly where the enthusiast quality of life features end.
+
+621
+00:50:50,319 --> 00:50:53,440
+Though that's not that uncommon for boards in this price range.
+
+622
+00:50:53,440 --> 00:50:59,119
+For example, there's no onboard power reset buttons or an LED postcode display.
+
+623
+00:50:59,119 --> 00:51:04,400
+And furthermore, the M.2 two heat sinks still require a traditional screwdriver to remove,
+
+624
+00:51:04,400 --> 00:51:08,640
+which is disappointing when toolless designs are becoming more of a standard.
+
+625
+00:51:08,640 --> 00:51:14,960
+The MSI Mag X870E Tomahawk Wi-Fi, for example, offers a number of toolless M.2 heat
+
+626
+00:51:14,960 --> 00:51:18,720
+sinks along with an LED postcode display.
+
+627
+00:51:18,720 --> 00:51:21,760
+Now, the rear panel is a strong point for this board.
+
+628
+00:51:21,760 --> 00:51:27,119
+You're getting a very healthy 13 USB ports in total and this includes the mandatory
+
+629
+00:51:27,119 --> 00:51:30,880
+dual 40 Gbits pers USB 4 type-C ports.
+
+630
+00:51:30,880 --> 00:51:36,640
+There's also three 10 Gbits pers and four 5 Gbits pers.
+
+631
+00:51:36,640 --> 00:51:42,000
+Then networking that's handled by the latest Wi-Fi 7 and Bluetooth 5.4 controllers,
+
+632
+00:51:42,000 --> 00:51:48,000
+but strangely Asus has opted for a standard 2.5 GB Ethernet connection instead of the
+
+633
+00:51:48,000 --> 00:51:50,960
+5 GB LAN that we see from MSI and others.
+
+634
+00:51:50,960 --> 00:51:53,839
+and they are offering that for a similar amount of money.
+
+635
+00:51:53,839 --> 00:52:00,000
+Audio is perfectly adequate using a Realtech ALC 1220p codec.
+
+636
+00:52:00,000 --> 00:52:06,000
+Overall, the Asus Tough Gaming X870E plus Wi-Fi 7 is a perfectly capable motherboard
+
+637
+00:52:06,000 --> 00:52:13,200
+with an excellent BIOS and software suite, but at $310 US, it feels a little bit feature.
+
+638
+00:52:13,200 --> 00:52:15,599
+You're definitely paying an ASUS tax here.
+
+639
+00:52:15,599 --> 00:52:21,520
+And unless you specifically want the tough aesthetic or ASUS bass interface, you can
+
+640
+00:52:21,520 --> 00:52:25,819
+find better equipped boards for similar or even less cash.
+
+641
+00:52:26,079 --> 00:52:30,960
+Now, if you're just looking at the ASUS Tough Gaming X870 plus Wi-Fi and thought, I'd
+
+642
+00:52:30,960 --> 00:52:36,160
+really rather have a whiteboard with faster networking and better quality of life features,
+
+643
+00:52:36,160 --> 00:52:41,839
+but a worse chipset with less connectivity overall while paying even more money.
+
+644
+00:52:41,839 --> 00:52:48,160
+Well, Asus has the slightly confusing alternative for $360 US, the Asus Tough Gaming
+
+645
+00:52:48,160 --> 00:52:55,200
+X870 Pro WiFi 7W Neo. Now, granted, this is a new model and pricing
+
+646
+00:52:55,200 --> 00:52:59,920
+might correct itself soon, but as it currently stands, two major retailers are selling
+
+647
+00:52:59,920 --> 00:53:06,079
+this model for $360 US. Here in Australia, we have dozens of retailers selling both
+
+648
+00:53:06,079 --> 00:53:09,680
+models, and the W Neo still costs around 7% more.
+
+649
+00:53:09,680 --> 00:53:15,440
+So, it's a bit odd. As the W Neo in the name suggests, this board swaps the traditional
+
+650
+00:53:15,440 --> 00:53:21,680
+dark tough colorway for a very clean industrial white and silver aesthetic.
+
+651
+00:53:21,680 --> 00:53:26,240
+But the more important distinction here is that this is a Pro model built on the standard
+
+652
+00:53:26,240 --> 00:53:30,940
+X870 chipset rather than the dual chipset X870e.
+
+653
+00:53:31,040 --> 00:53:34,800
+Under the white heat sinks, you're getting the exact same robust power delivery as the
+
+654
+00:53:34,800 --> 00:53:41,359
+X870 E+ with 1680 amp power stages for the Vcore, all built on an eight layer PCB.
+
+655
+00:53:41,359 --> 00:53:46,720
+It also includes ASUS's newer Nitro Path DRAM technology to help improve DDR5 signal
+
+656
+00:53:46,720 --> 00:53:50,780
+integrity and stability at higher memory frequencies.
+
+657
+00:53:51,119 --> 00:53:57,359
+Where the single X870 chipset really shows its limitations, however, is in lane sharing.
+
+658
+00:53:57,359 --> 00:54:03,359
+You still get a total of four M.2 two slots, two PCIe 5.0 and two PCIe 4.0.
+
+659
+00:54:03,359 --> 00:54:06,559
+But the bandwidth sharing is aggressive here.
+
+660
+00:54:06,559 --> 00:54:12,240
+The second gen 5 M.2 slot shares its bandwidth directly with the rear USB 4 ports.
+
+661
+00:54:12,240 --> 00:54:16,480
+But by default, that M.2 slot runs at half speed, X times 2.
+
+662
+00:54:16,480 --> 00:54:20,640
+But if you go into the BIOS and force it to run at the full X 4 bandwidth, it completely
+
+663
+00:54:20,640 --> 00:54:24,640
+disables both USB 4 ports on the rear IO.
+
+664
+00:54:24,640 --> 00:54:29,200
+Fortunately, Asus makes up for the chipset limitations by cramming this board full of
+
+665
+00:54:29,200 --> 00:54:33,520
+premium features that the standard X870 Plus was missing.
+
+666
+00:54:33,520 --> 00:54:39,280
+The W NER, for example, includes a full suite of ASUS's Q design features.
+
+667
+00:54:39,280 --> 00:54:46,720
+You get the PCIe slot Q release, M.2Q release, and M.2 Q latch for an entirely
+
+668
+00:54:46,720 --> 00:54:49,180
+toolless free installation.
+
+669
+00:54:49,440 --> 00:54:52,800
+Then around at the IO, you get 10 USB ports in total.
+
+670
+00:54:52,800 --> 00:54:58,400
+This includes the dual 40 Gbits pers USB 4 ports, three 10 gigabits per second ports
+
+671
+00:54:58,400 --> 00:55:03,440
+for 5 Gbits pers, and then just a single USB 2.0 port.
+
+672
+00:55:03,440 --> 00:55:07,040
+Networking is another huge upgrade over the X870e Plus.
+
+673
+00:55:07,040 --> 00:55:13,359
+Asus has swapped the standard 2.5 GB connection for a much faster Realtech 5 GB LAN
+
+674
+00:55:13,359 --> 00:55:17,180
+alongside the standard Wi-Fi 7 and Bluetooth 5.4.
+
+675
+00:55:17,280 --> 00:55:23,680
+Ultimately, the Asus Tough Gaming X870 Pro WiFi 7W Neo presents as an interesting trade-off
+
+676
+00:55:23,680 --> 00:55:30,880
+at $360 US. You are sacrificing the extra PCI lanes of the X870 chipset, which leads
+
+677
+00:55:30,880 --> 00:55:35,040
+to heavy bandwidth sharing if you populate all of your storage devices.
+
+678
+00:55:35,040 --> 00:55:40,079
+In exchange, though, you are getting a clean whiteboard with 5 GB networking and all
+
+679
+00:55:40,079 --> 00:55:44,400
+the essential toolless building features that should have been included on the X870e
+
+680
+00:55:44,400 --> 00:55:51,920
+Plus in the first place. Next, we have the Asus ROG Stricks X870E gaming Wi-Fi
+
+681
+00:55:51,920 --> 00:55:58,720
+7 Neo. And at $470 US, we are well and truly entering premium territory.
+
+682
+00:55:58,720 --> 00:56:04,880
+As part of ASUS's refreshed Neo lineup, this model takes the familiar ROG Stricks formula
+
+683
+00:56:04,880 --> 00:56:09,920
+and wraps it in a stunning premium white and silver aesthetic, complete with customizable
+
+684
+00:56:09,920 --> 00:56:12,640
+polyo lighting on the IO shield.
+
+685
+00:56:12,640 --> 00:56:16,799
+It's a greatl looking board, but for almost $500, it really does need to be more than
+
+686
+00:56:16,799 --> 00:56:22,000
+just a prettyl looking face. Fortunately, ASUS has backed up the looks with serious
+
+687
+00:56:22,000 --> 00:56:27,599
+hardware. For power delivery, the board features a very robust 1698 power stages for
+
+688
+00:56:27,599 --> 00:56:34,640
+the Vcore VRM, all built on a server grade 8 layer PCB with 2 oz copper planes.
+
+689
+00:56:34,640 --> 00:56:39,520
+ASUS has also integrated their new Nitro Path DRM technology, which physically reworks
+
+690
+00:56:39,520 --> 00:56:44,000
+the memory slot layout to improve signal integrity, allowing memory overclockers to
+
+691
+00:56:44,000 --> 00:56:49,599
+push to extreme DDR5 speeds. Where this board really starts to justify its premium over
+
+692
+00:56:49,599 --> 00:56:52,480
+the cheaper TU models is in its lane management.
+
+693
+00:56:52,480 --> 00:56:57,839
+Because it utilizes the dual X878 chipsets, you have significantly more PCI bandwidth
+
+694
+00:56:57,839 --> 00:57:03,359
+to play with. You're getting four M.2 slots in total, two PCIe 5.0 and two PCI 4.0,
+
+695
+00:57:03,359 --> 00:57:07,440
+know. But unlike the cheaper boards that aggressively choke your primary graphics card
+
+696
+00:57:07,440 --> 00:57:12,799
+slot the moment you populate the second gen 5 M.2 drive, this stricks model allows you
+
+697
+00:57:12,799 --> 00:57:17,760
+load up your high-speed storage without immediately penalizing the GPU bandwidth.
+
+698
+00:57:17,760 --> 00:57:21,280
+Asus has also thrown the kitchen sink at this board when it comes to quality of life
+
+699
+00:57:21,280 --> 00:57:24,480
+features, making it incredibly do-it-yourself friendly.
+
+700
+00:57:24,480 --> 00:57:31,200
+It features the new PCIe slot Q release along with the M.2 2Q slide Q release and Q
+
+701
+00:57:31,200 --> 00:57:34,640
+latch for a completely toolless building experience.
+
+702
+00:57:34,640 --> 00:57:39,200
+On the rear IO, you also get some nice features like a clear CMOS and BIOS flashback
+
+703
+00:57:39,200 --> 00:57:44,160
+button. Speaking of the rear IO, it is very well equipped along with the mandatory dual
+
+704
+00:57:44,160 --> 00:57:47,200
+40 Gbits per second USB 4 type-C ports.
+
+705
+00:57:47,200 --> 00:57:52,319
+The panel is bursting with half a dozen high-speed 10 Gbits per second USB ports and
+
+706
+00:57:52,319 --> 00:57:54,940
+four 5 Gbits pers.
+
+707
+00:57:55,200 --> 00:57:59,599
+Networking also sees a massive upgrade over the cheaper boards, bypassing the standard
+
+708
+00:57:59,599 --> 00:58:06,000
+2.5 GB connection for a realtech 5 GB LAN paired with the latest Wi-Fi 7.
+
+709
+00:58:06,000 --> 00:58:12,880
+The audio solution is also top tier, featuring the Supreme FX ALC 4080 codec and Savvy
+
+710
+00:58:12,880 --> 00:58:14,619
+Techch amplifier.
+
+711
+00:58:14,960 --> 00:58:20,400
+Unfortunately, $470 US is a massive pill to swallow for a motherboard, especially an
+
+712
+00:58:20,400 --> 00:58:25,520
+AM5 board. However, if you are building a high-end all-white system and want a board
+
+713
+00:58:25,520 --> 00:58:30,000
+with pretty much all the features you could ask for, then this board delivers an excellent,
+
+714
+00:58:30,000 --> 00:58:32,700
+albeit expensive package.
+
+715
+00:58:33,040 --> 00:58:39,440
+Now, jumping up to the serious enthusiast bracket, we have the ASUS ROG Crossair X870E
+
+716
+00:58:39,440 --> 00:58:43,900
+Apex, coming in at a wallet draining $730
+
+717
+00:58:44,000 --> 00:58:48,640
+US. If you know the Apex name, you know exactly what this board's designed for.
+
+718
+00:58:48,640 --> 00:58:52,559
+extreme overclocking and record-breaking memory performance.
+
+719
+00:58:52,559 --> 00:58:55,760
+This isn't really a motherboard aimed at your average gamer.
+
+720
+00:58:55,760 --> 00:59:00,240
+It's a specialized tool for enthusiasts chasing benchmark scores and dumping liquid
+
+721
+00:59:00,240 --> 00:59:02,480
+nitrogen onto their components.
+
+722
+00:59:02,480 --> 00:59:07,200
+The most immediate giveaway of its overclocking pedigree is the two dim memory layout
+
+723
+00:59:07,200 --> 00:59:12,400
+on an ATX board. By dropping from the standard four DIMs down to two, ASUS is able to
+
+724
+00:59:12,400 --> 00:59:16,799
+drastically shorten the trace lengths and improve signal integrity, resulting in higher
+
+725
+00:59:16,799 --> 00:59:22,319
+memory frequencies. Now, for power delivery, ASUS has naturally gone completely overkill
+
+726
+00:59:22,319 --> 00:59:30,240
+here. The Apex packs a massive 18 110 amp power stages just for the Vcore VRM.
+
+727
+00:59:30,240 --> 00:59:34,000
+And this is all cooled by some incredibly hefty VRM heat sinks.
+
+728
+00:59:34,000 --> 00:59:38,000
+And the board even features a full-size back plate that adds a serious amount of weight
+
+729
+00:59:38,000 --> 00:59:41,920
+and helps dissipate any heat on the rear side of the PCB.
+
+730
+00:59:41,920 --> 00:59:47,520
+You're also getting dual 8pin Procool 2 CPU connectors to ensure perfectly stable power
+
+731
+00:59:47,520 --> 00:59:50,160
+delivery under extreme loads.
+
+732
+00:59:50,160 --> 00:59:52,480
+Expansion and storage are very interesting on this model.
+
+733
+00:59:52,480 --> 00:59:59,040
+The Apex features dual PCI 5.0* 16 slots with support for X 8* 8 bandwidth splitting
+
+734
+00:59:59,040 --> 01:00:01,599
+if you want to run dual graphics cards.
+
+735
+01:00:01,599 --> 01:00:06,400
+For the M.2 storage, there is support for up to five drives in total, but they aren't
+
+736
+01:00:06,400 --> 01:00:08,559
+all located directly on the motherboard.
+
+737
+01:00:08,559 --> 01:00:14,480
+Three are nestled between the PCIe slots, while the remaining two M.2 slots are handled
+
+738
+01:00:14,480 --> 01:00:21,040
+by the included ROG dim.2 card, which slots in right next to the memory.
+
+739
+01:00:21,040 --> 01:00:24,000
+However, just be aware of the aggressive lane sharing here.
+
+740
+01:00:24,000 --> 01:00:28,799
+If you populate the second and third onboard M.2 slots, your primary graphics card slot
+
+741
+01:00:28,799 --> 01:00:34,960
+will be choked down from x 16 or x 8 or even x 4 bandwidth depending on the configuration.
+
+742
+01:00:34,960 --> 01:00:40,480
+Because this is a premium ROG board, you get the excellent new PCIe slot Q release Slim,
+
+743
+01:00:40,480 --> 01:00:45,119
+which lets you remove your GPU simply by pulling it away from the slot without having
+
+744
+01:00:45,119 --> 01:00:50,720
+to press any buttons. There's also a full suite of onboard overclocking tools, a postcode
+
+745
+01:00:50,720 --> 01:00:57,200
+debug LED readout, physical power and reset buttons, flex key, safe boot switches, and
+
+746
+01:00:57,200 --> 01:01:02,160
+a front panel USB type-C header that supports 60W charging.
+
+747
+01:01:02,160 --> 01:01:05,440
+Then around at the IO panel, you get a solid selection of USB ports.
+
+748
+01:01:05,440 --> 01:01:09,760
+There's 10 in total. Then of course, this includes the mandatory USB 4 ports, but there's
+
+749
+01:01:09,760 --> 01:01:16,880
+also six 10 Gbits pers, two 5 Gbits pers, and interestingly, a legacy PS2 port.
+
+750
+01:01:16,880 --> 01:01:21,599
+Of course, the PS2 port is actually crucial for extreme overclockers who often disable
+
+751
+01:01:21,599 --> 01:01:26,880
+USB controllers, which can fail during sub-zero LN2 cooling.
+
+752
+01:01:26,880 --> 01:01:33,359
+Despite the $730 US price tag, networking is limited to a 5 GB realtech LAN rather than
+
+753
+01:01:33,359 --> 01:01:37,200
+10 GB, though it is paired with the latest Wi-Fi 7.
+
+754
+01:01:37,200 --> 01:01:43,819
+Audio is handled by this Supreme FX ALC 4080 codec and a Savvy Techch amplifier.
+
+755
+01:01:43,839 --> 01:01:49,680
+Unfortunately, the ROG Crosshair X870E Apex makes absolutely no sense in terms of value
+
+756
+01:01:49,680 --> 01:01:54,880
+for a normal gaming build. you're sacrificing maximum memory capacity and paying a massive
+
+757
+01:01:54,880 --> 01:01:59,040
+premium for extreme overclocking features that you likely won't use.
+
+758
+01:01:59,040 --> 01:02:03,520
+But if you are a competitive overclocker or a memory tuning enthusiast, this board gives
+
+759
+01:02:03,520 --> 01:02:09,660
+you the absolute best hardware available to push the AM5 platform to its limits.
+
+760
+01:02:09,839 --> 01:02:14,960
+Now, we're moving into the ultra premium enthusiast tier with the Asus ROG Crossair
+
+761
+01:02:14,960 --> 01:02:20,799
+X870E Dark Hero, which commands a massive $700 US asking price.
+
+762
+01:02:20,799 --> 01:02:25,040
+As the name suggests, this board ditches the silver accents of the standard Hero and
+
+763
+01:02:25,040 --> 01:02:28,319
+Stricks lines for a completely murdered outlook look.
+
+764
+01:02:28,319 --> 01:02:31,440
+An all black stealth aesthetic, if you will.
+
+765
+01:02:31,440 --> 01:02:36,319
+It does look incredibly premium with just a subtle touch of RGB lighting.
+
+766
+01:02:36,319 --> 01:02:41,680
+Asus has equipped the Dark Hero with 20 110 amp power stages for the Vcore VRM.
+
+767
+01:02:41,680 --> 01:02:46,400
+And this is connected by large heatpipe connected aluminium blocks and an armored metal
+
+768
+01:02:46,400 --> 01:02:50,559
+back plate that adds serious weight acting like a secondary heat sink.
+
+769
+01:02:50,559 --> 01:02:54,400
+ASUS has also included their Nitro path DRM technology.
+
+770
+01:02:54,400 --> 01:02:59,920
+Now when it comes to expansion and storage, you get dual PCIe 5.0* 16 slots and five
+
+771
+01:02:59,920 --> 01:03:06,960
+M.2 slots. However, as with all AM5 boards, there simply aren't enough PCI lanes to
+
+772
+01:03:06,960 --> 01:03:09,900
+go around without making compromises.
+
+773
+01:03:09,920 --> 01:03:16,079
+While the primary PCI slot will run at full time 16, populating the second PCIe 5.0
+
+774
+01:03:16,079 --> 01:03:23,579
+M.2 slot will force it to share bandwidth with the dual USB 4 ports on the rear IO.
+
+775
+01:03:23,760 --> 01:03:27,680
+You'll essentially have to choose between running that M.2 slot at half bandwidth or
+
+776
+01:03:27,680 --> 01:03:32,559
+completely disabling your USB 4 ports to give the drive full speed.
+
+777
+01:03:32,559 --> 01:03:38,000
+Then to help justify that $700 US price tag, ASUS has included every do-it-yourself
+
+778
+01:03:38,000 --> 01:03:41,520
+quality of life feature that they have in their arsenal.
+
+779
+01:03:41,520 --> 01:03:48,640
+You get PCIe slot Q release slim along with M.2 Q latch Q release and Q slide for
+
+780
+01:03:48,640 --> 01:03:51,359
+entirely toolless storage installation.
+
+781
+01:03:51,359 --> 01:03:57,760
+There are also two physical onboard power and flex key buttons, an LED postcode readout,
+
+782
+01:03:57,760 --> 01:04:02,000
+clear cos and bias flashback buttons on the rear IO.
+
+783
+01:04:02,000 --> 01:04:07,039
+Speaking of the rear IO, it is loaded, particularly if you love Type-C ports.
+
+784
+01:04:07,039 --> 01:04:12,319
+You get 10 USB ports in total, but impressively half of those are type-C's.
+
+785
+01:04:12,319 --> 01:04:16,000
+The remaining five are 10 Gbits per second type A ports.
+
+786
+01:04:16,000 --> 01:04:20,799
+Networking though is where the Dark Hero really impresses, offering not just the standard
+
+787
+01:04:20,799 --> 01:04:24,559
+Wi-Fi 7, but dualwide Ethernet ports.
+
+788
+01:04:24,559 --> 01:04:29,599
+One 5 GB connection and the other a 10 GB LAN port.
+
+789
+01:04:29,599 --> 01:04:35,920
+Overall, the Asus ROG Crosshair X870E Dark Hero is an absolute tank of a motherboard.
+
+790
+01:04:35,920 --> 01:04:38,640
+But is it necessary for the average builder?
+
+791
+01:04:38,640 --> 01:04:44,480
+Absolutely not. It costs almost as much as an average DDR5 memory kit, so pretty ludicrous.
+
+792
+01:04:44,480 --> 01:04:48,079
+But if you have an unlimited budget, you want a featurerich motherboard with an all
+
+793
+01:04:48,079 --> 01:04:53,760
+black aesthetic and demand 10 GB networking alongside premium overclocking features,
+
+794
+01:04:53,760 --> 01:04:59,740
+this is one of the most capable X870e motherboards the platform has to offer.
+
+795
+01:05:00,000 --> 01:05:07,359
+Now for $760 US, ASUS is offering the ROG Crosshair X870E Hero
+
+796
+01:05:07,359 --> 01:05:12,640
+BTF, which takes their standard flagship hero board and completely flips the script.
+
+797
+01:05:12,640 --> 01:05:18,559
+Literally, the BTF stands for back to the future, ASUS's ecosystem for rear connector
+
+798
+01:05:18,559 --> 01:05:23,680
+motherboards. Nearly all of the power, fan, and peripheral headers have been moved to
+
+799
+01:05:23,680 --> 01:05:28,720
+the back side of the PCB, and this allows for an incredibly clean, cable-free aesthetic
+
+800
+01:05:28,720 --> 01:05:31,359
+in the main chamber of your case.
+
+801
+01:05:31,359 --> 01:05:35,359
+The most unique feature here is the proprietary power slot positioned right next to
+
+802
+01:05:35,359 --> 01:05:41,760
+the primary PCIe 16 slot. Now, when paired with a compatible ASUS BTF graphics card,
+
+803
+01:05:41,760 --> 01:05:47,680
+this slot can deliver up to 600 watts directly through the motherboard to the GPU, entirely
+
+804
+01:05:47,680 --> 01:05:51,280
+eliminating the need for a bulky power cable hanging off the front side of your graphics
+
+805
+01:05:51,280 --> 01:05:55,440
+card. You just have to plug your power supplies GPU cable into the rear side of the
+
+806
+01:05:55,440 --> 01:05:57,200
+motherboard. So, that's pretty neat.
+
+807
+01:05:57,200 --> 01:06:01,039
+It looks phenomenal in my opinion, but the downside is of course you are locking yourself
+
+808
+01:06:01,039 --> 01:06:07,280
+into a very specific and expensive hardware ecosystem as you'll also need a BTF compatible
+
+809
+01:06:07,280 --> 01:06:11,520
+chassis that has all the necessary cutouts behind the motherboard tray.
+
+810
+01:06:11,520 --> 01:06:15,839
+Under the hood, this board packs the same extreme hardware as the standard Hero, and
+
+811
+01:06:15,839 --> 01:06:20,880
+that means you're getting a massive 18 110 A power stages for the Vcore VRM.
+
+812
+01:06:20,880 --> 01:06:25,599
+ASUS has also included their premium quality of life features, including an entirely
+
+813
+01:06:25,599 --> 01:06:31,200
+toolless M.2 to installation with Q release and Q latch, plus the new PCI Q release
+
+814
+01:06:31,200 --> 01:06:35,920
+slim that lets you pull your graphics card out without having to press any buttons.
+
+815
+01:06:35,920 --> 01:06:41,200
+As for expansion, you get 5 M.2 slots, but populating the second or third gen 5 M.2
+
+816
+01:06:41,200 --> 01:06:45,680
+slot will immediately chop your primary graphics card slot bandwidth from time 16 down
+
+817
+01:06:45,680 --> 01:06:51,200
+to 8. Interestingly, to make the rear connector layout work, ASUS actually had to cut
+
+818
+01:06:51,200 --> 01:06:53,760
+a few features found on the standard Hero.
+
+819
+01:06:53,760 --> 01:06:59,359
+The front panel USB type-C fast charging drops down from 60 watts to 27 watts.
+
+820
+01:06:59,359 --> 01:07:04,700
+And the slim serial attached SCSI connector has been removed entirely.
+
+821
+01:07:04,880 --> 01:07:09,839
+As expected, the rear IO panel is fully loaded, sporting 10 USB ports in total, two
+
+822
+01:07:09,839 --> 01:07:13,599
+USB 4 ports, and eight 10 GBs per second ports.
+
+823
+01:07:13,599 --> 01:07:19,920
+Networking is handled by Wi-Fi 7 alongside dual Ethernet ports, one 5 GB and one 2.5
+
+824
+01:07:19,920 --> 01:07:26,319
+GB. Audio is also top tier, featuring the Supreme FX ALC 4082 codec paired with the
+
+825
+01:07:26,319 --> 01:07:28,619
+ESS ES9219
+
+826
+01:07:28,720 --> 01:07:35,839
+quad DAC. All of that said, at $760 US, the omission of 10 GB LAN is incredibly disappointing
+
+827
+01:07:35,839 --> 01:07:40,960
+to see, especially when competitors are offering it on significantly cheaper enthusiast
+
+828
+01:07:40,960 --> 01:07:47,760
+boards. Ultimately, the ROG Crosshair X870E Hero BTF is a stunning piece of engineering
+
+829
+01:07:47,760 --> 01:07:50,559
+that delivers the ultimate cablefree aesthetic.
+
+830
+01:07:50,559 --> 01:07:55,440
+But between the massive price tag, the missing 10 GB networking, and the requirement
+
+831
+01:07:55,440 --> 01:08:00,240
+to buy a specific case and GPU to really fully utilize it, this is a board reserved
+
+832
+01:08:00,240 --> 01:08:06,140
+for deep pocketed builders who absolutely refuse to look at a single cable.
+
+833
+01:08:06,240 --> 01:08:13,440
+Finally, if the Dark Hero and Hero BTF just weren't enough for you, ASUS has the absolute
+
+834
+01:08:13,440 --> 01:08:20,400
+crown jewel of their AM5 lineup, the ROG Crosshair X870E Extreme.
+
+835
+01:08:20,400 --> 01:08:23,980
+Coming in at an eyewatering $1,000
+
+836
+01:08:24,159 --> 01:08:30,880
+US. Just like MSI's Godlike or Gigabytes Orus Extreme, this is a massive EATX behemoth
+
+837
+01:08:30,880 --> 01:08:36,080
+designed as a Halo product to showcase everything the company can possibly cram into
+
+838
+01:08:36,080 --> 01:08:38,460
+a single PCB.
+
+839
+01:08:38,880 --> 01:08:43,040
+The most immediate thing you'll notice aside from the sheer size and weight of the board
+
+840
+01:08:43,040 --> 01:08:48,480
+is the massive full color 5-in LCD screen built on the IO shroud.
+
+841
+01:08:48,480 --> 01:08:52,560
+It can display real-time hardware monitoring system vitals or custom animations and
+
+842
+01:08:52,560 --> 01:08:57,759
+graphics. But of course, having a 5- in screen inside your PC case, it's not completely
+
+843
+01:08:57,759 --> 01:09:04,400
+necessary. I wouldn't say it's practical, but it does undeniably scream premium or dumb,
+
+844
+01:09:04,400 --> 01:09:06,140
+you decide.
+
+845
+01:09:06,319 --> 01:09:12,239
+For power delivery, it mirrors the Dark Hero with an absolutely overkill 20 110 amp
+
+846
+01:09:12,239 --> 01:09:17,600
+power stage VCore VRM. And for cooling, you get massive VRM heat sinks connected by
+
+847
+01:09:17,600 --> 01:09:21,759
+an embedded heat pipe. And then at the rear of the board, you will find a full-size
+
+848
+01:09:21,759 --> 01:09:28,880
+metal back plate. And there's also an exclusive 3D vapor chamber M.2 heat sink specifically
+
+849
+01:09:28,880 --> 01:09:35,279
+designed to keep your primary PCI 5.0 SSD from throttling under sustained load.
+
+850
+01:09:35,279 --> 01:09:41,359
+Like the other over-the-top ROG boards, it also includes ASUS's new Nitro Path DRM technology,
+
+851
+01:09:41,359 --> 01:09:45,839
+allowing you to push your DDR5 memory to the absolute limits.
+
+852
+01:09:45,839 --> 01:09:50,480
+As you'd expect, expansion and storage is comprehensive, though lane sharing remains
+
+853
+01:09:50,480 --> 01:09:57,120
+an unavoidable AM5 reality. You get dual PCIe 5.0* 16 slots and support for up to five
+
+854
+01:09:57,120 --> 01:10:02,640
+M.2 slots. Three of those slots are located directly on the board and run at PCI 5.0
+
+855
+01:10:02,640 --> 01:10:09,840
+speeds, while the remaining two are PCI 4.0 slots housed on an included ROG QM.2
+
+856
+01:10:09,840 --> 01:10:12,880
+card that slots in next to your RAM.
+
+857
+01:10:12,880 --> 01:10:17,920
+Naturally though, populating those secondary Gen 5 M.2 slots will force your primary
+
+858
+01:10:17,920 --> 01:10:22,880
+graphics card slot to drop from x 16 down to x 8 bandwidth.
+
+859
+01:10:22,880 --> 01:10:28,640
+Now, although the rear IO is no joke, you might have expected more given the price tag.
+
+860
+01:10:28,640 --> 01:10:31,600
+But then there is only so much ASUS can do here.
+
+861
+01:10:31,600 --> 01:10:36,159
+In total, you're getting a dozen high-speed USB ports, the standard two USB 4 ports
+
+862
+01:10:36,159 --> 01:10:41,520
+along 10 10 Gbits pers. And then when it comes to networking, absolutely nothing's left
+
+863
+01:10:41,520 --> 01:10:45,920
+on the table here, offering dual wide Ethernet ports, including a 5 GB connection and
+
+864
+01:10:45,920 --> 01:10:50,640
+a massive 10 GB connection paired with the latest Wi-Fi 7.
+
+865
+01:10:50,640 --> 01:10:56,960
+Audio is of similar flagship grade, powered by the Supreme FX ALC 4082 codec and an
+
+866
+01:10:56,960 --> 01:11:04,000
+ESS ES9219 quad DAC. Ultimately, the Asus ROG Crosshair X870E
+
+867
+01:11:04,000 --> 01:11:07,440
+Extreme is a stunning, heavily overengineered motherboard.
+
+868
+01:11:07,440 --> 01:11:12,880
+And at $1,000 US, it makes absolutely no sense in terms of value for a standard gaming
+
+869
+01:11:12,880 --> 01:11:17,920
+build. But if you do happen to be building the ultimate showcase PC and want 10 GB networking,
+
+870
+01:11:17,920 --> 01:11:23,360
+a 5-in screen, and the absolute best Halo features that Asus has to offer, then this
+
+871
+01:11:23,360 --> 01:11:25,659
+board is it.
+
+872
+01:11:26,080 --> 01:11:28,719
+All right, let's get into the VRM thermal testing.
+
+873
+01:11:28,719 --> 01:11:33,360
+As always, these results were recorded after an hourong stress test using the Ryzen
+
+874
+01:11:33,360 --> 01:11:39,600
+9 9950X in a 21 degree room, and I'm measuring the peak PCB temperature on the rear
+
+875
+01:11:39,600 --> 01:11:45,179
+side of the motherboard right behind the VRM components using K-type thermouples.
+
+876
+01:11:45,360 --> 01:11:47,040
+The main takeaway here is this.
+
+877
+01:11:47,040 --> 01:11:53,199
+The power delivery on basically all of these new X870 and X870E motherboards is extreme
+
+878
+01:11:53,199 --> 01:11:58,480
+overkill. Anything under 70° is effectively asleep for a modern VRM.
+
+879
+01:11:58,480 --> 01:12:01,679
+So, do keep that in mind as we're ranking these products.
+
+880
+01:12:01,679 --> 01:12:06,239
+Every single ATX motherboard here passed with flying colors.
+
+881
+01:12:06,239 --> 01:12:11,920
+And starting at the top of our chart, we have the genuinely insane Gigabyte X870 Eorus
+
+882
+01:12:11,920 --> 01:12:16,620
+Extreme X3D AI top, which peaked at just 48°.
+
+883
+01:12:16,800 --> 01:12:23,920
+Now, given that it packs a 24phase 110 amp VRM and costs $1,000 US, this
+
+884
+01:12:23,920 --> 01:12:27,040
+board should run cool, but still it's impressive to see.
+
+885
+01:12:27,040 --> 01:12:32,000
+The ASRock X870E Taichi OCF peaked at just 51°.
+
+886
+01:12:32,000 --> 01:12:37,199
+And again, you'd expect a good result here given it packs 22 110 amp power stages for
+
+887
+01:12:37,199 --> 01:12:43,840
+the Vcore VRM. The ASRock PGX870 Nova Wi-Fi was also great at just 52°.
+
+888
+01:12:43,840 --> 01:12:47,679
+And for $240 US, that's an excellent result.
+
+889
+01:12:47,679 --> 01:12:54,880
+Gigabytes X3D ICE lineup. So boards such as the X870E Elite X3D ICE and X870
+
+890
+01:12:54,880 --> 01:13:02,400
+Eoris Pro X3D ICE. Both of those boards hit 53° while the slightly more premium X870E
+
+891
+01:13:02,400 --> 01:13:06,219
+master X3D ICE hit 54°.
+
+892
+01:13:06,560 --> 01:13:11,840
+The Asus ROG Crosshair X870E Extreme is another $1,000 monster.
+
+893
+01:13:11,840 --> 01:13:19,580
+It peaked at a very comfortable 55° along with the MSI X870E Gaming Plus Max Wi-Fi.
+
+894
+01:13:19,760 --> 01:13:24,239
+Now, most of the newer motherboards that I've tested in this updated comparison operated
+
+895
+01:13:24,239 --> 01:13:26,860
+between 58 and 62°.
+
+896
+01:13:26,880 --> 01:13:33,440
+The ASRock X870E Challenger Wi-Fi and Gigabyte X870 Aura Stealth Ice, they both peaked
+
+897
+01:13:33,440 --> 01:13:36,400
+at a very respectable 58 degrees.
+
+898
+01:13:36,400 --> 01:13:44,219
+The $1,300 Godlike X Edition hit 59°, while the standard $900 Godlike hit 60°.
+
+899
+01:13:44,239 --> 01:13:49,199
+For boards with 24 110 A power stages, you might expect them to run a little bit cooler,
+
+900
+01:13:49,199 --> 01:13:52,159
+but overall the results are still really impressive.
+
+901
+01:13:52,159 --> 01:13:57,120
+ASRock's X870 live mixer Wi-Fi peaked at just 59°.
+
+902
+01:13:57,120 --> 01:14:02,080
+And that means this $190 entry- level board is beating out models that cost literally
+
+903
+01:14:02,080 --> 01:14:05,760
+five times as much. So, that's an outstanding result.
+
+904
+01:14:05,760 --> 01:14:10,400
+If only the ASRock brand wasn't tainted by those reliability issues.
+
+905
+01:14:10,400 --> 01:14:17,760
+The MSI X870E Tomahawk Wi-Fi and ASRock X870 Taichi Creator both peaked at 60°
+
+906
+01:14:17,760 --> 01:14:24,880
+along with the ASUS Stricks X870E a gaming Wi-Fi 7 Neo Asus Crosshair X870E
+
+907
+01:14:24,880 --> 01:14:29,980
+Dark Hero and Asus Crosshair X870E Hero BTF
+
+908
+01:14:30,000 --> 01:14:37,040
+the Sapphire Nitro Plus X870EA PL Polar Edition and MSI Meg X870E UniFi XM
+
+909
+01:14:37,040 --> 01:14:44,239
+Max both settled at 61° followed closely by the Asus Tough Gaming X870 Pro WiFi 7W
+
+910
+01:14:44,239 --> 01:14:51,900
+Neo, ASRock X870 Challenger Wi-Fi, and MSI X870 Ace Max at 62°.
+
+911
+01:14:52,159 --> 01:14:59,120
+Then skipping down to the bottom of our graph, we find the MSI X870I Edge TI Evo Wi-Fi
+
+912
+01:14:59,120 --> 01:15:00,940
+at 86°.
+
+913
+01:15:01,280 --> 01:15:07,280
+Now, before anyone panics, 86° is well within the safe operating limits of these VRM
+
+914
+01:15:07,280 --> 01:15:11,520
+components, which are typically rated for 105° or higher.
+
+915
+01:15:11,520 --> 01:15:17,199
+And it is completely normal to see miniITX motherboards running 20 to 30° hotter than
+
+916
+01:15:17,199 --> 01:15:22,800
+their ATX counterparts. And this is because you have a highly condensed VRM squeezed
+
+917
+01:15:22,800 --> 01:15:27,360
+onto a tiny PCB covered by a much smaller heat sink.
+
+918
+01:15:27,360 --> 01:15:33,659
+All trying to handle the same 200 W plus heat load from the Ryzen 9 9950X.
+
+919
+01:15:34,080 --> 01:15:38,239
+Considering the physical constraints, MSI's new active cooling solution kept the board
+
+920
+01:15:38,239 --> 01:15:43,500
+perfectly stable, making this a successful pass for the little ITX motherboard.
+
+921
+01:15:43,840 --> 01:15:46,719
+Okay, let's move on to the performance testing.
+
+922
+01:15:46,719 --> 01:15:52,480
+For this, we are using Cinebench 2026 on a 10-minute loop tested with the flagship Ryzen
+
+923
+01:15:52,480 --> 01:15:58,719
+9 9950X to see how these boards handle sustained very multi-coreheavy workloads out
+
+924
+01:15:58,719 --> 01:16:03,679
+of the box. Before we break down the results though, it is crucial to establish some
+
+925
+01:16:03,679 --> 01:16:09,199
+context here. The delta between the highest scoring new board on the chart and the lowest
+
+926
+01:16:09,199 --> 01:16:14,640
+scoring board is roughly 5%. When we see variations like this in motherboard testing,
+
+927
+01:16:14,640 --> 01:16:19,840
+it's almost entirely dictated by how each manufacturer configures their default BIOS
+
+928
+01:16:19,840 --> 01:16:26,719
+power limits. So, the PPT, TDC, and EDC, rather than some kind of limitation of the
+
+929
+01:16:26,719 --> 01:16:32,320
+VRM hardware itself. Basically, any of these boards will perform identically if you
+
+930
+01:16:32,320 --> 01:16:37,120
+go in and manually tune the PBO limits, but this shows us what you get right out of
+
+931
+01:16:37,120 --> 01:16:40,000
+the box on optimized defaults.
+
+932
+01:16:40,000 --> 01:16:44,880
+All of that said, taking the absolute top spot on the chart is an interesting one.
+
+933
+01:16:44,880 --> 01:16:50,860
+The Gigabyte X870E Aero X3D would with a score of 2,415
+
+934
+01:16:51,040 --> 01:16:57,040
+points. Given this board actually has the weakest VRM of the premium X870 motherboards
+
+935
+01:16:57,040 --> 01:17:00,960
+that we looked at, seeing it take the crown confirms that Gigabyte is letting the board
+
+936
+01:17:00,960 --> 01:17:03,760
+run completely unleashed out of the box.
+
+937
+01:17:03,760 --> 01:17:09,920
+Right behind it is the colorful eye game X870e Vulcan OC at 2400 points, proving that
+
+938
+01:17:09,920 --> 01:17:14,239
+its BIOS is also aggressively tuned out of the box for performance.
+
+939
+01:17:14,239 --> 01:17:20,620
+Then we have the budget tier ASRock X870 Challenger Wi-Fi posting a score of 2,390
+
+940
+01:17:20,719 --> 01:17:25,920
+points. So the same kind of performance you'll see out of the box from the $700 ASUS
+
+941
+01:17:25,920 --> 01:17:30,080
+ROG Crossair X870E Dark Hero, for example.
+
+942
+01:17:30,080 --> 01:17:34,080
+Ultimately, nobody should look at this chart and think the boards at the bottom are
+
+943
+01:17:34,080 --> 01:17:38,000
+slow or have bad power delivery or any other kind of issue.
+
+944
+01:17:38,000 --> 01:17:44,640
+If you buy the ASRock X870E Challenger or Asus Hero BTF, for example, and simply enable
+
+945
+01:17:44,640 --> 01:17:49,920
+PBO on the BIOS, they will immediately jump right up to the 2400 point mark alongside
+
+946
+01:17:49,920 --> 01:17:52,159
+the likes of the Gigabyte Arrow.
+
+947
+01:17:52,159 --> 01:17:57,440
+This chart is simply a reflection of the out- of-the-box manufacturer bias behavior
+
+948
+01:17:57,440 --> 01:17:59,900
+after an hour of load.
+
+949
+01:18:00,320 --> 01:18:04,880
+To wrap up our testing, let's take a look at the total system power consumption measured
+
+950
+01:18:04,880 --> 01:18:10,400
+at the EPS 12VT rails during that same 10-minute Cinebench loop.
+
+951
+01:18:10,400 --> 01:18:14,560
+This chart is the perfect companion piece to the Cinebench scores that we just looked
+
+952
+01:18:14,560 --> 01:18:19,520
+at. As I mentioned earlier, variances in performance on modern motherboards can be a
+
+953
+01:18:19,520 --> 01:18:23,920
+result of how aggressively the manufacturer configures the default bus power limits
+
+954
+01:18:23,920 --> 01:18:26,800
+or how efficient the power delivery is.
+
+955
+01:18:26,800 --> 01:18:31,199
+This graph provides us with a pretty clear indication as to who is sticking to AMD's
+
+956
+01:18:31,199 --> 01:18:36,159
+strict spec and who is just opening the floodgates to brute force the higher benchmark
+
+957
+01:18:36,159 --> 01:18:40,640
+scores out of the box. Starting at the very top of the chart, which in this case means
+
+958
+01:18:40,640 --> 01:18:44,719
+the lowest power draw, we have the boards that are running the most conservative out
+
+959
+01:18:44,719 --> 01:18:50,880
+of the box profiles. The ASRock X870E Challenger Wi-Fi that pulled just 213 W.
+
+960
+01:18:50,880 --> 01:18:55,580
+And this board is the most conservative out of our newly tested batch.
+
+961
+01:18:55,600 --> 01:18:59,679
+This perfectly explains why it's sat at the very bottom of our Cinebench chart.
+
+962
+01:18:59,679 --> 01:19:04,320
+ASRock has strictly adhered to AMD's default power limits in this example.
+
+963
+01:19:04,320 --> 01:19:07,260
+Then we have the ASRock PGX870
+
+964
+01:19:07,280 --> 01:19:13,280
+Nova Wi-Fi, which sat right next to it at 214 W, which aligns with its lowest Cinebench
+
+965
+01:19:13,280 --> 01:19:20,719
+score. The ASRock X870 E Taichi OCF and X870 Taichi Crater drew 218 and 219
+
+966
+01:19:20,719 --> 01:19:25,920
+W respectively. It seems as though ASRock as a whole is playing very nicely with AMD's
+
+967
+01:19:25,920 --> 01:19:31,040
+default specs on their premium boards, probably in an effort to avoid CPUs burning up
+
+968
+01:19:31,040 --> 01:19:38,480
+in the socket. Quite interestingly, the Asus ROG Crosset X870E Extreme pulled just 219
+
+969
+01:19:38,480 --> 01:19:44,159
+W, yet still put up a very competitive mid 2300ish score in Cinebench.
+
+970
+01:19:44,159 --> 01:19:48,239
+So, this could point to an incredibly efficient VRM design that isn't wasting power
+
+971
+01:19:48,239 --> 01:19:55,520
+as heat. The Asus ROG Crossair X870E Hero BTF consumed a modest 220 W, mirroring
+
+972
+01:19:55,520 --> 01:19:58,400
+its slightly conservative Cinebench result.
+
+973
+01:19:58,400 --> 01:20:03,920
+The mainstream sweet spot appears to be in the 223 to 231 W range.
+
+974
+01:20:03,920 --> 01:20:08,239
+And this is where the majority of these boards are balancing out of the box performance
+
+975
+01:20:08,239 --> 01:20:10,080
+with reasonable power limits.
+
+976
+01:20:10,080 --> 01:20:17,440
+Here we find boards such as the MSI X870E Gaming Plus Max Wi-Fi, Asus ROG Stricks X870E
+
+977
+01:20:17,440 --> 01:20:24,719
+Gaming Wi-Fi 7 Neo, ASRock X870 Live Mixer Wi-Fi, and ASUS ROG Crosshair X870E
+
+978
+01:20:24,719 --> 01:20:31,040
+Dark Hero. Even some of the extreme boards such as the Gigabyte X870 Orus Extreme X3D
+
+979
+01:20:31,040 --> 01:20:38,000
+AI Top, MSI X870E Godlike, and the Godlike X Edition are all within this range.
+
+980
+01:20:38,000 --> 01:20:41,679
+Then down the bottom of the graph, we find the boards that have either thrown AMD stock
+
+981
+01:20:41,679 --> 01:20:46,960
+power limits out the window or their VRM design isn't as efficient as it could be.
+
+982
+01:20:46,960 --> 01:20:51,120
+For the most part, the power consumption deviation between boards is within 10%.
+
+983
+01:20:51,120 --> 01:20:56,140
+But at the extremes, we are looking at as much as a 20% difference.
+
+984
+01:20:56,640 --> 01:21:01,520
+Okay, so based on all of the performance data, thermal testing, and feature breakdowns
+
+985
+01:21:01,520 --> 01:21:06,080
+that we've covered in this video, one thing is abundantly clear.
+
+986
+01:21:06,080 --> 01:21:12,880
+The VRMs on these X870 and X870e motherboards are extreme overkill, which certainly
+
+987
+01:21:12,880 --> 01:21:17,679
+isn't a bad thing given we are talking about a flagship chipset here.
+
+988
+01:21:17,679 --> 01:21:23,020
+Every single one of the motherboards can comfortably handle a flagship Ryzen 9 9950X3D2,
+
+989
+01:21:23,120 --> 01:21:28,000
+a 200 W processor. So given that, your buying decisions shouldn't be based on power
+
+990
+01:21:28,000 --> 01:21:32,719
+delivery. Instead, it should come down to the pricing in your region and then other
+
+991
+01:21:32,719 --> 01:21:37,120
+things like features, you know, connectivity, PCIe lane management, all that sort of
+
+992
+01:21:37,120 --> 01:21:43,440
+stuff. Now, before we get into it, I do have to address the ASRock AM5 CPU burning issue,
+
+993
+01:21:43,440 --> 01:21:48,719
+or at least warn viewers of this potential issue, though I myself have not been able
+
+994
+01:21:48,719 --> 01:21:52,480
+to replicate it, and I've been trying for months.
+
+995
+01:21:52,480 --> 01:21:58,480
+I also have a number of friends with X3D gaming PCs built using ASRock 600 and 800 series
+
+996
+01:21:58,480 --> 01:22:00,960
+motherboards who haven't had an issue either.
+
+997
+01:22:00,960 --> 01:22:02,400
+So, it's a bit of an odd one.
+
+998
+01:22:02,400 --> 01:22:07,360
+It's difficult to accurately gauge how widespread this issue really is, but it is an
+
+999
+01:22:07,360 --> 01:22:12,800
+issue. And for those of you who are unaware, in short, there has been a wave of AM5
+
+1000
+01:22:12,800 --> 01:22:19,040
+CPU failures reported online, specifically affecting ASRock's 600 and 800 series motherboards
+
+1001
+01:22:19,040 --> 01:22:25,360
+running 9000 series processors, particularly the 9800X 3D and 9950X, but it's not limited
+
+1002
+01:22:25,360 --> 01:22:31,440
+to those two parts. Initially, ASRock attributed the damage to user error, debris in
+
+1003
+01:22:31,440 --> 01:22:34,620
+the socket perhaps, or memory incompatibilities.
+
+1004
+01:22:34,639 --> 01:22:40,639
+However, after extensive investigation and over 100 reported failures, ASRock acknowledged
+
+1005
+01:22:40,639 --> 01:22:46,080
+that the root cause was their own overly aggressive precision boost overdrive or PBO
+
+1006
+01:22:46,080 --> 01:22:47,580
+settings.
+
+1007
+01:22:47,600 --> 01:22:53,679
+Specifically, the thermal design current TDC and electrical design current EDC were
+
+1008
+01:22:53,679 --> 01:22:59,280
+set to high in ASRock's default BIOS, providing too much amperage and effectively burning
+
+1009
+01:22:59,280 --> 01:23:04,000
+out the CPUs. So, to fix this, ASRock released BIOS revision 3.2.
+
+1010
+01:23:04,000 --> 01:23:07,820
+25 to lower these electrical limits.
+
+1011
+01:23:07,840 --> 01:23:12,320
+They are currently offering free motherboard replacements to affected users, though
+
+1012
+01:23:12,320 --> 01:23:17,199
+dead CPUs must be RMA directly through AMD or original retailers.
+
+1013
+01:23:17,199 --> 01:23:20,639
+Now, I'm not sure if these updated BIOS revisions have actually solved the issue.
+
+1014
+01:23:20,639 --> 01:23:24,800
+People are still reporting failures with the newer BIOS revisions installed, but you
+
+1015
+01:23:24,800 --> 01:23:27,520
+have to wonder if the damage was already done.
+
+1016
+01:23:27,520 --> 01:23:32,000
+Anyway, this is something to consider when buying an AM5 motherboard.
+
+1017
+01:23:32,000 --> 01:23:36,880
+And it's a shame as there are a number of really wellfeatured and incredibly competitively
+
+1018
+01:23:36,880 --> 01:23:42,480
+priced models from ASRock. For example, the best budget options at under $200 include
+
+1019
+01:23:42,480 --> 01:23:46,080
+models such as the ASRock X870 Live Mixer Wi-Fi.
+
+1020
+01:23:46,080 --> 01:23:51,760
+At $190 US, it's incredibly difficult to justify buying anything else in the entry-level
+
+1021
+01:23:51,760 --> 01:23:53,840
+bracket when that board exists.
+
+1022
+01:23:53,840 --> 01:23:58,159
+And then for just $10 more than the absolute baseline models, ASRock's managed to pack
+
+1023
+01:23:58,159 --> 01:24:00,800
+in features that compete with boards twice their price.
+
+1024
+01:24:00,800 --> 01:24:06,000
+You get 1680 amp power stages for the Vcore VRM, which saw the board peak at just 59
+
+1025
+01:24:06,000 --> 01:24:12,880
+degrees. It packs 5 GB LAN, premium audio, and four M.2 slots, all with included heat
+
+1026
+01:24:12,880 --> 01:24:19,199
+sinks. That said, I believe the X870 Live Mixer Wi-Fi is meant to cost more like $230
+
+1027
+01:24:19,199 --> 01:24:25,760
+US. So, the $190 US price may be a sale price, and it's likely a result of ASUS trying
+
+1028
+01:24:25,760 --> 01:24:28,159
+to convince people to buy their AM5 motherboards.
+
+1029
+01:24:28,159 --> 01:24:32,560
+And that pricing might not even be available by the time you watch this video.
+
+1030
+01:24:32,560 --> 01:24:38,880
+Then for between $200 and $250 US, we have the MSI Mag X870 E Gaming Plus Max Wi-Fi,
+
+1031
+01:24:38,880 --> 01:24:44,159
+which is a great option. You get the benefits of the dual chipset, so more PCIe lanes
+
+1032
+01:24:44,159 --> 01:24:50,159
+and less aggressive bandwidth sharing without paying the enthusiast tax, let's say.
+
+1033
+01:24:50,159 --> 01:24:54,239
+That board delivered an impressive 55° peak VRM temperature.
+
+1034
+01:24:54,239 --> 01:24:58,639
+It was also highly efficient, pulling just 223 watts out of the box while delivering
+
+1035
+01:24:58,639 --> 01:25:05,840
+a great Cinebench score. The max designation means it gets a 64 MGAB BIOS chip to futureproof
+
+1036
+01:25:05,840 --> 01:25:10,480
+it against upcoming AM5 processor generations without having to run a stripped down
+
+1037
+01:25:10,480 --> 01:25:15,679
+BIOS interface. It also features a clean white silver aesthetic and an easy release
+
+1038
+01:25:15,679 --> 01:25:18,159
+mechanism for the primary GPU slot.
+
+1039
+01:25:18,159 --> 01:25:23,520
+It's the most cost-effective way to get the full X870E experience with the futurep proofed
+
+1040
+01:25:23,520 --> 01:25:27,040
+B capacity and top tier thermal performance.
+
+1041
+01:25:27,040 --> 01:25:33,679
+The original MSI MPG X870E Carbon Wi-Fi is also a great deal right now at just $360
+
+1042
+01:25:33,679 --> 01:25:38,560
+US. And although it does have the smaller BIOS, the new Max version is essentially the
+
+1043
+01:25:38,560 --> 01:25:44,239
+same model with a 64 MGAB BIOS and a $500 US price tag.
+
+1044
+01:25:44,239 --> 01:25:48,159
+So, make sure you get the original at the discounted price would be my advice.
+
+1045
+01:25:48,159 --> 01:25:55,280
+It packs the same insane 18 110 amp VCore VRM, a heavily stocked IO panel with 13 USB
+
+1046
+01:25:55,280 --> 01:26:01,280
+ports, the slowest of which is 10 Gbits pers, and excellent PCIe lane management.
+
+1047
+01:26:01,280 --> 01:26:06,239
+So, again, my advice is don't pay the almost 30% premium for the larger BIOS chip on
+
+1048
+01:26:06,239 --> 01:26:09,100
+the Max model. Just get the original.
+
+1049
+01:26:09,280 --> 01:26:11,980
+It's difficult to recommend X870/X870E
+
+1050
+01:26:12,719 --> 01:26:16,960
+motherboards, not because there are so many of them, but more because so many of them
+
+1051
+01:26:16,960 --> 01:26:22,480
+are very good. The Gigabyte X870 Orus Elite Wi-Fi 7, as an example, is an excellent
+
+1052
+01:26:22,480 --> 01:26:29,679
+option at just $230 US, as is the X870E version for $280 US.
+
+1053
+01:26:29,679 --> 01:26:34,560
+The Orus Ice and Orura Stealth Ice models are also amazing products that not only look
+
+1054
+01:26:34,560 --> 01:26:37,440
+really nice, but they offer excellent feature sets.
+
+1055
+01:26:37,440 --> 01:26:40,880
+I wasn't so excited about the Aero X3D wood models.
+
+1056
+01:26:40,880 --> 01:26:44,800
+They're certainly unique. The timber aesthetic just isn't something that I'm looking
+
+1057
+01:26:44,800 --> 01:26:50,860
+for in a motherboard. That said, the rest of the Gigabyte X3D range was really impressive.
+
+1058
+01:26:50,880 --> 01:26:55,920
+Then for those of you with more money than you know what to do with, there are some
+
+1059
+01:26:55,920 --> 01:27:00,639
+incredible, though admittedly unnecessary X870 motherboards.
+
+1060
+01:27:00,639 --> 01:27:07,679
+The Asus ROG Crosshair X870E Dark Hero is the pinnacle of the standard ATX form factor.
+
+1061
+01:27:07,679 --> 01:27:12,719
+You're also getting some awesome features such as 10 GB LAN and that beautiful stealthy
+
+1062
+01:27:12,719 --> 01:27:16,860
+all black aesthetic, the MSI Godlike/Godlike
+
+1063
+01:27:16,960 --> 01:27:21,199
+X Edition and Gigabyte X870 or Extreme X3D AI top.
+
+1064
+01:27:21,199 --> 01:27:23,120
+Last time I have to say that, I hope.
+
+1065
+01:27:23,120 --> 01:27:25,760
+They're all really incredible boards as well.
+
+1066
+01:27:25,760 --> 01:27:30,960
+They're all insane, but I do like the extra accessories you get with the Orus Extreme
+
+1067
+01:27:30,960 --> 01:27:34,400
+along with the dual 10 GB LAN support.
+
+1068
+01:27:34,400 --> 01:27:39,120
+Finally, when it comes to the miniITX motherboard, so the X870 versions, there are just
+
+1069
+01:27:39,120 --> 01:27:46,320
+three models to choose from. The ASUS ROG Stricks X870i gaming Wi-Fi, Gigabyte
+
+1070
+01:27:46,320 --> 01:27:54,239
+X870i Orus Pro ICE, and MSI MPG X870i Edge Ti Evo Wi-Fi.
+
+1071
+01:27:54,239 --> 01:27:58,960
+Of these boards, I would say the outright best is the MSI model.
+
+1072
+01:27:58,960 --> 01:28:05,840
+It utilizes a clever 5-in1 M.2 expander card, allowing you to cram in three M.2 slots,
+
+1073
+01:28:05,840 --> 01:28:10,639
+and that's a massive advantage given the ASUS and Gigabyte ITX boards are limited to
+
+1074
+01:28:10,639 --> 01:28:17,679
+just two M.2 ports. You're also getting upgraded 5 GB LAN along with Wi-Fi 7 and the
+
+1075
+01:28:17,679 --> 01:28:22,000
+standard dual 40 Gbits pers USB 4 ports.
+
+1076
+01:28:22,000 --> 01:28:26,960
+The only potential weakness is the VRM, but it's certainly up to the task, and it did
+
+1077
+01:28:26,960 --> 01:28:32,860
+pass all of our tests. It just ran considerably hotter than the ASUS model.
+
+1078
+01:28:33,120 --> 01:28:36,860
+Anyway, I honestly can't talk about X870/x870E
+
+1079
+01:28:37,920 --> 01:28:43,840
+motherboards any longer. This video should have all the necessary data and information
+
+1080
+01:28:43,840 --> 01:28:46,719
+that you need to make an informed purchase.
+
+1081
+01:28:46,719 --> 01:28:52,480
+So compare the models in your region at your target price range and see which one provides
+
+1082
+01:28:52,480 --> 01:28:55,199
+the features and things that you require.
+
+1083
+01:28:55,199 --> 01:28:57,840
+And that is going to do it for this video.
+
+1084
+01:28:57,840 --> 01:29:03,600
+If you liked it, do that. If you watch the whole video, uh you absolutely deserve some
+
+1085
+01:29:03,600 --> 01:29:06,639
+sort of special reward. Not sure why that would be.
+
+1086
+01:29:06,639 --> 01:29:09,440
+Um but yeah, that's a that's a huge effort.
+
+1087
+01:29:09,440 --> 01:29:13,280
+I don't expect that anyone will have watched the entire video, but you never know.
+
+1088
+01:29:13,280 --> 01:29:17,520
+Uh, if you want to support the channel more directly, we have the join button or Patreon.
+
+1089
+01:29:17,520 --> 01:29:21,040
+Signing up to either one of those things will give you access to our exclusive Discord
+
+1090
+01:29:21,040 --> 01:29:24,800
+server, monthly live streams, Q&A stuff, and behind the scenes content.
+
+1091
+01:29:24,800 --> 01:29:27,280
+So, check that out if you're interested.
+
+1092
+01:29:27,280 --> 01:29:28,719
+If not, that's perfectly fine.
+
+1093
+01:29:28,719 --> 01:29:30,639
+And I would like to thank you for watching this video.
+
+1094
+01:29:30,639 --> 01:29:31,840
+I'm your host, [music] Steve.
+
+1095
+01:29:31,840 --> 01:29:34,060
+See you again next time.
+
+1096
+01:29:45,471 --> 01:29:46,971
+>> [music]
+

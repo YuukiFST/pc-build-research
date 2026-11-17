@@ -1,0 +1,1176 @@
+1
+00:00:00,000 --> 00:00:01,500
+[Music]
+
+2
+00:00:05,759 --> 00:00:13,120
+We've only uploaded a single video in 2025 with the word 5800 X3D in the title.
+
+3
+00:00:13,120 --> 00:00:16,080
+And that was a Q&A, so I'm not sure that even counts.
+
+4
+00:00:16,080 --> 00:00:21,760
+Therefore, to make 2025 official, I have an in-depth benchmark video that focuses on
+
+5
+00:00:21,760 --> 00:00:28,800
+the Ryzen 7 5800 X3D. So, that will no doubt make a great many of you very happy.
+
+6
+00:00:28,800 --> 00:00:30,640
+And you know what makes us happy?
+
+7
+00:00:30,640 --> 00:00:35,520
+Today's sponsor spot is brought to you by ASUS and their new Tough Gaming B850 Plus
+
+8
+00:00:35,520 --> 00:00:42,160
+Wi-Fi motherboard designed to fully support the latest AMD Ryzen 9000 series processors.
+
+9
+00:00:42,160 --> 00:00:48,480
+Armed with 14 80 amp power stages just for the Vcore, it can tackle even the Ryzen 9
+
+10
+00:00:48,480 --> 00:00:53,899
+9950X with ease. And I verified the board to work flawlessly with DDR58000
+
+11
+00:00:54,079 --> 00:01:00,079
+memory. You're also getting ultra fast Wi-Fi 7 with ASUS Q antenna, 2.5 GB Ethernet,
+
+12
+00:01:00,079 --> 00:01:06,960
+pre-installed IO shield, 20 Gbits pers USB, PCIe 5.0 for the graphics card with Q release,
+
+13
+00:01:06,960 --> 00:01:11,760
+while the primary M.2 also supports PCIe 5.0 with Q latch.
+
+14
+00:01:11,760 --> 00:01:17,200
+There's loads more features, so to check out the ASUS Tough Gaming B850 Plus Wi-Fi,
+
+15
+00:01:17,200 --> 00:01:19,759
+please click the link in the video description.
+
+16
+00:01:19,759 --> 00:01:24,240
+All right, then. So, this is another CPU and GPU scaling benchmark, and therefore, it's
+
+17
+00:01:24,240 --> 00:01:28,880
+unlike your typical CPU or GPU benchmark content, whether that be a review or a massive
+
+18
+00:01:28,880 --> 00:01:31,360
+head benchmark covering 40 games.
+
+19
+00:01:31,360 --> 00:01:33,840
+Instead, for this one, we have just four games.
+
+20
+00:01:33,840 --> 00:01:38,799
+And that's for the simple reason that providing CPU and GPU scaling data takes an incredible
+
+21
+00:01:38,799 --> 00:01:43,600
+amount of time per game. This is because each game has been tested using two different
+
+22
+00:01:43,600 --> 00:01:48,240
+quality presets, medium and ultra, at three resolutions with four different GPUs for
+
+23
+00:01:48,240 --> 00:01:52,720
+a total of 48 data points, each based on a three-run average.
+
+24
+00:01:52,720 --> 00:01:56,479
+So, I guess the point I'm trying to make is it takes a lot of time to test just four
+
+25
+00:01:56,479 --> 00:02:00,079
+games. So, unfortunately, that's all you're getting.
+
+26
+00:02:00,079 --> 00:02:04,159
+Now, outside of the medium and ultra presets, along with the three resolutions being
+
+27
+00:02:04,159 --> 00:02:09,119
+1080p, 1440p, and 4K, we also have four tiers of GPUs.
+
+28
+00:02:09,119 --> 00:02:12,860
+the GeForce RTX5090, RTX5080,
+
+29
+00:02:13,040 --> 00:02:14,540
+RX970,
+
+30
+00:02:14,720 --> 00:02:21,680
+and the 9060 XT 16 GB. Normally, I'd stick with Nvidia GPUs, but with the RX970 being
+
+31
+00:02:21,680 --> 00:02:27,360
+quite popular, and the 9060 XT 16 GB looking like the best value choice right now, I
+
+32
+00:02:27,360 --> 00:02:29,599
+thought it might make sense to include them.
+
+33
+00:02:29,599 --> 00:02:35,519
+Plus, the RTX 5080 and RX970 data might give us some insight into whether or not the
+
+34
+00:02:35,519 --> 00:02:37,360
+driver overhead is still an issue.
+
+35
+00:02:37,360 --> 00:02:40,140
+So, let's get into the data.
+
+36
+00:02:40,319 --> 00:02:45,280
+Starting with Rainbow Six Siege at 1080p, using the medium quality preset, we find that
+
+37
+00:02:45,280 --> 00:02:52,800
+when using the RTX 5090, the 5800 X 3D is just 15% faster than the 5600 and 13%
+
+38
+00:02:52,800 --> 00:02:58,080
+slower than the 7600X. And it's a similar story when using the RTX 5080.
+
+39
+00:02:58,080 --> 00:03:01,180
+And it's not until we drop down to the RX970
+
+40
+00:03:01,280 --> 00:03:04,780
+that it's roughly able to match the 7600X.
+
+41
+00:03:05,280 --> 00:03:10,400
+All of that said, when using the Radeon RX970, we find some rather odd data.
+
+42
+00:03:10,400 --> 00:03:17,360
+Both Ryzen 5 processors along with the 5800X 3D become faster when using what is a slower
+
+43
+00:03:17,360 --> 00:03:20,959
+GPU, evidenced by the 9800 X3D result.
+
+44
+00:03:20,959 --> 00:03:26,959
+But in the case of the 7600X, it's now 10% faster using the Radeon GPU when compared
+
+45
+00:03:26,959 --> 00:03:29,260
+to what we saw with the RTX5090,
+
+46
+00:03:29,360 --> 00:03:33,599
+while the 5800 X 3D is 25% faster.
+
+47
+00:03:33,599 --> 00:03:38,000
+But even more crazy are the Ryzen 5 5600 results.
+
+48
+00:03:38,000 --> 00:03:45,280
+This CPU is 32% faster when paired with the Radeon GPU, jumping up from 337 FPS to 446
+
+49
+00:03:45,280 --> 00:03:51,120
+FPS. That's an insane increase that was highly repeatable.
+
+50
+00:03:51,120 --> 00:03:56,239
+These findings are in line with examples I first found 4 years ago now where the GeForce
+
+51
+00:03:56,239 --> 00:04:01,040
+overhead issue in DirectX12 games could reduce performance by over 20%.
+
+52
+00:04:01,040 --> 00:04:06,799
+Also, as a side note, if you happen to be upset that I didn't include the 9070 XT, please
+
+53
+00:04:06,799 --> 00:04:13,680
+don't be. We can see that the RX970 can go faster than 446 FPS, which is evident when
+
+54
+00:04:13,680 --> 00:04:17,759
+looking at the 7600X and 9800X 3D data.
+
+55
+00:04:17,759 --> 00:04:23,520
+So, that means a faster Radeon GPU would have had no impact on the Ryzen 5 5600 results.
+
+56
+00:04:23,520 --> 00:04:27,900
+We have found the limits of this CPU and paired with the 9070.
+
+57
+00:04:28,160 --> 00:04:31,919
+Anyway, when seeing these odd-looking results, please note this isn't a mistake.
+
+58
+00:04:31,919 --> 00:04:37,040
+Rather, it's highlighting the overhead issue that you can run into at times with a GeForce
+
+59
+00:04:37,040 --> 00:04:40,560
+GPU when the data is heavily CPU limited.
+
+60
+00:04:40,560 --> 00:04:44,960
+Increasing the resolution to 1440p with the medium preset, we find that when using the
+
+61
+00:04:44,960 --> 00:04:46,460
+RTX5090,
+
+62
+00:04:46,800 --> 00:04:53,919
+the Ryzen 7 5800X 3D is 7% slower than the 7600X and 31% slower than
+
+63
+00:04:53,919 --> 00:04:59,440
+the 9800X 3D. It's also just 14% faster than the 5600.
+
+64
+00:04:59,440 --> 00:05:04,479
+And I have to say, it's impressive just how well the old Ryzen 5 processor is performing
+
+65
+00:05:04,479 --> 00:05:11,600
+here. Now, downgrading the GPU to the RTX 5080 results in mostly GPU limited
+
+66
+00:05:11,600 --> 00:05:17,199
+data for the 5800 X3D, 7600X, and 9800 X3D.
+
+67
+00:05:17,199 --> 00:05:24,320
+For example, the 5800X 3D is now just 4% slower than the 7600X and 7% slower than the
+
+68
+00:05:24,320 --> 00:05:30,960
+9800X 3D. Then with the Radeon RX970, we're looking at identical performance across
+
+69
+00:05:30,960 --> 00:05:34,560
+the board as the results become heavily GPU limited.
+
+70
+00:05:34,560 --> 00:05:39,520
+And of course, the same applies to the 960 XT 16 GB data.
+
+71
+00:05:39,520 --> 00:05:44,080
+For gaming at 4K with the medium settings, you're going to end up GPU limited in all
+
+72
+00:05:44,080 --> 00:05:50,400
+scenarios with the 5800 X3D. So, newer AM5 processors offer nothing here in the way
+
+73
+00:05:50,400 --> 00:05:56,960
+of additional frames. Switching to the Ultra Plus preset and starting back at 1080p,
+
+74
+00:05:56,960 --> 00:06:01,440
+we see that the 5800X 3D is again slower than the 7600X.
+
+75
+00:06:01,440 --> 00:06:07,919
+This time 8% slower using the RTX 5090 and then just 3% slower with the RTX 5080.
+
+76
+00:06:07,919 --> 00:06:14,000
+So, if you were to upgrade from a 5800 X3D, you'd really need to be doing so with either
+
+77
+00:06:14,000 --> 00:06:21,039
+a 7800 X3D or 9800 X3D. And even then, you need a high-end GPU, or you need
+
+78
+00:06:21,039 --> 00:06:24,720
+to be playing using low quality settings to realize the difference.
+
+79
+00:06:24,720 --> 00:06:30,560
+And we're quickly running back into heavy GPU limited gaming data with the 5800X 3D
+
+80
+00:06:30,560 --> 00:06:37,680
+at 1440p. here. Performance was very much GPU limited using the RTX 5080, RX970, and
+
+81
+00:06:37,680 --> 00:06:44,960
+960 XT 16 GB. Even with the RTX5090, the 5800 X3D was just 4% slower
+
+82
+00:06:44,960 --> 00:06:49,900
+than the 7600X and 8% slower than the 9800 X3D.
+
+83
+00:06:50,240 --> 00:06:55,600
+Then, if you plan on playing at native 4K with the maximum in-game quality settings,
+
+84
+00:06:55,600 --> 00:07:00,400
+chances are CPU performance isn't going to matter, at least within reason, as the Ryzen
+
+85
+00:07:00,400 --> 00:07:07,340
+5 5600 was able to match the 9800X 3D even with the RTX 5090 installed.
+
+86
+00:07:07,360 --> 00:07:11,440
+The Kingdom Come Deliverance 2 results are a bit different to what we saw when testing
+
+87
+00:07:11,440 --> 00:07:16,880
+with Rainbow Six Siege. Mostly because here the 5800X 3D is slightly faster than the
+
+88
+00:07:16,880 --> 00:07:18,860
+Ryzen 57600X,
+
+89
+00:07:18,880 --> 00:07:23,099
+delivering 9% greater performance when using the RTX5090.
+
+90
+00:07:23,280 --> 00:07:30,240
+That said, it was still 26% slower than the 9800X 3D, but also a massive 39% faster
+
+91
+00:07:30,240 --> 00:07:32,940
+than the Ryzen 5 5600.
+
+92
+00:07:33,120 --> 00:07:38,940
+Now switching to the RTX 5080 that does heavily reduce the performance of the 9800X3D
+
+93
+00:07:39,199 --> 00:07:46,000
+and now the data is GPU limited and as a result the 5800 X3D is just 6% slower.
+
+94
+00:07:46,000 --> 00:07:50,639
+Then when compared to the 5600 the 5800 X3D was 33% faster.
+
+95
+00:07:50,639 --> 00:07:56,479
+So a big increase there. And then once we drop down to the RX970, the data becomes largely
+
+96
+00:07:56,479 --> 00:08:03,440
+GPU limited before ending up 100% GPU limited with the 9060 XT6 GB.
+
+97
+00:08:03,440 --> 00:08:09,199
+As you'd expect, upping the resolution to 1440p increases the GPU load, but even so,
+
+98
+00:08:09,199 --> 00:08:16,539
+the 5800 X3D was still 14% slower than the 9800 X3D when running the mighty RTX5090,
+
+99
+00:08:16,639 --> 00:08:20,960
+but it also managed to beat the 5600 by a 36% margin.
+
+100
+00:08:20,960 --> 00:08:27,360
+All of that said, these margins are heavily eroded once we downgrade to the RTX 5080.
+
+101
+00:08:27,360 --> 00:08:32,159
+Now, all four CPUs are seen delivering very similar average frame rate performance,
+
+102
+00:08:32,159 --> 00:08:38,320
+though the 1% lows of the 9800X 3D are still very strong, but once we drop down to the
+
+103
+00:08:38,320 --> 00:08:39,820
+RX970
+
+104
+00:08:39,839 --> 00:08:46,240
+and 960 XT 16 GB, all data ends up 100% GPU limited.
+
+105
+00:08:46,240 --> 00:08:51,440
+Then at 4K, even with the medium preset, we find the data to be largely GPU limited.
+
+106
+00:08:51,440 --> 00:08:58,480
+And in fact, using the RTX 5080, RX970, and 9060 XT 16 GB, the results
+
+107
+00:08:58,480 --> 00:09:03,740
+are all 100% GPU limited. But we see when using the RTX5090,
+
+108
+00:09:03,760 --> 00:09:08,720
+there is some variation in the results, but with the 5800 X3D being just 4% slower than
+
+109
+00:09:08,720 --> 00:09:13,680
+the 9800 X3D, the overall experience is going to be very much the same.
+
+110
+00:09:13,680 --> 00:09:18,640
+The 5800 X3D performs very well in Kingdom Come Deliverance 2 when using the ultra quality
+
+111
+00:09:18,640 --> 00:09:25,200
+settings, coming in just 8% slower than the 9800 X3D at 1080p when both CPUs are paired
+
+112
+00:09:25,200 --> 00:09:26,940
+with the RTX5090.
+
+113
+00:09:27,360 --> 00:09:32,800
+And that being the case, dropping down to the RTX 5080 sees both of these X3D CPUs delivering
+
+114
+00:09:32,800 --> 00:09:38,080
+very similar performance. Now, upping the resolution to 1440p does eliminate any real
+
+115
+00:09:38,080 --> 00:09:45,519
+performance differences between the 9800 X3D and 5800X 3D, even when using the RTX5090,
+
+116
+00:09:45,519 --> 00:09:49,839
+as here the older AM4 processor was just 3% slower.
+
+117
+00:09:49,839 --> 00:09:54,240
+That being the case, performance at 4K is near enough to call identical, and in fact,
+
+118
+00:09:54,240 --> 00:10:00,800
+it was when using the RTX 5080, RX970, and 9060 XT 16 GB.
+
+119
+00:10:00,800 --> 00:10:05,920
+Moving on to Marvel Rivals, we'll again start at 1080p using the medium quality preset.
+
+120
+00:10:05,920 --> 00:10:10,320
+And we see when using the RTX5090, there's quite a wide spread of results.
+
+121
+00:10:10,320 --> 00:10:16,160
+Though the 5800X 3D is just 7% slower than the 7600X when comparing the average frame
+
+122
+00:10:16,160 --> 00:10:22,079
+rate and a more substantial 14% slower when looking at the 1% lows.
+
+123
+00:10:22,079 --> 00:10:28,880
+Despite that, the 5800 X3D was still 36% faster than the Ryzen 5 5600, but also a massive
+
+124
+00:10:28,880 --> 00:10:32,800
+33% slower than the 9800 X3D.
+
+125
+00:10:32,800 --> 00:10:38,000
+The margin to the 9800 X3D, though, is significantly reduced when downgrading the GPU
+
+126
+00:10:38,000 --> 00:10:45,519
+to the RTX 5080. Here we're looking at a cap of 183 FPS with the Zen 5X3D chip,
+
+127
+00:10:45,519 --> 00:10:52,620
+making the 5800 X3D just 8% slower, though it was still 42% faster than the 5600.
+
+128
+00:10:52,640 --> 00:11:00,079
+Then when using the RX970, performance between the 5800 X3D, 7600X, and 9800
+
+129
+00:11:00,079 --> 00:11:05,500
+X3D is neutralized due to a strong GPU bottleneck.
+
+130
+00:11:05,600 --> 00:11:09,680
+Increasing the resolution to 1440p provided some fairly typical results.
+
+131
+00:11:09,680 --> 00:11:14,220
+The only real difference between these CPUs can be seen when using the RTX5090
+
+132
+00:11:14,480 --> 00:11:21,680
+where the 5800 X3D was 5% slower than the 7600X and 19% slower than the 9800X 3D.
+
+133
+00:11:21,680 --> 00:11:25,519
+Beyond that though, all three CPUs delivered the same level of performance using the
+
+134
+00:11:25,519 --> 00:11:31,040
+RTX 5080, RX970, and 9060 XT6 GB.
+
+135
+00:11:31,040 --> 00:11:36,640
+Once we get to native 4K, there's really no difference between the 5800 X3D, 7600X,
+
+136
+00:11:36,640 --> 00:11:44,560
+or 9800 X3D. Though the 5800 X3D was still up to 23% faster than the Ryzen 5 5600
+
+137
+00:11:44,560 --> 00:11:46,700
+when using the RTX5090.
+
+138
+00:11:47,120 --> 00:11:53,279
+Now, switching to the ultra preset naturally increases GPU load, but even so, at 1080p
+
+139
+00:11:53,279 --> 00:12:00,399
+with the RTX5090, the 5800 X3D was still 32% faster than the 5600, but also 8%
+
+140
+00:12:00,399 --> 00:12:05,360
+slower than the 7600X and 24% slower than the 9800X 3D.
+
+141
+00:12:05,360 --> 00:12:10,399
+That said, most of those margins are completely eliminated when lowering the GPU performance
+
+142
+00:12:10,399 --> 00:12:17,440
+with the RTX 580. as here the 9800 X3D, 7600X, and 5800 X3D are all
+
+143
+00:12:17,440 --> 00:12:19,760
+within a few frames of one another.
+
+144
+00:12:19,760 --> 00:12:25,360
+Jumping up to 1440p with the ultra settings, we find that the 5800X 3D is 34% faster
+
+145
+00:12:25,360 --> 00:12:31,760
+than the 5600 when using the RTX 5090 and then just 6% slower than the 7600X and 10%
+
+146
+00:12:31,760 --> 00:12:38,000
+slower than the 9800 X3D. But with the RTX 5080, we see no performance difference between
+
+147
+00:12:38,000 --> 00:12:45,440
+the 5800 X3D, 7600X, and 9800 X3D because here we are GPU limited at 94
+
+148
+00:12:45,440 --> 00:12:51,440
+FPS. And all three CPUs are capable of throughputting that level of performance.
+
+149
+00:12:51,440 --> 00:12:58,560
+So needless to say, the data is fully GPU limited using the RX970 and 960 XT6
+
+150
+00:12:58,560 --> 00:13:04,800
+GB. Finally, at native 4K, we're unsurprisingly heavily GPU limited.
+
+151
+00:13:04,800 --> 00:13:11,440
+And now the 5800 X3D and 9800 X3D delivered the same level of performance even with
+
+152
+00:13:11,440 --> 00:13:17,820
+the RTX5090 as we're limited to just 90fps under these conditions.
+
+153
+00:13:17,839 --> 00:13:20,160
+Now, time for the Space Marine 2 data.
+
+154
+00:13:20,160 --> 00:13:24,079
+And again, we'll start with the medium preset at 1080p.
+
+155
+00:13:24,079 --> 00:13:30,800
+This is a very CPUheavy game, so the data is very useful for measuring CPU gaming performance.
+
+156
+00:13:30,800 --> 00:13:37,440
+Using the RTX 5090, the 5800X 3D was just 2% slower than the 7600X.
+
+157
+00:13:37,440 --> 00:13:43,339
+So, in other words, both CPUs delivered a similar level of performance at around 90fps.
+
+158
+00:13:43,360 --> 00:13:50,720
+That data though is extremely CPU limited as the 9800 X3D was good for 130 fps,
+
+159
+00:13:50,720 --> 00:13:55,600
+meaning in this example the 5800 X3D was 31% slower.
+
+160
+00:13:55,600 --> 00:13:58,560
+We're looking at similar margins with the RTX 5080.
+
+161
+00:13:58,560 --> 00:14:01,040
+So, nothing terribly different to report there.
+
+162
+00:14:01,040 --> 00:14:08,560
+But with the RX970, the Ryzen 5 5600 is now 11% slower than the 5800X 3D,
+
+163
+00:14:08,560 --> 00:14:14,959
+whereas it was 18% slower using the RTX 5080 due to the additional CPU overhead incurred
+
+164
+00:14:14,959 --> 00:14:20,880
+when using a GeForce GPU. Now, because this game is so heavy on the CPU, we see that
+
+165
+00:14:20,880 --> 00:14:28,639
+even when using the 960 XT 16 GB that the 5800 X3D is still 13% faster than the 5600
+
+166
+00:14:28,639 --> 00:14:32,699
+and 22% slower than the 9800 X3D.
+
+167
+00:14:32,800 --> 00:14:36,560
+Even at 1440p, we see a large spread of results.
+
+168
+00:14:36,560 --> 00:14:43,199
+The 5800 X3D and 7600X delivered similar performance, making the 5800 X3D 27% faster
+
+169
+00:14:43,199 --> 00:14:49,360
+than the 5600, but also 30% slower than the 9800X 3D.
+
+170
+00:14:49,360 --> 00:14:54,639
+And these margins were seen with both the RTX 5090 and 5080.
+
+171
+00:14:54,639 --> 00:15:01,040
+Switching to the RX970 does help the struggling Ryzen 55600 and as a result the 5800
+
+172
+00:15:01,040 --> 00:15:08,079
+X3 is now just 9% faster as it unexpectedly fell behind the 7600X by an 11%
+
+173
+00:15:08,079 --> 00:15:16,079
+margin. Then by the time we dropped down to the 960 XT 16 GB, the 5800 X3D, 7600X
+
+174
+00:15:16,079 --> 00:15:23,420
+and 9800 X3D all delivered identical performance as the results are now 100% GPU limited.
+
+175
+00:15:23,680 --> 00:15:30,560
+Okay, so even at 4K with the medium settings, we are still seeing a wide range of results
+
+176
+00:15:30,560 --> 00:15:33,040
+with the high-end GeForce GPUs.
+
+177
+00:15:33,040 --> 00:15:39,839
+Using the RTX 5090, for example, the 5800 X3D is 32% faster than the 5600, but also
+
+178
+00:15:39,839 --> 00:15:43,360
+31% slower than the 9800X 3D.
+
+179
+00:15:43,360 --> 00:15:49,199
+So, a huge range there. We do see some GPU limited results with the 5080 as the 9800
+
+180
+00:15:49,199 --> 00:15:56,240
+X3D is limited to 104 FPS, but even so that meant the 5800 X3D was 16% slower
+
+181
+00:15:56,240 --> 00:15:59,680
+despite beating the 5600 by a 32% margin.
+
+182
+00:15:59,680 --> 00:16:05,759
+Once we drop down to the Radeon GPUs though, the results become 100% GPU limited.
+
+183
+00:16:05,759 --> 00:16:10,880
+Now switching to the ultra preset, we find almost the exact same data when compared
+
+184
+00:16:10,880 --> 00:16:18,000
+to the 1080p medium results with the 9060 XT 16 GB being the only exception as that
+
+185
+00:16:18,000 --> 00:16:22,079
+GPU is limited to around 82 FPS when using the ultra settings.
+
+186
+00:16:22,079 --> 00:16:28,880
+But with the RTX5090, the 5800 X3D was good for about 90 FPS, the same level of performance
+
+187
+00:16:28,880 --> 00:16:36,320
+seen from the 7600X, making the Zen 4-based X3D processor 22% faster than the 5600,
+
+188
+00:16:36,320 --> 00:16:40,800
+but also 31% slower than the 9800 X3D.
+
+189
+00:16:40,800 --> 00:16:45,019
+And we see very similar results using the RTX 5080.
+
+190
+00:16:45,120 --> 00:16:51,040
+The 1440p ultra data still saw the 5800 X3D lead the 5600 by a 24% margin when using
+
+191
+00:16:51,040 --> 00:16:52,620
+the RTX5090
+
+192
+00:16:52,800 --> 00:16:56,639
+while it was 28% slower than the 9800 X3D.
+
+193
+00:16:56,639 --> 00:17:00,240
+And again, we see similar results with the RTX 5080.
+
+194
+00:17:00,240 --> 00:17:05,919
+Under these conditions, switching to the RX970 seemed to help the 5800 X3D more than
+
+195
+00:17:05,919 --> 00:17:13,199
+the 5600 as now the X3D part was 23% faster and due to the GPU limits was 16%
+
+196
+00:17:13,199 --> 00:17:19,520
+slower than the 9800 X3D. Now at 4K, the data, as you'd expect, starts to become more
+
+197
+00:17:19,520 --> 00:17:25,760
+GPU limited. Though that isn't the case with the RTX5090, as here the 5800 X3 is still
+
+198
+00:17:25,760 --> 00:17:32,080
+33% faster than the 5600 and also 26% slower than the 9800 X3D.
+
+199
+00:17:32,080 --> 00:17:35,840
+Dropping down to the RTX 5080 did reduce the margin as here.
+
+200
+00:17:35,840 --> 00:17:42,080
+The 5800 X3D is now just 5% slower than the 9800 X3D, though it was still 21% faster
+
+201
+00:17:42,080 --> 00:17:47,520
+than the Ryzen 5600. Beyond that though, all the data was heavily GPU limited using
+
+202
+00:17:47,520 --> 00:17:52,299
+the RX970 and 9060 XT 16 GB.
+
+203
+00:17:52,400 --> 00:17:57,440
+Finally, we have the 4 game average calculated using the geomine, which isn't particularly
+
+204
+00:17:57,440 --> 00:18:00,960
+useful given I have only tested four games, but I know you guys like the average data,
+
+205
+00:18:00,960 --> 00:18:06,400
+so let's just go over it. Across the four games tested at 1080p using the medium preset,
+
+206
+00:18:06,400 --> 00:18:13,600
+we found when using the RTX 5090 that the 5800X 3D was just 3% slower than the 7600X
+
+207
+00:18:13,600 --> 00:18:16,960
+or 6% slower when looking at the 1% lows.
+
+208
+00:18:16,960 --> 00:18:22,320
+Then when compared to the 5600, we're looking at a 28% performance boost, though it
+
+209
+00:18:22,320 --> 00:18:28,480
+did end up almost 30% slower than the 9800X 3D, but still very solid performance overall.
+
+210
+00:18:28,480 --> 00:18:34,160
+Now, the results when using the RTX 5080 were very similar, though here the 9800 X3D
+
+211
+00:18:34,160 --> 00:18:41,039
+is limited by GPU performance, making the 5800 X3D 19% slower in this example.
+
+212
+00:18:41,039 --> 00:18:48,000
+Using the RX970, the 5800 X3D managed to match the 7600X, making it just 9% slower than
+
+213
+00:18:48,000 --> 00:18:53,760
+the 9800 X3D, but up to 21% faster than the 5600.
+
+214
+00:18:53,760 --> 00:19:00,080
+Then when downgrading to the 9060 XT, the 5800 X3D was just 6% slower than the 9800
+
+215
+00:19:00,080 --> 00:19:03,200
+X3D and 4% faster than the 5600.
+
+216
+00:19:03,200 --> 00:19:07,020
+as this data is largely GPU limited.
+
+217
+00:19:07,280 --> 00:19:11,520
+Upping the resolution to 1440p with the medium settings, we find when using the RTX
+
+218
+00:19:11,520 --> 00:19:18,559
+5090 that the 5800 X3D was able to roughly match the 7600X, making it on average 30%
+
+219
+00:19:18,559 --> 00:19:25,039
+faster than the 5600, but also 24% slower than the 9800 X3D, though that margin was
+
+220
+00:19:25,039 --> 00:19:28,480
+reduced to 10% with the RTX 5080.
+
+221
+00:19:28,480 --> 00:19:34,880
+and then 9% used in the RX970 before performance equalizes with the 9060 XT.
+
+222
+00:19:34,880 --> 00:19:40,080
+Then at native 4K, as you might expect, the margins are considerably smaller even when
+
+223
+00:19:40,080 --> 00:19:41,980
+using the RTX5090,
+
+224
+00:19:42,080 --> 00:19:49,280
+as this configuration saw the 5800 X3D trail the 9800 X3D by just a 10% margin,
+
+225
+00:19:49,280 --> 00:19:56,000
+while it was 14% faster than the 5600, delivering 7600X like performance.
+
+226
+00:19:56,000 --> 00:20:01,919
+The margins do shrink further with the RTX 5080 as here the 5800 X3 was on average just
+
+227
+00:20:01,919 --> 00:20:07,280
+4% slower than the 9800 X3D and just 7% faster than the 5600.
+
+228
+00:20:07,280 --> 00:20:15,440
+Beyond that, the results are 100% GPU limited using the RX970 and 9060 XT 16 GB.
+
+229
+00:20:15,440 --> 00:20:21,760
+Now, switching to the ultra preset data, we find when using the RTX5090 that the 5800X
+
+230
+00:20:21,760 --> 00:20:28,480
+3D was good for 170 FPS, making it just 3% slower than the 7600X when comparing the
+
+231
+00:20:28,480 --> 00:20:33,280
+average frame rate. However, if you focus on the 1% lows, the 5800 X3D ends up being
+
+232
+00:20:33,280 --> 00:20:37,760
+6% slower, but still very competitive results between those two CPUs.
+
+233
+00:20:37,760 --> 00:20:44,880
+Now, when compared to the 9800 X3D, the 5800 X3D ends up being 23% slower,
+
+234
+00:20:44,880 --> 00:20:49,440
+but despite that, it was 30% faster than the Ryzen 5 5600.
+
+235
+00:20:49,440 --> 00:20:55,280
+However, those margins do change quite dramatically once we downgrade to the RTX 5080.
+
+236
+00:20:55,280 --> 00:21:00,880
+This configuration saw the 5800 X3 beat the 5600 by a 21% margin.
+
+237
+00:21:00,880 --> 00:21:06,880
+Still solid, but a fairly large reduction when compared to the RTX 5090 results.
+
+238
+00:21:06,880 --> 00:21:12,559
+And the biggest change though can be seen when comparing with the 9800 X3D as the 5800
+
+239
+00:21:12,559 --> 00:21:19,039
+X3D is just 11% slower. Basically matching the 7600X exactly.
+
+240
+00:21:19,039 --> 00:21:22,960
+Then when we downgrade to the RX970, the margins are reduced further.
+
+241
+00:21:22,960 --> 00:21:28,960
+And now the 5800 X3D is just 9% slower than the 9800 X3D and just 6% faster than the
+
+242
+00:21:28,960 --> 00:21:34,159
+5600. That being the case, it's unsurprising that we see little to no difference between
+
+243
+00:21:34,159 --> 00:21:37,740
+these CPUs when using the 9060 XT.
+
+244
+00:21:37,840 --> 00:21:41,360
+The 1440p data becomes increasingly GPU limited.
+
+245
+00:21:41,360 --> 00:21:44,780
+And now we find that even when using the RTX5090
+
+246
+00:21:44,880 --> 00:21:51,200
+that the 5800 X3D is just 13% slower than the 9800 X3D or 17% slower when looking at
+
+247
+00:21:51,200 --> 00:21:57,440
+the 1% lows. Those are still some decent margins in favor of the newer 9800X 3D, but
+
+248
+00:21:57,440 --> 00:22:01,520
+given the 5800X 3D's age, it is doing incredibly well.
+
+249
+00:22:01,520 --> 00:22:06,880
+It was also just 3% slower than the 7600X or 6% slower when comparing 1% lows.
+
+250
+00:22:06,880 --> 00:22:13,520
+The big upgrade can be seen when going from the 5600 to the 5800X 3D as the 3D Vcash
+
+251
+00:22:13,520 --> 00:22:19,679
+part is almost 30% faster. But once again, if we reduce GPU performance just a little
+
+252
+00:22:19,679 --> 00:22:24,400
+bit with the RTX 5080, the results become far more GPU limited.
+
+253
+00:22:24,400 --> 00:22:30,480
+For example, the 5800 X3D is now 10% slower than the 9800 X3D, but also just 6% faster
+
+254
+00:22:30,480 --> 00:22:35,520
+than the 5600. So, under these conditions, the old Ryzen 5 part is stacking up really
+
+255
+00:22:35,520 --> 00:22:42,320
+well. Then with the Radeon RX970, we see just a 10% difference between the slowest and
+
+256
+00:22:42,320 --> 00:22:46,720
+fastest CPUs with the 5800 X3D right in the middle.
+
+257
+00:22:46,720 --> 00:22:52,640
+And that being the case, the results are 100% GPU limited using the 9060 XT.
+
+258
+00:22:52,640 --> 00:22:54,880
+Finally, we have the native 4K data.
+
+259
+00:22:54,880 --> 00:22:59,919
+And as you might have expected, the results are 100% GPU limited using the 9060 XT and
+
+260
+00:22:59,919 --> 00:23:07,039
+9070. While the same is mostly true for the RTX 5080, even with the 5090, the 5800
+
+261
+00:23:07,039 --> 00:23:13,200
+X3D is just 8% slower than 9800 X3D and 10% faster than the 5600.
+
+262
+00:23:13,200 --> 00:23:17,840
+So, there you have it. As I'm sure many of you expected, the Ryzen 7 5800X 3D is still
+
+263
+00:23:17,840 --> 00:23:24,080
+an extremely capable CPU. It's really ideal for use up to an RTX 5080 or 4090.
+
+264
+00:23:24,080 --> 00:23:30,320
+And even then, for most single player games, it'll suit even right up to the RTX 5090.
+
+265
+00:23:30,320 --> 00:23:34,080
+Of course, as I've stressed countless times now in the past, it really does depend on
+
+266
+00:23:34,080 --> 00:23:38,640
+the games you play and how you play them as to how important CPU performance is for
+
+267
+00:23:38,640 --> 00:23:44,159
+you. For the most part, in terms of gaming performance, the 5800 X 3D is roughly equal
+
+268
+00:23:44,159 --> 00:23:50,960
+to the Ryzen 5 7600X, and we consider the 7600X to be a very good gaming CPU.
+
+269
+00:23:50,960 --> 00:23:54,640
+So, naturally, the same is also true for the 5800X 3D.
+
+270
+00:23:54,640 --> 00:24:01,039
+And really the 5800 X3D as well as the BIN 5700 X3D have proven to be an amazing upgrade
+
+271
+00:24:01,039 --> 00:24:07,679
+option for AM4 owners and as we saw here deliver on average almost 30% more performance
+
+272
+00:24:07,679 --> 00:24:10,860
+than a part such as the Ryzen 55600
+
+273
+00:24:10,880 --> 00:24:16,720
+when CPU limited of course and there were examples where the Ryzen 5600 was limiting
+
+274
+00:24:16,720 --> 00:24:22,480
+performance to the degree that you'd be unhappy with even if you owned a Radeon RX970
+
+275
+00:24:22,480 --> 00:24:27,120
+for example. So, while still a very solid performer today and obviously an amazing value
+
+276
+00:24:27,120 --> 00:24:32,240
+part, if you have upgraded your GPU recently and you own a 5600, it might be time to
+
+277
+00:24:32,240 --> 00:24:38,640
+start thinking about a CPU upgrade either to the 5700 X3D or 5800 X3D, whichever I guess
+
+278
+00:24:38,640 --> 00:24:42,640
+is cheaper, or perhaps make the trip over to AM5.
+
+279
+00:24:42,640 --> 00:24:47,679
+There are a few examples where I suspect DDR5 was helping the 7600X to deliver better
+
+280
+00:24:47,679 --> 00:24:53,440
+1% low performance than the 7800 X3D, making the upgrade to AM5 a little more attractive.
+
+281
+00:24:53,440 --> 00:24:58,640
+And it's possible the 7600X will age better due to this increased memory bandwidth.
+
+282
+00:24:58,640 --> 00:25:04,720
+But generally speaking, the 7600X and 5800X 3D are still very similar in terms of gaming
+
+283
+00:25:04,720 --> 00:25:11,200
+performance. Anyway, that is going to do it for this 5800X 3D CPU and GPU scaling benchmark.
+
+284
+00:25:11,200 --> 00:25:13,440
+If you enjoyed the testing, please give the video a like.
+
+285
+00:25:13,440 --> 00:25:16,720
+Don't forget to subscribe because we will have more of this type of content coming up
+
+286
+00:25:16,720 --> 00:25:20,880
+soon. Also, there's the join button or Patreon if you want to get more Harbor Unbox
+
+287
+00:25:20,880 --> 00:25:24,720
+goodness. Signing up via either one of those methods will give you access to our exclusive
+
+288
+00:25:24,720 --> 00:25:28,799
+Discord server, monthly live streams, Q&A stuff, and behind the scenes content.
+
+289
+00:25:28,799 --> 00:25:30,640
+So, check that out if you're interested.
+
+290
+00:25:30,640 --> 00:25:32,960
+If not, that is of course perfectly fine.
+
+291
+00:25:32,960 --> 00:25:34,880
+And I would like to thank you for watching this video.
+
+292
+00:25:34,880 --> 00:25:38,220
+I'm your host, Steve. See you next time.
+
+293
+00:25:39,740 --> 00:25:41,240
+[Music]
+
+294
+00:25:51,510 --> 00:25:53,010
+[Music]
+

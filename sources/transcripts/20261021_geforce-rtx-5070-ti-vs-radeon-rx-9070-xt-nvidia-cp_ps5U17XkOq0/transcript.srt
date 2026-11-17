@@ -1,0 +1,1268 @@
+1
+00:00:05,600 --> 00:00:10,800
+Today, we're taking an updated look at Nvidia's long known CPU overhead issue by comparing
+
+2
+00:00:10,800 --> 00:00:17,600
+the GeForce RTX 5070 Ti and Radeon RX 970 XT across a range of games using two different
+
+3
+00:00:17,600 --> 00:00:22,520
+CPUs. The goal is to work out if Nvidia's latest Blackwell architecture still suffers
+
+4
+00:00:22,520 --> 00:00:25,840
+from the overhead issue, and if so, to what degree.
+
+5
+00:00:25,840 --> 00:00:29,640
+But before we get into it, today's sponsor spot is brought to you by Thermal Grizzly
+
+6
+00:00:29,640 --> 00:00:34,240
+and their WireView Pro 2, the best way to safeguard your 12-volt high-powered connector
+
+7
+00:00:34,240 --> 00:00:38,160
+from melting. This little device plugs in between your graphics card's power connector
+
+8
+00:00:38,160 --> 00:00:42,040
+and the power supply's cable to measure current, voltage, temperatures, and the power
+
+9
+00:00:42,040 --> 00:00:46,760
+of each individual pin. It has a built-in display with configurable views for per-pin
+
+10
+00:00:46,760 --> 00:00:51,760
+current, total power, and temperature, plus audible and visual alarms if thresholds
+
+11
+00:00:51,760 --> 00:00:56,760
+are exceeded. The CNC-machined aluminum body includes a semi-passive fan for cooling,
+
+12
+00:00:56,760 --> 00:01:01,320
+automatic data logging, and optional automatic system shutdown via the included splitter
+
+13
+00:01:01,320 --> 00:01:06,480
+cable for extra safety. Thermal Grizzly are so confident that the WireView Pro 2 will
+
+14
+00:01:06,480 --> 00:01:10,720
+keep your graphics card safe that they're backing the product with an extended warranty
+
+15
+00:01:10,720 --> 00:01:13,160
+covering the GPU connector for 2 years.
+
+16
+00:01:13,160 --> 00:01:15,040
+That is a crazy level of support.
+
+17
+00:01:15,040 --> 00:01:18,760
+So, for more information, please check the link in the video description.
+
+18
+00:01:18,760 --> 00:01:23,280
+Okay, so the issue that we're looking into here is Nvidia's driver overhead, which requires
+
+19
+00:01:23,280 --> 00:01:28,040
+more CPU processing power when compared to Radeon to translate game engine instructions
+
+20
+00:01:28,040 --> 00:01:34,680
+into commands for your GPU. Now, while all drivers do require CPU time, Nvidia's architecture
+
+21
+00:01:34,680 --> 00:01:37,380
+demands considerably more.
+
+22
+00:01:37,520 --> 00:01:41,400
+Before your graphics card can render a single pixel on your monitor, your CPU has to
+
+23
+00:01:41,400 --> 00:01:46,120
+prepare the scene. The CPU calculates the game logic, it determines player inputs, physics,
+
+24
+00:01:46,120 --> 00:01:48,760
+AI movement, and collision detection.
+
+25
+00:01:48,760 --> 00:01:52,760
+Once it calculates where everything should be, it then sends a command called a draw
+
+26
+00:01:52,760 --> 00:01:57,680
+call to the GPU. Because this pipeline happens sequentially, the CPU must repeat its
+
+27
+00:01:57,680 --> 00:01:59,800
+workload for every frame rendered.
+
+28
+00:01:59,800 --> 00:02:04,800
+And this means at 60 FPS, your CPU has to calculate game logic and issue draw calls
+
+29
+00:02:04,800 --> 00:02:11,720
+60 times every second. So, at 240 FPS, it must do this 240 times per second, meaning
+
+30
+00:02:11,720 --> 00:02:15,120
+the CPU is now working four times harder.
+
+31
+00:02:15,120 --> 00:02:19,480
+Generally speaking, it is at these higher frame rates where the GeForce GPUs can overwhelm
+
+32
+00:02:19,480 --> 00:02:23,800
+your CPU, especially if you're not using the latest and greatest CPU.
+
+33
+00:02:23,800 --> 00:02:29,080
+We've seen examples where much slower Radeon GPUs can outperform what should be a faster
+
+34
+00:02:29,080 --> 00:02:32,680
+GeForce GPU in CPU limited scenarios.
+
+35
+00:02:32,680 --> 00:02:37,360
+And this is because the Radeon GPU uses less of your CPU, and that means it frees the
+
+36
+00:02:37,360 --> 00:02:41,840
+CPU up to process more frames, resulting in better performance.
+
+37
+00:02:41,840 --> 00:02:46,640
+This can make Radeon GPUs a better choice for those of you with lower-end PCs, where
+
+38
+00:02:46,640 --> 00:02:48,840
+system resources are at a premium.
+
+39
+00:02:48,840 --> 00:02:53,000
+But for the most part, for those of you with high-end systems, it's a non-issue, at
+
+40
+00:02:53,000 --> 00:02:57,160
+least without an RTX 5090 like competitor from AMD.
+
+41
+00:02:57,160 --> 00:03:02,720
+As I said, for today's testing, I'll be comparing the GeForce RTX 5070 Ti and Radeon
+
+42
+00:03:02,720 --> 00:03:10,500
+RX 9700 XT, and I'll be doing this with the Ryzen 7 9800X 3D and Ryzen 5 5600.
+
+43
+00:03:10,720 --> 00:03:15,880
+So, two very different CPU configurations, which is the idea as we want to see how these
+
+44
+00:03:15,880 --> 00:03:18,600
+GPUs behave when CPU limited.
+
+45
+00:03:18,600 --> 00:03:21,620
+Okay, let's get into the results.
+
+46
+00:03:22,040 --> 00:03:26,440
+Starting with Pragmata using the quality preset plus ray tracing, we see that when using
+
+47
+00:03:26,440 --> 00:03:34,120
+the 9800X 3D at 1080p, the 9700 XT was 10% faster than the 5700 Ti, averaging 201
+
+48
+00:03:34,120 --> 00:03:39,760
+FPS. Switching to the Ryzen 5 5600 reduced performance by around 6%, but even so, the
+
+49
+00:03:39,760 --> 00:03:44,519
+9700 XT was still 7% faster than the GeForce GPU.
+
+50
+00:03:44,519 --> 00:03:46,920
+However, that's when looking at the average frame rate.
+
+51
+00:03:46,920 --> 00:03:52,160
+If we focus on the 1% lows, we see that with the slower CPU, the Radeon GPU's performance
+
+52
+00:03:52,160 --> 00:03:59,040
+was reduced by just 5% while the 5070 Ti suffered a massive 23% performance loss as
+
+53
+00:03:59,040 --> 00:04:04,080
+the added CPU overhead hurts 1% low performance with the slower CPU.
+
+54
+00:04:04,080 --> 00:04:10,240
+All of that said, increasing the resolution to 1440p masks this overhead issue as now
+
+55
+00:04:10,240 --> 00:04:14,800
+the results are heavily GPU limited and as a result we see very little difference between
+
+56
+00:04:14,800 --> 00:04:16,380
+the 9800X3D
+
+57
+00:04:16,480 --> 00:04:19,100
+and 5600 configurations.
+
+58
+00:04:19,600 --> 00:04:23,560
+Now using the minimum quality preset with ray tracing disabled, we find some pretty
+
+59
+00:04:23,560 --> 00:04:30,240
+interesting results. Using the 9800X3D at 1080p, the 1% low performance of the 5070
+
+60
+00:04:30,240 --> 00:04:36,360
+Ti and 9070 XT configurations is much the same though the Radeon GPU produced a 12%
+
+61
+00:04:36,360 --> 00:04:42,400
+greater average frame rate. But when we install the slower Ryzen 5 5600 processor, the
+
+62
+00:04:42,400 --> 00:04:46,800
+margin grew to 16% in favor of the Radeon GPU.
+
+63
+00:04:46,800 --> 00:04:51,640
+And more crucially, it was also 20% faster for the 1% lows.
+
+64
+00:04:51,640 --> 00:04:57,320
+However, once again, switching to the 1440p resolution, it negates the CPU overhead
+
+65
+00:04:57,320 --> 00:05:01,440
+issue as the data becomes heavily GPU limited.
+
+66
+00:05:01,440 --> 00:05:06,120
+Next we have Fortnite and this epic quality data isn't particularly revealing.
+
+67
+00:05:06,120 --> 00:05:10,620
+Interestingly, the 9070 XT performs better when paired with the 9800X3D
+
+68
+00:05:11,040 --> 00:05:15,680
+but when switching over to the Ryzen 5 5600, it slips behind the 5070 Ti by a small
+
+69
+00:05:15,680 --> 00:05:20,680
+margin. Then at 1440p, we're looking at pretty similar results between the two GPUs
+
+70
+00:05:20,680 --> 00:05:25,320
+though the 9070 XT does produce slightly stronger 1% lows.
+
+71
+00:05:25,320 --> 00:05:30,160
+However, if we test again but this time with the performance mode enabled, we see Nvidia's
+
+72
+00:05:30,160 --> 00:05:34,520
+overhead issue in action. Because this data is heavily CPU limited, it doesn't matter
+
+73
+00:05:34,520 --> 00:05:39,200
+which resolution we look at, 1080p or 1440p, it's all much the same.
+
+74
+00:05:39,200 --> 00:05:44,680
+The 9800X3D, for example, was limited to the same level of performance at both resolutions
+
+75
+00:05:44,680 --> 00:05:50,160
+and here the 5070 Ti and 9070 XT were able to out the CPU to a similar level.
+
+76
+00:05:50,160 --> 00:05:55,040
+So, no signs of CPU overhead issues here with the 9800X 3D.
+
+77
+00:05:55,040 --> 00:06:01,360
+However, the Ryzen 5 5600 does struggle more when paired with the 5070 Ti allowing the
+
+78
+00:06:01,360 --> 00:06:04,800
+Radeon GPU to deliver 12% greater performance.
+
+79
+00:06:04,800 --> 00:06:10,120
+Not a lot admittedly, especially when rendering well over 300 FPS, but this is a clear
+
+80
+00:06:10,120 --> 00:06:13,520
+indication of the Nvidia overhead issue.
+
+81
+00:06:13,520 --> 00:06:19,480
+Moving on to 007 Fast Lot, tested with the ultra preset, we saw that the 970 Ti easily
+
+82
+00:06:19,480 --> 00:06:25,880
+outpaced the RTX 5070 Ti delivering 14% greater performance with the 9800X 3D, and that
+
+83
+00:06:25,880 --> 00:06:29,900
+margin was extended to 22% with the 5600.
+
+84
+00:06:29,919 --> 00:06:33,840
+You'd probably expect that margin to shrink as the results become more CPU limited with
+
+85
+00:06:33,840 --> 00:06:39,160
+the Ryzen 5 processor, but due to Nvidia's CPU overhead, the margins grow, and we even
+
+86
+00:06:39,160 --> 00:06:42,060
+see this margin maintained at 1440p.
+
+87
+00:06:42,440 --> 00:06:44,400
+In fact, here it's even more noticeable.
+
+88
+00:06:44,400 --> 00:06:48,600
+Using the 9800X 3D, the 970 Ti was 11% faster.
+
+89
+00:06:48,600 --> 00:06:52,880
+So, with a slower CPU, you'd naturally expect that margin to shrink as the data becomes
+
+90
+00:06:52,880 --> 00:06:55,840
+more CPU limited than GPU limited.
+
+91
+00:06:55,840 --> 00:07:00,919
+But the opposite happens. Now, the 970 Ti is 24% faster when comparing the average frame
+
+92
+00:07:00,919 --> 00:07:05,180
+rate, and 28% faster for the 1% lows.
+
+93
+00:07:05,440 --> 00:07:09,600
+Now, for the low preset data, and in the past, I've noted that testing with low settings
+
+94
+00:07:09,600 --> 00:07:13,919
+can be a poor way to measure CPU performance in games, assuming it's not a competitive
+
+95
+00:07:13,919 --> 00:07:17,040
+shooter that will often be played using low settings, that is.
+
+96
+00:07:17,040 --> 00:07:24,240
+In this example, the low preset reduces CPU load by lowering NPC density as one example.
+
+97
+00:07:24,240 --> 00:07:29,640
+And as a result, the 5070 Ti fares much better when paired with the Ryzen 5 5600 processor
+
+98
+00:07:29,640 --> 00:07:35,000
+as the overhead issue is less problematic when reducing overall CPU load, which is what
+
+99
+00:07:35,000 --> 00:07:37,419
+the low preset does.
+
+100
+00:07:37,680 --> 00:07:41,400
+Next up, we have Marvel Rivals, starting with the ultra quality data.
+
+101
+00:07:41,400 --> 00:07:44,920
+And for testing this game, I am using the built-in benchmark.
+
+102
+00:07:44,920 --> 00:07:48,420
+The first thing to note is that when using the 9800X3D,
+
+103
+00:07:48,760 --> 00:07:52,480
+the 970 XT and 5700 TI are very competitive.
+
+104
+00:07:52,480 --> 00:07:55,680
+The Radeon GPU is just 3% faster here.
+
+105
+00:07:55,680 --> 00:08:01,400
+However, when using a much slower CPU, this changes dramatically as now the 970 XT is
+
+106
+00:08:01,400 --> 00:08:08,400
+17% faster when comparing the average frame rate and 21% faster for the 1% lows.
+
+107
+00:08:08,400 --> 00:08:13,520
+Basically, the 970 XT drops very little performance when paired with the 5600, while
+
+108
+00:08:13,520 --> 00:08:20,520
+the 5700 TI becomes a little over 20% slower due to its higher demand on the CPU.
+
+109
+00:08:20,520 --> 00:08:25,880
+All of that said, Nvidia's CPU overhead issues are largely hidden at the more GPU-limited
+
+110
+00:08:25,880 --> 00:08:28,260
+1440p resolution.
+
+111
+00:08:28,680 --> 00:08:32,320
+Now, when switching over to the low preset, we see more of the same, really.
+
+112
+00:08:32,320 --> 00:08:35,120
+Using the 9800X3D, things look pretty normal.
+
+113
+00:08:35,120 --> 00:08:41,000
+In fact, the 5700 TI is up to 3% faster seeing we're looking at the 1% lows.
+
+114
+00:08:41,000 --> 00:08:47,000
+However, the tables very much turn when switching over to the slower Ryzen 5 processor.
+
+115
+00:08:47,000 --> 00:08:53,040
+Now, the 970 XT is 22% faster when comparing the average frame rate and 15% faster for
+
+116
+00:08:53,040 --> 00:08:59,320
+the 1% lows. We're even seeing the effects of Nvidia's CPU overhead issue at 1440p.
+
+117
+00:08:59,320 --> 00:09:05,560
+Testing with the 9800X3D, for example, revealed the 5700 TI to be up to 7% faster, but
+
+118
+00:09:05,560 --> 00:09:10,160
+when we switch over to the slower Ryzen 5 processor, it's now the Radeon GPU that's
+
+119
+00:09:10,160 --> 00:09:14,120
+faster, up to 22% faster, in fact.
+
+120
+00:09:14,120 --> 00:09:18,480
+Now, Space Marine 2 is a very CPU-intensive title, so I'm not surprised to see Nvidia's
+
+121
+00:09:18,480 --> 00:09:23,360
+CPU overhead rear its ugly head here, and as a result, we have a mixed bag of results,
+
+122
+00:09:23,360 --> 00:09:25,920
+which look a bit wrong at first glance.
+
+123
+00:09:25,920 --> 00:09:30,960
+For example, at 1080p, the 970 XT is 4% faster than the 5700 TI when paired with the
+
+124
+00:09:30,960 --> 00:09:32,460
+9800X3D
+
+125
+00:09:32,480 --> 00:09:37,200
+seeing we're looking at the 1% lows, and then 22% faster when using the slower Ryzen
+
+126
+00:09:37,200 --> 00:09:39,020
+5 processor.
+
+127
+00:09:39,200 --> 00:09:44,360
+What seems odd at first, though, is the fact that at 1440p using the 9800X 3D, that
+
+128
+00:09:44,360 --> 00:09:47,560
+the 5070 Ti ends up being 22% faster.
+
+129
+00:09:47,560 --> 00:09:50,680
+Again, seen when looking at the 1% lows.
+
+130
+00:09:50,680 --> 00:09:56,080
+Now, the reason we're seeing this is because the 1440p data is more GPU limited, especially
+
+131
+00:09:56,080 --> 00:09:59,060
+in the case of the 970 XT.
+
+132
+00:09:59,160 --> 00:10:03,760
+That flips once again, though, when we test with the Ryzen 5 5600.
+
+133
+00:10:03,760 --> 00:10:09,280
+Now, the data is more CPU limited, and as a result, the 970 XT ends up boosting 1% lows
+
+134
+00:10:09,280 --> 00:10:10,900
+by 20%.
+
+135
+00:10:11,320 --> 00:10:15,280
+Retesting with the low preset reveals similar data to what we see when testing with
+
+136
+00:10:15,280 --> 00:10:20,280
+Fortnite. That being very similar results at 1080p and 1440p, as the data is heavily
+
+137
+00:10:20,280 --> 00:10:25,720
+CPU limited. Not only that, but whereas the 970 XT was just 5% faster when paired with
+
+138
+00:10:25,720 --> 00:10:32,640
+the 9800X 3D, that margin increased to around 15% when using the slower Ryzen 5 5600
+
+139
+00:10:32,640 --> 00:10:38,000
+processor. Not a massive margin, but it is another clear indication that GeForce GPUs
+
+140
+00:10:38,000 --> 00:10:40,820
+require more of your CPU.
+
+141
+00:10:41,240 --> 00:10:45,960
+Next up, we have Assassin's Creed Black Flag re-synced using the high preset with RT
+
+142
+00:10:45,960 --> 00:10:52,160
+extended enabled. And at 1080p, paired with the 9800X 3D, the 970 XT was 12% faster
+
+143
+00:10:52,160 --> 00:10:57,560
+on average, while delivering 19% higher 1% lows when compared to the 5070 Ti.
+
+144
+00:10:57,560 --> 00:11:03,200
+However, dropping down to the Ryzen 5 5600 saw the 970 XT's performance drop noticeably,
+
+145
+00:11:03,200 --> 00:11:09,640
+as this data is CPU limited, equalizing average frame rates at 94 FPS, while the 5070
+
+146
+00:11:09,640 --> 00:11:13,560
+Ti held virtually identical figures across both CPUs.
+
+147
+00:11:13,560 --> 00:11:18,980
+Despite being CPU limited, we're not seeing any videos overhead issue in this title.
+
+148
+00:11:19,200 --> 00:11:22,440
+Then at 1440p, performance became heavily GPU bound.
+
+149
+00:11:22,440 --> 00:11:28,800
+With the 9800X 3D, the 970 XT held a slight 4% advantage, but when we switch over to
+
+150
+00:11:28,800 --> 00:11:35,080
+the 5600, the 5070 Ti edged ahead by 4% on average with slightly better 1% lows.
+
+151
+00:11:35,080 --> 00:11:40,200
+Again, showing no signs of the GeForce CPU overhead issue holding back performance in
+
+152
+00:11:40,200 --> 00:11:41,900
+this title.
+
+153
+00:11:41,920 --> 00:11:46,640
+Switching over to the ultra low preset, the 9700 XT maintained an 8% lead in average
+
+154
+00:11:46,640 --> 00:11:53,380
+frame rate and a 14% uplift in 1% lows at 1080p when paired with the 9800 X3D.
+
+155
+00:11:53,560 --> 00:11:58,040
+Using the slower Ryzen 5 5600, the margins were somewhat compressed for the averages
+
+156
+00:11:58,040 --> 00:12:00,480
+with the Radeon GPU just 4% faster.
+
+157
+00:12:00,480 --> 00:12:06,280
+Though, it still produced 13% stronger 1% lows, which is evidence of a GeForce overhead
+
+158
+00:12:06,280 --> 00:12:11,440
+issue. At 1440p, both GPUs performed similarly on average.
+
+159
+00:12:11,440 --> 00:12:16,920
+With the 9800 X3D, the 9700 XT was within a couple of frames on average while delivering
+
+160
+00:12:16,920 --> 00:12:22,840
+11% better 1% lows. Then, on the 5600, average frame rates were essentially identical
+
+161
+00:12:22,840 --> 00:12:30,940
+at 121 and 122 FPS, but the 9700 XT still provided 12% stronger 1% lows.
+
+162
+00:12:30,960 --> 00:12:35,839
+Moving on to Battlefield 6, tested using the badass preset, at 1080p paired with the
+
+163
+00:12:35,839 --> 00:12:43,360
+9800 X3D, the 50/72 I held a slight 5% advantage over the 9700 XT, averaging 145
+
+164
+00:12:43,360 --> 00:12:44,860
+FPS.
+
+165
+00:12:44,960 --> 00:12:50,120
+However, switching over to the slower Ryzen 5 5600 processor saw the 50/72 I lose some
+
+166
+00:12:50,120 --> 00:12:55,120
+ground, and this allowed the 9700 XT to nudge ahead by 3% for both the average frame
+
+167
+00:12:55,120 --> 00:13:00,640
+rate and 1% lows. Still, overall performance was much the same between the two CPUs
+
+168
+00:13:00,640 --> 00:13:06,680
+in this example. Then at 1440p, the results between both GPUs were again virtually identical
+
+169
+00:13:06,680 --> 00:13:13,720
+when paired with the 9800 X3D, with both cards delivering 110 to 111 FPS on average.
+
+170
+00:13:13,720 --> 00:13:18,240
+Interestingly, dropping down to the Ryzen 5 5600 didn't shift things in AMD's favor
+
+171
+00:13:18,240 --> 00:13:23,880
+here. Instead, the 50/72 I retains its performance advantage, ending up 7% faster on
+
+172
+00:13:23,880 --> 00:13:28,920
+average. However, switching over to the low preset reveals a massive change in how both
+
+173
+00:13:28,920 --> 00:13:36,200
+configurations behaved. When using the 9800 X3D at 1080p, the 5070 Ti comfortably outperformed
+
+174
+00:13:36,200 --> 00:13:43,960
+the 9070 XT, delivering a 20% higher average frame rate and 19% greater 1% lows.
+
+175
+00:13:43,960 --> 00:13:48,800
+But when paired with the slower Ryzen 5 5600, Nvidia's driver overhead took a heavy
+
+176
+00:13:48,800 --> 00:13:57,000
+toll, slashing the 5070 Ti's average frame rate by over 50% down to 124 FPS.
+
+177
+00:13:57,000 --> 00:14:01,880
+This allowed the 9070 XT to completely reverse the standings, coming at 22% faster on
+
+178
+00:14:01,880 --> 00:14:05,760
+average and 19% faster for the 1% lows.
+
+179
+00:14:05,760 --> 00:14:10,240
+And we saw a near identical pattern play out at 1440p.
+
+180
+00:14:10,240 --> 00:14:16,800
+With the 9800 X3D, the 5070 Ti maintained a solid 15% lead over the Radeon GPU on average.
+
+181
+00:14:16,800 --> 00:14:22,360
+However, as soon as the slower 5600 was introduced, the 5070 Ti suffered another massive
+
+182
+00:14:22,360 --> 00:14:28,680
+CPU bottleneck. And this allowed the 9070 XT to pull ahead by 33% on average while boosting
+
+183
+00:14:28,680 --> 00:14:31,100
+1% lows by 26%.
+
+184
+00:14:31,640 --> 00:14:35,800
+Next up is Horizon Zero Dawn Remastered, tested with the very high preset.
+
+185
+00:14:35,800 --> 00:14:38,920
+And again, we'll start at 1080p with the 9800 X3D.
+
+186
+00:14:38,920 --> 00:14:44,839
+And here, the 9070 XT was 7% faster on average when compared to the 5070 Ti, while also
+
+187
+00:14:44,839 --> 00:14:47,680
+delivering 10% stronger 1% lows.
+
+188
+00:14:47,680 --> 00:14:52,440
+Swapping over to the Ryzen 5 5600 caused both configurations to take a notable performance
+
+189
+00:14:52,440 --> 00:14:57,640
+hit, but the Radeon GPU extended its lead ever so slightly, ending up 11% faster for
+
+190
+00:14:57,640 --> 00:15:00,600
+both the average frame rate and 1% lows.
+
+191
+00:15:00,600 --> 00:15:07,760
+Moving up to 1440p with the 9800 X3D saw the 9070 XT outperform the 5070 Ti by 11% again
+
+192
+00:15:07,760 --> 00:15:10,520
+for both the average frame rate and 1% lows.
+
+193
+00:15:10,520 --> 00:15:16,160
+But when we tested with the slower Ryzen 5 5600, that margin remained virtually identical,
+
+194
+00:15:16,160 --> 00:15:21,800
+with the Radeon GPU once again finishing 10 to 12% ahead across the board.
+
+195
+00:15:21,800 --> 00:15:26,520
+Switching over to the very low quality preset at 1080p paired with the 9800X3D, the
+
+196
+00:15:26,520 --> 00:15:30,880
+970XT held a modest 4% advantage for the average frame rate.
+
+197
+00:15:30,880 --> 00:15:36,880
+The 1% lows were 9% higher. Then when dropping down to the Ryzen 5 5600, the margin
+
+198
+00:15:36,880 --> 00:15:42,600
+stayed fairly consistent with the 970XT delivering a 7% higher average frame rates and
+
+199
+00:15:42,600 --> 00:15:48,840
+4% better 1% lows, showing only minor hints of CPU overhead impacting the GeForce GPU
+
+200
+00:15:48,840 --> 00:15:55,640
+here. At 1440p, the 970XT pulled ahead more noticeably with the 9800X3D beating the
+
+201
+00:15:55,640 --> 00:16:01,360
+5070Ti by 11% on average with 13% stronger 1% lows.
+
+202
+00:16:01,360 --> 00:16:06,040
+Then switching to the Ryzen 5 5600, it narrowed the gap slightly, leaving the Radeon
+
+203
+00:16:06,040 --> 00:16:10,900
+GPU 7% ahead for the average frame rate and 1% lows.
+
+204
+00:16:11,120 --> 00:16:15,880
+Next up, we have Spider-Man 2 tested with the very high preset and ultimate ray tracing
+
+205
+00:16:15,880 --> 00:16:19,980
+enabled. Starting at 1080p with the 9800X3D,
+
+206
+00:16:20,360 --> 00:16:25,160
+the heavy ray tracing workload clearly favors the GeForce GPU and this saw the 5070Ti
+
+207
+00:16:25,160 --> 00:16:32,000
+outpace the 970XT by 11% on average while delivering 23% higher 1% lows.
+
+208
+00:16:32,000 --> 00:16:37,240
+However, when dropping down to the Ryzen 5 5600, performance became heavily CPU bottlenecked
+
+209
+00:16:37,240 --> 00:16:42,280
+for both configurations, completely wiping out Nvidia's advantage as both cards tied
+
+210
+00:16:42,280 --> 00:16:48,400
+at around 60 to 61 FPS on average while matching 1% lows at 50 FPS.
+
+211
+00:16:48,400 --> 00:16:53,280
+But more importantly, what we're looking at here is a typical CPU bottleneck where performance
+
+212
+00:16:53,280 --> 00:16:58,400
+ends up neutralized at similar frame rates, meaning Nvidia's CPU overhead doesn't appear
+
+213
+00:16:58,400 --> 00:17:05,760
+to be an issue here. At 1440p using the 9800X3D, the 5070Ti was once again faster, leading
+
+214
+00:17:05,760 --> 00:17:10,199
+by 8% on average and 15% for the 1% lows.
+
+215
+00:17:10,199 --> 00:17:15,680
+But when paired with the slower Ryzen 5 5600, CPU limitations flattened the field once
+
+216
+00:17:15,680 --> 00:17:22,800
+more resulting in an exact tie across both GPUs at 57 FPS and average and 47 FPS for
+
+217
+00:17:22,800 --> 00:17:24,939
+the 1% lows.
+
+218
+00:17:25,040 --> 00:17:30,280
+Switching over to the very low quality preset at 1080p using the 9800 X3D, both GPUs
+
+219
+00:17:30,280 --> 00:17:36,360
+were virtually tied, each delivering right around 250 FPS and average with essentially
+
+220
+00:17:36,360 --> 00:17:43,160
+identical 1% lows. When switching to the slower Ryzen 5 5600, the 970 XT managed to
+
+221
+00:17:43,160 --> 00:17:49,240
+pull ahead by 8% on average and produced slightly better 1% lows, showing some signs
+
+222
+00:17:49,240 --> 00:17:53,880
+of the 5070 Ti giving up performance to a CPU overhead issue.
+
+223
+00:17:53,880 --> 00:17:59,960
+At 1440p with the 9800 X3D, performance was once again dead even with both GPUs delivering
+
+224
+00:17:59,960 --> 00:18:05,520
+205 for 208 FPS and average and near identical 1% lows.
+
+225
+00:18:05,520 --> 00:18:10,280
+Dropping down to the Ryzen 5 5600, so performance becomes CPU limited to identical levels
+
+226
+00:18:10,280 --> 00:18:16,780
+at 1080p, allowing the 970 XT to maintain a small 3% edge on average.
+
+227
+00:18:17,160 --> 00:18:22,120
+Moving on to Cities: Skylines II, we'll start with the high preset data at 1080p using
+
+228
+00:18:22,120 --> 00:18:28,400
+the 9800 X3D, the 970 XT was 6% faster than the 5070 Ti, though slightly slower when
+
+229
+00:18:28,400 --> 00:18:33,600
+looking at the 1% lows, but with just 1 FPS in it, let's just call it identical.
+
+230
+00:18:33,600 --> 00:18:39,320
+So, not much in it with the 9800 X3D and when we switch to the 5600, we again end up
+
+231
+00:18:39,320 --> 00:18:45,160
+with identical performance. So, despite being heavily CPU limited, Nvidia's CPU overhead
+
+232
+00:18:45,160 --> 00:18:48,880
+issue, well, it's not an issue in this game.
+
+233
+00:18:48,880 --> 00:18:51,200
+We also see the same thing at 1440p.
+
+234
+00:18:51,200 --> 00:18:56,360
+Here, the 970 XT and 5070 Ti are evenly matched and regardless of whether you use the
+
+235
+00:18:56,360 --> 00:19:04,460
+9800 X3D or the old 5600, the results are heavily GPU limited to just over 50 FPS.
+
+236
+00:19:04,560 --> 00:19:07,120
+Now, this data is very unexpected.
+
+237
+00:19:07,120 --> 00:19:12,640
+It appears as though the 970 XT is quite a bit faster than the 5070 Ti when using the
+
+238
+00:19:12,640 --> 00:19:17,200
+very low preset, but not because of a CPU issue.
+
+239
+00:19:17,200 --> 00:19:23,280
+Although the Radeon GPU was up to 40% faster when paired with the 9800 X3D, we actually
+
+240
+00:19:23,280 --> 00:19:27,800
+saw identical results when using the slower Ryzen 5 5600.
+
+241
+00:19:27,800 --> 00:19:33,040
+Here the data is heavily CPU limited and Nvidia's CPU overhead issue isn't a problem
+
+242
+00:19:33,040 --> 00:19:38,120
+again for this title. So, having now gone over all of that data, how serious is the
+
+243
+00:19:38,120 --> 00:19:42,560
+Nvidia CPU overhead issue for GeForce 50 series GPUs?
+
+244
+00:19:42,560 --> 00:19:47,400
+Overall, I'd say not very. While still an issue, it is far from a deal breaker or something
+
+245
+00:19:47,400 --> 00:19:51,040
+that GeForce owners need to be particularly concerned with.
+
+246
+00:19:51,040 --> 00:19:55,440
+As I found with my original investigation into this many years ago now, the overhead
+
+247
+00:19:55,440 --> 00:19:59,880
+problem is really only a concern for those of you using older CPUs who are upgrading
+
+248
+00:19:59,880 --> 00:20:04,740
+to a new GPU while hoping to get a bit more out of your existing platform.
+
+249
+00:20:04,880 --> 00:20:09,600
+Even then though, in most examples a GeForce GPU will work just fine as we saw with
+
+250
+00:20:09,600 --> 00:20:14,880
+the Ryzen 5 5600. For example, we didn't see the CPU overhead issue rear its ugly head
+
+251
+00:20:14,880 --> 00:20:20,840
+in Cities Skylines 2, Spider-Man 2, and Assassin's Creed Black Flag re-sync.
+
+252
+00:20:20,840 --> 00:20:25,520
+Moreover, there was only a very small performance loss in Pragmata, Horizon Zero Dawn
+
+253
+00:20:25,520 --> 00:20:28,680
+Remastered, and 007 First Light.
+
+254
+00:20:28,680 --> 00:20:33,840
+We saw mixed results in Space Marine 2, but generally slower CPUs will see better performance
+
+255
+00:20:33,840 --> 00:20:38,200
+when paired with a Radeon GPU, especially when looking at the more demanding sections
+
+256
+00:20:38,200 --> 00:20:41,920
+of the game like the Horde Battle that we test for example.
+
+257
+00:20:41,920 --> 00:20:46,880
+And we did see it 1440p using the ultra settings that the 5070 was 22% faster than the
+
+258
+00:20:46,880 --> 00:20:53,200
+9070 XT when comparing 1% lows with the 9800 X3D, but switching over to the Ryzen 5
+
+259
+00:20:53,200 --> 00:20:59,160
+5600 flipped those results and now the Radeon GPU was 20% faster going from just 59
+
+260
+00:20:59,160 --> 00:21:03,580
+FPS to a far more impressive 71 FPS.
+
+261
+00:21:03,720 --> 00:21:07,920
+The overhead issue was also spotted in Fortnite using the performance mode, though both
+
+262
+00:21:07,920 --> 00:21:11,080
+configurations did push well over 300 FPS.
+
+263
+00:21:11,080 --> 00:21:15,740
+So, it's less of an issue here, unless you have a very, very slow CPU.
+
+264
+00:21:15,840 --> 00:21:19,800
+Also, if you are a competitive Fortnite player, you'd likely see a bigger difference
+
+265
+00:21:19,800 --> 00:21:24,280
+for stacked end games in tournaments, but I can't really test that.
+
+266
+00:21:24,280 --> 00:21:29,000
+Nvidia's overhead problem could also be observed in Marvel Rivals, even with the ultra
+
+267
+00:21:29,000 --> 00:21:34,280
+quality settings, where the 970 XT went from improving 1% lows over the 570 Ti by just
+
+268
+00:21:34,280 --> 00:21:41,400
+1% with the 9800X 3D to an incredible 21% when paired with the slower Ryzen 5
+
+269
+00:21:41,400 --> 00:21:47,600
+processor. But, the most eye-opening results were probably those of Battlefield 6.
+
+270
+00:21:47,600 --> 00:21:53,080
+The badass preset did show a switcheroo for the 1080p data, but it wasn't that dramatic,
+
+271
+00:21:53,080 --> 00:21:56,920
+not when compared to what we saw with the low quality preset.
+
+272
+00:21:56,920 --> 00:22:03,040
+Here, we saw the 570 Ti lead the 970 XT by a massive 20% margin at 1080p when using
+
+273
+00:22:03,040 --> 00:22:09,180
+the 9800X 3D, only to have that margin completely reversed with the 5600.
+
+274
+00:22:09,360 --> 00:22:14,960
+As we found when using the slower CPU, that the 970 XT was 22% faster.
+
+275
+00:22:14,960 --> 00:22:20,580
+And interestingly, that margin actually increased to 33% at 1440p.
+
+276
+00:22:21,520 --> 00:22:25,720
+As a side note, the overall performance margins based on the 11 games used here for
+
+277
+00:22:25,720 --> 00:22:31,480
+testing roughly lines up with our most recent 52 game average, where the 570 Ti was
+
+278
+00:22:31,480 --> 00:22:34,820
+just 1 and 1/2% faster at 1440p.
+
+279
+00:22:35,040 --> 00:22:38,600
+This data shows no performance difference between the two, at least when paired with
+
+280
+00:22:38,600 --> 00:22:45,120
+the 9800X 3D. The margin did favor the Radeon GPU when using the 5600, though overall,
+
+281
+00:22:45,120 --> 00:22:51,400
+just a 4% advantage. The low quality settings did extend that margin to 9% up from 4%
+
+282
+00:22:51,400 --> 00:22:57,760
+with the 9800X 3D. This is why pairing a GeForce GPU with an older CPU could be a poor
+
+283
+00:22:57,760 --> 00:23:01,680
+choice, depending on the games you play and how you want to play them.
+
+284
+00:23:01,680 --> 00:23:07,080
+If the goal of your next GPU upgrade is to render, say, 150 FPS or more in Battlefield
+
+285
+00:23:07,080 --> 00:23:12,200
+6, you'll likely end up sacrificing performance with a GeForce GPU.
+
+286
+00:23:12,200 --> 00:23:16,920
+And as we just saw, it could be as much as 20 to 30% simply because the GeForce GPU
+
+287
+00:23:16,920 --> 00:23:21,600
+is maxing out your CPU sooner than a Radeon GPU would.
+
+288
+00:23:21,600 --> 00:23:26,360
+And this will really only start to become an issue for high-end PC builds once AMD has
+
+289
+00:23:26,360 --> 00:23:31,880
+a truly high-end Radeon GPU. So, something for this generation that would rival an RTX
+
+290
+00:23:31,880 --> 00:23:37,200
+5090. Though the 5090 hasn't been a gaming GPU for some time now, but the point is,
+
+291
+00:23:37,200 --> 00:23:42,680
+at present, that is the kind of GPU performance level you would need to be in trouble
+
+292
+00:23:42,680 --> 00:23:45,940
+with current generation flagship CPUs.
+
+293
+00:23:46,080 --> 00:23:50,720
+So, in short, 6 years ago now, I found the GeForce 30 series had a serious CPU overhead
+
+294
+00:23:50,720 --> 00:23:56,600
+issue, and the problem has persisted to this very day with the GeForce 40 and 50 series.
+
+295
+00:23:56,600 --> 00:24:03,520
+Back in 2021, I was testing with much slower processors in the Ryzen 5 1600X and 2600X.
+
+296
+00:24:03,520 --> 00:24:08,280
+But as predicted, games have continued to become more and more CPU demanding to the
+
+297
+00:24:08,280 --> 00:24:12,120
+point where we can easily demonstrate this issue using a Zen 3 processor.
+
+298
+00:24:12,120 --> 00:24:16,360
+But even so, as I've said, this really is only a problem for those of you using older
+
+299
+00:24:16,360 --> 00:24:18,800
+processors like Zen 3 and older.
+
+300
+00:24:18,800 --> 00:24:22,720
+But if you have a more modern processor, the overhead issue is unlikely to be a problem
+
+301
+00:24:22,720 --> 00:24:27,160
+for you and therefore not a deal breaker for buying a GeForce GPU.
+
+302
+00:24:27,160 --> 00:24:31,680
+Anyway, you have all the updated information so you can go ahead and make informed buy
+
+303
+00:24:31,680 --> 00:24:35,960
+decisions. Not that I suspect many of you would be buying a GeForce GPU now anyway because
+
+304
+00:24:35,960 --> 00:24:40,680
+pricing for anything with more than 8 GB of VRAM is well, it's disgusting.
+
+305
+00:24:40,680 --> 00:24:44,480
+So, that's that. I guess that's We'll end the video there.
+
+306
+00:24:44,480 --> 00:24:46,040
+Not much more to say, really.
+
+307
+00:24:46,040 --> 00:24:48,880
+If you enjoyed it, give it a like, subscribe for more content.
+
+308
+00:24:48,880 --> 00:24:51,880
+We also have the join button on Patreon if you want to support the channel more directly
+
+309
+00:24:51,880 --> 00:24:56,320
+and get more involved if you would like to by joining the Discord server and chatting
+
+310
+00:24:56,320 --> 00:24:59,560
+with us there and maybe giving video suggestions and whatnot.
+
+311
+00:24:59,560 --> 00:25:04,680
+We also have the Q&A series where you can ask a question on Discord and get priority,
+
+312
+00:25:04,680 --> 00:25:08,920
+behind the scenes content, and I don't know if there's other stuff, I forget now.
+
+313
+00:25:08,920 --> 00:25:10,760
+There's things, check it out if you're interested.
+
+314
+00:25:10,760 --> 00:25:14,360
+If not, that's perfectly fine, and I would like to thank you for watching this video.
+
+315
+00:25:14,360 --> 00:25:17,500
+I'm your host, Steve. See you again next time.
+
+316
+00:25:19,617 --> 00:25:21,117
+>> [music]
+
+317
+00:25:28,132 --> 00:25:29,632
+[music]
+

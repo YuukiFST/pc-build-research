@@ -17,8 +17,10 @@ Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the c
 |---|---|---|
 | 1080p | Arc B580 12GB | RX 9060 XT 8GB only if priced near the B580; Arc B570 10GB to save money |
 | 1440p | RX 9070 GRE 12GB | RX 9060 XT 16GB if clearly cheaper than the GRE; Arc B580 12GB to save money |
-| 1440p high refresh | RX 9070 16GB | An X3D instead of the 7500F/7600 to chase high FPS (7800X3D, or 7600X3D/7500X3D for value) |
-| 4K | RX 9070 XT 16GB | RX 9070 16GB |
+| 1440p high refresh | RX 9070 16GB | RX 9070 XT if it costs at most 15% more; an X3D instead of the 7500F/7600 to chase high FPS (7800X3D, or 7600X3D/7500X3D for value) |
+| 4K | RX 9070 XT 16GB (XFX Mercury/Swift or Sapphire Nitro+/Pure for a hot room) | RX 9070 16GB |
+
+ASRock AM5 boards carry reports of dead Ryzen 9000 CPUs, still after a BIOS fix (videos 27, 78); they stay the pick for a Ryzen 5 7500F/7600, but weigh a non-ASRock board if a Ryzen 9000 or X3D upgrade is planned.
 
 Each pick, with the videos that support it, the disagreements between sources and the open items: [`analysis/build-recommendation.md`](analysis/build-recommendation.md).
 Power supply sizing is still an inference (no PSU video yet; GPU power draw comes from video 41).

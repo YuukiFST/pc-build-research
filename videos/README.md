@@ -75,3 +75,12 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 72 | 6 vs 8 cores in Battlefield 6 | Hardware Unboxed | 2025-08-27 | [note](72-hub-6-cores-still-enough.md) |
 | 73 | PCIe 1.1 to 5.0 scaling, RX 9070 and RTX 5070 | Ancient Gameplays | 2026-05-24 | [note](73-ag-pcie-1-to-5-scaling.md) |
 | 74 | RAM capacity, 16GB vs 32GB vs 64GB | Hardware Unboxed | 2025-12-30 | [note](74-hub-ram-16gb-vs-32gb-vs-64gb.md) |
+| 75 | RX 9070 XT roundup, 14 cards | Hardware Unboxed | 2025-07-14 | [note](75-hub-rx-9070-xt-roundup-14-cards.md) |
+| 76 | RX 7900 XT revisit vs RTX 4070 Ti | Gamers Nexus | 2023-10-31 | [note](76-gn-rx-7900-xt-revisit.md) |
+| 77 | RX 7900 GRE review | JayzTwoCents | 2024-03-01 | [note](77-jayz-rx-7900-gre-review.md) |
+| 78 | X870 motherboard roundup | Hardware Unboxed | 2026-07-02 | [note](78-hub-x870-motherboard-roundup.md) |
+| 79 | Ryzen 7 5800X3D CPU/GPU scaling | Hardware Unboxed | 2025-08-04 | [note](79-hub-5800x3d-cpu-gpu-scaling.md) |
+| 80 | RX 9070 XT vs RTX 5070 Ti, 52 games (2026) | Hardware Unboxed | 2026-05-20 | [note](80-hub-9070-xt-vs-5070-ti-52-games-2026.md) |
+| 81 | RTX 5070 Ti review | Gamers Nexus | 2025-02-19 | [note](81-gn-rtx-5070-ti-review.md) |
+| 82 | RX 9070 vs RX 9070 XT, 52 games | Hardware Unboxed | 2026-08-11 | [note](82-hub-9070-vs-9070-xt-52-games.md) |
+| 83 | RTX 5070 Ti vs RX 9070 XT, Nvidia CPU overhead | Hardware Unboxed | 2026-10-21 | [note](83-hub-5070-ti-vs-9070-xt-cpu-overhead.md) |

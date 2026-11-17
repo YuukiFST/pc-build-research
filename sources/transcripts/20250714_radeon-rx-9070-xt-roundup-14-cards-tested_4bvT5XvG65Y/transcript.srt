@@ -1,0 +1,1616 @@
+1
+00:00:00,390 --> 00:00:01,890
+[Music]
+
+2
+00:00:05,680 --> 00:00:08,639
+This testing has been in the works for months now.
+
+3
+00:00:08,639 --> 00:00:13,360
+And not just because testing all of these cards takes quite a lot of time, but more
+
+4
+00:00:13,360 --> 00:00:20,080
+due to the fact that just getting every single Radeon RX 9070 XT is a very challenging
+
+5
+00:00:20,080 --> 00:00:24,160
+task. And truth be told, this actually isn't every 9070 XT.
+
+6
+00:00:24,160 --> 00:00:25,920
+There are a couple of models missing.
+
+7
+00:00:25,920 --> 00:00:29,920
+I think there's two key models really, though it's not necessarily my fault.
+
+8
+00:00:29,920 --> 00:00:33,360
+So, the ASRock Challenger and Power Color Reaper.
+
+9
+00:00:33,360 --> 00:00:38,399
+Neither of them are currently in production as manufacturers are now prioritizing their
+
+10
+00:00:38,399 --> 00:00:42,480
+higher, larger margin parts due to the overwhelming demand.
+
+11
+00:00:42,480 --> 00:00:44,239
+I don't really like that strategy.
+
+12
+00:00:44,239 --> 00:00:47,920
+It's a little bit dodgy releasing the models then just canceling them without actually
+
+13
+00:00:47,920 --> 00:00:50,800
+officially canceling them, but that's what they've done.
+
+14
+00:00:50,800 --> 00:00:54,960
+U they may bring them back. They haven't really specified one way or the other.
+
+15
+00:00:54,960 --> 00:00:56,719
+Ultimately, I have no say in the matter.
+
+16
+00:00:56,719 --> 00:00:58,239
+I just can't get my hands on them.
+
+17
+00:00:58,239 --> 00:01:02,640
+So, the good news is though, we do have 14 models, and there are 14 models that you
+
+18
+00:01:02,640 --> 00:01:04,799
+can currently purchase. That's handy.
+
+19
+00:01:04,799 --> 00:01:06,880
+And they have been rigorously tested.
+
+20
+00:01:06,880 --> 00:01:11,439
+We're looking at both gaming performance and thermals along with their features.
+
+21
+00:01:11,439 --> 00:01:15,280
+So, let's take a look at each model individually, and then we'll get into the results.
+
+22
+00:01:15,280 --> 00:01:20,159
+But before we can do any of that, today's video is brought to you by Insta 360 and their
+
+23
+00:01:20,159 --> 00:01:23,360
+Link 2 and Link 2C 4K webcams.
+
+24
+00:01:23,360 --> 00:01:27,759
+Both models feature a high performance half2-in sensor delivering crisp 4K video with
+
+25
+00:01:27,759 --> 00:01:32,320
+an AI powered audio algorithm that provides pretty great sound quality via the built-in
+
+26
+00:01:32,320 --> 00:01:36,799
+microphone. Building on the original Link, the Link 2 series includes AI tracking for
+
+27
+00:01:36,799 --> 00:01:41,280
+individuals and groups, autoframing, and gesture controls, which are pretty neat.
+
+28
+00:01:41,280 --> 00:01:43,180
+Check it out.
+
+29
+00:01:43,200 --> 00:01:48,000
+It also now offers modes such as customizable backgrounds, bouquet, even like a natural
+
+30
+00:01:48,000 --> 00:01:51,119
+blur. So, really adds versatility to every use case.
+
+31
+00:01:51,119 --> 00:01:54,479
+The Link 2, which is the one we're using right now, is equipped with a gimbal, which
+
+32
+00:01:54,479 --> 00:01:59,759
+is perfect for dynamic use cases like teaching or demos, while the Link 2C omits the
+
+33
+00:01:59,759 --> 00:02:02,719
+gimbal, which leans more into the conference call space.
+
+34
+00:02:02,719 --> 00:02:07,280
+With various AI features, both new and improved, on offer here, and a very userfriendly
+
+35
+00:02:07,280 --> 00:02:11,520
+desktop app experience, achieving the perfect presentation for you really couldn't be
+
+36
+00:02:11,520 --> 00:02:16,000
+much simpler. So, if you'd like to get your hands on one of these new Insta 360 Link
+
+37
+00:02:16,000 --> 00:02:20,400
+2 series cameras, check out the links in the description for a special Amazon Prime
+
+38
+00:02:20,400 --> 00:02:23,200
+Day offer. Back to you, Steve.
+
+39
+00:02:23,200 --> 00:02:28,160
+Okay, let's start by taking a look at the ASRock 9070 XT Steel Legend, which is a white
+
+40
+00:02:28,160 --> 00:02:31,200
+graphics card, though there is a dark version, which is black.
+
+41
+00:02:31,200 --> 00:02:37,760
+Currently, the Steel Legend costs $715 US or $1,250 here in Australia.
+
+42
+00:02:37,760 --> 00:02:41,519
+And for a base model 9070 XT, it is fairly well equipped.
+
+43
+00:02:41,519 --> 00:02:44,720
+The triple fan cooler features ARGB lighting.
+
+44
+00:02:44,720 --> 00:02:47,360
+There's a fulllength back plate with cutout.
+
+45
+00:02:47,360 --> 00:02:54,720
+And in total, the card measures 296 mm long, 130 mm tall, and 57 mm wide.
+
+46
+00:02:54,720 --> 00:02:56,800
+So, it is a triple slot card.
+
+47
+00:02:56,800 --> 00:03:00,720
+And all up, it weighs 1153 g.
+
+48
+00:03:00,720 --> 00:03:05,519
+As for power input, ASRock's gone with two eightpin connectors, which is a standard
+
+49
+00:03:05,519 --> 00:03:08,959
+configuration. Sadly though, there is no dual bias feature.
+
+50
+00:03:08,959 --> 00:03:14,400
+Instead, ASRock has included an RGB header with a switch to turn the lighting on or
+
+51
+00:03:14,400 --> 00:03:20,080
+off. Finally, the display output configuration is very standard with three display ports
+
+52
+00:03:20,080 --> 00:03:25,440
+and a single HDMI output. So, the Steel Legend then, it's a very plastic looking graphics
+
+53
+00:03:25,440 --> 00:03:29,840
+card. And while it has a lot of flashy lighting effects, and some might appreciate that,
+
+54
+00:03:29,840 --> 00:03:33,760
+it does look and feel very cheap in my opinion.
+
+55
+00:03:33,760 --> 00:03:40,480
+The Tai Chichi is ASRock's flagship 9070 XT model currently priced at $800 US or 1350
+
+56
+00:03:40,480 --> 00:03:44,879
+Australian. This version doesn't have a white option, so black only.
+
+57
+00:03:44,879 --> 00:03:48,799
+And really, it is a bigger, beefier version of the Steel Legend.
+
+58
+00:03:48,799 --> 00:03:53,120
+In terms of design, it is very similar, though ASRock has added a few aluminium pieces
+
+59
+00:03:53,120 --> 00:03:56,959
+to the fan shred, which does help give the product a bit more of a premium look and
+
+60
+00:03:56,959 --> 00:04:02,239
+feel. They've also added in dual bar support and the two 8pin PCI power connectors have
+
+61
+00:04:02,239 --> 00:04:06,400
+been replaced by a single 12volt high-powered connector.
+
+62
+00:04:06,400 --> 00:04:12,959
+Overall, it's a bigger, heavier graphics card weighing 1470 g, so almost 30% heavier.
+
+63
+00:04:12,959 --> 00:04:19,440
+And it measures 333 mm long, 139 mm tall, and 60 mm wide.
+
+64
+00:04:19,440 --> 00:04:24,479
+So, this is another triple slot card and does feature a triple slot bracket.
+
+65
+00:04:24,479 --> 00:04:26,639
+Overall, the Taichi looks to have it all.
+
+66
+00:04:26,639 --> 00:04:29,600
+So, I'm interested to see how it performs.
+
+67
+00:04:29,600 --> 00:04:36,639
+Now, the most affordable 970 XT model from Asus is the Prime at $720 US or
+
+68
+00:04:36,639 --> 00:04:42,800
+$1,350 here in Australia. So, this is a fairly basic graphics card, though it is of
+
+69
+00:04:42,800 --> 00:04:47,440
+reasonable quality and has all the essentials such as a fulllength aluminium back plate,
+
+70
+00:04:47,440 --> 00:04:52,000
+dual BIOS, and a good array of display outputs, including three display ports and a
+
+71
+00:04:52,000 --> 00:04:59,440
+single HDMI. It's a triple fan model weighing 1100 g and it measures 313 mm long, 131
+
+72
+00:04:59,440 --> 00:05:04,160
+mm tall and 50 mm wide, making it a triple slot card.
+
+73
+00:05:04,160 --> 00:05:08,880
+There's three 8pin PCIe power inputs, so loads of power input there.
+
+74
+00:05:08,880 --> 00:05:13,039
+And given this is a prime model, there's no fancy RGB lighting.
+
+75
+00:05:13,039 --> 00:05:17,039
+So, a simple but clean looking black graphics card.
+
+76
+00:05:17,039 --> 00:05:23,600
+The other Asus 9070 XT model is the Tough Gaming, and this model costs an insane $850
+
+77
+00:05:23,600 --> 00:05:27,840
+US right now or $1,500 over here in Australia.
+
+78
+00:05:27,840 --> 00:05:31,680
+That said, in terms of design, it's certainly one of the more premium looking models.
+
+79
+00:05:31,680 --> 00:05:34,880
+When compared to the ASRock cards, there's a lot less plastic.
+
+80
+00:05:34,880 --> 00:05:39,919
+Though, be aware like some of the GeForce models, this isn't an all aluminium design.
+
+81
+00:05:39,919 --> 00:05:45,280
+Still, it does mostly use aluminum, and as a result, it does look and feel a bit more
+
+82
+00:05:45,280 --> 00:05:52,560
+premium. The card is also massive, measuring 330 mm long, 140 mm tall, and 63
+
+83
+00:05:52,560 --> 00:05:57,919
+mm wide. In terms of weight, it tipped the scales at 1448 g.
+
+84
+00:05:57,919 --> 00:06:00,240
+So, it's similar to the TAG G.
+
+85
+00:06:00,240 --> 00:06:05,440
+Asus has again gone with three 8pin PCI power connectors along with dual bias support,
+
+86
+00:06:05,440 --> 00:06:10,639
+but this time you are getting some ARGB lighting, which looks tasteful enough.
+
+87
+00:06:10,639 --> 00:06:15,440
+Overall, the tough gaming is a very chunky 9070 XT graphics card.
+
+88
+00:06:15,440 --> 00:06:17,919
+Moving on to Gigabyte, who also has two models.
+
+89
+00:06:17,919 --> 00:06:23,919
+We'll start with the gaming. Yes, the 9070 XT graphics card that simply named gaming.
+
+90
+00:06:23,919 --> 00:06:27,199
+So, I guess all you dummies will know what to do with it then.
+
+91
+00:06:27,199 --> 00:06:29,840
+Mine Bitcoin. Well, that was a joke.
+
+92
+00:06:29,840 --> 00:06:31,360
+I don't think you guys are dummies.
+
+93
+00:06:31,360 --> 00:06:36,720
+At least not all of you. Anyway, the Gaming is a very basic looking graphics card.
+
+94
+00:06:36,720 --> 00:06:41,360
+It's reasonably compact for a triple fan version at just 289 mm long.
+
+95
+00:06:41,360 --> 00:06:49,039
+It also stands just 128 mm tall though it is 55 mm thick so will take up three slots.
+
+96
+00:06:49,039 --> 00:06:53,039
+It's also reasonably heavy at 1261 g.
+
+97
+00:06:53,039 --> 00:06:56,880
+For power input Gigabytes gone with a triple 8 pin configuration.
+
+98
+00:06:56,880 --> 00:07:01,280
+And for the display outputs they've gone with a more unique two display port and two
+
+99
+00:07:01,280 --> 00:07:07,120
+HDMI port configuration. So if you do require dual HDMI ports, this could be the model
+
+100
+00:07:07,120 --> 00:07:11,840
+for you. Though be aware there are a few other models with this configuration.
+
+101
+00:07:11,840 --> 00:07:17,840
+Finally, there's dual bus functionality and ARGB lighting along with a full-sized aluminium
+
+102
+00:07:17,840 --> 00:07:19,599
+back plate with pass through.
+
+103
+00:07:19,599 --> 00:07:22,880
+So, the Gigabyte Gaming looks to have it all.
+
+104
+00:07:22,880 --> 00:07:29,039
+The most high-end 970TXT Gigabyte offers is the Elite, and this is a much more serious
+
+105
+00:07:29,039 --> 00:07:31,919
+looking graphics card when compared to the gaming.
+
+106
+00:07:31,919 --> 00:07:36,319
+Pricing appears to be $760 US, though availability is poor in the US.
+
+107
+00:07:36,319 --> 00:07:39,660
+Here in Australia though, it can be had for $1,450.
+
+108
+00:07:40,160 --> 00:07:45,520
+Now, when compared to the gaming version, it is 23% heavier and is also much larger
+
+109
+00:07:45,520 --> 00:07:52,560
+at 334 mm long, 136 mm tall, and 60 mm wide, making this
+
+110
+00:07:52,560 --> 00:07:57,120
+another triple slot card, which will fully occupy all three slots.
+
+111
+00:07:57,120 --> 00:08:02,000
+Like the gaming model, it does feature two display port and two HDMI ports and uses
+
+112
+00:08:02,000 --> 00:08:08,639
+three 8pin PCI power inputs. Gigabyte has included dual bars functionality, full-size
+
+113
+00:08:08,639 --> 00:08:14,400
+aluminium back plate with pass through area, and an impressive array of ARGB effects.
+
+114
+00:08:14,400 --> 00:08:18,000
+And I have to say, the halo effect on the fans does look very cool.
+
+115
+00:08:18,000 --> 00:08:22,240
+Although the fan shroud has been constructed entirely from plastic, it does still manage
+
+116
+00:08:22,240 --> 00:08:26,319
+to look good, and there are a few interesting design elements here.
+
+117
+00:08:26,319 --> 00:08:30,000
+Overall, it's a nicel looking model that should perform well, but of course, we'll have
+
+118
+00:08:30,000 --> 00:08:34,320
+to check that out soon. Okay, time for a look at what Power Color has on offer.
+
+119
+00:08:34,320 --> 00:08:38,159
+And please note, we're skipping over the Reaper as Power Color are no longer making
+
+120
+00:08:38,159 --> 00:08:41,919
+that model. So, I was unable to get it from Power Color or purchase it myself due to
+
+121
+00:08:41,919 --> 00:08:46,000
+a lack of availability. And I have no idea if this one will ever return.
+
+122
+00:08:46,000 --> 00:08:48,700
+But for now, at least, it is unavailable.
+
+123
+00:08:48,720 --> 00:08:53,519
+So that means the most affordable power color 9070 XT is the Hellhound.
+
+124
+00:08:53,519 --> 00:08:59,839
+Currently priced at $750 US or $1,200 here in Australia, making it the cheapest 9070
+
+125
+00:08:59,839 --> 00:09:04,560
+XT you can buy down under. This model is available in either black or white, and we'll
+
+126
+00:09:04,560 --> 00:09:07,519
+take a quick look at the white version in a moment.
+
+127
+00:09:07,519 --> 00:09:11,760
+The Hellhound is a basic graphics card, but it also includes all the essentials such
+
+128
+00:09:11,760 --> 00:09:17,040
+as dual bar support, full-size aluminium back plate, three display ports, and a single
+
+129
+00:09:17,040 --> 00:09:21,600
+HDMI output. And it's fairly compact for a triple fan card.
+
+130
+00:09:21,600 --> 00:09:28,720
+In total, it measures 328 mm long, 127 mm tall, and 50 mm wide, so it
+
+131
+00:09:28,720 --> 00:09:35,120
+does take up three slots. And all said and done, it tips the scales at 1172 g.
+
+132
+00:09:35,120 --> 00:09:39,440
+The fan shroud looks as though it's constructed from aluminium, but it's actually plastic.
+
+133
+00:09:39,440 --> 00:09:43,760
+But despite that, the card does look and feel quite premium for a base model.
+
+134
+00:09:43,760 --> 00:09:48,880
+There's no ARGB lighting effects, but it does include some light blue LEDs which provide
+
+135
+00:09:48,880 --> 00:09:50,800
+a glowing effect at the end of the card.
+
+136
+00:09:50,800 --> 00:09:52,399
+And you can't change the color.
+
+137
+00:09:52,399 --> 00:09:56,560
+So, baby blue it is. And if that doesn't do it for you, you can toggle the lighting
+
+138
+00:09:56,560 --> 00:10:00,880
+off via a switch. Now, here's a quick look at the white version.
+
+139
+00:10:00,880 --> 00:10:04,480
+and Power Color has done an incredibly good job with this model.
+
+140
+00:10:04,480 --> 00:10:08,399
+The white version of the ASRock Steel Legend, for example, it's not very clean.
+
+141
+00:10:08,399 --> 00:10:12,880
+The plastic fan shroud is partly white, but there is a lot of gray here, and then the
+
+142
+00:10:12,880 --> 00:10:17,839
+back plate is mostly white, but the heat sink is silver, and the PCB is black, so it
+
+143
+00:10:17,839 --> 00:10:20,320
+doesn't really provide a very clean look.
+
+144
+00:10:20,320 --> 00:10:23,360
+The Hellhand White in comparison is a work of art.
+
+145
+00:10:23,360 --> 00:10:26,720
+The fans are white. The fan shroud is completely white.
+
+146
+00:10:26,720 --> 00:10:28,880
+The heat sink and heat pipes are white.
+
+147
+00:10:28,880 --> 00:10:30,560
+The power connectors are white.
+
+148
+00:10:30,560 --> 00:10:33,519
+The PCB is white. The fan cables are white.
+
+149
+00:10:33,519 --> 00:10:37,680
+The back plate is white. And even the IO bracket is white.
+
+150
+00:10:37,680 --> 00:10:41,920
+The only aspects of the card that aren't white include the GPU retention bracket and
+
+151
+00:10:41,920 --> 00:10:43,519
+the screws on the rear side of the card.
+
+152
+00:10:43,519 --> 00:10:47,200
+But apart from that, everything else that you can see when the card is assembled is
+
+153
+00:10:47,200 --> 00:10:53,279
+white. So, it looks awesome as a result and will complement any white build perfectly.
+
+154
+00:10:53,279 --> 00:10:56,160
+So, good job by Power Color here.
+
+155
+00:10:56,160 --> 00:11:01,519
+The flagship 970 XT model from Power Color is their famous Red Devil, which is also
+
+156
+00:11:01,519 --> 00:11:05,760
+available as an all-white model, though sadly we don't have that one to show you, so
+
+157
+00:11:05,760 --> 00:11:11,680
+black it is. The Red Devil currently costs $820 US or $1,300 here in Australia.
+
+158
+00:11:11,680 --> 00:11:16,800
+And as a flagship graphics card, it is very large, measuring 340 millimeters long, 134
+
+159
+00:11:16,800 --> 00:11:19,920
+millime tall, and 64 millime wide.
+
+160
+00:11:19,920 --> 00:11:26,640
+And as a result, it is one of the heaviest 9070 XTs we've seen at 1545 g.
+
+161
+00:11:26,640 --> 00:11:31,360
+Power Color went with the standard three display ports and single HDMI output configuration
+
+162
+00:11:31,360 --> 00:11:38,079
+with a more standard three 8pin PCI power input seen across almost all higherend models.
+
+163
+00:11:38,079 --> 00:11:43,839
+You're also getting dual bar support, a full-size aluminium back plate, and ARGB lighting.
+
+164
+00:11:43,839 --> 00:11:49,040
+Power color is also using a phase change thermal pad for the GPU, which should enhance
+
+165
+00:11:49,040 --> 00:11:52,160
+thermal efficiency. So, I'm keen to have a look at that.
+
+166
+00:11:52,160 --> 00:11:56,240
+Now, moving on to Sapphire, we have three models, and we'll start with their most affordable
+
+167
+00:11:56,240 --> 00:12:03,519
+option, the 9070 XT Pulse. Priced at $720 US or $1,300 Australian,
+
+168
+00:12:03,519 --> 00:12:07,440
+the Pulse is a big graphics card, but also a basic graphics card.
+
+169
+00:12:07,440 --> 00:12:11,279
+It appears as though cooling performance has been the priority here, which is nice if
+
+170
+00:12:11,279 --> 00:12:16,720
+true, but what wasn't the priority is flashy lights and dual BIOS functionality.
+
+171
+00:12:16,720 --> 00:12:19,600
+So, it's more of a barebones graphics card.
+
+172
+00:12:19,600 --> 00:12:25,360
+Sapphire has also gone with two display port and two HDMI outputs with dual 8pin PCI
+
+173
+00:12:25,360 --> 00:12:30,720
+power input. Whereas the Power Color Hellhound is quite compact, the Pulse is a taller
+
+174
+00:12:30,720 --> 00:12:34,560
+and wider product, though surprisingly they weigh about the same.
+
+175
+00:12:34,560 --> 00:12:40,160
+The Pulse is a mere 3% heavier despite being 20% wider and 5% taller.
+
+176
+00:12:40,160 --> 00:12:47,440
+And all up, the Pulse measures 321 mm long, 133 mm tall, and 60 mm wide.
+
+177
+00:12:47,440 --> 00:12:52,320
+So, it is very much a triple slot card, indicated by the triple slot mounting bracket.
+
+178
+00:12:52,320 --> 00:12:56,959
+The back plate features a huge cutout area and the heat sink is also very large.
+
+179
+00:12:56,959 --> 00:13:02,060
+So, I'll be surprised if this isn't a highly competitive model in terms of thermals.
+
+180
+00:13:02,079 --> 00:13:08,639
+Now, the Pure and this model costs $740 US or $1,400 Australian and it only comes in
+
+181
+00:13:08,639 --> 00:13:11,279
+white as that's part of the Pure branding.
+
+182
+00:13:11,279 --> 00:13:16,399
+So, unlike power color, Sapphire hasn't made the PCB white, it's black.
+
+183
+00:13:16,399 --> 00:13:19,760
+The heat sink silver and the power connectors are also black.
+
+184
+00:13:19,760 --> 00:13:22,959
+Still, for a white build, it will fit in well enough.
+
+185
+00:13:22,959 --> 00:13:27,839
+As for the specs, you'll find two HDMI outputs and two display ports, two eightpin PCI
+
+186
+00:13:27,839 --> 00:13:33,680
+power inputs, a triple slot bracket, which isn't white, and some ARGB backlit sapphire
+
+187
+00:13:33,680 --> 00:13:37,680
+branding. The only thing missing here is dual bar support.
+
+188
+00:13:37,680 --> 00:13:44,959
+Overall, the card weighs 1233 g, measures 323 mm long, 133
+
+189
+00:13:44,959 --> 00:13:51,260
+mm tall, and 61 mm wide. and it packs three white fans.
+
+190
+00:13:51,680 --> 00:13:54,320
+Then we have Sapphire's flagship, the Nitro Plus.
+
+191
+00:13:54,320 --> 00:13:58,959
+And this model costs $770 US or 1,450 Australian.
+
+192
+00:13:58,959 --> 00:14:03,519
+So, it is getting up there. But I have to say, out of all of the 1970 XT models, this
+
+193
+00:14:03,519 --> 00:14:08,639
+one is one of my favorites. Possibly my favorite, but yeah, certainly top three.
+
+194
+00:14:08,639 --> 00:14:12,720
+And this is because it looks great and has a few key unique features.
+
+195
+00:14:12,720 --> 00:14:17,279
+That said, my only gripe with this product is that there's no black or white option.
+
+196
+00:14:17,279 --> 00:14:22,880
+And as unique as the silvery gray color is, it doesn't exactly fit that well with most
+
+197
+00:14:22,880 --> 00:14:27,040
+builds. A white version would be perfect in my opinion.
+
+198
+00:14:27,040 --> 00:14:32,399
+Some cool features here include a side grill design with ARGB light bar along with the
+
+199
+00:14:32,399 --> 00:14:37,199
+hidden power connector behind the removable magnetic back plate, which provides a really
+
+200
+00:14:37,199 --> 00:14:42,079
+clean look. Like the other Sapphire models, there are two HDMI and two display port
+
+201
+00:14:42,079 --> 00:14:46,560
+outputs. It's a triple slot card, though it is slightly wider at 64 mm.
+
+202
+00:14:46,560 --> 00:14:52,240
+slightly taller at 141 mm and slightly longer at 327 mm.
+
+203
+00:14:52,240 --> 00:14:57,279
+Yet, despite only being slightly bigger overall, it's a massive 54% heavier than the
+
+204
+00:14:57,279 --> 00:14:59,660
+Pure at 1,894
+
+205
+00:14:59,760 --> 00:15:06,720
+g. The removable back plate accounts for 309 g of that weight, so about 16% of the card's
+
+206
+00:15:06,720 --> 00:15:10,720
+total weight. And really, this card does have two back plates, so this explains where
+
+207
+00:15:10,720 --> 00:15:12,959
+a lot of that added weight comes from.
+
+208
+00:15:12,959 --> 00:15:18,079
+Speaking of the removable back plate, behind it you will find a single 12pin high-powered
+
+209
+00:15:18,079 --> 00:15:21,040
+connector along with an ARGB header.
+
+210
+00:15:21,040 --> 00:15:24,000
+It's a really neat design that I think works well.
+
+211
+00:15:24,000 --> 00:15:30,639
+Now, the most affordable 1970 XT we have from XFX is the Swift, which costs $720 US
+
+212
+00:15:30,639 --> 00:15:36,240
+or $1,230 Australian, making it one of the more affordable models.
+
+213
+00:15:36,240 --> 00:15:40,079
+This is a stealth black card, which looks really nice in my opinion.
+
+214
+00:15:40,079 --> 00:15:45,120
+And like the power color hellhound, the fan shroud has been made entirely using plastic.
+
+215
+00:15:45,120 --> 00:15:48,880
+But despite this, it does look very nice and feels quite premium.
+
+216
+00:15:48,880 --> 00:15:51,360
+You do get a full-size aluminium back plate though.
+
+217
+00:15:51,360 --> 00:15:57,279
+And interestingly, this is quite a wide graphics card at 65 mm, which XFX calls 3 and
+
+218
+00:15:57,279 --> 00:16:03,199
+1/2 slots, but truth be told, it's four slots as you can't use the fourth PCIe slot.
+
+219
+00:16:03,199 --> 00:16:10,480
+So despite being reasonably compact in terms of length at 320 mm, it is a wide unit.
+
+220
+00:16:10,480 --> 00:16:15,759
+Still, this is a triple fan model and at 1350 g, it is reasonably heavy for a shorter
+
+221
+00:16:15,759 --> 00:16:21,680
+card. XFX gone with three display ports and a single HDMI output along with two 8pin
+
+222
+00:16:21,680 --> 00:16:27,199
+PCIe power inputs. You also get dual bar support, but there's no ARGB lighting, just
+
+223
+00:16:27,199 --> 00:16:32,399
+a white backlit XFX logo, which is in keeping with the clean aesthetic.
+
+224
+00:16:32,399 --> 00:16:35,120
+Next, we have the Quicks from XFX.
+
+225
+00:16:35,120 --> 00:16:40,300
+This model is yet to appear in Australia, but can be purchased over in the US for $740.
+
+226
+00:16:40,639 --> 00:16:43,839
+In essence, the Quicksilver is a bigger, heavier version of the Swift.
+
+227
+00:16:43,839 --> 00:16:46,639
+It's around 7% larger and 14% heavier.
+
+228
+00:16:46,639 --> 00:16:51,839
+So, again, this model will occupy four expansion slots at a width of 69 mm.
+
+229
+00:16:51,839 --> 00:16:57,899
+It also measures 348 mm long and 130 mm tall and weighs,545
+
+230
+00:16:58,320 --> 00:17:04,160
+g. Again, you do get dual bars functionality, but no ARGB lighting effects, just a backlit
+
+231
+00:17:04,160 --> 00:17:11,199
+XFX logo. There are two 8pin PCIe power inputs, three display port outputs, and a
+
+232
+00:17:11,199 --> 00:17:17,120
+single HDMI. The version I have features the magnetic air fans, which are easy to remove
+
+233
+00:17:17,120 --> 00:17:19,520
+for cleaning and replacing should they fail.
+
+234
+00:17:19,520 --> 00:17:23,039
+So, it's a nice touch. Though, please be aware the standard model delivers the same
+
+235
+00:17:23,039 --> 00:17:27,839
+cooling performance. And right now, the Magnetic Air is difficult to find and does cost
+
+236
+00:17:27,839 --> 00:17:31,980
+considerably more. So, I'd just go for the standard version.
+
+237
+00:17:32,080 --> 00:17:39,120
+Finally, we have the Mercury XFX's flagship 9070 XT coming in at a cost of $780 US or
+
+238
+00:17:39,120 --> 00:17:45,760
+1350 here in Australia. Like what the Quicks is to the Swift, the Mercury is an even
+
+239
+00:17:45,760 --> 00:17:48,960
+bigger and flashier version of the Quicks.
+
+240
+00:17:48,960 --> 00:17:54,320
+This model weighs 175 g, making it 10% heavier than the Quicksilver.
+
+241
+00:17:54,320 --> 00:18:01,360
+It's also slightly longer at 349 mm, much taller at 142 mm, and even wider at
+
+242
+00:18:01,360 --> 00:18:08,400
+72 mm. In fact, the Mercury is the longest, widest, and tallest 9070 XT on the market
+
+243
+00:18:08,400 --> 00:18:12,960
+right now. It's also one of the best looking in my opinion with a very clean design
+
+244
+00:18:12,960 --> 00:18:15,280
+that's available in either white or black.
+
+245
+00:18:15,280 --> 00:18:17,120
+And we have the white version.
+
+246
+00:18:17,120 --> 00:18:20,160
+The LED light bar that spans the card looks very impressive.
+
+247
+00:18:20,160 --> 00:18:24,880
+And although the white version doesn't have a white heat sink, it still looks good.
+
+248
+00:18:24,880 --> 00:18:30,640
+XFX has again gone with a more typical three display port and single HDMI configuration.
+
+249
+00:18:30,640 --> 00:18:34,480
+Of course, you're getting dual bar support and a full aluminium back plate with pass
+
+250
+00:18:34,480 --> 00:18:38,080
+through area and ARGB with that light bar.
+
+251
+00:18:38,080 --> 00:18:41,679
+So, it is a fully featured model with a monstrous cooler.
+
+252
+00:18:41,679 --> 00:18:43,760
+So, let's see how it performs.
+
+253
+00:18:43,760 --> 00:18:48,080
+So, it is time for testing and we'll start with the thermal data which has been recorded
+
+254
+00:18:48,080 --> 00:18:52,640
+after an hour of looping the F125 benchmark at 4K.
+
+255
+00:18:52,640 --> 00:18:57,200
+For the case, we're using the Anttech Flux Pro in its standard configuration with a
+
+256
+00:18:57,200 --> 00:19:00,400
+360 mm AIO mounted in the top.
+
+257
+00:19:00,400 --> 00:19:04,880
+And of course, the CPU of choice is the Ryzen 7 9800X 3D.
+
+258
+00:19:04,880 --> 00:19:09,520
+All models were tested with an ambient room temperature of 21° and the same conditions
+
+259
+00:19:09,520 --> 00:19:12,160
+were maintained for the duration of the test.
+
+260
+00:19:12,160 --> 00:19:17,280
+Okay, let's get in the data. Okay, so first up, let's take a look at the average GPU
+
+261
+00:19:17,280 --> 00:19:21,280
+temperature. This is measured by averaging the results of the various temperature probes
+
+262
+00:19:21,280 --> 00:19:27,120
+featured across the RDNA4 GPU and is generally 20 to 30° cooler than the hottest spot
+
+263
+00:19:27,120 --> 00:19:31,520
+within the GPU die, known as the hot spot, which we will look at in a moment.
+
+264
+00:19:31,520 --> 00:19:35,120
+So, when looking at these stock results, it's also important to keep in mind that this
+
+265
+00:19:35,120 --> 00:19:38,080
+data is far from an applesto apples comparison.
+
+266
+00:19:38,080 --> 00:19:41,840
+It's very much what you can expect to see out of the box with no manual tuning.
+
+267
+00:19:41,840 --> 00:19:45,440
+But the reason why this isn't an apples to apples comparison is due to the fact that
+
+268
+00:19:45,440 --> 00:19:50,400
+there are a number of changing variables from one card to another, such as the fan speed,
+
+269
+00:19:50,400 --> 00:19:52,720
+power draw, and operating frequency.
+
+270
+00:19:52,720 --> 00:19:57,200
+So keep all of that in mind. And for reference, I've included the fan speed and average
+
+271
+00:19:57,200 --> 00:20:00,080
+core frequency for each model on the graph.
+
+272
+00:20:00,080 --> 00:20:06,240
+The XFX Mercury and Asus Tough Gaming produced the lowest GPU temperature of 51° and
+
+273
+00:20:06,240 --> 00:20:10,240
+both clocked reasonably high at 2680 MHz.
+
+274
+00:20:10,240 --> 00:20:15,840
+That said, the fan speeds are a little high at 1,600 and 1700 RPM respectively.
+
+275
+00:20:15,840 --> 00:20:20,559
+Now, the range we're seeing here for the average GPU temperature is fairly narrow, as
+
+276
+00:20:20,559 --> 00:20:25,760
+we're only looking at an 11° difference between the hottest and coolest operating models.
+
+277
+00:20:25,760 --> 00:20:30,640
+And with the lowest performing version being the Sapphire Pulse at 62°, it's still very
+
+278
+00:20:30,640 --> 00:20:34,860
+cool. So, let's move on to check out the hotspot temperatures.
+
+279
+00:20:35,120 --> 00:20:40,159
+Even the hotspot sees fairly tight margins with a 13° range between the hottest and
+
+280
+00:20:40,159 --> 00:20:45,039
+coolest running models. Again, the XFX Mercury came out on top with a peak operating
+
+281
+00:20:45,039 --> 00:20:50,640
+temperature of 76 degrees, followed by the Swift and Quicks at 79 degrees.
+
+282
+00:20:50,640 --> 00:20:56,320
+So, XFX has done an excellent job here, though the Swift and Quicks did report lower
+
+283
+00:20:56,320 --> 00:21:00,480
+average clock frequencies. So, we'll see how that affects performance shortly.
+
+284
+00:21:00,480 --> 00:21:05,760
+Most of the 1970 XT graphics cards operated at between 80 and 85°.
+
+285
+00:21:05,760 --> 00:21:07,039
+So, again, a very tight range.
+
+286
+00:21:07,039 --> 00:21:11,120
+And while we find the Red Devil and Nitro Plus further down our graph than you might
+
+287
+00:21:11,120 --> 00:21:15,919
+expect, the fan speeds were quite low on those models, while the operating frequency
+
+288
+00:21:15,919 --> 00:21:20,320
+was rather high. Then the worst performers include the ASRock Steel Legend and Gigabyte
+
+289
+00:21:20,320 --> 00:21:24,880
+Gaming. Neither were terribly impressive, as they were not only the hottest models,
+
+290
+00:21:24,880 --> 00:21:27,740
+but also some of the loudest.
+
+291
+00:21:27,840 --> 00:21:32,240
+Now, for a look at the stock GPU memory temperatures, and here the results range from
+
+292
+00:21:32,240 --> 00:21:35,840
+just 74° all the way up to 90°.
+
+293
+00:21:35,840 --> 00:21:41,679
+The most impressive models include the Asus Prime, XFX Swift, XFX Quicksilver, and surprisingly
+
+294
+00:21:41,679 --> 00:21:47,600
+the Gigabyte Gaming. Then we see quite a large jump up with the XFX Mercury at 82°,
+
+295
+00:21:47,600 --> 00:21:52,059
+followed by the Gigabyte Elite and Asus Tough Gaming at 84°.
+
+296
+00:21:52,400 --> 00:21:56,880
+Now, when it comes to VRM temperatures, we see the largest range yet here.
+
+297
+00:21:56,880 --> 00:22:01,919
+The Gigabyte Elite provided the best results at just 57° with the gaming coming in at
+
+298
+00:22:01,919 --> 00:22:05,360
+59°. So, Gigabyte's doing something right here.
+
+299
+00:22:05,360 --> 00:22:10,159
+The XFX Mercury and Asus Tough Gaming also tested well at 64°.
+
+300
+00:22:10,159 --> 00:22:14,240
+But if we jump to the opposite end of the graph, we again see Sapphire's pulse struggling
+
+301
+00:22:14,240 --> 00:22:20,640
+at 86°. Still a safe working temperature, but also much hotter than other base models.
+
+302
+00:22:20,640 --> 00:22:25,360
+Okay, so with the graphics cards now noisemalized, we still have the issue of some models
+
+303
+00:22:25,360 --> 00:22:30,320
+clocking much higher than others, but that can be more difficult to normalize.
+
+304
+00:22:30,320 --> 00:22:34,480
+Now, under these noise normalized conditions, the ASRock Taichi does well when looking
+
+305
+00:22:34,480 --> 00:22:40,320
+at the average GPU temperature, as does the XFX Quicksilver, Mercury, and Sapphire Nitro
+
+306
+00:22:40,320 --> 00:22:45,360
+Plus. The weaker performing models here include the Power Color Hellhound, Gigabyte
+
+307
+00:22:45,360 --> 00:22:49,919
+Elite, and in particular, the Asus Prime, and Gigabyte Gaming.
+
+308
+00:22:49,919 --> 00:22:54,720
+Now, when looking at the hotspot temperatures, the XFX models all performed very well.
+
+309
+00:22:54,720 --> 00:22:59,280
+And I think the only reason the Mercury was a few degrees warmer than the Quicks is
+
+310
+00:22:59,280 --> 00:23:05,120
+down to the fact that on average it clocked 6% higher, which is a significant increase.
+
+311
+00:23:05,120 --> 00:23:09,919
+The Sapphire models also performed well, and we see a similar situation where the Nitro
+
+312
+00:23:09,919 --> 00:23:15,039
+Plus ran a few degrees hotter than the Pure Impulse, but it does also clock higher.
+
+313
+00:23:15,039 --> 00:23:19,440
+Again, the weakest performers here include the ASRock Steel Legend and Gigabyte Gaming,
+
+314
+00:23:19,440 --> 00:23:23,919
+though the Gigabyte Gaming was reported to be clocking very aggressively in this test.
+
+315
+00:23:23,919 --> 00:23:27,679
+Not sure how that will apply to other games, but that's what we were seeing here.
+
+316
+00:23:27,679 --> 00:23:32,400
+When it comes to memory temperatures, XFX takes out top spots with the Quicksilver and
+
+317
+00:23:32,400 --> 00:23:37,440
+Swift models. Then we have around a 10° jump up in temperature for the Asus Prime and
+
+318
+00:23:37,440 --> 00:23:42,880
+Gigabyte Gaming. Most of the models did run between 78 and 85° with the Power Color
+
+319
+00:23:42,880 --> 00:23:48,559
+Hellhound and ASRock Steel Legend being the hottest at 84 and 85° respectively.
+
+320
+00:23:48,559 --> 00:23:51,600
+But even these temperatures are well within safe limits.
+
+321
+00:23:51,600 --> 00:23:55,679
+What's interesting though is that despite weak GPU and memory temperatures when compared
+
+322
+00:23:55,679 --> 00:24:00,880
+to the competition, the Gigabyte Gaming is very good in terms of VRM thermals, peaking
+
+323
+00:24:00,880 --> 00:24:05,500
+at just 59°, while the Elite was amazing at just 51°.
+
+324
+00:24:05,520 --> 00:24:08,400
+Still though, most models did run very cool.
+
+325
+00:24:08,400 --> 00:24:13,679
+And although the ASRock Steel Legend and Asus Prime were the worst performers at 71°,
+
+326
+00:24:13,679 --> 00:24:15,740
+they weren't bad.
+
+327
+00:24:15,840 --> 00:24:17,760
+Okay, time to look at gaming performance.
+
+328
+00:24:17,760 --> 00:24:23,039
+And we'll start with Blackmth Wukong using the built-in benchmark at 1440p with the
+
+329
+00:24:23,039 --> 00:24:28,080
+high preset. Here we're looking at a large 6% performance variance between the slowest
+
+330
+00:24:28,080 --> 00:24:35,120
+and fastest 9070 XT models. The XFX Mercury, Sapphire Nitro Plus, and ASRock Taichi
+
+331
+00:24:35,120 --> 00:24:41,279
+all produced the best results, followed by the Sapphire Pure, Powerol Red Devil, Gigabyte
+
+332
+00:24:41,279 --> 00:24:43,600
+Elite, and ASUS Tough Gaming.
+
+333
+00:24:43,600 --> 00:24:49,360
+The worst performers included the XFX Swift, Quicksilver, and Sapphire Pulse.
+
+334
+00:24:49,360 --> 00:24:54,240
+Testing with Call of Duty Black Ops 6 shows a tighter spread of results, just a 4% difference
+
+335
+00:24:54,240 --> 00:24:58,880
+between the fastest and slowest models, which is more what I'd expect to see.
+
+336
+00:24:58,880 --> 00:25:03,679
+Again, the Sapphire Nitro Plus does very well, but this time we have the Asus Tough
+
+337
+00:25:03,679 --> 00:25:07,760
+Gaming and Power Color Red Devil a little further towards the front of the pack with
+
+338
+00:25:07,760 --> 00:25:13,360
+the XFX Mercury slipping down, though it was only 2% slower than the Nitro Plus.
+
+339
+00:25:13,360 --> 00:25:19,659
+Again, the weakest models include the Sapphire Pulse, XFX Swift, and ASRock Steel Legend.
+
+340
+00:25:19,679 --> 00:25:24,159
+Finally, we have Horizon Zero Dawn Remastered, and here we're back to a 6% margin between
+
+341
+00:25:24,159 --> 00:25:26,559
+the slowest and fastest models.
+
+342
+00:25:26,559 --> 00:25:29,679
+The standings here are very similar to those of Call of Duty.
+
+343
+00:25:29,679 --> 00:25:35,520
+The Sapphire Nitro Plus is once again the fastest graphics card, while the ASRock Taichi,
+
+344
+00:25:35,520 --> 00:25:40,960
+Power Cololor Red Devil, Sapphire Pure, XFX Mercury, and Asus Tough Gaming all ranked
+
+345
+00:25:40,960 --> 00:25:44,400
+well within 1% of the fastest model.
+
+346
+00:25:44,400 --> 00:25:49,279
+Therefore, once again, the weakest performers include the Sapphire Pulse, XFX Swift,
+
+347
+00:25:49,279 --> 00:25:52,559
+and ASRock Steel Legend. So, there you have it.
+
+348
+00:25:52,559 --> 00:25:56,960
+a look at 14 Raidon RX970 XT graphics cards.
+
+349
+00:25:56,960 --> 00:26:01,840
+As for which one you should buy, that is largely going to depend on pricing and availability
+
+350
+00:26:01,840 --> 00:26:06,640
+in your region. But the good news is there are no bad models, though there are a few
+
+351
+00:26:06,640 --> 00:26:12,640
+that I would say are less desirable, such as the Gigabyte Gaming and ASRock Steel Legend.
+
+352
+00:26:12,640 --> 00:26:18,320
+The best models here include the XFX Mercury, Sapphire Nitro Plus and Pure, the Power
+
+353
+00:26:18,320 --> 00:26:21,039
+Color Red Devil, and ASRock Taichi.
+
+354
+00:26:21,039 --> 00:26:26,559
+These models tested well both out of the box and when noise normalized along with delivering
+
+355
+00:26:26,559 --> 00:26:31,679
+strong gaming performance. Everything else in between was more mid-range but perfectly
+
+356
+00:26:31,679 --> 00:26:36,720
+acceptable. For example, the Power Color Hellhound was very much a mid-tier performer,
+
+357
+00:26:36,720 --> 00:26:42,720
+but at $1,200 here in Australia, it's one of the very best options in terms of value.
+
+358
+00:26:42,720 --> 00:26:47,279
+The XFX Swift is also good value at $1,230 Australian.
+
+359
+00:26:47,279 --> 00:26:51,039
+Though it was one of the weakest performers when it came to gaming, coming in around
+
+360
+00:26:51,039 --> 00:26:53,440
+4 to 6% slower than the best models.
+
+361
+00:26:53,440 --> 00:26:58,720
+And this is partly why it tested so well in the thermal data as it ran at a lower clock
+
+362
+00:26:58,720 --> 00:27:01,679
+frequency and therefore consumed less power.
+
+363
+00:27:01,679 --> 00:27:06,000
+In terms of features though, the Hellhound and Swift tick all the boxes.
+
+364
+00:27:06,000 --> 00:27:10,640
+Though be aware the Swift is a chunky unit that takes up four slots.
+
+365
+00:27:10,640 --> 00:27:15,120
+Over in the US, the Steel Legend and Swift are available for roughly the same price.
+
+366
+00:27:15,120 --> 00:27:20,400
+So, I'd recommend the XFX Swift in that case, as it looks and feels like a much higher
+
+367
+00:27:20,400 --> 00:27:25,840
+quality product. It also includes dual BIOS support and much better thermal performance.
+
+368
+00:27:25,840 --> 00:27:28,799
+The ASUS Tough Gaming was perfectly acceptable.
+
+369
+00:27:28,799 --> 00:27:33,600
+Thermal performance wasn't amazing, though the gaming results were generally quite strong.
+
+370
+00:27:33,600 --> 00:27:35,919
+And in terms of features, it does have it all.
+
+371
+00:27:35,919 --> 00:27:40,480
+It's a nicel looking card with excellent build quality, but at present the pricing is
+
+372
+00:27:40,480 --> 00:27:47,120
+horrible. $850 US or $1,500 here in Australia makes it more expensive than both the
+
+373
+00:27:47,120 --> 00:27:53,120
+Sapphire Nitro Plus and XFX Mercury, both of which are better products in my opinion.
+
+374
+00:27:53,120 --> 00:28:00,460
+The Asus Prime 9070 XT is much more sensibly priced at $720 US and $1,350
+
+375
+00:28:00,480 --> 00:28:04,399
+Australian, but it tested towards the bottom for thermals and gaming.
+
+376
+00:28:04,399 --> 00:28:10,240
+So, while not bad, there are certainly better options both in terms of value and performance.
+
+377
+00:28:10,240 --> 00:28:15,600
+So, for me, my favorite model is the XFX Mercury, but I also really liked the Sapphire
+
+378
+00:28:15,600 --> 00:28:20,720
+Nitro Plus. If there was a black or white version of the Nitro Plus, I think that would
+
+379
+00:28:20,720 --> 00:28:25,600
+be my favorite overall. And then my favorite choice from a value perspective is the
+
+380
+00:28:25,600 --> 00:28:30,159
+Power Color Hellhound, particularly the white version, which is a very unique looking
+
+381
+00:28:30,159 --> 00:28:34,640
+graphics card. But as I said, what ends up being the best choice for you will largely
+
+382
+00:28:34,640 --> 00:28:38,159
+be dictated by pricing and availability in your region.
+
+383
+00:28:38,159 --> 00:28:42,080
+But at least for now, you can form your own priority list based on the testing in this
+
+384
+00:28:42,080 --> 00:28:44,640
+video. And that is going to do it for this one.
+
+385
+00:28:44,640 --> 00:28:49,279
+If you did enjoy this roundup of 9070 XDs, then please do give it a thumbs up.
+
+386
+00:28:49,279 --> 00:28:52,559
+As I said, the greatest challenge here was actually getting all of the cards, and that's
+
+387
+00:28:52,559 --> 00:28:57,279
+proving um very difficult as well for the upcoming AMD B850 motherboard roundup.
+
+388
+00:28:57,279 --> 00:29:01,760
+Yes, that is coming. But, uh, for some reason, some of the motherboards are still coming
+
+389
+00:29:01,760 --> 00:29:07,440
+out. Some that have been announced are just entering sort of the retail uh, now, retail
+
+390
+00:29:07,440 --> 00:29:11,440
+channels now. So, it's it's a weird one with the B850, but I am doing my best to get
+
+391
+00:29:11,440 --> 00:29:15,279
+them all. I think we have about 40 motherboards on hand at the moment, and we're waiting
+
+392
+00:29:15,279 --> 00:29:17,360
+for just a couple more to get that content out.
+
+393
+00:29:17,360 --> 00:29:20,320
+So, yeah, we're pushing as hard as we can.
+
+394
+00:29:20,320 --> 00:29:24,000
+Anyway, as for this one, I don't know, like, subscribe, do the YouTube stuff.
+
+395
+00:29:24,000 --> 00:29:27,440
+We do have the join button on Patreon if you want to get more Harbor and Box goodness.
+
+396
+00:29:27,440 --> 00:29:30,080
+That'll get you access to behind the scenes content.
+
+397
+00:29:30,080 --> 00:29:31,760
+Uh our exclusive Discord server.
+
+398
+00:29:31,760 --> 00:29:35,520
+You'll get access to that Q&A stuff and stuff.
+
+399
+00:29:35,520 --> 00:29:37,039
+Check it out if you're interested.
+
+400
+00:29:37,039 --> 00:29:38,799
+If not, that is perfectly fine.
+
+401
+00:29:38,799 --> 00:29:40,720
+And I would like to thank you for watching this video.
+
+402
+00:29:40,720 --> 00:29:43,980
+I'm your host, Steve. See you again next time.
+
+403
+00:29:44,990 --> 00:29:46,490
+[Music]
+
+404
+00:29:56,960 --> 00:29:58,460
+[Music]
+

@@ -1,0 +1,764 @@
+1
+00:00:00,040 --> 00:00:03,360
+all right so we're going to take a look at another graphics card today I'm so over graphics
+
+2
+00:00:03,360 --> 00:00:06,000
+cards but I figured we'd give this one a shot I wanted to try out something with my
+
+3
+00:00:06,000 --> 00:00:09,800
+charts and it gives me a good opportunity anyway we're talking about the 7900 gr this
+
+4
+00:00:09,800 --> 00:00:14,920
+is a non-xt variant that was intended initially for the China only Market which launched
+
+5
+00:00:14,920 --> 00:00:19,680
+last July of 2023 but it's now gone Global meaning it'll be available everywhere so
+
+6
+00:00:19,680 --> 00:00:23,000
+let's see how it Stacks up to some of the other AMD cards in the stack as well as other
+
+7
+00:00:23,000 --> 00:00:27,920
+cards that land right around it in performance its price point is actually pretty competitive
+
+8
+00:00:27,920 --> 00:00:32,920
+so let's see how this one does nxt's BL is a quick and easy way to get a new gaming
+
+9
+00:00:32,920 --> 00:00:36,680
+computer build a gaming PC on your budget using the built-in configurator which now
+
+10
+00:00:36,680 --> 00:00:41,000
+includes Intel's 14th gen CPUs featuring faster cores with increased core counts and
+
+11
+00:00:41,000 --> 00:00:45,079
+speeds up to 6 GHz for an overall better gaming experience don't want to build it yourself
+
+12
+00:00:45,079 --> 00:00:49,079
+then choose from bl's preconfigured player PC systems built with performance and various
+
+13
+00:00:49,079 --> 00:00:53,399
+budgets in mind to see the full lineup and specs of the NZXT build player series pre-built
+
+14
+00:00:53,399 --> 00:00:58,120
+PCS follow the sponsored Link in the description below so the GRE actually stands for
+
+15
+00:00:58,120 --> 00:01:02,960
+Golden rabbit Edition uh which is paying homage like the Chinese zodiac and it was specific
+
+16
+00:01:02,960 --> 00:01:08,720
+for the China Market uh kind of like Nvidia had the D the 480d or Dragon which was also
+
+17
+00:01:08,720 --> 00:01:13,320
+uh just kind of a naming scheme that was just to represent the China Market only um
+
+18
+00:01:13,320 --> 00:01:18,759
+the difference between the 408d is the fact that the 790 GRE has just gone Global meaning
+
+19
+00:01:18,759 --> 00:01:22,920
+it's available in all markets not just China and I think this is actually a good move
+
+20
+00:01:22,920 --> 00:01:26,540
+because the price point is actually pretty competitive at
+
+21
+00:01:26,680 --> 00:01:33,600
+$549 if you recall the 7800 XT like initially launched at $599 and if the naming scheme
+
+22
+00:01:33,600 --> 00:01:39,560
+means anything this should be faster than a 7800 XT spoiler alert it is so that's not
+
+23
+00:01:39,560 --> 00:01:44,840
+a bad thing and there was a huge gap in performance between the 7800 XT and the 7900
+
+24
+00:01:44,840 --> 00:01:50,399
+XT and there's also a really big gap in price too so it's nice to see a card slide in
+
+25
+00:01:50,399 --> 00:01:56,079
+there that's going to give a competitive competition to that $549 price point as we
+
+26
+00:01:56,079 --> 00:02:02,240
+know right now is occupied by the RTX 470 um anyway I just put up some specs right here
+
+27
+00:02:02,240 --> 00:02:06,560
+so you can see some of the differences between the XT and the GRE they're both Navi
+
+28
+00:02:06,560 --> 00:02:13,800
+31 processors there's only um a few what 256 less cores or stream processors pre
+
+29
+00:02:13,800 --> 00:02:21,800
+processors at 5120 versus 5376 so 320 tmus versus 336 160 RS versus 192
+
+30
+00:02:21,800 --> 00:02:26,120
+16 GB versus 20 Gigabytes that would be the biggest difference between the two cards
+
+31
+00:02:26,120 --> 00:02:31,120
+in terms of um capability although 16 gigs is more than enough for just about any title
+
+32
+00:02:31,120 --> 00:02:36,920
+these days both were running gddr6 256bit bus versus a 320 I don't know if these pictures
+
+33
+00:02:36,920 --> 00:02:40,040
+are actual like in terms of the way the die is arranged I didn't take the cooler off
+
+34
+00:02:40,040 --> 00:02:45,840
+but it's interesting to look like the 7900 XT and the GRE are like 90° offset from each
+
+35
+00:02:45,840 --> 00:02:51,120
+other so I don't know why that would be but I would have assumed it's actually the same
+
+36
+00:02:51,120 --> 00:02:56,440
+PCB I would assume but anyway one thing to point out though is there is a 7900 XT reference
+
+37
+00:02:56,440 --> 00:02:59,879
+Edition card from AMD which is what this cooler is that you're seeing right here here's
+
+38
+00:02:59,879 --> 00:03:06,360
+the side profile of it there is no reference card for the 7900 GRE so it's only aibs
+
+39
+00:03:06,360 --> 00:03:10,959
+or or addin cars or add-in board Partners which in this case here we have the uh hellhound
+
+40
+00:03:10,959 --> 00:03:16,159
+from powercolor this is an MSRP card at $549 uh so I just wanted to point that out there
+
+41
+00:03:16,159 --> 00:03:19,840
+and in terms of features it's actually pretty feature Rich for a MSRP card it has a
+
+42
+00:03:19,840 --> 00:03:24,319
+dual bios it has a silent uh bios and an OC bios so all the testing that you're going
+
+43
+00:03:24,319 --> 00:03:30,439
+to see today was done on the OC bios um although even on the OC bios does have a zero
+
+44
+00:03:30,439 --> 00:03:35,560
+RPM or zero DB mode which means the fans when not underload will stay off and it will
+
+45
+00:03:35,560 --> 00:03:39,879
+take a little while once the load uh is applied for the fans to actually turn on there
+
+46
+00:03:39,879 --> 00:03:44,400
+is a temperature threshold there so without further Ado let's go ahead and get into
+
+47
+00:03:44,400 --> 00:03:48,480
+the results now I took an opportunity to kind of play around with my charts here so
+
+48
+00:03:48,480 --> 00:03:53,840
+first and foremost give me some Grace here cuz I'm still kind of working it out okay
+
+49
+00:03:53,840 --> 00:03:56,799
+the colors are going to look weird I'm working on that but I wanted to show you guys
+
+50
+00:03:56,799 --> 00:04:00,599
+some data and trying to give you some sort of more empirical data to kind of compare
+
+51
+00:04:00,599 --> 00:04:06,720
+it to not just other AMD cards cuz guess what if I compared it to a 7800 XT and a 7900
+
+52
+00:04:06,720 --> 00:04:10,879
+XT it would be in the middle every time that's pretty much how it worked out but I want
+
+53
+00:04:10,879 --> 00:04:15,879
+to see how it compares to other cards and what other cards land near it so when we look
+
+54
+00:04:15,879 --> 00:04:20,639
+at our charts right here I need yes the colors are dumb I know I'm going to fix it I'm
+
+55
+00:04:20,639 --> 00:04:26,720
+not the greatest at Excel but I can Excel enough to get the job done yeah I know I know
+
+56
+00:04:26,720 --> 00:04:33,199
+it's what I did was I took the the score of the 7900 hellhound or the GRE and I took
+
+57
+00:04:33,199 --> 00:04:38,479
+the four slower cards and the four faster cards than it so that means there's nine cards
+
+58
+00:04:38,479 --> 00:04:42,840
+on every single chart right here now those nine cards the only one that's going to be
+
+59
+00:04:42,840 --> 00:04:46,000
+guaranteed to be on every chart is going to be the hellhound cuz what I did is I took
+
+60
+00:04:46,000 --> 00:04:50,479
+that span of nine cards with the hellhound in the middle just to show you in that particular
+
+61
+00:04:50,479 --> 00:04:55,360
+test in that resolution what cards are landing near it so as you can see right here
+
+62
+00:04:55,360 --> 00:05:01,919
+in the orange SLP purple magenta pink sorry Phil Phil is red green color blind so it's
+
+63
+00:05:01,919 --> 00:05:06,639
+a color it's a color compared to the others I apologize also for anyone red green color
+
+64
+00:05:06,639 --> 00:05:11,800
+blind also too the 7900 will always be right in the middle if you're curious um so the
+
+65
+00:05:11,800 --> 00:05:17,400
+7900 XT all the way at the top as you would expect the hellhound landed at 12,170 but
+
+66
+00:05:17,400 --> 00:05:23,520
+you can see the 470 Fe is a little faster at 13,112 and the 380 Fe a little slower at
+
+67
+00:05:23,520 --> 00:05:28,199
+11723 now this is not an all-inclusive list meaning I don't have every single card on
+
+68
+00:05:28,199 --> 00:05:31,600
+the market on this list we're still working on trying to build up our spreadsheets so
+
+69
+00:05:31,600 --> 00:05:35,120
+I don't have 20 series cards on here and stuff we are working on that but as you can
+
+70
+00:05:35,120 --> 00:05:39,479
+see if you're still rocking like a 6950 XT Red Devil which is one of the more faster
+
+71
+00:05:39,479 --> 00:05:46,240
+aib cards look at the difference in score 12,170 versus a 10,586 even the 7800 XT Red
+
+72
+00:05:46,240 --> 00:05:52,160
+Devil as you can see down here uh it's significantly faster then and that 7 to 800 XT
+
+73
+00:05:52,160 --> 00:05:56,880
+Red Devil was quite a bit more expensive than this card at its launch so to see that
+
+74
+00:05:56,880 --> 00:06:02,319
+this card is faster and cheaper is exactly what we need to see in the market right now
+
+75
+00:06:02,319 --> 00:06:06,400
+so because this is a rate tracing test it may it's no surprise that the 4070 super is
+
+76
+00:06:06,400 --> 00:06:13,360
+beating it but the 470 super is also more expensive at $5.99 the $549 470 Fe down here
+
+77
+00:06:13,360 --> 00:06:20,479
+at 11262 it's nice to see a AMD having a card beating an Nvidia card with Ray tracing
+
+78
+00:06:20,479 --> 00:06:25,479
+at the cheaper price point technically it's the same price point 470 Fe is down to 549
+
+79
+00:06:25,479 --> 00:06:31,000
+so not a bad start actually if we go to rasterization here um as you can see the 7900
+
+80
+00:06:31,000 --> 00:06:36,960
+hellhound GR in our particular instance is beating our 3090 stricks which was like a
+
+81
+00:06:36,960 --> 00:06:42,319
+$1,799 card when it was new $549 we're talking a third of the price it's actually a
+
+82
+00:06:42,319 --> 00:06:47,479
+pretty good proposition value but still beating the 47d Fe even in rasterization so
+
+83
+00:06:47,479 --> 00:06:52,280
+once we take those fourth gen RT cores and what or those third gen RT cores on Nvidia
+
+84
+00:06:52,280 --> 00:06:55,479
+and compare it to whatever they're doing with the GRE they're actually getting some
+
+85
+00:06:55,479 --> 00:07:01,240
+pretty uh significant performance however you can see the 6 950 XT Red Devil has a little
+
+86
+00:07:01,240 --> 00:07:05,720
+bit of a lead when it comes to rasterization because it's just a big beefy card it was
+
+87
+00:07:05,720 --> 00:07:11,280
+just the fact that the second gen RT cores found on the 7,000 series GPU is is faster
+
+88
+00:07:11,280 --> 00:07:16,800
+than the first gen which is why the 6950 XT was losing in the RT test um you can see
+
+89
+00:07:16,800 --> 00:07:23,360
+470 tough that's the next 4070 to actually beat the 790 uh hellhound the 4070 TI tough
+
+90
+00:07:23,360 --> 00:07:28,000
+that's a significantly more expensive card but you can see the 470 TI super tough way
+
+91
+00:07:28,000 --> 00:07:33,879
+up here at 11,8 33 but that's also like what an $800 card so it's it's nice to see that
+
+92
+00:07:33,879 --> 00:07:38,039
+it's even within the realm of performance of those cards okay this is where the charts
+
+93
+00:07:38,039 --> 00:07:43,479
+are going to look weird okay give me some Grace like I said so I tried color shifting
+
+94
+00:07:43,479 --> 00:07:47,680
+and it didn't work because of this the pink blue and purple those were terrible colors
+
+95
+00:07:47,680 --> 00:07:51,319
+I'm going to change it I swear to God I promise and I'm going to add more tests to this
+
+96
+00:07:51,319 --> 00:07:55,000
+but it takes time to build our portfolio but I wanted to put out some information these
+
+97
+00:07:55,000 --> 00:08:00,199
+charts are all sorted by 1440p and you're going to notice 1080p numbers are all kinds
+
+98
+00:08:00,199 --> 00:08:04,120
+of weird and that's because cards are getting fast enough now to where 1080p introduces
+
+99
+00:08:04,120 --> 00:08:09,879
+bottlenecks even in a 13900 K uh in most titles so that's why I feel like the priority
+
+100
+00:08:09,879 --> 00:08:14,159
+of sorting for 1440p on a high range card like or high-end card like this is important
+
+101
+00:08:14,159 --> 00:08:18,479
+to do if I had sorted it by 1080p it would look all kinds of odd but you can see the
+
+102
+00:08:18,479 --> 00:08:25,759
+hellhound is 210 FPS and 1080p versus 222 but matches the 1440p performance of a 4070
+
+103
+00:08:25,759 --> 00:08:32,959
+TI super tough that's impressive cuz that card is well over $700 and that's a $549
+
+104
+00:08:32,959 --> 00:08:40,399
+card you can see it's beating the 6950 XT Red Devil 146 ver 156 um beating the 470 TI
+
+105
+00:08:40,399 --> 00:08:47,720
+beating the 390 TI in 1440p beating the 6900 XT as expected cuz the 50 is up here
+
+106
+00:08:47,720 --> 00:08:53,279
+um yeah not bad at all you can see the 4080 and 4080 Neptune are the cards that landed
+
+107
+00:08:53,279 --> 00:08:58,240
+four spots above it so that's pretty impressive for this card uh to be able to land
+
+108
+00:08:58,240 --> 00:09:03,480
+like that of course Borderland lands is a very AMD friendly title so if we move on to
+
+109
+00:09:03,480 --> 00:09:07,760
+cyberpunk no RT uh you can see the cards around it change quite a bit so we're getting
+
+110
+00:09:07,760 --> 00:09:14,920
+106 FPS in 1440p 470 TI super is Right Above It But 14 FPS higher uh more
+
+111
+00:09:14,920 --> 00:09:20,920
+than 10% higher right below it is a 4070 TI tough and that's fun to see because of the
+
+112
+00:09:20,920 --> 00:09:25,399
+fact that this card's cheaper than both right it is um as and you can see right here
+
+113
+00:09:25,399 --> 00:09:30,200
+the 7800 XT Red Devil is down below it as you'd expect two cards down two cards up the
+
+114
+00:09:30,200 --> 00:09:34,000
+7900 XT and you're going to notice that theme throughout all these charts which means
+
+115
+00:09:34,000 --> 00:09:38,240
+that it's obviously been I don't want to say neutered it's not the right word it's just
+
+116
+00:09:38,240 --> 00:09:43,519
+its price to Performance is aggressive which is actually really good so moving on cyberp
+
+117
+00:09:43,519 --> 00:09:47,320
+Punk once we turn on RT as you can see those 30 series cards and stuff really start
+
+118
+00:09:47,320 --> 00:09:53,720
+to catch up right so we got 34 FPS in 1440p remember no dlss no FSR this is just raw
+
+119
+00:09:53,720 --> 00:09:59,320
+horsepower doing um the r tracing for us so I didn't want to have any of the software
+
+120
+00:09:59,320 --> 00:10:04,000
+or AI aspects of the card affect the way the performance looks although Phil did an
+
+121
+00:10:04,000 --> 00:10:09,519
+amazing video talking about how a lot of the latest dss3 uh and FSR stuff and the uh
+
+122
+00:10:09,519 --> 00:10:13,800
+fluid motion gaming really kind of plays in with these cards and those are technologies
+
+123
+00:10:13,800 --> 00:10:16,839
+that you're getting with the card that you really should consider when it comes to your
+
+124
+00:10:16,839 --> 00:10:20,480
+purchasing so I highly recommend going and checking out that video if you want to learn
+
+125
+00:10:20,480 --> 00:10:24,399
+more about what AMD is doing to try and compete with dlss 3 but moving on you can see
+
+126
+00:10:24,399 --> 00:10:31,600
+it's um 5 FPS behind the 3080 Fe and it is for FPS ahead of the 370 TI Fe
+
+127
+00:10:31,600 --> 00:10:36,880
+and then the 7800 XT red Devil's way down here and the 7900 XT is way up there so lands
+
+128
+00:10:36,880 --> 00:10:41,480
+exactly where you'd expect once we turn on or turn off RT and go into shadow of the
+
+129
+00:10:41,480 --> 00:10:45,480
+Tomb Raider you kind of got to ignore the 1080p numbers here because of the fact that
+
+130
+00:10:45,480 --> 00:10:52,040
+we're still updating our test since our spreadsheet started they lifted like the engine
+
+131
+00:10:52,040 --> 00:10:58,560
+cap because of um bottlenecks and stuff so some of these cards for instance are um still
+
+132
+00:10:58,560 --> 00:11:03,760
+being NE neutered by the old cap and some are showing the new cap so 1080p completely
+
+133
+00:11:03,760 --> 00:11:06,839
+ignore those numbers on this chart it's just because they're on the Excel spreadsheet
+
+134
+00:11:06,839 --> 00:11:11,959
+is why they're showing up but sorted by 1440p you can see it's actually losing slightly
+
+135
+00:11:11,959 --> 00:11:16,480
+to the 6950 XT Red Devil can't really explain that one it's just some of the engines
+
+136
+00:11:16,480 --> 00:11:20,800
+prefer certain architectures I don't know how to explain it but it's beating the 390
+
+137
+00:11:20,800 --> 00:11:25,720
+stricks again which is a fun story to talk about a third of the price right it's beating
+
+138
+00:11:25,720 --> 00:11:32,040
+the 380 TI it's beating the 6900 XT it's beating the 470 Fe right at the same price
+
+139
+00:11:32,040 --> 00:11:39,200
+by a good margin 163 versus 179 and then it's only losing to the 390 TI by 6
+
+140
+00:11:39,200 --> 00:11:46,920
+FPS 470 super uh is 10 FPS higher and then the 470 TI tough 204
+
+141
+00:11:46,920 --> 00:11:51,000
+this is one of those ones that's like yeah so you'll notice sometimes we see a 4070
+
+142
+00:11:51,000 --> 00:11:54,639
+TI super sometimes we don't again it depends on the way the cards landed within the
+
+143
+00:11:54,639 --> 00:11:59,399
+zone of the card that we're working at so if you if you don't like this method at which
+
+144
+00:11:59,399 --> 00:12:04,000
+I'm doing it let me know uh I'll try and adjust the charts to kind of give data that
+
+145
+00:12:04,000 --> 00:12:07,360
+means more sense to you but I'm trying to show you guys just if I drew a circle around
+
+146
+00:12:07,360 --> 00:12:11,160
+this card what lands in that Circle and that's what I'm trying to demonstrate here so
+
+147
+00:12:11,160 --> 00:12:15,240
+Shadow the Tomb Raider Once you turn on RT um again 1080p numbers ignore those it's
+
+148
+00:12:15,240 --> 00:12:18,760
+all weirdness with this title right now with our charts um but you can see it's beating
+
+149
+00:12:18,760 --> 00:12:22,920
+the 380 Tif put that in perspective if you bought that card when it launched during
+
+150
+00:12:22,920 --> 00:12:28,600
+the uh GPU shortage back in like 2021 Technically when that card came out uh you paid
+
+151
+00:12:28,600 --> 00:12:33,720
+at at least at least what $1,300 for that card at the bare minimum if you found it for
+
+152
+00:12:33,720 --> 00:12:39,360
+MSRP that makes this card uh just over 2third of the price of or just over one/ third
+
+153
+00:12:39,360 --> 00:12:41,459
+of the price of that card
+
+154
+00:12:41,519 --> 00:12:47,880
+so that should put that in perspective right but uh it's beating the 470 Fe which again
+
+155
+00:12:47,880 --> 00:12:54,440
+at the same price is a is a good value both in 4k and in 1440p and then it's one FPS
+
+156
+00:12:54,440 --> 00:13:00,399
+off from our STS right and then 3090 TI is up a few FPS like 14 FPS and that as the
+
+157
+00:13:00,399 --> 00:13:05,440
+cards go up like the 4070 super um they spread as what you'd expect it to be based on
+
+158
+00:13:05,440 --> 00:13:11,000
+the price of these cards so again showing very strong value uh for what it is moving
+
+159
+00:13:11,000 --> 00:13:15,680
+on to Forza Horizon 5 which is our last title things look fairly linear here um again
+
+160
+00:13:15,680 --> 00:13:21,399
+this title's odd where a lot of our cards are having FPS in 1440 and 1080p very close
+
+161
+00:13:21,399 --> 00:13:26,399
+together and there's a big bigger gap between 4K and 1440p uh if we take a look at the
+
+162
+00:13:26,399 --> 00:13:32,680
+hellhound it's Landing landing at 145 for 14 1840 which is uh what 9 FPS faster than
+
+163
+00:13:32,680 --> 00:13:38,519
+the 6900 XT it's faster than a 4070 super Fe it's faster than a 6950 XT and of course
+
+164
+00:13:38,519 --> 00:13:44,720
+faster than 7800 XT Red Devil barely slower than a 470 TI tough which is nice to see
+
+165
+00:13:44,720 --> 00:13:48,880
+now remember the 4070 TI is a sunset card it's not available anymore you can't buy it
+
+166
+00:13:48,880 --> 00:13:54,759
+the the card that slid in basically at its price points a 4070 TI super stupid name
+
+167
+00:13:54,759 --> 00:14:02,279
+I know oh here it is right here 4070 TI super so at 160th FPS so 6 FPS lower significantly
+
+168
+00:14:02,279 --> 00:14:06,720
+cheaper card and then the 4080 and the 700 XT up here those cards are in just leagues
+
+169
+00:14:06,720 --> 00:14:12,839
+of their own when it comes to pricing so as you can see the 7900 gr although people
+
+170
+00:14:12,839 --> 00:14:17,120
+are just jaded and really don't care about graphics cards anymore these days it is something
+
+171
+00:14:17,120 --> 00:14:21,399
+that you owe it to consider if you're shopping for a graphics card around the $500 to
+
+172
+00:14:21,399 --> 00:14:28,399
+$550 price point because if you're shopping the the $549 to $599 price point the only
+
+173
+00:14:28,399 --> 00:14:34,000
+thing AMD had to offer was the 7800 XT which was being completely destroyed by the 4070
+
+174
+00:14:34,000 --> 00:14:38,560
+super so now that we're seeing a card that's cheaper and like really competing with
+
+175
+00:14:38,560 --> 00:14:43,000
+those cards it's it's just a nice alternative to always having to consider an Nvidia
+
+176
+00:14:43,000 --> 00:14:48,759
+card um anyway I'm glad that they brought this one to a complete Global Market because
+
+177
+00:14:48,759 --> 00:14:52,360
+it would suck to have such a good value card only exist in one region that wouldn't
+
+178
+00:14:52,360 --> 00:14:58,240
+be available anywhere else in the world so there you go guys the 7900 GRE something
+
+179
+00:14:58,240 --> 00:15:01,440
+that's worth considering if you're in that price point and you just are done giving
+
+180
+00:15:01,440 --> 00:15:05,759
+the green to the green if that makes sense all right guys thanks for watching please
+
+181
+00:15:05,759 --> 00:15:09,800
+give me feedback on our charts I know they suck I just don't know exactly how you want
+
+182
+00:15:09,800 --> 00:15:13,519
+me to present the data we're trying to build bigger charts we're going to be adding
+
+183
+00:15:13,519 --> 00:15:18,320
+more titles more modern titles in there to really see how things perform so I need Title
+
+184
+00:15:18,320 --> 00:15:24,240
+suggestions and I also need some chart suggestions it's just there's so many ways we
+
+185
+00:15:24,240 --> 00:15:29,880
+can present data I get lost in it and you know me I'm not a data snob I just I I want
+
+186
+00:15:29,880 --> 00:15:33,880
+to present the data to you that matters but I don't know what that looks like so help
+
+187
+00:15:33,880 --> 00:15:37,759
+me I actually have an AI script I can run that will read every single comment in this
+
+188
+00:15:37,759 --> 00:15:41,920
+video and will give me like the top five answers that people have been giving so I can
+
+189
+00:15:41,920 --> 00:15:47,399
+actually see the general population's response to this and I can respond to that in
+
+190
+00:15:47,399 --> 00:15:50,600
+our future videos all right guys thanks for watching as always I'll see you in the next
+
+191
+00:15:50,600 --> 00:15:52,100
+one
+
