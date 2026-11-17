@@ -13,7 +13,8 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 ## Workflow for each video
 
 1. **Transcribe.** Run the `youtube-transcript` skill with `--out sources/transcripts`.
-   - No captions (`no-captions`): use the user's pasted text if any, and note in the video note that the official transcript is pending.
+   - `no-captions`: rerun with `--lang en` first, since videos that declare no language report `no-captions` even when auto-captions exist (video 18).
+     Still none: use the user's pasted text if any, and note in the video note that the official transcript is pending.
    - Pasted transcript without a link: find the URL with `yt-dlp --flat-playlist --print "%(id)s | %(channel)s | %(title)s" "ytsearch5:<channel> <topic>"`, fetch it, and confirm the text matches before using it.
    - Done when the video's folder exists in `sources/transcripts/`, or the pending item is noted.
 2. **Read the whole transcript**, past the intro and the conclusion. Long transcripts need several `Read` calls with `offset`.
