@@ -1,0 +1,1704 @@
+1
+00:00:00,540 --> 00:00:02,040
+[Music]
+
+2
+00:00:05,640 --> 00:00:10,360
+the amount of misconceptions in the PC tech world is overwhelming and few are more frustrating
+
+3
+00:00:10,360 --> 00:00:14,120
+than those surrounding low resolution CPU benchmarks and do think those ones take the
+
+4
+00:00:14,120 --> 00:00:19,359
+cake but I admit there are plenty great uh I mean frustrating misconceptions to pick
+
+5
+00:00:19,359 --> 00:00:25,560
+from and today we are of course picking low resolution testing for like the third time
+
+6
+00:00:25,560 --> 00:00:32,640
+now fourth if you include our recent video series covering a MD's bad 5000 XT series
+
+7
+00:00:32,640 --> 00:00:37,399
+benchmarks the first video of mine that really tackled this subject at least in more
+
+8
+00:00:37,399 --> 00:00:42,600
+recent times that was released almost 2 years ago now and while in my opinion still
+
+9
+00:00:42,600 --> 00:00:47,920
+very relevant and it does nail the topic quite well if I do say so myself which I I
+
+10
+00:00:47,920 --> 00:00:54,199
+suppose I am uh despite the pat on the back I clearly failed because the amount of people
+
+11
+00:00:54,199 --> 00:01:00,559
+commenting on all of the 9800x 3D reviews that I've seen complaining about testing at
+
+12
+00:01:00,559 --> 00:01:08,280
+1080p how how outdated it is uh it's not real world it's misleading you
+
+13
+00:01:08,280 --> 00:01:13,560
+the list goes on the amount of people doing that uh is extremely disappointing so today
+
+14
+00:01:13,560 --> 00:01:20,159
+I am going to tackle the subject again because I know you guys are subscribed and love
+
+15
+00:01:20,159 --> 00:01:25,520
+hearing me just winge about people winging about stuff it's what we do best here at
+
+16
+00:01:25,520 --> 00:01:30,600
+Harbor unboxed and hopefully the examples and explanations I have for you actually do
+
+17
+00:01:30,600 --> 00:01:35,920
+end up helping so it's winging for a good cause guys you have to get on board with that
+
+18
+00:01:35,920 --> 00:01:42,000
+now to be fair there are lots of comments on that previous video from people thanking
+
+19
+00:01:42,000 --> 00:01:46,200
+me for creating that content stating that it helped them better understand the subject
+
+20
+00:01:46,200 --> 00:01:50,880
+and now they do understand why low resolution CPU limited testing is really the best
+
+21
+00:01:50,880 --> 00:01:55,280
+way to go about it and really the only way that you should test the gaming performance
+
+22
+00:01:55,280 --> 00:02:00,560
+of CPUs so that's great to see and I am aware that this is a vocal monor so before you
+
+23
+00:02:00,560 --> 00:02:03,680
+start typing in the comments saying Steve you're big dummy it's only a few people that
+
+24
+00:02:03,680 --> 00:02:08,319
+think this it's a a vocal minority yeah well first of all yeah I'm a I am a big dummy
+
+25
+00:02:08,319 --> 00:02:13,560
+and you're right it is only a vocal minority I think the most most of the people subscribe
+
+26
+00:02:13,560 --> 00:02:18,879
+to the harbor unbox Channel understand why CPUs are tested in the way they are and what
+
+27
+00:02:18,879 --> 00:02:24,760
+a CPU review is actually trying to achieve so that being the case most of you who are
+
+28
+00:02:24,760 --> 00:02:29,000
+probably watching this video don't actually require it but don't click away because
+
+29
+00:02:29,000 --> 00:02:33,400
+I think there some really interesting data here that will interest those of you who
+
+30
+00:02:33,400 --> 00:02:38,360
+do understand this subject but before we get to all the Glorious Benchmark graphs let's
+
+31
+00:02:38,360 --> 00:02:40,379
+talk about a few
+
+32
+00:02:40,730 --> 00:02:42,230
+[Music]
+
+33
+00:02:44,239 --> 00:02:49,440
+things firstly I think it's important to establish what sort of gamer you are and by
+
+34
+00:02:49,440 --> 00:02:53,879
+this I mean what kind of performance do you actually require to enjoy the games you
+
+35
+00:02:53,879 --> 00:03:00,319
+play do you only require 60 FPS maybe even less if so then in my opinion C performance
+
+36
+00:03:00,319 --> 00:03:05,080
+is never really going to matter that much to you uh this is what would be uh considered
+
+37
+00:03:05,080 --> 00:03:10,239
+at least in my opinion as more casual gaming and that's fine please don't take offense
+
+38
+00:03:10,239 --> 00:03:15,319
+to me calling you a Casual Gamer I'm not it's not meant to be offensive it's just there's
+
+39
+00:03:15,319 --> 00:03:20,480
+a difference between casual gaming which Tim typically doubles in casual gaming and
+
+40
+00:03:20,480 --> 00:03:24,760
+enjoys the hell out of it uh but there's a difference between that and Competitive Gaming
+
+41
+00:03:24,760 --> 00:03:30,239
+which generally requires well over 100 FPS so think games like a counter strike two
+
+42
+00:03:30,239 --> 00:03:36,120
+for example it's also a bit different on the highend side of things where single player
+
+43
+00:03:36,120 --> 00:03:42,080
+games like high refresh rates they can also be enjoyed in a casual setting it's just
+
+44
+00:03:42,080 --> 00:03:48,000
+a higher end experience let's say now what isn't fine is to force a single viewpoint
+
+45
+00:03:48,000 --> 00:03:52,959
+on everyone and while you might think low resolution benchmarking is doing just that
+
+46
+00:03:52,959 --> 00:03:58,640
+it's absolutely not rather it provides you with the full picture uh the full spectrum
+
+47
+00:03:58,640 --> 00:04:04,000
+of gaming performance so again not everyone is happy with 60 FPS and not everyone is
+
+48
+00:04:04,000 --> 00:04:10,480
+even happy with 100 FPS there are games where going from say 200 fps to 300 FPS or even
+
+49
+00:04:10,480 --> 00:04:16,120
+more does make a real difference and if you don't believe that or you can't accept that
+
+50
+00:04:16,120 --> 00:04:20,680
+reality that speaks more to your experience and play style and possibly your personality
+
+51
+00:04:20,680 --> 00:04:24,520
+but I'm not sitting on the couch for this one so we won't go there but I do want to
+
+52
+00:04:24,520 --> 00:04:31,759
+make this clear gaming at 30 FPS 60 FPS or anything in between or even outside of that
+
+53
+00:04:31,759 --> 00:04:37,320
+range is perfectly fine you're welcome to enjoy and play games at whatever frame rate
+
+54
+00:04:37,320 --> 00:04:42,919
+you see fit you just need to be aware that a lot of PC Gamers won't accept 30 FPS or
+
+55
+00:04:42,919 --> 00:04:49,280
+even 60 FPS and in fact are more comfortable with over 100 FPS and this is particularly
+
+56
+00:04:49,280 --> 00:04:54,400
+true for competitive Shooters as it is difficult to compete at lower frame rates and
+
+57
+00:04:54,400 --> 00:04:59,240
+at the very least you are placing yourself at a disadvantage which again is why competitive
+
+58
+00:04:59,240 --> 00:05:03,360
+those are partaking competitive shooters or whatever it may be generally shoot for what
+
+59
+00:05:03,360 --> 00:05:08,440
+you might think is the moon in terms of FPS performance so if all you require is say
+
+60
+00:05:08,440 --> 00:05:14,080
+60 FPS at 4K then just be aware that CPU reviews aren't necessarily tailored for just
+
+61
+00:05:14,080 --> 00:05:19,000
+you and in fact highend CPU reviews probably don't apply to you at all therefore you
+
+62
+00:05:19,000 --> 00:05:23,600
+need not watch them outside of personal interest of course I would love you to watch
+
+63
+00:05:23,600 --> 00:05:28,560
+them anyway uh I'd even encourage you to do so but in reality the information regardless
+
+64
+00:05:28,560 --> 00:05:33,400
+of the resolution you used it won't really benefit you as the product in question is
+
+65
+00:05:33,400 --> 00:05:38,120
+likely going to be of little benefit to you at least in the near [Music]
+
+66
+00:05:42,400 --> 00:05:47,360
+term now we often hear the argument or at least similar arguments or something like
+
+67
+00:05:47,360 --> 00:05:54,319
+this uh I just want to see 1440p and 4K results as that's more real world uh it lets
+
+68
+00:05:54,319 --> 00:05:59,039
+me know if my CPU upgrade will offer me any additional performance the problem with
+
+69
+00:05:59,039 --> 00:06:03,240
+this is I don't know what games you're playing right now or the games you plan on playing
+
+70
+00:06:03,240 --> 00:06:07,000
+over the next few years and you probably don't know that either and while I obviously
+
+71
+00:06:07,000 --> 00:06:11,599
+don't know how future games will perform on existing Hardware I can safely assume that
+
+72
+00:06:11,599 --> 00:06:15,599
+they will be more demanding than the games we have today and therefore demand more of
+
+73
+00:06:15,599 --> 00:06:19,680
+your CPU I also don't know what settings you'll be playing with and that will largely
+
+74
+00:06:19,680 --> 00:06:24,520
+depend on how many frames you like to gain with as sort of a minimum typical single
+
+75
+00:06:24,520 --> 00:06:28,960
+player Gamers and some multiplayer Gamers will use the highest quality visual settings
+
+76
+00:06:28,960 --> 00:06:33,039
+that they can get away with while maintaining their minimum acceptable frame rate and
+
+77
+00:06:33,039 --> 00:06:37,360
+we know this to be true as we've pulled this sort of information with over 100,000 of
+
+78
+00:06:37,360 --> 00:06:42,599
+you in the past and also just it's logical so by testing a modern triple EG title at
+
+79
+00:06:42,599 --> 00:06:49,000
+4K using Ultra quality settings that result in a GPU imposed limit at 60 FPS or lower
+
+80
+00:06:49,000 --> 00:06:54,039
+that's not going to be useful if you like to game at 90 FPS or more moreover as I just
+
+81
+00:06:54,039 --> 00:06:59,080
+touched on if you're happy with 60 FPS or less high-end CPUs aren't going to be a thing
+
+82
+00:06:59,080 --> 00:07:05,000
+that you need to entertain so high-end CPU reviews by default won't be relevant for
+
+83
+00:07:05,000 --> 00:07:10,160
+you as you don't require the product in question now one of the key reasons for why
+
+84
+00:07:10,160 --> 00:07:14,360
+it is important to determine the true gaming performance of a CPU through the use of
+
+85
+00:07:14,360 --> 00:07:21,199
+low resolution CPU limited gaming testing is because CPU performance doesn't scale anything
+
+86
+00:07:21,199 --> 00:07:27,160
+like how GPU performance does for example if you were a game with a GeForce RTX 4070
+
+87
+00:07:27,160 --> 00:07:32,000
+and you wish to increase the frame rate in a game like Space Marine 2 there are numerous
+
+88
+00:07:32,000 --> 00:07:36,879
+ways in which you can achieve this providing you're not already CPU limited of course
+
+89
+00:07:36,879 --> 00:07:41,960
+so that is to say bottleneck by your CPU now you might lower the resolution or enable
+
+90
+00:07:41,960 --> 00:07:46,560
+upscaling you could turn off or lower certain visual quality options of which there
+
+91
+00:07:46,560 --> 00:07:52,919
+are numerous all of these things can drastically boost your FPS but if your CPU can
+
+92
+00:07:52,919 --> 00:07:58,440
+only throughput 80 FPS in a game like Space Marine 2 that's it that's all you can ever
+
+93
+00:07:58,440 --> 00:08:05,840
+hope to see 80 FPS will be your ceiling the cap for your performance lowering the resolution
+
+94
+00:08:05,840 --> 00:08:10,879
+enabling upscaling disabling features in almost all instances will still see you limited
+
+95
+00:08:10,879 --> 00:08:15,759
+to that 80fps ceiling and it's rare to find a setting that will dramatically affect
+
+96
+00:08:15,759 --> 00:08:21,280
+CPU performance normally there's pretty little you can do here some games you can increase
+
+97
+00:08:21,280 --> 00:08:26,919
+or decrease the number of MPCs for example which can lessen or increase CPU load but
+
+98
+00:08:26,919 --> 00:08:32,240
+in most instances it doesn't really result in a significant performance change so whereas
+
+99
+00:08:32,240 --> 00:08:37,000
+GPU bottleneck can almost always be mitigated by compromising on visuals there's really
+
+100
+00:08:37,000 --> 00:08:40,959
+little you can do when running into a CPU bottleneck you've essentially hit a brick
+
+101
+00:08:40,959 --> 00:08:46,480
+wall at that point therefore when checking reviews for your next potential CPU upgrade
+
+102
+00:08:46,480 --> 00:08:52,959
+it is important to determine how CPU a really performs relative to CPU B allowing you
+
+103
+00:08:52,959 --> 00:08:58,040
+to make an informed purchase moreover the purpose of a review is not to sell you a new
+
+104
+00:08:58,040 --> 00:09:04,160
+processor or even upsell you on a processor the 9800 X 3D is a seriously impressive
+
+105
+00:09:04,160 --> 00:09:09,880
+gaming CPU but if you already own a high-end gaming CPU just a highend CPU such as the
+
+106
+00:09:09,880 --> 00:09:17,160
+core I94 900k or ryzen 77800 x3d you shouldn't feel pressured into the need
+
+107
+00:09:17,160 --> 00:09:23,959
+to upgrade as you still have a very capable very sufficient gaming CPU and the upgrade
+
+108
+00:09:23,959 --> 00:09:29,480
+from either of those examples to a 9800 x3d is only going to be very small in most instances
+
+109
+00:09:29,480 --> 00:09:34,560
+again it can depend probably more so when comparing it to the core I 9400k cuz the Gap
+
+110
+00:09:34,560 --> 00:09:38,320
+can get quite large there but yeah it depends on a lot of the things that we've already
+
+111
+00:09:38,320 --> 00:09:42,720
+talked about but I think the key thing to focus on here is that you shouldn't be looking
+
+112
+00:09:42,720 --> 00:09:48,120
+at CPU reviews as some kind of incentive to upgrade that's really not how it should
+
+113
+00:09:48,120 --> 00:09:52,240
+work and really what you should do is just monitor the performance of your system when
+
+114
+00:09:52,240 --> 00:09:57,040
+gaming first on foremost is your system performing to a level that you're happy with
+
+115
+00:09:57,040 --> 00:10:01,440
+if so then obviously you don't need to do anything uh but if you are seeking additional
+
+116
+00:10:01,440 --> 00:10:06,920
+performance work out what is limiting you is it the CPU or your GPU and the easiest
+
+117
+00:10:06,920 --> 00:10:13,640
+way to do this is Monitor GPU usage if usage drops below 95% you are likely CPU limited
+
+118
+00:10:13,640 --> 00:10:17,600
+and if it's well below that then you're not getting anywhere near the full value out
+
+119
+00:10:17,600 --> 00:10:23,220
+of your GPU which is likely by far the most expensive component in your system
+
+120
+00:10:24,400 --> 00:10:25,900
+[Music]
+
+121
+00:10:30,880 --> 00:10:35,920
+now if you do need a CPU upgrade reviews and CPU benchmarking is certainly the best
+
+122
+00:10:35,920 --> 00:10:41,160
+way to determine what you should buy and crucially low resolution testing plays a key
+
+123
+00:10:41,160 --> 00:10:46,279
+role in all of that not only does this show you the True Performance of the CPU but
+
+124
+00:10:46,279 --> 00:10:50,880
+it also allows you to better assess the value when it comes to stuff like the cost per
+
+125
+00:10:50,880 --> 00:10:57,720
+frame comparisons for example my 9800x 3D review acknowledges that amd's latest 3D vcash
+
+126
+00:10:57,720 --> 00:11:04,040
+CPU is now the world's fast gaming CPU but it's not the world's best value gaming CPU
+
+127
+00:11:04,040 --> 00:11:11,200
+that onor goes to something like the ryzen 5 7500f the 7600 or the 7600 X as shown by
+
+128
+00:11:11,200 --> 00:11:18,600
+the inclusion of the 7600 X data likewise to varying degrees the 9600 X 7700x
+
+129
+00:11:18,600 --> 00:11:25,800
+and 9700x are all currently better value products than the 9800 x3d so even if you
+
+130
+00:11:25,800 --> 00:11:30,279
+happen to feel that low resolution testing isn't real world or that upsells you on a
+
+131
+00:11:30,279 --> 00:11:35,120
+CPU that you don't need at least the lad of those arguments Falls flat on its face when
+
+132
+00:11:35,120 --> 00:11:40,200
+you look at the actual value of these parts in a cost per frame graph of course as I
+
+133
+00:11:40,200 --> 00:11:45,120
+said at the start of all of this I realize the majority of you do get it you understand
+
+134
+00:11:45,120 --> 00:11:50,279
+what we're talking about here and it is a vocal minority typically speaking that continue
+
+135
+00:11:50,279 --> 00:11:56,040
+to try and fight against low resolution testing for whatever their reasons may be but
+
+136
+00:11:56,040 --> 00:12:02,079
+there are some newcomers that uh genuinely are confused by all of this and well they're
+
+137
+00:12:02,079 --> 00:12:05,639
+the people that I suppose I'm trying to help with this updated content but just a quick
+
+138
+00:12:05,639 --> 00:12:10,279
+little message for those of you who refuse to get it for whatever reason have you ever
+
+139
+00:12:10,279 --> 00:12:16,720
+wondered why there isn't a credible Source uh not one trusted person in the entire industry
+
+140
+00:12:16,720 --> 00:12:22,440
+that evaluates CPU gaming performance uh that does so without heavily relying on low
+
+141
+00:12:22,440 --> 00:12:27,040
+resolution gaming benchmarks the answer is there really isn't one um and while some
+
+142
+00:12:27,040 --> 00:12:32,160
+reviewers do include 144 p and 4K benchmarks they don't focus on them they don't use
+
+143
+00:12:32,160 --> 00:12:37,320
+them to shape up their conclusion or recommendations in any way and personally we've
+
+144
+00:12:37,320 --> 00:12:43,360
+actually stopped with that testing after initially caving to the demand from some viewers
+
+145
+00:12:43,360 --> 00:12:50,040
+but having realized that it's in my opinion at best misleading and really of no value
+
+146
+00:12:50,040 --> 00:12:55,760
+we've pulled the plug on 1440p and 4K testing and I'll show you exactly why in a moment
+
+147
+00:12:55,760 --> 00:13:00,120
+now I'm not saying we'll never do that testing there's certainly GPU and CPU scaling
+
+148
+00:13:00,120 --> 00:13:04,639
+content where it makes sense but for the majority of our CPU reviews we're not going
+
+149
+00:13:04,639 --> 00:13:09,600
+to include those higher resolutions now before we finally get into the benchmarks and
+
+150
+00:13:09,600 --> 00:13:15,440
+thank you for your patience on this one let's quickly talk about how real world 4K CPU
+
+151
+00:13:15,440 --> 00:13:20,199
+benchmarking is or maybe even just 4K benchmarking in general though it is very useful
+
+152
+00:13:20,199 --> 00:13:26,120
+for gauging the performance of gpus but in terms of real world performance most Gamers
+
+153
+00:13:26,120 --> 00:13:32,360
+who game at 4K don't do so at the native resolution rather they enable upscaling technology
+
+154
+00:13:32,360 --> 00:13:39,360
+such as FSR dlss or xss using either the performance balance or quality presets and
+
+155
+00:13:39,360 --> 00:13:44,680
+we recently pulled this with about 30,000 of you and 80% of those who voted said they
+
+156
+00:13:44,680 --> 00:13:50,680
+do use upscaling so I've decided to include some 4K dlss balanced results and there
+
+157
+00:13:50,680 --> 00:13:55,560
+is a lot to go over but let's start with a modern comparison between the core Ultra
+
+158
+00:13:55,560 --> 00:14:02,600
+9 285k the ryzen 77700 X and the ryzen 7 9800x 3D
+
+159
+00:14:02,600 --> 00:14:10,279
+using the RTX 490 first up we have Star Wars Jedi surviv and at 1080p the 285k and 7700
+
+160
+00:14:10,279 --> 00:14:17,800
+X are neck and neck while the 9800 X 3D is brutally fast Del laying for 234 FPS
+
+161
+00:14:17,800 --> 00:14:24,959
+making it 51% faster now you don't need 234 frames per second on average to
+
+162
+00:14:24,959 --> 00:14:32,360
+enjoy this game and in fact 155 FPS on average is plenty so the 285k and 7700x are certainly
+
+163
+00:14:32,360 --> 00:14:37,600
+adequate here but what this data tells us is that when placed under a heavy gaming load
+
+164
+00:14:37,600 --> 00:14:44,720
+the 9800 x3d can deliver 51% more performance which is obviously a substantial increase
+
+165
+00:14:44,720 --> 00:14:49,240
+and although not particularly useful in this example it almost certainly will be in
+
+166
+00:14:49,240 --> 00:14:54,360
+the future so if you're primarily gaming you want to know this information before potentially
+
+167
+00:14:54,360 --> 00:15:01,880
+spending $630 us on a 285k opposed to what should be $480 us on the 9800
+
+168
+00:15:01,880 --> 00:15:08,600
+x3d now if we were to test at 4K with dlss balanced upscaling enabled we'd still find
+
+169
+00:15:08,600 --> 00:15:16,519
+that the 9800x 3D is indeed faster than the 285k and 7700x though it's now just 16%
+
+170
+00:15:16,519 --> 00:15:21,800
+faster so there is still a performance benefit even under real world conditions but
+
+171
+00:15:21,800 --> 00:15:28,480
+even so everything we learned from the 1080p data Still Remains true the 285k and 7700x
+
+172
+00:15:28,480 --> 00:15:34,040
+are more than fast enough in this title both comfortably delivering a high refresh rate
+
+173
+00:15:34,040 --> 00:15:39,279
+experience but this also doesn't necessarily tell you how a more affordable GPU such
+
+174
+00:15:39,279 --> 00:15:45,000
+as the RTX 4070 would perform and that's because we're using the maximum or epic quality
+
+175
+00:15:45,000 --> 00:15:50,480
+preset if for whatever reason you require higher frame rates you would simply downgrade
+
+176
+00:15:50,480 --> 00:15:56,199
+the quality preset to high or possibly even medium which massively boosts performance
+
+177
+00:15:56,199 --> 00:16:01,839
+that is of course assuming that you have the CPU head room so again GPU performance
+
+178
+00:16:01,839 --> 00:16:08,240
+does scale massively with quality settings CPU performance though not so much now the
+
+179
+00:16:08,240 --> 00:16:12,560
+results we find here in The Last of Us Part One is what I think most people who claim
+
+180
+00:16:12,560 --> 00:16:17,839
+low resolution CPU testing is bad for whatever reason I want to see here we see that
+
+181
+00:16:17,839 --> 00:16:24,920
+the 9800x 3D is 16% faster than the 7700x at 1080p but just 1.4% faster
+
+182
+00:16:24,920 --> 00:16:32,759
+at 4K with upscaling and therefore the 9800 x3d is pointless and offers 4K Gamers nothing
+
+183
+00:16:32,759 --> 00:16:38,920
+this is both true and untrue at the same time almost ultimately the real problem with
+
+184
+00:16:38,920 --> 00:16:43,360
+such a statement is because it's just far too General it paints all Gamers with the
+
+185
+00:16:43,360 --> 00:16:47,880
+same brush and in this particular example it's like most of the modern AAA games that
+
+186
+00:16:47,880 --> 00:16:53,040
+we Benchmark with they're used more as a performance measurement tool rather than a
+
+187
+00:16:53,040 --> 00:16:58,399
+performance guide for a specific game though it can also be a bit of both but in this
+
+188
+00:16:58,399 --> 00:17:04,120
+particular for example at least with the CPUs we're looking at here the actual FPS numbers
+
+189
+00:17:04,120 --> 00:17:09,079
+themselves become somewhat irrelevant you don't need over 200 fps to play and enjoy
+
+190
+00:17:09,079 --> 00:17:15,520
+The Last of Us Part One most Gamers myself included will be chuffed to bits with a 140
+
+191
+00:17:15,520 --> 00:17:21,600
+FPS here and all three of these CPUs are capable of delivering that level of performance
+
+192
+00:17:21,600 --> 00:17:27,760
+evidenced by what we see at 1080p that being the case enforcing any kind of GPU bottleneck
+
+193
+00:17:27,760 --> 00:17:33,679
+just reveals the bleeding obvious yes it lets you know that upgrading from a 7700x to
+
+194
+00:17:33,679 --> 00:17:38,720
+a 9800x 3D probably won't actually result in 16% greater performance than the last of
+
+195
+00:17:38,720 --> 00:17:45,840
+us part one but again that should be obvious the 7700x is spitting at 179 FPS
+
+196
+00:17:45,840 --> 00:17:51,960
+on average at 1080p so if you're happy with 140 FPS or 100 FPS or really any figure
+
+197
+00:17:51,960 --> 00:17:59,080
+below what we see at 1080p then the data is going to be GPU limited not CPU Limited
+
+198
+00:17:59,080 --> 00:18:05,320
+it's a similar story in cyberpunk 2077 Phantom Liberty the 9800 X 3D is 32% faster than
+
+199
+00:18:05,320 --> 00:18:11,640
+the 7700 X at 1080p but just 5% faster at 4K with upscaling that said it will still
+
+200
+00:18:11,640 --> 00:18:17,320
+be 177% fast on the 285k which is a significant margin though again if you're happy
+
+201
+00:18:17,320 --> 00:18:22,919
+with 140 FPS on average then the 285k will certainly suffice though that still makes
+
+202
+00:18:22,919 --> 00:18:29,480
+it a poor value choice for gaming and this example cyberpunk 2077 is being used more
+
+203
+00:18:29,480 --> 00:18:34,679
+as a tool to help gauge the actual gaming performance of these CPUs which gives us some
+
+204
+00:18:34,679 --> 00:18:39,360
+insight into how they may age and which model will likely Faire best in a few years
+
+205
+00:18:39,360 --> 00:18:46,440
+time but unless you require over 200 FPS here the 9800 X 3D isn't required
+
+206
+00:18:46,440 --> 00:18:52,880
+to play this game now a seriously CPU demanding modern title where the 4K argument falls
+
+207
+00:18:52,880 --> 00:18:59,919
+apart and I mean genuinely falls apart is Hogwarts Legacy at 1080p the 800x 3D was a
+
+208
+00:18:59,919 --> 00:19:07,000
+massive 37% faster than the 7700x and 43% faster than the 285k but if
+
+209
+00:19:07,000 --> 00:19:13,520
+we increase the resolution to 4K with upscaling enabled the 9800 x3d is still 33% faster
+
+210
+00:19:13,520 --> 00:19:20,799
+than the 7700x and 35% faster than the 285k so still massive margins
+
+211
+00:19:20,799 --> 00:19:25,440
+not only are these massive margins but they can be game-changing margins for those that
+
+212
+00:19:25,440 --> 00:19:31,280
+like a truly High refresh rate experience there is a genuine difference here that said
+
+213
+00:19:31,280 --> 00:19:35,600
+we are using the high preset so if you were to enable the ultra preset it would reduce
+
+214
+00:19:35,600 --> 00:19:40,840
+the margins further along with the frame rate so it comes back to that casual versus
+
+215
+00:19:40,840 --> 00:19:44,840
+competitive frame rate discussion if you're happy with 60 FPS playing with all the I
+
+216
+00:19:44,840 --> 00:19:49,679
+candy turned up including rate tracing then CPU performance within reason doesn't really
+
+217
+00:19:49,679 --> 00:19:55,039
+matter you certainly don't need a 9800 x3d but if you're using Hogwarts Legacy as a
+
+218
+00:19:55,039 --> 00:19:59,559
+tool to measure CPU performance as we are it's clear that under heavy gaming loads the
+
+219
+00:19:59,559 --> 00:20:06,039
+9800 x3d is vastly superior and will certainly ensure the best possible gaming experience
+
+220
+00:20:06,039 --> 00:20:10,720
+and in this example that can even be learned at 4K using the right settings so the high
+
+221
+00:20:10,720 --> 00:20:15,960
+preset with balanced upscaling now there are games that are heavily CPU limited and
+
+222
+00:20:15,960 --> 00:20:21,640
+in these examples the test resolution doesn't really matter take ACC for example here
+
+223
+00:20:21,640 --> 00:20:29,320
+the 9800 x3d is a little over 70% faster than the 7700x and 285k at 10
+
+224
+00:20:29,320 --> 00:20:35,720
+and remained over 60% faster at 4K using dlss upscaling so in this example using the
+
+225
+00:20:35,720 --> 00:20:39,720
+higher resolutions doesn't change much and this is a good representation of what we're
+
+226
+00:20:39,720 --> 00:20:44,880
+looking for in a competitive setting not that I'm necessarily suggesting that ACC is
+
+227
+00:20:44,880 --> 00:20:48,960
+a competitive title it requires High frame rates like a shooter would though I also
+
+228
+00:20:48,960 --> 00:20:54,640
+know those who play ACC care deeply about FPS performance to what degree exactly I'm
+
+229
+00:20:54,640 --> 00:20:58,720
+not sure but again we're using it as another tool to measure CPU gaming performance
+
+230
+00:20:58,720 --> 00:21:03,120
+performance The Remnant 2 Data is more similar to what we saw in cyberp punk and The
+
+231
+00:21:03,120 --> 00:21:08,120
+Last of Us Part One though the 9800 x3d is still offering additional performance at
+
+232
+00:21:08,120 --> 00:21:15,240
+4K despite running into heavy GPU limits moreover if 125 FPS isn't enough for you
+
+233
+00:21:15,240 --> 00:21:20,760
+and you'd rather 140 FPS or maybe more we know based on the 1080p testing that with
+
+234
+00:21:20,760 --> 00:21:26,640
+the right quality settings the 9,800 x3d will allow your GPU to go there peing at 158
+
+235
+00:21:26,640 --> 00:21:33,840
+FPS whereas the 285 5K and 7700x simply cannot go that high now it's games such as home
+
+236
+00:21:33,840 --> 00:21:38,960
+World 3 where you really want to see what the CPU has to offer and being that this is
+
+237
+00:21:38,960 --> 00:21:46,200
+such a CPU limited game even at 4K we find that the 9800 x3d is still 34% faster
+
+238
+00:21:46,200 --> 00:21:51,720
+than the 7700x though had we not used upscaling the margin would be a bit smaller but
+
+239
+00:21:51,720 --> 00:21:56,679
+this is yet another example that heavily contradicts the statement CPUs don't matter
+
+240
+00:21:56,679 --> 00:22:03,960
+at 1440p and 4K because clearly they can and in a meaningful way granted you don't need
+
+241
+00:22:03,960 --> 00:22:08,760
+seriously High frame rates to enjoy home World 3 but personally I much prefer to play
+
+242
+00:22:08,760 --> 00:22:15,159
+this game with well over 100 FPS rather than shy of 100 FPS panning around and controlling
+
+243
+00:22:15,159 --> 00:22:21,159
+your units it's just so much smoother and so much nicer the a plagu tail reum data is
+
+244
+00:22:21,159 --> 00:22:25,440
+similar to the likes of cyberp punk meaning we do see significant performance margins
+
+245
+00:22:25,440 --> 00:22:31,000
+at 1080p but much less so at 4K but again this is a game that you can happily play on
+
+246
+00:22:31,000 --> 00:22:38,000
+a 7700x 159 FPS on average is plenty for this kind of game that said the 285k kind of
+
+247
+00:22:38,000 --> 00:22:43,720
+stinks here for a high-end Flagship product that is sure 120 FPS is playable though
+
+248
+00:22:43,720 --> 00:22:49,000
+the 1% lows will be a bit concerning but overall we're still seeing up to 42% better
+
+249
+00:22:49,000 --> 00:22:55,600
+performance from the 9800 x3d at 4K which is pretty wild now our first real Esports
+
+250
+00:22:55,600 --> 00:23:00,000
+title and truly competitive shooter is Counter Strike 2 and this game is featured in
+
+251
+00:23:00,000 --> 00:23:04,799
+our day one reviews to represent competitive Shooters so what we're looking at in this
+
+252
+00:23:04,799 --> 00:23:10,559
+example applies to other games such as valerant Apex Legends fortnite war zone and many
+
+253
+00:23:10,559 --> 00:23:15,120
+more in all of these examples gamers are dialing the graphical quality settings down
+
+254
+00:23:15,120 --> 00:23:20,240
+to medium or low not just to increase FPS but also to gain a competitive advantage in
+
+255
+00:23:20,240 --> 00:23:24,240
+the sense that there's less stuff on the screen that makes it easier to spot enemies
+
+256
+00:23:24,240 --> 00:23:29,559
+and eliminate players and this isn't just a thing Pro players do which is a bit of a
+
+257
+00:23:29,559 --> 00:23:34,039
+misconception more casual gamers seem to have who don't play these games or at least
+
+258
+00:23:34,039 --> 00:23:39,480
+not often it's certainly not something just the top 1% of competitive Gamers do this
+
+259
+00:23:39,480 --> 00:23:43,559
+is something a large number of multiplayer Gamers do and it's also something that many
+
+260
+00:23:43,559 --> 00:23:48,400
+players start to lean into as they try to improve their skill level as a result those
+
+261
+00:23:48,400 --> 00:23:53,799
+who play these games will almost always find themselves heavily CPU limited now you
+
+262
+00:23:53,799 --> 00:24:01,240
+can certainly make the argument that 500 FPS is absurd and the 24% jump from 505 FPS
+
+263
+00:24:01,240 --> 00:24:08,320
+of the 7700x to 626 FPS with the 9800x 3D at 4K is completely unnecessary and
+
+264
+00:24:08,320 --> 00:24:13,760
+for you personally that could very well be the case but I'm here to tell you that Counter-Strike
+
+265
+00:24:13,760 --> 00:24:19,880
+2 gamers are going bonkers over the 9800 x3ds performance our review data was spread
+
+266
+00:24:19,880 --> 00:24:25,200
+far and wide throughout the CS2 communities and everyone seems very excited by the performance
+
+267
+00:24:25,200 --> 00:24:29,720
+uplift we're showing also as a bit of a side note I did have the pleasure of testing
+
+268
+00:24:29,720 --> 00:24:35,360
+out a 540 HZ gaming monitor at computex this year and some of them have now been reviewed
+
+269
+00:24:35,360 --> 00:24:41,240
+over at monitors unboxed and let me tell you the experience is mindblowing the difference
+
+270
+00:24:41,240 --> 00:24:48,679
+between 240 HZ that I'm used to and 540 HZ is really night and day it's a wild experience
+
+271
+00:24:48,679 --> 00:24:53,840
+for those who play fastpaced Shooters so if that's something you can't even begin to
+
+272
+00:24:53,840 --> 00:24:59,559
+Fathom being the case be aware there are different levels to this one level isn't necessarily
+
+273
+00:24:59,559 --> 00:25:05,760
+better than another it's just different and you're after a different experience Starfield
+
+274
+00:25:05,760 --> 00:25:11,520
+is a super CPU limited game that was released late last year and while the margins come
+
+275
+00:25:11,520 --> 00:25:16,880
+down at 4K the 9800 x3d is still enabling a slightly better experience and of course
+
+276
+00:25:16,880 --> 00:25:22,440
+you can lower the quality preset to push the frame rates back up to 140 FPS or at least
+
+277
+00:25:22,440 --> 00:25:26,940
+you can with a 9800x 3D whereas you can't with the
+
+278
+00:25:27,320 --> 00:25:34,000
+7700x Space Marine 2 is yet another Super CPU limited game and this one is very popular
+
+279
+00:25:34,000 --> 00:25:39,720
+both the 7700 X and 285k will limit you to Just sh 110 FPS in the more demanding sections
+
+280
+00:25:39,720 --> 00:25:44,000
+of the game basically during those big horde battles which is what the game's really
+
+281
+00:25:44,000 --> 00:25:51,440
+all about even at 4K the 9800 X 3D is enabling 21% greater performance than the 7700x
+
+282
+00:25:51,440 --> 00:25:57,360
+which is a massive performance uplift and a noticeably better experience with 131 FPS
+
+283
+00:25:57,360 --> 00:26:03,320
+on average again the game is certainly very playable and enjoyable even at 100 FPS I'm
+
+284
+00:26:03,320 --> 00:26:07,600
+not saying otherwise I'm just saying for those of you who want the best experience and
+
+285
+00:26:07,600 --> 00:26:14,399
+are willing to pay a premium for it the 9800x 3D does deliver and it does so under real
+
+286
+00:26:14,399 --> 00:26:15,899
+world
+
+287
+00:26:15,960 --> 00:26:20,440
+conditions Hitman 3 is almost 4 years old now so it's one of the oldest games featured
+
+288
+00:26:20,440 --> 00:26:25,399
+in our day one reviews and the margins here aren't that big at 1080p as these modern
+
+289
+00:26:25,399 --> 00:26:31,399
+CPUs really aren't utilized heavy enough we do still see some separation at 4K but really
+
+290
+00:26:31,399 --> 00:26:37,039
+with well over 200 FPS it doesn't mean much but we do like to diversify the testing
+
+291
+00:26:37,039 --> 00:26:42,159
+and include a few older games that were considered demanding for their time it's a similar
+
+292
+00:26:42,159 --> 00:26:46,919
+story with Watchdog Legion though this game is still surprisingly demanding though not
+
+293
+00:26:46,919 --> 00:26:51,559
+to the degree that it is of any consequence for those actually playing it given modern
+
+294
+00:26:51,559 --> 00:26:57,960
+highend CPUs have no issue pushing over 150 FPS this is again being used as a benchmark
+
+295
+00:26:57,960 --> 00:27:05,159
+tool showing the 9800 x3d be up to 32% faster at 1080p but 23% faster at 4K When comparing
+
+296
+00:27:05,159 --> 00:27:10,559
+1% lows which is still a big margin then we have Star Wars Outlaws which was the only
+
+297
+00:27:10,559 --> 00:27:15,919
+game where the 9800 x3d didn't really offer a performance gain at 1080p so naturally
+
+298
+00:27:15,919 --> 00:27:21,760
+the same is also true when lowering the frame rate via GPU limits so here's a look at
+
+299
+00:27:21,760 --> 00:27:27,640
+the average frame rate performance at 1080p we found that the 9800 x3d was around 30%
+
+300
+00:27:27,640 --> 00:27:34,840
+faster than the 7700x and 285k whereas it was 17 to 21% faster at 4K using dlss
+
+301
+00:27:34,840 --> 00:27:39,960
+upscaling so still a pretty solid performance gain there on average but as we saw it
+
+302
+00:27:39,960 --> 00:27:44,440
+really does depend on the type of gamer you are as to how relevant this margin is at
+
+303
+00:27:44,440 --> 00:27:49,320
+least right now Okay so we've now established that there can actually be a difference
+
+304
+00:27:49,320 --> 00:27:54,240
+at 4K under realistic conditions now depending on the game and how you want to play
+
+305
+00:27:54,240 --> 00:27:59,039
+the game that difference can either be significant or pretty meaningless and look I'm
+
+306
+00:27:59,039 --> 00:28:03,640
+sure some of you will be happy with the inclusion of the 4K data but it is ultimately
+
+307
+00:28:03,640 --> 00:28:08,440
+meaningless and it tells us nothing that we can't learn from the 1080p data and then
+
+308
+00:28:08,440 --> 00:28:13,000
+cross referencing that information with what a given GPU can achieve at a given resolution
+
+309
+00:28:13,000 --> 00:28:20,320
+and quality settings learning what an RTX 4090 does at 4K with dlss balance and whatever
+
+310
+00:28:20,320 --> 00:28:25,399
+preset we happen to be using for testing almost certainly isn't going to help you or
+
+311
+00:28:25,399 --> 00:28:30,720
+really tell you anything useful but if I haven't convinced you yet well then I give
+
+312
+00:28:30,720 --> 00:28:38,760
+up no uh let's wind back the clock to 2022 and compare the ryzen 9
+
+313
+00:28:38,760 --> 00:28:46,159
+3950x ryzen 5 5800 X and the ryzen 7 5800 X 3D in just three games that were released
+
+314
+00:28:46,159 --> 00:28:51,440
+around that point in time and yes I did find a way to insert the 5800 x3d into this
+
+315
+00:28:51,440 --> 00:28:57,720
+video so good job me uh the 3950x was still available in 2022 and it cost more than
+
+316
+00:28:57,720 --> 00:29:03,760
+the 5800 X 3D but it packed twice as many cores so it's a pretty interesting comparison
+
+317
+00:29:03,760 --> 00:29:06,140
+for the purposes of this
+
+318
+00:29:07,290 --> 00:29:08,790
+[Music]
+
+319
+00:29:13,399 --> 00:29:19,399
+video now if we compare these CPUs at 1080p using an RTX 39 tii which was the flagship
+
+320
+00:29:19,399 --> 00:29:26,919
+gpus for testing back in 2022 we find the 5800 X 3D is 21% FAS than the 5800 X
+
+321
+00:29:26,919 --> 00:29:32,960
+and 36% fast than the 3950x so if all parts were for some reason retailing for roughly
+
+322
+00:29:32,960 --> 00:29:40,200
+the same price you'd surely get the 5800 X 3D at least based on this data but if I benchmarked
+
+323
+00:29:40,200 --> 00:29:45,960
+at 4K with dlss upscaling doing so we'd find frame rates that are limited to Just sh
+
+324
+00:29:45,960 --> 00:29:52,519
+100 FPS as the 3090 TI can't go any faster using the ultra preset under these conditions
+
+325
+00:29:52,519 --> 00:29:58,200
+so would this data have been useful back in 2022 well only if you wanted to play watchdog
+
+326
+00:29:58,200 --> 00:30:04,320
+Legion at 4K with dlss and the ultra preset using an RTX 390 TI and we're therefore
+
+327
+00:30:04,320 --> 00:30:10,399
+happy with 97 FPS on average if you wanted 140 FPS you would have had to lower the quality
+
+328
+00:30:10,399 --> 00:30:17,600
+preset and ideally purchased a 5800 x3d it's a similar story in shut of the Tomb Raider
+
+329
+00:30:17,600 --> 00:30:22,600
+though 130 FPS is a much higher frame rate that almost all Gamers will find perfectly
+
+330
+00:30:22,600 --> 00:30:27,440
+acceptable but in terms of gauging actual CPU performance in the hope of not just buying
+
+331
+00:30:27,440 --> 00:30:33,399
+the best performing part in 2022 but also the CPU that would Age the best the 4K data
+
+332
+00:30:33,399 --> 00:30:39,880
+couldn't be more useless whereas the 5800 X 3D proved to be 42% faster than the 3950x
+
+333
+00:30:39,880 --> 00:30:47,080
+at 1080p it was just 2% faster at 4K Horizon zero Dawn shows a similar Trend once again
+
+334
+00:30:47,080 --> 00:30:53,559
+and this time the 3092 I was good for 146 FPS at 4K which is plenty of performance but
+
+335
+00:30:53,559 --> 00:30:59,159
+with all CPUs able to throughput over 170 FPS in this title the 4K results are heavily
+
+336
+00:30:59,159 --> 00:31:05,519
+GPU limited and they don't really tell us anything about actual CPU performance so across
+
+337
+00:31:05,519 --> 00:31:11,639
+just these three games featured back in our 2022 review we found that the 5800 x3d was
+
+338
+00:31:11,639 --> 00:31:19,159
+on average 15% faster than the 500x and 33% faster than the 3950x at 10p
+
+339
+00:31:19,159 --> 00:31:26,039
+with an RTX 390 TI but had we focused on the 4K upscaling results we would have found
+
+340
+00:31:26,039 --> 00:31:31,159
+that all three processes delivered identical performance and for those of you who are
+
+341
+00:31:31,159 --> 00:31:36,760
+seemingly opposed to low resolution testing this is what you'd learn and it could result
+
+342
+00:31:36,760 --> 00:31:42,799
+in any number of undesirable scenarios for example a novice PC Builder might opt for
+
+343
+00:31:42,799 --> 00:31:48,519
+the 3950x because it has twice as many calls and therefore logically it would Age better
+
+344
+00:31:48,519 --> 00:31:53,279
+essentially you're going in blind and as a result could make any number of incorrect
+
+345
+00:31:53,279 --> 00:31:58,480
+assumptions and to see just how badly the wrong decision could have aged let's see how
+
+346
+00:31:58,480 --> 00:32:05,279
+these CPUs are getting on in more modern games with even more powerful gaming Hardware
+
+347
+00:32:05,279 --> 00:32:10,480
+Starfield is a late 2023 release and it's known to be very CPU Limited in a number of
+
+348
+00:32:10,480 --> 00:32:15,559
+the more NPC heavy sections here we see that whether the testing takes place at 1080P
+
+349
+00:32:15,559 --> 00:32:22,120
+or 4K with upscaling the results are a sharp contrast to what we saw in the 2022 sample
+
+350
+00:32:22,120 --> 00:32:28,600
+the 5800 X and 3950x create a 100% CPU bottleneck and the same as mostly true of the
+
+351
+00:32:28,600 --> 00:32:35,679
+5800 X 3D as a result the 5800 X 3D was 177% FAS than the 5800 X at 4K
+
+352
+00:32:35,679 --> 00:32:41,919
+and 36% faster than the 3950x margins that are in line with the averages seen previously
+
+353
+00:32:41,919 --> 00:32:48,399
+at 1080p we also find the exact same thing when testing with Space Marine 2o at 4K the
+
+354
+00:32:48,399 --> 00:32:55,320
+5800 x3d is found to be 24% faster than the 5800 X and a massive 46% faster than the
+
+355
+00:32:55,320 --> 00:33:00,159
+3950x so we're looking at a completely different gaming experience when comparing these
+
+356
+00:33:00,159 --> 00:33:06,960
+CPUs in a modern title at 4K with upscaling then we have Star Wars ji Survivor another
+
+357
+00:33:06,960 --> 00:33:13,440
+Super CPU demanding game and while the 3950x and 5800 X still perform quite well here
+
+358
+00:33:13,440 --> 00:33:18,840
+the 5800 X 3D blows them out of the water offering 38% more performance than the 5800
+
+359
+00:33:18,840 --> 00:33:25,919
+X at 4K and 49% more than the 3950x so if you were looking for a high refresh rate
+
+360
+00:33:25,919 --> 00:33:31,600
+experience in this title you'd be getting just that with the 5800 X 3D but not so much
+
+361
+00:33:31,600 --> 00:33:34,340
+with the 5800 X or
+
+362
+00:33:34,480 --> 00:33:39,240
+3950x so the average graph here looks a lot different and although this data is only
+
+363
+00:33:39,240 --> 00:33:45,240
+based on an extremely small sample of games and the games picked deliberately CPU demanding
+
+364
+00:33:45,240 --> 00:33:51,320
+it's not like I'm using competitive Shooters at 4K the 5800 x3d was an average 25% faster
+
+365
+00:33:51,320 --> 00:33:58,840
+than the 5800 X and 44% faster than the 3950x and those are some serious significant
+
+366
+00:33:58,840 --> 00:34:03,760
+margins of course I am testing with an RTX 4090 but you'd see similar margins with say
+
+367
+00:34:03,760 --> 00:34:08,879
+an RTX 470 super if you were to dial down the quality things a little bit because again
+
+368
+00:34:08,879 --> 00:34:15,040
+GPU performance can scale quite significantly but what this points to is low resolution
+
+369
+00:34:15,040 --> 00:34:20,359
+testing showing actual CPU gaming performance and is therefore a great predictor of
+
+370
+00:34:20,359 --> 00:34:25,560
+future gaming performance as has been clearly demonstrated here and many times in the
+
+371
+00:34:25,560 --> 00:34:30,280
+past so here I am hoping that by this point in the video you understand why testing
+
+372
+00:34:30,280 --> 00:34:36,480
+CPU performance with a strong GPU bottleneck is a bad idea and significantly more misleading
+
+373
+00:34:36,480 --> 00:34:42,280
+than the wellestablished test methods used by almost all Tech media Outlets I get why
+
+374
+00:34:42,280 --> 00:34:48,040
+some viewers prefer what is often referred to as real world but in the context of CPU
+
+375
+00:34:48,040 --> 00:34:52,560
+testing it doesn't actually tell you what you think it tells you unless you know of
+
+376
+00:34:52,560 --> 00:34:57,000
+course you plan on using the exact same Hardware combination that we used under the
+
+377
+00:34:57,000 --> 00:35:02,680
+exact same conditions moreover CPU reviews aren't meant to be used as some kind of incentive
+
+378
+00:35:02,680 --> 00:35:08,200
+to upgrade your CPU or upsell you on a more expensive CPU that's not at all the goal
+
+379
+00:35:08,200 --> 00:35:13,320
+of low resolution testing the goal is to inform you of the real performance and value
+
+380
+00:35:13,320 --> 00:35:18,880
+the CP offers in today's games in the most demanding sections and this often gives you
+
+381
+00:35:18,880 --> 00:35:23,240
+a glimpse of how things might look in the future there's also a few things you need
+
+382
+00:35:23,240 --> 00:35:27,760
+to work out on your end in regards to whether or not you actually need a CPU upgrade
+
+383
+00:35:27,760 --> 00:35:33,720
+and if you do what that actually looks like as I've said multiple times in this video
+
+384
+00:35:33,720 --> 00:35:38,079
+if you're more of a Casual Gamer so you primarily play single player games and you're
+
+385
+00:35:38,079 --> 00:35:43,720
+happy doing So at around 60 FPS the chances are you're not going to be CPU limited anyway
+
+386
+00:35:43,720 --> 00:35:48,079
+unless you have a super old CPU and if that is the case you're probably more interested
+
+387
+00:35:48,079 --> 00:35:55,480
+in a cost effective upgrade something like the ryzen 57600 or ryzen 77700 X
+
+388
+00:35:55,480 --> 00:35:59,079
+and looking at the average frame rate performance from from our most recent day one
+
+389
+00:35:59,079 --> 00:36:06,119
+CPU review we see that the 7600 X was good for 166 FPS on average while the
+
+390
+00:36:06,119 --> 00:36:13,200
+slowest CPU tested the core i52 600k was good for 139 FPS so
+
+391
+00:36:13,200 --> 00:36:18,119
+that being the case it's extremely unlikely that any modern CPU won't be able to deliver
+
+392
+00:36:18,119 --> 00:36:22,920
+the kind of performance you deem acceptable in the latest and greatest games and we
+
+393
+00:36:22,920 --> 00:36:29,200
+even saw that the old ryzen 9 3950x was able to deliver on average just 80 FPS in the
+
+394
+00:36:29,200 --> 00:36:35,760
+three demanding games that we tested with so step one work out if your system's gaming
+
+395
+00:36:35,760 --> 00:36:41,480
+performance is CPU limited and if so work out what you'd like to spend on your CPU upgrade
+
+396
+00:36:41,480 --> 00:36:46,160
+and you can check out any of our cost per Frame data graphs to work out what the best
+
+397
+00:36:46,160 --> 00:36:52,160
+value options are alternatively if you are after high-end CPU performance and you want
+
+398
+00:36:52,160 --> 00:36:57,599
+the best of the best well you need not look at cosper Frame data simply buy the fastest
+
+399
+00:36:57,599 --> 00:37:03,720
+CPU which right now happens to be the ryzen 7 9800 x3d and the low resolution benchmarks
+
+400
+00:37:03,720 --> 00:37:08,240
+prove this and I'm confident future titles will show similar results to what we saw
+
+401
+00:37:08,240 --> 00:37:14,319
+when comparing the ryzen 3000 and 5000 series processors anyway as always I look forward
+
+402
+00:37:14,319 --> 00:37:19,520
+to all the negative comments about 108p benchmarking in future CPU reviews that'll be
+
+403
+00:37:19,520 --> 00:37:25,359
+a fun time and I guess it's easy engagement after all so what am I complaining about
+
+404
+00:37:25,359 --> 00:37:29,839
+uh but yeah hopefully for those of you who were bit confused by this subject uh in in
+
+405
+00:37:29,839 --> 00:37:33,359
+all seriousness I do hope that this video was helpful because that really is the point
+
+406
+00:37:33,359 --> 00:37:38,920
+of it so yeah and there's multiple other videos which I'll link in the description which
+
+407
+00:37:38,920 --> 00:37:43,599
+also talk about the subject and show it from different angles I mean there's Al you
+
+408
+00:37:43,599 --> 00:37:48,480
+could just test all day and show you know how many different ways you can go about this
+
+409
+00:37:48,480 --> 00:37:52,359
+it's just it's it's Limitless essentially and there'll always be a but what about this
+
+410
+00:37:52,359 --> 00:37:57,119
+but what about that and I I try to address as much of that as I can so this is sort
+
+411
+00:37:57,119 --> 00:38:02,280
+of a different angle for the mo most part that I've taken compared to the last few videos
+
+412
+00:38:02,280 --> 00:38:06,160
+anyway watch those if you're interested I don't know after watching this video I don't
+
+413
+00:38:06,160 --> 00:38:10,400
+know why you'd want to watch any more of this stuff but hey maybe you found it interesting
+
+414
+00:38:10,400 --> 00:38:14,520
+uh also if you maybe if you did find it interesting hit the like button subscribe I
+
+415
+00:38:14,520 --> 00:38:17,319
+probably won't make another one of these videos for another two years but I can't promise
+
+416
+00:38:17,319 --> 00:38:22,480
+that maybe uh AMD or Intel will try and sell you an inferior processor by heavily GPU
+
+417
+00:38:22,480 --> 00:38:26,520
+limiting it and claiming that it's as fast or faster than the competitions processor
+
+418
+00:38:26,520 --> 00:38:31,119
+which will be a big old fat L I'll have to expose that hopefully that doesn't happen
+
+419
+00:38:31,119 --> 00:38:35,960
+but you never know they never seem to learn their lesson uh but anyway yeah like subscribe
+
+420
+00:38:35,960 --> 00:38:39,000
+uh we have the join button if you want to become a member access our Discord server
+
+421
+00:38:39,000 --> 00:38:41,880
+we talk about this sort of stuff all the time we have live streams where you can ask
+
+422
+00:38:41,880 --> 00:38:47,319
+us any question about this stuff live and we will just answer it for you right there
+
+423
+00:38:47,319 --> 00:38:52,880
+so do that if you want I guess uh but otherwise I'm your host Steve thank you very much
+
+424
+00:38:52,880 --> 00:38:55,859
+for watching and I'll catch you again next time
+
+425
+00:38:57,510 --> 00:38:59,010
+[Music]
+
+426
+00:39:09,480 --> 00:39:10,980
+[Music]
+

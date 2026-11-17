@@ -1,0 +1,1120 @@
+1
+00:00:00,000 --> 00:00:05,800
+The latency for from the four-times frame generation with Intel XeSS is actually lower
+
+2
+00:00:05,800 --> 00:00:10,160
+or maybe equal to the two-times frame generation with FSR.
+
+3
+00:00:10,160 --> 00:00:13,600
+Hello guys, Ancient Gameplays, I'm Fabio Pesco and welcome to my channel.
+
+4
+00:00:13,600 --> 00:00:17,680
+As for this video, we're testing XeSS multi-frame generation.
+
+5
+00:00:17,680 --> 00:00:22,160
+And the reason why I'm speaking like this, like smoother than before, is because I have
+
+6
+00:00:22,160 --> 00:00:27,800
+my little child there. Uh she's kind of asleep, not really sleeping deeply, so she'll
+
+7
+00:00:27,800 --> 00:00:32,880
+most likely wake up uh in the middle of the video and I'll have to go to her and whatever.
+
+8
+00:00:32,880 --> 00:00:37,200
+But yeah, as for this video, we're testing XeSS multi-frame generation and yes, it is
+
+9
+00:00:37,200 --> 00:00:41,520
+already out. It has been out for quite some time, honestly, but only for the B390 cards
+
+10
+00:00:41,520 --> 00:00:47,320
+and so on, which are basically integrated graphics for the new APUs that Intel released.
+
+11
+00:00:47,320 --> 00:00:53,960
+And multi-frame generation was not yet available for cards like the A770, A750, the
+
+12
+00:00:53,960 --> 00:00:58,280
+B580 and so on, but it can be with a simple tweak in the drivers.
+
+13
+00:00:58,280 --> 00:01:01,800
+But before going there, let's just have a short word from our sponsor.
+
+14
+00:01:01,800 --> 00:01:04,460
+Today's video sponsor is gbgmall.
+
+15
+00:01:04,720 --> 00:01:10,360
+Bringing you lots of software deals like Windows 10, Windows 11, Office 2019 or 2021
+
+16
+00:01:10,360 --> 00:01:12,000
+with a new Windows 11 design.
+
+17
+00:01:12,000 --> 00:01:16,520
+And for all of these, you can use my SKG discount code for 30% off, getting a Windows
+
+18
+00:01:16,520 --> 00:01:21,280
+11 serial key for $22 and a Windows 10 one for only 15.
+
+19
+00:01:21,280 --> 00:01:26,500
+Then use the key on your Windows settings and you'll have an activated system.
+
+20
+00:01:27,360 --> 00:01:32,380
+So, first of all, you need to download the latest Intel drivers and you have the 8362,
+
+21
+00:01:32,400 --> 00:01:36,840
+I believe. Yes, the 8362. Then you need to go here, show more options in case you have
+
+22
+00:01:36,840 --> 00:01:42,640
+7-Zip. Then you you extract the executable in order to have the files of the driver
+
+23
+00:01:42,640 --> 00:01:47,760
+installer inside a folder. After it is done, you'll have this folder here, basically
+
+24
+00:01:47,760 --> 00:01:50,280
+the executable or the driver installer in a folder.
+
+25
+00:01:50,280 --> 00:01:56,860
+Then you just go here and you have graphics with the 8362 and graphics with the 8425.
+
+26
+00:01:57,040 --> 00:02:00,580
+You need to go to the older one, the 8362.
+
+27
+00:02:00,800 --> 00:02:03,740
+Then you can search for igx
+
+28
+00:02:04,440 --> 00:02:07,200
+and you'll have immediately these files, these two files.
+
+29
+00:02:07,200 --> 00:02:08,700
+igxcss_fg
+
+30
+00:02:09,880 --> 00:02:11,820
+and igxcll.
+
+31
+00:02:12,000 --> 00:02:19,580
+You just go, you copy these two files, then you go back, you go to the graphics 8425,
+
+32
+00:02:20,360 --> 00:02:23,340
+you copy it, replace.
+
+33
+00:02:24,160 --> 00:02:28,440
+Then you uninstall the drivers that you currently have in case you are running them
+
+34
+00:02:28,440 --> 00:02:31,840
+already. You You can do it with DDU and so on.
+
+35
+00:02:31,840 --> 00:02:35,520
+And then you just install the new drivers and you're good to go.
+
+36
+00:02:35,520 --> 00:02:40,440
+And then as soon as the drivers are installed, you just need to go here to the graphics
+
+37
+00:02:40,440 --> 00:02:42,080
+and these options will appear.
+
+38
+00:02:42,080 --> 00:02:45,120
+At least not these, this option will appear.
+
+39
+00:02:45,120 --> 00:02:51,040
+XCSS frame generation override with the option to go with application choice, two times,
+
+40
+00:02:51,040 --> 00:02:55,400
+three times, and four times. So, this means that every time that you select three times
+
+41
+00:02:55,400 --> 00:03:00,640
+here, if you go to a game that supports XCSS frame generation, it will immediately and
+
+42
+00:03:00,640 --> 00:03:02,880
+automatically go to three times.
+
+43
+00:03:02,880 --> 00:03:07,800
+You see, if you select four times, it will go to four times and so on, so on, so on.
+
+44
+00:03:07,800 --> 00:03:12,239
+My bad here. If you select four times, you enable XCSS frame generation inside the game
+
+45
+00:03:12,239 --> 00:03:16,959
+that supports XCSS frame generation and instead of going two times, it will go four
+
+46
+00:03:16,959 --> 00:03:20,120
+times. Then here it will go three times and so on.
+
+47
+00:03:20,120 --> 00:03:22,980
+And yeah, my child is already awakening.
+
+48
+00:03:23,880 --> 00:03:28,360
+Yeah, you can hear. Well, it seems that she fell asleep at least for the moment, but
+
+49
+00:03:28,360 --> 00:03:31,880
+she'll wake up soon before drinking her milk.
+
+50
+00:03:31,880 --> 00:03:34,160
+Uh but yeah, let's start with Battlefield 6.
+
+51
+00:03:34,160 --> 00:03:37,680
+And in terms of settings, I am using XCSS native.
+
+52
+00:03:37,680 --> 00:03:43,200
+As you can see, XCSS native AA and we have no kind of upscaling, no kind of frame generation.
+
+53
+00:03:43,200 --> 00:03:49,239
+And I just want to use AA here in order to to kind of drive the FPS below the like the
+
+54
+00:03:49,239 --> 00:03:52,360
+70-80 FPS mark and go as low as 60.
+
+55
+00:03:52,360 --> 00:03:57,400
+And as soon as we are going at as low as 60, frame generation might or might not be
+
+56
+00:03:57,400 --> 00:04:00,720
+a difference, specially when it comes to latency.
+
+57
+00:04:00,720 --> 00:04:04,120
+So, let's see if the latency is actually a lot or not.
+
+58
+00:04:04,120 --> 00:04:06,840
+XE frame generation, let's enable it.
+
+59
+00:04:06,840 --> 00:04:10,320
+Again, it will it will go immediately to the three times.
+
+60
+00:04:10,320 --> 00:04:13,640
+And as you can see, we're hovering from 60 to 140.
+
+61
+00:04:13,640 --> 00:04:17,640
+And you might say, "Well, but it is three times, so it should be 180." Well, it would
+
+62
+00:04:17,640 --> 00:04:22,520
+be 180 if the algorithm didn't need performance to run, but it needs power to run, so
+
+63
+00:04:22,520 --> 00:04:24,320
+it will take up your performance.
+
+64
+00:04:24,320 --> 00:04:28,760
+In an ideal scenario, the frame generation would make your frames go up to 180.
+
+65
+00:04:28,760 --> 00:04:34,880
+In this case scenario, um it makes it go to 140 because the remaining 40 FPS are done
+
+66
+00:04:34,880 --> 00:04:39,880
+in order to create the frame generation or to run, not to create to run the frame generation
+
+67
+00:04:39,880 --> 00:04:45,520
+algorithm. Now, in terms of smoothness, I must tell you that XCSS frame generation is
+
+68
+00:04:45,520 --> 00:04:48,480
+impressive. XCSS multi-frame generation is impressive.
+
+69
+00:04:48,480 --> 00:04:54,560
+The The normal frame generation, I would dare to say that the normal XCSS frame generation
+
+70
+00:04:54,560 --> 00:04:58,800
+is already better than the FSR frame generation in most case scenarios, specially when
+
+71
+00:04:58,800 --> 00:05:03,480
+it comes to latency. XCSS frame generation is much better when it comes to latency.
+
+72
+00:05:03,480 --> 00:05:07,020
+And when it comes to multi-frame generation,
+
+73
+00:05:07,320 --> 00:05:08,560
+I mean, it's really impressive.
+
+74
+00:05:08,560 --> 00:05:13,280
+We're running three times, going from a 60, in this case since we're running the algorithm
+
+75
+00:05:13,280 --> 00:05:20,560
+50 something base frames, again, 50 something base frames up to 130
+
+76
+00:05:20,560 --> 00:05:24,040
+with three times frame generation, and it just looks great.
+
+77
+00:05:24,040 --> 00:05:27,440
+First of all, in terms of latency, it is very good.
+
+78
+00:05:27,440 --> 00:05:33,340
+And I mean, it is very good. I mean, the latency when when moving around,
+
+79
+00:05:33,400 --> 00:05:37,600
+I mean, if you have a keen eye, you can notice that it has slightly increased latency.
+
+80
+00:05:37,600 --> 00:05:41,880
+And you can definitely notice that the latency would be much better with real 130 FPS,
+
+81
+00:05:41,880 --> 00:05:47,480
+for sure. But if you were running at 50 something or or FPS like we were running before,
+
+82
+00:05:47,480 --> 00:05:50,480
+Again, I'll move to 60 FPS in order for you to see.
+
+83
+00:05:50,480 --> 00:05:55,260
+So, let's go back to 60 FPS. The latency of 60 FPS
+
+84
+00:05:55,520 --> 00:06:00,920
+is not bad as well because we're using XeLL, but the gameplay just doesn't feel good
+
+85
+00:06:00,920 --> 00:06:05,560
+at all. It's kind of a stuttery mess because we're running 50 something 60 FPS only.
+
+86
+00:06:05,560 --> 00:06:08,560
+So, it isn't optimal by any means.
+
+87
+00:06:08,560 --> 00:06:13,460
+And as soon as we go and we enable Xe frame generation,
+
+88
+00:06:14,120 --> 00:06:17,480
+smoothness wise, it is worlds worlds apart.
+
+89
+00:06:17,480 --> 00:06:21,960
+It is so so much better. And by the way, in the video, you can't really notice the the
+
+90
+00:06:21,960 --> 00:06:26,760
+smoothness. And that smooth that's that smoothness isn't presented most likely because
+
+91
+00:06:26,760 --> 00:06:31,440
+of OBS Studio because it can't properly record the the frames that we're seeing in the
+
+92
+00:06:31,440 --> 00:06:36,160
+monitor. But you can see it right now in this footage that I'm showing you that it does
+
+93
+00:06:36,160 --> 00:06:38,600
+look smooth and it it just works.
+
+94
+00:06:38,600 --> 00:06:40,240
+I mean, it just works. It is smooth.
+
+95
+00:06:40,240 --> 00:06:45,200
+Everything is working fine. The feeling is just much better with frame generation enabled.
+
+96
+00:06:45,200 --> 00:06:49,120
+Unlike you're seeing in the video that it seems like it is stuttering, it isn't stuttering
+
+97
+00:06:49,120 --> 00:06:52,240
+at all in real life. Just to let you know.
+
+98
+00:06:52,240 --> 00:06:56,600
+I actually tested the XeSS multi-frame generation and it works very well.
+
+99
+00:06:56,600 --> 00:07:00,720
+And I I should say that it works better than the XeSS frame generation.
+
+100
+00:07:00,720 --> 00:07:04,720
+That's that's a given. And by the way, the artifacts that you're seeing here are due
+
+101
+00:07:04,720 --> 00:07:07,720
+to the to the upscaler, not to the frame generation.
+
+102
+00:07:07,720 --> 00:07:10,480
+With or without frame generation, they still happen.
+
+103
+00:07:10,480 --> 00:07:15,080
+But going back to the topic, yes, multi-frame generation from Intel is just amazing.
+
+104
+00:07:15,080 --> 00:07:19,680
+I can go even further and tell you that XeSS multi-frame generation running at three
+
+105
+00:07:19,680 --> 00:07:25,919
+times has lower latency in most of the tests that I made than FSR frame generation just
+
+106
+00:07:25,919 --> 00:07:32,120
+two times. So, the three times XeSS FG is actually better in terms of latency than the
+
+107
+00:07:32,120 --> 00:07:36,200
+two times FSR FG. This is how good it is actually.
+
+108
+00:07:36,200 --> 00:07:40,440
+And in terms of artifacts, I mean, I can't really see any.
+
+109
+00:07:40,440 --> 00:07:45,000
+I'm running a VA panel which uh is known to have a little bit of smearing, black smearing.
+
+110
+00:07:45,000 --> 00:07:47,960
+It is a It is something that all VA panels have.
+
+111
+00:07:47,960 --> 00:07:53,700
+And even in this case scenario, I must tell you that I don't see any kind of artifacts.
+
+112
+00:07:54,640 --> 00:07:58,120
+It's just great. I mean, it's just really great.
+
+113
+00:07:58,120 --> 00:08:01,040
+But, let's go bananas and try the four times.
+
+114
+00:08:01,040 --> 00:08:04,760
+Now, the first thing that I notice here with the four times is that four times and three
+
+115
+00:08:04,760 --> 00:08:10,880
+times have different frame timelines uh when being read by RTSS, RivaTuner Statistics
+
+116
+00:08:10,880 --> 00:08:15,520
+Server. First of all, when you are going to the LSS, then the the first moment that
+
+117
+00:08:15,520 --> 00:08:20,120
+they updated the LSS frame generation to the version four when they released the LSS
+
+118
+00:08:20,120 --> 00:08:22,919
+four, they also updated the LSS frame generation.
+
+119
+00:08:22,919 --> 00:08:26,760
+And from the moment they updated it, it now works differently and delivers a different
+
+120
+00:08:26,760 --> 00:08:31,720
+frame time. So, when you're enabling the LSS frame generation, it works like this with
+
+121
+00:08:31,720 --> 00:08:36,280
+a with a spiky frame time. If you enable the two times, three times, four times, it
+
+122
+00:08:36,280 --> 00:08:40,919
+is all the same. You have this spiky frame time.
+
+123
+00:08:40,919 --> 00:08:45,920
+XCSS frame generation, on the other hand, if you enable the three times, RTSS will read
+
+124
+00:08:45,920 --> 00:08:50,280
+those three times like this, like a flat frame timeline, like you saw before with the
+
+125
+00:08:50,280 --> 00:08:54,520
+three times. But, as soon as you go to the four times, it reads with a spikier frame
+
+126
+00:08:54,520 --> 00:08:59,280
+time. I don't really know if the fourth frame or the third frame is inserted on a different
+
+127
+00:08:59,280 --> 00:09:02,720
+way. That's why RTSS reads it differently, as well.
+
+128
+00:09:02,720 --> 00:09:05,780
+But, in terms of latency, I must tell you that
+
+129
+00:09:05,800 --> 00:09:12,880
+it's basically the same. Considering that we're going from below 60 FPS to 160, and
+
+130
+00:09:12,880 --> 00:09:18,680
+the latency is still like this, like very responsive.
+
+131
+00:09:18,680 --> 00:09:19,800
+I mean, it's really impressive.
+
+132
+00:09:19,800 --> 00:09:24,880
+And in terms of artifacts, again, it is the four times, and I can still see many artifacts.
+
+133
+00:09:24,880 --> 00:09:28,320
+They're there, for sure, especially if you're aiming like this.
+
+134
+00:09:28,320 --> 00:09:32,800
+And if you're moving really really really really fast, sorry, you can see that we have
+
+135
+00:09:32,800 --> 00:09:35,720
+some artifacts there. The three times weren't so present.
+
+136
+00:09:35,720 --> 00:09:40,840
+They were still there, but not so present, but the four times are definitely noticeable.
+
+137
+00:09:40,840 --> 00:09:45,480
+And I believe that it will be on things like the crosshairs and so on that you'll have
+
+138
+00:09:45,480 --> 00:09:50,320
+the most artifacts because moving like this, the artifacts are really, really little.
+
+139
+00:09:50,320 --> 00:09:54,040
+But when doing this with a crosshair, yeah, it will have issues.
+
+140
+00:09:54,040 --> 00:09:58,360
+So, overall, I believe that the three times mode is the most useful one because it can
+
+141
+00:09:58,360 --> 00:10:02,400
+still deliver very good quality and the latency is very low.
+
+142
+00:10:02,400 --> 00:10:07,000
+As for the four times mode, I only advise it if you have a really, really high base
+
+143
+00:10:07,000 --> 00:10:11,480
+frame rate. Imagine that we were having, let's say, 60, 70, 100.
+
+144
+00:10:11,480 --> 00:10:15,520
+Yeah, let's imagine that we were having like 100 base frame rates.
+
+145
+00:10:15,520 --> 00:10:20,000
+In that case scenario, the higher the base frame rate, the better the frame generation
+
+146
+00:10:20,000 --> 00:10:24,240
+will work because the frame generation will have more information to work with.
+
+147
+00:10:24,240 --> 00:10:29,040
+So, if you have a a base frame rate of 100 instead of the 50-something that we have,
+
+148
+00:10:29,040 --> 00:10:35,760
+and you have a high refresh rate panel like 360, 480 Hz, then you might want to use
+
+149
+00:10:35,760 --> 00:10:41,160
+the four times frame generation because yeah, it can it will deliver you a much smoother
+
+150
+00:10:41,160 --> 00:10:46,120
+experience, and since your base frame rate is way higher, the quality will also be higher,
+
+151
+00:10:46,120 --> 00:10:48,120
+and of course, the latency will also be better.
+
+152
+00:10:48,120 --> 00:10:50,839
+But overall, I am very impressed.
+
+153
+00:10:50,839 --> 00:10:53,380
+And now with Expedition 33.
+
+154
+00:10:53,697 --> 00:10:55,197
+>> [music]
+
+155
+00:10:56,680 --> 00:11:01,440
+>> Well, this is one of those games where the Intel GPUs really, really suffer.
+
+156
+00:11:01,440 --> 00:11:06,880
+I already updated the the XSS upscaler, by the way, and not only that does the upscaler
+
+157
+00:11:06,880 --> 00:11:13,360
+suffers in these parts, XSS even when running the X the XM X instructions, which are
+
+158
+00:11:13,360 --> 00:11:20,240
+actually better, it still is much inferior when compared to the LSS 4, especially 4.5
+
+159
+00:11:20,240 --> 00:11:25,839
+and FSR 4. Uh and these cards don't really run this game very well, and as as you can
+
+160
+00:11:25,839 --> 00:11:32,320
+see, for example, on the B580 power draw, it should be around 120, 140, and it is basically
+
+161
+00:11:32,320 --> 00:11:38,360
+running at 110 meaning that the GPU isn't being properly utilized and even when running
+
+162
+00:11:38,360 --> 00:11:43,800
+Oh, my bad. Even when running 1440p ultrawide which is laughable.
+
+163
+00:11:43,800 --> 00:11:48,560
+Um, yeah, we have this even with high settings and XSS quality.
+
+164
+00:11:48,560 --> 00:11:53,080
+As you can see quality mode which is basically balanced at 58% and we're still having
+
+165
+00:11:53,080 --> 00:11:57,920
+30-something frames. So, frame generation is a savior kind of a savior here.
+
+166
+00:11:57,920 --> 00:12:01,800
+So, let's enable it and remember this is the three times frame generation.
+
+167
+00:12:01,800 --> 00:12:06,880
+Even here the frame generation three times is better and works better than having no
+
+168
+00:12:06,880 --> 00:12:11,340
+frame generation at all. As soon as we go here, I mean, it by
+
+169
+00:12:11,760 --> 00:12:18,640
+it doesn't feel like 90 FPS at all, but it is again much much better than what we had
+
+170
+00:12:18,640 --> 00:12:24,800
+with 30 only. Remember that before we had 40-something FPS and now we're running 104
+
+171
+00:12:24,800 --> 00:12:30,200
+and I mean the experience is so so much better, so much smoother.
+
+172
+00:12:30,200 --> 00:12:31,600
+And now we're having some issues.
+
+173
+00:12:31,600 --> 00:12:35,960
+It seems that maybe we need some more bandwidth because as you can see the frame timeline
+
+174
+00:12:35,960 --> 00:12:39,339
+is getting completely messed up.
+
+175
+00:12:39,360 --> 00:12:44,339
+And now that the frame timeline is good, it started working well again.
+
+176
+00:12:45,200 --> 00:12:50,839
+Oh, and that's my daughter. And by the way, those frame time spikes that you saw there,
+
+177
+00:12:50,839 --> 00:12:52,400
+they aren't really happening generally.
+
+178
+00:12:52,400 --> 00:12:56,800
+They happen because I am recording and I believe that the card with the drivers things
+
+179
+00:12:56,800 --> 00:13:01,320
+are getting mixed mixed up and [music] we we need bandwidth or something like that.
+
+180
+00:13:01,320 --> 00:13:07,880
+I don't really know, but those things do not again, they do not happen in normal gameplay
+
+181
+00:13:07,880 --> 00:13:11,480
+and it gets even worse when I go to this game with four times frame generation.
+
+182
+00:13:11,480 --> 00:13:16,640
+So, those frame spikes happen a lot, but I tested them without recording and they work
+
+183
+00:13:16,640 --> 00:13:21,680
+fine. As you can see now with a with a video footage going down on the screen, you can
+
+184
+00:13:21,680 --> 00:13:26,520
+see that the four times and the three times works well if we're not recording, but since
+
+185
+00:13:26,520 --> 00:13:31,320
+we are, it seems that Intel GPUs still have a long way to go, especially in this case
+
+186
+00:13:31,320 --> 00:13:35,680
+scenario. And I was a bit tired, but what I really wanted to tell you is that frame
+
+187
+00:13:35,680 --> 00:13:40,640
+generation from Intel, especially the multi-frame generation, is actually really good.
+
+188
+00:13:40,640 --> 00:13:44,760
+We have very low latency, and in terms of quality, it just works wonderfully.
+
+189
+00:13:44,760 --> 00:13:50,240
+So, it's a win-win situation, especially since Intel has like 1% of the market share
+
+190
+00:13:50,240 --> 00:13:52,760
+in the discrete graphics, or even lower than that.
+
+191
+00:13:52,760 --> 00:13:58,120
+But at the same time, they are in front of AMD when it comes to features, mostly most
+
+192
+00:13:58,120 --> 00:14:03,320
+most features, because AMD supposedly has Radeon skashing and other things, but they
+
+193
+00:14:03,320 --> 00:14:07,640
+aren't really implemented in any games, and even ray regeneration is only implemented
+
+194
+00:14:07,640 --> 00:14:11,320
+in one game, and they don't have multi-frame generation.
+
+195
+00:14:11,320 --> 00:14:16,840
+So, that's there's that. And now we're testing Mafia: The Old Country, and this is one
+
+196
+00:14:16,840 --> 00:14:22,480
+of those games that uses Unreal Engine 5, so the Intel cards already suffer a lot, especially
+
+197
+00:14:22,480 --> 00:14:27,320
+the B580 with all the CPU overhead issues, and of course the the lack of optimization
+
+198
+00:14:27,320 --> 00:14:30,360
+for some titles. Mafia: The Old Country is one of those.
+
+199
+00:14:30,360 --> 00:14:36,440
+When running XeSS quality, which is actually XeSS balanced, since it is it isn't 66%,
+
+200
+00:14:36,440 --> 00:14:43,680
+it is 58%, and still, what we see here is 48 FPS at 1440p ultrawide
+
+201
+00:14:43,680 --> 00:14:47,880
+high settings, and again, using XeSS quality.
+
+202
+00:14:47,880 --> 00:14:53,920
+Soon as we enable frame generation three times, it goes from 40-something to 115, and
+
+203
+00:14:53,920 --> 00:15:00,160
+let me immediately tell you that the feeling is just impressively better, like many
+
+204
+00:15:00,160 --> 00:15:07,560
+many times better. Going from 50-something that was a a stuttery mess to 105 103,
+
+205
+00:15:07,560 --> 00:15:09,960
+it is just a completely different experience.
+
+206
+00:15:09,960 --> 00:15:14,200
+And by the way, we still have lots of artifacts here in the weapon and so on.
+
+207
+00:15:14,200 --> 00:15:19,280
+These artifacts are mostly due to XeSS, not to XeSS frame generation.
+
+208
+00:15:19,280 --> 00:15:23,200
+So, it is due to to upscaler, not to the frame generation, but I can show you.
+
+209
+00:15:23,200 --> 00:15:26,740
+Disabling frame generation, look at the weapon.
+
+210
+00:15:27,000 --> 00:15:29,760
+As you can see, the artifacts are there.
+
+211
+00:15:29,760 --> 00:15:32,200
+We have lots of artifacts due to XSS.
+
+212
+00:15:32,200 --> 00:15:35,160
+They just get worse with frame generation.
+
+213
+00:15:35,160 --> 00:15:37,680
+Enabling frame generation again, three times.
+
+214
+00:15:37,680 --> 00:15:40,960
+Frame generation bases itself on the base frames that you're getting.
+
+215
+00:15:40,960 --> 00:15:46,120
+So, if you are getting base frame rates with lower quality, the frame generation will
+
+216
+00:15:46,120 --> 00:15:49,960
+just make it even lower quality because it is how it works.
+
+217
+00:15:49,960 --> 00:15:54,480
+It bases itself on the current frame, on the next frame, and if the next frame is already
+
+218
+00:15:54,480 --> 00:15:57,520
+being poorly upscaled, yeah, this is what happens.
+
+219
+00:15:57,520 --> 00:15:59,800
+Halos around the characters and so on.
+
+220
+00:15:59,800 --> 00:16:06,440
+But still, if we compare the the quality or the feeling that we had before with 40-something
+
+221
+00:16:06,440 --> 00:16:13,680
+FPS to what we can get now with 100 uh yeah, I would have to pick the 100 like
+
+222
+00:16:13,680 --> 00:16:18,920
+100% of the times because it is so so much better, so much better experience.
+
+223
+00:16:18,920 --> 00:16:23,640
+If you're riding a car, if you're running, it just feels much smoother, just much better
+
+224
+00:16:23,640 --> 00:16:27,280
+than getting 40-something FPS, which is again a stuttery mess.
+
+225
+00:16:27,280 --> 00:16:34,839
+We're in 2026. I mean, 60 FPS are the new 30, and I wouldn't play a game at 60 FPS unless
+
+226
+00:16:34,839 --> 00:16:39,680
+I absolutely needed to or unless the game was made to work with 60 FPS.
+
+227
+00:16:39,680 --> 00:16:42,540
+Uh let's say for example, games like
+
+228
+00:16:42,680 --> 00:16:45,160
+like platform games, fighting games.
+
+229
+00:16:45,160 --> 00:16:48,720
+On that regard, I am okay, let's say.
+
+230
+00:16:48,720 --> 00:16:53,640
+But any other game, especially where I need to move the camera a lot, yeah, 60 frames
+
+231
+00:16:53,640 --> 00:16:58,080
+are the new 30. So yeah, I would definitely go with frame generation over the 45 base
+
+232
+00:16:58,080 --> 00:16:59,320
+frame rates that we had here.
+
+233
+00:16:59,320 --> 00:17:04,319
+And one more time, in terms of latency, XSS frame generation just does a wonderful job.
+
+234
+00:17:04,319 --> 00:17:09,540
+Considering that our base frame rate should be around 40-something, 40-something.
+
+235
+00:17:10,560 --> 00:17:14,480
+With frame generation on top of it, the latency is just very good.
+
+236
+00:17:14,480 --> 00:17:20,760
+This is perfectly playable for for any story-driven game that you can play.
+
+237
+00:17:20,760 --> 00:17:23,819
+I mean, even when aiming the weapon,
+
+238
+00:17:25,480 --> 00:17:27,680
+yeah, the latency is just very good, believe me.
+
+239
+00:17:27,680 --> 00:17:31,240
+The latency is much better than FSR frame generation, that's for sure.
+
+240
+00:17:31,240 --> 00:17:35,160
+And sorry for not aiming properly because again, I'm feeding my my child.
+
+241
+00:17:35,160 --> 00:17:40,400
+She's here, by the way. Uh and yeah, I mean, it is just a much better experience in
+
+242
+00:17:40,400 --> 00:17:42,760
+terms of latency than FSR frame generation.
+
+243
+00:17:42,760 --> 00:17:45,440
+And the quality, the quality is very nice as well.
+
+244
+00:17:45,440 --> 00:17:52,280
+So, if Intel actually had a better upscaler, if XeSS was on par with FSR 4 or DLSS 4,
+
+245
+00:17:52,280 --> 00:17:55,040
+the frame generation quality would be also much much better.
+
+246
+00:17:55,040 --> 00:18:01,000
+So, I really hope that they bring a better XeSS upscaler because their frame generation
+
+247
+00:18:01,000 --> 00:18:04,680
+is already ahead of FSR's frame generation.
+
+248
+00:18:04,680 --> 00:18:10,320
+Damn. And if we put quality aside, even the four times mode is actually impressive.
+
+249
+00:18:10,320 --> 00:18:13,120
+And again, the frame timeline is not spiking with the four times mode.
+
+250
+00:18:13,120 --> 00:18:17,720
+This all to say that I am very impressed with XeSS multi-frame generation.
+
+251
+00:18:17,720 --> 00:18:20,640
+And I've been testing DLSS multi-frame generation.
+
+252
+00:18:20,640 --> 00:18:23,280
+I tested FSR multi-frame generation modes.
+
+253
+00:18:23,280 --> 00:18:25,920
+I tested now XeSS multi-frame generation.
+
+254
+00:18:25,920 --> 00:18:30,480
+And I can tell you for sure that the best frame generation right now, in terms of multi-frame
+
+255
+00:18:30,480 --> 00:18:33,880
+generation, is DLSS multi-frame generation, for sure.
+
+256
+00:18:33,880 --> 00:18:36,360
+Then it comes XeSS multi-frame generation.
+
+257
+00:18:36,360 --> 00:18:41,440
+And in the end, it comes AMD because they don't really have multi-frame generation like
+
+258
+00:18:41,440 --> 00:18:43,800
+officially. You need mods to run it.
+
+259
+00:18:43,800 --> 00:18:47,960
+And even with the recent Redstone frame generation, even in terms of the normal frame
+
+260
+00:18:47,960 --> 00:18:53,080
+generation, I must say that I still prefer XeSS frame generation, even if we're talking
+
+261
+00:18:53,080 --> 00:18:58,280
+about the two times mode. In most titles, I still prefer XeSS frame generation because
+
+262
+00:18:58,280 --> 00:19:03,120
+it has lower input latency. I really hope that Intel brings a new upscaler.
+
+263
+00:19:03,120 --> 00:19:08,000
+And I really hope that they bring XeSS multi-frame generation to everyone because if
+
+264
+00:19:08,000 --> 00:19:12,800
+they do, if they bring multi-frame generation for every single user like AMD and so
+
+265
+00:19:12,800 --> 00:19:18,480
+on. Yeah. What will happen is that AMD users will be using XCSS multi-frame generation
+
+266
+00:19:18,480 --> 00:19:25,800
+and frame generation instead of FSR frame generation because it is objectively better.
+
+267
+00:19:25,800 --> 00:19:27,080
+Thank you very much for watching, guys.
+
+268
+00:19:27,080 --> 00:19:31,960
+That's all for this video. I hope you enjoyed it and sorry for for not delivering the
+
+269
+00:19:31,960 --> 00:19:33,120
+most information that I could.
+
+270
+00:19:33,120 --> 00:19:35,280
+Again, I'm recording like 3:00 a.m.
+
+271
+00:19:35,280 --> 00:19:37,760
+because of my um of my daughter.
+
+272
+00:19:37,760 --> 00:19:43,560
+I'm now feeding her and so I'm a I'm a bit like handicapped here, but I did the best
+
+273
+00:19:43,560 --> 00:19:47,320
+that I could right now. Thank you very much for watching and see you in the next video.
+
+274
+00:19:47,320 --> 00:19:49,600
+By the way, leave a comment in the comment section.
+
+275
+00:19:49,600 --> 00:19:57,100
+Let me know if you tested or not XCSS multi-frame generation because again, very impressive.
+
+276
+00:19:57,160 --> 00:19:58,660
+Cheers.
+
+277
+00:20:03,248 --> 00:20:04,748
+>> [music]
+
+278
+00:20:09,798 --> 00:20:11,298
+[music]
+
+279
+00:20:20,934 --> 00:20:22,434
+[music]
+
+280
+00:20:32,724 --> 00:20:34,224
+[music]
+

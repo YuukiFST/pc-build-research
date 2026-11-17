@@ -1,0 +1,1052 @@
+1
+00:00:05,440 --> 00:00:09,280
+If you play [music] games with upscaling enabled and you want to upgrade to an upper
+
+2
+00:00:09,280 --> 00:00:16,240
+mid-range graphics card in 2025, should you purchase the GeForce RTX 570 Ti or the Radeon
+
+3
+00:00:16,240 --> 00:00:21,359
+RX 9070 XT? That's what I'll be diving into today, comparing the GeForce card using
+
+4
+00:00:21,359 --> 00:00:24,800
+DLSS4 to the Radeon card using FSR4.
+
+5
+00:00:24,800 --> 00:00:30,160
+Along with data from our previous videos looking into the RTX 5070 and RX970, we'll
+
+6
+00:00:30,160 --> 00:00:33,520
+have a great picture of how the mid-range market is stacking up.
+
+7
+00:00:33,520 --> 00:00:38,879
+Right now, there's a price gap between the 5070 Ti and 9070 XT, though that gap is not
+
+8
+00:00:38,879 --> 00:00:40,559
+quite as large as it should be.
+
+9
+00:00:40,559 --> 00:00:46,960
+The 5070Ti is available at its $750 US MSRP with several base models in stock at places
+
+10
+00:00:46,960 --> 00:00:53,360
+like Newegg. The 9070 XT though is still bottoming out around $650 US, which is $50
+
+11
+00:00:53,360 --> 00:00:58,000
+above its MSRP. Does this affect the comparison in any significant way?
+
+12
+00:00:58,000 --> 00:01:00,399
+Let's find out after this quick message.
+
+13
+00:01:00,399 --> 00:01:05,040
+Today's sponsor spot is brought to you by Wolfbox and their Mega Flow handheld turbo
+
+14
+00:01:05,040 --> 00:01:12,159
+fans. The Meggaflow 100 features a 150,000 RPM brushless motor that enables a wind speed
+
+15
+00:01:12,159 --> 00:01:17,200
+of 45 m/s and offers up to 100 minutes of run time.
+
+16
+00:01:17,200 --> 00:01:21,759
+This makes it ideal for heavy duty tasks like cleaning your PC while still being capable
+
+17
+00:01:21,759 --> 00:01:24,560
+of easier jobs with variable speed control.
+
+18
+00:01:24,560 --> 00:01:29,119
+There's also the Mega Flow 50, a more budget friendly option that still packs impressive
+
+19
+00:01:29,119 --> 00:01:36,159
+power with a 110,000 RPM motor, three-speed settings, and up to 240 minutes of
+
+20
+00:01:36,159 --> 00:01:41,360
+run time. Both models come with a handful of attachments and are charged via USB type-C
+
+21
+00:01:41,360 --> 00:01:45,680
+for maximum convenience. So, for more information, please check the link in the video
+
+22
+00:01:45,680 --> 00:01:47,180
+description.
+
+23
+00:01:47,200 --> 00:01:51,200
+As with previous videos in this series, the idea here is to provide a different data
+
+24
+00:01:51,200 --> 00:01:55,200
+set to our day one reviews, which largely focus on native performance at a range of
+
+25
+00:01:55,200 --> 00:02:00,000
+resolutions. Native data is also included today, but the focus is the main upscaling
+
+26
+00:02:00,000 --> 00:02:03,840
+modes at 1440p, quality, balanced, and performance.
+
+27
+00:02:03,840 --> 00:02:08,000
+We want to see what sort of frame rates you can expect in a realistic gaming configuration.
+
+28
+00:02:08,000 --> 00:02:10,879
+Does DLSS4 or FSR4 scale better?
+
+29
+00:02:10,879 --> 00:02:15,520
+And what sort of modes are required to match the output performance between each model?
+
+30
+00:02:15,520 --> 00:02:19,360
+As is the case with any upscaling benchmarks, it's important to brush up on the visual
+
+31
+00:02:19,360 --> 00:02:24,800
+differences between DLSS4 and FSR4 because they do not output an identical image.
+
+32
+00:02:24,800 --> 00:02:28,640
+And so any performance testing done in this way is not applesto apples.
+
+33
+00:02:28,640 --> 00:02:31,680
+We have a lot of in-depth content right here on the channel that goes into how these
+
+34
+00:02:31,680 --> 00:02:36,720
+upscalers compare. And they are important companions for this sort of performance testing.
+
+35
+00:02:36,720 --> 00:02:42,400
+For testing today, I'm using the MSI Ventus 3XOC version of the RTX 5070 Ti and the
+
+36
+00:02:42,400 --> 00:02:49,200
+Sapphire Pulse version of the RX970 XT in addition to the MSI Vanguard SOC RTX 570 and
+
+37
+00:02:49,200 --> 00:02:52,000
+ASRock Steel Legend OC RX970.
+
+38
+00:02:52,000 --> 00:02:56,239
+As these are different models, some of which have factory overclocks, all GPUs have
+
+39
+00:02:56,239 --> 00:03:00,239
+been set to base spec clocks for testing, which is the standard way we benchmark.
+
+40
+00:03:00,239 --> 00:03:06,319
+CPU being used here is the Ryzen 7 9800 X3D, 32 gig of DDR5 6000 CL30 memory, and the
+
+41
+00:03:06,319 --> 00:03:10,080
+very latest game updates, Windows updates, and drivers have been used as of earlier
+
+42
+00:03:10,080 --> 00:03:11,920
+this week when the testing was conducted.
+
+43
+00:03:11,920 --> 00:03:16,239
+So 581.57 for Nvidia, 25.10.1 for AMD.
+
+44
+00:03:16,239 --> 00:03:20,640
+In both the GeForce and Radon driver utilities, I've enabled the global override feature
+
+45
+00:03:20,640 --> 00:03:25,760
+that upgrades games to the latest versions of DLSS4 and FSR4, respectively.
+
+46
+00:03:25,760 --> 00:03:30,799
+Let's get into it. Horizon Zero Dawn Remastered runs slightly better on the Radeon model
+
+47
+00:03:30,799 --> 00:03:35,440
+with the 9070 XT coming in 4% faster using native rendering with this lead extending
+
+48
+00:03:35,440 --> 00:03:37,680
+to 6% using quality upscaling.
+
+49
+00:03:37,680 --> 00:03:41,760
+Both of these GPUs offer a nice high refresh rate experience in this title when upscaling
+
+50
+00:03:41,760 --> 00:03:45,519
+is enabled and there isn't much to be gained using settings below the quality mode.
+
+51
+00:03:45,519 --> 00:03:51,040
+The 5070 Ti offers performance most similar to the RX970 in this title.
+
+52
+00:03:51,040 --> 00:03:54,879
+In Ratchet and Clank Rift Apart, I'm testing using the very high preset with rate tracing
+
+53
+00:03:54,879 --> 00:03:58,159
+enabled. And this is relatively easy for these GPUs to render.
+
+54
+00:03:58,159 --> 00:04:04,400
+The RTX 570Ti is the faster card in this game as it's 16% faster than the 9070 XT using
+
+55
+00:04:04,400 --> 00:04:08,480
+native rendering and 15% faster using quality upscaling.
+
+56
+00:04:08,480 --> 00:04:12,080
+This means that to get the same performance out of these models, the GeForce card can
+
+57
+00:04:12,080 --> 00:04:17,199
+use DLSS quality mode, whereas the Radeon card has to use FSR performance, which delivers
+
+58
+00:04:17,199 --> 00:04:19,359
+noticeably worse visual quality.
+
+59
+00:04:19,359 --> 00:04:24,560
+The 5070 Ti and 9070 XT are neck andneck using native rendering in The Last of Us Part
+
+60
+00:04:24,560 --> 00:04:30,320
+One, but the GeForce model manages to edge ahead by a slim 3% margin when quality upscaling
+
+61
+00:04:30,320 --> 00:04:35,360
+is enabled. At most, I saw a 5% advantage to the GeForce card using the performance
+
+62
+00:04:35,360 --> 00:04:39,919
+mode, but for the most part, these models offer a similar experience, around 10% ahead
+
+63
+00:04:39,919 --> 00:04:41,740
+of the RX970.
+
+64
+00:04:42,479 --> 00:04:47,680
+Spider-Man 2 is faster on the RTX 5070 Ti, especially when upscaling is enabled.
+
+65
+00:04:47,680 --> 00:04:53,600
+The GeForce model goes from 11% faster than the 9070 XT using native rendering to 19%
+
+66
+00:04:53,600 --> 00:04:55,680
+faster when quality upscaling is used.
+
+67
+00:04:55,680 --> 00:04:59,120
+And there was a significant 30% lead in 1% lows.
+
+68
+00:04:59,120 --> 00:05:03,199
+This is of course with ray tracing enabled, but it seems that DLSS4 scales a lot better
+
+69
+00:05:03,199 --> 00:05:08,320
+than FSR4 in this title. And overall, the game is nicer to play in this configuration
+
+70
+00:05:08,320 --> 00:05:15,440
+on the RTX 5070 Ti. Assassin's Creed Shadows is a clear win for the RX970 XT, offering
+
+71
+00:05:15,440 --> 00:05:18,000
+15% more performance using native rendering.
+
+72
+00:05:18,000 --> 00:05:22,960
+And although this narrows to 10% using quality upscaling, it's still clearly faster.
+
+73
+00:05:22,960 --> 00:05:26,880
+I only saw this gap shrink using performance mode upscaling, which is probably not a
+
+74
+00:05:26,880 --> 00:05:29,759
+configuration most people would use at 1440p.
+
+75
+00:05:29,759 --> 00:05:33,759
+And in general, this is a title where upscaling is less effective than on average in
+
+76
+00:05:33,759 --> 00:05:37,360
+terms of the performance boost it provides compared to native.
+
+77
+00:05:37,360 --> 00:05:42,240
+While performance was neck andneck between the 5070 Ti and 970 XT in the Last of Us
+
+78
+00:05:42,240 --> 00:05:47,840
+Part One, in the sequel, I found the Radeon model to be ahead by 13% using native rendering
+
+79
+00:05:47,840 --> 00:05:50,560
+and 9% using quality upscaling.
+
+80
+00:05:50,560 --> 00:05:57,039
+The RX970 was also the faster GPU here, offering 5% more performance than the 5070 Ti
+
+81
+00:05:57,039 --> 00:05:58,539
+upscaling.
+
+82
+00:05:58,560 --> 00:06:04,800
+Ghost of Sushima is also faster on the 9070 XT, coming in 8% ahead of the 5070Ti using
+
+83
+00:06:04,800 --> 00:06:08,720
+quality upscaling, which is similar to the results using native rendering.
+
+84
+00:06:08,720 --> 00:06:14,720
+This is another title where the 5070 Ti is a closer match to the RX 9070 as it's just
+
+85
+00:06:14,720 --> 00:06:19,759
+3% faster than that model. Stalker 2 is one of the more difficult games to run across
+
+86
+00:06:19,759 --> 00:06:24,080
+the selection being tested today, and it's an interesting case of FSR4 scaling a little
+
+87
+00:06:24,080 --> 00:06:27,680
+better on Radeon hardware than DLSS4 on GeForce.
+
+88
+00:06:27,680 --> 00:06:33,360
+This is because using native rendering, the 5070Ti is 12% faster than the 9070 XT, but
+
+89
+00:06:33,360 --> 00:06:37,680
+the margin drops to just a 3% advantage when quality upscaling is enabled.
+
+90
+00:06:37,680 --> 00:06:42,880
+1% lows in our test area also don't push much above 60 FPS regardless of what upscaling
+
+91
+00:06:42,880 --> 00:06:47,600
+setting is used, which is a problem related to Unreal Engine 5 traversal stutter.
+
+92
+00:06:47,600 --> 00:06:52,880
+Marvel Rivals is a close battle with the 5070 Ti slightly ahead of the 1970 XT.
+
+93
+00:06:52,880 --> 00:06:57,600
+There's a 4% margin using native rendering and a 5% margin using quality upscaling.
+
+94
+00:06:57,600 --> 00:07:01,520
+At lower upscaling settings like performance, the two cards are basically offering the
+
+95
+00:07:01,520 --> 00:07:07,360
+same experience. Kingdom Come Deliverance 2 is a win for the RTX 5070Ti, offering 10%
+
+96
+00:07:07,360 --> 00:07:12,000
+more performance than the 9070 XT using native rendering and 12% more performance using
+
+97
+00:07:12,000 --> 00:07:16,960
+quality upscaling. However, this is largely seen when viewing average performance only.
+
+98
+00:07:16,960 --> 00:07:21,199
+1% lows are much closer between these models, so the Radeon card is more consistent
+
+99
+00:07:21,199 --> 00:07:27,660
+when upscaling is enabled. Natively, the 5070 Ti also has a lead in 1% low performance.
+
+100
+00:07:28,000 --> 00:07:33,120
+Star Wars Outlaws is a title where we previously saw FSR4 scaling much better than DLSS4,
+
+101
+00:07:33,120 --> 00:07:36,720
+and this is also true when adding in the 5070 Ti results.
+
+102
+00:07:36,720 --> 00:07:42,720
+The 5070 Ti goes from 8% faster than the 9070 XT using native rendering to 8% slower
+
+103
+00:07:42,720 --> 00:07:48,720
+using quality upscaling. This is because the 970TXT runs the title 39% faster with quality
+
+104
+00:07:48,720 --> 00:07:53,599
+upscaling versus native, but the 5070 Ti only runs 18% faster.
+
+105
+00:07:53,599 --> 00:07:59,039
+When upscaling is used, the 5070Ti performs more like an RX970, which you wouldn't have
+
+106
+00:07:59,039 --> 00:08:01,840
+known if we just looked at native results.
+
+107
+00:08:01,840 --> 00:08:07,039
+Hunt Showdown is basically a tie between the 9070 XT and 5070 Ti with the Radeon model
+
+108
+00:08:07,039 --> 00:08:10,240
+ahead by 3% whether we use upscaling or not.
+
+109
+00:08:10,240 --> 00:08:14,560
+At launch, the GeForce model was significantly faster in this title, but driver optimizations
+
+110
+00:08:14,560 --> 00:08:18,960
+have brought the 9070 XT back to where it should be in a game that is still relatively
+
+111
+00:08:18,960 --> 00:08:21,919
+popular despite launching over 5 years ago.
+
+112
+00:08:21,919 --> 00:08:27,759
+In God of War Ragnarok, the 5070 Ti and 9070 XT start out neck andneck at native rendering,
+
+113
+00:08:27,759 --> 00:08:32,800
+but the 9070 XT is able to take a 5% lead when quality upscaling is used.
+
+114
+00:08:32,800 --> 00:08:38,959
+The 5070 Ti is still faster than a 9070 at a given quality mode and up to 13% faster
+
+115
+00:08:38,959 --> 00:08:43,839
+using native rendering, but typically it sits between these two Radeon models.
+
+116
+00:08:43,839 --> 00:08:48,560
+Stella Blade is a bad game for Radeon with the 5070 Ti delivering its best result yet
+
+117
+00:08:48,560 --> 00:08:54,880
+relative to the 970 XT. Using native rendering, it's 29% faster and a similar 27% margin
+
+118
+00:08:54,880 --> 00:08:56,880
+is seen using quality upscaling.
+
+119
+00:08:56,880 --> 00:09:01,040
+The GeForce card also has much higher 1% low performance in the area we test.
+
+120
+00:09:01,040 --> 00:09:03,120
+a 30% difference using quality upscaling.
+
+121
+00:09:03,120 --> 00:09:06,959
+So AMD has some work to do to improve performance in this title.
+
+122
+00:09:06,959 --> 00:09:11,200
+F125 is another example of the fastest card changing depending on the metric that we
+
+123
+00:09:11,200 --> 00:09:17,120
+look at. Natively, the 5070 Ti is 6% faster than the 970 XT, but this switches to the
+
+124
+00:09:17,120 --> 00:09:22,720
+970 XT being 2% faster when viewing average frame rates using quality upscaling.
+
+125
+00:09:22,720 --> 00:09:27,040
+Additionally though, the 5070Ti is 9% faster in terms of 1% lows.
+
+126
+00:09:27,040 --> 00:09:30,720
+So, the GeForce model is more consistent, and this is what ultimately makes it the better
+
+127
+00:09:30,720 --> 00:09:36,480
+choice for this game. Cyberpunk 2077 using the ultra ray tracing preset is the heaviest
+
+128
+00:09:36,480 --> 00:09:39,440
+example of ray tracing out of the games we're testing today.
+
+129
+00:09:39,440 --> 00:09:45,279
+The 570 Ti is unsurprisingly 18% faster using this configuration when rendering natively,
+
+130
+00:09:45,279 --> 00:09:49,040
+and 13% faster on average using quality upscaling.
+
+131
+00:09:49,040 --> 00:09:54,560
+But like we saw in F125, there is a larger difference in 1% lows with the 5070 Ti having
+
+132
+00:09:54,560 --> 00:09:57,360
+a 24% lead there using quality upscaling.
+
+133
+00:09:57,360 --> 00:10:02,160
+So, not only is the 5070Ti faster, it's also the more consistent GPU.
+
+134
+00:10:02,160 --> 00:10:07,040
+Once you get down to models like the RX970, frame pacing is noticeably worse as the
+
+135
+00:10:07,040 --> 00:10:09,680
+card is only hovering around the 60 fps mark.
+
+136
+00:10:09,680 --> 00:10:13,519
+So, any dips below that, especially the sorts of dips we're seeing here, does have more
+
+137
+00:10:13,519 --> 00:10:18,079
+impact. There's no major difference between these models when viewing Hogwarts Legacy
+
+138
+00:10:18,079 --> 00:10:20,079
+performance using the ultra preset.
+
+139
+00:10:20,079 --> 00:10:24,160
+Natively, the GeForce card is slightly faster and then using upscaling, the two are
+
+140
+00:10:24,160 --> 00:10:28,800
+identical, so it's pretty safe to call this a tie whether we look at average or 1% low
+
+141
+00:10:28,800 --> 00:10:33,600
+numbers. Borderlands 4 is another title that offers similar performance on both the
+
+142
+00:10:33,600 --> 00:10:37,519
+5070 Ti and 97TXT using the badass preset.
+
+143
+00:10:37,519 --> 00:10:42,720
+At most, the 970 XT was 2% faster using quality upscaling, but this margin is close
+
+144
+00:10:42,720 --> 00:10:48,560
+enough we call it a tie. Mafia, the Old Country runs better on the RX970 XT, coming
+
+145
+00:10:48,560 --> 00:10:54,640
+in 9% faster than the 5070 Ti native rendering and 13% faster using quality upscaling.
+
+146
+00:10:54,640 --> 00:11:00,240
+The 5070 Ti performs more like an RX970 in this title, with the 9070 still slightly
+
+147
+00:11:00,240 --> 00:11:03,279
+ahead. So, this is quite a good result for Radeon.
+
+148
+00:11:03,279 --> 00:11:07,040
+On the flip side, Dying Light the Beast runs best on GeForce GPUs.
+
+149
+00:11:07,040 --> 00:11:12,480
+Natively, the 5070 Ti is 19% faster than the 9070 XT, which is one of the larger margins
+
+150
+00:11:12,480 --> 00:11:14,240
+we've seen in favor of GeForce.
+
+151
+00:11:14,240 --> 00:11:18,720
+And while this gap shrinks to 14% using quality upscaling, it's still the clearly faster
+
+152
+00:11:18,720 --> 00:11:24,640
+GPU. The 9070 XT needs to use at least bounced upscaling to get in the ballpark of the
+
+153
+00:11:24,640 --> 00:11:31,200
+5070 Ti quality upscaling. We saw similar performance between the 5070 Ti and 9070 XT
+
+154
+00:11:31,200 --> 00:11:36,640
+in the Altters. The GeForce model was 3% faster natively and the Radeon model 4% faster
+
+155
+00:11:36,640 --> 00:11:41,519
+using quality upscaling. This is an example where the 970 XT tended to have better 1%
+
+156
+00:11:41,519 --> 00:11:46,079
+low performance at a similar average frame rate and FSR4 tended to scale a little better
+
+157
+00:11:46,079 --> 00:11:47,740
+than DLSS4.
+
+158
+00:11:47,839 --> 00:11:51,519
+The last title I'm looking at is Battlefield 6 in a custom bot match.
+
+159
+00:11:51,519 --> 00:11:56,640
+Using native rendering at 1440p with the overkill preset, the 5070 Ti was 5% faster
+
+160
+00:11:56,640 --> 00:12:01,920
+than the 970 XT. This lead extended to 9% when using quality upscaling and 11% using
+
+161
+00:12:01,920 --> 00:12:06,079
+balanced upscaling. So DLSS is scaling a little better than FSR here.
+
+162
+00:12:06,079 --> 00:12:10,399
+1% low performance is closer between these models, but typically the GeForce card offers
+
+163
+00:12:10,399 --> 00:12:15,360
+the faster experience. Now it's time to look at the 22 game average calculated using
+
+164
+00:12:15,360 --> 00:12:20,959
+a Geomine. We'll start off by looking at native rendering where the RTX 570 Ti is 5%
+
+165
+00:12:20,959 --> 00:12:26,560
+faster than the RX 9070 XT. That's basically the same margin as we saw in our 55 game
+
+166
+00:12:26,560 --> 00:12:32,079
+benchmark earlier this year, but a little different to our more recent 9070 XT retest
+
+167
+00:12:32,079 --> 00:12:35,920
+where we noted the 970 XT is now faster than it was at launch.
+
+168
+00:12:35,920 --> 00:12:41,360
+In that video, we found the 970 XT was around 3% ahead of the 5070 Ti across a 16 game
+
+169
+00:12:41,360 --> 00:12:45,839
+average, but this was largely using rasterized titles, whereas this game sample today
+
+170
+00:12:45,839 --> 00:12:48,639
+is a mixture of raster and ray tracing.
+
+171
+00:12:48,639 --> 00:12:52,959
+However, when using quality upscaling, the margin between these models is reduced to
+
+172
+00:12:52,959 --> 00:12:58,320
+the point where the 5070 Ti is just 2% faster, making it effectively a tie.
+
+173
+00:12:58,320 --> 00:13:03,360
+I saw similar margins using lower upscaling modes, 3% faster with bounced, and 2% faster
+
+174
+00:13:03,360 --> 00:13:06,880
+with performance along with very similar 1% low performance.
+
+175
+00:13:06,880 --> 00:13:12,480
+So, across a decent sample of games at 1440p, both raster and ray tracing using typical
+
+176
+00:13:12,480 --> 00:13:18,639
+upscaling settings, the RTX 5070Ti and RX 9070 XT are very similar.
+
+177
+00:13:18,639 --> 00:13:25,360
+This data also shows that the 5070 Ti is 15% faster than the RX970 using native rendering
+
+178
+00:13:25,360 --> 00:13:28,399
+and 9% faster using quality upscaling.
+
+179
+00:13:28,399 --> 00:13:33,600
+This means that a typical performance match is the RX970 using balanced upscaling and
+
+180
+00:13:33,600 --> 00:13:36,800
+the RTX 5070Ti using quality upscaling.
+
+181
+00:13:36,800 --> 00:13:41,680
+The 5070Ti is definitely faster and this enables a better visual output, but they're
+
+182
+00:13:41,680 --> 00:13:44,700
+not that far apart at 1440p.
+
+183
+00:13:44,880 --> 00:13:50,560
+On the other hand, the 5070Ti is 27% faster than the 5070 using native rendering and
+
+184
+00:13:50,560 --> 00:13:53,200
+24% faster using quality upscaling.
+
+185
+00:13:53,200 --> 00:13:58,720
+So there's no DLSS4 configuration the 5070 can use that matches the performance of the
+
+186
+00:13:58,720 --> 00:14:05,519
+5070 TI using DLSS4. In fact, what the 5070 can do with quality upscaling is very similar
+
+187
+00:14:05,519 --> 00:14:08,720
+to what the 5070 Ti can do natively.
+
+188
+00:14:08,720 --> 00:14:14,000
+When we look at the spread of results between the 5070Ti and 970 XT using native rendering,
+
+189
+00:14:14,000 --> 00:14:18,560
+we do see more examples where the 5070 Ti is more than 5% faster.
+
+190
+00:14:18,560 --> 00:14:23,360
+This was the case in nine games, whereas the 970 XT was more than 5% faster in four
+
+191
+00:14:23,360 --> 00:14:29,360
+games. Typically, the 5070 Ti performs better in rayraced examples like Cyberpunk 2077,
+
+192
+00:14:29,360 --> 00:14:31,440
+Ratchet and Clank, and Spider-Man 2.
+
+193
+00:14:31,440 --> 00:14:35,440
+But this isn't always the case, as games like Stella Blade, and Dying Like the Beast
+
+194
+00:14:35,440 --> 00:14:40,480
+do not use ray tracing. When we switch to looking at quality upscaling, things even
+
+195
+00:14:40,480 --> 00:14:46,000
+out. There are seven games where the 570 Ti was more than 5% faster, 10 games that were
+
+196
+00:14:46,000 --> 00:14:50,959
+effectively tied, and five games where the 5070 Ti was more than 5% slower.
+
+197
+00:14:50,959 --> 00:14:54,800
+So, these two cards are both evenly matched on average and when looking at the spread
+
+198
+00:14:54,800 --> 00:15:00,399
+of results. So, at the end of the day, would we recommend gamers purchase the RTX 570
+
+199
+00:15:00,399 --> 00:15:07,760
+Ti or the RX 9070 XT? Well, if both GPUs were available at the MSRP, $750
+
+200
+00:15:07,760 --> 00:15:14,959
+for the 5070 Ti, $600 for the 9070 XT, I think the Radeon model is the obvious choice.
+
+201
+00:15:14,959 --> 00:15:20,720
+Performance is basically the same as the 5070 Ti when upscaling is used, and the 970TXT
+
+202
+00:15:20,720 --> 00:15:26,639
+is 20% cheaper. If both cards are available at the MSRP in your region, with the Radeon
+
+203
+00:15:26,639 --> 00:15:31,120
+model sitting 20% cheaper, the 970TXT is the one to get.
+
+204
+00:15:31,120 --> 00:15:34,959
+Of course, there are nuances to this discussion because even with very similar performance
+
+205
+00:15:34,959 --> 00:15:38,720
+on average, the 5070 Ti is still the better overall product.
+
+206
+00:15:38,720 --> 00:15:40,240
+It has a stronger feature set.
+
+207
+00:15:40,240 --> 00:15:44,720
+DLSS4 is supported in more titles and typically has the best image quality.
+
+208
+00:15:44,720 --> 00:15:49,600
+And older titles have a decent fallback upscaler in DLSS 3 or 2.
+
+209
+00:15:49,600 --> 00:15:54,639
+While the 970 XT gaming experience is similar to the 5070 Ti in titles that support
+
+210
+00:15:54,639 --> 00:15:59,600
+FSR4, it's a very different experience in titles that don't, where the GeForce card
+
+211
+00:15:59,600 --> 00:16:01,920
+has a large image quality advantage.
+
+212
+00:16:01,920 --> 00:16:06,720
+The 970 XT doesn't have a raw performance advantage that's able to overcome this.
+
+213
+00:16:06,720 --> 00:16:11,759
+For example, using native rendering, while the 5070 Ti would use quality upscaling.
+
+214
+00:16:11,759 --> 00:16:15,199
+Whether or not this difference in upscaler support matters to you depends heavily on
+
+215
+00:16:15,199 --> 00:16:20,399
+the sorts of games you play. If you largely stick to the latest releases, FSR4 support
+
+216
+00:16:20,399 --> 00:16:22,160
+has been very good across this year.
+
+217
+00:16:22,160 --> 00:16:26,240
+AMD has been on top of getting this feature in brand new titles like Battlefield 6 Day
+
+218
+00:16:26,240 --> 00:16:30,000
+1, and I'm reasonably confident that will continue in the future.
+
+219
+00:16:30,000 --> 00:16:33,839
+So, for those sorts of gamers, what we've been talking about throughout this video will
+
+220
+00:16:33,839 --> 00:16:38,240
+apply most of the time. But if you play a mixture of games, including favorites from
+
+221
+00:16:38,240 --> 00:16:42,560
+past years, broader DLSS support may be more appealing.
+
+222
+00:16:42,560 --> 00:16:46,639
+With all of that said, I think the price and cost per frame difference between the 1970
+
+223
+00:16:46,639 --> 00:16:51,920
+XT and 570HI at MSRP mitigates this feature gap and makes the Radeon model the more
+
+224
+00:16:51,920 --> 00:16:57,759
+attractive option. Even in heavier ray tracing examples like Cyberpunk 2077 with ultra
+
+225
+00:16:57,759 --> 00:17:04,799
+ray tracing. Yes, the 5070 Ti is 13% faster on average with 24% better 1% lows, but
+
+226
+00:17:04,799 --> 00:17:07,360
+it's also 25% more expensive.
+
+227
+00:17:07,360 --> 00:17:11,039
+At this point, the rate tracing performance gap is only going to matter the most if
+
+228
+00:17:11,039 --> 00:17:15,520
+you're interested in extreme examples like path tracing, where previously we've shown
+
+229
+00:17:15,520 --> 00:17:21,120
+the 5070 Ti to be somewhat usable and much faster than the 9070 XT.
+
+230
+00:17:21,120 --> 00:17:26,559
+Is a better experience in a handful of path trace games worth spending 25% more when
+
+231
+00:17:26,559 --> 00:17:29,039
+performance is similar outside of those games?
+
+232
+00:17:29,039 --> 00:17:33,679
+Even as someone that mostly plays single player titles, I'd say no.
+
+233
+00:17:33,679 --> 00:17:41,039
+Right now though, the 9070 XT is $650 US while the 5070 Ti is $750, reducing
+
+234
+00:17:41,039 --> 00:17:47,440
+the margin to just $100, which makes the 9070 XT 13% cheaper instead of the 20% cheaper
+
+235
+00:17:47,440 --> 00:17:51,840
+that it should be. That certainly makes the 970 XT less attractive.
+
+236
+00:17:51,840 --> 00:17:57,120
+But given the models offer similar performance using upscaling at 1440p, I don't think
+
+237
+00:17:57,120 --> 00:18:00,640
+opting for the 9070 XT is an outrageous decision.
+
+238
+00:18:00,640 --> 00:18:06,059
+It's okay value, but not the good value it would be if it was $600.
+
+239
+00:18:06,080 --> 00:18:09,260
+The real winner here appears to be the RX970,
+
+240
+00:18:09,360 --> 00:18:15,520
+even in a comparison to the 5070 Ti, as it's available at its $550 MSRP.
+
+241
+00:18:15,520 --> 00:18:21,600
+This makes the 5070 Ti 36% more expensive for just 9% more performance when upscaling
+
+242
+00:18:21,600 --> 00:18:28,160
+is used at 1440p. On a cost per frame basis, this makes the 9070 20% cheaper per frame,
+
+243
+00:18:28,160 --> 00:18:29,840
+which is a very decent position.
+
+244
+00:18:29,840 --> 00:18:35,280
+And this is the same difference we should see between the 9070 XT and 5070 Ti at their
+
+245
+00:18:35,280 --> 00:18:37,340
+respective MSRPs.
+
+246
+00:18:37,440 --> 00:18:42,640
+There are some occasional examples where the 5070Ti is much faster than the 9070, but
+
+247
+00:18:42,640 --> 00:18:47,520
+most of the time the 9070 is within the same ballpark and you can achieve similar results
+
+248
+00:18:47,520 --> 00:18:49,280
+through small setting tweaks.
+
+249
+00:18:49,280 --> 00:18:53,760
+That seems reasonable given the $200 price difference and crucially both cards have
+
+250
+00:18:53,760 --> 00:18:58,000
+the same amount of VRAM. In Australia, things are even more favorable to Radeon.
+
+251
+00:18:58,000 --> 00:19:02,240
+Right now, the RTX 570 Ti is available as low as $1,400.
+
+252
+00:19:02,240 --> 00:19:05,280
+And the RX970 XT is at $1,100.
+
+253
+00:19:05,280 --> 00:19:10,559
+So, this is the 20% cost saving we should be seeing in the US at MSRP.
+
+254
+00:19:10,559 --> 00:19:17,600
+But the RX970 is just $900, making the 5070 Ti 55% more expensive for
+
+255
+00:19:17,600 --> 00:19:24,799
+just 9% more performance. So, the 9070 XT is good compared to the 5070 Ti, but the RX970
+
+256
+00:19:24,799 --> 00:19:29,520
+is even better. There's not much more to say here, so that's it for this video really.
+
+257
+00:19:29,520 --> 00:19:33,039
+If you appreciate these sorts of comparisons and performance reviews, even months after
+
+258
+00:19:33,039 --> 00:19:36,320
+these cards have launched, then consider subscribing to the channel and supporting us
+
+259
+00:19:36,320 --> 00:19:38,480
+on Patreon. Links to that is in the description below.
+
+260
+00:19:38,480 --> 00:19:42,000
+If you sign up, you get access to some pretty cool benefits like our Discord community,
+
+261
+00:19:42,000 --> 00:19:45,360
+monthly live streams, BTS content, and plenty of other good stuff.
+
+262
+00:19:45,360 --> 00:19:49,100
+So, thanks for watching, and I'll catch you in the next one.
+
+263
+00:19:59,973 --> 00:20:01,473
+>> [music]
+

@@ -60,3 +60,16 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 54 | Arc B580 review | JayzTwoCents | 2024-12-12 | [note](54-jayz-arc-b580-review.md) |
 | 55 | Arc B580 vs RTX 4060, 50 games | Hardware Unboxed | 2025-01-15 | [note](55-hub-b580-vs-rtx-4060-50-games.md) |
 | 56 | Arc B580 CPU overhead fix (driver 7028) | Hardware Unboxed | 2025-09-30 | [note](56-hub-arc-b580-cpu-overhead-fix.md) |
+| 57 | Arc B580 vs RTX 5050, XeSS vs DLSS 4 | Hardware Unboxed | 2025-12-06 | [note](57-hub-b580-vs-rtx-5050-xess-vs-dlss4.md) |
+| 58 | XeSS 3 multi frame generation on Arc | Ancient Gameplays | 2026-02-11 | [note](58-ag-xess-3-multi-frame-generation.md) |
+| 59 | RX 9070 XT vs RTX 5090, Nvidia overhead | Hardware Unboxed | 2026-09-15 | [note](59-hub-rx-9070-xt-vs-rtx-5090-cpu-overhead.md) |
+| 60 | Ryzen 7 9700X vs Core i7-14700K on Windows 24H2 | Hardware Unboxed | 2024-09-17 | [note](60-hub-9700x-vs-14700k-24h2.md) |
+| 61 | RTX 5060 Ti 16GB vs RX 9060 XT 16GB with upscaling | Hardware Unboxed | 2025-07-26 | [note](61-hub-rtx-5060-ti-vs-rx-9060-xt-upscaling.md) |
+| 62 | RX 9060 XT 16GB review | Vex | 2025-06-13 | [note](62-vex-rx-9060-xt-16gb-review.md) |
+| 63 | RX 9070 XT vs RTX 5070 vs RX 9070 with upscaling | Hardware Unboxed | 2025-10-25 | [note](63-hub-rx-9070-xt-vs-rtx-5070-vs-rx-9070-upscaling.md) |
+| 64 | RTX 5070 Ti vs RX 9070 XT with upscaling | Hardware Unboxed | 2025-11-02 | [note](64-hub-rtx-5070-ti-vs-rx-9070-xt-upscaling.md) |
+| 65 | RX 9060 XT 8GB vs 16GB on PCIe 3.0/4.0/5.0 | Hardware Unboxed | 2025-06-11 | [note](65-hub-rx-9060-xt-pcie-3-4-5-8gb-vs-16gb.md) |
+| 66 | 9800X3D in real-world 4K gaming | Hardware Unboxed | 2024-11-11 | [note](66-hub-9800x3d-real-world-4k.md) |
+| 67 | Ryzen 9 9950X review | Gamers Nexus | 2024-08-14 | [note](67-gn-9950x-review.md) |
+| 68 | Ryzen 9 9950X review | Hardware Unboxed | 2024-08-14 | [note](68-hub-ryzen-9-9950x-review.md) |
+| 69 | Ryzen 5 5500X3D review | Gamers Nexus | 2025-08-30 | [note](69-gn-5500x3d-review.md) |

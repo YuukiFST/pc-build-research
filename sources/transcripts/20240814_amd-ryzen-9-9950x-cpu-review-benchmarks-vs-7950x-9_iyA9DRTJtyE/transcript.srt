@@ -1,0 +1,1432 @@
+1
+00:00:00,040 --> 00:00:01,540
+[Music]
+
+2
+00:00:01,880 --> 00:00:07,879
+we're back with the 950x after a hell of a long week working on zen5 efficiency testing
+
+3
+00:00:07,879 --> 00:00:11,400
+if you haven't seen that video go check it out it's on the channel went up like I know
+
+4
+00:00:11,400 --> 00:00:16,279
+16 hours ago or something like that uh but the 950x is up for review now here's a quick
+
+5
+00:00:16,279 --> 00:00:22,480
+price and update the 950x is a $650 CPU direct Alternatives might include the AMD R9
+
+6
+00:00:22,480 --> 00:00:30,000
+7950 X at about 520 bucks us right now the threader for 7960x as a we'll call it cheap
+
+7
+00:00:30,000 --> 00:00:37,040
+HDT part at $1,400 or possibly the upcoming 9900x at $500 the existing
+
+8
+00:00:37,040 --> 00:00:42,719
+7900x is 360 bucks though making it possibly a better Contender depending on what you
+
+9
+00:00:42,719 --> 00:00:48,640
+need and the value finally Intel's 14900 K is 546 bucks but again we have currently
+
+10
+00:00:48,640 --> 00:00:52,960
+paused Intel recommendations until we can evaluate the new micro code fully AMD has
+
+11
+00:00:52,960 --> 00:00:58,519
+some communication problems it always has had problems largely with marketing but this
+
+12
+00:00:58,519 --> 00:01:05,479
+time the communication issues included not telling reviewers that the 950x and 9900x
+
+13
+00:01:05,479 --> 00:01:11,840
+require the same special Windows setup and chipset driver installation steps as the
+
+14
+00:01:11,840 --> 00:01:18,400
+7950 x3d and the 7900 x3d this is really important because you can basically kill like
+
+15
+00:01:18,400 --> 00:01:22,720
+half of the performance if you don't follow the steps now this is not something that's
+
+16
+00:01:22,720 --> 00:01:29,759
+needed for the 7950 X non-3d nor the 7900x this is new for the 950x and 9900x
+
+17
+00:01:29,759 --> 00:01:36,040
+and and AMD decided to tell reviewers 5 days after we got the CPUs so we threw away
+
+18
+00:01:36,040 --> 00:01:42,000
+5 days of data and we started over and I immediately messaged other reviewers including
+
+19
+00:01:42,000 --> 00:01:47,799
+Steve from Hardware unboxed who replied with wellp I better get started and that was
+
+20
+00:01:47,799 --> 00:01:52,280
+how we felt too uh this is you it's it's a complete mess this launch we're going to
+
+21
+00:01:52,280 --> 00:01:55,880
+focus on the product today for most of this maybe I'll comment on it a little bit at
+
+22
+00:01:55,880 --> 00:01:59,560
+the end but for this review we're going to focus on production applications a little
+
+23
+00:01:59,560 --> 00:02:03,799
+bit on power because we think it's more likely you're buying one of these for production
+
+24
+00:02:03,799 --> 00:02:07,479
+than for gaming we do have gaming benchmarks in here though because uh the main goal
+
+25
+00:02:07,479 --> 00:02:11,160
+there is Mak sure it's functioning properly and not massively regressive so let's get
+
+26
+00:02:11,160 --> 00:02:15,599
+started before that this video is brought to you by height and the y70 case the height
+
+27
+00:02:15,599 --> 00:02:20,519
+y70 case has a lot of Polish and heavy attention to detail on the finer points the case
+
+28
+00:02:20,519 --> 00:02:24,879
+can fit radiators that are massive in depth to the side mount has Cooling in the floor
+
+29
+00:02:24,879 --> 00:02:29,239
+of the case for direct intake to the GPU and tries to find a balance between structural
+
+30
+00:02:29,239 --> 00:02:33,959
+support of dust filters without obstructing too much intake the y70 is a follow-up to
+
+31
+00:02:33,959 --> 00:02:38,920
+the popular y60 which got height to where it is today with its cut Corner tempered glass
+
+32
+00:02:38,920 --> 00:02:43,800
+cases the 950x is a 16 core 32 thread part it is accompanied by the 9900x which is a
+
+33
+00:02:43,800 --> 00:02:50,280
+12 core part 24 threads and then for motherboards uh we are running on x670 these CPUs
+
+34
+00:02:50,280 --> 00:02:56,599
+are am5 compatible so they socket into am5 motherboards and the chipsets right now include
+
+35
+00:02:56,599 --> 00:03:01,159
+the 600 series AMD chipsets but in the future hope that within the next couple months
+
+36
+00:03:01,159 --> 00:03:05,640
+it'll be ubiquitous uh there will be 800 series chips sets this is a list of CPUs that
+
+37
+00:03:05,640 --> 00:03:10,519
+require the setup we're about to describe the only processors that require special care
+
+38
+00:03:10,519 --> 00:03:17,720
+are these These are the 7950 x3d the 7900 x3d the 9900x and the 950x we're not talking
+
+39
+00:03:17,720 --> 00:03:21,000
+about thread Ripper today let send those reviews if you want to learn about those the
+
+40
+00:03:21,000 --> 00:03:27,799
+non-3d 750x and 7900x do not get the same treatment core parking is a behavior wherein
+
+41
+00:03:27,799 --> 00:03:32,959
+half of the cpu's cores are parked or functionally doing nothing they are available
+
+42
+00:03:32,959 --> 00:03:37,239
+but they're not assigned to the primary task that you are currently handling so they
+
+43
+00:03:37,239 --> 00:03:42,120
+are basically avoided when scheduling work for something like a video game the affected
+
+44
+00:03:42,120 --> 00:03:48,840
+AMD CPUs have two ccds or two chiplets in addition to the IOD chiplet CPUs like the
+
+45
+00:03:48,840 --> 00:03:55,239
+7800 x3d only have a single chiplet which also has its extra cash with the 7950 x3d
+
+46
+00:03:55,239 --> 00:04:00,200
+and 7900 x3d the reason you would have parked cores is because the extra cash on one
+
+47
+00:04:00,200 --> 00:04:06,400
+CCD bios can be set to favor the CCD with higher frequency or with more cash but you
+
+48
+00:04:06,400 --> 00:04:11,200
+should be using the chipset drivers for all of this if a game is bouncing load indiscriminately
+
+49
+00:04:11,200 --> 00:04:16,000
+between cores across two very different chiplets it's possible that performance is worse
+
+50
+00:04:16,000 --> 00:04:20,320
+it could land on a core where it doesn't have the frequency that would benefit it or
+
+51
+00:04:20,320 --> 00:04:24,479
+that doesn't have the cash that would benefit it if you use core Park and you force
+
+52
+00:04:24,479 --> 00:04:30,440
+it enabled on a CPU that should not have it it will harm the performance massive mely
+
+53
+00:04:30,440 --> 00:04:34,400
+likewise if you don't have core parking on for a CPU that should have it the same thing
+
+54
+00:04:34,400 --> 00:04:39,080
+will happen both can manifest in again double digit percentage impact so we'll talk
+
+55
+00:04:39,080 --> 00:04:42,160
+about how to configure it first and we'll get into some of the downsides now that it's
+
+56
+00:04:42,160 --> 00:04:47,400
+required on the 950x and 9900x if you're not buying this thing today just skip all this
+
+57
+00:04:47,400 --> 00:04:50,919
+stuff and go to the benchmarks but for those of you who are buying it you want to know
+
+58
+00:04:50,919 --> 00:04:55,199
+this first install amd's latest chipset driver with all the features then update Windows
+
+59
+00:04:55,199 --> 00:05:00,240
+and enable Microsoft's game mode enable game bar open the Microsoft store Library library
+
+60
+00:05:00,240 --> 00:05:04,199
+and click on Game Bar to check that it's fully updated then go to the control panel
+
+61
+00:05:04,199 --> 00:05:09,080
+the real one not the settings app power options and select balanc balanced is required
+
+62
+00:05:09,080 --> 00:05:13,000
+AMD says that afterwards you can go into the settings app not the control panel then
+
+63
+00:05:13,000 --> 00:05:17,160
+system power and change power mode to best performance if you want then the system should
+
+64
+00:05:17,160 --> 00:05:21,479
+handle itself but to be sure reboot and run the command that we have on the screen now
+
+65
+00:05:21,479 --> 00:05:25,360
+then you leave the mouse and keyboard alone let the command finish processing this takes
+
+66
+00:05:25,360 --> 00:05:30,360
+a few minutes and after that you can verify that all of this is working by running the
+
+67
+00:05:30,360 --> 00:05:34,240
+next command that's on the screen now in an elevated command prompt this will either
+
+68
+00:05:34,240 --> 00:05:39,319
+say there's no profile found which is the case for core parking off or it'll tell you
+
+69
+00:05:39,319 --> 00:05:43,400
+about the core parking configuration and then save this video and this command for the
+
+70
+00:05:43,400 --> 00:05:47,680
+future in case you ever do an in socket upgrade game bar is the app responsible for
+
+71
+00:05:47,680 --> 00:05:51,199
+determining whether the cores get parked or Not by enabling game mode when it knows
+
+72
+00:05:51,199 --> 00:05:56,280
+if an application is or isn't a game to test it you can open resource monitor open Windows
+
+73
+00:05:56,280 --> 00:06:01,199
+game bar with Windows plus G and then you check the remember this game box you'd relaunch
+
+74
+00:06:01,199 --> 00:06:06,039
+resource Monitor and then go to the CPU Tab and half of the cores should say parked
+
+75
+00:06:06,039 --> 00:06:10,039
+it'll tell you and keep in mind that Microsoft's game bar I'm going to read Patrick
+
+76
+00:06:10,039 --> 00:06:14,639
+wrote this section I'm going to read his quote exactly he says keep in mind Microsoft's
+
+77
+00:06:14,639 --> 00:06:20,560
+game bar is still a huge piece of crap to quote uh we've seen the remember this game
+
+78
+00:06:20,560 --> 00:06:26,360
+box randomly checked and unable to be deactivated so uh basically play with the option
+
+79
+00:06:26,360 --> 00:06:31,000
+at your own risk if you boot with one of these four CPUs and then you later move to
+
+80
+00:06:31,000 --> 00:06:36,919
+a CPU that doesn't require core parking let's say you buy a whatever a 10 800 x3d or
+
+81
+00:06:36,919 --> 00:06:42,880
+something amd's official advice is to reinstall Windows they also say you can try uninstalling
+
+82
+00:06:42,880 --> 00:06:47,160
+then reinstalling the AMD chipset driver as a work around in a situation like that you
+
+83
+00:06:47,160 --> 00:06:51,720
+should use the power CFG command we gave you to make sure it actually did what you wanted
+
+84
+00:06:51,720 --> 00:06:58,319
+it to do now uh our sort of blanket advice here is new windows install is the safest
+
+85
+00:06:58,319 --> 00:07:02,639
+way to make sure it's all functioning prop L it is possible to get things working without
+
+86
+00:07:02,639 --> 00:07:07,879
+going through a new windows install uh for us our concern is it's a test environment
+
+87
+00:07:07,879 --> 00:07:11,280
+and we really want to be sure things are working right now one of the other tools we
+
+88
+00:07:11,280 --> 00:07:15,479
+have is we can validate data with old data so we've got options uh but generally speaking
+
+89
+00:07:15,479 --> 00:07:18,960
+for most people we'd recommend to clean install it is however possible if you follow
+
+90
+00:07:18,960 --> 00:07:22,560
+these steps to get it working properly that's the basics there's some bios options on
+
+91
+00:07:22,560 --> 00:07:28,680
+some boards with some CPU combinations also you can favor driver frequency so forth
+
+92
+00:07:28,680 --> 00:07:32,520
+you should favor the driver D behavior and uh shorten this review we're going to provide
+
+93
+00:07:32,520 --> 00:07:35,440
+a lot of other quick reference links in the description including zen5 architectural
+
+94
+00:07:35,440 --> 00:07:40,960
+information Zen product level specifications and azen 5 efficiency benchmarking plus
+
+95
+00:07:40,960 --> 00:07:44,960
+the 9700 Xtra viw which contains all of our testing methodology updates for this generation
+
+96
+00:07:44,960 --> 00:07:48,520
+okay let's get into the benchmarking we'll look at frequency first to make sure things
+
+97
+00:07:48,520 --> 00:07:52,479
+are performing as expected here's the all core frequency when the CPU is fully engaged
+
+98
+00:07:52,479 --> 00:07:58,039
+on every thread and blender the 9700x was around 4500 MHz here plus orus 20 MHz the
+
+99
+00:07:58,039 --> 00:08:05,280
+7950 X plotted around 5100 MHz all core previously and as for the new 950x its higher
+
+100
+00:08:05,280 --> 00:08:10,440
+power budget allows it to boost substantially higher than the 9700x the 950x ends up
+
+101
+00:08:10,440 --> 00:08:15,039
+around the range of 5,000 mahz it's spiky but generally speaking it doesn't have any
+
+102
+00:08:15,039 --> 00:08:21,280
+major dips it is a little bit lower than the 7950 X though we'd expect that our 950x
+
+103
+00:08:21,280 --> 00:08:26,960
+should generally outperform the 9700x and gaming scenarios based on this as it's theoretically
+
+104
+00:08:26,960 --> 00:08:32,320
+able to boost higher than the 9700 X the only reason this wouldn't be the case is if
+
+105
+00:08:32,320 --> 00:08:36,360
+something is going wrong with say the core parking behavior in single core testing with
+
+106
+00:08:36,360 --> 00:08:43,440
+caban 1T the 9700x maxed out at 5525 MHz in most scenarios the 7950 X ran at 5750
+
+107
+00:08:43,440 --> 00:08:49,760
+MHz in the same testing pushing relatively High the new 9950 a is also in this area
+
+108
+00:08:49,760 --> 00:08:55,399
+with hours plotting around 5710 to 5725 MHz for a single threaded load as long as there's
+
+109
+00:08:55,399 --> 00:09:00,920
+architectural uplift this should enable the 950x to also outperform the 750x in lightly
+
+110
+00:09:00,920 --> 00:09:05,399
+threaded scenarios power consumption at the EPS 12 volt rails in just blender is up
+
+111
+00:09:05,399 --> 00:09:09,360
+now this isn't an efficiency chart it's just the peak power consumption in a worst case
+
+112
+00:09:09,360 --> 00:09:15,040
+scenario you can use this to help buffer your PSU requirements the 950x pulled 223 watts
+
+113
+00:09:15,040 --> 00:09:19,880
+in this Benchmark which is down from the 750x is 251 Watts that we measured previously
+
+114
+00:09:19,880 --> 00:09:26,720
+the 950x is about 70 Watts below the 13900 K here and against the R7 family the 950x
+
+115
+00:09:26,720 --> 00:09:32,720
+is pulling about 136 Watts more than the 9700 X and it's 87.6 watt entry so far the
+
+116
+00:09:32,720 --> 00:09:38,839
+950x is down from what we measured on the 750x compared to older Generations power remains
+
+117
+00:09:38,839 --> 00:09:45,040
+up overall the 3950x pulled 137 watts in this test with all cores loaded with the 550x
+
+118
+00:09:45,040 --> 00:09:49,959
+at an impressive 120 watts it's why you'll see the 550x perform the same as the the
+
+119
+00:09:49,959 --> 00:09:54,519
+3950x and some benchmarks but with huge power reductions due to the quality of the voltage
+
+120
+00:09:54,519 --> 00:09:58,040
+bin we're starting with our efficiency benchmarks now if you haven't seen our efficiency
+
+121
+00:09:58,040 --> 00:10:02,160
+Deep dive from just yet today definitely go check that out it's in the link below open
+
+122
+00:10:02,160 --> 00:10:06,600
+another Tab and save it really in-depth and good video with a lot of findings it's extremely
+
+123
+00:10:06,600 --> 00:10:10,519
+interesting though and it reveals a lot of CPU behaviors but it also plotted the course
+
+124
+00:10:10,519 --> 00:10:14,440
+for what we're doing in this review which is run a limited set of additional tests for
+
+125
+00:10:14,440 --> 00:10:18,600
+efficiency all core workloads are where the 950x belongs so we'll start with production
+
+126
+00:10:18,600 --> 00:10:23,600
+applications in blender the 9950 X ends up Neighbors with the 7700 and less efficient
+
+127
+00:10:23,600 --> 00:10:29,720
+than the old 550x which was a remarkable chip for Tera the 7 950x ranks at 29.5 wat
+
+128
+00:10:29,720 --> 00:10:34,959
+hours here so in the very least the 950x improves massively on that it's Improvement
+
+129
+00:10:34,959 --> 00:10:40,720
+is a 26% reduction in the wat hour measurement for this specific test the 7 950x with
+
+130
+00:10:40,720 --> 00:10:46,120
+the Eco Mode does phenomenally here as it always has with 105 watt Eco which we found
+
+131
+00:10:46,120 --> 00:10:51,200
+to be the ideal configuration rather than dropping down to 65 the 19.1 result has it
+
+132
+00:10:51,200 --> 00:10:56,839
+as a chart leader and just ahead of the 9700x and behind the PBT limited entries AMD
+
+133
+00:10:56,839 --> 00:11:00,880
+continues to improve in efficiency in this specific test but as we saw in yesterday's
+
+134
+00:11:00,880 --> 00:11:05,560
+content we need more than this szip is up now and then games in szip compression the
+
+135
+00:11:05,560 --> 00:11:11,360
+950x ranked at 1,3 mips per watt or millions of instructions per Jewel that has it as
+
+136
+00:11:11,360 --> 00:11:16,200
+one of the least efficient on this chart we haven't run the 750x through for the efficiency
+
+137
+00:11:16,200 --> 00:11:19,639
+the power logging here yet so we don't have comparative data for efficiency for that
+
+138
+00:11:19,639 --> 00:11:24,279
+one this is a brand new data set will add to it four things that we can compare against
+
+139
+00:11:24,279 --> 00:11:31,399
+the 950x ends up about the same place as the 9700x with PBO blast and behind the 7600
+
+140
+00:11:31,399 --> 00:11:35,920
+a part of this may be explainable by hitting other non-core bottlenecks and limiting
+
+141
+00:11:35,920 --> 00:11:40,600
+its total performance now for games Final Fantasy is one of the ones that had more interesting
+
+142
+00:11:40,600 --> 00:11:44,680
+Behavior especially on some of the 7,000 series CPUs explained in yesterday's video
+
+143
+00:11:44,680 --> 00:11:49,920
+for the 950x the CPU ended up pulling about 85 Watts or 10 watts more than the 9700x
+
+144
+00:11:49,920 --> 00:11:54,320
+but obviously far less than what we'd see in allore work that extra TDP gives it extra
+
+145
+00:11:54,320 --> 00:11:59,720
+power budget even though half the CPU is parked but half the CPU is parked this is not
+
+146
+00:11:59,720 --> 00:12:04,480
+useful the end result is overall good performance in an absolute sense but less efficient
+
+147
+00:12:04,480 --> 00:12:10,160
+operation the 950x outd does the 14700 K and 14900 K but underperforms against everything
+
+148
+00:12:10,160 --> 00:12:14,480
+else in Phantom Liberty the 950x pulled about 119 Watts while producing a frame rate
+
+149
+00:12:14,480 --> 00:12:19,079
+similar to the 9700x as a result its efficiency is through the floor this CPU is just
+
+150
+00:12:19,079 --> 00:12:22,880
+off the far end of the bathtub curb for these kinds of games the Baseline power consumption
+
+151
+00:12:22,880 --> 00:12:26,560
+to keep the CPU operational is higher and it has a ton of cores sitting there doing
+
+152
+00:12:26,560 --> 00:12:30,880
+next to nothing this CPU needs to be fully leveraged to have a better result like we
+
+153
+00:12:30,880 --> 00:12:35,680
+saw in blender not parked and games just don't really do what you would need when you're
+
+154
+00:12:35,680 --> 00:12:40,920
+core parking which is what you should be doing for gaming in Stellaris the 950x completes
+
+155
+00:12:40,920 --> 00:12:45,440
+1.4 simulations per wat hour which has it below almost everything except for the 14700
+
+156
+00:12:45,440 --> 00:12:51,240
+K and 14900 K CPUs the 9700x leads by a significant margin up about 1.8 simulations
+
+157
+00:12:51,240 --> 00:12:55,920
+per wat hour with the 7800x 3D roughly doubling the performance The only positive is
+
+158
+00:12:55,920 --> 00:12:59,279
+that it's ahead of Intel here we're starting with production benchmarks for the 9950
+
+159
+00:12:59,279 --> 00:13:03,360
+X since its intended use case would be for workstation type tasks followed by Gaming
+
+160
+00:13:03,360 --> 00:13:07,760
+benchmarks just to make sure it's working as expected blender starts us off the 950x
+
+161
+00:13:07,760 --> 00:13:11,519
+is the new chart topper for tile based rendering posting a total render time reduction
+
+162
+00:13:11,519 --> 00:13:16,560
+of 12% from the 7950 X that's going to be one of the top gains we see in this review
+
+163
+00:13:16,560 --> 00:13:22,040
+as this is a fully engaged allcore workload the 4900 K from Intel required 7.9 minutes
+
+164
+00:13:22,040 --> 00:13:26,440
+to complete the same work depending on launch Day pricing if the 750x moves around or
+
+165
+00:13:26,440 --> 00:13:30,399
+not it's possible that it Remains the best option for a machine that combines workstation
+
+166
+00:13:30,399 --> 00:13:35,199
+gaming tasks when looking at it from a value standpoint but it really depends on price
+
+167
+00:13:35,199 --> 00:13:39,639
+positioning we don't know right now if the 750x will drop in price at the time we're
+
+168
+00:13:39,639 --> 00:13:44,079
+filming this cuz it's pre-launch generationally the 950x reduces the total render time
+
+169
+00:13:44,079 --> 00:13:49,959
+required by 43% from the 5950 X and 3950x which both require about 10.4 minutes to complete
+
+170
+00:13:49,959 --> 00:13:53,920
+it's not a mistake they are just the same here talked about that from our original review
+
+171
+00:13:53,920 --> 00:13:57,680
+years ago if you want to learn more if you prefer to look at this from the direction
+
+172
+00:13:57,680 --> 00:14:03,240
+of increase in time required obviously the percent flips and nearly results in a doubling
+
+173
+00:14:03,240 --> 00:14:06,519
+but we do these comparisons as percent reduction and total required time because that's
+
+174
+00:14:06,519 --> 00:14:10,519
+the direction of improvement AMD is at least moving the needle with this one we'll see
+
+175
+00:14:10,519 --> 00:14:15,399
+if it sustains but in the very least if they happen to be very similar in price the
+
+176
+00:14:15,399 --> 00:14:20,920
+950x makes more sense than the 7 950x Adobe Photoshop is next tested with the Puget
+
+177
+00:14:20,920 --> 00:14:25,480
+test suite for Adobe scoring is done as a formula calculating filtering scaling other
+
+178
+00:14:25,480 --> 00:14:29,279
+types of tasks blend modes things like that within the software and this benchmark the
+
+179
+00:14:29,279 --> 00:14:36,120
+950x scored 11,694 points for Photoshop which has it below the 9700x by technicality
+
+180
+00:14:36,120 --> 00:14:41,360
+they're basically the same Photoshop can utilize extra cores but it isn't making enough
+
+181
+00:14:41,360 --> 00:14:45,759
+use of those extra eight cores over the 9700 X to matter here at least not with the
+
+182
+00:14:45,759 --> 00:14:51,399
+way this test is run generationally we saw similar Behavior with the 7950 X and 7700x
+
+183
+00:14:51,399 --> 00:14:57,839
+they were within margin of error of each other the 950x improves on the 750x by 7% which
+
+184
+00:14:57,839 --> 00:15:03,040
+still isn't bad at least it's not regressive uh certainly not a huge excitement though
+
+185
+00:15:03,040 --> 00:15:06,920
+this is performance we'd expect out of something more like a mid generation refresh
+
+186
+00:15:06,920 --> 00:15:11,680
+it doesn't really feel like enough for how much this was marketed as such a brand new
+
+187
+00:15:11,680 --> 00:15:18,800
+platform to work off of versus the 550x the 950x improves 33% the 3950x
+
+188
+00:15:18,800 --> 00:15:25,320
+gives the 950x an uplift of 60% so if you've been on the 3950x for years now it's at
+
+189
+00:15:25,320 --> 00:15:28,480
+least starting to look like you'll get meaningful uplift in some of these tasks the
+
+190
+00:15:28,480 --> 00:15:31,759
+newest version of this Benchmark combined with the newest version of Photoshop shows
+
+191
+00:15:31,759 --> 00:15:37,880
+AMD favorable positioning whereas older versions showed Intel favor Intel's first showing
+
+192
+00:15:37,880 --> 00:15:43,360
+on this is below the 7600 X in Adobe Premiere the 9950 X scored almost 11,000 points
+
+193
+00:15:43,360 --> 00:15:48,040
+for the extended Benchmark the 14900 K flanks it with the standardized and the fased
+
+194
+00:15:48,040 --> 00:15:53,199
+memory But ultimately these are equivalent against the prior generation the 950x improves
+
+195
+00:15:53,199 --> 00:16:00,360
+31% over the 5950 X which is down near the 7600 X and 42% over over the 3950x
+
+196
+00:16:00,360 --> 00:16:05,639
+for a comparison the 550x which itself wasn't always an exciting uplift over the 3950x
+
+197
+00:16:05,639 --> 00:16:11,639
+posts a 9% improvement over its predecessor anyone expecting a 7950 X era gain here
+
+198
+00:16:11,639 --> 00:16:18,480
+would be pretty disappointed that one saw a 26% to uplift over the 550x but of course
+
+199
+00:16:18,480 --> 00:16:23,759
+that also came with it an entire platform change from am4 to am5 Intel does much better
+
+200
+00:16:23,759 --> 00:16:28,240
+in this test than some of the prior ones with our current data set the 14700 K and 14600
+
+201
+00:16:28,240 --> 00:16:32,800
+K are still in the top portion of this chart and we actually generally like the 13600
+
+202
+00:16:32,800 --> 00:16:38,480
+K when it's been discounted as it has recently and sometimes the 14600 k for a cheaper
+
+203
+00:16:38,480 --> 00:16:43,199
+option for this task plus gaming especially when they're discounted but we're waiting
+
+204
+00:16:43,199 --> 00:16:47,399
+for some of the smoke to clear for Intel before we resume any recommendations of them
+
+205
+00:16:47,399 --> 00:16:51,519
+the micro code is still rolling out to boards and we're still kind of watching and seeing
+
+206
+00:16:51,519 --> 00:16:55,759
+how they react to the rest of this situation code compile testing with chromium is next
+
+207
+00:16:55,759 --> 00:17:00,079
+this requires a reminder that not all compile workloads behave the same just like anything
+
+208
+00:17:00,079 --> 00:17:04,439
+else so all we can really talk about here is how this one performs with our CPU testing
+
+209
+00:17:04,439 --> 00:17:09,280
+and at least our test the 950x leads everything the new CPU required 66 minutes to complete
+
+210
+00:17:09,280 --> 00:17:14,280
+the compile leading the 7950 X's 73 minute entry and benefiting from a total compile
+
+211
+00:17:14,280 --> 00:17:17,959
+time reduction of almost 10% obviously thread Ripper would be ahead of this we've tested
+
+212
+00:17:17,959 --> 00:17:22,400
+that in the past but we don't have it rerun for the new tests the 750x was able to reduce
+
+213
+00:17:22,400 --> 00:17:28,079
+the compile time required from the 5950 X's 101 minute result by 27% whereas the 5950
+
+214
+00:17:28,079 --> 00:17:34,559
+X only reduced it from the 3950 X's 106 minute result by 5.3% the new 950x compared
+
+215
+00:17:34,559 --> 00:17:42,120
+to the 750x is similar to that era the 5950 to 3950 then it would be the 7950
+
+216
+00:17:42,120 --> 00:17:46,240
+to the 5950 again because the total platform change helped that one out it's not too
+
+217
+00:17:46,240 --> 00:17:51,440
+surprising Intel's closest entries are the 14900 K which roughly ties the 750x AMD is
+
+218
+00:17:51,440 --> 00:17:56,480
+gaining some distance here against Intel where before it was closer to equivalence file
+
+219
+00:17:56,480 --> 00:18:01,640
+compression with seven zip is next in this one the 9 50x completed 205,000 mips or millions
+
+220
+00:18:01,640 --> 00:18:07,039
+of instructions per second when stock which is an improvement of 5.9% over the 7950
+
+221
+00:18:07,039 --> 00:18:12,520
+X's result for that same generational perspective here's how it lines up the 795x gained
+
+222
+00:18:12,520 --> 00:18:19,880
+39% on the 595x which itself had gained 7.5% on the 3950x the gains are up and down
+
+223
+00:18:19,880 --> 00:18:25,880
+but the 950x is the lowest of these metrics so far Intel's 14900 K encroaches on the
+
+224
+00:18:25,880 --> 00:18:30,799
+top of the chart and was nearly tied with the 750x previously again AMD benefits from
+
+225
+00:18:30,799 --> 00:18:35,720
+creating some slight distance between itself and the 14900 K regardless of Intel's current
+
+226
+00:18:35,720 --> 00:18:40,400
+problems if aerol Lake can do better than this Intel may be able to maneuver itself
+
+227
+00:18:40,400 --> 00:18:45,559
+into a strong strong spot it'll depend on if intel can regain confidence before then
+
+228
+00:18:45,559 --> 00:18:51,120
+against the 9700x the 950x completes 71% more myips this aligns with the massive core
+
+229
+00:18:51,120 --> 00:18:55,440
+count difference decompression move some of these CPUs around but the 950x remains at
+
+230
+00:18:55,440 --> 00:18:58,799
+the top of the chart its lead over the 750x is only 1.
+
+231
+00:18:58,799 --> 00:19:02,080
+6% here we may be running into something like memory bandwidth limitations that'd be
+
+232
+00:19:02,080 --> 00:19:07,760
+a separate test but the next CPUs are pretty far away amd's 950x leads the 4900 K and
+
+233
+00:19:07,760 --> 00:19:13,640
+its 229,000 mips result by 22% it's a big Advantage the 5950 X also did well in this
+
+234
+00:19:13,640 --> 00:19:19,640
+one shoving itself right between the 14900 K and the 13900 K this test clearly favors
+
+235
+00:19:19,640 --> 00:19:24,760
+having a bunch of homogeneous cores against the 9700x the 950x doubles performance but
+
+236
+00:19:24,760 --> 00:19:28,400
+it also doubles core count making this one of the more linear gains that we'll see spec
+
+237
+00:19:28,400 --> 00:19:32,120
+works station is up next this testing is completed using the spec pre-built benchmarks
+
+238
+00:19:32,120 --> 00:19:36,280
+for various professional software the first one is for lamps which is part of Spec's
+
+239
+00:19:36,280 --> 00:19:42,280
+biomedical Suite as tested by the spec Benchmark lamps has the 950x as the chart leader
+
+240
+00:19:42,280 --> 00:19:49,440
+it's up at 6.93 leading the 7950 X's 6.61 result by 5% that also puts AMD now ahead
+
+241
+00:19:49,440 --> 00:19:55,640
+of the 14900 K the next one is for the spec workstation FSI test or a financial test
+
+242
+00:19:55,640 --> 00:20:01,039
+which it says analyzes black schs pricing models runs py Carlo simulations and probability
+
+243
+00:20:01,039 --> 00:20:06,000
+simulations and runs a binomial options pricing model we're not familiar with what any
+
+244
+00:20:06,000 --> 00:20:10,559
+of that means or what the use cases are in the real world just being real with you uh
+
+245
+00:20:10,559 --> 00:20:14,080
+but our hope is that these tests are useful to the audience in the past some of you
+
+246
+00:20:14,080 --> 00:20:18,799
+in the financial industry have told us that they are here the 950x ends up leading the
+
+247
+00:20:18,799 --> 00:20:25,880
+750x non 3D by 7.7% at 9.47 to 8.79 points the lead over
+
+248
+00:20:25,880 --> 00:20:32,960
+the 14900 K is 20% against prior Generations the 5950 X gives the 950x a 61% lead
+
+249
+00:20:32,960 --> 00:20:37,600
+gaming is up now this is less important for the 950x you shouldn't buy these CPUs for
+
+250
+00:20:37,600 --> 00:20:41,840
+a gaming build only our main goal here is to just make sure it works properly and doesn't
+
+251
+00:20:41,840 --> 00:20:46,919
+chop the frame rate in any major unplayable ways that used to happen on Old AMD platforms
+
+252
+00:20:46,919 --> 00:20:50,280
+we won't spend much time on each of these charts we think that time is better spent
+
+253
+00:20:50,280 --> 00:20:54,520
+in the production and other sections of this review Dragons Dogma 2 is up first the
+
+254
+00:20:54,520 --> 00:20:59,000
+CPU heavy game that came out this year the 950x is about the same as the 7950 X here
+
+255
+00:20:59,000 --> 00:21:03,320
+it's technically slightly ahead and as a positive we're seeing benefit from the 16 core
+
+256
+00:21:03,320 --> 00:21:07,919
+Parts in this specific test it's actually really cool from a testing perspective because
+
+257
+00:21:07,919 --> 00:21:11,720
+historically some of the 16 core CPS have had problems in gaming but this was especially
+
+258
+00:21:11,720 --> 00:21:17,039
+true in older games and as you all likely know we just refreshed our whole game suite
+
+259
+00:21:17,039 --> 00:21:21,559
+where most of them are 2023 2024 launches now we're starting to see in some of these
+
+260
+00:21:21,559 --> 00:21:25,960
+where they are CPU heavy and more cores can help the 950x is definitely not worth buying
+
+261
+00:21:25,960 --> 00:21:30,039
+just for gaming but neither was the 750x and this one it's holding an average frame
+
+262
+00:21:30,039 --> 00:21:35,559
+rate similar to a 13600 K or 5600 x both of which are much better value for just gaming
+
+263
+00:21:35,559 --> 00:21:40,240
+the lows on the 9950 X are good though which means it clears the bar of working in a
+
+264
+00:21:40,240 --> 00:21:44,840
+gaming scenario the 7800 x2d remains remarkably good value in this particular game Intel's
+
+265
+00:21:44,840 --> 00:21:51,080
+i7 CPUs at the top also do overall well you can see that the older 16 core CPUs also
+
+266
+00:21:51,080 --> 00:21:57,520
+outdo their generational family by small margins the 3950x leads the 3700x slightly
+
+267
+00:21:57,520 --> 00:22:03,559
+and the 5950 X leads the 5900 X and 5800 X non-3d Parts slightly this is pretty cool
+
+268
+00:22:03,559 --> 00:22:07,679
+to see as again it was rare in Prior years of benchmarking Dragon Dogma 2 looks like
+
+269
+00:22:07,679 --> 00:22:12,600
+it's a pretty good game for our test Suite in balers Gate 3 the 9950 X landed at 111
+
+270
+00:22:12,600 --> 00:22:18,640
+FPS average that has about tied with a 13700 K and slightly ahead of the 5700x 3D against
+
+271
+00:22:18,640 --> 00:22:24,200
+the 9700x we're seeing about a 2.9% uplift with the 9950 X lows are similar but with
+
+272
+00:22:24,200 --> 00:22:30,760
+the 0.1% lows technically worse the gain over the 750x is about 5.2% the 3950x allows
+
+273
+00:22:30,760 --> 00:22:37,640
+the 950x to run 55% faster with the 595x allowing it a 28% lead as for the 7800 x2d
+
+274
+00:22:37,640 --> 00:22:43,159
+with our default memory it outperforms the 950x by 19.4% the 14900 K is also up here
+
+275
+00:22:43,159 --> 00:22:48,440
+at 121 FPS average when paired with faster memory or down at 116 FPS average without
+
+276
+00:22:48,440 --> 00:22:54,039
+where it and the 13900 K become limited the 950x is working better than we expected
+
+277
+00:22:54,039 --> 00:22:59,200
+for balers Gate 3 Stellaris post results that have the 9700x outperforming the 950x
+
+278
+00:22:59,200 --> 00:23:04,039
+slightly the reduction in average simulation time is 1 full second or about 3.5% time
+
+279
+00:23:04,039 --> 00:23:10,520
+reduced the 950x is also tied with the 7800 x3d with this being one of the only tests
+
+280
+00:23:10,520 --> 00:23:16,679
+where we saw the 9700x leverage its changes to pull ahead of the x3d part the 950x has
+
+281
+00:23:16,679 --> 00:23:21,240
+the same architectural benefits so it's up here as well despite not improving over the
+
+282
+00:23:21,240 --> 00:23:28,480
+9700x the 9950 X at least improves on the 7950 X the jump from 33.3 seconds to 28
+
+283
+00:23:28,480 --> 00:23:33,840
+.4 seconds starts to become noticeable for longer play sessions back in the 550x era
+
+284
+00:23:33,840 --> 00:23:37,880
+we can see that there was no real differentiation between it and the 5600x or the 5900
+
+285
+00:23:37,880 --> 00:23:42,120
+X the 3950x is actually a little bit worse than the 3700x this makes sense for those
+
+286
+00:23:42,120 --> 00:23:47,279
+CPUs as they sacrificed more frequency along with their core count increases Intel's
+
+287
+00:23:47,279 --> 00:23:52,200
+presence begins at the 30.5 second Mark with the 14700 K and 14900 K which are about
+
+288
+00:23:52,200 --> 00:23:57,679
+the same Final Fantasy 14 dawn tril has the 950x at 336 FPS average which is a somewhat
+
+289
+00:23:57,679 --> 00:24:03,679
+noteworthy lead over the 9700x of 2% it'd be insane to spend this kind of money on it
+
+290
+00:24:03,679 --> 00:24:08,520
+for just gaming obviously but at least it's tracking better and we seem to be past that
+
+291
+00:24:08,520 --> 00:24:13,400
+old era of High Core count Parts floundering like what we saw at the original threader
+
+292
+00:24:13,400 --> 00:24:18,480
+1950x the 7800 x3d Remains the clear gaming chart leader to better understand what's
+
+293
+00:24:18,480 --> 00:24:24,120
+going on in Dawn tril we plotted the frequency of the 950x and 9700x during this workload
+
+294
+00:24:24,120 --> 00:24:30,240
+we found that the 9950 X's all quore average was about 4975 5 to 5,000 MHz which is
+
+295
+00:24:30,240 --> 00:24:36,159
+lower than the 9700 X's all core average of 5500 MHz but that's because it's averaging
+
+296
+00:24:36,159 --> 00:24:40,960
+an inactive CCD we'll look at that in a second you can see that the 9700x is all core
+
+297
+00:24:40,960 --> 00:24:45,760
+is just below its maximum single core frequency at the same time the 950x is able to
+
+298
+00:24:45,760 --> 00:24:52,960
+boost its maximum core higher up to 5670 to 5700 MHz at times that's surr a 150 MHz
+
+299
+00:24:52,960 --> 00:24:57,640
+advantage over the 9700x which explains the performance that we're seeing in Final Fantasy
+
+300
+00:24:57,640 --> 00:25:02,080
+if we plot the the average frequency for just eight cores that are active we see that
+
+301
+00:25:02,080 --> 00:25:07,240
+it aligns with the max so that helps explain things even further the 950x is just boosting
+
+302
+00:25:07,240 --> 00:25:14,360
+higher everywhere here now for F1 2024 F1 had the 950x at 393.7 FPS average with the
+
+303
+00:25:14,360 --> 00:25:19,520
+9700x at 380 it's about a 3 and a half% difference between them one note here we have
+
+304
+00:25:19,520 --> 00:25:24,399
+observed more variable behavior in this test on the 9,000 Series CPUs as compared to
+
+305
+00:25:24,399 --> 00:25:29,600
+the 7,000 series which we think has to do with the memory kit change uh where as discussed
+
+306
+00:25:29,600 --> 00:25:34,600
+last time we can't use our standard Corsair DDR 56000 kit for the 9000 Series as the
+
+307
+00:25:34,600 --> 00:25:39,640
+platform has some issues running it at the manual timings we set despite 7,000 workings
+
+308
+00:25:39,640 --> 00:25:44,679
+since launch this Lexar kit does pretty well to match but it is not a precise match
+
+309
+00:25:44,679 --> 00:25:49,679
+and has some reduced controls on some timings even with all of that caveat the difference
+
+310
+00:25:49,679 --> 00:25:53,960
+remains within reasonable expectations once again a quick look at frequency shows the
+
+311
+00:25:53,960 --> 00:25:59,799
+9950 x with its maximum single core boost is pushing higher than the 97 x with the single
+
+312
+00:25:59,799 --> 00:26:04,760
+CCD boost also running often right alongside the max single core at any given interval
+
+313
+00:26:04,760 --> 00:26:09,600
+the 9700x is average is frequently significantly lower than that of the 950x helping
+
+314
+00:26:09,600 --> 00:26:13,320
+explain this larger 3 and 1 half% Gap in this particular title we're going to keep the
+
+315
+00:26:13,320 --> 00:26:17,720
+conclusion really short been running at full steam ahead for like a week now on all
+
+316
+00:26:17,720 --> 00:26:22,960
+the different benchmarks reviews that zen5 efficiency piece was a huge amount of work
+
+317
+00:26:22,960 --> 00:26:27,279
+uh so if you've gotten here we'll keep it short and you probably have a few questions
+
+318
+00:26:27,279 --> 00:26:33,159
+your questions might be like which CPU is better value is the 950x worth it should I
+
+319
+00:26:33,159 --> 00:26:38,399
+buy the 950x or the 750x are you wearing the same shirt you filmed in two days ago and
+
+320
+00:26:38,399 --> 00:26:41,880
+have you left the office or seing the sun in two days and to the last two questions
+
+321
+00:26:41,880 --> 00:26:48,399
+I'd say why don't you mind your own business okay AVX 512 is a strength for zen5 which
+
+322
+00:26:48,399 --> 00:26:53,679
+becomes more relevant on these mini HDT CPUs that'd be a big potential reason to buy
+
+323
+00:26:53,679 --> 00:26:59,000
+a 950x instead of a 750x uh we saw in blender for example where there's a massive efficiency
+
+324
+00:26:59,000 --> 00:27:03,960
+uplift but also a performance Improvement so that's another type of scenario in gaming
+
+325
+00:27:03,960 --> 00:27:09,640
+the CPU is just not as efficient as almost any other modern AMD CPU you shouldn't buy
+
+326
+00:27:09,640 --> 00:27:14,640
+it for only gaming so we think it boils down to this for gaming you buy a 7800 x3d for
+
+327
+00:27:14,640 --> 00:27:19,640
+production workloads without particular focus on AVX 512 and you can research your applications
+
+328
+00:27:19,640 --> 00:27:24,520
+if that matters for them we think the 7950 X is far better value these CPUs are more
+
+329
+00:27:24,520 --> 00:27:30,720
+likely to be under a full allcore workload than the R5 R 7 CPUs so you're more likely
+
+330
+00:27:30,720 --> 00:27:35,000
+to benefit from the reduced power that we saw in certain allcore workloads but not all
+
+331
+00:27:35,000 --> 00:27:42,600
+that said the 750x is $520 now that makes the 9950 X's price 25%
+
+332
+00:27:42,600 --> 00:27:49,840
+higher for what's off in similar performance or maybe 12% better uh results at the highend
+
+333
+00:27:49,840 --> 00:27:56,080
+generally speaking we'd advise against the 7950 x3d and instead favor the 7800 x3d you
+
+334
+00:27:56,080 --> 00:27:59,799
+can learn about why in our prior reviews but B basically most workstation applications
+
+335
+00:27:59,799 --> 00:28:04,960
+we test can't make use of the extra cash they underperform versus the 750x I don't know
+
+336
+00:28:04,960 --> 00:28:09,480
+if it was in the chge or not for this one but the 3D is below the 750x in almost every
+
+337
+00:28:09,480 --> 00:28:13,919
+production workstation uh Benchmark we do but those applications do benefit from the
+
+338
+00:28:13,919 --> 00:28:20,399
+higher frequency of the 750x non 3D on the positive side the 950x did better in gaming
+
+339
+00:28:20,399 --> 00:28:24,240
+than we expected you really shouldn't buy it for gaming primarily but the fact that
+
+340
+00:28:24,240 --> 00:28:28,480
+it's at least regularly matching or very slightly outperforming the 9700x is is a good
+
+341
+00:28:28,480 --> 00:28:34,960
+thing overall the 7 950x is generally speaking a better value the 950x is at least worth
+
+342
+00:28:34,960 --> 00:28:39,720
+considering if you're doing a brand new from scratch build for a workstation type of
+
+343
+00:28:39,720 --> 00:28:44,640
+environment but the thing for you to really research and pay attention to is the type
+
+344
+00:28:44,640 --> 00:28:50,600
+of application you use if it is really heavily threaded it is running all cores at 100%
+
+345
+00:28:50,600 --> 00:28:57,360
+all the time like in blender it's comparable to that uh and or if it is an AVX 512 application
+
+346
+00:28:57,360 --> 00:29:02,760
+you are more like liky to benefit from a 950x in a way that at least might start to
+
+347
+00:29:02,760 --> 00:29:08,240
+matter versus a 750x whereas if those things aren't the case then we think the better
+
+348
+00:29:08,240 --> 00:29:12,320
+value is to buy the 750x instead so it's going to be up to you you got to look at those
+
+349
+00:29:12,320 --> 00:29:16,720
+scenarios and uh you can research your applications to learn more about that but that's
+
+350
+00:29:16,720 --> 00:29:21,279
+it for this one thanks for watching we're going to well we're going to knock out the
+
+351
+00:29:21,279 --> 00:29:28,240
+9900 X and go back to the 9600 X and then I am going to sleep for a day but uh thank
+
+352
+00:29:28,240 --> 00:29:30,360
+you for watching subscribe for more go to store.
+
+353
+00:29:30,360 --> 00:29:35,360
+gamas access.net to help us out directly you can use code this is fine for 10% off while
+
+354
+00:29:35,360 --> 00:29:39,960
+that code is active which directly helps us on the store and we have these super cool
+
+355
+00:29:39,960 --> 00:29:45,440
+multicolor solder mats that we've added to the store in the past week or so uh so we
+
+356
+00:29:45,440 --> 00:29:51,360
+now have green red and yellow in addition to the existing blue if you want some super
+
+357
+00:29:51,360 --> 00:29:56,640
+heat resistant work surfaces for your projects thanks for watching check out the zen5
+
+358
+00:29:56,640 --> 00:29:59,700
+efficiency video we'll see you all next next time
+

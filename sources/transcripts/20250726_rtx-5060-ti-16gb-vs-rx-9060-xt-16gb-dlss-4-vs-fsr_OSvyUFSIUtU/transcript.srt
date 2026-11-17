@@ -1,0 +1,964 @@
+1
+00:00:00,390 --> 00:00:01,890
+[Music]
+
+2
+00:00:05,520 --> 00:00:09,840
+When looking to buy a mid-range to mainstream graphics card for your gaming PC, you're
+
+3
+00:00:09,840 --> 00:00:17,359
+probably tossing up between a GeForce RTX 5060Ti or a Radeon RX 960 XT.
+
+4
+00:00:17,359 --> 00:00:21,840
+In today's video, we'll be comparing these GPUs with multiple upscaling modes enabled
+
+5
+00:00:21,840 --> 00:00:26,000
+to see which model performs the best in realistic gaming configurations.
+
+6
+00:00:26,000 --> 00:00:31,840
+We know a lot of you are going to be using DLSS4 on a GeForce GPU, FSR4 on a Radeon
+
+7
+00:00:31,840 --> 00:00:34,960
+GPU. This video has that performance data.
+
+8
+00:00:34,960 --> 00:00:37,200
+This will allow us to uncover a range of different things.
+
+9
+00:00:37,200 --> 00:00:41,520
+You'll be able to see the native and upscaled FPS performance of these cards in various
+
+10
+00:00:41,520 --> 00:00:45,360
+games, giving you an idea of the experience you'll get while using one.
+
+11
+00:00:45,360 --> 00:00:50,800
+We'll see whether DLSS4 or FSR4 provides a bigger uplift and whether that changes the
+
+12
+00:00:50,800 --> 00:00:53,520
+overall performance difference between these graphics cards.
+
+13
+00:00:53,520 --> 00:00:57,520
+And you'll get to see the benefit of using bounced or performance mode upscaling instead
+
+14
+00:00:57,520 --> 00:01:02,320
+of quality, which is useful now that modern upscaling technologies are usable at lower
+
+15
+00:01:02,320 --> 00:01:08,000
+modes. But before we get to that, today's video is sponsored by Gigabytes GeForce RTX50
+
+16
+00:01:08,000 --> 00:01:13,119
+series gaming laptops. The Orus Master 18 and 16 are super high performance beasts with
+
+17
+00:01:13,119 --> 00:01:19,759
+up to RTX 5090 laptop graphics, stunning 240 Hz HDR displays, and top-end features like
+
+18
+00:01:19,759 --> 00:01:23,200
+a PCIe Gen 5 SSD and Wi-Fi 7.
+
+19
+00:01:23,200 --> 00:01:28,960
+The Aero X16 Co-Pilot Plus PC is the perfect choice for gamers and creators on the go.
+
+20
+00:01:28,960 --> 00:01:34,560
+with a portable chassis, up to RTX 570 laptop graphics, and a high resolution panone
+
+21
+00:01:34,560 --> 00:01:40,799
+validated display. The Gaming A16 and A16 Pro are also available with up to RTX 5080
+
+22
+00:01:40,799 --> 00:01:44,720
+laptop graphics, WindForce cooling, and overall great bang for buck.
+
+23
+00:01:44,720 --> 00:01:49,360
+With Nvidia GeForce RTX graphics, you have access to superb performance and cuttingedge
+
+24
+00:01:49,360 --> 00:01:54,720
+features like DLSS4 Transformer model upscaling and 4x multiframe generation.
+
+25
+00:01:54,720 --> 00:01:59,680
+To learn more about Gigabytes RTX50 series gaming laptops, check the links in the description.
+
+26
+00:01:59,680 --> 00:02:03,600
+The idea with this video is to give you more data and a different set of data than our
+
+27
+00:02:03,600 --> 00:02:08,800
+day one review, which largely focuses on native performance at a range of resolutions.
+
+28
+00:02:08,800 --> 00:02:13,360
+Testing different upscaling modes like this on top of all of the other testing is super
+
+29
+00:02:13,360 --> 00:02:18,239
+timeconuming, which is why we primarily focus on the apples to apples data in the initial
+
+30
+00:02:18,239 --> 00:02:21,599
+review. But these cards have been out for a little while now.
+
+31
+00:02:21,599 --> 00:02:25,360
+perfect opportunity to dive into additional upscaling testing.
+
+32
+00:02:25,360 --> 00:02:28,640
+We've also now got quite a lot of upscaling content on the channel, which is important
+
+33
+00:02:28,640 --> 00:02:34,239
+to brush up on given that DLSS4 and FSR4 do not output an identical image, meaning any
+
+34
+00:02:34,239 --> 00:02:37,760
+performance testing done this way is not apples to apples.
+
+35
+00:02:37,760 --> 00:02:42,480
+Our in-depth videos show what these upscalers do, the visual differences between DLSS4
+
+36
+00:02:42,480 --> 00:02:46,480
+and FSR4, and also how each of the upscaling settings compare.
+
+37
+00:02:46,480 --> 00:02:51,360
+Those videos are important companions that go handinhand with these performanceoriented
+
+38
+00:02:51,360 --> 00:02:57,920
+videos. Today I'll be testing 15 titles at 1440p that support both DLSS4 and FSR4.
+
+39
+00:02:57,920 --> 00:03:02,239
+And in those games I'll be testing the three main upscaling modes, quality, balanced,
+
+40
+00:03:02,239 --> 00:03:04,959
+and performance in addition to native TAA.
+
+41
+00:03:04,959 --> 00:03:09,840
+The TAA output is identical visually on both cards, so it's a nice reference point.
+
+42
+00:03:09,840 --> 00:03:17,120
+And then of course DLSS4 is used on the RTX 560Ti and FSR4 on the RX960 XT.
+
+43
+00:03:17,120 --> 00:03:21,680
+On the GeForce card, most titles have been upgraded to DLSS4 using the driver override
+
+44
+00:03:21,680 --> 00:03:24,879
+feature set to use the latest upscaling model.
+
+45
+00:03:24,879 --> 00:03:27,680
+A couple of titles have native DLSS4 support.
+
+46
+00:03:27,680 --> 00:03:32,239
+In those cases, the Transformer model is set in game and the latest model is set in
+
+47
+00:03:32,239 --> 00:03:37,040
+the driver. On the Radeon card, all games are set to use FSR4 via the toggle in the
+
+48
+00:03:37,040 --> 00:03:38,879
+driver software. for testing.
+
+49
+00:03:38,879 --> 00:03:42,879
+Today, we have a really great situation on our hands because I've got the Asus Prime
+
+50
+00:03:42,879 --> 00:03:48,879
+models of both the 560 Ti 16 GB and 9060 XT 16 GB.
+
+51
+00:03:48,879 --> 00:03:52,879
+This just adds another really interesting real world component to the testing because
+
+52
+00:03:52,879 --> 00:03:56,720
+these are supposed to be the same sort of model from the same brand.
+
+53
+00:03:56,720 --> 00:04:01,280
+The Prime is ASUS's mid-range model, better than the Juul, not as good as the Tough
+
+54
+00:04:01,280 --> 00:04:04,239
+Gaming. Both are factory overclocked to similar levels.
+
+55
+00:04:04,239 --> 00:04:06,400
+Both have similar coolers and designs.
+
+56
+00:04:06,400 --> 00:04:08,720
+They're not identical, but pretty similar.
+
+57
+00:04:08,720 --> 00:04:12,159
+And the price premium over base MSRP is also similar.
+
+58
+00:04:12,159 --> 00:04:17,840
+In the United States, the Prime 5060Ti 16 GB is $530 US right now.
+
+59
+00:04:17,840 --> 00:04:25,199
+So, a $100 premium over the card's $430 MSRP, while the Prime 960 XT 16 GB
+
+60
+00:04:25,199 --> 00:04:30,560
+is $440. So, it's a $90 premium over the $350 MSRP.
+
+61
+00:04:30,560 --> 00:04:35,040
+Those are of course quite high premiums, but that's the state of the GPU market in the
+
+62
+00:04:35,040 --> 00:04:38,960
+US right now, where neither GPU is available at MSRP.
+
+63
+00:04:38,960 --> 00:04:45,759
+The CPU being used here is the Ryzen 7 9800 X3D, 32 gig of DDR56000 CL30 memory, and
+
+64
+00:04:45,759 --> 00:04:49,520
+the very latest game updates, Windows updates, and drivers have been used.
+
+65
+00:04:49,520 --> 00:04:51,580
+So 577.00
+
+66
+00:04:51,759 --> 00:04:54,300
+for Nvidia, 25.63
+
+67
+00:04:54,400 --> 00:04:59,520
+for AMD. Let's get into it. Starting off with Horizon Zero Dawn Remastered, there's
+
+68
+00:04:59,520 --> 00:05:03,520
+very little difference between these models at native 1440p.
+
+69
+00:05:03,520 --> 00:05:06,479
+Those margins don't change much when upscaling either.
+
+70
+00:05:06,479 --> 00:05:13,440
+The 5060 Ti goes from being 3% faster using native TAA to 1% faster using quality upscaling,
+
+71
+00:05:13,440 --> 00:05:17,600
+2% faster using balanced, and 2% faster using performance.
+
+72
+00:05:17,600 --> 00:05:20,240
+These are all within the margin we deem to be a tie.
+
+73
+00:05:20,240 --> 00:05:25,600
+So, on both brands of GPU, quality upscaling is providing a 19% performance uplift at
+
+74
+00:05:25,600 --> 00:05:29,199
+1440p using the highest in-game preset.
+
+75
+00:05:29,199 --> 00:05:33,039
+Ratchet and Clank Rift Apart is quite playable on these mid-range GPUs, even though
+
+76
+00:05:33,039 --> 00:05:37,120
+I'm testing on the highest preset with rate tracing enabled and set to high.
+
+77
+00:05:37,120 --> 00:05:42,080
+In this situation, the GeForce GPU is 14% faster across the board, regardless of the
+
+78
+00:05:42,080 --> 00:05:48,240
+upscaling setting used. Despite the 5060 Ti being better at ray tracing, the 9060 XT
+
+79
+00:05:48,240 --> 00:05:50,080
+retains playable performance here.
+
+80
+00:05:50,080 --> 00:05:54,560
+As with FSR4 on the quality mode, you're getting 75 FPS on average, which is good for
+
+81
+00:05:54,560 --> 00:05:59,520
+this type of game. The Last of Us Part One begins with a situation where both graphics
+
+82
+00:05:59,520 --> 00:06:02,639
+cards are highly comparable using the ultra preset.
+
+83
+00:06:02,639 --> 00:06:09,120
+At native 1440p, both deliver over 60 FPS with the GeForce card 3% ahead, growing to
+
+84
+00:06:09,120 --> 00:06:11,840
+4% when using quality upscaling.
+
+85
+00:06:11,840 --> 00:06:16,319
+Interestingly, this margin grows slightly at lower modes like balanced and performance,
+
+86
+00:06:16,319 --> 00:06:21,199
+where now the 5060 Ti DLSS4 is 6 to 7% faster.
+
+87
+00:06:21,199 --> 00:06:25,440
+FSR4 isn't scaling quite as well in this title, but the balanced mode still delivers
+
+88
+00:06:25,440 --> 00:06:32,720
+a 37% uplift over native TAA compared to 42% for DLSS4 on the GeForce GPU.
+
+89
+00:06:32,720 --> 00:06:36,800
+In Spider-Man 2, I'm using the very high preset with ray tracing set to very high.
+
+90
+00:06:36,800 --> 00:06:40,880
+And this is a more unusual situation at native 1440p.
+
+91
+00:06:40,880 --> 00:06:45,759
+The GeForce GPU is slightly ahead with a 5% performance lead, but this lead grows with
+
+92
+00:06:45,759 --> 00:06:50,560
+upscaling enabled. DLSS4 seems to work a bit better in this game with the quality mode
+
+93
+00:06:50,560 --> 00:06:57,759
+offering a 49% increase in average FPS on the 5060 Ti competitors 33% for FSR4
+
+94
+00:06:57,759 --> 00:07:03,120
+on the 9060 XT. This means when we compare quality upscaling, the GeForce card extends
+
+95
+00:07:03,120 --> 00:07:08,000
+its lead to 16% and this grows to 20% using balanced upscaling.
+
+96
+00:07:08,000 --> 00:07:12,240
+Both models are capable of a 60fps average using upscaling with these settings, which
+
+97
+00:07:12,240 --> 00:07:16,400
+is certainly playable, but the GeForce card is noticeably faster.
+
+98
+00:07:16,400 --> 00:07:20,400
+The Last of Us Part Two delivers similar average performance comparing the two GPUs
+
+99
+00:07:20,400 --> 00:07:25,599
+at native 1440p, though the 960 XT offers higher 1% lows.
+
+100
+00:07:25,599 --> 00:07:29,599
+What happens when we enable upscaling is the GeForce card scales a little better on
+
+101
+00:07:29,599 --> 00:07:35,039
+average, offering a 5 to 7% performance lead on the Radeon card, but in 1% lows, the
+
+102
+00:07:35,039 --> 00:07:38,639
+two models are evenly matched in the area we tested.
+
+103
+00:07:38,639 --> 00:07:42,639
+Ghost of Sushima is one of the more favorable games to Radeon out of the selection we
+
+104
+00:07:42,639 --> 00:07:48,240
+tested here. The 9060 XT is a couple of% faster in all of the configurations, though
+
+105
+00:07:48,240 --> 00:07:50,000
+we're basically talking about a tie.
+
+106
+00:07:50,000 --> 00:07:53,039
+And of course, both models deliver highly playable performance.
+
+107
+00:07:53,039 --> 00:07:55,840
+No weird scaling is happening here.
+
+108
+00:07:55,840 --> 00:07:58,479
+Stalker 2 is another relatively straightforward example.
+
+109
+00:07:58,479 --> 00:08:04,319
+The RTX 5060Ti starts out offering a 7% higher frame rate and this is maintained within
+
+110
+00:08:04,319 --> 00:08:07,520
+one or two percentage points when upscaling is used.
+
+111
+00:08:07,520 --> 00:08:12,319
+The epic preset at 1440p is a bit of a struggle in the most intensive areas on both
+
+112
+00:08:12,319 --> 00:08:18,160
+of these cards with the 5060 Ti only reaching a 60fps average with quality upscaling
+
+113
+00:08:18,160 --> 00:08:21,039
+and the 960 XT with a balanced upscaling.
+
+114
+00:08:21,039 --> 00:08:24,400
+16 GB of VRAM is also essential to get this level of performance.
+
+115
+00:08:24,400 --> 00:08:30,560
+As we showed in the day one review, Marvel Rivals runs better on the RTX 5060Ti when
+
+116
+00:08:30,560 --> 00:08:36,159
+using the ultra preset, delivering 12% higher performance at native 1440p and 11% higher
+
+117
+00:08:36,159 --> 00:08:38,479
+performance using quality upscaling.
+
+118
+00:08:38,479 --> 00:08:43,599
+However, in a reverse of situations seen in earlier games tested, the Radeon card actually
+
+119
+00:08:43,599 --> 00:08:49,279
+gains ground at lower modes. Balanced upscaling is just 7% faster on GeForce and 6%
+
+120
+00:08:49,279 --> 00:08:53,440
+using performance. When actually playing this game, you'll probably want to downgrade
+
+121
+00:08:53,440 --> 00:08:58,080
+the preset from ultra to something lower, as neither model is offering stunning performance
+
+122
+00:08:58,080 --> 00:09:01,440
+for a multiplayer title with upscaling enabled.
+
+123
+00:09:01,440 --> 00:09:05,839
+Kingdom Come Deliverance 2 is reminiscent of what we saw earlier with Spider-Man 2,
+
+124
+00:09:05,839 --> 00:09:08,480
+even though the game engine is completely different.
+
+125
+00:09:08,480 --> 00:09:13,519
+At native 1440p, the margins between these cards are quite close, just 3% in favor of
+
+126
+00:09:13,519 --> 00:09:19,600
+team green. But when we enable quality upscaling, the 5060 Ti gets 36% faster, while
+
+127
+00:09:19,600 --> 00:09:23,120
+the 9060 XT only gets 28% faster.
+
+128
+00:09:23,120 --> 00:09:27,920
+This means the GeForce model is at least 10% faster now when upscaling is used and is
+
+129
+00:09:27,920 --> 00:09:32,240
+able to break the 100FPS barrier with the balanced mode.
+
+130
+00:09:32,240 --> 00:09:34,720
+Star Wars Outlaws is the opposite situation.
+
+131
+00:09:34,720 --> 00:09:41,760
+At native 1440p, the RTX 5060 Ti is 7% faster, but then with quality upscaling enabled,
+
+132
+00:09:41,760 --> 00:09:44,000
+now the Radeon card is in the lead.
+
+133
+00:09:44,000 --> 00:09:51,040
+The 1960 XT is 45% faster using quality FSR4 than native, while the 5060Ti becomes
+
+134
+00:09:51,040 --> 00:09:56,320
+just 22% faster. This significant gap in performance now makes the Radeon moral 10%
+
+135
+00:09:56,320 --> 00:10:00,320
+faster, though the margin shrinks when lower modes are used.
+
+136
+00:10:00,320 --> 00:10:04,240
+Hunt Showdown, for whatever reason, runs terribly on Radeon GPUs, and this is something
+
+137
+00:10:04,240 --> 00:10:08,160
+we found previously when testing the RX970 XT.
+
+138
+00:10:08,160 --> 00:10:15,760
+The 960 XT 16 GB gets easily beaten at native 1440p with the GeForce model 45% faster.
+
+139
+00:10:15,760 --> 00:10:20,560
+And while this margin does shrink to 29% when quality upscaling is used, the Radeon
+
+140
+00:10:20,560 --> 00:10:26,480
+model is still far behind. For example, FSR4 performance only matches DLSS4 quality
+
+141
+00:10:26,480 --> 00:10:31,680
+results across these cards, and the Radeon model struggles to get past 60fps.
+
+142
+00:10:31,680 --> 00:10:36,480
+Seems AMD needs to do a bit more work on this title, even though it does support FSR4
+
+143
+00:10:36,480 --> 00:10:41,360
+already. God of War Ragnarok performs quite well on both cards, though I'm testing one
+
+144
+00:10:41,360 --> 00:10:45,920
+of the most intensive areas I found in the game, and this does hurt 1% lows for part
+
+145
+00:10:45,920 --> 00:10:50,160
+of the benchmark run. Interestingly, average performance is quite similar between these
+
+146
+00:10:50,160 --> 00:10:55,839
+GPUs, either when using native rendering or upscaling, but 1% lows are clearly superior
+
+147
+00:10:55,839 --> 00:11:01,120
+on the Radeon card. Stella Blade is another title that, for whatever reason, doesn't
+
+148
+00:11:01,120 --> 00:11:04,480
+run super well on the RX 960 XT.
+
+149
+00:11:04,480 --> 00:11:09,920
+At native 1440p, the GeForce card is 29% faster, and this sort of margin grows slightly
+
+150
+00:11:09,920 --> 00:11:15,279
+when upscaling is used. The margins in 1% lows are even higher in this intensive Fireball
+
+151
+00:11:15,279 --> 00:11:20,240
+Beach area at the start of the game, with quality upscaling on the 5060 Ti delivering
+
+152
+00:11:20,240 --> 00:11:26,079
+55% higher 1% lows. Another title that AMD needs to optimize a bit better.
+
+153
+00:11:26,079 --> 00:11:28,640
+Last game I'm looking at is F125.
+
+154
+00:11:28,640 --> 00:11:33,279
+This is another example of the Radeon card gaining ground when upscaling is used.
+
+155
+00:11:33,279 --> 00:11:35,920
+The ultra high preset enables rate tracing effects.
+
+156
+00:11:35,920 --> 00:11:42,079
+And at native 1440p, the 5060 Ti is 9% faster, but when quality upscaling is used, the
+
+157
+00:11:42,079 --> 00:11:44,800
+average frame rate equalizes between the GPUs.
+
+158
+00:11:44,800 --> 00:11:49,200
+Though the GeForce model still provides a noticeably higher 1% low.
+
+159
+00:11:49,200 --> 00:11:55,680
+Still, even in 1% lows, the 5060 Ti goes from being 28% faster natively to 14% faster
+
+160
+00:11:55,680 --> 00:11:59,760
+use in quality upscaling. So FSR is scaling a bit better there.
+
+161
+00:11:59,760 --> 00:12:03,920
+Here are the average results across the 15 games calculated using a geomine.
+
+162
+00:12:03,920 --> 00:12:07,279
+What's interesting here is that even though we saw a range of different outcomes from
+
+163
+00:12:07,279 --> 00:12:12,639
+upscaling, sometimes the 5060 Ti would get faster relative to the 960 XT.
+
+164
+00:12:12,639 --> 00:12:15,279
+Sometimes the 960 XT would get faster.
+
+165
+00:12:15,279 --> 00:12:18,399
+On average, the margins between the products are quite similar.
+
+166
+00:12:18,399 --> 00:12:24,480
+In this sample of 15 games, I found the 5060 Ti 16 GB was 9% faster on average at native
+
+167
+00:12:24,480 --> 00:12:31,120
+1440p. When quality upscaling is used, the 560Ti ended up 10% faster, then 10% faster
+
+168
+00:12:31,120 --> 00:12:35,920
+again using balanced upscaling and 9% faster using performance upscaling.
+
+169
+00:12:35,920 --> 00:12:39,680
+This is good news for people that bought either of these cards based on day one results
+
+170
+00:12:39,680 --> 00:12:42,639
+benchmarked using apples to apples native rendering.
+
+171
+00:12:42,639 --> 00:12:48,399
+In a real world scenario where someone uses DLSS4 or FSR4 upscaling while gaming, the
+
+172
+00:12:48,399 --> 00:12:51,839
+relative performance difference between the cards doesn't change.
+
+173
+00:12:51,839 --> 00:12:55,680
+Now, of course, you could argue that the image quality is different between DLSS 4 and
+
+174
+00:12:55,680 --> 00:13:00,639
+FSR4. So, in some games, maybe quality versus balanced is subjectively closer or a better
+
+175
+00:13:00,639 --> 00:13:04,560
+matchup or whatever. But when we're talking about the same modes, we're getting the
+
+176
+00:13:04,560 --> 00:13:09,600
+same margins. This means the typical performance uplift from enabling upscaling is similar
+
+177
+00:13:09,600 --> 00:13:14,480
+on these GPUs as well. Quality upscaling on average was about 30% faster than native
+
+178
+00:13:14,480 --> 00:13:20,000
+rendering. Balanced upscaling about 45% faster, and performance upscaling about 55%
+
+179
+00:13:20,000 --> 00:13:24,399
+faster. This is all from games that run around 60 fps natively.
+
+180
+00:13:24,399 --> 00:13:28,720
+You can expect a greater uplift coming from a lower baseline FPS and a smaller uplift
+
+181
+00:13:28,720 --> 00:13:33,680
+from a higher baseline FPS. We're also seeing about a 10% improvement when dropping
+
+182
+00:13:33,680 --> 00:13:38,079
+the upscaling mode from quality to balanced, which I feel is the minimum acceptable
+
+183
+00:13:38,079 --> 00:13:43,040
+setting to use while gaming at 1440p with both DLSS4 and FSR4.
+
+184
+00:13:43,040 --> 00:13:48,240
+Performance upscaling is 8 to 9% faster again, but more compromised visually.
+
+185
+00:13:48,240 --> 00:13:52,480
+Now, you might have noticed that these results are more in favor of the RTX 5060Ti than
+
+186
+00:13:52,480 --> 00:13:58,399
+our day one review of the 9060 XT, which found the 5060 Ti was just 1% faster on average
+
+187
+00:13:58,399 --> 00:14:03,360
+at 1440p. This is almost entirely down to the game selection, which for this sort of
+
+188
+00:14:03,360 --> 00:14:07,920
+video is limited to titles that support both of the latest upscaling technologies.
+
+189
+00:14:07,920 --> 00:14:12,160
+This sample includes games that run much better on GeForce, like Assassin's Creed Shadows
+
+190
+00:14:12,160 --> 00:14:16,240
+and Stella Blade, neither of which featured in our day one content.
+
+191
+00:14:16,240 --> 00:14:20,639
+Unfortunately, some of the better Radeon games like Call of Duty Black Ops 6 couldn't
+
+192
+00:14:20,639 --> 00:14:24,240
+be featured here as it doesn't support DLSS4 right now.
+
+193
+00:14:24,240 --> 00:14:29,760
+Ultimately, these results don't change our thoughts on the GeForce RTX 5060Ti and Radeon
+
+194
+00:14:29,760 --> 00:14:33,519
+RX 960 XT 16 GB models all that much.
+
+195
+00:14:33,519 --> 00:14:37,519
+With upscaling enabled, the margins between these GPUs remains the same as when testing
+
+196
+00:14:37,519 --> 00:14:41,519
+with native rendering, so no need to adjust any recommendations.
+
+197
+00:14:41,519 --> 00:14:46,720
+The sample of games we tested that support both DLSS4 and FSR4 is a little more favorable
+
+198
+00:14:46,720 --> 00:14:51,199
+to the GeForce model than our day one sample of games, but outside of that, these results
+
+199
+00:14:51,199 --> 00:14:56,000
+are as expected. What's good to see is that upscaling delivers very playable performance
+
+200
+00:14:56,000 --> 00:14:57,920
+in a lot of the titles we examined.
+
+201
+00:14:57,920 --> 00:15:03,920
+In 12 of the 15 games tested using 1440p ultra settings, upscaling using acceptable
+
+202
+00:15:03,920 --> 00:15:09,199
+modes like quality or balanced delivered at least 60fps in the areas we tested.
+
+203
+00:15:09,199 --> 00:15:13,760
+Many of the games were running at 80 or 90 FPS with quality upscaling, which is a great
+
+204
+00:15:13,760 --> 00:15:16,720
+experience on a mid-range to mainstream graphics card.
+
+205
+00:15:16,720 --> 00:15:22,399
+And this is just regular old upscaling, not frame generation getting us to those numbers.
+
+206
+00:15:22,399 --> 00:15:28,720
+Right now, the go-to option in this price range is still the Radeon RX 9060 XT 16 GB,
+
+207
+00:15:28,720 --> 00:15:34,320
+which can be found for as low as $360 to $370 US on Newegg right now.
+
+208
+00:15:34,320 --> 00:15:41,199
+The GeForce RTX 5060Ti 16 GB is occasionally available for $450, but is more commonly
+
+209
+00:15:41,199 --> 00:15:43,339
+at least $480.
+
+210
+00:15:43,519 --> 00:15:49,279
+This makes the GeForce card 25 to 30% more expensive for best case 10% better average
+
+211
+00:15:49,279 --> 00:15:53,680
+performance as we showed today comparing quality upscaling at 1440p.
+
+212
+00:15:53,680 --> 00:15:58,800
+And I expect the margin to be in the single digits across a broader sample of games.
+
+213
+00:15:58,800 --> 00:16:02,240
+The bigger difference between these products isn't so much the performance, but the
+
+214
+00:16:02,240 --> 00:16:05,440
+actual overall feature quality of the upscaling itself.
+
+215
+00:16:05,440 --> 00:16:10,240
+DLSS4 generally looks better than FSR4 at resolutions you'd expect to use with a mainstream
+
+216
+00:16:10,240 --> 00:16:16,800
+GPU like 1440p. Now, FSR4 is certainly very usable and has its strengths, but DLSS4
+
+217
+00:16:16,800 --> 00:16:18,959
+generally produces better stability.
+
+218
+00:16:18,959 --> 00:16:23,839
+You can learn a lot more about that in our FSR4 versus DSS4 videos.
+
+219
+00:16:23,839 --> 00:16:27,120
+On top of that, Nvidia simply offers much broader game support.
+
+220
+00:16:27,120 --> 00:16:31,600
+AMD has done a reasonable job of keeping up with FSR4 support, especially with titles
+
+221
+00:16:31,600 --> 00:16:37,680
+released in 2025, but the total list is still quite small and doesn't include many popular
+
+222
+00:16:37,680 --> 00:16:40,000
+older games people still play today.
+
+223
+00:16:40,000 --> 00:16:45,360
+In any sort of comparison between DLSS4 and a game that doesn't support FSR4, so is
+
+224
+00:16:45,360 --> 00:16:50,320
+using older versions of FSR4, or even if we say the comparison was DLSS 3 and older
+
+225
+00:16:50,320 --> 00:16:52,800
+FSR4, it's really not a contest.
+
+226
+00:16:52,800 --> 00:16:55,199
+DLSS is significantly better.
+
+227
+00:16:55,199 --> 00:17:00,639
+AMD has made a promising start here, but it still has a long way to go in that front.
+
+228
+00:17:00,639 --> 00:17:07,679
+Anyway, that's it for this little look at the GeForce RTX 560Ti Radeon RX960 XT with
+
+229
+00:17:07,679 --> 00:17:10,400
+upscaling enabled. Thought that might be useful since we've just been going through
+
+230
+00:17:10,400 --> 00:17:11,679
+some of the quality settings.
+
+231
+00:17:11,679 --> 00:17:14,799
+And of course, we've done a lot of other testing of upscaling on the channel recently.
+
+232
+00:17:14,799 --> 00:17:16,319
+So, check all that stuff out.
+
+233
+00:17:16,319 --> 00:17:19,679
+If you're interested in supporting Hardware Unboxed and the testing that we do here,
+
+234
+00:17:19,679 --> 00:17:21,600
+then please consider signing up to our Patreon page.
+
+235
+00:17:21,600 --> 00:17:22,799
+Links to that is in the description below.
+
+236
+00:17:22,799 --> 00:17:27,280
+If you sign up, you get access to pretty cool benefits and bonuses, BTS content, monthly
+
+237
+00:17:27,280 --> 00:17:31,280
+live streams. We've got the Discord chat, great place to chat about tech and all that
+
+238
+00:17:31,280 --> 00:17:33,120
+sort of thing, and plenty of other good stuff.
+
+239
+00:17:33,120 --> 00:17:37,260
+So, thanks for watching and I'll catch you in the next one.
+
+240
+00:17:38,650 --> 00:17:40,150
+[Music]
+
+241
+00:17:50,420 --> 00:17:51,920
+[Music]
+

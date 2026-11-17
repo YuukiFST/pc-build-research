@@ -1,0 +1,872 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,680 --> 00:00:09,360
+Recently, I checked out the 8 GB version of the 960 XT.
+
+3
+00:00:09,360 --> 00:00:14,559
+You know, AMD's famous 1080p esports GPU that is officially advertised to be neither
+
+4
+00:00:14,559 --> 00:00:20,160
+of those things and instead is deceptively marketed on the back of the 16 GB model.
+
+5
+00:00:20,160 --> 00:00:25,359
+So, you get that one. And as expected in many of the more modern games using settings
+
+6
+00:00:25,359 --> 00:00:30,640
+that would otherwise be fine with enough VRAMm, the 8 GB model was effectively broken
+
+7
+00:00:30,640 --> 00:00:33,280
+or at best much slower than it should have been.
+
+8
+00:00:33,280 --> 00:00:34,880
+This is bad for a few reasons.
+
+9
+00:00:34,880 --> 00:00:38,800
+Firstly, in the examples we showed, we were unable to unlock the true performance of
+
+10
+00:00:38,800 --> 00:00:43,840
+the GPU because it's bottlenecked by its VRAMm, a thing that realistically should never
+
+11
+00:00:43,840 --> 00:00:49,120
+happen with a brand new GPU. This becomes of significant concern when you consider the
+
+12
+00:00:49,120 --> 00:00:54,480
+fact that it is very easy to show these issues today using a product that presumably
+
+13
+00:00:54,480 --> 00:00:59,520
+anyone planning on buying will be keeping it for at least the next 3 to 4 years.
+
+14
+00:00:59,520 --> 00:01:02,800
+But you know what isn't of significant concern?
+
+15
+00:01:02,800 --> 00:01:07,920
+Today's sponsor spot is brought to you by UG Green and their MagSafe 100 W 2in-1 power
+
+16
+00:01:07,920 --> 00:01:12,960
+bank. This desktop power bank allows 100 watts of fast charging via one of the three
+
+17
+00:01:12,960 --> 00:01:18,159
+supplied USB outputs, enabling a 100% MacBook charge in just an hour and a half.
+
+18
+00:01:18,159 --> 00:01:23,360
+It also offers a flip up 15watt MagSafe dock for your MagSafe compatible devices and
+
+19
+00:01:23,360 --> 00:01:27,600
+intelligent current matching to ensure more reliable battery safe charging.
+
+20
+00:01:27,600 --> 00:01:32,240
+With the ability to charge four devices simultaneously, excellent build quality, and
+
+21
+00:01:32,240 --> 00:01:37,520
+compact design, this power bank is suitable for any and all of your mobile devices.
+
+22
+00:01:37,520 --> 00:01:40,320
+We've been using UG Green products in the office for a while now.
+
+23
+00:01:40,320 --> 00:01:43,600
+And not only are they reliable, but they also offer great value.
+
+24
+00:01:43,600 --> 00:01:47,280
+So for more information, please check the link in the video description.
+
+25
+00:01:47,280 --> 00:01:51,439
+So in 3 to 4 years from now, you can expect that games are going to become increasingly
+
+26
+00:01:51,439 --> 00:01:54,799
+demanding using more VRAM than they do today.
+
+27
+00:01:54,799 --> 00:01:59,680
+We've already heard from game developers that 8 GB GPUs have become a nightmare for
+
+28
+00:01:59,680 --> 00:02:04,640
+them over the past few years, making it extremely difficult to optimize nextG titles
+
+29
+00:02:04,640 --> 00:02:07,920
+to work with such a severe hardware limitation.
+
+30
+00:02:07,920 --> 00:02:11,920
+In almost all instances, they've had to waste a considerable amount of their development
+
+31
+00:02:11,920 --> 00:02:15,680
+time optimizing games to work with 8 GB GPUs.
+
+32
+00:02:15,680 --> 00:02:19,920
+And yet, reading comments online, it appears that some gamers expect games to continue
+
+33
+00:02:19,920 --> 00:02:23,760
+to evolve with these hardware restrictions in place.
+
+34
+00:02:23,760 --> 00:02:29,680
+And despite all of this, both AMD and Nvidia are still pushing 8 GB GPUs on the masses.
+
+35
+00:02:29,680 --> 00:02:31,680
+So, the situation continues to worsen.
+
+36
+00:02:31,680 --> 00:02:36,160
+But the good news is many gamers are now aware of the problem and are starting to push
+
+37
+00:02:36,160 --> 00:02:40,879
+back. In fact, this VRAM issue is something a lot of gamers have been painfully aware
+
+38
+00:02:40,879 --> 00:02:42,959
+of for quite a long time now.
+
+39
+00:02:42,959 --> 00:02:44,959
+I'd say before most reviewers cottoned on.
+
+40
+00:02:44,959 --> 00:02:48,319
+And this is because testing VRAM can be extremely difficult.
+
+41
+00:02:48,319 --> 00:02:53,120
+And in many examples, a quick 30 to 60 second benchmark pass won't reveal the performance
+
+42
+00:02:53,120 --> 00:02:58,080
+issues many of you face when playing games for extended periods of time.
+
+43
+00:02:58,080 --> 00:03:02,480
+For example, in order to see performance related issues in Halo Infinite on an 8 GB
+
+44
+00:03:02,480 --> 00:03:07,120
+GPU using the ultra settings at 1080p or 1440p, you generally have to play the game
+
+45
+00:03:07,120 --> 00:03:11,760
+for an extended period of time as it takes a bit of time to overwhelm the VRAM.
+
+46
+00:03:11,760 --> 00:03:15,519
+That said, it doesn't take long for textures to go missing, but you do have to be on
+
+47
+00:03:15,519 --> 00:03:17,040
+the lookout for those problems.
+
+48
+00:03:17,040 --> 00:03:20,080
+And again, they don't appear in benchmark graphs.
+
+49
+00:03:20,080 --> 00:03:24,640
+And something else us reviewers often overlook is the hardware configuration.
+
+50
+00:03:24,640 --> 00:03:30,239
+For testing GPUs, you want to use the latest and greatest CPU in order to show the true
+
+51
+00:03:30,239 --> 00:03:32,159
+uncapped graphics performance.
+
+52
+00:03:32,159 --> 00:03:35,280
+And this is something we always do as it is best practice.
+
+53
+00:03:35,280 --> 00:03:40,959
+However, when it comes to VRAM, testing with the fastest CPU on the latest platform
+
+54
+00:03:40,959 --> 00:03:46,400
+with high-speed system memory is without question a best case scenario for exceeding
+
+55
+00:03:46,400 --> 00:03:52,560
+the VRAM buffer. And I briefly demonstrated this in my 960 XT 8 GB video by running
+
+56
+00:03:52,560 --> 00:03:59,840
+some tests on the Core i78700 K, a processor that is limited to PCI Express 3.0
+
+57
+00:03:59,840 --> 00:04:02,480
+0 and use a slower DDR4 memory.
+
+58
+00:04:02,480 --> 00:04:04,720
+And the results were pretty shocking.
+
+59
+00:04:04,720 --> 00:04:06,319
+Therefore, today we're mixing it up a bit.
+
+60
+00:04:06,319 --> 00:04:11,439
+We're still taking my high-end 9800 X3D test system, but we're going to use it to test
+
+61
+00:04:11,439 --> 00:04:18,079
+PCIe performance. This means this video is isolating the PCIe bus and testing that specifically,
+
+62
+00:04:18,079 --> 00:04:23,680
+giving us a clear idea of how much PCIe bandwidth can influence performance when dipping
+
+63
+00:04:23,680 --> 00:04:29,759
+into system memory. I had considered using older CPUs to represent the PCIe 3.0 and
+
+64
+00:04:29,759 --> 00:04:34,240
+4.0 configurations, but doing so ends up with a lot of moving parts, and I really just
+
+65
+00:04:34,240 --> 00:04:37,040
+wanted to measure the effects of the PCIe bandwidth.
+
+66
+00:04:37,040 --> 00:04:42,720
+So, I'm sticking with the 9800X3D, but I will be manually adjusting the PCIe mode in
+
+67
+00:04:42,720 --> 00:04:49,360
+the BIOS. This means I'm able to measure the performance of the 8 GB 960 XT using PCIe
+
+68
+00:04:49,360 --> 00:04:54,240
+3.0, 4.0, and 5.0, while everything else remains the same.
+
+69
+00:04:54,240 --> 00:05:00,400
+And I'll be comparing that data to the 16 GB 960 XT using PCIe 3.0.
+
+70
+00:05:00,400 --> 00:05:02,000
+And I'm really doing that to make a point.
+
+71
+00:05:02,000 --> 00:05:08,919
+We could test it with 5.0, but I think testing the 16 GB 960 XT using PCIe 3.0 is more
+
+72
+00:05:08,919 --> 00:05:14,720
+impactful. This data is extremely useful for those of you without a PCIe 5.0 enabled
+
+73
+00:05:14,720 --> 00:05:21,520
+system, as many CPUs and platforms are still limited to PCI 4.0 and even 3.0.
+
+74
+00:05:21,520 --> 00:05:23,919
+So, let's get into the testing.
+
+75
+00:05:23,919 --> 00:05:28,960
+Starting with F125, we have the very high preset, the second highest quality preset
+
+76
+00:05:28,960 --> 00:05:33,360
+in the game. Though, we'll also check out FPS performance using the high preset in a
+
+77
+00:05:33,360 --> 00:05:40,000
+moment. Now, what's interesting to note here is the 16 GB 960 XT averaged 73 FPS in
+
+78
+00:05:40,000 --> 00:05:43,600
+this test with 1% lows of 51 FPS.
+
+79
+00:05:43,600 --> 00:05:46,880
+So, that's decent performance and certainly very playable.
+
+80
+00:05:46,880 --> 00:05:54,000
+Now, using PCI 5.0, 0. The 8 GB version was 18% slower, dropping down to 60fps, while
+
+81
+00:05:54,000 --> 00:05:58,080
+we saw a 22% decrease for the 1% lows.
+
+82
+00:05:58,080 --> 00:06:03,680
+And again, this is comparing the 8 GB model using PCIe 5.0 to the 16 GB model using
+
+83
+00:06:03,680 --> 00:06:11,440
+PCIe 3.0. Now, if we downgrade the 8 GB card to PCIe 4.0, performance tumbles,
+
+84
+00:06:11,440 --> 00:06:15,360
+dropping by 30% to just 42FPS.
+
+85
+00:06:15,360 --> 00:06:21,199
+Then, if we use PCIe 3.0, the same mode used by the 16 GB model in our test.
+
+86
+00:06:21,199 --> 00:06:27,360
+We're looking at just 35 FPS on average, which is a 17% performance loss when compared
+
+87
+00:06:27,360 --> 00:06:33,360
+to the PCA 4.0 configuration and 42% slower than PCA 5.0.
+
+88
+00:06:33,360 --> 00:06:40,639
+And worse still, when using PCA 3.0, the 8 GB 96xt is 53% slower
+
+89
+00:06:40,639 --> 00:06:45,120
+than the 16 GB model using the same PC bus interface.
+
+90
+00:06:45,120 --> 00:06:50,900
+Or put another way, the 16 GB model is 111%
+
+91
+00:06:50,919 --> 00:06:58,199
+faster. Okay, so here's a look at F125 using the high preset again at 1440p with quality
+
+92
+00:06:58,199 --> 00:07:05,520
+upscaling. The 16 GB 960 XT is good for 190 fps on average in our test with 1% lows
+
+93
+00:07:05,520 --> 00:07:12,160
+of 156 FPS. And this performance was achieved while in the PCI Express 3.0 mode.
+
+94
+00:07:12,160 --> 00:07:18,080
+In comparison, the 8 GB model was 11% slower using PCIe 5.0.
+
+95
+00:07:18,080 --> 00:07:24,560
+However, when switching to PCIe 4.0, we see a further 12% performance downgrade to 149
+
+96
+00:07:24,560 --> 00:07:30,240
+FPS on average and then another 13% performance loss when using PCA 3.0.
+
+97
+00:07:30,240 --> 00:07:36,800
+This means when both the 8 and 16 GB models are using PCA 3.0, The 16 GB version provided
+
+98
+00:07:36,800 --> 00:07:42,160
+almost 50% greater average frame rate performance while the 1% lows were boosted by
+
+99
+00:07:42,160 --> 00:07:49,240
+a massive 63%. And again, this is with the high preset at 1440p with quality
+
+100
+00:07:49,240 --> 00:07:52,000
+upscaling. So, very reasonable quality settings.
+
+101
+00:07:52,000 --> 00:07:55,360
+This is three presets off the highest preset.
+
+102
+00:07:55,360 --> 00:08:00,160
+And this means if you have an older PC, you absolutely need to make sure you get the
+
+103
+00:08:00,160 --> 00:08:02,539
+16 GB card.
+
+104
+00:08:02,800 --> 00:08:05,440
+Moving on to Monster Hunter Wilds.
+
+105
+00:08:05,440 --> 00:08:10,800
+This game doesn't work on 8 GB graphics cards using the ultra preset at 1440p with quality
+
+106
+00:08:10,800 --> 00:08:17,440
+upscaling. The 16 GB card was good for over 60 fps on average using PCI 3.0.
+
+107
+00:08:17,440 --> 00:08:22,160
+Twice the performance we see from the 8 GB card when using the same PCIe mode.
+
+108
+00:08:22,160 --> 00:08:27,039
+But even with PCI 5.0, the 8 GB model struggles with terrible frame time performance
+
+109
+00:08:27,039 --> 00:08:29,440
+resulting in 1% lows of 2 FPS.
+
+110
+00:08:29,440 --> 00:08:34,399
+And what's interesting to note here is that the increased PCIe bandwidth did boost the
+
+111
+00:08:34,399 --> 00:08:39,680
+average frame rate of the 8 GB model, but it also reduced the 1% lows in the process,
+
+112
+00:08:39,680 --> 00:08:44,000
+creating more stuttering. It appears as though this is a consequence of rendering more
+
+113
+00:08:44,000 --> 00:08:47,120
+frames overall while still running out of VRAM.
+
+114
+00:08:47,120 --> 00:08:52,480
+The takeaway here being that PCI bandwidth can't solve the issues of the 8 GB 960 XT
+
+115
+00:08:52,480 --> 00:08:57,019
+in this title, even when it has all 16 lanes available.
+
+116
+00:08:58,000 --> 00:09:03,680
+Spider-Man 2 plays exceptionally well at 1440p with upscaling on the 16 GB 960 XT.
+
+117
+00:09:03,680 --> 00:09:09,120
+We saw 112 FPS on average in our test with 66 FPS for the 1% lows.
+
+118
+00:09:09,120 --> 00:09:16,160
+That made it 26% faster than the 8 GB model when using PCI 5.0 or 38% faster when looking
+
+119
+00:09:16,160 --> 00:09:23,200
+at the 1% lows. However, if we switch the 8 GB model to PCIe 4.0, 0 we see a massive
+
+120
+00:09:23,200 --> 00:09:28,959
+20% decline in performance and then an even bigger 27% performance loss when dropping
+
+121
+00:09:28,959 --> 00:09:34,640
+down to PCI 3.0 as the average frame rate dropped to just 52 fps.
+
+122
+00:09:34,640 --> 00:09:40,080
+This means when playing Spider-Man 2 in a PCI Express 3.0 O system using the settings
+
+123
+00:09:40,080 --> 00:09:46,959
+shown here. The 16 GB version of the 960 XT will deliver at least 115% greater average
+
+124
+00:09:46,959 --> 00:09:52,080
+frame rate performance and 175% greater 1% lows.
+
+125
+00:09:52,080 --> 00:09:57,920
+But even if you have a PCI 4.0 system, the 16 GB model will still be at least 58% faster
+
+126
+00:09:57,920 --> 00:10:03,339
+for the average frame rate and 74% faster for the 1%
+
+127
+00:10:03,480 --> 00:10:07,040
+lows. Moving on to Ratchet and Clank Rift Apart.
+
+128
+00:10:07,040 --> 00:10:13,040
+In this test, we're again at 1440p with quality upscaling using the very high preset.
+
+129
+00:10:13,040 --> 00:10:20,240
+The 16 GB 960 XT using PCI 3.0 was able to average 128 FPS with a 1%
+
+130
+00:10:20,240 --> 00:10:24,640
+low of 97 FPS. So, excellent performance overall.
+
+131
+00:10:24,640 --> 00:10:29,120
+When compared to the 8 GB version under the same conditions using PCI 3.0, know the
+
+132
+00:10:29,120 --> 00:10:37,120
+16 GB model was 103% faster when comparing the average frame rate and 155%
+
+133
+00:10:37,120 --> 00:10:43,320
+faster for the 1% lows. Upgrading to PCI 4.0 improved the 8 GB model's performance by
+
+134
+00:10:43,320 --> 00:10:48,720
+30%. But even so, the 16 GB card was still 56% faster.
+
+135
+00:10:48,720 --> 00:10:55,040
+Then when going from PCI 4.0 to 5.0, The 8 GB model saw a further 32% performance boost
+
+136
+00:10:55,040 --> 00:11:02,000
+and now it is very usable despite the 16 GB model still offering around 20% better performance.
+
+137
+00:11:02,000 --> 00:11:04,560
+Next up, we have Indiana Jones and the Great Circle.
+
+138
+00:11:04,560 --> 00:11:11,920
+And here the 16 GB 960 XT using PCI Express 3.0 was able to render 135 FPS
+
+139
+00:11:11,920 --> 00:11:15,360
+on average with a 1% low of 113 FPS.
+
+140
+00:11:15,360 --> 00:11:18,300
+So again, very good performance overall.
+
+141
+00:11:18,640 --> 00:11:24,720
+Now, under the same conditions, the 8 GB model, again using PCI 3.0, was only able to
+
+142
+00:11:24,720 --> 00:11:32,200
+average 45fps, making the 16 GB card 200% faster and
+
+143
+00:11:32,200 --> 00:11:35,600
+223% faster when comparing the 1% lows.
+
+144
+00:11:35,600 --> 00:11:40,880
+Increasing the PCI bandwidth with PCI 4.0 improved the average frame rate of the 8 GB
+
+145
+00:11:40,880 --> 00:11:47,120
+model by a massive 44% allowing for 65 fps on average, which is still less than half
+
+146
+00:11:47,120 --> 00:11:50,160
+the performance seen from the 16 GB model.
+
+147
+00:11:50,160 --> 00:11:55,920
+Then with PCI 5.0, we saw a further 42% performance increase and now the overall performance
+
+148
+00:11:55,920 --> 00:12:01,200
+was good. Even so, the 16 GB card was still 47% faster.
+
+149
+00:12:01,200 --> 00:12:06,800
+And again, it's able to provide this performance boost while using PCI Express 3.0.
+
+150
+00:12:06,800 --> 00:12:10,880
+Dragon Age: The Valgard doesn't play well on 8 GB graphics cards using the ultra preset
+
+151
+00:12:10,880 --> 00:12:13,600
+at 1440p, even with the help of upscaling.
+
+152
+00:12:13,600 --> 00:12:17,920
+And regardless of the PCI Express mode used, performance was bad.
+
+153
+00:12:17,920 --> 00:12:25,040
+When using PCI 3.0, for example, the 16 GB model was 174% faster, then 70% faster
+
+154
+00:12:25,040 --> 00:12:32,560
+when switching the 8 GB model to PCI 4.0, and finally 31% faster when using PCI 5.0.
+
+155
+00:12:32,560 --> 00:12:38,959
+But the 1% lows are still a disaster on the 8 GB model regardless of the PCIe mode used.
+
+156
+00:12:38,959 --> 00:12:45,279
+Now, wrapping up this testing, I installed these GPUs in my Ryzen 7 5800X 3D test system,
+
+157
+00:12:45,279 --> 00:12:51,360
+which is limited to PCI Express 4.0 as that was the highest spec interface the AM4 platform
+
+158
+00:12:51,360 --> 00:12:58,480
+supported. What's interesting to note here is that the 16 GB version of the 960 XT delivered
+
+159
+00:12:58,480 --> 00:13:05,519
+virtually identical performance using either the 5800X 3D or 9800 X3D as the results
+
+160
+00:13:05,519 --> 00:13:09,839
+are limited by the GPU's compute performance and nothing else.
+
+161
+00:13:09,839 --> 00:13:15,760
+So using either of these processors, you can unlock the full potential of the 960 XT,
+
+162
+00:13:15,760 --> 00:13:18,320
+at least using these quality settings.
+
+163
+00:13:18,320 --> 00:13:22,720
+The 8 GB model though, as usual, is more of a mixed bag.
+
+164
+00:13:22,720 --> 00:13:29,839
+Using PCI 4.0 with the 9800X3D, the 16 GB model was already 27% faster than the 8
+
+165
+00:13:29,839 --> 00:13:36,880
+GB version. But when we move to the 5800 X3D, it ends up delivering 44% more performance.
+
+166
+00:13:36,880 --> 00:13:41,839
+This is because we saw a further 11% performance regression on the AM4 platform, and
+
+167
+00:13:41,839 --> 00:13:47,500
+this is likely due to the use of slower DDR4 3600 memory.
+
+168
+00:13:47,519 --> 00:13:51,200
+However, it is worth noting that this issue isn't always seen.
+
+169
+00:13:51,200 --> 00:13:53,920
+Take a Ratchet and Clank Rift Apart for example.
+
+170
+00:13:53,920 --> 00:14:00,240
+Here, the 8 GB 960 XT using PCI 4.0 was much the same when paired with either the 5800
+
+171
+00:14:00,240 --> 00:14:06,720
+X3D or 9800 X3D. Though, the 1% lows, which were already bad on the 9800 X3D, were even
+
+172
+00:14:06,720 --> 00:14:09,839
+worse when using the 5800 X3D.
+
+173
+00:14:09,839 --> 00:14:15,040
+So, the takeaway here being that at best you will see the results provided by the 9800
+
+174
+00:14:15,040 --> 00:14:21,920
+X3D when using an older, slower CPU with PCI Express 3.0 or 4.0, but more often than
+
+175
+00:14:21,920 --> 00:14:27,360
+not, the margin between the 8 GB and 16 GB models will be even greater.
+
+176
+00:14:27,360 --> 00:14:32,240
+So, there you have it. As we saw previously with the Core i78700 K, you absolutely do
+
+177
+00:14:32,240 --> 00:14:38,240
+not want to run out of VRAM on a PCI Express 3.0 system, even when all 16 lanes are
+
+178
+00:14:38,240 --> 00:14:42,800
+available. Now, those of you with PCIe 4.0 systems, you will fare a lot better.
+
+179
+00:14:42,800 --> 00:14:47,720
+But even as we saw with PCIe 5.0 enabled, you can't always avoid serious performance
+
+180
+00:14:47,720 --> 00:14:53,920
+hits. In virtually all the games tested, the 8 GB 960 XT was unusable when limited to
+
+181
+00:14:53,920 --> 00:15:00,560
+PCI 3.0. F125 using the high preset was really the only exception here, though performance
+
+182
+00:15:00,560 --> 00:15:04,240
+overall was still significantly down on the 16 GB card.
+
+183
+00:15:04,240 --> 00:15:08,560
+And this all points to the fact that performance in general, even with more modest quality
+
+184
+00:15:08,560 --> 00:15:13,279
+settings, can be much lower on these older platforms, as you only have to be exceeding
+
+185
+00:15:13,279 --> 00:15:19,199
+the local video memory capacity ever so slightly to see serious performance issues.
+
+186
+00:15:19,199 --> 00:15:23,440
+Issues that would largely go unnoticed on more modern platforms.
+
+187
+00:15:23,440 --> 00:15:27,199
+Another problem to consider is the fact that many motherboards, especially the more
+
+188
+00:15:27,199 --> 00:15:33,519
+budget focused boards, will reduce the PCIe lane count to the primary slot when the
+
+189
+00:15:33,519 --> 00:15:38,800
+secondary slot is in use. So if you install quite literally anything in the secondary
+
+190
+00:15:38,800 --> 00:15:45,920
+PCIe x6 slot, both the primary and secondary PCIe x16 slots will run in a
+
+191
+00:15:45,920 --> 00:15:50,800
+time 8 x 8 configuration and this is extremely common.
+
+192
+00:15:50,800 --> 00:15:55,279
+Doing so will have the available PCIe bandwidth to the graphics card.
+
+193
+00:15:55,279 --> 00:16:00,720
+For example, in a PCI 4.0 system, when all 16 lanes are available, there is about 64
+
+194
+00:16:00,720 --> 00:16:06,160
+GB of total bandwidth. But with just eight lanes, that configuration gets halfved to
+
+195
+00:16:06,160 --> 00:16:12,500
+32 GB, which is the same amount of bandwidth seen when using PCA 3.0*
+
+196
+00:16:12,600 --> 00:16:18,959
+16. Essentially, what all of this means is you never want PCI bandwidth to be a performance
+
+197
+00:16:18,959 --> 00:16:22,720
+limiting factor. You don't want it to have a chance to influence performance.
+
+198
+00:16:22,720 --> 00:16:26,399
+And the only way to ensure this is to have enough VRAM.
+
+199
+00:16:26,399 --> 00:16:31,759
+And at this point in time, 16 GB does look to be enough VRAM today and likely into the
+
+200
+00:16:31,759 --> 00:16:34,639
+future, at least the realistic lifespan of these products.
+
+201
+00:16:34,639 --> 00:16:39,519
+But clearly, 8 GB just isn't enough as we're able to demonstrate that today.
+
+202
+00:16:39,519 --> 00:16:45,440
+Still, having the full 16 lanes available does help the 8 GB 960 XT quite a bit.
+
+203
+00:16:45,440 --> 00:16:51,120
+So, I'll be redoing all of this testing next week, but with the 5060 Ti 8 GB to see
+
+204
+00:16:51,120 --> 00:16:56,000
+how that model performs when limited to PCI 3.0 and 4.0, as that model does only have
+
+205
+00:16:56,000 --> 00:16:58,959
+eight lanes available. There is no 16 lane version.
+
+206
+00:16:58,959 --> 00:17:02,240
+So, that should make for a pretty interesting comparison.
+
+207
+00:17:02,240 --> 00:17:05,360
+In the meantime, if you appreciate all the testing that went into this video, then please
+
+208
+00:17:05,360 --> 00:17:08,880
+do give it a like, subscribe for more content because, like I said, there's more of
+
+209
+00:17:08,880 --> 00:17:12,880
+this coming up. And of course, we have other nonVRAM related content coming up on the
+
+210
+00:17:12,880 --> 00:17:15,679
+channel. You will see some of that next week as well.
+
+211
+00:17:15,679 --> 00:17:20,160
+But yeah, you can also join. Patreon's a thing if you want to get more access to hardware
+
+212
+00:17:20,160 --> 00:17:23,520
+box goodness. We have a Discord server, monthly live streams, Q&A stuff, and behind
+
+213
+00:17:23,520 --> 00:17:25,919
+the scenes content. So check that out if you're interested.
+
+214
+00:17:25,919 --> 00:17:28,160
+But if not, that's perfectly fine.
+
+215
+00:17:28,160 --> 00:17:30,080
+And I would like to thank you for watching this video.
+
+216
+00:17:30,080 --> 00:17:33,340
+I'm your host, Steve. See you again next time.
+
+217
+00:17:34,510 --> 00:17:36,010
+[Music]
+
+218
+00:17:46,480 --> 00:17:47,980
+[Music]
+

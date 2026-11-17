@@ -1,0 +1,780 @@
+1
+00:00:00,540 --> 00:00:02,040
+[Music]
+
+2
+00:00:05,920 --> 00:00:10,920
+we've already seen the 6 and8 core Zen 5 parts now is time to check out amd's most powerful
+
+3
+00:00:10,920 --> 00:00:16,680
+desktop offering the new ryzen 9 950x and I don't have a box or anything AMD didn't
+
+4
+00:00:16,680 --> 00:00:23,160
+provide a retail box so the CPUs on the system just pretend I've got a 950x here and
+
+5
+00:00:23,160 --> 00:00:27,400
+you'll see the b-roll soon now as usual we will be reviewing this from the perspective
+
+6
+00:00:27,400 --> 00:00:32,279
+of a PC Enthusiast covering General top tasks as well as some stuff like video editing
+
+7
+00:00:32,279 --> 00:00:36,879
+and 3D modeling but of course the focus here will be on gaming I think it's fair to
+
+8
+00:00:36,879 --> 00:00:41,520
+say that the duel CCD ryzen CPUs have ever been the outright best options for gamers
+
+9
+00:00:41,520 --> 00:00:46,160
+but they have been the best options for those of you who like to work and play without
+
+10
+00:00:46,160 --> 00:00:50,840
+having to invest in two different systems to tackle each of those tasks in a perfect
+
+11
+00:00:50,840 --> 00:00:55,239
+world you have one CCD that clocks as high as possible delivering strong gaming performance
+
+12
+00:00:55,239 --> 00:00:59,559
+and I suppose lightly threaded application performance with a second CCD that acts as
+
+13
+00:00:59,559 --> 00:01:04,360
+a bit of backup for those core heavy productivity workloads sadly though it doesn't
+
+14
+00:01:04,360 --> 00:01:09,080
+always work like that and dual CC designs can often end up hurting gaming performance
+
+15
+00:01:09,080 --> 00:01:14,080
+and even lightly threaded productivity workloads still it is a cost- effective solution
+
+16
+00:01:14,080 --> 00:01:19,200
+and as I said for those of you who like to work and play previous gen 12 and 16 core
+
+17
+00:01:19,200 --> 00:01:25,280
+Rising processors have been a godsend now in the case of these new Zen 5 CPUs the improvements
+
+18
+00:01:25,280 --> 00:01:30,040
+over zen4 have generally been very small for desktop users especially those of you ke
+
+19
+00:01:30,040 --> 00:01:35,880
+on gaming performance for example the 9700x was just 3% faster than the 7700 X in our
+
+20
+00:01:35,880 --> 00:01:43,200
+testing whereas the 7700x was 21% faster than the 5800 X in its day one review 2
+
+21
+00:01:43,200 --> 00:01:49,619
+years ago and prior to that the 5800 X was 23% faster than the
+
+22
+00:01:49,840 --> 00:01:55,040
+3700x so that means Gamers have become quite accustomed to new ryen processors boosting
+
+23
+00:01:55,040 --> 00:02:01,479
+gaming performance by at least 20% over the previous generation Parts make Zen 5's sub
+
+24
+00:02:01,479 --> 00:02:07,840
+5% uplift seriously disappointing and this was a real blow for the 6 core 9600 X and
+
+25
+00:02:07,840 --> 00:02:13,520
+8 core 9700x because outside of gaming those lower core count CPUs generally aren't
+
+26
+00:02:13,520 --> 00:02:18,360
+super useful for core heavy tasks like video editing for example because for those sort
+
+27
+00:02:18,360 --> 00:02:23,400
+of tasks you'd ideally go with a 12 or 16 core model assuming that you can afford them
+
+28
+00:02:23,400 --> 00:02:30,840
+that is so all of this might be good news for the 950x as it's a 16 core 323 red design
+
+29
+00:02:30,840 --> 00:02:36,280
+making it very useful for productivity tasks but I guess the question is how much more
+
+30
+00:02:36,280 --> 00:02:41,840
+useful than the 7950 X when compared to the 750x the core count Remains the Same at
+
+31
+00:02:41,840 --> 00:02:48,120
+16 and both parts boost to the same 5.7 GHz though the base frequency of the 950x has
+
+32
+00:02:48,120 --> 00:02:54,800
+dropped by 200 MHz both models feature 32 megab of L3 cach per CCD for a total of 64
+
+33
+00:02:54,800 --> 00:03:01,400
+mbes and both have a 170 W TDP so a real quick Side by side comparison of the hardware
+
+34
+00:03:01,400 --> 00:03:06,400
+specs doesn't really reveal anything as the changes to the 950x have been made at an
+
+35
+00:03:06,400 --> 00:03:11,840
+architectural level AMD says that the zen5 architecture boosts substantial improvements
+
+36
+00:03:11,840 --> 00:03:19,239
+to Energy Efficiency performance and AVX 512v nni computational capabilities
+
+37
+00:03:19,239 --> 00:03:23,920
+for machine learning and AI workloads so that all sounds pretty exciting for us desktop
+
+38
+00:03:23,920 --> 00:03:29,439
+users so that's Zen 5 in a nutshell AMD has targeted server workloads and development
+
+39
+00:03:29,439 --> 00:03:35,000
+software W not General desktop Computing and gaming which is why there are no real gains
+
+40
+00:03:35,000 --> 00:03:40,840
+here still amd's review guide is claiming that the 950x is on average 8% faster than
+
+41
+00:03:40,840 --> 00:03:46,439
+the 795x for gaming and they also claimed during their Tech day in an official slide
+
+42
+00:03:46,439 --> 00:03:53,519
+that the 12 core 9900x provides gaming leadership over Intel's core I 914 900k
+
+43
+00:03:53,519 --> 00:03:59,040
+for gaming offering on average 12% better performance than the I9 processor that is
+
+44
+00:03:59,040 --> 00:04:03,959
+a wild CL so keeping all of that in mind let's go over the benchmarks starting with
+
+45
+00:04:03,959 --> 00:04:09,040
+some productivity tests before we jump into the gaming results the Center bench multicore
+
+46
+00:04:09,040 --> 00:04:16,160
+score of the 950x is impressive hitting 2,286 points though that is just a 4% improvement
+
+47
+00:04:16,160 --> 00:04:23,840
+over the 7950 X at the same TDP with the CPU power capped at 165 wats the cores on ccd1
+
+48
+00:04:23,840 --> 00:04:30,919
+averaged 5.2 GHz and the course on ccd2 ran at 4.9 GHz this resulted in
+
+49
+00:04:30,919 --> 00:04:36,280
+a peak temperature of 92° and an average operating temperature of 82° during our 30
+
+50
+00:04:36,280 --> 00:04:41,120
+minute test and with just a single core active the CPU Power Hit 31 watts and we saw
+
+51
+00:04:41,120 --> 00:04:47,479
+a maximum operating frequency of 5.7 GHz and an operating temperature of 64° now if
+
+52
+00:04:47,479 --> 00:04:52,960
+we look at Power drawer from the EPS 12volt rails we see the 950x consumed the same
+
+53
+00:04:52,960 --> 00:04:58,800
+level of power as the 795x so in this example you're looking at a 4% performance boost
+
+54
+00:04:58,800 --> 00:05:04,160
+at the same power and I don't reckon that's going to blow your socks off the 950x does
+
+55
+00:05:04,160 --> 00:05:07,759
+look impressive when measuring single core performance in Center bench as he were able
+
+56
+00:05:07,759 --> 00:05:14,360
+to match the core I 914 900k making it 11% faster than the 750x so that's pretty good
+
+57
+00:05:14,360 --> 00:05:18,840
+unfortunately though what isn't good is the szip file manager compression performance
+
+58
+00:05:18,840 --> 00:05:24,400
+here the 950x is actually 5% slower than the 750x so that's pretty bad you never want
+
+59
+00:05:24,400 --> 00:05:28,880
+to see a performance regression with a new generation the decompression performance
+
+60
+00:05:28,880 --> 00:05:35,199
+wasn't quite as bad but even so the 950x was still 22% slower than the 750x so a highly
+
+61
+00:05:35,199 --> 00:05:41,479
+disappointing result overall the 950x was faster in the blender open data Benchmark
+
+62
+00:05:41,479 --> 00:05:46,680
+though it did only offer a 5% boost here and while that does make it the fastest desktop
+
+63
+00:05:46,680 --> 00:05:52,800
+CPU for this test which again is impressive but also it's just a mere 5% faster than
+
+64
+00:05:52,800 --> 00:05:59,000
+the 795x at the same power level so it's not exactly amazing in that sense the 950x
+
+65
+00:05:59,000 --> 00:06:03,919
+produces the best result in the corona 10 Benchmark beating the 750x by an impressive
+
+66
+00:06:03,919 --> 00:06:11,560
+14% margin and Incredibly that me it was also 26% faster than Intel's core I 914 900k
+
+67
+00:06:11,560 --> 00:06:16,599
+so a great result here and I really wish we saw more of this from amds at Zen 5 range
+
+68
+00:06:16,599 --> 00:06:23,039
+on the desktop moving on to photoshop we find the typical 5% uplift for the 950x over
+
+69
+00:06:23,039 --> 00:06:28,639
+the 795x and don't get me wrong performance overall was excellent from the 950x but
+
+70
+00:06:28,639 --> 00:06:35,360
+just a 5% generational Improvement here is pretty weak I think to say the least things
+
+71
+00:06:35,360 --> 00:06:39,840
+look even worse in premere Pro which is disappointing for someone like me who basically
+
+72
+00:06:39,840 --> 00:06:45,680
+lives in this application the 950x is offering a mere 2% uplift meaning it's still quite
+
+73
+00:06:45,680 --> 00:06:50,639
+a bit slower than the 1400k not that we're recommending Intel's 13th and 14th gen K
+
+74
+00:06:50,639 --> 00:06:54,220
+skew parts right now but still that's a disappointing
+
+75
+00:06:54,240 --> 00:06:59,840
+result okay so time for the gaming benchmarks and while the 950x might not be a gaming
+
+76
+00:06:59,840 --> 00:07:04,039
+focused product we are a gaming focused channel so obviously we're going to look at
+
+77
+00:07:04,039 --> 00:07:10,120
+gaming performance starting with Boulders Gate 3 we see that the 950x is offering 795x
+
+78
+00:07:10,120 --> 00:07:16,599
+performance as in performance overall goes unchanged here despite that the 950x still
+
+79
+00:07:16,599 --> 00:07:22,440
+consumed 8% more power than the 750x in balers Gate 3 to deliver the same performance
+
+80
+00:07:22,440 --> 00:07:28,479
+so in this example zen5 isn't as efficient as zen4 and disappointingly the 950x was
+
+81
+00:07:28,479 --> 00:07:35,800
+3% slower than the 750x in The Last of Us Part One dropping from 187 fps to 182 FPS
+
+82
+00:07:35,800 --> 00:07:42,199
+it's a negligible difference but also super disappointing to see a performance regression
+
+83
+00:07:42,199 --> 00:07:48,720
+we also see that despite being slower the 950x consumed 6% more power than the 750x
+
+84
+00:07:48,720 --> 00:07:55,199
+in The Last of Us Part One here we see that the 950x was faster and cyberpunk 2077 Phantom
+
+85
+00:07:55,199 --> 00:08:00,039
+Liberty so that's something it was only 1% faster but at this point I think we're going
+
+86
+00:08:00,039 --> 00:08:05,560
+to take it sadly though the 950x did again consume more power sucking down 5% more than
+
+87
+00:08:05,560 --> 00:08:12,680
+the 795x testing with Hogwarts Legacy saw the 950x pull out a 4% lead over
+
+88
+00:08:12,680 --> 00:08:18,280
+the 795x and I was almost lulled into calling that an impressive gain but we all know
+
+89
+00:08:18,280 --> 00:08:24,599
+it's not so let's just move on here I found what is actually an impressive gain in ACC
+
+90
+00:08:24,599 --> 00:08:29,460
+where the 950x is offering an 11% boost over the 795x
+
+91
+00:08:29,800 --> 00:08:34,640
+now you might have expected this to be more of the norm for Zen 5 but sadly gaming results
+
+92
+00:08:34,640 --> 00:08:40,279
+like this are actually outliers the 950x also looks decent in Spider-Man remastered
+
+93
+00:08:40,279 --> 00:08:45,279
+beating the 750x by a 7% margin allowing it to deliver similar performance to that of
+
+94
+00:08:45,279 --> 00:08:51,399
+the 7800x 3D so that's impressive it's still only a 7% increase over its predecessor
+
+95
+00:08:51,399 --> 00:08:55,839
+but given what we've seen so far that's certainly one of the better results unfortunately
+
+96
+00:08:55,839 --> 00:09:02,040
+the home World 3 Performance goes unchanged so that is to say the 950x equals the 7950
+
+97
+00:09:02,040 --> 00:09:08,120
+X here the 750x was faster than a plague Tower reum though we're only seeing a 4% gain
+
+98
+00:09:08,120 --> 00:09:13,160
+in this example so not something you're actually going to notice we're not seeing a
+
+99
+00:09:13,160 --> 00:09:17,880
+performance Improvement in Counter Strike 2 the 950x was technically slower than the
+
+100
+00:09:17,880 --> 00:09:23,200
+750x here though we're only talking about a 1% margin so this is another example where
+
+101
+00:09:23,200 --> 00:09:28,240
+these two CPUs are so similar in terms of gaming performance that it would be impossible
+
+102
+00:09:28,240 --> 00:09:35,440
+to tell them apart as we found previously with the 9700x and 9600 X zen5 sucks in
+
+103
+00:09:35,440 --> 00:09:42,959
+Starfield and this remains true with the 950x which was 7% slower than the 795x
+
+104
+00:09:42,959 --> 00:09:48,440
+and it's the same story in Horizon forbidden West the 950x is nowhere here trailing
+
+105
+00:09:48,440 --> 00:09:55,519
+the 795x by an 8% margin so there's really not much more to say about this other than
+
+106
+00:09:55,519 --> 00:10:00,560
+it's obviously a very disappointing result performance in Hitman is basically the same
+
+107
+00:10:00,560 --> 00:10:06,040
+as the 950x is just a% faster than the 750x so this is another one that we can just
+
+108
+00:10:06,040 --> 00:10:11,519
+mark down as a tie and finally we have Watchdog Legion and here the 950x is a percent
+
+109
+00:10:11,519 --> 00:10:17,760
+slower than the 795x so another tie in this example so that means across the 13 games
+
+110
+00:10:17,760 --> 00:10:24,880
+tested the 950x is almost a% faster than the 795x well I suppose let's
+
+111
+00:10:24,880 --> 00:10:29,839
+just round it up and give it that 1% win that doesn't exactly make for exciting gaming
+
+112
+00:10:29,839 --> 00:10:36,639
+gains after 2 years you're getting the same thing and for gamers that is Zen 5 in a
+
+113
+00:10:36,639 --> 00:10:43,360
+nutshell now just quickly with PBO the CPU package power peaked at 230 wats and the
+
+114
+00:10:43,360 --> 00:10:49,519
+CPU was thermally throttling at the 95° TJ Maxx though our motherboard did report a
+
+115
+00:10:49,519 --> 00:10:57,240
+peak ccd1 temperature of 100° C and this allowed the CES on ccd1 to run at 5.3
+
+116
+00:10:57,240 --> 00:11:04,720
+GHz and the CES on CC D2 to hit 5 GHz so with PBO enabled we are temperature limited
+
+117
+00:11:04,720 --> 00:11:11,000
+with the 950x and I should note we're using a b quiet pure Loop 2 360 mm allinone liquid
+
+118
+00:11:11,000 --> 00:11:16,639
+cooler for all of this testing the results are no doubt going to vary but for this configuration
+
+119
+00:11:16,639 --> 00:11:22,519
+we were only able to squeeze out an additional 2% performance from the 950x with PBO
+
+120
+00:11:22,519 --> 00:11:27,519
+enabled as is always the case with overclocking features PBO kills the power efficiency
+
+121
+00:11:27,519 --> 00:11:34,440
+of the 950x and that 2% performance boost came at a 15% increase to power increasing
+
+122
+00:11:34,440 --> 00:11:38,639
+the power budget does nothing for single core performance as the CPU isn't limited by
+
+123
+00:11:38,639 --> 00:11:43,600
+power under these conditions that being the case we don't see an uplift in games for
+
+124
+00:11:43,600 --> 00:11:49,560
+example the 950x was just a percent faster in Starfield with PB enabled we're also looking
+
+125
+00:11:49,560 --> 00:11:55,000
+at just a percent Improvement in Hitman 3 again that is with PBO enabled and it's the
+
+126
+00:11:55,000 --> 00:12:01,040
+same story in Horizon forbidden West just a 1% uplift with PBO en abled so PBO does
+
+127
+00:12:01,040 --> 00:12:07,240
+nothing for gaming performance and we saw this with the 9600 X and 9700x as well so
+
+128
+00:12:07,240 --> 00:12:12,079
+end of story really here's a quick look at the cost per frame when only accounting for
+
+129
+00:12:12,079 --> 00:12:19,079
+the price of the CPU the 950x ends up costing 24% more than the 750x based on the current
+
+130
+00:12:19,079 --> 00:12:25,040
+market prices it's also 30% more than the 795x 3D so obviously just by that part if
+
+131
+00:12:25,040 --> 00:12:30,839
+you want a 16 core ryzen processor for work and play even when factoring in a decent
+
+132
+00:12:30,839 --> 00:12:36,920
+motherboard and 32 GB memory kit for a platform upgrade the 950x ends up costing 177%
+
+133
+00:12:36,920 --> 00:12:42,660
+more per frame than the 795x and 23% more than the 795x
+
+134
+00:12:42,680 --> 00:12:49,519
+3D it's ridiculous in my opinion that AMD in official capacity claimed that the 900x
+
+135
+00:12:49,519 --> 00:12:56,560
+provides gaming leadership over Intel's core I94 900k and byy a 12% margin on
+
+136
+00:12:56,560 --> 00:13:02,399
+average no less and if true the 950x well that should be a little bit faster again at
+
+137
+00:13:02,399 --> 00:13:09,519
+the very least as fast as the 9900x for gaming yet in reality the 950x is
+
+138
+00:13:09,519 --> 00:13:16,600
+6% slower than the 14900 K across the 13 games that we tested the 14900 K
+
+139
+00:13:16,600 --> 00:13:21,680
+is the world's second fastest gaming processor and of course it is second only to the
+
+140
+00:13:21,680 --> 00:13:28,519
+7800 X 3D and in fact the 3D vcash part is just 6% faster on average when compared to
+
+141
+00:13:28,519 --> 00:13:35,760
+the I9 so if the 950x was indeed upwards of 10% faster than the I9 for gaming
+
+142
+00:13:35,760 --> 00:13:42,279
+it would actually beat the 7800x 3D so these are clearly garbage claims from AMD now
+
+143
+00:13:42,279 --> 00:13:47,600
+you might be thinking what's the big deal here these companies always lie in first party
+
+144
+00:13:47,600 --> 00:13:54,680
+benchmarks and be that as it may what AMD has done here is set these Zen 5 desktop CPUs
+
+145
+00:13:54,680 --> 00:14:01,399
+up to fail and in spectacular fashion but even if we ignore all of the marketing mistakes
+
+146
+00:14:01,399 --> 00:14:07,720
+made by AMD here and just evaluate the 950x on its own Merit it's hard to conclude this
+
+147
+00:14:07,720 --> 00:14:13,120
+release is anything but a huge disappointment for the gaming side of things the 950x
+
+148
+00:14:13,120 --> 00:14:18,839
+is offering 795x performance which is good performance overall but it's also performance
+
+149
+00:14:18,839 --> 00:14:24,600
+you could have purchased anytime in the last 2 years the 950x only uses slightly more
+
+150
+00:14:24,600 --> 00:14:29,959
+power than the 7950 X when gaming so there are no efficiency improvements to be made
+
+151
+00:14:29,959 --> 00:14:35,800
+here in terms of gaming performance so from a gaming perspective the 950x is a complete
+
+152
+00:14:35,800 --> 00:14:42,519
+and utter flop now for General desktop usage the 950x it's not offering a whole lot
+
+153
+00:14:42,519 --> 00:14:47,600
+we saw a performance regression for compression and decompression workloads only a very
+
+154
+00:14:47,600 --> 00:14:51,639
+minor performance Improvement in cinebench and blender a small Improvement for image
+
+155
+00:14:51,639 --> 00:14:57,399
+editing and Photoshop and a tiny Improvement for video editing and premere the only
+
+156
+00:14:57,399 --> 00:15:02,600
+substantial game we saw was in the the corona 10 Benchmark and while it was a nice 14%
+
+157
+00:15:02,600 --> 00:15:07,759
+performance uplift this is the only example we can point to the rest of the productivity
+
+158
+00:15:07,759 --> 00:15:12,720
+data was extremely underwhelming now you could complain about the applications we used
+
+159
+00:15:12,720 --> 00:15:18,560
+to evaluate the performance of the 950x but before doing so it is worth noting that
+
+160
+00:15:18,560 --> 00:15:24,699
+the 795x is 102% faster than the
+
+161
+00:15:25,160 --> 00:15:32,279
+5950xt and 29% faster for decompression it's 51% faster in
+
+162
+00:15:32,279 --> 00:15:39,600
+blender 52% faster in Center bench 59% faster in Corona
+
+163
+00:15:39,600 --> 00:15:46,920
+35% faster in Photoshop and 34% faster in premere
+
+164
+00:15:46,920 --> 00:15:54,759
+that means on average across our productivity benchmarks the 795x is 52%
+
+165
+00:15:54,759 --> 00:16:02,399
+faster than the 550x meanwhile the 9950 X was on average
+
+166
+00:16:02,399 --> 00:16:09,519
+just 3% faster than the 795x yep 3% let that
+
+167
+00:16:09,519 --> 00:16:17,079
+sink in and it's the same thing for gaming the 795x was on average 32% faster than the
+
+168
+00:16:17,079 --> 00:16:24,440
+595x yet the 950x is just shy of a percent faster than the 750x
+
+169
+00:16:24,440 --> 00:16:30,880
+I called the 9700x a flop the 9600 x a disaster and my my feelings about the 950x they
+
+170
+00:16:30,880 --> 00:16:35,680
+really aren't that much different the 950x is also a bit of a pain to live with because
+
+171
+00:16:35,680 --> 00:16:41,120
+of that dual core complex die design upgrading to this chip it won't be a straightforward
+
+172
+00:16:41,120 --> 00:16:46,480
+process at least not a straightforward as you think you just can't copy a Windows install
+
+173
+00:16:46,480 --> 00:16:53,000
+over so let's say you have a ryzen 57600 you can't just upgrade to a 950x keep your
+
+174
+00:16:53,000 --> 00:16:57,160
+windows install as it is even if you install the new chipset driver chances are you
+
+175
+00:16:57,160 --> 00:17:01,040
+will be losing a lot of performance doing so and the same's true when even going from
+
+176
+00:17:01,040 --> 00:17:06,919
+Zen 4 dual CCD models as well so you do risk losing quite a bit of performance if you
+
+177
+00:17:06,919 --> 00:17:11,679
+don't do a fresh install and I've also noticed that dual CCD performance can degrade
+
+178
+00:17:11,679 --> 00:17:17,039
+over time requiring a fresh Windows install to restore that original performance there's
+
+179
+00:17:17,039 --> 00:17:20,480
+probably other ways of going about it but that is certainly the easiest way that I've
+
+180
+00:17:20,480 --> 00:17:24,280
+come across so far this is a real pain obviously and not something you have to worry
+
+181
+00:17:24,280 --> 00:17:30,559
+about with the single CCD models even those with 3D vcash just install the am5 chipset
+
+182
+00:17:30,559 --> 00:17:35,960
+driver and you're away there's really not much more to say here the 950x has fared no
+
+183
+00:17:35,960 --> 00:17:42,039
+better than the 9600 X and 9700x in our reviews so if you're in the market for a core
+
+184
+00:17:42,039 --> 00:17:48,880
+heavy am5 processor I recommend picking up either the 7950 x3d for $530 that's a pretty
+
+185
+00:17:48,880 --> 00:17:56,400
+great buy now or the 7900 x3d for $400 us and that is going to do it for this review
+
+186
+00:17:56,400 --> 00:18:03,400
+of amd's ryzen 9 9950 50x um let me know what you think about the 950x in the comment
+
+187
+00:18:03,400 --> 00:18:09,679
+section below we will have the 9900x coming up shortly um be surprised if that's faster
+
+188
+00:18:09,679 --> 00:18:15,919
+at all than a 1400k but we will find out shortly uh yeah like the video subscribe do
+
+189
+00:18:15,919 --> 00:18:18,840
+the YouTube stuff we have float plane patreon if you want to sign to either one of those
+
+190
+00:18:18,840 --> 00:18:23,320
+and get a bit more Harbor unboxed access um access to our exclusive Discord Ser monthly
+
+191
+00:18:23,320 --> 00:18:26,919
+live streams behind the scenes content and Q&A stuff check that out if you're interested
+
+192
+00:18:26,919 --> 00:18:29,880
+but if not that's perfectly fine and of course would like to thank you for watching
+
+193
+00:18:29,880 --> 00:18:33,780
+this video I'm your host Steve see you next time
+
+194
+00:18:35,140 --> 00:18:36,640
+[Music]
+
+195
+00:18:47,100 --> 00:18:48,600
+[Music]
+

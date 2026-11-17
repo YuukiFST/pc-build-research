@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 56 and sheet 01 (`sheets/`).
+Updated 2026-11-17, based on videos 01 to 69 and sheet 01 (`sheets/`).
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
 > Hardware prices change over time and by region, so check current local prices before buying.
@@ -14,7 +14,7 @@ The CPU platform, cooler, motherboard and memory are shared; the GPU changes wit
 | **1080p** | Arc B580 12GB; RX 9060 XT 8GB only if priced near it (Arc B570 10GB to save) | Ryzen 5 7500F / 7600 | Changed in November 2026: the 9060 XT 8GB costs about US$500 and the creator says avoid it (video 23); "top of C tier, overpriced" (video 15). The B580 sits near US$300 (videos 15, 23). In late 2025 the 9060 XT 8GB was the pick at US$270-290 (videos 16, 18) and beats the RTX 5060 (videos 01, 18). 10GB is the floor for 1080p high settings (video 17). B580 launch reviews and the 2025 driver fix: see "Arc B580 in detail" (videos 51-56). |
 | **1440p** | RX 9070 GRE 12GB; RX 9060 XT 16GB if clearly cheaper (Arc B580 to save) | Ryzen 5 7500F / 7600 | Changed in November 2026: the 9060 XT 16GB costs about US$650 (video 23) to US$500-600 (video 15), while the GRE is expected at about US$550 and is the creator's top 1440p pick (videos 15, 23). The 9060 XT 16GB was the best value at US$350-450 (videos 16, 17, 18) and is still "great at MSRP" (video 23). 12GB+ for most 1440p (video 17). |
 | **1440p high refresh** | RX 9070 16GB | Ryzen 5 7500F / 7600; an X3D to chase high FPS | 9070 about 140 FPS at 1440p medium (video 15), 13% faster than the RTX 5070 (video 16), "buy without hesitation" at US$650-700 (video 23). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs 7600X3D / 7500X3D as the better value (video 20); see the CPU section. |
-| **4K** | RX 9070 XT 16GB | Ryzen 5 7500F / 7600 | 16GB+ and 65+ FPS at 4K: 9070 XT is the value pick (videos 16, 17, 18), "the only high-end card worth buying" at about US$800 (video 23). At native 4K the CPU stops limiting the GPU (video 03). |
+| **4K** | RX 9070 XT 16GB | Ryzen 5 7500F / 7600 | 16GB+ and 65+ FPS at 4K: 9070 XT is the value pick (videos 16, 17, 18), "the only high-end card worth buying" at about US$800 (video 23). At native 4K the CPU stops limiting the GPU (video 03), but with DLSS Balanced the 9800X3D is still 17-21% ahead of a 7700X (video 66). |
 
 **Power supply by resolution:** 650 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build.
 GPU board power measured by GN: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41). The PSU wattage itself is still an inference; no PSU video yet.
@@ -50,8 +50,16 @@ Brazilian prices have not been collected yet.
 - At 1440p the 9060 XT becomes the bottleneck before a 5800X3D, even in Space Marine 2 (video 03).
 - AMD has the lowest CPU driver overhead in 2026, at worst about 6% (video 15).
 
+**Over the RTX 5060 Ti 16GB:** the 5060 Ti is 9-10% faster at 1440p across 15 DLSS 4/FSR 4 games, native or upscaled, a sample the creator says favours GeForce (the day-one review had +1%), while costing 25-30% more in July 2025 (US$450-480 vs US$360-370); the 9060 XT "is still the go-to card" (video 61). DLSS 4 looks better and is in more games; FSR 4 is missing from many older games (video 61).
+- 9060 XT 16GB power: about 175 W in games, vs 210-220 W for an RX 7700 XT it matches in raster (video 62, Asus Prime). No temperature numbers ("under control").
+- In ray tracing the 9060 XT 16GB beats the RTX 5060 8GB by 42% at 1080p and 64% at 1440p on average (1% lows +71% / +98%); the 5060 Ti 16GB is 25-31% ahead of it in RT (video 62).
+
 **16GB over 8GB:**
 - 12GB is the minimum for most 1440p gaming; 8GB is for 1080p esports (video 17).
+- The 9060 XT 16GB on PCIe 3.0 beat the 8GB on PCIe 5.0 in every game tested at 1440p with upscaling (Indiana Jones +47%, Ratchet & Clank about +20%); the 8GB on PCIe 3.0 was "unusable" in almost every game (Spider-Man 2: 16GB +115% avg, +175% 1% lows) (video 65).
+  This matters for the AM4 alternative and for budget boards that drop the GPU slot to x8 when a second slot is used: PCIe 4.0 x8 has PCIe 3.0 x16 bandwidth (video 65).
+- On a 5800X3D (PCIe 4.0, DDR4-3600) the 16GB scored as on a 9800X3D, while the 8GB lost another 11% in one game (video 65).
+- 13 of 19 games use over 8GB at 1080p ultra (video 57).
 - 16GB is the minimum when spending over US$400 (video 16).
 - The 9060 XT 8GB is close to the 16GB at 1080p but the gap grows at 1440p and with RT, where it loses to the B580 (video 15).
 
@@ -59,6 +67,8 @@ Brazilian prices have not been collected yet.
 
 | Date | 9060 XT 16GB price (US) | Source |
 |---|---|---|
+| Jun 2025 | US$350 MSRP, often sold out; recommended | video 62 |
+| Jul 2025 | US$360-370 (Asus Prime US$440) | video 61 |
 | Nov 2025 | US$350, best pick in its tier | video 16 |
 | Dec 2025 | US$370 (was 350), "the only card in this range that makes sense" | video 18 |
 | Apr 2026 | US$440, best budget 1440p card | video 17 |
@@ -81,6 +91,7 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 | vs RTX 4060, 1080p | +7% (12 games); -1% (50 games) | videos 53, 55 |
 | vs RTX 4060, 1440p | +14% (12 games); +20% (LTT's games); +5% (50 games) | videos 53, 51, 55 |
 | vs RX 7600 | +8% at 1080p, +21% at 1440p | video 53 |
+| vs RTX 5050 (Dec 2025, both US$250), 1080p | +14% native, +11% at equal render resolution, 1% lows +23% (16 games) | video 57 |
 | Cost per frame at 1440p | 27% cheaper than the 4060 at launch; about 21% after the 50-game retest | videos 53, 55 |
 | Ray tracing | 18-20% behind the 4060, 55% ahead of the 7600 (6 games, upscaled) | video 53 |
 | VRAM (12GB vs 8GB) | The Last of Us 1440p: +29% avg, +110% 1% lows; Horizon Forbidden West 1440p: +56% avg, +113% 1% lows; 4060 frame-time spikes over 120 ms in Cyberpunk RT | videos 53, 55, 52 |
@@ -91,6 +102,7 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 
 - The lead grows with resolution: it is a 1440p card more than a 1080p one (videos 52, 53, 55).
   At 1080p even a 9800X3D shows overhead in some games: Dragon Age Veilguard -15%, Space Marine 2 -16% vs the 4060 at 1080p but ahead at 1440p (video 55).
+- Unreal Engine titles are a weak spot: all 7 sat in the bottom 10 vs the RTX 5050, worst Mafia: The Old Country (-24%) (video 57).
 - Weak games: Gears 5 (-34%), Halo Infinite (-31%), Black Ops 6 and Rainbow Six Siege (-22%), Starfield (bad frame times), Hunt: Showdown (stutter), Skull and Bones (does not load) (videos 52, 55). Competitive shooters favour the 4060 (video 55).
 - Resizable BAR is mandatory (video 51); every AM5 board supports it (general knowledge).
 - Drivers at launch: 2 issues found by GN vs over 40 at the Alchemist launch (video 52); HUB rates stability "good, not flawless" and wants a 20% discount over the 4060/7600 to cover the risk (videos 53, 55).
@@ -106,8 +118,23 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - RTX 5060: performs like an RTX 3070 / 4060 Ti, 8GB on PCIe x8; the RX 9070 is 75-96% faster where quoted (video 29).
 - RX 9070 XT vs RTX 5070 Ti at 1440p: matches it in F1 24, Horizon Zero Dawn, Hellblade 2, Starfield and Cyberpunk for US$150 less; the 5070 Ti wins Cyberpunk RT Overdrive by a wide margin and has better DLSS and efficiency (videos 47, 48). Agrees with videos 41 and 42.
 - RX 9070 XT vs RTX 5070: 15% faster on average with 16GB vs 12GB, for US$50 more; RX 9070 vs RTX 5070: about 5-10% ahead, but optimum would pay the US$50 for the XT (video 47).
+- Upscaled 1440p comparisons, 9800X3D, October-November 2025 (videos 63, 64):
+
+  | Pair (1440p geomean) | Native | FSR 4 / DLSS 4 Quality | Source |
+  |---|---|---|---|
+  | RX 9070 XT over RTX 5070 (23 games) | +24% | +22% | video 63 |
+  | RX 9070 XT over RX 9070 (23 games) | +10% | +8% | video 63 |
+  | RTX 5070 Ti over RX 9070 XT (22 games) | +5% | +2% | video 64 |
+  | RTX 5070 Ti over RX 9070 (22 games) | +15% | +9% | video 64 |
+
+  US street prices: 9070 US$550, 5070 US$550, 9070 XT US$650 (MSRP 600), 5070 Ti US$750. HUB calls the RX 9070 the best deal of the three in October (video 63) and "the real winner" against the 5070 Ti, 20% cheaper per frame (video 64). This supports the RX 9070 for 1440p high refresh.
+  One upscaling step closes the gap: a 9070 on Balanced matches a 9070 XT on Quality (video 63) and a 5070 Ti on Quality (video 64).
+  The 5070 Ti still wins Cyberpunk ultra RT (+13% at Quality, +24% 1% lows), Stellar Blade and Spider-Man 2 (video 64), matching videos 42 and 48.
+- Against an RTX 5090 the 9070 XT is far behind (+61% for the 5090 at native 1440p high), but wins some 1% lows at low settings and Space Marine 2 upscaled, from Nvidia's driver overhead even on a 9800X3D (video 59). The overhead should be at least as large on a 7500F/7600 (inference).
 - **Power disagreement:** optimum puts the 9070-series Red Devil cards "around the 300 W mark", read at the wall and in software (video 47); GN measured 224 W for the RX 9070 and 310 W for the RX 9070 XT at the cables (video 41). GN's measurement is the more direct one.
 - Frame generation: use it only above about 60 FPS input and never in competitive games (video 49), so compare GPUs on native frame rates.
+  Video 58 disagrees on the input floor: its creator uses XeSS 3x from a 40-50 FPS base in single-player games, by feel and without latency numbers; it agrees on avoiding 4x artifacts in shooters. XeSS multi frame generation on a discrete Arc needed an unofficial driver mod in February 2026 (video 58).
+- Upscaler ranking at 1080p: DLSS 4, FSR 4, then DLSS 3 tied with XeSS XMX, XeSS DP4A, and FSR 3 last (video 57). XeSS Quality renders at a 1.7x scale vs 1.5x for DLSS/FSR Quality (video 57).
 - No AMD GPU video so far reports temperatures under load; the Arc B580 Limited Edition runs at 62°C at 21°C ambient (video 53); the RTX 5070 Ti runs in the low 60s °C at 21°C ambient (video 48) and the RTX 5080 peaks at 65°C at 25°C ambient (video 49). For a 40°C room the 9070's lower draw means less heat in the room (inference).
 - Avoid list in November 2026 (video 23): RTX 5050 (US$400), RTX 5060 (US$440), RTX 5060 Ti 16GB, RTX 5070 (US$900), RTX 5070 Ti (US$1,350), RTX 5080 (US$2,000).
 
@@ -129,7 +156,11 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - The 9600X is 3-6% faster than the 7600X across 12 games, at US$185 like the 7600 in September 2025; the 7600 includes a box cooler, the 9600X does not (video 44).
 - The 7600 draws 88 W all-core (PPT), ties the 7600X at 1080p, and PBO adds 2-4% in productivity and about nothing in games (video 34).
   GN calls the Wraith Stealth box cooler "just not that good" and recommends an aftermarket cooler for PBO or a cramped case (video 34).
-- Intel does not change the pick: the 265K trails the 14700K by 8% in games and HUB's cost per frame favors the 7700X by 35% (video 38), and GN recommends the 7800X3D or 5700X3D for gaming over it (video 37); the 14700K reaches 284 W all-core (video 39); the 270K Plus is about 3% over the 9700X in games while drawing 35-58% more, and the creator would pay US$80 more for a 7800X3D on AM5 (video 40).
+- Zen 5 adds little for gaming: the 9700X is 3% over the 7700X and the 9950X about 1% over the 7950X (videos 67, 68); HUB's September 2024 pick was the 7700X or 7800X3D over the 9700X (video 60). Windows 11 24H2 lifted the 9700X 7% on average (video 60); no video tests whether Zen 4 gains the same.
+- PBO on a 9950X adds about 1% in games for 15% more power (video 68), matching the 7600's 2-4% in productivity and about nothing in games (video 34). Leaving PBO off loses nothing in a 40°C room (inference).
+- Moving from a single-CCD chip such as a 7600 to a dual-CCD Ryzen 9 can lose a lot of performance without a fresh Windows install; single-CCD and X3D upgrades need only the chipset driver (video 68). Core parking setup applies only to dual-CCD parts (video 67).
+- HUB names the 7500F, 7600 and 7600X the best-value gaming CPUs in November 2024 (video 66).
+- Intel does not change the pick: the 9700X trails the 14700K by 3% across 42 games on 24H2 while the 14700K draws 171 W vs 84 W in Baldur's Gate 3 (video 60); the 265K trails the 14700K by 8% in games and HUB's cost per frame favors the 7700X by 35% (video 38), and GN recommends the 7800X3D or 5700X3D for gaming over it (video 37); the 14700K reaches 284 W all-core (video 39); the 270K Plus is about 3% over the 9700X in games while drawing 35-58% more, and the creator would pay US$80 more for a 7800X3D on AM5 (video 40).
 - Z890 boards start at US$190 (ASRock Z890 Pro-A, no Wi-Fi) or US$210-230 with Wi-Fi in January 2025; none overheated with a 285K at 239-289 W (video 46). An ASRock B850M Pro RS cost US$130 ten months later (video 27).
 
 - The Ryzen 5 7600X delivers over 70% of a 9800X3D's performance for under half the price; the 9800X3D costs 67% more per frame (video 03).
@@ -142,6 +173,8 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - 7600X3D (US$249) or 7500X3D (US$228) for RX 9070-class GPUs; the 7800X3D/7700X3D costs about US$100 more and is worth it only on sale (video 20).
 - 7800X3D over 7600X3D: 0% (FFXIV), 5.4% (Stellaris), 7.2% (F1 24), 9% (BG3), 19% (Starfield) for US$150-180 more; GN says the 7600X3D gets "most of" the 7800X3D (video 43). Supports video 20, except in CPU-heavy games like Starfield.
 - 9800X3D over 7800X3D: +3.4% to +26.9% per game, about 16% in CPU-heavy titles; worth it only near price parity (video 30).
+- Upscaling brings the CPU limit back: on an RTX 4090 at 4K with DLSS Balanced the 9800X3D is 17-21% ahead of the 7700X (Space Marine 2 +21%, Hogwarts +33%, ACC over +60%; The Last of Us +1.4%) (video 66). 1440p with upscaling renders near 1080p, so the 1080p CPU gaps apply there (inference). 7800X3D owners need not upgrade (video 66).
+- 1080p CPU tests predict ageing: the 5800X3D tied the 5800X at 4K DLSS in 2022 games but was 25% ahead in 2024 games (video 66).
 - 7700X3D vs 7800X3D: the 7800X3D is 5% faster single-thread and 7% multi-thread, and the 7700X3D is "very close" in most games; at July 2026 US prices the 7800X3D costs only US$10 more (US$340 vs US$330), and the creator calls the 7700X3D a good buy only at US$299 or less (video 35).
 - Gaming power: 7600X3D 34-43 W, 7800X3D 43-69 W, 9800X3D 54-99 W (videos 30, 43); 7700X3D about 80 W vs 140-150 W for the Core Ultra 5 250K Plus (video 35). Lower draw helps in a 40°C room (inference).
 - ASRock boards and X3D chips: see the motherboard section before planning an X3D upgrade.
@@ -151,6 +184,9 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - The 5800X3D is end of life; the 5700X3D is the AM4 option (video 07).
 - No upgrade path.
 - The 5600X3D matches the 7500F in games for about US$100 more and is an AM4 upgrade only (video 19); a 5600X3D platform costs US$449 (video 20).
+- 5500X3D (GN, August 2025): level with or slightly above a Ryzen 5 7600 in F1 24 and FFXIV; the 5700X3D is 2-10% ahead, the 5600X3D about 9-11%, the 5800X3D 14-24%, the 9800X3D 37-53%. It runs 3,950 MHz, 50 MHz short of spec. No power or temperature data (video 69).
+  **Brazilian price:** about US$240-250 converted at one Brazilian retailer at launch, about US$200 in August 2025 (video 69), vs US$178 on AliExpress in June 2026 (video 36).
+  The sources differ on its standing: about a 7600 (video 69) vs the 7600X up to 12% faster at 1080p (video 36); different CPUs, games and memory.
 - The 5800X3D (US$350) and Core i7-14700K (US$370) tie on DDR4-3600 at 177 FPS (12-game average); both make sense only for someone who already owns DDR4, not for a new build (video 22).
 - Gaming gap to AM5 is near zero: the 5800X3D is 1% behind the 9600X at medium and level at ultra, and the 5700X3D is 5% behind the 5800X3D (video 31, January 2026). A stock 7500F gives 94% of the 5700X3D; a tuned 7500F is up to 8% ahead and the 7600X 10-12% ahead (video 33). The 5700X3D beats the 7600X in Baldur's Gate 3 and trails in Siege (video 32).
 - The winner flips by game: AM4 X3D in cache-heavy games (BG3, ACC, MSFS), DDR5 in bandwidth-heavy games, and Zen 4 has better 1% lows in several games (videos 31, 33).
@@ -247,7 +283,10 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - [ ] Compare total AM5 cost (7500F/7600 + B850 + DDR5) with AM4 (5700X3D/5600X3D + B550 + DDR4) in Brazil. Gaming performance is near parity (videos 31, 33), so price decides; B550 VRM data now exists but is from 2020 (videos 25, 26).
 - [ ] ASRock B850M Challenger WiFi (mATX, US$130): no thermal data yet (video 21); video 27 measured an ATX B850 Challenger WiFi.
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given the disagreement between videos 21 and 27.
-- [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429.
+- [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429 (still 429 with `--lang en` on 2026-11-17).
+- [ ] HUB's announced RX 9070 XT vs RTX 5070 Ti driver-overhead test across slower CPUs (video 59): not in the repo yet.
+- [ ] Arc B580 (PCIe 4.0 x8, video 52) on a PCIe 3.0 slot: untested here; relevant to the AM4 alternative (video 65 tests only the 9060 XT).
+- [ ] Windows 11 24H2 gain on Zen 4 (7500F/7600): video 60 tests only the 9700X and 14700K.
 - [ ] AMD GPU temperatures under load: no video yet (Nvidia data in videos 48, 49; Arc B580 Limited Edition in video 53). Partner B580 models are untested here.
 - [ ] Arc B580 overhead on a Ryzen 5 7500F/7600 after driver 7028: video 56 tested only a 5600, 2600 and 9800X3D.
 - [ ] Monitor: no video tests monitors yet; video 45 gives only the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns).

@@ -1,0 +1,1456 @@
+1
+00:00:00,000 --> 00:00:01,500
+[Music]
+
+2
+00:00:01,920 --> 00:00:06,480
+AMD AM4 is the goat. It is the greatest of all time as far as motherboards and sockets
+
+3
+00:00:06,480 --> 00:00:09,040
+go and it's still getting CPUs.
+
+4
+00:00:09,040 --> 00:00:15,280
+AM4 launched in 2016. It got its first Ryzen CPU in 2017 and now in 2025.
+
+5
+00:00:15,280 --> 00:00:20,160
+It is getting what we are longer going to say is the last AM4 CPU because we've been
+
+6
+00:00:20,160 --> 00:00:22,720
+proven wrong now like four or five times on that.
+
+7
+00:00:22,720 --> 00:00:28,400
+uh it's getting the 5500 X3D which is a specific skew for the Latin America or the South
+
+8
+00:00:28,400 --> 00:00:34,000
+America audience and similar to the 5600 X3D being an exclusive for MicroEnter in the
+
+9
+00:00:34,000 --> 00:00:40,239
+US previously. So this is another new old CPU, old architecture, old silicon, new model
+
+10
+00:00:40,239 --> 00:00:43,680
+basically. So the 5500 X3D is a six core 12thread part.
+
+11
+00:00:43,680 --> 00:00:49,760
+As far as other recent AM4 CPUs, AMD launched the R seven00 X3D in 2024.
+
+12
+00:00:49,760 --> 00:00:53,600
+It launched the 5600 X2D exclusive to MicroEnter in 2023.
+
+13
+00:00:53,600 --> 00:00:55,840
+It had the 5800 X2D before that.
+
+14
+00:00:55,840 --> 00:01:00,079
+That's the one that probably also deserves the title the GOAT as far as CPUs.
+
+15
+00:01:00,079 --> 00:01:03,440
+And so numerous times now there have been scenarios where we've said in news or one
+
+16
+00:01:03,440 --> 00:01:07,360
+thing or another that this is probably the last CPU that AMD will launch for this platform
+
+17
+00:01:07,360 --> 00:01:10,799
+and then they do it again. Before that, this video is brought to you by the Lean Lee
+
+18
+00:01:10,799 --> 00:01:15,680
+Lanc 217. We recently reviewed the Lancel 217 on the channel and found that its thermal
+
+19
+00:01:15,680 --> 00:01:18,320
+performance is overall competitive with other top cases.
+
+20
+00:01:18,320 --> 00:01:24,159
+The Lancool 217 combines a set of larger 170mm front-mounted fans with more standard
+
+21
+00:01:24,159 --> 00:01:26,640
+sized internal case fans for high air flow.
+
+22
+00:01:26,640 --> 00:01:30,799
+The front of the case offers the ability to rearrange the fans to offset them towards
+
+23
+00:01:30,799 --> 00:01:35,759
+either the CPU or the GPU with wood accents along the case to give it a unique look.
+
+24
+00:01:35,759 --> 00:01:40,720
+Learn more about the Lean Lee Lancel 217 at the link in the description below.
+
+25
+00:01:40,720 --> 00:01:45,119
+Because these are new old CPUs, technologically there's nothing new to speak of.
+
+26
+00:01:45,119 --> 00:01:49,680
+Basically, what's happening here most likely is AMD is taking down bin silicon or silicon
+
+27
+00:01:49,680 --> 00:01:55,040
+that didn't pass for one reason or another to become something like a 5700 XD or a 5600
+
+28
+00:01:55,040 --> 00:01:59,600
+XD or whatever it may be. And uh for some reason that silicon just wasn't good enough,
+
+29
+00:01:59,600 --> 00:02:00,799
+couldn't hit the frequency targets.
+
+30
+00:02:00,799 --> 00:02:04,159
+Maybe it required too much voltage or too much power in order to hit the targets.
+
+31
+00:02:04,159 --> 00:02:08,640
+And so they keep shifting it down the line uh until maybe they find something it can
+
+32
+00:02:08,640 --> 00:02:13,840
+turn into. That's the typical way that this would happen where it's basically a bucket
+
+33
+00:02:13,840 --> 00:02:17,440
+that catches all the silicon fall-off and then it becomes a product if they have enough
+
+34
+00:02:17,440 --> 00:02:20,959
+of it. If they don't have enough of it, maybe it becomes a product for a specific market
+
+35
+00:02:20,959 --> 00:02:25,120
+or something. So, the 5500 XD has a lower frequency than the 5600 XD.
+
+36
+00:02:25,120 --> 00:02:27,360
+Again, it's only available in South America.
+
+37
+00:02:27,360 --> 00:02:32,560
+And our viewer Leo, shout out to Leo in Brazil, helped us buy one to review.
+
+38
+00:02:32,560 --> 00:02:35,840
+It's currently priced at about $24 or so.
+
+39
+00:02:35,840 --> 00:02:40,720
+That's converted to USD. and it launched around the price of $240 to $250 US a couple
+
+40
+00:02:40,720 --> 00:02:44,620
+months ago. All right, so we have a really fun and simple one today.
+
+41
+00:02:45,280 --> 00:02:47,599
+Finally, it's okay. It's easy now.
+
+42
+00:02:47,599 --> 00:02:50,319
+It's just benchmarks. We're mostly looking at gaming benchmarks.
+
+43
+00:02:50,319 --> 00:02:51,840
+We have some production tests as well.
+
+44
+00:02:51,840 --> 00:02:53,680
+Uh efficiency testing is not in this one.
+
+45
+00:02:53,680 --> 00:02:56,560
+We're rerunning those numbers basically because we're overhauling that test suite and
+
+46
+00:02:56,560 --> 00:02:57,920
+how we're calculating some of it.
+
+47
+00:02:57,920 --> 00:03:00,879
+And so that's changing as part of our regular bench update interval.
+
+48
+00:03:00,879 --> 00:03:03,200
+So that's not in here. Uh but it's an older CPU.
+
+49
+00:03:03,200 --> 00:03:05,680
+So those efficiency number, it's a known quantity at this point.
+
+50
+00:03:05,680 --> 00:03:07,840
+But anyway, we're going to still look at a bunch of stuff.
+
+51
+00:03:07,840 --> 00:03:13,120
+And uh the biggest thing with this CPU, the 5500 XD, is because it's targeted at a not
+
+52
+00:03:13,120 --> 00:03:16,800
+US market, the pricing is going to be different in the place where it's targeted.
+
+53
+00:03:16,800 --> 00:03:20,879
+So $200 in the US market for a 5500 XD for a 5000 series CPU.
+
+54
+00:03:20,879 --> 00:03:23,920
+It feels a little high, but we're going to look briefly at some of the pricing where
+
+55
+00:03:23,920 --> 00:03:26,640
+this came from in Brazil to see how it compares there.
+
+56
+00:03:26,640 --> 00:03:27,760
+As well, we're going to keep it simple.
+
+57
+00:03:27,760 --> 00:03:31,440
+This is all new data today. It is built on our Threader data.
+
+58
+00:03:31,440 --> 00:03:33,840
+So, we overhauled all the testing for that.
+
+59
+00:03:33,840 --> 00:03:37,200
+Uh, reran all the numbers again to collect new information and then we appended the
+
+60
+00:03:37,200 --> 00:03:40,560
+5500 X3D to it. Let's start though with a quick price comparison.
+
+61
+00:03:40,560 --> 00:03:45,280
+So, again, the 5500 XD was about 240 to 250 bucks when we bought it from our viewer
+
+62
+00:03:45,280 --> 00:03:48,720
+as seen in this screenshot of the retailer who sold it about a month or two later.
+
+63
+00:03:48,720 --> 00:03:52,640
+The same retailer now has it at $24 converted to USD.
+
+64
+00:03:52,640 --> 00:03:56,400
+That's still pretty expensive by US market standards, but we're admittedly not very
+
+65
+00:03:56,400 --> 00:03:59,360
+familiar with the Brazilian or South American markets where this is sold.
+
+66
+00:03:59,360 --> 00:04:02,480
+We'd love to hear from our viewers in the comments about how it looks there.
+
+67
+00:04:02,480 --> 00:04:05,360
+Starting with some pricing updates from the market we do know in the US.
+
+68
+00:04:05,360 --> 00:04:06,640
+Here's what it looks like right now.
+
+69
+00:04:06,640 --> 00:04:13,519
+Currently, the Intel 265 KF without an IGP is $283 US, apparently marked down from $300.
+
+70
+00:04:13,519 --> 00:04:17,919
+The 9600X is $25. The 14600 K is $190.
+
+71
+00:04:17,919 --> 00:04:19,440
+This is all on Newegg and Amazon.
+
+72
+00:04:19,440 --> 00:04:26,240
+The R seven700 is about $285 bucks and the Ultra 5225 from Intel is $212.
+
+73
+00:04:26,240 --> 00:04:27,680
+We haven't tested that one yet.
+
+74
+00:04:27,680 --> 00:04:32,080
+The 5800 X3D is basically gone from retailers in any reasonably priced capacity.
+
+75
+00:04:32,080 --> 00:04:37,520
+And the 5700 XD is also available primarily at higher prices and from thirdparty sellers
+
+76
+00:04:37,520 --> 00:04:41,120
+now. It's not really made or sold by AMD anymore, at least as far as we could tell.
+
+77
+00:04:41,120 --> 00:04:43,040
+And there were some stories about that a little while ago.
+
+78
+00:04:43,040 --> 00:04:48,320
+To set the price for the high-end, the 9800 X3D is about $480 US, but again, those are
+
+79
+00:04:48,320 --> 00:04:52,560
+US prices. Checking the same website our viewer used, we found the 5600X for about the
+
+80
+00:04:52,560 --> 00:04:58,240
+same price as the current 5500X3D, the Intel 245K for almost exactly twice the current
+
+81
+00:04:58,240 --> 00:05:04,400
+price of the 5500 X3D, and the AMD R5 9600X for $270.
+
+82
+00:05:04,400 --> 00:05:07,199
+And that's ignoring whatever the motherboard price differences would be.
+
+83
+00:05:07,199 --> 00:05:12,240
+Given these prices, the 5500 XD at its current $24 is at least one of the better ones
+
+84
+00:05:12,240 --> 00:05:13,680
+of these that we've just looked at.
+
+85
+00:05:13,680 --> 00:05:14,880
+But that's for this particular website.
+
+86
+00:05:14,880 --> 00:05:17,120
+And again, don't take us as experts for this space.
+
+87
+00:05:17,120 --> 00:05:19,919
+We only learned of this website a month or so ago.
+
+88
+00:05:19,919 --> 00:05:22,880
+Let us know in the comments how the prices are in your area of South America.
+
+89
+00:05:22,880 --> 00:05:25,840
+That's just not a region we really monitor for prices actively.
+
+90
+00:05:25,840 --> 00:05:32,000
+But at least glancing at these, it makes sense why the 5500 X3D uh exists in that market
+
+91
+00:05:32,000 --> 00:05:34,400
+because a lot of this stuff is relatively expensive.
+
+92
+00:05:34,400 --> 00:05:40,000
+So, getting into the specs, the AMD R5500 nonX3D, as in the older one, had a major downside
+
+93
+00:05:40,000 --> 00:05:42,880
+from the R55600, which was the cache.
+
+94
+00:05:42,880 --> 00:05:47,919
+The 5500 had just 16 megabytes of L3 cache, down from 32 megabytes.
+
+95
+00:05:47,919 --> 00:05:50,479
+On the R55600, this was a huge change.
+
+96
+00:05:50,479 --> 00:05:55,120
+Despite having the same core thread count, the same TDP, 65 watts of that, and frequencies
+
+97
+00:05:55,120 --> 00:05:59,680
+that are overall close enough to be comparable, this loss of cache materialized heavily
+
+98
+00:05:59,680 --> 00:06:04,639
+in gaming performance, and right away in most cases, the 5500 XD has 96 megabytes of
+
+99
+00:06:04,639 --> 00:06:08,319
+L3 cache, as we've come to expect of this class of XD CPU.
+
+100
+00:06:08,319 --> 00:06:11,919
+It also has a 105 watt TDP, which increases its power budget.
+
+101
+00:06:11,919 --> 00:06:16,080
+However, the 5500 XD's clock speed is significantly lower than that of the 5600 and
+
+102
+00:06:16,080 --> 00:06:20,080
+even the 5500 at 3 GHz base and 4 GHz boost.
+
+103
+00:06:20,080 --> 00:06:24,800
+This will be its biggest potential downside, but we've often seen that cache can make
+
+104
+00:06:24,800 --> 00:06:26,639
+up for lower frequencies in gaming.
+
+105
+00:06:26,639 --> 00:06:31,280
+If the CPU is a down bin or cobbled together from low performing silicon, then these
+
+106
+00:06:31,280 --> 00:06:35,520
+frequencies make sense as it might be comprised of chips that couldn't hit higher targets.
+
+107
+00:06:35,520 --> 00:06:39,120
+Likewise, it's possible if it's lower quality silicon that it could require more power
+
+108
+00:06:39,120 --> 00:06:41,280
+to drive the frequencies it is maintaining.
+
+109
+00:06:41,280 --> 00:06:42,720
+The rest of the specs are familiar.
+
+110
+00:06:42,720 --> 00:06:49,840
+The 5500 X3D uses a 7nanmter finfet process from TSMC like the 5500, the 5600,
+
+111
+00:06:49,840 --> 00:06:55,440
+and it uses an AM4 socket that's been goated at this point and it's a six core 12thread
+
+112
+00:06:55,440 --> 00:06:58,639
+part. We'll start with frequency validation and Blender rendering to ensure the CPU
+
+113
+00:06:58,639 --> 00:07:03,759
+is working as advertised. And spec sheet defines a 4 GHz maximum boost and a 3 GHz base
+
+114
+00:07:03,759 --> 00:07:09,520
+clock for the CPU. This all core workload in Blender has the 5500 XD at 3950 MHz, falling
+
+115
+00:07:09,520 --> 00:07:11,919
+below the max advertised boost of 4,000.
+
+116
+00:07:11,919 --> 00:07:15,440
+This is somewhat expected for an allcore workload as long as the CPU can hit the max
+
+117
+00:07:15,440 --> 00:07:18,319
+advertised boost in a single core workload, but we'll see.
+
+118
+00:07:18,319 --> 00:07:23,520
+The nonX3D R5500 CPU ran at 4250 MHz, so it has a frequency advantage here.
+
+119
+00:07:23,520 --> 00:07:28,720
+The 5600 XD held a frequency of 4350 MHz, making it the fastest of these three CPUs
+
+120
+00:07:28,720 --> 00:07:30,560
+by frequency in an allcore workload.
+
+121
+00:07:30,560 --> 00:07:33,280
+All three of these are six core 12thread CPUs.
+
+122
+00:07:33,280 --> 00:07:36,639
+And of course, all three are from the 5000 series of CPUs.
+
+123
+00:07:36,639 --> 00:07:40,639
+This next chart shows the maximum single core frequency per interval across Cinebench
+
+124
+00:07:40,639 --> 00:07:45,840
+onethreaded benchmarking. The 5500 XPD had a maximum frequency of 3950 MHz again, which
+
+125
+00:07:45,840 --> 00:07:50,160
+means it falls short of AMD's target of 4,000 MHz maximum advertised boost.
+
+126
+00:07:50,160 --> 00:07:56,400
+Technically, the spec sheet does say up to, but that's AMD has done well since the 3000
+
+127
+00:07:56,400 --> 00:08:00,800
+series to ensure that it CPUs hit the advertised max frequency in at least one of these
+
+128
+00:08:00,800 --> 00:08:02,479
+two workloads that we're showing.
+
+129
+00:08:02,479 --> 00:08:05,759
+typically single threaded for every other CPU we've tested for years now.
+
+130
+00:08:05,759 --> 00:08:09,039
+They've done really well with this, so credit to them for that, but this is the first
+
+131
+00:08:09,039 --> 00:08:12,639
+to fail in a long time. 50 MHz short of target is disappointing.
+
+132
+00:08:12,639 --> 00:08:16,240
+It won't make the biggest change in performance, but it should at least be hitting 4,000
+
+133
+00:08:16,240 --> 00:08:19,680
+here like all of their other ones are able to hit their max advertised boost.
+
+134
+00:08:19,680 --> 00:08:24,400
+There are technically a few blips later in the test as the tiles are changing.
+
+135
+00:08:24,400 --> 00:08:28,400
+But realistically, this test is not meeting its target despite technically blipping
+
+136
+00:08:28,400 --> 00:08:30,639
+up to it for one pulling interval every now and then.
+
+137
+00:08:30,639 --> 00:08:37,599
+The 5500 nonX3D hit 4250 MHz again and then the 5600 X3D was at 4350 MHz.
+
+138
+00:08:37,599 --> 00:08:39,039
+Let's move on to gaming benchmarks.
+
+139
+00:08:39,039 --> 00:08:40,640
+Delar simulation time is up first.
+
+140
+00:08:40,640 --> 00:08:44,159
+This benchmark is CPU intensive and also a gaming benchmark, but it's useful for its
+
+141
+00:08:44,159 --> 00:08:46,720
+real world representation of something beyond frame rate.
+
+142
+00:08:46,720 --> 00:08:50,240
+This lets us look at the actual time required to simulate change in the game, meaning
+
+143
+00:08:50,240 --> 00:08:51,839
+the impacts are felt in real time.
+
+144
+00:08:51,839 --> 00:08:56,080
+X3D stacks up like this. The 5800 X2D is at 50 seconds required.
+
+145
+00:08:56,080 --> 00:08:59,519
+The 5700 XD is at 55 seconds, so it is noticeably slower.
+
+146
+00:08:59,519 --> 00:09:06,080
+The 5600 X3D required 55.6 seconds and the 5500 X3D required about 61 seconds, which
+
+147
+00:09:06,080 --> 00:09:07,600
+is the slowest of this group so far.
+
+148
+00:09:07,600 --> 00:09:12,640
+The best performers, the 9800 XD at 37.1 seconds, illustrating significant scaling headroom
+
+149
+00:09:12,640 --> 00:09:18,160
+for newer generations. Compared to the 5500 X2D, the 5800 X2D required 17% less time
+
+150
+00:09:18,160 --> 00:09:22,959
+to complete the work. The 5700 XD required about 10% less time to complete the work
+
+151
+00:09:22,959 --> 00:09:27,440
+in total, with the 5600 XD at about 8% required time reduced.
+
+152
+00:09:27,440 --> 00:09:31,040
+Intel's 12600 K has about the same performance as the 5500 X3D.
+
+153
+00:09:31,040 --> 00:09:36,080
+The 12700 KF is a bit better with the 245K improved somewhat notably to 52 seconds.
+
+154
+00:09:36,080 --> 00:09:38,880
+Though we still don't recommend the 200 series of CPUs.
+
+155
+00:09:38,880 --> 00:09:42,000
+Dragon Stoma 2 is up next. This is a relatively CPU intensive benchmark.
+
+156
+00:09:42,000 --> 00:09:46,800
+The 5500 XD ran at 95 FPS average here with lows well paced and frame times in step
+
+157
+00:09:46,800 --> 00:09:50,560
+with the average frame time. This has it around the same level as the 12600 K matching
+
+158
+00:09:50,560 --> 00:09:55,839
+our Stellaris lineup. The 9800 XD shows clear room for scaling at 132 FPS average or
+
+159
+00:09:55,839 --> 00:10:00,240
+a 40% improvement over the 5500 X2D, but would require a new platform with a higher
+
+160
+00:10:00,240 --> 00:10:04,880
+cost. The 5800 XD shows the best gaming capabilities of the AM4 socket with its 108
+
+161
+00:10:04,880 --> 00:10:08,480
+FPS average result, a 14% uplift over the new X3D part.
+
+162
+00:10:08,480 --> 00:10:13,600
+The 5700 XD is closer to the 5500 XD with the 5600 XD outperforming it.
+
+163
+00:10:13,600 --> 00:10:18,160
+This isn't abnormal, and we've explained this over the years, but the 5600 XD has a
+
+164
+00:10:18,160 --> 00:10:25,440
+higher 4.4 4 GHz turbo clock with the 5700 XD at 4.1 GHz due to the same 105 watt power
+
+165
+00:10:25,440 --> 00:10:28,240
+budget being spread across an extra couple of cores.
+
+166
+00:10:28,240 --> 00:10:34,560
+The 5500 XD is comparable to the 5700 XD, the 245K and the 12600K in terms of performance.
+
+167
+00:10:34,560 --> 00:10:38,959
+The 5700 XD still retains the benefit of more cores in situations where that's useful
+
+168
+00:10:38,959 --> 00:10:41,279
+as well, like later on. Ballers Gate 3 is up now.
+
+169
+00:10:41,279 --> 00:10:44,640
+This one is lightweight on GPUs but can be surprisingly good for showing CPU scaling.
+
+170
+00:10:44,640 --> 00:10:48,160
+The 9950 XD, 9800 XD, and everything below them prove that.
+
+171
+00:10:48,160 --> 00:10:51,360
+We're still scaling all the way up to the best two CPUs on the market with this.
+
+172
+00:10:51,360 --> 00:10:54,000
+The 5500 X3D certainly isn't one of those, but it's doing okay.
+
+173
+00:10:54,000 --> 00:10:56,079
+It's holding a frame rate of 102 FPS average.
+
+174
+00:10:56,079 --> 00:10:59,760
+However, these are slightly worse than the lows from the neighboring two Intel CPUs.
+
+175
+00:10:59,760 --> 00:11:06,000
+The 265K and 12700 KF are both better in frame time consistency despite the 5500 XD
+
+176
+00:11:06,000 --> 00:11:10,079
+not being bad. The 5800 XD leads the 5500 XD by 19%.
+
+177
+00:11:10,079 --> 00:11:15,680
+The 5600 XD and the 5700 XD are similarly ahead of the 5500 XD, both at about 9% ahead
+
+178
+00:11:15,680 --> 00:11:21,200
+of the new CPU. The 4 GHz clock and six cores of the 5500 XD are limiting here despite
+
+179
+00:11:21,200 --> 00:11:24,399
+overall fine performance. Final Fantasy 14 Dawn trails up next.
+
+180
+00:11:24,399 --> 00:11:29,839
+Tested at 1080p first. The 5500 XD ran at 297 FPS average, so nothing to be upset about.
+
+181
+00:11:29,839 --> 00:11:31,519
+Frame time pacing is overall good.
+
+182
+00:11:31,519 --> 00:11:34,800
+The 5700 XD technically is better, but not by much.
+
+183
+00:11:34,800 --> 00:11:38,320
+It's 302 FPS average is an uplift of a little under 2%.
+
+184
+00:11:38,320 --> 00:11:42,480
+The 5600 XD benefits from higher frequency here as we've seen in the past.
+
+185
+00:11:42,480 --> 00:11:45,920
+We saw this in Final Fantasy over the years now where the higher frequency helps more
+
+186
+00:11:45,920 --> 00:11:48,399
+than an extra two cores does in this particular benchmark.
+
+187
+00:11:48,399 --> 00:11:53,440
+The 9800 XD helps establish a ceiling around 370 FPS average with the 950 XD pushing
+
+188
+00:11:53,440 --> 00:11:57,279
+closer to 400 FPS. There's a little bit more room to scale here, but not much.
+
+189
+00:11:57,279 --> 00:11:59,839
+The 5500 XD though does have a lot of room to scale.
+
+190
+00:11:59,839 --> 00:12:03,600
+It manages to outperform at least the 14900K and the Intel 285K, which is mostly just
+
+191
+00:12:03,600 --> 00:12:07,040
+embarrassing for Intel. We've talked about this before, but Final Fantasy's chart flipped
+
+192
+00:12:07,040 --> 00:12:08,800
+over the years from an update a couple years ago.
+
+193
+00:12:08,800 --> 00:12:13,360
+Now, it used to be that Intel held the entire top half of the chart, and now it's AMD.
+
+194
+00:12:13,360 --> 00:12:18,800
+That remains true with the X3D AM4 parts, while the nonX3D AM4 variants fall below some
+
+195
+00:12:18,800 --> 00:12:22,800
+of the Intel CPUs. 1440p is more or less the same, but we're including it just to show
+
+196
+00:12:22,800 --> 00:12:26,720
+scaling. Everything is a little bit truncated by the imposition of more GPU load, but
+
+197
+00:12:26,720 --> 00:12:31,040
+particularly the 9800 XD and 9950 XD lose a lot of the top end of performance from that.
+
+198
+00:12:31,040 --> 00:12:35,200
+These two CPUs are now about tied with everything down to the 7600, at least occasionally
+
+199
+00:12:35,200 --> 00:12:37,279
+glanced off of a GPU limit, even if rarely.
+
+200
+00:12:37,279 --> 00:12:42,320
+F124 is next. In this one, the 5500 XD ran at 329 FPS average and slightly outperformed
+
+201
+00:12:42,320 --> 00:12:48,560
+the AMD R57600. While roughly tying the Intel Ultra 5245K, Intel manages better 1% lows
+
+202
+00:12:48,560 --> 00:12:51,200
+than the 5500 XD in this direct comparison, though.
+
+203
+00:12:51,200 --> 00:12:54,800
+The 9800 XD holds a 500 FPS average result.
+
+204
+00:12:54,800 --> 00:12:58,079
+It's a 53% improvement on the 5500 XD.
+
+205
+00:12:58,079 --> 00:13:03,519
+Clearly, there's room to be better, but the last gen 5700 XD and 5600 XD would be closer
+
+206
+00:13:03,519 --> 00:13:07,760
+comparisons here. The 5600 XD outperformed the 5700 XD marginally from its frequency
+
+207
+00:13:07,760 --> 00:13:11,760
+advantage. Whereas the 5700 XD will be benefited more thread intensive tasks like some
+
+208
+00:13:11,760 --> 00:13:16,639
+of the other games later. Both of them outdid the 5500 XD though with the 5600 XD improved
+
+209
+00:13:16,639 --> 00:13:19,760
+by about 11% on top of the new 5500 XD CPU.
+
+210
+00:13:19,760 --> 00:13:22,240
+Cyberpunk 2077 Phantom Liberty is up next.
+
+211
+00:13:22,240 --> 00:13:28,399
+The 5500 XD ran at 164 FPS average here, leaving the normal 5500 in the dust at 123
+
+212
+00:13:28,399 --> 00:13:33,279
+FPS average. The 5500 XD's frame time pacing is also overall consistent and tied with
+
+213
+00:13:33,279 --> 00:13:38,320
+the Intel 245K. The 265K has basically the same performance as the 5500 XD.
+
+214
+00:13:38,320 --> 00:13:43,120
+AMD's 5600 XD outperforms the 5500 XD by around 9% here.
+
+215
+00:13:43,120 --> 00:13:45,920
+The 5700 XD is almost 10% higher frame rate.
+
+216
+00:13:45,920 --> 00:13:50,480
+And the 5800 XD outdoes the 5500 XD by 17% for average frame rate.
+
+217
+00:13:50,480 --> 00:13:54,959
+So if you wanted to use the best of the best for AM4 and gaming at least, then there's
+
+218
+00:13:54,959 --> 00:13:56,560
+still a bit more room there with the 58.
+
+219
+00:13:56,560 --> 00:14:02,000
+The 9800 XD is 37% ahead, bouncing off of a GPU limit alongside the 9950 X3D.
+
+220
+00:14:02,000 --> 00:14:08,399
+The 5500 XD still outperforms the 14th generation and nonX2D CPUs of multiple AMD generations,
+
+221
+00:14:08,399 --> 00:14:13,440
+including the 9700 X. X3D does well here and holds the entire top quarter of results.
+
+222
+00:14:13,440 --> 00:14:17,839
+The 5500 XD also does fine in Starfield as an objective measure, but it isn't competitive.
+
+223
+00:14:17,839 --> 00:14:22,160
+The CPU runs at about 119 FPS average with unimpressive lows, although that's mostly
+
+224
+00:14:22,160 --> 00:14:25,519
+from the game, showing that nobody cares about it, including Bethesda.
+
+225
+00:14:25,519 --> 00:14:31,120
+The CPU is at least significantly better than the R5500's 88 FPS average and the 5600X's
+
+226
+00:14:31,120 --> 00:14:37,360
+99 FPS average. Despite allowing the 5600 XD a 10 to 11% lead, the 5700 XD pushes past
+
+227
+00:14:37,360 --> 00:14:41,839
+the 5600 X3D in this one, illustrating a benefit from the extra two cores, even with
+
+228
+00:14:41,839 --> 00:14:45,680
+the lower clock speed. The ceiling in this test is around 200 FPS average with the 5800
+
+229
+00:14:45,680 --> 00:14:51,279
+X2D being AM4's closest CPU to that result at 148, leading the 5500 X2D by 24%.
+
+230
+00:14:51,279 --> 00:14:52,399
+We'll look at some production tests.
+
+231
+00:14:52,399 --> 00:14:55,839
+Now, this won't be as extensive as our Thread Rip review for obvious reasons, but it'll
+
+232
+00:14:55,839 --> 00:14:59,199
+at least give us an idea as to the performance in non-gaming tasks.
+
+233
+00:14:59,199 --> 00:15:03,839
+X3D doesn't tend to help here, and in the AM4 generation, the configurations are often
+
+234
+00:15:03,839 --> 00:15:08,320
+worse than nonX3D counterparts due to lower clocks or other exchanges.
+
+235
+00:15:08,320 --> 00:15:12,959
+In Blender rendering of a 3DGN logo, the 5500 XD required about 30 minutes to complete
+
+236
+00:15:12,959 --> 00:15:15,600
+the render of one frame from our intro animation.
+
+237
+00:15:15,600 --> 00:15:19,680
+That has it slightly behind the 5500 nonX3D, although they're about the same.
+
+238
+00:15:19,680 --> 00:15:24,880
+The 5600X sees a reduction in time required of 9% thanks to the higher frequency.
+
+239
+00:15:24,880 --> 00:15:29,360
+The 3700 X outperforms all of these as a result of its 8 core configuration which offers
+
+240
+00:15:29,360 --> 00:15:32,480
+more in this workload than just the frequency at lower core counts can.
+
+241
+00:15:32,480 --> 00:15:38,320
+Overall, the 5500 XD performs like a low power six core CPU, which is what it is when
+
+242
+00:15:38,320 --> 00:15:39,920
+the extra cache can't be leveraged.
+
+243
+00:15:39,920 --> 00:15:45,360
+The 12600 K that it ranked alongside in several gaming tests is significantly better
+
+244
+00:15:45,360 --> 00:15:48,959
+here and noticeably so up at 18 minutes for the same test.
+
+245
+00:15:48,959 --> 00:15:50,560
+You would definitely feel that change.
+
+246
+00:15:50,560 --> 00:15:52,880
+That's a reduction in time required of 39%.
+
+247
+00:15:52,880 --> 00:15:56,880
+In 7zip compression testing, the 5500 X2D ran at about the same performance level as
+
+248
+00:15:56,880 --> 00:16:01,920
+the 5600 XD. Results are in millions of instructions per second with the 5500 XD completing
+
+249
+00:16:01,920 --> 00:16:09,440
+65k MIPS, the 5600 XD at about 70K MIPS, the regular 5500 at 64,000 MIPS, and the venerable
+
+250
+00:16:09,440 --> 00:16:12,000
+5800 XOD completing 90,000 MIPS.
+
+251
+00:16:12,000 --> 00:16:17,120
+The 5800 XD and 5700 X2D both benefit from higher core counts than the 55 here with
+
+252
+00:16:17,120 --> 00:16:21,839
+the 5800 XD in particular at 38% ahead of the 5500 X2D CPU.
+
+253
+00:16:21,839 --> 00:16:24,959
+The 12600 K is similar to the 5800 XQD in this test.
+
+254
+00:16:24,959 --> 00:16:28,240
+So the 5500 XD isn't impressive here in any capacity.
+
+255
+00:16:28,240 --> 00:16:32,320
+There are better options for this kind of task, but if you had to do it in addition
+
+256
+00:16:32,320 --> 00:16:34,639
+to a budget gaming CPU, it'd be workable.
+
+257
+00:16:34,639 --> 00:16:39,120
+Decompression is next. This test had the 5500 XD at 80,000 MIPS, landing just below
+
+258
+00:16:39,120 --> 00:16:42,880
+the R5500, which benefits from the higher frequency that we showed earlier.
+
+259
+00:16:42,880 --> 00:16:46,240
+The 12600K leads the 5500 XD by 18%.
+
+260
+00:16:46,240 --> 00:16:50,560
+So, where they were similar in a few games, the 12600K definitely has an advantage in
+
+261
+00:16:50,560 --> 00:16:54,560
+these more core intensive tasks and and honestly speaking about the 5000 series and
+
+262
+00:16:54,560 --> 00:16:58,320
+the 12 series from Intel. Feels like we've gone back several years in time, but here
+
+263
+00:16:58,320 --> 00:17:01,839
+we are. The 5500 XD is not a good CPU for this kind of work.
+
+264
+00:17:01,839 --> 00:17:04,480
+It it can get it done. It's just not competitive.
+
+265
+00:17:04,480 --> 00:17:06,880
+This is primarily a budget cut down gaming CPU.
+
+266
+00:17:06,880 --> 00:17:08,400
+Chromium code compile is next.
+
+267
+00:17:08,400 --> 00:17:11,760
+This test is extremely core intensive and beats up the 5500 X2D.
+
+268
+00:17:11,760 --> 00:17:14,640
+It required 337 minutes to complete the code compile.
+
+269
+00:17:14,640 --> 00:17:20,160
+That's faster than the 355 minutes of the 5500 nonXD, but still far down the chart.
+
+270
+00:17:20,160 --> 00:17:26,400
+The 5600X and 5600 XD show similar rankings with the 5700 XD also benefited over the
+
+271
+00:17:26,400 --> 00:17:32,400
+5700X non 3D. There's at least a clear trend in these AM4 CPUs of the extra cache helping
+
+272
+00:17:32,400 --> 00:17:34,160
+versus their non-X3D counterparts.
+
+273
+00:17:34,160 --> 00:17:37,919
+In Adobe Photoshop with the Puget Suite, the 5500 X3D lands again at the bottom of the
+
+274
+00:17:37,919 --> 00:17:42,080
+chart. It's ahead of the 5500 non 3D, but behind almost everything else, including the
+
+275
+00:17:42,080 --> 00:17:47,120
+gaming neighbor 12600 K. Adobe Premiere video editing and rendering tasks via the Puget
+
+276
+00:17:47,120 --> 00:17:53,039
+Suite have the 5500 XD at 6760 points extended, which plants it between the 5500 and
+
+277
+00:17:53,039 --> 00:17:57,840
+the 5600X. Again, the 3700 X isn't far off from the 5500 XD's performance, mostly thanks
+
+278
+00:17:57,840 --> 00:18:03,360
+to its X2 cores. The 12600 K is significantly better than the 5500 XD here, as are basically
+
+279
+00:18:03,360 --> 00:18:06,000
+any options from the AMD 7000 series and beyond.
+
+280
+00:18:06,000 --> 00:18:08,480
+The generational uplift was particularly large in this test.
+
+281
+00:18:08,480 --> 00:18:11,840
+In Da Vinci Resolve, which is an experimental chart right now, the ranking is similar.
+
+282
+00:18:11,840 --> 00:18:15,679
+The Puget Suite keeps it down toward the bottom of the chart, just behind the 3700 X,
+
+283
+00:18:15,679 --> 00:18:18,160
+5600X, and ahead of the 5500 nonX3D.
+
+284
+00:18:18,160 --> 00:18:23,120
+So, first of all, on the positive side, the CPU market has continued to look relatively
+
+285
+00:18:23,120 --> 00:18:25,840
+sane by comparison to the GPU market.
+
+286
+00:18:25,840 --> 00:18:30,480
+I mean, you've got CPUs over here, and they're just they're pretty stable for pricing.
+
+287
+00:18:30,480 --> 00:18:33,840
+They're pretty stable for availability, whether or not you agree with an individual
+
+288
+00:18:33,840 --> 00:18:38,960
+CPU's price. For the most part, they are relatively predictable both in ability to find
+
+289
+00:18:38,960 --> 00:18:44,240
+them and the price. And then you look across the hall over to GPUs and it's just like
+
+290
+00:18:44,240 --> 00:18:48,160
+they're they're I it's devolved into complete chaos.
+
+291
+00:18:48,160 --> 00:18:50,320
+It's better not to look actually at the GPUs.
+
+292
+00:18:50,320 --> 00:18:53,039
+Now, the most impressive thing here is AM4.
+
+293
+00:18:53,039 --> 00:18:56,799
+It's still got use. And one of the factors to consider, we were talking to some of the
+
+294
+00:18:56,799 --> 00:18:59,280
+motherboard vendors and in the past we talked to AMD about this.
+
+295
+00:18:59,280 --> 00:19:03,600
+Uh but some of the markets, especially outside of the US, from what we understand, it
+
+296
+00:19:03,600 --> 00:19:08,320
+sounds like boards from a previous generation, uh a lot of them will be routed there.
+
+297
+00:19:08,320 --> 00:19:13,360
+If they're still being made at the end of a life cycle for a prior or an exiting socket
+
+298
+00:19:13,360 --> 00:19:16,160
+as a new one's coming in, there's still a market for those.
+
+299
+00:19:16,160 --> 00:19:19,600
+A lot of them, as the board vendors were telling us, will get rerouted to South America,
+
+300
+00:19:19,600 --> 00:19:23,200
+as an example, uh or some of the Asia market, different regions.
+
+301
+00:19:23,200 --> 00:19:27,360
+And that gives them a chance at kind of uh keeping those boards in circulation.
+
+302
+00:19:27,360 --> 00:19:30,000
+and they're a little bit cheaper at that point because they've been around a while.
+
+303
+00:19:30,000 --> 00:19:32,640
+It also helps out the regions that get them.
+
+304
+00:19:32,640 --> 00:19:36,880
+So, that is the strategy from what they've told us for these types of CPU launches.
+
+305
+00:19:36,880 --> 00:19:40,880
+And if that's the case, then AM4 should be at least more accessible.
+
+306
+00:19:40,880 --> 00:19:43,840
+More people probably have it already than obviously AM5.
+
+307
+00:19:43,840 --> 00:19:48,880
+So, that brings down the entry cost for something like a 5500 XD, but it's not a top-of-the-line
+
+308
+00:19:48,880 --> 00:19:51,120
+chip for the platform. Of course, that'd be the 58.
+
+309
+00:19:51,120 --> 00:19:52,080
+All right, so wrapping it up.
+
+310
+00:19:52,080 --> 00:19:53,120
+This was a pretty easy one today.
+
+311
+00:19:53,120 --> 00:19:57,120
+It's fun to do these. uh pricing and value are heavily dependent on where it's available.
+
+312
+00:19:57,120 --> 00:20:00,080
+Most people in our audience will not be able to buy this easily.
+
+313
+00:20:00,080 --> 00:20:04,160
+You can probably get it, but it's not targeted at this market and in the US.
+
+314
+00:20:04,160 --> 00:20:08,400
+Uh I think somewhere between 36 and 40% of our viewers are in the US at any given point.
+
+315
+00:20:08,400 --> 00:20:11,440
+And so for you, this is not really something you're most likely going to see.
+
+316
+00:20:11,440 --> 00:20:16,640
+You probably find online, but uh it's not coming here for direct channels at least.
+
+317
+00:20:16,640 --> 00:20:21,600
+For everyone else, or at least those who have access to this CPU, it's another X3D CPU.
+
+318
+00:20:21,600 --> 00:20:26,240
+It builds upon what has already been built with X3D CPUs, which is to say that they
+
+319
+00:20:26,240 --> 00:20:30,640
+outperform the nonX3D CPUs of at least the same generation and sometimes even one generation
+
+320
+00:20:30,640 --> 00:20:34,720
+up like a 7600 or something or in some cases like a 9600X.
+
+321
+00:20:34,720 --> 00:20:36,480
+Uh, which is pretty cool to see.
+
+322
+00:20:36,480 --> 00:20:41,200
+But, um, the biggest change is that this is nothing like a 5500 nonX3D.
+
+323
+00:20:41,200 --> 00:20:44,799
+The 5500 was really not a good CPU overall.
+
+324
+00:20:44,799 --> 00:20:48,320
+And its biggest problem was that cache limitation we talked about earlier.
+
+325
+00:20:48,320 --> 00:20:50,159
+This obviously fixes that in drastic ways.
+
+326
+00:20:50,159 --> 00:20:52,000
+cuz it has more cash than 5600.
+
+327
+00:20:52,000 --> 00:20:54,159
+So, that issue is not present here.
+
+328
+00:20:54,159 --> 00:20:59,360
+Now, by US pricing, when we paid $240 to $250 for it closer to when it launched, h it's
+
+329
+00:20:59,360 --> 00:21:03,440
+a little too high. If you were to spend that much in the US because there's better alternatives
+
+330
+00:21:03,440 --> 00:21:04,880
+on the market around the same price.
+
+331
+00:21:04,880 --> 00:21:09,919
+If you take the $200 price that it is now, then the 5500 XD in the US would be similarly
+
+332
+00:21:09,919 --> 00:21:13,919
+priced to the 9600X. But, we already talked about the Brazilian prices earlier, and
+
+333
+00:21:13,919 --> 00:21:16,720
+this is also in other markets that we could use your help kind of keeping an eye on
+
+334
+00:21:16,720 --> 00:21:19,520
+if you live in one of them. So, it's another AM4 CPU.
+
+335
+00:21:19,520 --> 00:21:24,000
+It's fine overall. It doesn't really fail in any of the games we tested.
+
+336
+00:21:24,000 --> 00:21:28,559
+Uh 5500 XD is not a particularly good performer in things like production applications,
+
+337
+00:21:28,559 --> 00:21:33,360
+compression, decompression, it can do them, but it's not if you're doing those heavily
+
+338
+00:21:33,360 --> 00:21:35,520
+and gaming on the side. It's throwing CPU for you.
+
+339
+00:21:35,520 --> 00:21:37,600
+Uh this is not news though. We've known this for quite a while now.
+
+340
+00:21:37,600 --> 00:21:41,120
+For basically all of them that launch that generation, you'd be better going up up to
+
+341
+00:21:41,120 --> 00:21:45,840
+a higher core count or some other old CPU that's a little bit newer than these at least.
+
+342
+00:21:45,840 --> 00:21:52,799
+So, uh, mostly this is just it's we like seeing that a platform like AM4 that has probably
+
+343
+00:21:52,799 --> 00:21:56,720
+millions upon millions of motherboards out there is still in circulation.
+
+344
+00:21:56,720 --> 00:21:59,600
+You can still get CPUs for it that are like kind of new.
+
+345
+00:21:59,600 --> 00:22:03,360
+I It's not new new, but it is a new skew, new model.
+
+346
+00:22:03,360 --> 00:22:05,360
+Uh, so that's it's cool to see it still get support.
+
+347
+00:22:05,360 --> 00:22:12,080
+is certainly a spitting in the face of Intel for sure cuz Intel right now it's like
+
+348
+00:22:12,080 --> 00:22:16,720
+it's unclear even if their most recent CPUs the 200 series are going to have successors
+
+349
+00:22:16,720 --> 00:22:21,200
+beyond just some kind of insocket boring refresh in the platform that they shipped in
+
+350
+00:22:21,200 --> 00:22:25,440
+and here you've got AM4 that's been around since technically 2016 realistically since
+
+351
+00:22:25,440 --> 00:22:31,520
+2017 now uh and uh it's it's still here it's still going so that's cool to see reduces
+
+352
+00:22:31,520 --> 00:22:35,760
+waste reduces financial waste people can keep their platform longer and upgrade in socket.
+
+353
+00:22:35,760 --> 00:22:37,760
+So, we like seeing it. That's it, though.
+
+354
+00:22:37,760 --> 00:22:41,360
+Uh, very simple review. You've got the numbers if you live one of the places with these.
+
+355
+00:22:41,360 --> 00:22:45,120
+Hopefully, that helps you. Um, and let us know about the value where you live because
+
+356
+00:22:45,120 --> 00:22:47,919
+we could use your help kind of crowd sourcing that info because we're not familiar with
+
+357
+00:22:47,919 --> 00:22:49,440
+those markets. I looked around a little bit.
+
+358
+00:22:49,440 --> 00:22:52,240
+Um, but it's kind of hard for me to navigate when I don't know who the big retailers
+
+359
+00:22:52,240 --> 00:22:53,840
+are for those regions. So, that is it.
+
+360
+00:22:53,840 --> 00:22:55,120
+Thanks for watching. Subscribe for more.
+
+361
+00:22:55,120 --> 00:23:00,159
+Go to store.gamesex.net to support us directly like by buying one of these t-shirts,
+
+362
+00:23:00,159 --> 00:23:02,159
+the blind eye shirts on the store.
+
+363
+00:23:02,159 --> 00:23:03,919
+Or you can go to patreon.com/gamezaxis.
+
+364
+00:23:03,919 --> 00:23:06,380
+As always, throw a few bucks away.
+

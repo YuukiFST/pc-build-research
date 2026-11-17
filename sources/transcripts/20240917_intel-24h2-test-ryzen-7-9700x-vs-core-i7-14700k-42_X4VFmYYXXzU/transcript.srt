@@ -1,0 +1,716 @@
+1
+00:00:00,540 --> 00:00:02,040
+[Music]
+
+2
+00:00:05,799 --> 00:00:10,519
+prior to release AMD made some pretty bold claims in regards to the gaming performance
+
+3
+00:00:10,519 --> 00:00:17,520
+of the New Zen 5 processors and one such claim was the ryzen 7 9700x would be 6%
+
+4
+00:00:17,520 --> 00:00:24,800
+faster than Intel's core i7 14700 K now AMD has since walked back this claim stating
+
+5
+00:00:24,800 --> 00:00:30,759
+in a community blog post that if you run the 14700 K with the Intel extreme Pro profile
+
+6
+00:00:30,759 --> 00:00:36,399
+and the same highspeed memory that most reviewers use the 9700 X is at par with the
+
+7
+00:00:36,399 --> 00:00:42,000
+14700 K this actually strongly suggests that amd's marketing claims were based heavily
+
+8
+00:00:42,000 --> 00:00:47,000
+on what we would call nerfed Intel performance as they were limiting the 14 700k to
+
+9
+00:00:47,000 --> 00:00:53,039
+what is almost certainly a 125 watt profile a profile that Intel has already officially
+
+10
+00:00:53,039 --> 00:00:59,199
+stated was not to be used with kcq parts that aside though claiming that the 9700x is
+
+11
+00:00:59,199 --> 00:01:04,439
+able to deliver the same gaming performance as the 14700 K it's still a pretty bold
+
+12
+00:01:04,439 --> 00:01:10,360
+claim given that we found it was 5% slower in our day one review so how do they compare
+
+13
+00:01:10,360 --> 00:01:16,920
+in over 40 games using both the current Windows 11 23 H2 build without the recent patch
+
+14
+00:01:16,920 --> 00:01:22,320
+and then The Insider preview 24 H2 build today we're going to find out but before we
+
+15
+00:01:22,320 --> 00:01:29,479
+do this video is sponsored by no one damn it Balin can you please get us some
+
+16
+00:01:29,479 --> 00:01:33,640
+sponsors I need you better to pay the bills mate well since bal's being late I don't
+
+17
+00:01:33,640 --> 00:01:36,920
+know what he's doing over there I think he's pretending to edit a video or something
+
+18
+00:01:36,920 --> 00:01:42,119
+I'm on no sleep no sleep but I do actually still have to pay Balin even when he is pretending
+
+19
+00:01:42,119 --> 00:01:46,840
+to edit videos and a good way of doing that well good way for you to help me do that
+
+20
+00:01:46,840 --> 00:01:51,719
+is join the members tab we have a new join button so you can support the channel That
+
+21
+00:01:51,719 --> 00:01:55,840
+Way clicking that does give you access to some cool perks such as our exclusive Discord
+
+22
+00:01:55,840 --> 00:02:00,119
+server and there's some other cool things there so yeah if you're interested in checking
+
+23
+00:02:00,119 --> 00:02:03,560
+that out and keeping Bal in business though I'm not sure we should Bal should we keep
+
+24
+00:02:03,560 --> 00:02:09,319
+you in business maybe Bal said maybe and then laughed so he's taking this seriously
+
+25
+00:02:09,319 --> 00:02:14,720
+anyway thanks guys we'll move on okay so as usual there is a lot to go over though I
+
+26
+00:02:14,720 --> 00:02:20,080
+won't be discussing each and every single result individually because there are 42 games
+
+27
+00:02:20,080 --> 00:02:23,959
+and we have done that recently it's a very long video but I think for this one we'll
+
+28
+00:02:23,959 --> 00:02:28,519
+just look at two dozen of probably the more interesting results and then we'll go over
+
+29
+00:02:28,519 --> 00:02:34,519
+everything in those big break down graphs please note that for testing the core i7 14700
+
+30
+00:02:34,519 --> 00:02:40,239
+K we're using the latest bias with the micro code update and we're using the Intel extreme
+
+31
+00:02:40,239 --> 00:02:47,360
+profile so pl1 and pl2 equal 253 wats I've also updated our x670
+
+32
+00:02:47,360 --> 00:02:50,099
+motherboard to boss version
+
+33
+00:02:55,920 --> 00:03:00,860
+f33bs anyway okay let's get into it
+
+34
+00:03:01,200 --> 00:03:08,319
+first up we have ACC and using 23 H2 we find similar performance between the 9700x and
+
+35
+00:03:08,319 --> 00:03:14,239
+4700k though the 1% lows of the Intel processor were 7% higher switching over to The
+
+36
+00:03:14,239 --> 00:03:20,959
+Insider preview the performance of the 14700 K goes unchanged but the 9700x saw an 8%
+
+37
+00:03:20,959 --> 00:03:26,959
+increase handing it a comfortable lead here moving on to Halo infinite we again find
+
+38
+00:03:26,959 --> 00:03:32,040
+that the 14700 K delivers similar performance using either version of Windows while
+
+39
+00:03:32,040 --> 00:03:39,439
+the 9700x was 4% faster using 24 H2 a small increase that nudged it closer to the Intel
+
+40
+00:03:39,439 --> 00:03:46,680
+processor testing with f124 saw the 9700x just Edge out the 14700 K by a 4%
+
+41
+00:03:46,680 --> 00:03:54,200
+margin on the current 23 H2 build but when we moved to 24 H2 it's now 9% faster
+
+42
+00:03:54,200 --> 00:04:00,159
+so a noteworthy margin there in favor of the AMD processor performance in modern Warfare
+
+43
+00:04:00,159 --> 00:04:05,519
+3 is much the same using either version of Windows 11 and this meant that the 9700x
+
+44
+00:04:05,519 --> 00:04:12,439
+was 6% faster on average now Microsoft flight simulator 2024 highlights the issue with
+
+45
+00:04:12,439 --> 00:04:18,680
+23 H2 forizon whatever is causing the performance regression is solved with 24 H2 as
+
+46
+00:04:18,680 --> 00:04:25,479
+we go from a situation where the 9700x was 13% slower than the 14700 K using 23 H2 to
+
+47
+00:04:25,479 --> 00:04:28,620
+on par when using 24
+
+48
+00:04:28,720 --> 00:04:33,919
+H2 we don't see quite the same thing in Spider-Man remastered but even so whereas the
+
+49
+00:04:33,919 --> 00:04:40,960
+9700x is 15% slower using 23 H2 it's 9% slower with 24 H2 still
+
+50
+00:04:40,960 --> 00:04:47,639
+a reasonable margin but it is a big Improvement for the ryzen processor using 23 H2
+
+51
+00:04:47,639 --> 00:04:54,680
+the 9700x was just 3% faster than the 14700 K but on 24 H2 that margin is extended
+
+52
+00:04:54,680 --> 00:05:01,600
+to 9% so another substantial performance increase in favor of the ryen processor we
+
+53
+00:05:01,600 --> 00:05:08,479
+see when testing with Ghost of sushima that the 9700x was slower than the 14700 K by
+
+54
+00:05:08,479 --> 00:05:15,919
+4% margin on 23 H2 but moving to 24 H2 pushed it slightly ahead just a 2%
+
+55
+00:05:15,919 --> 00:05:21,199
+margin so performance is much the same overall but still an improvement for the ryzen
+
+56
+00:05:21,199 --> 00:05:26,560
+processor the cyberpunk 2077 Phantom Liberty results are similar to that of Microsoft
+
+57
+00:05:26,560 --> 00:05:32,280
+flight simulator in the sense that on 23 H2 there is something gimping ryzen's performance
+
+58
+00:05:32,280 --> 00:05:39,600
+as here the 9700x is 6% slower than the 14700 K but yet when we move to 24 H2 performance
+
+59
+00:05:39,600 --> 00:05:41,100
+reaches
+
+60
+00:05:41,160 --> 00:05:47,000
+parody we're also seeing a similar thing in Borderlands 3 the 14700 K delivered similar
+
+61
+00:05:47,000 --> 00:05:54,199
+performance on both 23 H2 and 24 H2 whereas the 9700x saw a 10% uplift
+
+62
+00:05:54,199 --> 00:06:01,919
+that said the 1% lows are still much lower relative to the 14700 K which is a bit unusual
+
+63
+00:06:01,919 --> 00:06:08,080
+there was no performance uplift for either processor using 24 H2 in Boulders Gate 3
+
+64
+00:06:08,080 --> 00:06:15,400
+making the 9700x a good bit slower than the 14700 K around 12% slower in
+
+65
+00:06:15,400 --> 00:06:20,680
+fact the core i7 processor delivered the same performance in black myth Wukong using
+
+66
+00:06:20,680 --> 00:06:27,800
+either version of Windows 11 meanwhile the 9700x was 5% faster on 24 H2 placing it on
+
+67
+00:06:27,800 --> 00:06:33,639
+par with the 14700 okay at least when comparing the average frame rate the 1% lows were
+
+68
+00:06:33,639 --> 00:06:40,440
+still higher on the Intel processor 10% higher when looking at that 24 H2 data both
+
+69
+00:06:40,440 --> 00:06:47,479
+CPUs saw a 3% uplift on 24 H2 in Hitman 3 which meant the 14700 K was still around 12%
+
+70
+00:06:47,479 --> 00:06:54,680
+faster than the 9700x so an easy win here for Intel then the ryzen 7 processor
+
+71
+00:06:54,680 --> 00:07:00,000
+isn't able to beat the core i7 in Warhammer 3 but depending on the Windows 11 version
+
+72
+00:07:00,000 --> 00:07:05,879
+used it can get reasonably close for example using the current 23 H2 build it is 8%
+
+73
+00:07:05,879 --> 00:07:13,840
+slower but with 24 H2 it's just 5% slower and we also see that those 1% lows close up
+
+74
+00:07:13,840 --> 00:07:18,000
+returnal saw no performance difference between these two CPUs using either version of
+
+75
+00:07:18,000 --> 00:07:22,479
+Windows and we did see results like this in a surprisingly large number of games though
+
+76
+00:07:22,479 --> 00:07:26,440
+I've skipped over many of them as they're rather uninteresting or at least the data
+
+77
+00:07:26,440 --> 00:07:30,440
+is but of course we will feature them in the big breakdown graphs towards the end of
+
+78
+00:07:30,440 --> 00:07:36,759
+the video here we have an example in Hogwarts Legacy where both CPUs saw massive performance
+
+79
+00:07:36,759 --> 00:07:43,800
+gains when upgrading to 24 H2 on the current 23 H2 build the 14700 K was 14%
+
+80
+00:07:43,800 --> 00:07:49,520
+faster than the 9700x but on 24 H2 it's just 6% faster and this is due to the fact that
+
+81
+00:07:49,520 --> 00:07:55,520
+the ryzen processor enjoyed a 177% performance uplift still even the core i7 became
+
+82
+00:07:55,520 --> 00:08:02,639
+10% faster so for whatever reason Hogwarts Legacy plays much better on 24 H2 now
+
+83
+00:08:02,639 --> 00:08:07,080
+the Star Wars Jo Survivor results are very interesting but please note this data was
+
+84
+00:08:07,080 --> 00:08:14,240
+recorded prior to the recent patch testing on 23 H2 saw the 14700 K beat the 9700x by
+
+85
+00:08:14,240 --> 00:08:21,520
+6% margin but unexpectedly that margin grew to 11% on 24 H2 as the Intel CPU
+
+86
+00:08:21,520 --> 00:08:28,120
+saw a massive 20% performance uplift both CPUs saw a small performance Improvement we're
+
+87
+00:08:28,120 --> 00:08:34,120
+moving to 24 H2 In Dying Light to but in this example scaling remain the same as the
+
+88
+00:08:34,120 --> 00:08:41,959
+14700 K maintained a 9% lead over the 9700x using both versions of Windows 11
+
+89
+00:08:41,959 --> 00:08:46,560
+both CPUs saw a performance improvement with 24 H2 in The Last of Us Part One but in
+
+90
+00:08:46,560 --> 00:08:53,920
+both instances the 14700 K was faster using 23 H2 the Intel processor was 8% faster
+
+91
+00:08:53,920 --> 00:08:59,660
+and then we're moving to 24 H2 that margin actually slightly extended out to 10%
+
+92
+00:09:00,440 --> 00:09:05,959
+now fortnite is one of the games where we found massive gains for ryzen on 24 H2 but
+
+93
+00:09:05,959 --> 00:09:10,880
+for Intel there appears to be no change this means while performance is equal between
+
+94
+00:09:10,880 --> 00:09:18,240
+these two processes using 23 H2 when we upgrade to 24 H2 the 9700x becomes 14%
+
+95
+00:09:18,240 --> 00:09:23,760
+faster and that is a massive performance uplift now from previous testing we found that
+
+96
+00:09:23,760 --> 00:09:28,560
+Zen 5 processors don't perform that well in Starfield and we're certainly seeing that
+
+97
+00:09:28,560 --> 00:09:35,720
+here as the 4 700k is at least 177% faster seen when using The Insider preview build
+
+98
+00:09:35,720 --> 00:09:41,959
+so no matter which way you're slice it the core i7 is much faster in this title next
+
+99
+00:09:41,959 --> 00:09:49,279
+up we have Watch Dogs Legion and when using 23 H2 the 9700x is 9% slower than the 14700
+
+100
+00:09:49,279 --> 00:09:56,399
+K and despite a 9% uplift when moving to 24 H2 it's still 7% slower than the 14700 K
+
+101
+00:09:56,399 --> 00:10:00,260
+as the Intel processor also saw a performance uplift
+
+102
+00:10:00,480 --> 00:10:04,399
+The Remnant 2 results are similar to what we've seen in games such as cyber Punk and
+
+103
+00:10:04,399 --> 00:10:11,040
+flight simulator in the sense that the 9700 X is much slower using 23 H2 but 24 H2 does
+
+104
+00:10:11,040 --> 00:10:16,519
+appear to solve whatever the problem was here for Ryon in this example the 9700x was
+
+105
+00:10:16,519 --> 00:10:22,720
+13% slower on the current Windows 11 build but just a percent slower on the 24 H2 Insider
+
+106
+00:10:22,720 --> 00:10:24,220
+preview
+
+107
+00:10:24,320 --> 00:10:29,800
+build now regardless of the windows version used we see the same performance in Horizon
+
+108
+00:10:29,800 --> 00:10:36,019
+forbidden West and this means that the 9700x is 7% slower than the 14700
+
+109
+00:10:36,040 --> 00:10:41,040
+K the last game that we're going to look at the results for is the rift breaker and
+
+110
+00:10:41,040 --> 00:10:48,120
+here the 14700 K is much faster than the 9700x when using 23 H2 in this example
+
+111
+00:10:48,120 --> 00:10:54,040
+the ryen processor is 13% slower though we are able to reduce that margin to 6% with
+
+112
+00:10:54,040 --> 00:11:00,459
+24 H2 the Intel CPU is still faster but that's a much smaller Marg
+
+113
+00:11:00,959 --> 00:11:07,000
+okay so as I found in my day one review testing 13 games the 9700x is 5% slower than
+
+114
+00:11:07,000 --> 00:11:14,560
+the 14 700k using Windows 11 version 23 H2 and we confirm that here with 42 games
+
+115
+00:11:14,560 --> 00:11:20,680
+there are 23 games where the 9700x is slower by a 6% margin or greater and then 13 of
+
+116
+00:11:20,680 --> 00:11:26,899
+those games saw double digit margins so the 9700x is clearly slower than the core i7
+
+117
+00:11:27,120 --> 00:11:33,880
+processor but even if we upgrade to 4H2 the 9700x is still slower than the 14700 K though
+
+118
+00:11:33,880 --> 00:11:39,040
+the margin has been reduced to just 3% so overall they're a bit closer now and really
+
+119
+00:11:39,040 --> 00:11:44,600
+you could say performance is comparable despite the Intel part doing a little bit better
+
+120
+00:11:44,600 --> 00:11:50,160
+it's not exactly parody like AMD claims though it is sort of close enough that you'd
+
+121
+00:11:50,160 --> 00:11:55,040
+probably let that claim slide and it would be possible to achieve parody with a smaller
+
+122
+00:11:55,040 --> 00:12:00,360
+selection of cherry-picked games let's say and we do know that first party benchmarks
+
+123
+00:12:00,360 --> 00:12:07,519
+love to cherry pick so where did the core I74 700k make the biggest gains on
+
+124
+00:12:07,519 --> 00:12:14,560
+24 H2 there are three key examples and they include home World 3 gears 5 and
+
+125
+00:12:14,560 --> 00:12:21,120
+Star Wars Judi Survivor those titles are outliers though because of the 42 games tested
+
+126
+00:12:21,120 --> 00:12:28,199
+we saw a 5% margin or less in just over 80% of them this led the 14700
+
+127
+00:12:28,199 --> 00:12:34,279
+K to being just 3% faster on average when using 24 H2 so there is some performance to
+
+128
+00:12:34,279 --> 00:12:39,079
+be gained on Intel processors though not nearly as much as what we see with ryzen as
+
+129
+00:12:39,079 --> 00:12:45,639
+the 9700x saw a 7% uplift now just because I know some people want to see this data
+
+130
+00:12:45,639 --> 00:12:50,079
+even that was included in the day one review and it won't have changed but I have included
+
+131
+00:12:50,079 --> 00:12:56,480
+some power figures using 23 H2 testing with Boulders Gate 3 the 9700x consumed 84 wats
+
+132
+00:12:56,480 --> 00:13:03,600
+of power while the 14700 K sucked down in insane 171 wats the Intel CPU did deliver
+
+133
+00:13:03,600 --> 00:13:09,579
+133% greater performance in this example but we also saw power usage increased by
+
+134
+00:13:09,600 --> 00:13:15,639
+104% it's a similar story in The Last of Us part one where the 14700 K offered 8% greater
+
+135
+00:13:15,639 --> 00:13:20,300
+performance but at the cost of increased power usage This Time by
+
+136
+00:13:20,480 --> 00:13:27,199
+127% finally in cyberp Punk 2077 the 14700 K was 7% faster but again required massive
+
+137
+00:13:27,199 --> 00:13:30,860
+amounts of power to achieve that small performance Advantage
+
+138
+00:13:30,920 --> 00:13:36,600
+129% more power in this example and this right here is why it's been difficult if not
+
+139
+00:13:36,600 --> 00:13:42,680
+impossible to recommend Intel's 13th and 14th generation CPUs and that's before the
+
+140
+00:13:42,680 --> 00:13:48,399
+stability concerns were a concern admittedly this was a bit of an odd comparison because
+
+141
+00:13:48,399 --> 00:13:55,560
+although the ryzen 79700 X and core I 714 700k they are priced to be direct competitors
+
+142
+00:13:55,560 --> 00:14:00,639
+for various reasons I don't actually recommend you bu either of them as there are two
+
+143
+00:14:00,639 --> 00:14:07,720
+Alternatives that make far more sense firstly the 14700 K it costs at least $380
+
+144
+00:14:07,720 --> 00:14:10,259
+us and the 9700x
+
+145
+00:14:10,279 --> 00:14:15,959
+$340 us and if you're after the ultimate gaming performance we recommend just spending
+
+146
+00:14:15,959 --> 00:14:21,440
+a little bit extra to get the 7800 x3d though right now that's easier said than done
+
+147
+00:14:21,440 --> 00:14:27,800
+as availability for the 7800 x3d looks very poor so in the event that you can't get
+
+148
+00:14:27,800 --> 00:14:33,680
+the x3d chip we recommend saving the money and getting the 7700x which can be had for
+
+149
+00:14:33,680 --> 00:14:41,680
+just $270 right now or $250 on Amazon making it up to 26% cheaper than the 9700x
+
+150
+00:14:41,680 --> 00:14:46,360
+for roughly the same level of gaming performance and this is true regardless of the
+
+151
+00:14:46,360 --> 00:14:53,680
+operating system used Windows 10 included the 9700x is a perfectly fine gaming
+
+152
+00:14:53,680 --> 00:14:59,839
+CPU as we've seen it competes really well with the 14700 K while using sub substantially
+
+153
+00:14:59,839 --> 00:15:05,720
+less power and that's probably an understatement the 9700 X is almost generating energy
+
+154
+00:15:05,720 --> 00:15:12,320
+relative to the Intel processor again the problem with the 9700x is the price it always
+
+155
+00:15:12,320 --> 00:15:19,040
+has been well that and AMD is very bad marketing claims if the 9700x was more like $280
+
+156
+00:15:19,040 --> 00:15:25,720
+us then I'd certainly suggest buying it but $340 us you're just better off getting the
+
+157
+00:15:25,720 --> 00:15:31,880
+7700x As for the 14700 K sure it's a a little bit faster overall but the power usage
+
+158
+00:15:31,880 --> 00:15:37,639
+alone rubs it out as a potential option in my opinion then on top of that we have the
+
+159
+00:15:37,639 --> 00:15:42,480
+very serious stability concerns and right now I'm not really sure where we stand with
+
+160
+00:15:42,480 --> 00:15:46,800
+those it'll be some time before we know if the current updates have solved the issue
+
+161
+00:15:46,800 --> 00:15:53,160
+or not so although we wouldn't have recommended the 14700 K anyway we really can't recommend
+
+162
+00:15:53,160 --> 00:15:59,240
+it until we know if those issues have been resolved so the winner of the 9700x versus
+
+163
+00:15:59,240 --> 00:16:06,959
+14700 K battle is the 7700 X you're welcome in all seriousness
+
+164
+00:16:06,959 --> 00:16:11,759
+the primary goal of this content was to see how the Intel processor scaled between the
+
+165
+00:16:11,759 --> 00:16:16,920
+two versions of Windows 11 and there are certainly some gains to be had but overall
+
+166
+00:16:16,920 --> 00:16:21,639
+it's a little less impactful for the Intel processor than what we saw with ryzen which
+
+167
+00:16:21,639 --> 00:16:25,839
+is what we suspected would be the case for now I will be waiting for the official roll
+
+168
+00:16:25,839 --> 00:16:31,240
+out of 24 H2 before I do any more CPU bench marking and hopefully it'll be released
+
+169
+00:16:31,240 --> 00:16:35,800
+soon so we can update all of our CPU data and then hopefully we can do all of that before
+
+170
+00:16:35,800 --> 00:16:39,639
+the next generation of Intel processors arrive because if we can't it's going to be
+
+171
+00:16:39,639 --> 00:16:44,120
+a little bit messy anyway that is going to do it for this video If you enjoyed it you
+
+172
+00:16:44,120 --> 00:16:47,880
+know what to do like subscribed all that stuff again we have the new members tab so
+
+173
+00:16:47,880 --> 00:16:51,639
+you can click join and get some cool perks there if you're interested if not perfectly
+
+174
+00:16:51,639 --> 00:16:55,759
+fine we also still have patreon so the link to that is in the video description uh yeah
+
+175
+00:16:55,759 --> 00:16:59,819
+check out either one of those uh your support is greatly appreciated
+
+176
+00:17:00,279 --> 00:17:04,919
+yeah that is going to do it for this one I'm your host Steve thanks for watching and
+
+177
+00:17:04,919 --> 00:17:11,660
+I will see you next time catch you again soon I don't know one of the two maybe both
+
+178
+00:17:13,160 --> 00:17:14,660
+[Music]
+
+179
+00:17:25,119 --> 00:17:26,619
+[Music]
+
