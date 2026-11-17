@@ -1,0 +1,4920 @@
+1
+00:00:06,000 --> 00:00:08,100
+Fala aí pessoal
+
+2
+00:00:15,000 --> 00:00:22,080
+Beleza não Ontem não teve muita gente na Live o YouTube tá roubando o
+
+3
+00:00:22,080 --> 00:00:30,400
+nosso alcance e a gente explicou algumas coisas importantes sobre os testes de fontes
+
+4
+00:00:30,400 --> 00:00:36,360
+primeiramente e cumprimentar todos aí saber se tá dando para para escutar bem aí deixa
+
+5
+00:00:36,360 --> 00:00:39,100
+eu tirar aqui
+
+6
+00:00:39,280 --> 00:00:43,020
+o notebook para
+
+7
+00:00:44,640 --> 00:00:47,860
+acompanhar está dando para escutar
+
+8
+00:00:58,920 --> 00:01:00,420
+bem
+
+9
+00:01:00,960 --> 00:01:08,000
+vou pedir o máximo de silêncio que vocês puderem fazer aqui eh pra gente poder
+
+10
+00:01:08,000 --> 00:01:12,720
+concentrar pra Live de hoje tá pegando bem tá tudo OK Tudo ok tô falando que tá tudo
+
+11
+00:01:12,720 --> 00:01:19,840
+ok e a gente ontem explicou várias coisas interessantes para vocês sobre
+
+12
+00:01:19,840 --> 00:01:21,900
+energia e
+
+13
+00:01:22,040 --> 00:01:29,360
+cabos e sobre a os nossos testes que a gente faz veio até o o
+
+14
+00:01:29,360 --> 00:01:36,520
+din da da Titan cas Labs pra gente testar uns extensores e na ocasião falei
+
+15
+00:01:36,520 --> 00:01:43,380
+para vocês que o seguinte os testes que a gente faz não são testes
+
+16
+00:01:43,399 --> 00:01:51,479
+extremos a gente ultrapassa e testa a reserva de potência Vê se a fonte eh se
+
+17
+00:01:51,479 --> 00:01:59,320
+descontrola explicou tudo isso daí já várias vezes inclusive explicamos para vocês no
+
+18
+00:01:59,320 --> 00:02:04,479
+operação lava-jato de fontes se você assistir a operação lava-jato de fontes você vai
+
+19
+00:02:04,479 --> 00:02:09,500
+ver que tem bastante explicações legais a respeito
+
+20
+00:02:09,520 --> 00:02:16,560
+disso e eu Pudo explicar na lousa acho que às vezes pouca gente
+
+21
+00:02:16,560 --> 00:02:19,700
+acompanhou como que funciona
+
+22
+00:02:20,280 --> 00:02:27,319
+eh as coisas né Engenharia e como que a tensão de entrada faz com que
+
+23
+00:02:27,319 --> 00:02:30,780
+a gente tenha eh uma
+
+24
+00:02:31,640 --> 00:02:37,920
+condição pior muitas vezes pior do que a condição que a gente avalia e quando a gente
+
+25
+00:02:37,920 --> 00:02:44,760
+compra uma fonte de alimentação a gente tem uma uma faixa de trabalho uma Range e normalmente
+
+26
+00:02:44,760 --> 00:02:51,040
+essa Range vem escrita e eu mostrei para vocês ali deixa eu pegar uma um exemplo aqui
+
+27
+00:02:51,040 --> 00:02:58,800
+tá tudo ok ali quando abrir vai dar uma uma quedinha uma quedinha Depois precisa estabilizar
+
+28
+00:02:58,800 --> 00:03:00,900
+mostrar aqui para você
+
+29
+00:03:04,799 --> 00:03:10,159
+é interessante mesmo que eu tenha que fazer isso de forma redundante para que vocês
+
+30
+00:03:10,159 --> 00:03:14,000
+compreendam que hoje nós vamos fazer uns testes um pouquinho de uma maneira um pouquinho
+
+31
+00:03:14,000 --> 00:03:19,400
+diferente você comprei aqui eu até mostrei isso ontem quando você compra uma fonte isso
+
+32
+00:03:19,400 --> 00:03:24,780
+aqui é normal de a gente ver ela funcionando em 100 até 240
+
+33
+00:03:24,840 --> 00:03:27,620
+eh vol
+
+34
+00:03:27,959 --> 00:03:32,099
+né A a gente mostrou para vocês
+
+35
+00:03:36,040 --> 00:03:43,280
+ontem que com a condição da tensão mais baixa a temperatura aumenta
+
+36
+00:03:43,280 --> 00:03:48,939
+muito quando a gente colocou aqui uma tensão de 90
+
+37
+00:03:49,040 --> 00:03:52,700
+v a temperatura
+
+38
+00:03:52,840 --> 00:03:59,720
+da da fonte subiu muito hoje nós vamos fazer um teste um pouco diferente a gente tá
+
+39
+00:03:59,720 --> 00:04:06,720
+acostumado nessa situação bunda mole Aqui de 25 GC mais ou menos um muito mais precisa
+
+40
+00:04:06,720 --> 00:04:13,840
+do que o 80 plus que vai de 18 até 28º quando a gente tem uma uma faixa de
+
+41
+00:04:13,840 --> 00:04:21,100
+10º de diferença em um laboratório que cobra 000 por cada unidade
+
+42
+00:04:21,400 --> 00:04:28,440
+testada que é aí tem meu milhares de fontes certificadas a gente vê que é patético por
+
+43
+00:04:28,440 --> 00:04:34,360
+quê Porque além deles não medirem cabo não terem um padrão não terem um padrão uma coisa
+
+44
+00:04:34,360 --> 00:04:40,479
+justa sequer os caras ganham muito dinheiro para isso só que esse padrão que começou
+
+45
+00:04:40,479 --> 00:04:47,039
+com uma boa ideia que é o padrão 80 plus ele começou com uma boa intenção ele se tornou
+
+46
+00:04:47,039 --> 00:04:50,740
+um instrumento de venda de certificações
+
+47
+00:04:51,639 --> 00:04:58,759
+e e um padrão a ser seguido Então se a gente quer mostrar para vocês
+
+48
+00:04:58,759 --> 00:05:01,860
+se uma cumpre determinada
+
+49
+00:05:01,880 --> 00:05:07,060
+eficiência bronze Gold Seja lá qual eficiência que
+
+50
+00:05:07,080 --> 00:05:14,039
+for e a gente utilizar um padrão diferente nós não vamos ter um comparativo o único
+
+51
+00:05:14,039 --> 00:05:20,360
+comparativo que a gente tem é ctics que usa hotbox ali eles T também uma environment
+
+52
+00:05:20,360 --> 00:05:26,759
+Chamber faz o padrão de certificação deles mas assim o banco de dados deles é muito
+
+53
+00:05:26,759 --> 00:05:34,039
+menor e os testes s m mais complexos tem 200 test se olhar um se olhar a folha
+
+54
+00:05:34,039 --> 00:05:39,160
+de dados do resultado de um de um 80 plus é patético é uma folha assim um quadro com
+
+55
+00:05:39,160 --> 00:05:46,280
+três gráfic é ridículo é medíocre E se eu olhar os cybernetic tem trocentas
+
+56
+00:05:46,280 --> 00:05:53,960
+medições gráficos é outra outro mundo só que o padrão utilizado é 80 plus que não reflete
+
+57
+00:05:53,960 --> 00:05:58,919
+a realidade então quer dizer um padrão que não é do Brasil e a gente chega num país
+
+58
+00:05:58,919 --> 00:06:04,759
+quente como o Brasil e vai ver que aqui as coisas não funcionam assim tava explicando
+
+59
+00:06:04,759 --> 00:06:09,680
+para vocês na lousa que a nossa energia elétrica não é das melhores algumas cidades
+
+60
+00:06:09,680 --> 00:06:15,599
+são melhores a gente vai ter cidades que o fornecimento de energia horrível e uma se
+
+61
+00:06:15,599 --> 00:06:22,160
+eu tiver num lugar onde o fornecimento a gente fala 110 V ou 127 ou que você quiser
+
+62
+00:06:22,160 --> 00:06:30,099
+falar mas eu falar 110 220 que éos antigos muitas vezes ele vai
+
+63
+00:06:30,560 --> 00:06:36,120
+de 110 V vai ter em torno até de 100 v e é o que eles falam essa R aqui para trabalhar
+
+64
+00:06:36,120 --> 00:06:43,639
+em 100 V mas se eu colocar 100 V Isso aqui vai ficar muito agressivo
+
+65
+00:06:43,639 --> 00:06:49,580
+E se eu colocar 100 V nisso daqui que ele tá me prometendo
+
+66
+00:06:50,080 --> 00:06:57,520
+ali eu ainda vou ter que ter um fator de segurança da engenharia Ness 100 porque engenharia
+
+67
+00:06:57,520 --> 00:07:04,039
+se eu digo você que ela aguenta 500 ela ela não pode estragar ou acontecer alguma coisa
+
+68
+00:07:04,039 --> 00:07:11,160
+com 501 ela tem que ter um fator de segurança no caso cybernetics ou e a gente
+
+69
+00:07:11,160 --> 00:07:17,440
+utiliza e considera pra fonte 10% mas tem que ter um um fator de segurança se ele tá
+
+70
+00:07:17,440 --> 00:07:24,479
+te prometendo de 100 a 240 não significa que com 99 ele tem que
+
+71
+00:07:24,479 --> 00:07:30,160
+entrar em colapso ele tem que ter uma faixa de segurança até porque cada unidade é diferente
+
+72
+00:07:30,160 --> 00:07:36,000
+elas não são idênticas não são todas as unidades idênticas perfeitamente idênticas uma
+
+73
+00:07:36,000 --> 00:07:41,160
+vai dar um tiquinho a mais uma V tiquin menos mesmo que esse tiquinha seja bem pouquinho
+
+74
+00:07:41,160 --> 00:07:46,440
+mas deve existir uma faixa de segurança no caso de energia elétrica é necessário que
+
+75
+00:07:46,440 --> 00:07:54,240
+tenha uma faixa mais extensa de segurança então a gente tá falando eh 10% é totalmente
+
+76
+00:07:54,240 --> 00:08:00,599
+razoável o que eu tô falando vamos eh voltar ali na na lousa rapidinho só para para
+
+77
+00:08:00,599 --> 00:08:02,900
+pegar o conceito disso
+
+78
+00:08:06,280 --> 00:08:09,220
+daí rapidinho aqui
+
+79
+00:08:11,120 --> 00:08:15,300
+Jackson eu tinha explicado isso aqui para vocês
+
+80
+00:08:19,000 --> 00:08:25,919
+ontem para você entender sobre a perda essa fonte que nós vamos testar 80 plus o quê
+
+81
+00:08:25,919 --> 00:08:30,220
+Gold ela 80 Plus Gold ela promete
+
+82
+00:08:32,680 --> 00:08:34,180
+87%
+
+83
+00:08:34,760 --> 00:08:41,839
+87% em 115 V isso aqui é a promessa da fonte essa
+
+84
+00:08:41,839 --> 00:08:43,339
+fonte
+
+85
+00:08:44,600 --> 00:08:51,640
+ela se ela promete 87% de eficiência quanto que ela vai puxar da tomada com
+
+86
+00:08:51,640 --> 00:08:59,160
+esses 87% de eficiência 850 w é isso é isso
+
+87
+00:08:59,160 --> 00:09:05,339
+150 essa fonte 850 burt prepara a calculadora aí
+
+88
+00:09:05,640 --> 00:09:12,680
+x menos de 87 para 100% a gente tem 13% né então ela vai perder
+
+89
+00:09:12,680 --> 00:09:14,180
+13%
+
+90
+00:09:15,320 --> 00:09:19,820
+13% de x é igual
+
+91
+00:09:21,000 --> 00:09:25,980
+850 Então eu tenho 1 - 1 -
+
+92
+00:09:27,160 --> 00:09:29,660
+0,1x iG
+
+93
+00:09:30,320 --> 00:09:36,459
+850 certo então a gente divide isso aqui por
+
+94
+00:09:37,880 --> 00:09:42,260
+0,87 850 di por
+
+95
+00:09:43,720 --> 00:09:45,220
+087
+
+96
+00:09:46,320 --> 00:09:47,820
+977
+
+97
+00:09:48,920 --> 00:09:56,560
+wat da tomada é o que ela vai puxar quando nós fazemos essa essa
+
+98
+00:09:56,560 --> 00:10:03,680
+esse cálculo aqui nessa condição então a gente tá se ela cumprir isso daqui ela
+
+99
+00:10:03,680 --> 00:10:08,620
+vai puxar 977 se ela
+
+100
+00:10:08,640 --> 00:10:10,140
+87.2
+
+101
+00:10:10,240 --> 00:10:18,000
+87.3 isso aqui vai diminuir se ela fizer menos isso aqui vai aumentar
+
+102
+00:10:18,000 --> 00:10:22,540
+beleza deu para entender bonitinho a
+
+103
+00:10:23,079 --> 00:10:27,660
+apagador apagador no chão tá no chão
+
+104
+00:10:28,040 --> 00:10:29,540
+tá
+
+105
+00:10:34,800 --> 00:10:41,899
+em relação à engenharia O que que a gente tem situação
+
+106
+00:10:42,040 --> 00:10:49,420
+oposta eu preciso de um fator de segurança se eu digo que essa fonte aguenta 100
+
+107
+00:10:49,600 --> 00:10:53,060
+wat e eu tô falando de
+
+108
+00:10:53,600 --> 00:11:01,240
+10% de fator de segurança uma fonte vai vamos falar 500 W vai 100
+
+109
+00:11:01,240 --> 00:11:08,459
+é muito pouquinho eu tô falando de 10% Então eu tenho 500 mais
+
+110
+00:11:08,800 --> 00:11:16,139
+10% x 500 certo 10% de 500 é
+
+111
+00:11:16,279 --> 00:11:17,779
+50
+
+112
+00:11:18,000 --> 00:11:26,000
+550 w é fácil de entender quando a porcentagem é para cima a gente vai
+
+113
+00:11:26,000 --> 00:11:27,500
+somar
+
+114
+00:11:27,959 --> 00:11:29,459
+assim
+
+115
+00:11:33,600 --> 00:11:41,019
+da mesma forma agora a gente vai ter 90 desculpa a gente vai ter 100
+
+116
+00:11:41,560 --> 00:11:44,060
+V 100
+
+117
+00:11:49,839 --> 00:11:53,459
+V Então eu tenho que x
+
+118
+00:11:53,720 --> 00:11:55,220
++
+
+119
+00:11:55,760 --> 00:12:02,019
+10% de x é igual a 100
+
+120
+00:12:02,480 --> 00:12:06,060
+vol X então eu vou ter
+
+121
+00:12:06,079 --> 00:12:13,980
+1,1x é igual a 100 certo x divo por
+
+122
+00:12:14,480 --> 00:12:17,940
+1,01 100 di por 1,0
+
+123
+00:12:18,320 --> 00:12:19,820
+1,1
+
+124
+00:12:21,800 --> 00:12:23,300
+90,9
+
+125
+00:12:23,440 --> 00:12:31,779
+certo então isso aqui pelo fator de engenharia eu vou ter que trabalhar em 90,9
+
+126
+00:12:33,399 --> 00:12:40,519
+V que é o que ela tá me prometendo de 100 V mas quando eu trabalho com uma
+
+127
+00:12:40,519 --> 00:12:42,019
+tensão
+
+128
+00:12:42,360 --> 00:12:50,079
+baixa a minha corrente vai lá para cima e quando eu coloquei essa tensão aqui
+
+129
+00:12:50,079 --> 00:12:53,579
+ontem a mesma fonte quea
+
+130
+00:12:53,600 --> 00:12:55,100
+87
+
+131
+00:12:55,199 --> 00:12:59,339
+88 89º C
+
+132
+00:12:59,360 --> 00:13:01,899
+foi PR 138
+
+133
+00:13:01,959 --> 00:13:09,000
+139 então só de eu descer de 115 V que é o padrão que a gente
+
+134
+00:13:09,000 --> 00:13:15,220
+testa para os 90 V ela subiu aí 45
+
+135
+00:13:15,760 --> 00:13:23,160
+G mas ela tava na temperatura bunda mole Aqui de 25º
+
+136
+00:13:23,160 --> 00:13:29,360
+se a gente jogar em 40 40 é muito fala para mim que 40 é muito Olha na minha e diz que
+
+137
+00:13:29,360 --> 00:13:35,959
+você tá no Brasil e que 40º é muito não é muito [ __ ] nenhuma porque dentro de um gabinete
+
+138
+00:13:35,959 --> 00:13:43,000
+no a gente teve aí no Rio de Janeiro 38º 37º São Paulo São Paulo fez
+
+139
+00:13:43,000 --> 00:13:50,160
+38º há poucos dias atrás é há poucos dias atrás tá errado né se eu falei há poucos
+
+140
+00:13:50,160 --> 00:13:56,320
+dias já tá dizendo que é atrás não precisa colocar atrás poucos dias atrás ou há poucos
+
+141
+00:13:56,320 --> 00:14:04,420
+dias né vamos vamos sinar coisas direito aqui senão é muito feio né é muito feio falar
+
+142
+00:14:04,880 --> 00:14:12,759
+er Então o que acontece se tá 38º no ambiente dentro do gabinete
+
+143
+00:14:12,759 --> 00:14:19,839
+onde a gente tem as peças irradiando o calor conduzindo o calor pelo próprio pelo
+
+144
+00:14:19,839 --> 00:14:26,420
+próprio corpo né porque o o a condução se dá pelo próprio corpo a
+
+145
+00:14:26,440 --> 00:14:33,480
+irradiação se dá próxim né que nem se você tiver um aquecedor e a convexão do ar
+
+146
+00:14:33,480 --> 00:14:40,759
+você tem todas as três formas de transferência de energia térmica
+
+147
+00:14:40,759 --> 00:14:46,279
+em forma de calor dentro de um gabinete aquela irradiação aquele calor gerado dentro
+
+148
+00:14:46,279 --> 00:14:53,920
+de um gabinete você tem facilmente no Brasil em situações normais 42 45º
+
+149
+00:14:53,920 --> 00:15:02,259
+ou até mais então 40º não é nada demais então nós vamos testar hoje de uma maneira diferente
+
+150
+00:15:02,480 --> 00:15:09,680
+a fonte para ver as condições normais e quando a gente realmente exige de uma fonte
+
+151
+00:15:09,680 --> 00:15:16,860
+e vamos ver se a fonte vai aguentar eu digo para vocês que grande parte dessas
+
+152
+00:15:16,880 --> 00:15:23,600
+dessas Fontes morrem só para vocês saberem o padrão que a gente faz aqui a gente faz
+
+153
+00:15:23,600 --> 00:15:29,600
+os próprios padrões o Aris da cybernetics veio aqui né a gente fez várias inclusive
+
+154
+00:15:29,600 --> 00:15:34,519
+funcionar a fonte sem ventiladores já expliquei isso para vocês várias vezes mas o teste
+
+155
+00:15:34,519 --> 00:15:41,600
+padrão que ele faz lá o teste padrão que ele faz para arregaçar que é o padrão
+
+156
+00:15:41,600 --> 00:15:46,139
+dele é deixa só eu ver aqui
+
+157
+00:15:47,360 --> 00:15:50,579
+que mostrar para vocês
+
+158
+00:15:57,600 --> 00:15:59,100
+aqui
+
+159
+00:16:08,920 --> 00:16:10,420
+Pera
+
+160
+00:16:20,160 --> 00:16:27,319
+aí olha isso aqui ó vocês podem ver que tava falando sobre isso aqui ó é
+
+161
+00:16:27,319 --> 00:16:30,740
+de hoje tá dá para
+
+162
+00:16:31,199 --> 00:16:37,079
+ver dá para ver aí Bering ó de ontem esse aqui de hoje falo com ele todo dia esse aqui
+
+163
+00:16:37,079 --> 00:16:43,860
+é o Ares né a gente tá avaliando uns bearings de fã aqui se é hidráulico ou não ó
+
+164
+00:16:44,399 --> 00:16:51,680
+ó do super stress under 90 V 40 C how long test ele fala aqui ó
+
+165
+00:16:51,680 --> 00:16:58,800
+sem 100 V full load 4 minutos 47º proteção tal então ele
+
+166
+00:16:58,800 --> 00:17:06,439
+tem 100 V full load 4 minutos 47º então esse aqui é o padrão dele ó full load
+
+167
+00:17:06,439 --> 00:17:13,020
+é 100 V 47 c 4
+
+168
+00:17:16,959 --> 00:17:24,319
+minutos do que a gente fez aqui quando a gente tava era 3 minutos 90
+
+169
+00:17:24,319 --> 00:17:27,299
+V full load
+
+170
+00:17:27,400 --> 00:17:30,220
+é 3
+
+171
+00:17:30,360 --> 00:17:34,020
+minutos isso aqui a gente fazia
+
+172
+00:17:34,520 --> 00:17:37,020
+depois de
+
+173
+00:17:37,039 --> 00:17:38,539
+minutos
+
+174
+00:17:39,000 --> 00:17:46,559
+condições então quando a gente faz o seginte a gente P depois de minutos de full load
+
+175
+00:17:46,559 --> 00:17:53,760
+a gente descia tão 0 a em Full load por 3 minutos para marcar
+
+176
+00:17:53,760 --> 00:17:58,900
+as condições dele só que a gente faz isso aqui em 40
+
+177
+00:17:59,200 --> 00:18:06,520
+ele faz em 47 mas ele faz em 100 v a gente faz em 90 porque a gente
+
+178
+00:18:06,520 --> 00:18:11,760
+tá utilizando a condição ele tá utilizando a condição da fonte Prometida a gente tá
+
+179
+00:18:11,760 --> 00:18:18,919
+utilizando a condição de engenharia Mas a gente pode fazer esse aqui também ó bem interessante
+
+180
+00:18:18,919 --> 00:18:26,080
+só que aí teria que colocar 47 graus aqui dentro Vamos colocar 47 quer colocar
+
+181
+00:18:26,080 --> 00:18:28,940
+o padrão cibernético isso aqui
+
+182
+00:18:32,679 --> 00:18:37,559
+hã dá para pô 50 então a gente não quer fazer que nem a gente quer fazer um pouco mais
+
+183
+00:18:37,559 --> 00:18:40,419
+forte aqui é
+
+184
+00:18:40,559 --> 00:18:42,059
+teclab
+
+185
+00:18:45,810 --> 00:18:47,310
+[Música]
+
+186
+00:18:51,559 --> 00:18:53,059
+50
+
+187
+00:18:54,559 --> 00:18:58,820
+escargo Hoje vai ter escargo aqui
+
+188
+00:19:00,559 --> 00:19:06,740
+pessal queria mostrar um vídeo para vocês hoje é dia de caramujo
+
+189
+00:19:11,440 --> 00:19:14,900
+assado Dá para mostrar o
+
+190
+00:19:15,480 --> 00:19:18,419
+vídeo Chora não Caram
+
+191
+00:19:18,840 --> 00:19:23,940
+ó aqui fazer uma cirurgia no hospit beneficiência
+
+192
+00:19:24,760 --> 00:19:30,980
+portuguesa most vocês a única pessoa que veio que me visitar
+
+193
+00:19:31,000 --> 00:19:33,980
+Rodrigo aí
+
+194
+00:19:34,280 --> 00:19:40,940
+Rodrigão Valeu aí a visita hein fosse você eu ia ficar sozinho aqui
+
+195
+00:19:46,559 --> 00:19:53,940
+meu é cara AMJ mandei aqui no chat esses 1,90 aí não vão de safar
+
+196
+00:19:54,520 --> 00:20:01,640
+dessa pix muito baixo vamos lá vamos colocar enquanto tá
+
+197
+00:20:01,640 --> 00:20:06,679
+esquentando Você vai testar a fonte fora ou já vai testar direto lá dentro direto lá
+
+198
+00:20:06,679 --> 00:20:11,620
+dentro direto lá dentro então já tem que colocar já tem que botar a fonte ali
+
+199
+00:20:11,960 --> 00:20:16,440
+mas não mas é que é que você vai ter que colocar lá dentro porque ela tem que estabilizar
+
+200
+00:20:16,440 --> 00:20:21,520
+a temperatura já quando abrir a porta sai toda a temperatura mas um tempinho antes de
+
+201
+00:20:21,520 --> 00:20:26,679
+começar por isso que eu falei já tem que colocar fonte lá dentro fazer um Open Box Open
+
+202
+00:20:26,679 --> 00:20:34,340
+Box a deixa eu abrir essa porcaria logo vai e explicar uma coisa que essa aqui é
+
+203
+00:20:34,440 --> 00:20:35,940
+gx850
+
+204
+00:20:35,960 --> 00:20:42,760
+gx850 não é a pro não é a pro que a gente testou é a mesma porcaria que a gente testou
+
+205
+00:20:42,760 --> 00:20:49,919
+aquele mesmo produto ordinário Só que essa aqui não é ela não tem o Cabinho o
+
+206
+00:20:49,919 --> 00:20:56,679
+cabo gay o cabo gay é o cabo PCI Express na verdade Ronaldo essa que você tá na mão
+
+207
+00:20:56,679 --> 00:21:03,240
+ela tem a diferença do PC Express ela ela não é ela não tem PC Express 5 não é a TX
+
+208
+00:21:03,240 --> 00:21:10,320
+não é 3.0 A diferença é que ela não é a TX 3.0 Se você quiser a TX 3.0 ela tem que
+
+209
+00:21:10,320 --> 00:21:17,400
+ser PR pró pró de profissional são profissionais se você
+
+210
+00:21:17,400 --> 00:21:24,600
+se você não usa Essa é a pro se você meu amigo que não tem grana para comprar uma
+
+211
+00:21:24,600 --> 00:21:30,720
+fonte meu Vai trabalhar cara você não tem dinheiro para comprar uma fonte pro você tem
+
+212
+00:21:30,720 --> 00:21:38,480
+que comprar essa você não tem dinheiro para pagar uma atx3 para ter um cabo PC E5 você
+
+213
+00:21:38,480 --> 00:21:46,760
+não tá em grana Vai trabalhar cara aí você usa pro compra uma Galaxy 4090 e a
+
+214
+00:21:46,760 --> 00:21:53,039
+Game é pr profissionais até a caixa combina R é essa é pr profissionais mas até a caixa
+
+215
+00:21:53,039 --> 00:21:58,840
+cara olha o que os cara copiaram cara é uma vergonha é uma vergonha os cara não tem
+
+216
+00:21:58,840 --> 00:22:05,240
+nem vergonha os cara copiar a capa de É uma vergonha cara uma vergonha vocês fizeram
+
+217
+00:22:05,240 --> 00:22:10,480
+a caixa da Galaxy go G que que isso você não tinha nascido a gente já fazer Essas caixas
+
+218
+00:22:10,480 --> 00:22:18,000
+mas de verdade cara você meu você não tem atx3 você não usa cabo
+
+219
+00:22:18,000 --> 00:22:25,279
+12 VH pwr cara Acorda meu nós estamos em 2023 você ainda tá com aqueles
+
+220
+00:22:25,279 --> 00:22:32,320
+cabos antigos que tem desde 2020 para com isso PR cara isso é pro Então nós vamos
+
+221
+00:22:32,320 --> 00:22:40,039
+pegar fonte de pobre geralmente pobre compra game Max não é é fonte para pobre Ah
+
+222
+00:22:40,039 --> 00:22:45,400
+o pessoal não fala que é fonte para pobre né Max é o melhor custo benefício do Brasil
+
+223
+00:22:45,400 --> 00:22:50,520
+custo benefício é fonte de pobre pessoal a gente vai mas eu já falei eu já dei meu ponto
+
+224
+00:22:50,520 --> 00:22:56,200
+de vista a respeito de custo benefício Inclusive eu citei né o uma Ferrari como ex você
+
+225
+00:22:56,200 --> 00:23:00,260
+citou a rof né É tá ó vou abrir
+
+226
+00:23:03,919 --> 00:23:07,220
+pessoal Pô cara
+
+227
+00:23:08,320 --> 00:23:15,360
+verdade não é a pro cara ah essas fonte que não é pro cara aqui não passa se
+
+228
+00:23:15,360 --> 00:23:17,020
+não é
+
+229
+00:23:18,000 --> 00:23:24,919
+pro Só falta dizer que não tem cabo modular essa al não vem nem com cabo para você ligar
+
+230
+00:23:24,919 --> 00:23:30,039
+e a chavinha não tem cabo modular não não tem cabo não tem nada é só fonte e a chavinha
+
+231
+00:23:30,039 --> 00:23:36,279
+é só fonte é só fonte não não V nemum caramujinho de brind Ah é modular é modular é
+
+232
+00:23:36,279 --> 00:23:42,360
+de módulos ela tem módulos Ô tem que começar a vir com chaverinho de car acho que ess
+
+233
+00:23:42,360 --> 00:23:48,960
+tem Gamer também tá tem selo Gamer todas tem já falei Se alguém quiser selo G ah modular
+
+234
+00:23:48,960 --> 00:23:56,159
+cara modular com cabinho azul ainda hein é esse é nervoso ó
+
+235
+00:23:56,159 --> 00:24:03,559
+pochete pochete você levar pastinha de dente tudo ah ó lá ó
+
+236
+00:24:03,559 --> 00:24:10,159
+chavinha chavinha para você desmontar limpar pode abrir pessoal não liga pessoal da
+
+237
+00:24:10,159 --> 00:24:17,200
+game Max não liga liga pode pode lavar com mangueira água pode lavar lav lava ácido
+
+238
+00:24:17,200 --> 00:24:24,360
+de bateria tal na Mangueira joga uma ducha é pessoal com ligada na tomada ainda
+
+239
+00:24:24,360 --> 00:24:32,320
+4090 instal na tomada É verdade que não oxida mais as oxid não oxida praia
+
+240
+00:24:32,320 --> 00:24:37,020
+olha placa de vídeo que ponte Não oxida eu
+
+241
+00:24:37,500 --> 00:24:44,520
+[Risadas] tenho fonte Noda De jeito nenhum eu tenho kiosque na praia
+
+242
+00:24:44,520 --> 00:24:51,120
+T pensando em colocar uma 4090 no kiosco é para rodar o programa do caixa né eu qu dear
+
+243
+00:24:51,120 --> 00:24:58,279
+na beira da praia para ficar rodando R 4090 eu falar que ela não olha
+
+244
+00:24:58,279 --> 00:25:01,380
+essas Fontes Não oxida nunca
+
+245
+00:25:02,279 --> 00:25:07,919
+cara disse que é bom jogar água na ventuinha na ventoinha é legal porque quando você
+
+246
+00:25:07,919 --> 00:25:15,320
+joga água na ventoinha hidro entendeu ventoinha vira hidro fonte na ventoinha
+
+247
+00:25:15,320 --> 00:25:23,080
+olha olha pessoal 80 Plus Gold tem alguma explicação de vocês não terem posto C cybernetics
+
+248
+00:25:23,080 --> 00:25:28,720
+Nela você não sabe mas a gente tá certificando todas as GX na cybernetic todas as GX
+
+249
+00:25:28,720 --> 00:25:33,320
+ó lá novidade ó tá falando aí a gente já tá conversando Inclusive acho que o ar já tá
+
+250
+00:25:33,320 --> 00:25:40,679
+com GX lá para fazer alguma coisa bacana pesquisar bacana era é bom colocar cybernetics
+
+251
+00:25:40,679 --> 00:25:47,380
+porque eles estão com esse contrato aí na GX fica aquele esquema de de comprimento
+
+252
+00:25:47,880 --> 00:25:55,159
+né pessoal hoje eu tô eu dou umas brincad tal mas eu entendo que custo
+
+253
+00:25:55,159 --> 00:26:02,580
+as coisas brasileiras aqui a gente busca busca produtos bons por custos bons Esse
+
+254
+00:26:04,760 --> 00:26:11,799
+programa é um oferecimento um oferecimento não vou nem continuar aqui para meu advogado
+
+255
+00:26:11,799 --> 00:26:16,020
+mandou tomar cuidado com o que eu falo Ô
+
+256
+00:26:16,200 --> 00:26:17,700
+oi
+
+257
+00:26:20,000 --> 00:26:27,880
+hã que lá tem né mano cara pergunta se tem i na game Max os cara vem falando tem
+
+258
+00:26:27,880 --> 00:26:35,559
+falar mas olha pessoal a dia que que a Gam Max quiser fazer um trabalho forte
+
+259
+00:26:35,559 --> 00:26:37,059
+mesmo
+
+260
+00:26:37,440 --> 00:26:43,700
+certificação normas técnicas IEC segurança elr
+
+261
+00:26:44,600 --> 00:26:51,299
+6.950 de segurança elétrica e 61.000 de segurança
+
+262
+00:26:51,679 --> 00:26:58,799
+eletromagnética fica a dica aí Reinaldo acorda Márcio Rodrigo
+
+263
+00:26:58,799 --> 00:27:06,740
+Roger olha Aprende aprende sabe o que é isso meu irmão
+
+264
+00:27:07,279 --> 00:27:11,899
+100.000 horas isso aqui cara dá
+
+265
+00:27:11,919 --> 00:27:18,960
+11.4 anos trabalhando direto vê se uma game Max faz isso
+
+266
+00:27:18,960 --> 00:27:26,520
+mas eles não não tem mas temec cara IEC aporta qualquer
+
+267
+00:27:26,520 --> 00:27:28,020
+necessidade
+
+268
+00:27:28,960 --> 00:27:34,159
+vamos lá meu vamos coloquei os cabos aqui ó agora ele vai abrir vai dar uma descalibrada
+
+269
+00:27:34,159 --> 00:27:40,840
+na máquina porque quando abre ent ar frio ela vai ter que estabilizar nós vamos ver
+
+270
+00:27:40,840 --> 00:27:44,059
+se essa fonte ela vai aguentar
+
+271
+00:27:44,519 --> 00:27:51,640
+e os cabos delas são um CPU split um split
+
+272
+00:27:51,640 --> 00:27:53,980
+CPU Ah
+
+273
+00:27:54,200 --> 00:28:01,640
+bom PC Express são dois split do tá bom de casa já ia tomar já ia tomar porrada
+
+274
+00:28:01,640 --> 00:28:08,720
+cara aquição de casa tá feita Tom 18 awg já ficar descascado já todos eles já
+
+275
+00:28:08,720 --> 00:28:14,559
+tomou eu eu eu visito você já tem um tempo né quantos anos já desde desde que bom aqui
+
+276
+00:28:14,559 --> 00:28:20,960
+são C se 7 anos já há quanto tempo esse forno tá aqui esse aqui não tinha na outra tinha
+
+277
+00:28:20,960 --> 00:28:28,000
+na outra no outro lado tinha Olha é a primeira vez qu você 2000 vai estrear bastante
+
+278
+00:28:28,000 --> 00:28:33,279
+não não vocês já usaram mas assim faz muito tempo que não usa a gente não usa muito
+
+279
+00:28:33,279 --> 00:28:38,120
+porque não tem padrão entendeu aí tipo vocês querem jogar minha fonte ali dentro da
+
+280
+00:28:38,120 --> 00:28:43,960
+não a gente a gente a gente usa quando vai fazer mais undervolt tentando fazer arap
+
+281
+00:28:43,960 --> 00:28:51,159
+teste de undervolt porque aí você quer saber se se o undervolt tá compensando pra temperatura
+
+282
+00:28:51,159 --> 00:28:55,640
+mais pra placa de vídeo né entendi agora vocês estão colocando minha fonte aqui porque
+
+283
+00:28:55,640 --> 00:28:59,840
+como eu venho ten mundo aqui as c tem passado hoje vocês querem me derrubar de verdade
+
+284
+00:28:59,840 --> 00:29:06,539
+mas você tem cliente no Rio de Janeiro pô não a gente quer saber se se presta alguma
+
+285
+00:29:07,200 --> 00:29:14,399
+coisa is é especial cara vamos terta fonte em 50º ess pelo lado bom
+
+286
+00:29:14,399 --> 00:29:18,779
+você põe 50 lá Jackson tá 50 pô 50
+
+287
+00:29:19,760 --> 00:29:21,260
+G
+
+288
+00:29:22,000 --> 00:29:29,480
+sério ué tem fonte que é testada em 50º mesmo vamos ver que acontece eu também tô curioso
+
+289
+00:29:29,480 --> 00:29:35,960
+Você tem fé né cara é bom usar agora eu não tenho a mínima ideia do a oração tá em dia
+
+290
+00:29:35,960 --> 00:29:39,260
+cara se você tem fé Agora é a Hora de usar
+
+291
+00:29:56,320 --> 00:29:57,820
+mano
+
+292
+00:29:57,880 --> 00:30:05,120
+é vai morrer né pessoal se morrer Vocês não ligam né alguém fica triste
+
+293
+00:30:05,120 --> 00:30:10,539
+aí se morrer a fonte da game Max os cara quer ver a
+
+294
+00:30:12,080 --> 00:30:13,580
+trevas
+
+295
+00:30:14,440 --> 00:30:21,120
+51.7 não ela vai estabilizar que eu abriu a porta ele abriu a porta ele tem que isso
+
+296
+00:30:21,120 --> 00:30:25,840
+aí um [ __ ] meu essa máquina é maravilhosa cara o cara é muito o Rodrigo tá sono tanto
+
+297
+00:30:25,840 --> 00:30:30,799
+que parece que ele tá lá dentro da máquina também Você foi pro Rio de Janeiro não eu
+
+298
+00:30:30,799 --> 00:30:33,810
+tô mais quente na [Risadas]
+
+299
+00:30:35,799 --> 00:30:40,580
+máquina esperar um pouco deixa
+
+300
+00:30:45,080 --> 00:30:52,320
+eu pessoal eu vou lendo as as super chats aqui Antonio Eldes
+
+301
+00:30:52,320 --> 00:30:58,720
+Tec Obrigado pelas aulas diárias sobre hardware Muito obrigado nós que agradecemos você
+
+302
+00:30:58,720 --> 00:31:05,679
+Antônio pela participação aí pela força e e pelo pelo reconhecimento aí confiança no
+
+303
+00:31:05,679 --> 00:31:11,399
+nosso trabalho grande abraço Antônio Valeu demais aí pela presença aqui com a gente
+
+304
+00:31:11,399 --> 00:31:19,159
+o Franca Gamer que é o o França desculpa não podemos acompanhar a Live
+
+305
+00:31:19,159 --> 00:31:24,880
+este estou trabalhando ele tá trabalhando não pode acompanhar não faz mal meu irmão
+
+306
+00:31:24,880 --> 00:31:29,679
+esse é o França vai tá gravado você vai vai poder assistir Esperamos que depois você
+
+307
+00:31:29,679 --> 00:31:35,480
+Assista e goste do nosso trabalho aqui de hoje eh Valeu demais um grande abraço França
+
+308
+00:31:35,480 --> 00:31:42,760
+tamo junto ralei ralei flat é ou ralei Fiat não sei se é flat ou Fiat
+
+309
+00:31:42,760 --> 00:31:50,519
+porque eu não deixa eu aumentar aqui isso aí tá com tá com jeo de meme hein não ralei
+
+310
+00:31:50,519 --> 00:31:58,080
+flat a partir de quantos graus o fã da x1500 e funciona é existe
+
+311
+00:31:58,080 --> 00:32:05,120
+eu acho que é 55 se não tenho certeza Existe algum software de gerenciamento
+
+312
+00:32:05,120 --> 00:32:12,200
+de erro dessa fonte o LED vermelho acente acende de forma intermitente ela tá entrando
+
+313
+00:32:12,200 --> 00:32:18,480
+em proteção por alguma razão né ô burt Tá acendendo o LED vermelho da fonte tá entrando
+
+314
+00:32:18,480 --> 00:32:24,360
+em proteção proteção ela entra em proteção tá acontecendo alguma coisa a sua fonte deve
+
+315
+00:32:24,360 --> 00:32:31,720
+est em garantia ainda reporta lá pro pessoal da corser corser vamos atender o o
+
+316
+00:32:31,720 --> 00:32:38,760
+r flat porque ela deve ter a fonte dele deve estar entrando em proteção isso que
+
+317
+00:32:38,760 --> 00:32:45,279
+acontece quando ela acende essa luzinha vermelha beleza obrigado a participação a doação
+
+318
+00:32:45,279 --> 00:32:51,200
+aqui com a gente mas eu reportaria isso PR corser alguma coisa tá fazendo com que ela
+
+319
+00:32:51,200 --> 00:32:52,980
+entra em
+
+320
+00:32:53,240 --> 00:33:00,279
+proteção ren Santos comprei uma para 80 vamos ver se segura É uma grande
+
+321
+00:33:00,279 --> 00:33:06,760
+asneira você comprar uma fonte Gam Max por uma 4080 Isso que acontece com o público
+
+322
+00:33:06,760 --> 00:33:14,980
+o cara compra uma placa maravilhosa uma NVIDIA 4080 e joga uma game Max pô
+
+323
+00:33:15,080 --> 00:33:23,039
+caramujo cara comprou a game Max vai queimar só não pode ser Galaxy será que é hã
+
+324
+00:33:23,039 --> 00:33:28,720
+o cara mo tá processando o que você tá falando ele bugou ele entend ele tá girando aquele
+
+325
+00:33:28,720 --> 00:33:34,159
+PIS White tá ligado ele tá falando Se Aguenta aguenta sim [ __ ] aguenta ali aquela
+
+326
+00:33:34,159 --> 00:33:40,960
+temperatura de 50 g o cara tá preocupado o cara meu o cara tá tremendo o cara tá tremendo
+
+327
+00:33:40,960 --> 00:33:45,440
+o cara mja Vocês já viram que já mudou o logo da game Max Vocês já viram que mudou o
+
+328
+00:33:45,440 --> 00:33:52,440
+logo mesmo a gente conseguiu pessoal vai ser um caramujo não é isso aí Renan eh eu acho
+
+329
+00:33:52,440 --> 00:33:57,240
+que é lógico que segura se tiver bem dimensionado vai segurar você compra uma uma fonte
+
+330
+00:33:57,240 --> 00:34:03,159
+de 850 W tem que dar né e a as fontes estão fazendo um bom trabalho aqui a gente brinca
+
+331
+00:34:03,159 --> 00:34:08,639
+Mas elas estão fazendo um bom trabalho só porque tive um AVC não precisava detor ontem
+
+332
+00:34:08,639 --> 00:34:15,960
+no Zap abração Ah tá o AVC é o fã É brincadeira
+
+333
+00:34:15,960 --> 00:34:23,040
+o AVC é uma a gente putz meu Vital compon pera aí pera aí
+
+334
+00:34:23,040 --> 00:34:24,540
+pera
+
+335
+00:34:25,879 --> 00:34:27,379
+aí
+
+336
+00:34:29,720 --> 00:34:36,760
+tem a dac a gente tem um monte acho que tem um monte deles aqui sei onde tão tá tudo
+
+337
+00:34:36,760 --> 00:34:43,659
+pode tinha um Av gente tem vários avcs aqui tem uns nidc aqui
+
+338
+00:34:46,079 --> 00:34:54,099
+Delta os cara tava mostrando fã esses fanzinho de criança fã de bunda
+
+339
+00:34:54,879 --> 00:35:00,380
+mole cara fica falando de de ventilador quem foi que colocar essa [ __ ]
+
+340
+00:35:09,240 --> 00:35:15,280
+aqui puts CR cara não tô achando Ach que os AVC a gente usou no hidrocol que tá aqui
+
+341
+00:35:15,280 --> 00:35:21,540
+embaixo watercooler não eu tava eu tava procurando Delta de 6,5
+
+342
+00:35:23,560 --> 00:35:30,359
+Amp Oi tá embaixo da mesa é tá no radiador tá Deixa então né Muito trabalho tá em utilização
+
+343
+00:35:30,359 --> 00:35:33,980
+vamos lá vamos vamos já deu Jackson Ainda
+
+344
+00:35:34,640 --> 00:35:38,540
+não e começou
+
+345
+00:35:39,000 --> 00:35:40,500
+17:13
+
+346
+00:35:40,560 --> 00:35:44,380
+17:13 1717 quanto tá
+
+347
+00:35:44,720 --> 00:35:47,220
+tensão Vamos
+
+348
+00:35:55,800 --> 00:35:57,300
+descer
+
+349
+00:36:03,480 --> 00:36:10,680
+100 V não vai dar para ver a temperatura lá dentro né dá para p a dá
+
+350
+00:36:10,680 --> 00:36:12,500
+Então vamos
+
+351
+00:36:15,920 --> 00:36:24,180
+ver a eficiência já caiu ó riple dela tá tá bom 40 MV nessa condição
+
+352
+00:36:24,680 --> 00:36:31,839
+aqui nossa cara tá quente PR [ __ ] é 50 G né P pessoal
+
+353
+00:36:31,839 --> 00:36:39,859
+tá só 100 V tá só 100 V é 100 V eu vou pôr a câmera térmica ali vamos
+
+354
+00:36:45,200 --> 00:36:48,740
+ver Mata essa game Max
+
+355
+00:36:50,760 --> 00:36:57,920
+logo Rodrigo 85 é gold quer que te ajudo Aí ja para focar eu tô vendo aí eu não sou
+
+356
+00:36:57,920 --> 00:37:05,480
+o técnico aqui do teclab mas eu que a situação ti uma foto pô meu mas 85 cara 100
+
+357
+00:37:05,480 --> 00:37:11,560
+tá com 100 w ali volts né vol deixa eu manobrar aqui tem que tirar essa mesa quer que
+
+358
+00:37:11,560 --> 00:37:13,140
+eu tiro
+
+359
+00:37:14,040 --> 00:37:20,280
+Jackson vou ter que tirar essa mesa tem as cois parada em cima ali não vai dar para
+
+360
+00:37:20,280 --> 00:37:25,760
+tirar agora não eu tiro ela deixa que eu tiro tem um computadorzinho em cima ali eu
+
+361
+00:37:25,760 --> 00:37:27,619
+tiro eu tiro
+
+362
+00:37:27,920 --> 00:37:29,660
+que eu tiro
+
+363
+00:37:30,960 --> 00:37:37,180
+tudo isso aqui é a promessa do burt tem que pagar essa
+
+364
+00:37:39,720 --> 00:37:44,480
+promessa agora dá para montar mais forte ainda né já passou tanto tempo que já tem hardware
+
+365
+00:37:44,480 --> 00:37:46,140
+mais forte
+
+366
+00:37:46,680 --> 00:37:50,579
+é agora entra
+
+367
+00:37:53,880 --> 00:37:59,400
+agora qual foi a última fonte que entrou nesse forno aí a gente usa mais para placa
+
+368
+00:37:59,400 --> 00:38:04,800
+de vídeo Ah quer dizer que a minha é primeira tando não já teve várias a gente fazia
+
+369
+00:38:04,800 --> 00:38:06,300
+sempre
+
+370
+00:38:07,319 --> 00:38:14,800
+isso meu não tá nem 50 tá 49,9 cara que que é isso Beleza você tá vamos
+
+371
+00:38:14,800 --> 00:38:18,940
+ver a temperatura dentro ih tá
+
+372
+00:38:19,640 --> 00:38:25,240
+suavíssimo quer que eu tento dar um zoom aqui pode dar jaon eu vou lá pra nossa condição
+
+373
+00:38:25,240 --> 00:38:27,619
+tá pode pôr
+
+374
+00:38:29,920 --> 00:38:36,619
+tô focando aí a freer já tá bom mas não dá para dá para ver dá para ver dá para ler
+
+375
+00:38:36,720 --> 00:38:42,660
+dá não precisa inclinar não ja tá aí ó 132
+
+376
+00:38:42,720 --> 00:38:45,220
+145 150
+
+377
+00:38:45,240 --> 00:38:52,560
+154 156 isso que você tá 92 V é Ô tá aumentando porque o Ronaldo baixou
+
+378
+00:38:52,560 --> 00:38:55,060
+a tensão ali
+
+379
+00:38:55,520 --> 00:38:57,020
+155
+
+380
+00:38:57,319 --> 00:39:00,140
+56 foi a mais alta até
+
+381
+00:39:00,520 --> 00:39:05,020
+agora é mostra lá que tá 90 v a tomada
+
+382
+00:39:05,160 --> 00:39:10,260
+agora do painel vermelho esse carj cinegrafista aí
+
+383
+00:39:12,280 --> 00:39:15,740
+meado você pode p a mão por
+
+384
+00:39:17,800 --> 00:39:20,300
+baixo 90
+
+385
+00:39:20,400 --> 00:39:23,300
+V Agora sim
+
+386
+00:39:24,280 --> 00:39:26,940
+90 AL
+
+387
+00:39:27,400 --> 00:39:30,819
+150 e tanto pera aí Ronaldo
+
+388
+00:39:31,359 --> 00:39:38,640
+aí não sou tãoo me mostra aqui quanto deu de máximo aí 50 aqui
+
+389
+00:39:38,640 --> 00:39:43,160
+ó lá a temperatura como é que tá fazendo aqui agora temperatura aqui embaixo olha aqui
+
+390
+00:39:43,160 --> 00:39:50,440
+olha aqui olha aqui aqui que você tem que olhar ó ó lá o dorim ali ó ó o dorim ó aí
+
+391
+00:39:50,440 --> 00:39:56,800
+despirocou ó despirocou tava bonitinho despirocou despirocou despirocou 90 90 V matar
+
+392
+00:39:56,800 --> 00:39:58,660
+ponte eu vou
+
+393
+00:40:01,680 --> 00:40:08,800
+aumentar ó só de aumentar mostra aqui agora ó aumentamos a tensão aumentar
+
+394
+00:40:08,800 --> 00:40:15,880
+a tensão ó ó lá só de aumentar a tensão PR 115
+
+395
+00:40:15,880 --> 00:40:18,140
+de novo ela
+
+396
+00:40:18,319 --> 00:40:23,740
+voltou Vocês estão vendo pessoal como a diferença e mostra a temperatura
+
+397
+00:40:25,359 --> 00:40:31,540
+aqui quanto tá agora a temperatura 120 ó como já tá caindo a temperatura
+
+398
+00:40:31,920 --> 00:40:36,420
+ó e lá tá 116 vol
+
+399
+00:40:37,200 --> 00:40:43,240
+115 bastante quente é só baixar um pouquinho agora agora a condição que ela tem que
+
+400
+00:40:43,240 --> 00:40:44,740
+aguentar
+
+401
+00:40:48,079 --> 00:40:55,319
+ó tá difícil dela segurar porque tá muito quente ali 50 for 50 G 50 G
+
+402
+00:40:55,319 --> 00:41:00,780
+é aí é embaçada tá no eixo da
+
+403
+00:41:04,560 --> 00:41:13,060
+linguiça aqui vir e mexa ela descontrola é Ela Tá Com ó eu vou jogar 23 ag sofendo
+
+404
+00:41:18,200 --> 00:41:19,700
+30
+
+405
+00:41:23,440 --> 00:41:26,780
+27 quanto tá 200
+
+406
+00:41:29,960 --> 00:41:32,460
+28 passou
+
+407
+00:41:33,400 --> 00:41:38,020
+32 é que o secundário que tá sofrendo com a
+
+408
+00:41:38,599 --> 00:41:45,720
+temperatura agora já não segura mais muito tempo e ela acaba PR 75º é É Mas ela
+
+409
+00:41:45,720 --> 00:41:47,980
+já tá des pirocada
+
+410
+00:41:51,640 --> 00:41:59,660
+já Olha o r aqui como é que tá já foi pra casa do carimba tá saindo de
+
+411
+00:42:01,760 --> 00:42:07,859
+Ranger eficiência dela tá em quanto 88 agora é 220
+
+412
+00:42:11,280 --> 00:42:19,319
+230 não ela tinha que aguentar 5 minutos só mas já 4 minutos mas começou a
+
+413
+00:42:19,319 --> 00:42:26,800
+Oi já tá 10 minutos a Tá quanto 10 10 minutos aí cozinhou o Caram cozinhou
+
+414
+00:42:26,800 --> 00:42:34,800
+caramujo falei que ia ter caramujo assado hoje ela tenta estabilizara aqui baixa
+
+415
+00:42:34,800 --> 00:42:41,160
+mostra a potência ali antes de baixar pessoal ver que tá em é pessoal para ver só a
+
+416
+00:42:41,160 --> 00:42:47,660
+a agora em 87% eu tinha falado para vocês que ela tinha que puxar da
+
+417
+00:42:48,400 --> 00:42:55,640
+tomada 850 mas tá certo tá certo agora já foi ó 850
+
+418
+00:42:55,640 --> 00:43:01,000
+ela demorou um pouquinho para baixar a temperatura é é foi isso agora mas agora ela
+
+419
+00:43:01,000 --> 00:43:08,480
+tá aguentando os 50 G ó 230 é que ela aqu queceu por causa do 90 V é Ó lá ela
+
+420
+00:43:08,480 --> 00:43:10,859
+se estabilizou assim
+
+421
+00:43:12,599 --> 00:43:16,059
+sim vamos ver se ela desliga
+
+422
+00:43:16,559 --> 00:43:23,319
+vamos melhor Tir a câmera Jackson hã trv a câmera aqui porque acho que eu soltei ela
+
+423
+00:43:23,319 --> 00:43:26,579
+não V saber um pr tá
+
+424
+00:43:27,599 --> 00:43:31,819
+É esse aqui que Gir Vamos tentar matar
+
+425
+00:43:32,000 --> 00:43:39,160
+ela pessoal nós temos Ó você falar uma coisa Hã você meu não tem dinheiro para
+
+426
+00:43:39,160 --> 00:43:46,440
+comprar fonte aqui é o seguinte a gente vai matar essa fonte sabe por quê fonte
+
+427
+00:43:46,440 --> 00:43:53,520
+aqui só pedir pro caramujo vocês conhece caramujo Rodrigo Zardo colecionador
+
+428
+00:43:53,520 --> 00:44:00,800
+de moto patrocinador de cara patrocinador de iniciantes de youtuber Rodrigo
+
+429
+00:44:00,800 --> 00:44:08,240
+Zardo é o único não tem homônimos pede fonte para ele pede hidrocooler pro cara pede
+
+430
+00:44:08,240 --> 00:44:15,720
+gabinete pro cara pede coisa hash pede coisa pro Rodrigo
+
+431
+00:44:15,720 --> 00:44:22,839
+sobe a # PED coisa pro Rodrigo caramujo # caramujo #
+
+432
+00:44:22,839 --> 00:44:30,660
+pede coisa pro Rodrigo só pedir queimou fonte manda outra Rodrigo vai
+
+433
+00:44:30,800 --> 00:44:33,940
+Jackson faz funcionar
+
+434
+00:44:34,480 --> 00:44:35,980
+aí
+
+435
+00:44:36,160 --> 00:44:41,920
+sobrecarga sobrecarga agora estourar essa fonte aí nessa tensão aí eu vai baixar ó os
+
+436
+00:44:41,920 --> 00:44:45,380
+cara já tá subindo caro PR
+
+437
+00:44:50,800 --> 00:44:57,920
+Caral ó R 4080 da Galaxy não coloque Gal game ma
+
+438
+00:44:57,920 --> 00:44:59,660
+que não
+
+439
+00:45:03,839 --> 00:45:09,420
+combina Galax não combina com game Max he
+
+440
+00:45:16,599 --> 00:45:23,640
+me B ele comprou 480 agora o Gut tax Falou dac um grande
+
+441
+00:45:23,640 --> 00:45:31,280
+abraço GX Valeu tem l no GR participa do grupo Valeu demais um grande abraço Josimar
+
+442
+00:45:31,280 --> 00:45:37,920
+precisa de uma divisão de tela a fonte na Câmara a cara do caramujo abraço a todos É
+
+443
+00:45:37,920 --> 00:45:44,280
+verdade precisava de uma de close no caramujo um grande abraço Josimar Valeu demais
+
+444
+00:45:44,280 --> 00:45:50,980
+vazou a noa logo da game Max te mandei no Zap deixa eu ver
+
+445
+00:45:52,200 --> 00:45:59,359
+aqui botando carga al deixa eu acompanhar 1000 wat tá com 1000 w o
+
+446
+00:45:59,359 --> 00:46:07,000
+ripple tá aí meu a 50º hein pessoal agora o bicho tá pegando 50º
+
+447
+00:46:07,000 --> 00:46:14,400
+1000 w 72 mas tá em 250 V Ah vocês estão querendo rar 250 230
+
+448
+00:46:14,400 --> 00:46:22,640
+230 V vocês estão querendo roubar cara que isso meu que isso Car passear
+
+449
+00:46:22,640 --> 00:46:27,980
+mano caramujo esse zo não deu muito
+
+450
+00:46:28,839 --> 00:46:31,859
+certo mano não tá
+
+451
+00:46:32,240 --> 00:46:38,940
+rodando faz pi aí faz a al já já era
+
+452
+00:46:39,720 --> 00:46:42,740
+azed carg na
+
+453
+00:46:43,520 --> 00:46:50,680
+iguaria 115 ó ol ofereceu pi de 1,91 agora meu ainda tá dentro
+
+454
+00:46:50,680 --> 00:46:56,579
+do ATX cara que isso tá nos 1000 aqui e
+
+455
+00:46:56,720 --> 00:47:03,880
+divide aí burt 1000 por 850 vamos lá ai ai ai ai ai o calor tá
+
+456
+00:47:03,880 --> 00:47:11,079
+me doendo 17 Caracas meu 17 olha olha que onda bonita de calor
+
+457
+00:47:11,079 --> 00:47:15,099
+cara vai espocar 50º
+
+458
+00:47:15,559 --> 00:47:18,339
+P que ponto
+
+459
+00:47:21,599 --> 00:47:28,079
+doando ponto um man preocupado com com o ponto dois tá preocupado com do amarra o Car
+
+460
+00:47:28,079 --> 00:47:33,300
+jeito mordaça eu V eu vou salvar minha fonte Abre isso aí ai
+
+461
+00:47:33,480 --> 00:47:40,520
+Car não chora não Caram agora os testes vão ser tudo assim pessoal 50 se vai passar
+
+462
+00:47:40,520 --> 00:47:47,000
+vai ter que passar em 50º di quer nem saber meu meu Deus do céu começa a retestar vai
+
+463
+00:47:47,000 --> 00:47:52,480
+estourar vai estoura essa [ __ ] logo D dá quantos por C aumenta Jackson que não dá
+
+464
+00:47:52,480 --> 00:47:59,720
+[ __ ] nenhuma isso aí com joga 30 V 30 W A Mais isso agora sim vai vai
+
+465
+00:47:59,720 --> 00:48:08,180
+vai desliga meu fil explode essa vocês estão perdendo o pet tracing do caramu
+
+466
+00:48:09,119 --> 00:48:13,859
+mano pô ainda tá em 100 miv de ripo
+
+467
+00:48:18,160 --> 00:48:24,300
+logoa dentro da câ ali se explodir fica ali dentro é o Jackson não atingida
+
+468
+00:48:24,640 --> 00:48:26,140
+150
+
+469
+00:48:29,160 --> 00:48:32,859
+divide 1050 aí 1060 1060
+
+470
+00:48:36,760 --> 00:48:40,220
+por 1080 24%
+
+471
+00:48:41,000 --> 00:48:48,400
+1080 Nossa com 50º a 20 minutos já tá aí olha essa fte 27
+
+472
+00:48:48,400 --> 00:48:52,480
+1080 eu acho que ela só tem no CAB Se alguém quiser comprar corre lá porque vai subir
+
+473
+00:48:52,480 --> 00:49:00,400
+o preço cara o cara tá tá regulando em 130 milv cara pelo amor de
+
+474
+00:49:00,400 --> 00:49:05,099
+Deus ela desregula mas volta ó tá
+
+475
+00:49:05,839 --> 00:49:08,339
+vendo desligou
+
+476
+00:49:09,079 --> 00:49:15,799
+desligou Morreu Morreu 2% Morreu morre vai por favor vai não liga vai morre vai por
+
+477
+00:49:15,799 --> 00:49:21,559
+favor deixa eu abaixar aqui vamos ver ah morre vai só pra gente ficar feliz vai vamos
+
+478
+00:49:21,559 --> 00:49:28,099
+matar uma uma game Max cara mjo torrado mano mujo torrado filha
+
+479
+00:49:31,040 --> 00:49:37,339
+da não acredito se essa fonte Ligar cara depois dessa dessa tortura
+
+480
+00:49:38,559 --> 00:49:45,500
+aí sentindo um cheirinho mano não ligou chora
+
+481
+00:49:48,280 --> 00:49:54,599
+caramujo tá cheirando Frito já queimou tá cheirando queimado tá cheirando queimado para
+
+482
+00:49:54,599 --> 00:49:56,099
+[ __ ]
+
+483
+00:49:56,839 --> 00:50:03,680
+Nossa ão [ __ ] cheiro agora e contaminou Car já atrás outra aí mano pega outra pega
+
+484
+00:50:03,680 --> 00:50:10,920
+outra Ronaldo Ô Ronaldo manda pra garantia dest mand PR Ô meu
+
+485
+00:50:10,920 --> 00:50:16,839
+Nossa olha o cheiro que tá isso aqui agora nossa senhora é cheiro de eletrólito assado
+
+486
+00:50:16,839 --> 00:50:18,900
+[ __ ] que
+
+487
+00:50:19,680 --> 00:50:26,619
+pariu 50 líquido eletrolítico assado meu ficou uns 20 minutos 15 minutos
+
+488
+00:50:26,839 --> 00:50:34,000
+deu falta 2 minutos para 20 falta do ficou 17 minutos 17 minutos 50 G é e subindo
+
+489
+00:50:34,000 --> 00:50:40,839
+e mil e tantos é para queimar é para queimar é para destruir o objetivo era esse é mostrar
+
+490
+00:50:40,839 --> 00:50:45,920
+como é que funciona teste aqui agora a gente vai matar tudo matar tudo é ver qual que
+
+491
+00:50:45,920 --> 00:50:51,799
+morre depois qual que vive mais tempo assim que a gente tem que fazer agora agora ele
+
+492
+00:50:51,799 --> 00:50:57,400
+dá com esse cheiro de car rjo queimado B ol cheiro tá com cheiro de casca de caramujo
+
+493
+00:50:57,400 --> 00:51:02,500
+cara meu tá fedendo muito cara vocês vão ver deve est
+
+494
+00:51:03,559 --> 00:51:09,319
+derretida Rodrigo precisamos de Garantia meu Tira uma foto ah não tirou o celo parceiro
+
+495
+00:51:09,319 --> 00:51:14,480
+tá na garantia tá na garantia tá na garantia mano RNA lá faz o vídeo de como ela foi
+
+496
+00:51:14,480 --> 00:51:21,559
+testada Não não precisa cara não passou a Font não passou passou dá
+
+497
+00:51:21,559 --> 00:51:26,720
+nem para segurar a fonte não não dá pr segurar não tá conseguindo segurar [ __ ] Deve
+
+498
+00:51:26,720 --> 00:51:33,020
+tá uns 100 g [ __ ] os Car fritaram a game Max Car deram jeito deitar
+
+499
+00:51:35,079 --> 00:51:42,319
+G cara tá fedendo muito meu meu Deus Nossa desligada esse tempo
+
+500
+00:51:42,319 --> 00:51:49,440
+123 olha agora cara como é que tá nossa senhora esse cara já morreu já já faz
+
+501
+00:51:49,440 --> 00:51:51,180
+uns minutos
+
+502
+00:51:51,480 --> 00:51:58,520
+já puts que cheiro cara tá cheir Fed meu queria que você se pudessem sentir
+
+503
+00:51:58,520 --> 00:52:00,780
+o cheiro que tá na sala
+
+504
+00:52:01,280 --> 00:52:06,900
+meu meu que porcaria de fonte que não aguentou [ __ ]
+
+505
+00:52:08,040 --> 00:52:13,640
+nenhuma depois você fala srio sabe que isso daí vai virar corte né o pessoal vai falar
+
+506
+00:52:13,640 --> 00:52:20,480
+que a fonte foi reprovada mas com 90 de pix não vou falar sério não Caria bicho que
+
+507
+00:52:20,480 --> 00:52:27,960
+porcaria de F nó fal S vergonha a fon a fonte cheirando queimado
+
+508
+00:52:27,960 --> 00:52:35,480
+com um testezinho bunda mole desse aqui meu pelo amor de Deus jogaram ela que vergonha
+
+509
+00:52:35,480 --> 00:52:40,140
+cara não vale nem esses cabos jogado aqui no
+
+510
+00:52:40,280 --> 00:52:44,920
+chão ô Rodrigo a gente tá colecionando o game Max queimada que que pode fazer com essas
+
+511
+00:52:44,920 --> 00:52:48,839
+fotos vocês não conseguem mandar umas novinhas pra gente a gente manda você manda para
+
+512
+00:52:48,839 --> 00:52:54,480
+arrar manda pro manda pr pra fábrica Não não vou mandar nada pra fábrica [ __ ] Car
+
+513
+00:52:54,480 --> 00:53:01,000
+não US isso não é ma uso defeito de fabricação a gente não passou da potência defeito
+
+514
+00:53:01,000 --> 00:53:06,640
+de fabricação Cara você não tá vendo quanto tava você viu errado não você viu errado
+
+515
+00:53:06,640 --> 00:53:14,559
+era 850 ô pessoal sacanagem a gente perde um tempo sexta-feira aqui 449
+
+516
+00:53:14,559 --> 00:53:21,440
+likes e 600 Car assistindo Pô vocês não custa PR vocês deixar um likezinho se inscrever
+
+517
+00:53:21,440 --> 00:53:27,400
+no canal depois deixar um comentário né meu Pô dá uma inspiração aí dá uma força pra
+
+518
+00:53:27,400 --> 00:53:34,559
+gente aí beleza Eh isso aqui dá trabalho pessoal de verdade me a gente tá faz
+
+519
+00:53:34,559 --> 00:53:41,760
+isso depois da hora de trabalho e depois termina e e é sério meu o negócio é é pauleira
+
+520
+00:53:41,760 --> 00:53:46,119
+é galera manda o like aí manda o like aí que nós torramos caramujo mano é meu Promessa
+
+521
+00:53:46,119 --> 00:53:53,160
+é é é lei o bagulho quer torrar outra aí tá louco mano chegao você não
+
+522
+00:53:53,160 --> 00:53:59,000
+faz o teste teste padrãozinho faz com todo mundo você quer vamos testar aquela cas casas
+
+523
+00:53:59,000 --> 00:54:00,500
+ver
+
+524
+00:54:02,119 --> 00:54:07,799
+se ele não diz que aguenta ele fala que aguenta ass agora agora Rodrigo tá dando risada
+
+525
+00:54:07,799 --> 00:54:14,839
+de repente né trocou de marca não não eu não quero mal dos outros eu tô de paz eu
+
+526
+00:54:14,839 --> 00:54:22,000
+sou da paz agora ele tá mais tranquilo tá até respirando tá suado o bichinho ol
+
+527
+00:54:22,000 --> 00:54:28,599
+lá Cadê minha maquiadora pessoal deixa faz a conclusão pessoal não dá para provar uma
+
+528
+00:54:28,599 --> 00:54:36,280
+fonte que não vocês podem falar ó fizemos grava guarda posso pegar pode
+
+529
+00:54:36,280 --> 00:54:43,400
+pesso tá quente para [ __ ] pessoal testamos a GX corta aí a Live agora é sério p
+
+530
+00:54:43,400 --> 00:54:50,520
+a gente testou a gx850 da game Max e infelizmente a fonte
+
+531
+00:54:50,520 --> 00:54:57,880
+queimou ela não aguentou os testes aqui a gente foi fazer o teste simples aí e
+
+532
+00:54:57,880 --> 00:55:02,359
+queimou ficou um cheiro muito ruim a gente vai abrir ver o que que é mas não dá para
+
+533
+00:55:02,359 --> 00:55:08,960
+provar isso aqui a gente prando condições simples aqui laboratório todo mundo confortável
+
+534
+00:55:08,960 --> 00:55:16,040
+e sabe uma fonte que se preza a fazer um trabalho e e dessa
+
+535
+00:55:16,040 --> 00:55:23,240
+maneira morrer com esse cheiro não dá para provar Me desculpa Rodrigo a gente tenta
+
+536
+00:55:23,240 --> 00:55:28,960
+né ser amigo e tudo amizade é a parte né amizade é por fora eu não posso proteger um
+
+537
+00:55:28,960 --> 00:55:36,160
+produto desse não consegue passar num teste poucos minutos qual foi o teste mesmo ali
+
+538
+00:55:36,160 --> 00:55:43,319
+S só Dea deixa registrado 1040 w com é uma fonte 150
+
+539
+00:55:43,319 --> 00:55:50,599
+não 40 50º com 90 com 90 vol ali é não é não pode passar mes você quer que baixe
+
+540
+00:55:50,599 --> 00:55:58,819
+a voltagem a voltagem a voltagem você tava reclamando do 50.2 50
+
+541
+00:55:59,760 --> 00:56:06,559
+G é só o dobro do que fica aqui dentro do lado normalmente os caras não t não tem IEC
+
+542
+00:56:06,559 --> 00:56:13,480
+é não tem IEC fonte que não não tem IEC vocês nunca vão tirar iek cara desse jeito se
+
+543
+00:56:13,480 --> 00:56:20,260
+você quer subir um degrau em relação à fonte você tem que tirar o
+
+544
+00:56:20,280 --> 00:56:27,680
+IEC entendeu e 100.000 horas 100.000 horas é m horas deveria dar de de uso contínuo
+
+545
+00:56:27,680 --> 00:56:33,640
+de garantia é isso que devia ser sua garantia 100.000 horas nessa condição e se der
+
+546
+00:56:33,640 --> 00:56:40,920
+um pau manda nova né Manda nova não usa com Galaxy não combina não
+
+547
+00:56:40,920 --> 00:56:44,520
+combina eu acho que todo mundo que usar Galaxy devia usar essa fonte que você mostra
+
+548
+00:56:44,520 --> 00:56:49,420
+aí do 100000 horas todo mundo devia usar ela porque vem uma energia
+
+549
+00:56:51,559 --> 00:56:57,640
+bacana Vamos mostrar aí Jackson critica bem agora critica que não entrou dinheiro nenhum
+
+550
+00:56:57,640 --> 00:57:03,660
+mete a boca nessa [ __ ] aí ô Acabei de abrir ela
+
+551
+00:57:04,280 --> 00:57:11,760
+aqui essa é a gx850 sem ser pro sem pro não é pro não é para quem
+
+552
+00:57:11,760 --> 00:57:19,039
+se você exigiu o Cabinho não tem cabinho caban Mas
+
+553
+00:57:19,039 --> 00:57:26,319
+qual fonte do mercado que vem com com com os cabos para PC Express zer
+
+554
+00:57:26,319 --> 00:57:31,039
+algumas já tem hoje já tem bastante mas o cara coloca el vende que tem adaptador ah
+
+555
+00:57:31,039 --> 00:57:38,880
+não mas e eu tô falando que vendi muito mais essa ilha aqui ó nossa muito
+
+556
+00:57:38,880 --> 00:57:40,380
+mais
+
+557
+00:57:43,359 --> 00:57:50,520
+ventilador é o quê brushless brushless ventiladores leberry
+
+558
+00:57:50,520 --> 00:57:57,599
+ventilador simples e padrão das modelos de fontes no Brasil
+
+559
+00:57:57,599 --> 00:58:04,680
+que se usa muito projetinho moderno esse projeto é bacana a
+
+560
+00:58:04,680 --> 00:58:12,400
+gente tem aí os capacitores aqui nichicon 105 na primária é plaquinha dcdc
+
+561
+00:58:12,400 --> 00:58:19,280
+indutor blindado indutor blindado veja que indutor blindado não é uma necessidade hein
+
+562
+00:58:19,280 --> 00:58:25,839
+é uma coisa que é um plus é aqui indutor brindado É mas você sabe que ele é feta eficiência
+
+563
+00:58:25,839 --> 00:58:32,280
+né então tem tem empresa que opta por não deixar o indutor blindado aí é uma uma questão
+
+564
+00:58:32,280 --> 00:58:39,319
+de opção de projeto Então ela tem ST mi completo fusível Tem um varor aqui
+
+565
+00:58:39,319 --> 00:58:47,119
+ã tem um relê termistor tá completinho a entrada ponte dupla de retificação
+
+566
+00:58:47,119 --> 00:58:50,339
+presa no dissipador aqui viu
+
+567
+00:58:50,799 --> 00:58:58,079
+Gigabyte tá vendo aqui ó Gigabyte não tá tava presa tava flutuando
+
+568
+00:58:58,079 --> 00:59:05,280
+o capacitor de 105º n chicon no primário do secundário Aqui nós
+
+569
+00:59:05,280 --> 00:59:12,359
+temos retificação síncrona o llc ressonante aqui llc ressonante é
+
+570
+00:59:12,359 --> 00:59:18,359
+o o sistema bem moderno é bem bom capacitor do secundário Sheng x Sheng x dominando
+
+571
+00:59:18,359 --> 00:59:25,400
+o mundo como sempre né a gente mas ela também tem capacitor sólido aqui é B cap
+
+572
+00:59:25,400 --> 00:59:33,079
+O dcdc para fazer o 3.35 v a partir da linha de 12 eh painel modular
+
+573
+00:59:33,079 --> 00:59:41,260
+ele é soldado diretamente na PCB eu vou tirar os cabos aqui tirar a placa pra gente
+
+574
+00:59:41,960 --> 00:59:44,619
+ver mas
+
+575
+00:59:45,960 --> 00:59:49,619
+a Ainda tá um pouco quente a
+
+576
+00:59:53,640 --> 00:59:55,140
+fonte
+
+577
+01:00:08,520 --> 01:00:14,440
+soltando aqui os parafusos do painel modular abaixa um pouquinho já para poder eu não
+
+578
+01:00:14,440 --> 01:00:19,280
+gostei que ela não explodiu Que nem aquela outra eu gosto quando explode que a gente
+
+579
+01:00:19,280 --> 01:00:26,539
+pode ver uma área preta no PCB eu adoro ver uma área de no
+
+580
+01:00:27,200 --> 01:00:34,319
+PB Será que a gente não vai ter nenhuma surpresa quando tirar sei ia ser tão legal né
+
+581
+01:00:34,319 --> 01:00:41,559
+ver uma manchinha no PCB eu adoro ver PCB manchado sabia acho o máximo cara
+
+582
+01:00:41,559 --> 01:00:47,099
+ou não eu gosto de ver o PCB manchado assim quando queima
+
+583
+01:00:48,039 --> 01:00:55,160
+Ah é legal né você v cara melhor coisa você já detecta onde o problema é
+
+584
+01:00:55,160 --> 01:01:00,319
+esse negócio de ficar procurando componente queimado não tá com nada eu gosto quando
+
+585
+01:01:00,319 --> 01:01:06,099
+ele se expõe mesmo solta aquele pó de caramujo tá ligado
+
+586
+01:01:10,839 --> 01:01:14,780
+ele eu gosto daquele PCB devasso
+
+587
+01:01:21,640 --> 01:01:28,680
+sabe Pô cara eu não sei como não foi sobreviver uma [ __ ] de uma condição né
+
+588
+01:01:28,680 --> 01:01:35,880
+molenga sei cara ficou quase nem 20 minutos ali não deu nem 20 minutos de uso você
+
+589
+01:01:35,880 --> 01:01:40,640
+compra uma fonte com garantia de sei lá quantos anos e não consegue ficar não Dura 20
+
+590
+01:01:40,640 --> 01:01:47,119
+minutos é uma palhaçada viu cara eu vou te falar ó deu uma cozinhadinha ah deu cozinhada
+
+591
+01:01:47,119 --> 01:01:52,680
+ó ah é tão legal quando a gente vê uma coisa assim ó para quem tava duvidando que ela
+
+592
+01:01:52,680 --> 01:01:58,819
+morreu mesmo ó aí ó tá olha que legal Dá para
+
+593
+01:01:58,960 --> 01:02:05,440
+ver aqui foi do aí ó dá para ver aqui ó ol que bonitinho ó o cheirinho de da retificação
+
+594
+01:02:05,440 --> 01:02:12,520
+do 12 V aqui ó secundário é secundário é o secundário Já tava né com aquele r tava
+
+595
+01:02:12,520 --> 01:02:14,020
+todo
+
+596
+01:02:15,720 --> 01:02:22,880
+colapsado pessoal defeito de fabricação mais um problema de defeito de fabricação
+
+597
+01:02:22,880 --> 01:02:28,160
+a gente vê que esses fabricantes de hoje não toma os devidos cuidados e a gente compra
+
+598
+01:02:28,160 --> 01:02:35,039
+o controle de qualidade não presta atenção e a gente tem esse tipo de problema o pior
+
+599
+01:02:35,039 --> 01:02:42,279
+que foi num uso básico né 20 minutos de uso foi uso US padrão né
+
+600
+01:02:42,279 --> 01:02:49,319
+1040 w 20 minutinhos deu uma passadinha um pouquinho na passou do ponto
+
+601
+01:02:49,319 --> 01:02:55,460
+passa um pouquinho você dá um picooz de tensão já queima e o quê picooz de tensão
+
+602
+01:02:55,559 --> 01:03:02,760
+é o novo nome pro super chat já pic pzinha de tensão pessoal se vocês gostaram
+
+603
+01:03:02,760 --> 01:03:09,039
+a gente vai vai matar tudo que é fonte Agora eu cansei de ser leniente com essas empresas
+
+604
+01:03:09,039 --> 01:03:16,039
+entendeu negócio agora é matar tudo é aqui sobreviver se sobreviver 20 minutos é porque
+
+605
+01:03:16,039 --> 01:03:20,779
+tá bom 20 minutos desse
+
+606
+01:03:21,000 --> 01:03:26,559
+jeito mudar o padrão a gente comprou vários equipamentos começa a matar tudo aqui cara
+
+607
+01:03:26,559 --> 01:03:32,319
+não vai sobrar opção não vai você só ver vai subir Nossa popularidade o teste é aqui
+
+608
+01:03:32,319 --> 01:03:37,880
+que durar mais tá li subir vai subir o durar um pouquinho mais ah engajamento tudo cara
+
+609
+01:03:37,880 --> 01:03:44,279
+eu acho eu acho que você tem que explodir todo mundo Mat toda fonte pessoal só Galaxy
+
+610
+01:03:44,279 --> 01:03:49,119
+que vai passar aqui a única fonte única fonte que você não vaiar lentro G vou testar
+
+611
+01:03:49,119 --> 01:03:56,319
+lá dentro com a gente a gente faz um ramb lá faz um uma maracutaia
+
+612
+01:03:56,319 --> 01:04:01,599
+qualquer na máquina a gente faz um bem bolado imaginava que ia chegar esse momento sabe
+
+613
+01:04:01,599 --> 01:04:06,119
+ISO ia sobrar só Font Galaxy no Mercado tem que fazer o rank das que aguenta mais tempo
+
+614
+01:04:06,119 --> 01:04:12,020
+é então a gente começou com essa 20 minutos vamos ver a próxima com 1440 w
+
+615
+01:04:12,119 --> 01:04:15,900
+é quer jogar uma kibe ali
+
+616
+01:04:16,119 --> 01:04:20,420
+dentro a cara do Ronaldo parece aquelas crianças
+
+617
+01:04:20,640 --> 01:04:24,700
+pedindo quer jogar o Ki louco aqui
+
+618
+01:04:25,319 --> 01:04:30,960
+vamos jogar esse kibe aí vocês querem ver kibi pessoal quem quer comer kibe aqui não
+
+619
+01:04:30,960 --> 01:04:32,460
+kibe
+
+620
+01:04:34,480 --> 01:04:40,520
+frito não sei eu olhei pro chão tinha uma cer aqui ó Eu olhei aqui ó tava do meu lado
+
+621
+01:04:40,520 --> 01:04:46,000
+aqui assim eu falei ui Será que ela o pessoal tá falando aqui já começou tá sumiu essa
+
+622
+01:04:46,000 --> 01:04:53,520
+fonte tá por aí não sei a 850 tá aqui ó Será que vocês não querem ver né
+
+623
+01:04:53,520 --> 01:04:58,700
+pessoal não quer ver kyber não né pessoal vamos
+
+624
+01:04:59,160 --> 01:05:06,000
+ver põe lá põe lá liga a maquininha Quem sabe né Isso aí não tem muito cabo para para
+
+625
+01:05:06,000 --> 01:05:13,720
+ficar pondo modular no P modular Cara vocês vão ver vai comer a fonte do do caramujo
+
+626
+01:05:13,720 --> 01:05:21,000
+vai ficar 20 minutos ali tranquilo tranquilo não vai nem esquentar nem esquentar vai
+
+627
+01:05:21,000 --> 01:05:28,339
+ser ridículo é disputa hoje é kibe com caramujo
+
+628
+01:05:28,760 --> 01:05:35,839
+KC é uma iguaria kbe de meu irmão vamos ver se como é que vai
+
+629
+01:05:35,839 --> 01:05:41,599
+S esse teste hoje a gente fal com carne de caramunha acabou cansei começar a matar fonte
+
+630
+01:05:41,599 --> 01:05:47,520
+tudo para jogar fora jogar tudo fora aqui pega a fonte vai chegou no teclab vai morrer
+
+631
+01:05:47,520 --> 01:05:54,599
+ninguém mas nem nunca mais vem fonte aqui vai jogar Meg não sei o qu
+
+632
+01:05:54,599 --> 01:06:01,160
+MSI Cooler Master cor pode vir que a gente atropela meu não tem mais brincadeira você
+
+633
+01:06:01,160 --> 01:06:06,559
+já imaginou aquela aquela Gigabyte lá que o a retificadora ficava separadinha que a
+
+634
+01:06:06,559 --> 01:06:12,660
+gente colocou o thermal [ __ ] lá como é que como é que caiu a temperatura sei lá
+
+635
+01:06:13,319 --> 01:06:19,440
+50º a gente lançou um quadro novo eu vi aqui o Alexandre falando no comentário terror
+
+636
+01:06:19,440 --> 01:06:25,839
+Lab Mas é isso aí é o quadro terror laab tá ligado vai ter que ligar o o equipamento
+
+637
+01:06:25,839 --> 01:06:32,079
+ali enquanto isso eu vou respondendo super chat super chat aqui é o seguinte olha partir
+
+638
+01:06:32,079 --> 01:06:38,480
+de quantos graus a fã ligava o hernan Santos comprou uma 40 uma para 4080 vamos ver
+
+639
+01:06:38,480 --> 01:06:43,200
+se segura o Gut tax já foi o Josimar já foi vazou o logo da game Max deixa eu ver o
+
+640
+01:06:43,200 --> 01:06:47,579
+logo da game Max que ele mandou aqui pra gente
+
+641
+01:06:53,000 --> 01:07:00,359
+publicar cara que vergonha meu que vergonha meu aqui o logo da game Max o Josimar
+
+642
+01:07:00,359 --> 01:07:05,740
+mandou ó lá ficou bem legal ó
+
+643
+01:07:06,200 --> 01:07:13,240
+aprovado tirou o Lezinho cara Tira que Deão [ __ ] os caras vão colocar um
+
+644
+01:07:13,240 --> 01:07:20,359
+leão cara acha que é o qu Ah é o rei das selvas a game Max Ah vocês são caramujo rapaz
+
+645
+01:07:20,359 --> 01:07:26,660
+que não aguentou nem 20 minutinho aqui que é leão coisa nenhuma
+
+646
+01:07:26,799 --> 01:07:34,240
+ah valeu Josimar grande abraço hernan Santos 480 da Galaxy 40
+
+647
+01:07:34,240 --> 01:07:41,400
+ó seguinte meu irmão placa de vídeo placa de vídeo Galaxy só
+
+648
+01:07:41,400 --> 01:07:48,920
+combina com superflower e CIC só e modelos Platinum
+
+649
+01:07:48,920 --> 01:07:52,420
+para cima mesmo se for um
+
+650
+01:07:52,920 --> 01:08:00,559
+1650 mesmo se for só fonte de 1000 para cima com placa Galaxy por favor
+
+651
+01:08:00,559 --> 01:08:07,880
+não Gold não combina tem que ser Platinum Titanium só coisa boa por favor não vem
+
+652
+01:08:07,880 --> 01:08:14,000
+trazer porcaria pra fonte Galaxy não pra placa Galaxy não queremos problema ó esse tipo
+
+653
+01:08:14,000 --> 01:08:19,120
+de defeito de fabricação que vocês viram nessa Live de hoje isso aí é defeito de fabricação
+
+654
+01:08:19,120 --> 01:08:25,199
+é falta de controle de qualidade isso aí que a gente vê é não é bom colocar com placa
+
+655
+01:08:25,199 --> 01:08:32,799
+Galaxy entendeu a gente não é cara pô meu mano um negócio que não D 20 minuto cara
+
+656
+01:08:32,799 --> 01:08:40,759
+é é o que deu para o que deu né [ __ ] deu quanto 18 minutos dava bom cara temperatura
+
+657
+01:08:40,759 --> 01:08:47,120
+cinquentinha Suave né cinquentinha tá bom a tensão tava super ação aí tava boa né super
+
+658
+01:08:47,120 --> 01:08:50,819
+tranquila cara 90 regul ali
+
+659
+01:08:51,679 --> 01:08:59,199
+regulado tranquilo tinha ali er nem no 100 né no 90 você tá na estrada 90 você tá tranquilo
+
+660
+01:08:59,199 --> 01:09:04,560
+você tá 120 você tem que ficar mais tenso é você tá 90 mais tranquilo faz seno faz sentido
+
+661
+01:09:04,560 --> 01:09:10,920
+devia ter colocado 80 80 não pode porque tá fora do padrão lá que eu estudei da engenharia
+
+662
+01:09:10,920 --> 01:09:17,120
+de 10% vamos manter manter uma linha de noventinha tranquilo aí o cara nas morto né
+
+663
+01:09:17,120 --> 01:09:18,620
+mano
+
+664
+01:09:18,920 --> 01:09:20,420
+aí
+
+665
+01:09:20,920 --> 01:09:27,960
+bom pessoal Fabrício agora di Ronaldo você daria Qual nota pra fonte corser
+
+666
+01:09:27,960 --> 01:09:34,659
+cx 550 M da corser 1 e me tá
+
+667
+01:09:34,799 --> 01:09:42,259
+bom corser cx Qual nota para cx 550 Jackson
+
+668
+01:09:44,759 --> 01:09:51,839
+dois brincadeira você cor faz produto bom a cx melhor do que a cv a CV eu
+
+669
+01:09:51,839 --> 01:09:58,640
+não gosto muito modelo CX modelo custo benefício da corsera aí tem bons produtos é diria
+
+670
+01:09:58,640 --> 01:10:03,760
+para você que daria de cinco a seis assim tranquilamente uma fonte que dá para utilizar
+
+671
+01:10:03,760 --> 01:10:11,080
+lá no no razoável é difícil essa pergunta Você está me fazendo ela não existe um uma
+
+672
+01:10:11,080 --> 01:10:16,760
+especificação correta porque você pode dar uma nota alta para um produto barato custo
+
+673
+01:10:16,760 --> 01:10:23,000
+benefício que cumpre porque se eu fosse dar nota boa mesmo Eu só daria nota boa com
+
+674
+01:10:23,000 --> 01:10:30,000
+tudo que fosse top Por exemplo agora vou falar sério sobre o essa fonte game Max Rodrigo
+
+675
+01:10:30,000 --> 01:10:35,719
+pode cortar agora para você publicar deixa deixa o relato do que aconteceu certinho
+
+676
+01:10:35,719 --> 01:10:40,120
+aí porque não eu vou eu vou explicar o que aconteceu pessoal nós fizemos testes que
+
+677
+01:10:40,120 --> 01:10:46,120
+não são testes normais hoje então assim a gente verificou que o comportamento da fonte
+
+678
+01:10:46,120 --> 01:10:53,320
+assim foi muito bom ah pelo que ela aguentou meu o o que o Ares tinha
+
+679
+01:10:53,320 --> 01:10:58,659
+colocado lá 100 V né que ele tinha colocado 100 v 47º
+
+680
+01:10:58,719 --> 01:11:05,760
+e 4 minutos que é um teste forte a gente usou 90 V 50º por
+
+681
+01:11:05,760 --> 01:11:11,719
+20 minutos quase por muito mais tempo então quer dizer foi um teste muito severo não
+
+682
+01:11:11,719 --> 01:11:16,719
+t não achei que a fonte é perfeita o que que eu eu olhei ali o que que eu vejo no projeto
+
+683
+01:11:16,719 --> 01:11:22,360
+da fonte um projeto muito moderno bem construído que nem todos esses projetos da GX
+
+684
+01:11:22,360 --> 01:11:30,239
+tem sido bem modernos llc ressonante que são bem legais é o produto é
+
+685
+01:11:30,239 --> 01:11:37,080
+dcdc tudo com PCB tudo bem com uma construção projeto muito legal duas críticas que
+
+686
+01:11:37,080 --> 01:11:43,560
+eu deixo para essa fonte capacitores xeng X no secundário que isso aí é uma bucha deles
+
+687
+01:11:43,560 --> 01:11:48,320
+né porque é xeng x tá em tudo que é lugar não é tão importante quanto primário mas mesmo
+
+688
+01:11:48,320 --> 01:11:53,000
+assim é importante apesar de ela tá dando aí um ripple decente que ela tava dando um
+
+689
+01:11:53,000 --> 01:11:58,239
+riple decente sente mesmo com calor 40 m v é uma tendência de um capacitor aí de mais
+
+690
+01:11:58,239 --> 01:12:03,679
+baixo custo e o ventilador que eu também colocaria melhor eu acho que numa série Gold
+
+691
+01:12:03,679 --> 01:12:09,840
+assim Seria legal se tivesse um ventilador e um para não dar se eu colocasse dessa maneira
+
+692
+01:12:09,840 --> 01:12:16,679
+um ventilador melhor né E um e os capacitores aí eu diria que essa fonte tá assim meu
+
+693
+01:12:16,679 --> 01:12:24,480
+cara Impecável mas assim é um produto aí eh se você comparar com o preço de um uma 850
+
+694
+01:12:24,480 --> 01:12:30,600
+por exemplo de uma corser pega uma RM uma Gold uma corser Gold acho que tá quanto dobro
+
+695
+01:12:30,600 --> 01:12:35,800
+do preço Vocês pode olhar ali eu não faço a mínima ideia D ol vou pegar uma corser Gold
+
+696
+01:12:35,800 --> 01:12:41,480
+dá uma olhada na na GX 850 game Max acho que tem na no cabum dá uma olhada e compara
+
+697
+01:12:41,480 --> 01:12:44,260
+lá cor
+
+698
+01:12:44,840 --> 01:12:47,340
+850 w
+
+699
+01:12:47,360 --> 01:12:52,840
+Gold É porque eu tô falando pela eficiência porque o que se vende nesse país infelizmente
+
+700
+01:12:52,840 --> 01:13:00,360
+quanto tá a tua fonte ô ô negócio ô negócio mano ó o CNPJ Ô calabres
+
+701
+01:13:00,360 --> 01:13:06,679
+dá uma olhada aqui ó corser ó não eu tô falando uma Cooler Master ó mwe Gold 850 w quanto
+
+702
+01:13:06,679 --> 01:13:12,800
+tá sua fonte no mercado mais ou men sei d no cabom tem acho então mas eu não quero abrir
+
+703
+01:13:12,800 --> 01:13:16,480
+abre você aí no cabum que eu tô abrindo a outra daqui da cooler masteria você tá mandando
+
+704
+01:13:16,480 --> 01:13:23,560
+hein mano ó R 859 a corca aqui aqui ó r$ 339 a Asus é
+
+705
+01:13:23,560 --> 01:13:29,800
+muito mais cara tudo bem não vou comparar mas a gente tem uma ó corser RM Gold modular
+
+706
+01:13:29,800 --> 01:13:37,800
+aqui ó não tem no cabum aqui B tem a Cooler Master quanto tá na no cabum tá 559 559
+
+707
+01:13:37,800 --> 01:13:44,440
+eu tô falando de 859 uma Cooler Master para R 559 é uma diferença bem grande então a
+
+708
+01:13:44,440 --> 01:13:49,719
+gente tá falando uma fonte que tá fazendo um papel bem legal e assim logicamente se
+
+709
+01:13:49,719 --> 01:13:53,480
+eles fossem colocar esses capacitores no secundário esse ventilador tudo e Impact que
+
+710
+01:13:53,480 --> 01:13:57,800
+tá no custo então assim se você me perguntar o custo benefício de um produto desse eu
+
+711
+01:13:57,800 --> 01:14:03,480
+acho que tá bem legal porque a game Max tem fontes de um custo é um custo benefício
+
+712
+01:14:03,480 --> 01:14:08,040
+pelo que eles entregam e eu tô vendo um projeto bem legal e são as duas correções que
+
+713
+01:14:08,040 --> 01:14:11,800
+eu acho que seriam legais para essa fonte mas eu tenho certeza que se eles colocassem
+
+714
+01:14:11,800 --> 01:14:17,159
+essas duas essas correções eh eles iam ter que colocar isso aí em algum lugar que ia
+
+715
+01:14:17,159 --> 01:14:21,639
+ser no preço então aí eh cabe a gente transmitir a verdade o que a gente pensa para
+
+716
+01:14:21,639 --> 01:14:28,920
+vocês para que cada um tome suas expectativas né mas o que que a gente tem aqui ó
+
+717
+01:14:28,920 --> 01:14:33,360
+só para seguir aqui nessa linha de trabalho que eu tô que o Jackson tá chegando ali
+
+718
+01:14:33,360 --> 01:14:37,900
+olha gigab Gold modular
+
+719
+01:14:38,120 --> 01:14:45,520
+859 na pichal essa aqui tá 559 559 divide aqui só para fazer ó
+
+720
+01:14:45,520 --> 01:14:51,219
+as duas tão 859 calculador eu tô pegando aqui do shopping aqui do Google
+
+721
+01:14:52,280 --> 01:14:56,699
+859 dividido por 500 59
+
+722
+01:14:57,400 --> 01:15:04,600
+59 a gente tá falando de 53% mais caro a gente tá falando de uma fonte que tá 50% mais
+
+723
+01:15:04,600 --> 01:15:10,900
+caro é muita coisa para muita gente não é mas para muita gente é então assim
+
+724
+01:15:10,920 --> 01:15:17,679
+ah colocando pesando as duas coisas a gente não tem toda a perfeição que a gente gostaria
+
+725
+01:15:17,679 --> 01:15:22,800
+mas em compensação tem um preço bem competitivo para uma f de 850 Esse é meu ponto de
+
+726
+01:15:22,800 --> 01:15:29,199
+vista cada um pode não sei se o burt o Jackson Ronaldo só para não ficar só para pra
+
+727
+01:15:29,199 --> 01:15:34,080
+gente ter certeza do dessa diferença porque tem que ser justo e essas que você tá vendo
+
+728
+01:15:34,080 --> 01:15:41,280
+aí são 3.0 ou são 2.0 Gold 850 cara são PCI Express 5.0 deixa
+
+729
+01:15:41,280 --> 01:15:48,440
+eu olhar eu acho que aqui é do modelo antigo ó ó gab Gold aqui ó
+
+730
+01:15:48,440 --> 01:15:49,940
+uhum
+
+731
+01:15:50,080 --> 01:15:56,199
+ATX 2.31 então é mesmo é o mesmo segmento a gente não tá falando de porque o pessoal
+
+732
+01:15:56,199 --> 01:16:00,960
+falou essa tô vendo aqui no chat algumas pessoas perguntando Essa é 850 pro é normal
+
+733
+01:16:00,960 --> 01:16:06,480
+não eu tô vendo modelos que já são né porque se eu tô vendo aqui ó RM no Mercado Livre
+
+734
+01:16:06,480 --> 01:16:12,800
+tá 1000 e tanto aqui ó só PR gente saber se a gente tá comparando prod eu só tô pegando
+
+735
+01:16:12,800 --> 01:16:16,600
+loja porque o pessoal tem umas lojas que eu nunca ouvi falar aqui eu não posso pegar
+
+736
+01:16:16,600 --> 01:16:24,080
+mas olha essa Mag 850 aqui ó Plus Gold aí a gente tá falando de MSI meso MSI
+
+737
+01:16:24,080 --> 01:16:29,719
+ó é que a MSI a gente não sabe o que vai ter no secundário no primário não sei o que
+
+738
+01:16:29,719 --> 01:16:36,280
+tem dentro Mas ó e diz que essa aqui tá barata hein MSI tá barata para caramba não sei
+
+739
+01:16:36,280 --> 01:16:43,360
+o que tem dentro não testei essa fonte e onde que tá isso no cabum vamos ver
+
+740
+01:16:43,360 --> 01:16:46,100
+no cabum tá
+
+741
+01:16:46,159 --> 01:16:53,320
+629 ATX 3.0 Mas será que é mesmo ATX 3.0 modular não
+
+742
+01:16:53,320 --> 01:17:00,120
+sei mas essa Mag aqui tá com preço bem competitivo também bem competitivo muito essa
+
+743
+01:17:00,120 --> 01:17:07,120
+é outra fonte aí que se passar o custo benefício animal mas aqui ó cors net Magazine
+
+744
+01:17:07,120 --> 01:17:12,860
+Luisa Core reactor Nossa 1700 cara é difícil
+
+745
+01:17:13,600 --> 01:17:20,719
+comparar olha kyber 850 Gold A kyber tá barata tá
+
+746
+01:17:20,719 --> 01:17:26,659
+o mesmo preço a gente vai pôr a kyber aqui agora ó que legal
+
+747
+01:17:26,880 --> 01:17:33,960
+olha a gente vai pôr essa aqui ó comparar mesmo preço e essa aqui é mesmo esquema
+
+748
+01:17:33,960 --> 01:17:39,840
+hein Só que essa aqui tem o Cabinho né Essa tem o cabo mas ela não é ela não é ATX mas
+
+749
+01:17:39,840 --> 01:17:44,440
+ela tem o cabo ó e não é modular e não é modular mas vamos ver se ela aguenta então
+
+750
+01:17:44,440 --> 01:17:49,840
+quer dizer pessoal a gente tá a gente põe as informações aqui para vocês né já deu a
+
+751
+01:17:49,840 --> 01:17:57,239
+temperatura ja tá 50 G já tá já então vamos ó a própria super frame
+
+752
+01:17:57,239 --> 01:18:01,580
+aqui ó super frame da terabyte com
+
+753
+01:18:01,840 --> 01:18:06,260
+cybernetics Gold com o conector tá
+
+754
+01:18:07,080 --> 01:18:14,679
+759 aí também temos uma boa diferença de preço 759 759 diido
+
+755
+01:18:14,679 --> 01:18:21,800
+por 559 a gente tá falando de 36% a mais Então quer dizer um em
+
+756
+01:18:21,800 --> 01:18:29,480
+termos de custo tá mas ela morrer assim fácil é complicado hein é Fala direito é
+
+757
+01:18:29,480 --> 01:18:33,239
+vai começar Dire Pessoal pessoal já tá falando aqui no chat que já estão não sabe a
+
+758
+01:18:33,239 --> 01:18:36,760
+hora que você tá falando sério a hora que você tá falando tem que ativar uma luzinha
+
+759
+01:18:36,760 --> 01:18:42,320
+no ativa a luzinha tem que ativar a luzinha sarcasmo ativado tá ligado é sarcasmo ativado
+
+760
+01:18:42,320 --> 01:18:43,820
+com
+
+761
+01:18:45,960 --> 01:18:47,460
+sucesso
+
+762
+01:18:47,520 --> 01:18:53,679
+é 50º não tá ligado aind pessoal isso não é teste que a gente faz normal tá a gente
+
+763
+01:18:53,679 --> 01:18:56,500
+tá realmente arregaçando
+
+764
+01:18:58,719 --> 01:19:06,000
+aqui vamos proteger um pouco a XPG né meit agora eu não me Manifesto 18
+
+765
+01:19:06,000 --> 01:19:07,860
+horas e pon
+
+766
+01:19:08,080 --> 01:19:15,360
+aqui agora o Car não tá mais na reta tá sossegadinho desligou falou
+
+767
+01:19:15,360 --> 01:19:17,260
+que vai até tomar
+
+768
+01:19:17,880 --> 01:19:21,820
+café ó lá mesmo perfil
+
+769
+01:19:21,840 --> 01:19:23,340
+850
+
+770
+01:19:30,320 --> 01:19:38,820
+valendo 116 V quer que eu jogo Os voles aqui tem que abaixar um pouquinho
+
+771
+01:19:39,639 --> 01:19:46,920
+118 já começou aí com 60 ó pessoal ela já começa com 70 só nessa temperatura ó ó
+
+772
+01:19:46,920 --> 01:19:54,440
+como ele já já começa com riple al ó já começa com riple AL no primeiro 50
+
+773
+01:19:54,440 --> 01:20:02,080
+Gra não é brincadeira não 850 já tá com riple alto ó e ela tá com 118
+
+774
+01:20:02,080 --> 01:20:09,639
+V Vamos jogar os 90 tá 100% tá 850 então eu vou jogar os 90 Deixa
+
+775
+01:20:09,639 --> 01:20:12,780
+eu pôr na eficiência lá pra gente ver
+
+776
+01:20:15,840 --> 01:20:21,580
+94 9 pessoal isso não é teste normal tá é super
+
+777
+01:20:21,760 --> 01:20:23,260
+stress
+
+778
+01:20:23,760 --> 01:20:25,580
+aos 90
+
+779
+01:20:26,080 --> 01:20:30,460
+V deixa eu uma reguladinha
+
+780
+01:20:32,199 --> 01:20:36,500
+aqui é difícil controlar com essa
+
+781
+01:20:38,719 --> 01:20:43,380
+temperatura aí foi 90.2
+
+782
+01:20:44,840 --> 01:20:47,340
+90.5 aí
+
+783
+01:20:51,719 --> 01:20:53,219
+sim
+
+784
+01:20:53,360 --> 01:20:55,020
+e ali
+
+785
+01:20:55,360 --> 01:21:02,520
+50º tá em 100% né isso a eficiência aqui a gente vê 850
+
+786
+01:21:02,520 --> 01:21:05,260
+w eu pôr aqui a
+
+787
+01:21:11,800 --> 01:21:18,699
+potência já que temperatura tá bunda hein ela estabiliza
+
+788
+01:21:21,639 --> 01:21:23,139
+é
+
+789
+01:21:24,000 --> 01:21:30,580
+aqui ó já estourou o ripple já já danou Ela já foi para 200 ali o riple já
+
+790
+01:21:31,040 --> 01:21:38,199
+estourou Quem viu ali Acho que vocês viram né sim tava mostrando ela deu uma degringolada
+
+791
+01:21:38,199 --> 01:21:42,420
+no rip ali voltou muito
+
+792
+01:21:44,000 --> 01:21:50,980
+estranho agora tá marcando 40 mas tem alguma coisa que aconteceu aí meio
+
+793
+01:21:51,639 --> 01:21:53,139
+suspeita
+
+794
+01:21:53,320 --> 01:21:56,980
+que será que ela foi para 300 lá e
+
+795
+01:22:02,880 --> 01:22:07,440
+depois tava filmando tava dando para ver o ripo acho que tava tava dando para ver most
+
+796
+01:22:07,440 --> 01:22:14,239
+mostrou mostrou né mostrou uma coisa muito estranha aconteceu que ela até desmarcou
+
+797
+01:22:14,239 --> 01:22:21,560
+o máxximo ó agora ficou super baixo o ripo acho que precisava queimar alguma coisa dentro
+
+798
+01:22:21,560 --> 01:22:27,139
+do alguma coisa pré-aquecer precisava pré-aquecer Para ela
+
+799
+01:22:27,440 --> 01:22:31,139
+funcionar Jackson eficiência
+
+800
+01:22:37,840 --> 01:22:44,850
+aqui temperatura agora como é que tá lá na fonte é [Música]
+
+801
+01:22:45,760 --> 01:22:51,179
+tá pessoal te juro que eu não sei o que aconteceu ali naquela hora
+
+802
+01:22:51,560 --> 01:22:53,060
+mas
+
+803
+01:23:01,679 --> 01:23:08,699
+ó aí ó aí o ripo bagunçando de novo ele já tinha bagunçado
+
+804
+01:23:11,800 --> 01:23:15,139
+antes vou ficar aqui para
+
+805
+01:23:17,679 --> 01:23:24,719
+dar a temperatura já tá ó lá ó O ripo ó o rip ó R já já tinha
+
+806
+01:23:24,719 --> 01:23:32,679
+feito isso antes 200 e tanto já estourou o rip pra tempura das caçamba
+
+807
+01:23:32,679 --> 01:23:39,420
+ela tá dando 5 minutos agora é Ó lá ele voltou de novo o rip deixa eu filmar
+
+808
+01:23:39,600 --> 01:23:46,800
+ali só D uma inclinad quando puder pera aí precis puxar ela pouquinho
+
+809
+01:23:46,800 --> 01:23:48,300
+para
+
+810
+01:23:51,480 --> 01:23:52,980
+cá
+
+811
+01:24:03,360 --> 01:24:07,940
+eu vi 134 ali é 135
+
+812
+01:24:09,400 --> 01:24:10,900
+137
+
+813
+01:24:12,239 --> 01:24:15,540
+140 dá para ver
+
+814
+01:24:16,600 --> 01:24:19,460
+lá dando
+
+815
+01:24:21,360 --> 01:24:27,739
+144 tá aparecendo aí Ronaldo tá 144 temperatura tá
+
+816
+01:24:29,840 --> 01:24:35,320
+boa Tá boa a temperatura tá bacana Só achei estranho o que que tá acontecendo com o
+
+817
+01:24:35,320 --> 01:24:42,300
+riple que eu não entendi ali porque ele de vez em quando ele dá umas controlada e
+
+818
+01:24:47,960 --> 01:24:52,980
+volta agora faz o que você tinha feito lá jaon joga sobrecarga
+
+819
+01:24:53,520 --> 01:24:56,300
+que nem você tinha feito na game
+
+820
+01:24:56,480 --> 01:25:03,560
+Max ver se ela aguenta 0 é vai lá pros 1 e tanto
+
+821
+01:25:03,560 --> 01:25:10,300
+traz a câmera mais para cá Oi pessoal isso não é teste normal tá é só
+
+822
+01:25:13,960 --> 01:25:20,639
+experiência só que assim a gente tá com uma alguma coisa muito muito curiosa que aconteceu
+
+823
+01:25:20,639 --> 01:25:25,480
+no rle porque ele já desou controlou duas vezes aqui vocês estava com acompanhando eu
+
+824
+01:25:25,480 --> 01:25:32,840
+não sei por ó de novo cont de novo ele descontrola ó tá vendo ele descontrola
+
+825
+01:25:32,840 --> 01:25:38,480
+e controla ó lá descontrolou de novo ó ó o rico aqui já tá subindo a car já passou de
+
+826
+01:25:38,480 --> 01:25:40,659
+300 lá
+
+827
+01:25:42,000 --> 01:25:49,540
+mas aqui já tá subindo a carga né ó 400 e tanto 500 e tanto 890
+
+828
+01:25:50,400 --> 01:25:54,500
+w aumentar um pouco Ah é
+
+829
+01:26:01,040 --> 01:26:02,540
+115
+
+830
+01:26:12,480 --> 01:26:16,020
+aí tá indo aí
+
+831
+01:26:21,199 --> 01:26:22,699
+935
+
+832
+01:26:26,960 --> 01:26:34,000
+974 titin do quanto 150 você vendo na live acho que foi 1440 alguma
+
+833
+01:26:34,000 --> 01:26:35,500
+coisa
+
+834
+01:26:40,719 --> 01:26:42,219
+assim
+
+835
+01:26:45,239 --> 01:26:52,320
+138 riple tem quanto nem marca mais rle tá marcando Hã tá marcando sim
+
+836
+01:26:52,320 --> 01:26:55,260
+marca de vez em quando some
+
+837
+01:26:58,000 --> 01:27:04,239
+é dá um CL aí ah não ripo tá maluco porque ele tá completamente estranho Ah o calor
+
+838
+01:27:04,239 --> 01:27:10,080
+né é calor para car é efeito do calor você vê que é no meio ali ó da desligou desligou
+
+839
+01:27:10,080 --> 01:27:13,020
+desligou com 140
+
+840
+01:27:13,239 --> 01:27:19,020
+140 ligou pera aí baixar a
+
+841
+01:27:21,119 --> 01:27:22,619
+carga
+
+842
+01:27:27,400 --> 01:27:29,380
+ligou Ligou
+
+843
+01:27:30,239 --> 01:27:34,659
+ligou í 9 minutos Oi 9
+
+844
+01:27:35,480 --> 01:27:42,520
+minutos Nossa escutei isso aí pensei que quase que eu caio p a gente vai deixar uns
+
+845
+01:27:42,520 --> 01:27:49,940
+minutinhos ali o ja vai nos 1040 lá que tava na outra se fazer a
+
+846
+01:27:51,119 --> 01:27:52,619
+confirmação
+
+847
+01:27:54,960 --> 01:28:02,080
+40 É tem que ficar mais uns minutos ali e eu vou lendo aqui o super chats ela tá
+
+848
+01:28:02,080 --> 01:28:08,880
+desligando por proteção de temperatura eu acho Sim provavelmente provavelmente ela tá
+
+849
+01:28:08,880 --> 01:28:15,920
+com proteção de temperatura Maurício Bumba joga sal na fonte que ela derrete joga sal
+
+850
+01:28:15,920 --> 01:28:22,540
+na fonte coloca o caramujo dentro quem já jogou sal no caramujo
+
+851
+01:28:24,360 --> 01:28:28,280
+Obrigado Maurício Bumba Valeu Maurício Bumba sempre dando uma força eu lendo aqui o
+
+852
+01:28:28,280 --> 01:28:34,580
+super chat Obrigado pessoal ó o pessoal tá falando que a outra foi a
+
+853
+01:28:34,880 --> 01:28:42,960
+1080 então precisa botar mais 40 aí não vai dar tempo e tava na tensão tava em
+
+854
+01:28:42,960 --> 01:28:50,000
+115 quando tava subindo ambas em 11 é realmente acho que foi 1080 você pediu para
+
+855
+01:28:50,000 --> 01:28:53,900
+fazer um cálculo de 1080 então era
+
+856
+01:28:54,320 --> 01:29:01,560
+1080 aí o Rodrigo Zardo aqui Maurício Valeu demais Maurício Bumba nosso brother Rodrigo
+
+857
+01:29:01,560 --> 01:29:06,520
+Zardo mandou mais uma doação Natasha querida amiga da gente do codias mandou mais uma
+
+858
+01:29:06,520 --> 01:29:13,560
+doação Erivelton aqui também nosso brother mandou uma doação Mateus Brito
+
+859
+01:29:13,560 --> 01:29:20,639
+Battle Royale Battle Royal das fontes do tecl laab Muito obrigado Mateus
+
+860
+01:29:20,639 --> 01:29:26,960
+tamo junto Muito obrigado da presença a participação aí valeu demais André Luiz caramujo
+
+861
+01:29:26,960 --> 01:29:33,639
+frito na manteiga agora ele que paga o pix É isso aí André Luiz caramujo tá pagando
+
+862
+01:29:33,639 --> 01:29:39,520
+o pix aqui pra gente tá tremendo agora ele tá tranquilo mas ele tava tremendo aqui ela
+
+863
+01:29:39,520 --> 01:29:45,960
+deslig valeu demais ela tá desligando salve teclab Ah e aí o que eu perdi ele explodiu
+
+864
+01:29:45,960 --> 01:29:52,880
+não não explodiu morreu uma fonte mas ela morreu em condições totalmente fora de de
+
+865
+01:29:52,880 --> 01:29:59,440
+de testes ag gente muito fortes as condições é esse foi o Gabriel Ferraz é morreu uma
+
+866
+01:29:59,440 --> 01:30:04,239
+fonte mas não em condições normais a gente não tá fazendo os testes normais aqui Mestre
+
+867
+01:30:04,239 --> 01:30:10,159
+dos Magos patrocina eu streamer esse é o Miguel Muito obrigado Miguel a participação
+
+868
+01:30:10,159 --> 01:30:16,520
+a doação com a gente aqui o Mestre dos Magos mandar um grande abraço para você é o Miguel
+
+869
+01:30:16,520 --> 01:30:21,920
+Valeu por est participando Gabriel Ferraz o caramujo Por que diabo Te chamam de caramujo
+
+870
+01:30:21,920 --> 01:30:28,920
+porque o burt decidiu E se o burt decidiu que é caramujo ninguém mais Buda é caramujo
+
+871
+01:30:28,920 --> 01:30:36,000
+PR sempre bado Já então valeu demais esse aqui eu Foi o Gabriel João cavalete
+
+872
+01:30:36,000 --> 01:30:42,639
+essa fonte derreteu por falta de eec verdadeiramente toda fonte devia ter eec um grande
+
+873
+01:30:42,639 --> 01:30:48,320
+abraço João cavalete Valeu demais e deu de presente uma assinatura do canal do teclab
+
+874
+01:30:48,320 --> 01:30:55,440
+Valeu João tamo junto o deers fala parabéns te laab Parabéns game Max e se carg
+
+875
+01:30:55,440 --> 01:30:58,340
+todo É isso aí
+
+876
+01:30:58,800 --> 01:31:05,880
+de É isso aí deers valeu demais a presença a participação e por est aqui com
+
+877
+01:31:05,880 --> 01:31:11,920
+a gente o André tá sempre agora com a gente o deers Muito obrigado à presença um grande
+
+878
+01:31:11,920 --> 01:31:17,920
+abraço para você o André Luiz 1,90 nesse kib Frito aí valeu demais a doação André e
+
+879
+01:31:17,920 --> 01:31:25,159
+por último aqui o Ed Ed Carlo petach minha Gam Max gx850 pro
+
+880
+01:31:25,159 --> 01:31:31,880
+chegou o povo na Live tá num desespero só não sabe quando está falando sério ou quando
+
+881
+01:31:31,880 --> 01:31:39,080
+é zoeira acompanha o seu trabalho parabéns valeu fastc fasttech info fasttech
+
+882
+01:31:39,080 --> 01:31:45,040
+info um grande abraço é é de Carlo o pessoal sabe que eu tô brincando esses Quem assiste
+
+883
+01:31:45,040 --> 01:31:50,000
+a Live sabe que esses testes não são testes normais a fonte não é feita para trabalhar
+
+884
+01:31:50,000 --> 01:31:56,639
+assim a gente tá vendo se simplesmente testes muito acima do que ela precisa isso não
+
+885
+01:31:56,639 --> 01:32:03,560
+seri os testes de sobrecarga ou de reserva de potência Mas seria um super stresse para
+
+886
+01:32:03,560 --> 01:32:10,400
+verificar aí quanto que a fonte aguenta no caso a fonte essa fonte aqui celular existe
+
+887
+01:32:10,400 --> 01:32:15,440
+uma diferença entre o que essa fonte tá fazendo entre o que a Gam Max fez a Gam Max
+
+888
+01:32:15,440 --> 01:32:21,400
+ficou 20 minutos quase 20 minutos em condições de stress absurdo uma hora ela descontrolou
+
+889
+01:32:21,400 --> 01:32:27,800
+ess essa fonte da da XPG descontrolou o ripple por duas ou três vezes assim em condições
+
+890
+01:32:27,800 --> 01:32:33,280
+monstruosas e depois voltava a gente não sabe por que ela tava fazendo isso quem acompanhou
+
+891
+01:32:33,280 --> 01:32:39,280
+ali tava olhando os gráficos por duas ou três vezes ela descontrolou ripples muito altos
+
+892
+01:32:39,280 --> 01:32:46,480
+e aí após isso aí quando a gente foi dar sobrecarga em 50º ela desligava por temperatura
+
+893
+01:32:46,480 --> 01:32:52,040
+mas anteriormente a isso ela já tinha descontrolado o ripple de uma maneira bastante
+
+894
+01:32:52,040 --> 01:32:58,119
+intensa então assim nenhuma fonte é feita para sobreviver a esse tipo de teste apenas
+
+895
+01:32:58,119 --> 01:33:03,719
+um são testes são experiências que a gente faz para verificar a fonte a gente explicou
+
+896
+01:33:03,719 --> 01:33:09,080
+antes são testes interessantes inclusive que o Ares mandou pra gente que ele faz com
+
+897
+01:33:09,080 --> 01:33:16,199
+100 v 47º e por 4 minutos aqui a gente fez com 90 V 50º 18
+
+898
+01:33:16,199 --> 01:33:22,060
+minutos aí a fonte é condição monstruosamente estupidamente
+
+899
+01:33:22,080 --> 01:33:28,679
+agressiva pra fonte para vocês verem mas por uma curiosidade né E porque a gente decidiu
+
+900
+01:33:28,679 --> 01:33:34,639
+que agora vai morr matar todo mundo aqui Jackson O que que a gente faz para matar essa
+
+901
+01:33:34,639 --> 01:33:40,560
+fonte não tem como né Ronal é mais ou menos aquele cara que compra a moto acelera fica
+
+902
+01:33:40,560 --> 01:33:45,900
+tirando de giro até esquentar fica encente o motor explode e pega
+
+903
+01:33:46,520 --> 01:33:53,900
+fogo adoro aqueles Car porque assim eu aqueles Car que fica com é fica fazendo
+
+904
+01:33:54,239 --> 01:34:00,600
+né É aí as bielas voando nas canelas não saa nem biela nem canela do cara no escapamento
+
+905
+01:34:00,600 --> 01:34:05,080
+é o tal do bololô que o pessoal fala fica fazendo bololô com a com com a moto até até
+
+906
+01:34:05,080 --> 01:34:12,800
+relar na verdade a gente vê aqui até a a intenção do teste principalmente
+
+907
+01:34:12,800 --> 01:34:18,820
+mostrar para vocês que a gente tem na tensão da gente
+
+908
+01:34:19,119 --> 01:34:26,280
+uma condição totalmente diferente em quem trabalha em 220 230 V uma condição diferente
+
+909
+01:34:26,280 --> 01:34:33,520
+de quem trabalha 115 127 que é o que dizem ou até uma uma tensão de 100 100
+
+910
+01:34:33,520 --> 01:34:40,800
+v e essas Fontes que você olhar vocês vão ver que elas são determinadas de 100 a 240
+
+911
+01:34:40,800 --> 01:34:47,880
+V tudo isso que você olha né Mesmo nessa aqui maioria delas elas são de 100
+
+912
+01:34:47,880 --> 01:34:55,520
+a 240 ó Então ela tem que suportar esse esse 100 V isso aqui ela que fala que ela faz
+
+913
+01:34:55,520 --> 01:35:03,080
+se ela trabalhar em 100 V mas a condição de eficiência Prometida dela é em 115
+
+914
+01:35:03,080 --> 01:35:10,639
+V ou 230 Essas são as tensões utilizadas na Europa Onde foi criado o padrão 80 plus
+
+915
+01:35:10,639 --> 01:35:16,119
+que as pessoas utilizam então assim eu achei que fori um foram testes bem divertidos
+
+916
+01:35:16,119 --> 01:35:22,600
+e a Fonte teve um comportamento Super Bom F nós que matamos ela porque a gente queria
+
+917
+01:35:22,600 --> 01:35:29,760
+mandar para garantia mesmo mandem fonte para garantia para game Max uso
+
+918
+01:35:29,760 --> 01:35:33,840
+garantia funciona aqui no Brasil garantia gente queria ver mostrar para vocês isso aí
+
+919
+01:35:33,840 --> 01:35:38,960
+é uma interessante é um trabalho da gente aqui mostrando quando o Roger pedir para você
+
+920
+01:35:38,960 --> 01:35:42,920
+o vídeo por favor me manda o vídeo de como foi testada a fonte pra gente poder acionar
+
+921
+01:35:42,920 --> 01:35:48,560
+a garantia a gente monta lá no pcz aí você pega e mon Manda aí eu ponho no pcz ali Põe
+
+922
+01:35:48,560 --> 01:35:55,679
+num pcz básico ali ti foto do PC foi assim tava usando condição mamão né tá usando
+
+923
+01:35:55,679 --> 01:36:03,960
+com uma 2060 é tá usando com uma 2060 e aconteceu isso né então assim
+
+924
+01:36:03,960 --> 01:36:10,880
+é assim a fonte tava com comportamento super bom o riple Tava bom tava tudo bom a fonte
+
+925
+01:36:10,880 --> 01:36:18,360
+foi super boa tá aqui a fonte né Jackson é essa aqui que morreu essa aqui ó essa
+
+926
+01:36:18,360 --> 01:36:24,960
+aí pessoal E aí agora a gente tem mais e peças para canibalizar pra fonte que a gente
+
+927
+01:36:24,960 --> 01:36:31,719
+vai montar a gente faz umas Fontes a gente mesmo aí tira usar Sheng x tá sobrando é
+
+928
+01:36:31,719 --> 01:36:36,760
+tá sobrando Sheng x agora a gente vai fazer uma fonte só de Sheng x e assim é um um
+
+929
+01:36:36,760 --> 01:36:43,480
+produto bom vocês vem que é um um projeto bem Clean né isso aqui com PCB aqui tudo bem
+
+930
+01:36:43,480 --> 01:36:51,239
+ajeitado bem llc ressonante que é é bem um projet
+
+931
+01:36:51,239 --> 01:36:58,360
+então é é um projeto explica o que que é um Alá ressonante é uma um sistema um circuito
+
+932
+01:36:58,360 --> 01:37:06,199
+ressonante de capacitor e de bobina de indutor e quando ele tem duas bobinas e um
+
+933
+01:37:06,199 --> 01:37:13,280
+e um capacitor esse tipo de topologia uma topologia moderna que ela
+
+934
+01:37:13,280 --> 01:37:19,880
+quando quando ela estabiliza a onda né É ela tenta chavear na senoide contar zer para
+
+935
+01:37:19,880 --> 01:37:24,880
+melhorar a eficiência e não precisa dissipadores tão grande você vê que ela não precisa
+
+936
+01:37:24,880 --> 01:37:30,560
+de tantos dissipadores apesar de ela ter um aqui no primário ela tem essa daqui da da
+
+937
+01:37:30,560 --> 01:37:36,159
+ponte dupla aqui ó de retificação mas ela não precisa de tanta dissipação ela trabalha
+
+938
+01:37:36,159 --> 01:37:42,199
+mais PR você vê como ela trabalha numa temperatura de 87 alguma coisa assim Hum entendi
+
+939
+01:37:42,199 --> 01:37:47,560
+não entendi nada mas tudo bem caramb Hoje tentando aprender é tô tentando aprender talvez
+
+940
+01:37:47,560 --> 01:37:54,840
+umas mais umas quatro ou cinco explicações Ness regulação em grupo que são mais padrão
+
+941
+01:37:54,840 --> 01:38:02,159
+antigo barato secundário entendeu Você tem essas que são dcdc e llc
+
+942
+01:38:02,159 --> 01:38:05,980
+ressonante que são projetos bem mais
+
+943
+01:38:06,440 --> 01:38:13,679
+modernos Ô Jackson você me perguntou se essa e a 850 pras
+
+944
+01:38:13,679 --> 01:38:20,119
+tinham a mesma di acho é um acho que dá uma é uma uma uma forma da gente agora mostrar
+
+945
+01:38:20,119 --> 01:38:27,239
+né também além da da questão do do do padrão ATX 3.0 e tudo mais o
+
+946
+01:38:27,239 --> 01:38:34,760
+que que a 850 pro tem que a 850 Essa é a pro Essa é tá viva
+
+947
+01:38:34,760 --> 01:38:41,960
+Tá viva tá morta tá morta as duas estão mortas a gente mata mesmo as as fontes não
+
+948
+01:38:41,960 --> 01:38:49,260
+tem não tem nenhum nenhuma pena vocês vem que o projeto é totalmente diferente
+
+949
+01:38:49,480 --> 01:38:56,560
+né muda tudo ó porque você tem o painel modular não tem como ser o mesmo
+
+950
+01:38:56,560 --> 01:39:00,300
+valor ó olha a diferença do
+
+951
+01:39:01,000 --> 01:39:04,540
+Pain apesar de seguir algum
+
+952
+01:39:05,159 --> 01:39:12,340
+padrão é bem diferente o projeto e aqui você tem capacitor T Apple né
+
+953
+01:39:13,520 --> 01:39:20,840
+é Colocar assim isso a entrada de energia aqui já é tudo numa PCB só você
+
+954
+01:39:20,840 --> 01:39:26,000
+tem um PCB do modular maior por causa dos outros conectores dá uma olhada no capacitor
+
+955
+01:39:26,000 --> 01:39:32,080
+primário esse aqui fica no meio da da fonte ó esse transformador aqui ó posicionament
+
+956
+01:39:32,080 --> 01:39:38,400
+disipador aqui o tamanho aqui ela usa uma PCB simples por ser componentes SMD esse aqui
+
+957
+01:39:38,400 --> 01:39:44,040
+esquenta muito menos ó mais eficiente é mais eficiente né olha olha o dissipador Zinho
+
+958
+01:39:44,040 --> 01:39:50,020
+do do retificador aqui como precisa ser menor em relação a esse aqui
+
+959
+01:39:50,040 --> 01:39:57,000
+ó e aqui você tem os chaveadores do primário e aqui nessa fonte ele está no no dissipador
+
+960
+01:39:57,000 --> 01:40:01,300
+junto D Mas você vê a
+
+961
+01:40:03,480 --> 01:40:09,340
+diferença e tem bem menos capacitores ó comparar com essa
+
+962
+01:40:11,320 --> 01:40:18,400
+daqui aqui você tem capacitor melhor né e menor quantidade também tem o capacitor sólido
+
+963
+01:40:18,400 --> 01:40:19,900
+para
+
+964
+01:40:19,960 --> 01:40:21,460
+ajudar
+
+965
+01:40:21,520 --> 01:40:27,880
+e aqui você tem sólido só no painel modular e no dcdc que não tem nenhum no secundário
+
+966
+01:40:27,880 --> 01:40:30,699
+um projeto mais simples esse
+
+967
+01:40:31,760 --> 01:40:37,800
+aqui e a quantidade de componentes SMD também ó você vê que ela tá bem mais povoada
+
+968
+01:40:37,800 --> 01:40:39,300
+a
+
+969
+01:40:39,400 --> 01:40:42,500
+placa um circuito mais
+
+970
+01:40:42,679 --> 01:40:45,179
+complexo embaixo
+
+971
+01:40:49,440 --> 01:40:54,139
+Aqui perceber é maior também bem maior
+
+972
+01:40:58,360 --> 01:41:04,219
+ó é mostra o painel mular aqui ó el vai mais
+
+973
+01:41:07,360 --> 01:41:14,560
+C aqui você tem o conector do padrão novo aqui não tem o do 24
+
+974
+01:41:14,560 --> 01:41:21,719
+pinos aqui tá aqui em cima aqui você tem quatro conectores para PCI e CPU
+
+975
+01:41:21,719 --> 01:41:28,920
+aqui você tem três um é pr CPU azulzinho e os outros dois PC Express e
+
+976
+01:41:28,920 --> 01:41:36,560
+aqui quatro de mlex e s quro m só somar banan M aqui você tem os os 24
+
+977
+01:41:36,560 --> 01:41:43,639
+ó 24 aqui você tem sete aqui o 24 você tem 1 2 3 4 5 6 7 8 9 então só
+
+978
+01:41:43,639 --> 01:41:50,080
+de olhar de contar uma simples Contagem direta você já vê di e aqui ela tá em três andares
+
+979
+01:41:50,080 --> 01:41:57,239
+aqui só em dois é mas são projetos diferentes os o projeto é bem legal gostei bastante
+
+980
+01:41:57,239 --> 01:42:03,280
+do projeto ISO seria só essa observação mesmo para se fosse mas é que nem eu falei ela
+
+981
+01:42:03,280 --> 01:42:10,760
+tá num custo de preço é outra proposta out a fonte melhor pega a pro é E
+
+982
+01:42:10,760 --> 01:42:17,440
+quanto a diferença da pro Rodrigo vamos ver o cabo p65 né a normal não tem o C 560 e
+
+983
+01:42:17,440 --> 01:42:24,520
+a outra não uma uma é uma 560 normal agora deixa eu ver a pro promoção É tem
+
+984
+01:42:24,520 --> 01:42:27,219
+que ver que é promoção não
+
+985
+01:42:27,800 --> 01:42:34,679
+sei no dia de hoje é pessoal é os Car Os caras estão caprichando nas fontes game Max
+
+986
+01:42:34,679 --> 01:42:41,719
+eu achei que teve uma evolução muito boa na game Max esses modelos GX
+
+987
+01:42:41,719 --> 01:42:48,280
+o modelo GP que a gente sabe Já verificou diferenças entre um modelo e outro então eles
+
+988
+01:42:48,280 --> 01:42:54,920
+já já Conversaram sobre isso a gente não tem como atestar ah essa aqui vai ter isso
+
+989
+01:42:54,920 --> 01:43:00,719
+dentro não vai ter mas esses modelos GX eles estão contrato com eles toda a fonte de
+
+990
+01:43:00,719 --> 01:43:06,960
+modelo GX vai cumprir essas especificações a proposta que eles colocam aliás é melhor
+
+991
+01:43:06,960 --> 01:43:11,560
+ele mesmo falar dessa proposta mas eu achei bem interessante porque a gente tá vendo
+
+992
+01:43:11,560 --> 01:43:19,679
+esses modelos Gold o preço competitivo todas elas estão cumprindo eficiência
+
+993
+01:43:19,679 --> 01:43:21,179
+com
+
+994
+01:43:21,560 --> 01:43:24,980
+essa eficiência para ser cumprida entre
+
+995
+01:43:25,000 --> 01:43:32,040
+e 20 18 e 28º ela cumpriu a eficiência aqui com 50 pô ela
+
+996
+01:43:32,040 --> 01:43:39,480
+tava com a eficiência e a gente tascou baixou tensão fez o diabo com a f assim fizemos
+
+997
+01:43:39,480 --> 01:43:44,960
+para matar mesmo que foi a proposta de hoje de fazer uma live diferente mostrar coisas
+
+998
+01:43:44,960 --> 01:43:52,360
+diferentes para vocês não é o nosso padrão de teste 50 50 G não é brincadeira é
+
+999
+01:43:52,360 --> 01:44:00,080
+muito é é uma situação muito agressiva e assim eu eu vejo uma evolução muito
+
+1000
+01:44:00,080 --> 01:44:07,760
+positiva na game Max até falo para vocês assim que impressionou bastante os projetos
+
+1001
+01:44:07,760 --> 01:44:13,280
+são dos dos projetos mais modernos que a gente tem visto hoje de fonte tá tá com as
+
+1002
+01:44:13,280 --> 01:44:19,880
+fontes da GX e é isso aí pessoal espero que vocês tenham gostado da Live caramujo ficou
+
+1003
+01:44:19,880 --> 01:44:24,719
+triste né ah fala a diferença aí o pessoal perguntou é a diferença de valor né pelo
+
+1004
+01:44:24,719 --> 01:44:31,599
+que a gente olhou ali no Cabu mais menos é R 130 diferença entre a pro e a normal né
+
+1005
+01:44:31,599 --> 01:44:38,400
+a a a modular né por conta da construção por conta dos componentes por conta de uma
+
+1006
+01:44:38,400 --> 01:44:45,679
+catx 2.0 a outra 3.0 PCI Express que tem na pro então aí vai muito da Necessidade
+
+1007
+01:44:45,679 --> 01:44:52,280
+que você vai ter né se você precisa ou tem intenção de fazer um upgrade eh rápido aí
+
+1008
+01:44:52,280 --> 01:44:57,639
+aonde você vai precisar utilizar esse tipo de conector já vale a já vale a pena né muitas
+
+1009
+01:44:57,639 --> 01:45:02,040
+vezes as pessoas compram às vezes parcelado e tudo mais ou seja tá falando R 130 comprando
+
+1010
+01:45:02,040 --> 01:45:07,639
+numa num numa promoção dessas aí em 10 vezes e tudo mais tá falando de R 13 de diferença
+
+1011
+01:45:07,639 --> 01:45:12,960
+você vai est pegando aí um produto com uma construção diferenciada já preparada para
+
+1012
+01:45:12,960 --> 01:45:17,020
+futuros upgrades aí que você venha fazer na sua placa de
+
+1013
+01:45:17,239 --> 01:45:24,320
+vídeo é isso aí jabado caramujo meu Jabá ão super chats aí eu acho
+
+1014
+01:45:24,320 --> 01:45:31,480
+que só tem um agora ele falou Franca tem tem sim tem aqui o o André
+
+1015
+01:45:31,480 --> 01:45:36,679
+Luiz tinha falado né o Ed Carlos já tinha falado agradecido Ed Carlos Agora o Franca
+
+1016
+01:45:36,679 --> 01:45:44,360
+Gamer que é o França essa game Max só vai perder pra Galaxy cara Galaxy nada se compara
+
+1017
+01:45:44,360 --> 01:45:50,840
+existe nada no mundo de nenhum componente não vai nem testar Gum fabricante nem roupa
+
+1018
+01:45:50,840 --> 01:45:57,760
+é o santo grau mano você consegue nem perfumezinho é Galaxy vende sozinho só mostrar
+
+1019
+01:45:57,760 --> 01:46:04,159
+foto do Ronaldo posso prod garoto homem né não sou mais posso produzir umas Font Galaxy
+
+1020
+01:46:04,159 --> 01:46:10,199
+pode pode pode vamos fazer umas Font Vamos então tá bom vamos fazer é promessa isso
+
+1021
+01:46:10,199 --> 01:46:15,960
+vamos fazer cara de verdade eu queria eu queria fazer uma pergunta para vocês isso isso
+
+1022
+01:46:15,960 --> 01:46:20,719
+cara cara mujo veio aqui hoje e falou assim cara A gente devia ter a nossa própria marca
+
+1023
+01:46:20,719 --> 01:46:27,840
+vocês teclab o teclab o [ __ ] teclab cara vamos fazer uma fonte caramujo Vocês
+
+1024
+01:46:27,840 --> 01:46:33,159
+comprariam Manja aqu manja aqueles CR como é que é Crown fing que fala né aquelas vaquin
+
+1025
+01:46:33,159 --> 01:46:39,560
+que o pessoal faz e a gente pega fte caramujo mesmo a gente vai faz Carujo em português
+
+1026
+01:46:39,560 --> 01:46:47,199
+caramujo a fonte para o Brasil para testar em Temperatura quente tal com os cara
+
+1027
+01:46:47,199 --> 01:46:50,900
+porque cara quem que faz os cara
+
+1028
+01:46:51,040 --> 01:46:58,400
+a eu vou no lin o Lin aí ele ele bota o ventilador lá de 4 me me
+
+1029
+01:46:58,400 --> 01:47:05,800
+ai o l e não sei o que o que L J ai os Car do gamer
+
+1030
+01:47:05,800 --> 01:47:12,280
+cara a gente faz ao vivo aqui cara tá aqui mano tem pagamento [ __ ] nenhuma aqui é
+
+1031
+01:47:12,280 --> 01:47:19,139
+na lata mesmo se D uma coisa certa errada tá aqui entendeu fonte
+
+1032
+01:47:19,320 --> 01:47:20,820
+caramujo
+
+1033
+01:47:21,199 --> 01:47:27,280
+para o Brasil os caras vão olhar e vão falar assim Onde é produzida na Paraíba e daí
+
+1034
+01:47:27,280 --> 01:47:33,760
+não importa onde é produzida é aqui no Brasil a gente faz projeto é da gente mando a
+
+1035
+01:47:33,760 --> 01:47:40,040
+gente pega o esqueminha tal elétrico fala queremos assim Troca isso deixa as fonte Lisa
+
+1036
+01:47:40,040 --> 01:47:47,199
+cara para passar em tudo aqui vender para caramba quebrar cor cerc ledm atropelar
+
+1037
+01:47:47,199 --> 01:47:52,219
+todas essas a gente só traz de lotes lote fechado assim é
+
+1038
+01:47:52,599 --> 01:47:59,840
+tipo primeiro lote vai ser mais barato segundo é só sob demanda só sobre demanda
+
+1039
+01:47:59,840 --> 01:48:05,800
+você faz prazo de entrega 60 80 dias mais ou menos o cara entra a gente vai fazer assim
+
+1040
+01:48:05,800 --> 01:48:12,080
+a gente faz um R Gara faz um h site anuncia a pessoa paga o cara vai lá e fica na fila
+
+1041
+01:48:12,080 --> 01:48:13,580
+de
+
+1042
+01:48:16,280 --> 01:48:23,480
+espera fazer os dois i tem que ser do que certificação mas a eu mas vai ter Gamer
+
+1043
+01:48:23,480 --> 01:48:29,639
+também né o selinho Gamer selo não faz o s selo Gamer precisa ter não selo esports Gamer
+
+1044
+01:48:29,639 --> 01:48:36,679
+vocês já fizeram esports Olha que bonito que fica esports fonte para esports bom
+
+1045
+01:48:36,679 --> 01:48:43,840
+muito mais bonito e só pode usar com Galaxy e colocar aqui a 24/7 é fonte para diário
+
+1046
+01:48:43,840 --> 01:48:46,960
+É verdade que a gente vai colocar no manual de instrução teu WhatsApp para se o pessoal
+
+1047
+01:48:46,960 --> 01:48:52,639
+precisar chamar de alguma coisa ajudar prisar de qualquer coisa quapp meu WhatsApp po
+
+1048
+01:48:52,639 --> 01:48:56,340
+só chamar meu WhatsApp Rodrigo zado
+
+1049
+01:48:57,320 --> 01:49:04,360
+de vocês querem o número do quê posso passar posso passar o teu
+
+1050
+01:49:04,360 --> 01:49:10,300
+agora vai dar eu vou ó pessoal Entra lá no meu Instagram
+
+1051
+01:49:10,480 --> 01:49:17,400
+Rodrigo zdr zrd Rodrigo zrd eu vou publicar o o celular do Ronaldo daqui a pouco eu
+
+1052
+01:49:17,400 --> 01:49:22,480
+vou deixar tipo rapidinho só para quem entrar lá e pegar e vocês pegam se tiver algum
+
+1053
+01:49:22,480 --> 01:49:27,420
+problema na fonte vocês podem chamar o Ronaldo que eu R direto com ele
+
+1054
+01:49:27,880 --> 01:49:32,659
+né Ronaldo vamos ligar por mais uma game
+
+1055
+01:49:33,159 --> 01:49:40,360
+Max eu apoio Eu apoio o pessoal chegar lá no no Instagram del colocar hash quer botar
+
+1056
+01:49:40,360 --> 01:49:45,520
+outra aonde no forno para de explodir minhas Fontes Não não quero não você pode testar
+
+1057
+01:49:45,520 --> 01:49:51,560
+normal ele tava todo engraçadinho falou qu Já come já não falou que ia que ia passar
+
+1058
+01:49:51,560 --> 01:49:56,040
+o telefone lá o pescoço do cara tá assado já Ronaldo para com isso mano o pescoço tá
+
+1059
+01:49:56,040 --> 01:50:01,760
+assado moto Car a casca até derreteu já que que você já acabou cara que senhoras são
+
+1060
+01:50:01,760 --> 01:50:08,840
+Ronaldo são 6:30 a tá aqui qual qualquer uma qualquer uma Qual que você quer
+
+1061
+01:50:08,840 --> 01:50:12,480
+era PR você falar que não cara você falou qualquer uma qualquer uma qualquer uma não
+
+1062
+01:50:12,480 --> 01:50:20,540
+tem ó aí ó da Tera isso aqui sei lá
+
+1063
+01:50:27,679 --> 01:50:33,080
+passa deixa pra semana que vem deixa pra semana que vem deixa pra semana que vem a gente
+
+1064
+01:50:33,080 --> 01:50:37,440
+coloca no forno também tem que ser o cara tem que ser V fazer o seguinte não não vamos
+
+1065
+01:50:37,440 --> 01:50:42,599
+fazer o seguinte ó a gente primeiro testa naquela condição padrão Aí depois a gente
+
+1066
+01:50:42,599 --> 01:50:46,400
+joga no forno aí depois vai pro terror porque se não fica esse negócio de só enfiar
+
+1067
+01:50:46,400 --> 01:50:51,980
+no forno minhas Fontes com 50 e poucos gra quanto foi
+
+1068
+01:50:52,199 --> 01:50:58,639
+moru 850 foi de 850 vai ter que aumentar o superchat Você pode até testar essa daí agora
+
+1069
+01:50:58,639 --> 01:51:03,239
+ali na condição padrão teclab padrão a gente vê como é que vai ser depois a gente joga
+
+1070
+01:51:03,239 --> 01:51:07,159
+lá no forno e ver o que acontece se o que que o pessoal acha vê aí eu acho que é mais
+
+1071
+01:51:07,159 --> 01:51:13,480
+justo pesso pedindo semana que vem semana que vem o pessoal quer cestar Pô pessoal quer
+
+1072
+01:51:13,480 --> 01:51:19,400
+semana que vem qu semana que vem a gente testa pessoal eu volto aqui semana que vem
+
+1073
+01:51:19,400 --> 01:51:24,440
+eu vou voltar com a de 150 com a de 1250 e vou trazer gabinete novo aqui que a gente
+
+1074
+01:51:24,440 --> 01:51:29,199
+vai começar a testar gabinete tamb muito tarde pessoal tá tá gravado viu Tá pode deixa
+
+1075
+01:51:29,199 --> 01:51:34,159
+gravar ao vivo ainda é a internet nunca esquece tá ligado eu sei disso fechou pessoal
+
+1076
+01:51:34,159 --> 01:51:39,520
+eles vão lá no teu Instagram COB acho que o pessoal não gravou meu Instagram ó ó lá
+
+1077
+01:51:39,520 --> 01:51:44,960
+vamos lá só para terminar aqui essa game Max só vai perder pra Galaxy tinha sido Franca
+
+1078
+01:51:44,960 --> 01:51:49,920
+André Luiz gotech Lab quero ver explosão já tô aqui esperando é vamos deixar para ser
+
+1079
+01:51:49,920 --> 01:51:54,480
+semana que vem pessoal já tá a Live já tá bem longa senão não acaba nunca e a gente
+
+1080
+01:51:54,480 --> 01:52:00,000
+até perde relevância porque fica muito comprido já já E aí o Rodrigo caramujo cobra
+
+1081
+01:52:00,000 --> 01:52:07,480
+o rma da minha GP 650 É verdade ele comprou Manda uma GP para ele é sério ele é o organizador
+
+1082
+01:52:07,480 --> 01:52:13,239
+e é Aquela fonte que a gente testou aqui que a gente abriu desmontou arregaçou gp650
+
+1083
+01:52:13,239 --> 01:52:18,360
+manda uma para ele foi mau uso cara cara Se você não mandar uma para ele eu juro você
+
+1084
+01:52:18,360 --> 01:52:25,040
+fo uso foi ma uso ó João de verdade colocou jo você é o organizador você é um dos caras
+
+1085
+01:52:25,040 --> 01:52:29,840
+que o pessoal considera mais se eles não fizer a sua garantia eu vou passar o contato
+
+1086
+01:52:29,840 --> 01:52:34,719
+só vou passar o contato dele para você se o cara não te der uma fonte você deixa com
+
+1087
+01:52:34,719 --> 01:52:41,920
+a gente cara pode deixar pode deixar obgado João tá porque os caras
+
+1088
+01:52:41,920 --> 01:52:48,840
+vão perder meu o que eles vão perder o prejuízo que a game Max Vai ter não vai ser 10
+
+1089
+01:52:48,840 --> 01:52:55,920
+Fontes que não vão cobrir Vamos acabar com a marca no mundo no universo inteiro os
+
+1090
+01:52:55,920 --> 01:53:00,320
+caras não vão nem conseguir mais produzir eu vou mudar o nome tem que mudar o nome mudar
+
+1091
+01:53:00,320 --> 01:53:06,679
+o nome tem que mudar tem que mudar de planeta cara tem que mudar de planeta cara valeu
+
+1092
+01:53:06,679 --> 01:53:13,920
+João colocar 80 g o Tec ytb o ripple é o resíduo da da energia
+
+1093
+01:53:13,920 --> 01:53:20,960
+alternada um abraço é da ele vem da da dos chaveadores do secundário ele ele pega
+
+1094
+01:53:20,960 --> 01:53:26,119
+alternada e converte pro pro DC contínuo Mas vem da corrente alternada Conforme você
+
+1095
+01:53:26,119 --> 01:53:32,679
+falou isso mesmo tá um grande abraço muito obrigado a presença e a participação o Mateus
+
+1096
+01:53:32,679 --> 01:53:39,079
+Brito eu faço hotsite vamos fazer valer vamos fazer valer É isso aí fonte Caram uso
+
+1097
+01:53:39,079 --> 01:53:45,199
+hotside já para começar a captar a a vaquinha vir muito obrigado Mateus Valeu a presença
+
+1098
+01:53:45,199 --> 01:53:50,659
+a participação aqui Um grande abraço o Dino tem um modelo
+
+1099
+01:53:51,280 --> 01:53:57,560
+gs600 o que muda para essa versão na gs600 é uma fonte totalmente diferente a gente
+
+1100
+01:53:57,560 --> 01:54:02,520
+tá falando de de de você entrar na na Volkswagen e sair com gol e com Golf é coisa distinta
+
+1101
+01:54:02,520 --> 01:54:08,560
+não tem não tem e como comparar uma coisa com a outra não tem como comparar é totalmente
+
+1102
+01:54:08,560 --> 01:54:14,320
+diferente ele quis dizer que a fonte que você tem é uma fonte barata de pobre que não
+
+1103
+01:54:14,320 --> 01:54:21,320
+tem condi é isso não sei quem compra 4090 é rico e quem compra as mais ele ele desmereceu
+
+1104
+01:54:21,320 --> 01:54:25,599
+sua própria fonte sua própria Marc não não não não não seg você perguntou qual a diferença
+
+1105
+01:54:25,599 --> 01:54:31,159
+ele falou é uma proposta diferente são Ah quem compra 4090 e queem compra Qual que é
+
+1106
+01:54:31,159 --> 01:54:37,000
+a mais simplesinha hoje da da da G cara são todos filhos de Deus fiz uma pergunta todos
+
+1107
+01:54:37,000 --> 01:54:41,639
+filhos de Deus somos todos irmãos o senhor tá parecendo político na resposta pode falar
+
+1108
+01:54:41,639 --> 01:54:47,000
+para m debate ag somos todos iguais pode falar para mim qu filhos de Deus cara então
+
+1109
+01:54:47,000 --> 01:54:50,179
+todosos filhos de Deus podem comprar uma
+
+1110
+01:54:50,840 --> 01:54:58,719
+de Deus tem uma gs600 fala a gs600 é uma fonte que também tem cabo de alimentação
+
+1111
+01:54:58,719 --> 01:55:06,159
+utiliza os 600 para usar no mesmo tipo de computador e tal entendeu só 4090 né
+
+1112
+01:55:06,159 --> 01:55:13,400
+com uma 4090 não 4090 requer 850 w então então ele tá falando uma fonte de
+
+1113
+01:55:13,400 --> 01:55:18,579
+600% GS 600 ATX 2.0 80 plus
+
+1114
+01:55:18,599 --> 01:55:25,679
+# 0 eficiência O que é 80 plus dessa vida não é nada não é nada não se não passar por
+
+1115
+01:55:25,679 --> 01:55:28,960
+esse teste aqui hoje a gente podia fazer o teste do tecl laab né que esse aqui que a
+
+1116
+01:55:28,960 --> 01:55:33,199
+gente fez hoje é esse teste é bacana quantas Fontes vão ser homologadas nesse teste
+
+1117
+01:55:33,199 --> 01:55:40,239
+não sei nenhuma nenhuma passa nenhuma vai passar nenhuma fonte G não vai passar ninguém
+
+1118
+01:55:40,239 --> 01:55:45,040
+bom o que muda é o seguinte Dino muda que uma modelo mais simples Provavelmente tem
+
+1119
+01:55:45,040 --> 01:55:50,000
+capacitores mais baratos uma retificação mais simples mais simples no dimens ionamento
+
+1120
+01:55:50,000 --> 01:55:56,639
+melhor um barato um uma fonte mais barata né então é isso aí Dino um grande abraço Dino
+
+1121
+01:55:56,639 --> 01:56:01,000
+sempre tá dando uma força já há muito tempo acompanha a gente é um grande brother Muito
+
+1122
+01:56:01,000 --> 01:56:08,320
+obrigado um grande abraço Dino tamo junto e agora aqui o Emerson 850
+
+1123
+01:56:08,320 --> 01:56:16,079
+pro forno já foi caramujo caramujo # de agora caramujo desumilde
+
+1124
+01:56:16,079 --> 01:56:20,179
+caramujo desumilde isso mesmo
+
+1125
+01:56:20,800 --> 01:56:25,800
+caro não é um cara desum cada Live estoura uma hashtag do car cara o cara falou com
+
+1126
+01:56:25,800 --> 01:56:27,619
+uma prepotência
+
+1127
+01:56:28,440 --> 01:56:36,159
+Coitado de quem entra coma outra proposta que nem se você tivesse meu com uma sisic
+
+1128
+01:56:36,159 --> 01:56:40,420
+Prime de meu 3000 wat
+
+1129
+01:56:41,040 --> 01:56:48,480
+entendeu caramu não esperava isso de você hein cara hash # caramujo desumilde
+
+1130
+01:56:48,480 --> 01:56:49,980
+hasam
+
+1131
+01:56:52,400 --> 01:56:56,300
+sincero caras palavras Caram
+
+1132
+01:56:57,040 --> 01:57:03,599
+isentão cariz então queem Ronal 850 Esse foi o Emerson Luiz Alves Muito obrigado Emerson
+
+1133
+01:57:03,599 --> 01:57:09,639
+850 pro forno já foi fala do contrato Rodrigo faltou que que tem o contrato contrato
+
+1134
+01:57:09,639 --> 01:57:15,840
+Car que o contrato que vocês TM para não mudar os componentes é na linha na linha GX
+
+1135
+01:57:15,840 --> 01:57:22,719
+né a a gameex ela tem um um contrato de de de vamos dizer assim de produção do dos dos
+
+1136
+01:57:22,719 --> 01:57:28,199
+componentes que vão ser utilizados na fonte então a gente ou se fizer alguma substituição
+
+1137
+01:57:28,199 --> 01:57:33,239
+até porque fica público né a gente divulga eh no site os componentes e tudo mais Então
+
+1138
+01:57:33,239 --> 01:57:39,159
+é se precisar um dia mudar por conta de eh indisponibilidade na indústria é utilizar
+
+1139
+01:57:39,159 --> 01:57:46,320
+o um componente ali de mesmo Tier né Ele fala eu queria saber o que piorou de fato
+
+1140
+01:57:46,320 --> 01:57:51,560
+nessa linha e deu risada o Dino e manda um um ok aqui pra gente o din é um grande camarada
+
+1141
+01:57:51,560 --> 01:57:57,159
+o que piorou não acho que melhorou nunca piorou ela não piorou a GS é pior do que essa
+
+1142
+01:57:57,159 --> 01:58:04,239
+essa na verdade a gente teve muitas reticências em torno das das GS e
+
+1143
+01:58:04,239 --> 01:58:05,739
+GP
+
+1144
+01:58:06,440 --> 01:58:13,679
+né porque vieram lotes diferentes de GS e GP após muita
+
+1145
+01:58:13,679 --> 01:58:19,679
+conversa com o pessoal da da game Max a gente viu produtos e inclusive que passaram
+
+1146
+01:58:19,679 --> 01:58:25,920
+na cybernetics com descrição e a gente teve bastante discussão com eles não discussão
+
+1147
+01:58:25,920 --> 01:58:31,079
+de briga explicando para eles Olha a gente mostra dentro a cybernetics descreve tem
+
+1148
+01:58:31,079 --> 01:58:38,360
+pessoas relatando diferenças de componentes e eles trouxeram essa proposta das GX inclusive
+
+1149
+01:58:38,360 --> 01:58:43,719
+é uma uma situação interessante que eu falo até para vocês que parece que eles até abortaram
+
+1150
+01:58:43,719 --> 01:58:50,960
+projetos de fontes de 500 wat né é por conta do custo de produção fonte de 500 é dentro
+
+1151
+01:58:50,960 --> 01:58:56,560
+do do custo de produção já tá se tornando assim tão próximo você montar uma fonte de
+
+1152
+01:58:56,560 --> 01:59:03,800
+500 com uma de 600 que já não compensa mais então a gente abandonou as de 500 e
+
+1153
+01:59:03,800 --> 01:59:09,960
+agora a partir de 600 em relação às questões da cybernetics eh quando você faz né a
+
+1154
+01:59:09,960 --> 01:59:15,199
+certificação da cybernetics você e e e colocado ali na certificação os componentes que
+
+1155
+01:59:15,199 --> 01:59:21,840
+estão sendo utilizados a Gam maex ela já teve certificação Fontes certificadas na cybernetics
+
+1156
+01:59:21,840 --> 01:59:28,679
+com Se não me engano acho que era gm600 ou a linha Fontes da linha GM e eu não lembro
+
+1157
+01:59:28,679 --> 01:59:34,320
+Talvez uma gp400 eu não tenho certeza Ô Ronaldo mas são fontes que já estão descontinuadas
+
+1158
+01:59:34,320 --> 01:59:40,639
+Então a nossa intenção é certificar todas as GX na cybernetics E aí por conta dessa
+
+1159
+01:59:40,639 --> 01:59:46,320
+certificação aí mais um fator que a gente não vai poder mudar componente porque dentro
+
+1160
+01:59:46,320 --> 01:59:51,920
+da certificação cybernetic a gente só tem só pode utilizar o mesmo ti cer na 80 plus
+
+1161
+01:59:51,920 --> 01:59:58,960
+não 80 plus você você pode utilizar qualquer componente né que é o que acontece n outras
+
+1162
+01:59:58,960 --> 02:00:04,000
+linhas a gente pode desde que manha a eficiência Então acho que o pessoal precisa quando
+
+1163
+02:00:04,000 --> 02:00:10,000
+fal Ah você não pode mudar ou você não Dev mudar eu acredito assim você não Dev mudar
+
+1164
+02:00:10,000 --> 02:00:15,440
+se você tiver com uma certificação onde você expõe que você utiliza o componente A B
+
+1165
+02:00:15,440 --> 02:00:19,659
+ou C é muda aqui um pouquinho tem uma situação
+
+1166
+02:00:20,159 --> 02:00:27,199
+que as pessoas não sabem pouca gente sabe acho que a gente também não não traz isso
+
+1167
+02:00:27,199 --> 02:00:34,320
+com frequência uma coisa mas por exemplo se eu tiver uma uma fonte um projeto de uma
+
+1168
+02:00:34,320 --> 02:00:38,460
+fonte eu tenho lá um um transformador lá
+
+1169
+02:00:38,800 --> 02:00:41,780
+eh um indutor
+
+1170
+02:00:42,159 --> 02:00:48,440
+blindado Se eu colocar um indutor não blindado ou se eu tiver um capacitor e colocar
+
+1171
+02:00:48,440 --> 02:00:50,940
+um capacitor às vezes
+
+1172
+02:00:50,960 --> 02:00:58,179
+melhor eu posso ter uma diminuição de eficiência então o que que acontece
+
+1173
+02:00:58,239 --> 02:01:05,400
+a relação de eficiência nos componentes que você coloca não pensa
+
+1174
+02:01:05,400 --> 02:01:10,760
+que você colocar um capacitor vou colocar um capacitor maior eu vou ter uma um rup time
+
+1175
+02:01:10,760 --> 02:01:16,560
+melhor mas eu vou diminuir a minha eficiência aí ou você falar assim não eu tô com riple
+
+1176
+02:01:16,560 --> 02:01:22,679
+alto eu vou jogar mais capacitor no secundário para fazer uma supressão melhor uma filtragem
+
+1177
+02:01:22,679 --> 02:01:29,880
+melhor no riple E aí eu diminuo a eficiência então às vezes a mudança de componente
+
+1178
+02:01:29,880 --> 02:01:34,599
+que o Rodrigo quis dizer ali mesmo sem ele ter um conhecimento ele abordou um tema muito
+
+1179
+02:01:34,599 --> 02:01:41,960
+importante que a mudança de componentes que o fabricante faz dentro da fonte seja
+
+1180
+02:01:41,960 --> 02:01:49,360
+o que a gente viu lá MSI fazer não faz com que ele descumpra o que ele promete
+
+1181
+02:01:49,360 --> 02:01:57,079
+porque o que ele Promete quando ele vende essa fonte aqui ó essa porcaria dessa eficiência
+
+1182
+02:01:57,079 --> 02:02:03,020
+esse padrão 80 plus aqui que não vale porcaria nenhuma que não tem a ver com qualidade
+
+1183
+02:02:03,199 --> 02:02:10,920
+Então o que ele promete para você é uma fonte ATX ele promete
+
+1184
+02:02:10,920 --> 02:02:17,960
+120 MV de ripple ou 50 MV de riple nas linhas menores ou
+
+1185
+02:02:17,960 --> 02:02:25,119
+11,4 no volt de tensão no 12 V que são propostas medíocres
+
+1186
+02:02:25,119 --> 02:02:32,320
+e uma eficiência de 82% em 115 V é isso que ele te promete
+
+1187
+02:02:32,320 --> 02:02:38,520
+então quando ele troca os componentes internamente o que ele é leniente permite que
+
+1188
+02:02:38,520 --> 02:02:45,760
+seja feita essa troca exceção a por exemplo uma EVGA ter removido um varistor p
+
+1189
+02:02:45,760 --> 02:02:49,460
+o cara removeu um sistema de proteção
+
+1190
+02:02:50,639 --> 02:02:57,400
+mas ele faz isso porque o que ele vende ali ele tá cumprindo que é essa porcaria desse
+
+1191
+02:02:57,400 --> 02:03:04,079
+selo essa porcaria desse Ele tá te entregando o padrão o que tá lá dentro ele tá te
+
+1192
+02:03:04,079 --> 02:03:11,119
+entregando Então isso é um conceito é difícil de engolir é difícil de você
+
+1193
+02:03:11,119 --> 02:03:16,960
+engolir um negócio desse Ah o cara mudou tudo que tem dentro ah mas ele o que que ele
+
+1194
+02:03:16,960 --> 02:03:20,020
+te promete [ __ ] o cara mudou
+
+1195
+02:03:20,239 --> 02:03:27,639
+eu tô prometendo dcdc o projeto é dcdc eu tô prometendo 80
+
+1196
+02:03:27,639 --> 02:03:35,280
+plus bronze tô te prometendo um ventilador de 120 MM de baixo ruído
+
+1197
+02:03:35,280 --> 02:03:42,079
+é o que tá prometendo e o padrão ATX ah ele tá Te Entregando o padrão ATX se ele trocar
+
+1198
+02:03:42,079 --> 02:03:48,000
+tudo que tem dentro por isso que você tá falando assim eu tenho uma certificação 80
+
+1199
+02:03:48,000 --> 02:03:53,719
+plus mas eu tenho uma certificação cybernetics cybernetics não tá dizendo lá os componentes
+
+1200
+02:03:53,719 --> 02:04:00,119
+que tem dentro você trocar o que tá dentro não você foi certificado com isso aqui agora
+
+1201
+02:04:00,119 --> 02:04:07,559
+você tá colocando isso aqui dentro porque você não tá comprando a
+
+1202
+02:04:07,559 --> 02:04:13,880
+eficiência você tem um monte de gráficos ali você tá comprando uma certificação tem
+
+1203
+02:04:13,880 --> 02:04:20,119
+um monte de informação naquela certificação não é uma certificação só de eficiência
+
+1204
+02:04:20,119 --> 02:04:25,920
+esse que um conceito diferente né você tem muita coisa d ah o fabricante pode mudar
+
+1205
+02:04:25,920 --> 02:04:30,360
+pode mudar se eu acho que o Aris vai ficar fiscalizando eu não acho que o Aris vai ficar
+
+1206
+02:04:30,360 --> 02:04:33,579
+abrindo e fiscalizando ele não tem como é
+
+1207
+02:04:33,800 --> 02:04:41,199
+eh fora da condição humana o cara fic testando cada teste lá meus testes demora
+
+1208
+02:04:41,199 --> 02:04:47,360
+para caramba um monte de engenheiro trabalhando 600 700 fontes e certificadas tem ali
+
+1209
+02:04:47,360 --> 02:04:52,679
+como é que o cara vai pegar de de três em três meses de lote em lote fica fiscalizando
+
+1210
+02:04:52,679 --> 02:04:59,480
+o mundo não mas esse é um elemento para o consumidor ó o consumidor fala Olha cara eu
+
+1211
+02:04:59,480 --> 02:05:05,099
+comprei as fontes aqui tava com nichicon agora os caras estão usando Jung
+
+1212
+02:05:05,280 --> 02:05:11,960
+fu mas a eficiência é a mesma porque ele consegue a eficiência com o capacitor vagabundo
+
+1213
+02:05:11,960 --> 02:05:19,280
+ele não consegue a durabilidade né ele não consegue outras outras outras alternativas
+
+1214
+02:05:19,280 --> 02:05:25,159
+que ele não consegue né Eu tava explicando aqui você compra um componente Pior né você
+
+1215
+02:05:25,159 --> 02:05:32,199
+tem umas outras relações envolvidas além da além do preço
+
+1216
+02:05:32,199 --> 02:05:39,239
+durabilidade e tudo mais beleza então agradecer a presença de todos vocês aí agradecer
+
+1217
+02:05:39,239 --> 02:05:46,320
+o Dino e fala leva um modelo ele fala gs600 para nós Humildes então uhum
+
+1218
+02:05:46,320 --> 02:05:51,440
+game Max vai acabar distribuindo aí quem sabe ver um lote aí de umas 10.000 Fontes eles
+
+1219
+02:05:51,440 --> 02:05:57,480
+distribui É eu tô vendo um navio fechado de fonte só paraa doação beleza vamos ver se
+
+1220
+02:05:57,480 --> 02:06:02,920
+é isso aí obrigado pessoal não esquece de deixar o comentário like se inscrever aí deixar
+
+1221
+02:06:02,920 --> 02:06:07,559
+um comentário no fim da Depois que terminar a Live você deixar um comentário pra gente
+
+1222
+02:06:07,559 --> 02:06:09,500
+despede aí
+
+1223
+02:06:09,639 --> 02:06:17,000
+pessoal eu valeu até mais pessoal obrigado aí por acompanhar cara o
+
+1224
+02:06:17,000 --> 02:06:24,440
+cara me Tá saindo fumaça aí Valeu pessoal até a próxima Live tamo junto aí e é nós
+
+1225
+02:06:24,440 --> 02:06:27,760
+esse aqui esse esse aqui é o cara do fechamento oficial ele que faz o fechamento da
+
+1226
+02:06:27,760 --> 02:06:32,719
+não Ronaldo já falou dos comentários ho já falou então tá bom mas fala repete deixa
+
+1227
+02:06:32,719 --> 02:06:37,440
+os comentários aí eu mandar uma mensagem importante para todo mundo né Não esquece de
+
+1228
+02:06:37,440 --> 02:06:44,139
+se inscrever quem não é inscrito é dá aquele like e cestou galera é
+
+1229
+02:06:47,599 --> 02:06:49,099
+nós
+
+1230
+02:06:50,360 --> 02:06:51,860
+n
+

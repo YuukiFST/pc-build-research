@@ -1,0 +1,168 @@
+1
+00:00:00,280 --> 00:00:05,000
+Se liga nessa explicação aqui, porque fizeram um questionamento muito legal no vídeo.
+
+2
+00:00:05,000 --> 00:00:09,519
+Quando a gente estava fazendo esses testes do terror, uma pessoa viu aqui que ela tá
+
+3
+00:00:09,519 --> 00:00:13,480
+consumindo 1090 W. Não é verdade?
+
+4
+00:00:13,480 --> 00:00:18,400
+Ela tá consumindo aqui 1940 W.
+
+5
+00:00:18,400 --> 00:00:21,880
+Isso aqui é o Power Scurgion.
+
+6
+00:00:21,880 --> 00:00:28,279
+Só que o tempo de resposta do osciloscópio é muito mais rápido do que esse esse equipamento.
+
+7
+00:00:28,279 --> 00:00:33,719
+Esse equipamento ele dá carga, mas esse aqui faz uma leitura muito mais rápida.
+
+8
+00:00:33,719 --> 00:00:37,640
+Então ele faz muito mais leituras, ó.
+
+9
+00:00:37,640 --> 00:00:39,300
+Tá vendo?
+
+10
+00:00:39,360 --> 00:00:41,680
+Você tem uma precisão muito maior.
+
+11
+00:00:41,680 --> 00:00:46,960
+Essa aqui é a fonte que a gente mostrou para vocês, a Husk Sledger.
+
+12
+00:00:46,960 --> 00:00:51,920
+Nessa, nesse caso aqui, ela tá com 200% de carga.
+
+13
+00:00:51,920 --> 00:00:54,940
+com os tempos de 01
+
+14
+00:00:55,280 --> 00:00:59,500
+ininterruptos de sobrecarga que a gente tá mostrando.
+
+15
+00:01:00,000 --> 00:01:03,859
+Dá uma olhada o pico de corrente de 160.
+
+16
+00:01:04,720 --> 00:01:07,900
+E aqui é o gráfico da
+
+17
+00:01:08,000 --> 00:01:10,060
+ponta de corrente.
+
+18
+00:01:10,280 --> 00:01:16,060
+Ela tem a corrente de 79 aqui e o pico de 163.
+
+19
+00:01:16,600 --> 00:01:19,020
+Então o pico é microssegundos
+
+20
+00:01:19,520 --> 00:01:24,520
+0.1 MS, ó, pode ver aqui, ó. >> Por isso precisa ter um osciloscópio bom.
+
+21
+00:01:24,520 --> 00:01:27,200
+Agora eu vou mostrar uma coisa legal para vocês.
+
+22
+00:01:27,200 --> 00:01:33,220
+Rodando o Cyberpunk aqui, a gente vê o consumo em torno de 510 W,
+
+23
+00:01:33,840 --> 00:01:39,479
+RTX 5090, que a Gigabyte emprestou gentilmente pra gente.
+
+24
+00:01:39,479 --> 00:01:46,280
+>> 510 W. Olha agora, ó. a gente consegue ver pelo campo magnético do cabo a carga transitória.
+
+25
+00:01:46,280 --> 00:01:49,920
+Aqui é o consumo dela, médio pela pelo campo.
+
+26
+00:01:49,920 --> 00:01:53,880
+E olha só os picos aqui. 10000 >> 1200.
+
+27
+00:01:53,880 --> 00:01:59,200
+>> Ó, acabou o teste agora, mas registrou aqui, ó, 12 >> 1200 W de pico, ó, de carga
+
+28
+00:01:59,200 --> 00:02:02,560
+transitória. >> Então, aqueles especialistas.
+
+29
+00:02:02,560 --> 00:02:08,800
+Então essa fonte Sledger de 950 W, a gente já testou ela, é boa mesmo.
+
+30
+00:02:08,800 --> 00:02:12,400
+Muita gente pedindo os outros modelos da Husk.
+
+31
+00:02:12,400 --> 00:02:16,480
+Nós só passou por aqui, ó, 850, 950 W.
+
+32
+00:02:16,480 --> 00:02:20,200
+Foram muito bem. A gente vai mostrar ela por dentro e tudo.
+
+33
+00:02:20,200 --> 00:02:25,560
+Então, por isso que aquele camarada viu a diferença entre a potência que mostra, mostra
+
+34
+00:02:25,560 --> 00:02:30,080
+no equipamento e no os ciloscópio que tem muito mais leituras, muito mais precisão,
+
+35
+00:02:30,080 --> 00:02:34,640
+muito mais alcance. pergunta também se a do Kabum.
+
+36
+00:02:34,640 --> 00:02:40,200
+A gente não sabe se é do Cabum, sabe que vende, que acho que é exclusivo lá, mas estão
+
+37
+00:02:40,200 --> 00:02:44,599
+indo muito bem. É, se eles mandarem os outros modelos pra gente, a gente testa.
+
+38
+00:02:44,599 --> 00:02:47,959
+Depois mostra os testes completos para vocês, tá bom?
+
+39
+00:02:47,959 --> 00:02:49,680
+Muito obrigado por acompanhar o trabalho.
+
+40
+00:02:49,680 --> 00:02:53,640
+Você gosta do trabalho da gente, se inscreve no canal, deixa o seu comentário, nem que
+
+41
+00:02:53,640 --> 00:02:56,599
+nem que seja para falar, para engajar, para dar uma força.
+
+42
+00:02:56,599 --> 00:02:58,900
+Beleza? Estamos junto.
+

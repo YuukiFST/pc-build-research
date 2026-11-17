@@ -1,0 +1,6332 @@
+1
+00:00:06,560 --> 00:00:09,320
+Fala aí, pessoal. Mais uma live com vocês.
+
+2
+00:00:09,320 --> 00:00:11,220
+Para quem não assistiu
+
+3
+00:00:11,280 --> 00:00:13,300
+a última live,
+
+4
+00:00:13,520 --> 00:00:21,560
+ah, fizemos uma uma live longa aí, teste de uma fonte Gamemax de 1.250
+
+5
+00:00:21,560 --> 00:00:24,800
+W, que por sinal foi muito bem.
+
+6
+00:00:24,800 --> 00:00:30,740
+Começamos com com um pouquinho de falar um pouquinho de física na lousa.
+
+7
+00:00:31,200 --> 00:00:37,320
+E, por incrível que pareça, muita gente nos comentários e muita gente mandando mensagem
+
+8
+00:00:37,320 --> 00:00:44,380
+que gosta e querendo que a gente explique física e e as coisas da ciência
+
+9
+00:00:45,200 --> 00:00:50,360
+eh na lousa. Muita gente gostando, eu fico feliz de saber que tem uma é assim, muita
+
+10
+00:00:50,360 --> 00:00:52,500
+gente, muita gente
+
+11
+00:00:53,000 --> 00:00:55,560
+proporcionalmente ao que eu esperava, né?
+
+12
+00:00:55,560 --> 00:00:58,600
+Mas a gente sabe que o conteúdo técnico ele é mais difícil.
+
+13
+00:00:58,600 --> 00:01:04,080
+É muito mais fácil você pegar um público que gosta, que quer assistir um vídeo de música,
+
+14
+00:01:04,080 --> 00:01:10,640
+de piada, de uma cantora, sei lá, da Taylor Swift, é muito infinitas vezes maior.
+
+15
+00:01:10,640 --> 00:01:18,000
+E também, se eu fosse um jogador, falava: "Cara, o GTA 6", tivesse falando do GTA
+
+16
+00:01:18,000 --> 00:01:25,740
+6, ia ter muito mais interessados do que um conteúdo especificamente técnico,
+
+17
+00:01:25,920 --> 00:01:30,440
+onde a pessoa entra para saber sobre fonte de alimentação, um pouco de física.
+
+18
+00:01:30,440 --> 00:01:34,800
+Ah, vou resumir, o nosso público realmente é um público seleto.
+
+19
+00:01:34,800 --> 00:01:40,340
+Então, apesar do público não ser grande, eh considerando
+
+20
+00:01:40,760 --> 00:01:45,720
+que são vídeos técnicos, eu acho que é bastante gente que acompanha, né?
+
+21
+00:01:45,720 --> 00:01:49,840
+Para ser um vídeo, [ __ ] por que eu vou entrar para ver o cara testando um modelo de
+
+22
+00:01:49,840 --> 00:01:54,400
+fonte. Mas eu vou comprar uma fonte a cada três, quatro, cinco anos.
+
+23
+00:01:54,400 --> 00:01:56,280
+Mas eu quero ver se a fonte é boa.
+
+24
+00:01:56,280 --> 00:02:01,760
+Então, o pessoal que entra aqui realmente é gente que eh se interessa pelo tema.
+
+25
+00:02:01,760 --> 00:02:05,700
+E a gente fica feliz de de saber que colabora.
+
+26
+00:02:06,720 --> 00:02:09,860
+Eh importante dizer para vocês
+
+27
+00:02:10,320 --> 00:02:18,320
+que as mensagens que mandam e que a aceitação que a gente tem perante ao nosso público
+
+28
+00:02:18,320 --> 00:02:25,360
+e os comentários, eles são assim extremamente positivos e encorajadores
+
+29
+00:02:25,360 --> 00:02:28,380
+para o trabalho da gente, para que a gente continue.
+
+30
+00:02:28,840 --> 00:02:30,340
+E
+
+31
+00:02:30,440 --> 00:02:34,360
+eh eu acredito que a gente impressiona, não não é impressiona o termo.
+
+32
+00:02:34,360 --> 00:02:37,140
+Eu acredito que a gente influencia
+
+33
+00:02:37,440 --> 00:02:39,740
+eh de uma maneira positiva.
+
+34
+00:02:39,960 --> 00:02:46,760
+Vejo que muita gente ou se inspira, ou gosta do nosso trabalho, de alguma forma utiliza
+
+35
+00:02:46,760 --> 00:02:53,260
+a gente como base de de informação e isso nos deixa realmente muito gratificados.
+
+36
+00:02:53,440 --> 00:02:56,820
+Ah, seguindo essa
+
+37
+00:02:56,840 --> 00:02:58,340
+essa
+
+38
+00:02:58,720 --> 00:03:03,520
+prerrogativa, vamos falar assim, de falar sempre um pouco de coisa técnica e passar
+
+39
+00:03:03,520 --> 00:03:07,220
+alguma coisa na lousa, explicar algumas coisas para vocês.
+
+40
+00:03:07,960 --> 00:03:13,680
+E a gente falando de fonte, aproveitar e falar alguma coisa sobre eh mais técnica sobre
+
+41
+00:03:13,680 --> 00:03:19,240
+fonte e eh a gente procurar sempre publicar alguma coisa assim, para que a gente finalmente
+
+42
+00:03:19,240 --> 00:03:22,520
+comece o teste de fontes. O Jackson já tá chegando aqui.
+
+43
+00:03:22,520 --> 00:03:26,460
+O Rodrigo que tá aqui até agora,
+
+44
+00:03:26,640 --> 00:03:28,880
+tá acompanhando, pode dar uma filmadinha na lousa.
+
+45
+00:03:28,880 --> 00:03:34,220
+Falar só uma coisinha para vocês, já que a gente fala tanta coisa técnica
+
+46
+00:03:34,520 --> 00:03:41,020
+e acaba escorregando e nem e nem falando sobre coisas tão importantes.
+
+47
+00:03:42,440 --> 00:03:45,880
+Eu nem vou apagar essas coisas aqui, porque elas são muito legais e a gente vai acabar
+
+48
+00:03:45,880 --> 00:03:47,980
+usando em outra live.
+
+49
+00:03:49,120 --> 00:03:51,740
+Essa aqui do momento da força.
+
+50
+00:03:53,560 --> 00:03:59,660
+Momento de uma força. Isso é matéria mecânica maravilhosa.
+
+51
+00:04:01,280 --> 00:04:06,260
+Mas que a gente tá falando de fonte agora, eu acho interessante.
+
+52
+00:04:11,600 --> 00:04:17,760
+Só para ilustrar e e sempre tem gente que é nova e que não não sabe ou que só escutou
+
+53
+00:04:17,760 --> 00:04:21,340
+uma vez e que não pegou esse conceito.
+
+54
+00:04:21,519 --> 00:04:25,300
+Mas quando a gente compra uma fonte,
+
+55
+00:04:25,880 --> 00:04:30,720
+ah, pega a fonte que a gente testou, qual pega essa aqui a gente testou hoje, essa caixinha
+
+56
+00:04:30,720 --> 00:04:34,860
+dela. Essa aí mesmo. A gente pegou essa fonte,
+
+57
+00:04:36,680 --> 00:04:38,260
+a gente
+
+58
+00:04:38,480 --> 00:04:44,100
+tem determinadas informações aqui que vão direcionar
+
+59
+00:04:44,240 --> 00:04:46,860
+a potência que ela te entrega.
+
+60
+00:04:47,840 --> 00:04:50,740
+E ela vai te prometer algumas coisas.
+
+61
+00:04:51,480 --> 00:04:55,540
+O que ela te promete aqui é o padrão ATX 3.1.
+
+62
+00:04:55,640 --> 00:04:57,260
+Não, 3.0.
+
+63
+00:04:57,840 --> 00:05:00,060
+Aqui, ó, ATX 3.0.
+
+64
+00:05:00,400 --> 00:05:06,160
+E o que ela te promete aqui é que ela tem os cabos compatíveis, isso ela tem, é visual.
+
+65
+00:05:06,160 --> 00:05:09,240
+Isso ela tem, ela tá certificada dessa maneira.
+
+66
+00:05:09,240 --> 00:05:13,380
+E ela te promete uma eficiência Platinum.
+
+67
+00:05:14,160 --> 00:05:16,880
+Isso aqui que ela te promete, esse padrão.
+
+68
+00:05:16,880 --> 00:05:20,380
+E o que que esse padrão diz para a gente?
+
+69
+00:05:20,960 --> 00:05:23,960
+O que que ela promete? A promessa da fonte.
+
+70
+00:05:23,960 --> 00:05:28,340
+Eu juro. A fonte fala assim para você: "Eu juro".
+
+71
+00:05:29,320 --> 00:05:31,020
+Ela promete
+
+72
+00:05:34,200 --> 00:05:35,700
+ATX
+
+73
+00:05:36,760 --> 00:05:38,260
+3.0.
+
+74
+00:05:39,560 --> 00:05:41,780
+Esse ATX 3.0
+
+75
+00:05:42,240 --> 00:05:47,860
+é um novo padrão de ATX. Agora a gente tem ATX 3.1, é a mesma coisa, ele é retrocompatível.
+
+76
+00:05:48,480 --> 00:05:53,160
+Mudou algumas eh exigências, são fontes mais exigentes.
+
+77
+00:05:53,160 --> 00:05:59,920
+Elas têm uma necessidade de, por exemplo, que a gente explicou na na live passada, quem
+
+78
+00:05:59,920 --> 00:06:02,480
+não assistiu, de um centésimo de segundo.
+
+79
+00:06:02,480 --> 00:06:06,600
+Em um centésimo de segundo ela tem que aguentar 60% de carga.
+
+80
+00:06:06,600 --> 00:06:12,640
+Então, uma fonte de 1.250, que no caso a gente testou, 1.250, ela teve que aguentar
+
+81
+00:06:12,640 --> 00:06:14,140
+2.000
+
+82
+00:06:14,160 --> 00:06:21,280
+W. Mesmo que seja um centésimo de segundo, a energia ela flui, os elétrons fluem
+
+83
+00:06:21,280 --> 00:06:27,920
+num mau pau. Então, isso daí é suficiente para queimar ou até para desligar uma fonte
+
+84
+00:06:27,920 --> 00:06:32,000
+facilmente. Mas ela não pode desligar ou queimar.
+
+85
+00:06:32,000 --> 00:06:38,480
+Ela tem que aguentar isso. Não tem a ver com o nosso teste de estresse, mas uma promessa
+
+86
+00:06:38,480 --> 00:06:45,860
+do padrão novo ATX 3.0, que é mais rigoroso do que o ATX 2 e anterior aí.
+
+87
+00:06:47,000 --> 00:06:53,300
+E o que mais ela promete? Ela promete eficiências, por exemplo, em 2% de carga.
+
+88
+00:06:53,520 --> 00:06:59,280
+E e aí a gente tem que ter, por exemplo, níveis de eficiência que a gente chega assim
+
+89
+00:06:59,280 --> 00:07:02,380
+a ter que cumprir 60%
+
+90
+00:07:03,720 --> 00:07:07,620
+como mínimo, mas recomendado 70%
+
+91
+00:07:07,960 --> 00:07:10,600
+de eficiência em baixíssima carga.
+
+92
+00:07:10,600 --> 00:07:16,720
+Isso é muito difícil. Quem pensa, a curva de eficiência de uma fonte, ela é assim.
+
+93
+00:07:16,720 --> 00:07:19,660
+Aqui ela tá mais ou menos na metade
+
+94
+00:07:19,880 --> 00:07:27,520
+na metade da carga dela. Mas aqui a eficiência em carga muito baixa é muito baixa.
+
+95
+00:07:27,520 --> 00:07:30,220
+E aqui, em 100%,
+
+96
+00:07:30,320 --> 00:07:33,360
+também a gente vai ter a queda de eficiência.
+
+97
+00:07:33,360 --> 00:07:35,280
+Tá, essa barriga aqui ela é menos, né?
+
+98
+00:07:35,280 --> 00:07:37,620
+Tudo bem, vai, ela é assim.
+
+99
+00:07:37,680 --> 00:07:42,360
+Ai, fiquei ruim para [ __ ] [ __ ] como o cara desenha mal, é uma merda.
+
+100
+00:07:42,360 --> 00:07:46,000
+Mas vamos lá, pelo menos eu penso um pouco melhor que eu desenho.
+
+101
+00:07:46,000 --> 00:07:49,000
+Vai, eu tenho uma um gráfico assim, ó.
+
+102
+00:07:49,000 --> 00:07:52,580
+Então, em torno de 50%, mais ou menos,
+
+103
+00:07:54,080 --> 00:07:56,360
+a gente tem a eficiência máxima.
+
+104
+00:07:56,360 --> 00:07:59,160
+E aqui a eficiência é baixa, aqui a eficiência é baixa.
+
+105
+00:07:59,160 --> 00:08:04,160
+Logicamente, esse esse gráfico não é assim redondinho assim, ele é assim, ó.
+
+106
+00:08:04,160 --> 00:08:07,480
+Tá? Cada fonte vai ter o seu gráfico, né?
+
+107
+00:08:07,480 --> 00:08:09,440
+Então, se eu pegar um gráfico de fonte, eu vou ver.
+
+108
+00:08:09,440 --> 00:08:15,680
+Então, o que que acontece? Na tensão muito baixa, na desculpa, na carga muito é difícil
+
+109
+00:08:15,680 --> 00:08:19,920
+de a gente obter eficiência. Note que o padrão 80 Plus, que eu sempre falo que é uma
+
+110
+00:08:19,920 --> 00:08:24,760
+porcaria ordinária, porque não investiga, não mede, não não tem comprimento de cabo,
+
+111
+00:08:24,760 --> 00:08:29,960
+não mede, eh não tem padrão de temperatura, de 18 a 28, etc., etc.
+
+112
+00:08:29,960 --> 00:08:31,460
+Somente
+
+113
+00:08:31,720 --> 00:08:38,680
+fontes Titanium ou Titanium são obrigadas a certificar com 10% de carga.
+
+114
+00:08:38,680 --> 00:08:45,780
+O que significa isso? Que se eu tiver uma fonte de eh 800 W, por exemplo,
+
+115
+00:08:45,800 --> 00:08:51,140
+eu vou ter que certificar eficiência com apenas
+
+116
+00:08:51,600 --> 00:08:57,280
+apenas então, somente 80 W. O que é muito difícil.
+
+117
+00:08:57,280 --> 00:09:02,500
+Com 10% de carga é muito difícil você obter eficiência.
+
+118
+00:09:04,120 --> 00:09:07,680
+Então, a gente pensa que ah, não, a gente vai dar carga máxima.
+
+119
+00:09:07,680 --> 00:09:10,120
+Por que que o Teclab dá carga máxima?
+
+120
+00:09:10,120 --> 00:09:15,660
+Porque além de a gente tá medindo a eficiência, a gente está medindo a eficiência
+
+121
+00:09:15,680 --> 00:09:20,640
+juntamente com a potência que ela promete e vende para você.
+
+122
+00:09:20,640 --> 00:09:26,000
+Porque uma coisa é eu chegar para você e falar o seguinte, olha, minha fonte tem 800
+
+123
+00:09:26,000 --> 00:09:27,500
+W.
+
+124
+00:09:28,040 --> 00:09:31,280
+Beleza, é uma fonte Titanium e o [ __ ] o caramba.
+
+125
+00:09:31,280 --> 00:09:35,840
+Ou outro modelo, uma fonte Gold, por exemplo.
+
+126
+00:09:35,840 --> 00:09:38,180
+E essa fonte aqui,
+
+127
+00:09:38,200 --> 00:09:42,420
+ela tem que cumprir Gold, 87%
+
+128
+00:09:42,560 --> 00:09:49,460
+de eficiência em 115 V. Que bacana, ela tem que cumprir.
+
+129
+00:09:49,800 --> 00:09:55,360
+Então, se eu vier para você naquele gráfico do 80 Plus, que é uma porcaria, eu vou ter
+
+130
+00:09:55,360 --> 00:09:59,460
+uma uma eficiência obrigatória em 20%
+
+131
+00:10:00,200 --> 00:10:05,340
+que é baixa, é muito mais baixa do que a eficiência em 50%
+
+132
+00:10:06,360 --> 00:10:14,080
+porque é muito mais difícil você com 20% que é 160 W conseguir eficiência.
+
+133
+00:10:14,080 --> 00:10:19,200
+Então a eficiência em baixa carga é difícil de, de obter.
+
+134
+00:10:19,200 --> 00:10:25,000
+Então quando você tá com o computador usando bem pouquinho, uma fonte de melhor qualidade,
+
+135
+00:10:25,000 --> 00:10:31,600
+um padrão ATX tal, vai consumir menos energia também quando você tiver com pouca carga.
+
+136
+00:10:31,600 --> 00:10:35,800
+Isso é uma coisa que se fala pouco por aí, mas olha que interessante, porque quando
+
+137
+00:10:35,800 --> 00:10:40,960
+você tá usando bem pouquinho, a eficiência da fonte também, é lógico que o consumo é
+
+138
+00:10:40,960 --> 00:10:44,720
+baixo, mas a eficiência da fonte também é baixa.
+
+139
+00:10:44,720 --> 00:10:46,220
+Então
+
+140
+00:10:46,520 --> 00:10:53,260
+mas por que que a gente testa com 800 W e com 880 W?
+
+141
+00:10:53,360 --> 00:10:56,260
+Porque se ela vendeu pra você
+
+142
+00:10:57,080 --> 00:11:04,280
+800 W, eu não posso querer ver ela em 160 W, mesmo que a eficiência dela seja baixa
+
+143
+00:11:04,280 --> 00:11:09,240
+e eu queira averiguar a eficiência, pra mim é muito mais interessante saber se além
+
+144
+00:11:09,240 --> 00:11:14,240
+de cumprir a eficiência, ela consegue cumprir a potência nominal lá que ela tá falando,
+
+145
+00:11:14,240 --> 00:11:19,200
+olha, eu te entrego 800 W, por isso que a gente testa com 800 W.
+
+146
+00:11:19,200 --> 00:11:21,060
+Mas o que é eficiência?
+
+147
+00:11:23,400 --> 00:11:28,280
+Porque quando esse padrão vende aqui pra você, que ele te promete, ele te promete o
+
+148
+00:11:28,280 --> 00:11:33,000
+seguinte, não é só cumprindo um pouquinho de aula técnica, que sempre o pessoal tava
+
+149
+00:11:33,000 --> 00:11:35,839
+gostando, então eu tô passando um pouquinho de informação técnica.
+
+150
+00:11:35,839 --> 00:11:37,580
+Ela promete
+
+151
+00:11:38,560 --> 00:11:45,960
+power surge é, é, eficiência 2% de carga ah, beleza, tem que dar 60% eficiência
+
+152
+00:11:45,960 --> 00:11:51,000
+a tanto por cento de carga, power surge então, não não tem como medir, mas basicamente
+
+153
+00:11:51,000 --> 00:11:55,920
+o que que aquela fonte tá te entregando, que a gente mede e consegue ver e raciocinar
+
+154
+00:11:55,920 --> 00:11:59,380
+é o seguinte, olha, essa fonte aqui
+
+155
+00:11:59,800 --> 00:12:02,540
+ela te entregou o padrão ATX
+
+156
+00:12:02,800 --> 00:12:05,140
+então isso quer dizer
+
+157
+00:12:05,240 --> 00:12:06,740
+que
+
+158
+00:12:07,200 --> 00:12:08,700
+que
+
+159
+00:12:11,400 --> 00:12:14,160
+quais são essas tensões que eu tenho numa fonte?
+
+160
+00:12:14,160 --> 00:12:17,780
+Né? Menos 12 V
+
+161
+00:12:17,920 --> 00:12:21,880
+joga no lixo essa porcaria, você vê que dá sempre pouquinho, não sei nem por que que
+
+162
+00:12:21,880 --> 00:12:27,400
+ainda tem hoje, mas ainda tem isso aqui pra, pra de porta serial tem menos 12, mas a
+
+163
+00:12:27,400 --> 00:12:33,560
+gente nem fala, porque é tão michuruca isso aqui que eu não, ninguém nem dá importância
+
+164
+00:12:33,560 --> 00:12:35,300
+nessa porcaria.
+
+165
+00:12:35,640 --> 00:12:39,220
+12 V mais 12 V
+
+166
+00:12:39,240 --> 00:12:41,580
+que é a nossa linha principal
+
+167
+00:12:42,360 --> 00:12:43,980
+que alimenta
+
+168
+00:12:44,960 --> 00:12:50,320
+essa aqui é a linha pauleira que é a placa de vídeo, o processador, né?
+
+169
+00:12:50,320 --> 00:12:53,900
+Você vai ter lá os PCI Express
+
+170
+00:12:53,920 --> 00:12:56,300
+e você vai ter lá o EPS
+
+171
+00:12:56,480 --> 00:12:58,140
+do, do
+
+172
+00:12:58,320 --> 00:13:04,580
+do processador. Você tem o mais 5 V
+
+173
+00:13:04,920 --> 00:13:12,400
+você tem o mais 3.3 V, você tem lá o mais 5 VSB,
+
+174
+00:13:12,400 --> 00:13:18,360
+ah, vou, mais 5, não precisa pôr o mais, é 3.3, 5, tô pondo por já coloquei, ficou.
+
+175
+00:13:18,360 --> 00:13:22,300
+Então você tem a linha de 5 V, de 3.3
+
+176
+00:13:22,320 --> 00:13:28,600
+e o 5 VSB, essa aqui é a linha de standby, é aquela linha de standby, de partida que
+
+177
+00:13:28,600 --> 00:13:35,080
+você tem lá que fica aceso e no então você tem essas linhas pequenas isso aqui é o padrão
+
+178
+00:13:35,080 --> 00:13:41,260
+ATX que nós temos. Tentaram fazer um padrão e jogar essas linhas fora, mas não pegou
+
+179
+00:13:41,320 --> 00:13:46,400
+no mercado, não pegou por alguma razão, não pegou eles estavam planejando alguma coisa
+
+180
+00:13:46,400 --> 00:13:50,900
+mais eficiente, alguma coisa que fosse é, poder
+
+181
+00:13:51,080 --> 00:13:57,480
+computar dessa maneira, ter somente as linhas de 12 V, ser tudo 12 V, não tem, não é,
+
+182
+00:13:57,480 --> 00:14:04,440
+tanto é que saiu o padrão ATX 3, ATX 3.1 e a gente, e a gente continua com essas linhas.
+
+183
+00:14:04,440 --> 00:14:07,580
+Ah, só pra efeitos de
+
+184
+00:14:07,640 --> 00:14:09,140
+de
+
+185
+00:14:10,240 --> 00:14:15,040
+informação, quando você tem a alimentação aqui que você tá falando da fonte, você tem
+
+186
+00:14:15,040 --> 00:14:21,839
+por exemplo numa placa de vídeo, um cabo que tá ligando lá na tua placa de vídeo tem
+
+187
+00:14:21,839 --> 00:14:28,160
+lá o conector PCI Express mas você também tem uma alimentação que vem pelo slot essa
+
+188
+00:14:28,160 --> 00:14:34,200
+alimentação do slot da placa de vídeo, ela vai ter também 12 V e ela vai ter também
+
+189
+00:14:34,200 --> 00:14:36,660
+3.3 V
+
+190
+00:14:38,000 --> 00:14:43,180
+então você tem também uma alimentação que vem da placa mãe
+
+191
+00:14:43,200 --> 00:14:49,040
+para a placa de vídeo porque você tem a alimentação do cabo, quando requer cabo, porque
+
+192
+00:14:49,040 --> 00:14:54,940
+tem placa de vídeo que funciona sem cabo, só com a alimentação do slot.
+
+193
+00:14:55,480 --> 00:14:58,520
+E o que que essas linhas aqui te prometem?
+
+194
+00:14:58,520 --> 00:15:01,140
+Vou colocar aqui mais 12
+
+195
+00:15:02,320 --> 00:15:03,820
+5
+
+196
+00:15:04,160 --> 00:15:05,660
+3.3
+
+197
+00:15:06,040 --> 00:15:08,220
+e 5 VSB
+
+198
+00:15:08,839 --> 00:15:14,020
+você tem lá essas tensões aqui fornecidas por uma fonte.
+
+199
+00:15:14,760 --> 00:15:16,820
+O que que ela promete?
+
+200
+00:15:18,200 --> 00:15:22,620
+Na linha de 12 V você tem aqui
+
+201
+00:15:23,040 --> 00:15:27,880
+uma margem, vamos falar dessa pra eu não começar a complicar as pessoas, você vai ter
+
+202
+00:15:27,880 --> 00:15:35,160
+ou 10% ou 5% de tolerância. Mas essa aqui é importante
+
+203
+00:15:35,160 --> 00:15:39,140
+a gente saber. Por que? Porque essas linhas aqui
+
+204
+00:15:39,880 --> 00:15:47,060
+elas são muito menos requeridas, não posso matar o que eu tô falando
+
+205
+00:15:47,360 --> 00:15:53,720
+em relação a você. O ideal é que eu tenha as linhas na bucha, 12, 5, 3.3 e 5.
+
+206
+00:15:53,720 --> 00:16:00,800
+Mas essa linha aqui principal o meu padrão ATX que a gente olha aqui ele permite que
+
+207
+00:16:00,800 --> 00:16:03,220
+a gente venha de 12,6
+
+208
+00:16:03,920 --> 00:16:05,980
+até 11,4
+
+209
+00:16:06,320 --> 00:16:07,820
+V.
+
+210
+00:16:11,320 --> 00:16:17,940
+Então eu tenho aqui essa range de 5% e 5%
+
+211
+00:16:18,040 --> 00:16:25,720
+né? Pra cima, porque assim 10% seria 1,2, então é 0,6 pra cima,
+
+212
+00:16:25,720 --> 00:16:28,060
+0,6 pra baixo.
+
+213
+00:16:28,079 --> 00:16:35,220
+Eu tenho aqui 11.4 V, se eu tiver com uma fonte a 11,5
+
+214
+00:16:35,600 --> 00:16:37,100
+V
+
+215
+00:16:37,400 --> 00:16:41,900
+ela e vender essa fonte pra você, eu tô respeitando
+
+216
+00:16:41,920 --> 00:16:49,040
+o padrão ATX. Então mesmo que a fonte seja um lixo, que te fornece uma tensão na linha
+
+217
+00:16:49,040 --> 00:16:56,579
+principal de apenas 11.5 V, eu vou tá aprovado no padrão ATX.
+
+218
+00:16:58,480 --> 00:17:01,220
+O Teclab é mais exigente.
+
+219
+00:17:01,280 --> 00:17:05,860
+Note que por exemplo, as, as, a gente vê muito pouco
+
+220
+00:17:06,760 --> 00:17:14,459
+pra cima de 12 V, a gente vê um pouco acima de 12 V, desculpa, a gente vê 12,1,
+
+221
+00:17:14,880 --> 00:17:16,980
+a gente vê 12,08,
+
+222
+00:17:17,679 --> 00:17:19,699
+a gente vê 12,15
+
+223
+00:17:21,320 --> 00:17:27,100
+muitas vezes fontes muito boas, porque elas fazem uma forma de, de compensação
+
+224
+00:17:27,520 --> 00:17:33,480
+então elas tem um sistema, por exemplo, um sistema DC DC, que faz com que ela trabalhe
+
+225
+00:17:33,480 --> 00:17:40,240
+acima, percebendo que a gente tá jogando muita carga nela, então ela dá uma um contrabalanço
+
+226
+00:17:40,240 --> 00:17:46,240
+pra que ela fique e mantenha e sustente, mas normalmente, normalmente, quando não tem
+
+227
+00:17:46,240 --> 00:17:52,160
+DC DC e tudo, ela vai trabalhar abaixo de 12 V, quando sobe é um pouquinho acima.
+
+228
+00:17:52,160 --> 00:17:56,960
+Então a gente tem essa compensação e o Teclab fala assim, pelo amor de Deus, se eu tiver
+
+229
+00:17:56,960 --> 00:18:01,179
+uma fonte com 11.5 V, eu vou achar que ela é um lixo.
+
+230
+00:18:01,960 --> 00:18:06,679
+Então assim, qual que é a fonte, a partir de quanto que eu já começo a achar que é ruim?
+
+231
+00:18:06,679 --> 00:18:13,780
+Então o Teclab estipulou uma linha de corte de 11.7 V
+
+232
+00:18:14,280 --> 00:18:20,240
+porque assim, eu já não gosto muito de 11.7, eu já acho que tá baixo.
+
+233
+00:18:20,240 --> 00:18:26,400
+Mas tudo bem, né? A gente, não vamos ser tão exigente, se se tiver abaixo de 11.7, eu
+
+234
+00:18:26,400 --> 00:18:32,240
+vou falar assim, ó, eu não gosto, por, com direito que eu tenho de não gostar de uma
+
+235
+00:18:32,240 --> 00:18:37,560
+coisa, você pode gostar de amarelo, de azul, de rosa, cada um gosta de uma coisa, eu
+
+236
+00:18:37,560 --> 00:18:45,720
+não gosto que ela esteja, aliás, nem 11.7 eu acho que tá legal, eu gosto de 12
+
+237
+00:18:45,720 --> 00:18:47,220
+12.05,
+
+238
+00:18:47,600 --> 00:18:49,100
+11.9,
+
+239
+00:18:49,320 --> 00:18:54,400
+aí eu tá, tá bom, tá bem pertinho, então por isso que a gente fala pra vocês, a estabilidade
+
+240
+00:18:54,400 --> 00:19:01,120
+das tensões a 6% de carga está legal, porque tá bem próxima das, do que ela precisa
+
+241
+00:19:01,120 --> 00:19:08,520
+tá, do 11, do 12, do 5.5, do 5 V ou do 3.3 V.
+
+242
+00:19:08,520 --> 00:19:14,880
+Então você vê que o que ela promete é uma merda, desculpa, é uma porcaria, porque ela
+
+243
+00:19:14,880 --> 00:19:17,460
+promete até 11,4,
+
+244
+00:19:17,760 --> 00:19:20,640
+qualquer porcaria cumpre 11,4.
+
+245
+00:19:20,640 --> 00:19:25,780
+E o que mais ela promete? Ela promete na linha principal
+
+246
+00:19:27,080 --> 00:19:32,340
+ela permite 120 mV de ripple
+
+247
+00:19:32,640 --> 00:19:39,340
+e nessas linhas pequenas aqui, ela permite 50 mV de ripple.
+
+248
+00:19:39,600 --> 00:19:47,520
+Só que se tiver 110 mV, eu vou achar um lixo e se tiver 45
+
+249
+00:19:47,520 --> 00:19:53,680
+mV em qualquer uma dessas linhas, eu vou achar um lixo mas ela continua entregando o
+
+250
+00:19:53,680 --> 00:19:56,600
+que ela prometeu para você. Por quê?
+
+251
+00:19:56,600 --> 00:20:01,060
+Porque ela prometeu com o padrão que ela te entrega
+
+252
+00:20:01,920 --> 00:20:07,240
+50 mV, até 50 está ok, e até 120 está ok.
+
+253
+00:20:07,240 --> 00:20:13,440
+Então da mesma forma que a gente fez com essa tensão, a gente colocou 60 mV, que é a
+
+254
+00:20:13,440 --> 00:20:16,200
+metade, como uma linha de corte.
+
+255
+00:20:16,200 --> 00:20:23,000
+Logicamente se ela tiver 62, 64 mV, está ok, não está botando em risco.
+
+256
+00:20:23,000 --> 00:20:30,080
+A partir disso aqui o padrão ATX, que é da Intel, padrão ATX é da Intel, não é um
+
+257
+00:20:30,080 --> 00:20:36,120
+padrão da Nvidia, não é um padrão da Gamemax, não é um padrão da Ronaldo.
+
+258
+00:20:36,120 --> 00:20:43,520
+O padrão ATX considera que a partir disso começa a ficar prejudicial para o para o equipamento.
+
+259
+00:20:43,520 --> 00:20:49,200
+A gente considera 60 mV. Queremos que esteja abaixo de 60.
+
+260
+00:20:49,200 --> 00:20:55,000
+Se tiver aqui, não é que a gente achou maravilhoso, mas tudo bem.
+
+261
+00:20:55,000 --> 00:20:58,580
+Chama tolerância. A gente tem uma tolerância.
+
+262
+00:20:59,320 --> 00:21:01,940
+Trabalhamos com uma tolerância.
+
+263
+00:21:02,120 --> 00:21:05,700
+Então, agora nossa linha
+
+264
+00:21:05,920 --> 00:21:11,600
+de corte é 60, mas a gente tem uma linha de critério de 30.
+
+265
+00:21:11,600 --> 00:21:16,360
+Se ela tiver abaixo de 60, logicamente se ela tiver abaixo de 30, a gente já começa
+
+266
+00:21:16,360 --> 00:21:24,500
+a achar, não, essas fontes que estão com 30 ou uma tolerância 32, 33,
+
+267
+00:21:25,040 --> 00:21:32,700
+essas fontes estão bem ok. Lógico se ela tiver com 18, nossa, está com 18, maravilhoso.
+
+268
+00:21:33,040 --> 00:21:35,960
+Mas vocês estão entendendo os conceitos da gente?
+
+269
+00:21:35,960 --> 00:21:40,520
+Então é importante que eu coloque isso para quando a gente fala para vocês você poder
+
+270
+00:21:40,520 --> 00:21:46,760
+espalhar, não, a gente tem as nossas, os nossos critérios que são mais exigentes do
+
+271
+00:21:46,760 --> 00:21:52,760
+que os critérios do padrão ATX ou até do padrão, né, de alguns padrões que a gente vê
+
+272
+00:21:52,760 --> 00:21:55,920
+por aí. 80 plus, por exemplo.
+
+273
+00:21:55,920 --> 00:21:57,420
+Então,
+
+274
+00:21:57,920 --> 00:22:04,640
+e o que é a última coisa que ela te oferece é a eficiência, que é o que ela vende.
+
+275
+00:22:04,640 --> 00:22:08,720
+Então essa é a maior das imbecilidades que a gente vê por aí.
+
+276
+00:22:08,720 --> 00:22:11,660
+Eu vejo youtuber influenciador
+
+277
+00:22:12,800 --> 00:22:17,880
+com muita gente que eu vejo, putz, meu, é que assim, eu não vou printar e gravar, mas
+
+278
+00:22:17,880 --> 00:22:21,440
+os caras me mandam mensagem, fala, dá uma olhada nisso, Ronaldo.
+
+279
+00:22:21,440 --> 00:22:25,679
+Aí você vê o cara falando assim, não, como escolher uma fonte.
+
+280
+00:22:25,679 --> 00:22:29,440
+O cara ensina você a escolher uma fonte de qualidade.
+
+281
+00:22:29,440 --> 00:22:35,120
+Então a primeira coisa que ele fala, a fonte de uma fonte boa de qualidade, uma fonte
+
+282
+00:22:35,120 --> 00:22:38,679
+de qualidade tem o padrão 80 plus.
+
+283
+00:22:38,679 --> 00:22:45,160
+Busque pelo padrão 80 plus. E a qualidade vai aumentar conforme ele vai do branco para
+
+284
+00:22:45,160 --> 00:22:50,320
+o bronze, para Você fala, meu, pelo amor de Deus.
+
+285
+00:22:50,320 --> 00:22:54,420
+Não tem nada a ver com a qualidade, porque 80 plus é simplesmente
+
+286
+00:22:54,600 --> 00:22:56,100
+eficiência.
+
+287
+00:22:56,160 --> 00:22:57,820
+A eficiência
+
+288
+00:22:59,000 --> 00:23:03,940
+é o que a fonte promete para você em relação ao aproveitamento.
+
+289
+00:23:04,440 --> 00:23:07,280
+É o índice de aproveitamento dela.
+
+290
+00:23:07,280 --> 00:23:11,660
+Quando ela significa que ela é uma fonte 80 plus,
+
+291
+00:23:12,160 --> 00:23:15,340
+que ela aproveita 80%
+
+292
+00:23:15,920 --> 00:23:17,540
+e perde
+
+293
+00:23:18,280 --> 00:23:19,780
+20%.
+
+294
+00:23:21,040 --> 00:23:27,140
+Isso significa o quê? Que uma fonte de 1.000 W
+
+295
+00:23:31,440 --> 00:23:34,380
+que tenha 80 plus
+
+296
+00:23:34,400 --> 00:23:37,500
+vai puxar quanto da tomada?
+
+297
+00:23:46,600 --> 00:23:49,780
+Uma fonte 80 plus
+
+298
+00:23:50,400 --> 00:23:53,660
+que perde 20% de eficiência.
+
+299
+00:23:53,840 --> 00:23:59,900
+Então eu tenho x, álgebra, menos 0,2
+
+300
+00:24:00,320 --> 00:24:07,740
+x, 0,2 é 20 por cento é igual a 1.000.
+
+301
+00:24:08,160 --> 00:24:11,260
+x é igual a 1.000
+
+302
+00:24:11,560 --> 00:24:14,100
+dividido por 0,8.
+
+303
+00:24:14,560 --> 00:24:16,380
+Faz a conta.
+
+304
+00:24:17,800 --> 00:24:19,300
+1.250,
+
+305
+00:24:19,320 --> 00:24:22,060
+correto? 1.250.
+
+306
+00:24:22,880 --> 00:24:26,900
+Aí esse mesmo cara que acha
+
+307
+00:24:27,320 --> 00:24:34,600
+que 80 plus perde 20%, ele vai falar para você, ela puxa 1.200
+
+308
+00:24:34,600 --> 00:24:41,220
+W da tomada e ele está errado, porque ela puxa 1.200 W da tomada.
+
+309
+00:24:41,440 --> 00:24:45,660
+A 1.250 W da tomada. Então o que que acontece?
+
+310
+00:24:45,800 --> 00:24:53,360
+A eficiência nada mais é, pensa assim, porcentagem nunca vai dar mais do que 100%.
+
+311
+00:24:53,360 --> 00:24:56,060
+Então sempre o total,
+
+312
+00:24:56,520 --> 00:25:03,500
+o total está embaixo, né? Então isso aqui é o total puxado
+
+313
+00:25:04,120 --> 00:25:06,380
+e isso aqui é o aproveitado.
+
+314
+00:25:08,840 --> 00:25:12,320
+Então o aproveitado sobre o total você vai ter.
+
+315
+00:25:12,320 --> 00:25:16,300
+Então o que que acontece? É a mesma coisa
+
+316
+00:25:16,440 --> 00:25:18,980
+que eu tiver uma porcentagem,
+
+317
+00:25:19,200 --> 00:25:24,000
+né? Sempre o total vai ser a soma, o total vai estar embaixo.
+
+318
+00:25:24,000 --> 00:25:27,880
+O maior número vai estar embaixo, porque você nunca vai poder passar de um.
+
+319
+00:25:27,880 --> 00:25:31,700
+Então só para encerrar e a gente passar para o teste,
+
+320
+00:25:32,040 --> 00:25:33,820
+vamos supor
+
+321
+00:25:34,200 --> 00:25:36,900
+que vocês estão assistindo o Teclab
+
+322
+00:25:40,160 --> 00:25:42,100
+e você tem
+
+323
+00:25:42,920 --> 00:25:45,179
+500 votos,
+
+324
+00:25:45,760 --> 00:25:47,820
+500 likes
+
+325
+00:25:48,600 --> 00:25:50,500
+e 80
+
+326
+00:25:51,080 --> 00:25:52,580
+dislikes,
+
+327
+00:25:55,560 --> 00:25:57,060
+né?
+
+328
+00:25:57,679 --> 00:26:02,500
+Então se você quiser saber a porcentagem de likes,
+
+329
+00:26:02,600 --> 00:26:05,460
+você tem 500
+
+330
+00:26:05,880 --> 00:26:13,520
+sobre 580. E se você quiser saber a porcentagem de dislikes, você tem 80 sobre
+
+331
+00:26:13,520 --> 00:26:16,620
+580. O total
+
+332
+00:26:16,720 --> 00:26:21,520
+sempre vai estar embaixo. Assim é fácil de você enxergar.
+
+333
+00:26:21,520 --> 00:26:25,020
+Você quer ver uma coisa? Faz 500 dividido por 580.
+
+334
+00:26:27,960 --> 00:26:29,460
+0,862.
+
+335
+00:26:29,600 --> 00:26:31,100
+0,862.
+
+336
+00:26:33,080 --> 00:26:36,440
+Essa é outra coisa que as pessoas precisam passar a enxergar.
+
+337
+00:26:36,440 --> 00:26:38,660
+Quando eu vejo 0,862,
+
+338
+00:26:40,120 --> 00:26:47,400
+nota que 0,1 é igual 10%. 0,2 é igual 20%.
+
+339
+00:26:47,400 --> 00:26:50,740
+Então 0,862 é 86,2%.
+
+340
+00:26:52,880 --> 00:26:56,060
+E faz 80 dividido por 580.
+
+341
+00:26:59,280 --> 00:27:01,460
+Dividido por 580.
+
+342
+00:27:02,240 --> 00:27:03,900
+Dá 0,1379.
+
+343
+00:27:04,160 --> 00:27:05,660
+0,1379.
+
+344
+00:27:05,800 --> 00:27:08,500
+Então aqui você tem 0,1379.
+
+345
+00:27:10,480 --> 00:27:13,580
+O que significa 13,79%.
+
+346
+00:27:16,040 --> 00:27:18,560
+Na verdade isso aqui foi arredondado.
+
+347
+00:27:18,560 --> 00:27:22,800
+Se você somar esse mais esse, quanto que você vai ter?
+
+348
+00:27:22,800 --> 00:27:26,880
+100% que é igual a 1. Vamos para o teste de fonte.
+
+349
+00:27:26,880 --> 00:27:28,980
+Espero ter ajudado.
+
+350
+00:27:30,440 --> 00:27:32,020
+O quê?
+
+351
+00:27:37,280 --> 00:27:41,179
+A fonte Gamemax vai para a linha de fogo.
+
+352
+00:27:45,679 --> 00:27:51,480
+Pessoal, vira aí. Só vai uma fonte Gamemax para a linha de fogo.
+
+353
+00:27:51,480 --> 00:27:52,980
+Cadê?
+
+354
+00:27:56,360 --> 00:27:59,020
+Ah, eu queria ver essa aqui.
+
+355
+00:28:01,000 --> 00:28:03,060
+Sabe por quê, meu?
+
+356
+00:28:03,640 --> 00:28:06,100
+Porque ela não é gold modular.
+
+357
+00:28:06,160 --> 00:28:08,140
+Queria ver uma modularzinha
+
+358
+00:28:09,280 --> 00:28:10,900
+de 750.
+
+359
+00:28:12,240 --> 00:28:13,840
+Por que que eu queria ver de 750?
+
+360
+00:28:13,840 --> 00:28:16,860
+Eu tinha só uma Montech de 650.
+
+361
+00:28:18,480 --> 00:28:23,040
+Então a gente ia comparar. No caso essa é uma fonte deve ser bem mais cara do que aquela
+
+362
+00:28:23,040 --> 00:28:25,419
+Montech. Cadê aquela Montech?
+
+363
+00:28:26,480 --> 00:28:30,419
+A gente tinha posto as duas para ver qual que ganha
+
+364
+00:28:30,480 --> 00:28:34,000
+e a e a Gamemax ganhou nos votos.
+
+365
+00:28:34,000 --> 00:28:38,240
+O pessoal escolheu a Gamemax, mas essa aqui eu queria agradecer o Giga Games, que é
+
+366
+00:28:38,240 --> 00:28:43,440
+um camarada muito legal, que ajudou, mandou várias fontes já para a gente testar.
+
+367
+00:28:43,440 --> 00:28:48,520
+Agradecer muito o Giga Games e dizer para vocês que eu não homologuei o Jackson, nem
+
+368
+00:28:48,520 --> 00:28:53,800
+ninguém aqui homologou nenhuma fonte que está publicada lá como homologadas pelo Teclab.
+
+369
+00:28:53,800 --> 00:28:56,560
+A gente só testa fonte, não homologa nada.
+
+370
+00:28:56,560 --> 00:29:00,360
+Espero que tenha sido legal a explicação que eu dei, não sei se foi, se vocês gostaram
+
+371
+00:29:00,360 --> 00:29:05,600
+ou não, mas eu vou seguindo aí pela linha sempre mais técnica possível.
+
+372
+00:29:05,600 --> 00:29:08,640
+E vou abrir a fonte aqui para a gente, né?
+
+373
+00:29:08,640 --> 00:29:12,659
+Está bonitinha aqui, lacradinha, para a gente poder
+
+374
+00:29:15,880 --> 00:29:18,179
+reganhar as fontes.
+
+375
+00:29:22,120 --> 00:29:26,720
+Então essa enquete foi feita no intervalo das lives e ficou lá na das lives e está no
+
+376
+00:29:26,720 --> 00:29:33,440
+e está gravado e está no publicada no Ela está publicada do canal.
+
+377
+00:29:33,440 --> 00:29:37,640
+do canal. Está lá. É só você entrar no canal que está lá publicado.
+
+378
+00:29:37,640 --> 00:29:40,240
+Eu até entro aqui, quer ver, ó.
+
+379
+00:29:40,240 --> 00:29:44,520
+Vou criar postagem aqui, ó. Eu entro aqui, olha, está publicado, qual fonte vai para
+
+380
+00:29:44,520 --> 00:29:46,800
+o teste na próxima live das 20 horas.
+
+381
+00:29:46,800 --> 00:29:54,580
+269 votos, 52% Game Max, olha aqui ó, mostra aqui ó, o pessoal ver que tá.
+
+382
+00:29:56,840 --> 00:30:00,920
+Opa, pera aí. Caiu o mouse aqui, aqui ó.
+
+383
+00:30:00,920 --> 00:30:02,660
+Mostra aí.
+
+384
+00:30:03,040 --> 00:30:08,700
+Pera aí. Deu pra ver? Tá publicada aqui ó.
+
+385
+00:30:09,320 --> 00:30:12,100
+Tá vendo? Fonte Game Max 52%
+
+386
+00:30:12,400 --> 00:30:14,740
+Fonte Montech 48%
+
+387
+00:30:15,160 --> 00:30:17,840
+Mostrei, mostrei. Mostrou? Acho que vou mostrar melhor né?
+
+388
+00:30:17,840 --> 00:30:19,720
+Mostrei pô. Mostrou dá pra ver aí?
+
+389
+00:30:19,720 --> 00:30:22,520
+Claro. Aí ó, tá no canal lá pessoal.
+
+390
+00:30:22,520 --> 00:30:26,120
+Só que agora vai começar, não posso ficar esperando, isso aqui já tá publicado há uma
+
+391
+00:30:26,120 --> 00:30:29,240
+hora. Tá publicado há uma hora já.
+
+392
+00:30:29,240 --> 00:30:33,120
+Então assim, não vou ficar esperando mais, você teve uma hora pra você votar.
+
+393
+00:30:33,120 --> 00:30:36,020
+Se você queria votar na outra
+
+394
+00:30:36,600 --> 00:30:39,600
+agora não dá mais, agora eu já também já abri essa.
+
+395
+00:30:39,600 --> 00:30:44,520
+E aí, vou mostrar o número de série lembrando que a gente viu ontem pela primeira vez
+
+396
+00:30:44,520 --> 00:30:46,900
+o número de série trocado.
+
+397
+00:30:50,920 --> 00:30:54,860
+Tá aqui ó, vamos ver se a Game Max também troca número.
+
+398
+00:31:01,440 --> 00:31:08,080
+Open box aí. Open box? Elas tão mandando todas as fontes Segura aqui um pouquinho.
+
+399
+00:31:08,080 --> 00:31:10,620
+Tão mandando todas as fontes com essa
+
+400
+00:31:11,640 --> 00:31:16,580
+com essa com esse plástico aqui Confere o número de série.
+
+401
+00:31:19,360 --> 00:31:24,320
+A gente só vai testar essa fonte, se o Caramujo, algum vagabundo trocar alguma coisa,
+
+402
+00:31:24,320 --> 00:31:29,140
+nós não temos nada com isso. Nós estamos testando esta unidade
+
+403
+00:31:29,160 --> 00:31:35,520
+apenas e só podemos certificar ela e a gente fala isso de todas pra que tenha a ciência.
+
+404
+00:31:35,520 --> 00:31:38,140
+105 72 né?
+
+405
+00:31:38,160 --> 00:31:43,220
+É o mesmo? É. Tá, a sacolinha segura aí Jackson.
+
+406
+00:31:45,160 --> 00:31:50,800
+Kit gamer. Kit gamer com a chavinha pra você desmontar a fonte, o ventilador, isso aqui
+
+407
+00:31:50,800 --> 00:31:55,840
+é pra trocar ventilador se quiser, quiser trocar capacitor, eles tão liberou né, trocar
+
+408
+00:31:55,840 --> 00:32:00,940
+capacitor? Diz que pode trocar capacitor da fonte, pra trocar tudo.
+
+409
+00:32:02,280 --> 00:32:04,360
+Cuidado pra não tomar choque na fonte.
+
+410
+00:32:04,360 --> 00:32:05,720
+Ronaldo, você acha que a gente vai tomar?
+
+411
+00:32:05,720 --> 00:32:08,760
+cabo padrão, pra cabo em português né?
+
+412
+00:32:08,760 --> 00:32:12,720
+Que pode mandar uns capacitores a mais se vocês precisar, o pessoal troca em casa.
+
+413
+00:32:12,720 --> 00:32:18,760
+pode pedir. Pessoal tá dando capacitor lá no, eles estão capacitor, dissipador, o que
+
+414
+00:32:18,760 --> 00:32:23,000
+você quiser. Ela vem com o cabo padrão, é, com o cabo em português.
+
+415
+00:32:23,000 --> 00:32:25,640
+Né? Cabo em português aí, opa.
+
+416
+00:32:25,640 --> 00:32:30,580
+Minha chave de fenda. E a chavinha, pochetezinho pra você levar pasta de dente e desodorante.
+
+417
+00:32:30,760 --> 00:32:37,200
+E aqui ó os cabos nativos dela aqui, originais, modulares.
+
+418
+00:32:37,200 --> 00:32:41,040
+Esse aqui é cabo de 1 mm tá? Cabo de 1 mm, bacana ó.
+
+419
+00:32:41,040 --> 00:32:43,560
+Da tomada é 1 mm, não é 0,75.
+
+420
+00:32:43,560 --> 00:32:47,160
+É bom ó, eles tão mandando o cabo bom, a gente ficou impressionado com o cabo da de
+
+421
+00:32:47,160 --> 00:32:54,380
+1250, não sabemos se vai passar mas não, vamos, vamos ver o Caramujo transpirando aqui.
+
+422
+00:32:56,280 --> 00:32:58,860
+Queria agradecer todos vocês
+
+423
+00:32:59,160 --> 00:33:06,400
+e e pedir que, é, a gente não pede muita coisa, pedir que vocês sempre ah, Jackson
+
+424
+00:33:06,400 --> 00:33:10,440
+precisa baixar um pouquinho a câmera, pedir que você sempre quando terminar a live,
+
+425
+00:33:10,440 --> 00:33:15,080
+deixa um comentário depois, porque agora todo mundo comenta, fala e tudo mais, mas se
+
+426
+00:33:15,080 --> 00:33:19,720
+você faz o comentário depois que terminou a live, você ajuda a gente no engajamento.
+
+427
+00:33:19,720 --> 00:33:24,360
+Vocês viram foi pouca gente que assistiu a live, fizemos uma live de quase 3 horas aí,
+
+428
+00:33:24,360 --> 00:33:28,880
+não teve muita gente, a gente não tem muita gente, mas tem um público muito valioso
+
+429
+00:33:28,880 --> 00:33:33,800
+que são formadores de opinião e muitos inclusive influenciadores que acompanham nosso
+
+430
+00:33:33,800 --> 00:33:38,400
+trabalho. Muito obrigado a presença de todos, se puder aí deixar seu like, tem mais
+
+431
+00:33:38,400 --> 00:33:43,520
+gente assistindo do que gente que deixou o seu gostei aí e se puder se inscrever no
+
+432
+00:33:43,520 --> 00:33:46,120
+nosso canal, vai dar uma força pra gente.
+
+433
+00:33:46,120 --> 00:33:49,340
+Jackson mete bronca lá.
+
+434
+00:33:54,240 --> 00:34:00,360
+Ó, eu tenho já uns, uns super chats aqui, eu já vou já vou agradecendo o Elivânio, muito
+
+435
+00:34:00,360 --> 00:34:04,880
+obrigado Elivânio pela força, participação aqui, por ter se tornado mais um membro do
+
+436
+00:34:04,880 --> 00:34:10,240
+nosso canal há 8 meses, então o cara que já, já acompanha a gente aí, muito obrigado
+
+437
+00:34:10,240 --> 00:34:13,440
+mesmo, grande abraço pra você Elivânio, estamos juntos.
+
+438
+00:34:13,440 --> 00:34:16,480
+Cadê o pix Caramujo? Ele fala.
+
+439
+00:34:16,480 --> 00:34:21,399
+Cadê o pix? Eu vou fazer. Cara, você sabe que meu, cara precisa Ronaldo, deixa eu só
+
+440
+00:34:21,399 --> 00:34:26,919
+fazer um, um adendo aqui, porque o gente tem um pessoal que é, que é, que é capcioso
+
+441
+00:34:26,919 --> 00:34:32,120
+aqui nessa live né? E eu acabei de falar que a gente ia mandar uns capacitores a mais
+
+442
+00:34:32,120 --> 00:34:36,140
+na fonte, já tem gente querendo saber qual, qual a marca.
+
+443
+00:34:36,200 --> 00:34:37,879
+Galera, não vai capacitor não tá?
+
+444
+00:34:37,879 --> 00:34:41,560
+Só vai, só Só vai a chavinha, chavinha de fenda, luvinha.
+
+445
+00:34:41,560 --> 00:34:44,159
+Cornell, tudo capacitor Cornell.
+
+446
+00:34:44,159 --> 00:34:48,679
+É aqueles de rosquear É Cornell, aqueles marca baratinha lá dos Estados Unidos, Cornell
+
+447
+00:34:48,679 --> 00:34:52,940
+é. Não conheço cara, de componente eu não sei.
+
+448
+00:34:53,440 --> 00:34:54,980
+Tem capacitores
+
+449
+00:34:55,040 --> 00:34:57,320
+Tô brincando, mas eles não vão dar não.
+
+450
+00:34:57,320 --> 00:35:00,820
+Tá aqui a fonte Game Max GX
+
+451
+00:35:00,920 --> 00:35:08,040
+850, boa olha, as GX todas que passaram por aqui foram boas, até agora todas elas
+
+452
+00:35:08,040 --> 00:35:12,800
+todas as séries GX, por enquanto tem mais alguma pra passar, vai passar mais uma agora,
+
+453
+00:35:12,800 --> 00:35:19,960
+todas elas foram bem projetos modernos achei bem legal os projetos de todas
+
+454
+00:35:19,960 --> 00:35:25,520
+é, a gente tá vendo LLC ressonante em todas todas cumpriram eficiência gold, todas,
+
+455
+00:35:25,520 --> 00:35:31,160
+todas, todas, todas as, é, as que a gente viu da Game Max foi bem legal, ficou faltando
+
+456
+00:35:31,160 --> 00:35:32,660
+aquele
+
+457
+00:35:32,800 --> 00:35:40,400
+aquele, aquele salzinho no fim que seria é, é, o desligamento da fonte em sobrecarga
+
+458
+00:35:40,400 --> 00:35:44,840
+tudo, mas aí a gente já, já explicou que a gente não desclassifica a fonte, recomendamos
+
+459
+00:35:44,840 --> 00:35:49,800
+que você assista Operação Lava Jato de fontes pra entender o por que que a gente utiliza
+
+460
+00:35:49,800 --> 00:35:55,240
+a sobrecarga, por que que a gente testa reserva de potência, os sistemas de supervisão,
+
+461
+00:35:55,240 --> 00:36:01,840
+mas não são uma promessa da empresa e assim, muitas fontes de muito boa qualidade não
+
+462
+00:36:01,840 --> 00:36:03,340
+desligam
+
+463
+00:36:03,359 --> 00:36:09,920
+descontrolam, queimam etc. Não é feita para trabalhar nessas condições, mas a gente
+
+464
+00:36:09,920 --> 00:36:15,000
+por padrão testa e verifica a reserva de potência, se ela vai desligar, se ela vai explodir
+
+465
+00:36:15,000 --> 00:36:18,480
+e se ela vai descontrolar, então quer dizer, alguns modelos fazem um comportamento,
+
+466
+00:36:18,480 --> 00:36:23,880
+outros fazem outro. É apenas uma sugestão, mas as, o comportamento de todos os modelos
+
+467
+00:36:23,880 --> 00:36:29,960
+GX que foram testados foram assim bastante positivos, a gente tem um, um posicionamento,
+
+468
+00:36:29,960 --> 00:36:36,760
+ficamos realmente impressionados com, é, a melhora, com a elevação do nível das fontes
+
+469
+00:36:36,760 --> 00:36:42,480
+Game Max que até então eram somente voltadas pra aquele custo benefício, custo benefício,
+
+470
+00:36:42,480 --> 00:36:48,400
+essas fontes não, a gente tá vendo projetos modernos inclusive LLC ressonante, DC DC,
+
+471
+00:36:48,400 --> 00:36:53,760
+capacitores aí de boa, ótima e até ótima qualidade, principalmente o primário, a fonte
+
+472
+00:36:53,760 --> 00:37:00,000
+que a gente testou agora há poucos momentos atrás aí, há 2 horas atrás, há 2 horas atrás
+
+473
+00:37:00,000 --> 00:37:04,240
+não, há 2 horas que o atrás já disse que é, é passado.
+
+474
+00:37:04,240 --> 00:37:09,380
+Que a gente testou há 2 horas é impressionante o capacitor cara
+
+475
+00:37:09,600 --> 00:37:16,400
+[ __ ] no capacitor, Nichicon enorme cara, os caras tão não tão não tão fazendo coisa
+
+476
+00:37:16,400 --> 00:37:24,480
+vagabunda, cabos AWG 16 em toda a fonte, até no cabo SATA, foi coisa bem
+
+477
+00:37:24,480 --> 00:37:29,240
+impressionou positivamente, então assim, a Game Max tem aí o nosso apoio, se quiser
+
+478
+00:37:29,240 --> 00:37:34,960
+seguir nisso aí, a gente só pode apoiar, porque realmente foram foi uma melhora assim,
+
+479
+00:37:34,960 --> 00:37:39,840
+um nível, uma elevação de nível da Game Max impressionante, fico, fico falando na frente
+
+480
+00:37:39,840 --> 00:37:43,600
+do, do Rodrigo, eu não recebo dinheiro pra falar isso.
+
+481
+00:37:43,600 --> 00:37:47,240
+E assim, eu fico, eu gosto de ver isso, eu fico animado.
+
+482
+00:37:47,240 --> 00:37:54,020
+Acredito, não sei, acredito que o Tec Lab tenha alguma parte de influência
+
+483
+00:37:54,040 --> 00:38:00,800
+e não só nessa marca, como vocês puderam ver, XPG aqui, vocês puderam ver a MSI se manifestando,
+
+484
+00:38:00,800 --> 00:38:06,560
+meu, várias, Cooler Master, mas nos últimos as últimas duas semanas, nada menos que
+
+485
+00:38:06,560 --> 00:38:13,640
+Cooler Master, é, MSI, XPG e Game Max se manifestando aqui com a gente, então
+
+486
+00:38:13,640 --> 00:38:18,440
+assim, nós somos totalmente neutros, acho que a gente teve alguma influência né, pelo
+
+487
+00:38:18,440 --> 00:38:21,560
+menos. Não, com certeza Ronaldo, isso aí é, isso aí é indiscutível.
+
+488
+00:38:21,560 --> 00:38:26,520
+E fico feliz dos caras estarem tomando e estarem produtos assim pra, pro consumidor.
+
+489
+00:38:26,520 --> 00:38:31,000
+Muito obrigado Clayton Flávio Valeu demais a presença, participação.
+
+490
+00:38:31,000 --> 00:38:36,600
+Aqui o Antônio Júlio fala, tenho uma EVGA 1000 G faz uns anos, uso com uma 3080 Ti da
+
+491
+00:38:36,600 --> 00:38:39,280
+Galax, será que aguenta uma 4090?
+
+492
+00:38:39,280 --> 00:38:43,359
+Não tem conector, eu sei porque nem existia esse conector nessa época.
+
+493
+00:38:43,359 --> 00:38:47,280
+E tem de 6 e de 8 pinos né, tem 6 e 8 pinos.
+
+494
+00:38:47,280 --> 00:38:54,359
+Veja eu acredito que a sua fonte seja um modelo feito pela Super Flower, é, a EVGA tem
+
+495
+00:38:54,359 --> 00:38:59,400
+uma parceria com a Super Flower acredito que esse seu modelo ainda seja um bom modelo
+
+496
+00:38:59,400 --> 00:39:04,600
+e aguente a sua fonte, eu não sei como que ela foi utilizada e se ela ainda está em
+
+497
+00:39:04,600 --> 00:39:09,680
+bom estado, ela teve alguma coisa que possa ter prejudicado a fonte, mas se ela for
+
+498
+00:39:09,680 --> 00:39:13,840
+uma fonte que nunca teve problema e tudo mais, é uma fonte bem construída, de uma boa
+
+499
+00:39:13,840 --> 00:39:21,580
+potência e assim, pra 3080 Ti da, se você pensar pra uma 4090, eu não sei como ela está.
+
+500
+00:39:21,640 --> 00:39:26,480
+Mas aí, como você é um cara que tem uma grana pra comprar uma 4090, que é uma placa
+
+501
+00:39:26,480 --> 00:39:27,980
+maravilhosa
+
+502
+00:39:28,040 --> 00:39:34,640
+se você me pergunta é, e eu não sei porque você já tem há uns anos talvez né, não tô
+
+503
+00:39:34,640 --> 00:39:37,720
+dizendo que não aguenta, por favor, se você disser que eu falei que eu não aguento é
+
+504
+00:39:37,720 --> 00:39:43,920
+mentira, mas talvez pensar em vender sua fonte, pegar uma, um modelo novo com o novo
+
+505
+00:39:43,920 --> 00:39:47,280
+conector e tudo seja uma boa ideia não sei.
+
+506
+00:39:47,280 --> 00:39:52,080
+Não sei como está sua fonte como você usou a temperatura as cargas e tudo mais mas fica
+
+507
+00:39:52,080 --> 00:39:56,100
+aí o meu ponto de vista quem tem uma quem compra uma 4090
+
+508
+00:39:56,400 --> 00:40:03,960
+Né é a placa mais poderosa que tem no mercado eu É gostaria de usar uma 4090 Com uma
+
+509
+00:40:03,960 --> 00:40:09,040
+uma fonte ATX novo com o cabo novo com o padrão novo mas se você não tiver não quer
+
+510
+00:40:09,040 --> 00:40:16,000
+dizer que não aguenta Né Você tem uma fonte poderosa e se acredito que seja até da SuperFlower
+
+511
+00:40:16,000 --> 00:40:20,360
+que é uma das marcas que eu mais respeito no mercado Muito obrigado Antônio Júnior a
+
+512
+00:40:20,360 --> 00:40:24,180
+presença participação um grande abraço estamos juntos
+
+513
+00:40:24,640 --> 00:40:28,740
+Jackson Mostra lá Liga
+
+514
+00:40:29,040 --> 00:40:31,760
+Você quer botar alguma promoção em jogo ô Rodrigo?
+
+515
+00:40:31,760 --> 00:40:34,140
+Eu não eu não ponho promoção
+
+516
+00:40:34,720 --> 00:40:40,780
+Eu não vendo nada Pessoal A gente vai doar 100 fontes de 1250
+
+517
+00:40:42,440 --> 00:40:46,400
+Para os primeiros é doação como que o que horas vai ser a doação?
+
+518
+00:40:46,400 --> 00:40:51,880
+É só passar lá em casa e pegar É passa na casa deixa o deixa o endereço aí Só tocar
+
+519
+00:40:51,880 --> 00:40:58,320
+a campainha lá que tá tá o as caixas tudo do lado Deixa o endereço aí É o Halloween
+
+520
+00:40:58,320 --> 00:41:02,960
+da fonte vai ficar a molecada que vai pegar doce É Papai Noel é É é só falar para pegar
+
+521
+00:41:02,960 --> 00:41:05,380
+Leva um doce e leva a fonte
+
+522
+00:41:06,000 --> 00:41:10,180
+Tá aí a fonte os cabos conectados Ela tem
+
+523
+00:41:11,120 --> 00:41:14,260
+É o CPU split né
+
+524
+00:41:15,080 --> 00:41:18,660
+CPU split de 4 mais 4 as duas pontas
+
+525
+00:41:19,000 --> 00:41:21,380
+E dois PCI split
+
+526
+00:41:23,840 --> 00:41:26,380
+Dois cabos PCI X split
+
+527
+00:41:26,600 --> 00:41:28,780
+Três cabos de
+
+528
+00:41:29,160 --> 00:41:32,260
+Sata e um cabo de molex
+
+529
+00:41:33,160 --> 00:41:37,980
+Um cabo de molex por exemplo tem três conectores no mesmo cabo
+
+530
+00:41:38,960 --> 00:41:40,940
+Vou pôr ali no teste
+
+531
+00:41:41,560 --> 00:41:46,980
+Deixa eu fazer uma só um comentário aqui também a respeito de Da embalagem
+
+532
+00:41:47,320 --> 00:41:54,160
+Pessoal perguntou se todas as fontes da linha GX da Gamemax vem com essa Com a bolsinha
+
+533
+00:41:54,160 --> 00:41:56,820
+com a luva né com a chave
+
+534
+00:41:57,000 --> 00:42:04,300
+Todas as fontes que são modulares da Gamemax então A linha GX a 650
+
+535
+00:42:04,520 --> 00:42:06,860
+750 850
+
+536
+00:42:07,160 --> 00:42:08,660
+A
+
+537
+00:42:08,680 --> 00:42:15,880
+1050 e 1250 todas essas vem nessa embalagem com a Com a pochete com
+
+538
+00:42:15,880 --> 00:42:23,600
+com a pochete né com a com a bolsinha ali com a chave etc E as fontes cabeada
+
+539
+00:42:23,600 --> 00:42:31,060
+a padrão Que é a 600 700 800 elas não acompanham É a chavinha
+
+540
+00:42:31,080 --> 00:42:37,920
+Esses mimos a mais né então é uma fonte que a gente procurou é dar uma dar uma economizada
+
+541
+00:42:37,920 --> 00:42:43,140
+vamos dizer assim até para ela chegar num num valor Realmente mais é
+
+542
+00:42:43,160 --> 00:42:51,000
+Mais acessível possível né levando em consideração que é uma fonte 80 plus gold com
+
+543
+00:42:51,000 --> 00:42:52,860
+Com outra proposta
+
+544
+00:42:53,160 --> 00:42:54,660
+Jackson
+
+545
+00:43:10,320 --> 00:43:14,960
+Será que passa meu acho que não vai passar tá na hora de você tomar uma bomba aqui ô
+
+546
+00:43:14,960 --> 00:43:16,460
+Rodrigo
+
+547
+00:43:17,360 --> 00:43:23,780
+Pessoal vamos fazer vamos fazer uma oração aí pensamento negativo para fonte não passar
+
+548
+00:43:26,560 --> 00:43:32,180
+É o pensamento negativo aí pessoal porque tá muita muita muita moleza aqui
+
+549
+00:43:32,560 --> 00:43:36,740
+Pensamento negativo todo mundo vai queimar vai queimar
+
+550
+00:43:38,080 --> 00:43:42,800
+Divertir mais a galera a galera gosta de escutar explosão você pensa Cara isso é tipo
+
+551
+00:43:42,800 --> 00:43:48,520
+de de jogo de futebol é a coisa mais a maior falsidade que existe é assim você vê uma
+
+552
+00:43:48,520 --> 00:43:53,040
+[ __ ] briga os caras tão quebrando tá todo mundo se matando dentro do campo e aí os
+
+553
+00:43:53,040 --> 00:43:57,480
+caras falando o o o repórter falando ai que coisa horrível que horrível tá todo mundo
+
+554
+00:43:57,480 --> 00:44:02,120
+babando todo mundo adorando ver se matando arrebentando e o caramba e o repórter estão
+
+555
+00:44:02,120 --> 00:44:07,880
+adorando também porque tá todo mundo assistindo né chama atenção o aumenta o público
+
+556
+00:44:07,880 --> 00:44:12,720
+da audiência para caramba né e os caras fingindo que não Que coisa feia que coisa feia
+
+557
+00:44:12,720 --> 00:44:17,880
+os caras quer ver pegar fogo mesmo os caras se matar dentro do estádio o jogador quebrar
+
+558
+00:44:17,880 --> 00:44:22,800
+é o cara quer ver o carro é a audiência É igual a gente a gente a gente quer ver a fonte
+
+559
+00:44:22,800 --> 00:44:27,460
+explodir cara O que importa é o engajamento fonte já perdeu a graça
+
+560
+00:44:29,200 --> 00:44:31,660
+Fonte é essa daqui ó
+
+561
+00:44:32,320 --> 00:44:34,980
+Gold 750 watts
+
+562
+00:44:36,800 --> 00:44:41,460
+Vamos ajustar aqui para 750 cumprir 87% de eficiência
+
+563
+00:44:44,320 --> 00:44:47,660
+Tá aí 21 mais 29 agora
+
+564
+00:44:48,600 --> 00:44:50,100
+756
+
+565
+00:44:51,920 --> 00:44:53,420
+755
+
+566
+00:44:55,359 --> 00:44:56,859
+53
+
+567
+00:44:58,280 --> 00:44:59,780
+51
+
+568
+00:45:01,080 --> 00:45:02,580
+750
+
+569
+00:45:06,800 --> 00:45:11,980
+Começou aí com 87 Já pode usar Pode sair meu
+
+570
+00:45:12,960 --> 00:45:15,859
+Aí 21 mais 29
+
+571
+00:45:20,240 --> 00:45:22,540
+O ripple tá lá em
+
+572
+00:45:23,280 --> 00:45:24,780
+31
+
+573
+00:45:25,920 --> 00:45:27,740
+Linha de 12
+
+574
+00:45:29,680 --> 00:45:31,580
+E é isso aí
+
+575
+00:45:49,320 --> 00:45:50,940
+Vai funcionar?
+
+576
+00:45:51,040 --> 00:45:52,580
+Tá funcionando
+
+577
+00:45:53,160 --> 00:45:59,800
+Ó lá vamos ver Funcionou? Funcionou 750 Já tá ali um minuto Deu?
+
+578
+00:45:59,800 --> 00:46:04,700
+Um minuto já tá um minuto rodando Pode desligar Pode desligar?
+
+579
+00:46:05,240 --> 00:46:07,540
+Ô Burt desliga a energia
+
+580
+00:46:07,600 --> 00:46:11,540
+Desliga o disjuntor aí Burt vou derrubar a live
+
+581
+00:46:11,640 --> 00:46:14,460
+Chega né Tá bom?
+
+582
+00:46:14,760 --> 00:46:18,660
+Acabou a live Isso a gente vai terminar a live aí agora
+
+583
+00:46:21,760 --> 00:46:27,040
+Fonte já Caramujo não tá transpirando mais ele tá feliz acho Ele falou já passou uma
+
+584
+00:46:27,040 --> 00:46:28,540
+né
+
+585
+00:46:29,040 --> 00:46:33,640
+Pessoal ó o pessoal tava falando bem do caramujo tem várias pessoas falando bem do caramujo
+
+586
+00:46:33,640 --> 00:46:37,760
+que ele é um cara legal e tudo vocês não sabem como o cara porque é assim o cara meu
+
+587
+00:46:37,760 --> 00:46:43,160
+você não vai achar um picareta na terra um ladrão vagabundo tal Que ele se mostra o
+
+588
+00:46:43,160 --> 00:46:47,120
+que ele fala que ele é vagabundo ladrão picareta entendeu?
+
+589
+00:46:47,120 --> 00:46:52,800
+Sempre tem uma boa retórica sempre Né Então assim vocês não conhecem o caramujo então
+
+590
+00:46:52,800 --> 00:46:58,380
+ó cuidado você pensa o que o cara vem aqui e tal explora doa 1,90
+
+591
+00:46:58,440 --> 00:47:03,040
+Entendeu? E vai aumentar o preço de vocês vocês ficam torcendo por isso que eu falei
+
+592
+00:47:03,040 --> 00:47:07,700
+torce para queimar torce para queimar que aí o preço não sobe
+
+593
+00:47:07,760 --> 00:47:12,040
+Aí se passa aí os caras usam daqui a pouco tão colocando daqui a pouco a Gamemax vai
+
+594
+00:47:12,040 --> 00:47:18,960
+lá e coloca homologada pelo Teclab É Não testada pelo Teclab Ah bom testada é tudo bem
+
+595
+00:47:18,960 --> 00:47:25,840
+vai testada foi né testada Cuidado hein cuidado vocês tomam cuidado Ó bom vamos lá vou
+
+596
+00:47:25,840 --> 00:47:29,680
+seguindo as perguntas aqui o Jackson já começou lá mostra que tá a potência lá você
+
+597
+00:47:29,680 --> 00:47:35,440
+mostrou que tá o negócio não o pessoal vai pensar Tá 21 e 29 já tá rodando 750 watts
+
+598
+00:47:35,440 --> 00:47:39,060
+quer mostrar que tá 750 lá? Mostra
+
+599
+00:47:43,000 --> 00:47:49,359
+Mostra atenção temperatura ambiente 24.6 ó faz o Faz seu trabalho Jackson Seu trabalho
+
+600
+00:47:49,359 --> 00:47:52,060
+Jackson Tá vou mostrar
+
+601
+00:47:56,080 --> 00:48:01,520
+750 Ela precisa de entre entre 10 e 15 minutos nota que a linha de 12 que eu expliquei
+
+602
+00:48:01,520 --> 00:48:08,800
+para vocês não vale porcaria nenhuma né As as tensões tão todas Bem boas né próximas
+
+603
+00:48:08,800 --> 00:48:14,940
+Né a gente tá acima dos 11.7 que eu expliquei para vocês tá quase em 12 tá em 11.9
+
+604
+00:48:15,040 --> 00:48:17,580
+Então estão ótimas as tensões
+
+605
+00:48:18,480 --> 00:48:25,640
+Todas muito próximas de 5 3.3 e aí a gente tem também A condição de 87
+
+606
+00:48:25,640 --> 00:48:28,900
+e alguma coisa e ela precisa cumprir os 87%
+
+607
+00:48:28,920 --> 00:48:34,120
+mas se a gente precisa desses minutos para estabilizar o Jackson vai abaixar um pouco
+
+608
+00:48:34,120 --> 00:48:36,660
+a tensão tá 116
+
+609
+00:48:36,960 --> 00:48:44,120
+O padrão é 115 volts a gente usou o variac Para manter a a tensão de entrada
+
+610
+00:48:44,120 --> 00:48:51,760
+no mais próximo possível de 115 ela como ela é alternada né ela vai Se movimentando
+
+611
+00:48:51,760 --> 00:48:57,640
+lá ela não fica cravada né mas ela até mantém lá o padrão agora tá 115 volts e vamos
+
+612
+00:48:57,640 --> 00:49:02,300
+ler as E aqui temos o ripple na linha de 12 30 milivolts
+
+613
+00:49:03,000 --> 00:49:05,020
+Na linha de 5
+
+614
+00:49:06,040 --> 00:49:07,540
+7.2
+
+615
+00:49:08,320 --> 00:49:11,020
+Vocês viram que o 30 nossa
+
+616
+00:49:11,800 --> 00:49:19,280
+De excelência né então por enquanto Se ela não queimar E na 5 V standby 10 milivolts
+
+617
+00:49:19,280 --> 00:49:26,840
+11 Tão todas as Tensões de ripple aí Lembrando que é uma fonte gold né 750
+
+618
+00:49:26,840 --> 00:49:30,660
+watts gold é 87% que ela tem que manter
+
+619
+00:49:30,680 --> 00:49:33,060
+Com 100% de carga
+
+620
+00:49:33,280 --> 00:49:39,580
+Então vamos lá agora a gente tem aqui um camarada que chama Tijoga.
+
+621
+00:49:40,200 --> 00:49:45,040
+Tijoga, muito obrigado a doação enorme que você fez para a gente, a força que você está
+
+622
+00:49:45,040 --> 00:49:50,520
+dando aí para o nosso canal e a participação principalmente que você está tendo aqui
+
+623
+00:49:50,520 --> 00:49:53,360
+com a gente no nosso na nossa live.
+
+624
+00:49:53,360 --> 00:49:58,040
+E aí Tech Lab, parabéns pelo grande trabalho, nós que agradecemos aqui fazendo com clareza
+
+625
+00:49:58,040 --> 00:50:02,400
+e dedicação. Comprei uma 40 60 TI da Galax.
+
+626
+00:50:02,400 --> 00:50:06,240
+Muito obrigado pela confiança na na marca que a gente representa.
+
+627
+00:50:06,240 --> 00:50:09,000
+Ah, você pode contar sempre com o suporte da gente.
+
+628
+00:50:09,000 --> 00:50:13,360
+É uma placa incrível, encontrei um pequeno botão nele e no manual não fala o que é.
+
+629
+00:50:13,360 --> 00:50:15,680
+Poderia me falar o que seria?
+
+630
+00:50:15,680 --> 00:50:19,840
+Provavelmente você está falando de um botão pequeno que se encontra na lateral da placa
+
+631
+00:50:19,840 --> 00:50:22,880
+de vídeo que serve para ligar e desligar o LED.
+
+632
+00:50:22,880 --> 00:50:27,080
+Tem gente que quer ligar ou desligar o LED, ela tem um LEDzinho, você consegue nesse
+
+633
+00:50:27,080 --> 00:50:32,020
+botãozinho, se é o botão que eu que eu estou acreditando.
+
+634
+00:50:32,120 --> 00:50:36,200
+É um clique que você tem, é um botãozinho para ligar o LED.
+
+635
+00:50:36,200 --> 00:50:41,080
+Então, Tijoga, muito obrigado a força que você está dando, um grande abraço, estamos
+
+636
+00:50:41,080 --> 00:50:45,760
+juntos, valeu demais. O André Rainbow 70 Plus de novo aqui dando uma força.
+
+637
+00:50:45,760 --> 00:50:50,080
+Ronaldo, na Tech nos últimos meses está havendo uma escassez de alguns modelos de fontes
+
+638
+00:50:50,080 --> 00:50:53,520
+nas principais lojas. Algum motivo especial para isso?
+
+639
+00:50:53,520 --> 00:50:55,020
+Realmente
+
+640
+00:50:55,240 --> 00:51:01,640
+ah, tivemos aí uma mudança no cenário de fonte de alimentação e também uma elevação
+
+641
+00:51:01,640 --> 00:51:05,440
+de nível, que antes era muita fonte de 500 e agora a gente se habituou a vender fontes
+
+642
+00:51:05,440 --> 00:51:09,820
+de mais potência vendendo mais facilmente.
+
+643
+00:51:10,160 --> 00:51:15,560
+Mas assim, eu acho que teve uma mudança no cenário, mas existe ainda bastante disponibilidade,
+
+644
+00:51:15,560 --> 00:51:22,600
+logicamente muita porcaria no mercado e ah, infelizmente muitos fabricantes
+
+645
+00:51:22,600 --> 00:51:27,240
+alterando componentes internos, mudando, piorando fontes.
+
+646
+00:51:27,240 --> 00:51:30,060
+Uma vez que nós não temos uma
+
+647
+00:51:30,240 --> 00:51:33,800
+uma rigorosidade em relação a isso.
+
+648
+00:51:33,800 --> 00:51:38,920
+Vou dar um exemplo, não não vou falar de política, mas eu sei que muita gente vai levar
+
+649
+00:51:38,920 --> 00:51:41,020
+isso para o lado político.
+
+650
+00:51:41,240 --> 00:51:42,980
+Por que
+
+651
+00:51:43,080 --> 00:51:45,680
+que tem tanto crime no Brasil?
+
+652
+00:51:45,680 --> 00:51:49,560
+Por que que se rouba tanto? Por que que se mata tanto?
+
+653
+00:51:49,560 --> 00:51:51,600
+Por que que temos tanto problema?
+
+654
+00:51:51,600 --> 00:51:56,380
+Não vou nem julgar quem é o presidente, quem não é, quem estava, quem não está.
+
+655
+00:51:57,280 --> 00:52:01,620
+Mas logicamente existe um fator
+
+656
+00:52:01,880 --> 00:52:07,760
+que a gente fala: "Ah, condição de vida, as desigualdades sociais" e tudo que você puder
+
+657
+00:52:07,760 --> 00:52:09,260
+falar.
+
+658
+00:52:09,360 --> 00:52:12,420
+Mas eu sou mais
+
+659
+00:52:12,680 --> 00:52:17,560
+corte direto. Porque não tem punição adequada.
+
+660
+00:52:17,560 --> 00:52:22,880
+Veja bem. Vou dar um exemplo para você, eu conheço bem um monte, conheço 18 países,
+
+661
+00:52:22,880 --> 00:52:25,040
+você não vê assalto na China.
+
+662
+00:52:25,040 --> 00:52:29,680
+Por quê? Porque lá, meu amigo, você está ferrado se assaltar.
+
+663
+00:52:29,680 --> 00:52:35,480
+Você vai num país não precisa ser na China, você pega um país árabe que os caras cortam
+
+664
+00:52:35,480 --> 00:52:38,960
+a mão se você roubar. Estou te dando um exemplo da punição.
+
+665
+00:52:38,960 --> 00:52:43,320
+Não só é só ilustrativo, eu não estou indo para o lado político.
+
+666
+00:52:43,320 --> 00:52:48,960
+Então assim, nós não temos nenhum tipo de punição para quem vende uma fonte e promete
+
+667
+00:52:48,960 --> 00:52:52,660
+A e entrega B. Como não existe punição
+
+668
+00:52:52,680 --> 00:52:55,760
+não existe rigorosidade, é só isso que eu quero dizer.
+
+669
+00:52:55,760 --> 00:52:58,300
+Então assim, se o
+
+670
+00:52:58,840 --> 00:53:05,480
+se o estereótipo utilizado é o 80 Plus, que é o que vale, que é os caras falam que a
+
+671
+00:53:05,480 --> 00:53:10,280
+fonte de qualidade é 80 Plus e não olha nem o que tem dentro, nem descreve o que tem
+
+672
+00:53:10,280 --> 00:53:15,760
+dentro e o cara pega aquele selo e pode mudar o que ele quiser aí você já vê.
+
+673
+00:53:15,760 --> 00:53:20,640
+Então assim, eu acho que tem o mercado das fontes, o mercado dos ventiladores, das pastas
+
+674
+00:53:20,640 --> 00:53:28,480
+térmicas, dos hidro coolers, são mercados prostituídos de porcaria e travestidas
+
+675
+00:53:28,480 --> 00:53:31,960
+de coisa boa. Então, o cara compra, ele acha que ele é.
+
+676
+00:53:31,960 --> 00:53:37,000
+Tem muita coisa boa realmente, tem fabricantes e produtos que respeitam o consumidor,
+
+677
+00:53:37,000 --> 00:53:42,600
+mas está cheio de porcaria atrapalhando o mercado, prometendo que não cumpre.
+
+678
+00:53:42,600 --> 00:53:46,920
+É isso que é o ponto de vista pessoal que eu tenho, que eu te falo com o direito que
+
+679
+00:53:46,920 --> 00:53:51,720
+eu tenho, acho que pelo menos o direito de liberdade de expressão por enquanto.
+
+680
+00:53:51,720 --> 00:53:57,120
+Um grande abraço Rainbow 70 Plus, estamos juntos e é mais ou menos isso.
+
+681
+00:53:57,120 --> 00:54:01,000
+Ah, valeu demais, é o André sempre dando uma força.
+
+682
+00:54:01,000 --> 00:54:04,600
+O Tech YTB, parabéns Tech Lab e Ronaldo pelas lives.
+
+683
+00:54:04,600 --> 00:54:10,680
+Novamente Tech YTB, nós que agradecemos você, sua presença, sua participação.
+
+684
+00:54:10,680 --> 00:54:13,640
+Eu vou ler mais uma aqui, ó, depois eu leio o resto.
+
+685
+00:54:13,640 --> 00:54:16,200
+Ah. Tem mais um minuto. Tem mais um minuto?
+
+686
+00:54:16,200 --> 00:54:18,640
+Então eu vou ler aqui. Daniel Oliveira.
+
+687
+00:54:18,640 --> 00:54:24,680
+Tenho uma dúvida aqui. Uma fonte minha da Gamemax ah, não me lembro o modelo, mas era
+
+688
+00:54:24,680 --> 00:54:30,800
+PFC ativo quando ligava o chuveiro ela desligava e a que eu que tenho da Corsair nunca
+
+689
+00:54:30,800 --> 00:54:33,640
+aconteceu isso. O que pode ser?
+
+690
+00:54:33,640 --> 00:54:39,800
+Eu acredito que possa ser problema de aterramento de você, de um sistema de de proteção
+
+691
+00:54:39,800 --> 00:54:43,840
+ou de digamos, de isolamento magnético que tenha na fonte.
+
+692
+00:54:43,840 --> 00:54:46,060
+Isso, eu acho que é isso, Jackson.
+
+693
+00:54:47,720 --> 00:54:54,900
+É, o que acontecia e e ele caía, desligava, quando ele ligava o chuveiro ela desligava.
+
+694
+00:54:55,600 --> 00:54:59,580
+Então, isso daí tem a ver com a ligação elétrica.
+
+695
+00:55:00,920 --> 00:55:04,180
+Então, mas eu acho acho que é aterramento, né?
+
+696
+00:55:04,800 --> 00:55:10,520
+Pode ser falta do neutro adequado, pode ser uma rede isolada, tem que ligar no PC.
+
+697
+00:55:10,520 --> 00:55:13,520
+Tinha que analisar seu seu sua instalação.
+
+698
+00:55:13,520 --> 00:55:18,359
+saber sem olhar. É e ele dá mais uma dica aqui, com a Corsair nunca acontece.
+
+699
+00:55:18,359 --> 00:55:23,560
+Possivelmente o sistema de proteção da Corsair seja mais mais avançado.
+
+700
+00:55:23,560 --> 00:55:27,440
+Então você está falando que ela eu não sei qual modelo que é, mas a Corsair tem uns
+
+701
+00:55:27,440 --> 00:55:30,359
+Corsair tem uns modelos bacanas aí.
+
+702
+00:55:30,359 --> 00:55:35,120
+Possivelmente ela tem algum tipo de proteção para esse tipo de de situação.
+
+703
+00:55:35,120 --> 00:55:40,800
+Está bom? Então, Daniel Oliveira, muito obrigado pela doação aí, pela participação comentário
+
+704
+00:55:40,800 --> 00:55:42,920
+aqui no nosso canal. Um grande abraço.
+
+705
+00:55:42,920 --> 00:55:44,620
+João Cavalete.
+
+706
+00:55:45,720 --> 00:55:50,960
+Ah. Galax Omega, vai ter luvinha, chavinha e pulseira?
+
+707
+00:55:50,960 --> 00:55:54,600
+Não sei. Mas eu acho que não.
+
+708
+00:55:54,600 --> 00:56:00,480
+A fonte é bem simples e se a gente assim, no ponto de vista bem legal que eles puseram
+
+709
+00:56:00,480 --> 00:56:06,500
+de mandar luvinha e tudo, é legal, mas eu acho que isso é mais para o público do Rodrigo.
+
+710
+00:56:06,760 --> 00:56:09,880
+Para o pessoal 4K, né? [ __ ] isso aí.
+
+711
+00:56:09,880 --> 00:56:12,680
+Não olha ali aí, nossa, você vai se impressionar, cara.
+
+712
+00:56:12,680 --> 00:56:14,460
+Com o quê? Com
+
+713
+00:56:14,800 --> 00:56:17,240
+Os 90 veio tudo uma vez, velho.
+
+714
+00:56:17,240 --> 00:56:22,560
+Nossa. Então, mas não vai ter luvinha, eu acho que não vai ter luvinha, vai ser só a
+
+715
+00:56:22,560 --> 00:56:30,000
+fonte também não é é um projeto diferente desse projeto, é um projeto legal, bem bacana
+
+716
+00:56:30,000 --> 00:56:32,780
+mas vamos ter aí uma novidade
+
+717
+00:56:33,200 --> 00:56:36,720
+e a gente vai ter as fontes Tech Lab, pessoal.
+
+718
+00:56:36,720 --> 00:56:40,540
+E assim vai ser para arrebentar, meu.
+
+719
+00:56:42,640 --> 00:56:43,840
+Fonte da gente vai ser para o quê?
+
+720
+00:56:43,840 --> 00:56:46,520
+Porque para passar na fonte da gente tem que passar.
+
+721
+00:56:46,520 --> 00:56:52,280
+E assim é difícil, né? Você vai ter que passar, vai ter que ter preço, vai ter que ter
+
+722
+00:56:52,280 --> 00:56:56,400
+vai ser mas a gente teve muita proposta, pessoal.
+
+723
+00:56:56,400 --> 00:57:01,120
+Vocês não sabem que fabricantes e e empresas legais e grandes vieram para a gente para
+
+724
+00:57:01,120 --> 00:57:04,400
+fazer proposta, porque fala assim: "Vocês são os caras e tal, vamos lançar".
+
+725
+00:57:04,400 --> 00:57:08,680
+E assim, acreditem, não é para a gente a gente não está fazendo isso para a gente ganhar
+
+726
+00:57:08,680 --> 00:57:12,580
+dinheiro, mas a gente acha que a gente ah
+
+727
+00:57:13,280 --> 00:57:15,240
+a gente vem a reconhecimento.
+
+728
+00:57:15,240 --> 00:57:20,440
+Porque o dia que tiver uma fonte Tech Lab, porque muitos de vocês pediram, a gente não
+
+729
+00:57:20,440 --> 00:57:25,640
+é pelo não é dinheiro, eu não a gente não negocia venda de certificação.
+
+730
+00:57:25,640 --> 00:57:30,520
+Mas assim, eu acho que é reconhecimento, a gente tem realmente é a das pessoas que estão
+
+731
+00:57:30,520 --> 00:57:35,240
+aqui, mesmo se não venda muito, alguma coisa, mas eu acho que muita gente vai querer.
+
+732
+00:57:35,240 --> 00:57:37,340
+Eu eu acho
+
+733
+00:57:37,560 --> 00:57:43,680
+que dentro do público que conhece e entende nós temos mais força do que, por exemplo,
+
+734
+00:57:43,680 --> 00:57:45,300
+uma 80
+
+735
+00:57:46,760 --> 00:57:51,640
+Plus. Para quem entende, fala assim: "Eu prefiro pegar uma fonte que vocês testaram
+
+736
+00:57:51,640 --> 00:57:54,760
+e viram e abriram aqui do que uma fonte que eu compro e que tem 80 Plus".
+
+737
+00:57:54,760 --> 00:58:00,400
+Eu acho. E olha que o 80 Plus tem muita força no mercado, principalmente com distribuidores
+
+738
+00:58:00,400 --> 00:58:03,640
+e lojas. Então assim, vai ter a fonte Tech Lab.
+
+739
+00:58:03,640 --> 00:58:08,720
+A gente quer fazer, vamos fazer, temos propostas legais e não é proposta para ganhar
+
+740
+00:58:08,720 --> 00:58:11,200
+dinheiro, vocês sabem que eu não venderia minha opinião.
+
+741
+00:58:11,200 --> 00:58:15,880
+Eu já ganho bem, eu ganho bem da empresa que eu trabalho, muito bem.
+
+742
+00:58:15,880 --> 00:58:20,240
+E e cara, eu trabalho com o que eu gosto, eu acho que isso já basta.
+
+743
+00:58:20,240 --> 00:58:22,040
+Vamos para o para o teste, depois eu leio.
+
+744
+00:58:22,040 --> 00:58:24,260
+Paramos no João Cavalete.
+
+745
+00:58:24,480 --> 00:58:26,380
+Vamos para os resultados.
+
+746
+00:58:27,640 --> 00:58:31,720
+Ah, a pessoa pode não acreditar e falar: "Eu não estou nem aí", porque a gente está
+
+747
+00:58:31,720 --> 00:58:33,200
+fazendo negócio aqui de graça, entendeu?
+
+748
+00:58:33,200 --> 00:58:36,120
+Ah, não quer acreditar, acha que vendeu, acha que é ruim.
+
+749
+00:58:36,120 --> 00:58:39,120
+Você está se a pessoa achar: "Não, está mentindo para vender".
+
+750
+00:58:39,120 --> 00:58:42,920
+Faz o seguinte, joga no teste loader, compra, manda manda para a Cybenetics, porque
+
+751
+00:58:42,920 --> 00:58:47,480
+vai ter Cybenetics, né? Então, logicamente você tem o produto da gente na certificação
+
+752
+00:58:47,480 --> 00:58:52,340
+na Cybenetics, não na 80 Plus, com certeza não vai ter 80 Plus.
+
+753
+00:58:52,600 --> 00:58:57,540
+14 minutos aí. 14 minutos, roubamos o caramujo.
+
+754
+00:58:57,680 --> 00:59:04,020
+Mas é de 10 a 15, né? Então a gente está no padrão, temperatura 24.6
+
+755
+00:59:04,880 --> 00:59:07,320
+graus Celsius. Está segurando aí.
+
+756
+00:59:07,320 --> 00:59:10,040
+Segurando. 751 W para dar aquela força.
+
+757
+00:59:10,040 --> 00:59:14,400
+751 W para roubar. Desce um W aí, não pode roubar não, Jackson.
+
+758
+00:59:14,400 --> 00:59:19,140
+Tem que ser justo. Apesar dos caras não merecerem.
+
+759
+00:59:23,440 --> 00:59:27,980
+A gente tem lá a tensão próxima de 115 V.
+
+760
+00:59:28,080 --> 00:59:33,640
+Como vocês podem ver, a gente tem as tensões estão todas muito boas.
+
+761
+00:59:33,640 --> 00:59:40,240
+4.9, 4.88, a pior tensão de 5, 3.21 também muito próximo, né?
+
+762
+00:59:40,240 --> 00:59:43,520
+A gente tem as as tolerâncias de 5 e 10%.
+
+763
+00:59:43,520 --> 00:59:48,980
+E aí, bem acima da nossa linha de corte, que é o 11.7, a 11.93,
+
+764
+00:59:49,040 --> 00:59:53,120
+próximas de 12 V, todas as tensões boas.
+
+765
+00:59:53,120 --> 00:59:56,700
+A eficiência rodando aí 87.1,
+
+766
+00:59:56,720 --> 01:00:02,420
+ela tem que prometer 87, tava 87.2, ela deve tá 87.15,
+
+767
+01:00:02,640 --> 01:00:05,220
+porque ela tá variando entre 87.87.2.
+
+768
+01:00:06,400 --> 01:00:09,880
+Passou na eficiência. Uma folga pequena, né?
+
+769
+01:00:09,880 --> 01:00:13,000
+Mas um pouquinho de folga, lá 87.2 agora.
+
+770
+01:00:13,000 --> 01:00:18,440
+Então ela passou na eficiência cumprindo a sua obrigação de uma eficiência Gold, que
+
+771
+01:00:18,440 --> 01:00:21,460
+é uma eficiência já alta. 99.9%
+
+772
+01:00:22,480 --> 01:00:26,720
+de fator de potência, também o fator de potência é fácil de conquistar.
+
+773
+01:00:26,720 --> 01:00:32,480
+Fonte com PFC ativo em 115 V, não é uma uma característica difícil de alcançar, está
+
+774
+01:00:32,480 --> 01:00:36,540
+ótimo a o fator de potência 99.9.
+
+775
+01:00:36,800 --> 01:00:40,440
+Temos aí todas as informações aprovadas por enquanto.
+
+776
+01:00:40,440 --> 01:00:43,320
+Agora o ripple na linha de 12.
+
+777
+01:00:43,320 --> 01:00:50,960
+12 V. 30.8, 30.5 mV. Na nossa linha de excelência,
+
+778
+01:00:50,960 --> 01:00:55,800
+né? Então a gente tem abaixo dos 60 mV, a gente aprova.
+
+779
+01:00:55,800 --> 01:00:58,840
+Dos 30 pra baixo, a gente já considera bom.
+
+780
+01:00:58,840 --> 01:01:05,160
+Então o ripple da fonte bem agradável aí, bem próximo de 30 mV, que é a nossa linha
+
+781
+01:01:05,160 --> 01:01:13,120
+de corte pra uma fonte ah GX aí Gold, tá passando aí bastante honradamente.
+
+782
+01:01:13,120 --> 01:01:20,200
+Então 30 mV. Linha de 5. Na linha de 5, abaixo de 35, abaixo de 50 mV, bem
+
+783
+01:01:20,200 --> 01:01:22,600
+baixo o ripple na linha de 5, tá excelente.
+
+784
+01:01:22,600 --> 01:01:24,380
+7 e 8.
+
+785
+01:01:24,680 --> 01:01:29,360
+E na linha de 3.3. 3.3 também excelente o ripple.
+
+786
+01:01:29,360 --> 01:01:36,920
+Na 5 V standby. Na 5 V standby, também excelente, todos abaixo de 50 mV e todos abaixo
+
+787
+01:01:36,920 --> 01:01:40,800
+da nossa linha de corte de 30 mV, que eu expliquei no começo da live.
+
+788
+01:01:40,800 --> 01:01:45,880
+E lá, em torno de 30.4, 30.5 mV.
+
+789
+01:01:45,880 --> 01:01:48,680
+Na linha principal, o que é bom.
+
+790
+01:01:48,680 --> 01:01:50,420
+Ela passou
+
+791
+01:01:50,600 --> 01:01:52,320
+tranquilo aí todas as informações.
+
+792
+01:01:52,320 --> 01:01:56,060
+Agora vamos ver a temperatura da fonte.
+
+793
+01:01:56,160 --> 01:02:01,460
+Caramujo sorrindo aí, feliz. Caramujo no super chat.
+
+794
+01:02:01,880 --> 01:02:07,140
+Caramujo no super chat. Eu vou fazer aquele esquema ali, pedir de volta.
+
+795
+01:02:09,000 --> 01:02:12,380
+A temperatura da fonte está em 103.
+
+796
+01:02:15,360 --> 01:02:16,860
+103º.
+
+797
+01:02:17,880 --> 01:02:20,100
+A gente viu lá 103.
+
+798
+01:02:21,040 --> 01:02:25,360
+A temperatura no hotspot, pra quem não viu a live passada, eu vou explicar, o Jackson
+
+799
+01:02:25,360 --> 01:02:30,200
+vai jogar mais 75 W, nós vamos pra 825 W.
+
+800
+01:02:30,200 --> 01:02:32,600
+Testar a fonte em sobrecarga.
+
+801
+01:02:32,600 --> 01:02:36,300
+A sobrecarga agora, vira aqui pra mim.
+
+802
+01:02:36,560 --> 01:02:43,680
+Você joga lá os 25. Sobrecarga agora é obrigatória 75 W da engenharia, necessário
+
+803
+01:02:43,680 --> 01:02:49,960
+o fator de segurança. Fator de segurança 10% padrão Cybernetics, padrão Techlab, é obrigatório
+
+804
+01:02:49,960 --> 01:02:57,440
+fazer. A temperatura que tava em 104, 105, a gente teve a mesma observação da ah
+
+805
+01:02:57,440 --> 01:03:00,700
+fonte passada que a gente testou a 1250.
+
+806
+01:03:01,280 --> 01:03:07,360
+Ela tava 111º, foi para 118. Pra gente saber, a nossa medição não é entrada e saída
+
+807
+01:03:07,360 --> 01:03:09,800
+de ar como Cybernetics, que mede o delta.
+
+808
+01:03:09,800 --> 01:03:15,240
+É o hotspot. Pra saber se o hotspot está próximo ou não de colapso, de algum problema,
+
+809
+01:03:15,240 --> 01:03:17,240
+temos que trabalhar a sobrecarga.
+
+810
+01:03:17,240 --> 01:03:22,140
+Se 110% de carga ela tiver uma elevação considerável,
+
+811
+01:03:22,320 --> 01:03:28,160
+significa que ela estava numa situação ruim, que ela tava apertada e que essa situação
+
+812
+01:03:28,160 --> 01:03:29,740
+de 104º
+
+813
+01:03:30,400 --> 01:03:33,520
+é uma situação que já passa a a oferecer risco.
+
+814
+01:03:33,520 --> 01:03:38,240
+Mas se ela tiver uma diferença de temperatura que não for muito grande, a gente considera
+
+815
+01:03:38,240 --> 01:03:44,080
+que apesar de 104º ser uma temperatura alta, não é uma temperatura de risco.
+
+816
+01:03:44,080 --> 01:03:51,120
+Porque o componente retificador, bobina, aquela região ali da retificação, é muito quente
+
+817
+01:03:51,120 --> 01:03:54,960
+e os componentes aguentam temperaturas mais altas do que isso.
+
+818
+01:03:54,960 --> 01:03:59,940
+Vamos olhar agora como que ela se comporta com 10% de sobrecarga.
+
+819
+01:04:03,600 --> 01:04:06,260
+É 825, Jackson.
+
+820
+01:04:06,640 --> 01:04:09,440
+Tá. Essa fonte era 750? Isso.
+
+821
+01:04:09,440 --> 01:04:12,740
+750 mais 75, 825.
+
+822
+01:04:39,440 --> 01:04:42,280
+Jackson, para de mexer ali, ela vai estabilizar.
+
+823
+01:04:42,280 --> 01:04:46,540
+Mostra lá quanto que tá os tensões das linhas.
+
+824
+01:04:46,680 --> 01:04:54,160
+11.87, ela caiu de 11.9 pra 11.87, continuam excelentes as a estabilidade das tensões.
+
+825
+01:04:54,160 --> 01:05:00,160
+Não é regulação de tensão, porque nós não estamos fazendo diferenças entre cargas.
+
+826
+01:05:00,160 --> 01:05:05,440
+Pra gente ter regulação, a gente precisa ter a divisão entre porcentagens de carga,
+
+827
+01:05:05,440 --> 01:05:10,440
+pra saber se supera ou não supera os 3% e a regulação de tensão.
+
+828
+01:05:10,440 --> 01:05:15,760
+São testes demorados, se você quiser entender melhor, assista Operação Lava Jato de
+
+829
+01:05:15,760 --> 01:05:20,800
+Fontes, onde a gente explica algumas metodologias importantes pra que você se oriente
+
+830
+01:05:20,800 --> 01:05:27,120
+pelos nossos testes. Agora nós temos uma eficiência eh acima de bronze, que é 85% em
+
+831
+01:05:27,120 --> 01:05:33,580
+220, no caso. Então a gente ainda tem uma eficiência acima de Silver, que é 85%,
+
+832
+01:05:33,720 --> 01:05:39,720
+porém ela não sustenta eficiência Gold, mas está ótimo porque está em sobrecarga.
+
+833
+01:05:39,720 --> 01:05:43,760
+Então em sobrecarga ela tá acima de eficiência Silver.
+
+834
+01:05:43,760 --> 01:05:48,000
+E a gente tem agora o ripple, eh vamos verificar o ripple.
+
+835
+01:05:48,000 --> 01:05:54,120
+O ripple não se alterou, tá? Ele se estabilizou, então mantivemos praticamente o mesmo
+
+836
+01:05:54,120 --> 01:05:57,000
+a mesma tensão de ripple que a gente tinha.
+
+837
+01:05:57,000 --> 01:06:02,200
+Isso é uma uma condição boa, a gente vê lá que a fonte tá com o ripple mantido em torno
+
+838
+01:06:02,200 --> 01:06:07,760
+lá dos 30 mV. Até deu uma estabilizada, então tá perfeito.
+
+839
+01:06:07,760 --> 01:06:12,680
+A gente tem só um pouquinho, Jackson, a a tensão 115 mV.
+
+840
+01:06:12,680 --> 01:06:14,920
+O ripple na linha de 5. Aonde?
+
+841
+01:06:14,920 --> 01:06:18,620
+Tá OK? Não, eu tava olhando lá a tensão de 115.6,
+
+842
+01:06:18,680 --> 01:06:19,880
+é porque eu não enxergava isso.
+
+843
+01:06:19,880 --> 01:06:24,120
+Não, tava em outra tela. Oi? Você tava em outra tela de potência aqui, ó.
+
+844
+01:06:24,120 --> 01:06:26,340
+Aí a gente tem
+
+845
+01:06:26,800 --> 01:06:30,920
+eh o quê? Ah ripple Na linha de 5.
+
+846
+01:06:30,920 --> 01:06:35,900
+5 me eh tá na linha de 5 manteve o ripple também em torno de 8.
+
+847
+01:06:36,080 --> 01:06:39,700
+Na linha de 3.3. 3.3.
+
+848
+01:06:39,880 --> 01:06:42,600
+Manteve também praticamente o mesmo ripple.
+
+849
+01:06:42,600 --> 01:06:44,320
+Ela não alterou o ripple, pessoal.
+
+850
+01:06:44,320 --> 01:06:47,160
+A supressão de ripple da fonte está boa.
+
+851
+01:06:47,160 --> 01:06:54,320
+Na 5 V standby. Oi? 10 V. V standby, tá todas as tensões de ripple tão lá na nossa
+
+852
+01:06:54,320 --> 01:06:56,700
+linha de corte praticamente,
+
+853
+01:06:56,760 --> 01:07:01,040
+que é o nossos 30 mV. Deu até uma estabilizadinha lá.
+
+854
+01:07:01,040 --> 01:07:04,180
+É, vamos ver a temperatura. Vamos ver a temperatura.
+
+855
+01:07:12,720 --> 01:07:15,260
+Nos cabos aqui também.
+
+856
+01:07:15,560 --> 01:07:17,060
+37º.
+
+857
+01:07:19,280 --> 01:07:20,900
+Tá tranquilinho.
+
+858
+01:07:24,080 --> 01:07:26,640
+A gente tava com a temperatura 104.
+
+859
+01:07:26,640 --> 01:07:30,840
+108. Deixa mais um pouco aí, tenta achar algum ponto mais quente.
+
+860
+01:07:30,840 --> 01:07:32,720
+Eu vi 108. É o mais quente, né?
+
+861
+01:07:32,720 --> 01:07:35,380
+Você viu 108? É.
+
+862
+01:07:43,240 --> 01:07:45,620
+107, 108.
+
+863
+01:07:46,880 --> 01:07:48,380
+É.
+
+864
+01:07:48,880 --> 01:07:52,720
+Então então o que que eu posso explicar pra vocês é o seguinte.
+
+865
+01:07:52,720 --> 01:07:54,340
+Vira aqui.
+
+866
+01:07:54,760 --> 01:07:58,060
+Vou abaixar aqui pra lá esfriar.
+
+867
+01:07:58,400 --> 01:08:00,920
+Não, só deixa eu mostrar uma coisa pra vocês.
+
+868
+01:08:00,920 --> 01:08:04,680
+É uma coisa eh bem interessante o que eu vou mostrar pra vocês.
+
+869
+01:08:04,680 --> 01:08:09,500
+Jackson. Hã. Mostra ali quanto que nós estamos puxando da tomada.
+
+870
+01:08:16,759 --> 01:08:21,440
+Vai. Tem aqui a informação do próprio test loader, tá?
+
+871
+01:08:21,440 --> 01:08:24,880
+Não, do test loader. 825, olha.
+
+872
+01:08:24,880 --> 01:08:29,839
+Vamos arredondar, pessoal. Eu tô puxando 825 da tomada.
+
+873
+01:08:29,839 --> 01:08:34,759
+Não, 825 tá entregando. Não, eu tô entregando isso Não tô entregando Não, não, não,
+
+874
+01:08:34,759 --> 01:08:36,080
+é entregando. Quanto eu tô entregando?
+
+875
+01:08:36,080 --> 01:08:37,920
+Esquece. Só quanto eu tô entregando.
+
+876
+01:08:37,920 --> 01:08:41,120
+825. Eu tô entregando, ó, eu tô arredondando, já arredondei aqui.
+
+877
+01:08:41,120 --> 01:08:44,719
+Vira aqui pra mim. 825 da tomada.
+
+878
+01:08:44,719 --> 01:08:47,120
+E qual que é a eficiência que ele tá ali?
+
+879
+01:08:47,120 --> 01:08:49,020
+Deixa eu pôr lá.
+
+880
+01:08:49,719 --> 01:08:54,100
+Ele dá uma variadinha aqui, eficiência em torno de 86%.
+
+881
+01:08:54,799 --> 01:08:56,299
+86%.
+
+882
+01:08:56,839 --> 01:09:01,100
+Certo? Beleza? Lembra o que eu falei pra vocês?
+
+883
+01:09:01,400 --> 01:09:02,900
+Um
+
+884
+01:09:03,160 --> 01:09:09,100
+menos né? Que é X. Desculpa, X menos
+
+885
+01:09:09,160 --> 01:09:13,120
+Se ela entrega 86, ela perde 14.
+
+886
+01:09:13,120 --> 01:09:14,620
+14%
+
+887
+01:09:16,240 --> 01:09:20,859
+de X é igual a 825.
+
+888
+01:09:21,560 --> 01:09:28,680
+Certo? Então eu tenho X menos {ponto} 14, X menos ponto
+
+889
+01:09:28,680 --> 01:09:31,100
+14, 0,14
+
+890
+01:09:31,799 --> 01:09:37,859
+1 x menos 0,14 x é igual 825.
+
+891
+01:09:38,279 --> 01:09:41,700
+Então, x menos 0,14, 0,86
+
+892
+01:09:43,240 --> 01:09:46,460
+x é igual 825.
+
+893
+01:09:46,920 --> 01:09:49,980
+Divide 825 por 0,86.
+
+894
+01:09:54,040 --> 01:09:57,820
+825 dividido por ponto 86
+
+895
+01:10:00,200 --> 01:10:04,940
+959 959, olha aqui. 958,6,
+
+896
+01:10:05,360 --> 01:10:08,440
+958,6 arredondamento, ó. Tá vendo?
+
+897
+01:10:08,440 --> 01:10:12,640
+Isso é o que puxa da tomada. Logicamente, a gente fez arredondamentos ali.
+
+898
+01:10:12,640 --> 01:10:17,760
+Não tá 825, tá 825, alguma coisa, né?
+
+899
+01:10:17,760 --> 01:10:21,760
+Então, isso aqui a gente tá mostrando para você na prática no test loader.
+
+900
+01:10:21,760 --> 01:10:26,720
+Agora eu vou fazer a classificação da fonte para vocês e a gente vai esfriar ela um
+
+901
+01:10:26,720 --> 01:10:29,880
+pouco e vai partir para sobrecarga que nem a gente faz sempre.
+
+902
+01:10:29,880 --> 01:10:32,660
+Boa, boa, boa, boa.
+
+903
+01:10:38,720 --> 01:10:40,680
+Isso aí é álgebra, né, pessoal?
+
+904
+01:10:40,680 --> 01:10:44,020
+X menos 0,14%
+
+905
+01:10:45,120 --> 01:10:51,360
+né? Então, x menos 0,14 x, 0,86 x é igual ao que a gente tá entregando.
+
+906
+01:10:51,360 --> 01:10:59,080
+Então, a gente precisa considerar o valor cujo, descontando os 14%, a gente tenha 825.
+
+907
+01:10:59,080 --> 01:11:03,480
+Esse é o fator. É a mesma coisa que se calcula com impostos, né?
+
+908
+01:11:03,480 --> 01:11:06,280
+Eu tenho eu tenho que pagar uma quantidade de imposto.
+
+909
+01:11:06,280 --> 01:11:09,720
+Eu tenho que pagar 10%. Eu tenho que receber da Galaxy.
+
+910
+01:11:09,720 --> 01:11:11,740
+Eu paguei 10.000
+
+911
+01:11:11,960 --> 01:11:17,120
+é 10.000 reais, né? Eu tenho que pagar 10.000 reais de imposto.
+
+912
+01:11:17,120 --> 01:11:21,480
+Aí eu tenho que pagar 10.000 reais de imposto, mas quando eu recebo da Galaxy, eu pago
+
+913
+01:11:21,480 --> 01:11:25,880
+10% de imposto. Então, eu preciso considerar isso.
+
+914
+01:11:25,880 --> 01:11:33,260
+Tenho que pegar o valor cujo, descontando o pagamento e mais os 10% de imposto, eu tenha
+
+915
+01:11:33,800 --> 01:11:36,640
+o valor cheio que eu tô procurando.
+
+916
+01:11:36,640 --> 01:11:42,860
+Então, é a mesma coisa aqui. Eu tenho que ter o valor cujo, descontando o 14%,
+
+917
+01:11:43,160 --> 01:11:47,160
+eu tenha os 825, né? É isso aí.
+
+918
+01:11:47,160 --> 01:11:52,440
+Então, eu puxo da tomada que nem eu mostrei para vocês é o cálculo que é álgebra, por
+
+919
+01:11:52,440 --> 01:11:56,320
+álgebra. X menos 0,14, menos 14% de x.
+
+920
+01:11:56,320 --> 01:12:01,960
+Por que 14%? Porque se ela aproveita 86, sempre é 100.
+
+921
+01:12:01,960 --> 01:12:04,960
+A base da gente é sempre um. O total é um.
+
+922
+01:12:04,960 --> 01:12:09,100
+O total é 100%. Se ela aproveita 86,
+
+923
+01:12:09,200 --> 01:12:12,500
+ela perde 14. Beleza?
+
+924
+01:12:12,560 --> 01:12:15,780
+A fonte Gamemax, ah, GX,
+
+925
+01:12:16,200 --> 01:12:19,300
+ah, GX 750
+
+926
+01:12:20,120 --> 01:12:22,320
+não é pro, né? Essa não é pro.
+
+927
+01:12:22,320 --> 01:12:25,200
+Aquela é pro? É. A 1250 é pro.
+
+928
+01:12:25,200 --> 01:12:27,600
+A 1250 é pro. Para onde é que fica escrito pro, hein?
+
+929
+01:12:27,600 --> 01:12:29,460
+Não tá escrito.
+
+930
+01:12:30,600 --> 01:12:33,360
+Não tá escrito pro? Não, não tá escrito.
+
+931
+01:12:33,360 --> 01:12:37,560
+Poxa. Devia, né? É, não dá para passar como sugestão.
+
+932
+01:12:37,560 --> 01:12:39,840
+Passa como sugestão. No part number tá escrito.
+
+933
+01:12:39,840 --> 01:12:42,140
+No part number tá. É.
+
+934
+01:12:42,440 --> 01:12:47,640
+A fonte é GX 750 teve um ótimo comportamento aqui.
+
+935
+01:12:47,640 --> 01:12:50,860
+Tivemos aí a uma temperatura
+
+936
+01:12:50,920 --> 01:12:56,040
+de foi o aqui o quesito aí que a gente podia falar alguma coisa que foi 104 graus, que
+
+937
+01:12:56,040 --> 01:13:02,120
+é uma temperatura quente, porém, em sobrecarga, a gente colocou 75 watts de sobrecarga.
+
+938
+01:13:02,120 --> 01:13:09,160
+Então, uma fonte de 750 watts, mesmo que ela trabalhasse com 825 watts, ela continuou
+
+939
+01:13:09,160 --> 01:13:14,080
+lá em torno que subiu, sei lá, 5 graus, 6 graus, alguma coisa assim, o que é bastante
+
+940
+01:13:14,080 --> 01:13:19,240
+satisfatório. Então, o único quesito que a gente podia pensar assim, a fonte tá quente?
+
+941
+01:13:19,240 --> 01:13:24,640
+Não, ela tá longe do colapso, tanto é que a gente aumentou 10% em cima da carga que
+
+942
+01:13:24,640 --> 01:13:28,760
+ela promete e ela manteve praticamente a mesma temperatura.
+
+943
+01:13:28,760 --> 01:13:31,080
+Coisas curiosas que ocorreram.
+
+944
+01:13:31,080 --> 01:13:33,360
+O ripple se manteve também em sobrecarga.
+
+945
+01:13:33,360 --> 01:13:35,860
+Então, ela parece que tá bem confortável.
+
+946
+01:13:36,200 --> 01:13:40,080
+Não sei, a gente vai ver agora, logicamente, a reserva de potência, mas me pareceu que
+
+947
+01:13:40,080 --> 01:13:44,600
+a fonte tá bastante confortável na situação de trabalho de 100% de carga, tanto que
+
+948
+01:13:44,600 --> 01:13:48,360
+a gente colocou 110, o ripple manteve praticamente o mesmo.
+
+949
+01:13:48,360 --> 01:13:55,520
+As linhas, as tensões caíram um pouquinho, mas caiu praticamente de 11.9 para 11.87.
+
+950
+01:13:55,520 --> 01:13:58,120
+Continuaram bem estáveis as tensões.
+
+951
+01:13:58,120 --> 01:14:02,840
+Então, quer dizer, tiveram todas as informações dos testes dos equipamentos aqui, é,
+
+952
+01:14:02,840 --> 01:14:05,640
+foram aprovadas aqui com sem nenhum problema.
+
+953
+01:14:05,640 --> 01:14:08,160
+Vamos verificar agora aquele plus.
+
+954
+01:14:08,160 --> 01:14:13,200
+A gente vai ver se essa fonte explode e morre ou se descontrola, né?
+
+955
+01:14:13,200 --> 01:14:16,920
+É, isso daqui é uma característica dos nossos testes.
+
+956
+01:14:16,920 --> 01:14:21,280
+A gente faz isso para verificar a reserva de potência, que é uma coisa importante, para
+
+957
+01:14:21,280 --> 01:14:23,700
+saber se a fonte ela é dimensionada
+
+958
+01:14:24,200 --> 01:14:30,160
+no osso, se ela tá dimensionada com relativa folga, também para saber se existem tipos
+
+959
+01:14:30,160 --> 01:14:36,360
+de supervisão para que um eventual aí overclocker, um cara desavisado que mal dimensiona
+
+960
+01:14:36,360 --> 01:14:40,720
+o seu equipamento ou que resolve comprar uma placa muito mais poderosa e fala, eu vou
+
+961
+01:14:40,720 --> 01:14:46,120
+usar a minha fonte enquanto eu não tenho outra e mete lá uma 4090 ou um 14900k com uma
+
+962
+01:14:46,120 --> 01:14:51,800
+fonte de 750 watts, ainda faz overclock e acha que ele tá passeando na floresta.
+
+963
+01:14:51,800 --> 01:14:58,360
+Então, assim, essa fonte não é para usar uma 4090 e mais overclock num 14900k.
+
+964
+01:14:58,360 --> 01:15:01,000
+Verdade essa. Vamos verificar.
+
+965
+01:15:01,000 --> 01:15:02,720
+É, só tô dando exemplos, pessoal.
+
+966
+01:15:02,720 --> 01:15:08,120
+Eu eu procuro sempre Eu gosto de fazer ilustrações das coisas que eu falo para tornar
+
+967
+01:15:08,120 --> 01:15:10,680
+mais compreensível para algumas pessoas.
+
+968
+01:15:10,680 --> 01:15:13,840
+Então, vamos verificar agora se essa fonte desliga, se ela explode.
+
+969
+01:15:13,840 --> 01:15:16,280
+Espero que vocês estejam gostando da live.
+
+970
+01:15:16,280 --> 01:15:20,360
+Não sei porque eu não consigo acompanhar os comentários, olhar tudo, é muita coisa para
+
+971
+01:15:20,360 --> 01:15:23,040
+fazer. Mas eu espero que esteja sendo legal para vocês.
+
+972
+01:15:23,040 --> 01:15:24,700
+Muito obrigado.
+
+973
+01:15:33,080 --> 01:15:35,180
+Vamos mostrar lá agora.
+
+974
+01:15:38,400 --> 01:15:41,220
+É o mesmo serial, foi testado.
+
+975
+01:15:42,440 --> 01:15:43,940
+Testando.
+
+976
+01:15:48,480 --> 01:15:50,940
+Fonte tá esfriando aqui.
+
+977
+01:15:51,400 --> 01:15:54,260
+Vamos voltar ao perfil de carga.
+
+978
+01:15:54,840 --> 01:15:57,000
+E subir a partir daqui, de 800 watts.
+
+979
+01:15:57,000 --> 01:16:01,140
+Agradecemos às 345 pessoas assistindo.
+
+980
+01:16:14,680 --> 01:16:16,180
+860
+
+981
+01:16:25,040 --> 01:16:26,540
+888
+
+982
+01:16:31,160 --> 01:16:34,380
+900 watts 900?
+
+983
+01:16:35,680 --> 01:16:39,860
+Já divide aí, divide aí, de 900 por 750, por favor.
+
+984
+01:16:39,880 --> 01:16:44,260
+Tô fazendo um cafezinho aqui para mim porque ninguém é de ferro.
+
+985
+01:16:45,480 --> 01:16:46,980
+20%
+
+986
+01:16:50,040 --> 01:16:51,520
+Quanto tá aí, meu? Tu faz a divisão.
+
+987
+01:16:51,520 --> 01:16:53,020
+915
+
+988
+01:16:54,000 --> 01:16:57,920
+Quanto? 915 915 dividido por 750.
+
+989
+01:16:57,920 --> 01:17:03,220
+Vai, papagaio. 22% 22. 22% de sobrecarga.
+
+990
+01:17:06,720 --> 01:17:08,220
+950
+
+991
+01:17:10,560 --> 01:17:15,080
+950 dividido por 750 26.6 26% de carga.
+
+992
+01:17:15,080 --> 01:17:18,340
+Quanto tá o ripple? 43
+
+993
+01:17:19,160 --> 01:17:21,200
+Ó, o ripple tá controlando bem, pessoal.
+
+994
+01:17:21,200 --> 01:17:23,420
+40 e é
+
+995
+01:17:24,040 --> 01:17:28,740
+44 44 de ripple. Vai falando, vai falando aí.
+
+996
+01:17:36,320 --> 01:17:37,480
+Cara, eu não tô de brincadeira.
+
+997
+01:17:37,480 --> 01:17:44,760
+974 Quanto? 974 974? 975 975 dividido
+
+998
+01:17:44,760 --> 01:17:50,620
+por 750. Quem vai folgar? 30% Quem vai folgar, quero saber.
+
+999
+01:17:50,680 --> 01:17:53,440
+Eu já vim preparado Isso é para cortar o ripple, né?
+
+1000
+01:17:53,440 --> 01:17:56,200
+Isso é para cortar o ripple e para falar Cortar o ripple.
+
+1001
+01:17:56,200 --> 01:17:59,040
+Fazer a fonte desligar. Corta o fio.
+
+1002
+01:17:59,040 --> 01:18:01,200
+Desliga essa [ __ ] aí. Corta o fio.
+
+1003
+01:18:01,200 --> 01:18:03,040
+Jackson? É minha. Bonita, hein?
+
+1004
+01:18:03,040 --> 01:18:04,719
+Ah, valeu. Que que é, para churrasco, Jackson?
+
+1005
+01:18:04,719 --> 01:18:07,560
+Cara, aqui churrasco nada, é para para pegar folgado.
+
+1006
+01:18:07,560 --> 01:18:10,320
+Esse é o kit sobrevivência. É.
+
+1007
+01:18:10,320 --> 01:18:12,860
+Quanto que tá aí agora, Jackson?
+
+1008
+01:18:13,400 --> 01:18:15,900
+Ah, 979
+
+1009
+01:18:16,680 --> 01:18:21,300
+979, é bom desligar, hein? 30%
+
+1010
+01:18:22,719 --> 01:18:28,140
+990 Meu Deus. 990 dividido por 750
+
+1011
+01:18:28,800 --> 01:18:33,560
+32 32% de Ripple tá em 58 mV.
+
+1012
+01:18:33,560 --> 01:18:36,960
+Ripple tá bom, hein? Desliga que é bom para você.
+
+1013
+01:18:36,960 --> 01:18:40,200
+Eu tô falando, fonte. Nós não vamos mudar pena, não.
+
+1014
+01:18:40,200 --> 01:18:43,820
+Desliga. 1005 1005? 1005
+
+1015
+01:18:44,160 --> 01:18:49,520
+Vamos ver a eficiência. 34% Pessoal, a onda do ripple, ela se modifica, mas ela tá lá
+
+1016
+01:18:49,520 --> 01:18:55,080
+firme. Ela tá suprimida. chuvas aí que eu perguntei o que que é essas chuvas, elas são
+
+1017
+01:18:55,080 --> 01:19:00,360
+da temperatura, esses chuviscos que você vê 60 Começa a influência da temperatura.
+
+1018
+01:19:00,360 --> 01:19:04,200
+62 mV A fonte provavelmente já tá bem quente agora.
+
+1019
+01:19:04,200 --> 01:19:08,080
+82.8 de eficiência com 1005 watts.
+
+1020
+01:19:08,080 --> 01:19:09,800
+Vai subir mais, Jackson? Vai, pô.
+
+1021
+01:19:09,800 --> 01:19:12,080
+Vai? Tá começando agora o teste.
+
+1022
+01:19:12,080 --> 01:19:13,740
+Como assim?
+
+1023
+01:19:15,840 --> 01:19:18,140
+Vai subir o preço também.
+
+1024
+01:19:20,000 --> 01:19:21,500
+1016
+
+1025
+01:19:21,560 --> 01:19:26,900
+1016? Vai explodir [ __ ] 750, 35%
+
+1026
+01:19:27,520 --> 01:19:31,780
+Caixão preto. 1040 1040?
+
+1027
+01:19:32,080 --> 01:19:36,460
+1040 quanto tá o ripple? 62 38%
+
+1028
+01:19:36,920 --> 01:19:41,000
+38%. A outra morreu com 40, então vai ser 40.
+
+1029
+01:19:41,000 --> 01:19:44,440
+Ela tem um uma regulação que morre com 40.
+
+1030
+01:19:44,440 --> 01:19:49,080
+1054 1054, 750 Escuta a sua vibração.
+
+1031
+01:19:49,080 --> 01:19:52,160
+40% Você escuta a vibração? Meu Deus.
+
+1032
+01:19:52,160 --> 01:19:53,660
+1065
+
+1033
+01:19:53,680 --> 01:19:55,180
+1065
+
+1034
+01:19:57,040 --> 01:19:58,540
+42%
+
+1035
+01:20:00,080 --> 01:20:03,540
+E as tensões aqui, ó. 11.6
+
+1036
+01:20:03,800 --> 01:20:08,060
+11.6 ainda tá mantendo 80 plus lá.
+
+1037
+01:20:10,480 --> 01:20:12,120
+Desligou. Desligou ou morreu?
+
+1038
+01:20:12,120 --> 01:20:15,200
+Desligou. Desligou. que desligou essa aí.
+
+1039
+01:20:15,200 --> 01:20:17,000
+Eu acho que eu conheço o barulho quando morre.
+
+1040
+01:20:17,000 --> 01:20:19,260
+Parece que ainda tá vivo.
+
+1041
+01:20:20,360 --> 01:20:24,920
+Ele tá treinando o ouvido para o Para ficar afinado.
+
+1042
+01:20:24,920 --> 01:20:27,580
+É? Vamos ver se ela liga.
+
+1043
+01:20:28,000 --> 01:20:29,980
+Eu baixei um pouco.
+
+1044
+01:20:30,000 --> 01:20:32,200
+Ah, voltou. Pode subir o preço.
+
+1045
+01:20:32,200 --> 01:20:35,260
+Ligou com 1050. 1050
+
+1046
+01:20:35,560 --> 01:20:37,060
+1050
+
+1047
+01:20:37,400 --> 01:20:41,320
+Você tá louco. Pera aí, deixa eu já mandar mensagem falar que pode subir uns 20% o preço
+
+1048
+01:20:41,320 --> 01:20:48,360
+dela. Ó, essa fonte teve melhor comportamento de de de supervisão do que a outra de
+
+1049
+01:20:48,360 --> 01:20:52,760
+1250. Ronaldo, você acha que isso aqui não tem a ver com em relação ao padrão ATX?
+
+1050
+01:20:52,760 --> 01:20:56,080
+1070 Que essa daí é 2.0 ou ATX 3?
+
+1051
+01:20:56,080 --> 01:21:02,720
+Veja bem, o teste o teste nós fizemos com o Pichau 850, por exemplo.
+
+1052
+01:21:02,720 --> 01:21:05,360
+Aham. Ela desliga. Tô dando um exemplo de uma outra fonte.
+
+1053
+01:21:05,360 --> 01:21:07,960
+Aham. Então, quer dizer, existe a supervisão.
+
+1054
+01:21:07,960 --> 01:21:09,740
+É que a supervisão
+
+1055
+01:21:09,760 --> 01:21:12,800
+por corrente, por potência tem que ser diferente.
+
+1056
+01:21:12,800 --> 01:21:16,360
+Eu vou explicar isso, mas a supervisão por temperatura não.
+
+1057
+01:21:16,360 --> 01:21:17,860
+Entendi.
+
+1058
+01:21:18,080 --> 01:21:19,580
+1090
+
+1059
+01:21:20,400 --> 01:21:25,640
+É? 1090? 1090 Hã? 1090 1090. Faz a conta aí.
+
+1060
+01:21:25,640 --> 01:21:27,240
+Deixa eu fazer uma observação.
+
+1061
+01:21:27,240 --> 01:21:31,620
+O o o papagaio, o papagaio, o o caramujo
+
+1062
+01:21:31,720 --> 01:21:35,960
+o caramujo fez duas questões importantes, inteligentes hoje.
+
+1063
+01:21:35,960 --> 01:21:38,920
+Eu tô Eu não sei se é o que ele tá fazendo.
+
+1064
+01:21:38,920 --> 01:21:41,280
+Ele comprou um kit no mercado livre.
+
+1065
+01:21:41,280 --> 01:21:45,040
+Eu eu eu tô com eu comprei um um treinamento de inteligência no mercado livre.
+
+1066
+01:21:45,040 --> 01:21:46,880
+Como é que chama aquele método Kumon?
+
+1067
+01:21:46,880 --> 01:21:49,020
+Ele tá fazendo Kumon.
+
+1068
+01:21:49,040 --> 01:21:53,720
+O O o o caramujo tá fazendo Kumon para matemática.
+
+1069
+01:21:53,720 --> 01:21:58,520
+O que acontece é o seguinte, ele fala uma coisa, é Dá para eu baixar aí, já que você
+
+1070
+01:21:58,520 --> 01:22:02,660
+só para eu falar aqui. Ele tá falando uma coisa que é muito interessante.
+
+1071
+01:22:04,120 --> 01:22:09,480
+Inteligente. O que acontece? O padrão de teste, ele fala assim, essa fonte tá com a
+
+1072
+01:22:09,480 --> 01:22:13,940
+supervisão melhor do que a fonte de 1250,
+
+1073
+01:22:14,200 --> 01:22:20,280
+que é uma fonte mais cara, melhor o projeto, melhor componentes melhores, tudo melhor.
+
+1074
+01:22:20,280 --> 01:22:22,880
+Mas essa desligou, aquela queimou.
+
+1075
+01:22:22,880 --> 01:22:25,420
+Veja bem, o nosso padrão
+
+1076
+01:22:25,440 --> 01:22:27,620
+de vai ou racha
+
+1077
+01:22:27,760 --> 01:22:30,540
+com o nosso equipamento é esse.
+
+1078
+01:22:30,640 --> 01:22:35,020
+Passou a fonte Pichau Nidus 850 e desligou.
+
+1079
+01:22:35,080 --> 01:22:40,720
+A fonte GX 250 teve um comportamento excelente, mas ela não desligou.
+
+1080
+01:22:40,720 --> 01:22:44,360
+Já a GX nós que estamos agora 750 desligou.
+
+1081
+01:22:44,360 --> 01:22:50,860
+E ele perguntou, isso não é o padrão ATX do ATX 3.0?
+
+1082
+01:22:52,600 --> 01:22:56,480
+Vou precisar que vocês prestem muita atenção no que eu vou falar.
+
+1083
+01:22:56,480 --> 01:22:58,660
+O padrão ATX
+
+1084
+01:22:58,760 --> 01:23:00,260
+3.0
+
+1085
+01:23:00,600 --> 01:23:07,760
+tem a requisição de power surge que é uma coisa muito rigorosa, além da
+
+1086
+01:23:07,760 --> 01:23:13,920
+maior Além de ela ter uma obrigatoriedade maior em relação a mais eficiência, além de
+
+1087
+01:23:13,920 --> 01:23:16,500
+ela ter que ligar e desligar
+
+1088
+01:23:16,600 --> 01:23:23,680
+meu, mais de 100.000 vezes porque isso é uma requisição para passar no padrão ATX, ela
+
+1089
+01:23:23,680 --> 01:23:29,440
+tem o power surge, que é para picos de energia, principalmente para essas placas série
+
+1090
+01:23:29,440 --> 01:23:33,920
+4000, padrão PCI Express de nova geração 5.
+
+1091
+01:23:33,920 --> 01:23:35,840
+Presta atenção no que eu vou falar.
+
+1092
+01:23:35,840 --> 01:23:42,360
+Por um microssegundo, que é um tempo muito pequeno, ela tem que aguentar 100% de carga.
+
+1093
+01:23:42,360 --> 01:23:50,160
+Então, a mais. Então, aquela de 1250 tinha que a eh suportar por um tempo
+
+1094
+01:23:50,160 --> 01:23:51,900
+de um microssegundo
+
+1095
+01:23:52,680 --> 01:23:54,180
+2500
+
+1096
+01:23:54,200 --> 01:24:00,840
+W. Você fala, ai, mas o tempo é muito curto, o lapso de tempo é muito curto, mas a condição
+
+1097
+01:24:00,840 --> 01:24:07,460
+é extremamente rigorosa. E na condição mais difícil, que eu diria que é o 60 80%,
+
+1098
+01:24:07,640 --> 01:24:12,100
+ela tem que aguentar 2000 W numa fonte de 1250.
+
+1099
+01:24:12,200 --> 01:24:17,020
+Então, por um um mil um centésimo de segundo
+
+1100
+01:24:17,840 --> 01:24:20,720
+o centésimo de segundo é muito pouco tempo.
+
+1101
+01:24:20,720 --> 01:24:23,700
+Né? Porque são 10 microssegundos.
+
+1102
+01:24:23,720 --> 01:24:26,820
+Então, o que que acontece? O tempo
+
+1103
+01:24:27,280 --> 01:24:34,160
+que ela tem que suportar, realmente, é um tempo muito rápido, mas a condição de 60%
+
+1104
+01:24:34,160 --> 01:24:37,520
+você vê que aqui 40 ela tava esguelando, 40 e tanto.
+
+1105
+01:24:37,520 --> 01:24:42,400
+60% é muita coisa, é muito mais do que ela tinha.
+
+1106
+01:24:42,400 --> 01:24:48,860
+Então, numa fonte de 800 W, ela tem que aguentar 6 x 8, 480
+
+1107
+01:24:49,480 --> 01:24:53,000
+W de sobrecarga por um tempo curto.
+
+1108
+01:24:53,000 --> 01:24:54,500
+Note.
+
+1109
+01:24:54,720 --> 01:24:57,820
+Se eu coloco uma supervisão
+
+1110
+01:24:57,880 --> 01:25:03,600
+para desligar por over power protection, como que eu vou fazer isso?
+
+1111
+01:25:03,600 --> 01:25:06,880
+Eu não posso colocar uma proteção de potência.
+
+1112
+01:25:06,880 --> 01:25:10,160
+Eu não posso colocar uma proteção de corrente.
+
+1113
+01:25:10,160 --> 01:25:15,200
+Se eu colocar uma proteção de corrente, quando eu jogar a corrente, ela não vai desligar,
+
+1114
+01:25:15,200 --> 01:25:22,360
+ela vai até queimar. Então, ela não pode, mesmo que ela tenha proteções, ela não
+
+1115
+01:25:22,360 --> 01:25:30,080
+pode acionar as proteções porque se ela acionar essas proteções antes, ela não vai passar
+
+1116
+01:25:30,080 --> 01:25:33,200
+no teste de power surge do ATX 3.0.
+
+1117
+01:25:33,200 --> 01:25:35,540
+Então, a supervisão
+
+1118
+01:25:37,360 --> 01:25:43,600
+que ela tem que considerável, que tá agindo, tem que tá relacionada a quê?
+
+1119
+01:25:43,600 --> 01:25:49,320
+OTP, temperatura. Quando ela percebe que você vê aquele chuvisco, ou ela descontrola
+
+1120
+01:25:49,320 --> 01:25:52,060
+o ripple, que já tá errado,
+
+1121
+01:25:52,240 --> 01:25:54,600
+ou ela a gente percebe o quê?
+
+1122
+01:25:54,600 --> 01:25:57,080
+Que a temperatura tá começando a afetar?
+
+1123
+01:25:57,080 --> 01:26:01,400
+Chegou 145 graus, chegou 150 graus, desliga.
+
+1124
+01:26:01,400 --> 01:26:05,080
+Porque aí não vai chegar na condição de power surge.
+
+1125
+01:26:05,080 --> 01:26:06,980
+Então, o que acontece?
+
+1126
+01:26:07,360 --> 01:26:13,960
+Se eles colocam supervisão de de potência, ela não vai desligar, ela não vai suportar.
+
+1127
+01:26:13,960 --> 01:26:17,440
+Vamos supor, eu eu vou dar um exemplo para vocês, claro.
+
+1128
+01:26:17,440 --> 01:26:20,060
+Eu tenho uma fonte de 1000 W.
+
+1129
+01:26:20,120 --> 01:26:27,520
+Beleza? Eu preciso fazer com que a fonte aguente 2000 W porque o padrão ATX
+
+1130
+01:26:27,520 --> 01:26:32,520
+me determina. Como é que eu vou colocar uma proteção de potência se eu tenho que chegar
+
+1131
+01:26:32,520 --> 01:26:36,660
+a 2000 W? Mas eu queria que ela desligasse com 1300.
+
+1132
+01:26:37,440 --> 01:26:41,400
+Pelo padrão ATX antigo eu podia, pelo padrão novo eu não posso.
+
+1133
+01:26:41,400 --> 01:26:48,960
+Porque se ela desligar com 1300, ela não vai suportar os 1600, os 1800 e os 2000 W
+
+1134
+01:26:48,960 --> 01:26:55,220
+nas condições que eu tenho. Desde um um centésimo de segundo até um microssegundo.
+
+1135
+01:26:55,960 --> 01:26:59,380
+Então, as proteções da supervisão
+
+1136
+01:26:59,640 --> 01:27:02,680
+elas devem ser relacionadas a quê?
+
+1137
+01:27:02,680 --> 01:27:08,120
+A temperatura. Então, por isso a gente continua fazendo nossos testes, algumas fontes
+
+1138
+01:27:08,120 --> 01:27:14,200
+passam, outras fontes não passam, mas a gente não desconsidera a boa qualidade e o bom
+
+1139
+01:27:14,200 --> 01:27:19,040
+serviço feito pela fonte. A gente apenas fala, olha, a fonte já podia ter desligado,
+
+1140
+01:27:19,040 --> 01:27:20,780
+ter um sensor.
+
+1141
+01:27:21,040 --> 01:27:24,300
+É uma recomendação e não uma desvalorização.
+
+1142
+01:27:24,360 --> 01:27:29,320
+Agora, quando chegar o nosso equipamento que nós temos um equipamento já comprado, que
+
+1143
+01:27:29,320 --> 01:27:34,320
+vai chegar, nós vamos poder simular e não vamos nem perder todo esse tempo aqui.
+
+1144
+01:27:34,320 --> 01:27:39,480
+Porque a gente já joga a carga, determina o tempo da carga e vê se ela passa.
+
+1145
+01:27:39,480 --> 01:27:43,680
+Então, esse equipamento custou muito caro, vai chegar para a gente, é um dos equipamentos
+
+1146
+01:27:43,680 --> 01:27:48,520
+muito caros que a gente comprou, para a gente poder fazer o teste até num tempo melhor
+
+1147
+01:27:48,520 --> 01:27:53,080
+aqui para vocês e poder fazer a avaliação da maneira correta, né?
+
+1148
+01:27:53,080 --> 01:27:57,400
+Correta que eu digo assim, testar o ATX 3 e 3.1, né?
+
+1149
+01:27:57,400 --> 01:28:02,640
+Então, assim, eh a fonte teve um comportamento elétrico excelente, assim como a 1250
+
+1150
+01:28:02,640 --> 01:28:06,719
+teve, e a gente pega e nós passamos o carro.
+
+1151
+01:28:06,719 --> 01:28:12,040
+É uma condição de verificar a reserva de potência, a gente sempre vai verificar a reserva
+
+1152
+01:28:12,040 --> 01:28:17,480
+de potência e verificando a reserva de potência para saber até onde ela chega.
+
+1153
+01:28:17,480 --> 01:28:24,480
+Achamos que ela devia, mas ela não pode desligar por eh proteção de potência se ela
+
+1154
+01:28:24,480 --> 01:28:28,640
+for o padrão, porque senão ela vai desligar antes da obrigação dela.
+
+1155
+01:28:28,640 --> 01:28:32,640
+Ah Nós fazemos os testes no 115.
+
+1156
+01:28:32,640 --> 01:28:35,080
+E a gente tá fazendo teste no 115.
+
+1157
+01:28:35,080 --> 01:28:37,719
+Fontes da Gamemax tem que testar em 90 V.
+
+1158
+01:28:37,719 --> 01:28:45,120
+Já expliquei para vocês. É forno, 50 graus, 90 V, 20
+
+1159
+01:28:45,120 --> 01:28:47,700
+minutos. Não passou,
+
+1160
+01:28:47,719 --> 01:28:55,160
+lixo. Não compra. Assim, que é fonte boa tem que ser 50 graus, 20 minutos, 90
+
+1161
+01:28:55,160 --> 01:28:58,640
+V, 110% de carga e fica quieto.
+
+1162
+01:28:58,640 --> 01:29:03,280
+Assim que funciona. E não passa de 50 de ripple, senão a gente já não gosta.
+
+1163
+01:29:03,280 --> 01:29:10,480
+Obrigado, pessoal. Vamos ver como é que essa fonte tá por dentro para fazer a a a avaliação
+
+1164
+01:29:10,480 --> 01:29:17,840
+final dela interna, mas a fonte foi aprovada aí, todos os méritos para todos os méritos
+
+1165
+01:29:17,840 --> 01:29:22,800
+da GX 750, inclusive por ter desligado, né?
+
+1166
+01:29:22,800 --> 01:29:28,400
+Então ela cumpriu todas as especificações que ela prometeu com bastante dignidade, inclusive
+
+1167
+01:29:28,400 --> 01:29:34,080
+com a condição aí de bastante firmeza no ripple que a gente importa tudo e O selo gamer
+
+1168
+01:29:34,080 --> 01:29:39,040
+veio gamer veio junto. Você vai querer colocar o selo gamer na fonte Galaxy?
+
+1169
+01:29:39,040 --> 01:29:42,320
+Cara, eu vou colocar uma foto minha assim, sorrindo.
+
+1170
+01:29:42,320 --> 01:29:45,040
+Se quiser colocar o o selo o selo gamer eu deixo.
+
+1171
+01:29:45,040 --> 01:29:48,260
+Tá vendo, olha, o que eu expliquei para vocês, ó.
+
+1172
+01:29:50,480 --> 01:29:53,420
+20%? 87%
+
+1173
+01:29:53,800 --> 01:29:55,380
+de eficiência.
+
+1174
+01:29:56,240 --> 01:30:01,560
+100%? A mesma eficiência que você tem que ter com 100, você tem que ter com 20.
+
+1175
+01:30:01,560 --> 01:30:06,460
+Mas com 50% você tem muito mais eficiência.
+
+1176
+01:30:06,920 --> 01:30:11,140
+Você pensa que isso é pouco? Você sabia que para você
+
+1177
+01:30:11,560 --> 01:30:14,960
+você tá falando de 3%, você pode estar achando pouco.
+
+1178
+01:30:14,960 --> 01:30:20,800
+Você sabia que a a diferença de eficiência de uma Gold para uma Platinum nessa condição
+
+1179
+01:30:20,800 --> 01:30:22,860
+são apenas 2%?
+
+1180
+01:30:23,080 --> 01:30:27,480
+Você sabia que a diferença de uma Platinum para uma Titanium que é muito mais caro,
+
+1181
+01:30:27,480 --> 01:30:30,840
+muito mais caro que uma Platinum, é de apenas 1%?
+
+1182
+01:30:30,840 --> 01:30:37,280
+Então nesse nível de eficiência, 2% é muita coisa.
+
+1183
+01:30:37,280 --> 01:30:43,680
+Então assim, a gente fala para vocês, pode parecer pouco, mas quem entende sabe o como
+
+1184
+01:30:43,680 --> 01:30:47,320
+é difícil de adquirir eficiência em baixa carga.
+
+1185
+01:30:47,320 --> 01:30:52,560
+Então se ela tem menos eficiência, é sinal que ela tá trabalhando numa condição mais
+
+1186
+01:30:52,560 --> 01:30:58,520
+desfavorável para ela. E na condição Titanium ou Titanium, como você queira falar, é
+
+1187
+01:30:58,520 --> 01:31:03,200
+a única condição que você precisa, na verdade, na certificação do Titanium, é a única
+
+1188
+01:31:03,200 --> 01:31:08,360
+que você precisa certificar também em 10% que é a carga mais baixa ainda.
+
+1189
+01:31:08,360 --> 01:31:15,400
+Então se no padrão ATX 80 Plus você tá falando 10%, imagina o padrão ATX 3 que
+
+1190
+01:31:15,400 --> 01:31:17,620
+fala em 2%?
+
+1191
+01:31:18,160 --> 01:31:26,120
+Que é bem pouca carga. E aí a gente tá falando em 60% de obrigatoriedade ou 70% de recomendação.
+
+1192
+01:31:26,120 --> 01:31:29,020
+Beleza? Vamos para o
+
+1193
+01:31:30,080 --> 01:31:35,460
+para o a avaliação interna. Agora vai fazer o open box aqui.
+
+1194
+01:31:44,080 --> 01:31:47,020
+A mesa aqui no gabinete de Galaxy.
+
+1195
+01:31:49,400 --> 01:31:53,160
+Cara, o Rodrigo Zardo doou 280 pau.
+
+1196
+01:31:53,160 --> 01:31:54,900
+Você errou.
+
+1197
+01:31:54,920 --> 01:31:58,320
+É para pagar a janta. Que isso, cara?
+
+1198
+01:31:58,320 --> 01:32:00,060
+Não precisa.
+
+1199
+01:32:01,080 --> 01:32:05,800
+O cara O cara doou 280 pau, ele Ele tá querendo comprar a gente agora.
+
+1200
+01:32:05,800 --> 01:32:08,800
+O cara tá tão feliz, cara. É justamente para isso.
+
+1201
+01:32:08,800 --> 01:32:11,400
+O cara tá querendo comprar a gente agora, meu.
+
+1202
+01:32:11,400 --> 01:32:15,760
+Deu quase para pagar Deu quase para pagar a despesa mensal do TecLab aqui.
+
+1203
+01:32:15,760 --> 01:32:17,480
+Obrigado, Rodrigo, não precisa, meu.
+
+1204
+01:32:17,480 --> 01:32:20,520
+Não, cara, eu faço questão de pagar a janta para a gente.
+
+1205
+01:32:20,520 --> 01:32:24,660
+meu. Não precisa, meu. Nada a ver.
+
+1206
+01:32:24,680 --> 01:32:29,160
+Boa. E a gente comeu sanduíches aqui, por isso que a gente a gente demorou um pouquinho
+
+1207
+01:32:29,160 --> 01:32:32,540
+mais. Demorou um pouquinho para chegar, né?
+
+1208
+01:32:33,760 --> 01:32:36,020
+Então tá aí a fonte.
+
+1209
+01:32:36,160 --> 01:32:37,660
+Lacrada.
+
+1210
+01:32:38,560 --> 01:32:40,700
+Vamos ver se ela está ligada.
+
+1211
+01:32:44,760 --> 01:32:46,900
+Então vamos abrir.
+
+1212
+01:33:02,000 --> 01:33:03,500
+Rodrigo.
+
+1213
+01:33:19,240 --> 01:33:22,660
+Pode ser que tenha. É essa pessoa aqui?
+
+1214
+01:33:27,920 --> 01:33:30,940
+É? Não? Ah, bom.
+
+1215
+01:33:32,000 --> 01:33:36,360
+É FD também? Esse não é FD. Esse não é FD, ó.
+
+1216
+01:33:36,360 --> 01:33:39,080
+Então vamos fazer Vamos começar a queimar os cara agora.
+
+1217
+01:33:39,080 --> 01:33:44,320
+Ó, a gente teve aqui, aí a gente já tem um ventilador de baixo custo, esse é brushless
+
+1218
+01:33:44,320 --> 01:33:50,800
+mesmo. Ele não é fluido dinâmico, você vê que lá no na indicação ele não diz.
+
+1219
+01:33:50,800 --> 01:33:54,960
+Então a gente tem aí um ventilador compatível aí com fontes de mais baixo custo.
+
+1220
+01:33:54,960 --> 01:33:56,280
+Não quer dizer que é ruim, tá?
+
+1221
+01:33:56,280 --> 01:34:02,720
+Não tô falando que é ruim, apenas que é um modelo de mancal, ventilador de mancal, ventilador
+
+1222
+01:34:02,720 --> 01:34:05,260
+é sleeve bearing.
+
+1223
+01:34:07,920 --> 01:34:12,240
+Fazer os apontamentos. Pessoal, você É melhor você ter Às vezes a gente fala, mas vocês
+
+1224
+01:34:12,240 --> 01:34:14,800
+acham que ventilador é tudo a mesma coisa, não é não.
+
+1225
+01:34:14,800 --> 01:34:19,520
+Você vai ter ventiladores sleeve bearing melhores, ventiladores sleeve bearing piores,
+
+1226
+01:34:19,520 --> 01:34:26,840
+com muitas horas de MTBF de duração e de poucas horas de duração, né, de vida, digamos.
+
+1227
+01:34:26,840 --> 01:34:32,680
+Então MTBF alto e baixo. Então assim, a gente não tem elementos para julgar esse ventilador
+
+1228
+01:34:32,680 --> 01:34:36,960
+se ele é bom ou ruim. É um compromisso da empresa que ele seja bom, né?
+
+1229
+01:34:36,960 --> 01:34:41,240
+Mas é um ventilador sleeve bearing, é um ventilador simples aí, de baixo custo.
+
+1230
+01:34:41,240 --> 01:34:43,580
+Vamos olhar agora os os
+
+1231
+01:34:43,840 --> 01:34:49,480
+os projetos internos aí. Temos o estágio EMI completo de filtragem aqui, bobina, dois
+
+1232
+01:34:49,480 --> 01:34:55,360
+capacitores Y mais dois Y. Ah, capacitores e dois X que ele falou?
+
+1233
+01:34:55,360 --> 01:35:02,360
+Isso. Ah, temos o varistor aqui para fazer o proteção de surto.
+
+1234
+01:35:02,360 --> 01:35:07,400
+O termistor para fazer o soft start dela, para não dar o pico de consumo tão alto.
+
+1235
+01:35:07,400 --> 01:35:12,780
+Aquele inrush current. O relé para fazer o desarme da fonte com mais
+
+1236
+01:35:13,320 --> 01:35:15,500
+qualidade aí.
+
+1237
+01:35:15,640 --> 01:35:21,080
+No primário temos um capacitor Nichicon, bobina do PFC blindado.
+
+1238
+01:35:21,080 --> 01:35:26,760
+Ponte retificadora presa no dissipador Lembra a Gigabyte com a fonte separada?
+
+1239
+01:35:26,760 --> 01:35:31,760
+Então, essa aqui ela vem presa, fixada com o parafuso, ó.
+
+1240
+01:35:31,760 --> 01:35:33,600
+Tá vendo? Aproveitar o dissipador, né?
+
+1241
+01:35:33,600 --> 01:35:35,900
+Ela aproveita a dissipação.
+
+1242
+01:35:36,200 --> 01:35:40,840
+É do LLC ressonante. modelo ela é via PCB, ela não precisa nem do dissipador naquela
+
+1243
+01:35:40,840 --> 01:35:45,200
+outra. Então essa a gente vê que é um modelo mais simples, mas cumpriu aí muito bem
+
+1244
+01:35:45,200 --> 01:35:52,200
+a função. O LLC ressonante, segundo transformador e a bobina aqui para fazer a ressonância
+
+1245
+01:35:52,200 --> 01:35:54,140
+da transformador.
+
+1246
+01:35:54,520 --> 01:35:57,280
+É LLC ressonante é um projeto moderno, né?
+
+1247
+01:35:57,280 --> 01:36:02,040
+Então os projetos mais modernos a gente tem aí a topologia LLC ressonante.
+
+1248
+01:36:02,040 --> 01:36:05,800
+Retificação síncrona no secundário, tá?
+
+1249
+01:36:05,800 --> 01:36:09,700
+Também tem um reforço aqui com o dissipador, com o dissipador.
+
+1250
+01:36:09,920 --> 01:36:12,100
+Ah, DCDC.
+
+1251
+01:36:12,160 --> 01:36:16,760
+DCDC é o sistema que a gente vê que se o 3.3 e 12 e 5.
+
+1252
+01:36:16,760 --> 01:36:21,700
+E os capacitores do secundário nós temos ali ChengX.
+
+1253
+01:36:22,760 --> 01:36:25,480
+ChengX dominando o mundo. Dominando o mundo.
+
+1254
+01:36:25,480 --> 01:36:31,160
+Então ChengX dominando o mundo, a gente tem aí os capacitores de é baixo custo no setor
+
+1255
+01:36:31,160 --> 01:36:32,660
+secundário.
+
+1256
+01:36:33,040 --> 01:36:37,480
+É, a gente já conhece, né? Tá dominando o planeta ChengX em todo lugar.
+
+1257
+01:36:37,480 --> 01:36:40,660
+E no DCDC tem capacitor sólido.
+
+1258
+01:36:40,840 --> 01:36:43,000
+Também no painel modular tem capacitor sólido.
+
+1259
+01:36:43,000 --> 01:36:45,800
+Vou soltar aqui para pegar e tirar.
+
+1260
+01:36:45,800 --> 01:36:51,980
+Aqui. PCB dual layer, né? Vocês podem ver os componentes na parte de cima.
+
+1261
+01:36:52,080 --> 01:36:56,000
+Um projetinho aí bem bacana. Dá uma olhada na solda agora.
+
+1262
+01:36:56,000 --> 01:36:58,060
+Um projeto moderno.
+
+1263
+01:36:59,160 --> 01:37:02,100
+Poucas críticas a fazer, né?
+
+1264
+01:37:02,160 --> 01:37:05,920
+Algumas, mas poucas. E a painel modular, né?
+
+1265
+01:37:05,920 --> 01:37:08,020
+100% modular.
+
+1266
+01:37:22,360 --> 01:37:24,800
+Ela tem sólidos no secundário?
+
+1267
+01:37:24,800 --> 01:37:29,540
+Tem. Tem? Mas não muito. Só não tem no painel modular
+
+1268
+01:37:30,200 --> 01:37:31,940
+e no
+
+1269
+01:37:34,840 --> 01:37:36,660
+e no DCDC.
+
+1270
+01:37:39,960 --> 01:37:42,580
+Quanto tá essa fonte? Você sabe?
+
+1271
+01:37:44,080 --> 01:37:48,220
+É a GX 750. Deixa eu ver aqui no no Googles.
+
+1272
+01:38:01,200 --> 01:38:03,260
+Na KaBuM 439,99.
+
+1273
+01:38:06,400 --> 01:38:07,840
+Pessoal, Não, desculpa, eu não falei errado.
+
+1274
+01:38:07,840 --> 01:38:09,340
+489,99.
+
+1275
+01:38:09,400 --> 01:38:14,340
+439 é a GX 650. 489,99
+
+1276
+01:38:15,240 --> 01:38:20,880
+é 490 reais. Vocês que veem aí, eu não sei se se puder olhar se o preço tá bom para
+
+1277
+01:38:20,880 --> 01:38:24,660
+uma fonte Gold 750 watts.
+
+1278
+01:38:24,760 --> 01:38:26,800
+Vocês têm melhor noção do que eu.
+
+1279
+01:38:26,800 --> 01:38:30,260
+Você tem o plástico de proteção elétrica.
+
+1280
+01:38:32,480 --> 01:38:36,780
+Temos aí o secundário, né? Soldas bem reforçadas.
+
+1281
+01:38:37,160 --> 01:38:42,520
+O projeto delas todas é moderno, a gente percebe todos os projetos que a a Gamemax tá
+
+1282
+01:38:42,520 --> 01:38:44,320
+usando são modernos, bem modernos.
+
+1283
+01:38:44,320 --> 01:38:47,240
+E o painel modular aqui com mais capacitores sólidos.
+
+1284
+01:38:47,240 --> 01:38:51,960
+na filtragem EMI lá, ó, bem É, tem uma PCBzinha diferente.
+
+1285
+01:38:51,960 --> 01:38:56,920
+Sempre Sempre eles estão zelando por esse sistema agora do E na linha Pro não tem nenhum
+
+1286
+01:38:56,920 --> 01:38:59,040
+fio de ligação, né? Tudo por PCB.
+
+1287
+01:38:59,040 --> 01:39:01,360
+Essa aqui tem um fiozinho. tem o fiozinho, né?
+
+1288
+01:39:01,360 --> 01:39:04,500
+Mas até uma PCB em cima aqui
+
+1289
+01:39:04,560 --> 01:39:07,060
+que ajuda a segurar os componentes.
+
+1290
+01:39:07,080 --> 01:39:09,680
+Mas aí as soldas Aí tá bem feito.
+
+1291
+01:39:09,680 --> 01:39:14,680
+O painel modular é soldado também, então, bem reforçado aí.
+
+1292
+01:39:14,680 --> 01:39:18,340
+E capacitores sólidos aqui no painel também.
+
+1293
+01:39:18,560 --> 01:39:24,360
+Vamos fazer a E o cabo ela tem o split de CPU e dois split de PCI.
+
+1294
+01:39:24,360 --> 01:39:29,480
+Então ela tem dois PCI split, então ela tem os cabos.
+
+1295
+01:39:29,480 --> 01:39:32,200
+A gente viu aí fonte de 750 W de quem?
+
+1296
+01:39:32,200 --> 01:39:34,800
+Da Corsair? Era Corsair, não era?
+
+1297
+01:39:34,800 --> 01:39:41,160
+Que não CV650, acho que é. Acho que a gente viu uma de 750 com um Um split.
+
+1298
+01:39:41,160 --> 01:39:44,520
+Com um split só. Fonte de 750.
+
+1299
+01:39:44,520 --> 01:39:50,320
+Qual foi, pessoal? Se vocês puderem lembrar, agora esses dias Acho que foi a Kaiber.
+
+1300
+01:39:50,320 --> 01:39:52,020
+Foi a Kaiber.
+
+1301
+01:39:52,640 --> 01:39:55,440
+Foi a Kaiber que tem um split só.
+
+1302
+01:39:55,440 --> 01:39:59,740
+Fonte de 750 W com somente um
+
+1303
+01:39:59,760 --> 01:40:01,940
+somente um
+
+1304
+01:40:03,000 --> 01:40:06,420
+Essa? Essa é de 850.
+
+1305
+01:40:07,720 --> 01:40:12,140
+E ela só tem um split Olha assim, a Kaiber de 850
+
+1306
+01:40:13,400 --> 01:40:18,200
+Olha, Kaiber de 850 Gold. Gold.
+
+1307
+01:40:18,200 --> 01:40:21,760
+Com somente um cabo, não, dois já.
+
+1308
+01:40:21,760 --> 01:40:24,320
+Um CPU. Um CPU. É, CPU, tá certo.
+
+1309
+01:40:24,320 --> 01:40:30,400
+É um cabo só. Um só. Com um cabo split, o CPU também tem um Com só um split.
+
+1310
+01:40:30,400 --> 01:40:36,000
+E ela tem só esse ah gabe ca é tudo bem gabe ca mas caso você pegue uma placa em MD
+
+1311
+01:40:36,000 --> 01:40:41,440
+uma placa com uma 3080 você já não consegue ligar sem o Usar o split.
+
+1312
+01:40:41,440 --> 01:40:43,360
+o split. Então assim, uma placa em MD, né?
+
+1313
+01:40:43,360 --> 01:40:48,080
+De 850 W, então eles estão zelando bastante com esse negócio de cabo.
+
+1314
+01:40:48,080 --> 01:40:50,840
+Os cabos dela são 18, 18, né?
+
+1315
+01:40:50,840 --> 01:40:53,800
+Essa aqui é 18 AWG. Cabo AWG 18.
+
+1316
+01:40:53,800 --> 01:40:58,220
+Ah, a gente fez o teste da GX 750.
+
+1317
+01:40:59,240 --> 01:41:02,220
+Comportamento elétrico dela foi excelente.
+
+1318
+01:41:02,360 --> 01:41:07,520
+O ripple excelente, tudo o que a gente pode verificar nas condições elétricas, temperatura,
+
+1319
+01:41:07,520 --> 01:41:14,640
+ripple, fator de potência, estabilidade de tensão, tudo ah dentro dos padrões de
+
+1320
+01:41:14,640 --> 01:41:21,060
+bons padrões. Então assim, pode recomendar ela facilmente para vocês com toda segurança.
+
+1321
+01:41:21,120 --> 01:41:24,020
+É análise dos componentes internos.
+
+1322
+01:41:24,640 --> 01:41:31,260
+Tivemos aí um projeto bem moderno, LLC ressonante, é com
+
+1323
+01:41:31,680 --> 01:41:33,860
+é regulação
+
+1324
+01:41:35,200 --> 01:41:38,880
+DC DC. É DC DC mas regulação Síncrona, retificador.
+
+1325
+01:41:38,880 --> 01:41:43,360
+Sim, retificação, retificação síncrona, desculpa, me fugiu da cabeça.
+
+1326
+01:41:43,360 --> 01:41:48,600
+Retificação síncrona, LLC ressonante, ultra genérica completa.
+
+1327
+01:41:48,600 --> 01:41:53,560
+Todo meu. 105 graus. Capacitores, todos os capacitores 105, tá tá tá, tá tá tá.
+
+1328
+01:41:53,560 --> 01:41:56,440
+Assim, um projeto, um belo projeto.
+
+1329
+01:41:56,440 --> 01:42:01,140
+Tá, Gamemax. Duas ah observações
+
+1330
+01:42:01,640 --> 01:42:07,680
+que vão custar ou vai fazer ou não vai fazer, não nos cabem, mas que a gente diria que
+
+1331
+01:42:07,680 --> 01:42:11,440
+ah gostaria se pudesse ser melhor.
+
+1332
+01:42:11,440 --> 01:42:12,940
+Ventilador
+
+1333
+01:42:13,120 --> 01:42:18,560
+se é um ventilador que pudesse ser fluido dinâmico, ou rifle bearing, alguma coisa assim.
+
+1334
+01:42:18,560 --> 01:42:23,200
+Porém não podemos dizer que é ruim porque não sabemos se esse ventilador é de qualidade.
+
+1335
+01:42:23,200 --> 01:42:27,960
+É importante que a pessoa saiba, o sleeve bearing é a metodologia de utilização, é o
+
+1336
+01:42:27,960 --> 01:42:29,960
+modelo dele sleeve de mancal.
+
+1337
+01:42:29,960 --> 01:42:32,880
+Do eixo, né? É, do eixo de mancal.
+
+1338
+01:42:32,880 --> 01:42:34,380
+Porém
+
+1339
+01:42:35,080 --> 01:42:41,120
+existem modelos com eixo de mancal que tem um MTBF, uma durabilidade de muito maior
+
+1340
+01:42:41,120 --> 01:42:43,640
+e uma qualidade muito melhor do que outros.
+
+1341
+01:42:43,640 --> 01:42:48,680
+Não temos como avaliar isso. Nós não temos um teste que que possa simular tempo.
+
+1342
+01:42:48,680 --> 01:42:54,040
+Existem testadores de tempo. Não sei se você sabe, eu já vi isso na Asus, existem equipamentos
+
+1343
+01:42:54,040 --> 01:42:58,560
+inclusive na Ilum Labs que você simula tempo porque ele vai arregassando temperatura
+
+1344
+01:42:58,560 --> 01:43:03,380
+e tudo, como se ele tivesse fazendo uma simulação é desgastante
+
+1345
+01:43:03,440 --> 01:43:05,320
+para é determinados produtos.
+
+1346
+01:43:05,320 --> 01:43:07,920
+Existem, a gente não tem como fazer isso.
+
+1347
+01:43:07,920 --> 01:43:12,560
+Né? Não tem como ficar testando esse esse ventilador em temperatura alta e baixa, alta
+
+1348
+01:43:12,560 --> 01:43:16,560
+e baixa, alta e baixa o tempo inteiro, rotação e o caramba.
+
+1349
+01:43:16,560 --> 01:43:19,760
+Testar MTBF, MTTF, não não cabe a gente.
+
+1350
+01:43:19,760 --> 01:43:23,120
+Então não sei se esse a qualidade desse ventilador.
+
+1351
+01:43:23,120 --> 01:43:24,560
+Então não posso dizer que ele é ruim.
+
+1352
+01:43:24,560 --> 01:43:30,840
+Porém se ele tivesse uma uma dinâmica, vamos falar assim, se ele fosse um fluido dinâmico,
+
+1353
+01:43:30,840 --> 01:43:37,040
+se ele fosse rifle bearing, acredito é uma melhor opção para a fonte trabalhando na
+
+1354
+01:43:37,040 --> 01:43:42,720
+posição horizontal. Então não é uma crítica, não é um desmerecimento, mas assim, isso
+
+1355
+01:43:42,720 --> 01:43:46,840
+tá em na maioria das fontes, mas é uma coisa que é uma sugestão.
+
+1356
+01:43:46,840 --> 01:43:52,440
+A segunda coisa é o seguinte, capacitores ChengX, ChengX dominando o mundo, são capacitores
+
+1357
+01:43:52,440 --> 01:43:54,620
+de baixo custo.
+
+1358
+01:43:55,160 --> 01:43:56,660
+Cumpriram
+
+1359
+01:43:56,840 --> 01:44:01,520
+o papel aqui com bastante eficiência, talvez pelo dimensionamento da fonte, pela forma
+
+1360
+01:44:01,520 --> 01:44:07,600
+que a fonte tá projetada, ela teve aí uma grande capacidade de de reserva de potência,
+
+1361
+01:44:07,600 --> 01:44:13,120
+então significa que ela em 100% de carga estava tranquila com o ripple, a gente verificou
+
+1362
+01:44:13,120 --> 01:44:18,000
+ela bem tranquila. Então tivemos uma excelente supressão de ripple, tanto que deu somente
+
+1363
+01:44:18,000 --> 01:44:24,480
+30. Porém a gente sabe que são computa é capacitores de menor durabilidade, né?
+
+1364
+01:44:24,480 --> 01:44:29,800
+Então eles têm ali as suas desvantagens em relação a capacitores melhores.
+
+1365
+01:44:29,800 --> 01:44:34,560
+Então fica a nossa observação, se esses capacitores fossem tier dois assim, alguma coisa,
+
+1366
+01:44:34,560 --> 01:44:40,320
+ou pelo menos uns caps, ou alguma coisa assim, seriam melhores, a gente gostaria mais
+
+1367
+01:44:40,320 --> 01:44:44,040
+para essa fonte. Acho que ela merecia isso com um comportamento tão bom que ela teve.
+
+1368
+01:44:44,040 --> 01:44:48,760
+Mas a fonte foi aprovada aí sem nenhuma dúvida, a gente não pode desmerecer a fonte,
+
+1369
+01:44:48,760 --> 01:44:53,280
+tá excelente trabalho de novo da Gamemax, pode comprar a fonte.
+
+1370
+01:44:53,280 --> 01:44:55,200
+A fonte fez um um ótimo trabalho.
+
+1371
+01:44:55,200 --> 01:44:58,780
+E assim, ah veja que nós estamos falando
+
+1372
+01:44:59,040 --> 01:45:04,560
+e não estamos dizendo que esse capacitor vai fazer com que ela estrague daqui dois,
+
+1373
+01:45:04,560 --> 01:45:11,680
+daqui três, a própria MSI lá que colocou no primário um ChengX de 85 graus, não
+
+1374
+01:45:11,680 --> 01:45:15,600
+quer dizer que ele não vá durar aqueles cinco anos de garantia que eles dão.
+
+1375
+01:45:15,600 --> 01:45:20,160
+Quer dizer que a qualidade dele diminui com o tempo, que ele não vai manter as mesmas
+
+1376
+01:45:20,160 --> 01:45:25,960
+características por não ser um capacitor tão bom quanto tinha naquele Teapo que a MSI
+
+1377
+01:45:25,960 --> 01:45:29,760
+apresentou na fonte que nós abrimos aqui de 105 graus.
+
+1378
+01:45:29,760 --> 01:45:34,280
+Então pelo menos eles tiveram esse zelo de utilizar capacitores de 105 graus.
+
+1379
+01:45:34,280 --> 01:45:40,360
+Existe uma grande diferença entre capacitores de 105 graus e capacitores de 85 graus
+
+1380
+01:45:40,360 --> 01:45:44,720
+que não são adequados de maneira alguma para um país quente como o Brasil.
+
+1381
+01:45:44,720 --> 01:45:50,720
+Vou acabar de ler mas a fonte aí passou com excelentes resultados, né?
+
+1382
+01:45:50,720 --> 01:45:54,120
+Então fica as nossas observações, Rodrigo escutou aqui, ele sabe.
+
+1383
+01:45:54,120 --> 01:45:58,720
+Então fica assim, se pudesse ter o capacitor melhor no setor secundário em relação à
+
+1384
+01:45:58,720 --> 01:46:04,520
+qualidade e o ventilador, eu acho que não vai é mudar muita coisa na fonte, mas seria
+
+1385
+01:46:04,520 --> 01:46:10,400
+uma sugestão da gente. Agradecer a presença de todos e ler aqui os outros super chat.
+
+1386
+01:46:10,400 --> 01:46:12,340
+É Guto Taxi.
+
+1387
+01:46:12,360 --> 01:46:15,560
+Nosso amigo Guto, é risco comprar uma fonte usada?
+
+1388
+01:46:15,560 --> 01:46:19,880
+Como saber se uma fonte usada foi reparada ou corre risco de pifar?
+
+1389
+01:46:19,880 --> 01:46:22,080
+Ela dá algum sinal disso? Abração.
+
+1390
+01:46:22,080 --> 01:46:28,440
+Guto, de verdade, é a mesma coisa que você comprar uma placa de vídeo é usada em mineração.
+
+1391
+01:46:28,440 --> 01:46:32,120
+Você pode até ter indícios, por exemplo, se você abrir a fonte, olhar que ela teve alguma
+
+1392
+01:46:32,120 --> 01:46:36,680
+ressolda, alguma coisa, componente trocado, tudo, você vai ter um aspecto visual de
+
+1393
+01:46:36,680 --> 01:46:40,080
+que ela foi mexida, mas você precisa abrir para ver.
+
+1394
+01:46:40,080 --> 01:46:44,960
+Em termos de desgaste é difícil, só tendo equipamentos para testar, para saber se a
+
+1395
+01:46:44,960 --> 01:46:47,800
+fonte desgastou, se ela tá cumprindo ou não tá cumprindo.
+
+1396
+01:46:47,800 --> 01:46:51,320
+E assim, é como numa placa de vídeo, se você abrir uma placa de vídeo, olhar que as
+
+1397
+01:46:51,320 --> 01:46:54,880
+memórias estão todas amarelas, queimadas, você fala, essa placa minerou.
+
+1398
+01:46:54,880 --> 01:47:00,360
+Mas assim é você vai ter que ver o aspecto visual, abrir, ver se aconteceu alguma coisa,
+
+1399
+01:47:00,360 --> 01:47:02,880
+se tem alguma coisa trocada, danificada.
+
+1400
+01:47:02,880 --> 01:47:07,880
+Ou ter um equipamento desse para poder saber se ela ainda mantém as condições dela.
+
+1401
+01:47:07,880 --> 01:47:11,560
+Fora disso é muito difícil, eu não não saberia como fazer.
+
+1402
+01:47:11,560 --> 01:47:15,120
+Um grande abraço, tamo junto, Guto, valeu demais a presença.
+
+1403
+01:47:15,120 --> 01:47:18,840
+Rodrigo Usado doou maior dinheirão para a gente, bora comer no Habib's.
+
+1404
+01:47:18,840 --> 01:47:21,840
+Valeu demais, Rodrigo, tamo junto, parabéns pela fonte aí.
+
+1405
+01:47:21,840 --> 01:47:26,560
+Um excelente trabalho da Gamemax, linha GX Gamemax mandando bem.
+
+1406
+01:47:26,560 --> 01:47:32,880
+É Marcelo Peterson. Boa noite, peguei a caixa da minha 3070 Galaxy e fiquei muito feliz
+
+1407
+01:47:32,880 --> 01:47:37,480
+como vi o selo do Teclab. Não conhecia vocês antes de comprá-la, show.
+
+1408
+01:47:37,480 --> 01:47:41,800
+Muito obrigado, Mate Marcelo Peterson, valeu sua doação, sua participação.
+
+1409
+01:47:41,800 --> 01:47:44,280
+Fico feliz de ter mais uma pessoa participando com a gente.
+
+1410
+01:47:44,280 --> 01:47:46,320
+Espero mesmo que você goste do nosso trabalho.
+
+1411
+01:47:46,320 --> 01:47:49,400
+Tamo junto, grande abraço, Marcelo, valeu.
+
+1412
+01:47:49,400 --> 01:47:54,240
+Agora aqui o Daniel Oliveira, só para complementar a resposta, a minha é uma Corsair
+
+1413
+01:47:54,240 --> 01:47:55,740
+CS500,
+
+1414
+01:47:55,880 --> 01:47:59,960
+hoje em dia não comercializa comercializada mais.
+
+1415
+01:47:59,960 --> 01:48:01,880
+Mas de sete mais de sete anos aí.
+
+1416
+01:48:01,880 --> 01:48:03,760
+Obrigado pela resposta, professor.
+
+1417
+01:48:03,760 --> 01:48:08,480
+Obrigado aí pelo seu complemento, pela participação, nós que agradecemos, Daniel Oliveira,
+
+1418
+01:48:08,480 --> 01:48:12,360
+a presença, a participação ativa no nosso canal, no nosso chat.
+
+1419
+01:48:12,360 --> 01:48:15,719
+Um grande abraço, valeu demais, tamo junto, Daniel.
+
+1420
+01:48:15,719 --> 01:48:21,000
+É Roniel de Jesus, comprei uma fonte XFX 550 Pro usada.
+
+1421
+01:48:21,000 --> 01:48:23,920
+Me lasquei? Não acho que você lascou.
+
+1422
+01:48:23,920 --> 01:48:28,160
+Se não me engano XFX é feita pela Seasonic.
+
+1423
+01:48:28,160 --> 01:48:30,680
+Se não me engano, essa fonte é feita pela Seasonic.
+
+1424
+01:48:30,680 --> 01:48:33,280
+Seasonic é uma fonte aí de respeito, né?
+
+1425
+01:48:33,280 --> 01:48:36,040
+Uma marca de respeito, costuma fazer produtos bons.
+
+1426
+01:48:36,040 --> 01:48:41,000
+Não sei o estado dela, mas supondo que ela foi utilizada aí dentro dos padrões e dos
+
+1427
+01:48:41,000 --> 01:48:45,600
+parâmetros, possivelmente ainda você tem uma boa fonte aí, não acho que você se lascou
+
+1428
+01:48:45,600 --> 01:48:50,160
+não. Um grande abraço, Roniel, tamo junto, valeu demais a presença.
+
+1429
+01:48:50,160 --> 01:48:52,340
+O Henrique Carvalho.
+
+1430
+01:48:52,840 --> 01:48:58,120
+Posso pôr uma placa com oxidação em um PC todo novo até conseguir comprar uma placa
+
+1431
+01:48:58,120 --> 01:49:00,960
+nova? Corre risco de contaminar outras peças?
+
+1432
+01:49:00,960 --> 01:49:07,000
+Alguma sugestão? Não, não corre risco de contaminar outras peças.
+
+1433
+01:49:07,000 --> 01:49:09,780
+Você pode contaminar por contato
+
+1434
+01:49:10,000 --> 01:49:16,720
+e aí é transmitir, né, essa condição de um de um material para o outro.
+
+1435
+01:49:16,720 --> 01:49:21,320
+Mas veja bem, você tem metais de sacrifício.
+
+1436
+01:49:21,320 --> 01:49:22,880
+Você sabe o que é metais de sacrifício?
+
+1437
+01:49:22,880 --> 01:49:27,440
+Às vezes você tem para não não enferrujar um barco, você coloca um componente que tem
+
+1438
+01:49:27,440 --> 01:49:33,000
+uma maior capacidade de oxidação e esse componente vai oxidar primeiro, então ele não
+
+1439
+01:49:33,000 --> 01:49:39,640
+vai deixar que o resto é oxide e vai oxidar ele primeiro e após ele tá começar a apodrecer,
+
+1440
+01:49:39,640 --> 01:49:42,920
+você troca e coloca outro. Chama metais de sacrifício.
+
+1441
+01:49:42,920 --> 01:49:46,960
+Digamos que a sua placa tá servindo mais ou menos como um metal de sacrifício.
+
+1442
+01:49:46,960 --> 01:49:53,320
+Ela já tá oxidando, a tendência é que ela continue o seu processo de degradação de oxidação.
+
+1443
+01:49:53,320 --> 01:49:58,600
+Você pode até diminuir isso, né, tentar dar um trato nela, tentar dar uma limpada nela,
+
+1444
+01:49:58,600 --> 01:50:04,560
+é passar um, por exemplo, WD-40, não porque ele é um bom protetor, mas porque ele é
+
+1445
+01:50:04,560 --> 01:50:09,320
+um ele tem bastante solvente, ele vai conseguir remover um pouco, daí você passar um
+
+1446
+01:50:09,320 --> 01:50:14,480
+Corrosão X para não aumentar e tudo, mas assim, ele tá servindo praticamente como um
+
+1447
+01:50:14,480 --> 01:50:17,600
+metal de sacrifício. Ele nunca vai contaminar outros metais.
+
+1448
+01:50:17,600 --> 01:50:22,880
+Ele já é uma metal que tá lá, é, se você tiver as outras coisas novinhas, o que você
+
+1449
+01:50:22,880 --> 01:50:27,280
+tem que fazer é cuidar das outras coisas para que elas não oxidem, mas não que um vai
+
+1450
+01:50:27,280 --> 01:50:31,960
+passar para o outro, beleza? Então esse foi o o Henrique Carvalho, muito obrigado a
+
+1451
+01:50:31,960 --> 01:50:34,160
+pergunta aí, uma pergunta legal.
+
+1452
+01:50:34,160 --> 01:50:36,600
+Agradeço a presença essa participação, tamo junto.
+
+1453
+01:50:36,600 --> 01:50:39,720
+The Olders que tá sempre aqui dando uma força para a gente.
+
+1454
+01:50:39,720 --> 01:50:43,000
+É, muito obrigado The Olders, vocês são top demais, sem palavras.
+
+1455
+01:50:43,000 --> 01:50:47,360
+Gamemax go go go. A Gamemax surpreendeu bem positivamente.
+
+1456
+01:50:47,360 --> 01:50:52,760
+Gostei do comportamento da fonte, inclusive desligando a fonte teve um, tá bem legal
+
+1457
+01:50:52,760 --> 01:50:57,920
+o comportamento dessa fonte. Eu acredito até que todo esse esse essa condição que a
+
+1458
+01:50:57,920 --> 01:51:01,320
+fonte tá entregando é porque por causa do projeto dela.
+
+1459
+01:51:01,320 --> 01:51:03,600
+O projeto da fonte é muito bom.
+
+1460
+01:51:03,600 --> 01:51:09,400
+Então assim, mesmo que ela tenha um capacitor mais simples, tal, de no secundário e
+
+1461
+01:51:09,400 --> 01:51:14,120
+mesmo que ela tenha utilizado esse ventilador sleeve bearing e tudo, tudo tudo que ela
+
+1462
+01:51:14,120 --> 01:51:18,480
+forneceu no projeto por completo fez com que ela tivesse uma condição elétrica muito
+
+1463
+01:51:18,480 --> 01:51:23,920
+boa, oferecesse muito boas condições aí é, trabalho aí que a gente pode ver, beleza?
+
+1464
+01:51:23,920 --> 01:51:28,080
+Muito obrigado The Olders, participação sempre dando uma força aqui para a gente.
+
+1465
+01:51:28,080 --> 01:51:30,240
+Um grande abraço, Ronaldo. Pode falar.
+
+1466
+01:51:30,240 --> 01:51:35,920
+só fazer um comentário aqui que o pessoal tá pedindo para colocar o link da da loja
+
+1467
+01:51:35,920 --> 01:51:41,600
+que tá vendendo a GX 1250 e eu escrevi que eu não posso colocar o link da loja porque
+
+1468
+01:51:41,600 --> 01:51:44,720
+eu teria que colocar o link de todas as lojas que compram Gamemax.
+
+1469
+01:51:44,720 --> 01:51:46,240
+Mas você pode dizer duas ou três lojas.
+
+1470
+01:51:46,240 --> 01:51:49,600
+falar duas ou três, eu falei, pessoal, coloca no Google ali que o pessoal acha, né,
+
+1471
+01:51:49,600 --> 01:51:53,280
+mas você vai encontrar na Amazon, você vai encontrar no Mercado Livre, você vai encontrar
+
+1472
+01:51:53,280 --> 01:51:58,920
+na na Terabyte, na no no Kabum, na Gigantec, então uma série de lojas.
+
+1473
+01:51:58,920 --> 01:52:04,520
+Então colocar, por exemplo, o link da loja A, amanhã a loja B, a C, a D, a E vão falar,
+
+1474
+01:52:04,520 --> 01:52:08,960
+pô, mas você pegou e fez propaganda da loja tal e a gente não é cliente de vocês?
+
+1475
+01:52:08,960 --> 01:52:12,600
+Então você sabe como é que é, a gente precisa ser imparcial nessa questão.
+
+1476
+01:52:12,600 --> 01:52:15,280
+Sim. Então é melhor que o pessoal dá um Google aí.
+
+1477
+01:52:15,280 --> 01:52:17,600
+grande e tamanho pequeno, todo mundo é a gente.
+
+1478
+01:52:17,600 --> 01:52:22,400
+é. E uma outra uma outra questão que eu vi que teve até um super chat aqui de um de
+
+1479
+01:52:22,400 --> 01:52:27,620
+uma pessoa que falou que comprou uma GX
+
+1480
+01:52:27,720 --> 01:52:29,220
+850
+
+1481
+01:52:29,840 --> 01:52:33,360
+e eu falei que era pro e ele não recebeu a pro, alguma coisa assim.
+
+1482
+01:52:33,360 --> 01:52:35,440
+Eu até separei as duas caixas aqui.
+
+1483
+01:52:35,440 --> 01:52:42,640
+Essa aqui é a GX 850 pro que tem o ATX 3.0 aqui, ó, e o PCI
+
+1484
+01:52:42,640 --> 01:52:49,720
+Express 5.0. Essa todas as pro obrigatoriamente são ATX 3.0 e PCI
+
+1485
+01:52:49,720 --> 01:52:56,440
+Express 5.0. Então essa 1250 que a gente testou, a 1050 que tá aqui que eu vou deixar
+
+1486
+01:52:56,440 --> 01:52:58,200
+para a gente testar outro dia.
+
+1487
+01:52:58,200 --> 01:53:00,660
+E a GX 850
+
+1488
+01:53:00,880 --> 01:53:08,440
+que não é a pro é que é o ATX 2.0 e não vem com o PCI Express 5.0.
+
+1489
+01:53:08,440 --> 01:53:16,080
+Então se por acaso você comprou aqui aqui você queria comprar aqui é é ATX 3.0,
+
+1490
+01:53:16,080 --> 01:53:21,360
+né, pagou por ela e recebeu essa, quem fez, quem trocou de repente foi na hora da separação
+
+1491
+01:53:21,360 --> 01:53:26,280
+na loja e você tem que procurar a loja que você adquiriu e informar que você recebeu,
+
+1492
+01:53:26,280 --> 01:53:28,600
+você comprou uma e recebeu a outra, tá?
+
+1493
+01:53:28,600 --> 01:53:33,800
+Então não é que a gente ele escreveu, ah, você falou que tem e não tem, né?
+
+1494
+01:53:33,800 --> 01:53:35,960
+Não, não é isso não, é que Tá ótimo.
+
+1495
+01:53:35,960 --> 01:53:37,880
+Deve ter sido algum erro da loja.
+
+1496
+01:53:37,880 --> 01:53:41,000
+Então vamos vamos obrigado The Olders aí, valeu.
+
+1497
+01:53:41,000 --> 01:53:44,100
+É, eu vou falar aqui com o RickMTS.
+
+1498
+01:53:44,400 --> 01:53:47,920
+Obrigado Rick, esse foi o The Olders, valeu demais.
+
+1499
+01:53:47,920 --> 01:53:49,420
+RickMTS.
+
+1500
+01:53:50,160 --> 01:53:51,960
+Muito obrigado a presença, participação.
+
+1501
+01:53:51,960 --> 01:53:54,460
+Só fazer uma uma observação,
+
+1502
+01:53:54,840 --> 01:54:00,960
+a gente tem ATX 2.51, 2.52, 2.53, um monte de tipos de ATX diferente.
+
+1503
+01:54:00,960 --> 01:54:05,680
+Ele fala ATX 2, ele quis dizer ATX anterior, mas a gente não sabe, não muda praticamente
+
+1504
+01:54:05,680 --> 01:54:10,960
+nada, só do 3 aí já mudou as requisições, teve mudanças significativas.
+
+1505
+01:54:10,960 --> 01:54:14,880
+Esse 2.51 ou 2.52 é a mesma coisa.
+
+1506
+01:54:14,880 --> 01:54:22,100
+Esse já esse ATX 3 já é uma condição diferente que a gente tem aí umas,
+
+1507
+01:54:22,360 --> 01:54:27,000
+digamos assim, umas requisições bem mais exigentes em relação aos anteriores, beleza?
+
+1508
+01:54:27,000 --> 01:54:29,240
+Então fica como é referência.
+
+1509
+01:54:29,240 --> 01:54:33,560
+É, RickMTS, amanhã vai estar com o SeloTecLab na Terabyte.
+
+1510
+01:54:33,560 --> 01:54:38,040
+Pode ter o selo como eu dizer que tá foi aprovada por nós, não tem problema nenhum,
+
+1511
+01:54:38,040 --> 01:54:42,360
+só assim, não foi homologada porque a gente não homologou nada, só isso aí.
+
+1512
+01:54:42,360 --> 01:54:47,160
+O resto tá tudo beleza e e assim, a gente gosta dos caras da Terabyte, tomara que eles
+
+1513
+01:54:47,160 --> 01:54:52,960
+vendam muito, tomara que a a Gamemax venda muito porque eles vão pagar comissão por
+
+1514
+01:54:52,960 --> 01:54:54,840
+cada unidade vendida para mim, é isso?
+
+1515
+01:54:54,840 --> 01:54:57,160
+É isso aí. Pode pagar? É 1,90.
+
+1516
+01:54:57,160 --> 01:55:00,840
+É, tá. Beleza. 1,90 por unidade?
+
+1517
+01:55:00,840 --> 01:55:01,960
+Você vê, você vai ganhar uma grana, hein?
+
+1518
+01:55:01,960 --> 01:55:05,480
+Vou ganhar então. Eu acho que a gente é líder na venda de fonte no Brasil.
+
+1519
+01:55:05,480 --> 01:55:08,520
+Já? Eu acho que sim. Putz, grilo, hein, parabéns.
+
+1520
+01:55:08,520 --> 01:55:10,640
+a Galax. Tomara. Só aproveitar o momento.
+
+1521
+01:55:10,640 --> 01:55:14,480
+Vamo lá. É, obrigado Rick, valeu demais, tamo junto.
+
+1522
+01:55:14,480 --> 01:55:21,680
+É, ClayRPD fala assim, Carabujo, comprei a fonte GX 850 W gold branca na Kabum,
+
+1523
+01:55:21,680 --> 01:55:28,380
+porém na descrição não estava falando que é ATX 3.0, mas na live vocês falaram que era.
+
+1524
+01:55:28,440 --> 01:55:30,720
+ATX pro, ele acabou de falar.
+
+1525
+01:55:30,720 --> 01:55:37,800
+Pro todas são. Mas eu assim, não tem é se eu não me engano, essa aqui que não é
+
+1526
+01:55:37,800 --> 01:55:41,360
+a pro, não tem branca. Então se ele recebeu a branca é a pro, não tem.
+
+1527
+01:55:41,360 --> 01:55:43,200
+A branca é a pro, ele fala que é pro.
+
+1528
+01:55:43,200 --> 01:55:46,720
+A pro todas são. A pro todas são.
+
+1529
+01:55:46,720 --> 01:55:50,720
+Tá? A branca é a branca não saiu a versão sem selo.
+
+1530
+01:55:50,720 --> 01:55:57,040
+Ó, então falando aqui o Clay, Clay, a pro todas são ATX 3.0, beleza?
+
+1531
+01:55:57,040 --> 01:56:01,320
+Então um grande abraço, muito obrigado a presença, participação, valeu, tamo junto.
+
+1532
+01:56:01,320 --> 01:56:07,160
+E aqui o Pedro Fonseca fala, meus amigos, boa noite, tenho uma VS 500 Corsair, tenho
+
+1533
+01:56:07,160 --> 01:56:11,920
+ela há 8 anos, é uma fonte já antiga que era uma fonte de entrada da Corsair.
+
+1534
+01:56:11,920 --> 01:56:17,280
+Kit Ryzen 5 1600 em overclock de 4700 e uma 1060 de 3 GB.
+
+1535
+01:56:17,280 --> 01:56:23,320
+Consumo bem pequeno. Ah, o overclock tá fazendo, mas também não tá pegando muito, eu
+
+1536
+01:56:23,320 --> 01:56:27,900
+vou trocar fonte. Olha, dependendo do clock que coloca ela desliga.
+
+1537
+01:56:28,680 --> 01:56:31,040
+Não a recomendo overclock com essa fonte.
+
+1538
+01:56:31,040 --> 01:56:32,840
+Essa não é uma fonte para overclock.
+
+1539
+01:56:32,840 --> 01:56:36,240
+A a VS já não era uma fonte de overclock quando era nova.
+
+1540
+01:56:36,240 --> 01:56:39,160
+A potência dela também não é uma potência para overclock.
+
+1541
+01:56:39,160 --> 01:56:42,360
+Eu sei que você faz overclock para empurrar um pouquinho mais.
+
+1542
+01:56:42,360 --> 01:56:47,560
+Beleza. Provavelmente você também usa resoluções mais baixas porque sua placa é só uma
+
+1543
+01:56:47,560 --> 01:56:52,360
+1060 de 3 GB. Então com 3 GB você também não tem como usar uma resolução alta.
+
+1544
+01:56:52,360 --> 01:56:57,840
+Mas usando uma resolução mais baixa, a gente tem uma requisição de processador maior.
+
+1545
+01:56:57,840 --> 01:57:03,560
+Então você joga uma frequência maior para tentar fazer uma compensação.
+
+1546
+01:57:03,560 --> 01:57:05,440
+Mas aí você vai ter esse tipo de problema.
+
+1547
+01:57:05,440 --> 01:57:08,480
+Se você pensar em overclock, aí vale a pena você trocar fonte.
+
+1548
+01:57:08,480 --> 01:57:14,080
+Na minha opinião, com todo o respeito, se você é tá utilizando essa fonte já bastante
+
+1549
+01:57:14,080 --> 01:57:20,040
+tempo, você tá com o processador, tira o overclock do processador para que não tenha
+
+1550
+01:57:20,040 --> 01:57:24,060
+esse tipo de risco. O overclock aumenta consideravelmente
+
+1551
+01:57:24,160 --> 01:57:27,520
+o consumo do do processador e do do computador de uma forma geral.
+
+1552
+01:57:27,520 --> 01:57:30,120
+Então sua sua fonte não é uma fonte para overclock.
+
+1553
+01:57:30,120 --> 01:57:34,360
+De qualquer forma eu agradeço demais a sua presença, sua participação aqui.
+
+1554
+01:57:34,360 --> 01:57:38,000
+Um grande abraço. Espero que tenha sido uma live proveitosa para você.
+
+1555
+01:57:38,000 --> 01:57:43,400
+Vamo descansar hoje porque já foi muita pergunta, muita coisa, muita live hoje.
+
+1556
+01:57:43,400 --> 01:57:47,160
+Mandar um grande abraço, pessoal vai se despedir e não esquece, pessoal, de deixar um
+
+1557
+01:57:47,160 --> 01:57:49,320
+comentário depois que acabar a live, beleza?
+
+1558
+01:57:49,320 --> 01:57:53,920
+Muito obrigado. Parabéns aí, Gamemax, ó, pode cortar, ó.
+
+1559
+01:57:53,920 --> 01:57:57,440
+Pessoal da Gamemax vai pegar esse negócio, vocês podem falar que é da live de hoje.
+
+1560
+01:57:57,440 --> 01:58:04,880
+Parabéns, Gamemax, testamos a GX 1250, GX 750, comportamento muito bom, evolução
+
+1561
+01:58:04,880 --> 01:58:08,060
+muito boa da Gamemax, tão de parabéns.
+
+1562
+01:58:08,280 --> 01:58:11,920
+É isso aí. Cortou? Vai pôr na vai pôr no canal?
+
+1563
+01:58:11,920 --> 01:58:13,240
+Vou, isso aí vai virar corte.
+
+1564
+01:58:13,240 --> 01:58:16,480
+Então falou. Valeu, pessoal, obrigado e a gente tem mais fonte para testar, hein?
+
+1565
+01:58:16,480 --> 01:58:22,680
+A gente tem a 1050, a gente tem a GX 700 e 800 ainda que não foram testadas.
+
+1566
+01:58:22,680 --> 01:58:24,760
+O Ronaldo não vai se livrar de mim tão fácil.
+
+1567
+01:58:24,760 --> 01:58:27,820
+Vocês vocês repararam uma coisa?
+
+1568
+01:58:28,240 --> 01:58:30,440
+Não tá com o RTX ativado hoje, ó.
+
+1569
+01:58:30,440 --> 01:58:34,800
+Não? Ficou até tranquilo. É porque Tá só um pouquinho aqui, né?
+
+1570
+01:58:34,800 --> 01:58:36,840
+A maquiadora Tá só com o reflexo ativado.
+
+1571
+01:58:36,840 --> 01:58:39,320
+A maquiadora passou aqui, vocês nem viram.
+
+1572
+01:58:39,320 --> 01:58:43,020
+Ele ativou mais cedo só na 1250 lá.
+
+1573
+01:58:43,240 --> 01:58:45,280
+Valeu, galera, até a próxima.
+
+1574
+01:58:45,280 --> 01:58:48,120
+O Ronaldo já falou, hein, não esquece do comentário para ajudar a gente.
+
+1575
+01:58:48,120 --> 01:58:50,160
+Tamo junto. Camisa bonita, hein?
+
+1576
+01:58:50,160 --> 01:58:53,040
+Essa é boa. Essa é exclusiva, hein, mano?
+
+1577
+01:58:53,040 --> 01:58:56,680
+Aí, ó. O legal é que tem um tem um tem um easter egg aqui, ó.
+
+1578
+01:58:56,680 --> 01:59:00,340
+Se liga. Embaixo do negócio aí, ó.
+
+1579
+01:59:00,840 --> 01:59:04,080
+É isso aí. Esse é o pesado. Valeu.
+
+1580
+01:59:04,080 --> 01:59:06,820
+Manda um salve aí.
+
+1581
+01:59:09,560 --> 01:59:15,280
+Valeu pessoal, até a próxima live, tamo junto, uma boa noite a todos e é isso aí.
+
+1582
+01:59:15,280 --> 01:59:16,860
+É nós.
+
+1583
+01:59:21,240 --> 01:59:23,940
+2.500 tá bom.
+

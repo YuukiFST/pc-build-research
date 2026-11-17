@@ -93,3 +93,55 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 90 | Cheap CPU coolers, Deepcool AK400 review | Gamers Nexus | 2022-07-03 | [note](90-gn-deepcool-ak400-cheap-coolers.md) |
 | 91 | Ryzen 9 5900XT review | Hardware Unboxed | 2024-08-04 | [note](91-hub-ryzen-9-5900xt-review.md) |
 | 92 | Best cases of 2024 | Gamers Nexus | 2024-11-21 | [note](92-gn-best-cases-2024.md) |
+| 93 | PSU: Galax TecLab Edition 900W | TecLab | 2024-09-12 | [note](93-teclab-galax-teclab-edition-900w.md) |
+| 94 | PSU: Galax TecLab Edition 1050W | TecLab | 2024-10-28 | [note](94-teclab-galax-teclab-edition-1050w.md) |
+| 95 | PSU: Gamdias Cyclops 750B 750W | TecLab | 2024-03-29 | [note](95-teclab-gamdias-cyclops-750w.md) |
+| 96 | PSU: XPG Cybercore 1000W Platinum | XPG & ADATA Brasil | 2022-02-09 | [note](96-xpg-cybercore-1000w.md) |
+| 97 | PSU: Pichau Cluster 750W | TecLab | 2025-03-17 | [note](97-teclab-pichau-cluster-750w.md) |
+| 98 | PSU: Galax Omega GLX1200 1200W | TecLab | 2024-03-04 | [note](98-teclab-galax-omega-1200.md) |
+| 99 | PSU: XPG Kyber 850 Gold | TecLab | 2023-11-21 | [note](99-teclab-xpg-kyber-850.md) |
+| 100 | PSU: Galax Omega GLX 850W | TecLab | 2024-03-11 | [note](100-teclab-galax-omega-850.md) |
+| 101 | PSU: Pichau Nidus 850W Gold | TecLab | 2023-05-19 | [note](101-teclab-pichau-nidus-850.md) |
+| 102 | PSU: Gamdias Cyclops 650W | TecLab | 2024-04-05 | [note](102-teclab-gamdias-cyclops-650.md) |
+| 103 | PSU: Cooler Master GXIII 850W Gold | TecLab | 2023-11-10 | [note](103-teclab-cooler-master-gxiii-850.md) |
+| 104 | PSU: Cooler Master MWE 650 White | TecLab | 2023-12-20 | [note](104-teclab-cooler-master-mwe-white-650.md) |
+| 105 | PSU: Corsair CX600 600W | TecLab | 2016-03-30 | [note](105-teclab-corsair-cx600.md) |
+| 106 | PSU: Rise Mode Zeus 650 Bronze | TecLab | 2024-05-31 | [note](106-teclab-rise-mode-zeus-650.md) |
+| 107 | PSU: Pichau Nidus 650L Bronze | TecLab | 2023-11-13 | [note](107-teclab-pichau-nidus-650l-650.md) |
+| 108 | PSU: Gigabyte P750GM 750W | TecLab | 2021-08-20 | [note](108-teclab-gigabyte-p750gm-750.md) |
+| 109 | PSU: Gamemax GX 850 850W, plus XPG Kyber 850W | TecLab | 2023-12-01 | [note](109-teclab-gamemax-gx-850-850.md) |
+| 110 | PSU: Gamemax GX850 Pro 850W | TecLab | 2023-11-09 | [note](110-teclab-gamemax-gx850-pro-850.md) |
+| 111 | PSU: Gamemax GX800 800 W Gold | TecLab | 2024-08-29 | [note](111-teclab-gamemax-gx800-800w.md) |
+| 112 | PSU: Gamemax GX700 700 W Gold | TecLab | 2024-01-11 | [note](112-teclab-gamemax-gx700-700w.md) |
+| 113 | PSU: Gamemax GX750 750 W Gold | TecLab | 2023-12-07 | [note](113-teclab-gamemax-gx750-750w.md) |
+| 114 | PSU: MSI MAG A850GL 850 W Gold and Aigo Storm S500 500 W | TecLab | 2024-03-01 | [note](114-teclab-msi-mag-a850gl-850-aigo-storm-s500.md) |
+| 115 | PSU: Gamemax GP 650 650 W | TecLab | 2023-02-08 | [note](115-teclab-gamemax-gp-650.md) |
+| 116 | PSU: Gamemax GX600 600 W | TecLab | 2023-11-21 | [note](116-teclab-gamemax-gx-600.md) |
+| 117 | PSU: Corsair CV650 650 W | TecLab | 2023-11-16 | [note](117-teclab-corsair-cv-650.md) |
+| 118 | PSU: XPG Pylon 650 W | TecLab | 2023-07-28 | [note](118-teclab-xpg-pylon-650.md) |
+| 119 | PSU: Pichau Nidus 550L 550W | TecLab | 2023-12-07 | [note](119-teclab-pichau-nidus-550l-550.md) |
+| 120 | PSU: Gigabyte P650B 650W | TecLab | 2023-11-23 | [note](120-teclab-gigabyte-p650b-650.md) |
+| 121 | PSU: Super Flower Leadex III Gold ARGB 650W | TecLab | 2021-01-14 | [note](121-teclab-super-flower-leadex-iii-gold-650.md) |
+| 122 | PSU: Corsair CX650 650W | TecLab | 2020-07-31 | [note](122-teclab-corsair-cx650-650w.md) |
+| 123 | PSU: Super Flower Leadex 550W | TecLab | 2021-08-07 | [note](123-teclab-super-flower-leadex-550w.md) |
+| 124 | PSU: Rise Mode Zeus 550W | TecLab | 2024-08-09 | [note](124-teclab-rise-mode-zeus-550w.md) |
+| 125 | PSU: Galax GL500S 500W | TecLab | 2024-03-08 | [note](125-teclab-galax-gl500s-500w.md) |
+| 126 | PSU: PCYes Electro V2 500W | TecLab | 2020-02-25 | [note](126-teclab-pcyes-electro-v2-500w.md) |
+| 127 | PSU: Montech Beta 650W | TecLab | 2023-12-05 | [note](127-teclab-montech-beta-650w.md) |
+| 128 | PSU: Gamer Ninja GN-650 650 W | TecLab | 2023-05-18 | [note](128-teclab-gamer-ninja-gn-650.md) |
+| 129 | PSU: Montech AP650 650 W | TecLab | 2023-12-08 | [note](129-teclab-montech-ap650.md) |
+| 130 | PSU: XPG Pylon 650 follow-up, "RB" 650 W, Riotoro Venom 600 W and Cougar Atlas 600 W | TecLab | 2023-08-03 | [note](130-teclab-xpg-pylon-riotoro-venom-600-cougar-atlas-600.md) |
+| 131 | PSU: 1STPLAYER DK Premium 5.0 500 W 80 Plus Bronze | 1STPLAYER Brasil | 2021-07-12 | [note](131-1stplayer-dk-premium-5-0-500.md) |
+| 132 | PSU: Cooler Master MasterWatt 550 W 80 Plus Bronze | TecLab | 2023-09-22 | [note](132-teclab-cooler-master-masterwatt-550.md) |
+| 133 | PSU: Deepcool DA500 500 W 80 Plus Bronze | TecLab | 2019-05-22 | [note](133-teclab-deepcool-da500.md) |
+| 134 | PSU: Silverstone Viva 650 W and ET500 500 W, plus melting 12VHPWR connectors | TecLab | 2023-07-07 | [note](134-teclab-silverstone-viva-650-et500-12vhpwr.md) |
+| 135 | PSU: Redragon RGPS 500W | TecLab | 2020-10-20 | [note](135-teclab-redragon-rgps-500.md) |
+| 136 | PSU: Rise Mode Zeus 500W White | TecLab | 2024-10-03 | [note](136-teclab-rise-mode-zeus-500-white.md) |
+| 137 | PSU: Duex Pulse 800W | TecLab | 2024-09-24 | [note](137-teclab-duex-pulse-800.md) |
+| 138 | PSU: Rise Mode Elektra 650W Bronze | Rise Mode Brasil | 2025-08-29 | [note](138-rise-mode-elektra-650w.md) |
+| 139 | PSU: C3Tech Gaming Series 650W | TecLab | 2025-11-25 | [note](139-teclab-c3tech-gaming-series-650w.md) |
+| 140 | PSU: Husky 650W Bronze | InforGamer | 2025-04-26 | [note](140-inforgamer-husky-650w.md) |
+| 141 | PSU: Husky Sledger 950W transient test | TecLab | 2025-09-15 | [note](141-teclab-husky-sledger-950w.md) |
+| 142 | PSU: Husky 950W Platinum and Husky Sledger 850W | TecLab | 2025-09-12 | [note](142-teclab-husky-950w-850w.md) |
+| 143 | PSU: KBM! Gaming FN650 650W | Wendell Temas Diversos | 2024-11-30 | [note](143-wendell-kbm-gaming-fn650-650w.md) |
+| 144 | PSU: "Mac One" PSU line, 500W to 1250W | TecLab | 2026-03-02 | [note](144-teclab-mac-one-500w-1250w.md) |

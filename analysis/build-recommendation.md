@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 92 and sheet 01 (`sheets/`).
+Updated 2026-11-17, based on videos 01 to 144 and sheet 01 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
@@ -17,8 +17,9 @@ The CPU platform, cooler, motherboard and memory are shared; the GPU changes wit
 | **1440p high refresh** | RX 9070 16GB | Ryzen 5 7500F / 7600; an X3D to chase high FPS | 9070 about 140 FPS at 1440p medium (video 15), 13% faster than the RTX 5070 (video 16), "buy without hesitation" at US$650-700 (video 23). Against the 9070 XT: buy the XT only if it costs at most 15% more, since it is 12% faster over 52 games (video 82). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs the 7600X3D getting "most of" the 7800X3D (video 43); see the CPU section. |
 | **4K** | RX 9070 XT 16GB | Ryzen 5 7500F / 7600 | 9070 XT is the value pick (videos 16, 18), "the only high-end card worth buying" at about US$800 (video 23). Within 4% of the RTX 5070 Ti at native 4K over 52 games while the 5070 Ti costs about 40% more (video 80). Pick an XFX Mercury/Swift or Sapphire Nitro+/Pure for the heat; avoid the ASRock Steel Legend and Gigabyte Gaming (video 75). At native 4K the CPU stops limiting the GPU (video 03), but with DLSS Balanced the 9800X3D is still 17-21% ahead of a 7700X (video 66). |
 
-**Power supply by resolution:** 650 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build.
-GPU board power measured by GN: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41). The PSU wattage itself is still an inference; no PSU video yet.
+**Power supply by resolution:** 650-750 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build.
+GPU board power measured by GN: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41).
+Pick for a hot room: **Pichau Cluster 750W** (hotspot 69-75°C at 100-110% in TecLab's lab, clean OPP, native 12VHPWR; video 97); value alternatives Gamemax GX700/GX750 Gold and Rise Mode Zeus 650 (videos 106, 112, 113). Wattage still sized by inference; unit quality now from TecLab bench tests (videos 93-144).
 
 The rest of this file is the evidence behind the shared parts and the 1440p choice the user needs.
 
@@ -37,7 +38,7 @@ Brazilian prices have not been collected yet.
 | Motherboard | **ASRock B850 Pro-A** (ATX, US$140) or **ASRock B850M Pro RS** (mATX, US$150) | ASRock B850M Riptide WiFi (US$170) if Wi-Fi is needed; B650M Pro RS / B650 Steel Legend WiFi if B650 is cheaper |
 | Memory | 32GB DDR5-6000 CL30 | — |
 | SSD | **1TB-2TB PCIe 4.0 TLC** from sheet 01's "performance" tier (e.g. WD SN850X, Kingston KC3000, Lexar NM790) | Avoid QLC and variant-lottery models for the system drive (sheet 01) |
-| Power supply | 650 W, 80 Plus Gold, ATX 3.x, from a well-reviewed line (inference, no video yet) | — |
+| Power supply | **Pichau Cluster 750W** (Gold, ATX 3.x, lowest hotspot of the 650-850 W units TecLab tested; 1-year warranty at review) (video 97) | Gamemax GX700 / GX750 Gold (videos 112, 113); Rise Mode Zeus 650 or Gamdias Cyclops 750B on a tight budget (videos 106, 95); avoid Montech AP650, Corsair CV650, Gigabyte P650B (videos 129, 117, 120) |
 | Case | **Lian Li Lancool 207** (US$80, 4 fans; ties the best case tested at full fan speed) (video 92) | Antec Flux Pro (about US$180) for better thermals at equal noise (videos 89, 92); Antec C8 ARGB (US$150) for a cooler GPU (video 92) |
 
 ## Evidence by decision
@@ -290,8 +291,72 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 
 ### Power supply
 
-- No PSU video yet. GPU board power: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41); Arc B580 141-170 W in games, 241 W transient, 600 W+ PSU recommended (videos 51, 52); Ryzen 5 7600 88 W all-core (video 34).
-- Interim inference: estimated peak draw is about 300-330 W (7600 about 88 W PPT, 9060 XT about 160-200 W, rest about 50 W). A 650 W 80 Plus Gold ATX 3.x unit leaves headroom for heat, transients and upgrades.
+Evidence: 52 videos (93-144), almost all TecLab live bench tests from Brazil (2016-2026), so models and R$ prices are Brazilian-market.
+GPU board power: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41); Arc B580 141-170 W in games, 241 W transient, 600 W+ PSU recommended (videos 51, 52); Ryzen 5 7600 88 W all-core (video 34).
+Estimated peak draw of the build: about 300-450 W depending on the GPU (inference), so a 650-750 W unit runs near 50-65% load.
+
+**Pick: 650-750 W, 80 Plus Gold (or a measured Gold-level Bronze), LLC + DC-DC, 105°C Japanese or Nichicon primary capacitor, a clean OPP shutdown in TecLab's ramp, and the lowest hotspot available.**
+Bought at 220 V where the outlet allows: at 50% load the CM MWE 650 White reads 91.3-91.6% at 230 V vs 89.6% at 115 V (video 104).
+
+**How TecLab judges** (videos 97, 117): 12 V ripple under 60 mV to pass and under 30 mV for "excellence" (ATX allows 120 mV); minor rails under 35 mV (ATX 50 mV); 0.2-point efficiency tolerance; 110% load is mandatory; then a ramp until the unit shuts down, where a clean OPP shutdown passes and burning, smoke or losing regulation without shutting down fails.
+Tests run at 115 V and about 24-26°C ambient. Only video 109 runs a 50°C chamber, and only videos 104, 109, 121 and 123 test 90 V input.
+
+**Conflicts of interest:** the TecLab hosts work for or with Galax (videos 93, 94, 98, 100, 102, 125, 97), TecLab co-designed the Galax TecLab Edition (videos 93, 94), the Galax GL500S (video 125) and the "Mac One" line (video 144), advised the King Power OEM behind the Pichau Cluster (video 97), and its seal on Gamdias boxes is paid (video 102).
+Galax and Pichau results are TecLab's own measurements, but weigh their verdicts with that in mind.
+
+#### Candidates for this build (650-850 W)
+
+| Unit | Rating | Eff. at 100% | 12 V ripple 100% / 110% | Hotspot 100% / 110% | Overload | R$ (date) | Verdict | Video |
+|---|---|---|---|---|---|---|---|---|
+| **Pichau Cluster 750W** | Gold, ATX 3.x, native 12VHPWR | 88.8-88.9% | 21-22 / 23 mV | **69-71 / 73-75°C** | clean OPP 923 W (+23%); 200% excursion passed | not stated (2025-03); 1-year warranty | "impeccable" | 97 |
+| Galax TecLab Edition 900W | Gold, ATX 3.1, 12V-2x6 | 88.15% | 18.3 / 20 mV | 103 / 109°C | clean OPP ~1083 W (+20%) | KaBuM exclusive, no price (2024-09); 5 y | approved | 93 |
+| Gamemax GX700 | Gold, ATX 2.x | 88.3-88.4% | 37.6 / 40 mV | 94-97 / 102-104°C | shutdown ~1080 W (+55%), restarted | not stated (2024-01) | "super aprovada" | 112 |
+| Gamemax GX750 | Gold, modular | 87.1-87.2% | 30-31 mV | 103-105 / 107-108°C | shutdown 1065 W (+42%) | 489.99 KaBuM (2023-12-07) | approved | 113 |
+| Gamemax GX600 | Gold, DC-DC | "near Platinum" | 58.5 / 63.8 mV | 85 / 92°C | clean ~1000 W (+66%) | about 369 viewer offer (2023-11) | approved | 116 |
+| Gigabyte P750GM | Gold | about 89% | 24.5 mV / n.s. | 85-87 / 92.8°C | safe shutdown 895 W (+19%) | not stated (2021-08) | approved | 108 |
+| Super Flower Leadex III Gold 650 | Gold, modular, 5 y | 88.5-88.7% | 23-25 mV | 109-111 / 118-119°C | clean OPP 850 W (+31%); 110% at 90 V passed | 721-747 Terabyte (2021-01) | "exemplar" | 121 |
+| MSI MAG A850GL | Gold, ATX 3.0 | 88.2-88.3% | 32-35 mV | 117-121°C | 200% excursion passed | 589.91-709 KaBuM (2024-01/03) | approved | 114 |
+| Rise Mode Zeus 650 | no cert ("Bronze" in name), King Power, DC-DC | 83% | 16 / 20.5 mV | 92-94 / 102-103°C | shutdown 812 W (+25%) | KaBuM, no price (2024-05) | approved + "Chora na linguiça" seal | 106 |
+| Gamdias Cyclops 750B | Bronze + Cybenetics, non-modular | 84.85% | 34.9 / 42 mV | 92 / 105°C | clean OPP 921 W (+23%) | 339 launch (2024-03) | approved, paid TecLab seal | 95 |
+| Duex Pulse 800W | Cybenetics Gold, ATX 2.x | 88.6-88.7% | 20-22 mV | 70 / 74°C | clean ~1095 W | not stated (2024-09); pre-production sample | "with eyes closed" | 137 |
+| Galax Omega 850W | Cybenetics Gold, ATX 3.0, 5 y | 89.7-89.9% | 28.5 / 30.9 mV | 82-84°C | clean OPP 1306 W (+54%) | Pichau exclusive, no price (2024-03) | "impeccable" | 100 |
+| Pichau Nidus 850W | Gold, CWT, 12VHPWR | 87.7% | under 20 mV | 95-96 / 105-106°C | clean OPP ~1100 W | 849 (2023-05-19) | "with honours" | 101 |
+
+- **Best match for a 40°C room: Pichau Cluster 750W** (video 97): the lowest hotspot of the 650-850 W units, Nichicon 105°C primary, LLC + DC-DC, clean OPP and native 12VHPWR. Weak points: 1-year warranty at review time, and TecLab advised its OEM. Duex Pulse 800W shares the OEM and runs as cool (70 / 74°C) but lacks 12VHPWR (video 137).
+- **Value alternatives:** Gamemax GX700/GX750 Gold (videos 112, 113) and the Rise Mode Zeus 650 with low ripple and a Chemi-Con primary (video 106); Gamdias Cyclops 750B at R$339 for a tight budget (video 95).
+- **Brazilian prices quoted are 2021-2025 and stale; every one needs a current check.**
+
+#### 40°C and low-voltage evidence
+
+- The only hot-box test: Gamemax GX 850 at 50°C ambient. Hotspot reached 156°C near 92 V, 12 V ripple lost control at 90 V, and the unit died at about 1,040-1,080 W after about 18 minutes; at 115 V it held 87-88% at 850 W. The XPG Kyber 850 in the same chamber spiked to 200-300 mV ripple at 90 V and 144°C, then shut itself down and survived (video 109).
+- At 25°C the same kind of unit's hotspot rose about 45-50°C going from 115 V to 90 V (video 109).
+- Leadex III Gold 650 and Leadex 550 held 110% load at 90 V for about 5 minutes (hotspot 141-143°C and about 129°C) (videos 121, 123).
+- Inference: in a 40°C room the case air passes heat 1:1 to the parts (video 87), so units that already sit above about 110°C at 100% in TecLab's 25°C lab (MSI A850GL 117-121°C, Montech Beta 650 122°C, Gamer Ninja 148-150°C at 110%) leave the least margin; running the PSU at 50-65% load and on 220 V lowers both heat and stress.
+
+#### Avoid (failed or weak in TecLab's tests)
+
+| Unit | Problem | Video |
+|---|---|---|
+| Montech AP650 | 12 V ripple about 100 mV at 100%, 150 mV at 110%, 141-174°C, collapse at 860 W with no shutdown; not approved | 129 |
+| Corsair CV650 | 12 V ripple 93-94 mV (101-103 mV at 110%); fails TecLab's 60 mV line, passes ATX | 117 |
+| Aigo Storm S500 | 12 V ripple 60-70 mV, 3.3 V over 50 mV, 5VSB 90-100 mV: fails the ATX standard; no MOV | 114 |
+| Gigabyte P650B (rev 2.0) | rectifier bridge not touching its heatsink: hotspot 162-165°C at 100%, 180-190°C at 110%; lost control at about 820 W | 120 |
+| Gamemax GP 650 | burned at about 830 W after a shutdown at about 790 W | 115 |
+| Redragon RGPS 500 | no OPP; died at about 730 W with a shorted, unheatsinked bridge rectifier | 135 |
+| Pichau Nidus 550L | no OTP; died at about 710 W and lost 5VSB; hotspot 128°C at 110% | 119 |
+| Riotoro Venom 600, "RB" 650 W | Venom: no active PFC (PF 0.807), 143 mV; RB: smoke at 440 W | 130 |
+| Cooler Master MasterWatt 550 | 68-72 mV ripple; fell to 10.9 V at 700 W without shutting down | 132 |
+| Montech Beta 650, Gamer Ninja GN-650 | value-only verdicts: 122-125°C (Beta), 148-150°C at 110% (GN-650) | 127, 128 |
+| XPG Pylon 650 | ripple 78-94 mV, out of control past +21%; later batch has 12-13 secondary caps vs 21 in a 2021 sample | 118, 130 |
+
+#### Disagreements and caveats
+
+- **Corsair CX650 "explodes" (Clube do Hardware thread):** TecLab's 2018 unit passed with a clean OPP at about 830 W and no explosion (video 122); the forum reports are the other side and are not tested here.
+- **Gigabyte P750GM:** TecLab approved it and calls the Gamers Nexus explosion reports a batch problem (video 108); GN's own video is not in this repo.
+- **XPG Pylon 650:** TecLab measured 78-82 mV, above Aris's (Cybenetics) 56.7 mV, possibly from a capacitor change between batches (videos 118, 130).
+- **Component swaps:** retail Deepcool DA500 caps differ from the Cybenetics sample (video 133); XPG admitted an 85°C primary cap in the Kyber 750 advertised as 105°C (video 99). Certifications do not lock the internals (video 97).
+- **"Bronze" in the name is not a certification:** Rise Mode Zeus 500/550/650 carry no 80 Plus listing (videos 106, 124, 136).
+- **Wattage overkill is not needed:** an RTX 5090 averages about 510 W in Cyberpunk with 1,200 W transient peaks (video 141); the GPUs in this build draw 140-310 W (videos 41, 51), so 650-750 W is enough (inference).
 
 ### Case and airflow
 
@@ -325,6 +390,10 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [ ] Brazilian SSD prices for the sheet 01 picks (1TB-2TB PCIe 4.0 TLC): the sheet has no current prices.
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
-- [ ] Power supply: no video yet (GPU power data in video 41).
+- [ ] Power supply: Brazilian prices and current warranty for the Pichau Cluster 750W, Gamemax GX700/GX750, Rise Mode Zeus 650 and Gamdias Cyclops 750B (video prices are 2021-2025).
+- [ ] Power supply: only one 50°C hot-box test exists (video 109, on a unit outside the shortlist); no shortlisted unit has a hot-box or 90 V test.
+- [ ] TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93-144. Reading them needs the video frames (no ffmpeg on this machine).
+- [ ] Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen; video 126 (`ltsDyFoKvM0`, PCYes Electro V2 500W): no captions, and its Adrenaline forum results returned HTTP 403 to WebFetch. Try the forum in the user's Chrome.
+- [ ] Video 144: the line name "Mac One" is as captioned and unconfirmed; check the real brand at KaBuM.
 - [ ] Cases: the 2025 budget cases (Montech X5/X5M, Phanteks G37A, Lancool 4) have no thermal tests here (video 89); Brazilian prices for the Lancool 207 unchecked.
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

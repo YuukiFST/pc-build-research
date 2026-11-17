@@ -11,7 +11,7 @@ Research to pick the best-value gaming PC at 1080p, 1440p and 4K, based on bench
 
 ## Recommended builds
 
-Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the cheaper), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, **1TB-2TB PCIe 4.0 TLC SSD** (e.g. WD SN850X, Kingston KC3000, Lexar NM790), **Lian Li Lancool 207** case (mesh front, bottom intake).
+Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the cheaper), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, **1TB-2TB PCIe 4.0 TLC SSD** (e.g. WD SN850X, Kingston KC3000, Lexar NM790), **Lian Li Lancool 207** case (mesh front, bottom intake), **Pichau Cluster 750W** power supply (Gold, ATX 3.x).
 
 | Resolution | GPU | Alternative |
 |---|---|---|
@@ -23,7 +23,7 @@ Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the c
 ASRock AM5 boards carry reports of dead Ryzen 9000 CPUs, still after a BIOS fix (videos 27, 78); they stay the pick for a Ryzen 5 7500F/7600, but weigh a non-ASRock board if a Ryzen 9000 or X3D upgrade is planned.
 
 Each pick, with the videos that support it, the disagreements between sources and the open items: [`analysis/build-recommendation.md`](analysis/build-recommendation.md).
-Power supply sizing is still an inference (no PSU video yet; GPU power draw comes from video 41).
+Power supply: **Pichau Cluster 750W** for a hot room, Gamemax GX700/GX750 Gold or Rise Mode Zeus 650 for value; units to avoid and the TecLab bench data are in the analysis (videos 93-144). Wattage is sized by inference from GPU power draw (video 41).
 
 ## Layout
 
