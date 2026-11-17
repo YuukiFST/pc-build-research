@@ -7,7 +7,7 @@
 - **Transcript:** `sources/transcripts/20260702_i-spent-9-months-testing-every-x870-motherboard_g7EBck-0F50/`
 - **Sponsor:** Ugreen (charging kit), not related to the boards.
 
-This video is an update to an earlier HUB X870 roundup that is not in this repo.
+This video is an update to HUB's earlier X870 roundup, recorded here as video 24 ([note](24-hub-x870-x870e-roundup-21-boards.md), October 2024).
 It covers the models released since then; the charts show only the new boards.
 The auto-captions write power stages as fused numbers ("1680 amp" = 16x 80A, "1480 amp" = 14x 80A, "1880 amp" = 18x 80A).
 Where the fused number is ambiguous, the table says so instead of guessing.
