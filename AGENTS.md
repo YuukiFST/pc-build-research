@@ -20,7 +20,7 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 2. **Read the whole transcript**, past the intro and the conclusion. Long transcripts need several `Read` calls with `offset`.
 3. **Write the note** `videos/NN-slug.md`, NN sequential. Follow the existing notes' format (e.g. `videos/14-b850-roundup-sub-200.md`): metadata, test setup, benchmark tables, creator's conclusions, relevance to the build.
    - Done when **every number the creator presents** sits in a table: FPS, 1% low, %, °C, W, dB, MHz, score, price with currency and date.
-4. **Update the analysis.** Add the video to the `README.md` table. When the evidence confirms, changes or contradicts a decision, update `analysis/build-recommendation.md` citing `(video NN)`, and keep the README's per-resolution builds (1080p, 1440p, 1440p high refresh, 4K) in sync with it.
+4. **Update the analysis.** Add the video to the index table in `videos/README.md` (the root `README.md` lists no individual videos). When the evidence confirms, changes or contradicts a decision, update `analysis/build-recommendation.md` citing `(video NN)`, and keep the README's per-resolution builds (1080p, 1440p, 1440p high refresh, 4K) in sync with it.
    Keep the **Open items** section current.
 5. **Commit** with Conventional Commits (e.g. `docs: add video 18 on PSU tier list`).
 6. **Reply to the user** with the video's new findings and their impact on the build.
