@@ -1,0 +1,1184 @@
+1
+00:00:00,550 --> 00:00:02,050
+[Music]
+
+2
+00:00:05,680 --> 00:00:12,840
+I am somewhat of a b650 motherboard Enthusiast I think gee that's it's a bit
+
+3
+00:00:12,840 --> 00:00:19,039
+sad isn't it anyway let's not focus on that too much and instead pretend that testing
+
+4
+00:00:19,039 --> 00:00:24,800
+the vrm thermal performance of 56 motherboards all using the same chipset is a totally
+
+5
+00:00:24,800 --> 00:00:29,359
+normal thing to do and being that it is a totally normal thing to do you'll want to
+
+6
+00:00:29,359 --> 00:00:35,280
+know which b650 boards are worth buying and which ones you should steer clear of but
+
+7
+00:00:35,280 --> 00:00:38,840
+before we get into that today's sponsor spot is brought to you by thermal Grizzly and
+
+8
+00:00:38,840 --> 00:00:42,960
+their cryos sheet graphine thermal pads which are an excellent alternative to Thermal
+
+9
+00:00:42,960 --> 00:00:48,360
+pastes they offer very high thermal conductivity with no liquid components so they can't
+
+10
+00:00:48,360 --> 00:00:54,280
+dry out and therefore don't degrade over time like pastes and even liquid Metals Crow
+
+11
+00:00:54,280 --> 00:00:59,359
+sheet is very easy to use it's extremely durable and is available in a range of sizes
+
+12
+00:00:59,359 --> 00:01:04,360
+to suit most applications I've personally done some high-end GPU testing with Crow sheet
+
+13
+00:01:04,360 --> 00:01:09,000
+and the results were impressive very similar in fact to that of liquid metal but without
+
+14
+00:01:09,000 --> 00:01:13,680
+the mess and of course no risk of drying out so for more information please check the
+
+15
+00:01:13,680 --> 00:01:20,479
+link in the video description okay so today we're updating my b650 vrm thermal database
+
+16
+00:01:20,479 --> 00:01:25,119
+and I guess we can call it that now uh we will be adding 15 new models or at least models
+
+17
+00:01:25,119 --> 00:01:29,320
+that we hadn't previously looked at and that means I've now tested a grand total of
+
+18
+00:01:29,320 --> 00:01:34,439
+50 six motherboards and all of that data will be updated and featured in this video
+
+19
+00:01:34,439 --> 00:01:39,560
+some of the new boards have been heavily requested by viewers such as the azrock b650
+
+20
+00:01:39,560 --> 00:01:46,799
+still Legend Wi-Fi so the non-e version uh the MSI Pro b650 S WiFi
+
+21
+00:01:46,799 --> 00:01:53,360
+and the gigabyte b650 Eagle ax anyway as usual there is a lot to go over so let's get
+
+22
+00:01:53,360 --> 00:02:00,000
+into it let's start by taking a look at the new azrock b650 still Legend WiFi and while
+
+23
+00:02:00,000 --> 00:02:04,000
+you might think we've already covered this board in our previous b650 content that was
+
+24
+00:02:04,000 --> 00:02:10,599
+the b650 E model the new b650 non version looks fairly similar though it is based on
+
+25
+00:02:10,599 --> 00:02:17,080
+a cooler looking and I mean aesthetically white PCB the vrm is still very powerful though
+
+26
+00:02:17,080 --> 00:02:24,160
+moving from a 1660 amp power stage Vore to a 1480 amp power stage Vore and you
+
+27
+00:02:24,160 --> 00:02:28,959
+still get some nice big heat sinks in terms of pricing it's just $20 us cheaper than
+
+28
+00:02:28,959 --> 00:02:35,760
+the b650 e version though oddly this new non-e version seems to be a b650 eboard in
+
+29
+00:02:35,760 --> 00:02:43,159
+Disguise maybe offering pcci 5.0 support for the primary PCI time 16 slot along
+
+30
+00:02:43,159 --> 00:02:50,080
+with a PCI 5.0 m.2 in fact when compared to the b650 version you're getting many of
+
+31
+00:02:50,080 --> 00:02:55,000
+the same features in fact some features have been improved such as the realtech alc
+
+32
+00:02:55,000 --> 00:03:02,440
+482 codec additional PCI 4.0 * 1 slot and and more USB options
+
+33
+00:03:02,440 --> 00:03:06,920
+stuff like the io Shield is still pre-installed there's heat sinks for all three m.2
+
+34
+00:03:06,920 --> 00:03:12,640
+slots and the chipset gets a nice big heat sink as well overall the b650 steel Legend
+
+35
+00:03:12,640 --> 00:03:18,040
+Wi-Fi is a great looking motherboard and should be a serious contender in the sub $200
+
+36
+00:03:18,040 --> 00:03:25,200
+us price range the azrock B 650e taiichi light is in my opinion one of the most exciting
+
+37
+00:03:25,200 --> 00:03:29,959
+b650 motherboards and I'm still having a bit of a hard time believing that you can buy
+
+38
+00:03:29,959 --> 00:03:37,200
+for $240 us that's because this is essentially the original b650 tyt G motherboard
+
+39
+00:03:37,200 --> 00:03:44,599
+which currently cost $370 us so that's $130 us more
+
+40
+00:03:44,599 --> 00:03:51,200
+which is an over 40% premium that's pretty crazy because the light version is essentially
+
+41
+00:03:51,200 --> 00:03:57,560
+the same board but without many of the RGB effects and fancy heat sinks the board still
+
+42
+00:03:57,560 --> 00:04:02,319
+packs ample cooling though and there are some RGB effects but honestly who cares for
+
+43
+00:04:02,319 --> 00:04:08,159
+$130 off they can keep the damn RGB crap this is a seriously good board for the money
+
+44
+00:04:08,159 --> 00:04:15,200
+there's 24 105 amp power stages powering just the VOR so that's a rather
+
+45
+00:04:15,200 --> 00:04:22,240
+insane vrm there's loads of USB ports PCI 5.0 expansion and m.2 Slots good quality
+
+46
+00:04:22,240 --> 00:04:28,680
+audio and basically everything you could possibly need the io panel comes with a pre-installed
+
+47
+00:04:28,680 --> 00:04:35,400
+Shield there's a dozen USB ports including a USB 4 type-c Port so this is an incredibly
+
+48
+00:04:35,400 --> 00:04:40,259
+well equipped board and probably the best featured board below $300
+
+49
+00:04:40,280 --> 00:04:47,080
+us now time for some new Asus motherboards and I'm not exactly sure when the prime b650
+
+50
+00:04:47,080 --> 00:04:53,800
+m-a ax6 CSM WiFi was released but the last time I took a look around which was a few
+
+51
+00:04:53,800 --> 00:04:58,960
+months ago now I didn't come across it now what I did do is request a review sample
+
+52
+00:04:58,960 --> 00:05:03,240
+from as super but they told me they didn't have access to a sample for this particular
+
+53
+00:05:03,240 --> 00:05:09,320
+model they just couldn't do it guys too exclusive of this one it seems the truth is
+
+54
+00:05:09,320 --> 00:05:14,320
+though it's a heap of junk without question one of the worst b650 motherboards that
+
+55
+00:05:14,320 --> 00:05:21,400
+I've come across so spoiler I guess just don't buy this motherboard the board uses
+
+56
+00:05:21,400 --> 00:05:25,460
+X semi discret mosfets of the xpg
+
+57
+00:05:25,479 --> 00:05:32,560
+464c and XP 462c variety creating a very weak four-phase
+
+58
+00:05:32,560 --> 00:05:37,680
+vcore there's also barely any cooling to speak of just a small silver heat sink over
+
+59
+00:05:37,680 --> 00:05:43,039
+the Vore mosfets now it's not currently on sale in the US but you can buy it here in
+
+60
+00:05:43,039 --> 00:05:48,759
+Australia and most have it priced around $270 which is what I paid but there are now
+
+61
+00:05:48,759 --> 00:05:54,919
+a few listings as low as $240 Australian and that's still really expensive for this
+
+62
+00:05:54,919 --> 00:06:02,199
+type of motherboard the equally terrible Asus Prime b650 m - a WiFi 2 for example
+
+63
+00:06:02,199 --> 00:06:09,960
+that costs $180 while a decent board such as the MSI Pro b650 m-a Wi-Fi can be had for
+
+64
+00:06:09,960 --> 00:06:15,360
+$200 pricing aside though this is one of the worst if not the worst b650 board I've
+
+65
+00:06:15,360 --> 00:06:20,639
+come across when it comes to reliability getting the board just to post was a challenge
+
+66
+00:06:20,639 --> 00:06:28,080
+and it was unable to run stable using our gkill Trident Z5 Neo ddr5 6000 cr30 memory
+
+67
+00:06:28,080 --> 00:06:33,319
+and when it did post our stress test would crash after a few minutes forcing us to test
+
+68
+00:06:33,319 --> 00:06:39,560
+the board without Expo loaded features wise it's nothing fancy either you get four expansion
+
+69
+00:06:39,560 --> 00:06:44,160
+slots which I guess is nice though you will probably only be able to use a few of them
+
+70
+00:06:44,160 --> 00:06:50,400
+as they're all crammed together on this MX board there is a PCI 5.0 enabled m.2 with
+
+71
+00:06:50,400 --> 00:06:56,360
+two more 4.0 slots a reasonable amount of USB ports Wi-Fi 6 though you are only getting
+
+72
+00:06:56,360 --> 00:07:01,319
+gigabit landan so all in all not a good motherboard so let's just move on to see what
+
+73
+00:07:01,319 --> 00:07:07,360
+else Asus has for us the b650 tough gaming models were impressive in our previous testing
+
+74
+00:07:07,360 --> 00:07:13,720
+and we now have the new e versions whereas the previous models were designated AS Plus
+
+75
+00:07:13,720 --> 00:07:18,919
+for this standard HX model we're saving $20 when compared to the tough gaming b650 plus
+
+76
+00:07:18,919 --> 00:07:25,800
+Wi-Fi so that lands this board at $180 us this discount sees the vcore vrm cut down
+
+77
+00:07:25,800 --> 00:07:32,720
+from a dozen 60 amp power stages to eight though the pcie slot m.2 and SATA configuration
+
+78
+00:07:32,720 --> 00:07:38,120
+Remains the Same and there's the same total number of USB ports networking has been
+
+79
+00:07:38,120 --> 00:07:44,960
+changed you're now getting Wi-Fi 6E rather than just WiFi 6 but the 2.5 gbit Lan has
+
+80
+00:07:44,960 --> 00:07:50,919
+been downgraded to gigabit so that's disappointing the cutdown E model also misses out
+
+81
+00:07:50,919 --> 00:07:55,759
+on the m.2 heat sink for the second and third slots the SATA ports are less conveniently
+
+82
+00:07:55,759 --> 00:08:01,800
+placed there's one less PCI times one slot there's just a single USB type-c on the io
+
+83
+00:08:01,800 --> 00:08:07,919
+panel rather than two and the integrated audio has been downgraded in my opinion a 10%
+
+84
+00:08:07,919 --> 00:08:11,960
+discount really isn't that much for what you're giving up here but also I guess it'll
+
+85
+00:08:11,960 --> 00:08:17,879
+depend on what your feature preferences are the good news is the vrm should still work
+
+86
+00:08:17,879 --> 00:08:23,800
+well so overall probably not a bad product and it's a similar story with the Micro ATX
+
+87
+00:08:23,800 --> 00:08:30,919
+version the tough gaming b650 m- WiFi it should cost around $200 and I say should
+
+88
+00:08:30,919 --> 00:08:36,919
+because availability isn't great right now the tough gaming B 650m plus Wi-Fi is priced
+
+89
+00:08:36,919 --> 00:08:44,000
+at $210 us so $10 more than the fulls size ATX model which is a bit odd you'd expect
+
+90
+00:08:44,000 --> 00:08:49,399
+the smaller board to be a bit cheaper again this model packs 860 amp power stages for
+
+91
+00:08:49,399 --> 00:08:56,480
+the vehicle vrm you get three PCI 4.0 slots a PCI 5.0 m.2 and another
+
+92
+00:08:56,480 --> 00:09:02,200
+4.0 m.2 so the same configur ation as a more expensive plus model though the second
+
+93
+00:09:02,200 --> 00:09:08,920
+m.2 slot doesn't come with a heat sink there's a similar number of USB ports for S ports
+
+94
+00:09:08,920 --> 00:09:14,560
+and this time you are getting Wi-Fi 6 just like the original and it even keeps the 2.5
+
+95
+00:09:14,560 --> 00:09:21,680
+gbit landan if this new e verion does end up just $10 cheaper than the plus then I don't
+
+96
+00:09:21,680 --> 00:09:26,120
+really see the point just spend the extra money to get the better board it's a trivial
+
+97
+00:09:26,120 --> 00:09:31,560
+price difference at this point okay so let's take a look at the new MSI boards and we'll
+
+98
+00:09:31,560 --> 00:09:34,300
+start with the prob B
+
+99
+00:09:38,200 --> 00:09:44,200
+650-a because it is very cheap for a decent looking ATX b650 motherboard priced at around
+
+100
+00:09:44,200 --> 00:09:50,440
+$145 us it's one of the cheaper models out there but sadly for the vrm it doesn't utilize
+
+101
+00:09:50,440 --> 00:09:55,640
+power stages rather discret mosfets though there are quite a few of them making up a
+
+102
+00:09:55,640 --> 00:10:01,920
+12-phase VOR there's no PCI 5 no support to speak of which is probably fine most of
+
+103
+00:10:01,920 --> 00:10:06,800
+you won't need that certainly not at this price point and there are three PCI slots
+
+104
+00:10:06,800 --> 00:10:14,000
+in total though just a pair of M do2s there are 11 USB 3.2 ports which is a lot
+
+105
+00:10:14,000 --> 00:10:21,079
+and just four USB 2.0 ports you also get Wi-Fi 6E and 2.5 GB Lan sadly
+
+106
+00:10:21,079 --> 00:10:25,720
+though there is no pre-installed IO Shield so feels a bit cheap in that regard though
+
+107
+00:10:25,720 --> 00:10:30,079
+for many of you this probably is only a minor detail so really it's going to come down
+
+108
+00:10:30,079 --> 00:10:35,320
+to how well that vrm performs under load and of course we will look at that shortly
+
+109
+00:10:35,320 --> 00:10:40,680
+now another new board is the MSI b650 M gaming Wi-Fi in fact this one's so new that
+
+110
+00:10:40,680 --> 00:10:45,200
+it's not even listed for sale yet over in the US though you can buy it here in Australia
+
+111
+00:10:45,200 --> 00:10:52,279
+for $220 AUD so 12% less than the prob b650 DS WiFi but
+
+112
+00:10:52,279 --> 00:10:57,240
+this might be another b650 board that you possibly want to avoid of course we will have
+
+113
+00:10:57,240 --> 00:11:04,279
+to test it it does only feature a six-phase vle using cop power discrete mosfets of
+
+114
+00:11:04,279 --> 00:11:09,000
+course if you're using a ryzen 5 or ryzen 7 processor this sort of power delivery should
+
+115
+00:11:09,000 --> 00:11:13,639
+suffice though there are already a number of matx boards in this price range that can
+
+116
+00:11:13,639 --> 00:11:20,760
+handle the ryzen 9 7950 X such as the azck b650 M PG lightning Wi-Fi and gigabyte
+
+117
+00:11:20,760 --> 00:11:28,000
+b650 M ds3h for example when compared to the azrock b650 mpg lightning the MSI
+
+118
+00:11:28,000 --> 00:11:34,839
+board packs an inferior vrm one less m.2 and fewer USB ports and here in Australia it
+
+119
+00:11:34,839 --> 00:11:41,760
+costs $20 more so unless this MSI board drops at less than $150 US it appears to be
+
+120
+00:11:41,760 --> 00:11:48,600
+dead on arrival there's also the MSI b650 M gaming plus Wi-Fi which oddly also costs
+
+121
+00:11:48,600 --> 00:11:55,720
+$220 AUD so here in Australia and it is a much better looking board firstly the vcore
+
+122
+00:11:55,720 --> 00:12:00,839
+has been upgraded to a 10- phase design which will help greatly with with VR and performance
+
+123
+00:12:00,839 --> 00:12:08,040
+you also get an extra PCI slot and three more USB 3.2 ports the second m.2
+
+124
+00:12:08,040 --> 00:12:12,880
+slot also features a heat sink and the io panel gets a pre-installed Shield there's
+
+125
+00:12:12,880 --> 00:12:19,120
+twice as many USB 3.2 ports on offer it is a much better product so I'm not sure why
+
+126
+00:12:19,120 --> 00:12:23,800
+it costs as much as the non plusus version here in Australia I guess we'll have to see
+
+127
+00:12:23,800 --> 00:12:29,560
+how that one plays out overall though a decent looking mhx b650 motherboard and I hope
+
+128
+00:12:29,560 --> 00:12:36,880
+it can handle the ryzen 9 7950 X now the msib B 650 gaming plus Wi-Fi is an interesting
+
+129
+00:12:36,880 --> 00:12:43,279
+board priced at $170 us it has a lot of competition as a standard ATX model the new
+
+130
+00:12:43,279 --> 00:12:49,079
+assus tough gaming b650 e Wi-Fi for example that competes here as does the new azrock
+
+131
+00:12:49,079 --> 00:12:55,680
+b650 steel Legend Wi-Fi there's also the excellent ASRock b650 live mixer which cost
+
+132
+00:12:55,680 --> 00:13:02,440
+just $150 though that board does look quite quite uh outrageous I guess you could say
+
+133
+00:13:02,440 --> 00:13:08,120
+but if that's a bit too Larry for you then the slightly more expensive gigabyte b650
+
+134
+00:13:08,120 --> 00:13:15,160
+gaming X ax May suffice now most of these competing boards feature excellent VMS using
+
+135
+00:13:15,160 --> 00:13:22,680
+60 ample better power stages but the b650 gaming plus WiFi uses discrete mosfets
+
+136
+00:13:22,680 --> 00:13:28,920
+though at least the vcor uses a 12-phase design so it should be half decent still it
+
+137
+00:13:28,920 --> 00:13:34,040
+is going to struggle against the likes of the azrock b650 live mixer Which packs 14
+
+138
+00:13:34,040 --> 00:13:39,920
+60 amp power stages for its Vore you also get an extra m.2 slot one of which supports
+
+139
+00:13:39,920 --> 00:13:45,839
+PCI 5.0 bandwidth and many more USB ports though it is worth noting that the MSI board
+
+140
+00:13:45,839 --> 00:13:52,199
+includes Wi-Fi 6E but it also costs $20 more frustratingly there's no pre-installed
+
+141
+00:13:52,199 --> 00:13:56,639
+IO Shield but overall it is a decent looking motherboard so I guess we'll just have
+
+142
+00:13:56,639 --> 00:13:58,980
+to see how well it tests
+
+143
+00:13:59,639 --> 00:14:04,360
+now another motherboard that many of you have been asking me to test is gigabytes b650
+
+144
+00:14:04,360 --> 00:14:11,120
+Eagle ax again because it's another affordable ATX model currently priced at $140 us
+
+145
+00:14:11,120 --> 00:14:18,480
+so this model is really designed to combat MSI Pro b650 DS WiFi like the MSI
+
+146
+00:14:18,480 --> 00:14:23,160
+board you're getting a 12-phase vehicle using discrete mosfets though they're the crappy
+
+147
+00:14:23,160 --> 00:14:30,440
+on semi 4 c10n and 4C 06n mosfets gigabyte has strapped on a
+
+148
+00:14:30,440 --> 00:14:35,839
+big old heat sink covering all theum components and you also get a nice pre-installed
+
+149
+00:14:35,839 --> 00:14:41,279
+IO Shield so they've done better than MSI in both of those respects you're also getting
+
+150
+00:14:41,279 --> 00:14:48,480
+better PCI expansion better m.2 support with three in total one of which is a PCI 5.0
+
+151
+00:14:48,480 --> 00:14:54,000
+compliance slot though there are just half a dozen USB 3.2 ports which is nearly half
+
+152
+00:14:54,000 --> 00:14:59,040
+that of the MSI board so a bit disappointing there it seems instead gigabytes G quite
+
+153
+00:14:59,040 --> 00:15:05,560
+quite heavy on USB 2 ports offering three times as many at a dozen the wide networking
+
+154
+00:15:05,560 --> 00:15:10,279
+has also been downgraded to a gigabit connection so some real disadvantages here when
+
+155
+00:15:10,279 --> 00:15:16,639
+compared to the MSI board so assuming that the boards perform well in our verm thermals
+
+156
+00:15:16,639 --> 00:15:22,600
+I think MSI might actually have the better board as I prefer the 11 USB 3.2 ports opposed
+
+157
+00:15:22,600 --> 00:15:27,399
+to the six but that will of course depend on your own personal preferences overall though
+
+158
+00:15:27,399 --> 00:15:34,000
+it is a decent looking board for $40 us okay so a neat little matx board that I recently
+
+159
+00:15:34,000 --> 00:15:41,120
+came across is the gigabyte b650 M orus Elite ax ice and unfortunately this model
+
+160
+00:15:41,120 --> 00:15:45,319
+is yet to go on sale in the US but again we can buy it here in Australia though it does
+
+161
+00:15:45,319 --> 00:15:52,759
+cost around $330 AUD which should place it at around $200 us now any gigabyte motherboard
+
+162
+00:15:52,759 --> 00:15:58,279
+with ice in the name is a white motherboard not necessarily an allh board but it should
+
+163
+00:15:58,279 --> 00:16:03,360
+have a white PCB with silver heat sinks most of the connectors though are black so it's
+
+164
+00:16:03,360 --> 00:16:09,639
+more of a black white design it is a wellp board though packing 12 60 amp power stages
+
+165
+00:16:09,639 --> 00:16:17,079
+for the vcore portion of the vrm you also get two PCI time 16 slots and two m.2 ports
+
+166
+00:16:17,079 --> 00:16:24,360
+one of which is a PCI 5.0 compatible Port there's also 11 USB 3.2 ports and 8 USB
+
+167
+00:16:24,360 --> 00:16:31,440
+2.0 ports along with Wi-Fi 60 and 2.5 GB land the board is lathered in heat
+
+168
+00:16:31,440 --> 00:16:36,680
+sinks with a massive heat sink over the VM components you also get a pre-installed white
+
+169
+00:16:36,680 --> 00:16:42,319
+o shield and there's loads of USB ports here with 12 in total here in Australia it is
+
+170
+00:16:42,319 --> 00:16:49,440
+priced to compete with the MSI mag b650 M motor Wi-Fi and Asus tough gaming B 650m plus
+
+171
+00:16:49,440 --> 00:16:55,120
+Wi-Fi and in terms of features it is remarkably similar to both now the gigabyte b650
+
+172
+00:16:55,120 --> 00:17:01,759
+orus Elite ax was in my opinion a Bes in class product beating out the MSI mag b650
+
+173
+00:17:01,759 --> 00:17:08,919
+tomw Wi-Fi and ASRock b650 Pro RS today it cost $200 us but we have
+
+174
+00:17:08,919 --> 00:17:15,860
+a new version the V2 which is coming in at $185 us so it's a small 15%
+
+175
+00:17:16,039 --> 00:17:20,559
+discount on the surface though they appear to be the same motherboard which I guess
+
+176
+00:17:20,559 --> 00:17:25,760
+makes sense but even when you compare their specs everything looks pretty much the same
+
+177
+00:17:25,760 --> 00:17:32,200
+the key difference though with this V2 is to the vrm which has been reduced from a 1470
+
+178
+00:17:32,200 --> 00:17:38,600
+amp power stage vehicle to a dozen 60 amp power stages so still a very strong vrm but
+
+179
+00:17:38,600 --> 00:17:43,960
+it also is quite the downgrade the thing is though this board should still run very
+
+180
+00:17:43,960 --> 00:17:50,880
+cool as truth be told the original was Overkill in that respect the new $185 us price
+
+181
+00:17:50,880 --> 00:17:57,080
+tag also makes the V2 cheaper than the azrock b650 pro RS so that better positions it
+
+182
+00:17:57,080 --> 00:18:02,919
+as a mid-range contender when compared to the pro RS you're getting an extra PCI slot
+
+183
+00:18:02,919 --> 00:18:09,159
+an additional 4 USB 3.2 ports and Wi-Fi 6E whereas there's no Wireless networking of
+
+184
+00:18:09,159 --> 00:18:16,240
+any type on the azrock board so on paper the b650 oros sete ax V2 looks great and I
+
+185
+00:18:16,240 --> 00:18:23,080
+can't wait to test it out if you like the gigabyte b650 orus Elite ax V2 but you wish
+
+186
+00:18:23,080 --> 00:18:28,280
+you could get a white version well you're in luck because that's exactly what the b650
+
+187
+00:18:28,280 --> 00:18:35,640
+orus Elite ax Isis for an extra $15 so the same price as the original b650 orus Elite
+
+188
+00:18:35,640 --> 00:18:41,840
+ax but what this means is you get the same 12 60 amp power stage Vore vrm three PCI
+
+189
+00:18:41,840 --> 00:18:49,120
+slots 3 m do2s 11 USB 3.2 ports Wi-Fi 60 and 2.5 GB Lan so it's not
+
+190
+00:18:49,120 --> 00:18:53,640
+quite as good as the V2 in terms of value given it does cost a bit more but it is the
+
+191
+00:18:53,640 --> 00:19:00,679
+best ATX b650 motherboard that's white so I guess it wins that c AG by default
+
+192
+00:19:00,679 --> 00:19:07,360
+now if you want a b650 e version of gigabytes b650 orus Elite ax ice then you can get
+
+193
+00:19:07,360 --> 00:19:14,880
+that with the b650 orus elite X ax ice far out these are getting tricky
+
+194
+00:19:14,880 --> 00:19:21,760
+for $230 us you get the same dozen 60 amp power stages of the vcore portion of the vrm
+
+195
+00:19:21,760 --> 00:19:28,559
+but with this model the primary PCI time 16 slot is 5.0 compatible because it's an eboard
+
+196
+00:19:28,559 --> 00:19:34,240
+and and that's pretty much it with the exception of a few cool RGB effects and better
+
+197
+00:19:34,240 --> 00:19:39,520
+looking heat sinks and some of those heat sinks do feature quick release clips so that's
+
+198
+00:19:39,520 --> 00:19:45,720
+a nice touch I guess but in terms of vrm performance they should be very similar then
+
+199
+00:19:45,720 --> 00:19:52,679
+lastly we have the gigabyte B 650e orus Pro X USB 4 which isn't on sale or even listed
+
+200
+00:19:52,679 --> 00:19:58,720
+yet in Australia or the us so I have no idea how much this model is set to cost now
+
+201
+00:19:58,720 --> 00:20:05,840
+when it was available the b650 orus pro ax that cost around $250 us but that model seems
+
+202
+00:20:05,840 --> 00:20:13,640
+to be a bit redundant now that the b650 orus elite X ax ice has landed for $230 us
+
+203
+00:20:13,640 --> 00:20:20,679
+so the b650 orus Pro X USB 4 is the best gigabyte b650 motherboard to offer USB 4
+
+204
+00:20:20,679 --> 00:20:26,880
+support and prior to that the only b650 boards to actually include usb4 support was
+
+205
+00:20:26,880 --> 00:20:33,919
+the azrock b650 ta Chi and the taii light both of which only offer a single port so
+
+206
+00:20:33,919 --> 00:20:38,280
+in that sense this new gigabyte motherboard is a big deal for those of you wanting USB
+
+207
+00:20:38,280 --> 00:20:44,000
+for support of course with no idea how much it costs it is difficult to say just how
+
+208
+00:20:44,000 --> 00:20:50,080
+excited you should be it's also the first b650 motherboard to include Wi-Fi 7 support
+
+209
+00:20:50,080 --> 00:20:56,000
+and with 1680 amp power stages to the Vore the vrm is again Overkill to the point that
+
+210
+00:20:56,000 --> 00:21:01,080
+anything more extreme really doesn't matter for the am M 5 platform of course I will
+
+211
+00:21:01,080 --> 00:21:05,720
+test anyway and we'll just have to wait and see how much it costs speaking of testing
+
+212
+00:21:05,720 --> 00:21:11,440
+we do have a bit to go over so let's get into it for testing I'm using the height y70
+
+213
+00:21:11,440 --> 00:21:19,159
+touch tempered glass case and for cooling the Arctic liquid freezer 3 360 mm argb AO
+
+214
+00:21:19,159 --> 00:21:23,440
+then for recording temperatures I'm using a digital thermometer with kype Thermo couples
+
+215
+00:21:23,440 --> 00:21:28,600
+and I'll be reporting the peak PCB temperature finally I'm not reporting delta T over
+
+216
+00:21:28,600 --> 00:21:33,440
+ambient instead I maintain a room temperature of 21° and to ensure a constant ambient
+
+217
+00:21:33,440 --> 00:21:38,799
+temperature a thermocouple is positioned next to the test system as for the stress test
+
+218
+00:21:38,799 --> 00:21:46,559
+I'm using the ryzen 9 7950 X and for load cinebench 2024 which was looped for an hour
+
+219
+00:21:46,559 --> 00:21:52,880
+at which point I'm reporting the maximum PCB temperature again recorded using kype thermocouples
+
+220
+00:21:52,880 --> 00:21:57,400
+these results aren't comparable with past b650 results for multiple reasons for example
+
+221
+00:21:57,400 --> 00:22:03,360
+we're using the latest GSA code new hardware with the case and Cooling and updated software
+
+222
+00:22:03,360 --> 00:22:09,679
+for creating load that said I have retested every single b650 board for this video so
+
+223
+00:22:09,679 --> 00:22:15,720
+let's get into the results here's our random batch of new b650 motherboards and overall
+
+224
+00:22:15,720 --> 00:22:20,679
+some pretty great results here the new tough gaming models ran at 67° which is just
+
+225
+00:22:20,679 --> 00:22:26,679
+a degree higher than the original tough gaming plus models and we'll compare those shortly
+
+226
+00:22:26,679 --> 00:22:31,520
+of course as expected the Aus B boards all performed exceptionally well as did the taichi
+
+227
+00:22:31,520 --> 00:22:37,400
+light the gigabyte Eagle ax is also a solid option for the price as is msi's gaming
+
+228
+00:22:37,400 --> 00:22:43,520
+plus Wi-Fi the standard MSI gaming Wi-Fi did struggle hitting 112° though amazingly
+
+229
+00:22:43,520 --> 00:22:48,400
+we didn't see any throttling issues with the ryzen 97 950x so really this motherboard
+
+230
+00:22:48,400 --> 00:22:54,640
+will run all other am5 processors with ease and the same is also true of the pro b650
+
+231
+00:22:54,640 --> 00:23:01,679
+DS WiFi the only model to fail our testing here due to throttling was the Asus Prime
+
+232
+00:23:01,679 --> 00:23:08,760
+b650 m-a ax6 CSM WiFi it quickly reached over 100° and by the
+
+233
+00:23:08,760 --> 00:23:15,600
+time it hit 110° it started to throttle the CPU down to 545 MHz with the end result
+
+234
+00:23:15,600 --> 00:23:21,960
+being a 10% performance loss after a 10-minute Loop of that cinebench multicore test
+
+235
+00:23:21,960 --> 00:23:27,440
+now here's a look at all 56 b650 motherboards that I've tested and thankfully the vast
+
+236
+00:23:27,440 --> 00:23:33,159
+majority of them were just fine with any am5 processor now please note you don't need
+
+237
+00:23:33,159 --> 00:23:38,440
+to buy a motherboard with the lowest vrm thermals as long as the bar graph is colored
+
+238
+00:23:38,440 --> 00:23:45,360
+blue it's a pass it doesn't matter if the vrm run at 50 or 80° the N result for you
+
+239
+00:23:45,360 --> 00:23:52,120
+is going to be the same so beyond a pass it comes down to the features and price so
+
+240
+00:23:52,120 --> 00:23:56,600
+in a sense we're just validating these boards with a pass or a fail and not ranking
+
+241
+00:23:56,600 --> 00:24:01,360
+them in some kind of order it's really not until we get right down to the bottom of
+
+242
+00:24:01,360 --> 00:24:06,559
+our graph that we find the bad boards the boards that you should avoid and while it's
+
+243
+00:24:06,559 --> 00:24:12,360
+true that all of them will work fine with a ryzen 7 or ryzen 5 part in the vast majority
+
+244
+00:24:12,360 --> 00:24:16,880
+of cases it makes absolutely no sense to buy these boards as they don't offer any additional
+
+245
+00:24:16,880 --> 00:24:23,640
+features or a better price point than competing models that passed the test as an example
+
+246
+00:24:23,640 --> 00:24:30,679
+the gigabyte b650 M gaming Wi-Fi that costs $150 US and failed R test miserably
+
+247
+00:24:30,679 --> 00:24:37,960
+throttling the 750x so aggressively the performance was reduced by 35% meanwhile for
+
+248
+00:24:37,960 --> 00:24:45,360
+$160 you could buy the MSI Pro b650 m-a WiFi which ran it under 90°
+
+249
+00:24:45,360 --> 00:24:52,360
+and scored over 50% higher in Center bench the MSI model also offers more PCI expansion
+
+250
+00:24:52,360 --> 00:24:59,720
+more m.2 slots significantly more USB 3.2 ports at 11 versus 4 and Wi-Fi 6E versus
+
+251
+00:24:59,720 --> 00:25:06,880
+WiFi 5 so for $10 more it is a far better product but there's also much cheaper options
+
+252
+00:25:06,880 --> 00:25:14,520
+worth considering such as the azck b650 mdv m.2 which cost just $120 us though availability
+
+253
+00:25:14,520 --> 00:25:20,240
+seems to have dried up right now azrock did tell me at comex that after our original
+
+254
+00:25:20,240 --> 00:25:27,200
+video went out demonstrating just how good the b650 mdv m.2 is that they haven't been
+
+255
+00:25:27,200 --> 00:25:32,960
+able to make enough of them apparently it's outs sold all other motherboards combined
+
+256
+00:25:32,960 --> 00:25:39,039
+so take note of that board makers produce affordable quality motherboards and you will
+
+257
+00:25:39,039 --> 00:25:45,120
+generate significant demand pretty obvious isn't it really so there you have it there
+
+258
+00:25:45,120 --> 00:25:49,240
+is now 10 motherboards that you should avoid as there are better options available for
+
+259
+00:25:49,240 --> 00:25:54,640
+similar price and again look I know it's true that all of these boards should work well
+
+260
+00:25:54,640 --> 00:26:00,679
+with something like a ryzen 77700 x and certainly a ryzen 5 series processor and if
+
+261
+00:26:00,679 --> 00:26:06,039
+you never plan on upgrading Beyond a 105 watt part then I guess that's fine doesn't
+
+262
+00:26:06,039 --> 00:26:10,760
+really matter which board you get but I personally would prefer the freedom to install
+
+263
+00:26:10,760 --> 00:26:15,399
+whatever ryzen CPU I want in the future without having to potentially upgrade my motherboard
+
+264
+00:26:15,399 --> 00:26:21,440
+if I want to extract the full performance from that CPU after all AMD has now officially
+
+265
+00:26:21,440 --> 00:26:28,480
+extended am5 support to 2027 plus which should means n6 processors will will
+
+266
+00:26:28,480 --> 00:26:33,720
+also be supported and possibly even a fourth generation though that seems a bit unlikely
+
+267
+00:26:33,720 --> 00:26:40,840
+at this point but the point is if you buy a decent am5 motherboard now chances are you'll
+
+268
+00:26:40,840 --> 00:26:46,919
+be able to keep it for a very long time so as it stands right now looking over to retailer
+
+269
+00:26:46,919 --> 00:26:53,960
+such as Newegg the cheapest b650 board worth buying is the $30 Us ack
+
+270
+00:26:53,960 --> 00:27:01,039
+b650 M Pro RS as the $120 ASRock B 650m hdv m.2 is out
+
+271
+00:27:01,039 --> 00:27:08,399
+of stock NOW the outright cheapest board though is the MSI pro b650 m-p at
+
+272
+00:27:08,399 --> 00:27:15,640
+$110 and that is a truly awful product it has a hard $135 W power limit
+
+273
+00:27:15,640 --> 00:27:22,120
+for its vrm so in my opinion the azck B 650m pro RS is well worth spending the extra
+
+274
+00:27:22,120 --> 00:27:28,799
+$20 on regardless of what CPU you plan on buying the ASRock board also offers better
+
+275
+00:27:28,799 --> 00:27:36,320
+PCI expansion an extra m.2 slot one of which supports PCI 5.0 two more USB 3.2
+
+276
+00:27:36,320 --> 00:27:40,679
+ports a pre-installed IO Shield significantly better power delivery coupled with better
+
+277
+00:27:40,679 --> 00:27:47,600
+Cooling and the primary m.2 slot also comes with a heat sink but best of all you can
+
+278
+00:27:47,600 --> 00:27:55,000
+throw any am5 processor on the azrock b650 and pro RS and it will handle it with
+
+279
+00:27:55,000 --> 00:28:01,600
+ease just finally as a side note I have got my my hands on every single am5 Mini ITX
+
+280
+00:28:01,600 --> 00:28:07,200
+motherboard and we'll be doing a Roundup of those boards shortly so for those of you
+
+281
+00:28:07,200 --> 00:28:14,159
+who missed the ITX boards in this video just know that one is coming I also have a complete
+
+282
+00:28:14,159 --> 00:28:19,960
+b650 buying guide in the works look at all the best options at every price point so
+
+283
+00:28:19,960 --> 00:28:24,080
+stay tuned for that for now though we are done here if you enjoyed this content please
+
+284
+00:28:24,080 --> 00:28:28,360
+do give it a like cuz it was a stupid amount of work I don't I don't know why why I
+
+285
+00:28:28,360 --> 00:28:32,720
+do this but for some reason I I find it somewhat interesting so and you guys seem to
+
+286
+00:28:32,720 --> 00:28:36,399
+as well so I guess that makes it all worth it uh we do have Flo plane patreon so you
+
+287
+00:28:36,399 --> 00:28:39,640
+can check out either one of those if you want to support the channel more directly again
+
+288
+00:28:39,640 --> 00:28:42,960
+we do spend a tremendous amount of money on this testing because a lot of these boards
+
+289
+00:28:42,960 --> 00:28:47,240
+we can't get sampled so we do have to buy a lot of them and some of them manufacturers
+
+290
+00:28:47,240 --> 00:28:51,840
+Just they don't want to send because they know their um what does Tim say stinky dog
+
+291
+00:28:51,840 --> 00:28:56,880
+poo something like that they're not good I guess is what Tim Means by that uh but yeah
+
+292
+00:28:56,880 --> 00:29:02,720
+Flight Plan patreon Discord live streams behind the scenes content Q&A stuff that's
+
+293
+00:29:02,720 --> 00:29:06,440
+all very cool if you're interested but if not that's perfectly fine and I would like
+
+294
+00:29:06,440 --> 00:29:10,980
+to thank you for watching this video I'm your host Steve see you again next time
+
+295
+00:29:12,890 --> 00:29:14,390
+[Music]
+
+296
+00:29:24,860 --> 00:29:26,360
+[Music]
+

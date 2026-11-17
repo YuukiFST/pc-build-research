@@ -1,0 +1,1208 @@
+1
+00:00:00,780 --> 00:00:02,280
+foreign
+
+2
+00:00:02,470 --> 00:00:03,970
+[Music]
+
+3
+00:00:06,200 --> 00:00:12,660
+boxed today is the day the day when I can finally give you my results of all my AMD
+
+4
+00:00:12,660 --> 00:00:18,539
+b650 motherboard testing and boy oh boy was this one a massive undertaking in total
+
+5
+00:00:18,539 --> 00:00:24,960
+I have tested 35 motherboards in what has been months and months of work but it's finally
+
+6
+00:00:24,960 --> 00:00:29,699
+all done and before we get into it today's sponsor spot is brought to you by thermal
+
+7
+00:00:29,699 --> 00:00:34,860
+Grizzly and their new 12th gen CPU contact frame by De Bauer it's well known that the
+
+8
+00:00:34,860 --> 00:00:41,100
+integrated loading mechanism or ilm of the LJ 1700 sockets Ben's 12th gen CPUs leading
+
+9
+00:00:41,100 --> 00:00:45,719
+to an uneven contact surface that reduces cooling performance solving this issue the
+
+10
+00:00:45,719 --> 00:00:50,700
+contact frame replaces the ilm allowing for a much more even contact with the cpu's
+
+11
+00:00:50,700 --> 00:00:55,739
+IHS and the base of your cooler which in turn reduces operating temperatures installations
+
+12
+00:00:55,739 --> 00:01:00,600
+quick and easy and thanks to the use of anodized aluminum the contact frame is non-conductive
+
+13
+00:01:00,600 --> 00:01:05,159
+and then for those of you who wish to further maximize contact thermal Grizzly now offers
+
+14
+00:01:05,159 --> 00:01:08,700
+an optional lapping tool so for more information please check the link in the video
+
+15
+00:01:08,700 --> 00:01:14,880
+description okay so since there are 35 boards in total I'm not going to show you every
+
+16
+00:01:14,880 --> 00:01:19,500
+single board individually as I normally would at least not in as much detail as that
+
+17
+00:01:19,500 --> 00:01:24,360
+alone would take about an hour so instead we'll briefly do a specs comparison we'll
+
+18
+00:01:24,360 --> 00:01:28,560
+talk about some of the standard options and then we'll dive into the varum thermal results
+
+19
+00:01:28,560 --> 00:01:33,000
+and I'll go through the boards in order of price starting with the cheapest and then
+
+20
+00:01:33,000 --> 00:01:37,619
+working our way up I also did a lot of benchmarking for this video stuff like boot times
+
+21
+00:01:37,619 --> 00:01:41,939
+performance all that kind of stuff but I've decided not to include those results because
+
+22
+00:01:41,939 --> 00:01:47,280
+some of them are now outdated with the new wave of BIOS updates and honestly I just
+
+23
+00:01:47,280 --> 00:01:52,380
+didn't have it in me to go back and retest most of the boards almost all 35 of them
+
+24
+00:01:52,380 --> 00:01:58,320
+but the vrm thermal data is still accurate with the latest biases so I'm happy to show
+
+25
+00:01:58,320 --> 00:02:03,240
+that data not keen on showing what's possibly outdated data and this content's really
+
+26
+00:02:03,240 --> 00:02:07,439
+been delayed long enough so yeah as I said don't really have it in myself to go back
+
+27
+00:02:07,439 --> 00:02:11,819
+and test all of the boards again for stuff like boot time which may or may not be relevant
+
+28
+00:02:11,819 --> 00:02:16,020
+to you so we're just going to stick with the vrm thermal data the specs comparisons
+
+29
+00:02:16,020 --> 00:02:20,220
+and then the boards that I recommend you purchase but if you're wondering why there
+
+30
+00:02:20,220 --> 00:02:24,540
+isn't more Benchmark data like what I've included in a few of the previous videos that's
+
+31
+00:02:24,540 --> 00:02:29,700
+the reason also on that note some of the more affordable models here from each brand
+
+32
+00:02:29,700 --> 00:02:33,900
+have already been covered in a dedicated video which featured a lot more benchmarking
+
+33
+00:02:33,900 --> 00:02:39,480
+so given all of that I'll briefly touch on those boards and the most affordable of which
+
+34
+00:02:39,480 --> 00:02:46,620
+is the gigabyte b650mk and although this board only costs 120 U.S it's not a
+
+35
+00:02:46,620 --> 00:02:50,700
+particularly great board in my opinion as it uses discrete mosfets rather than power
+
+36
+00:02:50,700 --> 00:02:55,620
+stages and as a result The vrm Thermals using a high-end processor they're not great
+
+37
+00:02:55,620 --> 00:03:02,940
+it also only has two pcie slots and no PCI 5.0 support not even for the primary
+
+38
+00:03:02,940 --> 00:03:09,660
+m.2 it's also very light on USB ports so despite the low price tag this is a board I'd
+
+39
+00:03:09,660 --> 00:03:17,159
+avoid and instead set your sights on the ASRock b650m hdv m.2 the
+
+40
+00:03:17,159 --> 00:03:21,480
+ASRock board costs just five dollars more right now but it packs a significantly better
+
+41
+00:03:21,480 --> 00:03:27,540
+vrm using eight 50 amp power stages for the vcore along with 3p PCI expansion slots
+
+42
+00:03:27,540 --> 00:03:34,800
+and a pcie 5.0 m.2 you also get three more USB ports it does only have a
+
+43
+00:03:34,800 --> 00:03:39,900
+dual dim configuration so just two memory slots but for most of you I think that's going
+
+44
+00:03:39,900 --> 00:03:45,000
+to be fine as you'll likely purchase 32 gigabytes of ddr5 memory now and that really
+
+45
+00:03:45,000 --> 00:03:50,760
+should be ample for quite a few years to come when it comes to gaming there's also the
+
+46
+00:03:50,760 --> 00:03:57,180
+gigabyte b650m ds3h and that's a board that should be on your radar it does have a solid
+
+47
+00:03:57,180 --> 00:04:04,319
+vrm and decent expansion options though it does lack pcie 5.0 support but at 150 it's
+
+48
+00:04:04,319 --> 00:04:10,260
+well stocked and does include four dim slots for memory expansion moving on we find
+
+49
+00:04:10,260 --> 00:04:17,160
+the MSI Pro b650m-a Wi-Fi and this is the most affordable b650 motherboard to include
+
+50
+00:04:17,160 --> 00:04:23,820
+Wi-Fi support along with 11 USB 3.2 ports you also get three pcie slots and two m.2
+
+51
+00:04:23,820 --> 00:04:30,120
+slots though none of them are PCA 5.0 compatible the 855 amp power stage v-core vrm
+
+52
+00:04:30,120 --> 00:04:36,300
+does work well so at 160 dollars US this is a pretty solid option then we have the Asus
+
+53
+00:04:36,300 --> 00:04:43,680
+Prime series which includes the prime b650m-a Wi-Fi Prime b650 Dash
+
+54
+00:04:43,680 --> 00:04:48,419
+plus and prime b650m a Wi-Fi 2.
+
+55
+00:04:48,419 --> 00:04:55,580
+all of which I am sad to say suck and should be avoided like the ultra cheap gigabyte
+
+56
+00:04:55,580 --> 00:05:02,759
+b650mk the Asus Prime boards all use discrete mosfets which result in poor vrm
+
+57
+00:05:02,759 --> 00:05:10,080
+thermals the b650 dash plus and b650m-a Wi-Fi both run at over 100 degrees and our testing
+
+58
+00:05:10,080 --> 00:05:18,240
+while the b650m-a Wi-Fi it's a bit less garbage but at 190 dollars it is a week offering
+
+59
+00:05:18,240 --> 00:05:25,080
+a much better option at this price point is either the ASRock b650 PG lightning or the
+
+60
+00:05:25,080 --> 00:05:31,259
+PG Riptide Wi-Fi both of which cost 190 dollars the lightning is an ATX board and it
+
+61
+00:05:31,259 --> 00:05:38,759
+packs 14 60 amp power stages for the v-core vrm four pcie expansion slots a PCI 5.0
+
+62
+00:05:38,759 --> 00:05:45,900
+m.2 and an additional two pcie 4.0 m.2s there's also a boatload of USBS
+
+63
+00:05:45,900 --> 00:05:53,699
+on offer here with support for up to 11 USB 3.2 ports and eight USB 2.0 ports
+
+64
+00:05:53,699 --> 00:05:58,979
+the riptide on the other hand it is a Micro ATX board it uses a dozen 50 amp power stages
+
+65
+00:05:58,979 --> 00:06:04,680
+of the vcore vrm and it still manages to squeeze in four pcie slots though unless you
+
+66
+00:06:04,680 --> 00:06:08,520
+have a single slot graphics card you're not going to be able to use all of them there's
+
+67
+00:06:08,520 --> 00:06:15,240
+also just two m.2 slots but the primary slot is pcie 5.0 compatible you also get nine
+
+68
+00:06:15,240 --> 00:06:20,639
+USB 3.2 ports and eight USB 2.0 ports along with two and a half gigabit
+
+69
+00:06:21,000 --> 00:06:26,759
+Lan and Wi-Fi 6E though I should note that all of the boards every single one of the
+
+70
+00:06:26,759 --> 00:06:33,360
+b650 b650e boards does include 2.5 gigabit lens so that's a standard feature across
+
+71
+00:06:33,360 --> 00:06:39,300
+all of the boards now another viable option at this price point is the gigabyte b650m
+
+72
+00:06:39,300 --> 00:06:45,479
+aurus Elite ax which includes a dozen 60 amp power stages for the v-core vrm though
+
+73
+00:06:45,479 --> 00:06:52,620
+just two PCI expansion slots it does include a PCI 5.0 enabled m.2 along with an additional
+
+74
+00:06:52,620 --> 00:07:00,120
+PCA 4.0 m.2 11 USB 3.2 ports eight USB 2.0 ports and then Wi-Fi
+
+75
+00:07:00,120 --> 00:07:01,620
+6E
+
+76
+00:07:01,800 --> 00:07:08,940
+then also found at the 190 us price point is the MSI Pro b650 Dash p Wi-Fi with
+
+77
+00:07:08,940 --> 00:07:14,699
+a dozen 75 amp power stages and this is another great option that said it does lack
+
+78
+00:07:14,699 --> 00:07:21,120
+pcie 5.0 support but you are getting four PCI 4.0 expansion slots and a pair of m.2s
+
+79
+00:07:21,120 --> 00:07:27,900
+it's also the most affordable b650 motherboard to offer six SATA ports then price between
+
+80
+00:07:27,900 --> 00:07:35,099
+200 and 210 dollars we have the gigabyte b650m gaming X ax b650m
+
+81
+00:07:35,099 --> 00:07:42,660
+auris Pro ax and MSI mag b650m model Wi-Fi all of which are pretty solid options the
+
+82
+00:07:42,660 --> 00:07:49,259
+gigabyte b650m auris Pro ax would be my pick of this Bunch it's 12 70 amp power stages
+
+83
+00:07:49,259 --> 00:07:55,259
+and more than sufficient and it's the only one of the three to offer pcie 5.0 m.2 support
+
+84
+00:07:55,259 --> 00:08:02,479
+and you also get 11 USB 3.2 ports and 8 USB 2.0 ports and for ten dollars less the
+
+85
+00:08:02,479 --> 00:08:09,599
+b650m gaming X ax it just isn't worth it as it lacks pcie 5.0 support and it packs
+
+86
+00:08:09,599 --> 00:08:16,740
+a significantly weaker vrm meanwhile the MSI mag b650m water Wi-Fi it's decent but
+
+87
+00:08:16,740 --> 00:08:23,819
+again it lacks pcie 5.0 m.2 support and there's less USB ports overall then we have
+
+88
+00:08:23,819 --> 00:08:30,960
+the ASRock b650 Pro RS at 215 which finds itself in a competitive pricing bracket it's
+
+89
+00:08:30,960 --> 00:08:38,339
+an ATX board but for just five dollars more the gigabyte b650 Aura sleet ax b650 gaming
+
+90
+00:08:38,339 --> 00:08:45,600
+X ax and MSI mag b650 tomark Wi-Fi all become available that said the b650
+
+91
+00:08:45,600 --> 00:08:51,060
+gaming X ax doesn't really make sense because for the same price the aorus elite ax
+
+92
+00:08:51,060 --> 00:08:57,480
+it's just a much better product packing 14 70 amp power stages for the v-core vrm pcie
+
+93
+00:08:57,480 --> 00:09:04,800
+5.0 m.2 support and 11 USB 3.2 ports so in my opinion the
+
+94
+00:09:04,800 --> 00:09:11,640
+MSI mag b650 Tomahawk Wi-Fi and gigabyte b650rs Elite ax are both better than the ASRock
+
+95
+00:09:11,640 --> 00:09:18,899
+b650 Pro RS with many more USB 3.2 ports and Wi-Fi 6E support and personally
+
+96
+00:09:18,899 --> 00:09:24,720
+I'm again leaning more towards the gigabyte board for its pcie 5.0 m.2 support but really
+
+97
+00:09:24,720 --> 00:09:30,120
+I'd be happy with either option here as they are both very good there's also the Asus
+
+98
+00:09:30,120 --> 00:09:37,260
+tough gaming b650m plus Wi-Fi it's a Micro ATX board with a dozen 60 amp power stages
+
+99
+00:09:37,260 --> 00:09:42,420
+for the vcore vrm it's a decent board on paper but doesn't really offer anything over
+
+100
+00:09:42,420 --> 00:09:49,500
+the b650m RS Pro ax and there are a lot less USB 3.2 ports on offer here
+
+101
+00:09:49,500 --> 00:09:56,760
+moving on to the 230 us price bracket we find the ASRock b650 live mixer which
+
+102
+00:09:56,760 --> 00:10:02,040
+is a bit of an oddity to say the least but it is a very unique board and therefore I
+
+103
+00:10:02,040 --> 00:10:06,180
+suppose it's kind of cool basically you'd buy this board over anything else here simply
+
+104
+00:10:06,180 --> 00:10:10,380
+because you like the look of it in terms of features it's nothing special it's price
+
+105
+00:10:10,380 --> 00:10:14,580
+point and there are certainly better options in my opinion but they're not significantly
+
+106
+00:10:14,580 --> 00:10:21,779
+better and while the live mixer does lack Wi-Fi 6 support you do get an insane 21 USB
+
+107
+00:10:21,779 --> 00:10:27,839
+ports or at least support for up to 21 ports though just nine of them are of the 3.2
+
+108
+00:10:27,839 --> 00:10:33,860
+standard but if the in-your-face design of the live mixer just isn't for you the ASRock
+
+109
+00:10:33,860 --> 00:10:40,260
+b650e PG Riptide Wi-Fi for just ten dollars more is a better option anyway you get the
+
+110
+00:10:40,260 --> 00:10:46,140
+same 14 60 amp power stages for your vehicle vrm but the riptide also includes pcie
+
+111
+00:10:46,140 --> 00:10:53,339
+5.0 support for the primary pcie slot as well as the primary m.2 and it's the most affordable
+
+112
+00:10:53,339 --> 00:10:58,680
+b650 board to offer this configuration you also get Wi-Fi 6E support though the number
+
+113
+00:10:58,680 --> 00:11:05,000
+of USB 3.2 ports is reduced to just seven so I think it's fair to say at 240 asrock's
+
+114
+00:11:05,000 --> 00:11:11,459
+b650e PG Riptide Wi-Fi makes life difficult for the Asus tough gaming b650-plus Wi-Fi
+
+115
+00:11:11,459 --> 00:11:18,540
+and MSI PG b650 Edge Wi-Fi both of which cost 240 dollars the tough gaming
+
+116
+00:11:18,540 --> 00:11:22,740
+in particular just really struggles here the vrm has been downgraded with two fewer
+
+117
+00:11:22,740 --> 00:11:28,800
+60 amp power stages and there's no PCI 5.0 support beyond the primary m.2 slot so there's
+
+118
+00:11:28,800 --> 00:11:35,220
+really no advantage to buying the Asus board the MSI PG b650 Edge Wi-Fi does receive
+
+119
+00:11:35,220 --> 00:11:40,800
+an upgraded vrm with 80 amp power stages and there are four more USB 3.2 ports but again
+
+120
+00:11:40,800 --> 00:11:46,920
+you are giving up pcie 5.0 support for the primary pcie slot The Edge Wi-Fi though does
+
+121
+00:11:46,920 --> 00:11:52,740
+somewhat cancel out gigabytes b650 auris Pro ax though for ten dollars more you do get
+
+122
+00:11:52,740 --> 00:11:58,140
+a massively upgraded vehicle vram with 16 90 AMP power stages which frankly is overkill
+
+123
+00:11:58,140 --> 00:12:04,260
+but also I guess why not so you really could go with either of these boards but again
+
+124
+00:12:04,260 --> 00:12:11,399
+neither really match the value of asrock's b650e PG Riptide Wi-Fi now currently priced
+
+125
+00:12:11,399 --> 00:12:18,540
+at 255 dollars is the Asus Pro art b650 crater it's another odd entry
+
+126
+00:12:18,540 --> 00:12:22,620
+that doesn't really compete that well on paper it's a cool looking motherboard very
+
+127
+00:12:22,620 --> 00:12:27,899
+elegant I guess you could say at least compared to the norm but it's also very Normy
+
+128
+00:12:27,899 --> 00:12:32,880
+when it comes to Features the vrm is more typical of a 200 board with a dozen 60 amp
+
+129
+00:12:32,880 --> 00:12:37,920
+power stages so not amazing for core heavy work with say a 7950x though it'll certainly
+
+130
+00:12:37,920 --> 00:12:43,620
+work there's no pcie 5.0 support for the PCI expansion slots though you do get a single
+
+131
+00:12:43,620 --> 00:12:51,000
+PCI 5.0 enable m.2 with an additional two PCA 4.0 m.2s there's just eight USB 3.2
+
+132
+00:12:51,000 --> 00:12:56,459
+ports and really the only unique feature on offer here is a second wired ethernet connection
+
+133
+00:12:56,459 --> 00:13:01,200
+but it's just a gigabit connection and they cost basically nothing to include via an
+
+134
+00:13:01,200 --> 00:13:06,779
+add-on card so that's not exactly an exciting feature and the board misses out on Wi-Fi
+
+135
+00:13:06,779 --> 00:13:13,440
+6 which I do find a bit odd you do get USB C DisplayPort so maybe that's useful not
+
+136
+00:13:13,440 --> 00:13:19,680
+exactly sure on that one I'd actually say that the gigabyte b650rog is a much better
+
+137
+00:13:19,680 --> 00:13:25,440
+Creator type motherboard and the vrm here is massively upgraded with 1690 amp power
+
+138
+00:13:25,440 --> 00:13:32,040
+stages for the vcore you also get Wi-Fi 6E and more USB 3.2 ports so it just seems like
+
+139
+00:13:32,040 --> 00:13:37,980
+a better board all round that said at this price point I'd be eyeing off the ASRock
+
+140
+00:13:37,980 --> 00:13:43,920
+b650e steel Legend Wi-Fi you get the same vrm configuration as the Aero G but the board
+
+141
+00:13:43,920 --> 00:13:48,899
+offers pcie 5.0 support for the primary pcie slot but beyond that the feature lists
+
+142
+00:13:48,899 --> 00:13:53,820
+are very similar the only odd aspect I'd say of the steel Legend is the fact that it
+
+143
+00:13:53,820 --> 00:14:00,720
+supports just two SATA devices and has a grand total of just two pcie slots then at
+
+144
+00:14:00,720 --> 00:14:07,860
+280 we find the Asus Rog strix b650-a gaming Wi-Fi and this is another Asus
+
+145
+00:14:07,860 --> 00:14:12,600
+board that looks a bit lost at this price point it really does need to be priced below
+
+146
+00:14:12,600 --> 00:14:17,579
+260 dollars to make sense in my opinion again you're only getting a dozen 60 amp power
+
+147
+00:14:17,579 --> 00:14:22,740
+stages so a v core VM configuration that competes better at the 200 price point there's
+
+148
+00:14:22,740 --> 00:14:29,160
+no pcie 5.0 support for the primary pcie slot there's just seven USB 3.2 ports in total
+
+149
+00:14:29,160 --> 00:14:36,420
+and everything else is pretty standard and making the Rog strix b650-a gaming
+
+150
+00:14:36,420 --> 00:14:41,880
+Wi-Fi seem even more bizarre is the fact that for the same 280 dollars right now you
+
+151
+00:14:41,880 --> 00:14:49,139
+can buy the Rog strix b650e F gaming Wi-Fi which switches to the more powerful 80 amp
+
+152
+00:14:49,139 --> 00:14:55,560
+power stages it includes PCA 5.0 support for the primary pcie slot and it packs 10 USB
+
+153
+00:14:55,560 --> 00:15:01,500
+3.2 ports along with two more USB 2.0 ports when compared to the steel Legend you also
+
+154
+00:15:01,500 --> 00:15:06,899
+get twice as many pcie slots with the addition of two times one slots which can be useful
+
+155
+00:15:06,899 --> 00:15:11,399
+for adding in more SATA ports for example via an add-in card it also competes well with
+
+156
+00:15:11,399 --> 00:15:18,839
+msi's Flagship b650 board the mpg b650 carbon Wi-Fi which currently costs 290 and
+
+157
+00:15:18,839 --> 00:15:23,459
+I think it's a little bit underwhelming at that price point when compared to the b650-a
+
+158
+00:15:23,459 --> 00:15:28,740
+gaming the carbon drops PCI 5.0 support for the primary pcie slot but you get an additional
+
+159
+00:15:28,740 --> 00:15:34,680
+PCA 4.0 m.2 and two more 80 amp power state I just saw overall the boards are pretty
+
+160
+00:15:34,680 --> 00:15:40,680
+similar but I like the Asus board for the superior pcie 5.0 support but if you want
+
+161
+00:15:40,680 --> 00:15:48,240
+to spend even more money on an Asus b650 motherboard then we have the Rog strix b650e
+
+162
+00:15:48,240 --> 00:15:54,600
+E gaming Wi-Fi pretty confusing names all of these ASU sports but whatever this one
+
+163
+00:15:54,600 --> 00:16:01,260
+does cost an eye-watering 350 and the key Advantage it has over the F gaming is the
+
+164
+00:16:01,260 --> 00:16:08,459
+inclusion of a second pcie 5.0 times 16 slot and a fourth m.2 it's hard to say if that's
+
+165
+00:16:08,459 --> 00:16:14,160
+worth the 70 premium I kind of think not but for those of you who wish to go all out
+
+166
+00:16:14,160 --> 00:16:19,380
+it is a very nice motherboard alternatively for twenty dollars more you could buy the
+
+167
+00:16:19,380 --> 00:16:24,180
+ASRock b650e Tai Chi with its insane 24
+
+168
+00:16:24,560 --> 00:16:31,079
+105 amp power stage v-core vrm you could say extreme Overkill I suppose there's no chance
+
+169
+00:16:31,079 --> 00:16:36,180
+this board even needs vrm heatsinks but other than the insane vrm there's really nothing
+
+170
+00:16:36,180 --> 00:16:41,160
+amazing here and really for a hundred dollars less this steel Legend is basically the
+
+171
+00:16:41,160 --> 00:16:46,560
+same product then we have the gigabyte b650e aorus Master which I had to price check
+
+172
+00:16:46,560 --> 00:16:50,699
+several times while I was making this content as I couldn't quite believe that it costs
+
+173
+00:16:50,699 --> 00:16:55,620
+430 us which it does cost at the time making this video I believe upon release this
+
+174
+00:16:55,620 --> 00:17:01,860
+board was more like 350 which seems like a lot more reasonable for what it is 430 dollars
+
+175
+00:17:01,860 --> 00:17:07,980
+though not so much that said as I was about to dunk on the b650e aorus master and its
+
+176
+00:17:07,980 --> 00:17:13,319
+high asking price I did start to compare it with other high-end x670e boards and it
+
+177
+00:17:13,319 --> 00:17:18,360
+started to become a bit more reasonable at least for those of you considering spending
+
+178
+00:17:18,360 --> 00:17:25,500
+about 400 on an am5 motherboard firstly you do get a 16 105 amp power stage v-core
+
+179
+00:17:25,500 --> 00:17:30,240
+vrm which again is Extreme Overkill but if for some reason you're into overclocking
+
+180
+00:17:30,240 --> 00:17:35,580
+or whatever this could be a good board for you it does of course include a PCI 5.0 times
+
+181
+00:17:35,580 --> 00:17:41,220
+16 slot but rather than go for a second like Asus did with the e-gaming they've instead
+
+182
+00:17:41,220 --> 00:17:48,240
+included not one but rather four pcie 5.0 enabled m.2 slots personally I would have
+
+183
+00:17:48,240 --> 00:17:53,340
+preferred to see a second pcie times 16 5.0 slot as that adds a lot more flexibility
+
+184
+00:17:53,340 --> 00:17:59,940
+to the board but still four pcie 5.0 m.2 is kind of cool now if you wanted to get a
+
+185
+00:17:59,940 --> 00:18:06,660
+similar vrm configuration from an x670e motherboard you'd have to pay 490 for the x670e
+
+186
+00:18:06,660 --> 00:18:13,799
+aorus master though the MSR x670e carbon Wi-Fi for 440 is also a great option so at
+
+187
+00:18:13,799 --> 00:18:20,820
+350 the b650e auris master might make sense but for 400 you are better served by a
+
+188
+00:18:20,820 --> 00:18:27,000
+simile priced x670e board in my opinion finally for those of you after an ITX motherboard
+
+189
+00:18:27,000 --> 00:18:34,080
+I have tested the MSI MPG b650i Edge Wi-Fi and Asus Rog strix b650e
+
+190
+00:18:34,080 --> 00:18:41,220
+I gaming Wi-Fi the MSI model costs 270 and the Asus model 330 so both are quite
+
+191
+00:18:41,220 --> 00:18:48,120
+pricey since acquiring all of my b650 motherboards or 35 of them the gigabyte b650i
+
+192
+00:18:48,120 --> 00:18:55,320
+aorus Ultra for 206 dollars that has become available and the ASRock b650e pg-itx
+
+193
+00:18:55,320 --> 00:19:02,520
+Wi-Fi for 290 dollars now the MSI MPG b650i Edge Wi-Fi packs 8
+
+194
+00:19:02,520 --> 00:19:09,539
+80 amp power stages for the vehicle vrm but no pcie 5.0 support there is a single PCI
+
+195
+00:19:09,539 --> 00:19:16,679
+4.0 times 16 slot and two PCI 4.0 m.2 slots then you get 9 USB 3.2 ports
+
+196
+00:19:16,679 --> 00:19:23,820
+two USB 2.0 ports and four SATA ports for 60 us more the Asus Rog
+
+197
+00:19:23,820 --> 00:19:30,720
+strix b650e I gaming Wi-Fi that does offer PCI 5.0 support for the primary or the only
+
+198
+00:19:30,720 --> 00:19:37,740
+pcie times 16 slot as well as PCI 5.0 to the m.2 the primary m.2 that is
+
+199
+00:19:37,740 --> 00:19:44,760
+along with a secondary PCA 4.0 m.2 you also get eight USB 3.2 ports and four
+
+200
+00:19:44,760 --> 00:19:50,340
+USB 2.0 ports along with two SATA connectors so it's certainly a better equipped board
+
+201
+00:19:50,340 --> 00:19:53,820
+but whether or not it's worth the premium hard to say and of course that will be up
+
+202
+00:19:53,820 --> 00:19:58,620
+to you to decide okay so now that we've taken a look at each motherboard individually
+
+203
+00:19:58,620 --> 00:20:03,419
+it's time to get testing and for testing all b650 boards we're using the gigabyte auris
+
+204
+00:20:03,419 --> 00:20:10,559
+c500 glass case with the aorus water force x 360 millimeter AIO now for recording temperatures
+
+205
+00:20:10,559 --> 00:20:15,120
+I'm using a digital thermometer with k-type thermocouples and I'll reporting the peak
+
+206
+00:20:15,120 --> 00:20:20,039
+rear PCB temperature finally I'm not reporting delta T over ambient instead I maintain
+
+207
+00:20:20,039 --> 00:20:25,500
+a room temperature of 21 degrees and to ensure a consistent ambient temperature a thermocouple
+
+208
+00:20:25,500 --> 00:20:31,559
+is positioned next to the test system as for the stress test I'm using the ryzen 9 7950x
+
+209
+00:20:31,559 --> 00:20:36,480
+and for load cinebench R23 which was looped for an hour at which point I'm reporting
+
+210
+00:20:36,480 --> 00:20:42,059
+the maximum PCB temperature again recorded using k-type thermocouples so let's go take
+
+211
+00:20:42,059 --> 00:20:47,400
+a look at the results so here are the vrm temperature results and I don't think it'll
+
+212
+00:20:47,400 --> 00:20:51,360
+surprise anyone to learn that the aorus master and taiichi are the two best performing
+
+213
+00:20:51,360 --> 00:20:56,880
+boards though there are a number of aorus pro and Elite models with similar temperatures
+
+214
+00:20:56,880 --> 00:21:01,919
+in the low 50s now I should stress that one sparium temperatures dip below say 70 degrees
+
+215
+00:21:01,919 --> 00:21:06,660
+it really doesn't matter which board runs cooler for core heavy productivity workloads
+
+216
+00:21:06,660 --> 00:21:12,600
+in a warm environment all boards will perform very well even sub 80 degree vrm temperatures
+
+217
+00:21:12,600 --> 00:21:16,679
+are very acceptable and really it's only the boards running over 90 degrees that I'd
+
+218
+00:21:16,679 --> 00:21:21,360
+recommend you avoid especially if you're in a warmer climate and this data really just
+
+219
+00:21:21,360 --> 00:21:26,580
+confirms that the vast majority of b650 boards run at acceptable temperatures with just
+
+220
+00:21:26,580 --> 00:21:30,659
+three boards in particular that you should avoid if you're going to be running a 170
+
+221
+00:21:30,659 --> 00:21:36,780
+watt CPU like the 7950x even then though regardless of the CPU plan on using now those
+
+222
+00:21:36,780 --> 00:21:41,159
+boards should be avoided as you can purchase similarly equipped boards for the same
+
+223
+00:21:41,159 --> 00:21:47,220
+price or even less in some instances that run at much lower vrm temperatures so in a
+
+224
+00:21:47,220 --> 00:21:51,480
+nutshell any of the boards shown here running at sub 80 degree temperatures should be
+
+225
+00:21:51,480 --> 00:21:57,059
+purchased based on the price and features not how cool they ultimately run and as an
+
+226
+00:21:57,059 --> 00:22:01,980
+example you wouldn't buy the MSI Tomahawk over the ASRock PG lightning because it runs
+
+227
+00:22:01,980 --> 00:22:07,380
+five degrees cooler in our testing in fact it might be wise to save 30 and get the ASRock
+
+228
+00:22:07,380 --> 00:22:13,740
+board especially if you don't need Wi-Fi as the pcie 5.0 m.2 support could be more useful
+
+229
+00:22:13,740 --> 00:22:18,840
+to you but if you're looking at two boards that occupy a similar price point and offer
+
+230
+00:22:18,840 --> 00:22:24,900
+the same features but one run say 10 to 15 degrees cooler than the other then vrm thermals
+
+231
+00:22:24,900 --> 00:22:29,340
+might see you favor the cooler running board in that example it's just another piece
+
+232
+00:22:29,340 --> 00:22:33,320
+of the puzzle and depending on your needs well you'll have to piece it all together
+
+233
+00:22:33,320 --> 00:22:39,059
+there's just so many b650 motherboards I tested 35 of them which I think is pretty insane
+
+234
+00:22:39,059 --> 00:22:43,080
+it took a ridiculous amount of time and even then I haven't been able to look at all
+
+235
+00:22:43,080 --> 00:22:47,280
+if there are a couple that either weren't released in time for this content or they
+
+236
+00:22:47,280 --> 00:22:50,880
+were just unavailable when I was rounding up all of these boards which just getting
+
+237
+00:22:50,880 --> 00:22:56,580
+my hands on this many boards was a huge undertaking in itself anyway we've now looked
+
+238
+00:22:56,580 --> 00:23:01,559
+at 35 of the boards and I think the good news is that most of the boards pretty much
+
+239
+00:23:01,559 --> 00:23:07,380
+all of them really are a couple are very good and you can spend as little as 125 dollars
+
+240
+00:23:07,380 --> 00:23:11,760
+and still get a really good board that'll work under all conditions there are a few
+
+241
+00:23:11,760 --> 00:23:18,900
+standout options though and the 125 ASRock b650m hdv m.2 is one
+
+242
+00:23:18,900 --> 00:23:23,340
+of them if you are looking at jumping on the am5 platform but wish to spend as little
+
+243
+00:23:23,340 --> 00:23:28,020
+as possible while still ensuring that you have a solid upgrade path in the future then
+
+244
+00:23:28,020 --> 00:23:34,380
+the hdv is the board for you the gigabyte b650m ds3h is also a very good board but the
+
+245
+00:23:34,380 --> 00:23:39,659
+hdv is better in my opinion and a little bit cheaper the only potential advantage of
+
+246
+00:23:39,659 --> 00:23:44,880
+the ds3h is its extra dim slots for memory expansion but if you don't need that then
+
+247
+00:23:44,880 --> 00:23:49,799
+the ASRock board is better in my opinion and if you were going to step up to the ds3h
+
+248
+00:23:49,799 --> 00:23:56,280
+then the MSI Pro b650m-a Wi-Fi it's a better buyer right now for just 10 dollars more
+
+249
+00:23:56,280 --> 00:24:03,419
+you get an extra PCI expansion slot more USB 3.2 ports and Wi-Fi 6E as for
+
+250
+00:24:03,419 --> 00:24:09,720
+the best Micro ATX b650 motherboard my pick here is the gigabyte b650m auris Pro ax
+
+251
+00:24:09,720 --> 00:24:16,980
+you get pcie 5.0 m.2 support an amazing vrm and plenty of USB 3.2 ports
+
+252
+00:24:16,980 --> 00:24:24,059
+all for 210 us basically it outclasses the Asus tough gaming b650m plus
+
+253
+00:24:24,059 --> 00:24:31,380
+Wi-Fi MSI mag b650m water Wi-Fi and gigabytes own b650m aurus Elite ax
+
+254
+00:24:31,380 --> 00:24:38,700
+and b650m gaming X ax now if you're after a more affordable ATX b650 board
+
+255
+00:24:38,700 --> 00:24:45,840
+there are a few options priced between 190 dollars and 220 U.S none of them though offer
+
+256
+00:24:45,840 --> 00:24:52,679
+PCI 5.0 times 16 support though some of them do offer PCI 5.0 m.2 support and those
+
+257
+00:24:52,679 --> 00:24:59,760
+models include the ASRock b650 PG light ASRock b650 Pro RS and gigabyte
+
+258
+00:24:59,760 --> 00:25:06,240
+b650 aorus Elite ax now of those boards the PG lightning is the cheapest and yet it
+
+259
+00:25:06,240 --> 00:25:13,380
+offers the most pcie slots three m.2s in total and loads of USB ports really all
+
+260
+00:25:13,380 --> 00:25:18,840
+lacks relative to the competition is Wi-Fi but if you don't care about Wi-Fi then it
+
+261
+00:25:18,840 --> 00:25:25,140
+is my recommendation as the best value b650 ATX motherboard and if you are after Wi-Fi
+
+262
+00:25:25,140 --> 00:25:32,340
+6E support out of the box either the MSI Pro b650-p Wi-Fi or gigabyte b650 or sleet
+
+263
+00:25:32,340 --> 00:25:38,880
+ax will work nicely now of the b650e boards the best value option here is also the cheapest
+
+264
+00:25:38,880 --> 00:25:45,900
+the ASRock b650e PG Riptide Wi-Fi though it is a little light on USB 3.2 ports
+
+265
+00:25:45,900 --> 00:25:51,779
+with a possible seven so if you require more a 30 premium will be required to acquire
+
+266
+00:25:51,779 --> 00:25:57,299
+asrock's b650e steel Legend Wi-Fi though be aware this board only features two SATA
+
+267
+00:25:57,299 --> 00:26:04,500
+ports and two pcie slots therefore I feel the Asus Rog strix b650e-f
+
+268
+00:26:04,500 --> 00:26:12,000
+gaming Wi-Fi is the best all-rounder b650e motherboard at 280 you get four PCI
+
+269
+00:26:12,000 --> 00:26:19,380
+expansion slots three m.2 slots 10 USB 3.2 ports and a further 8 USB 2.0 ports and
+
+270
+00:26:19,380 --> 00:26:24,980
+there's also four SATA ports then beyond that it's really either the Asus Rog strix
+
+271
+00:26:24,980 --> 00:26:32,279
+b650e e-gaming Wi-Fi ASRock b650e taiichi and of course the gigabyte b650e
+
+272
+00:26:32,279 --> 00:26:36,659
+auris Master the auras Master just makes very little sense right now at its current
+
+273
+00:26:36,659 --> 00:26:42,059
+price the Tai Chi is a decent board but it's not amazing at anything really though it
+
+274
+00:26:42,059 --> 00:26:47,400
+does offer USB 4 support out of the box so that might be useful to you anyway in my
+
+275
+00:26:47,400 --> 00:26:52,740
+opinion I think the Asus e-gaming is the best high-end option here the fact that it
+
+276
+00:26:52,740 --> 00:26:58,320
+offers two pcie 5.0 enabled times 16 slots is very cool mind you I'm not saying that
+
+277
+00:26:58,320 --> 00:27:03,000
+you particularly need that feature but if you want it this is the cheapest means of
+
+278
+00:27:03,000 --> 00:27:10,260
+acquiring that particular configuration for example the MSI MPG x670e carbon
+
+279
+00:27:10,260 --> 00:27:16,679
+Wi-Fi is the most affordable x670e motherboard to offer two pcie 5.0 enabled times 16
+
+280
+00:27:16,679 --> 00:27:23,220
+slots and it costs 440 us right now so you're looking at an almost 100 discount with
+
+281
+00:27:23,220 --> 00:27:29,039
+the Asus e-gaming the e-gaming is also the most affordable of the three boards and although
+
+282
+00:27:29,039 --> 00:27:34,260
+it has the weakest vrm it is still massively Overkill peaking it to 60 degrees with
+
+283
+00:27:34,260 --> 00:27:41,279
+the 7950x in our testing so the Asus Rog strix b650e e-gaming Wi-Fi is the
+
+284
+00:27:41,279 --> 00:27:45,480
+best high-end board and it's what I would get if I was looking at spending comfortably
+
+285
+00:27:45,480 --> 00:27:52,320
+over 300 U.S on a b650 motherboard and with that said let me know which of these b650
+
+286
+00:27:52,320 --> 00:27:57,299
+boards you're planning on buying or which one maybe you've already bought so hopefully
+
+287
+00:27:57,299 --> 00:28:00,600
+it was one of the good ones not one of the Asus Prime boards anyway let me know in the
+
+288
+00:28:00,600 --> 00:28:06,000
+comment section below and hopefully this b650 buying guide was useful to you and if
+
+289
+00:28:06,000 --> 00:28:10,980
+it was please do give it a like does help out a lot well I think it does I don't know
+
+290
+00:28:10,980 --> 00:28:16,140
+maybe it does anyway help helps out my mental state and maybe it'll encourage me to
+
+291
+00:28:16,140 --> 00:28:20,159
+do something like this again with future motherboard Generations
+
+292
+00:28:20,460 --> 00:28:24,779
+not sure on that one I also have to try and convince balen to do a lot of b-roll and
+
+293
+00:28:24,779 --> 00:28:30,720
+editing so it was a lot of work for both of us anyway enough waffling I think we're
+
+294
+00:28:30,720 --> 00:28:35,159
+done with this one if you did enjoy it you know what to do subscribe for more content
+
+295
+00:28:35,159 --> 00:28:40,620
+and we have float plane and patreon I honestly did a lot of this content for our float
+
+296
+00:28:40,620 --> 00:28:44,580
+plate and Patra members who have been begging for it apologies for the delay but yeah
+
+297
+00:28:44,580 --> 00:28:50,039
+it was a it was a bigger undertaking that even I could have imagined and we've done
+
+298
+00:28:50,039 --> 00:28:55,200
+some big content here at Harbor unboxed so yep patreon flight plane you get access to
+
+299
+00:28:55,200 --> 00:29:00,240
+our exclusive Discord server monthly live streams behind the scenes content and Q and
+
+300
+00:29:00,240 --> 00:29:05,640
+A's I'm your host Steve thanks for watching I'll see you next time
+
+301
+00:29:07,310 --> 00:29:08,810
+[Music]
+
+302
+00:29:19,270 --> 00:29:20,770
+[Music]
+

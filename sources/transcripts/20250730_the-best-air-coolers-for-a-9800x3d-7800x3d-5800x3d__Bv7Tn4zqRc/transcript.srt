@@ -1,0 +1,668 @@
+1
+00:00:00,000 --> 00:00:03,120
+Well, everybody, this has been a long, long time coming.
+
+2
+00:00:03,120 --> 00:00:07,280
+What I wanted to do is I wanted to test some of the best air coolers that we've tested
+
+3
+00:00:07,280 --> 00:00:11,620
+up to this point on today's most popular CPU, the 9800X3D.
+
+4
+00:00:12,200 --> 00:00:17,360
+Not only that, we are also going to be testing previous generation X3D processors, too.
+
+5
+00:00:17,360 --> 00:00:21,600
+And if you're interested in any of these air coolers, all of their links to buy them
+
+6
+00:00:21,600 --> 00:00:23,920
+will be in the description down below.
+
+7
+00:00:23,920 --> 00:00:27,760
+And if you're interested in knowing what the heck this is on my finger and why I'm constantly
+
+8
+00:00:27,760 --> 00:00:33,320
+giving sort of like a thumbs up, well, let's just say bone fracture, three stitches,
+
+9
+00:00:33,320 --> 00:00:38,040
+and a Greek salad that sort of had a side of finger after I sliced into this thing.
+
+10
+00:00:38,040 --> 00:00:42,120
+And I know the best thing you could get for temperatures is, of course, an all-in-one
+
+11
+00:00:42,120 --> 00:00:44,560
+liquid cooler or a custom loop.
+
+12
+00:00:44,560 --> 00:00:46,000
+But is that really necessary?
+
+13
+00:00:46,000 --> 00:00:50,200
+Because every dollar saved on cooling is one that can ultimately spent on something
+
+14
+00:00:50,200 --> 00:00:53,360
+like a better GPU, faster memory, or more storage.
+
+15
+00:00:53,360 --> 00:00:58,160
+But at the same time, you don't want to completely cheap out on a CPU heatsink, ever.
+
+16
+00:00:58,160 --> 00:01:02,640
+So, to be honest with you here, we've come up with sort of like a hybrid list that includes,
+
+17
+00:01:02,640 --> 00:01:08,440
+yes, a lot of the best CPU coolers we've ever tested on the AM5 platform, right alongside
+
+18
+00:01:08,440 --> 00:01:12,800
+some very, very recognizable coolers that you're probably going to be finding on local
+
+19
+00:01:12,800 --> 00:01:17,320
+store shelves. And two of them that you'll probably see at most brick-and-mortar retailers
+
+20
+00:01:17,320 --> 00:01:21,040
+are the be quiet Dark Rock Elite and Corsair A115.
+
+21
+00:01:21,040 --> 00:01:26,400
+Neither of these actually did very well on our initial AM5 testing on Ryzen 7000 series
+
+22
+00:01:26,400 --> 00:01:31,000
+chips. And Corsair might silently be discontinuing their air cooler altogether, but
+
+23
+00:01:31,000 --> 00:01:34,600
+you'll still find these almost everywhere, at least around here.
+
+24
+00:01:34,600 --> 00:01:39,520
+Meanwhile, the ID-COOLING FROZEN A720 is a cooler I really wanted to include here, since
+
+25
+00:01:39,520 --> 00:01:44,840
+even though it is one of the best we've ever tested on both Intel and AMD platforms,
+
+26
+00:01:44,840 --> 00:01:47,800
+I think a lot of people might still be sort of sleeping on it.
+
+27
+00:01:47,800 --> 00:01:53,360
+ID-COOLING has gone with a dual 140mm design, so this is one of the bigger coolers here.
+
+28
+00:01:53,360 --> 00:01:59,200
+And with a rating, supposedly, of 300 W, there's enough thermal capacity for any upgrade
+
+29
+00:01:59,200 --> 00:02:05,280
+you'd want in the future. Not to mention it being completely overkill for X3D CPUs like
+
+30
+00:02:05,280 --> 00:02:08,440
+this one. And yet, it's the price you'll want to pay attention to.
+
+31
+00:02:08,440 --> 00:02:14,360
+At $70 US or even less when it's on sale, the amount of value you get here is it is
+
+32
+00:02:14,360 --> 00:02:19,240
+crazy. And while it isn't part of this roundup, if you want to save some money and space,
+
+33
+00:02:19,240 --> 00:02:24,280
+the smaller, more compact FROZEN A620 did really good for us in the past, too.
+
+34
+00:02:24,280 --> 00:02:29,000
+Of course, I'm also including the Noctua D15 G2 in its standard form, since it's the
+
+35
+00:02:29,000 --> 00:02:32,800
+mac daddy of air coolers with an insane price to match.
+
+36
+00:02:32,800 --> 00:02:37,920
+And no, I'm not using the AMD-specific LBC version, either, since we actually don't
+
+37
+00:02:37,920 --> 00:02:42,520
+recommend it. And if you want to see why, well, head over to our dedicated D15 G2 review
+
+38
+00:02:42,520 --> 00:02:46,520
+for that. There's also a trio of Thermalright coolers here, the Phantom Spirit 120,
+
+39
+00:02:46,520 --> 00:02:52,600
+which uses a dual 120mm layout, and the bigger 140mm Peerless Assassin 140 and Frost
+
+40
+00:02:52,600 --> 00:02:58,600
+Spirit V3. These specific ones were chosen because after testing almost a dozen Thermalright
+
+41
+00:02:58,600 --> 00:03:03,000
+heatsinks, these gave the best performance on AM5 processors.
+
+42
+00:03:03,000 --> 00:03:07,880
+But the biggest element of all these Thermalright coolers is that they're very, very,
+
+43
+00:03:07,880 --> 00:03:11,640
+very affordable and pretty widely available right across the globe.
+
+44
+00:03:11,640 --> 00:03:16,360
+I mean, the Frost Spirit V3 looks like it might be getting replaced by the Royal Prater
+
+45
+00:03:16,360 --> 00:03:21,480
+series at some point, but you can still find it for like under $50 US.
+
+46
+00:03:21,480 --> 00:03:24,800
+Here in Canada, it's typically under 65 bucks.
+
+47
+00:03:24,800 --> 00:03:28,040
+And the the value there is pretty incredible.
+
+48
+00:03:28,040 --> 00:03:34,120
+The Phantom Spirit 120 and also the Peerless Assassin 140, those tend to go for under
+
+49
+00:03:34,120 --> 00:03:40,800
+$40. There's also the FSP MP7 as another value pick, since it gave really good numbers
+
+50
+00:03:40,800 --> 00:03:44,360
+in the past. The final one, though, is the Scythe Fuma 3.
+
+51
+00:03:44,360 --> 00:03:49,600
+And look, this is not a top-tier performer by any stretch of the imagination, but this
+
+52
+00:03:49,600 --> 00:03:51,600
+one, for me, is a personal pick.
+
+53
+00:03:51,600 --> 00:03:54,920
+It's one of my favorite coolers of all time.
+
+54
+00:03:54,920 --> 00:03:59,600
+I also wanted to give you an idea of how an AIO would do here, and for that, we're using
+
+55
+00:03:59,600 --> 00:04:06,440
+the Liquid Freezer 3 in its 240mm format, which, at just 70 bucks, is actually less
+
+56
+00:04:06,440 --> 00:04:10,360
+expensive than more than half of the air coolers that you're going to see here.
+
+57
+00:04:10,360 --> 00:04:13,800
+So, that's the full lineup that we've chosen for this video.
+
+58
+00:04:13,800 --> 00:04:18,760
+And since they're adding the 9800X3D to upcoming testing, we're going to build out additional
+
+59
+00:04:18,760 --> 00:04:23,440
+coolers into our testing regime with this chip as time goes on.
+
+60
+00:04:23,440 --> 00:04:27,120
+But before we get into the results, I also wanted to talk a little bit more and give
+
+61
+00:04:27,120 --> 00:04:31,240
+you guys a refresher about how we are going to be presenting those results, because
+
+62
+00:04:31,240 --> 00:04:34,560
+it's very different from a lot of other reviews that you will see out there.
+
+63
+00:04:34,560 --> 00:04:38,840
+So, on the X axis, we have the noise level in decibels, which starts from just above
+
+64
+00:04:38,840 --> 00:04:44,600
+our noise floor. We test each cooler at single decibel intervals and see how they perform
+
+65
+00:04:44,600 --> 00:04:48,080
+at each point. The Y axis houses the temperatures.
+
+66
+00:04:48,080 --> 00:04:52,960
+This effectively gives us decibel-normalized performance throughout each cooler's entire
+
+67
+00:04:52,960 --> 00:04:57,840
+noise range, with the best heatsinks delivering the lowest CPU temperature at the lowest
+
+68
+00:04:57,840 --> 00:05:02,440
+possible noise levels. Basically, we want to recommend coolers here that don't need
+
+69
+00:05:02,440 --> 00:05:05,440
+to get loud to be good. So, onto the results.
+
+70
+00:05:05,440 --> 00:05:10,120
+And even though this is a gaming-focused CPU that likely won't have all of its cores
+
+71
+00:05:10,120 --> 00:05:15,280
+fully utilized, let's start with an all-core workload to establish a worst-case baseline
+
+72
+00:05:15,280 --> 00:05:20,640
+here. And right away, the Arctic Liquid Freezer 3 jumps out way, way ahead by being
+
+73
+00:05:20,640 --> 00:05:24,720
+a solid 4° lower than even the best air cooler.
+
+74
+00:05:24,720 --> 00:05:31,080
+And speaking of those best air coolers, the D15 G2 and ID-COOLING FROZEN A720 are literally
+
+75
+00:05:31,080 --> 00:05:36,400
+neck and neck here, even though the 720 costs about half as much as the Noctua.
+
+76
+00:05:36,400 --> 00:05:41,480
+It also has a pretty distinct sweet spot between 36 and 42 decibels.
+
+77
+00:05:41,480 --> 00:05:46,200
+Go above that noise envelope, and there is a diminishing rate of return.
+
+78
+00:05:46,200 --> 00:05:50,960
+Meanwhile, the Corsair A115 and be quiet Dark Rock Elite get reasonably good numbers,
+
+79
+00:05:50,960 --> 00:05:55,880
+but when you consider their prices, a middle-of-the-pack finish isn't all that great.
+
+80
+00:05:55,880 --> 00:06:00,880
+They're essentially tied with the Peerless Assassin 140 and Frost Spirit 140 V3.
+
+81
+00:06:00,880 --> 00:06:04,520
+Two coolers I actually thought would do a whole lot better here.
+
+82
+00:06:04,520 --> 00:06:09,000
+But Thermalright still managed to pull off a huge win with their Phantom Spirit 120.
+
+83
+00:06:09,000 --> 00:06:13,240
+It might have a super compact footprint compared to the other coolers here, but it can
+
+84
+00:06:13,240 --> 00:06:17,240
+trade blows with the big boys throughout its entire RPM range.
+
+85
+00:06:17,240 --> 00:06:22,040
+The two heatsinks bringing up the rear are the FSP MP7 and the Scythe Fuma 3.
+
+86
+00:06:22,040 --> 00:06:27,440
+But I think it's very important to remember here that Scythe, they did the best thing
+
+87
+00:06:27,440 --> 00:06:33,280
+possible. They sacrificed a bit of performance for being the only heatsink here with
+
+88
+00:06:33,280 --> 00:06:39,280
+100% memory compatibility. And that's one of the reasons why I love it so bloody much.
+
+89
+00:06:39,280 --> 00:06:43,640
+And if we look at things through a higher-level view, normalized down to 38 decibels,
+
+90
+00:06:43,640 --> 00:06:48,560
+there's a pretty wide delta of about 6° separating the best from the worst air coolers
+
+91
+00:06:48,560 --> 00:06:52,760
+here. But most of them are within less than 3° of one another.
+
+92
+00:06:52,760 --> 00:06:56,240
+But that difference doesn't impact clock speeds whatsoever.
+
+93
+00:06:56,240 --> 00:07:01,480
+With every single heatsink getting nearly identical results, even within a very narrow
+
+94
+00:07:01,480 --> 00:07:05,920
+margin of error. This is actually something we've seen from every AM5 processor so far.
+
+95
+00:07:05,920 --> 00:07:11,400
+Provided temperatures remain below 90°, these CPUs don't tend to vary clock speeds all
+
+96
+00:07:11,400 --> 00:07:16,440
+that much, and instead will easily hit their all-core maximum frequency all day, every
+
+97
+00:07:16,440 --> 00:07:20,680
+day. On the flip side of that coin, gaming shows us a very different story from the
+
+98
+00:07:20,680 --> 00:07:25,560
+all-core workload results. While Cyberpunk is one of the most CPU-intensive games around,
+
+99
+00:07:25,560 --> 00:07:30,280
+the actual processor is under a lot less stress than in the previous Blender test, but
+
+100
+00:07:30,280 --> 00:07:35,560
+the heatsinks are now also munching down on all of the heat being produced by the GPU,
+
+101
+00:07:35,560 --> 00:07:40,960
+too. And that tends to widen some gaps, too, like the Arctic AIO being able to pull
+
+102
+00:07:40,960 --> 00:07:46,520
+even further ahead of the best air coolers, and the Fuma and FSP also losing by a bit
+
+103
+00:07:46,520 --> 00:07:48,360
+more to those mid-tier performers.
+
+104
+00:07:48,360 --> 00:07:54,000
+Meanwhile, the D15 G2 and A720 are still essentially tied at lower decibel levels, but
+
+105
+00:07:54,000 --> 00:07:59,160
+once again, the Noctua is able to pull a bit ahead between 38 and 42 decibels.
+
+106
+00:07:59,160 --> 00:08:04,440
+This is also an area where the higher ambient case temperatures end up negatively impacting
+
+107
+00:08:04,440 --> 00:08:09,400
+the Phantom Spirit's performance against bigger heatsinks, specifically at lower ends
+
+108
+00:08:09,400 --> 00:08:14,240
+of its RPM spectrum. As for all the other ones here, it doesn't matter if it's the high-priced
+
+109
+00:08:14,240 --> 00:08:20,360
+A115 and the Dark Rock Elite or the budget-focused PA140 and Frost Spirit 140, they
+
+110
+00:08:20,360 --> 00:08:23,400
+all provide pretty much the same performance.
+
+111
+00:08:23,400 --> 00:08:28,320
+And yet, at a normalized 38 decibels, there's once again about 6° separating all of
+
+112
+00:08:28,320 --> 00:08:32,000
+these, which mirrors what happened in the full-core workload testing.
+
+113
+00:08:32,000 --> 00:08:36,280
+Though some of the positions have shifted here, like the Phantom Spirit coming down
+
+114
+00:08:36,280 --> 00:08:41,120
+a few notches. And like you might have guessed by now, frame rates aren't impacted at
+
+115
+00:08:41,120 --> 00:08:48,240
+all. You could be running an X3D at just 52° on a 240mm AIO or 63°
+
+116
+00:08:48,240 --> 00:08:52,040
+on the Fuma 3 and be guaranteed of the same overall performance.
+
+117
+00:08:52,040 --> 00:08:58,520
+Actually, you could probably slap an ultra-low profile Noctua L9A or Thermalright XP90
+
+118
+00:08:58,520 --> 00:09:03,160
+X53 onto this thing, and those frame rates probably still wouldn't be impacted.
+
+119
+00:09:03,160 --> 00:09:05,240
+And no, like I said before, that's not where we stopped.
+
+120
+00:09:05,240 --> 00:09:12,560
+Look, the 9800X3D is, right now, very close to that peak of the AMD X3D
+
+121
+00:09:12,560 --> 00:09:14,920
+iceberg. But what about the other people that are out there?
+
+122
+00:09:14,920 --> 00:09:20,920
+Maybe you have a 7800X3D, and you might be looking for a cooler upgrade to a different
+
+123
+00:09:20,920 --> 00:09:25,680
+type of air cooler. Or you might be one of those AM4 holdouts, and you are looking right
+
+124
+00:09:25,680 --> 00:09:31,060
+now to upgrade to a 5800X3D, or actually, probably the 5700X3D,
+
+125
+00:09:31,160 --> 00:09:34,960
+because the 5800X3D is pretty much EOL across the globe.
+
+126
+00:09:34,960 --> 00:09:37,600
+Well, we wanted to do a couple of tests for you guys, too.
+
+127
+00:09:37,600 --> 00:09:42,040
+So, kicking things off with the 7800X3D, and right away, you'll notice the order of
+
+128
+00:09:42,040 --> 00:09:47,720
+business has changed a lot. The A720 is still one of the top-performing options, but
+
+129
+00:09:47,720 --> 00:09:53,920
+it's the Frost Spirit, FSP MP7, and PA140 that round out the top five, with the D15
+
+130
+00:09:53,920 --> 00:10:01,040
+G2 and PS120 suddenly becoming sort of like middle of Meanwhile, the A115 and
+
+131
+00:10:01,040 --> 00:10:04,120
+Elite are beaten by the Puma 3.
+
+132
+00:10:04,120 --> 00:10:10,600
+And overall, you'll notice the 7800X3D does tend to run a lot hotter than the 9800X3D
+
+133
+00:10:10,600 --> 00:10:14,000
+did, to the tune of about 8° on average.
+
+134
+00:10:14,000 --> 00:10:19,440
+This whole upending of the normal order we saw with the 9800X3D is likely due to one
+
+135
+00:10:19,440 --> 00:10:24,400
+fundamental difference between the 7000 and 9000 series X3D processors.
+
+136
+00:10:24,400 --> 00:10:29,160
+The latest generation chips have the 3D V-Cache moved to below the processing dies,
+
+137
+00:10:29,160 --> 00:10:33,640
+which in effect leads to a different heat signature and enhances cooling capabilities.
+
+138
+00:10:33,640 --> 00:10:35,820
+Meanwhile, the 7800X3D
+
+139
+00:10:35,920 --> 00:10:41,320
+did not have this advantage. And finally, there's the 5800X3D, which believe it or not
+
+140
+00:10:41,320 --> 00:10:46,080
+is our hottest running single CCD X3D processor here at the office.
+
+141
+00:10:46,080 --> 00:10:50,320
+Honestly, we probably just lost the silicon lottery or something, but either way, this
+
+142
+00:10:50,320 --> 00:10:55,260
+is a perfect analog of a worst-case scenario for 5800X3D
+
+143
+00:10:55,320 --> 00:10:57,060
+and 5700X3D
+
+144
+00:10:57,120 --> 00:11:02,520
+owners. And ironically, we get another switch-up with the order being very similar to
+
+145
+00:11:02,520 --> 00:11:04,980
+what we saw on the 9800X3D,
+
+146
+00:11:05,040 --> 00:11:06,839
+at least with those top spots.
+
+147
+00:11:06,839 --> 00:11:13,040
+So, the PS120, D15, and A720 are all battling it out for the first place this time.
+
+148
+00:11:13,040 --> 00:11:17,920
+The FSP MP7 also puts in a pretty good showing here, but the other coolers, well, they
+
+149
+00:11:17,920 --> 00:11:19,400
+ended up pulling up the rear.
+
+150
+00:11:19,400 --> 00:11:21,520
+Though again, by only a few degrees.
+
+151
+00:11:21,520 --> 00:11:26,280
+Honestly, if you have any of these heat sinks, you'll be perfectly fine.
+
+152
+00:11:26,280 --> 00:11:31,560
+Don't run out and buy a new one in a futile attempt to save like 5°.
+
+153
+00:11:31,560 --> 00:11:36,120
+So ultimately, once the dust settled, what are my recommendations here for an air cooler
+
+154
+00:11:36,120 --> 00:11:40,680
+for the 9800X3D or any X3D chip for that matter?
+
+155
+00:11:40,680 --> 00:11:45,160
+Well, from a budget perspective, I'm going to have to go with the Thermalright Phantom
+
+156
+00:11:45,160 --> 00:11:51,880
+Spirit 120. This thing, price to performance, it is almost impossible to beat right
+
+157
+00:11:51,880 --> 00:11:58,240
+now. Now, if you want to sacrifice a little bit on the size to get the absolute best
+
+158
+00:11:58,240 --> 00:12:02,580
+air cooling experience, well, we're looking at this guy.
+
+159
+00:12:02,760 --> 00:12:07,400
+The Frozen A720. Again, this is the cooler that I think a lot of people are simply just
+
+160
+00:12:07,400 --> 00:12:13,080
+like sleeping on. They haven't realized that this is a D15 G2 competitor in a lot of
+
+161
+00:12:13,080 --> 00:12:18,400
+cases, and especially on the 9800X3D for like a half the price.
+
+162
+00:12:18,400 --> 00:12:21,720
+So anyways, I guess that pretty much wraps up this video.
+
+163
+00:12:21,720 --> 00:12:27,720
+You're going to see the 9800X3D featured in all air cooling and liquid cooling reviews
+
+164
+00:12:27,720 --> 00:12:30,240
+going forward now that we have a solid baseline here.
+
+165
+00:12:30,240 --> 00:12:31,960
+I hope you enjoyed this quick video.
+
+166
+00:12:31,960 --> 00:12:34,600
+I'm Mike with Hardware Canucks, and I'll see you in the next one.
+
+167
+00:12:34,600 --> 00:12:36,540
+Have a great day, guys.
+

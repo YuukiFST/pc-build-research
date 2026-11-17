@@ -1,0 +1,764 @@
+1
+00:00:00,000 --> 00:00:05,080
+Since releasing what feels like everyone's favorite gaming CPU, the Ryzen 7 5800X3D
+
+2
+00:00:05,080 --> 00:00:11,800
+of course, AMD has pushed out a further eight single CCD 3D V-Cache enabled processors,
+
+3
+00:00:11,800 --> 00:00:14,580
+and today we're looking at all of them.
+
+4
+00:00:19,040 --> 00:00:25,220
+Okay, so recently I was able to finally purchase and test out the Ryzen 5 5500X3D,
+
+5
+00:00:25,720 --> 00:00:30,240
+and in that review I primarily compared it with the 5600X3D cuz I thought that made
+
+6
+00:00:30,240 --> 00:00:36,580
+the most sense, but I did include a 14-game average graph with the beloved 5800X3D,
+
+7
+00:00:36,680 --> 00:00:41,600
+and it also featured the 7500X3D, but sadly not everybody saw that graph.
+
+8
+00:00:41,600 --> 00:00:47,760
+There was a small amount of outrage regarding the supposed missing 5800X3D in that comparison,
+
+9
+00:00:47,760 --> 00:00:51,520
+and there were also quite a few people who were upset that I included the 7500X3D but
+
+10
+00:00:51,520 --> 00:00:53,300
+not the 7800X3D.
+
+11
+00:00:53,760 --> 00:00:58,440
+Put simply, I think it's fair to say this is all AMD's fault for releasing so many Ryzen
+
+12
+00:00:58,440 --> 00:01:04,360
+5 and Ryzen 7 X3D processors, but in an effort to correct this mistake, I will be featuring
+
+13
+00:01:04,360 --> 00:01:06,640
+all nine models in this video.
+
+14
+00:01:06,640 --> 00:01:10,480
+That is unless they've managed to sneak out another binned version while I wasn't watching,
+
+15
+00:01:10,480 --> 00:01:15,280
+which is very possible, but at least to my knowledge, this is all of the Ryzen 5 and
+
+16
+00:01:15,280 --> 00:01:21,000
+Ryzen 7 X3D processors that have been released to market, spanning across both the AM4
+
+17
+00:01:21,000 --> 00:01:23,500
+and AM5 platforms.
+
+18
+00:01:23,800 --> 00:01:29,200
+There are of course a series of Ryzen 9 models, the dual CCD versions, but we're skipping
+
+19
+00:01:29,200 --> 00:01:33,600
+them for this content. Nine CPUs seems like enough to me, but you know what we're not
+
+20
+00:01:33,600 --> 00:01:35,960
+skipping, and you shouldn't either?
+
+21
+00:01:35,960 --> 00:01:39,420
+Today's video is sponsored by the AOC Q27G40ZDF,
+
+22
+00:01:40,680 --> 00:01:44,240
+a highly affordable high-quality QD-OLED gaming monitor.
+
+23
+00:01:44,240 --> 00:01:49,920
+It's got a 27-in panel, 1440p resolution, and 240 Hz refresh rate, along with all the
+
+24
+00:01:49,920 --> 00:01:54,480
+latest features like full G-Sync compatible support, lightning-fast response times,
+
+25
+00:01:54,480 --> 00:01:56,080
+and a picture-in-picture mode.
+
+26
+00:01:56,080 --> 00:01:59,380
+With a beautiful QD-OLED panel in the Q27G40ZDF,
+
+27
+00:02:00,240 --> 00:02:05,240
+you're getting a brilliant true HDR experience including deep blacks, per-pixel control,
+
+28
+00:02:05,240 --> 00:02:10,440
+and high peak brightness. AOC are offering all of this for a super low price of below
+
+29
+00:02:10,440 --> 00:02:15,280
+$600 Aussie, making this a great option for your first OLED gaming monitor.
+
+30
+00:02:15,280 --> 00:02:17,840
+To learn more, check the links in the description below.
+
+31
+00:02:17,840 --> 00:02:22,600
+Okay, so as usual we have 14 games to go over, all of which have been tested at 1080p
+
+32
+00:02:22,600 --> 00:02:26,240
+with an RTX 4090, because you know, this is a CPU benchmark.
+
+33
+00:02:26,240 --> 00:02:29,160
+So with that, let's get into the data.
+
+34
+00:02:29,160 --> 00:02:34,320
+First up, we have Rainbow Six Siege, and incredibly we're looking at an almost 80% performance
+
+35
+00:02:34,320 --> 00:02:39,440
+difference between the fastest and slowest X3D processors seen when looking at the medium
+
+36
+00:02:39,440 --> 00:02:44,020
+quality settings. It's also shocking to me to see that the 9850X3D
+
+37
+00:02:44,040 --> 00:02:47,740
+is a little over 60% faster than the 5800X3D,
+
+38
+00:02:48,040 --> 00:02:53,080
+and even the six-core 7500X3D was 25% faster.
+
+39
+00:02:53,080 --> 00:02:58,720
+Those gains can be largely attributed to the improvement in IPC for the Zen 4 architecture
+
+40
+00:02:58,720 --> 00:03:04,840
+when compared to Zen 3. We are looking at a smaller 51% margin from the slowest to fastest
+
+41
+00:03:04,840 --> 00:03:07,720
+X3D processor in Battlefield 6.
+
+42
+00:03:07,720 --> 00:03:11,860
+And in this example, the 5800X3D and 7500X3D
+
+43
+00:03:11,920 --> 00:03:16,380
+delivered comparable performance, and that made the 9850X3D
+
+44
+00:03:16,520 --> 00:03:22,960
+34% faster. Still, it's interesting to note that the upgrade from DDR4 to DDR5 memory
+
+45
+00:03:22,960 --> 00:03:26,720
+doesn't offer much in the way of additional performance for this particular title, at
+
+46
+00:03:26,720 --> 00:03:31,520
+least for these level three cache-heavy X3D parts.
+
+47
+00:03:31,520 --> 00:03:35,760
+The Arc Raiders results are interesting, and this is a game that benefits massively
+
+48
+00:03:35,760 --> 00:03:38,840
+from AMD's 3D V-Cache technology.
+
+49
+00:03:38,840 --> 00:03:43,360
+And this is the first example we're seeing where the 5800X3D is able to outperform the
+
+50
+00:03:43,360 --> 00:03:44,860
+7500X3D,
+
+51
+00:03:45,560 --> 00:03:50,320
+and by a reasonable margin with the epic quality settings where it was 7% faster.
+
+52
+00:03:50,320 --> 00:03:54,540
+In fact, the 7500X3D could only match the 5700X3D,
+
+53
+00:03:55,240 --> 00:04:01,800
+once again suggesting that for these X3D CPUs, DDR5 isn't always going to be a significant
+
+54
+00:04:01,800 --> 00:04:03,300
+upgrade.
+
+55
+00:04:03,400 --> 00:04:08,320
+Next up, we have Borderlands 4, and providing you have a relatively modern CPU, this
+
+56
+00:04:08,320 --> 00:04:12,760
+game is going to end up being mostly GPU bound, which is what we're seeing here in much
+
+57
+00:04:12,760 --> 00:04:17,880
+of this testing, particularly when using the badass preset, where we see just a 9% performance
+
+58
+00:04:17,880 --> 00:04:23,700
+discrepancy between the fastest and slowest X3D processors tested.
+
+59
+00:04:24,080 --> 00:04:28,600
+This range does increase to 24% with the medium settings, but that's pretty small given
+
+60
+00:04:28,600 --> 00:04:30,860
+we're comparing the 5500X3D
+
+61
+00:04:31,120 --> 00:04:32,980
+to the 9850X3D.
+
+62
+00:04:34,360 --> 00:04:38,680
+Moving on to Marvel Rivals, we're looking at a massive 80% performance difference between
+
+63
+00:04:38,680 --> 00:04:44,960
+the slowest and fastest CPUs tested when looking at the medium data, and a 51% margin
+
+64
+00:04:44,960 --> 00:04:49,880
+with the ultra settings. Now from previous testing, we found this game is very memory
+
+65
+00:04:49,880 --> 00:04:54,740
+sensitive, and this appears to be true even for the 3D V-Cache processors.
+
+66
+00:04:54,800 --> 00:04:58,980
+For example, when looking at the medium data, we see that the 7500X3D
+
+67
+00:04:59,040 --> 00:05:04,800
+is 11% faster than the 5800X3D when comparing the average frame rate, and 14% faster
+
+68
+00:05:04,800 --> 00:05:10,120
+for the 1% lows. We're also seeing up to a 14% performance discrepancy between these
+
+69
+00:05:10,120 --> 00:05:12,640
+two parts with the ultra settings.
+
+70
+00:05:12,640 --> 00:05:17,120
+The biggest factors at play here other than IPC that dictate performance is the memory
+
+71
+00:05:17,120 --> 00:05:21,420
+bandwidth and core clock speed, not the core count.
+
+72
+00:05:21,760 --> 00:05:26,480
+Another game that's proven to really benefit from AMD's 3D V-Cache is Baldur's Gate
+
+73
+00:05:26,480 --> 00:05:30,160
+3, and we've got an interesting spread of results here.
+
+74
+00:05:30,160 --> 00:05:35,560
+Firstly, when looking at the medium quality data, we see a massive 97% performance increase
+
+75
+00:05:35,560 --> 00:05:42,860
+from the slowest to the fastest X3D processor, and even from the 5800X3D up to the 9800X3D,
+
+76
+00:05:43,160 --> 00:05:46,080
+we're looking at a 50% margin.
+
+77
+00:05:46,080 --> 00:05:50,660
+What's quite interesting though is the fact that the 5800X3D and 7500X3D
+
+78
+00:05:50,720 --> 00:05:56,120
+are quite evenly matched, though the 1% lows for the Zen 4 part were 11% greater, despite
+
+79
+00:05:56,120 --> 00:06:00,260
+the Zen 3 part delivering slightly better average frame rate performance.
+
+80
+00:06:00,280 --> 00:06:04,800
+In short, everything comes together here to improve performance, core count, core clock
+
+81
+00:06:04,800 --> 00:06:08,860
+speed, instructions per clock, and memory bandwidth.
+
+82
+00:06:09,000 --> 00:06:13,880
+Cyberpunk 2077 Phantom Liberty is another game that benefits from improvements in core
+
+83
+00:06:13,880 --> 00:06:18,000
+count, memory bandwidth, and of course some IPC improvements.
+
+84
+00:06:18,000 --> 00:06:22,340
+The 5700X3D was 15% faster than the 5600X3D,
+
+85
+00:06:22,600 --> 00:06:26,680
+and that gain can be largely attributed to the increase in cores.
+
+86
+00:06:26,680 --> 00:06:32,060
+We're also seeing a 10% increase for the 7800X3D over the 7600X3D,
+
+87
+00:06:32,160 --> 00:06:37,160
+and again, this improvement is primarily due to those additional two cores.
+
+88
+00:06:37,160 --> 00:06:41,980
+The 7500X3D was also 7% faster than the 5800X3D.
+
+89
+00:06:42,720 --> 00:06:47,820
+What's really interesting to note though is the drop-off in performance for the 5600X3D
+
+90
+00:06:48,200 --> 00:06:51,640
+and 5500X3D when enabling ray tracing.
+
+91
+00:06:51,640 --> 00:06:55,920
+Although these two CPUs did see a drop-off with the medium quality settings, the ray
+
+92
+00:06:55,920 --> 00:07:00,320
+tracing data is much more pronounced as the grouping for all of the other parts is much
+
+93
+00:07:00,320 --> 00:07:06,340
+tighter. As a result, the 5700X3D was up to 15% faster than the 5600X3D.
+
+94
+00:07:08,040 --> 00:07:12,040
+Moving on to Counter-Strike 2, this is a game that we know isn't particularly memory
+
+95
+00:07:12,040 --> 00:07:17,080
+sensitive, and even core count within reason doesn't really matter as this is a lightly
+
+96
+00:07:17,080 --> 00:07:22,120
+threaded game. What does matter though is IPC, and that's about it.
+
+97
+00:07:22,120 --> 00:07:26,020
+So the 15% performance increase we're seeing from the 7500X3D
+
+98
+00:07:26,320 --> 00:07:31,720
+to the 5800X3D isn't due to the newer processors supporting DDR5 memory.
+
+99
+00:07:31,720 --> 00:07:36,800
+Instead, this is a look at the IPC gains Zen 4 offers over Zen 3.
+
+100
+00:07:36,800 --> 00:07:42,960
+We're also seeing a 10% increase for the 9800X3D over the 7800X3D when using the medium
+
+101
+00:07:42,960 --> 00:07:48,080
+settings. The game does become a lot more GPU bound with the very high preset, and now
+
+102
+00:07:48,080 --> 00:07:52,780
+the 9850X3D is just 11% faster than the 7500X3D,
+
+103
+00:07:52,920 --> 00:07:56,600
+whereas it was 30% faster when using the medium settings.
+
+104
+00:07:56,600 --> 00:08:01,960
+Up next, we have Space Marine 2, and we know this to be a very CPU-limited game at relatively
+
+105
+00:08:01,960 --> 00:08:06,160
+low frame rates. For example, using the medium settings in our horde battle test, the
+
+106
+00:08:06,160 --> 00:08:11,240
+5800X3D is only able to just break the 100 FPS barrier.
+
+107
+00:08:11,240 --> 00:08:15,400
+CPU clock speed, core count, and IPC are all very important here.
+
+108
+00:08:15,400 --> 00:08:19,940
+The 5700X3D for example was 6% faster than the 5600X3D,
+
+109
+00:08:20,080 --> 00:08:24,620
+while the 7800X3D was 15% faster than the 7600X3D,
+
+110
+00:08:25,080 --> 00:08:30,280
+and those margins prove that both core clock speed and core count are important here.
+
+111
+00:08:30,280 --> 00:08:35,840
+The margin from the 5600X3D to the 5700X3D is much smaller due to the fact that the
+
+112
+00:08:35,840 --> 00:08:42,200
+5700X3D is actually clocked 7% lower than the six-core model, whereas the 7800X3D is
+
+113
+00:08:42,200 --> 00:08:45,580
+clocked 6% higher than the 7600X3D.
+
+114
+00:08:46,560 --> 00:08:51,320
+Testing Mafia: The Old Country with the medium quality preset, we're looking at a 57%
+
+115
+00:08:51,320 --> 00:08:55,920
+increase from the slowest to the fastest X3D processor.
+
+116
+00:08:55,920 --> 00:08:59,680
+Core clock speed, core count, and memory bandwidth all appear to be key performance
+
+117
+00:08:59,680 --> 00:09:04,360
+driving metrics, though of course IPC could be just as relevant as memory bandwidth,
+
+118
+00:09:04,360 --> 00:09:09,480
+but from previous testing we have seen DDR5 offering big gains in this title.
+
+119
+00:09:09,480 --> 00:09:13,360
+We also see that core count's more relevant at the lower end of the scale where the
+
+120
+00:09:13,360 --> 00:09:15,320
+CPU bottleneck is more severe.
+
+121
+00:09:15,320 --> 00:09:19,900
+For example, the 5800X3D was 9% faster than the 5600X3D,
+
+122
+00:09:20,080 --> 00:09:24,060
+and both CPUs operate their cores at similar frequencies.
+
+123
+00:09:24,120 --> 00:09:29,020
+Even so, the 7800X3D was 7% faster than the 7600X3D,
+
+124
+00:09:29,040 --> 00:09:32,560
+though the eight-core model does also clock its cores 6% higher.
+
+125
+00:09:32,560 --> 00:09:37,600
+So core clock speed's likely a bigger driving force for performance at the higher end.
+
+126
+00:09:37,600 --> 00:09:40,280
+ACC is an interesting game for a few reasons.
+
+127
+00:09:40,280 --> 00:09:43,120
+Firstly, it loves AMD's 3D V-Cache.
+
+128
+00:09:43,120 --> 00:09:47,600
+It's also very sensitive to core clocks and memory bandwidth, but it doesn't benefit
+
+129
+00:09:47,600 --> 00:09:52,240
+that much, if at all, from additional cores, and will play very well with a powerful
+
+130
+00:09:52,240 --> 00:09:54,600
+quad-core processor for example.
+
+131
+00:09:54,600 --> 00:09:57,600
+And that being the case, these results are a bit more mixed than what we've typically
+
+132
+00:09:57,600 --> 00:10:02,620
+seen. The 5600X3D, for example, was faster than the 5700X3D,
+
+133
+00:10:02,960 --> 00:10:04,980
+matching the 5800X3D,
+
+134
+00:10:05,160 --> 00:10:09,820
+while the 5500X3D wasn't a great deal slower than the 5700X3D.
+
+135
+00:10:10,760 --> 00:10:15,580
+The 7500X3D, though, was 15% faster than the 5800X3D,
+
+136
+00:10:15,920 --> 00:10:20,780
+and I believe this is largely due to the improved bandwidth offered by DDR5.
+
+137
+00:10:20,920 --> 00:10:26,600
+But, we can't discount IPC gains, either, as the 9800X3D was up to 18% faster than the
+
+138
+00:10:26,600 --> 00:10:32,840
+7800X3D in this title, which is a much larger gain than you'd typically expect to see.
+
+139
+00:10:32,840 --> 00:10:36,880
+Next up, we have Spider-Man 2, another really interesting game for testing.
+
+140
+00:10:36,880 --> 00:10:39,440
+This game is extremely memory sensitive.
+
+141
+00:10:39,440 --> 00:10:44,120
+It's very bandwidth heavy, and things like CPU core count aren't that important, though
+
+142
+00:10:44,120 --> 00:10:49,300
+core clock speed is, and we see that clearly demonstrated by the 5500X3D,
+
+143
+00:10:49,560 --> 00:10:54,800
+which trailed the 5600X3D by a 10% margin with the medium settings.
+
+144
+00:10:54,800 --> 00:10:59,820
+The difference in memory bandwidth can be seen when comparing the 5800X3D and 7500X3D,
+
+145
+00:11:00,160 --> 00:11:05,160
+as the DDR5 enabled Zen 4 part was 17% faster.
+
+146
+00:11:05,160 --> 00:11:10,120
+The difference between DDR4 and DDR5 is just as pronounced with the ultimate ray tracing
+
+147
+00:11:10,120 --> 00:11:15,560
+preset. Here, the AM4 processors are all limited to around the same level of performance,
+
+148
+00:11:15,560 --> 00:11:19,339
+and then we see a 17% jump up from the 5800X3D
+
+149
+00:11:19,440 --> 00:11:21,260
+to the 7500X3D.
+
+150
+00:11:22,480 --> 00:11:27,160
+Performance scaling in Horizon Zero Dawn Remastered is pretty consistent, and it seems
+
+151
+00:11:27,160 --> 00:11:31,360
+like improvements in core performance, core count, clock speed, and memory bandwidth
+
+152
+00:11:31,360 --> 00:11:36,440
+all play a role here. We're looking at an almost 70% increase from the slowest to the
+
+153
+00:11:36,440 --> 00:11:40,920
+fastest of the X3D processors when using the medium settings, and interestingly, that
+
+154
+00:11:40,920 --> 00:11:46,120
+margin actually increases to 83% with the very high settings.
+
+155
+00:11:46,120 --> 00:11:52,880
+Looking at the 7600X3D and 7800X3D, we're seeing a massive 23% increase in 1% lows,
+
+156
+00:11:52,880 --> 00:11:57,080
+and a 20% increase for the average frame rate, favoring the 8-core model, which clocks
+
+157
+00:11:57,080 --> 00:12:03,680
+just 6% higher. So, the 33% increase in core counts obviously playing a big role here.
+
+158
+00:12:03,680 --> 00:12:07,700
+Still, we're only looking at a 10% increase from the 5600X3D
+
+159
+00:12:07,839 --> 00:12:09,660
+to the 5800X3D,
+
+160
+00:12:09,839 --> 00:12:14,100
+so core count is less impactful for these Zen 3 models.
+
+161
+00:12:14,160 --> 00:12:18,880
+Finally, we have The Last of Us Part II Remastered, and here, the data is a lot more
+
+162
+00:12:18,880 --> 00:12:25,480
+congested. The performance difference between the 7600X3D and 7800X3D is very minimal,
+
+163
+00:12:25,480 --> 00:12:29,980
+and we're seeing a similar thing with the 5600X3D and 5800X3D,
+
+164
+00:12:30,040 --> 00:12:33,839
+though the margin is a little bigger at 8% with the medium settings.
+
+165
+00:12:33,839 --> 00:12:39,080
+Still, core clock speed does appear to be the primary performance driver here.
+
+166
+00:12:39,080 --> 00:12:43,160
+Now, here's a look at the 14-game average data, and when viewing the data this way,
+
+167
+00:12:43,160 --> 00:12:46,000
+we do see some very consistent scaling.
+
+168
+00:12:46,000 --> 00:12:51,160
+The medium data shows a 64% margin between the slowest and fastest models, while the
+
+169
+00:12:51,160 --> 00:12:54,900
+ultra data reduces that margin slightly to 54%.
+
+170
+00:12:55,120 --> 00:13:01,120
+The 7500X3D was, on average, 8 to 9% faster than the 5800X3D, depending on the quality
+
+171
+00:13:01,120 --> 00:13:03,339
+settings, while the 7800X3D
+
+172
+00:13:03,680 --> 00:13:11,100
+was 20 to 24% faster. The 9800X3D was then 8 to 10% faster than the 7800X3D,
+
+173
+00:13:11,360 --> 00:13:16,300
+making it a massive 30 to 37% faster than the 5800X3D.
+
+174
+00:13:17,120 --> 00:13:22,300
+All of these X3D CPUs were born out of just three models: the 5800X3D,
+
+175
+00:13:22,440 --> 00:13:29,480
+7800X3D, and the 9800X3D. Everything else is a binned version of one of those CPUs.
+
+176
+00:13:29,480 --> 00:13:37,500
+So, in terms of generational gains, the 7800X3D is 20 to 24% faster than the 5800X3D,
+
+177
+00:13:37,640 --> 00:13:43,580
+while the 9800X3D is just 8 to 10% faster than the 7800X3D,
+
+178
+00:13:43,880 --> 00:13:49,080
+and that makes the 7800X3D the most impressive gaming CPU AMD has released since the
+
+179
+00:13:49,080 --> 00:13:50,580
+5800X3D.
+
+180
+00:13:51,400 --> 00:13:56,880
+The 7600X3D is also an impressively fast gaming CPU, though you can't buy it anymore,
+
+181
+00:13:56,880 --> 00:14:02,080
+like a lot of these X3D CPUs, which does make me wonder how far away we are from something
+
+182
+00:14:02,080 --> 00:14:03,820
+like a 9600X3D.
+
+183
+00:14:04,760 --> 00:14:09,200
+Anyway, the data in this video really did speak for itself, so I'm just going to end
+
+184
+00:14:09,200 --> 00:14:11,839
+it here. If you liked it, you know what to do.
+
+185
+00:14:11,839 --> 00:14:15,240
+Subscribe for more content, and if you'd like to become a Hardware Unboxed member, we
+
+186
+00:14:15,240 --> 00:14:17,320
+have the join button or Patreon.
+
+187
+00:14:17,320 --> 00:14:20,760
+Signing up to either one of those things will give you access to our exclusive Discord
+
+188
+00:14:20,760 --> 00:14:25,040
+server. There's monthly live streams, Q&A stuff, and behind-the-scenes content, so check
+
+189
+00:14:25,040 --> 00:14:26,760
+that out if you're interested.
+
+190
+00:14:26,760 --> 00:14:29,880
+If not, that is perfectly fine, and I would like to thank you for watching this video.
+
+191
+00:14:29,880 --> 00:14:32,940
+I'm your host, Steve. See you next time.
+

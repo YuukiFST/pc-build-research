@@ -1,0 +1,1092 @@
+1
+00:00:00,000 --> 00:00:03,160
+I recently took an updated look at Nvidia's CPU overhead, issue, and I found that it
+
+2
+00:00:03,160 --> 00:00:06,520
+could still be a problem for GeForce 50 series GPUs.
+
+3
+00:00:06,520 --> 00:00:13,160
+And this was seen when comparing the RTX 5070 Ti and 970 XT using the Ryzen 5 5600,
+
+4
+00:00:13,160 --> 00:00:17,640
+which admittedly is quite a slow CPU by today's standards, especially when paired with
+
+5
+00:00:17,640 --> 00:00:20,000
+such expensive modern graphics cards.
+
+6
+00:00:20,000 --> 00:00:24,880
+But, as I found in the past with this testing, this isn't an architectural issue, so
+
+7
+00:00:24,880 --> 00:00:30,200
+it will be seen with all GeForce GPUs, not just the RTX 5070 Ti as we showed in that
+
+8
+00:00:30,200 --> 00:00:34,360
+video. And therefore, logically, you could apply the data that was shown in that video
+
+9
+00:00:34,360 --> 00:00:38,300
+to something like an RTX 5060, for example.
+
+10
+00:00:42,575 --> 00:00:46,560
+>> [music] >> But, you know what they say, seeing is believing, which is possibly why
+
+11
+00:00:46,560 --> 00:00:51,320
+so many people felt that it was a complete non-issue that didn't need to be investigated.
+
+12
+00:00:51,320 --> 00:00:56,400
+So, for this video, we are going to be looking at more modest hardware configurations,
+
+13
+00:00:56,400 --> 00:01:04,120
+testing with the GeForce RTX 5060, and that will be compared to the Radeon RX 960 XT.
+
+14
+00:01:04,120 --> 00:01:10,200
+It's highly conceivable that those of you shopping for an RTX 5060 or 960 XT have a
+
+15
+00:01:10,200 --> 00:01:15,320
+lower-end PC. And right now isn't a particularly great time to be upgrading to the latest
+
+16
+00:01:15,320 --> 00:01:18,600
+platforms that use DDR5 memory.
+
+17
+00:01:18,600 --> 00:01:23,920
+One of the most popular CPUs of the last few years has been the Ryzen 5 5500, which
+
+18
+00:01:23,920 --> 00:01:29,200
+does bring me much pain as it's a particularly poor choice, but at $90, it seems people
+
+19
+00:01:29,200 --> 00:01:35,520
+just can't resist. I think this is because most people see a part like the Ryzen 5 5600,
+
+20
+00:01:35,520 --> 00:01:41,400
+which costs around $150 US right now, and think that the 5500 is basically the same
+
+21
+00:01:41,400 --> 00:01:45,520
+thing. So, the 40% saving seems like a great deal.
+
+22
+00:01:45,520 --> 00:01:51,080
+Sadly, however, despite the naming similarities, they're wildly different products.
+
+23
+00:01:51,080 --> 00:01:55,760
+Anyway, whatever the reason, the 5500 has been selling like hot cakes for a long time
+
+24
+00:01:55,760 --> 00:02:01,252
+now, so there are plenty of them out there, and for that reason, I've included it.
+
+25
+00:02:01,252 --> 00:02:05,012
+So, we have a good range of CPUs that should provide us with some very interesting scaling
+
+26
+00:02:05,012 --> 00:02:09,692
+data, and the focus for this content is more on the CPU side of things, so it's not
+
+27
+00:02:09,692 --> 00:02:11,792
+a complete CPU/GPU
+
+28
+00:02:11,932 --> 00:02:15,732
+scaling benchmark, as I'll be focusing on low resolution testing.
+
+29
+00:02:15,732 --> 00:02:22,372
+That said, you could argue, and some certainly do, that 8 GB GPUs, like the RTX 5060
+
+30
+00:02:22,372 --> 00:02:27,152
+and 8 GB 9600 XT, uh 1080p products.
+
+31
+00:02:27,492 --> 00:02:31,172
+Anyway, I don't want to get too bogged down in the basics of CPU testing, so let's just
+
+32
+00:02:31,172 --> 00:02:34,192
+jump into the blue bar graph, shall we?
+
+33
+00:02:34,292 --> 00:02:39,092
+Starting with the War Thunder data, it's pretty clear that the RTX 5070 is a lot faster
+
+34
+00:02:39,092 --> 00:02:41,972
+than the 9600 XT, as you'd expect.
+
+35
+00:02:41,972 --> 00:02:47,572
+When paired with the 9800X 3D, it was an average 35% faster, and even the standard RTX
+
+36
+00:02:47,572 --> 00:02:51,812
+5060 led the budget Radeon GPU by a 10% margin.
+
+37
+00:02:51,812 --> 00:02:58,532
+Still, using the high-quality preset at 1080p, all GPUs tested could push over 400 FPS
+
+38
+00:02:58,532 --> 00:03:04,292
+in this title. But, if we go and reduce CPU performance by using the Ryzen 5 7600, we
+
+39
+00:03:04,292 --> 00:03:09,532
+see that frame rates become much more CPU limited, and now all three GPUs are seen delivering
+
+40
+00:03:09,532 --> 00:03:11,832
+very similar results.
+
+41
+00:03:12,132 --> 00:03:16,612
+The 9600 XT was slightly faster than the 5060, but Nvidia's additional CPU overhead
+
+42
+00:03:16,612 --> 00:03:20,212
+isn't hurting the GeForce GPU too much in this example.
+
+43
+00:03:20,212 --> 00:03:24,372
+And similar results were also seen when using the Ryzen 5 5600, but once we drop down
+
+44
+00:03:24,372 --> 00:03:30,332
+to the 5500, the 9600 XT does start to enjoy a small performance advantage, beating
+
+45
+00:03:30,332 --> 00:03:35,092
+the 5060 by an 8% margin, and the 5070 by a 5% margin.
+
+46
+00:03:35,092 --> 00:03:40,452
+So, when heavily CPU limited, the Radeon GPU does work better, though only slightly
+
+47
+00:03:40,452 --> 00:03:42,512
+better in this example.
+
+48
+00:03:42,852 --> 00:03:45,492
+Now, the Marvel Rivals data is far more interesting.
+
+49
+00:03:45,492 --> 00:03:51,252
+Firstly, using the 9800X 3D, we see that the 5070 is massively faster than the 9600
+
+50
+00:03:51,252 --> 00:03:54,732
+XT, offering 42% more performance.
+
+51
+00:03:54,732 --> 00:04:00,052
+But, the Radeon GPU was able to edge out the 5060 by a slim 6% margin.
+
+52
+00:04:00,052 --> 00:04:05,934
+Now, when retesting using the Ryzen 5 7600, not much changes between the 960 XT and
+
+53
+00:04:05,934 --> 00:04:12,174
+560. In fact, the margin is slightly reduced, aiding the GeForce GPU.
+
+54
+00:04:12,174 --> 00:04:18,054
+However, the much faster RTX 570 is now much more CPU limited, shrinking its margin
+
+55
+00:04:18,054 --> 00:04:21,274
+over the Radeon GPU by just 23%,
+
+56
+00:04:21,774 --> 00:04:28,414
+then as we move to AM4 with the Ryzen 5 5600, the 960 XT extends its lead over the RTX
+
+57
+00:04:28,414 --> 00:04:36,514
+560 out to 7%, and now the heavily CPU limited RTX 570 is just 7% faster.
+
+58
+00:04:36,734 --> 00:04:41,134
+Up until this point though, the data has looked like a fairly typical set of results
+
+59
+00:04:41,134 --> 00:04:47,234
+that are CPU bottlenecked. But that all starts to change when we use the Ryzen 5 5500.
+
+60
+00:04:47,414 --> 00:04:54,654
+Using this low-end processor, the 960 XT is now 20% faster than the RTX 560 and 17%
+
+61
+00:04:54,654 --> 00:05:00,854
+faster than the RTX 570. And these strange results are due to Nvidia's additional CPU
+
+62
+00:05:00,854 --> 00:05:02,354
+overhead.
+
+63
+00:05:02,894 --> 00:05:07,574
+Nvidia's CPU overhead issue is even more pronounced when testing with Space Marine 2.
+
+64
+00:05:07,574 --> 00:05:11,574
+For example, when testing with the 9800X3D, everything looks pretty normal.
+
+65
+00:05:11,574 --> 00:05:18,774
+The RTX 570 is by far the fastest GPU tested here, rendering 127 FPS, making it 21%
+
+66
+00:05:18,774 --> 00:05:25,394
+faster than the RTX 560 and 31% faster than the 960 XT.
+
+67
+00:05:25,574 --> 00:05:28,974
+But that all changes with the Ryzen 5 7600.
+
+68
+00:05:28,974 --> 00:05:35,174
+The results instantly become CPU bound, but in doing so, the 960 XT is now 6% faster
+
+69
+00:05:35,174 --> 00:05:40,694
+than the RTX 560 when comparing the average frame rate and 10% faster for the 1% lows.
+
+70
+00:05:40,694 --> 00:05:43,474
+It even beats the RTX 570.
+
+71
+00:05:43,934 --> 00:05:48,494
+Then as we continue to lower CPU performance, those margins continue to grow.
+
+72
+00:05:48,494 --> 00:05:55,494
+Using the Ryzen 5 5600, the 960 XT is now 15% faster than the RTX 560 or nearly 20%
+
+73
+00:05:55,494 --> 00:05:57,894
+faster when comparing the 1% lows.
+
+74
+00:05:57,894 --> 00:06:04,334
+But we're not done. The margin balloons out to 32% with the lowly Ryzen 5 5500 with
+
+75
+00:06:04,334 --> 00:06:11,415
+a 37% increase to 1% lows. The RTX 570 did fair slightly better than the 560, but even
+
+76
+00:06:11,415 --> 00:06:16,315
+so, the 960 XT was still 25% faster.
+
+77
+00:06:16,575 --> 00:06:21,855
+Hitman World Assassination proved highly CPU sensitive, and we saw when using the Ryzen
+
+78
+00:06:21,855 --> 00:06:28,895
+7 9800X 3D that the RTX 570 was able to average 245 FPS with 128 FPS for the
+
+79
+00:06:28,895 --> 00:06:35,335
+1% lows. This represented a 33% performance advantage over the 960 XT, which averaged
+
+80
+00:06:35,335 --> 00:06:40,695
+184 FPS, while the RTX 560 managed 181 FPS.
+
+81
+00:06:40,695 --> 00:06:46,815
+Moving to the Ryzen 5 7600 saw the RTX 570's average frame rate fall by 44% to just
+
+82
+00:06:46,815 --> 00:06:52,115
+136 FPS with 1% lows dropping to 74 FPS.
+
+83
+00:06:52,135 --> 00:06:58,455
+Interestingly, the 960 XT pulled slightly ahead at 138 FPS while delivering stronger
+
+84
+00:06:58,455 --> 00:07:05,575
+1% lows of 77 FPS. And this trend continued with the Ryzen 5 5600 and 5500, where the
+
+85
+00:07:05,575 --> 00:07:13,215
+Radeon GPU averaged 124 and 106 FPS respectively, outperforming the RTX 570 by approximately
+
+86
+00:07:13,215 --> 00:07:15,235
+7 to 8%.
+
+87
+00:07:15,735 --> 00:07:20,495
+Now, Battlefield 6 demonstrated substantial CPU bottlenecks with the Ryzen 5 processors,
+
+88
+00:07:20,495 --> 00:07:27,655
+but first, the RTX 570 managed to average an impressive 251 FPS using the Ryzen 7 9800X
+
+89
+00:07:27,655 --> 00:07:35,295
+3D, making it 44% faster than the RTX 560 and 48% faster than the RX 960
+
+90
+00:07:35,295 --> 00:07:42,095
+XT. However, moving to the Ryzen 5 7600 saw that advantage disappear almost entirely
+
+91
+00:07:42,095 --> 00:07:48,815
+with all three GPUs averaging between 167 and 169 FPS, though the 1% lows were noticeably
+
+92
+00:07:48,815 --> 00:07:54,335
+better for the Radeon GPU. Similar behavior occurred with the Ryzen 5 5600, where the
+
+93
+00:07:54,335 --> 00:08:01,715
+960 XT edged ahead at 156 FPS compared to 151 FPS for the RTX 570.
+
+94
+00:08:01,935 --> 00:08:08,537
+Interestingly, the Ryzen 5 5500 saw both GeForce GPUs deliver identical results, averaging
+
+95
+00:08:08,537 --> 00:08:12,017
+126 FPS with 97 FPS for the 1% lows.
+
+96
+00:08:12,017 --> 00:08:18,657
+So, they're CPU bound to this performance, but the 9600 XT was noticeably faster, averaging
+
+97
+00:08:18,657 --> 00:08:25,737
+143 FPS with 111 FPS for the 1% lows, making it 13% faster when comparing the
+
+98
+00:08:25,737 --> 00:08:29,997
+average frame rate and 14% faster for the 1% lows.
+
+99
+00:08:30,377 --> 00:08:34,657
+Horizon Zero Dawn Remastered has some interesting results for us that don't really highlight
+
+100
+00:08:34,657 --> 00:08:39,657
+the Nvidia CPU overhead issue, but they do in a way highlight a VRAM issue, but only
+
+101
+00:08:39,657 --> 00:08:46,417
+for the RTX 5060, and that's despite the RTX 5060 and 9600 XT both having just 8 GB
+
+102
+00:08:46,417 --> 00:08:52,497
+of VRAM. The problem here for the RTX 5060 is that it features just 8 * 8 interface,
+
+103
+00:08:52,497 --> 00:08:58,617
+whereas the 9600 XT gets the full * 16 PCI bandwidth, doubling its read-write speed
+
+104
+00:08:58,617 --> 00:09:06,257
+to system memory. As a result, it was 27% faster using the 9800 X3D, or a massive 47%
+
+105
+00:09:06,257 --> 00:09:08,377
+faster when comparing the 1% lows.
+
+106
+00:09:08,377 --> 00:09:14,017
+And that's despite the RTX 5070 beating the Radeon GPU by a 40% margin.
+
+107
+00:09:14,017 --> 00:09:20,057
+Dropping down to the Ryzen 5 7600 limits the 9600 XT more than the RTX 5060 as we're
+
+108
+00:09:20,057 --> 00:09:25,217
+still using the same PCI Express 5.0 bus and DDR5 memory.
+
+109
+00:09:25,217 --> 00:09:31,697
+But when we switch to the Ryzen 5 5600, we're now using PCI 4.0 and DDR4 memory, and
+
+110
+00:09:31,697 --> 00:09:38,817
+this cripples the RTX 5060, resulting in poor 1% lows, which saw the 9600 XT up to 61%
+
+111
+00:09:38,817 --> 00:09:40,317
+faster.
+
+112
+00:09:40,817 --> 00:09:46,097
+But things get even worse for the budget GeForce GPU with the Ryzen 5 5500, which limits
+
+113
+00:09:46,097 --> 00:09:52,637
+us to PCI 3.0, and now the 9600 XT is more than twice as fast.
+
+114
+00:09:52,817 --> 00:09:57,777
+The RTX 5060 was completely unusable, suffering constant stuttering with the occasional
+
+115
+00:09:57,777 --> 00:10:03,317
+pause as data was loading in and out of system memory at a very low bandwidth.
+
+116
+00:10:03,497 --> 00:10:07,417
+Gears of War E-Day delivered some surprisingly consistent results, particularly with
+
+117
+00:10:07,417 --> 00:10:13,898
+the Radeon RX 9600 XT, regardless of whether it was paired with the Ryzen 7 9800X3D,
+
+118
+00:10:13,898 --> 00:10:20,978
+the Ryzen 5 7600, or the Ryzen 5 5600, the Radeon GPU averaged exactly 72 FPS,
+
+119
+00:10:20,978 --> 00:10:25,958
+dropping only slightly to 70 FPS with the Ryzen 5 5500.
+
+120
+00:10:26,298 --> 00:10:31,618
+The RTX 5070 was considerably faster when using higher-end processors, averaging 97
+
+121
+00:10:31,618 --> 00:10:33,878
+FPS with the 9800X3D
+
+122
+00:10:34,058 --> 00:10:37,558
+and 96 FPS with the Ryzen 5 7600.
+
+123
+00:10:37,698 --> 00:10:43,738
+However, its performance dropped to 79 FPS with the Ryzen 5 5600 before falling to just
+
+124
+00:10:43,738 --> 00:10:47,678
+67 FPS with the Ryzen 5 5500.
+
+125
+00:10:47,898 --> 00:10:53,258
+This allowed the RX 960XT to pull ahead, while also delivering stronger 1% lows at 53
+
+126
+00:10:53,258 --> 00:11:00,738
+FPS compared to 45 FPS. That's an 18% increase along with a 36% boost over the RTX
+
+127
+00:11:00,738 --> 00:11:02,238
+5060.
+
+128
+00:11:02,578 --> 00:11:08,698
+The RTX 5060 generally trailed both GPUs, though its results remained relatively consistent.
+
+129
+00:11:08,698 --> 00:11:14,098
+Overall, though, the 960XT showed very little sensitivity to processor performance,
+
+130
+00:11:14,098 --> 00:11:19,378
+while the RTX 5070 benefited noticeably from the faster CPUs, as you might expect at
+
+131
+00:11:19,378 --> 00:11:20,878
+1080p.
+
+132
+00:11:21,218 --> 00:11:25,058
+Hogwarts Legacy showed some of the biggest performance differences between the processors,
+
+133
+00:11:25,058 --> 00:11:27,818
+particularly with the RTX 5070.
+
+134
+00:11:27,818 --> 00:11:35,098
+Paired with the Ryzen 7 9800X3D, the 12 GB GPU averaged an impressive 133 FPS, comfortably
+
+135
+00:11:35,098 --> 00:11:41,658
+ahead of the RX 960XT at 103 FPS, and the RTX 5060 at 99 FPS.
+
+136
+00:11:41,658 --> 00:11:47,058
+However, things changed considerably with the Ryzen 5 7600, where the RTX 5070 dropped
+
+137
+00:11:47,058 --> 00:11:54,258
+to just 76 FPS. Interestingly, the 960XT managed 91 FPS, giving it a comfortable 20%
+
+138
+00:11:54,258 --> 00:11:59,718
+performance advantage despite being the slower GPU when paired with the 9800X3D.
+
+139
+00:12:00,578 --> 00:12:06,218
+The Radeon GPU maintained its lead with the Ryzen 5 5600, averaging 76 FPS compared
+
+140
+00:12:06,218 --> 00:12:12,539
+to 68 FPS for the RTX 5070. That is a 12% performance advantage over the higher-end
+
+141
+00:12:12,539 --> 00:12:17,959
+RTX 5070 and 17% over the RTX 5060.
+
+142
+00:12:18,059 --> 00:12:23,659
+Then with the Ryzen 5 5500, both GeForce GPUs managed just 60 FPS, while the Radeon
+
+143
+00:12:23,659 --> 00:12:31,859
+GPU delivered 73 FPS along with stronger 1% lows of 44 FPS, making it up to 26% faster.
+
+144
+00:12:31,859 --> 00:12:38,279
+Again, this strange data is entirely a result of Nvidia's CPU overhead issue.
+
+145
+00:12:38,659 --> 00:12:42,579
+Call of Duty: Modern Warfare 4 produced some interesting results, particularly for the
+
+146
+00:12:42,579 --> 00:12:49,699
+Radeon RX 9600 XT. With the Ryzen 7 9800X 3D, the RTX 5070 comfortably led
+
+147
+00:12:49,699 --> 00:12:57,019
+the pack, averaging 237 FPS, followed by the 9600 XT at 195 FPS, and then the RTX
+
+148
+00:12:57,019 --> 00:13:00,359
+5060 at 173 FPS.
+
+149
+00:13:00,419 --> 00:13:05,499
+The RTX 5070 maintained its lead with the Ryzen 5 7600, although the gap did narrow
+
+150
+00:13:05,499 --> 00:13:09,979
+to just 16 FPS as the data became much more CPU limited.
+
+151
+00:13:09,979 --> 00:13:13,819
+And then things became much more interesting with the Ryzen 5 5600.
+
+152
+00:13:13,819 --> 00:13:20,219
+Here the 9600 XT actually pulls ahead of everything, averaging 187 FPS compared to 175
+
+153
+00:13:20,219 --> 00:13:27,019
+FPS for the RTX 5070. It also delivered noticeably stronger 1% lows at 133 FPS, making
+
+154
+00:13:27,019 --> 00:13:29,839
+it up to 16% faster.
+
+155
+00:13:30,059 --> 00:13:36,979
+And this trend continues with the Ryzen 5 5500, where the 9600 XT averaged 167 FPS,
+
+156
+00:13:36,979 --> 00:13:41,819
+comfortably placing it ahead of both GeForce GPUs, but it was the 1% lows that really
+
+157
+00:13:41,819 --> 00:13:46,099
+stood out, offering at least 31% greater performance.
+
+158
+00:13:46,099 --> 00:13:50,299
+Overall, the 9600 XT provided remarkably consistent performance across the different
+
+159
+00:13:50,299 --> 00:13:55,539
+processors tested here, while the GeForce GPUs suffered much larger performance losses
+
+160
+00:13:55,539 --> 00:13:58,319
+as the CPU performance decreased.
+
+161
+00:13:58,819 --> 00:13:59,939
+Finally, we have S.T.A.L.K.E.R.
+
+162
+00:13:59,939 --> 00:14:02,779
+2, and once again, we have some interesting results.
+
+163
+00:14:02,779 --> 00:14:08,099
+Here the RTX 5070 comfortably led when paired with the Ryzen 7 9800X 3D.
+
+164
+00:14:08,099 --> 00:14:15,341
+It averaged 120 FPS compared with 86 FPS of the RTX 5060, and then 82 FPS for the 9600
+
+165
+00:14:15,341 --> 00:14:21,561
+XT. We're also looking at a massive 46% increase over the Radeon GPU.
+
+166
+00:14:21,661 --> 00:14:27,461
+Then moving down to the Ryzen 5 7600, here the RTX 5070 still maintained a reasonable
+
+167
+00:14:27,461 --> 00:14:32,181
+advantage at 102 FPS, though we do see the gap narrow considerably between the three
+
+168
+00:14:32,181 --> 00:14:35,881
+GPUs when we downgrade to the Ryzen 5 5600.
+
+169
+00:14:35,941 --> 00:14:41,741
+Here they delivered between 75 and 78 FPS, and this data does look very much like your
+
+170
+00:14:41,741 --> 00:14:44,241
+typical CPU bottleneck.
+
+171
+00:14:44,421 --> 00:14:50,301
+However, if we lower CPU performance further with the Ryzen 5 5500, the 9060 XT actually
+
+172
+00:14:50,301 --> 00:14:57,461
+pulls further ahead averaging 73 FPS compared to just 65 FPS for the RTX 5070.
+
+173
+00:14:57,461 --> 00:15:03,341
+It also delivered noticeably stronger 1% lows at 61 FPS compared with 52 FPS.
+
+174
+00:15:03,341 --> 00:15:10,081
+That is a 20% increase to the 1% lows and a 14% increase for the average frame rate.
+
+175
+00:15:10,261 --> 00:15:14,781
+Okay, so here's the 10-game average data and it paints a pretty clear picture.
+
+176
+00:15:14,781 --> 00:15:20,141
+Firstly, as you'd expect when not CPU limited, the RTX 5070 is much faster than the
+
+177
+00:15:20,141 --> 00:15:27,021
+RTX 5060 and 9060 XT offering 36 to 39% more performance on average when paired with
+
+178
+00:15:27,021 --> 00:15:29,321
+the 9800 X3D.
+
+179
+00:15:29,421 --> 00:15:36,021
+That margin eroded to 16% over the RTX 5060 when paired with the Ryzen 5 7600 and just
+
+180
+00:15:36,021 --> 00:15:39,601
+7% when compared to the 9060 XT.
+
+181
+00:15:39,661 --> 00:15:43,781
+But this is what you'd expect to see and this data is relevant for those of you trying
+
+182
+00:15:43,781 --> 00:15:48,861
+to maximize FPS performance. For games like Counter-Strike, Apex Legends, Valorant,
+
+183
+00:15:48,861 --> 00:15:53,581
+and Fortnite, just to name a few examples, your CPU is far more important than your
+
+184
+00:15:53,581 --> 00:15:56,541
+GPU, at least within reason, of course.
+
+185
+00:15:56,541 --> 00:16:01,741
+Something we did notice with the Ryzen 5 7600 data when compared to the 9800 X3D is
+
+186
+00:16:01,741 --> 00:16:07,821
+the fact that the 9060 XT went from just 2% faster than the RTX 5060 when using the
+
+187
+00:16:07,821 --> 00:16:14,901
+higher-end CPU to 8% faster with the Ryzen 5 processor, and we saw an even larger increase
+
+188
+00:16:14,901 --> 00:16:22,222
+for the 1% lows. And this trend continued as the 9600 XT was able to match the RTX 3070
+
+189
+00:16:22,222 --> 00:16:26,482
+when both GPUs were paired with the Ryzen 5 5600.
+
+190
+00:16:26,622 --> 00:16:31,522
+And that made it up to 17% faster than the RTX 3060.
+
+191
+00:16:31,822 --> 00:16:37,702
+Then with the Ryzen 5 5500, we ran head first into Nvidia's CPU overhead issue.
+
+192
+00:16:37,702 --> 00:16:42,022
+And as I've said many times in the past now, this really is a problem that budget gamers
+
+193
+00:16:42,022 --> 00:16:47,582
+need to be aware of. Using this lower-end processor, the 9600 XT was an average 36%
+
+194
+00:16:47,582 --> 00:16:53,062
+faster than the RTX 3060 when comparing 1% lows and 24% faster for the average frame
+
+195
+00:16:53,062 --> 00:16:58,302
+rate. That said, some of this data was skewed by the 560's limited PCIe bandwidth.
+
+196
+00:16:58,302 --> 00:17:03,902
+So, if we compare with the RTX 3070, we still see that the 9600 XT was an average 12%
+
+197
+00:17:03,902 --> 00:17:07,782
+faster or 14% faster when comparing 1% lows.
+
+198
+00:17:07,782 --> 00:17:11,822
+Okay, so the main takeaway from all of that testing being that if you have a lower-end
+
+199
+00:17:11,822 --> 00:17:17,022
+CPU that you're not quite ready to upgrade yet, but you want to get yourself a new GPU,
+
+200
+00:17:17,022 --> 00:17:21,662
+you really are best pairing it with a Radeon GPU such as the 9600 XT.
+
+201
+00:17:21,662 --> 00:17:26,662
+It didn't take too much before those margins really did start to increase in the 9600
+
+202
+00:17:26,662 --> 00:17:33,342
+XT's favor. For a typical benchmark review, so a product review where we include benchmarks,
+
+203
+00:17:33,342 --> 00:17:38,542
+we'd normally aim to remove as many system limitations as we possibly can, which means
+
+204
+00:17:38,542 --> 00:17:42,862
+testing with a flagship processor such as the 9800 X3D.
+
+205
+00:17:42,862 --> 00:17:46,982
+And for the most part, this really is the best way to go about that particular testing,
+
+206
+00:17:46,982 --> 00:17:52,322
+especially when comparing it with higher-end products like the RTX 3070, for example.
+
+207
+00:17:52,502 --> 00:17:58,462
+Still, the 9800 X3D configuration found that the 9600 XT was 2% faster than the RTX
+
+208
+00:17:58,462 --> 00:18:05,382
+3060, but that margin did grow to 8% with the Ryzen 5 7600, which admittedly doesn't
+
+209
+00:18:05,382 --> 00:18:10,222
+change a huge amount, but it is more favorable for the Radeon GPU.
+
+210
+00:18:10,222 --> 00:18:16,142
+Then with the Ryzen 5 5600, it grew to 12%, a statistically more significant margin.
+
+211
+00:18:16,142 --> 00:18:21,263
+And then with the 5500, we were faced with a complete blowout that favored the 9600
+
+212
+00:18:21,263 --> 00:18:27,463
+XT by a massive 24% margin. But again, some of that was due to the 5500 only offering
+
+213
+00:18:27,463 --> 00:18:34,063
+PCI Express 3.0 support and the fact that the RX 560 is limited to just eight lanes.
+
+214
+00:18:34,063 --> 00:18:38,623
+It's probably worth noting that the Ryzen 5 5500 is roughly equivalent to the Ryzen
+
+215
+00:18:38,623 --> 00:18:41,343
+5 3600 in terms of gaming performance.
+
+216
+00:18:41,343 --> 00:18:45,943
+So, it's not that much slower than say a Ryzen 7 3700X.
+
+217
+00:18:45,943 --> 00:18:51,543
+And that means AM4 owners with a CPU equal to or slower than any of these CPUs will
+
+218
+00:18:51,543 --> 00:18:56,663
+likely see better gaming performance when using a Radeon GPU, especially in examples
+
+219
+00:18:56,663 --> 00:19:00,103
+where you're trying to maximize FPS performance.
+
+220
+00:19:00,103 --> 00:19:04,943
+And I should note that this has nothing to do with AMD's claimed Smart Access Memory
+
+221
+00:19:04,943 --> 00:19:07,543
+Support, which is really just Resizable BAR.
+
+222
+00:19:07,543 --> 00:19:11,623
+This PCI Express feature has nothing to do with what we're seeing here.
+
+223
+00:19:11,623 --> 00:19:15,943
+These same margins will also be seen when testing without Resizable BAR enabled, and
+
+224
+00:19:15,943 --> 00:19:21,683
+they'll also be seen when testing with Intel CPUs of roughly equivalent performance.
+
+225
+00:19:21,863 --> 00:19:26,263
+I've seen some people claiming that the Nvidia CPU overhead issue doesn't affect Intel
+
+226
+00:19:26,263 --> 00:19:31,703
+CPUs, and that is completely untrue and we've already proven this many years ago now.
+
+227
+00:19:31,703 --> 00:19:35,903
+If you have an Intel CPU that delivers similar gaming performance to that of the Ryzen
+
+228
+00:19:35,903 --> 00:19:43,463
+5 5500, you're going to find similar margins between the RX 560 and 9600 XT.
+
+229
+00:19:43,463 --> 00:19:48,703
+Now, the reasons for why I didn't test any Intel CPUs in this video are pretty simple.
+
+230
+00:19:48,703 --> 00:19:55,663
+Firstly, AMD is and has been for years now completely crushing Intel in the retail market.
+
+231
+00:19:55,663 --> 00:20:00,543
+Ryzen's heavily outsold anything Intel, and therefore the vast majority of you watching
+
+232
+00:20:00,543 --> 00:20:03,023
+this content are using a Ryzen processor.
+
+233
+00:20:03,023 --> 00:20:06,663
+So, we're providing data that caters to the majority of our viewers.
+
+234
+00:20:06,663 --> 00:20:12,343
+Makes sense, right? Of course, ideally I would like to include Intel CPUs as well.
+
+235
+00:20:12,343 --> 00:20:16,623
+And if the market was more split, I'd probably make two versions of this video.
+
+236
+00:20:16,623 --> 00:20:21,463
+But as it stands, adding more CPU models to the graphs, it does really start to to things
+
+237
+00:20:21,463 --> 00:20:26,745
+up, making it more difficult to digest the data, and when all is said and done, it really
+
+238
+00:20:26,745 --> 00:20:32,525
+adds no benefit. For example, if I were to include the Core i5 10400F,
+
+239
+00:20:32,585 --> 00:20:37,385
+it would provide us with the same or very similar results to the Ryzen 5 5500.
+
+240
+00:20:37,385 --> 00:20:41,425
+So, we just have two data points telling us the same thing.
+
+241
+00:20:41,425 --> 00:20:44,265
+Time is unfortunately also a real factor.
+
+242
+00:20:44,265 --> 00:20:49,265
+Each game in this video required about 36 benchmark passes to gather the data, and with
+
+243
+00:20:49,265 --> 00:20:52,585
+10 games in total, it's about 360 benchmark passes.
+
+244
+00:20:52,585 --> 00:20:55,905
+So, adding in more CPUs just increases those figures.
+
+245
+00:20:55,905 --> 00:21:00,465
+And as I said, if it doesn't really provide any real benefit, then there's not much
+
+246
+00:21:00,465 --> 00:21:04,265
+point doing it. It's just a waste of my time and also a waste of your time as I have
+
+247
+00:21:04,265 --> 00:21:08,305
+to present all that additional data that doesn't tell us anything that you haven't already
+
+248
+00:21:08,305 --> 00:21:10,145
+learned from the data that was provided.
+
+249
+00:21:10,145 --> 00:21:14,545
+And really, the takeaway is if you have an older system, whether that be an older AMD
+
+250
+00:21:14,545 --> 00:21:19,425
+or Intel system, as in a system with a CPU that's old, and you want to upgrade the graphics
+
+251
+00:21:19,425 --> 00:21:23,905
+card in that particular system, you are best off investing in a Radeon GPU, especially
+
+252
+00:21:23,905 --> 00:21:27,105
+if you wish to maximize FPS performance.
+
+253
+00:21:27,105 --> 00:21:30,985
+In some games, you will be enjoying anywhere from 20 to 30% greater performance, so
+
+254
+00:21:30,985 --> 00:21:35,945
+it is quite significant, and it is what led us to investigate this series to begin with
+
+255
+00:21:35,945 --> 00:21:40,185
+because some of you with lower-end systems were going from a Radeon GPU to what should
+
+256
+00:21:40,185 --> 00:21:45,185
+be a faster GeForce GPU, and you're noticing performance either not improve or go backwards,
+
+257
+00:21:45,185 --> 00:21:48,185
+which is very strange, and now we know why.
+
+258
+00:21:48,185 --> 00:21:51,945
+Anyway, that is going to do it for this video.
+
+259
+00:21:51,945 --> 00:21:56,625
+I'll probably do some more in-depth GPU/CPU scaling content in the near future where
+
+260
+00:21:56,625 --> 00:22:01,825
+we look at multiple resolutions, quality presets, so a more in-depth, more balanced
+
+261
+00:22:01,825 --> 00:22:06,225
+uh look at it, whereas this one was a bit more focused on the CPU side of things and
+
+262
+00:22:06,225 --> 00:22:11,065
+that overhead problem. So, make sure you subscribe for all of that upcoming content,
+
+263
+00:22:11,065 --> 00:22:14,265
+and if you do want to support the channel more directly, we have the join button or
+
+264
+00:22:14,265 --> 00:22:17,785
+a Patreon. Either one of those The links for those all Well, you can click the join
+
+265
+00:22:17,785 --> 00:22:21,905
+button or the link to Patreon will be in the video description, so check that out if
+
+266
+00:22:21,905 --> 00:22:26,066
+you're interested. You get some pretty cool perks, access to our exclusive Discord server,
+
+267
+00:22:26,066 --> 00:22:30,026
+great community over there, good place to chat about basically anything really, but
+
+268
+00:22:30,026 --> 00:22:34,666
+in particular PC hardware. Uh, we do live streams, behind the scenes content, and Q&A
+
+269
+00:22:34,666 --> 00:22:37,266
+stuff. So, check that out if you're interested.
+
+270
+00:22:37,266 --> 00:22:40,546
+If not, that is perfectly fine, and I would like to thank you for watching this video.
+
+271
+00:22:40,546 --> 00:22:43,646
+I'm your host, Steve. [music] See you again next time.
+
+272
+00:22:45,690 --> 00:22:47,190
+>> [music]
+
+273
+00:22:54,205 --> 00:22:55,705
+[music]
+

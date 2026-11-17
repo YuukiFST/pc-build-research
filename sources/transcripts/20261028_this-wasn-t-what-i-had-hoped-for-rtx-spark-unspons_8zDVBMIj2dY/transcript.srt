@@ -1,0 +1,1928 @@
+1
+00:00:02,560 --> 00:00:06,360
+So right around the time my appendix decided to try and play peekaboo, >> [music] >> uh
+
+2
+00:00:06,360 --> 00:00:11,720
+we received this. This is the Microsoft Surface RTX Spark.
+
+3
+00:00:11,720 --> 00:00:15,440
+It was actually sponsored by Micro Center, so huge thanks to Micro Center for providing
+
+4
+00:00:15,440 --> 00:00:20,800
+us this RTX Spark to give you this unbiased unsponsored Now yeah, I know they sponsored
+
+5
+00:00:20,800 --> 00:00:24,800
+it, but it's not sponsored by the brand or any of the laptop brands um video so that
+
+6
+00:00:24,800 --> 00:00:28,040
+we can tell you whether or not this is something you should even consider.
+
+7
+00:00:28,040 --> 00:00:31,600
+Now we are approaching this from more of the gamer standpoint.
+
+8
+00:00:31,600 --> 00:00:35,600
+To be fair, there are a lot of use cases that this laptop would fit in that I don't
+
+9
+00:00:35,600 --> 00:00:38,400
+think fits a lot of your use cases.
+
+10
+00:00:38,400 --> 00:00:42,160
+We said in Computex I wanted to get my hands on it to see how well the gaming side of
+
+11
+00:00:42,160 --> 00:00:45,720
+it is since it's a basically an APU for all intents and purposes.
+
+12
+00:00:45,720 --> 00:00:47,580
+It's all SOC.
+
+13
+00:00:47,640 --> 00:00:53,600
+And it's one of those uh things where we're not used to seeing one integrated die have
+
+14
+00:00:53,600 --> 00:00:55,680
+anywhere near discrete performance.
+
+15
+00:00:55,680 --> 00:00:59,160
+So my question is also too like can it game?
+
+16
+00:00:59,160 --> 00:01:01,240
+Is it even somewhat decent at it?
+
+17
+00:01:01,240 --> 00:01:04,160
+And then I'm going to sort of be sad of like if Nvidia had maybe come out with this
+
+18
+00:01:04,160 --> 00:01:07,800
+maybe 10 years ago, we might have one of the most awesome handhelds you could possibly
+
+19
+00:01:07,800 --> 00:01:13,380
+have today, but no, this [music] is now gone down the path of AI
+
+20
+00:01:14,015 --> 00:01:16,480
+>> [snorts] >> All right, let's talk about specs right here.
+
+21
+00:01:16,480 --> 00:01:21,000
+Now here's what's funny. This laptop at the time they like we got it on launch day.
+
+22
+00:01:21,000 --> 00:01:24,820
+Well, Nick when picked it up on launch day, it was $3,999.
+
+23
+00:01:26,400 --> 00:01:29,100
+Four grand.
+
+24
+00:01:29,120 --> 00:01:34,080
+Today it's 3,499 cuz apparently it's selling so well, they did a $500 price drop on
+
+25
+00:01:34,080 --> 00:01:38,120
+it. So if any of you went out and got it on launch day, screw you.
+
+26
+00:01:38,120 --> 00:01:44,200
+$500 worth of screw you. Anyway, moving on, um it is running the RTX Spark N1X [music]
+
+27
+00:01:44,200 --> 00:01:48,040
+processor. Now this is uh the Microsoft Surface Laptop Ultra 15-in.
+
+28
+00:01:48,040 --> 00:01:54,120
+So this is an arm-based Nvidia um CPU and uh it's got 20 cores.
+
+29
+00:01:54,120 --> 00:01:56,120
+The architecture is arm as we know.
+
+30
+00:01:56,120 --> 00:01:59,980
+GPU is an Nvidia Blackwell RTX with 6,144.
+
+31
+00:02:00,760 --> 00:02:04,052
+Almost food of four. 44 CUDA cores.
+
+32
+00:02:04,052 --> 00:02:09,412
+So, that's already pretty massive versus like if you think about AMD APUs and Intel
+
+33
+00:02:09,412 --> 00:02:14,852
+APUs, they never really went this route of trying to just say how massive of a single
+
+34
+00:02:14,852 --> 00:02:19,372
+like SOC can we make perform how well can we make it perform.
+
+35
+00:02:19,372 --> 00:02:22,852
+So, that's where we're really approaching this today from a gaming standpoint.
+
+36
+00:02:22,852 --> 00:02:24,612
+It is on shared unified memory.
+
+37
+00:02:24,612 --> 00:02:31,592
+So, that is where this definitely differs from a normal laptop, but it is 48 GB of LPDDR5X
+
+38
+00:02:31,652 --> 00:02:37,772
+running 9,400 megatransfers. [music] That's fast, but it has to be fast because it is
+
+39
+00:02:37,772 --> 00:02:40,492
+system RAM that is also doubling as GPU RAM.
+
+40
+00:02:40,492 --> 00:02:45,812
+So, already like for VRAM. So, already when it comes to traditional laptop layouts,
+
+41
+00:02:45,812 --> 00:02:51,292
+traditional, you know, discrete GPU with its own VRAM versus CPU with its own system
+
+42
+00:02:51,292 --> 00:02:55,772
+RAM, this is where you're going to start to deviate from this really being a value proposition
+
+43
+00:02:55,772 --> 00:03:00,292
+for gamers, if you will, because even though it's running 9,400 megatransfers, it's
+
+44
+00:03:00,292 --> 00:03:05,192
+still going to be [music] godawfully slow versus VRAM discreetly
+
+45
+00:03:05,652 --> 00:03:10,612
+allocated by the GPU. Remember, the GPU is inside the CPU at this point, so that's also
+
+46
+00:03:10,612 --> 00:03:15,252
+why it's using unified RAM. Oh, and that memory, by the way, is soldered.
+
+47
+00:03:15,252 --> 00:03:18,092
+So, what you what you see is what you get.
+
+48
+00:03:18,092 --> 00:03:20,052
+There's no adding more later if you need more.
+
+49
+00:03:20,052 --> 00:03:24,372
+48 GB right now is the number they targeted with this particular model cuz they were
+
+50
+00:03:24,372 --> 00:03:28,412
+trying to get enough storage or not storage, but memory capacity to be able to load
+
+51
+00:03:28,412 --> 00:03:32,112
+LLMs cuz this is first and foremost really
+
+52
+00:03:32,372 --> 00:03:35,132
+it's really tailored towards AI developers.
+
+53
+00:03:35,132 --> 00:03:39,452
+So, they're really trying to approach having a a a big pool of memory to be able to
+
+54
+00:03:39,452 --> 00:03:45,492
+load LLMs in there. 1 TB of SSD storage, Pixel Sense Ultra 3270 by 2180, very weird
+
+55
+00:03:45,492 --> 00:03:50,012
+resolution, but it is a touchscreen, it's a glossy [music] screen, Wi-Fi 7, Bluetooth
+
+56
+00:03:50,012 --> 00:03:55,992
+5.4, 1 USBA 3.1 Gen 1 three USB4s
+
+57
+00:03:56,092 --> 00:04:00,692
+in USBC and one full-size about the full-size HDMI.
+
+58
+00:04:00,692 --> 00:04:04,534
+It makes hooking [music] second monitors or externals or whatever up to it a lot easier.
+
+59
+00:04:04,534 --> 00:04:09,054
+Audio jack 3.5 mm headphone jack, full-size SD card reader, which I think is kind [music]
+
+60
+00:04:09,054 --> 00:04:12,374
+of weird. Speakers are quad omnisonic Dolby Atmos.
+
+61
+00:04:12,374 --> 00:04:15,414
+It's like, how many buzzwords can we add into some sounds, right?
+
+62
+00:04:15,414 --> 00:04:18,694
+Dual studio mics, one's going to be more of an ambient mic, and one's going to be more
+
+63
+00:04:18,694 --> 00:04:21,654
+of a direct mic, so it's going to pick up your voice and then try and remove a lot of
+
+64
+00:04:21,654 --> 00:04:23,854
+the background sounds. It uses dual mics for that.
+
+65
+00:04:23,854 --> 00:04:29,454
+Six-cell lithium ion that does not have a watt hours rating on it, uh at least that
+
+66
+00:04:29,454 --> 00:04:34,414
+I can see on here when I looked up the specs, um but it is a 140-watt power adapter.
+
+67
+00:04:34,414 --> 00:04:36,574
+So, this is the power adapter right here.
+
+68
+00:04:36,574 --> 00:04:39,054
+>> Crazy small for 140? >> It is.
+
+69
+00:04:39,054 --> 00:04:46,294
+Um it's USB-C on this end. It is a USB-C style Mag Charge on this end that
+
+70
+00:04:46,294 --> 00:04:50,774
+is magnetic. Um my biggest complaint about this cable is it's pretty short.
+
+71
+00:04:50,774 --> 00:04:55,534
+Like, it is it was difficult for me even in my office to get this cable to go from my
+
+72
+00:04:55,534 --> 00:05:01,494
+desk to the plug. So, technically, you could run other cable like USB-C cables that
+
+73
+00:05:01,494 --> 00:05:07,294
+are rated to the 140 watts. Um plus two, with this being a 90° cable, they the idea
+
+74
+00:05:07,294 --> 00:05:12,894
+here is that it's going to, you know, stick out the back or the front, depending on
+
+75
+00:05:12,894 --> 00:05:17,654
+how you where your plug is going to be, or potentially stick straight out the side,
+
+76
+00:05:17,654 --> 00:05:22,414
+right? Um if needed. But when you're not using the mag portion of it, like it's just
+
+77
+00:05:22,414 --> 00:05:25,614
+a regular USB-C cable in there, it's pretty wiggly and loose.
+
+78
+00:05:25,614 --> 00:05:29,454
+Um the mag cable is a little shorter, too.
+
+79
+00:05:29,454 --> 00:05:34,454
+That way, for trip reasons and stuff, if you tripped on it, it pulls off really easy,
+
+80
+00:05:34,454 --> 00:05:36,134
+but a regular cable won't do that.
+
+81
+00:05:36,134 --> 00:05:40,454
+So, that's my biggest gripe with this so far is that the cable is too short.
+
+82
+00:05:40,454 --> 00:05:44,454
+And if you try and replace the cable with something non-magnetic, you really risk breaking
+
+83
+00:05:44,454 --> 00:05:49,254
+the port. Um but that's true for any laptop at this point and MacBook, because Phil
+
+84
+00:05:49,254 --> 00:05:52,814
+and I keep saying how this just feels like the Microsoft version of a MacBook attempt.
+
+85
+00:05:52,814 --> 00:05:54,654
+But it's not the first time the Surface has done that.
+
+86
+00:05:54,654 --> 00:05:58,134
+Like, when these first came out, everyone was talking about $7,000, and just like other
+
+87
+00:05:58,134 --> 00:06:05,014
+laptops, these can be purchased down into the high 2000s, low 3000s, which is not a
+
+88
+00:06:05,014 --> 00:06:07,255
+bargain, by the way, for laptops.
+
+89
+00:06:07,255 --> 00:06:11,975
+But, all the way up to 7,000 plus dollars, depending on storage size, the amount of
+
+90
+00:06:11,975 --> 00:06:16,095
+like cuz there are several different N1X CPUs with different core counts and CUDA core
+
+91
+00:06:16,095 --> 00:06:18,095
+counts and different amounts of RAM.
+
+92
+00:06:18,095 --> 00:06:22,095
+Obviously, the RAM and the storage is going to be one of the biggest indicator like
+
+93
+00:06:22,095 --> 00:06:29,055
+factors in the price. Um but anyway, dimensions are 12.95 in by 9.4 in by 0.75 in.
+
+94
+00:06:29,055 --> 00:06:32,775
+This color's called nightfall and it weighs 4.41 lb.
+
+95
+00:06:32,775 --> 00:06:37,455
+It is actually pretty heavy for its form factor.
+
+96
+00:06:37,455 --> 00:06:42,255
+Surface Pros are usually known for being a thin and light.
+
+97
+00:06:42,255 --> 00:06:47,575
+It's fairly thin. I mean, it's not crazy thin, but it's definitely heavier >> [clears throat]
+
+98
+00:06:47,575 --> 00:06:52,135
+>> than I expected it to be. I still have a Surface that I got about 8 years ago.
+
+99
+00:06:52,135 --> 00:06:56,815
+It's really thin. That's the one that also has like the microsuede hand uh wrist wrist
+
+100
+00:06:56,815 --> 00:06:59,575
+pad. It was definitely not the Pro.
+
+101
+00:06:59,575 --> 00:07:01,335
+It was just a regular super thin one.
+
+102
+00:07:01,335 --> 00:07:06,095
+And the overall thickness of that one's like just the screen level of thickness.
+
+103
+00:07:06,095 --> 00:07:07,775
+Um I've used that one for years.
+
+104
+00:07:07,775 --> 00:07:09,655
+It's actually still going strong.
+
+105
+00:07:09,655 --> 00:07:13,055
+So, those are the specs on this right here.
+
+106
+00:07:13,055 --> 00:07:18,295
+You don't get RGB lighting. You don't get any sort of like external glow or anything
+
+107
+00:07:18,295 --> 00:07:22,975
+around it. In my professional opinion, it's one of the most professional looking laptops
+
+108
+00:07:22,975 --> 00:07:27,935
+that you can get. Um it just definitely feels very MacBook derivative.
+
+109
+00:07:27,935 --> 00:07:32,775
+Even the logos and like the icons and stuff on the on the keys look very MacBook.
+
+110
+00:07:32,775 --> 00:07:34,015
+Now, talk about the track pad real quick.
+
+111
+00:07:34,015 --> 00:07:36,375
+It's actually very very slick.
+
+112
+00:07:36,375 --> 00:07:38,835
+Um it's a
+
+113
+00:07:38,975 --> 00:07:41,315
+So, with the off,
+
+114
+00:07:41,575 --> 00:07:44,975
+you can't really tell that you're pushing the button cuz it has a haptic feedback when
+
+115
+00:07:44,975 --> 00:07:47,815
+it's on, but when it's off, it just kind of feels mushy.
+
+116
+00:07:47,815 --> 00:07:50,775
+So, it's it's interesting to me.
+
+117
+00:07:50,775 --> 00:07:52,295
+Like, you can't feel the click.
+
+118
+00:07:52,295 --> 00:07:56,335
+It's a very soft click, but you rely on the haptic feedback built into the laptop to
+
+119
+00:07:56,335 --> 00:07:58,455
+let you know that you actually clicked it.
+
+120
+00:07:58,455 --> 00:08:03,055
+Today's video is sponsored by be quiet and their new Dark Power Pro 14 power supplies.
+
+121
+00:08:03,055 --> 00:08:07,295
+Available in 1,300 and 1,600 W, these are the first [music] be quiet power supplies
+
+122
+00:08:07,295 --> 00:08:10,297
+to feature smart software control through the new IO center.
+
+123
+00:08:10,297 --> 00:08:14,457
+You can switch between single and multi-rail operation, adjust fan behavior, monitor
+
+124
+00:08:14,457 --> 00:08:17,297
+real-time performance, and even estimate [music] your energy cost.
+
+125
+00:08:17,297 --> 00:08:21,017
+Speaking of cooling, a high-performance heat sink and integrated silent [music] wingspan
+
+126
+00:08:21,017 --> 00:08:22,857
+keep things running cool and quiet.
+
+127
+00:08:22,857 --> 00:08:27,857
+You also get premium Japanese capacitors rated for 105° [music] C along with 80 plus
+
+128
+00:08:27,857 --> 00:08:34,897
+titanium efficiency of up to 94.9% and with ATX 3.1 support, PCIe 5.1 compatibility,
+
+129
+00:08:34,897 --> 00:08:38,857
+fully digital control, and individually sleeved modular cables, these are built for
+
+130
+00:08:38,857 --> 00:08:42,817
+serious high-end systems. [music] Check out the Dark Power Pro 14 using the link in
+
+131
+00:08:42,817 --> 00:08:46,377
+the description, and thanks to be quiet for sponsoring this video.
+
+132
+00:08:46,377 --> 00:08:49,337
+Here's my biggest complaint about this, and we'll get into some live performance here
+
+133
+00:08:49,337 --> 00:08:52,737
+in a minute. This is one of those like, well, I was recovering in bed, I was screwing
+
+134
+00:08:52,737 --> 00:08:56,617
+around with it, so I was definitely it was one of those use cases that's like, hey,
+
+135
+00:08:56,617 --> 00:09:00,417
+I can get a good feel for this laptop cuz I am literally laid up in this bed for days.
+
+136
+00:09:00,417 --> 00:09:03,417
+This is all I'm going to try and do some gaming on and screw around with, and I'm going
+
+137
+00:09:03,417 --> 00:09:06,897
+to tell you right now, the out-of-the-box experience was trash.
+
+138
+00:09:06,897 --> 00:09:12,777
+For whatever reason, the they are set up, at least this one, was set up out of the box
+
+139
+00:09:12,777 --> 00:09:15,857
+in [music] its maximum efficiency mode.
+
+140
+00:09:15,857 --> 00:09:21,057
+It was in the like lowest clock speeds, highest battery life mode by default out of
+
+141
+00:09:21,057 --> 00:09:26,217
+the box. >> [music] >> It took this thing no less than 3 hours to do its initial startup
+
+142
+00:09:26,217 --> 00:09:29,137
+process cuz you know when you open you start a new Windows laptop and you have to go
+
+143
+00:09:29,137 --> 00:09:32,017
+through all the setting up the name, and then it wants to connect to the internet, and
+
+144
+00:09:32,017 --> 00:09:34,537
+then it wants to do downloads of updates and all that.
+
+145
+00:09:34,537 --> 00:09:38,257
+There was a There was full-on BIOS updates that this thing had to do as well, which
+
+146
+00:09:38,257 --> 00:09:41,937
+is not surprising to me because it was brand new on launch day, and I'm sure there were
+
+147
+00:09:41,937 --> 00:09:46,017
+some things that from the time that these were boxed and made them on the shelves, from
+
+148
+00:09:46,017 --> 00:09:48,977
+that [music] time delay, there were updates necessary for it.
+
+149
+00:09:48,977 --> 00:09:53,937
+So, it had to do Windows updates, it had to do straight-up system updates on more kernel
+
+150
+00:09:53,937 --> 00:09:59,857
+level stuff. It took like 3 hours for it to do that, and it was god-awfully slow.
+
+151
+00:09:59,857 --> 00:10:06,257
+In fact, the first boot took a solid minute before I even saw the Windows logo.
+
+152
+00:10:06,257 --> 00:10:13,778
+Once I figured out that, look, this thing is was stuck in like a 1 GHz like 30 W mode
+
+153
+00:10:13,778 --> 00:10:20,858
+because this this is a 30 W to 80 W chip and it was stuck in its lowest power setting
+
+154
+00:10:20,858 --> 00:10:24,418
+which kept the clock speeds down which kept everything running so slow.
+
+155
+00:10:24,418 --> 00:10:28,778
+Once I fixed that and put it in best performance mode when plugged in cuz it didn't
+
+156
+00:10:28,778 --> 00:10:29,898
+matter if it was plugged in or not.
+
+157
+00:10:29,898 --> 00:10:32,378
+Usually when plugged in it would go performance mode.
+
+158
+00:10:32,378 --> 00:10:33,498
+You're not relying on the battery.
+
+159
+00:10:33,498 --> 00:10:37,898
+So I might it might slow down some of your charging but if you're plugged in go power
+
+160
+00:10:37,898 --> 00:10:42,338
+mode. That's the way I I feel it should be but this one stuck itself to that super efficient
+
+161
+00:10:42,338 --> 00:10:46,618
+mode and took forever. So what I'm going to demonstrate for you right now is just the
+
+162
+00:10:46,618 --> 00:10:53,138
+boot time. I don't think it's even all that exciting of a boot time and we'll stopwatch
+
+163
+00:10:53,138 --> 00:10:57,998
+this compared to other Windows laptops and go.
+
+164
+00:11:01,898 --> 00:11:06,298
+I mean you get the you get the little Windows icon pretty quickly the moment you hit
+
+165
+00:11:06,298 --> 00:11:10,518
+the power button. >> Yeah, that was a fast BIOS post but
+
+166
+00:11:12,618 --> 00:11:13,858
+>> Okay, that's actually not too bad.
+
+167
+00:11:13,858 --> 00:11:14,898
+Let's say it's about 15 seconds.
+
+168
+00:11:14,898 --> 00:11:17,098
+That's actually a lot better than it was.
+
+169
+00:11:17,098 --> 00:11:22,738
+I'm telling you it was taking me like 45 seconds to a minute to get this but once I
+
+170
+00:11:22,738 --> 00:11:26,018
+did all the updates and stuff on it and put it in performance mode it certainly got
+
+171
+00:11:26,018 --> 00:11:28,178
+better. I'm not a huge fan of this resolution by the way.
+
+172
+00:11:28,178 --> 00:11:33,618
+It's a 15-in screen and that oddball almost 4K but not quite 4K resolution definitely
+
+173
+00:11:33,618 --> 00:11:37,538
+makes things like text and a lot of other crap super hard to read on here when you've
+
+174
+00:11:37,538 --> 00:11:41,698
+got my eyes anyway. I would have just preferred to have been like a 1440p screen or
+
+175
+00:11:41,698 --> 00:11:45,378
+something like that. Let's say you are a developer using this for you know code and
+
+176
+00:11:45,378 --> 00:11:48,378
+such. That's still going to be some very small font.
+
+177
+00:11:48,378 --> 00:11:51,978
+So you're going to be definitely jumping up the UI or or whatever to make it a little
+
+178
+00:11:51,978 --> 00:11:55,858
+bit more visible unless you just have super eyesight.
+
+179
+00:11:55,858 --> 00:12:01,378
+I feel like 15-in laptop should never be anything over 1440 in my personal opinion.
+
+180
+00:12:01,378 --> 00:12:05,578
+If you look at the bottom you can see you have intake vents right here on the side which
+
+181
+00:12:05,578 --> 00:12:08,858
+is kind of nice cuz they're more on the side so even if you put it on your lap or something
+
+182
+00:12:08,858 --> 00:12:10,698
+you're not blocking off any vents.
+
+183
+00:12:10,698 --> 00:12:13,419
+You can the bottom is perfectly smooth.
+
+184
+00:12:13,419 --> 00:12:18,659
+So, you could, you know, use this on a bed as long as it's not completely blocking the
+
+185
+00:12:18,659 --> 00:12:22,779
+side. You could use it on something soft without completely choking it off.
+
+186
+00:12:22,779 --> 00:12:24,743
+Now, I will say I will tell you this though.
+
+187
+00:12:24,743 --> 00:12:27,539
+>> [music] >> It's very quiet and still gets very warm.
+
+188
+00:12:27,539 --> 00:12:31,059
+And I have not gone in and done any sort of like tuning on the fan curves or anything
+
+189
+00:12:31,059 --> 00:12:34,939
+like that. In fact, I don't even know what control panel's on this thing.
+
+190
+00:12:34,939 --> 00:12:37,859
+The fortunate thing about it being a Microsoft Surface Pro is it's kind of like buying
+
+191
+00:12:37,859 --> 00:12:40,139
+a Google phone that's from Google.
+
+192
+00:12:40,139 --> 00:12:41,819
+You don't get a bunch of bloatware and stuff on it.
+
+193
+00:12:41,819 --> 00:12:44,859
+So, that was kind of nice. I don't have a million control panels and have all this other
+
+194
+00:12:44,859 --> 00:12:50,219
+crap that's trying to install, which is what no doubt everyone buying ASUS, Gigabyte,
+
+195
+00:12:50,219 --> 00:12:55,099
+MSI, all these other brands that are also making sparks are going to end up loading
+
+196
+00:12:55,099 --> 00:12:57,499
+up those systems with a whole bunch of bloatware.
+
+197
+00:12:57,499 --> 00:13:01,659
+Um to open up the bottom, and I'd really like to open it up, but I'm afraid to because
+
+198
+00:13:01,659 --> 00:13:05,899
+I think I'm going to have to remove these four feet cuz the screws are probably under
+
+199
+00:13:05,899 --> 00:13:09,299
+there. I'm worried I'll never get the feet to stick down again.
+
+200
+00:13:09,299 --> 00:13:15,459
+So, I want to open it up cuz I have no idea how you would even service this thing, but
+
+201
+00:13:15,459 --> 00:13:17,739
+to be fair, it's not user serviceable.
+
+202
+00:13:17,739 --> 00:13:23,459
+For $4,000, well, 3,500 at this point, and no upgradeability to it means this thing
+
+203
+00:13:23,459 --> 00:13:27,859
+definitely has a shelf life. What I think's also funny is you don't even get a screen
+
+204
+00:13:27,859 --> 00:13:29,819
+cleaning or microfiber or anything with it.
+
+205
+00:13:29,819 --> 00:13:34,259
+And it is like one of the glossiest screens we have ever freaking seen.
+
+206
+00:13:34,259 --> 00:13:41,819
+One gripe I have is the two USB-C Gen 4s are on the left with the dual-size HDMI
+
+207
+00:13:41,819 --> 00:13:44,219
+and the headphone jack. Can you see those?
+
+208
+00:13:44,219 --> 00:13:48,899
+You also need to be roll. The USB-A, which is what my mouse is, is on the right.
+
+209
+00:13:48,899 --> 00:13:52,299
+And so, I kind of hate that, and that's also the SD card and the charger.
+
+210
+00:13:52,299 --> 00:13:56,859
+But I kind of hate that because that's the side that my mouse That's my mouse hand.
+
+211
+00:13:56,859 --> 00:14:00,239
+Anyway, that goes on this side, and then I just feel like
+
+212
+00:14:00,259 --> 00:14:04,539
+I don't know. It bugs me. I kind of always preferred USB-As on the left as a right-hander
+
+213
+00:14:04,539 --> 00:14:06,619
+because then I can move them around.
+
+214
+00:14:06,619 --> 00:14:11,259
+So, in terms of resolution, I was running it in 2560 by 1600, which is 16 by 10.
+
+215
+00:14:11,259 --> 00:14:14,299
+The screen is technically even taller than a 16 by 10.
+
+216
+00:14:14,299 --> 00:14:17,341
+It's probably like a 16 by 11 or 10 and 1/2 or something like that.
+
+217
+00:14:17,341 --> 00:14:20,661
+It's super odd because obviously the resolution is weird.
+
+218
+00:14:20,661 --> 00:14:24,301
+Um that's where I was running it because it's easier on my eyes.
+
+219
+00:14:24,301 --> 00:14:27,781
+Um mostly also because even though you have scaling, right?
+
+220
+00:14:27,781 --> 00:14:29,701
+It's automatically 200% scale.
+
+221
+00:14:29,701 --> 00:14:35,981
+Not all applications scale. The screen ghosting is also really, really bad, which makes
+
+222
+00:14:35,981 --> 00:14:38,101
+this not a great gaming panel at all.
+
+223
+00:14:38,101 --> 00:14:42,381
+Let me show you this though. First thing I wanted to do when I got this laptop was like,
+
+224
+00:14:42,381 --> 00:14:45,741
+"Hey, let's try out 3D Mark." Um cuz I wanted to see how it lands.
+
+225
+00:14:45,741 --> 00:14:50,701
+6,144 CUDA cores is basically the same count as a desktop 5070.
+
+226
+00:14:50,701 --> 00:14:55,181
+However, it is much lower power limit than a 5070 desktop, and it does not have its
+
+227
+00:14:55,181 --> 00:14:58,541
+own VRAM. So, it's not going to perform like a 5070 at all.
+
+228
+00:14:58,541 --> 00:15:04,981
+In fact, most reviews show this particular chip performing closer to like a 5060 desktop.
+
+229
+00:15:04,981 --> 00:15:09,101
+So, and they're not actually giving it a name, by the way, which I'm kind of okay with.
+
+230
+00:15:09,101 --> 00:15:13,021
+We've always hated the Nvidia naming scheme of like, "Oh, sure.
+
+231
+00:15:13,021 --> 00:15:18,581
+It's a 5070 mobile, but it performs more like a like a 5050, right?
+
+232
+00:15:18,581 --> 00:15:24,101
+Oh, it's a 5080 mobile, but it really performs more like a 5070 or a 5060 Ti." We always
+
+233
+00:15:24,101 --> 00:15:25,461
+felt those names were disingenuous.
+
+234
+00:15:25,461 --> 00:15:29,621
+This has no name. It's just the N1 X20 core, 6,144 CUDA core.
+
+235
+00:15:29,621 --> 00:15:32,461
+Like that's as creative as they kind of got with it.
+
+236
+00:15:32,461 --> 00:15:35,361
+But, I would like to point out still,
+
+237
+00:15:36,821 --> 00:15:41,381
+do do you see the speed of what I'm talking about here when things are not loading very
+
+238
+00:15:41,381 --> 00:15:45,301
+well here, very quickly? Let's see if it'll actually go.
+
+239
+00:15:45,301 --> 00:15:49,341
+Cuz what I was dealing with on the first installs was it would do this collecting system
+
+240
+00:15:49,341 --> 00:15:53,101
+info, and then it would just kick me out, and then say an unknown error has occurred.
+
+241
+00:15:53,101 --> 00:15:58,361
+Some feature may not work because it can't confirm who published the GPU query_extension.exe
+
+242
+00:15:58,901 --> 00:16:04,201
+that the app tried to load. Like it's basically saying that the app is being blocked.
+
+243
+00:16:04,821 --> 00:16:06,881
+Even though it's still doing
+
+244
+00:16:07,261 --> 00:16:13,581
+Okay, sure. Whatever. So, again, kind of going along with my user experience, I I did
+
+245
+00:16:13,581 --> 00:16:16,461
+see those pop-ups when I first tried to run it, but I never got to this screen right
+
+246
+00:16:16,461 --> 00:16:19,942
+here because it kept going like just to a generic fail.
+
+247
+00:16:19,942 --> 00:16:24,102
+So 3060 hey it stole a point from me again.
+
+248
+00:16:24,102 --> 00:16:28,682
+GPU frequency 2236 drops down to 2028
+
+249
+00:16:29,342 --> 00:16:33,762
+2073 to 60 2060 2073.
+
+250
+00:16:33,862 --> 00:16:38,302
+So even though it's supposed to boost all the way up as high as 2500 MHz we don't usually
+
+251
+00:16:38,302 --> 00:16:42,762
+get that. If we look at GPU temperature started at 70C.
+
+252
+00:16:43,102 --> 00:16:48,822
+Fans kicked on at 86.5C and then you can see as the fans were on it definitely trended
+
+253
+00:16:48,822 --> 00:16:53,342
+downward. So the fans were helping pull it down during the test.
+
+254
+00:16:53,342 --> 00:16:56,582
+So a lot of these temps right here are going to be a lot of what has to do with the
+
+255
+00:16:56,582 --> 00:16:58,082
+um
+
+256
+00:16:58,422 --> 00:17:01,982
+uh the overall performance of it because you need to keep the temperatures down.
+
+257
+00:17:01,982 --> 00:17:03,822
+So I downloaded Hardware Info 64.
+
+258
+00:17:03,822 --> 00:17:08,222
+Let's see what sensors are actually available to us with this.
+
+259
+00:17:08,222 --> 00:17:09,942
+Okay so this is all the page file crap.
+
+260
+00:17:09,942 --> 00:17:12,062
+This is weird normally this is like at the bottom.
+
+261
+00:17:12,062 --> 00:17:17,982
+Uh CPU is the Nvidia RTX Spark N1X 6144 core GPU 20 core CPU.
+
+262
+00:17:17,982 --> 00:17:19,022
+Like literally that's the name.
+
+263
+00:17:19,022 --> 00:17:22,182
+When I was saying that earlier and I was being super generic that's what they call the
+
+264
+00:17:22,182 --> 00:17:27,262
+damn thing. They didn't come up with like the N1X A or the N1X Pro.
+
+265
+00:17:27,262 --> 00:17:32,382
+That's just though it's the N1X 6144 core GPU 20 core CPU.
+
+266
+00:17:32,382 --> 00:17:36,062
+That's the one. So I don't know if the sensors are working right though because this
+
+267
+00:17:36,062 --> 00:17:39,642
+shows something in here is at 112C.
+
+268
+00:17:40,262 --> 00:17:42,482
+>> That's something else is 1500C.
+
+269
+00:17:43,022 --> 00:17:46,862
+>> Oh [laughter] yeah. I thought that was Okay so I don't know if the sensors are reading
+
+270
+00:17:46,862 --> 00:17:49,722
+right. Apparently it's maxed out at 2622C.
+
+271
+00:17:50,542 --> 00:17:54,282
+So our drive is an SK Hynix HFS001T
+
+272
+00:17:54,982 --> 00:17:56,902
+for 1 TB. So that's the model.
+
+273
+00:17:56,902 --> 00:17:59,262
+We can see the sensors on that just fine.
+
+274
+00:17:59,262 --> 00:18:02,822
+Drive life the smart um life and all that.
+
+275
+00:18:02,822 --> 00:18:06,142
+I believe these will be the appropriate temperatures but whether or not that's a sensor
+
+276
+00:18:06,142 --> 00:18:08,742
+that's only in the GPU like we can't see CPU temp.
+
+277
+00:18:08,742 --> 00:18:13,862
+I'm not This is going to have to just be GPU cuz they are decept They are separate cores
+
+278
+00:18:13,862 --> 00:18:17,662
+in the same unified um lithography.
+
+279
+00:18:17,662 --> 00:18:21,443
+All right so let's see if we even get Afterburner to be able to work on this.
+
+280
+00:18:21,943 --> 00:18:26,823
+All zeros. So, yeah, this right here, master graphics processor selection, it doesn't
+
+281
+00:18:26,823 --> 00:18:30,543
+see anything. All right, so Afterburner is a no go.
+
+282
+00:18:30,543 --> 00:18:32,663
+So, I'm going to go to the UFO test real quick.
+
+283
+00:18:32,663 --> 00:18:34,783
+The It's in the ghost things in front of it.
+
+284
+00:18:34,783 --> 00:18:36,543
+It's behind it. It is disgusting.
+
+285
+00:18:36,543 --> 00:18:40,903
+I I So, the UFO test, as you can see, absolutely disgusting.
+
+286
+00:18:40,903 --> 00:18:44,303
+Let's do Witcher 3 first, by the way.
+
+287
+00:18:44,303 --> 00:18:49,903
+I only loaded Witcher 3. It's at the very beginning of the game, like the very start
+
+288
+00:18:49,903 --> 00:18:51,583
+when dude's in like the bathtub.
+
+289
+00:18:51,583 --> 00:18:53,083
+So,
+
+290
+00:18:53,223 --> 00:18:55,663
+I just want to point out that this does not have a game save.
+
+291
+00:18:55,663 --> 00:18:58,103
+I do not know if this is a difficult part of the game.
+
+292
+00:18:58,103 --> 00:19:02,023
+This is obviously the remastered one, so it's a little more graphically intensive than
+
+293
+00:19:02,023 --> 00:19:07,643
+the original. Okay, so settings, now if we go to video, graphics,
+
+294
+00:19:07,743 --> 00:19:12,223
+ray tracing is on, path tracing is off, ray trace global illumination is on performance,
+
+295
+00:19:12,223 --> 00:19:16,463
+ray trace reflections on, ray trace shadows performance, >> [music] >> ambient occlusions
+
+296
+00:19:16,463 --> 00:19:23,023
+off, anti-aliasing set to DLSS, reset to performance, ray reconstruction on, DLSS frame
+
+297
+00:19:23,023 --> 00:19:25,103
+gen is on. This is a weird menu.
+
+298
+00:19:25,103 --> 00:19:28,423
+I kind of like it though, how it's like, okay, off, and then how many rendered frames
+
+299
+00:19:28,423 --> 00:19:32,383
+do you want? This versus goes up to 5x, so we're not going to do that.
+
+300
+00:19:32,383 --> 00:19:35,783
+We're going to leave it on for the moment, cuz I think it's going to need it, honestly.
+
+301
+00:19:35,783 --> 00:19:40,343
+And that's how we re- like saw it at Computex, and it was actually not bad.
+
+302
+00:19:40,343 --> 00:19:43,598
+Oh, this was one of the original HairWorks games, so I remember that.
+
+303
+00:19:43,598 --> 00:19:46,863
+>> [music] >> Then everything else is just kind of being left where it was.
+
+304
+00:19:46,863 --> 00:19:50,263
+So, right now we're looking at 27, 28 FPS.
+
+305
+00:19:50,263 --> 00:19:54,303
+Now, this is we are going up to that weird 3,000 whatever resolution.
+
+306
+00:19:54,303 --> 00:19:58,263
+I forget what it is. Um we're asking a lot of this thing right here, especially with
+
+307
+00:19:58,263 --> 00:19:59,583
+all the reflections that are in here.
+
+308
+00:19:59,583 --> 00:20:03,663
+Like it looks pretty, but this is not playable at 26 FPS.
+
+309
+00:20:03,663 --> 00:20:10,743
+Currently, GPU's at 94% util, 75 C, 2,100 MHz,
+
+310
+00:20:10,743 --> 00:20:13,783
+0.825 volts, 52 watts, and this is system memory.
+
+311
+00:20:13,783 --> 00:20:15,983
+I don't want the system RAM to fluctuate so much though.
+
+312
+00:20:15,983 --> 00:20:20,423
+Look at this. Okay, I want to point out that it looks like frame gen is broken in this
+
+313
+00:20:20,423 --> 00:20:23,543
+title, on this laptop at least.
+
+314
+00:20:23,543 --> 00:20:27,785
+Uh because doesn't matter what we set it to, we get the same 28 FPS.
+
+315
+00:20:27,785 --> 00:20:28,785
+And we already did a restart.
+
+316
+00:20:28,785 --> 00:20:30,705
+It did It made no difference whatsoever.
+
+317
+00:20:30,705 --> 00:20:34,265
+So, yeah, I'm going to go ahead and just turn off frame gen.
+
+318
+00:20:34,265 --> 00:20:37,925
+We're going to go ultra performance up here.
+
+319
+00:20:38,665 --> 00:20:41,285
+So, that's 45 FPS.
+
+320
+00:20:41,905 --> 00:20:43,965
+Very noisy, though.
+
+321
+00:20:45,305 --> 00:20:47,165
+On his like
+
+322
+00:20:47,305 --> 00:20:50,465
+on the back of his shirt. Like, look how noisy it is.
+
+323
+00:20:50,465 --> 00:20:53,025
+So, let's just turn ray tracing off.
+
+324
+00:20:53,025 --> 00:20:56,985
+So, this is all the same ultra performance DLSS stuff, no ray tracing.
+
+325
+00:20:56,985 --> 00:20:59,025
+Obviously, looks a lot more flat and bland in here.
+
+326
+00:20:59,025 --> 00:21:00,925
+70 FPS.
+
+327
+00:21:01,385 --> 00:21:04,825
+GPU is at 91% 70 C. But, uh yeah.
+
+328
+00:21:04,825 --> 00:21:09,705
+So, now we're actually at a playable frame rate in ultra.
+
+329
+00:21:09,705 --> 00:21:12,705
+So, I also wanted to do Arc Raiders.
+
+330
+00:21:12,705 --> 00:21:17,825
+Cuz Arc Raiders is not an incredibly hard title to run, but it's a fun title to play.
+
+331
+00:21:17,825 --> 00:21:20,345
+All right. So, right when we dropped in Arc Raiders, these are the settings it chose
+
+332
+00:21:20,345 --> 00:21:22,465
+for us. Uh native resolution.
+
+333
+00:21:22,465 --> 00:21:24,705
+The fans are now starting to blast.
+
+334
+00:21:24,705 --> 00:21:27,745
+Um borderless full screen. Frame gen is off.
+
+335
+00:21:27,745 --> 00:21:31,185
+Vsync is off. Reflex is off. Frame limit was set to 60.
+
+336
+00:21:31,185 --> 00:21:34,985
+I set that to unlimited. Upscaling resolution set to 100% right now.
+
+337
+00:21:34,985 --> 00:21:37,185
+This is our output resolution here.
+
+338
+00:21:37,185 --> 00:21:39,085
+sure people love
+
+339
+00:21:40,425 --> 00:21:44,025
+their 2552 by 1704 monitors. Okay.
+
+340
+00:21:44,025 --> 00:21:46,945
+And then other than that, I guess we'll kind of leave everything where it's at, right?
+
+341
+00:21:46,945 --> 00:21:50,805
+At 90 100 FPS in Arc Raiders.
+
+342
+00:21:53,345 --> 00:21:57,205
+Very playable. Ghosty, but playable.
+
+343
+00:21:57,425 --> 00:22:01,825
+Okay. So, what happens if I just go ahead and So, let's just go balanced.
+
+344
+00:22:01,825 --> 00:22:07,485
+To 81. But, it's definitely looks better in the shadows now in this area.
+
+345
+00:22:07,905 --> 00:22:09,965
+I can still play this.
+
+346
+00:22:10,585 --> 00:22:11,985
+Yeah, that's definitely sharper.
+
+347
+00:22:11,985 --> 00:22:15,785
+Looks nicer. This is a terrible value proposition for gamers.
+
+348
+00:22:15,785 --> 00:22:19,905
+But, I was just For me, personally, and my morbid curiosity was, okay, I'm not sitting
+
+349
+00:22:19,905 --> 00:22:23,625
+in Compy Tex anymore. We're not hiding the FPS counter.
+
+350
+00:22:23,625 --> 00:22:28,186
+We're not running Alan Wake and I forget what the other title was that was like super
+
+351
+00:22:28,186 --> 00:22:30,026
+cherry picked to give you the best feeling.
+
+352
+00:22:30,026 --> 00:22:32,466
+>> Pragmata, I think. >> Oh, Pragmata, yeah, you're right.
+
+353
+00:22:32,466 --> 00:22:35,466
+Um it's not running frame gen.
+
+354
+00:22:35,466 --> 00:22:42,866
+So, how is it out of the box on a very small package, ladies?
+
+355
+00:22:42,866 --> 00:22:47,106
+Anyway. So, it's really just kind of giving me some excitement for what the future could
+
+356
+00:22:47,106 --> 00:22:50,146
+look like in terms of thin and light or handhelds.
+
+357
+00:22:50,146 --> 00:22:54,346
+I would say it's a terrible value proposition because it but this is not a gaming laptop
+
+358
+00:22:54,346 --> 00:22:58,566
+by any means. So, in terms of graphics here, let's see the video.
+
+359
+00:22:58,786 --> 00:23:01,186
+Sure, we'll just leave it resolution there.
+
+360
+00:23:01,186 --> 00:23:04,106
+Graphics defaulted to ray tracing low.
+
+361
+00:23:04,106 --> 00:23:06,866
+Oh, it's it's saving our last settings we played on our other system over here.
+
+362
+00:23:06,866 --> 00:23:09,666
+Transformer model, it's on auto for super res.
+
+363
+00:23:09,666 --> 00:23:13,506
+We'll just set that to performance, sure.
+
+364
+00:23:13,506 --> 00:23:15,946
+Okay, so these settings are not too happy.
+
+365
+00:23:15,946 --> 00:23:17,766
+It's at 3341.
+
+366
+00:23:19,306 --> 00:23:23,026
+Okay, so right now this is going to take some tweaking cuz it's 42 FPS.
+
+367
+00:23:23,026 --> 00:23:26,906
+This is not good. Ah, I expected better out of the box, honestly.
+
+368
+00:23:26,906 --> 00:23:31,106
+I thought for sure. Now, it is important to note we are on an arm system and pretty
+
+369
+00:23:31,106 --> 00:23:35,546
+much everything you've ever seen has been designed for x86 Intel and AMD.
+
+370
+00:23:35,546 --> 00:23:37,046
+So,
+
+371
+00:23:37,266 --> 00:23:39,646
+it's kind of neat to see
+
+372
+00:23:39,666 --> 00:23:44,986
+the you know, moving forward of a third player, but unfortunately the right now that
+
+373
+00:23:44,986 --> 00:23:46,946
+player is not interested in playing games.
+
+374
+00:23:46,946 --> 00:23:49,106
+They're interested in all the AI crap.
+
+375
+00:23:49,106 --> 00:23:50,466
+Yeah, it could be CPU bottleneck.
+
+376
+00:23:50,466 --> 00:23:52,186
+The CPU is only at 47. That's what's crazy.
+
+377
+00:23:52,186 --> 00:23:55,186
+But CPU is hot at 85. GPU is at 69 C.
+
+378
+00:23:55,186 --> 00:23:57,906
+So, so far the cooling to me is like pretty interesting.
+
+379
+00:23:57,906 --> 00:24:01,586
+Like we've seen laptops do this and go right to the 90s or 100.
+
+380
+00:24:01,586 --> 00:24:05,066
+So, already the cooling design on this seems to be better.
+
+381
+00:24:05,066 --> 00:24:08,706
+Yeah, see our GPU Oh, our GPU came up now cuz with frame gen we're asking it to do more,
+
+382
+00:24:08,706 --> 00:24:12,146
+right? Which is good. That'll take some load off the CPU.
+
+383
+00:24:12,146 --> 00:24:14,106
+Clock speeds are only in the mid twos.
+
+384
+00:24:14,106 --> 00:24:19,266
+GPU is down in the low 2000s, high 18s, which is kind of sucky.
+
+385
+00:24:19,266 --> 00:24:22,526
+But um yeah, 143 FPS.
+
+386
+00:24:22,786 --> 00:24:27,106
+Maybe slightly gelly. Yeah, pretty solid at 120 FPS though.
+
+387
+00:24:27,106 --> 00:24:31,028
+I mean, that means it's carrying at least a solid 65.
+
+388
+00:24:31,028 --> 00:24:35,148
+Remember, it's never a true doubling cuz there is some overhead to run frame gen, so
+
+389
+00:24:35,148 --> 00:24:37,028
+it's never going to be a perfect doubling.
+
+390
+00:24:37,028 --> 00:24:39,648
+Instead of a 2x, it's like a 1.8x.
+
+391
+00:24:39,707 --> 00:24:43,867
+Yeah, definitely a more CPU bottleneck title, that's for sure.
+
+392
+00:24:43,867 --> 00:24:45,187
+All right, let's talk about it.
+
+393
+00:24:45,187 --> 00:24:48,788
+Okay, obviously, it is a $3,500 laptop.
+
+394
+00:24:48,788 --> 00:24:52,067
+That is not tailored towards gamers.
+
+395
+00:24:52,067 --> 00:24:57,347
+The GPU that's in here is truly designed around AI workflows.
+
+396
+00:24:57,347 --> 00:25:03,607
+It is. Like given the unified memory layout, the fact that it's LPDDR5X
+
+397
+00:25:04,627 --> 00:25:07,707
+running at 9,400 mega transfers.
+
+398
+00:25:07,707 --> 00:25:10,408
+It is a very expensive
+
+399
+00:25:10,867 --> 00:25:12,867
+laptop that can play some games.
+
+400
+00:25:12,867 --> 00:25:14,367
+So,
+
+401
+00:25:14,388 --> 00:25:18,227
+I'm trying to put myself in the perspective of when I used to travel back and forth
+
+402
+00:25:18,227 --> 00:25:22,187
+to Boston and New York for work when I worked in software.
+
+403
+00:25:22,187 --> 00:25:27,427
+And the laptop I I carried two laptops back then because the HP like workbook thing
+
+404
+00:25:27,427 --> 00:25:31,007
+I had from work could not even play League of Legends.
+
+405
+00:25:31,067 --> 00:25:34,682
+And then I carried my own personal gaming laptop cuz I wanted to game.
+
+406
+00:25:34,682 --> 00:25:37,467
+>> [music] >> And it sucked to have the weight of two laptops, two power bricks, and
+
+407
+00:25:37,467 --> 00:25:40,307
+all that crap in my backpack.
+
+408
+00:25:40,307 --> 00:25:46,707
+Knowing that this can do that, if you are a productivity first person and you need the
+
+409
+00:25:46,707 --> 00:25:52,067
+NPU cuz that's the other thing we didn't even talk about is the N1X's AI workflow NPU
+
+410
+00:25:52,067 --> 00:25:56,307
+neural processing unit that's inside of it also gets a leverage in a lot of those AI
+
+411
+00:25:56,307 --> 00:25:58,467
+workflows that gamers are never going to use.
+
+412
+00:25:58,467 --> 00:26:04,668
+So, it's a whole feature set that's just wasted in terms of value proposition.
+
+413
+00:26:04,668 --> 00:26:10,067
+But if you're a professional that's like working in that LLM environment, you're writing
+
+414
+00:26:10,067 --> 00:26:15,467
+agents, and you're working with other AI models and stuff, I believe based as far as
+
+415
+00:26:15,467 --> 00:26:20,547
+their advertising specs go, this would be a very capable unit to allow you to be an
+
+416
+00:26:20,547 --> 00:26:22,607
+on-the-go developer,
+
+417
+00:26:22,668 --> 00:26:26,668
+but it can still play games. Now, we said this a million times.
+
+418
+00:26:26,668 --> 00:26:29,987
+Professional laptops usually make terrible gaming laptops.
+
+419
+00:26:29,987 --> 00:26:35,109
+But most of the time gaming laptops make great professional laptops because they tend
+
+420
+00:26:35,109 --> 00:26:40,309
+to have more VRAM, higher specs on GPU, higher RAM a V See that again.
+
+421
+00:26:40,309 --> 00:26:46,029
+Cuz they tend to have more system RAM, faster CPUs, more CPU cores, discrete GPUs, dedicated
+
+422
+00:26:46,029 --> 00:26:48,789
+VRAM to the GPUs, and they're very traditional layout.
+
+423
+00:26:48,789 --> 00:26:55,129
+In fact, that $2,500 laptop I got a few months back, that Acer Predator,
+
+424
+00:26:55,309 --> 00:27:01,469
+in my opinion, is leaps and bounds better than this at gaming, way more capable, admittedly
+
+425
+00:27:01,469 --> 00:27:06,469
+larger and thicker and heavier, but that would be a much better value proposition even
+
+426
+00:27:06,469 --> 00:27:11,469
+at $2,500 cuz it's $1,000 less than this, and it's better at gaming if that's what you're
+
+427
+00:27:11,469 --> 00:27:18,189
+looking at using it for. I really wanted to just see, for my own morbid curiosity, what
+
+428
+00:27:18,189 --> 00:27:25,229
+does this N1 X CPU GPU like APU package do in terms of
+
+429
+00:27:25,229 --> 00:27:28,389
+gaming as its first-generation debut.
+
+430
+00:27:28,389 --> 00:27:30,629
+And this is a more middle-of-the-road one.
+
+431
+00:27:30,629 --> 00:27:31,749
+It is not a fully spec'd one.
+
+432
+00:27:31,749 --> 00:27:36,709
+They have ones that have more CPU core counts, higher CUDA core counts, and would do
+
+433
+00:27:36,709 --> 00:27:39,029
+even better, but you're spending twice as much.
+
+434
+00:27:39,029 --> 00:27:42,069
+We've already talked You guys already know they go up to $7,000.
+
+435
+00:27:42,069 --> 00:27:46,589
+I mean, we're talking more than 100 MB of of the LP LPDDR5X and such.
+
+436
+00:27:46,589 --> 00:27:53,089
+Again, the fact that this is able to game the way that it is on unified RAM,
+
+437
+00:27:53,389 --> 00:27:58,669
+and the fact that all of those CUDA cores are just contained in one SOC, to me as a
+
+438
+00:27:58,669 --> 00:28:00,349
+tech enthusiast is impressive.
+
+439
+00:28:00,349 --> 00:28:04,429
+But, anything new and cutting edge is always going to be super expensive and hard to
+
+440
+00:28:04,429 --> 00:28:09,949
+justify. My biggest concern here is that this is something that if Nvidia truly cared
+
+441
+00:28:09,949 --> 00:28:15,709
+to turn this into a more gaming-centric design, could, but they won't because that's
+
+442
+00:28:15,709 --> 00:28:18,069
+not Nvidia's end game anymore.
+
+443
+00:28:18,069 --> 00:28:19,689
+In fact,
+
+444
+00:28:19,709 --> 00:28:23,189
+just the fact that it's Nvidia doesn't make me believe the technology will ever try
+
+445
+00:28:23,189 --> 00:28:26,509
+to become more affordable. The whole The whole story in this video should be the fact
+
+446
+00:28:26,509 --> 00:28:29,309
+that the price dropped 500 bucks in a week.
+
+447
+00:28:29,309 --> 00:28:31,749
+One week. It came out a week ago.
+
+448
+00:28:31,749 --> 00:28:36,110
+It dropped $500 already, which is crazy cuz I was seeing online pictures of apparently
+
+449
+00:28:36,110 --> 00:28:40,230
+at the Micro Centers there were lines around the block of people trying to get RTX Sparks.
+
+450
+00:28:40,230 --> 00:28:44,430
+I can't see this necessarily being a scalpable item.
+
+451
+00:28:44,430 --> 00:28:49,150
+And I have a very hard time believing that many people are interested in AI workflow.
+
+452
+00:28:49,150 --> 00:28:53,010
+So, I just don't know who those people were that were in line
+
+453
+00:28:53,150 --> 00:28:56,070
+like clamoring to buy these. I just don't know.
+
+454
+00:28:56,070 --> 00:29:00,710
+Unless we're Unless I'm just totally out of touch now on what is happening with the
+
+455
+00:29:00,710 --> 00:29:03,830
+AI scene that that many people are now trying to get involved in it that they're willing
+
+456
+00:29:03,830 --> 00:29:09,450
+to spend 3,500 bucks on this cuz where this might make a lot of sense
+
+457
+00:29:09,670 --> 00:29:16,750
+if it's capable of running the same LLMs as anywhere near efficient as a 5090
+
+458
+00:29:16,750 --> 00:29:22,030
+can, then this would definitely be a better proposition for that developer to just pick
+
+459
+00:29:22,030 --> 00:29:25,990
+one of these up and then you can contain the whole model in it and work on it natively
+
+460
+00:29:25,990 --> 00:29:30,190
+versus paying 7,000, 8,000, 10,000 dollars for 5090 now.
+
+461
+00:29:30,190 --> 00:29:35,570
+I'm wondering if something like this is starting to slide in as an all-in-one solution
+
+462
+00:29:35,750 --> 00:29:38,590
+to the problem people have been trying to solve with the 5090.
+
+463
+00:29:38,590 --> 00:29:41,830
+Then at 3,500 bucks this might that might be the value.
+
+464
+00:29:41,830 --> 00:29:44,390
+That might be what people are seeing and that might be why people are clamoring to go
+
+465
+00:29:44,390 --> 00:29:50,190
+and get it. So, yeah, just to recap, this has 48 gigabytes of memory and so it can fit
+
+466
+00:29:50,190 --> 00:29:55,830
+larger LLMs in this laptop than you can a 5090 and this is half the price of a 5090.
+
+467
+00:29:55,830 --> 00:29:57,350
+So, this is where I need you guys to sound off.
+
+468
+00:29:57,350 --> 00:30:01,630
+I know a lot of you watching this content get a little tilted cuz I'm so anti-AI on
+
+469
+00:30:01,630 --> 00:30:05,870
+a lot of things. And you guys some of you are involved in the AI industry and you're
+
+470
+00:30:05,870 --> 00:30:06,830
+like, "Jay, you're getting it wrong.
+
+471
+00:30:06,830 --> 00:30:12,750
+Blah blah blah." Correct me if this is a better buy than buying a 5090 for the same
+
+472
+00:30:12,750 --> 00:30:16,350
+workflow. I think that's what these are really aimed at.
+
+473
+00:30:16,350 --> 00:30:19,710
+All right, guys. Thanks cuz it does Obviously 5090 has to go in something else as well,
+
+474
+00:30:19,710 --> 00:30:23,710
+too, which needs system RAM and a CPU and a case and a motherboard and storage and all
+
+475
+00:30:23,710 --> 00:30:29,590
+that. This might be the better more like thin client to replace something like the 5090
+
+476
+00:30:29,590 --> 00:30:32,350
+for the more everyday AI developer.
+
+477
+00:30:32,350 --> 00:30:34,270
+All right, guys. Thanks for watching.
+
+478
+00:30:34,270 --> 00:30:38,112
+Very raw. Didn't have a lot of Didn't really have hardly any time to be able to like
+
+479
+00:30:38,112 --> 00:30:43,072
+do charts and stuff on this. I don't need to put charts in front of you or 17,000 of
+
+480
+00:30:43,072 --> 00:30:47,752
+them for you guys to know for gaming gaming perspective, it is [music] a terrible buy.
+
+481
+00:30:47,752 --> 00:30:51,592
+But from a professional workflow, anyone working in the AI industry and still wants
+
+482
+00:30:51,592 --> 00:30:54,892
+to game on the damn thing, it can do it.
+

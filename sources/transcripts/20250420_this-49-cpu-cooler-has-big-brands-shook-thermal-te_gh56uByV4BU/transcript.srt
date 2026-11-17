@@ -1,0 +1,1536 @@
+1
+00:00:00,320 --> 00:00:03,679
+Okay, so get to move away from GPUs for a little bit and actually played around with
+
+2
+00:00:03,679 --> 00:00:08,160
+some CPU coolers. It's been I've actually never done uh benchmarking and stuff with
+
+3
+00:00:08,160 --> 00:00:12,719
+different types of coolers. So, I figured given the fact that I now have 4 months of
+
+4
+00:00:12,719 --> 00:00:17,520
+uh kind of data collection experience now with uh really just charting out all kinds
+
+5
+00:00:17,520 --> 00:00:21,359
+of really fun stuff. Uh, I wanted to move on to CPU coolers now so that we could kind
+
+6
+00:00:21,359 --> 00:00:26,560
+of talk about uh value and how to get the right CPU cooler because it there's going
+
+7
+00:00:26,560 --> 00:00:29,679
+to be some really eye- openening data to show you today.
+
+8
+00:00:29,679 --> 00:00:32,239
+Stuff you guys may have already seen, maybe you haven't.
+
+9
+00:00:32,239 --> 00:00:33,920
+I think it's going to be a really interesting topic.
+
+10
+00:00:33,920 --> 00:00:41,840
+So, we pitted the $50 thermalite Phantom Spirit 120 Evo cooler
+
+11
+00:00:41,840 --> 00:00:49,120
+against the $100 Noctua Chromax uh NHU12S and the $138 Dark
+
+12
+00:00:49,120 --> 00:00:54,640
+Rock Elite from Be Quiet. And then just for giggles, we threw a 360 AIO in there to
+
+13
+00:00:54,640 --> 00:00:56,160
+see how it kind of compares to all this.
+
+14
+00:00:56,160 --> 00:00:59,600
+So, we got a lot of stuff to talk about here, including a new equation that I came up
+
+15
+00:00:59,600 --> 00:01:05,519
+up with. I'm sure it already exists, but I think it would make Steve proud.
+
+16
+00:01:05,519 --> 00:01:09,439
+Star Forge Systems offers several PCs at various price points so you can get the PC
+
+17
+00:01:09,439 --> 00:01:13,119
+that's right for you. Horizon PCs are perfect for the everyday gamer with affordable
+
+18
+00:01:13,119 --> 00:01:15,760
+and fast PCs that are great for first-time PC users.
+
+19
+00:01:15,760 --> 00:01:18,960
+While Navigator PCs are perfect for people looking to bring their gaming experience
+
+20
+00:01:18,960 --> 00:01:22,080
+to the next level with nextG components spec for true gamers.
+
+21
+00:01:22,080 --> 00:01:26,000
+And for those looking for light speed PCs, Voyager PCs offer the highest end components
+
+22
+00:01:26,000 --> 00:01:28,240
+for those looking for top-of-the-line gaming experiences.
+
+23
+00:01:28,240 --> 00:01:31,920
+And rumor has it they're fast enough to actually escape the grasp of a black hole.
+
+24
+00:01:31,920 --> 00:01:33,360
+Not really, but you get the idea.
+
+25
+00:01:33,360 --> 00:01:37,040
+And for those looking for a more sleek and minimal aesthetic, Explore PCs feature zero
+
+26
+00:01:37,040 --> 00:01:41,439
+RGB and a classic understated finish, perfect for gamers and non-gamers alike.
+
+27
+00:01:41,439 --> 00:01:44,799
+To see the full list of offerings from Star Forge Systems, follow the communication
+
+28
+00:01:44,799 --> 00:01:46,399
+portal in the description below.
+
+29
+00:01:46,399 --> 00:01:48,399
+Oh, and the logo is a hammer.
+
+30
+00:01:48,399 --> 00:01:54,000
+They told us to say that. Okay, so the it started off really as just kind of me wanting
+
+31
+00:01:54,000 --> 00:01:56,880
+to check out how good is this $50 cooler.
+
+32
+00:01:56,880 --> 00:02:01,759
+And then of course comparing it to nothing but saying here is the results and here is
+
+33
+00:02:01,759 --> 00:02:04,320
+the price is only half the story.
+
+34
+00:02:04,320 --> 00:02:06,079
+You have to have something to compare it to.
+
+35
+00:02:06,079 --> 00:02:09,679
+So that's why I kind of started building out our charts here with uh two other air coolers
+
+36
+00:02:09,679 --> 00:02:13,840
+and then one AIO. And now I can start building those charts like you've seen our GPU
+
+37
+00:02:13,840 --> 00:02:15,760
+data charts really just start growing.
+
+38
+00:02:15,760 --> 00:02:18,239
+Um the methodology was kind of fun here.
+
+39
+00:02:18,239 --> 00:02:20,160
+Might have to start over again with a different test.
+
+40
+00:02:20,160 --> 00:02:21,200
+It's a little more consistent.
+
+41
+00:02:21,200 --> 00:02:24,160
+We're just using OCCT with AVX2 instruction set.
+
+42
+00:02:24,160 --> 00:02:27,520
+Got to play with my dB meter and finally mess around with some noise normalized stuff.
+
+43
+00:02:27,520 --> 00:02:29,599
+So, fortunately, this room is pretty quiet.
+
+44
+00:02:29,599 --> 00:02:32,480
+But anyway, before we talk about the testing methodology, let's talk about the coolers
+
+45
+00:02:32,480 --> 00:02:35,280
+here and some of their new like their their features, if you will.
+
+46
+00:02:35,280 --> 00:02:38,800
+So, the the Thermal Wright Phantom Spirit 120.
+
+47
+00:02:38,800 --> 00:02:42,000
+It's very Noctua-esque in the way like the fans connect.
+
+48
+00:02:42,000 --> 00:02:47,120
+Like, so for instance, you can see here they have the same type of hook system, if you
+
+49
+00:02:47,120 --> 00:02:49,519
+will. So, they just hook onto the heat sink itself.
+
+50
+00:02:49,519 --> 00:02:52,160
+The fans are actually very high quality.
+
+51
+00:02:52,160 --> 00:02:54,480
+These these really remind me.
+
+52
+00:02:54,480 --> 00:02:57,920
+Now, Phil was actually saying, "Hey, they look very Noctua like with their design."
+
+53
+00:02:57,920 --> 00:03:02,080
+But I sort of went farther back and I said, "Well, if anything, I feel like this design
+
+54
+00:03:02,080 --> 00:03:06,239
+and Noctua's design are more or less based on like how the old Gentle Typhoons were
+
+55
+00:03:06,239 --> 00:03:12,959
+back way back in the day." Because this kind of a sickle sky design of the of the blade
+
+56
+00:03:12,959 --> 00:03:18,000
+is something that Gentle Typhoon was known for and made them just amazing performers
+
+57
+00:03:18,000 --> 00:03:22,480
+when it came to overcoming static pressure through radiators or fan grills or even heat
+
+58
+00:03:22,480 --> 00:03:26,159
+sinks like this. Uh very quality feeling fan.
+
+59
+00:03:26,159 --> 00:03:30,799
+It's got 1 2 3 4 5 6 7 8 nine blades which is kind of like the standard.
+
+60
+00:03:30,799 --> 00:03:34,879
+So it is a SFDB bearing V2 which is a fluid dynamic bearing.
+
+61
+00:03:34,879 --> 00:03:39,200
+That's what FDB stands for. So, that means unfortunately though, it might be a little
+
+62
+00:03:39,200 --> 00:03:43,360
+bit prone to dust and debris and stuff getting in there, that means it's actually being
+
+63
+00:03:43,360 --> 00:03:48,159
+uh suspended with fluid around a sleeve and as it turns and dirt and stuff can get in
+
+64
+00:03:48,159 --> 00:03:49,519
+there, it might gum up over time.
+
+65
+00:03:49,519 --> 00:03:52,799
+So, that's that's the downside to a fluid dynamic bearing, but you're going to start
+
+66
+00:03:52,799 --> 00:03:56,560
+seeing these in almost all coolers these days cuz they're inexpensive to manufacture.
+
+67
+00:03:56,560 --> 00:04:00,720
+Ball bearing type would be the best bearing type when it comes to longevity.
+
+68
+00:04:00,720 --> 00:04:04,159
+And then other than that, you might find mag lev bearings which are just they're basically
+
+69
+00:04:04,159 --> 00:04:08,959
+riding on magnetism. magnets, You know, so they're keeping the the the blades and the
+
+70
+00:04:08,959 --> 00:04:12,239
+hub and the internal sleeve from actually touching anything.
+
+71
+00:04:12,239 --> 00:04:16,639
+It's just magnetism. It's really hard to complain about any fan type or bearing type
+
+72
+00:04:16,639 --> 00:04:20,799
+when you could easily just change out the fan later if it starts rattling or doing anything
+
+73
+00:04:20,799 --> 00:04:23,840
+weird. It's just a standard 120 mm fan.
+
+74
+00:04:23,840 --> 00:04:29,600
+Nothing crazy. And uh yeah, I mean there's just they're even RGB to be honest.
+
+75
+00:04:29,600 --> 00:04:31,360
+They've got pretty subtle RGB lighting.
+
+76
+00:04:31,360 --> 00:04:35,040
+Just a little bit of trim on either side of the fan right in the corners.
+
+77
+00:04:35,040 --> 00:04:37,120
+It's It's understated, which is nice.
+
+78
+00:04:37,120 --> 00:04:39,199
+It's not like crazy and in your face.
+
+79
+00:04:39,199 --> 00:04:44,160
+Now, as you can see here, it's also a dual tower uh cooler design.
+
+80
+00:04:44,160 --> 00:04:51,360
+So, if I get the middle fan out here, it does have two towers and it's got seven copper
+
+81
+00:04:51,360 --> 00:04:53,680
+heat pipes. Now, it's not a vapor chamber or anything like that.
+
+82
+00:04:53,680 --> 00:05:00,160
+It's just a uh contact of the Now, it's not a vapor chamber or anything like that.
+
+83
+00:05:00,160 --> 00:05:02,639
+In fact, it's not even a direct contact heat pipe.
+
+84
+00:05:02,639 --> 00:05:06,639
+So if it was, you would actually see the heat pipes coming through the base right here,
+
+85
+00:05:06,639 --> 00:05:08,400
+and you would see where they were like milled flat.
+
+86
+00:05:08,400 --> 00:05:10,639
+So the heat's actually touching the copper heat pipe.
+
+87
+00:05:10,639 --> 00:05:15,199
+It actually has to transfer through this base plate into whatever mechanism they're
+
+88
+00:05:15,199 --> 00:05:19,680
+using to connect the heat pipe to this base, whether it's solder or it's more than likely
+
+89
+00:05:19,680 --> 00:05:22,800
+just going to be solder. So that adds another level of heat transfer.
+
+90
+00:05:22,800 --> 00:05:26,240
+And anytime you have materials between the heat source and the thing that's taking away
+
+91
+00:05:26,240 --> 00:05:27,919
+the heat, you can add inefficiency.
+
+92
+00:05:27,919 --> 00:05:29,919
+So it'll be interesting to see how this does.
+
+93
+00:05:29,919 --> 00:05:32,400
+None of the coolers I tested today are actually direct heat pipes.
+
+94
+00:05:32,400 --> 00:05:34,000
+So that might be something worth checking out.
+
+95
+00:05:34,000 --> 00:05:37,840
+In terms of dimensions, it's 157 mm high.
+
+96
+00:05:37,840 --> 00:05:40,080
+Uh so that's how much clearance you'll have in your cases.
+
+97
+00:05:40,080 --> 00:05:42,800
+It's obviously not going to be very small form factor friendly.
+
+98
+00:05:42,800 --> 00:05:45,039
+It's fairly tall. I do like that the top is flat.
+
+99
+00:05:45,039 --> 00:05:48,560
+You don't have the top of the heat pipes like sticking up like some brands do.
+
+100
+00:05:48,560 --> 00:05:52,639
+And you have these notches that are symmetrical so you can actually run it either way.
+
+101
+00:05:52,639 --> 00:05:57,120
+Or if you're running on a board that maybe potentially has quadranel or quadran quadran
+
+102
+00:05:57,120 --> 00:06:01,680
+jam quadran ram. Anyway, it has this notch right here so that you can actually clear
+
+103
+00:06:01,680 --> 00:06:06,160
+those dims and then when you mount the fan, you just either can make it flush if it
+
+104
+00:06:06,160 --> 00:06:09,840
+clears your RAM or you can actually stick it up higher like this if you need to, which
+
+105
+00:06:09,840 --> 00:06:11,840
+obviously will extend the height of the cooler.
+
+106
+00:06:11,840 --> 00:06:16,960
+But I was able to install it in my test bench with a 14900K running RAM that actually
+
+107
+00:06:16,960 --> 00:06:18,639
+has taller heat sinks and it didn't interfere.
+
+108
+00:06:18,639 --> 00:06:21,520
+I was able to keep it flush and it didn't look bad.
+
+109
+00:06:21,520 --> 00:06:24,000
+So, moving on to the competitors here.
+
+110
+00:06:24,000 --> 00:06:25,880
+This is this is the Challenger.
+
+111
+00:06:25,880 --> 00:06:32,240
+This is the Noctua NH U12S. It's actually been considered one of like the industry standards
+
+112
+00:06:32,240 --> 00:06:35,680
+when it comes to being a single tower cooler.
+
+113
+00:06:35,680 --> 00:06:41,039
+Um, not really form small form factor, but has good enough cooling to be able to quote
+
+114
+00:06:41,039 --> 00:06:46,400
+unquote not break the bank and have a giant tower like the NHD15.
+
+115
+00:06:46,400 --> 00:06:50,400
+But unfortunately, it comes in at $100 right now.
+
+116
+00:06:50,400 --> 00:06:55,600
+It's got five heat pipes. same design as the bottom of the thermal right where it's
+
+117
+00:06:55,600 --> 00:07:00,479
+a full heat pipe that is now contacting the base plate through some other form or mechanis
+
+118
+00:07:00,479 --> 00:07:04,400
+mechanical connection whether it's more than likely going to be soldered so it's a very
+
+119
+00:07:04,400 --> 00:07:07,280
+similar design to the thermal right or should I say thermal right very similar design
+
+120
+00:07:07,280 --> 00:07:13,960
+to this and um has the same mechanical connection of these clips that hold the fans
+
+121
+00:07:13,960 --> 00:07:19,680
+on very easy to get on and off there's no RGB or anything on this one has a very standard
+
+122
+00:07:19,680 --> 00:07:24,000
+uh chromax fan which is a more high pressure static pressure fan that you would find
+
+123
+00:07:24,000 --> 00:07:29,440
+from Noctua. Quality of the fan in terms of weight actually the blades on this are even
+
+124
+00:07:29,440 --> 00:07:35,520
+much lighter than than the Thermalite fans to be honest, but it has pretty uh it's got
+
+125
+00:07:35,520 --> 00:07:37,919
+obviously the Noctua quality when it comes to the fan.
+
+126
+00:07:37,919 --> 00:07:40,000
+But this is this is the tower right here.
+
+127
+00:07:40,000 --> 00:07:45,440
+So, if we're just going about heft, you would expect at this point already that the
+
+128
+00:07:45,440 --> 00:07:52,080
+Thermal Write is going to absolutely hand the NHD12S its ass when it comes to cooling
+
+129
+00:07:52,080 --> 00:07:58,000
+because this has easily twice the amount of fin density or damn near it and two extra
+
+130
+00:07:58,000 --> 00:08:00,319
+heat pipes. Seven heat pipes versus five.
+
+131
+00:08:00,319 --> 00:08:06,400
+So, $50, $100. Keep that in mind as we start to look at the charts here in a moment.
+
+132
+00:08:06,400 --> 00:08:08,560
+But, we needed another double cooler to compare it to.
+
+133
+00:08:08,560 --> 00:08:12,800
+So, I don't have a whole lot in stock when it comes to air cooling, if you will, cuz
+
+134
+00:08:12,800 --> 00:08:17,440
+you know me, I'm a water cooling But when it comes to air towers, I did have this Dark
+
+135
+00:08:17,440 --> 00:08:18,879
+Rock Elite hanging out right now.
+
+136
+00:08:18,879 --> 00:08:23,759
+Now, this is a $138 cooler today on Amazon.
+
+137
+00:08:23,759 --> 00:08:27,759
+Nearly three times the cost of the Thermal Write.
+
+138
+00:08:27,759 --> 00:08:30,800
+Now, when it comes to functionality and features, there's things you are getting for
+
+139
+00:08:30,800 --> 00:08:33,919
+that cost. For instance, weight alone tells you it's beefy.
+
+140
+00:08:33,919 --> 00:08:38,399
+It's got 1 2 3 4 5 six seven heat pipes just like the other design.
+
+141
+00:08:38,399 --> 00:08:42,640
+Um they are fullsize heat pipes so they're not milled and touching the heat source directly.
+
+142
+00:08:42,640 --> 00:08:44,399
+So they are going through another plate.
+
+143
+00:08:44,399 --> 00:08:51,440
+Uh the middle fan here actually just literally pops out like that
+
+144
+00:08:51,440 --> 00:08:53,680
+with a little magnetic cover for the trim right there.
+
+145
+00:08:53,680 --> 00:08:57,360
+So here's the middle fan. You've got RGB lighting up in here.
+
+146
+00:08:57,360 --> 00:09:01,040
+Um, you've got a small connector right here which is designed to connect this other
+
+147
+00:09:01,040 --> 00:09:06,320
+fan to it with a single header that then goes into your CPU header for your fans and
+
+148
+00:09:06,320 --> 00:09:09,600
+then a single ARGB connector um for this top ring.
+
+149
+00:09:09,600 --> 00:09:12,640
+The fans themselves don't have RGB, but the top connector does.
+
+150
+00:09:12,640 --> 00:09:16,399
+The fans are basically built on their um Silent Wings fan.
+
+151
+00:09:16,399 --> 00:09:20,480
+So you can see they've got like the ruffles for your pleasure uh on the blades which
+
+152
+00:09:20,480 --> 00:09:24,640
+are designed to kind of cut down on some of the turbulent noise but also give more surface
+
+153
+00:09:24,640 --> 00:09:28,320
+area to that blade to actually catch air and give you better static pressure and air
+
+154
+00:09:28,320 --> 00:09:32,080
+movement. Um but really a lot of those designs are specifically just for smoothing out
+
+155
+00:09:32,080 --> 00:09:36,320
+the air flow so that you don't get the choppy noise which is what Be Quiet is known
+
+156
+00:09:36,320 --> 00:09:38,800
+for when it comes to the silence of their fans.
+
+157
+00:09:38,800 --> 00:09:41,279
+When it comes to the mechanisms they all hold down the same way.
+
+158
+00:09:41,279 --> 00:09:45,760
+They all have this captive retention middle bracket that is going to attach to whatever
+
+159
+00:09:45,760 --> 00:09:49,440
+bracketry gets mounted to your uh your CPU socket.
+
+160
+00:09:49,440 --> 00:09:54,720
+Obviously, they all three of them support the most common socket types, AM3, AM4, pretty
+
+161
+00:09:54,720 --> 00:10:00,320
+much every LGA socket when it comes to Intel, including 2066, 2011, all of those.
+
+162
+00:10:00,320 --> 00:10:05,200
+So, now that you've kind of seen what we've got here, the four coolers that we're testing
+
+163
+00:10:05,200 --> 00:10:11,200
+or three air coolers I just mentioned, plus an EK Waterlux uh Nucleus 360 AIO that comes
+
+164
+00:10:11,200 --> 00:10:17,519
+in at $163 today if you can find it on Amazon because it's fairly discontinued product
+
+165
+00:10:17,519 --> 00:10:19,519
+for reasons that you guys already know.
+
+166
+00:10:19,519 --> 00:10:21,839
+Let's go ahead and talk about the testing methodology here real quick.
+
+167
+00:10:21,839 --> 00:10:26,160
+It's important that you guys understand that because this is also like a trial run for
+
+168
+00:10:26,160 --> 00:10:29,200
+me to see how I like the data.
+
+169
+00:10:29,200 --> 00:10:30,800
+Does it mean anything to you guys?
+
+170
+00:10:30,800 --> 00:10:35,200
+Is it real world enough? And then I'm not so far into this testing that I couldn't change
+
+171
+00:10:35,200 --> 00:10:38,399
+it and start over and then just work our way down the test.
+
+172
+00:10:38,399 --> 00:10:41,600
+So I use OCCT AVX2 instruction set.
+
+173
+00:10:41,600 --> 00:10:47,279
+Now, it's interesting by using AVX because the Intel CPUs have an AVX offset, which
+
+174
+00:10:47,279 --> 00:10:52,200
+means in the BIOS, if it detects that it's running an AVX instruction set simply because
+
+175
+00:10:52,200 --> 00:10:58,320
+of the the intensity that the AVX work instruction set can put on the CPU, it actually
+
+176
+00:10:58,320 --> 00:11:05,200
+downclocks the CPU. But more importantly, the CPU stays at its max rated power draw.
+
+177
+00:11:05,200 --> 00:11:11,200
+So, 253 watts on the 14900K is what we were seeing regardless of the test.
+
+178
+00:11:11,200 --> 00:11:14,959
+The reason why I don't want to use Cinebench is because every time Cinebench restarts
+
+179
+00:11:14,959 --> 00:11:18,720
+the run, there's a power and temperature dip for a second and then it comes back up.
+
+180
+00:11:18,720 --> 00:11:20,880
+I wanted a very constant load.
+
+181
+00:11:20,880 --> 00:11:25,920
+The one thing I'll probably change if I redo this test is although the OCCT stayed very
+
+182
+00:11:25,920 --> 00:11:29,519
+constant in terms of load, there wasn't like a lot of drop and a lot of spikes.
+
+183
+00:11:29,519 --> 00:11:32,160
+It's set to steady and it's set to fixed.
+
+184
+00:11:32,160 --> 00:11:36,240
+What I mean by that is you can do a variable workload on it where it can allow the CPU
+
+185
+00:11:36,240 --> 00:11:40,880
+to ramp up and slow down and it can find inconsistencies or in unstable settings that
+
+186
+00:11:40,880 --> 00:11:45,440
+way because sometimes the ramp up process is where you find the instability.
+
+187
+00:11:45,440 --> 00:11:49,440
+It doesn't we're not testing RAM because we we weren't checking the RAM controller RAM
+
+188
+00:11:49,440 --> 00:11:54,720
+stability. We were checking CPU and want CPU load which is consistent and because we're
+
+189
+00:11:54,720 --> 00:11:59,120
+using a fixed which means we are not varying which cores are being loaded up.
+
+190
+00:11:59,120 --> 00:12:01,120
+It's just loading up all the cores available to it.
+
+191
+00:12:01,120 --> 00:12:06,959
+pore and ecore like. So, I wanted a nice steady uh type of of workflow.
+
+192
+00:12:06,959 --> 00:12:10,880
+Now, the one thing I might change with this is we might end up doing something similar
+
+193
+00:12:10,880 --> 00:12:14,000
+to what a lot of the other guys are doing actually, which is just using Blender with
+
+194
+00:12:14,000 --> 00:12:18,160
+a very large scene that gets rendered u to make sure that it renders long enough.
+
+195
+00:12:18,160 --> 00:12:22,800
+Now, you'll notice here that it's a 10-minute run, and you'll see in our graphs that's
+
+196
+00:12:22,800 --> 00:12:25,680
+more than long enough to get steady state on this on the air coolers.
+
+197
+00:12:25,680 --> 00:12:27,760
+Air coolers reach steady state very quickly.
+
+198
+00:12:27,760 --> 00:12:31,760
+It's not like fluid where there's a lot of thermal capacity which takes time for that
+
+199
+00:12:31,760 --> 00:12:34,880
+to normalize or or uh equalize its temperature.
+
+200
+00:12:34,880 --> 00:12:37,279
+So air coolers do it very very quickly.
+
+201
+00:12:37,279 --> 00:12:39,680
+For the first time I got to use my dB meter.
+
+202
+00:12:39,680 --> 00:12:45,839
+This room is fairly silent. So the noise floor in this room is about 34 uh almost said
+
+203
+00:12:45,839 --> 00:12:50,880
+debelsius. It's temperature 34 debelsius.
+
+204
+00:12:50,880 --> 00:12:53,519
+Dude, it's so hot right now. I know.
+
+205
+00:12:53,519 --> 00:12:58,720
+The temperature is so loud. This room is about 34 dB on the sound floor and that's when
+
+206
+00:12:58,720 --> 00:13:01,680
+we shut everything off. All our lights and stuff because most of these studio lights
+
+207
+00:13:01,680 --> 00:13:04,880
+have fans in them which actually can be picked up by the the decel meter.
+
+208
+00:13:04,880 --> 00:13:09,920
+Now I know it's not no sound chamber that is got a noise floor that can make you hear
+
+209
+00:13:09,920 --> 00:13:14,560
+the electrical waves in your body functioning making you go insane, but it's better
+
+210
+00:13:14,560 --> 00:13:18,959
+than just sort of guessing because it allowed me to be able to normalize the fan uh
+
+211
+00:13:18,959 --> 00:13:23,279
+acoustics at 40 dB, which is kind of like the industry standard at 1 meter measured.
+
+212
+00:13:23,279 --> 00:13:29,120
+The AIO we had to slow down to 65% fan speed because three fans push it through a radiator
+
+213
+00:13:29,120 --> 00:13:31,279
+is a lot of turbulence which means a lot of noise.
+
+214
+00:13:31,279 --> 00:13:35,920
+So that's a 65% fan speed to achieve that 40 dB normalized.
+
+215
+00:13:35,920 --> 00:13:37,839
+The be quiet is running 100%.
+
+216
+00:13:37,839 --> 00:13:41,040
+The fans are so quiet it only hit 39 dB.
+
+217
+00:13:41,040 --> 00:13:44,240
+So I wasn't going to overvolt the fans cuz I can't on a computer.
+
+218
+00:13:44,240 --> 00:13:46,160
+Uh so those were running at 100%.
+
+219
+00:13:46,160 --> 00:13:52,800
+The Noctua NH12S was also at 100% cuz that single fan is just so quiet as well.
+
+220
+00:13:52,800 --> 00:13:56,000
+And the Phantom 12 Evo is actually at 94%.
+
+221
+00:13:56,000 --> 00:14:01,760
+So, it's a 6% available fan speed to it than where we tested for 40 uh dB normalized.
+
+222
+00:14:01,760 --> 00:14:07,199
+It's running on an MSI Z790 Carbon and the ambient temp in this room which is controlled
+
+223
+00:14:07,199 --> 00:14:13,199
+uh is 22° C. So, with that said and all the talking out of the way, I'm needed to explain
+
+224
+00:14:13,199 --> 00:14:16,959
+this since it's the first time we're showing you this data for our testing methodology.
+
+225
+00:14:16,959 --> 00:14:20,639
+No surprise the Noctua Chromax NH12S sucked.
+
+226
+00:14:20,639 --> 00:14:26,079
+Okay, the 14 900K uh 95 Celsius on the package average.
+
+227
+00:14:26,079 --> 00:14:28,639
+This is average by the way. We were peaking 100.
+
+228
+00:14:28,639 --> 00:14:32,560
+We did have 100 spikes and you will see that in the graph.
+
+229
+00:14:32,560 --> 00:14:37,839
+We had 92 average temp on the PCore and 85C average temp on the Ecore.
+
+230
+00:14:37,839 --> 00:14:40,079
+Not great, especially for 100 bucks.
+
+231
+00:14:40,079 --> 00:14:44,399
+And here's the thing, like the build quality doesn't feel like it's half the price.
+
+232
+00:14:44,399 --> 00:14:47,600
+It feels just as quality as the Noctua.
+
+233
+00:14:47,600 --> 00:14:52,959
+Uh the Thermmorite Phantom 12 Evo, as you can see though, 10C cooler on the average
+
+234
+00:14:52,959 --> 00:14:58,959
+package temp at 85 degrees. Remember the 14900K T uh TJ Maxx or Thermal Junction Max
+
+235
+00:14:58,959 --> 00:15:04,160
+is 100C. If it crosses 100C, that's what will start doing throttling or whatever to
+
+236
+00:15:04,160 --> 00:15:08,880
+keep it at 100C or less. Now, the CPU is rated at 100C, but you don't want to run it
+
+237
+00:15:08,880 --> 00:15:12,079
+there all the time. You'll just be hitting all kinds of thermal headroom and power limit
+
+238
+00:15:12,079 --> 00:15:16,880
+head uh you know, limits which are going to keep you from running your max clocks.
+
+239
+00:15:16,880 --> 00:15:20,320
+And then what's the point of having a fast CPU if you can't run the full clocks that
+
+240
+00:15:20,320 --> 00:15:27,120
+you're advertised? 81C on the peak cores or 11° difference between the Noctua and the
+
+241
+00:15:27,120 --> 00:15:33,279
+thermal right and 74 on the uh E course that same 11° delta.
+
+242
+00:15:33,279 --> 00:15:39,040
+Here's the fun part. The Be Quiet Dark Rock Elite at 100% fan speed, which as you know
+
+243
+00:15:39,040 --> 00:15:45,519
+is almost three times the cost, is only four degrees better on the package.
+
+244
+00:15:45,519 --> 00:15:52,720
+3° better on the PC coursees at 78 versus 81 and 3° better on the EC course at 71 versus
+
+245
+00:15:52,720 --> 00:15:59,279
+74. Now I'm like, okay, clearly you would want to grab this guy for 50 bucks over this
+
+246
+00:15:59,279 --> 00:16:04,959
+guy for 138 because the extra the the niceness and the extra features of like the ring
+
+247
+00:16:04,959 --> 00:16:09,500
+and the RGB and the pop out fan and all that, that's not worth an extra
+
+248
+00:16:10,000 --> 00:16:15,680
+uh math number to me because that's just I would rather put that money into other components.
+
+249
+00:16:15,680 --> 00:16:19,600
+I could pay for my SSD to be honest if you want to think about it that way.
+
+250
+00:16:19,600 --> 00:16:26,240
+And then no surprise, EK Waterblocks Nucleus 360 EIO at 65% fan speed is 9C cooler than
+
+251
+00:16:26,240 --> 00:16:31,920
+the B Quiet at 72° 70° on the PC core and 65 on the Ecore.
+
+252
+00:16:31,920 --> 00:16:38,160
+So it's 13° delta though between the thermal right and the EK water blocks uh 360 EIO
+
+253
+00:16:38,160 --> 00:16:44,040
+on the package temperature and 11 on pcore and 9 on ecore.
+
+254
+00:16:44,040 --> 00:16:47,680
+So this thing is actually performing very very well.
+
+255
+00:16:47,680 --> 00:16:51,519
+But maybe you need some visualization help on understanding what that means to your
+
+256
+00:16:51,519 --> 00:16:55,600
+pocketbook. So if we look at that same chart only now we put the price in there.
+
+257
+00:16:55,600 --> 00:17:00,560
+Yes, I know Celsius and dollars are not the same, but the only cooler right now that
+
+258
+00:17:00,560 --> 00:17:05,199
+has a dollar amount that's under the Celsius figure is the thermal right.
+
+259
+00:17:05,199 --> 00:17:09,520
+So as you can see here, the Noctua is 100 bucks and you get almost 100° of temperature
+
+260
+00:17:09,520 --> 00:17:11,439
+for that, which is not a good factor.
+
+261
+00:17:11,439 --> 00:17:12,480
+We'll talk about that in a moment.
+
+262
+00:17:12,480 --> 00:17:15,919
+The thermal right at 50 bucks, as you can see, is a hell of a value when you look at
+
+263
+00:17:15,919 --> 00:17:21,280
+this green chart. uh the be quiet way the heck out there at almost double versus the
+
+264
+00:17:21,280 --> 00:17:27,039
+temperature and the price and then the obviously at the $163 AIO it's way out there.
+
+265
+00:17:27,039 --> 00:17:29,919
+So you're going to get the best temps with the AIO obviously but you're going to have
+
+266
+00:17:29,919 --> 00:17:37,440
+the worst value if you will because the temperature is versus the price is so skewed.
+
+267
+00:17:37,440 --> 00:17:41,840
+And that is where I came up with this core package average degrees Celsius distance
+
+268
+00:17:41,840 --> 00:17:46,880
+to 100 C TJ Maxx per dollar. Say that again.
+
+269
+00:17:46,880 --> 00:17:53,440
+core package average degrees in Celsius, distance to 100C, TJ Maxx per dollar.
+
+270
+00:17:53,440 --> 00:17:58,000
+So, the way to understand this, if we know our TJ Maxx is 100, and we have a cooler
+
+271
+00:17:58,000 --> 00:18:05,320
+that is performing at 85° C package temperature at 22° ambient temperature, we have
+
+272
+00:18:05,320 --> 00:18:08,799
+15° between where we are to our TJ Maxx.
+
+273
+00:18:08,799 --> 00:18:12,480
+We then take that 15° and divide that by the price.
+
+274
+00:18:12,480 --> 00:18:19,520
+So that then gives us this figure that says how much temperature to TJ Maxx we're being
+
+275
+00:18:19,520 --> 00:18:24,559
+given based on the price. Now higher is better in this figure.
+
+276
+00:18:24,559 --> 00:18:27,580
+So as you can see the Noctua is at
+
+277
+00:18:27,720 --> 00:18:30,799
+0.05° per dollar. That's a terrible value.
+
+278
+00:18:30,799 --> 00:18:34,240
+That tells us we are almost at TJ Maxx, which you already know by looking at the other
+
+279
+00:18:34,240 --> 00:18:40,240
+chart. The thermal right comes in at.3 or a third of a degree per dollar distance to
+
+280
+00:18:40,240 --> 00:18:45,280
+TJ Maxx. So in this equation the higher that number is the better.
+
+281
+00:18:45,280 --> 00:18:50,640
+Now the be quiet comes in uh technically in third place right here at 0.14 and then
+
+282
+00:18:50,640 --> 00:18:53,520
+the nucleus as you can see comes in at.17.
+
+283
+00:18:53,520 --> 00:18:58,960
+So obviously the nucleus is giving us the lowest temperature but the dollar amount we're
+
+284
+00:18:58,960 --> 00:19:03,039
+paying for that headroom to TJ Maxx is much higher.
+
+285
+00:19:03,039 --> 00:19:04,400
+I'm proud of this equation. It was fun.
+
+286
+00:19:04,400 --> 00:19:05,919
+I'm sure someone else has already come up with this.
+
+287
+00:19:05,919 --> 00:19:08,880
+In fact Steve may even already but I didn't use any sort of guidance.
+
+288
+00:19:08,880 --> 00:19:10,320
+This is just something I came up with on my own.
+
+289
+00:19:10,320 --> 00:19:14,240
+But I love that core package average degree in Celsius distance to 100% TJ Maxx per
+
+290
+00:19:14,240 --> 00:19:17,760
+dollar. So this is where you can see once again this is just almost like the inverted
+
+291
+00:19:17,760 --> 00:19:20,559
+way of that green chart that green bar how it was super low.
+
+292
+00:19:20,559 --> 00:19:24,480
+It's just now you can have an actual temperature value per dollar.
+
+293
+00:19:24,480 --> 00:19:29,360
+And the only way to be able to equate that is distance to TJ Maxx cuz if a cooler causes
+
+294
+00:19:29,360 --> 00:19:32,640
+you to throttle that's bad. So we want to be under TJ Maxx.
+
+295
+00:19:32,640 --> 00:19:34,480
+And then how much did it cost us to do that?
+
+296
+00:19:34,480 --> 00:19:40,640
+So, I could get that figure to be really insane by doing like a $1,000 water loop and
+
+297
+00:19:40,640 --> 00:19:45,360
+then having temperatures that are maybe only 10 C colder than the AIO, which would put
+
+298
+00:19:45,360 --> 00:19:47,260
+us at like
+
+299
+00:19:47,480 --> 00:19:49,600
+0.00005 or something stupid like that.
+
+300
+00:19:49,600 --> 00:19:55,600
+So, just to recap here in terms of value, the thermal right is 030 at the best value
+
+301
+00:19:55,600 --> 00:19:58,240
+getting the most degree per dollar distance to TJ Maxx.
+
+302
+00:19:58,240 --> 00:20:00,720
+The AIO AIO is in second at 0.17.
+
+303
+00:20:00,720 --> 00:20:05,240
+But again, we paid three more than three times the amount of the cooler.
+
+304
+00:20:05,240 --> 00:20:07,440
+That that's not the greatest value.
+
+305
+00:20:07,440 --> 00:20:12,559
+That's why it's literally just just barely more than half of the val of the value of
+
+306
+00:20:12,559 --> 00:20:16,240
+the thermal, right? Third place is the Dark Rock again because it's not that much cheaper
+
+307
+00:20:16,240 --> 00:20:18,559
+than the AIO, but it was a bit warmer.
+
+308
+00:20:18,559 --> 00:20:20,880
+And then obviously the Noctua was last place.
+
+309
+00:20:20,880 --> 00:20:25,200
+It was absolutely terrible. What we'll do later is as as this chart grows, I will then
+
+310
+00:20:25,200 --> 00:20:28,000
+create a graph where it's like linear, right?
+
+311
+00:20:28,000 --> 00:20:30,480
+So you can see it from best to worst.
+
+312
+00:20:30,480 --> 00:20:35,440
+Uh but if you look at the graph over time, now this is just trying to see what was happening
+
+313
+00:20:35,440 --> 00:20:37,280
+over time. Like were they continuing to climb?
+
+314
+00:20:37,280 --> 00:20:39,280
+How long did it take to reach equilibrium?
+
+315
+00:20:39,280 --> 00:20:45,280
+You can see it only took about 200 seconds for the Noctua to reach its equilibrium.
+
+316
+00:20:45,280 --> 00:20:48,960
+But the rest hit equilibrium as early as like 120 seconds on there.
+
+317
+00:20:48,960 --> 00:20:53,760
+But as you can see towards the end of the chart on the Noctua, which is the pink line
+
+318
+00:20:53,760 --> 00:20:58,880
+on the top, you can see it's fine and then it's just become thermally saturated and
+
+319
+00:20:58,880 --> 00:21:02,960
+it is just spiking 100. Now, the reason why it's spiking 100 and coming back so quickly
+
+320
+00:21:02,960 --> 00:21:08,080
+is because it does drop about 100 MHz on the clock speed and the voltage to keep it
+
+321
+00:21:08,080 --> 00:21:10,159
+at the power limit and the temperature limit.
+
+322
+00:21:10,159 --> 00:21:13,760
+So, we started hitting thermal throttling towards the end of the test.
+
+323
+00:21:13,760 --> 00:21:20,240
+Now, it didn't actually really show up too much in the clock speeds or the scores uh
+
+324
+00:21:20,240 --> 00:21:23,440
+when I was testing it in like Cinebench and stuff at those same temperatures.
+
+325
+00:21:23,440 --> 00:21:26,400
+Just kind of learning the methodology here.
+
+326
+00:21:26,400 --> 00:21:29,600
+But the longer we went, the more saturated it became.
+
+327
+00:21:29,600 --> 00:21:31,120
+Remember, this is only a 10-minute test.
+
+328
+00:21:31,120 --> 00:21:33,039
+Uh it probably would have gotten even worse.
+
+329
+00:21:33,039 --> 00:21:36,400
+But as you can see right here with the purple line, the thermal right stayed right around
+
+330
+00:21:36,400 --> 00:21:40,880
+that 85 to 88 C. Now, remember what we showed you earlier was an average.
+
+331
+00:21:40,880 --> 00:21:43,520
+show that's an average of all of those squiggly lines.
+
+332
+00:21:43,520 --> 00:21:49,840
+The be quiet right underneath it at hovering right around 82 83C and then obviously
+
+333
+00:21:49,840 --> 00:21:55,760
+the EK water blocks is all the way down into the uh low to mid70s.
+
+334
+00:21:55,760 --> 00:21:59,679
+This was a lot of fun, but it was a bit eye opening cuz it really does show you like
+
+335
+00:21:59,679 --> 00:22:03,440
+we've already talked about the fact that Thermalite has kind of just shaken up the entire
+
+336
+00:22:03,440 --> 00:22:05,440
+industry when it comes to air coolers.
+
+337
+00:22:05,440 --> 00:22:09,120
+And I'm telling you right now, the Phantom this the Phantom Spirit 120.
+
+338
+00:22:09,120 --> 00:22:10,880
+And there is a cheaper version of this.
+
+339
+00:22:10,880 --> 00:22:12,559
+Instead of being black, it's silver.
+
+340
+00:22:12,559 --> 00:22:16,159
+It doesn't have it doesn't have RGB and it's like another $10 cheaper even.
+
+341
+00:22:16,159 --> 00:22:19,280
+But the mechanical design of it is identical.
+
+342
+00:22:19,280 --> 00:22:25,280
+That would make that equation of whatever shits per TJ dollar per whatever actually
+
+343
+00:22:25,280 --> 00:22:30,320
+even better because we have some premiums in this cooler if you will.
+
+344
+00:22:30,320 --> 00:22:33,760
+But for 50 bucks, I mean, how the heck could you complain with this?
+
+345
+00:22:33,760 --> 00:22:36,960
+It is cooling a 14900K at 253 watts.
+
+346
+00:22:36,960 --> 00:22:43,679
+It is a 260 W TDP cooler. The Be Quiet for No, no surprise outperforms it a little bit
+
+347
+00:22:43,679 --> 00:22:46,799
+cuz it is a 280 W TDP cooler.
+
+348
+00:22:46,799 --> 00:22:53,760
+The Noctua is a big ass who freaking knows cuz Noctua comes up with their own TDP kind
+
+349
+00:22:53,760 --> 00:22:58,559
+of factor. It doesn't really conform to any of the other thermal um power designs uh
+
+350
+00:22:58,559 --> 00:23:01,520
+or thermal design power when it comes to other coolers.
+
+351
+00:23:01,520 --> 00:23:05,280
+So, I wouldn't even be able to directly compare it because the number just doesn't make
+
+352
+00:23:05,280 --> 00:23:11,200
+any sense to be honest. Um, and then the AIO's are actually well over 300 350 watts
+
+353
+00:23:11,200 --> 00:23:14,400
+and 360 mm. So, there you go.
+
+354
+00:23:14,400 --> 00:23:16,480
+Um, what coolers do you think we should test?
+
+355
+00:23:16,480 --> 00:23:20,640
+I need to grow this chart and whether I make more videos about it or not, we'll I just
+
+356
+00:23:20,640 --> 00:23:24,480
+I need the data so that when we do start testing other coolers and such, um, we can
+
+357
+00:23:24,480 --> 00:23:27,039
+actually give you guys some empirical meaningful data.
+
+358
+00:23:27,039 --> 00:23:28,400
+So, I hope you guys have enjoyed this.
+
+359
+00:23:28,400 --> 00:23:31,200
+I hope you guys now understand you don't need to go out.
+
+360
+00:23:31,200 --> 00:23:34,080
+And look, we love Be Quiet. They're a sponsor of ours.
+
+361
+00:23:34,080 --> 00:23:38,720
+But they themselves told us one of the things that has made their life a little bit
+
+362
+00:23:38,720 --> 00:23:42,559
+more difficult these days is how good this brand is actually doing.
+
+363
+00:23:42,559 --> 00:23:44,799
+And that's a good thing. That's a good thing for consumers.
+
+364
+00:23:44,799 --> 00:23:50,000
+It means you get value, you get performance, and it means other brands have to do something
+
+365
+00:23:50,000 --> 00:23:53,039
+to bring the same level of value to you.
+
+366
+00:23:53,039 --> 00:23:54,480
+So that's good for the consumers.
+
+367
+00:23:54,480 --> 00:23:57,120
+So anyways, I'm excited to see what happens in the future.
+
+368
+00:23:57,120 --> 00:24:00,559
+I want to get some other thermal right coolers and start testing those out.
+
+369
+00:24:00,559 --> 00:24:04,240
+Um, if you're running one of these, rip, sorry.
+
+370
+00:24:04,240 --> 00:24:07,039
+Um, it's just not good. They're just not, it's just not good.
+
+371
+00:24:07,039 --> 00:24:10,640
+For a hundred bucks, the charts speak for themselves.
+
+372
+00:24:10,640 --> 00:24:17,840
+This guy would be fine for like a 9800 X3D or a sub 200 watt cooler, but why would you
+
+373
+00:24:17,840 --> 00:24:23,760
+still get it? Why would you not get this and still throw this on your 9800 X3D or your
+
+374
+00:24:23,760 --> 00:24:29,039
+9700 X or your 13700 K? There's no reason not to whatsoever.
+
+375
+00:24:29,039 --> 00:24:33,679
+Period. Time to start changing the way we think about certain things because we've been
+
+376
+00:24:33,679 --> 00:24:39,039
+ingrained to believe certain brands and certain names are just quality.
+
+377
+00:24:39,039 --> 00:24:41,600
+But someone has to come and change that mindset.
+
+378
+00:24:41,600 --> 00:24:45,120
+And right now, I am beyond impressed with Thermal Wright's cooler.
+
+379
+00:24:45,120 --> 00:24:46,480
+This is the first time we took a look at it.
+
+380
+00:24:46,480 --> 00:24:50,120
+We used it in the $1,500 build we did at MicroEnter.
+
+381
+00:24:50,120 --> 00:24:55,760
+Um, I am gonna probably pick up four or five of these just to keep on the shelf for
+
+382
+00:24:55,760 --> 00:24:58,640
+various builds and stuff. So, all right guys, thanks for watching.
+
+383
+00:24:58,640 --> 00:25:01,360
+Sound off down below what your favorite air cooler is and which ones do you think we
+
+384
+00:25:01,360 --> 00:25:06,299
+should start testing. As always, we will see you in the next one.
+

@@ -1,0 +1,1236 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,640 --> 00:00:10,320
+almost a year ago now I put together a comprehensive Roundup covering 35 boards based
+
+3
+00:00:10,320 --> 00:00:16,680
+on amd's b650 chipset and at the time that was every single b650 board on the market
+
+4
+00:00:16,680 --> 00:00:22,680
+after months of work I found that all b650 boards were fit for use with any am5 processor
+
+5
+00:00:22,680 --> 00:00:28,039
+having tested them successfully with the ryzen 9 750x and that was a big deal as it
+
+6
+00:00:28,039 --> 00:00:32,520
+meant you could invest in the am5 plat with confidence and that's not something budget
+
+7
+00:00:32,520 --> 00:00:37,559
+Builders have been able to do with Intel as numerous LGA 1700 boards have been found
+
+8
+00:00:37,559 --> 00:00:43,719
+to run excessively hot often resulting in thermal throttling and therefore a loss of
+
+9
+00:00:43,719 --> 00:00:48,280
+performance so the fact that you could go with amd's am5 platform for your next build
+
+10
+00:00:48,280 --> 00:00:53,320
+and the comfort of knowing that any ryzen CPU released for the platform will work is
+
+11
+00:00:53,320 --> 00:00:58,680
+kind of nice or at least it was while it lasted because recently I've noticed a few
+
+12
+00:00:58,680 --> 00:01:04,400
+new entry level B6 50 boards popping up online from the likes of MSI gigabyte and ASRock
+
+13
+00:01:04,400 --> 00:01:09,680
+and some of them don't look too flash now this sort of thing isn't that unusual motherboard
+
+14
+00:01:09,680 --> 00:01:14,920
+makers release updated boards or even visions of existing models all the time but what
+
+15
+00:01:14,920 --> 00:01:20,200
+is a bit unusual here is that all the new additions are entry level type models and
+
+16
+00:01:20,200 --> 00:01:25,079
+they've been released rather quietly so I went about snapping up these new models for
+
+17
+00:01:25,079 --> 00:01:30,360
+some testing and some of the results are very disappointing but what's not disappointing
+
+18
+00:01:30,360 --> 00:01:35,560
+today's video is sponsored by MSI thinking of upgrading your monitor now is the perfect
+
+19
+00:01:35,560 --> 00:01:42,759
+time thanks to msi's stunning new QD Le gaming monitors with 4K 240 HZ and 1440p 360
+
+20
+00:01:42,759 --> 00:01:47,159
+HZ options there's something for everyone whether that's fastpaced Competitive Gaming
+
+21
+00:01:47,159 --> 00:01:52,719
+on the elite speed of OLED brilliant HDR gaming on these bright immersive well-calibrated
+
+22
+00:01:52,719 --> 00:01:58,840
+displays or even creat a work backed by a 3-year OLED warranty there's tons of connectivity
+
+23
+00:01:58,840 --> 00:02:03,360
+too including KVM support I've been very impressed with the performance of these MSI
+
+24
+00:02:03,360 --> 00:02:07,920
+QD oleds and I strongly recommend them as Flagship gaming monitors that will satisfy
+
+25
+00:02:07,920 --> 00:02:13,200
+your needs for years to come find out more on msi's new range of QD OED gaming monitors
+
+26
+00:02:13,200 --> 00:02:15,379
+via the links in the
+
+27
+00:02:15,760 --> 00:02:17,260
+[Music]
+
+28
+00:02:21,000 --> 00:02:27,200
+description okay we'll start with the new MSI Pro b650 m-p which at present costs just
+
+29
+00:02:27,200 --> 00:02:33,319
+$120 us and that's much cheaper put in their previous entry level model the b650 m-a
+
+30
+00:02:33,319 --> 00:02:39,920
+wifi which cost $160 us back when I made my original Roundup a EUR ago and funnily enough
+
+31
+00:02:39,920 --> 00:02:45,200
+it still costs the same amount today now when compared to the more expensive a version
+
+32
+00:02:45,200 --> 00:02:51,840
+the P looks like a much cheaper model featuring just a single small vrm heat sink fewer
+
+33
+00:02:51,840 --> 00:02:59,080
+PCI 4.0 slots no WiFi and fewer usb3 ports on the io panel still
+
+34
+00:02:59,080 --> 00:03:04,959
+it is coming in at a $40 discount so that all seems reasonable enough but what about
+
+35
+00:03:04,959 --> 00:03:11,760
+the vrm design the a version packed 8 55 amp power stages just for the vcore portion
+
+36
+00:03:11,760 --> 00:03:17,480
+of the vrm and MSI makes note of this on their product page but for the new P model
+
+37
+00:03:17,480 --> 00:03:22,239
+they make no mention of the power configuration and the reason being of course is that
+
+38
+00:03:22,239 --> 00:03:28,879
+the vrm on this new model it stinks it uses cheap discrete mosfets and they're not doubled
+
+39
+00:03:28,879 --> 00:03:35,040
+up so it's going going to be a very weak board in terms of power delivery the vcor vrm
+
+40
+00:03:35,040 --> 00:03:42,159
+features six phasers using cop power SM 437 and SM 4503 mosfets
+
+41
+00:03:42,159 --> 00:03:47,200
+and this is a substantially weaker configuration than the A and I'm not confident it
+
+42
+00:03:47,200 --> 00:03:52,480
+can properly power a ryzen 9 processor though the CPU compatibility page over on the
+
+43
+00:03:52,480 --> 00:03:58,920
+MSI website does list support for the 7950 X at 170 wats and of course we'll be testing
+
+44
+00:03:58,920 --> 00:04:05,299
+that claim shortly also coming in below the a is the new b650
+
+45
+00:04:05,599 --> 00:04:10,720
+m-b and while I suspect this model is meant to be cheaper than the P it's currently
+
+46
+00:04:10,720 --> 00:04:16,919
+only listed at a single retailer over in the US for $135 us but given the board specs
+
+47
+00:04:16,919 --> 00:04:24,400
+that price just can't be right if I had to guess I'd say this is a $100 to $110 us product
+
+48
+00:04:24,400 --> 00:04:29,759
+now the B is one of those models that we'd normally just recommend you avoid as it doesn't
+
+49
+00:04:29,759 --> 00:04:35,600
+include any vrm heat sinks and unlike a Godlike for example this port absolutely needs
+
+50
+00:04:35,600 --> 00:04:41,120
+all the cooling support it can get that's because we again have a six-phase vcor vrm
+
+51
+00:04:41,120 --> 00:04:49,180
+using discrete mosfets but this time they're even worse Alpha and Omega Parts 3638 and
+
+52
+00:04:49,360 --> 00:04:56,880
+36303 you're also only getting a single m.2 port and a single PC 3.0 * 1 slot complementing
+
+53
+00:04:56,880 --> 00:05:04,039
+the standard PC 4.0 * 16 slot it's a very basic motherboard which isn't a bad thing
+
+54
+00:05:04,039 --> 00:05:09,680
+but I suspect the vrm will make it a bad thing but again MSI claims on their compatibility
+
+55
+00:05:09,680 --> 00:05:16,960
+page that this model will run the ryzen 9 750x and they claim a wattage of 170 wats
+
+56
+00:05:16,960 --> 00:05:21,600
+I'm sure they're just listing the official TDP there but that may prove to be extremely
+
+57
+00:05:21,600 --> 00:05:23,100
+misleading
+
+58
+00:05:23,930 --> 00:05:25,430
+[Music]
+
+59
+00:05:30,600 --> 00:05:35,520
+now from azrock we have the b650 M Pro RS and I thought we'd actually already tested
+
+60
+00:05:35,520 --> 00:05:42,400
+this board as I've looked at the excellent b650 Pro RS so the ATX version Which packs
+
+61
+00:05:42,400 --> 00:05:49,600
+14 60 amp power stages just the voree vrm and it costs $150 US
+
+62
+00:05:49,600 --> 00:05:56,479
+the Micro ATX version though which costs slightly less than $135 us doesn't pack 1460
+
+63
+00:05:56,479 --> 00:06:02,160
+amp power stages for the vcore portion of the vrm rather it has been downgraded to 850
+
+64
+00:06:02,160 --> 00:06:08,440
+amp power stages which should still work okay but it is a significant downgrade other
+
+65
+00:06:08,440 --> 00:06:13,120
+than that the boards are fairly similar the configuration of the io panel is very similar
+
+66
+00:06:13,120 --> 00:06:18,759
+the Micro ATX model drops a PCI slot which makes sense audio networking is the same
+
+67
+00:06:18,759 --> 00:06:24,240
+you still get three m.2 slots USB support is also much the same and you do get a good
+
+68
+00:06:24,240 --> 00:06:28,800
+amount of heat syn coverage on the board so overall it is a decent looking board that
+
+69
+00:06:28,800 --> 00:06:35,000
+should work quite well then we have the b650 M PG lightning and I'm not sure how I feel
+
+70
+00:06:35,000 --> 00:06:39,759
+about this one mostly because I don't yet know the pricing over in the US but in any
+
+71
+00:06:39,759 --> 00:06:46,280
+case it's still a bit dodgy that's because the ATX model so the b650 PG lightning that
+
+72
+00:06:46,280 --> 00:06:52,880
+packs 14 60 amp power stages for the Vore and it works exceptionally well the Micro
+
+73
+00:06:52,880 --> 00:06:58,879
+ATX version though is armed with just 6 50 amp power stages and that is a massive downgrade
+
+74
+00:06:58,879 --> 00:07:04,479
+for a board that shares the same name the ATX version does cost $200 us and I expect
+
+75
+00:07:04,479 --> 00:07:09,479
+the Micro ATX model to be priced closer to $100 but even so it's a bit dodgy giving
+
+76
+00:07:09,479 --> 00:07:14,960
+two very different products almost identical names it's a bit invid like and I'm not
+
+77
+00:07:14,960 --> 00:07:21,800
+sure how the b650 mpg lightning will handle the ryzen 979x I suspect that will struggle
+
+78
+00:07:21,800 --> 00:07:25,440
+but should do better than some of the other boards we have in this budget Round Up of
+
+79
+00:07:25,440 --> 00:07:30,039
+course we'll look at that shortly now a favorite of mine when it comes to Dirt Cheap
+
+80
+00:07:30,039 --> 00:07:35,099
+b650 motherboards is asrock's b650 M hdv
+
+81
+00:07:35,120 --> 00:07:42,280
+slm2 which features 850 amp power stages of the vcor and it costs just $120 us so
+
+82
+00:07:42,280 --> 00:07:49,159
+when I learned that there was a b650 m-h m.2 plus I was Keen to check it out especially
+
+83
+00:07:49,159 --> 00:07:55,800
+given it costs just $100 us this model features the same 650 amp power stage vcor vrm
+
+84
+00:07:55,800 --> 00:08:02,000
+as the b650 mpg lightning but with fuel capacitor and cheaper inductors the heat sink
+
+85
+00:08:02,000 --> 00:08:07,120
+is also bigger on the lightning and is secured using screws rather than plastic clips
+
+86
+00:08:07,120 --> 00:08:11,080
+and lastly also features thermal pads covering the inductors which will help reduce
+
+87
+00:08:11,080 --> 00:08:15,360
+how much heat is dumped into the PCB so it's likely performance here will vary between
+
+88
+00:08:15,360 --> 00:08:21,120
+the two models when compared to the hdv the H doesn't look nearly as good though again
+
+89
+00:08:21,120 --> 00:08:27,879
+the heat sink on the vrm is much smaller and the hdv also gets full VM coverage along
+
+90
+00:08:27,879 --> 00:08:33,279
+with a heat sink on the m.2 slot the hdv also comes with a pre-installed IO shield and
+
+91
+00:08:33,279 --> 00:08:39,039
+receives 2.5 gbit L whereas the H is limited to gigabit and you also get 16 USB ports
+
+92
+00:08:39,039 --> 00:08:45,760
+with the hdv whereas the H is limited to 12 and the second PCI times one slot is full
+
+93
+00:08:45,760 --> 00:08:52,399
+length on the hdv so for just $20 more the hdv in my opinion is a significantly better
+
+94
+00:08:52,399 --> 00:08:53,899
+product
+
+95
+00:08:54,410 --> 00:08:55,910
+[Music]
+
+96
+00:09:00,959 --> 00:09:06,480
+now for the gigabyte boards and one new model that piqued my interest was the b650 M
+
+97
+00:09:06,480 --> 00:09:12,680
+gaming Wi-Fi which at present is only being sold at PC casy here in Australia and it's
+
+98
+00:09:12,680 --> 00:09:18,600
+the cheapest b650 board they're selling at just $180 Australian and that makes it one
+
+99
+00:09:18,600 --> 00:09:24,200
+of the cheapest b650 motherboards you can buy down under in the US though well it is
+
+100
+00:09:24,200 --> 00:09:28,959
+yet to go on sale so I have no idea what it costs for our American viewers but based
+
+101
+00:09:28,959 --> 00:09:34,800
+on the pricing here it should be around $140 us at most and it's a decent looking board
+
+102
+00:09:34,800 --> 00:09:40,600
+for that price and it has gaming in the name so how could you go wrong but in all seriousness
+
+103
+00:09:40,600 --> 00:09:47,079
+despite gigabyte claiming unparalleled performance with a 5 plus 2 plus2 phases digital
+
+104
+00:09:47,079 --> 00:09:52,880
+vrm solution it's very trash to you so you'll just want to avoid it spoiler alert I
+
+105
+00:09:52,880 --> 00:09:59,440
+guess the Vore portion of the vrm features just five phases using on semi 4C 10n and
+
+106
+00:09:59,440 --> 00:10:05,720
+4C 06n discrete mosfets which isn't going to be enough to power a ryzen 9 processor
+
+107
+00:10:05,720 --> 00:10:11,519
+or really anything that us as much over 100 Watts for sustained load you're also getting
+
+108
+00:10:11,519 --> 00:10:18,839
+just two USB 3.2 gen 1 ports in the io panel while the other four are just the 2.0 spec
+
+109
+00:10:18,839 --> 00:10:25,920
+there's just a single m.2 port two dim slots and just a single PCI 3.0 * 1 slot complementing
+
+110
+00:10:25,920 --> 00:10:32,760
+the standard PCI 4.0 * 16 slot so it is an extremely basic motherboard that in some
+
+111
+00:10:32,760 --> 00:10:38,760
+ways even manages to lack the basics like storage expansion for example and another
+
+112
+00:10:38,760 --> 00:10:42,420
+new gigabyte b650 board is the b650
+
+113
+00:10:42,920 --> 00:10:48,200
+mcv2 and I'm not entirely sure who this model's designed for but I'm sure someone in
+
+114
+00:10:48,200 --> 00:10:52,399
+the comments will know and let me know if you do anyway it's an unusual looking board
+
+115
+00:10:52,399 --> 00:10:57,839
+that drops the standard 2.5 gigb Lan found on basically every other b650 motherboard
+
+116
+00:10:57,839 --> 00:11:05,160
+for the old school gigabit land you also get slow Wi-Fi 802.11 AC supporting transfer
+
+117
+00:11:05,160 --> 00:11:12,560
+speeds of up to 433 megabits per second but quite interestingly there are four PCI time
+
+118
+00:11:12,560 --> 00:11:17,560
+16 slots in total they're only the primary slot connected to the CPU is wide for time
+
+119
+00:11:17,560 --> 00:11:23,519
+16 bandwidth using the 4.0 spec the other three time 16 length slots are only wide for
+
+120
+00:11:23,519 --> 00:11:29,800
+times one bandwidth using the PCI 3.0 spec then for storage there's a pair of m.2 slots
+
+121
+00:11:29,800 --> 00:11:37,040
+one supports PCI 4.0 * 4 while the other is a PCI 3.0 * 2 then there is a third
+
+122
+00:11:37,040 --> 00:11:43,399
+m.2 but it's vertically mounted for some reason and only supports PCI 3.0 * 1 so it's
+
+123
+00:11:43,399 --> 00:11:49,440
+going to be of very limited usefulness the io also kind of sucks it's mostly loaded
+
+124
+00:11:49,440 --> 00:11:56,120
+with USB 2.0 ports there are half a dozen in total with just a single USB type-c 3.2
+
+125
+00:11:56,120 --> 00:12:03,440
+gen 1 Port and two USB 3.2 gen two type A ports when compared to the b650 m gaming
+
+126
+00:12:03,440 --> 00:12:09,959
+Wi-Fi you're again getting a five-phase vcor but this time with doubled up on semi 4C
+
+127
+00:12:09,959 --> 00:12:17,240
+06 and lowside mosfets though you do get just a single high side 4C 10n mosfet
+
+128
+00:12:17,240 --> 00:12:22,959
+per phase so a better vrm here but it's still not great and you only get a very small
+
+129
+00:12:22,959 --> 00:12:30,079
+heat sync yet another cheap gigabyte b650 board is the b650 m KY and
+
+130
+00:12:30,079 --> 00:12:35,079
+this one's been on the market for some time now and can currently be had for just $125
+
+131
+00:12:35,079 --> 00:12:39,560
+us at first glance this one looks a lot better than the two models that we've already
+
+132
+00:12:39,560 --> 00:12:45,440
+looked at gigabyte claims an8 phase vcore vrm there's four dim slots just two M do2s
+
+133
+00:12:45,440 --> 00:12:51,399
+and a single PCI * one slot complementing the standard PCI 4.0 * 16 slot connected to
+
+134
+00:12:51,399 --> 00:12:59,199
+the CPU the iio panel features just two USB 3.2 gen 1 ports with two 3.2 Gen 2 ports
+
+135
+00:12:59,199 --> 00:13:05,600
+one of which is a type c you do get 2.5 GB Lan but there's no Wi-fi option as for the
+
+136
+00:13:05,600 --> 00:13:12,760
+vcore vrm it's a 4 phase using doublers with on semi 4 C 06n on the low side and 4
+
+137
+00:13:12,760 --> 00:13:19,600
+c01 n mosfets on the high side so three more mosfet pairings than the B 650m gaming
+
+138
+00:13:19,600 --> 00:13:25,199
+Wi-Fi if the K does indeed end up being cheaper than the B 650m gaming Wi-Fi then I'm
+
+139
+00:13:25,199 --> 00:13:30,639
+not entirely sure why gigabyte released that board well other than money making it a
+
+140
+00:13:30,639 --> 00:13:38,040
+rather obvious cash grab then finally we have the b650 M D3 HP which appears
+
+141
+00:13:38,040 --> 00:13:45,320
+Mighty similar to the b650 MK and the price is also very similar at $120 us when compared
+
+142
+00:13:45,320 --> 00:13:51,160
+to the K the Q flash button on the io panel has been removed and there's no USB 3.2
+
+143
+00:13:51,160 --> 00:13:58,519
+Gen 2 ports either just 4 3.2 gen 1 ports there are still two m.2 slots but these secondary
+
+144
+00:13:58,519 --> 00:14:04,880
+slot connect to the chipset but it still supports PCI 4.0 * 4 the vrm has also been
+
+145
+00:14:04,880 --> 00:14:09,600
+downgraded to five phases for the Vore and this is the same configuration seen on the
+
+146
+00:14:09,600 --> 00:14:11,100
+b650
+
+147
+00:14:11,680 --> 00:14:18,680
+mcv2 so that means we have doubled up on semi 4 c06 and lowside mosfets with a single
+
+148
+00:14:18,680 --> 00:14:25,399
+high side 4 c10n per phase it's not a great looking board and for $120 us I suspect
+
+149
+00:14:25,399 --> 00:14:30,220
+there will be better b650 options so let's get into the test
+
+150
+00:14:31,130 --> 00:14:32,630
+[Music]
+
+151
+00:14:36,639 --> 00:14:42,160
+results for testing I'm using the height y70 touch tempered glass midtower case and
+
+152
+00:14:42,160 --> 00:14:49,120
+for cooling the Arctic liquid freezer 3 360 mm argb AIO then for recording temperatures
+
+153
+00:14:49,120 --> 00:14:52,800
+I'm using a digital thermometer with kype Thermo couples and I'll be reporting the peak
+
+154
+00:14:52,800 --> 00:14:58,079
+PCB temperature finally I'm not reporting delt T over ambient that I maintain a room
+
+155
+00:14:58,079 --> 00:15:03,639
+temperature of 21 ° and to ensure a constant ambient temperature a thermocouple is positioned
+
+156
+00:15:03,639 --> 00:15:09,880
+next to the test system as for stress testing I will be using the ryzen 9 7950 X and
+
+157
+00:15:09,880 --> 00:15:15,240
+for placing load on the CPU I will be using Center bench 2024 which was looped for an
+
+158
+00:15:15,240 --> 00:15:21,320
+hour at which point I'm reporting the maximum PCB temperature again recorded using kype
+
+159
+00:15:21,320 --> 00:15:26,399
+thermocouples now please note these results won't be comparable to past b650 results
+
+160
+00:15:26,399 --> 00:15:30,560
+for multiple reasons one being that we're using the latest aesa code so a completely
+
+161
+00:15:30,560 --> 00:15:35,800
+different bars revision there's also new hardware such as the case and Cooling and updated
+
+162
+00:15:35,800 --> 00:15:42,160
+software for generating the load so let's get into the results I've added in a few reference
+
+163
+00:15:42,160 --> 00:15:47,839
+points and one is the gigabyte b650 orus Elite ax it's a $200 board that performs very
+
+164
+00:15:47,839 --> 00:15:55,279
+well as a $200 board should we also have the gigabyte b650 M ds3h and the MSI b650
+
+165
+00:15:55,279 --> 00:16:01,000
+m-a Wi-Fi as they were amongst the best value ENT level BS from our previous testing
+
+166
+00:16:01,000 --> 00:16:08,120
+and today they cost $150 then of course we have the azrock b650 M hdv slm2 which still
+
+167
+00:16:08,120 --> 00:16:14,279
+costs $120 and is the best value entry level board in our opinion as you can see here
+
+168
+00:16:14,279 --> 00:16:21,399
+the b650 M hdv M2 peaked at 84° and passed our stress test with flying colors keeping
+
+169
+00:16:21,399 --> 00:16:29,040
+the 7950 X clocked at over 5.1 GHz for a 200 WT load and scoring a neat 2,1
+
+170
+00:16:29,040 --> 00:16:35,040
+4 points after a 10-minute Loop test so consider this to be the Benchmark for Budget
+
+171
+00:16:35,040 --> 00:16:42,519
+b650 boards and that being the case the new MSI models failed miserably the b650 m-b
+
+172
+00:16:42,519 --> 00:16:48,360
+is limited to a package power of just 90 wats while the b650 m-p it's not much better
+
+173
+00:16:48,360 --> 00:16:54,880
+at 135 Watts even with a heap of voltage sucked out of the 750x these boards still ran
+
+174
+00:16:54,880 --> 00:17:01,600
+at over 90° and with strict power limits heavily throttled the ryzen 9 part the b650
+
+175
+00:17:01,600 --> 00:17:09,199
+m-b saw an average clock frequency of just 3,980 MHz for a score of just 1,718
+
+176
+00:17:09,199 --> 00:17:15,799
+points while the higher power limit of the b650 m-p allowed for an average clock frequency
+
+177
+00:17:15,799 --> 00:17:22,880
+of 4,620 MHz boosting the score to 1,918 points this
+
+178
+00:17:22,880 --> 00:17:30,880
+means a part like the 7950 X will run over 20% faster on a board such as the b650 mdv
+
+179
+00:17:30,880 --> 00:17:38,000
+when compared to the b650 m-b and 10% faster than the- P so that means these new
+
+180
+00:17:38,000 --> 00:17:44,880
+MSI boards suck given they cost the same amount or even more than the hdv now the azck
+
+181
+00:17:44,880 --> 00:17:51,919
+b650 mpg lightning has a 165 W power limit in place but with some decent voltage tuning
+
+182
+00:17:51,919 --> 00:17:58,120
+it still produced reasonable results despite running at 95° so I've given it a pass
+
+183
+00:17:58,120 --> 00:18:02,159
+here I guess though you could technically fail it given the operating frequency was
+
+184
+00:18:02,159 --> 00:18:08,919
+reduced to 5,50 MHz about a 2% reduction when compared to the unrestricted boards so
+
+185
+00:18:08,919 --> 00:18:12,159
+it's certainly not a good product and again I'm not a fan of this model sharing its
+
+186
+00:18:12,159 --> 00:18:17,320
+name with the significantly better ATX version which ran without power limits and sorry
+
+187
+00:18:17,320 --> 00:18:20,179
+Peak vrm temperature of
+
+188
+00:18:20,200 --> 00:18:26,840
+71° next we have the gigabyte B 650m gaming WiFi and like the new budget MSI boards
+
+189
+00:18:26,840 --> 00:18:33,240
+this one is truly awful after an hour of load running the 750x it throttled down to
+
+190
+00:18:33,240 --> 00:18:39,760
+100 Watts Where It produced a score of just 1,384 points thanks to an average clock
+
+191
+00:18:39,760 --> 00:18:46,799
+frequency of just 3,415 MHz and to put that into perspective if you purchased the b650
+
+192
+00:18:46,799 --> 00:18:53,720
+M ds3h rather than the gaming Wi-Fi you'd be looking at almost 60% greater all core
+
+193
+00:18:53,720 --> 00:19:00,880
+performance with the 16 core ryzen processor meanwhile the B6 50m D3 HP wasn't much
+
+194
+00:19:00,880 --> 00:19:07,960
+better averaging 146 wats for a frequency of 3570 MHz and that resulted in a score of
+
+195
+00:19:07,960 --> 00:19:14,600
+just 1,411 points then we see that the newest budget board from azck also sucked the
+
+196
+00:19:14,600 --> 00:19:16,100
+b650
+
+197
+00:19:16,200 --> 00:19:23,240
+m-h m.2 plus it features a 165 W power limit but that turned out to be a nonissue
+
+198
+00:19:23,240 --> 00:19:28,000
+given the board could only average 122 Watts during our test resulting in an average
+
+199
+00:19:28,000 --> 00:19:35,640
+frequency of just 3,50 MHz and a score of 1,473 points
+
+200
+00:19:35,640 --> 00:19:41,080
+now that score is higher than the D3 HP despite a much lower average clock frequency
+
+201
+00:19:41,080 --> 00:19:45,120
+and this is because these boards handle throttling differently so the results won't
+
+202
+00:19:45,120 --> 00:19:50,240
+scale in a linear fashion and instead tend to end up a bit all over the place it really
+
+203
+00:19:50,240 --> 00:19:55,200
+depends on how broken the board is under these conditions and how handles being broken
+
+204
+00:19:55,200 --> 00:19:59,720
+some gently ease the frequency down while others bounce between the maximum possible
+
+205
+00:19:59,720 --> 00:20:06,120
+frequency they can handle at any given time and then Throttle Down as low as 544 MHz
+
+206
+00:20:06,120 --> 00:20:12,880
+for a quick break the Asus Prime b650 D plus failed our test previously running at over
+
+207
+00:20:12,880 --> 00:20:18,760
+100° and this update saw the board hit 112° resulting in some throttling for an average
+
+208
+00:20:18,760 --> 00:20:26,080
+frequency of 4,840 MHz and a score of 1,849 points so not good but much better
+
+209
+00:20:26,080 --> 00:20:31,400
+than most of the budget boards we've seen so far still Asus has done very poorly here
+
+210
+00:20:31,400 --> 00:20:37,440
+with their b650 range so much so that you have to spend $190 to get a board that works
+
+211
+00:20:37,440 --> 00:20:42,919
+well and I guess isn't trash and that means their first good board would be the tough
+
+212
+00:20:42,919 --> 00:20:50,440
+gaming b650 D WiFi another budget option from gigabyte is the b650 MK
+
+213
+00:20:50,440 --> 00:20:55,840
+and like most of the budget gigabyte b650 boards it stinks after an hour of load we
+
+214
+00:20:55,840 --> 00:21:02,960
+saw an average clock speed of just 4,3 20 MHz and a package power of 186 wat resulting
+
+215
+00:21:02,960 --> 00:21:10,120
+in a score of just 1,79 points they also have the b650 mcv2 which is the
+
+216
+00:21:10,120 --> 00:21:16,080
+worst b650 board we've come across yet and this model averaged just shy of 3 GHz for
+
+217
+00:21:16,080 --> 00:21:22,799
+a pathetic score of 1,120 points so this is a ryzen 5 bought if I've ever seen one but
+
+218
+00:21:22,799 --> 00:21:28,400
+of course you should just avoid it entirely here's a look at the 10-minute load results
+
+219
+00:21:28,400 --> 00:21:32,320
+with which were featured on the previous graph in text form but here we're taking a
+
+220
+00:21:32,320 --> 00:21:36,400
+look at the numbers in bar graph form and you can see just how much slower the boards
+
+221
+00:21:36,400 --> 00:21:42,840
+that failed our test R again the ASRock b650 MPG lightning is right on the edge of failure
+
+222
+00:21:42,840 --> 00:21:48,440
+and the performance from the b650 M Pro RS wasn't great either as the board couldn't
+
+223
+00:21:48,440 --> 00:21:55,919
+sustain 200 Watts but at least we saw sub 90° temperatures the b650 m- hdv
+
+224
+00:21:55,919 --> 00:22:01,880
+m.2 is impressive for a $120 Bo coming in just 5% slower than the best results you're
+
+225
+00:22:01,880 --> 00:22:07,600
+going to see for this processor which again isn't bad for a 10-minute stress test gigabytes
+
+226
+00:22:07,600 --> 00:22:13,679
+B 650m ds3h which has been a favorite of ours for some time now was again excellent
+
+227
+00:22:13,679 --> 00:22:19,640
+delivering Flag ship life performance for just $150 US sadly though most of these new
+
+228
+00:22:19,640 --> 00:22:25,480
+budget b650 boards are really bad and should be avoided as there are significantly better
+
+229
+00:22:25,480 --> 00:22:28,580
+options available for similar money
+
+230
+00:22:28,840 --> 00:22:33,279
+just on a final note this is why you want to avoid short tests when evaluating motherboard
+
+231
+00:22:33,279 --> 00:22:38,880
+performance a single pass from idle temperatures saw most of these bad boards produce
+
+232
+00:22:38,880 --> 00:22:45,880
+significantly better scores the gigabyte b650 MK for example it's 28% faster here as
+
+233
+00:22:45,880 --> 00:22:50,960
+the board never got hot enough from a single pass to throttle the CPU that said boards
+
+234
+00:22:50,960 --> 00:22:58,120
+such as the gigabyte b650 mcv2 ASRock b650 m-h m.2 plus and MSI
+
+235
+00:22:58,120 --> 00:23:05,279
+Pro b650 m-b are all so bad that we were even seeing significant performance degradation
+
+236
+00:23:05,279 --> 00:23:12,559
+from a single pass well that was a disappointing update to our AMD b650 testing
+
+237
+00:23:12,559 --> 00:23:18,760
+in fact it's downright horrible previously out of the over 30 b650 motherboards I tested
+
+238
+00:23:18,760 --> 00:23:22,880
+I found that there were just a few Asus boards that you should probably avoid the prime
+
+239
+00:23:22,880 --> 00:23:29,320
+b650 plus being one of them and that made the b650 range very consumer friendly as most
+
+240
+00:23:29,320 --> 00:23:34,799
+models were excellent ensuring that if you were to upgrade to a more powerful am5 processor
+
+241
+00:23:34,799 --> 00:23:40,880
+in the future you could do so knowing you had ample power delivery but that's all changed
+
+242
+00:23:40,880 --> 00:23:45,400
+now as these more recently released models are largely trash I really had high hopes
+
+243
+00:23:45,400 --> 00:23:51,200
+for these boards as well after all a year ago the azrock b650 M hdv proved to be an
+
+244
+00:23:51,200 --> 00:23:57,120
+excellent addition delivering decent performance for just $120 us yet out of these nine
+
+245
+00:23:57,120 --> 00:24:02,000
+new models just two of them weren't hot garbage and even those models which include
+
+246
+00:24:02,000 --> 00:24:09,159
+the azck b650 mpg lightning and b650 M Pro RS they weren't exactly amazing well
+
+247
+00:24:09,159 --> 00:24:15,440
+to be fair the b650 M Pro RS is decent especially given the $135 us asking price it
+
+248
+00:24:15,440 --> 00:24:21,640
+is cheaper than the ds3h while offering similar vrm thermals and performance the b650
+
+249
+00:24:21,640 --> 00:24:27,480
+mpg lightning on the other hand it sucked with its 155 W power limit and extremely high
+
+250
+00:24:27,480 --> 00:24:33,399
+operating temperatur again I also hate how it shares the same name with the ATX model
+
+251
+00:24:33,399 --> 00:24:38,520
+which is a significantly better product and although the matx version is much cheaper
+
+252
+00:24:38,520 --> 00:24:43,600
+it's still confusing and somewhat anti-consumer as for the rest of the boards though
+
+253
+00:24:43,600 --> 00:24:49,600
+there isn't too much more that needs to be said they're all bad the gigabyte b650 md3
+
+254
+00:24:49,600 --> 00:24:55,640
+HP as an example cost just $80 then I might go a bit easier on it but sadly none of
+
+255
+00:24:55,640 --> 00:25:01,000
+these boards appear to be particularly cheap they cost as much or more than the azck
+
+256
+00:25:01,000 --> 00:25:08,399
+b650 mdv and they're all significantly worse so they simply need not exist
+
+257
+00:25:08,399 --> 00:25:12,440
+now you might be thinking those boards would work well with a ryzen 5 or maybe even
+
+258
+00:25:12,440 --> 00:25:18,799
+a ryzen 7 part and that's probably true but one of the big draw cards of the am5 platform
+
+259
+00:25:18,799 --> 00:25:24,720
+is its upgradeability and while you might buy ryzen 77700 now and it might work on these
+
+260
+00:25:24,720 --> 00:25:29,240
+boards quite well there's a reasonable chance you could end up with a future generation
+
+261
+00:25:29,240 --> 00:25:34,679
+ryzen 9 processor so having the ability to upgrade to any am5 processor in the future
+
+262
+00:25:34,679 --> 00:25:39,080
+is obviously a good thing and especially if you don't have to pay a big premium to do
+
+263
+00:25:39,080 --> 00:25:44,440
+so and as I just pointed out there are already affordable boards such as the b650 M
+
+264
+00:25:44,440 --> 00:25:51,919
+hdv the ds3h or the b650 ma a WiFi from MSI that can handle ryen 9 processor
+
+265
+00:25:51,919 --> 00:25:57,399
+so obviously just buy one of those and as a side note I really don't like how board
+
+266
+00:25:57,399 --> 00:26:02,520
+makers can get away claiming CPU compatibility with CPUs that the board doesn't properly
+
+267
+00:26:02,520 --> 00:26:08,279
+support yes you can argue that technically the 750x works on these boards but you're
+
+268
+00:26:08,279 --> 00:26:14,080
+setting a pretty low bar on that one and it's far from consumer friendly Behavior worse
+
+269
+00:26:14,080 --> 00:26:19,159
+still not only is Asus MSI gigabyte and azck are all claiming ryzen 9 support on these
+
+270
+00:26:19,159 --> 00:26:24,480
+boards that failed our testing but they even go as far as to market the power delivery
+
+271
+00:26:24,480 --> 00:26:29,320
+of these boards as something impressive MSI for example on their product page for the
+
+272
+00:26:29,320 --> 00:26:36,399
+b650 m-p under the power solution section claim core boost technology combines msi's
+
+273
+00:26:36,399 --> 00:26:41,799
+premium layout and optimized power design which allows for faster and undistorted current
+
+274
+00:26:41,799 --> 00:26:48,600
+delivery to the CPU at pinpoint Precision not only supporting multicore CPU also creating
+
+275
+00:26:48,600 --> 00:26:51,340
+perfect conditions for your CPU
+
+276
+00:26:51,360 --> 00:26:58,240
+overclocking oh really MSI you can overclock on the b650 MP under perfect condition
+
+277
+00:26:58,240 --> 00:27:05,600
+itions no less what a load of rubbish but it's not just MSI at the very top of the b650
+
+278
+00:27:05,600 --> 00:27:11,440
+M gaming Wi-Fi product page gigabyte states that the board packs unparalleled performance
+
+279
+00:27:11,440 --> 00:27:17,600
+through its 5 plus 2 plus2 phases digital vrm solution they then go on to elaborate
+
+280
+00:27:17,600 --> 00:27:23,440
+by saying their vrm is and I quote designed to support amd's New Generation CPUs by
+
+281
+00:27:23,440 --> 00:27:28,399
+offering incredible Precision in delivering power to the motherboard's most power hungry
+
+282
+00:27:28,399 --> 00:27:33,200
+and energy sensitive components as well as delivering enhanced system performance and
+
+283
+00:27:33,200 --> 00:27:38,679
+ultimate Hardware scalability so a lot of Fairly typical marketing BS there but at least
+
+284
+00:27:38,679 --> 00:27:44,419
+they're not claiming perfect conditions for CPU overclocking I guess the azrock b650
+
+285
+00:27:44,480 --> 00:27:52,279
+m-h m.2 plus product page starts by explaining the board features an optimized vrm design
+
+286
+00:27:52,279 --> 00:27:56,320
+not sure what they mean by that other than it's optimized to save azrock as much money
+
+287
+00:27:56,320 --> 00:28:03,240
+as possible they also claim it's optimized for the AMD Verizon 7000 x3d series processors
+
+288
+00:28:03,240 --> 00:28:09,080
+so I assume that means the 7950 x3d and finally Asus they claim on their product page
+
+289
+00:28:09,080 --> 00:28:15,960
+that the prime b650 plus and I quote stable power is essential to extract every last
+
+290
+00:28:15,960 --> 00:28:22,559
+bit of performance out of AMD processors the prime b650 plus is geared to cater to the
+
+291
+00:28:22,559 --> 00:28:28,240
+demands of these High Core count CPUs I guess someone forgot to tell the marketing department
+
+292
+00:28:28,240 --> 00:28:34,799
+at Asus the prime b650 plus can't actually get the last bit of performance out of all
+
+293
+00:28:34,799 --> 00:28:37,179
+AMD processes
+
+294
+00:28:37,320 --> 00:28:42,039
+whoopsie anyway feel like I'm wasting my breath at this point this has been a major
+
+295
+00:28:42,039 --> 00:28:46,880
+issue for Intel motherboards for years now I've called it out in at least a dozen videos
+
+296
+00:28:46,880 --> 00:28:51,360
+but nothing seems to change and I suppose without consumer push back board makers will
+
+297
+00:28:51,360 --> 00:28:56,440
+continue to keep quietly releasing boards like what we've seen here claiming stuff that
+
+298
+00:28:56,440 --> 00:29:01,360
+the boards simply can't do with compatibility for stuff like 170 WT chips that they
+
+299
+00:29:01,360 --> 00:29:06,960
+don't fully support at least in this example though you now know which b650 boards that
+
+300
+00:29:06,960 --> 00:29:12,240
+you should buy and which ones should be avoided and with that I'm going to end this
+
+301
+00:29:12,240 --> 00:29:17,120
+video If you enjoyed this update this updated b650 testing then please do give it a
+
+302
+00:29:17,120 --> 00:29:21,799
+like it was a heap of work and we've invested a lot of time testing b650 motherboards
+
+303
+00:29:21,799 --> 00:29:26,720
+to date but because these boards support well should support multiple future generations
+
+304
+00:29:26,720 --> 00:29:33,200
+of CPUs getting a good one now could uh prove to be very beneficial down the track anyway
+
+305
+00:29:33,200 --> 00:29:37,360
+like subscribe do that stuff we have float plane patreon signing up to those gives you
+
+306
+00:29:37,360 --> 00:29:41,880
+access to our exclusive Discord server monthly live streams q&as and behind the scenes
+
+307
+00:29:41,880 --> 00:29:47,220
+content but other than that I'm your host Steve thanks for watching
+
+308
+00:29:49,160 --> 00:29:50,660
+[Music]
+
+309
+00:30:01,130 --> 00:30:02,630
+[Music]
+
