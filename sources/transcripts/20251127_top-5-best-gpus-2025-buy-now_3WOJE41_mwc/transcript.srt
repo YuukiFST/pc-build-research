@@ -1,0 +1,756 @@
+1
+00:00:05,480 --> 00:00:06,600
+Welcome back to Hardware Unboxed.
+
+2
+00:00:06,600 --> 00:00:11,560
+Today we're wrapping up 2025 by going over the current GPU market from top to bottom
+
+3
+00:00:11,560 --> 00:00:13,480
+to give you our picks at each price point.
+
+4
+00:00:13,480 --> 00:00:17,960
+There is a lot of GPUs to go over, but before we get into it, today's sponsor spot is
+
+5
+00:00:17,960 --> 00:00:22,280
+brought to you by Wolf Box and their Megaflow handheld turbo fans.
+
+6
+00:00:22,280 --> 00:00:25,460
+The Megaflow 100 features a 150,000
+
+7
+00:00:25,880 --> 00:00:32,119
+RPM brushless motor that enables a wind speed of 45 m per second and offers up to 100
+
+8
+00:00:32,119 --> 00:00:37,120
+minutes of run time. This makes it ideal for heavy-duty tasks like cleaning your PC,
+
+9
+00:00:37,120 --> 00:00:41,080
+while still being capable of easier jobs with variable speed control.
+
+10
+00:00:41,080 --> 00:00:45,560
+There's also the Megaflow 50, a more budget-friendly option that still packs impressive
+
+11
+00:00:45,560 --> 00:00:47,940
+power with a 110,000
+
+12
+00:00:48,040 --> 00:00:53,560
+RPM motor, three speed settings, and up to 240 minutes of run time.
+
+13
+00:00:53,560 --> 00:00:58,480
+Both models come with a handful of attachments and are charged via USB Type-C for maximum
+
+14
+00:00:58,480 --> 00:01:03,580
+convenience. So, for more information, please check the link in the video description.
+
+15
+00:01:03,840 --> 00:01:07,800
+Okay, so let's start with the most affordable options and work our way up to the most
+
+16
+00:01:07,800 --> 00:01:12,480
+expensive. And the good news is most current generation GPUs have finally hit their
+
+17
+00:01:12,480 --> 00:01:17,960
+MSRPs, meaning pricing and availability is about as good as it's been for at least a
+
+18
+00:01:17,960 --> 00:01:22,960
+year now. Of course, DRAM pricing sucks and the current generation isn't nearly as good
+
+19
+00:01:22,960 --> 00:01:27,600
+as we'd hoped for, but hey, at least you can now buy them at the advertised prices,
+
+20
+00:01:27,600 --> 00:01:32,140
+so let's wrap up 2025's GPU market.
+
+21
+00:01:33,666 --> 00:01:35,166
+>> [music]
+
+22
+00:01:42,181 --> 00:01:46,000
+[music] >> We'll start with the most affordable discrete GPU options and there are a
+
+23
+00:01:46,000 --> 00:01:50,680
+few choices here, though sadly none of them are particularly good, all with glaring
+
+24
+00:01:50,680 --> 00:01:56,680
+issues. The cheapest currently available options include the RTX 3050 6 GB for $180,
+
+25
+00:01:56,680 --> 00:01:59,440
+complete garbage that one, so we can just skip right over it.
+
+26
+00:01:59,440 --> 00:02:05,540
+And even worse is somehow AMD's Radeon RX 6500 XT 4 GB for $210.
+
+27
+00:02:05,640 --> 00:02:08,420
+That thing is a true abomination.
+
+28
+00:02:08,479 --> 00:02:13,840
+Things start to recover in a big way with Intel's Arc B570, not the fastest thing out
+
+29
+00:02:13,840 --> 00:02:18,640
+there, but at $210 US it's cheap and you get 10 GB of VRAM.
+
+30
+00:02:18,640 --> 00:02:23,640
+The RX 7600 is still getting around for $240, but I'd skip that because the B580 for
+
+31
+00:02:23,640 --> 00:02:28,900
+$250 US is a much better deal and we're now getting to the real contenders.
+
+32
+00:02:28,920 --> 00:02:34,800
+Another old, but still viable option is the RTX 3060 for $250, the same price as the
+
+33
+00:02:34,800 --> 00:02:41,260
+RTX 5050. And then we have the slightly discounted RTX 5060 at $280,
+
+34
+00:02:41,320 --> 00:02:46,840
+while the RX 9060 XT 8 GB can be had for $280 as well.
+
+35
+00:02:46,840 --> 00:02:52,760
+Now, the B580 is on average around 15% faster than the B570 and it has an extra 2 GB
+
+36
+00:02:52,760 --> 00:02:58,160
+of VRAM, but currently it costs almost 20% more, so either option is viable in my opinion.
+
+37
+00:02:58,160 --> 00:03:01,480
+Personally though, I'd purchase the B580 for $40 more.
+
+38
+00:03:01,480 --> 00:03:08,060
+It's a solid offering at $250 and much better than the RX 7600 and RTX 3060.
+
+39
+00:03:08,400 --> 00:03:13,120
+It's also considerably better than the RTX 5050, delivering similar performance to the
+
+40
+00:03:13,120 --> 00:03:15,060
+RTX 5060.
+
+41
+00:03:15,280 --> 00:03:21,520
+The RTX 5060 though is trumped by the 9060 XT 8 GB with the Radeon GPU around 15 to
+
+42
+00:03:21,520 --> 00:03:26,360
+20% faster than the B580, while costing just 12% more.
+
+43
+00:03:26,360 --> 00:03:30,160
+But it has less VRAM, though FSR 4 is impressive.
+
+44
+00:03:30,160 --> 00:03:36,680
+So, when it all boils down to it, the 9060 XT 8 GB is probably the best value sub-$300
+
+45
+00:03:36,680 --> 00:03:42,100
+US product, but the B580 is also very good and certainly a viable alternative.
+
+46
+00:03:42,120 --> 00:03:46,720
+As important as VRAM is and as much as we personally hate AMD and Nvidia still selling
+
+47
+00:03:46,720 --> 00:03:52,240
+current generation discrete GPUs with just 8 GB of VRAM, it's not absolutely everything.
+
+48
+00:03:52,240 --> 00:03:58,040
+If the 9060 XT 8 GB say only matched the performance of the B580 and lacked superior
+
+49
+00:03:58,040 --> 00:04:00,800
+upscaling, then we wouldn't bother with it.
+
+50
+00:04:00,800 --> 00:04:04,780
+But as it stands, it is generally a good bit faster.
+
+51
+00:04:06,937 --> 00:04:08,437
+>> [music]
+
+52
+00:04:16,720 --> 00:04:20,880
+>> Stepping up to the $300 price range, there aren't that many options right now.
+
+53
+00:04:20,880 --> 00:04:26,920
+In fact, there's really just two viable options, the Radeon RX 9060 XT 16 GB or GeForce
+
+54
+00:04:26,920 --> 00:04:34,120
+RTX 5060 Ti 16 GB. Both of course have 16 GB of VRAM, though both have a stinky
+
+55
+00:04:34,120 --> 00:04:38,720
+8 GB version under the exact same name, proving once again that both AMD and Nvidia
+
+56
+00:04:38,720 --> 00:04:41,480
+suck and don't care about you consumers.
+
+57
+00:04:41,480 --> 00:04:46,040
+Moving on from that sad realization though, we have to pick which of these GPUs is the
+
+58
+00:04:46,040 --> 00:04:52,720
+best choice. The 9060 XT is the cheaper of the two, coming in at $350 US, whereas the
+
+59
+00:04:52,720 --> 00:04:58,880
+5060 Ti currently commands an $80 US premium, coming in at $430 US.
+
+60
+00:04:58,880 --> 00:05:03,600
+That makes the 5060 Ti 23% more expensive and based on our most recent testing, it's
+
+61
+00:05:03,600 --> 00:05:11,800
+around 9% faster either at native 1440p or with upscaling, so FSR 4 versus DLSS 4.
+
+62
+00:05:11,800 --> 00:05:16,000
+Based on all of that, the Radeon GPU is the better value choice in our opinion, offering
+
+63
+00:05:16,000 --> 00:05:20,960
+a similar cost per frame with similar upscaling quality when FSR 4 is supported.
+
+64
+00:05:20,960 --> 00:05:25,640
+The 5060 Ti is technically better at heavy ray tracing, but it's also so poor when it
+
+65
+00:05:25,640 --> 00:05:31,000
+comes to heavy ray tracing that it only wins by a technicality and nothing more.
+
+66
+00:05:31,000 --> 00:05:34,800
+And that means for usable levels of ray tracing, there is very little difference between
+
+67
+00:05:34,800 --> 00:05:37,840
+the two. So, all said and done, they are quite similar.
+
+68
+00:05:37,840 --> 00:05:42,440
+The 9060 XT is just available at a much lower price point, affording it a better cost
+
+69
+00:05:42,440 --> 00:05:47,260
+per frame ratio and therefore making it the number one pick in the $300
+
+70
+00:05:47,480 --> 00:05:49,620
+US price range.
+
+71
+00:05:51,083 --> 00:05:52,583
+>> [music]
+
+72
+00:05:59,599 --> 00:06:06,520
+[music] >> Now, in the $500 price range, we have two options, the Radeon RX 9070 or
+
+73
+00:06:06,520 --> 00:06:10,480
+GeForce RTX 5070. And this is a tough category.
+
+74
+00:06:10,480 --> 00:06:14,760
+Currently both are priced at $540 US, so you're looking at pretty much the same price
+
+75
+00:06:14,760 --> 00:06:20,000
+point or very close to, though of course pricing does vary from one region to the next,
+
+76
+00:06:20,000 --> 00:06:25,840
+so be sure to check out our monthly GPU pricing guides, which cover 10 key regions.
+
+77
+00:06:25,840 --> 00:06:30,760
+For context, our recent 23 game benchmark comparing these two GPUs found that on average,
+
+78
+00:06:30,760 --> 00:06:36,560
+the RX 9070 was 13% faster when comparing performance at 1440p, whether that be native
+
+79
+00:06:36,560 --> 00:06:41,600
+or upscaled performance. So, in terms of cost per frame at current pricing, the RX 9070
+
+80
+00:06:41,600 --> 00:06:45,640
+is offering the most value, but there is a little bit more to this match-up.
+
+81
+00:06:45,640 --> 00:06:50,800
+The 9070 for example has 16 GB of VRAM, which we consider to be the minimum now when
+
+82
+00:06:50,800 --> 00:06:53,640
+spending over $400 US on a GPU.
+
+83
+00:06:53,640 --> 00:06:58,200
+And sadly, the RTX 5070 only comes with 12 GB.
+
+84
+00:06:58,200 --> 00:07:03,000
+That said, the RTX 5070 has slightly superior upscaling quality and game support with
+
+85
+00:07:03,000 --> 00:07:08,080
+DLSS 4 versus FSR 4. And when those latest upscaling techniques aren't available, it's
+
+86
+00:07:08,080 --> 00:07:13,880
+an easy win for GeForce as DLSS 2 and 3 are far superior to FSR 2 and 3, especially
+
+87
+00:07:13,880 --> 00:07:17,220
+at resolutions you're likely to use, such as 1440p.
+
+88
+00:07:17,640 --> 00:07:22,320
+The RTX 5070 is also faster in heavy ray tracing games, especially those that use path
+
+89
+00:07:22,320 --> 00:07:27,480
+tracing. Though it has to be said, the RTX 5070 isn't exactly impressive in heavy RT
+
+90
+00:07:27,480 --> 00:07:32,720
+titles. And once again, the 12 GB VRAM capacity is becoming a problem here, so I wouldn't
+
+91
+00:07:32,720 --> 00:07:35,800
+say this is a huge strength of the 5070.
+
+92
+00:07:35,800 --> 00:07:40,640
+At the end of the day, the RTX 5070 and RX 9070 are very evenly matched, so again it
+
+93
+00:07:40,640 --> 00:07:44,320
+will come down to pricing and availability in your region.
+
+94
+00:07:44,320 --> 00:07:49,440
+My personal preference would be for the Radeon RX 9070 for no other reason than it has
+
+95
+00:07:49,440 --> 00:07:54,600
+16 GB of VRAM. And the assumption here being that whichever one of these I end up picking,
+
+96
+00:07:54,600 --> 00:07:58,800
+I am going to keep it for at least the next four years and I suspect the Radeon GPU
+
+97
+00:07:58,800 --> 00:08:01,520
+will age better due to that extra VRAM.
+
+98
+00:08:01,520 --> 00:08:05,680
+And with no real differences between the two right now, that's a safe enough bet for
+
+99
+00:08:05,680 --> 00:08:07,180
+me.
+
+100
+00:08:08,635 --> 00:08:10,135
+>> [music]
+
+101
+00:08:17,150 --> 00:08:18,650
+[music]
+
+102
+00:08:18,720 --> 00:08:22,920
+>> Now, the next tier has quite a large price discrepancy between the competing parts,
+
+103
+00:08:22,920 --> 00:08:29,520
+and that's [music] because by some miracle, the Radeon RX 9070 XT has hit its MSRP,
+
+104
+00:08:29,520 --> 00:08:31,120
+at least at the time of making this video.
+
+105
+00:08:31,120 --> 00:08:36,919
+AMD has warned that GPU pricing will increase soon, so if you want a GPU and in particular
+
+106
+00:08:36,919 --> 00:08:41,120
+a 9070 XT, I recommend you snap one up right now.
+
+107
+00:08:41,120 --> 00:08:46,560
+The good news is $600 US is an amazing price for this product, at least based on current
+
+108
+00:08:46,560 --> 00:08:51,960
+generation pricing. And $600 US is of course the advertised MSRP for this part.
+
+109
+00:08:51,960 --> 00:08:55,720
+It's just taken some eight months since release to get back to it.
+
+110
+00:08:55,720 --> 00:09:01,680
+So, as it stands right now, you're looking at having to spend 25% more for the RTX 5070
+
+111
+00:09:01,680 --> 00:09:07,520
+Ti and the GeForce GPU simply isn't worth the price premium, not even close.
+
+112
+00:09:07,520 --> 00:09:10,080
+In terms of performance, they're very similar overall.
+
+113
+00:09:10,080 --> 00:09:15,200
+The RTX 5070 Ti does have the edge for heavy ray tracing titles, but as we found recently,
+
+114
+00:09:15,200 --> 00:09:19,640
+RT performance doesn't unanimously favor the GeForce GPU.
+
+115
+00:09:19,640 --> 00:09:24,560
+Both models feature 16 GB of VRAM, both are very power efficient, both support high-quality
+
+116
+00:09:24,560 --> 00:09:29,360
+upscaling techniques, so given all of that, as the pricing currently stands, this one
+
+117
+00:09:29,360 --> 00:09:34,940
+is a very easy pick for me, the Radeon RX 9070 XT all day.
+
+118
+00:09:36,406 --> 00:09:37,906
+>> [music]
+
+119
+00:09:44,266 --> 00:09:45,766
+[music]
+
+120
+00:09:46,720 --> 00:09:51,040
+>> Probably the dumbest GPU to come out of this generation, certainly the dumbest high-end
+
+121
+00:09:51,040 --> 00:09:54,920
+GPU, would have to be the GeForce RTX 5080.
+
+122
+00:09:54,920 --> 00:10:00,520
+Nvidia set the MSRP at $1,000 US and you can currently get one for that price, but really
+
+123
+00:10:00,520 --> 00:10:07,960
+why would you? That is a 33% premium over the RTX 5070 Ti for a mere 15%
+
+124
+00:10:07,960 --> 00:10:13,000
+performance increase. And worse still, it's nearly 70% more expensive than the Radeon
+
+125
+00:10:13,000 --> 00:10:18,480
+RX 970 XT for less than a 20% performance improvement.
+
+126
+00:10:18,480 --> 00:10:23,000
+So then, the RTX 5080 has never been a good high-end GPU.
+
+127
+00:10:23,000 --> 00:10:27,680
+People simply bought them because the RTX 5070 Ti was also overpriced or because of
+
+128
+00:10:27,680 --> 00:10:32,040
+the name. The GeForce 80 series from Nvidia has typically been a bit special, but the
+
+129
+00:10:32,040 --> 00:10:35,140
+5080 has certainly sullied that reputation.
+
+130
+00:10:35,320 --> 00:10:40,040
+That means the only high-end GPU from this generation worth getting excited about, at
+
+131
+00:10:40,040 --> 00:10:45,560
+least in terms of performance, is the mighty GeForce RTX 5090, but it's really only
+
+132
+00:10:45,560 --> 00:10:49,200
+worth getting excited about if you have cash to burn.
+
+133
+00:10:49,200 --> 00:10:55,280
+With an MSRP of $2,000 US, that's really a dream price for this model, as it's almost
+
+134
+00:10:55,280 --> 00:10:57,040
+always been priced well above that.
+
+135
+00:10:57,040 --> 00:11:01,220
+And even today, the cheapest models are still up around $2,800,
+
+136
+00:11:01,440 --> 00:11:04,360
+but most are even well above that.
+
+137
+00:11:04,360 --> 00:11:09,200
+That's it, really. The RTX 5090 is the best of the best, and sadly, there is nothing
+
+138
+00:11:09,200 --> 00:11:11,040
+AMD has that can challenge it.
+
+139
+00:11:11,040 --> 00:11:14,160
+So as usual, Nvidia wins this category by default.
+
+140
+00:11:14,160 --> 00:11:18,640
+And that's going to do it for our final best of GPUs video of 2025.
+
+141
+00:11:18,640 --> 00:11:22,080
+This installment of the series was far more enjoyable than the previous version I made
+
+142
+00:11:22,080 --> 00:11:27,000
+in late 2024, where we were in desperate need of a new generation.
+
+143
+00:11:27,000 --> 00:11:30,880
+This current generation has been, in a way, very disappointing, but there have been
+
+144
+00:11:30,880 --> 00:11:35,040
+some bright spots. The budget end of the market has improved more than what we've seen
+
+145
+00:11:35,040 --> 00:11:40,720
+in previous generations, and that's in spite of the 8 GB VRAM curse that AMD and Nvidia
+
+146
+00:11:40,720 --> 00:11:47,080
+has cast on gamers. The Arc A580 finally hitting $250 and being readily available at
+
+147
+00:11:47,080 --> 00:11:50,680
+that price is some good news, and I think we can say it's better late than never on
+
+148
+00:11:50,680 --> 00:11:57,640
+that one. The 8 GB 960 XT selling below MSRP is also some good news, but the real bright
+
+149
+00:11:57,640 --> 00:12:03,020
+spot here for budget gamers is the 16 GB 960 XT for $350.
+
+150
+00:12:03,120 --> 00:12:06,800
+And yeah, it's a bit more expensive than past models, but when you adjust for inflation,
+
+151
+00:12:06,800 --> 00:12:11,880
+it's a pretty solid deal when compared to the past much-loved models.
+
+152
+00:12:11,880 --> 00:12:17,360
+The 970 XT hitting $600 is probably the best news out of all of this, and by current
+
+153
+00:12:17,360 --> 00:12:20,480
+generation standards, that really is an amazing buy.
+
+154
+00:12:20,480 --> 00:12:24,240
+Of course, in the grand scheme of things, it is only single digits faster than the previous
+
+155
+00:12:24,240 --> 00:12:30,600
+generation RTX 4070 Ti Super, and both pack 16 GB of VRAM, and that particular GeForce
+
+156
+00:12:30,600 --> 00:12:35,000
+GPU was released back in January of 2024 for $800 US.
+
+157
+00:12:35,000 --> 00:12:38,880
+So, it's a 25% discount after almost 2 years.
+
+158
+00:12:38,880 --> 00:12:43,120
+Uh certainly not terrible, but you know, it's not amazing, either.
+
+159
+00:12:43,120 --> 00:12:47,120
+All of that said, though, it sounds as though this might be as good as things are going
+
+160
+00:12:47,120 --> 00:12:52,600
+to get for a while. We've just seen DRAM pricing skyrocket due to demand from AI companies,
+
+161
+00:12:52,600 --> 00:12:58,400
+and AMD has just announced internally that this will affect pricing for future GPU shipments,
+
+162
+00:12:58,400 --> 00:13:01,400
+meaning prices of all graphics cards are set to rise.
+
+163
+00:13:01,400 --> 00:13:06,920
+So, if you've been holding out for a part like a 970 XT to hit MSRP, I'd suggest you
+
+164
+00:13:06,920 --> 00:13:10,400
+wait no longer. It doesn't sound like they're getting any cheaper, and instead, the
+
+165
+00:13:10,400 --> 00:13:12,720
+opposite is likely to happen.
+
+166
+00:13:12,720 --> 00:13:16,640
+There's been plenty of challenges for PC builders over the past few years, and sadly,
+
+167
+00:13:16,640 --> 00:13:18,960
+things only look to be getting worse.
+
+168
+00:13:18,960 --> 00:13:24,080
+Whereas historically, we've warned you about buying something right now because in the
+
+169
+00:13:24,080 --> 00:13:27,680
+coming months, there'd be a new generation or some new thing being released that'll
+
+170
+00:13:27,680 --> 00:13:32,760
+either discount existing hardware or offer you, you know, more performance at a similar
+
+171
+00:13:32,760 --> 00:13:37,200
+price point. But as things stand right now, we really do suggest that if you have the
+
+172
+00:13:37,200 --> 00:13:41,560
+money and you're in need of an upgrade, you just go ahead and get it done now because,
+
+173
+00:13:41,560 --> 00:13:46,640
+yeah, there are some warning signs out there that it's only going to get worse, and
+
+174
+00:13:46,640 --> 00:13:51,360
+you'd hate to um miss MSRP graphics cards, even if you do have to pay a bit more for
+
+175
+00:13:51,360 --> 00:13:55,680
+your DDR5 memory, for example, if you're doing a full system build or upgrade or whatever
+
+176
+00:13:55,680 --> 00:13:59,160
+it may be. Anyway, all I can really say is good luck shopping.
+
+177
+00:13:59,160 --> 00:14:02,240
+Hopefully, you get what you're after, and you have a lot of fun gaming on it.
+
+178
+00:14:02,240 --> 00:14:05,440
+But that is going to do it for this video, so if you liked it, you know what to do.
+
+179
+00:14:05,440 --> 00:14:09,760
+Subscribe for more content. We also have the join button or Patreon if you want to get
+
+180
+00:14:09,760 --> 00:14:14,839
+some uh great Hardware Unboxed access to stuff like our exclusive Discord server for
+
+181
+00:14:14,839 --> 00:14:17,959
+members only. We do a monthly live stream for members only.
+
+182
+00:14:17,959 --> 00:14:20,400
+Uh there's behind-the-scenes content, Q&A stuff.
+
+183
+00:14:20,400 --> 00:14:23,680
+There's a lot of cool things there, so check that out if you're interested, but if not,
+
+184
+00:14:23,680 --> 00:14:26,920
+that's perfectly fine. And I would like to thank you for watching this video.
+
+185
+00:14:26,920 --> 00:14:28,000
+I'm your host, [music] Steve.
+
+186
+00:14:28,000 --> 00:14:30,060
+See you again next time.
+
+187
+00:14:32,470 --> 00:14:33,970
+>> [music]
+
+188
+00:14:37,055 --> 00:14:38,555
+[music]
+
+189
+00:14:42,950 --> 00:14:44,450
+[music]
+

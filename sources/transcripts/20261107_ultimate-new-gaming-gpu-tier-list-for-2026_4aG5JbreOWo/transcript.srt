@@ -1,0 +1,6264 @@
+1
+00:00:00,080 --> 00:00:05,759
+Hello and welcome to the Skyville channel and today let's go ahead and cover all of
+
+2
+00:00:05,759 --> 00:00:11,040
+the best and worst graphics cards you can buy and rank them in a tier list.
+
+3
+00:00:11,040 --> 00:00:13,759
+There are a bunch of graphics cards out there.
+
+4
+00:00:13,759 --> 00:00:18,240
+So many it may feel overwhelming with the sheer amount of options you can pick for your
+
+5
+00:00:18,240 --> 00:00:23,760
+gaming PC build. So my goal in this video is to dumb it all down into a fun tier list,
+
+6
+00:00:23,760 --> 00:00:28,800
+ranking the best graphics cards from S tier down to the worst being F tier.
+
+7
+00:00:28,800 --> 00:00:32,480
+So, here are the table of contents you're welcome to check out for this video if you
+
+8
+00:00:32,480 --> 00:00:36,960
+want to skip to any section. But I highly suggest you sit through the entire video so
+
+9
+00:00:36,960 --> 00:00:40,559
+you learn everything there is to know about graphics cards.
+
+10
+00:00:40,559 --> 00:00:44,320
+But I get it, this is a long video, and if it is, feel free to add it to your watch
+
+11
+00:00:44,320 --> 00:00:46,719
+later and then pick up on it when you have the time.
+
+12
+00:00:46,719 --> 00:00:51,840
+But if you did want to skip this video, then I do have my own website called gpus.gg,
+
+13
+00:00:51,840 --> 00:00:56,559
+GG, which you can play around with with the various filters, tags, price sliders, and
+
+14
+00:00:56,559 --> 00:01:01,520
+find the right graphics card based off your needs straight away with a few clicks.
+
+15
+00:01:01,520 --> 00:01:04,799
+That's a really quick website for just finding the right graphics card for your needs.
+
+16
+00:01:04,799 --> 00:01:08,799
+So, that'll be linked in the description down below if you want to check it out, along
+
+17
+00:01:08,799 --> 00:01:13,520
+with every other graphics card I'll be ranking in this video if you eventually find
+
+18
+00:01:13,520 --> 00:01:15,520
+the one that you like the most.
+
+19
+00:01:15,520 --> 00:01:19,840
+Also, I want to help out as many PC gamers make the right decision for their next graphics
+
+20
+00:01:19,840 --> 00:01:24,640
+card purchase. So, if you feel inclined to, a like would greatly help out this video
+
+21
+00:01:24,640 --> 00:01:29,360
+in the YouTube algorithm, so we make sure more PC gamers make smarter decisions when
+
+22
+00:01:29,360 --> 00:01:32,479
+it comes to their graphics cards versus poorer ones.
+
+23
+00:01:32,479 --> 00:01:36,479
+So, a like goes a long way. So, with all that said, we're going to cover our ground
+
+24
+00:01:36,479 --> 00:01:41,280
+rules for this tier list video right after a word from our sponsor.
+
+25
+00:01:41,280 --> 00:01:46,000
+Working across time zones at tech events usually leads to the panic of finding local
+
+26
+00:01:46,000 --> 00:01:50,799
+Wi-Fi or getting locked out of accounts because two-factor SMS will not work on a local
+
+27
+00:01:50,799 --> 00:01:55,281
+SIM. So today's sponsor solves that with Ultra Plan by Holofly.
+
+28
+00:01:55,281 --> 00:01:59,680
+[music] It is a monthly eim plan that renews until cancelled, delivering unlimited data,
+
+29
+00:01:59,680 --> 00:02:04,799
+flight and luggage protection, 24/7 medical and mental health support wherever you go.
+
+30
+00:02:04,799 --> 00:02:09,039
+Ultra keeps things simple by keeping you connected when you need it, letting you hotspot
+
+31
+00:02:09,039 --> 00:02:13,599
+your laptop and tablet right off the plane in over 160 destinations.
+
+32
+00:02:13,599 --> 00:02:17,760
+It is also reliable because if something goes wrong with your flight, it does not fall
+
+33
+00:02:17,760 --> 00:02:23,440
+on you. You get fully managed flight claims and luggage protection with fast €150 payout
+
+34
+00:02:23,440 --> 00:02:26,800
+within 24 hours if your checked bag goes missing.
+
+35
+00:02:26,800 --> 00:02:29,440
+Most importantly, Ultra is always there.
+
+36
+00:02:29,440 --> 00:02:32,000
+When something happens like getting a fever at 11 p.m.
+
+37
+00:02:32,000 --> 00:02:36,560
+in an unfamiliar city, a real person answers via their 247 medical chat.
+
+38
+00:02:36,560 --> 00:02:40,080
+You even get unlimited video sessions with psychologists, nutritionists, and trainers
+
+39
+00:02:40,080 --> 00:02:42,720
+to stay healthy on the road. Keep exploring.
+
+40
+00:02:42,720 --> 00:02:47,440
+Ultra plan is with you. Click the link in the description and use my promo code on screen
+
+41
+00:02:47,440 --> 00:02:52,160
+for a 10% discount on Holofi plans for your first 12 months.
+
+42
+00:02:52,160 --> 00:02:57,280
+So, rule number one, we are only covering brand new graphics cards that have released
+
+43
+00:02:57,280 --> 00:03:04,400
+since 2025. So everything that is Nvidia RTX 5000, AMD Radeon RX 9000
+
+44
+00:03:04,400 --> 00:03:09,440
+and Nvidia ARC B series. So anything that's been new and is still being made.
+
+45
+00:03:09,440 --> 00:03:14,239
+So if your GPU does not show up in this tier list, that is because it is no longer being
+
+46
+00:03:14,239 --> 00:03:18,319
+made brand new and I therefore consider it a used graphics card.
+
+47
+00:03:18,319 --> 00:03:22,879
+So if you wanted to see how that stacks up, I do have a used GPU tier list video you
+
+48
+00:03:22,879 --> 00:03:25,760
+are welcome to check out linked in the description down below.
+
+49
+00:03:25,760 --> 00:03:29,680
+And then rule number two, if you are not subscribed to the Scatterville channel, then
+
+50
+00:03:29,680 --> 00:03:35,040
+what are you doing? Because if we hit 600,000 subscribers, by the end of the year, I
+
+51
+00:03:35,040 --> 00:03:37,980
+will repaste my 9950X3D
+
+52
+00:03:38,000 --> 00:03:39,819
+with Nutella.
+
+53
+00:03:41,760 --> 00:03:44,959
+I'm being dead serious. I'm putting this on the record out there.
+
+54
+00:03:44,959 --> 00:03:49,599
+If we hit 600,000 subscribers, I will do that and film it on video.
+
+55
+00:03:49,599 --> 00:03:54,159
+So, do subscribe to the Skyfold channel if you want to see me do something crazy like
+
+56
+00:03:54,159 --> 00:04:00,000
+that. And then rule number three in terms of prices right now GPU prices as of November
+
+57
+00:04:00,000 --> 00:04:03,439
+2026 when I'm recording this have absolutely spiked.
+
+58
+00:04:03,439 --> 00:04:07,280
+And I don't know if that's going to be the new normal or if GPU prices are going to
+
+59
+00:04:07,280 --> 00:04:10,080
+reel back and become a bit more normalized.
+
+60
+00:04:10,080 --> 00:04:15,040
+I'm not going to necessarily penalize a certain GPU for having a sky-high price right
+
+61
+00:04:15,040 --> 00:04:17,680
+now cuz it could always be subject to change.
+
+62
+00:04:17,680 --> 00:04:21,680
+But regardless, I'll try my best to give you guys a value analysis for all graphics
+
+63
+00:04:21,680 --> 00:04:26,639
+cards with current pricing to the best of my ability on top of their performance, the
+
+64
+00:04:26,639 --> 00:04:28,800
+hardware, and overall what you're getting.
+
+65
+00:04:28,800 --> 00:04:32,639
+So, with all that said, let's get started with [music] GPU drivers.
+
+66
+00:04:32,639 --> 00:04:36,800
+So, let's get one of the biggest misconceptions right out of the way.
+
+67
+00:04:36,800 --> 00:04:41,759
+A lot of the internet is still stuck in the year 2020 and in the past when it comes
+
+68
+00:04:41,759 --> 00:04:45,840
+to AMD drivers. They still think that AMD drivers are bad.
+
+69
+00:04:45,840 --> 00:04:50,720
+They keep crashing. There's glitches, there's black screens, and all that nasty stuff
+
+70
+00:04:50,720 --> 00:04:52,080
+that you hear on the internet.
+
+71
+00:04:52,080 --> 00:04:56,320
+That all had some credence before 2020.
+
+72
+00:04:56,320 --> 00:05:01,360
+Anything before RDNA1, you could argue we're not the greatest in terms of drivers from
+
+73
+00:05:01,360 --> 00:05:06,479
+AMD. They didn't have as big of a driver development team as Nvidia did at the time
+
+74
+00:05:06,479 --> 00:05:08,080
+and even up until this point.
+
+75
+00:05:08,080 --> 00:05:14,080
+But I mean, who could forget the RDNA1 launch, the first generation of the latest RDNA
+
+76
+00:05:14,080 --> 00:05:17,199
+GPUs from RX 5000 back in 2019.
+
+77
+00:05:17,199 --> 00:05:22,960
+Even I had issues with my RX 5700 sample unit from AMD.
+
+78
+00:05:22,960 --> 00:05:28,800
+That thing was not that great to run until September of 2020 where I eventually ran,
+
+79
+00:05:28,800 --> 00:05:30,800
+I think, HalfLife Alex VR on it.
+
+80
+00:05:30,800 --> 00:05:32,240
+And I'm like, "Okay, never mind.
+
+81
+00:05:32,240 --> 00:05:36,880
+This is all good now." So, to give those people their credit, you know, AMD back in
+
+82
+00:05:36,880 --> 00:05:40,479
+the day didn't have good drivers, not nearly the same as today.
+
+83
+00:05:40,479 --> 00:05:42,400
+So, I'm going to put them in B tier.
+
+84
+00:05:42,400 --> 00:05:45,759
+You know, they weren't fantastic, but you got to at least run games on them.
+
+85
+00:05:45,759 --> 00:05:49,199
+But now, what about AMD in the present day?
+
+86
+00:05:49,199 --> 00:05:51,520
+Anything from RDNA2 to today.
+
+87
+00:05:51,520 --> 00:05:57,520
+So, RX6000, RX7000, RX 9000. Well, you guys are going to like this.
+
+88
+00:05:57,520 --> 00:06:03,840
+I have got this handy infographic I have created that has gathered data logs and driver
+
+89
+00:06:03,840 --> 00:06:09,520
+issues from the big three AMD, Nvidia, and Intel across their various graphics cards
+
+90
+00:06:09,520 --> 00:06:11,199
+from the past year and a half.
+
+91
+00:06:11,199 --> 00:06:14,240
+So, the current generation and I've got them all logged right here.
+
+92
+00:06:14,240 --> 00:06:17,759
+I'll dive into them in a bit, but let's cover AMD first.
+
+93
+00:06:17,759 --> 00:06:24,960
+Since March of 2025 with their RX970 XT and 970 launch, there have been nine total
+
+94
+00:06:24,960 --> 00:06:28,319
+major issues and three emergency hot fixes.
+
+95
+00:06:28,319 --> 00:06:32,720
+And really, what I could deduce is that there's some stuff when you alt tab in and out
+
+96
+00:06:32,720 --> 00:06:37,440
+of a game if you have certain AMD technologies or Windows things enabled, as well as
+
+97
+00:06:37,440 --> 00:06:41,120
+some game specific crashes here and there, just three of them.
+
+98
+00:06:41,120 --> 00:06:45,360
+But only one black screen issue related to AMD.
+
+99
+00:06:45,360 --> 00:06:47,120
+So, let's look a little bit closer.
+
+100
+00:06:47,120 --> 00:06:52,720
+I mean, overall, a lot of reviewers praised how clean the RDNA4 launch was, and you
+
+101
+00:06:52,720 --> 00:06:56,400
+can certainly look that up yourself, but here was that alt tabbing stuff I was talking
+
+102
+00:06:56,400 --> 00:07:00,960
+about where if you enable certain performance metrics or like the XAR game bar while
+
+103
+00:07:00,960 --> 00:07:05,039
+you're gaming with an AMD card with certain things toggled on, I'm assuming there's
+
+104
+00:07:05,039 --> 00:07:09,440
+going to be some issues. Same with having FSR frame generation and alt tabing.
+
+105
+00:07:09,440 --> 00:07:13,680
+So once again, moving in out of a game, maybe there's some hiccups here and there and
+
+106
+00:07:13,680 --> 00:07:19,039
+perhaps just like two game specific visual glitches with Phantom Blade Zero and Call
+
+107
+00:07:19,039 --> 00:07:23,520
+of Duty remastered. And this is recent as of October of this year.
+
+108
+00:07:23,520 --> 00:07:26,560
+But otherwise, like I mean, let's just look into it.
+
+109
+00:07:26,560 --> 00:07:31,680
+You know, here's the AMD issues chart and here's the Nvidia issues chart.
+
+110
+00:07:31,680 --> 00:07:33,840
+This is a little bit of a reversal.
+
+111
+00:07:33,840 --> 00:07:40,880
+And from my own personal experience, I have built so many AMD gaming PCs of the past
+
+112
+00:07:40,880 --> 00:07:46,960
+3 and 1/2 years. And I have only encountered one issue where an AMD graphics card gave
+
+113
+00:07:46,960 --> 00:07:53,120
+me a fuss. And I recall that specific time because it happened in 2023 September with
+
+114
+00:07:53,120 --> 00:07:54,780
+the RX700
+
+115
+00:07:54,879 --> 00:07:57,360
+XT launch. So I got a review unit.
+
+116
+00:07:57,360 --> 00:08:02,400
+I put it straight away in a PC, made it into a PC build guide, and there was one game
+
+117
+00:08:02,400 --> 00:08:05,199
+of the games I was testing that just refused to boot up.
+
+118
+00:08:05,199 --> 00:08:07,919
+It refused to turn on, and I just had issues with it.
+
+119
+00:08:07,919 --> 00:08:10,479
+And I'm like, this is not a pleasant time right now.
+
+120
+00:08:10,479 --> 00:08:15,120
+And yeah, but that was just one system out of so many.
+
+121
+00:08:15,120 --> 00:08:20,639
+And you guys know I use AMD cards a bunch in my PC build guides, so I can kind of tell
+
+122
+00:08:20,639 --> 00:08:22,400
+you when things are not going great.
+
+123
+00:08:22,400 --> 00:08:25,520
+And it only happened once, and it was 3 years ago.
+
+124
+00:08:25,520 --> 00:08:27,280
+Since then, been no different.
+
+125
+00:08:27,280 --> 00:08:33,919
+If I were to put a Radeon and an Nvidia card into a system blind and we loaded up games,
+
+126
+00:08:33,919 --> 00:08:38,159
+I couldn't tell you the difference between the two unless we turned on path tracing
+
+127
+00:08:38,159 --> 00:08:44,240
+or something like that. All of that is to say, AMD drivers need some credit where it's
+
+128
+00:08:44,240 --> 00:08:48,240
+due. They are very good. They have been squeaky clean.
+
+129
+00:08:48,240 --> 00:08:53,279
+Arguably less issues than Nvidia from what I just showed you earlier with that infographic.
+
+130
+00:08:53,279 --> 00:08:55,760
+Therefore, I'm throwing it in S tier.
+
+131
+00:08:55,760 --> 00:08:57,200
+They're good. They're good, man.
+
+132
+00:08:57,200 --> 00:09:01,200
+Don't believe the haters cuz they hating, but they ain't using like we are.
+
+133
+00:09:01,200 --> 00:09:06,000
+But now, what about Nvidia? Well, uh, let's just go back here.
+
+134
+00:09:06,000 --> 00:09:11,519
+So, here's the deal. Like I said earlier, AMD didn't have the biggest software development
+
+135
+00:09:11,519 --> 00:09:15,200
+team to fine-tune their drivers until today.
+
+136
+00:09:15,200 --> 00:09:21,600
+Whereas back then when Nvidia got most of their revenue from gaming, boy, they had an
+
+137
+00:09:21,600 --> 00:09:25,519
+army of software engineers working on their drivers.
+
+138
+00:09:25,519 --> 00:09:30,000
+And I mean, you could tell because if you looked at the raw performance between AMD
+
+139
+00:09:30,000 --> 00:09:35,360
+and Nvidia cards, even just like 5 years ago, Nvidia cards technically had like less
+
+140
+00:09:35,360 --> 00:09:37,440
+performance if you to really look into it.
+
+141
+00:09:37,440 --> 00:09:42,480
+If we to run like a strict gaming benchmark software, not even a game, Radeon would
+
+142
+00:09:42,480 --> 00:09:46,080
+usually output a bigger score than amp than Nvidia.
+
+143
+00:09:46,080 --> 00:09:50,480
+But that's because these Nvidia software engineers are able to squeeze so much out of
+
+144
+00:09:50,480 --> 00:09:55,680
+their GPUs. And that showed because Nvidia drivers have just been pretty squeaky clean
+
+145
+00:09:55,680 --> 00:10:01,760
+for the last few years up until recently because of a little thing we like to call AI
+
+146
+00:10:01,760 --> 00:10:05,920
+and absolutely dominating their revenue share right now.
+
+147
+00:10:05,920 --> 00:10:11,279
+AI is bringing in so much money, I think it's somewhat degrading their game development
+
+148
+00:10:11,279 --> 00:10:16,959
+and game driver teams for their consumer entry and top-end RTX cards.
+
+149
+00:10:16,959 --> 00:10:24,320
+Because look, since January of 2025, so when RTX 5000 first launched, we have had
+
+150
+00:10:24,320 --> 00:10:29,519
+19 total major issues with 11 emergency hot fixes.
+
+151
+00:10:29,519 --> 00:10:34,560
+Two of those have actually been CPU driver overhead issues, which I don't place too
+
+152
+00:10:34,560 --> 00:10:38,399
+much emphasis on, but is actually I'll show you in a later graphic.
+
+153
+00:10:38,399 --> 00:10:40,640
+That's not really a problem with AMD.
+
+154
+00:10:40,640 --> 00:10:43,519
+Some flicker bugs with G-Sync display port.
+
+155
+00:10:43,519 --> 00:10:48,480
+You know, that's okay. But we have some game specific crashes going on here.
+
+156
+00:10:48,480 --> 00:10:52,160
+Five of them from Battlefield 6, Tomb Raider, and some others.
+
+157
+00:10:52,160 --> 00:10:59,040
+But the big one, seven related black screen reboots and blue screen of death issues.
+
+158
+00:10:59,040 --> 00:11:01,920
+Whoa, look at AMD. They've only had one.
+
+159
+00:11:01,920 --> 00:11:05,200
+Nvidia have had seven. So, let's look further into it.
+
+160
+00:11:05,200 --> 00:11:10,240
+Um, and you know, this isn't just for me and this infographic, but you can look at reviews
+
+161
+00:11:10,240 --> 00:11:15,760
+of RTX 5080, 5090, and I think 5070 Ti when they first came out, and you'll see that
+
+162
+00:11:15,760 --> 00:11:20,399
+a lot of reviewers weren't that all impressed with the launch day drivers that came
+
+163
+00:11:20,399 --> 00:11:25,760
+with their RTX review units, unlike the RX 9000 cards from AMD around the same time.
+
+164
+00:11:25,760 --> 00:11:27,839
+I mean, really, there's some YouTube videos out there.
+
+165
+00:11:27,839 --> 00:11:31,839
+go check it out. But even then, there have still been some lingering issues for Nvidia
+
+166
+00:11:31,839 --> 00:11:37,200
+cards. So, there are quite a few instances where I've seen developers call upon Nvidia
+
+167
+00:11:37,200 --> 00:11:41,360
+gamers to roll back their drivers because the latest driver updates that came out for
+
+168
+00:11:41,360 --> 00:11:45,600
+their GPU would cause some instability on running on their certain games.
+
+169
+00:11:45,600 --> 00:11:49,839
+So, that happened in December of 2024 with not even RTX 5000.
+
+170
+00:11:49,839 --> 00:11:54,880
+But even as of recent, like September of 2026, we have a screen flicker and color corruption
+
+171
+00:11:54,880 --> 00:11:59,839
+bug that have plagued certain Nvidia GPUs, therefore causing most users to once again
+
+172
+00:11:59,839 --> 00:12:02,000
+roll back to a more stable driver.
+
+173
+00:12:02,000 --> 00:12:07,120
+But that said, like Nvidia drivers are still good, but my point is they're not perfect.
+
+174
+00:12:07,120 --> 00:12:09,760
+They're not squeaky clean like they used to be.
+
+175
+00:12:09,760 --> 00:12:15,040
+And I think this should be easily implied because Nvidia's software right now is probably
+
+176
+00:12:15,040 --> 00:12:17,360
+all in on AI, not so much on games.
+
+177
+00:12:17,360 --> 00:12:19,279
+So there's not as much priority there.
+
+178
+00:12:19,279 --> 00:12:21,360
+But they aren't bad. They're still good.
+
+179
+00:12:21,360 --> 00:12:24,480
+They're just not perfect. Therefore, I'm going to do something.
+
+180
+00:12:24,480 --> 00:12:28,480
+And you're welcome to debate me in the comment section, but I'm throwing Nvidia drivers
+
+181
+00:12:28,480 --> 00:12:31,519
+in a tier. Oh, but now another one.
+
+182
+00:12:31,519 --> 00:12:34,639
+Let's debunk Intel Arc drivers.
+
+183
+00:12:34,639 --> 00:12:38,800
+When Intel Arc first launched, oh my god, it was not fun.
+
+184
+00:12:38,800 --> 00:12:44,240
+And that was because Intel Arc released their first ever gaming discrete GPU graphics
+
+185
+00:12:44,240 --> 00:12:49,120
+cards ever. So, of course, they were going to have a bunch of issues when they first
+
+186
+00:12:49,120 --> 00:12:52,639
+released. And I don't need to provide any proof or really back this up.
+
+187
+00:12:52,639 --> 00:12:59,680
+Just look at any launch day Intel Arc A750 or A770 reviews and it it all makes
+
+188
+00:12:59,680 --> 00:13:03,680
+clear sense. So, during the launch, Intel Arc drivers were no bueno.
+
+189
+00:13:03,680 --> 00:13:07,440
+They were no good. But what about today?
+
+190
+00:13:07,440 --> 00:13:12,720
+Well, here's one of the coolest things that so many people have totally forgotten about
+
+191
+00:13:12,720 --> 00:13:17,360
+Intel Arc graphics cards because not a lot of people use them, and that is the software.
+
+192
+00:13:17,360 --> 00:13:22,240
+I don't know if you guys have noticed, but like Nvidia app has this revolving carousel
+
+193
+00:13:22,240 --> 00:13:26,720
+of ads and technologies just constantly going in your face.
+
+194
+00:13:26,720 --> 00:13:31,760
+And with AMD, their software, there's so much behind it, it just looks bloated.
+
+195
+00:13:31,760 --> 00:13:34,639
+And they keep showing you game advertisements and all that.
+
+196
+00:13:34,639 --> 00:13:39,040
+Simply put, Nvidia app and adrenaline software, they're really complex.
+
+197
+00:13:39,040 --> 00:13:42,720
+They're overbloated. Dare I say possibly sloppied.
+
+198
+00:13:42,720 --> 00:13:48,320
+But Intel Arc software, since Intel Arc cards are still new to the game, they're simple.
+
+199
+00:13:48,320 --> 00:13:50,720
+They're small. They're really pure.
+
+200
+00:13:50,720 --> 00:13:55,519
+Like, there's not a lot of complexity and bloatification going on with their driver
+
+201
+00:13:55,519 --> 00:13:59,120
+software. It's really clean, dare I say, beautiful.
+
+202
+00:13:59,120 --> 00:14:03,279
+You know, like so much of the crap that we get as PC gamers nowadays are trying to make
+
+203
+00:14:03,279 --> 00:14:07,600
+the most of us. They're shoving so much advertisements and things we got to get into
+
+204
+00:14:07,600 --> 00:14:10,880
+our face in our games and our software and our browsing experiences.
+
+205
+00:14:10,880 --> 00:14:16,320
+But Intel Arc software is so simple and straight to the point and I really like that.
+
+206
+00:14:16,320 --> 00:14:20,560
+And that is because, you know, again, they're really new to the game when it comes to
+
+207
+00:14:20,560 --> 00:14:22,639
+graphics cards. They have a small market share.
+
+208
+00:14:22,639 --> 00:14:25,360
+They're not trying to continually push advertisements on you and all that.
+
+209
+00:14:25,360 --> 00:14:29,440
+Their software is really clean and so I got to give them a little bit of credit.
+
+210
+00:14:29,440 --> 00:14:33,760
+It's almost like a blast of the past back when GPU software was a lot more simple.
+
+211
+00:14:33,760 --> 00:14:36,720
+But, you know, let's look and see how they did.
+
+212
+00:14:36,720 --> 00:14:43,199
+Well, so they have had a total of 13 major issues since December of 2024 when their
+
+213
+00:14:43,199 --> 00:14:46,240
+Battle Mage B580 and B570 first came out.
+
+214
+00:14:46,240 --> 00:14:48,959
+They have had five hot fixes since.
+
+215
+00:14:48,959 --> 00:14:54,880
+Probably the main one is going to have to be the CPU overhead issues that we saw that
+
+216
+00:14:54,880 --> 00:15:01,279
+persisted for half a year with Intel ARC B series GPUs, which is simply saying if you
+
+217
+00:15:01,279 --> 00:15:07,360
+paired up a mid-range or low-end CPU with an Intel Arc GPU, it wasn't going to run at
+
+218
+00:15:07,360 --> 00:15:13,600
+its full true potential versus say pairing it up with like a 9800X 3D or the fastest
+
+219
+00:15:13,600 --> 00:15:18,399
+gaming CPU on the market. And that kind of mattered because Intel arc GPUs were meant
+
+220
+00:15:18,399 --> 00:15:23,040
+to be the best budget graphics cards you could buy versus Intel and know versus AMD
+
+221
+00:15:23,040 --> 00:15:26,800
+and Nvidia. But what was the point of pairing them up with budget processors if they
+
+222
+00:15:26,800 --> 00:15:30,959
+were not just going to run as well as the competition with those versus AMD and Nvidia?
+
+223
+00:15:30,959 --> 00:15:33,839
+That's probably the big one that I recalled a lot.
+
+224
+00:15:33,839 --> 00:15:35,920
+Otherwise, there are some display glitches.
+
+225
+00:15:35,920 --> 00:15:38,320
+Just two of them. Oh, and another one.
+
+226
+00:15:38,320 --> 00:15:43,279
+Day one game bugs. Do you guys recall Crimson Desert and how that game basically had
+
+227
+00:15:43,279 --> 00:15:45,920
+no Intel Arc driver support on launch?
+
+228
+00:15:45,920 --> 00:15:50,160
+There was a reason for that. That's because it was an AMD sponsored title.
+
+229
+00:15:50,160 --> 00:15:54,560
+And you know, they're those developers, if they're getting paid by AMD, they're just
+
+230
+00:15:54,560 --> 00:15:56,800
+going to go all in on the AMD optimization.
+
+231
+00:15:56,800 --> 00:15:59,120
+You know, the Intel market share is so small.
+
+232
+00:15:59,120 --> 00:16:00,880
+Like, who cares? They'll address it later.
+
+233
+00:16:00,880 --> 00:16:03,680
+That's basically what happened with Crimson Desert.
+
+234
+00:16:03,680 --> 00:16:09,199
+However, look at this. just one black screen or system reboot related issue compared
+
+235
+00:16:09,199 --> 00:16:12,480
+to what happened over here. Uh let's look at the specific issues.
+
+236
+00:16:12,480 --> 00:16:17,600
+Yep, that um CPU driver overhead stuff was definitely an issue for a long time.
+
+237
+00:16:17,600 --> 00:16:21,920
+I wish they resolved that sooner, but eventually Intel got to the bottom of it.
+
+238
+00:16:21,920 --> 00:16:25,519
+It looks like there was some game specific optimization stuff that needed to be done
+
+239
+00:16:25,519 --> 00:16:30,160
+to Warhammer 40k. And then again, there's that Crimson Desert situation.
+
+240
+00:16:30,160 --> 00:16:34,959
+And it looks like the roll out for their XCSS frame generation technology wasn't the
+
+241
+00:16:34,959 --> 00:16:39,279
+smoothest, which I'll give Intel a little bit of the benefit of the doubt because that
+
+242
+00:16:39,279 --> 00:16:41,120
+was probably their first foray into it.
+
+243
+00:16:41,120 --> 00:16:42,720
+It was never going to be smooth.
+
+244
+00:16:42,720 --> 00:16:44,639
+But, you know, they're not as bad.
+
+245
+00:16:44,639 --> 00:16:47,600
+You know, they fixed the CPU driver overhead issue.
+
+246
+00:16:47,600 --> 00:16:51,839
+And perhaps the only thing you can nick them on is some day one game optimization here
+
+247
+00:16:51,839 --> 00:16:56,399
+and there, which they've been doing a good job at, but you know, there may be that one
+
+248
+00:16:56,399 --> 00:17:01,040
+title out of many that just isn't that well optimized for Intel Arc at launch.
+
+249
+00:17:01,040 --> 00:17:04,160
+So really, that's the only thing I think I got to give a little bit of a knack on is
+
+250
+00:17:04,160 --> 00:17:10,240
+that day one GPU driver support maybe not being 100% confirmed, maybe like 95%.
+
+251
+00:17:10,240 --> 00:17:15,039
+But if you ignore that, they've been pretty decent thanks to that CPU driver overhead
+
+252
+00:17:15,039 --> 00:17:20,880
+fix. and I'm going to throw them below Nvidia drivers, you know, like I've built B580,
+
+253
+00:17:20,880 --> 00:17:24,720
+B570, and A750 systems over the past year.
+
+254
+00:17:24,720 --> 00:17:29,520
+And again, like I've had no different of an experience using the driver software and
+
+255
+00:17:29,520 --> 00:17:33,840
+the stability of those GPUs versus what I've had with Nvidia and AMD.
+
+256
+00:17:33,840 --> 00:17:35,440
+There's actually one thing I do have.
+
+257
+00:17:35,440 --> 00:17:39,360
+It's related to OBS and recording games, which you can solve with changing the power
+
+258
+00:17:39,360 --> 00:17:42,480
+plan from balance to like most performance.
+
+259
+00:17:42,480 --> 00:17:46,400
+That's a really specific use case scenario and I'm like, you know, going at the strings
+
+260
+00:17:46,400 --> 00:17:49,440
+here with nitpicks. Otherwise, they're decent.
+
+261
+00:17:49,440 --> 00:17:50,799
+They're not terrible anymore.
+
+262
+00:17:50,799 --> 00:17:56,960
+Next, I've got a new section completely dedicated to FPS upscalers because Intel, AMD,
+
+263
+00:17:56,960 --> 00:18:01,200
+and Nvidia have their own sorts of FPS upscaling technologies.
+
+264
+00:18:01,200 --> 00:18:04,080
+Those being DLSS, FSR, and XESS.
+
+265
+00:18:04,080 --> 00:18:06,000
+So, let's go ahead and quickly rank them.
+
+266
+00:18:06,000 --> 00:18:10,640
+So, I've got them right here, but I want to pull up again some data that I've gathered
+
+267
+00:18:10,640 --> 00:18:17,520
+from across the internet comparing the visual differences between DLSS, FSR, and XESS.
+
+268
+00:18:17,520 --> 00:18:20,080
+So, first, let's look at this right here.
+
+269
+00:18:20,080 --> 00:18:22,299
+This was a 6,747
+
+270
+00:18:23,200 --> 00:18:27,039
+blind vote test between I think DLSS and FSR.
+
+271
+00:18:27,039 --> 00:18:34,320
+I don't think XSS was included in these results, but as you can tell, 48% of people
+
+272
+00:18:34,320 --> 00:18:36,799
+thought DLSS looked the best.
+
+273
+00:18:36,799 --> 00:18:42,080
+25% of people thought that without any upscaling whatsoever looked the best.
+
+274
+00:18:42,080 --> 00:18:48,799
+Surprisingly, surprisingly, 15% of people thought FSR4 looked the best.
+
+275
+00:18:48,799 --> 00:18:54,480
+You would think that'd be like 0% according to the internet, but no, it was 15%.
+
+276
+00:18:54,480 --> 00:18:59,200
+And then 13% of people their frontal lobe just wasn't working that well.
+
+277
+00:18:59,200 --> 00:19:03,919
+You know what I think we can take away from this though is yes [music] DLSS is still
+
+278
+00:19:03,919 --> 00:19:06,720
+objectively the best looking upscaler.
+
+279
+00:19:06,720 --> 00:19:11,360
+But I think the difference and the lead that it has versus at least in this comparison
+
+280
+00:19:11,360 --> 00:19:17,200
+to AMD FSR isn't what it was maybe say 3 or even 2 years ago.
+
+281
+00:19:17,200 --> 00:19:23,039
+I'm serious. Like those FSR4 versus DLSS 4.5 tests that you see on the internet.
+
+282
+00:19:23,039 --> 00:19:27,280
+I mean, yeah, if you took a magnifying glass and you look right into it, DLSS is still
+
+283
+00:19:27,280 --> 00:19:32,160
+going to look better. But there are some instances where FSR4 not only holds its own,
+
+284
+00:19:32,160 --> 00:19:34,559
+it's better than the DLSS option.
+
+285
+00:19:34,559 --> 00:19:38,720
+And better yet, AMD did something that was really awesome for their graphics cards.
+
+286
+00:19:38,720 --> 00:19:42,059
+They expanded FSR 4.1.2
+
+287
+00:19:42,160 --> 00:19:48,880
+to anything that was RX7000 and RX 6000, even if it was 5 years old.
+
+288
+00:19:48,880 --> 00:19:54,799
+So, you have the latest and greatest FPS upscaling technologies, including frame generation,
+
+289
+00:19:54,799 --> 00:19:59,679
+I believe, from AMD, going back an extra two generations from their latest graphics
+
+290
+00:19:59,679 --> 00:20:01,520
+cards, which is freaking dope.
+
+291
+00:20:01,520 --> 00:20:03,840
+Let's go back to the data, though, cuz here's another thing.
+
+292
+00:20:03,840 --> 00:20:10,559
+We got to look at how many games support AMD FSR, DLSS, and even Intel XESS.
+
+293
+00:20:10,559 --> 00:20:15,360
+So, if we just look at the Pure Upscaler, of course, DLSS has the lead.
+
+294
+00:20:15,360 --> 00:20:16,960
+It has been out for the longest.
+
+295
+00:20:16,960 --> 00:20:22,559
+it has the most support, but I'd argue FSR still has quite a lot of availability.
+
+296
+00:20:22,559 --> 00:20:28,240
+And even then, XSS, it's going to be around for, I want to say, the majority of AAA
+
+297
+00:20:28,240 --> 00:20:29,919
+titles, or really the big ones.
+
+298
+00:20:29,919 --> 00:20:35,039
+Perhaps there are more obscure games that won't have XESS supported, but really, I think
+
+299
+00:20:35,039 --> 00:20:38,960
+as far as just the FPS upscaler goes, all these are good.
+
+300
+00:20:38,960 --> 00:20:43,520
+But now, here's where one major difference kind of lies with Intel, and that is with
+
+301
+00:20:43,520 --> 00:20:46,240
+their frame generation technology support.
+
+302
+00:20:46,240 --> 00:20:50,960
+When it comes to frame gen, there's actually somehow more AMD supported titles in this
+
+303
+00:20:50,960 --> 00:20:55,120
+category versus Nvidia. But really, I don't want to pay attention to that.
+
+304
+00:20:55,120 --> 00:21:00,640
+I want to pay attention to the low amount of games that support Intel frame generation
+
+305
+00:21:00,640 --> 00:21:05,760
+technology. Now, admittedly, with an Intel card, you can use FSR3, which has its own
+
+306
+00:21:05,760 --> 00:21:10,080
+frame generation. Of course, it's not going to look nearly as good as FSR4.
+
+307
+00:21:10,080 --> 00:21:14,320
+So that's probably why there's not a lot of Intel frame generation implementation is
+
+308
+00:21:14,320 --> 00:21:18,400
+because a lot of these developers will prioritize the AMD FSR because that's can be
+
+309
+00:21:18,400 --> 00:21:22,320
+used on any graphics card out there and they might as well also throw in DLSS frame
+
+310
+00:21:22,320 --> 00:21:26,400
+generation. But you know let it be known like you know frame generation isn't that well
+
+311
+00:21:26,400 --> 00:21:29,360
+supported on Intel. So that is one thing to keep in mind.
+
+312
+00:21:29,360 --> 00:21:34,640
+And then finishing out kind of the data right here we have the improvement in frame
+
+313
+00:21:34,640 --> 00:21:36,880
+rate across the different upscalers.
+
+314
+00:21:36,880 --> 00:21:44,000
+So, you know, 4K quality, 4K with ray tracing, 1440p performance mode with frame generation.
+
+315
+00:21:44,000 --> 00:21:45,840
+I mean, all these do a good job.
+
+316
+00:21:45,840 --> 00:21:48,080
+I'm not going to rank these necessarily.
+
+317
+00:21:48,080 --> 00:21:52,880
+They all improve frame rate. But there is one thing in Nvidia's favor, and that is their
+
+318
+00:21:52,880 --> 00:21:55,679
+frame generation technology can go crazy.
+
+319
+00:21:55,679 --> 00:22:02,880
+It can go up to 6x additional, which is just a little bit unrealistic for AMD and Intel
+
+320
+00:22:02,880 --> 00:22:06,640
+to match. So, this is the one thing I do want to point out is when it comes to peak
+
+321
+00:22:06,640 --> 00:22:11,679
+frame generation, you could really ring out a lot of extra frames with an Nvidia GPU
+
+322
+00:22:11,679 --> 00:22:14,400
+versus what you can do with Intel or AMD.
+
+323
+00:22:14,400 --> 00:22:18,400
+So, if we go back to the tier list, let me go ahead and start ranking these.
+
+324
+00:22:18,400 --> 00:22:24,159
+Intel XSS works. It just needs better frame generation implementation.
+
+325
+00:22:24,159 --> 00:22:26,080
+So, I'm going to put it in B tier.
+
+326
+00:22:26,080 --> 00:22:29,600
+Not my preferred upscaler, but you know, it should be better.
+
+327
+00:22:29,600 --> 00:22:31,840
+But it's Intel. They're still new to the game.
+
+328
+00:22:31,840 --> 00:22:36,559
+They're, you know, little babies when you see AMD and Nvidia just dominating the market.
+
+329
+00:22:36,559 --> 00:22:40,640
+But AMD FSR 4.1, it's gotten quite a bit better.
+
+330
+00:22:40,640 --> 00:22:42,240
+I'm going to throw in an S tier.
+
+331
+00:22:42,240 --> 00:22:47,679
+This is no longer the trashy FSR3 that we used to see just from a few years ago.
+
+332
+00:22:47,679 --> 00:22:51,039
+FSR 4.1.2, it looks really good.
+
+333
+00:22:51,039 --> 00:22:54,960
+Some people thought it looked better than Nvidia's option, and it's now supported going
+
+334
+00:22:54,960 --> 00:22:57,919
+back to RX6000 GPUs. That's really dope.
+
+335
+00:22:57,919 --> 00:23:02,720
+But you can't deny, man. like DLSS 4.5 has the measure on AMD.
+
+336
+00:23:02,720 --> 00:23:06,000
+Actually, if anything, we could throw this down here, but I'm still going to keep it
+
+337
+00:23:06,000 --> 00:23:10,640
+an S tier just for the fact that it has so much more GPU support now versus even a year
+
+338
+00:23:10,640 --> 00:23:16,000
+ago. But you can't deny DLSS 4.5 still the king for FPS upscaling.
+
+339
+00:23:16,000 --> 00:23:20,159
+And now, what about DLSS5? Cuz this is somewhat in its infancy.
+
+340
+00:23:20,159 --> 00:23:25,440
+It's not completely mature. Nvidia have pushed out updates that have made this run a
+
+341
+00:23:25,440 --> 00:23:27,200
+lot better on graphics cards.
+
+342
+00:23:27,200 --> 00:23:31,440
+So, you no longer need a top tier RTX GPU to run DLSS5.
+
+343
+00:23:31,440 --> 00:23:35,280
+You can use something that's a bit more mid-range, but this isn't necessarily improving
+
+344
+00:23:35,280 --> 00:23:38,720
+your frame rate. This is just providing a visual overhaul to your game.
+
+345
+00:23:38,720 --> 00:23:42,000
+And whether or not you like that is up to your preference.
+
+346
+00:23:42,000 --> 00:23:47,840
+In my opinion, I like it for anything that doesn't necessarily show exact human faces.
+
+347
+00:23:47,840 --> 00:23:50,880
+So, like Forza Horizon 6, it looks pretty cool.
+
+348
+00:23:50,880 --> 00:23:54,320
+F1 2026 looks really cool. DLS has five.
+
+349
+00:23:54,320 --> 00:23:58,400
+And there's even a few games where like it does kind of add I'll I'll admit it a little
+
+350
+00:23:58,400 --> 00:24:03,600
+bit of extra realism. Like Last of Us, I think it benefits nicely from DLSS5 because
+
+351
+00:24:03,600 --> 00:24:08,720
+that game came out so long ago and having that AI upscaler does somewhat transform the
+
+352
+00:24:08,720 --> 00:24:12,480
+game a little bit. But then that can also kind of go in the opposite direction.
+
+353
+00:24:12,480 --> 00:24:18,400
+You can find instances where it provides the AI beauty glam filter [laughter] on certain
+
+354
+00:24:18,400 --> 00:24:22,880
+characters and you may not like that and you know the reduction in frame rate you get
+
+355
+00:24:22,880 --> 00:24:24,320
+for that may not be worth it.
+
+356
+00:24:24,320 --> 00:24:29,919
+So when it comes to DLSS5 I can't quite rank it because it's not fully fleshed out.
+
+357
+00:24:29,919 --> 00:24:32,320
+Perhaps a year from now it'll run better.
+
+358
+00:24:32,320 --> 00:24:36,400
+It'll maybe even give us more frame rate and perhaps Nvidia will fine-tune the level
+
+359
+00:24:36,400 --> 00:24:41,360
+of AI or at least let the user fine-tune the amount of AI they can apply to their games
+
+360
+00:24:41,360 --> 00:24:46,320
+to visually overhaul them. So, I'm going to leave DLSS5 unranked, but otherwise, those
+
+361
+00:24:46,320 --> 00:24:49,360
+are my rankings for the FPS upscalers right now.
+
+362
+00:24:49,360 --> 00:24:54,000
+Next, I want to give a quick word on CPU driver overhead.
+
+363
+00:24:54,000 --> 00:24:59,600
+So, this matters if you are planning to build a PC or you currently own a PC with a
+
+364
+00:24:59,600 --> 00:25:06,000
+mid-range or budget CPU because a lot of the reviews you'll see for various graphics
+
+365
+00:25:06,000 --> 00:25:12,320
+cards utilize the absolute best CPU in order to technically unlock the full potential
+
+366
+00:25:12,320 --> 00:25:18,460
+of the graphics card. But not every single one of us have a PC with a 9850X3D
+
+367
+00:25:18,559 --> 00:25:24,779
+or a 14900 Kore 285K or even a 9950X3D2.
+
+368
+00:25:24,799 --> 00:25:29,919
+We don't have that. We maybe have more modest systems with like an older CPU like an
+
+369
+00:25:29,919 --> 00:25:32,140
+old Ryzen 55500,
+
+370
+00:25:32,159 --> 00:25:36,640
+3600, Intel Core i3 12100F. You get the point.
+
+371
+00:25:36,640 --> 00:25:40,159
+Not all of us are made of money and have the latest and greatest CPU.
+
+372
+00:25:40,159 --> 00:25:44,640
+So, it's important to note that you want to have your graphics card still work well
+
+373
+00:25:44,640 --> 00:25:50,240
+with a lower-end CPU and have that lower-end CPU still make the most of it.
+
+374
+00:25:50,240 --> 00:25:56,320
+So, what I've got right here is 2026 CPU and GPU driver overhead compared amongst the
+
+375
+00:25:56,320 --> 00:26:02,480
+three brands. And simply put, the lower the bar, the less performance you lose if you
+
+376
+00:26:02,480 --> 00:26:08,860
+have a budget or low-end CPU versus the absolute best CPU like a 9850X3D.
+
+377
+00:26:09,200 --> 00:26:12,000
+And we see a bit of a pattern here.
+
+378
+00:26:12,000 --> 00:26:16,960
+AMD have the least amount of CPU driver overhead.
+
+379
+00:26:16,960 --> 00:26:23,760
+Even at the absolute lowest, you're losing about 6% of FPS drop with a mainstream CPU
+
+380
+00:26:23,760 --> 00:26:27,840
+versus, you know, a 9800 X3D, the fastest CPU on the market.
+
+381
+00:26:27,840 --> 00:26:32,880
+And that's shown across the board with nearly all of their RX 9000 GPUs.
+
+382
+00:26:32,880 --> 00:26:38,960
+And surprisingly, and I'm telling you, the Intel Arc driver team, they are to be trifled
+
+383
+00:26:38,960 --> 00:26:43,919
+with. Like, they step up their game when the time calls for it because they are doing
+
+384
+00:26:43,919 --> 00:26:47,919
+a better job with CPU driver overhead than Nvidia.
+
+385
+00:26:47,919 --> 00:26:52,159
+And this is funny because again, at launch, they had bad driver overhead issues.
+
+386
+00:26:52,159 --> 00:26:57,120
+Once again, to refer to this and we pull up a specific scenario for about 9 months,
+
+387
+00:26:57,120 --> 00:27:00,960
+I mean, we had driver overhead issues with the B580 and the B570.
+
+388
+00:27:00,960 --> 00:27:06,000
+didn't work great with the 5500 and budget CPUs which defeated the point of these GPUs
+
+389
+00:27:06,000 --> 00:27:11,279
+initially, but they fixed that and now we can see that here with their B580 and B570.
+
+390
+00:27:11,279 --> 00:27:16,000
+Like, yo, what's up? Uh, still that's not as great as AMD.
+
+391
+00:27:16,000 --> 00:27:18,080
+And I don't know what's going on here with Nvidia.
+
+392
+00:27:18,080 --> 00:27:21,200
+Um, I know they've had CPU driver overhead issues.
+
+393
+00:27:21,200 --> 00:27:22,960
+I mean, I even would say issues.
+
+394
+00:27:22,960 --> 00:27:29,308
+It's funny. The moment an Intel Arc graphics card experiences an issue, the entire internet
+
+395
+00:27:29,308 --> 00:27:31,440
+>> [music] >> erupts. they go crazy.
+
+396
+00:27:31,440 --> 00:27:36,159
+They're like, "Look, I told you those things are bad." And then Nvidia across the board
+
+397
+00:27:36,159 --> 00:27:41,600
+has driver overhead issues with CPUs and people are like, "I don't see anything wrong.
+
+398
+00:27:41,600 --> 00:27:44,480
+This it's it's Nvidia GPUs. They're going to be perfect.
+
+399
+00:27:44,480 --> 00:27:47,279
+Um, nope. Nope. There's no problems with them." No.
+
+400
+00:27:47,279 --> 00:27:51,840
+Um, Nvidia do have some driver overhead issues with lower-end CPUs.
+
+401
+00:27:51,840 --> 00:27:56,640
+Although, I think in my opinion, CPU driver overhead stuff is overblown.
+
+402
+00:27:56,640 --> 00:28:01,120
+I mean, this comes down to, you know, CPU and GPU combos and bottlenecks.
+
+403
+00:28:01,120 --> 00:28:05,200
+As long as you aren't doing something stupid and you're pairing a really, really low-end
+
+404
+00:28:05,200 --> 00:28:10,399
+CPU with a fast GPU, you should be fine for most of your systems.
+
+405
+00:28:10,399 --> 00:28:15,360
+But, you know, point is like you're, you know, there's driver overhead issues somewhat
+
+406
+00:28:15,360 --> 00:28:17,760
+with Nvidia. I mean, it's here.
+
+407
+00:28:17,760 --> 00:28:22,480
+you are losing FPS. And I mean, this is most shown on a 5090.
+
+408
+00:28:22,480 --> 00:28:30,240
+If you use a mainstream CPU like a 7500F or a 5600 or a Core 225F
+
+409
+00:28:30,240 --> 00:28:36,399
+or 14600 K, yeah, you're going to lose a lot of FPS clearly, but you know, not as much
+
+410
+00:28:36,399 --> 00:28:40,559
+with a 5060Ti that's a bit more mainstream, that is more meant to be paired up with
+
+411
+00:28:40,559 --> 00:28:43,520
+those CPUs. Either way, I just wanted to put that out there.
+
+412
+00:28:43,520 --> 00:28:48,240
+Perhaps if you wanted to give a small nick to Nvidia, their driver overhead issues are
+
+413
+00:28:48,240 --> 00:28:50,640
+really exaggerated with their highestend GPU.
+
+414
+00:28:50,640 --> 00:28:55,360
+So, anything from a 5070 Ti and above, but I don't expect any of you guys building a
+
+415
+00:28:55,360 --> 00:29:00,960
+gaming PC to pair up a $100 CPU with a $1,000 GPU.
+
+416
+00:29:00,960 --> 00:29:07,679
+That would be stupid. And finally, it is time to start ranking graphics cards.
+
+417
+00:29:07,679 --> 00:29:09,520
+So, I've got the tiers listed right here.
+
+418
+00:29:09,520 --> 00:29:14,000
+We are going to start or not start, we're we've got, you know, S tier going all the
+
+419
+00:29:14,000 --> 00:29:20,080
+way down to F tier. And we have all of our GPUs ranked from technically the most inexpensive
+
+420
+00:29:20,080 --> 00:29:24,080
+to the most expensive. Some of the stuff here in the middle I had to just reorganize
+
+421
+00:29:24,080 --> 00:29:28,480
+for clarity, but you know, you've got if you want to look at a preview what's coming
+
+422
+00:29:28,480 --> 00:29:31,200
+up, we have some good ones, we have some bad ones.
+
+423
+00:29:31,200 --> 00:29:34,000
+This is probably the part of the video a lot of you skip to.
+
+424
+00:29:34,000 --> 00:29:38,399
+I don't blame you, but I want to make sure you're fully informed when it comes to these
+
+425
+00:29:38,399 --> 00:29:40,720
+rankings because I don't mess around.
+
+426
+00:29:40,720 --> 00:29:43,360
+If I hurt feelings, I'm not sorry.
+
+427
+00:29:43,360 --> 00:29:48,399
+And it also doesn't help that, you know, I've got a bunch of more data that I can use
+
+428
+00:29:48,399 --> 00:29:51,279
+throughout this section to back up a lot of my claims.
+
+429
+00:29:51,279 --> 00:29:55,580
+Anyways, let's start with the Intel Arc A380.
+
+430
+00:29:55,600 --> 00:30:01,120
+This is a funny guy. It's a funny guy cuz uh it's one of two graphics cards in this
+
+431
+00:30:01,120 --> 00:30:03,919
+video that aren't considered a gaming GPU.
+
+432
+00:30:03,919 --> 00:30:07,279
+I'm teasing about something that's going to happen later in the video.
+
+433
+00:30:07,279 --> 00:30:13,360
+Anyways, the A380 is fine. It's a 6 GB Intel ARC graphics card based off of the first
+
+434
+00:30:13,360 --> 00:30:17,200
+generation Alchemist architecture and it's not a gaming GPU.
+
+435
+00:30:17,200 --> 00:30:22,399
+It's a media encoding GPU because one of the benefits of Intel ARC GPUs is that they
+
+436
+00:30:22,399 --> 00:30:26,799
+have really excellent AV1 encoders and decoders as well as the Intel quicks sync encoder
+
+437
+00:30:26,799 --> 00:30:29,600
+and decoder for everything else that is an AV1.
+
+438
+00:30:29,600 --> 00:30:33,919
+So, it's a nice complimentary card if you wanted something dedicated for media processing
+
+439
+00:30:33,919 --> 00:30:37,600
+or rendering. But for gaming, let me just show you.
+
+440
+00:30:37,600 --> 00:30:43,679
+Well, uh, here's the, you know, 1080p and 1440p medium setting results across a large
+
+441
+00:30:43,679 --> 00:30:48,320
+aggregate of games from verified media publishers for all the graphics cards we're going
+
+442
+00:30:48,320 --> 00:30:53,120
+to discuss in this video. And the A380 is here at the very bottom.
+
+443
+00:30:53,120 --> 00:30:56,640
+You know, 40 fps at 1080p at medium settings.
+
+444
+00:30:56,640 --> 00:31:00,000
+That ain't great. Oh, and at ultra settings.
+
+445
+00:31:00,000 --> 00:31:03,500
+Yeah. Um, [laughter] uh,
+
+446
+00:31:03,679 --> 00:31:08,080
+this is 1080p, by the way. Yeah, yeah, that that that's no bueno.
+
+447
+00:31:08,080 --> 00:31:12,960
+We we don't like this. Perhaps the only category of game the A380 is fine at would have
+
+448
+00:31:12,960 --> 00:31:17,679
+to be esports. But that's because esports games are, you know, too easy to run cuz,
+
+449
+00:31:17,679 --> 00:31:22,320
+you know, even an A380 is going to run basic games at, you know, 138 FPS.
+
+450
+00:31:22,320 --> 00:31:26,000
+Like, who cares? The A380 is slow.
+
+451
+00:31:26,000 --> 00:31:27,921
+Uh [laughter]
+
+452
+00:31:32,159 --> 00:31:38,559
+oh. E tier [crying] because I'm I'm letting you know there's some really bad ones coming
+
+453
+00:31:38,559 --> 00:31:40,480
+up. We're gonna leave it at E tier.
+
+454
+00:31:40,480 --> 00:31:44,480
+Okay, now we got a good one. Intel Arc A750.
+
+455
+00:31:44,480 --> 00:31:50,000
+This technically is a last generation GPU, but Newegg or I think a lot of retailers
+
+456
+00:31:50,000 --> 00:31:56,720
+are still selling Intel Arc A750s on the DIY market and in their pre-built PCs.
+
+457
+00:31:56,720 --> 00:32:03,360
+And there's one big reason why you'd want to consider an A750, and that is the price.
+
+458
+00:32:03,360 --> 00:32:08,240
+When I see people complain about how PC gaming is dead, because all the graphics cards
+
+459
+00:32:08,240 --> 00:32:13,600
+are inexpensive, especially budget PC gaming, they can't complain about that and then
+
+460
+00:32:13,600 --> 00:32:19,039
+completely ignore a perfectly fine $200 Intel Arc A750.
+
+461
+00:32:19,039 --> 00:32:24,240
+So, if we were to take a look at how it fares in medium settings across various resolutions,
+
+462
+00:32:24,240 --> 00:32:26,059
+the A750,
+
+463
+00:32:26,240 --> 00:32:32,000
+you know, it's beating a 3060, it's not too far behind a B570.
+
+464
+00:32:32,000 --> 00:32:36,880
+And at 1440p, you know, it not only has 8 GB of VRAM, which is not ideal, but it does
+
+465
+00:32:36,880 --> 00:32:44,080
+have a 256-bit memory bus, so it's going to fare as well as that 12 GB 3060
+
+466
+00:32:44,080 --> 00:32:46,960
+that a bunch of people like to glaze on the internet.
+
+467
+00:32:46,960 --> 00:32:50,480
+And then we go to ultra settings at various resolutions.
+
+468
+00:32:50,480 --> 00:32:56,640
+And here finally, the A750 does show a little bit of a difference to the 3060 because
+
+469
+00:32:56,640 --> 00:33:02,080
+that 3060 has 12 GB of VRAM. That's going to benefit with higher graphical presets that
+
+470
+00:33:02,080 --> 00:33:06,240
+use up more memory before more textures, especially at 1440p.
+
+471
+00:33:06,240 --> 00:33:10,000
+But all in all, the A750 is not bad because it's $200.
+
+472
+00:33:10,000 --> 00:33:14,159
+Who's going to complain? Maybe perhaps the people that like to hate on Intel Arc GPUs
+
+473
+00:33:14,159 --> 00:33:15,919
+cuz they can't admit that they're actually quite good.
+
+474
+00:33:15,919 --> 00:33:21,679
+But there's one thing we can kind of peg the 8750 a little bit for, and that is going
+
+475
+00:33:21,679 --> 00:33:26,080
+to be its efficiency. Cuz look, there's a lot of green and red here at the top.
+
+476
+00:33:26,080 --> 00:33:30,399
+We maybe have some blue stuff right here, but uh what's this at the very bottom?
+
+477
+00:33:30,399 --> 00:33:32,880
+Um is that Oh, that's an A750.
+
+478
+00:33:32,880 --> 00:33:39,440
+Yep. [laughter] Yep. Uh you know, it's Intel's first attempt at a graphics card.
+
+479
+00:33:39,440 --> 00:33:45,200
+And yeah, it it just you're using a lot of wattage for not a whole lot of FPS.
+
+480
+00:33:45,200 --> 00:33:48,080
+But the flip side is that it's $200.
+
+481
+00:33:48,080 --> 00:33:53,120
+It is by far like the best inexpensive graphics card out of this entire video.
+
+482
+00:33:53,120 --> 00:33:59,019
+It's in fact probably the only graphics card you want to consider under $250
+
+483
+00:33:59,440 --> 00:34:03,679
+in terms of USD. So where would I throw the A750?
+
+484
+00:34:03,679 --> 00:34:09,440
+Well, it's got really good value and the drivers have gotten substantially better since
+
+485
+00:34:09,440 --> 00:34:12,800
+they first launched cuz this GPU has been out for 4 years.
+
+486
+00:34:12,800 --> 00:34:19,343
+8 gigabytes with a 256 memory bus is perfectly acceptable for 1080p gaming at its price
+
+487
+00:34:19,343 --> 00:34:21,359
+[music] point. I'm throwing it in.
+
+488
+00:34:21,359 --> 00:34:24,560
+Nope. A tier, you know, like it's good.
+
+489
+00:34:24,560 --> 00:34:30,159
+We got to give it credit. It's It's probably got the most FPS per dollar out of this
+
+490
+00:34:30,159 --> 00:34:35,760
+entire tier list. It is probably actually Yeah, it is the only GPU that has not got
+
+491
+00:34:35,760 --> 00:34:37,440
+up in price in the past year.
+
+492
+00:34:37,440 --> 00:34:43,419
+It has withtood the memory crisis, you know, like let's go.
+
+493
+00:34:47,520 --> 00:34:55,040
+Ah, okay. Uh, 3056 GB. So, when the 3058 GB came out in 2022,
+
+494
+00:34:55,040 --> 00:35:00,079
+it was mediocre. [laughter] It was mediocre because for the same price you could buy
+
+495
+00:35:00,079 --> 00:35:02,140
+a Radeon RX6600.
+
+496
+00:35:02,480 --> 00:35:04,640
+It wiped it completely off the map.
+
+497
+00:35:04,640 --> 00:35:07,920
+Even with rate tracing turned on, the 3050 still lost.
+
+498
+00:35:07,920 --> 00:35:14,000
+But that was the 8 GB version because Nvidia brought it back and gave it 6 GB of VR
+
+499
+00:35:14,000 --> 00:35:18,000
+RAM. Yo, like that that's so not cool, Nvidia.
+
+500
+00:35:18,000 --> 00:35:20,400
+And here's why it's a problem.
+
+501
+00:35:20,400 --> 00:35:25,359
+It's because I see this GPU a lot in cheap pre-built gaming PCs.
+
+502
+00:35:25,359 --> 00:35:30,160
+And it's almost like a write-off, you know, like if it has any sort of RTX graphics
+
+503
+00:35:30,160 --> 00:35:35,200
+card, it can show off all the Nvidia branding and features you'd expect out of a higherend
+
+504
+00:35:35,200 --> 00:35:42,400
+GPU, but in reality, you're given like a very subpar graphics card that is truly slow.
+
+505
+00:35:42,400 --> 00:35:46,480
+And I mean it, guys, it is truly slow.
+
+506
+00:35:46,480 --> 00:35:51,680
+It is the third slowest graphics card out of this entire video.
+
+507
+00:35:51,680 --> 00:35:58,240
+There is surprisingly one from AMD that is even more ass that we're going to cover later,
+
+508
+00:35:58,240 --> 00:36:02,000
+but the 3056 gig is just no. No.
+
+509
+00:36:02,000 --> 00:36:04,240
+And you know what about rate tracing?
+
+510
+00:36:04,240 --> 00:36:07,760
+Cuz you know, ray tracing is a benefit for Nvidia cards.
+
+511
+00:36:07,760 --> 00:36:13,520
+Well, uh, nope. It's still slow as heck at 1080p, 1440p, and don't even get me started
+
+512
+00:36:13,520 --> 00:36:16,720
+about 4K. Yeah, it's a hilariously slow GPU.
+
+513
+00:36:16,720 --> 00:36:22,000
+I really think it's just meant to almost scam people into buying a cheap pre-built gaming
+
+514
+00:36:22,000 --> 00:36:26,880
+PC that hasn't an RTX graphics card, but heck, it can't even use frame generation.
+
+515
+00:36:26,880 --> 00:36:32,400
+Frame generation is something that is locked to, I think, RTX 4,000 and above, not 3000
+
+516
+00:36:32,400 --> 00:36:37,200
+and below. So, you're not again you're not even getting the latest Nvidia frame generation
+
+517
+00:36:37,200 --> 00:36:42,079
+technology. You're just getting the latest FPS upscalers from the DLSS Transformer.
+
+518
+00:36:42,079 --> 00:36:44,800
+And on the DOI market, it's also a terrible value, too.
+
+519
+00:36:44,800 --> 00:36:47,839
+Uh, have I said enough about the 356 gig?
+
+520
+00:36:47,839 --> 00:36:52,800
+If you see a pre-built gaming PC with the 3056 gig, avoid it.
+
+521
+00:36:52,800 --> 00:36:58,320
+If you see it on the DI market, it is not a good affordable graphics card.
+
+522
+00:36:58,320 --> 00:37:01,599
+You just saw it's slow. It is slow.
+
+523
+00:37:01,599 --> 00:37:05,740
+Like, um, you know what?
+
+524
+00:37:06,000 --> 00:37:12,800
+F tier. That is That is some terrible terrible graphics card stuff right there.
+
+525
+00:37:12,800 --> 00:37:20,240
+No, it No. Oh, no. No. Oh. Um, somehow the RTX 3060
+
+526
+00:37:20,240 --> 00:37:22,880
+returned and now it's back in 2026.
+
+527
+00:37:22,880 --> 00:37:28,880
+No, I'm not kidding. Like Nvidia, they literally brought back the 3060 in 2026 because
+
+528
+00:37:28,880 --> 00:37:34,320
+they could. And at the time, I thought this was actually a really good move from Nvidia
+
+529
+00:37:34,320 --> 00:37:38,000
+because the 3060 has 12 GB of VRAM.
+
+530
+00:37:38,000 --> 00:37:43,119
+And the reason why they did that initially back in 2022 was because that GPU was originally
+
+531
+00:37:43,119 --> 00:37:45,760
+intended for crypto mining and not necessarily for gaming.
+
+532
+00:37:45,760 --> 00:37:48,640
+But that's something that Nvidia fanboys don't want you to tell you about.
+
+533
+00:37:48,640 --> 00:37:55,200
+But it had 12 GB of VRAM and that has made the GPU age fairly gracefully, you know,
+
+534
+00:37:55,200 --> 00:37:58,560
+since the last 4 years. So, we got to give it credit to that.
+
+535
+00:37:58,560 --> 00:38:02,880
+And so, I thought Nvidia was going to bring back that graphics card and be like, we
+
+536
+00:38:02,880 --> 00:38:05,839
+see how much budget PC gamers are struggling.
+
+537
+00:38:05,839 --> 00:38:13,119
+Let's bring back the 3060 with 12 GB of VRAM and price it at $200 if they did that.
+
+538
+00:38:13,119 --> 00:38:16,160
+Oh my god, I would have been ecstatic.
+
+539
+00:38:16,160 --> 00:38:19,520
+I would have been like, "Oh, Nvidia, you know what?
+
+540
+00:38:19,520 --> 00:38:23,599
+The 1660 Super was great. This is the successor.
+
+541
+00:38:23,599 --> 00:38:27,500
+Thank you so much." The 3060 is $340.
+
+542
+00:38:27,839 --> 00:38:33,200
+That's the MSRP as well. That's not even current October 2026 pricing.
+
+543
+00:38:33,200 --> 00:38:37,200
+We We got shafted. We could have had something great here at Nvidia.
+
+544
+00:38:37,200 --> 00:38:42,240
+You could have brought it back, actually priced it where it should be in terms of performance
+
+545
+00:38:42,240 --> 00:38:44,480
+cuz uh you know what's going on here?
+
+546
+00:38:44,480 --> 00:38:50,320
+It's only just a hair faster than the A750 and you're charging like almost double for
+
+547
+00:38:50,320 --> 00:38:55,839
+it. Like the extra VRAM isn't that much because you want to know why Nvidia brought
+
+548
+00:38:55,839 --> 00:39:00,079
+back the 3060 12 GB? They didn't do it for gamers.
+
+549
+00:39:00,079 --> 00:39:06,720
+They did it for AI Bros cuz it was an affordable graphics card with 12 GB of VRAM and
+
+550
+00:39:06,720 --> 00:39:13,440
+you could load up a lot of those at for at home AI PCs and have a bunch of VRAM without
+
+551
+00:39:13,440 --> 00:39:18,079
+having to spend a bunch of money on a 24 GB or 32 GB GPU.
+
+552
+00:39:18,079 --> 00:39:20,320
+That's why Nvidia brought back the 3060.
+
+553
+00:39:20,320 --> 00:39:28,079
+Once again, the hard truth of the 3060 is that even at birth and now at death,
+
+554
+00:39:28,079 --> 00:39:31,119
+it was never meant for PC gamers.
+
+555
+00:39:31,119 --> 00:39:34,640
+Unlike the 3060 Ti, shout out to the 3060 Ti.
+
+556
+00:39:34,640 --> 00:39:38,000
+So, the 3060, it's slow. It's overpriced.
+
+557
+00:39:38,000 --> 00:39:43,440
+Yes, it has 12 GB of VRAM, but it was brought back for AI, not for gaming.
+
+558
+00:39:43,440 --> 00:39:47,280
+That's why Nvidia are still making a profit out of a graphics card that is going to
+
+559
+00:39:47,280 --> 00:39:54,560
+be 5 years old. Therefore, I'm going to throw this in E tier just above the A380.
+
+560
+00:39:54,560 --> 00:39:59,599
+Oh, [groaning] oh, no, no, no, no, no, no, no.
+
+561
+00:39:59,599 --> 00:40:01,440
+Okay. Okay. All right. All right.
+
+562
+00:40:01,440 --> 00:40:07,520
+I've been slandering Nvidia for a fair bit, but we got to start slandering AMD because
+
+563
+00:40:07,520 --> 00:40:14,560
+what the happened? 9054 GB. who releases a graphics card
+
+564
+00:40:14,560 --> 00:40:18,720
+in the big 26 with 4 GB of VRAM.
+
+565
+00:40:18,720 --> 00:40:21,920
+And you know what's crazy? I'm going to highlight the performance differences between
+
+566
+00:40:21,920 --> 00:40:26,640
+the 4 gig and 8 gig because there's no differences at all between the two other than
+
+567
+00:40:26,640 --> 00:40:32,400
+the amount of VRAM. And you're going to see just how handicapped a 4 GB version of the
+
+568
+00:40:32,400 --> 00:40:35,599
+same graphics card can be even at 1080p.
+
+569
+00:40:35,599 --> 00:40:37,839
+In fact, let's just show you right now.
+
+570
+00:40:37,839 --> 00:40:42,480
+So, we'll go easy. Here's our medium settings result across an aggregate of games.
+
+571
+00:40:42,480 --> 00:40:44,460
+And uh
+
+572
+00:40:44,800 --> 00:40:48,320
+yep, that thing is that thing ain't great.
+
+573
+00:40:48,320 --> 00:40:52,640
+You know, it's losing a lot to the 8 gig, but uh let's add salt to the wound.
+
+574
+00:40:52,640 --> 00:40:57,280
+Actually, here we've got ultra settings and oh, it gets worse.
+
+575
+00:40:57,280 --> 00:41:04,640
+It loses now to the 3056 GB. If you end up being a slower graphics card than the 3056
+
+576
+00:41:04,640 --> 00:41:09,920
+GB, I'm saying as if you know someone is a living being and they're an RTX 356 GB, y'all
+
+577
+00:41:09,920 --> 00:41:11,440
+got to rethink your life, bro.
+
+578
+00:41:11,440 --> 00:41:15,760
+What is this? At 1080p with 4 gigs, you're losing to a 3050.
+
+579
+00:41:15,760 --> 00:41:19,359
+At 1440p, that's just even more exaggerated.
+
+580
+00:41:19,359 --> 00:41:24,800
+Uh 4K, forget it. Why would you even So that's why AMD never released this graphics
+
+581
+00:41:24,800 --> 00:41:30,640
+card on the DOI market. they knew would be a huge embarrassment to their brand cuz you
+
+582
+00:41:30,640 --> 00:41:35,440
+know AMD is usually associated with good graphics cards for the money and although they
+
+583
+00:41:35,440 --> 00:41:40,720
+haven't done the best job in the past few years of delivering a good entry-level GPU
+
+584
+00:41:40,720 --> 00:41:46,000
+they are kind of just shafting gamers by not even releasing them but they're intentionally
+
+585
+00:41:46,000 --> 00:41:50,160
+making them bad I think to increase their profit margins on these already inexpensive
+
+586
+00:41:50,160 --> 00:41:56,400
+graphics cards to make this giving me shades of the 6500 XT 4 GB if you remember that
+
+587
+00:41:56,400 --> 00:42:01,200
+GPU, but at least that had a justification when it came out in 2022.
+
+588
+00:42:01,200 --> 00:42:06,480
+In 2026, there's no reason why a 4 GB GPU should exist whatsoever.
+
+589
+00:42:06,480 --> 00:42:12,160
+If you find a pre-built with the 9050 4 GB in it, do not walk away.
+
+590
+00:42:12,160 --> 00:42:16,800
+Run, sprint, be Usain Bolt. Like, do what you got to do.
+
+591
+00:42:16,800 --> 00:42:22,480
+Get away from that thing. The 9054 GB is hideous.
+
+592
+00:42:22,480 --> 00:42:29,520
+F tier. Ew. God. And uh you know uh the 9050 still sucks even if you give it 8
+
+593
+00:42:29,520 --> 00:42:31,760
+gigabytes of VM. And let me show you why.
+
+594
+00:42:31,760 --> 00:42:36,480
+So this right here is going to be my favorite infographic out of this entire video.
+
+595
+00:42:36,480 --> 00:42:42,319
+This is what details GPU shrinkflation which I got to give credit to Gamers Nexus for
+
+596
+00:42:42,319 --> 00:42:44,560
+coming up with this video topic first.
+
+597
+00:42:44,560 --> 00:42:49,200
+They inspired this graphic right here because it is really great at illustrating the
+
+598
+00:42:49,200 --> 00:42:55,839
+percentage of GPU cores you get relative to the top-end GPU within your generation.
+
+599
+00:42:55,839 --> 00:43:01,440
+So, for example, if we have the 5090 right here, you're given 100% of the total amount
+
+600
+00:43:01,440 --> 00:43:06,319
+of cores, you know, obviously, and then you have the 5080 and you're only given about
+
+601
+00:43:06,319 --> 00:43:09,839
+50% of the amount of cores of a 5090.
+
+602
+00:43:09,839 --> 00:43:14,160
+you know that that's we're spoiling something that's going to happen like an hour later
+
+603
+00:43:14,160 --> 00:43:17,520
+in the video, but good god. No, that's that's pretty terrible.
+
+604
+00:43:17,520 --> 00:43:22,560
+But what I got below right here is the severe shrinkflation zone.
+
+605
+00:43:22,560 --> 00:43:26,380
+And uh I'm seeing green, guys.
+
+606
+00:43:26,930 --> 00:43:30,960
+[laughter] You're not really getting a lot of GPU for the money down here.
+
+607
+00:43:30,960 --> 00:43:35,920
+But let's focus back on topic with the 9050, especially the 8 gig.
+
+608
+00:43:35,920 --> 00:43:38,240
+This is within the shrinkflation zone.
+
+609
+00:43:38,240 --> 00:43:40,480
+you are low-key getting scammed.
+
+610
+00:43:40,480 --> 00:43:45,040
+Um, and the performance backs it up too because here at ultra settings across various
+
+611
+00:43:45,040 --> 00:43:49,359
+resolutions, the 8 GB version doesn't do a whole lot.
+
+612
+00:43:49,359 --> 00:43:51,180
+At 1440p,
+
+613
+00:43:51,200 --> 00:43:55,920
+not really a whole lot. Uh, you know, it's still losing to an A750.
+
+614
+00:43:55,920 --> 00:44:01,920
+So, what's the point? AMD, why why did you know this is not the AMD?
+
+615
+00:44:01,920 --> 00:44:09,119
+I this, you know, like even the RX 550, the 560 were decent like 8 years ago.
+
+616
+00:44:09,119 --> 00:44:12,640
+What is this supposed to be? This This is This is ass.
+
+617
+00:44:12,640 --> 00:44:18,640
+At least the GPU though does have 8 GB of VRAM, which saves it a little bit from absolute
+
+618
+00:44:18,640 --> 00:44:20,800
+embarrassment, but it still sucks.
+
+619
+00:44:20,800 --> 00:44:26,640
+E tier. Uh AMD, no. No, we we don't like this.
+
+620
+00:44:26,640 --> 00:44:32,640
+Don't do this again. But knowing AMD, um, they like to do this more often than not as
+
+621
+00:44:32,640 --> 00:44:34,400
+of the last few years, unfortunately.
+
+622
+00:44:34,400 --> 00:44:36,000
+Hey, but what's a bigger embarrassment?
+
+623
+00:44:36,000 --> 00:44:38,140
+That or the RTX50?
+
+624
+00:44:38,480 --> 00:44:43,500
+Let's get into it. So, the 50/50 had an MSRP of $250.
+
+625
+00:44:43,520 --> 00:44:48,800
+And, you know, to give it credit, it is the cheapest entry point to Nvidia's RTX 5000
+
+626
+00:44:48,800 --> 00:44:54,000
+series of GPUs. So, if you wanted to utilize the latest DLSS Transformer models and
+
+627
+00:44:54,000 --> 00:44:58,640
+frame generation technologies and, you know, maybe even DLSS5, you could do that at
+
+628
+00:44:58,640 --> 00:45:03,920
+a price point of $250. And there was a small window of time at the beginning of this
+
+629
+00:45:03,920 --> 00:45:07,280
+year where the 50/50 was actually somewhat viable.
+
+630
+00:45:07,280 --> 00:45:09,660
+And I'll admit it,
+
+631
+00:45:10,079 --> 00:45:13,040
+I bought one. I I I bought one.
+
+632
+00:45:13,040 --> 00:45:18,480
+I I I I bought a 50/50. I I bought a 50/50.
+
+633
+00:45:18,480 --> 00:45:25,119
+It it it was fine. But moving on since then, as the year has progressed, holy cow, the
+
+634
+00:45:25,119 --> 00:45:28,106
+50/50 is way more expensive right now.
+
+635
+00:45:28,106 --> 00:45:31,680
+[music] And at that point, no nope, nope.
+
+636
+00:45:31,680 --> 00:45:33,839
+Let's look at performance. Here we go.
+
+637
+00:45:33,839 --> 00:45:38,800
+So, ultra settings, 1080p, that's where you expect to be with the 50/50.
+
+638
+00:45:38,800 --> 00:45:42,640
+You are getting just about a 60fps gaming experience.
+
+639
+00:45:42,640 --> 00:45:48,400
+that is just only faster than the 3060 that came out two generations before it.
+
+640
+00:45:48,400 --> 00:45:52,880
+But at medium settings, 1080p, this is a respectable graphics card.
+
+641
+00:45:52,880 --> 00:45:56,640
+But, you know, you have others above it like the 7600.
+
+642
+00:45:56,640 --> 00:46:02,480
+Actually, right here at 1080p medium settings, it's actually edging out the B570, which
+
+643
+00:46:02,480 --> 00:46:04,000
+actually that does make sense.
+
+644
+00:46:04,000 --> 00:46:08,960
+Although the 50/50 although the 50/50 may only have 8 GB of VRAM, if you're going to
+
+645
+00:46:08,960 --> 00:46:14,319
+be playing basic esports or low to medium setting PC games at that resolution, that
+
+646
+00:46:14,319 --> 00:46:17,599
+8 GB of VRAM is not going to be that big of an issue.
+
+647
+00:46:17,599 --> 00:46:21,520
+But that argument kind of collapses on itself when you throw in rate tracing into the
+
+648
+00:46:21,520 --> 00:46:25,280
+mix because uh now it's slower.
+
+649
+00:46:25,280 --> 00:46:29,839
+Now it's slower than the B570, especially at Oh yeah, it's slower.
+
+650
+00:46:29,839 --> 00:46:35,520
+And at 1440p it definitely is slower because you just you need VRAM to do ray tracing.
+
+651
+00:46:35,520 --> 00:46:40,800
+Anyways, the 50/50 for a little while it was viable, but now it's just no.
+
+652
+00:46:40,800 --> 00:46:46,960
+No. I'd rather you buy a B570 for a lesser price or you could even get a last generation
+
+653
+00:46:46,960 --> 00:46:48,460
+RX7600.
+
+654
+00:46:48,480 --> 00:46:52,880
+So the 50/50, it ain't great, but it's not, you know, an embarrassment.
+
+655
+00:46:52,880 --> 00:46:57,440
+So I'm putting it in Dtier. Yeah, it's a Dtier GPU.
+
+656
+00:46:57,440 --> 00:47:01,260
+Oh, hello though. ARK B570.
+
+657
+00:47:01,520 --> 00:47:06,800
+Okay, finally um some good news, some good GPUs we can discuss.
+
+658
+00:47:06,800 --> 00:47:12,880
+So, I have used the Intel Arc B570 in a few builds from this year and last year.
+
+659
+00:47:12,880 --> 00:47:18,319
+It is a quintessential 1080p gaming graphics card, but with a little bit of headroom,
+
+660
+00:47:18,319 --> 00:47:21,839
+and that headroom is in its 10 GB of VRAM.
+
+661
+00:47:21,839 --> 00:47:26,640
+You will not find another graphics card on the market with 10 GB of VRAM.
+
+662
+00:47:26,640 --> 00:47:32,560
+In a world where all budget graphics cards for this price range only come with 8 GB
+
+663
+00:47:32,560 --> 00:47:35,119
+of VRAM, the B570 is different.
+
+664
+00:47:35,119 --> 00:47:39,040
+It walks different. It's got 10 GB of VRAM.
+
+665
+00:47:39,040 --> 00:47:43,680
+And I'm going to show you there are some instances where that extra VRAM does help it
+
+666
+00:47:43,680 --> 00:47:48,640
+out over graphics cards that are technically faster than it, but only come with 8 GB
+
+667
+00:47:48,640 --> 00:47:53,920
+of VRAM. And as I showed in the driver section earlier in the video, these Battle Mage
+
+668
+00:47:53,920 --> 00:47:56,240
+drivers have they're good now.
+
+669
+00:47:56,240 --> 00:47:59,599
+They're no different than an AMD or an Nvidia experience.
+
+670
+00:47:59,599 --> 00:48:05,599
+And the B570, it's still under $300 despite everything else climbing up in price.
+
+671
+00:48:05,599 --> 00:48:08,560
+You can still find this at a reasonable price.
+
+672
+00:48:08,560 --> 00:48:12,240
+So if you want to do 1080p gaming, you know, consider the B570.
+
+673
+00:48:12,240 --> 00:48:14,079
+But let's actually look into it.
+
+674
+00:48:14,079 --> 00:48:19,280
+So here on ray tracing. So, ray tracing is going to use up extra VRAM.
+
+675
+00:48:19,280 --> 00:48:26,640
+Let's take a peek at 1080p. It's Yeah, it's uh definitely slower than a 5060.
+
+676
+00:48:26,640 --> 00:48:30,720
+And better yet, at ultra settings, so this is definitely going to use up additional
+
+677
+00:48:30,720 --> 00:48:33,040
+VRAM over lower graphical settings.
+
+678
+00:48:33,040 --> 00:48:40,240
+You've got the B570 here above the 7600, above the 5050 at 1080p
+
+679
+00:48:40,240 --> 00:48:46,559
+and then move over to 1440p and it brings a little bit of a bigger gap versus the 7600
+
+680
+00:48:46,559 --> 00:48:53,680
+and the 50/50. So that extra little bit of VRAM does help with the B570, but above all,
+
+681
+00:48:53,680 --> 00:48:57,839
+I think the biggest selling point is the fact that it's just inexpensive and delivers
+
+682
+00:48:57,839 --> 00:48:59,680
+decent performance for the money.
+
+683
+00:48:59,680 --> 00:49:03,680
+Although its bigger brother, the B580 is uh a whole another conversation.
+
+684
+00:49:03,680 --> 00:49:08,240
+And if you can find that for not much more over the B570, get that over this.
+
+685
+00:49:08,240 --> 00:49:13,839
+But B570 ain't too shabby. I'm going to throw the B570 in B tier.
+
+686
+00:49:13,839 --> 00:49:16,400
+It is the definition of a Btier GPU.
+
+687
+00:49:16,400 --> 00:49:22,559
+It is good. It's good. And oh yeah, the most anonymous GPU entry out of this entire
+
+688
+00:49:22,559 --> 00:49:24,940
+tier list, the RX7600.
+
+689
+00:49:25,040 --> 00:49:30,960
+I don't know why, but um for whatever reason, like XFX and ASRock are still making this
+
+690
+00:49:30,960 --> 00:49:36,160
+graphics card in 2026. It should be discontinued, but not only can you find it still
+
+691
+00:49:36,160 --> 00:49:41,660
+on the DIY market, but there are pre-builts that are still shipping out with RX7600's.
+
+692
+00:49:42,079 --> 00:49:47,359
+So, I have to grade it in this 2026 2027 GPU tier list video.
+
+693
+00:49:47,359 --> 00:49:51,440
+And I mean, it's all right at ultra settings across various resolutions.
+
+694
+00:49:51,440 --> 00:49:55,920
+You know, it's not as fast as a B570, but still somewhat respectable.
+
+695
+00:49:55,920 --> 00:50:01,040
+What you don't want to look at, though, are the RAID tracing results for the 7600 because,
+
+696
+00:50:01,040 --> 00:50:06,000
+as you can tell, this is an RX7000 GPU, not an RX 9000 GPU.
+
+697
+00:50:06,000 --> 00:50:11,119
+So, it definitely has a step back in terms of overall RA tracing performance because
+
+698
+00:50:11,119 --> 00:50:16,400
+it's just on an older AMD architecture that still wasn't completely 100% optimized for
+
+699
+00:50:16,400 --> 00:50:19,920
+RA tracing. So, I mean, the 7600's not bad.
+
+700
+00:50:19,920 --> 00:50:21,680
+And I'm not going to rush to it.
+
+701
+00:50:21,680 --> 00:50:26,000
+It's not completely a landmine, but I think I know what tier it's going to end up in.
+
+702
+00:50:26,000 --> 00:50:29,599
+This is looking like a good old Dtier GPU.
+
+703
+00:50:29,599 --> 00:50:36,240
+Just, you know, we resume our regularly scheduled program to introduce another Radeon
+
+704
+00:50:36,240 --> 00:50:39,520
+budget graphics card that never entered the market.
+
+705
+00:50:39,520 --> 00:50:41,440
+But it's actually not super trashy.
+
+706
+00:50:41,440 --> 00:50:44,059
+And that is the regular RX960.
+
+707
+00:50:44,160 --> 00:50:51,280
+not the X-T, but the regular 960, which is essentially the same as an RX 960 XT8
+
+708
+00:50:51,280 --> 00:50:53,839
+GB, just a little bit cut down.
+
+709
+00:50:53,839 --> 00:51:00,640
+But fortunately, the memory and actually the full PCI Express X16 slot is still the
+
+710
+00:51:00,640 --> 00:51:02,140
+same.
+
+711
+00:51:13,839 --> 00:51:16,720
+Yeah. Uh it's it's not bad. It it ain't that bad.
+
+712
+00:51:16,720 --> 00:51:20,800
+Uh let's let's look. Yeah. So, um 9060.
+
+713
+00:51:20,800 --> 00:51:23,920
+It ain't that bad. You know, like here's at 1080p.
+
+714
+00:51:23,920 --> 00:51:26,960
+It's not too far behind a 5060.
+
+715
+00:51:26,960 --> 00:51:29,839
+And we know how expensive a 5060 is.
+
+716
+00:51:29,839 --> 00:51:32,960
+It's got probably the same gap at 1440p.
+
+717
+00:51:32,960 --> 00:51:35,040
+But, you know, what about at medium settings?
+
+718
+00:51:35,040 --> 00:51:37,119
+So, no rate tracing, none of that.
+
+719
+00:51:37,119 --> 00:51:40,480
+So, perhaps something more realistic for this kind of a graphics card.
+
+720
+00:51:40,480 --> 00:51:43,920
+You got the 960 here. And oh, look at that.
+
+721
+00:51:43,920 --> 00:51:51,040
+Faster than a B580 at 1080p. That's cuz um who would know it's based off the 960
+
+722
+00:51:51,040 --> 00:51:53,280
+chip, which is not a bad chip.
+
+723
+00:51:53,280 --> 00:51:57,440
+And then we go to 1440p. That gap closes up a little bit at 4K.
+
+724
+00:51:57,440 --> 00:52:00,800
+Now they're on par because the 960 doesn't have enough memory.
+
+725
+00:52:00,800 --> 00:52:06,400
+But, you know, a 960 if you were to come out on the DIY market, I think it'd be not
+
+726
+00:52:06,400 --> 00:52:08,240
+hated. You know, it'd be all right.
+
+727
+00:52:08,240 --> 00:52:14,480
+I think it'd be a nice alternative to the 960 XT 8 GB, which right now is really overinflated
+
+728
+00:52:14,480 --> 00:52:18,720
+in terms of price, but if there were a regular 960 that would come out, it'd probably
+
+729
+00:52:18,720 --> 00:52:24,480
+be maybe $50 less expensive. And it would actually make for, I think, a decent entry-level
+
+730
+00:52:24,480 --> 00:52:28,160
+GPU. You know, it's kind of like a similar relationship if you're familiar with the
+
+731
+00:52:28,160 --> 00:52:35,359
+RX970 XT and the 9070. The 9070 is a nice complimentary GPU to the X-T, and
+
+732
+00:52:35,359 --> 00:52:39,520
+I think the same applies to the 960 and the 960 XT.
+
+733
+00:52:39,520 --> 00:52:45,680
+I wish the RX960 could be sold on the DIY market, cuz I think it would do well.
+
+734
+00:52:45,680 --> 00:52:51,200
+It would certainly be a better choice at its price point versus the 50/50.
+
+735
+00:52:51,200 --> 00:52:57,920
+It would put the B570 certainly on its toes, and it make the B580 actually kind of question
+
+736
+00:52:57,920 --> 00:53:01,599
+its existence a little bit. But alas, it's not out.
+
+737
+00:53:01,599 --> 00:53:03,579
+So, for the RX960,
+
+738
+00:53:03,599 --> 00:53:05,359
+I'm putting this thing at C tier.
+
+739
+00:53:05,359 --> 00:53:09,440
+That is a C-tier GPU. It's the definition of mid.
+
+740
+00:53:09,440 --> 00:53:13,040
+I like to see it. I'm not heartbroken that it's not out, though.
+
+741
+00:53:13,040 --> 00:53:15,280
+But, man, it'd be kind of nice right now.
+
+742
+00:53:15,280 --> 00:53:18,480
+Okay. All right. Let's pull it out.
+
+743
+00:53:18,480 --> 00:53:21,500
+Intel Arc B580
+
+744
+00:53:21,520 --> 00:53:27,599
+will go down as the successor to the AMD RX 580.
+
+745
+00:53:27,599 --> 00:53:29,280
+Those are some testing words.
+
+746
+00:53:29,280 --> 00:53:34,000
+And I seriously mean it. A lot of people consider the GTX 1080 Ti to be the greatest
+
+747
+00:53:34,000 --> 00:53:40,160
+graphics card of all time, but the RX 580 was the greatest budget graphics card of all
+
+748
+00:53:40,160 --> 00:53:47,119
+time. And I don't think we've come across another GPU that is offering so much for such
+
+749
+00:53:47,119 --> 00:53:54,400
+a reasonable price. And even more so now with GPU prices absolutely exploding.
+
+750
+00:53:54,400 --> 00:54:00,480
+These Intel RGPUs have stayed relatively within a comfortable range of purchasing despite
+
+751
+00:54:00,480 --> 00:54:03,200
+memory prices increasing because of AI.
+
+752
+00:54:03,200 --> 00:54:07,740
+And the B580 can be found still for about $300.
+
+753
+00:54:08,000 --> 00:54:12,160
+And the biggest thing about it that makes it so good, two things.
+
+754
+00:54:12,160 --> 00:54:16,640
+One, it does 1440p gaming without breaking the bank.
+
+755
+00:54:16,640 --> 00:54:19,200
+it can genuinely do 1440p gaming.
+
+756
+00:54:19,200 --> 00:54:22,880
+I'm going to get some uh some stickups in the comment section who are going to disagree
+
+757
+00:54:22,880 --> 00:54:26,400
+with me and then I'm just going to show them the data and uh yeah, they'll probably
+
+758
+00:54:26,400 --> 00:54:31,599
+take back what they said. But two, it has 12 GB of VRAM.
+
+759
+00:54:31,599 --> 00:54:38,400
+Intel were so fine with giving budget PC gamers memory, and that's not what we've seen
+
+760
+00:54:38,400 --> 00:54:43,280
+from AMD or Nvidia for the past like 4 years.
+
+761
+00:54:43,280 --> 00:54:46,800
+The only exception would have to be the 3060 12 GB.
+
+762
+00:54:46,800 --> 00:54:50,960
+But again, Nvidia didn't give that GPU extra VRAM for gamers.
+
+763
+00:54:50,960 --> 00:54:52,559
+They gave it for crypto miners.
+
+764
+00:54:52,559 --> 00:54:57,680
+And the B580, man, when it launched, it definitely rub some shoulders.
+
+765
+00:54:57,680 --> 00:55:03,760
+It, you know, definitely held its own versus the 4060 and the 7600 cuz this was faster.
+
+766
+00:55:03,760 --> 00:55:08,960
+And one other thing with those CPU driver overhead issues fixed.
+
+767
+00:55:08,960 --> 00:55:13,680
+One of the beautiful things with Intel Arc graphics cards is that they receive really
+
+768
+00:55:13,680 --> 00:55:18,480
+awesome performance updates over time that yield you more performance.
+
+769
+00:55:18,480 --> 00:55:23,520
+So, if you bought this graphics card when it launched, it is now a much faster GPU in
+
+770
+00:55:23,520 --> 00:55:30,960
+late 2026. And Intel ARC GPUs have seen the most uplift in performance thanks to continued
+
+771
+00:55:30,960 --> 00:55:35,599
+driver updates versus AMD and especially versus Nvidia.
+
+772
+00:55:35,599 --> 00:55:40,720
+But let me show you some more cool stuff about the B580 and why it's such a really cool
+
+773
+00:55:40,720 --> 00:55:43,200
+GPU. So, I've got some quirks right here.
+
+774
+00:55:43,200 --> 00:55:47,440
+Just some weird things we found in the data when I was compiling all of this for this
+
+775
+00:55:47,440 --> 00:55:50,720
+video. Right here we have different graphics cards.
+
+776
+00:55:50,720 --> 00:55:57,760
+So, in green we have the 5060 Ti 16 GB and the 8 GB, the 960 XT
+
+777
+00:55:57,760 --> 00:56:02,720
+16 GB, [music] the 8 GB, and then this other green line here is the 5060.
+
+778
+00:56:02,720 --> 00:56:05,599
+And in blue is obviously that B580.
+
+779
+00:56:05,599 --> 00:56:12,480
+So check this out. At 1080p basic rasterization, the B580 of course is the slowest amongst
+
+780
+00:56:12,480 --> 00:56:17,119
+this crop of GPUs. Then you move up to 1440p rasterization.
+
+781
+00:56:17,119 --> 00:56:22,079
+And here you can start seeing where that extra VRAMm eclipses in performance versus
+
+782
+00:56:22,079 --> 00:56:25,200
+a [music] 5060. So neat to see.
+
+783
+00:56:25,200 --> 00:56:27,920
+And then at 4K, this is just for demonstration.
+
+784
+00:56:27,920 --> 00:56:33,200
+And you're obviously not going to use a B580F at 4K, but wow, that extra VRAM is kicking
+
+785
+00:56:33,200 --> 00:56:38,240
+in. It's definitely got more performance over all those 8 GB graphics cards.
+
+786
+00:56:38,240 --> 00:56:42,799
+And then if we go up here, you know, there are the two 16 GB graphics cards that are
+
+787
+00:56:42,799 --> 00:56:46,880
+not really dropping off in performance because they just have enough VRAM.
+
+788
+00:56:46,880 --> 00:56:52,640
+And then at 1440p rate tracing, which I don't think is asking too much of a B580, look,
+
+789
+00:56:52,640 --> 00:57:00,160
+it's beating the 960 XT8 GB, the 5060, and even the 5060 Ti 8 GB.
+
+790
+00:57:00,160 --> 00:57:04,880
+Of course, it loses versus the 16 gig models, but you know, this just goes to show that
+
+791
+00:57:04,880 --> 00:57:08,960
+that extra VRAM is helping out the B580s case.
+
+792
+00:57:08,960 --> 00:57:12,799
+And we have a similar situation here for the B580.
+
+793
+00:57:12,799 --> 00:57:19,680
+So, this is all at 1440p. So 1440p low, high, ultra, and ultra plus ray tracing.
+
+794
+00:57:19,680 --> 00:57:23,040
+So not really taxing any graphics card that much.
+
+795
+00:57:23,040 --> 00:57:27,119
+The B580 is losing versus all of its competitors.
+
+796
+00:57:27,119 --> 00:57:29,680
+Then we move up to high settings.
+
+797
+00:57:29,680 --> 00:57:36,000
+Still losing, but now 1440p ultra, if you want to go for the graphics, here we have
+
+798
+00:57:36,000 --> 00:57:41,599
+the B580 eclipsing the RTX 5060 just by a smidge.
+
+799
+00:57:41,599 --> 00:57:46,240
+and it's behind the 5060 Ti 8 gigabyte and 960 XT gigabyte.
+
+800
+00:57:46,240 --> 00:57:52,000
+And then we throw in ultra rate tracing and now the B580 is beating everything.
+
+801
+00:57:52,000 --> 00:57:55,920
+And we've got this final cool graph right here I can show you guys.
+
+802
+00:57:55,920 --> 00:58:02,079
+This is for the B580 and how many additional spots it gained in our rankings for ray
+
+803
+00:58:02,079 --> 00:58:06,400
+tracing just because it has extra VRAM, you know, like that's pretty dope.
+
+804
+00:58:06,400 --> 00:58:11,119
+Of course, AMD Radeon are going to drop some spots because, you know, versus their Nvidia
+
+805
+00:58:11,119 --> 00:58:13,680
+counterparts, they should lose out in rate tracing.
+
+806
+00:58:13,680 --> 00:58:18,319
+But look at this. We have a blue colored card that is gaining spots just because it
+
+807
+00:58:18,319 --> 00:58:23,599
+has more VRAM. And once again, if we just look at a broad overview of the B580.
+
+808
+00:58:23,599 --> 00:58:28,400
+So, if we were to look away from the bar chart and look at the plot chart over here,
+
+809
+00:58:28,400 --> 00:58:30,720
+we have these various FPS targets.
+
+810
+00:58:30,720 --> 00:58:36,240
+So 60, 100, 144. And here we have the different resolutions.
+
+811
+00:58:36,240 --> 00:58:41,839
+So 4K, 1440p, and 1080p. Look at the B580.
+
+812
+00:58:41,839 --> 00:58:47,180
+That is bang on 60fps at 1440p.
+
+813
+00:58:47,200 --> 00:58:53,280
+That is the literal definition of a budget 1440p gaming graphics card across a large
+
+814
+00:58:53,280 --> 00:58:57,680
+aggregate of games. It is going to hit 60fps most of the time.
+
+815
+00:58:57,680 --> 00:59:01,599
+And that is great to see from a $300 graphics card.
+
+816
+00:59:01,599 --> 00:59:06,319
+So really, if you look at it, the B580 is a really great all-arounder.
+
+817
+00:59:06,319 --> 00:59:09,040
+It's a little bit of a savior right now.
+
+818
+00:59:09,040 --> 00:59:12,319
+GPU prices are completely off the charts.
+
+819
+00:59:12,319 --> 00:59:16,480
+If you wanted something that was affordable, gave you good hardware for your money that
+
+820
+00:59:16,480 --> 00:59:20,799
+you know you're not getting cheaped out on, all the while delivering great performance
+
+821
+00:59:20,799 --> 00:59:23,680
+and lots of VRAMm, B580 is great.
+
+822
+00:59:23,680 --> 00:59:29,520
+It's good. Now, in other regions of the world, I know the B580 isn't too well priced,
+
+823
+00:59:29,520 --> 00:59:34,240
+but I think across the board, it should still be cheaper than its counterparts from
+
+824
+00:59:34,240 --> 00:59:39,599
+AMD and Nvidia, and especially here in the United States, it is certainly way more better
+
+825
+00:59:39,599 --> 00:59:44,960
+priced. So, for the B580, call me crazy, I'm throwing in S tier, dude.
+
+826
+00:59:44,960 --> 00:59:49,359
+It's great. It's It is the successor to the RX 580.
+
+827
+00:59:49,359 --> 00:59:53,680
+It this may be the budget graphics card that refuses to die.
+
+828
+00:59:53,680 --> 00:59:58,799
+If the Intel Arc driver team are still delivering updates for this graphics card years
+
+829
+00:59:58,799 --> 01:00:02,720
+down the road, you're going to get dividends with that 12 GB of VRAM.
+
+830
+01:00:02,720 --> 01:00:07,440
+You're get dividends with that extra rasterization and rate tracing performance over
+
+831
+01:00:07,440 --> 01:00:12,640
+the B570. And you're going to get dividends once again by just owning an Intel art graphics
+
+832
+01:00:12,640 --> 01:00:15,680
+card and getting better driver updates over time.
+
+833
+01:00:15,680 --> 01:00:18,640
+B580 is good, man. It It's really good.
+
+834
+01:00:18,640 --> 01:00:25,839
+uh it is the GPU us budget PC gamers need right now which can't be said for the RTX
+
+835
+01:00:25,839 --> 01:00:30,960
+5060 and man have the 60 series just fallen off.
+
+836
+01:00:30,960 --> 01:00:36,880
+So as a bit of a context once again here is that GPU shrinkflation chart and this on
+
+837
+01:00:36,880 --> 01:00:38,960
+the right hand side is what I want to point out.
+
+838
+01:00:38,960 --> 01:00:43,839
+This is all of the various Nvidia GPU generations plotted out in a chart.
+
+839
+01:00:43,839 --> 01:00:50,799
+So, at this first plot point right here, we have GTX 1000 GPUs and then RTX 2000, 3000,
+
+840
+01:00:50,799 --> 01:00:54,160
+4,000, and then 5000. So, let's take a look right here.
+
+841
+01:00:54,160 --> 01:01:00,240
+So, with the 60 series when it first came out, you were getting about 30% of the total
+
+842
+01:01:00,240 --> 01:01:03,839
+amount of cores as the flagship 1080 Ti.
+
+843
+01:01:03,839 --> 01:01:07,680
+So, this is the 1060. Then, it went up with the 2060.
+
+844
+01:01:07,680 --> 01:01:09,440
+So, you got to give credit to Nvidia there.
+
+845
+01:01:09,440 --> 01:01:14,799
+They gave you more hardware for the money versus its relative flagship GPU.
+
+846
+01:01:14,799 --> 01:01:20,559
+Then it went back down for the 3060, but still respectable 34% of what a 3090 would
+
+847
+01:01:20,559 --> 01:01:22,160
+give you in terms of core count.
+
+848
+01:01:22,160 --> 01:01:29,520
+And then it all went haywire with RTX 4000 because for a 4060, you were only given about
+
+849
+01:01:29,520 --> 01:01:34,559
+18% of the amount of CUDA corores as what you'd find in a 4090.
+
+850
+01:01:34,559 --> 01:01:41,680
+What that that's Nvidia are being cheap and you know it just they did the same freaking
+
+851
+01:01:41,680 --> 01:01:47,500
+thing with the 5060 2 years later you were only given 17.6%
+
+852
+01:01:48,000 --> 01:01:53,920
+of the total amount of CUDA corores as what you would get from a flagship 5090.
+
+853
+01:01:53,920 --> 01:01:59,839
+This graph just goes to show after RTX 3000, they just Nvidia started giving you less
+
+854
+01:01:59,839 --> 01:02:05,359
+and less as far as CUDA corores go, which is relative to its overall gaming performance
+
+855
+01:02:05,359 --> 01:02:09,760
+and processing performance. They're just giving you less with the 5060.
+
+856
+01:02:09,760 --> 01:02:15,839
+And that's why the 5060 series and the 4060 from before it just are a disappointment.
+
+857
+01:02:15,839 --> 01:02:19,119
+Um, but even then, there's one situation where it's okay.
+
+858
+01:02:19,119 --> 01:02:23,599
+And let me tell you, if you play Fortnite, you're going to love this graphics card.
+
+859
+01:02:23,599 --> 01:02:28,160
+So, I've got right here actually an esports breakdown for a bunch of esports games across
+
+860
+01:02:28,160 --> 01:02:34,400
+many of these various GPUs. And we have the [music] 40, no, the 5060 right here.
+
+861
+01:02:34,400 --> 01:02:39,119
+It Yeah, it technically loses to the 960 XT 8 GB, but what I want to highlight is uh
+
+862
+01:02:39,119 --> 01:02:41,200
+Fortnite [laughter] cuz uh look at that.
+
+863
+01:02:41,200 --> 01:02:47,440
+Um, you know, 5060 is doing really good on Fortnite, really good on Counter Strike 2.
+
+864
+01:02:47,440 --> 01:02:51,200
+1080p, very high settings. At medium, it's actually losing a fair bit.
+
+865
+01:02:51,200 --> 01:02:56,319
+Apex Legends still good. Overwatch 2 still really good.
+
+866
+01:02:56,319 --> 01:03:00,880
+So, you know, if you live in your mother's basement, this GPU is going to be fantastic.
+
+867
+01:03:00,880 --> 01:03:06,640
+But for everyone else, there are just simply better graphics cards even for less.
+
+868
+01:03:06,640 --> 01:03:12,079
+with the 5060. For the same price, you can get the 960 XT 8 GB.
+
+869
+01:03:12,079 --> 01:03:17,440
+And this GPU, as you'll soon see, is probably the most underrated graphics card out
+
+870
+01:03:17,440 --> 01:03:19,760
+of this entire tier list video.
+
+871
+01:03:19,760 --> 01:03:21,920
+But even then, we just covered the B580.
+
+872
+01:03:21,920 --> 01:03:27,440
+It just offers so much goodness for so much less, and you're not losing that much extra
+
+873
+01:03:27,440 --> 01:03:34,480
+performance. And in fact, the 5060 is going to be losing to the B580 in a few scenarios.
+
+874
+01:03:34,480 --> 01:03:37,599
+Therefore, I got to throw it in Ctier.
+
+875
+01:03:37,599 --> 01:03:40,240
+Don't hate me, dude. It's just It's underwhelming.
+
+876
+01:03:40,240 --> 01:03:42,079
+You saw the graphs. You saw the data.
+
+877
+01:03:42,079 --> 01:03:47,200
+I I'm just letting you know I'm I'm not looking to get a 5060 unless I'm playing Fortnite,
+
+878
+01:03:47,200 --> 01:03:52,960
+Overwatch 2, and those super easy to run esports games that don't tax its 8 GB VRAM
+
+879
+01:03:52,960 --> 01:03:57,680
+buffer whatsoever. Cuz, you know, the 5060 really should have come with like 12.
+
+880
+01:03:57,680 --> 01:04:03,359
+But Nvidia didn't do that or really none of the industry is doing that except for Intel.
+
+881
+01:04:03,359 --> 01:04:07,280
+They gave you 12 for real, but AMD and Nvidia did not.
+
+882
+01:04:07,280 --> 01:04:13,760
+And then uh perhaps the most mysterious GPU, the 960 XT8 GB.
+
+883
+01:04:13,760 --> 01:04:19,280
+Okay, this one I actually didn't like it at launch, but it's actually kind of growing
+
+884
+01:04:19,280 --> 01:04:21,520
+at me the more I look into it.
+
+885
+01:04:21,520 --> 01:04:26,000
+The 960 XT core itself is really good, actually.
+
+886
+01:04:26,000 --> 01:04:31,039
+It slots right in between a 5060 Ti and a 5060.
+
+887
+01:04:31,039 --> 01:04:35,200
+But, you know, there's so much backlash anytime there's an expensive GPU that comes
+
+888
+01:04:35,200 --> 01:04:38,240
+out with 8 GB of VRAM cuz it's like, what's the point?
+
+889
+01:04:38,240 --> 01:04:40,240
+It should obviously come with more.
+
+890
+01:04:40,240 --> 01:04:45,359
+And that was the case with the 960 XT 8 GB when it first launched because everyone wrote
+
+891
+01:04:45,359 --> 01:04:50,319
+it off because we were all looking at the 16 GB model, which is the one that you should
+
+892
+01:04:50,319 --> 01:04:55,599
+ideally target for. But times are different in 2026 and 2027.
+
+893
+01:04:55,599 --> 01:04:59,760
+16 GB GPUs are way more expensive than they used to be.
+
+894
+01:04:59,760 --> 01:05:04,240
+And 8 GB GPUs, they've also gone up in price, but not to the same degree.
+
+895
+01:05:04,240 --> 01:05:10,559
+And again, if you're not running the most demanding AAA PC games at the highest of 1440p
+
+896
+01:05:10,559 --> 01:05:16,880
+ultra graphics settings or rateracing, then 8 GB of VRAM is still doable given you're
+
+897
+01:05:16,880 --> 01:05:21,440
+not, you know, really overpaying for a graphics card with only 8 GB of VRAM.
+
+898
+01:05:21,440 --> 01:05:24,880
+But here's what makes the 960 XT fairly compelling.
+
+899
+01:05:24,880 --> 01:05:31,839
+So, first of all, you're given 50% of the amount of cores as the top tier 9070 XT within
+
+900
+01:05:31,839 --> 01:05:38,319
+its generation. Fun fact, that's the same percentage as a 5080 to a 5090.
+
+901
+01:05:38,319 --> 01:05:43,039
+Yeah, you know, a 9060 XT is like way less than a 5080.
+
+902
+01:05:43,039 --> 01:05:48,640
+Fun fact number two, at, you know, ultra settings across various resolutions, the 8
+
+903
+01:05:48,640 --> 01:05:52,880
+GB is not too far behind the 16 GB at 1080p.
+
+904
+01:05:52,880 --> 01:05:57,520
+That difference grows at 1440p and certainly grows at 4K.
+
+905
+01:05:57,520 --> 01:06:04,319
+And then with ultra with ray tracing, if we look into it finally, the XT 8 GB does show
+
+906
+01:06:04,319 --> 01:06:08,720
+that having more VRAM really would have helped out cuz it's losing to the B580.
+
+907
+01:06:08,720 --> 01:06:10,319
+Not losing, it's actually beating it.
+
+908
+01:06:10,319 --> 01:06:14,240
+But then at 1440p, it just loses with rate tracing turned on.
+
+909
+01:06:14,240 --> 01:06:20,000
+So really, if you're not doing 1440p rate tracing on a 9060 XT 8 gigabyte, you are getting
+
+910
+01:06:20,000 --> 01:06:24,640
+a better graphics card than the 5050 and the B580.
+
+911
+01:06:24,640 --> 01:06:27,839
+So let me just show you the range of the 9060 XT.
+
+912
+01:06:27,839 --> 01:06:29,520
+We have three points right here.
+
+913
+01:06:29,520 --> 01:06:34,319
+We have the 60 fps, 100 fps, and 144 fps targets here.
+
+914
+01:06:34,319 --> 01:06:40,559
+The 960 XT 8 GB was clearly not built for 4K gaming, but then at 1440p, it's getting
+
+915
+01:06:40,559 --> 01:06:47,599
+above 60 fps. So, this is a budget 1440p gaming GPU despite having 8 GB of VRAM.
+
+916
+01:06:47,599 --> 01:06:52,400
+And at 1080p, it's, you know, beating the 5060 Ti actually.
+
+917
+01:06:52,400 --> 01:06:57,039
+And I think part of the reason why it's overperforming a little bit is that it has a
+
+918
+01:06:57,039 --> 01:07:04,160
+full PCI Express X16 slot, which was a really surprising move by AMD because
+
+919
+01:07:04,160 --> 01:07:09,680
+that does help out a little bit if your graphics card is constrained in terms of VRAM.
+
+920
+01:07:09,680 --> 01:07:14,559
+And actually, one more cool thing I want to show you guys is the effect of having a
+
+921
+01:07:14,559 --> 01:07:21,599
+fuller PCI Express Lane on older motherboards with older PCIe generation speeds on its
+
+922
+01:07:21,599 --> 01:07:23,599
+topmost [music] Express slot.
+
+923
+01:07:23,599 --> 01:07:28,559
+So, at PCI Gen 5.0, there's not that much of a difference between these different GPUs
+
+924
+01:07:28,559 --> 01:07:35,680
+that have an X8 or an X16 slot, but that difference grows with a PCI Gen 4.0
+
+925
+01:07:35,680 --> 01:07:39,280
+and especially an older PCI Gen 3.0.
+
+926
+01:07:39,280 --> 01:07:46,319
+So here that if you look at the red that is a 9060 XT 8 GB and in the green here is
+
+927
+01:07:46,319 --> 01:07:53,520
+a 5060Ti or 5068 GB. And on an older motherboard that 960 XT with the
+
+928
+01:07:53,520 --> 01:07:57,200
+fuller PCI Express slot is really going to help out.
+
+929
+01:07:57,200 --> 01:08:00,880
+So on the 960 XT 8 GB it ain't too bad.
+
+930
+01:08:00,880 --> 01:08:05,760
+It's not too shabby. Um it's a shame that it's overpriced right now.
+
+931
+01:08:05,760 --> 01:08:10,640
+It's actually kind of a shame that it came with 8 GB of VRAM because if it had any more,
+
+932
+01:08:10,640 --> 01:08:16,000
+like 10 or 12, it would go down as one of the best budget graphics cards of this generation.
+
+933
+01:08:16,000 --> 01:08:19,120
+But alas, it only has eight. So, I'm going to give this card credit.
+
+934
+01:08:19,120 --> 01:08:21,679
+I'm going to put it at the very top of C tier.
+
+935
+01:08:21,679 --> 01:08:27,440
+I don't think I can quite put it in B tier because it's it is quite overpriced right
+
+936
+01:08:27,440 --> 01:08:32,400
+now. Actually, there are situations where it's just more expensive than the 5060, which
+
+937
+01:08:32,400 --> 01:08:36,960
+kind of defeats some of the advantages of the 960 XT 8 GB, but I'm going to throw the
+
+938
+01:08:36,960 --> 01:08:41,440
+top of Ctier. Oh, and now the 5060 Ti 8 GB.
+
+939
+01:08:41,440 --> 01:08:45,839
+Oh, man. Let me tell you, last year I hated so much on this GPU.
+
+940
+01:08:45,839 --> 01:08:51,759
+If you are at all subscribed and you watched my GPU of the month videos, I would every
+
+941
+01:08:51,759 --> 01:08:58,480
+month rag on the 5060 Ti 8 GB because I found it pointless cuz it was the most expensive
+
+942
+01:08:58,480 --> 01:09:02,319
+graphics card on the market with 8 GB of VRAM.
+
+943
+01:09:02,319 --> 01:09:06,400
+And there was a small window of time this year in 2026 where that actually helped it
+
+944
+01:09:06,400 --> 01:09:08,799
+out with the GPU memory crisis.
+
+945
+01:09:08,799 --> 01:09:14,640
+Because it had 8 GB of VRAM, it didn't experience the same sharp increases in price
+
+946
+01:09:14,640 --> 01:09:19,600
+as the 16 GB or 12 GB Nvidia GPUs it's often compared to.
+
+947
+01:09:19,600 --> 01:09:23,679
+However though, now as of October 2026, that unfortunately is no longer the advantage
+
+948
+01:09:23,679 --> 01:09:30,000
+for the 560 Ti 8 GB. It's now just like 500 bucks for a graphics card with 8 GB of VRAM.
+
+949
+01:09:30,000 --> 01:09:34,480
+That's quite unreasonable. But if we kind of remove that pricing for a little bit and
+
+950
+01:09:34,480 --> 01:09:37,359
+just look at it objectively, it ain't too shabby.
+
+951
+01:09:37,359 --> 01:09:41,279
+So, you know, here we have 1440p ultra settings, right?
+
+952
+01:09:41,279 --> 01:09:46,480
+1440p ultra settings. It's right with that 960 XT8 GB.
+
+953
+01:09:46,480 --> 01:09:48,719
+At 1440p, it is just with it.
+
+954
+01:09:48,719 --> 01:09:52,400
+Yes, it is more pricey. And actually, with rate tracing turned on, it's actually about
+
+955
+01:09:52,400 --> 01:09:55,440
+Yeah, it's on par with the 960 XT 8 GB.
+
+956
+01:09:55,440 --> 01:09:58,000
+Wow. I was expecting it to be a little bit faster.
+
+957
+01:09:58,000 --> 01:09:59,760
+Well, anyways, we'll get straight to the point.
+
+958
+01:09:59,760 --> 01:10:06,159
+This is where I think a 5060 Ti 8 GB really excels, and that is in esports gaming.
+
+959
+01:10:06,159 --> 01:10:13,040
+that isn't too taxing on the VRAMm because esports games like Valerant, Fortnite, Counterstrike
+
+960
+01:10:13,040 --> 01:10:16,719
+2, all that stuff are so easy to run.
+
+961
+01:10:16,719 --> 01:10:19,280
+They are more CPUbound than GPUbound.
+
+962
+01:10:19,280 --> 01:10:21,920
+So, the GPU is not really putting that much work.
+
+963
+01:10:21,920 --> 01:10:24,480
+Therefore, it's not eating that much VRAM.
+
+964
+01:10:24,480 --> 01:10:29,840
+And here we have a game by-game analysis of the various GPUs from the 5060 Ti to the
+
+965
+01:10:29,840 --> 01:10:33,920
+960 XT 8 GB, the 5060, the Arc 580.
+
+966
+01:10:33,920 --> 01:10:35,760
+So you can see you got the colors right there.
+
+967
+01:10:35,760 --> 01:10:41,600
+In Marvel Rivals, the 5060 Ti 8 gigabyte loses, but you go to Apex Legends, it wins.
+
+968
+01:10:41,600 --> 01:10:46,000
+Overwatch 2, it wins. Rainbow Six Siege, it wins.
+
+969
+01:10:46,000 --> 01:10:48,800
+Counterstrike 2, um, that one.
+
+970
+01:10:48,800 --> 01:10:52,880
+Fortnite, it obviously wins. And Valerant, it clearly wins.
+
+971
+01:10:52,880 --> 01:10:58,320
+So if you wanted the ultimate esports gaming GPU or the ultimate, you're not going to
+
+972
+01:10:58,320 --> 01:11:02,320
+be playing the super graphically demanding games, you're going to play maybe the comfort
+
+973
+01:11:02,320 --> 01:11:06,400
+PC games. It's good. It's got a good GPU core.
+
+974
+01:11:06,400 --> 01:11:10,560
+Yeah, it only has 8 GB of VRAM, but if you're not going to be playing super demanding
+
+975
+01:11:10,560 --> 01:11:15,040
+PC gaming, it's the best for its specific use case scenario.
+
+976
+01:11:15,040 --> 01:11:19,840
+Overall though, in terms of value especially, I think the 960 XT 8 GB is the better
+
+977
+01:11:19,840 --> 01:11:25,840
+all-around GPU. But for the right person, the 5060 Ti 8 GB can be a smash.
+
+978
+01:11:25,840 --> 01:11:30,400
+But if you're looking for an all-rounder that is not that it just needs more VRAM.
+
+979
+01:11:30,400 --> 01:11:36,880
+Therefore, I'm going to throw this thing in C tier between the 960 XT 8 GB and the 960.
+
+980
+01:11:36,880 --> 01:11:42,159
+It's fine. Um, it's fine, but actually, if anything, it could be a little lower cuz
+
+981
+01:11:42,159 --> 01:11:45,280
+it is quite pricey, but I'll give credit where it's due.
+
+982
+01:11:45,280 --> 01:11:47,280
+It's not terrible for the right person.
+
+983
+01:11:47,280 --> 01:11:54,480
+And then 960 XT 16 gigabyte. Man, this was such a freaking awesome GPU when it
+
+984
+01:11:54,480 --> 01:12:00,480
+came out because AMD answered so many of our prayers for giving us a mid-range graphics
+
+985
+01:12:00,480 --> 01:12:04,320
+card with a lot of VRAM with a good GPU core.
+
+986
+01:12:04,320 --> 01:12:07,120
+And usually with AMD, they give you one or the other.
+
+987
+01:12:07,120 --> 01:12:12,159
+They either give you a mid-range graphics card with a really good GPU core, but only
+
+988
+01:12:12,159 --> 01:12:17,040
+comes with 12 GB of VRAM, or they give you one with a lot of VRAM, but just not the
+
+989
+01:12:17,040 --> 01:12:23,840
+most impressive GPU core. and the 960 XT 16 GB was able to strike both on top of having
+
+990
+01:12:23,840 --> 01:12:30,080
+the same benefit of having a full PCI Express X16 slot that isn't present in the 5060
+
+991
+01:12:30,080 --> 01:12:37,600
+Ti 8 GB in 16 GB. So, there is good reason to be a fan of the 9060 XT 16 GB
+
+992
+01:12:37,600 --> 01:12:39,679
+and I can definitely vouch for it.
+
+993
+01:12:39,679 --> 01:12:45,760
+I have built many of gaming PCs with this GPU because it's just it's a great I don't
+
+994
+01:12:45,760 --> 01:12:48,880
+want to say entry level, but just a great all-arounder.
+
+995
+01:12:48,880 --> 01:12:53,360
+You know, if I don't know what kind of games you're going to be playing on a PC at whatever
+
+996
+01:12:53,360 --> 01:13:00,320
+resolutions, this can do 1440p better than a B580 and it can do 1080p no problem.
+
+997
+01:13:00,320 --> 01:13:04,560
+Now, of course, you probably wouldn't want to do 4K on this, but if I'm just blindly
+
+998
+01:13:04,560 --> 01:13:09,600
+throwing a GPU at any PC gamer and they don't want to spend a crap ton of money, I'd
+
+999
+01:13:09,600 --> 01:13:13,600
+recommend the 960 XT 16 GB. But there's one problem.
+
+1000
+01:13:13,600 --> 01:13:20,719
+Pricing. The 960 XT 16 GB because it has 16 GB of VRAM has unfortunately been
+
+1001
+01:13:20,719 --> 01:13:26,000
+hit really hard by the memory crisis because of AI that has been gouging up consumer
+
+1002
+01:13:26,000 --> 01:13:32,640
+memory prices. [music] And last year, the 960 XT 16 GB could be found for below $400.
+
+1003
+01:13:32,640 --> 01:13:37,679
+And now it's like 500 or [music] at worst 600.
+
+1004
+01:13:37,679 --> 01:13:41,520
+And that is just not worth it for a 960 XT.
+
+1005
+01:13:41,520 --> 01:13:45,840
+Now, if you find one in a pre-built that's reasonably priced, oh my gosh, buy that thing
+
+1006
+01:13:45,840 --> 01:13:49,280
+immediately. But oh, what a disappointment, man.
+
+1007
+01:13:49,280 --> 01:13:53,840
+Cuz here at ultra settings, especially at 1440p, it pulls a gap.
+
+1008
+01:13:53,840 --> 01:13:58,320
+It shows you why having more VRAM can help at 1440p.
+
+1009
+01:13:58,320 --> 01:14:05,520
+And it only makes the 960 XT 16 GB just an even better GPU for 1440p gaming
+
+1010
+01:14:05,520 --> 01:14:07,679
+cuz look at that difference in VRAM right there.
+
+1011
+01:14:07,679 --> 01:14:09,840
+That's what the extra 8 gigs gives you.
+
+1012
+01:14:09,840 --> 01:14:14,239
+And it gives you extra futurep proofing as well for future PC games that'll be even
+
+1013
+01:14:14,239 --> 01:14:17,360
+more graphically taxing on video memory.
+
+1014
+01:14:17,360 --> 01:14:21,040
+But with pricing, man, oh, it's a it's a tough recommendation.
+
+1015
+01:14:21,040 --> 01:14:25,840
+If we could go make this tier list last year, it would rank super well, but because
+
+1016
+01:14:25,840 --> 01:14:27,600
+of its current selling price.
+
+1017
+01:14:27,600 --> 01:14:29,520
+Oh, okay. Here's what I'll do.
+
+1018
+01:14:29,520 --> 01:14:32,320
+I'm going to, you know, try to just rank this blind.
+
+1019
+01:14:32,320 --> 01:14:36,400
+Um, there we go. As you could tell, I totally ranked it blind just now.
+
+1020
+01:14:36,400 --> 01:14:39,920
+I couldn't see the screen. Uh, what's the next GPU?
+
+1021
+01:14:39,920 --> 01:14:41,739
+The 5060Ti
+
+1022
+01:14:41,920 --> 01:14:45,679
+16 GB. Man, this one is a shame.
+
+1023
+01:14:45,679 --> 01:14:52,719
+The 5060Ti 16 GB was one of my two favorite RTX 5000 GPUs
+
+1024
+01:14:52,719 --> 01:14:57,280
+ever. Ever. Because Nvidia did something they rarely do.
+
+1025
+01:14:57,280 --> 01:15:02,719
+They made a graphics card that wasn't ludicrously overpriced that actually gave you
+
+1026
+01:15:02,719 --> 01:15:06,880
+VRAM. Like, wow. Okay. And you know what's actually cooler?
+
+1027
+01:15:06,880 --> 01:15:14,159
+Yeah, this may only have an 128 bit memory bus, but it has GDR7 memory.
+
+1028
+01:15:14,159 --> 01:15:19,360
+So although it has a smaller memory bus, it actually allowed you to throughput a bit
+
+1029
+01:15:19,360 --> 01:15:26,640
+more memory bandwidth versus like the 960 XT 16 GB GDDR6 memory that had a lower memory
+
+1030
+01:15:26,640 --> 01:15:29,760
+bandwidth despite having the same memory bus size.
+
+1031
+01:15:29,760 --> 01:15:33,679
+I apologize if you don't know anything about GPU memory and you've just like kind of
+
+1032
+01:15:33,679 --> 01:15:38,239
+vibed out right there, but I had to nerd out just because, you know, the 5060 Ti 16
+
+1033
+01:15:38,239 --> 01:15:44,800
+GB had some good things going for it until the AI boom happened and memory prices shot
+
+1034
+01:15:44,800 --> 01:15:50,640
+up and the the Fire Nation attacked and everything bad started happening and now this
+
+1035
+01:15:50,640 --> 01:15:55,440
+GPU is not even remotely considerable anymore on the DIY market.
+
+1036
+01:15:55,440 --> 01:16:01,440
+If you could find a PBO with it and it's not ridiculously overpriced, it's a great GPU.
+
+1037
+01:16:01,440 --> 01:16:03,120
+I mean, let me just show you.
+
+1038
+01:16:03,120 --> 01:16:05,840
+There's a reason why I'm on about the 5060 Ti.
+
+1039
+01:16:05,840 --> 01:16:12,320
+If we check out ultra settings with ray tracing, I mean, here's the 5060 Ti 8 GB and
+
+1040
+01:16:12,320 --> 01:16:18,480
+here's the 5060Ti 16 GB. Look at that difference at 1440p.
+
+1041
+01:16:18,480 --> 01:16:25,600
+about 33 FPS on the 8 GB card and just about 60 on the 16 GB card.
+
+1042
+01:16:25,600 --> 01:16:32,640
+That is going to be your 1440p 60fps rateracing experience at the time on a GPU that
+
+1043
+01:16:32,640 --> 01:16:34,159
+wasn't horrifically overpriced.
+
+1044
+01:16:34,159 --> 01:16:39,679
+It had an MSRP of $430. And I remember during Black Friday last year, you could pick
+
+1045
+01:16:39,679 --> 01:16:43,600
+one up for like $360. That was fan freakingtastic.
+
+1046
+01:16:43,600 --> 01:16:47,920
+And in, you know, regular rasterization ultra settings.
+
+1047
+01:16:47,920 --> 01:16:50,880
+Here we got the 5060Ti 16 GB.
+
+1048
+01:16:50,880 --> 01:16:56,560
+Um, now it's a lot closer to the 960 XT 16 GB, but you guys saw those ray tracing results,
+
+1049
+01:16:56,560 --> 01:16:59,600
+right? There's a good reason to like this GPU.
+
+1050
+01:16:59,600 --> 01:17:04,080
+And at the time when it launched, it wasn't that much more expensive than its AMD counterpart.
+
+1051
+01:17:04,080 --> 01:17:10,880
+So, there were definitely some arguments to be had to choose a 5060 Ti 16 GB over the
+
+1052
+01:17:10,880 --> 01:17:18,320
+960 XT 16 GB. But in 2026 and going forward with the continued AI boom and consumer
+
+1053
+01:17:18,320 --> 01:17:21,840
+memory crisis, oh my gosh, I'm mixing those names up so much.
+
+1054
+01:17:21,840 --> 01:17:24,000
+H this is a much harder recommend.
+
+1055
+01:17:24,000 --> 01:17:27,580
+So, out of respect for what the 5060Ti
+
+1056
+01:17:27,760 --> 01:17:33,760
+16 GB truly is, I'm going to throw it in B tier, but I'm just letting you know it's
+
+1057
+01:17:33,760 --> 01:17:38,880
+going to stay at the bottom of B tier because its pricing is really bad right now.
+
+1058
+01:17:38,880 --> 01:17:41,760
+If you can find a pre-built with it and it's not overpriced, great.
+
+1059
+01:17:41,760 --> 01:17:45,280
+But on the DIY market, do not get it, unfortunately.
+
+1060
+01:17:45,280 --> 01:17:50,800
+Oo, and we have a new entry. This is fresh in 2026.
+
+1061
+01:17:50,800 --> 01:17:53,520
+One of the only new graphics cards that launched this year.
+
+1062
+01:17:53,520 --> 01:17:59,679
+The 9070 GRE is the example of it doesn't matter how you start, it matters how you finish.
+
+1063
+01:17:59,679 --> 01:18:04,719
+Because when this GPU initially launched, a lot of people ragged it, including me.
+
+1064
+01:18:04,719 --> 01:18:11,440
+But I also kind of could foresee with my uh my big brain that this GPU would eventually
+
+1065
+01:18:11,440 --> 01:18:14,480
+come in handy with rising memory prices.
+
+1066
+01:18:14,480 --> 01:18:17,520
+So, here's what's neat about the 9070 GRE.
+
+1067
+01:18:17,520 --> 01:18:25,120
+It takes a lot from the really awesome 9070 chip that is also found in the 9070
+
+1068
+01:18:25,120 --> 01:18:30,080
+XT and the 9070, but it gives you 12 GB of VRAM.
+
+1069
+01:18:30,080 --> 01:18:35,280
+And on the surface, that may seem like a bad thing, but this was one of the few GPUs
+
+1070
+01:18:35,280 --> 01:18:41,600
+that held out the best against the memory crisis because it only had 12 GB of VRAM.
+
+1071
+01:18:41,600 --> 01:18:45,920
+If it had 16, it would have shot up a lot just like the rest.
+
+1072
+01:18:45,920 --> 01:18:50,800
+And I do I mean I say it, you're still getting a relatively good graphics card in comparison
+
+1073
+01:18:50,800 --> 01:18:54,320
+to the top tier. You have the 9070 XT right here.
+
+1074
+01:18:54,320 --> 01:18:57,600
+The 9070 uses about 87% of the total cores.
+
+1075
+01:18:57,600 --> 01:19:04,960
+and the 9070 GRE gives you about 75% yet it's reasonably priced compared to those two
+
+1076
+01:19:04,960 --> 01:19:07,040
+behemoths of a graphics card.
+
+1077
+01:19:07,040 --> 01:19:11,920
+So, you know, I'll definitely take it and I can foresee people who are buying this graphics
+
+1078
+01:19:11,920 --> 01:19:15,679
+card are just mostly going to do mainstream 1440p gaming.
+
+1079
+01:19:15,679 --> 01:19:20,159
+They may not be completely maxing out the graphics settings at 1440p.
+
+1080
+01:19:20,159 --> 01:19:25,199
+So, if we were to use the medium results here and go to the 9070 GRE, it's slotting
+
+1081
+01:19:25,199 --> 01:19:29,440
+nicely between a 5070, which costs way more than it.
+
+1082
+01:19:29,440 --> 01:19:35,440
+And it's definitely showing its legs over the 5060 Ti 16 GB, which when it first launched
+
+1083
+01:19:35,440 --> 01:19:40,960
+was about the same price. And at 1440p, that gap just grows even more.
+
+1084
+01:19:40,960 --> 01:19:42,960
+But hey, let's look at those ultra settings.
+
+1085
+01:19:42,960 --> 01:19:46,080
+Not rateraced for the 9070 GRE.
+
+1086
+01:19:46,080 --> 01:19:51,920
+again at 1080p. Wow, look at that difference between the 5060 Ti and the 9070 GRE.
+
+1087
+01:19:51,920 --> 01:19:58,400
+But here at 1440p, you know, you have your 100 FPS target right here, which would be
+
+1088
+01:19:58,400 --> 01:20:05,120
+nice to hit. And the 9070 GRE is almost there on average, on aggregate across a large
+
+1089
+01:20:05,120 --> 01:20:08,800
+variety of games. It's not too shabby of a graphics card, man.
+
+1090
+01:20:08,800 --> 01:20:15,120
+like, yeah, it may only have 12 GB of VRAM, but it's based off of that excellent 9070
+
+1091
+01:20:15,120 --> 01:20:19,920
+series chip, which shows up in situations where you're not completely maxing out the
+
+1092
+01:20:19,920 --> 01:20:27,040
+12 GB of VRAM. However, unlike maybe another 12 GB graphics card that is obscenely overpriced,
+
+1093
+01:20:27,040 --> 01:20:33,520
+that starts with five, includes 7, and ends in zero, the 970 GRE is not egregiously
+
+1094
+01:20:33,520 --> 01:20:37,920
+overpriced. Okay. Well, as of filming this video, it spiked up in price, but just even
+
+1095
+01:20:37,920 --> 01:20:41,900
+3 weeks ago, I picked this one up for $530,
+
+1096
+01:20:42,159 --> 01:20:46,000
+which was really good for what you're getting in this graphics card.
+
+1097
+01:20:46,000 --> 01:20:49,360
+I built a system with one. No complaints.
+
+1098
+01:20:49,360 --> 01:20:54,880
+It's the GPU I'm going to probably recommend the most to the most amount of PC gamers,
+
+1099
+01:20:54,880 --> 01:21:01,920
+cuz that would have been the 960 XT16 GB, but now that GPU is way too overpriced because
+
+1100
+01:21:01,920 --> 01:21:07,760
+of its memory. So, now I'm going to change that title to the RX970 GRE just as the blind
+
+1101
+01:21:07,760 --> 01:21:11,360
+recommendation. I don't know what your gaming needs are going to be, but you don't want
+
+1102
+01:21:11,360 --> 01:21:14,800
+to destroy your bank account, but invest in something that's good.
+
+1103
+01:21:14,800 --> 01:21:18,719
+Let me just push a 9070 GRE to you and see how you like it.
+
+1104
+01:21:18,719 --> 01:21:24,560
+So, hey, let's bring back some good music, some good vibes, cuz uh 970 GRE, I'm putting
+
+1105
+01:21:24,560 --> 01:21:27,440
+it in a tier. It's some good stuff, man.
+
+1106
+01:21:27,440 --> 01:21:33,920
+like it's a great blind recommendation GPU that covers I think 95% of you PC gamers
+
+1107
+01:21:33,920 --> 01:21:36,960
+and 95% of your needs your niche.
+
+1108
+01:21:36,960 --> 01:21:40,719
+There are some situations where this GPU will not completely satisfy your needs.
+
+1109
+01:21:40,719 --> 01:21:44,960
+But for the majority of us, it's going to get the job done very well.
+
+1110
+01:21:44,960 --> 01:21:47,679
+Oh man. Okay, my my mood's getting better.
+
+1111
+01:21:47,679 --> 01:21:51,659
+I'm getting a second wind. Let's talk about the RX970,
+
+1112
+01:21:51,840 --> 01:21:58,159
+otherwise what I like to call the Toyota Tundra V8 of graphics cards.
+
+1113
+01:21:58,159 --> 01:22:00,960
+So, this is not the fastest GPU from AMD.
+
+1114
+01:22:00,960 --> 01:22:02,960
+That's going to be the 9070 XT.
+
+1115
+01:22:02,960 --> 01:22:07,920
+But, you know, a 9070 XT comes with a premium over the 9070.
+
+1116
+01:22:07,920 --> 01:22:14,880
+So, for those people who want 9070 XT- like performance, but without 9070 XT like spending
+
+1117
+01:22:14,880 --> 01:22:17,760
+money, that's where the 9070 comes in.
+
+1118
+01:22:17,760 --> 01:22:23,679
+However, unlike what we see from team green where they just cheap out more and more
+
+1119
+01:22:23,679 --> 01:22:29,679
+and more on the percentage of cores you get in their graphics cards, with AMD it's a
+
+1120
+01:22:29,679 --> 01:22:34,239
+bit more linear. You know, a bit of a linear drop to the 9070, bit more of a linear
+
+1121
+01:22:34,239 --> 01:22:40,400
+drop to the 9070 GRE. So, there's not that much separating a 9070 and a 9070 XT.
+
+1122
+01:22:40,400 --> 01:22:44,880
+So, you're getting, you know, a good graphics card in terms of the hardware.
+
+1123
+01:22:44,880 --> 01:22:51,820
+And to round it out, it has 16 GB of VRAM with a improved 256-bit
+
+1124
+01:22:51,840 --> 01:22:54,480
+memory bus. Cool stuff. Come on.
+
+1125
+01:22:54,480 --> 01:23:00,560
+So, with the 9070, we start venturing into the territory of only looking at 1440p results.
+
+1126
+01:23:00,560 --> 01:23:03,840
+It's pointless to play 1080p on this graphics card.
+
+1127
+01:23:03,840 --> 01:23:09,520
+Considering it has 16 GB of VRAM, and yeah, we're getting near the top now of the chart.
+
+1128
+01:23:09,520 --> 01:23:16,719
+This thing is beating the 5070 at 1080p and 1440p [music] and at
+
+1129
+01:23:16,719 --> 01:23:19,679
+4K. And uh look at that value right there.
+
+1130
+01:23:19,679 --> 01:23:25,199
+64. So if we look at our 60 fps target right here in our plot graph and we go down to
+
+1131
+01:23:25,199 --> 01:23:32,000
+the 9070, it's exceeding it. So, if you wanted to do 4K gaming on a budget, cuz I'm
+
+1132
+01:23:32,000 --> 01:23:35,760
+going to get some stickers in the comments section who are going to complain how this
+
+1133
+01:23:35,760 --> 01:23:42,560
+is not a 4K graphics card, although it has 16 GB of VRAM and it's not far behind a 9070
+
+1134
+01:23:42,560 --> 01:23:49,520
+XT. You know, like you're getting just above 60 FPS at 4K on average with the 9070 at
+
+1135
+01:23:49,520 --> 01:23:54,560
+ultra settings. And to, you know, I could go more into the data, but I played on this
+
+1136
+01:23:54,560 --> 01:23:59,920
+graphics card in a PC build not too long ago, and I'm just like, you know, if my current
+
+1137
+01:23:59,920 --> 01:24:05,280
+graphics card died and I had to use a 970, I probably wouldn't even bother switching
+
+1138
+01:24:05,280 --> 01:24:10,080
+it out for anything else. Cuz this is the graphics card I think the most amount of PC
+
+1139
+01:24:10,080 --> 01:24:13,920
+gamers should stop at. anything faster than this.
+
+1140
+01:24:13,920 --> 01:24:18,639
+And you realistically don't need it cuz the majority of you watching this video are
+
+1141
+01:24:18,639 --> 01:24:22,639
+probably going to max out at 1440p high refresh rate gaming.
+
+1142
+01:24:22,639 --> 01:24:26,080
+So, let's look let's look here at medium settings.
+
+1143
+01:24:26,080 --> 01:24:31,199
+1440p. Go down to the 9070. 1440p right there in the middle.
+
+1144
+01:24:31,199 --> 01:24:38,239
+Oh, look at that. There's 144 FPS and there's a 140 frames per second average with the
+
+1145
+01:24:38,239 --> 01:24:45,520
+9070 at 1440p. Hello. Is that not like 1440p gaming to
+
+1146
+01:24:45,520 --> 01:24:49,440
+the best of its ability without spending an egregious amount of money?
+
+1147
+01:24:49,440 --> 01:24:51,760
+Like, this is some good stuff.
+
+1148
+01:24:51,760 --> 01:24:57,280
+And to talk back about my Toyota Tundra V8 comment, I really think we're in for a rough
+
+1149
+01:24:57,280 --> 01:25:01,920
+time for future graphics cards because of the AI boom and shifting priorities amongst
+
+1150
+01:25:01,920 --> 01:25:07,360
+AMD, Intel, and Nvidia. Cuz I mean, they're not going to release any new GPUs in 2027.
+
+1151
+01:25:07,360 --> 01:25:11,280
+And even if they do, they're going to be scalped to hell for another 6 months or so.
+
+1152
+01:25:11,280 --> 01:25:14,560
+So, you're going to wait until 2028 for anything brand new.
+
+1153
+01:25:14,560 --> 01:25:19,040
+And if you need a good graphics card to not only ride out the storm, but possibly never
+
+1154
+01:25:19,040 --> 01:25:23,280
+even upgrade from for a long time, that is your 9070.
+
+1155
+01:25:23,280 --> 01:25:28,719
+16 GB of VRAM, a lot of performance, good hardware for the money for what you're actually
+
+1156
+01:25:28,719 --> 01:25:31,520
+paying for. We like it. I like it.
+
+1157
+01:25:31,520 --> 01:25:34,800
+The 9070 even likes itself. Isn't that great?
+
+1158
+01:25:34,800 --> 01:25:36,800
+It doesn't hate itself as a GPU.
+
+1159
+01:25:36,800 --> 01:25:39,600
+it likes itself. So, where am I throwing this?
+
+1160
+01:25:39,600 --> 01:25:46,000
+Okay. Well, I'm going to put this in a tier, just below the 9070 GRE, only because once
+
+1161
+01:25:46,000 --> 01:25:52,400
+again, because of the EI Boom and memory crisis, anything that has 16 GB of VRAM has
+
+1162
+01:25:52,400 --> 01:25:57,760
+really gone up in price. So, if we were to literally compare FPS per dollar, the 9070
+
+1163
+01:25:57,760 --> 01:26:00,639
+just isn't [music] as good as the 9070 GRE.
+
+1164
+01:26:00,639 --> 01:26:06,080
+But for all the reasons I just listed, the 970 is just still fanf freakingastic for
+
+1165
+01:26:06,080 --> 01:26:08,960
+what it is. All right, we're getting near the end of the video.
+
+1166
+01:26:08,960 --> 01:26:12,239
+And if you've enjoyed what you've seen so far, give it a like.
+
+1167
+01:26:12,239 --> 01:26:16,800
+I know a lot of you are skipping to the end of this video, or at least are skipping
+
+1168
+01:26:16,800 --> 01:26:20,159
+to this section. So, you know, if you're going to skip the full, I don't know, hour
+
+1169
+01:26:20,159 --> 01:26:23,280
+and a half and get to this point, a like would be nice.
+
+1170
+01:26:23,280 --> 01:26:29,760
+But otherwise, RTX 5070. Well, I'm going to coin a political slogan because we're like
+
+1171
+01:26:29,760 --> 01:26:32,880
+two hours into this and I don't care anymore.
+
+1172
+01:26:32,880 --> 01:26:39,440
+Nvidia, we need to make the 70 series great again because boy has it fallen off a cliff.
+
+1173
+01:26:39,440 --> 01:26:43,520
+The GTX 1070 legendary. Actually, legendary.
+
+1174
+01:26:43,520 --> 01:26:44,880
+It's still relevant nowadays.
+
+1175
+01:26:44,880 --> 01:26:52,239
+It still has 8 GB of VRAM. RTX 2070, the best all-around RTX 2000 GPU.
+
+1176
+01:26:52,239 --> 01:26:59,440
+The RTX 3070. Oh, yeah. But like that GPU continues to defy my expectations.
+
+1177
+01:26:59,440 --> 01:27:05,440
+I rag on the fact that it has 8 GB of VRAM, but it comes with a 256-bit memory bus,
+
+1178
+01:27:05,440 --> 01:27:11,120
+GDDR 6X memory. It's still got a decent amount of memory bandwidth, and it still kicks
+
+1179
+01:27:11,120 --> 01:27:18,159
+it in 2026. like hello 3070 also legendary and 4070 was
+
+1180
+01:27:18,159 --> 01:27:24,719
+the one respectable RTX 4000 GPU you could actually buy from that generation of RTX
+
+1181
+01:27:24,719 --> 01:27:26,560
+cards that weren't an embarrassment.
+
+1182
+01:27:26,560 --> 01:27:30,080
+The 4070 could actually hold its own versus AMD.
+
+1183
+01:27:30,080 --> 01:27:34,719
+Not just in terms of features and performance, but especially in terms of FPS per dollar,
+
+1184
+01:27:34,719 --> 01:27:40,560
+surprisingly enough. Oh, and the 4070 Super, that thing also great [music] and really
+
+1185
+01:27:40,560 --> 01:27:43,179
+awesome. But the 5070,
+
+1186
+01:27:44,800 --> 01:27:48,960
+Nvidia, you guys fumbled it. You fumbled it with the 5070.
+
+1187
+01:27:48,960 --> 01:27:56,320
+Never have Nvidia ever released a graphics card on launch that had about or equal to
+
+1188
+01:27:56,320 --> 01:28:01,360
+the same performance as its AMD counterpart in ray tracing.
+
+1189
+01:28:01,360 --> 01:28:05,280
+Let me show you. Here we are with our ray tracing results.
+
+1190
+01:28:05,280 --> 01:28:08,780
+Let's go down to the 5070.
+
+1191
+01:28:08,800 --> 01:28:11,760
+And what is going on at 1080p?
+
+1192
+01:28:11,760 --> 01:28:19,760
+It's got a lead and then that lead shrinks to about three frames pers versus the 9070.
+
+1193
+01:28:19,760 --> 01:28:25,760
+An Nvidia card should be clearly pulling ahead of its AMD counterpart in ray tracing.
+
+1194
+01:28:25,760 --> 01:28:31,440
+This is not normal. And we can even see right here between the 5070 Ti and the 9070
+
+1195
+01:28:31,440 --> 01:28:34,320
+XT, two GPUs within their same class.
+
+1196
+01:28:34,320 --> 01:28:38,560
+The 5070Ti is clearly the better GPU in ray tracing.
+
+1197
+01:28:38,560 --> 01:28:45,760
+And between the 5060 Ti and the 9060 XT, clearly in ray tracing, the 5060 Ti is
+
+1198
+01:28:45,760 --> 01:28:52,639
+pulling ahead of the 960 XT. The 5070 is not pulling ahead of the 9070.
+
+1199
+01:28:52,639 --> 01:28:58,800
+That is a problem. And the day for the 5070 just gets worse in non-ratercing stuff because
+
+1200
+01:28:58,800 --> 01:29:03,440
+check this out, it loses versus the 9070 at 1080p.
+
+1201
+01:29:03,440 --> 01:29:07,840
+It loses at 1440p versus the 9070.
+
+1202
+01:29:07,840 --> 01:29:14,320
+And it definitely loses at 4K because perhaps the biggest drawback of the 5070 is that
+
+1203
+01:29:14,320 --> 01:29:21,120
+it comes with 12 GB of VRAM. In a world where the GPUs it's being compared to come with
+
+1204
+01:29:21,120 --> 01:29:27,199
+16. And Nvidia gave 12 GB of VRAM and the 4070 and 4070 Super.
+
+1205
+01:29:27,199 --> 01:29:29,760
+They really should have given more to the 5070.
+
+1206
+01:29:29,760 --> 01:29:35,120
+Heck, just to add salt to the wound, every single AMD graphics card that is compared
+
+1207
+01:29:35,120 --> 01:29:42,560
+to the 70 series from the 3070 and onwards came with 16 GB of VRAM by default.
+
+1208
+01:29:42,560 --> 01:29:45,100
+So like that old RX6800
+
+1209
+01:29:45,280 --> 01:29:50,480
+from 5 years ago compared to the 3070, that came with 16 GB of VRAM.
+
+1210
+01:29:50,480 --> 01:29:55,440
+AMD will still give you a lot of VRAM in this upper mid-range GPU price segment.
+
+1211
+01:29:55,440 --> 01:30:02,960
+and Nvidia are still reluctant to giving the goods for what was their mainstay
+
+1212
+01:30:02,960 --> 01:30:09,280
+GPU segment. And if all of that just wasn't damning enough, like come on, the price
+
+1213
+01:30:09,280 --> 01:30:11,600
+for it is also just not great.
+
+1214
+01:30:11,600 --> 01:30:14,000
+Actually, during Black Friday, it was pretty good.
+
+1215
+01:30:14,000 --> 01:30:20,080
+The 5070 was noticeably cheaper than the 9070, but after that, the 9070 just became
+
+1216
+01:30:20,080 --> 01:30:23,280
+the clearer pick for a graphics card choice.
+
+1217
+01:30:23,280 --> 01:30:27,840
+And even right now, if you want to use these super spiked GPU prices in November of
+
+1218
+01:30:27,840 --> 01:30:32,159
+2026, the 5070 at $900 is stupid.
+
+1219
+01:30:32,159 --> 01:30:35,840
+You do not want to buy the 5070 at that price.
+
+1220
+01:30:35,840 --> 01:30:42,639
+And a regular 9070 at $700, which is still over inflated, looks much more reasonable
+
+1221
+01:30:42,639 --> 01:30:45,520
+cuz it's faster in rate in rasterization.
+
+1222
+01:30:45,520 --> 01:30:51,840
+It's on par in terms of rate tracing, comes with more VRAM, and yet it's over $200 less
+
+1223
+01:30:51,840 --> 01:30:55,040
+than the 5070 as of recording this video.
+
+1224
+01:30:55,040 --> 01:31:00,080
+And even if prices were to stabilize, the 5070 is still not worth it.
+
+1225
+01:31:00,080 --> 01:31:03,120
+Y'all got to stop defending the 5070.
+
+1226
+01:31:03,120 --> 01:31:05,440
+Please, you're wasting your time.
+
+1227
+01:31:05,440 --> 01:31:11,679
+You're wasting your energy. And I don't blame you because Nvidia has built so much goodwill
+
+1228
+01:31:11,679 --> 01:31:17,760
+with the 70 series GPU starting from the 1070 going to the 4070 and they threw a lot
+
+1229
+01:31:17,760 --> 01:31:25,760
+of that away with the 5070 and it turned a lot of those users to the 9070 and 9070 XT.
+
+1230
+01:31:25,760 --> 01:31:31,520
+Nvidia, y'all fumbled it just like how you guys are going to fumble all the way to the
+
+1231
+01:31:31,520 --> 01:31:36,239
+bottom of D tier. Okay, at the tops cuz I got to be respectable to it.
+
+1232
+01:31:36,239 --> 01:31:42,400
+But ah th this GPU, no, this is not Nvidia's finest example.
+
+1233
+01:31:42,400 --> 01:31:46,320
+Jeez, like even a 4070 would probably be B tier.
+
+1234
+01:31:46,320 --> 01:31:51,360
+A 3070 looking back, A tier. This 5070 is an outlier.
+
+1235
+01:31:51,360 --> 01:31:54,639
+This is not a good 70 series GPU.
+
+1236
+01:31:54,639 --> 01:31:56,139
+Oh,
+
+1237
+01:31:57,280 --> 01:32:02,000
+hello there. All right, let's talk about the RX970 XT.
+
+1238
+01:32:02,000 --> 01:32:09,120
+this GPU will go down as the next GTX 1080 Ti of graphics cards.
+
+1239
+01:32:09,120 --> 01:32:16,719
+Now, some may dispute that because the GTX 1080 Ti was arguably an undeniably fast flagship
+
+1240
+01:32:16,719 --> 01:32:21,280
+GPU that offered a clear step in performance over the 1080.
+
+1241
+01:32:21,280 --> 01:32:27,120
+But that was 2016. And by 2026, I think our standards for classifying the goat of GPUs
+
+1242
+01:32:27,120 --> 01:32:33,120
+have changed a little bit. With the rise of AI and memory prices just really wrecking
+
+1243
+01:32:33,120 --> 01:32:38,719
+the consumer GPU market segment, especially in the high-end, high-end GPUs are offering
+
+1244
+01:32:38,719 --> 01:32:43,440
+increasingly diminishing returns in terms of performance for what you're paying for.
+
+1245
+01:32:43,440 --> 01:32:50,800
+We can clearly see that with the 5080 and the 5070 Ti, but the 9070 XT has held out
+
+1246
+01:32:50,800 --> 01:32:56,000
+the best when it comes to these rising memory prices and still giving you a high-end
+
+1247
+01:32:56,000 --> 01:32:58,719
+graphics card that is worth your money.
+
+1248
+01:32:58,719 --> 01:33:00,400
+And do not believe the naysayers.
+
+1249
+01:33:00,400 --> 01:33:06,320
+Don't listen to the fanboys. This was a upper mid-range GPU at launch, but thanks to
+
+1250
+01:33:06,320 --> 01:33:12,560
+driver updates, I would call it a high-end graphics card now despite having the 70 series
+
+1251
+01:33:12,560 --> 01:33:18,560
+name. And I can back that up with these driver updates from launch versus now.
+
+1252
+01:33:18,560 --> 01:33:21,920
+So clearly Intel Arc, you know, they're the goats when it comes to that.
+
+1253
+01:33:21,920 --> 01:33:29,199
+But look at the 9070 XT. It has gotten 9% faster on average since launch
+
+1254
+01:33:29,199 --> 01:33:36,320
+just through driver updates. And this is what has now pushed it to go above a 5070
+
+1255
+01:33:36,320 --> 01:33:43,440
+Ti in rasterization performance at 1080p at 1440p and now actually
+
+1256
+01:33:43,440 --> 01:33:47,920
+basically tied at 4K. So this GPU has gotten faster.
+
+1257
+01:33:47,920 --> 01:33:49,520
+It's a high-end graphics card.
+
+1258
+01:33:49,520 --> 01:33:54,960
+Comes with 16 GB of VRAM and the pricing for it isn't egregious.
+
+1259
+01:33:54,960 --> 01:33:59,440
+You can buy a high-end graphics card and not have to waste a fortune.
+
+1260
+01:33:59,440 --> 01:34:04,000
+Unlike, you know, this one right here where you got to spend over $1,000 for getting
+
+1261
+01:34:04,000 --> 01:34:07,440
+about the same gaming experience or worse.
+
+1262
+01:34:07,440 --> 01:34:11,040
+Oh my goodness, this one. This one is no bueno.
+
+1263
+01:34:11,040 --> 01:34:18,080
+Um, this one is nearing $2,000, but it's not offering an extra $1,000 in GPU gaming
+
+1264
+01:34:18,080 --> 01:34:20,639
+performance over the 9070 XT.
+
+1265
+01:34:20,639 --> 01:34:23,840
+And I got one more cool thing to show you guys about this graphics card.
+
+1266
+01:34:23,840 --> 01:34:30,060
+Now, there are a few select games where the 9070 XT just really overperforms,
+
+1267
+01:34:30,080 --> 01:34:34,480
+especially versus a 5080, which is more than double its price.
+
+1268
+01:34:34,480 --> 01:34:40,719
+So, there are a few games like Call of Duty Black Ops 7 where a 9070 XT for less than
+
+1269
+01:34:40,719 --> 01:34:46,080
+half the price of a 5080 beats it in terms of average frame rate at 1440p.
+
+1270
+01:34:46,080 --> 01:34:51,440
+4K Counter-Strike 2, an esports game, which you know, playing at 4K a little bit unorthodox,
+
+1271
+01:34:51,440 --> 01:34:53,679
+but you know, it beats a 5080.
+
+1272
+01:34:53,679 --> 01:34:55,840
+That's a little bit embarrassing for the 5080.
+
+1273
+01:34:55,840 --> 01:35:02,800
+In City Skylines 2, the 9070 XT is beating a 5080 and 5070 Ti.
+
+1274
+01:35:02,800 --> 01:35:10,080
+Final Fantasy 16, again, the 9070 XT shouldn't be beating an 80 series class GPU
+
+1275
+01:35:10,080 --> 01:35:13,199
+from Nvidia, but here it is just doing it.
+
+1276
+01:35:13,199 --> 01:35:15,280
+Oh, and then Monster Hunter Wilds.
+
+1277
+01:35:15,280 --> 01:35:22,080
+Yep, there you go. There's another example of a 9070 XT beating a GPU that is more than
+
+1278
+01:35:22,080 --> 01:35:26,480
+twice the price. This really is like the David in David versus Goliath.
+
+1279
+01:35:26,480 --> 01:35:32,400
+It punches at times well above its price category, and you're not spending a fortune
+
+1280
+01:35:32,400 --> 01:35:38,880
+on a 9070 XT either. But let's bust one more myth with the 9070 XT because a lot of
+
+1281
+01:35:38,880 --> 01:35:43,120
+people think just because it's an AMD graphics card is going to have virtually no rate
+
+1282
+01:35:43,120 --> 01:35:46,560
+tracing performance. Well, um, there you have it.
+
+1283
+01:35:46,560 --> 01:35:52,639
+It's technically behind a 5070Ti at 1080p, but faster than a 5070.
+
+1284
+01:35:52,639 --> 01:35:58,719
+It is once again slotted in between at 1440p, although it looks like the 5070 Ti creates
+
+1285
+01:35:58,719 --> 01:36:00,480
+a little bit bigger of a gap.
+
+1286
+01:36:00,480 --> 01:36:06,239
+And uh, same sort of situation at 4K, but as you can tell, like it's not falling.
+
+1287
+01:36:06,239 --> 01:36:13,199
+If this were older AMD like RX7000 or especially RX6000, it would be falling, you know,
+
+1288
+01:36:13,199 --> 01:36:17,120
+a fair bit below its Nvidia counterpart in terms of rate tracing performance.
+
+1289
+01:36:17,120 --> 01:36:23,040
+But these 9000 series GPUs, they're holding up and they're coming in at a much lower
+
+1290
+01:36:23,040 --> 01:36:26,639
+price. There's not much more I got to say about the 970 XT.
+
+1291
+01:36:26,639 --> 01:36:29,360
+I've glazed it too much on this channel.
+
+1292
+01:36:29,360 --> 01:36:34,400
+So many of you have bought this graphics card and have come away a lot better because
+
+1293
+01:36:34,400 --> 01:36:41,840
+of it because, you know, you spent perhaps $700 on a 9070 XT where you could have spent
+
+1294
+01:36:41,840 --> 01:36:48,159
+over a,000 for a 5070 Ti and not really see that uplift in performance for that extra
+
+1295
+01:36:48,159 --> 01:36:52,719
+money that you're spending. And yet you're still getting a graphics card with the same
+
+1296
+01:36:52,719 --> 01:36:57,679
+amount of VRAM as the 5070 Ti and the 5080.
+
+1297
+01:36:57,679 --> 01:37:02,880
+There is only one drawback to the 9070 XT though and I'll show you that and that right
+
+1298
+01:37:02,880 --> 01:37:06,320
+there is path tracing. Not everything can be perfect.
+
+1299
+01:37:06,320 --> 01:37:11,840
+And here as we can see if we were to turn on rate tracing overdrive which is path tracing
+
+1300
+01:37:11,840 --> 01:37:16,880
+all the green cards are going to smash a 9070 XT and a 9070.
+
+1301
+01:37:16,880 --> 01:37:19,440
+Allen Wake 2 with path tracing.
+
+1302
+01:37:19,440 --> 01:37:22,639
+Anything colored in green is going to smash a 9070 XT.
+
+1303
+01:37:22,639 --> 01:37:26,320
+Blackmmith Wong, same thing. Doom the Dark Ages.
+
+1304
+01:37:26,320 --> 01:37:30,639
+Yep. Path tracing is where the 9070 XT will lag behind.
+
+1305
+01:37:30,639 --> 01:37:34,080
+However, path tracing isn't available in every single game.
+
+1306
+01:37:34,080 --> 01:37:36,560
+It's not a dealbreaker in my opinion.
+
+1307
+01:37:36,560 --> 01:37:41,360
+Perhaps in the next GPU generation, it'll be a greater focus cuz that is the next step
+
+1308
+01:37:41,360 --> 01:37:45,760
+over regular rate tracing. But as we saw when it comes to regular ray tracing, this
+
+1309
+01:37:45,760 --> 01:37:51,280
+holds its own versus Nvidia. And for the price, it is again certainly worth it.
+
+1310
+01:37:51,280 --> 01:37:56,080
+Y'all, I'mma do it. 9070 XT. Ring that music up.
+
+1311
+01:37:56,080 --> 01:37:57,900
+IT'S GOING
+
+1312
+01:38:00,639 --> 01:38:05,040
+WELL. Do I put it above or below the B580?
+
+1313
+01:38:05,040 --> 01:38:07,360
+Okay. Well, I got to go below.
+
+1314
+01:38:07,360 --> 01:38:10,080
+I got to go below, man. But both are S tier.
+
+1315
+01:38:10,080 --> 01:38:17,199
+Both are fantastic. 9070 XT will go down as the next GTX 1080 Ti of our generation of
+
+1316
+01:38:17,199 --> 01:38:18,699
+GPUs
+
+1317
+01:38:18,960 --> 01:38:24,159
+and pick one up cuz AMD and Nvidia are not going to release their next generation of
+
+1318
+01:38:24,159 --> 01:38:27,840
+GPUs until late 2027 and 2028.
+
+1319
+01:38:27,840 --> 01:38:33,199
+And then you got to add on another 6 months on top of that cuz you got bots and scalpers
+
+1320
+01:38:33,199 --> 01:38:38,480
+and insane demand that will cause no gamers to get their hands on those new GPUs after
+
+1321
+01:38:38,480 --> 01:38:41,840
+such a long wait. So, don't be stupid.
+
+1322
+01:38:41,840 --> 01:38:46,800
+Don't play the waiting game. If you wanted that high-end graphics card, get the 9070
+
+1323
+01:38:46,800 --> 01:38:50,000
+XT, please. Okay, we are almost done.
+
+1324
+01:38:50,000 --> 01:38:54,619
+We have the 5070 Ti here. Oh,
+
+1325
+01:39:03,840 --> 01:39:06,159
+what have they done to my boy?
+
+1326
+01:39:06,159 --> 01:39:07,980
+The 5070Ti
+
+1327
+01:39:08,159 --> 01:39:13,040
+was my favorite RTX 5000 GPU, period.
+
+1328
+01:39:13,040 --> 01:39:18,639
+This is the one I was happy to recommend all the time to people who wanted an Nvidia
+
+1329
+01:39:18,639 --> 01:39:24,639
+graphics card, but didn't want one that would scam them out of just a lowquality hardware
+
+1330
+01:39:24,639 --> 01:39:29,040
+graphics card and didn't offer diminishing returns in terms of price.
+
+1331
+01:39:29,040 --> 01:39:33,580
+because the 5070 Ti had an MSRP of $750.
+
+1332
+01:39:33,920 --> 01:39:39,199
+And at times, surprisingly, it was a better value than the 9070 XT.
+
+1333
+01:39:39,199 --> 01:39:41,600
+But over time, two things happened.
+
+1334
+01:39:41,600 --> 01:39:46,880
+One, [music] the 970 XT got faster because of driver updates.
+
+1335
+01:39:46,880 --> 01:39:48,400
+And that isn't up for debate.
+
+1336
+01:39:48,400 --> 01:39:53,760
+Here are the launch day versus current driver performance percentage averages.
+
+1337
+01:39:53,760 --> 01:40:00,400
+And uh yeah, here is your um oh the 5070 Ti isn't there, but look, Nvidia cards, they
+
+1338
+01:40:00,400 --> 01:40:06,000
+just haven't gained that much extra performance since day one versus your 9070 XT right
+
+1339
+01:40:06,000 --> 01:40:12,400
+here getting about 9% additional performance since launch, which made it a faster graphics
+
+1340
+01:40:12,400 --> 01:40:15,920
+card and rasterization versus the 5070 Ti.
+
+1341
+01:40:15,920 --> 01:40:22,960
+and two because of the AI boom and as a result the consumer memory
+
+1342
+01:40:22,960 --> 01:40:29,600
+crisis and increasing memory prices across the board for anything that has GDDR7 memory.
+
+1343
+01:40:29,600 --> 01:40:36,060
+This GPU was so well priced last year and now in 2026,
+
+1344
+01:40:36,080 --> 01:40:39,100
+holy cow, $1,400
+
+1345
+01:40:40,639 --> 01:40:44,639
+I mean even at $1,000 you could make a case.
+
+1346
+01:40:44,639 --> 01:40:49,119
+Of course, it would have been great if you could find one for just over or at MSRP one
+
+1347
+01:40:49,119 --> 01:40:54,080
+year ago, but if you want to take in the GPU price spikes that have happened lately,
+
+1348
+01:40:54,080 --> 01:41:01,280
+like goodness gracious, $1,400 for this, it is a great all-around GPU,
+
+1349
+01:41:01,280 --> 01:41:03,659
+but it's not $1,400
+
+1350
+01:41:03,840 --> 01:41:09,760
+great. And that's such a shame cuz this was really like it was kind of carrying the
+
+1351
+01:41:09,760 --> 01:41:15,840
+entire RTX 5000 series. It was the best blend of high-end hardware, not cheaping it
+
+1352
+01:41:15,840 --> 01:41:17,920
+out in terms of that as well.
+
+1353
+01:41:17,920 --> 01:41:22,560
+The price, the performance, the rate tracing, especially still compared to the 9070
+
+1354
+01:41:22,560 --> 01:41:27,280
+XT. And the the price just neuters it so much.
+
+1355
+01:41:27,280 --> 01:41:32,080
+And I want to show you two more things before we close out on the 5070 Ti.
+
+1356
+01:41:32,080 --> 01:41:36,639
+Check this out. The 5070 Ti is basically a 5080 light.
+
+1357
+01:41:36,639 --> 01:41:41,840
+Yet, the 5080 is priced like it's a whole another tier above the 5070 Ti.
+
+1358
+01:41:41,840 --> 01:41:48,080
+So, I always liked pushing the 5070Ti over the 5080 because you're only losing about,
+
+1359
+01:41:48,080 --> 01:41:51,875
+I think, 10% performance, yet you were paying way less in price.
+
+1360
+01:41:51,875 --> 01:41:55,520
+[music] I always liked that about the 5070 Ti.
+
+1361
+01:41:55,520 --> 01:42:01,360
+It was not far behind a 5080, but super far behind in terms of pricing comparatively.
+
+1362
+01:42:01,360 --> 01:42:05,760
+And then yeah, while it may lose out to the 9070 XT in terms of rasterization, in terms
+
+1363
+01:42:05,760 --> 01:42:11,840
+of, you know, rateracing, it's pulling out ahead, especially at 4K and at 1440p.
+
+1364
+01:42:11,840 --> 01:42:18,320
+The RTX 5070 Ti is my favorite RTX 5000 GPU.
+
+1365
+01:42:18,320 --> 01:42:23,280
+I can't really recommend anymore, but I got to still pay my respects to it for what
+
+1366
+01:42:23,280 --> 01:42:30,480
+it is. Therefore, I'm going to throw this GPU in B tier in between the B570 and the
+
+1367
+01:42:30,480 --> 01:42:36,400
+960 XT 16 GB. RIP RTX 5070Ti.
+
+1368
+01:42:36,400 --> 01:42:41,760
+But what I don't hold any animosity for is the 5080.
+
+1369
+01:42:41,760 --> 01:42:44,880
+All right, where do I begin? See, now my move I'm I'm pissed.
+
+1370
+01:42:44,880 --> 01:42:50,080
+Freaking pissed now. Like what a freaking joke of a high-end graphics card.
+
+1371
+01:42:50,080 --> 01:42:52,880
+This GPU only brings bad vibes.
+
+1372
+01:42:52,880 --> 01:42:58,960
+All right. When it launched at a MSRP of $1,000, mind you, reviewers didn't like it.
+
+1373
+01:42:58,960 --> 01:43:06,639
+It offered only 1% uplift in performance over the 4080 Super that had the same exact
+
+1374
+01:43:06,639 --> 01:43:09,440
+MSRP that released one year before it.
+
+1375
+01:43:09,440 --> 01:43:12,639
+What do you mean? It's got generational uplift in performance.
+
+1376
+01:43:12,639 --> 01:43:18,480
+My brother in Christ. And didn't give you any extra performance over the 4080 Super
+
+1377
+01:43:18,480 --> 01:43:21,920
+and versus the 4080. I think it was like 3%.
+
+1378
+01:43:21,920 --> 01:43:27,119
+We're like, "What? What the heck are we What's this?" Anyway, Nvidia is charging you
+
+1379
+01:43:27,119 --> 01:43:32,000
+$1,000 for this at MSRP. And then when it dropped, when it launched, it launched at
+
+1380
+01:43:32,000 --> 01:43:34,139
+like 1250.
+
+1381
+01:43:34,239 --> 01:43:38,159
+It's never been at MSRP. It has never been at MSRP.
+
+1382
+01:43:38,159 --> 01:43:42,800
+And oh my, have you seen prices for the 5080 right now?
+
+1383
+01:43:42,800 --> 01:43:46,139
+They're $2,000. Holy
+
+1384
+01:43:46,159 --> 01:43:52,960
+What the Okay. Okay, my guy. Okay, my 5080 defenders, explain this.
+
+1385
+01:43:52,960 --> 01:44:00,080
+Why the does it have 50% of the amount of CUDA corores as the flagship 5090?
+
+1386
+01:44:00,080 --> 01:44:02,080
+What was the rationale behind that?
+
+1387
+01:44:02,080 --> 01:44:06,000
+That is such a drop in the amount of cores that you get.
+
+1388
+01:44:06,000 --> 01:44:10,880
+And let's compare that to what Nvidia would literally give you not even a generation
+
+1389
+01:44:10,880 --> 01:44:12,960
+ago in terms of graphics cards.
+
+1390
+01:44:12,960 --> 01:44:14,960
+You see this dot right up here?
+
+1391
+01:44:14,960 --> 01:44:17,760
+This right here is something beautiful.
+
+1392
+01:44:17,760 --> 01:44:24,560
+Otherwise known as an RTX 3080, my goat of RTX 3000 GPUs.
+
+1393
+01:44:24,560 --> 01:44:26,000
+And look at what they did right here.
+
+1394
+01:44:26,000 --> 01:44:30,639
+They gave you 83% of the amount of CUDA corores as a 3090.
+
+1395
+01:44:30,639 --> 01:44:35,679
+Great freaking stuff. And the 4080, you know, that's definitely a drop in the amount
+
+1396
+01:44:35,679 --> 01:44:38,960
+of percentage of CUDA corores, but it's about 60%.
+
+1397
+01:44:38,960 --> 01:44:41,522
+It was all right. But why are you getting half?
+
+1398
+01:44:41,522 --> 01:44:48,719
+[laughter] I mean, by Nvidia logic, they were like, "Well, the 5090 has an MSRP of $2,000,
+
+1399
+01:44:48,719 --> 01:44:53,920
+so naturally the 5080 is going to have to come with half the amount cuz it's half the
+
+1400
+01:44:53,920 --> 01:45:00,400
+price." What kind of that when they pulled off a 3080 for not even that same ratio versus
+
+1401
+01:45:00,400 --> 01:45:03,040
+the 3090? Like, come on. Oh, yeah.
+
+1402
+01:45:03,040 --> 01:45:05,440
+And it has the same amount of VRAM, too.
+
+1403
+01:45:05,440 --> 01:45:09,840
+16 GB. They didn't offer to like upgrade that at all because this really should have
+
+1404
+01:45:09,840 --> 01:45:13,840
+come out with 24 which it looks like Nvidia are about to address.
+
+1405
+01:45:13,840 --> 01:45:16,639
+So, in terms of hardware, you're getting cucked.
+
+1406
+01:45:16,639 --> 01:45:21,119
+I'm going to say it like this GPU is cucked territory compared to what you could have
+
+1407
+01:45:21,119 --> 01:45:23,280
+gotten a few years ago. Oh, man.
+
+1408
+01:45:23,280 --> 01:45:29,440
+And let's get into some performance comparisons between this and the 5070 Ti.
+
+1409
+01:45:29,440 --> 01:45:31,679
+Tell me, is that worth it, man?
+
+1410
+01:45:31,679 --> 01:45:34,460
+at fork. Uh, let's do 1440p.
+
+1411
+01:45:34,960 --> 01:45:38,719
+130 versus 117 on the 5070 Ti.
+
+1412
+01:45:38,719 --> 01:45:42,719
+Is that worth paying an extra $750 for?
+
+1413
+01:45:42,719 --> 01:45:44,219
+No.
+
+1414
+01:45:45,040 --> 01:45:50,380
+No. At 4K, are you going to notice that extra $750
+
+1415
+01:45:50,719 --> 01:45:54,320
+between a 5080 and a 5070 Ti?
+
+1416
+01:45:54,320 --> 01:46:00,480
+No. And and even worse, even worse, you got this guy right here and he's like, "Oh yeah,
+
+1417
+01:46:00,480 --> 01:46:05,760
+5080 for two grand. I can do about the same performance for less than half that." Unless
+
+1418
+01:46:05,760 --> 01:46:08,159
+you do path tracing, which I'll talk about that later.
+
+1419
+01:46:08,159 --> 01:46:12,639
+Anyways, 5080, man. I was a hater on day one.
+
+1420
+01:46:12,639 --> 01:46:15,500
+And on day 548,
+
+1421
+01:46:17,600 --> 01:46:20,719
+I'm still a hater. This thing still sucks.
+
+1422
+01:46:20,719 --> 01:46:25,760
+overpriced piece of junk is all I got to say for the 5080.
+
+1423
+01:46:25,760 --> 01:46:28,480
+You saw it. The hardware you're getting isn't great.
+
+1424
+01:46:28,480 --> 01:46:33,840
+The value is astronomically poor and the extra performance not there.
+
+1425
+01:46:33,840 --> 01:46:38,800
+Unless you happen to do path tracing, which in that case it is the best path tracing
+
+1426
+01:46:38,800 --> 01:46:44,159
+GPU that isn't a 5090. Although the 5090 I don't consider to be a gaming GPU anymore.
+
+1427
+01:46:44,159 --> 01:46:46,719
+But look at that in terms of path tracing.
+
+1428
+01:46:46,719 --> 01:46:51,040
+This actually does show, you know, the fact that paying $2,000 for path tracing might
+
+1429
+01:46:51,040 --> 01:46:52,960
+be worth it if you're that kind of person.
+
+1430
+01:46:52,960 --> 01:46:55,440
+Because look, look at that difference between AMD, man.
+
+1431
+01:46:55,440 --> 01:46:59,679
+Path tracing, you know, something that every single PC game has that is on the minds
+
+1432
+01:46:59,679 --> 01:47:04,320
+of every single PC gamer and I guess for whatever reason is always on the minds of Nvidia
+
+1433
+01:47:04,320 --> 01:47:08,400
+fanboys when they try to win arguments over the internet on trying to justify this hunk
+
+1434
+01:47:08,400 --> 01:47:12,480
+of junk. You want to know where the 5080 16 GB is going to land?
+
+1435
+01:47:12,480 --> 01:47:15,600
+E tier. Disgrace. Embarrassment.
+
+1436
+01:47:15,600 --> 01:47:18,000
+Worse than. We've got just two more.
+
+1437
+01:47:18,000 --> 01:47:21,600
+The 5080 24 gig and the 5090.
+
+1438
+01:47:21,600 --> 01:47:24,960
+Oh my god, I'm falling apart.
+
+1439
+01:47:24,960 --> 01:47:27,920
+But let's talk about the 5080 24 GB.
+
+1440
+01:47:27,920 --> 01:47:30,480
+It is not out yet. Probably going to come out.
+
+1441
+01:47:30,480 --> 01:47:33,760
+It is going to address one of my biggest pet peeves with the 5080.
+
+1442
+01:47:33,760 --> 01:47:38,159
+As I just talked about, it's going to come with 24 GB of VRAM, which it should have
+
+1443
+01:47:38,159 --> 01:47:43,600
+had at launch. Um, but there's a problem because while the more VRAM is going to be
+
+1444
+01:47:43,600 --> 01:47:48,480
+nice, you know, like gamers, that that GPU is not going to go to gamers.
+
+1445
+01:47:48,480 --> 01:47:52,719
+It's going to go to the AI bros who need that extra VRAM to run their AI models.
+
+1446
+01:47:52,719 --> 01:47:55,840
+You know, cuz uh you know what else?
+
+1447
+01:47:55,840 --> 01:48:02,480
+The 5080 24 GB is going to offer the exact same performance, the exact same internals,
+
+1448
+01:48:02,480 --> 01:48:05,229
+exact same specs other than that boost in VRAM.
+
+1449
+01:48:05,229 --> 01:48:07,920
+[music] So, you're not even getting a better GPU core.
+
+1450
+01:48:07,920 --> 01:48:10,239
+You're not getting a 5080 Super.
+
+1451
+01:48:10,239 --> 01:48:15,679
+To my knowledge, you're just getting the same 5080 that launched 2 years ago with 24
+
+1452
+01:48:15,679 --> 01:48:19,040
+GB of VRAM. And at 4K, that's going to help.
+
+1453
+01:48:19,040 --> 01:48:21,520
+At 1440p, you're not going to notice a difference.
+
+1454
+01:48:21,520 --> 01:48:24,560
+At 1080p, what the heck are you doing?
+
+1455
+01:48:24,560 --> 01:48:26,880
+You don't buy a 5080 for 1080p gaming.
+
+1456
+01:48:26,880 --> 01:48:31,360
+So, although here we've got, you know, estimated 5080 24 GB results.
+
+1457
+01:48:31,360 --> 01:48:34,400
+As you can tell, at 1080p, it's not going to do jack.
+
+1458
+01:48:34,400 --> 01:48:37,360
+at 1440p that extra VRAM is not going to do jack.
+
+1459
+01:48:37,360 --> 01:48:43,840
+At um 4K though, it will help out and that puts it in territory where the 24 gigabytes
+
+1460
+01:48:43,840 --> 01:48:48,400
+at 4K with rate tracing is going to get you bang on about 60 fps potentially, which
+
+1461
+01:48:48,400 --> 01:48:52,960
+is pretty nice to see. But, you know, like that thing is going to be insanely overpriced
+
+1462
+01:48:52,960 --> 01:48:59,760
+if a 5080 16 GB is in this GPU price spike right now $2,000.
+
+1463
+01:48:59,760 --> 01:49:04,639
+When it actually launches, it's probably going to have an MSRP of $2,000, but maybe
+
+1464
+01:49:04,639 --> 01:49:07,280
+at street pricing be 2500 bucks.
+
+1465
+01:49:07,280 --> 01:49:10,719
+That would be insane. And you're not even getting a better GPU core.
+
+1466
+01:49:10,719 --> 01:49:15,280
+All you're getting is just extra VRAM that is already so expensive as is to source.
+
+1467
+01:49:15,280 --> 01:49:20,320
+But it is going to address again one of my biggest gripes with the original 5080.
+
+1468
+01:49:20,320 --> 01:49:24,320
+So, I'm going to throw this I think in Dtier.
+
+1469
+01:49:24,320 --> 01:49:29,520
+Uh I'm going to put it below the 50/50 cuz at least the 50/50 you can buy.
+
+1470
+01:49:29,520 --> 01:49:35,840
+The 5080 24 GB we're all probably not going to be able to buy cuz AI bros are going
+
+1471
+01:49:35,840 --> 01:49:38,880
+to snag them up for their AI models.
+
+1472
+01:49:38,880 --> 01:49:44,480
+Once again, it's kind of like when Nvidia reintroduced the RTX 3060 12 GB thinking it
+
+1473
+01:49:44,480 --> 01:49:48,400
+was for gamers, but it's just for AI bros for their VRAM needs.
+
+1474
+01:49:48,400 --> 01:49:53,040
+That is probably going to happen to the 5080 24 GB considering again they didn't offer
+
+1475
+01:49:53,040 --> 01:49:56,400
+any changes to the GPU core as far as we know.
+
+1476
+01:49:56,400 --> 01:50:00,860
+Woo! We're at the end. RTX 5090.
+
+1477
+01:50:01,040 --> 01:50:06,719
+Otherwise, if you recalled at the very start of the GPU ranking, one of two graphics
+
+1478
+01:50:06,719 --> 01:50:09,760
+cards that are not considered gaming graphics cards.
+
+1479
+01:50:09,760 --> 01:50:15,920
+I'm saying it right now. 5080 or not 5080, the 5090 is no longer a gaming graphics card.
+
+1480
+01:50:15,920 --> 01:50:23,520
+This GPU was a byproduct of Nvidia shifting their focus from entirely gaming
+
+1481
+01:50:23,520 --> 01:50:27,679
+to AI because I mean the GTX Titan, awesome stuff.
+
+1482
+01:50:27,679 --> 01:50:29,920
+That was an enthusiast GPU for gamers.
+
+1483
+01:50:29,920 --> 01:50:34,560
+RTX Titan, same thing for people who wanted the bleeding edge of ray tracing.
+
+1484
+01:50:34,560 --> 01:50:41,040
+RTX 3090. Nvidia decided to give you a crap ton more VRAM just for the heck of it over
+
+1485
+01:50:41,040 --> 01:50:45,760
+the 3080 for those enthusiasts who were willing to pay for it who are also gamers.
+
+1486
+01:50:45,760 --> 01:50:53,360
+And the 4090 is the last real like enthusiastra gaming GPU from Nvidia that was designed
+
+1487
+01:50:53,360 --> 01:50:58,159
+before AI really took off. If anything, it was kind of designed for crypto mining, but
+
+1488
+01:50:58,159 --> 01:50:59,760
+crypto mining kind of took a hit.
+
+1489
+01:50:59,760 --> 01:51:05,280
+But for a good crypto mining GPU, you need a lot of VRAM and a lot of processing performance.
+
+1490
+01:51:05,280 --> 01:51:07,679
+And that's what the 4090 delivered.
+
+1491
+01:51:07,679 --> 01:51:10,639
+And then the 5090 was something entirely different.
+
+1492
+01:51:10,639 --> 01:51:17,760
+The Blackwell architecture was mostly, if not completely optimized for AI rather than
+
+1493
+01:51:17,760 --> 01:51:25,440
+gaming first. And the 5090, it gives you the full beans, but at an MSRP of $2,000
+
+1494
+01:51:25,440 --> 01:51:28,320
+that obviously isn't being respected anymore.
+
+1495
+01:51:28,320 --> 01:51:32,619
+Now it's being sold on the street for like $7,000
+
+1496
+01:51:32,719 --> 01:51:35,820
+brand new, maybe even $10,000.
+
+1497
+01:51:36,159 --> 01:51:41,760
+And um 32 GB of VRAM sounds like a dream for gamers.
+
+1498
+01:51:41,760 --> 01:51:47,360
+But the reality is Nvidia put that much VRAM in this GPU, not to appease gamers.
+
+1499
+01:51:47,360 --> 01:51:49,280
+They did it for those AI miners.
+
+1500
+01:51:49,280 --> 01:51:51,520
+AI miners. Sorry, I meant AI bros.
+
+1501
+01:51:51,520 --> 01:51:54,320
+Yeah. Uh sorry, I had to break it to you.
+
+1502
+01:51:54,320 --> 01:51:56,800
+That said, I at least want to show you one thing.
+
+1503
+01:51:56,800 --> 01:52:02,000
+We can at least take solace in the fact though that the 50i, the 5090 is giving you
+
+1504
+01:52:02,000 --> 01:52:07,119
+everything out of that Blackwell architecture as far as a discrete gaming graphics card
+
+1505
+01:52:07,119 --> 01:52:11,119
+goes because Nvidia are cheaping out so much with the 5080.
+
+1506
+01:52:11,119 --> 01:52:15,920
+They're giving you less than half the amount of CUDA cores as what you find in a 5080
+
+1507
+01:52:15,920 --> 01:52:18,880
+as in a 5090 as what you find in a 5080.
+
+1508
+01:52:18,880 --> 01:52:24,080
+So, at least I got to give Nvidia credit to that and its insane memory bandwidth, which
+
+1509
+01:52:24,080 --> 01:52:26,880
+again was for AI, not necessarily for gaming.
+
+1510
+01:52:26,880 --> 01:52:30,400
+So, I don't really consider the 5090 a gaming GPU anymore.
+
+1511
+01:52:30,400 --> 01:52:33,760
+And I think going forward, it'll never be classified like that.
+
+1512
+01:52:33,760 --> 01:52:36,320
+And heck, Nvidia are discontinuing it.
+
+1513
+01:52:36,320 --> 01:52:41,840
+They are going to allocate all of the chips that were used for a 5090 exclusively for
+
+1514
+01:52:41,840 --> 01:52:47,840
+their workstation AI GPUs that are the same thing but with even more VRAMm for those
+
+1515
+01:52:47,840 --> 01:52:52,159
+lovely data centers. They're giving us all the AI we would ever want.
+
+1516
+01:52:52,159 --> 01:52:59,280
+So the 5090 is really in itself a technical marvel, but its roots weren't designed for
+
+1517
+01:52:59,280 --> 01:53:02,480
+gaming. Its roots were designed for AI.
+
+1518
+01:53:02,480 --> 01:53:08,159
+And given its insane price tag, the fact that US gamers will never be able to get one
+
+1519
+01:53:08,159 --> 01:53:12,880
+anymore, it's not going to get that great of a ranking, I respect the fact that it's,
+
+1520
+01:53:12,880 --> 01:53:14,880
+you know, once again, Nvidia's flagship.
+
+1521
+01:53:14,880 --> 01:53:21,360
+It is the apex of all of their GPU technologies and efforts and production and design.
+
+1522
+01:53:21,360 --> 01:53:24,719
+But, you know, the root of this, like I said, was not for gamers.
+
+1523
+01:53:24,719 --> 01:53:31,280
+It was for AI. And now it's completely being killed off for AI and for profit.
+
+1524
+01:53:31,280 --> 01:53:33,360
+I'm throwing in an F tier at the top.
+
+1525
+01:53:33,360 --> 01:53:34,880
+You know, this is my tier list.
+
+1526
+01:53:34,880 --> 01:53:37,679
+If you don't like it, go watch something else.
+
+1527
+01:53:37,679 --> 01:53:39,280
+Whoa, whoa, whoa, whoa, whoa.
+
+1528
+01:53:39,280 --> 01:53:42,080
+You skipped to the end of the video.
+
+1529
+01:53:42,080 --> 01:53:44,239
+Have you seen how long this video is?
+
+1530
+01:53:44,239 --> 01:53:48,239
+I've actually gone insane. You know, you probably watched the beginning of the video.
+
+1531
+01:53:48,239 --> 01:53:50,639
+I was all I had clarity. I was good.
+
+1532
+01:53:50,639 --> 01:53:53,040
+I was chill. I was on message.
+
+1533
+01:53:53,040 --> 01:53:57,760
+I've gone insane now. And if you're going to do that to me, you at least should leave
+
+1534
+01:53:57,760 --> 01:54:00,400
+a like on this video, please.
+
+1535
+01:54:00,400 --> 01:54:05,440
+Like, holy cow. This has been one of the most longest videos I have ever filmed and
+
+1536
+01:54:05,440 --> 01:54:09,199
+will ever have to edit. Please, a like would be greatly appreciated.
+
+1537
+01:54:09,199 --> 01:54:10,880
+Now, I'll show you guys the results.
+
+1538
+01:54:10,880 --> 01:54:15,040
+All right, so here we go. Here are the results for the Yep, they are still blurred because
+
+1539
+01:54:15,040 --> 01:54:16,800
+I know you didn't like the video.
+
+1540
+01:54:16,800 --> 01:54:19,340
+I'm going to give you one more chance.
+
+1541
+01:54:23,280 --> 01:54:28,159
+Okay, cool. All right, so here we have the 2026 GPU tier list.
+
+1542
+01:54:28,159 --> 01:54:32,320
+Um, if you want to see all of my individual recaps for each of those graphics cards,
+
+1543
+01:54:32,320 --> 01:54:36,560
+they will be timestamped in the description down below because you may look at this
+
+1544
+01:54:36,560 --> 01:54:39,840
+and be like, why is a certain graphics card ranked at a certain spot?
+
+1545
+01:54:39,840 --> 01:54:44,320
+And all I got to say is check back at that part in the video cuz I go in depth as to
+
+1546
+01:54:44,320 --> 01:54:48,639
+why I place these graphics cards where they eventually ended up.
+
+1547
+01:54:48,639 --> 01:54:53,920
+But in short, ARC 580 is the next RX 580 of GPUs.
+
+1548
+01:54:53,920 --> 01:54:56,320
+It's going to go down as one of the budget goats.
+
+1549
+01:54:56,320 --> 01:55:00,400
+The RX970 XT is the next GTX 1080 Ti.
+
+1550
+01:55:00,400 --> 01:55:04,639
+It is the flagship gaming graphics card gamers need right now.
+
+1551
+01:55:04,639 --> 01:55:08,000
+That is not up for dispute. It is incredibly good.
+
+1552
+01:55:08,000 --> 01:55:11,840
+And overall, 70 series GPUs from AMD are quite good.
+
+1553
+01:55:11,840 --> 01:55:14,639
+Intel Arc GPUs are they are good now.
+
+1554
+01:55:14,639 --> 01:55:18,800
+They've gotten a lot better and they are very well priced.
+
+1555
+01:55:18,800 --> 01:55:21,360
+And Nvidia, they're just too expensive.
+
+1556
+01:55:21,360 --> 01:55:27,040
+Too expensive. They really cheaped out on anything that wasn't a 5090, but they are
+
+1557
+01:55:27,040 --> 01:55:32,239
+like just overcharging the heck out of their GPUs and they're just not great anymore.
+
+1558
+01:55:32,239 --> 01:55:34,159
+If you find one for a deal, great.
+
+1559
+01:55:34,159 --> 01:55:38,320
+But otherwise on the DIY market, this right here is the tier list.
+
+1560
+01:55:38,320 --> 01:55:43,040
+So, with all that said, if you enjoyed this GPU tier list video, please give it a like.
+
+1561
+01:55:43,040 --> 01:55:44,560
+That would be greatly appreciated.
+
+1562
+01:55:44,560 --> 01:55:46,400
+This will be the biggest video of the year.
+
+1563
+01:55:46,400 --> 01:55:48,400
+I'm going to put in the most effort into it.
+
+1564
+01:55:48,400 --> 01:55:53,119
+And if you enjoy tier list videos, um, making these take a lot of effort, but I do want
+
+1565
+01:55:53,119 --> 01:55:57,920
+to make some more. So, do subscribe because some may eventually end up in your subscription
+
+1566
+01:55:57,920 --> 01:55:59,420
+box.
+

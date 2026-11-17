@@ -1,49 +1,49 @@
-# 08 · Air coolers novos (abril de 2025)
+# 08 · New air coolers (April 2025)
 
-- **Canal:** Hardware Canucks (Mike)
-- **Título:** The Best NEW CPU Air Coolers
+- **Channel:** Hardware Canucks (Mike)
+- **Title:** The Best NEW CPU Air Coolers
 - **URL:** https://www.youtube.com/watch?v=YY-8PZKcMYg
-- **Data:** 2025-04-13
-- **Transcrição:** `sources/transcripts/20250413_the-best-new-cpu-air-coolers_YY-8PZKcMYg/`
+- **Date:** 2025-04-13
+- **Transcript:** `sources/transcripts/20250413_the-best-new-cpu-air-coolers_YY-8PZKcMYg/`
 
-## Setup de teste
+## Test setup
 
-- AMD: Ryzen 5 7600X, Ryzen 7 7700X (citado na transcrição automática também como "7600X"), Ryzen 9 7950X.
-- Intel: cargas de 180 W e 253 W, além de chip desbloqueado sem limite.
-- Pasta térmica: ID-Cooling Frost X45 (escolhida por estabilidade entre montagens).
-- Curvas normalizadas por ruído, all-core e jogo.
+- AMD: Ryzen 5 7600X, a mid-range Ryzen 7000 part (the auto-captions say "7600X" again; likely the 7700X), Ryzen 9 7950X.
+- Intel: 180 W and 253 W loads, plus an unlocked chip with no limit.
+- Thermal paste: ID-Cooling Frost X45 (chosen for mount-to-mount stability).
+- Noise-normalized curves, all-core and gaming.
 
-## Coolers testados
+## Coolers tested
 
-| Cooler | Preço citado | Observação |
+| Cooler | Quoted price | Note |
 |---|---|---|
-| FSP MP7 | — | Dual tower 120mm, 6 heatpipes, 100% de compatibilidade de RAM |
-| Thermalright Royal Pretor 130 | cerca de US$50 | Quase o dobro do PA120/PS120 |
-| Deepcool Assassin 4 VC Vision | CA$180 | Vapor chamber e tela |
-| ID-Cooling SE-620 GDL | — | Fans de 27mm |
-| Endorfy Fera 5 / Fortis 5 | — | Single fan, base HDT, foco em silêncio |
-| Scythe Mugen 6 DBE | cerca de US$65 | Difícil de achar |
-| Arctic Freezer 36 | Subiu com tarifas | 4 heatpipes, base HDT |
+| FSP MP7 | — | 120mm dual tower, 6 heat pipes, 100% RAM clearance |
+| Thermalright Royal Pretor 130 | about US$50 | Almost double the PA120/PS120 |
+| Deepcool Assassin 4 VC Vision | CA$180 | Vapor chamber and screen |
+| ID-Cooling SE-620 GDL | — | 27mm fans |
+| Endorfy Fera 5 / Fortis 5 | — | Single fan, HDT base, silence-focused |
+| Scythe Mugen 6 DBE | about US$65 | Hard to find |
+| Arctic Freezer 36 | Rose with tariffs | 4 heat pipes, HDT base |
 
-## Resultados
+## Results
 
-| Teste | Resultado-chave |
+| Test | Key result |
 |---|---|
-| Ryzen 5 7600X, all-core | **Nenhum supera o Phantom Spirit, o Peerless Assassin ou o D15 G2.** A 38 dB, **todos mantêm o 7600X em 82°C ou menos.** Freezer 36 sofre. SE-620 GDL ≈ Phantom Spirit. MP7 a 1°C do PA. |
-| CPU AMD intermediária, all-core | Cinco coolers (Fortis 5, Fera 5, Freezer 36, MP7, SE-620 GDL) precisam de mais rotação para ficar abaixo de 90°C. |
-| Ryzen 9 7950X, all-core | Só o D15 G2 fica abaixo da temperatura máxima sem ficar alto. CPU dual CCD em carga pesada pede AIO. |
-| AMD em jogo | Sem D15 e Freezer 36, **13 coolers ficam a cerca de 3°C entre si.** |
-| Intel 180 W | MP7 supera o D15 G2. Assassin 4 VC e Mugen 6 empatam com ele. |
-| Intel 253 W | MP7, Assassin VC e Mugen 6 se destacam. Chips Intel desbloqueados pedem AIO 360. |
-| Fortis 5 com segundo fan | Cerca de 2°C melhor em jogo no AM5. Fera 5 melhora menos de 1°C. |
+| Ryzen 5 7600X, all-core | **None beat the Phantom Spirit, Peerless Assassin or D15 G2.** At 38 dB, **every cooler holds the 7600X at 82°C or less.** Freezer 36 struggles. SE-620 GDL ≈ Phantom Spirit. MP7 within 1°C of the PA. |
+| Mid-range AMD part, all-core | Five coolers (Fortis 5, Fera 5, Freezer 36, MP7, SE-620 GDL) need higher RPM to stay under 90°C. |
+| Ryzen 9 7950X, all-core | Only the D15 G2 stays under the max temperature without getting loud. Dual-CCD CPUs under heavy load need an AIO. |
+| AMD gaming | Excluding D15 and Freezer 36, **13 coolers fall within about 3°C.** |
+| Intel 180 W | MP7 beats the D15 G2. Assassin 4 VC and Mugen 6 tie it. |
+| Intel 253 W | MP7, Assassin VC and Mugen 6 stand out. Unlocked Intel chips need a 360mm AIO. |
+| Fortis 5 with a second fan | About 2°C better in AM5 gaming. Fera 5 improves under 1°C. |
 
-## Conclusões do criador
+## Creator's conclusions
 
-- Arctic Freezer 36: "chegou ao fim da vida útil" em preço/desempenho.
-- Royal Pretor 130: decepção, só rende bem barulhento.
-- Assassin 4 VC: bom só em Intel de alto consumo e mais caro que o D15 G2 em muitas regiões.
-- Bons nas duas plataformas: FSP MP7 e ID-Cooling SE-620 GDL.
+- Arctic Freezer 36: "reached the end of its life" on price/performance.
+- Royal Pretor 130: disappointing, only performs when loud.
+- Assassin 4 VC: good only on high-power Intel and pricier than the D15 G2 in many regions.
+- Strong on both platforms: FSP MP7 and ID-Cooling SE-620 GDL.
 
-## Relevância para a build
+## Relevance to the build
 
-- Para um Ryzen 5 da série 7000, qualquer cooler da faixa do Phantom Spirit sobra, com margem para ambiente quente.
+- For a Ryzen 5 7000-series part, any cooler in the Phantom Spirit class has headroom, margin for a hot room included.

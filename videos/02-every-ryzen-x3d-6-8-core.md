@@ -1,54 +1,54 @@
-# 02 · Todos os Ryzen X3D de 6 e 8 núcleos
+# 02 · Every 6- and 8-core Ryzen X3D
 
-- **Canal:** Hardware Unboxed (Steve)
-- **Título:** Gaming's Greatest CPUs: I Tested Every Ryzen X3D Model (6 & 8 Core)
+- **Channel:** Hardware Unboxed (Steve)
+- **Title:** Gaming's Greatest CPUs: I Tested Every Ryzen X3D Model (6 & 8 Core)
 - **URL:** https://www.youtube.com/watch?v=86SfJ_XwJ5Q
-- **Data:** 2026-04-11
-- **Transcrição:** `sources/transcripts/20260411_gaming-s-greatest-cpus-i-tested-every-ryzen-x3d-mo_86SfJ_XwJ5Q/`
+- **Date:** 2026-04-11
+- **Transcript:** `sources/transcripts/20260411_gaming-s-greatest-cpus-i-tested-every-ryzen-x3d-mo_86SfJ_XwJ5Q/`
 
-## Setup de teste
+## Test setup
 
-- 14 jogos, 1080p, RTX 5090 (teste de CPU sem limite de GPU).
-- CPUs AM4 (DDR4): 5500X3D, 5600X3D, 5700X3D, 5800X3D.
-- CPUs AM5 (DDR5): 7500X3D, 7600X3D, 7800X3D, 9800X3D, 9850X3D.
-- Todos derivam de três chips: 5800X3D, 7800X3D e 9800X3D. Os outros são versões binadas.
+- 14 games, 1080p, RTX 5090 (CPU test with no GPU limit).
+- AM4 CPUs (DDR4): 5500X3D, 5600X3D, 5700X3D, 5800X3D.
+- AM5 CPUs (DDR5): 7500X3D, 7600X3D, 7800X3D, 9800X3D, 9850X3D.
+- All come from three dies: 5800X3D, 7800X3D and 9800X3D. The rest are binned versions.
 
-## Benchmarks por jogo
+## Per-game benchmarks
 
-| Jogo | Resultado-chave |
+| Game | Key result |
 |---|---|
-| Rainbow Six Siege X (medium) | Quase 80% entre o X3D mais lento e o mais rápido. 9850X3D cerca de 60% > 5800X3D. 7500X3D 25% > 5800X3D (ganho de IPC do Zen 4). |
-| Battlefield 6 | 51% do mais lento ao mais rápido. 5800X3D ≈ 7500X3D. 9850X3D 34% > ambos. DDR5 quase não ajuda aqui. |
-| ARC Raiders (epic) | 5800X3D 7% > 7500X3D. 7500X3D só empata com 5700X3D. |
-| Borderlands 4 | Limitado por GPU: 9% de diferença no preset badass, 24% no medium. |
-| Marvel Rivals | 80% (medium) e 51% (ultra) do mais lento ao mais rápido. Sensível à memória: 7500X3D 11% > 5800X3D (média), 14% no 1% low. |
-| Baldur's Gate 3 (DX11, medium) | 97% do mais lento ao mais rápido. 9800X3D 50% > 5800X3D. 7500X3D tem 1% low 11% melhor que o 5800X3D. |
-| Cyberpunk 2077 Phantom Liberty | 5700X3D 15% > 5600X3D (núcleos). 7800X3D 10% > 7600X3D. 7500X3D 7% > 5800X3D. Com RT, 5600X3D e 5500X3D caem mais: 5700X3D até 15% à frente. |
-| Counter-Strike 2 | Depende de IPC. 7500X3D 15% > 5800X3D. 9800X3D 10% > 7800X3D (medium). 9850X3D 30% > 7500X3D no medium, 11% no very high. |
-| Space Marine 2 | Muito limitado por CPU: 5800X3D mal passa de 100 FPS (medium, horde). 5700X3D 6% > 5600X3D (5700X3D tem clock 7% menor). 7800X3D 15% > 7600X3D (clock 6% maior). |
-| Mafia: The Old Country (medium) | 57% do mais lento ao mais rápido. 5800X3D 9% > 5600X3D. 7800X3D 7% > 7600X3D. |
-| Assetto Corsa Competizione | Ama cache e banda de memória, não núcleos. 5600X3D > 5700X3D e ≈ 5800X3D. 7500X3D 15% > 5800X3D. 9800X3D até 18% > 7800X3D. |
-| Spider-Man 2 | Muito sensível à banda de memória. 5500X3D 10% atrás do 5600X3D (medium). 7500X3D 17% > 5800X3D, inclusive com RT ultimate. |
-| Horizon Zero Dawn Remastered | 70% (medium) e 83% (very high) do mais lento ao mais rápido. 7800X3D vs 7600X3D: +20% média, +23% 1% low. 5800X3D só 10% > 5600X3D. |
-| The Last of Us Part II Remastered | Agrupado. 5800X3D 8% > 5600X3D. 7600X3D ≈ 7800X3D. Clock é o fator principal. |
+| Rainbow Six Siege X (medium) | Almost 80% from slowest to fastest X3D. 9850X3D about 60% > 5800X3D. 7500X3D 25% > 5800X3D (Zen 4 IPC). |
+| Battlefield 6 | 51% slowest to fastest. 5800X3D ≈ 7500X3D. 9850X3D 34% > both. DDR5 barely helps here. |
+| ARC Raiders (epic) | 5800X3D 7% > 7500X3D. 7500X3D only matches the 5700X3D. |
+| Borderlands 4 | GPU-bound: 9% spread on the badass preset, 24% on medium. |
+| Marvel Rivals | 80% (medium) and 51% (ultra) slowest to fastest. Memory-sensitive: 7500X3D 11% > 5800X3D (avg), 14% on 1% lows. |
+| Baldur's Gate 3 (DX11, medium) | 97% slowest to fastest. 9800X3D 50% > 5800X3D. 7500X3D has 11% better 1% lows than the 5800X3D. |
+| Cyberpunk 2077 Phantom Liberty | 5700X3D 15% > 5600X3D (cores). 7800X3D 10% > 7600X3D. 7500X3D 7% > 5800X3D. With RT, 5600X3D and 5500X3D drop further: 5700X3D up to 15% ahead. |
+| Counter-Strike 2 | IPC-driven. 7500X3D 15% > 5800X3D. 9800X3D 10% > 7800X3D (medium). 9850X3D 30% > 7500X3D on medium, 11% on very high. |
+| Space Marine 2 | Heavily CPU-bound: 5800X3D barely breaks 100 FPS (medium, horde). 5700X3D 6% > 5600X3D (5700X3D clocks 7% lower). 7800X3D 15% > 7600X3D (clocks 6% higher). |
+| Mafia: The Old Country (medium) | 57% slowest to fastest. 5800X3D 9% > 5600X3D. 7800X3D 7% > 7600X3D. |
+| Assetto Corsa Competizione | Loves cache and memory bandwidth, not cores. 5600X3D > 5700X3D and ≈ 5800X3D. 7500X3D 15% > 5800X3D. 9800X3D up to 18% > 7800X3D. |
+| Spider-Man 2 | Very bandwidth-sensitive. 5500X3D 10% behind 5600X3D (medium). 7500X3D 17% > 5800X3D, RT ultimate included. |
+| Horizon Zero Dawn Remastered | 70% (medium) and 83% (very high) slowest to fastest. 7800X3D vs 7600X3D: +20% avg, +23% 1% low. 5800X3D only 10% > 5600X3D. |
+| The Last of Us Part II Remastered | Tightly grouped. 5800X3D 8% > 5600X3D. 7600X3D ≈ 7800X3D. Clock speed drives it. |
 
-## Média de 14 jogos
+## 14-game average
 
-| Comparação | Diferença |
+| Comparison | Difference |
 |---|---|
-| Mais lento vs mais rápido | 64% (medium), 54% (ultra) |
-| 7500X3D vs 5800X3D | +8 a 9% |
-| 7800X3D vs 5800X3D | +20 a 24% |
-| 9800X3D vs 7800X3D | +8 a 10% |
-| 9800X3D vs 5800X3D | +30 a 37% |
+| Slowest vs fastest | 64% (medium), 54% (ultra) |
+| 7500X3D vs 5800X3D | +8 to 9% |
+| 7800X3D vs 5800X3D | +20 to 24% |
+| 9800X3D vs 7800X3D | +8 to 10% |
+| 9800X3D vs 5800X3D | +30 to 37% |
 
-## Conclusões do criador
+## Creator's conclusions
 
-- O 7800X3D foi o maior salto geracional desde o 5800X3D.
-- O 7600X3D é rápido, mas saiu de linha, assim como vários outros X3D.
-- DDR5 nem sempre é um upgrade significativo para os X3D, mas pesa em jogos sensíveis a banda.
+- The 7800X3D was the biggest generational jump since the 5800X3D.
+- The 7600X3D is fast but discontinued, like several other X3D parts.
+- DDR5 is not always a significant upgrade for X3D chips, but it matters in bandwidth-sensitive games.
 
-## Relevância para a build
+## Relevance to the build
 
-- No AM4, um X3D (5700X3D) é o máximo possível em DDR4. O 5500X3D é o mais fraco do grupo.
-- Os testes usam RTX 5090. Com uma GPU budget, a diferença entre CPUs diminui (ver vídeo 03).
+- On AM4, an X3D (5700X3D) is the ceiling for DDR4. The 5500X3D is the weakest of the group.
+- Tests use an RTX 5090. With a budget GPU the gap between CPUs shrinks (see video 03).

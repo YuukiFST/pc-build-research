@@ -1,37 +1,37 @@
-# 09 · Cooler de US$49 vs coolers caros
+# 09 · US$49 cooler vs expensive coolers
 
-- **Canal:** JayzTwoCents
-- **Título:** This $49 CPU Cooler has big brands SHOOK! Thermal Testing Cheap vs Expensive CPU Cooler!
+- **Channel:** JayzTwoCents
+- **Title:** This $49 CPU Cooler has big brands SHOOK! Thermal Testing Cheap vs Expensive CPU Cooler!
 - **URL:** https://www.youtube.com/watch?v=gh56uByV4BU
-- **Data:** 2025-04-20
-- **Transcrição:** `sources/transcripts/20250420_this-49-cpu-cooler-has-big-brands-shook-thermal-te_gh56uByV4BU/`
+- **Date:** 2025-04-20
+- **Transcript:** `sources/transcripts/20250420_this-49-cpu-cooler-has-big-brands-shook-thermal-te_gh56uByV4BU/`
 
-## Setup de teste
+## Test setup
 
-- CPU: Intel Core i9-14900K a 253 W. Placa-mãe MSI Z790 Carbon.
-- Carga: OCCT AVX2, fixa e constante, por 10 minutos.
-- Ambiente controlado a 22°C. Ruído de fundo da sala: 34 dB.
-- Ruído normalizado em 40 dB a 1 m: AIO com fans a 65%, Phantom Spirit a 94%, Dark Rock Elite e NH-U12S a 100% (39 dB).
+- CPU: Intel Core i9-14900K at 253 W. Motherboard MSI Z790 Carbon.
+- Load: OCCT AVX2, fixed and steady, for 10 minutes.
+- Ambient controlled at 22°C. Room noise floor: 34 dB.
+- Noise normalized to 40 dB at 1 m: AIO fans at 65%, Phantom Spirit at 94%, Dark Rock Elite and NH-U12S at 100% (39 dB).
 
-## Resultados (média no período)
+## Results (average over the run)
 
-| Cooler | Preço | Package | P-core | E-core | Graus até 100°C por dólar |
+| Cooler | Price | Package | P-core | E-core | Degrees to 100°C per dollar |
 |---|---|---|---|---|---|
-| Noctua NH-U12S Chromax | US$100 | 95°C (picos de 100°C, throttling) | 92°C | 85°C | 0,05 |
-| **Thermalright Phantom Spirit 120 EVO** | **US$50** | **85°C** | **81°C** | **74°C** | **0,30** |
-| be quiet! Dark Rock Elite | US$138 | 81°C | 78°C | 71°C | 0,14 |
-| EK Nucleus 360 AIO | US$163 | 72°C | 70°C | 65°C | 0,17 |
+| Noctua NH-U12S Chromax | US$100 | 95°C (spikes to 100°C, throttling) | 92°C | 85°C | 0.05 |
+| **Thermalright Phantom Spirit 120 EVO** | **US$50** | **85°C** | **81°C** | **74°C** | **0.30** |
+| be quiet! Dark Rock Elite | US$138 | 81°C | 78°C | 71°C | 0.14 |
+| EK Nucleus 360 AIO | US$163 | 72°C | 70°C | 65°C | 0.17 |
 
-- Os air coolers chegam ao equilíbrio em cerca de 120 s (Noctua em cerca de 200 s).
-- Phantom Spirit: 7 heatpipes, dual tower, 157mm de altura, TDP de 260 W. Dark Rock Elite: 280 W.
+- Air coolers reach equilibrium in about 120 s (Noctua about 200 s).
+- Phantom Spirit: 7 heat pipes, dual tower, 157mm tall, 260 W TDP rating. Dark Rock Elite: 280 W.
 
-## Conclusões do criador
+## Creator's conclusions
 
-- O Phantom Spirit é o melhor valor disparado: 10°C melhor que o Noctua pela metade do preço.
-- O Dark Rock Elite custa quase 3x mais e é só 4°C melhor.
-- Existe versão prata, sem RGB, cerca de US$10 mais barata, com o mesmo projeto mecânico.
-- NH-U12S: não compre por US$100. "Seria ok para um 9800X3D", mas o Phantom Spirit é melhor para isso também.
+- The Phantom Spirit is the best value by far: 10°C better than the Noctua at half the price.
+- The Dark Rock Elite costs almost 3x more for only 4°C better.
+- A silver, non-RGB version exists for about US$10 less, with the same mechanical design.
+- NH-U12S: do not buy at US$100. "Fine for a 9800X3D", but the Phantom Spirit is better for that too.
 
-## Relevância para a build
+## Relevance to the build
 
-- Mais uma confirmação do Phantom Spirit 120 como melhor custo-benefício. Aqui ele aguentou até um 14900K a 253 W.
+- Another confirmation of the Phantom Spirit 120 as the best value. Here it even handled a 14900K at 253 W.

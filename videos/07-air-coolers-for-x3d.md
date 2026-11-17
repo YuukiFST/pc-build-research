@@ -1,50 +1,50 @@
-# 07 · Melhores air coolers para 9800X3D, 7800X3D e 5800X3D
+# 07 · Best air coolers for the 9800X3D, 7800X3D and 5800X3D
 
-- **Canal:** Hardware Canucks (Mike)
-- **Título:** The Best Air Coolers for a 9800X3D, 7800X3D & 5800X3D
+- **Channel:** Hardware Canucks (Mike)
+- **Title:** The Best Air Coolers for a 9800X3D, 7800X3D & 5800X3D
 - **URL:** https://www.youtube.com/watch?v=_Bv7Tn4zqRc
-- **Data:** 2025-07-30
-- **Transcrição:** `sources/transcripts/20250730_the-best-air-coolers-for-a-9800x3d-7800x3d-5800x3d__Bv7Tn4zqRc/`
+- **Date:** 2025-07-30
+- **Transcript:** `sources/transcripts/20250730_the-best-air-coolers-for-a-9800x3d-7800x3d-5800x3d__Bv7Tn4zqRc/`
 
-## Setup de teste
+## Test setup
 
-- CPUs: 9800X3D (principal), 7800X3D e 5800X3D.
-- Temperatura medida a cada 1 dB em toda a faixa de ruído de cada cooler.
-- Cargas: Blender (all-core) e Cyberpunk 2077 (jogo).
+- CPUs: 9800X3D (main), 7800X3D and 5800X3D.
+- Temperature measured at every 1 dB step across each cooler's noise range.
+- Loads: Blender (all-core) and Cyberpunk 2077 (gaming).
 
-## Coolers testados e preços citados
+## Coolers tested and prices quoted
 
-| Cooler | Preço (EUA) |
+| Cooler | Price (US) |
 |---|---|
-| ID-Cooling Frozen A720 (2x140mm, 300 W) | US$70 ou menos |
-| Noctua NH-D15 G2 (padrão) | Caro, cerca do dobro do A720 |
-| Thermalright Phantom Spirit 120 | Menos de US$40 |
-| Thermalright Peerless Assassin 140 | Menos de US$40 |
-| Thermalright Frost Spirit 140 V3 | Menos de US$50 |
-| FSP MP7 | Opção de valor |
-| Scythe Fuma 3 | Único com 100% de compatibilidade de RAM |
-| Corsair A115, be quiet! Dark Rock Elite | Caros, fáceis de achar em loja física |
+| ID-Cooling Frozen A720 (2x140mm, 300 W) | US$70 or less |
+| Noctua NH-D15 G2 (standard) | Expensive, about twice the A720 |
+| Thermalright Phantom Spirit 120 | Under US$40 |
+| Thermalright Peerless Assassin 140 | Under US$40 |
+| Thermalright Frost Spirit 140 V3 | Under US$50 |
+| FSP MP7 | Value pick |
+| Scythe Fuma 3 | Only one with 100% RAM clearance |
+| Corsair A115, be quiet! Dark Rock Elite | Expensive, easy to find at brick-and-mortar stores |
 | Arctic Liquid Freezer III 240 (AIO) | US$70 |
 
-## Resultados
+## Results
 
-| Teste | Resultado-chave |
+| Test | Key result |
 |---|---|
-| 9800X3D all-core | Liquid Freezer III 240 fica 4°C abaixo do melhor air cooler. D15 G2 ≈ A720. A 38 dB, cerca de 6°C entre o melhor e o pior air cooler, a maioria a menos de 3°C entre si. **Clock idêntico em todos.** |
-| 9800X3D em Cyberpunk | AIO abre mais vantagem. O Phantom Spirit perde posições por causa do ar quente da GPU no gabinete. **Frame rate idêntico em todos**: X3D a 52°C (AIO 240) ou 63°C (Fuma 3) roda igual. |
-| 7800X3D | Cerca de 8°C mais quente que o 9800X3D em média. A720, Frost Spirit, MP7 e PA140 no top 5. |
-| 5800X3D | Ordem parecida com a do 9800X3D: PS120, D15 e A720 disputam o primeiro lugar. |
+| 9800X3D all-core | Liquid Freezer III 240 is 4°C below the best air cooler. D15 G2 ≈ A720. At 38 dB, about 6°C between best and worst air cooler, most within 3°C of each other. **Identical clocks on all.** |
+| 9800X3D in Cyberpunk | The AIO pulls further ahead. The Phantom Spirit loses ground to GPU heat in the case. **Identical frame rates on all**: an X3D at 52°C (240mm AIO) or 63°C (Fuma 3) performs the same. |
+| 7800X3D | About 8°C hotter than the 9800X3D on average. A720, Frost Spirit, MP7 and PA140 in the top 5. |
+| 5800X3D | Order similar to the 9800X3D: PS120, D15 and A720 fight for first. |
 
-## Conclusões do criador
+## Creator's conclusions
 
-- Abaixo de 90°C, as CPUs AM5 mantêm o clock all-core máximo.
-- **Budget: Thermalright Phantom Spirit 120**, "quase impossível de bater".
-- **Melhor air cooler sem pagar Noctua: ID-Cooling Frozen A720**, rival do D15 G2 por metade do preço.
-- Corsair A115 e Dark Rock Elite: meio da tabela, caros demais.
-- O 5800X3D está em fim de vida (EOL). Para AM4, a recomendação é o **5700X3D**.
-- Quem já tem um desses coolers não precisa trocar para ganhar 5°C.
+- Below 90°C, AM5 CPUs hold their maximum all-core clock.
+- **Budget: Thermalright Phantom Spirit 120**, "almost impossible to beat".
+- **Best air cooler short of paying for Noctua: ID-Cooling Frozen A720**, a D15 G2 rival at half the price.
+- Corsair A115 and Dark Rock Elite: mid-pack, overpriced.
+- The 5800X3D is end of life (EOL). For AM4 the recommendation is the **5700X3D**.
+- Owners of any of these coolers need not swap to save 5°C.
 
-## Relevância para a build
+## Relevance to the build
 
-- O cooler não muda o FPS enquanto a CPU fica abaixo de cerca de 90°C.
-- Confirma o 5700X3D como a opção X3D disponível no AM4.
+- The cooler does not change FPS while the CPU stays below about 90°C.
+- Confirms the 5700X3D as the available AM4 X3D option.

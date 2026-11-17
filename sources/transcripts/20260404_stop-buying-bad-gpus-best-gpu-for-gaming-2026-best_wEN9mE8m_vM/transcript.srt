@@ -1,0 +1,1224 @@
+1
+00:00:00,000 --> 00:00:05,200
+Stop buying bad GPUs. Let's get you the best GPU for gaming 2026.
+
+2
+00:00:05,200 --> 00:00:07,680
+Welcome back to PC Builder. I'm Jason.
+
+3
+00:00:07,680 --> 00:00:11,640
+Now, picking the best GPU for gaming in 2026, it can feel really confusing.
+
+4
+00:00:11,640 --> 00:00:14,200
+That's why I see too many people buying bad GPUs.
+
+5
+00:00:14,200 --> 00:00:17,320
+We're going to cover everything that you need to know to get the best graphics card
+
+6
+00:00:17,320 --> 00:00:23,440
+for gaming in 2026, including GPU features like DLSS versus FSR, ray tracing, and how
+
+7
+00:00:23,440 --> 00:00:25,760
+much VRAM your GPU needs in 2026.
+
+8
+00:00:25,760 --> 00:00:30,040
+We're going to look at price performance for both new and used graphics cards, and I'll
+
+9
+00:00:30,040 --> 00:00:34,720
+make specific product recommendations for the best budget GPU in 2026, the best GPU
+
+10
+00:00:34,720 --> 00:00:41,040
+for 1440p gaming in 2026, the best GPU for 4K gaming in 2026, and the best 1080p e-sports
+
+11
+00:00:41,040 --> 00:00:44,840
+gaming GPUs right now. If you get value out of the video, please give a like or subscribe
+
+12
+00:00:44,840 --> 00:00:47,760
+for more cool PC content. Let's jump into it.
+
+13
+00:00:47,760 --> 00:00:51,560
+All right, first up, how much VRAM does your GPU need in 2026?
+
+14
+00:00:51,560 --> 00:00:55,520
+Well, VRAM is the video RAM on your graphics card itself, not the system RAM.
+
+15
+00:00:55,520 --> 00:00:59,440
+Now, modern games can use quite a bit of VRAM, and when they exceed the total amount
+
+16
+00:00:59,440 --> 00:01:03,320
+on the graphics card, the game is either going to stop loading textures and just look
+
+17
+00:01:03,320 --> 00:01:07,120
+muddy and bad, or sometimes start stuttering, even crashing.
+
+18
+00:01:07,120 --> 00:01:12,240
+Now, this happens less in e-sports titles like CS2 or Battlefield 6, and more in graphics-intensive
+
+19
+00:01:12,240 --> 00:01:15,160
+games like Resident Evil Requiem or Blacksmith Wukong.
+
+20
+00:01:15,160 --> 00:01:19,200
+Now, while you can turn down the detail settings from ultra to high to medium to use
+
+21
+00:01:19,200 --> 00:01:21,440
+less VRAM, it's not a great experience.
+
+22
+00:01:21,440 --> 00:01:26,640
+Turning on upscaling like DLSS or FSR also increases VRAM usage, and turning on ray
+
+23
+00:01:26,640 --> 00:01:29,000
+tracing definitely increases VRAM usage.
+
+24
+00:01:29,000 --> 00:01:36,280
+In 2026, I recommend a minimum of 16 GB of VRAM for 4K gaming or 1440p heavy ray tracing
+
+25
+00:01:36,280 --> 00:01:42,400
+titles, 12 GB of VRAM for most 1440p gaming, 10 GB of VRAM for 1080p at high settings,
+
+26
+00:01:42,400 --> 00:01:47,240
+with 8 GB cards still good for e-sports at 1080p, but you're going to have to turn down
+
+27
+00:01:47,240 --> 00:01:51,240
+settings in some titles. And 8 GB GPUs, they're just not going to age as well.
+
+28
+00:01:51,240 --> 00:01:56,440
+In 2026, I would absolutely avoid buying any GPU with less than 8 GB of VRAM.
+
+29
+00:01:56,440 --> 00:01:59,160
+So, what GPUs should you consider in 2026?
+
+30
+00:01:59,160 --> 00:02:02,840
+Well, I've got a whole spreadsheet linked in the video description of new and used GPUs,
+
+31
+00:02:02,840 --> 00:02:09,160
+including VRAM amounts, current upscalers, and expected FPS at 1080p, 1440p, and 4K.
+
+32
+00:02:09,160 --> 00:02:13,720
+In the new market, AMD, Nvidia, and Intel have all released their GPUs for the current
+
+33
+00:02:13,720 --> 00:02:17,480
+generation. For AMD Radeon, that's the RX 9000 series.
+
+34
+00:02:17,480 --> 00:02:20,000
+For Nvidia GeForce, it's the RTX 50 series.
+
+35
+00:02:20,000 --> 00:02:22,840
+And for Intel, it's the Arc B series graphics cards.
+
+36
+00:02:22,840 --> 00:02:27,840
+We can also consider used GPUs that Nvidia still supports from the 2000, 3000, and 4000
+
+37
+00:02:27,840 --> 00:02:33,400
+series. AMD still supports GPUs from the RX 5000, 6000, and 7000 series, and Intel's
+
+38
+00:02:33,400 --> 00:02:36,400
+Arc A series sometimes available both new and used.
+
+39
+00:02:36,400 --> 00:02:41,880
+For 4K gaming at around 60 FPS rendered without using upscaling, the new Nvidia graphics
+
+40
+00:02:41,880 --> 00:02:48,480
+cards to consider are the RTX 5090 32 GB, the RTX 5080 and 5070 Ti with 16 GB of VRAM.
+
+41
+00:02:48,480 --> 00:02:55,000
+On the AMD side, both the RX 970 XT and RX 970 with 16 GB of VRAM are 4K capable.
+
+42
+00:02:55,000 --> 00:03:01,720
+For used graphics cards, the Nvidia GeForce RTX 4090, RTX 4080, or 4080 Super or RTX
+
+43
+00:03:01,720 --> 00:03:06,200
+4070 Ti Super are options, as is the RTX 3090 or 3090 Ti.
+
+44
+00:03:06,200 --> 00:03:13,200
+AMD used options include the RX 7900 XTX and RX 7900 XT, possibly the RX 7900 GRE.
+
+45
+00:03:13,200 --> 00:03:18,480
+For 1440p gaming at around 60 average FPS without using any upscaling, in addition to
+
+46
+00:03:18,480 --> 00:03:22,760
+the 4K graphics cards that I already mentioned, the new Nvidia GPU options include the
+
+47
+00:03:22,760 --> 00:03:26,360
+RTX 5070 and RTX 5060 Ti 16 GB.
+
+48
+00:03:26,360 --> 00:03:33,040
+AMD has the RX 960 XT 16 GB, and Intel has the Arc B580 12 GB, possibly the Arc B570
+
+49
+00:03:33,040 --> 00:03:34,880
+10 GB, it's kind of right on the edge.
+
+50
+00:03:34,880 --> 00:03:40,760
+Used options include the RTX 4070 and 4070 Super, 4060 Ti 16 GB, as well as the RTX
+
+51
+00:03:40,760 --> 00:03:45,800
+3080 Ti and 3080 12 GB, along with possibly the RTX 3060 12 GB.
+
+52
+00:03:45,800 --> 00:03:52,520
+Now, AMD options include the RX 7800 XT, 7700 XT, 7600 XT, along with the older 6000
+
+53
+00:03:52,520 --> 00:03:59,760
+series cards like the 6700 XT, 6750 XT, 6800 and 6800 XT, 6900 XT, and the 6950
+
+54
+00:03:59,760 --> 00:04:03,640
+XT. The Intel Arc A770 16 GB also probably an option here.
+
+55
+00:04:03,640 --> 00:04:08,440
+For 1080p GPUs, there are no new additional GPUs with at least 10 GB of VRAM that I
+
+56
+00:04:08,440 --> 00:04:14,200
+haven't already mentioned. Only the RTX 3080 10 GB and the pretty scarce RX 6700 non-XT
+
+57
+00:04:14,200 --> 00:04:19,280
+10 GB on the used side. Moving over to more budget options in the new category, we have
+
+58
+00:04:19,280 --> 00:04:26,320
+the RTX 5050, 5060, and 5060 Ti, all with 8 GB of VRAM, along with AMD's RX 960
+
+59
+00:04:26,320 --> 00:04:32,520
+XT 8 GB. Used GPUs here, anything in the RTX 2000, 3000, and 4000 series with at least
+
+60
+00:04:32,520 --> 00:04:38,920
+8 GB of VRAM, along with possibly AMD GPUs in the RX 5000, 6000, and 7000 series, also
+
+61
+00:04:38,920 --> 00:04:43,800
+with 8 GB VRAM. And we also have the Intel Arc A750 and A580 8 GB.
+
+62
+00:04:43,800 --> 00:04:46,000
+You can actually find these on the new market sometimes.
+
+63
+00:04:46,000 --> 00:04:49,680
+Of course, what upscaler does your GPU need in 2026?
+
+64
+00:04:49,680 --> 00:04:55,160
+Upscaling technologies like Nvidia's DLSS, AMD's FSR, and Intel's XeSS, they allow your
+
+65
+00:04:55,160 --> 00:04:59,640
+graphics card to render a frame at a lower resolution, then upscale that frame to the
+
+66
+00:04:59,640 --> 00:05:04,080
+desired resolution. This allows the GPU to render more frames per second, and can boost
+
+67
+00:05:04,080 --> 00:05:07,360
+FPS by over 30% using the highest quality setting.
+
+68
+00:05:07,360 --> 00:05:12,360
+But, upscaling can introduce image quality issues like ghosting or disocclusion, especially
+
+69
+00:05:12,360 --> 00:05:15,720
+in motion. Now, there are entire videos looking at upscaling, so this is just going
+
+70
+00:05:15,720 --> 00:05:21,160
+to be a very brief summary. The best upscalers right now are Nvidia's DLSS 4 and 4.5,
+
+71
+00:05:21,160 --> 00:05:25,440
+along with AMD's FSR 4. While there are minor differences, these offer the best image
+
+72
+00:05:25,440 --> 00:05:30,760
+quality and are generally excellent at 4K and 1440p, while being decent at 1080p.
+
+73
+00:05:30,760 --> 00:05:36,120
+DLSS 4.5 is available for RTX 20 series and newer GPUs, but it really only works well
+
+74
+00:05:36,120 --> 00:05:41,280
+on RTX 40 and 50 series. So, for 20 and 30 series owners, you should probably use DLSS
+
+75
+00:05:41,280 --> 00:05:47,400
+4. FSR 4 is only supported on AMD's RX 9000 series GPUs, but can be used unofficially
+
+76
+00:05:47,400 --> 00:05:52,760
+on RX 6000 and 7000 series GPUs using the third-party program called OptiScaler.
+
+77
+00:05:52,760 --> 00:05:57,680
+XeSS on Intel Arc A and B series GPUs, it's generally good, though it can have some
+
+78
+00:05:57,680 --> 00:06:00,120
+ghosting issues and lack of image sharpness.
+
+79
+00:06:00,120 --> 00:06:06,760
+FSR 3.1 is usable on any GPU, particularly the RX 5000, 6000, and 7000 series, which
+
+80
+00:06:06,760 --> 00:06:10,280
+don't have official support from AMD just yet for FSR 4.
+
+81
+00:06:10,280 --> 00:06:16,000
+FSR 3.1 image quality is pretty good at 4K, decent, but can have issues at 1440p, and
+
+82
+00:06:16,000 --> 00:06:17,800
+practically not very good at 1080p.
+
+83
+00:06:17,800 --> 00:06:20,120
+Of course, there's also game support to consider.
+
+84
+00:06:20,120 --> 00:06:26,080
+A recent TechSpot analysis found that 97% of new titles in 2025 included DLSS 4, while
+
+85
+00:06:26,080 --> 00:06:32,280
+72% included FSR 4, and 53% included the new XeSS version with the latest upscaler.
+
+86
+00:06:32,280 --> 00:06:38,040
+DLSS also has quite an advantage on older titles before 2025 when FSR 4 was first introduced.
+
+87
+00:06:38,040 --> 00:06:42,960
+Ray tracing, once considered the future of gaming, ray tracing is honestly taken a backseat
+
+88
+00:06:42,960 --> 00:06:45,800
+with a lot less emphasis for games released since 2024.
+
+89
+00:06:45,800 --> 00:06:49,520
+In our polling, only about 15% of gamers said they would spend extra money for better
+
+90
+00:06:49,520 --> 00:06:54,560
+ray tracing performance. Meanwhile, AMD's RX 9000 series and the Arc B series GPUs have
+
+91
+00:06:54,560 --> 00:06:58,280
+virtually caught up with Nvidia in terms of ray tracing performance for all but the
+
+92
+00:06:58,280 --> 00:07:02,880
+heaviest path traced games. And there are only a little handful of path traced games,
+
+93
+00:07:02,880 --> 00:07:06,600
+most of which require like an RTX 5090 to get playable performance out of.
+
+94
+00:07:06,600 --> 00:07:11,000
+So, for most gamers buying a new graphics card in 2026, ray tracing performance isn't
+
+95
+00:07:11,000 --> 00:07:14,600
+something that you need to worry about necessarily, because it's become less important,
+
+96
+00:07:14,600 --> 00:07:17,480
+and Nvidia's lead, it's essentially shrunk to almost nothing.
+
+97
+00:07:17,480 --> 00:07:21,720
+So, my recommendation here, if you are a heavy ray tracing enthusiast, get yourself
+
+98
+00:07:21,720 --> 00:07:25,240
+an RTX 5070 Ti or faster Nvidia GPU.
+
+99
+00:07:25,240 --> 00:07:29,440
+Most gamers, however, you should feel justified getting any brand new GPU, and don't
+
+100
+00:07:29,440 --> 00:07:32,440
+really worry about ray tracing performance, because it's relatively the same.
+
+101
+00:07:32,440 --> 00:07:35,880
+All right, but what about streaming, gameplay recording, along with creator apps like
+
+102
+00:07:35,880 --> 00:07:40,960
+video editing? While this used to be dominated by Nvidia GPUs, in 2026, AMD Radeon and
+
+103
+00:07:40,960 --> 00:07:45,640
+Intel Arc graphics cards, they are just as capable, particularly using AV1 encoding
+
+104
+00:07:45,640 --> 00:07:49,800
+for streamers. If you want a video capture for video editing in Adobe Premiere Pro,
+
+105
+00:07:49,800 --> 00:07:53,920
+which for some reason still does not support AV1 encoding, and you don't want to transcode
+
+106
+00:07:53,920 --> 00:08:00,680
+your AV1 footage, I recommend H.264 for Nvidia and Intel GPUs, and using the H.265 for
+
+107
+00:08:00,680 --> 00:08:05,480
+AMD GPUs. For amateur-level video editing, there's really no difference among AMD, Nvidia,
+
+108
+00:08:05,480 --> 00:08:10,080
+and Intel GPUs. Note that for professional-level use in a couple of programs like Blender,
+
+109
+00:08:10,080 --> 00:08:15,080
+Nvidia still has quite a performance edge, but for most amateurs, you're going to be
+
+110
+00:08:15,080 --> 00:08:19,080
+just fine. So, once you've decided on which GPU model that you want, should you just
+
+111
+00:08:19,080 --> 00:08:22,240
+get the base model that's the cheapest, or should you spend just a little bit more for
+
+112
+00:08:22,240 --> 00:08:26,200
+a more premium one? Well, there are actually some differences between GPUs offered by
+
+113
+00:08:26,200 --> 00:08:28,560
+add-in board partners, that's AIB for short.
+
+114
+00:08:28,560 --> 00:08:31,640
+They include like Gigabyte, MSI, Asus, and others.
+
+115
+00:08:31,640 --> 00:08:34,039
+And that's even within the same GPU model family.
+
+116
+00:08:34,039 --> 00:08:38,440
+AMD, Intel, and Nvidia, they all specify the base specs for every graphics card.
+
+117
+00:08:38,440 --> 00:08:42,240
+That includes the thermal design power or TDP, which is the wattage of the card.
+
+118
+00:08:42,240 --> 00:08:44,800
+The other thing they specify is the base and boost frequencies.
+
+119
+00:08:44,800 --> 00:08:49,240
+Now, AIBs can create models that increase the TDP and apply a factory overclock to the
+
+120
+00:08:49,240 --> 00:08:52,000
+graphics card, as well as designing the cooler itself.
+
+121
+00:08:52,000 --> 00:08:56,640
+But, reality is here, except for the ultra-high-end GPUs, most graphics cards perform
+
+122
+00:08:56,640 --> 00:08:58,360
+within 5% of their base models.
+
+123
+00:08:58,360 --> 00:09:03,520
+Buying the cheapest next model up, so if you wanted to get 960 XT 16 GB, buying a 5070
+
+124
+00:09:03,520 --> 00:09:07,480
+or 970 instead, that's always going to give you more FPS.
+
+125
+00:09:07,480 --> 00:09:11,920
+So, while it's okay to spend a little bit more on a model with better RGB, perhaps quieter
+
+126
+00:09:11,920 --> 00:09:15,800
+fans, don't overspend to the point that you could have bought a higher performance graphics
+
+127
+00:09:15,800 --> 00:09:20,960
+card. If you're interested, we took a look at every model for the RX 960 XT 16 GB, the
+
+128
+00:09:20,960 --> 00:09:24,600
+RX 970, 970 XT, and the RTX 5070 Ti.
+
+129
+00:09:24,600 --> 00:09:27,680
+I'll leave those videos individually linked down in the video description.
+
+130
+00:09:27,680 --> 00:09:30,840
+Let's jump into our best GPU for gaming 2026 recommendations.
+
+131
+00:09:30,840 --> 00:09:33,200
+This is the big spreadsheet. We're not going to go through the whole thing, but you
+
+132
+00:09:33,200 --> 00:09:35,600
+can jump into it, linked in the video description.
+
+133
+00:09:35,600 --> 00:09:37,240
+You can put in your numbers if you'd like.
+
+134
+00:09:37,240 --> 00:09:42,360
+These are all the GPUs from AMD, Intel, and Nvidia that have at least 8 GB or more VRAM
+
+135
+00:09:42,360 --> 00:09:44,800
+and are currently supported for driver updates.
+
+136
+00:09:44,800 --> 00:09:50,160
+In here, I've got the VRAM amount, the upscaler that they use, 1080p, 1440p, and 4K
+
+137
+00:09:50,160 --> 00:09:53,240
+FPS estimates based on benchmarks that I've compiled.
+
+138
+00:09:53,240 --> 00:09:56,880
+We've got the new retail price for anything that's available new at retail, as well
+
+139
+00:09:56,880 --> 00:10:02,200
+as the median eBay sell price for all the used cards, and then we get a price to performance
+
+140
+00:10:02,200 --> 00:10:04,760
+for all the cards based on 1440p FPS.
+
+141
+00:10:04,760 --> 00:10:09,120
+Good news here, we take a look at the GPU market every month and update these prices
+
+142
+00:10:09,120 --> 00:10:11,120
+and the best GPUs to buy right then.
+
+143
+00:10:11,120 --> 00:10:14,600
+I'll leave the entire playlist for that link down in the video description.
+
+144
+00:10:14,600 --> 00:10:18,640
+You can check out we both look at both the best GPU and the best CPU to buy in that
+
+145
+00:10:18,640 --> 00:10:22,920
+month. All right, let's jump into the best graphics card under $200 in 2026.
+
+146
+00:10:22,920 --> 00:10:25,080
+And what do we notice? They're all used, of course.
+
+147
+00:10:25,080 --> 00:10:29,480
+And that's because most of the new graphics card are more than $200.
+
+148
+00:10:29,480 --> 00:10:35,400
+You can occasionally find an Arc A750 or A580 under $200, just not the case right now,
+
+149
+00:10:35,400 --> 00:10:38,600
+unfortunately. So, what would I get if I had about $100?
+
+150
+00:10:38,600 --> 00:10:41,280
+I would probably get the RX 5500 XT.
+
+151
+00:10:41,280 --> 00:10:46,920
+If I just needed the best cheap graphics card in 2026, the RX 5500 XT for about $93.
+
+152
+00:10:46,920 --> 00:10:49,320
+Get the 8 GB version one though.
+
+153
+00:10:49,320 --> 00:10:53,320
+Do not get the 4 GB version. For some reason there's not even really a price difference
+
+154
+00:10:53,320 --> 00:10:58,640
+between the two. You're basically going to get 1080p medium level playable performance
+
+155
+00:10:58,640 --> 00:11:01,920
+out of it. That 42 average FPS is at ultra details.
+
+156
+00:11:01,920 --> 00:11:06,480
+So, you should get like medium settings and in a lot of titles, but especially it's
+
+157
+00:11:06,480 --> 00:11:10,360
+lightweight ones like CS2 and things, you should be able to get quite a bit more FPS
+
+158
+00:11:10,360 --> 00:11:15,400
+than that. $93 not a bad price to get your foot in the door, but if you have some more
+
+159
+00:11:15,400 --> 00:11:18,300
+money to spend, if you have closer to $150,
+
+160
+00:11:18,480 --> 00:11:24,480
+I would probably target something like an RTX 2070 or 2070 Super.
+
+161
+00:11:24,480 --> 00:11:26,800
+2070 Super has quite a bit more performance.
+
+162
+00:11:26,800 --> 00:11:30,320
+So, the fact that it's only like an $8 difference right now, I would probably pick up
+
+163
+00:11:30,320 --> 00:11:34,280
+the 2070 Super if you have that $8 because DLSS 4.
+
+164
+00:11:34,280 --> 00:11:36,560
+That's really it. It's got a superior upscaler.
+
+165
+00:11:36,560 --> 00:11:38,839
+You're going to get way more FPS out of it.
+
+166
+00:11:38,839 --> 00:11:41,000
+I do want to caution this though.
+
+167
+00:11:41,000 --> 00:11:43,560
+These cards are relatively old at this point.
+
+168
+00:11:43,560 --> 00:11:45,839
+Just know that about these GPUs.
+
+169
+00:11:45,839 --> 00:11:50,620
+They're relatively old. Some of these GPUs initially launched in 2019.
+
+170
+00:11:50,800 --> 00:11:55,320
+So, they're at least 7 years old in terms of the lineup and if they were manufactured
+
+171
+00:11:55,320 --> 00:11:58,400
+even a couple years after that, they're probably at least four or five years old.
+
+172
+00:11:58,400 --> 00:12:02,680
+So, just kind of temper your expectations in terms of the longevity and if that's not
+
+173
+00:12:02,680 --> 00:12:05,800
+good enough for you, consider spending a little bit more on a new GPU.
+
+174
+00:12:05,800 --> 00:12:09,760
+Moving on to the best graphics card under $300 US, it's brand new.
+
+175
+00:12:09,760 --> 00:12:13,480
+So, let's look at GPUs you don't want to buy a used one under $200.
+
+176
+00:12:13,480 --> 00:12:15,640
+You want to spend a little bit more and get something new.
+
+177
+00:12:15,640 --> 00:12:18,320
+What are your options right now?
+
+178
+00:12:18,320 --> 00:12:21,960
+They're actually pretty decent, but I wouldn't call them good.
+
+179
+00:12:21,960 --> 00:12:26,400
+I would probably look to spend a little bit more than $400 in our next category, but
+
+180
+00:12:26,400 --> 00:12:28,880
+if you're hard stuck, what are you going to get?
+
+181
+00:12:28,880 --> 00:12:32,760
+If you're closer to 200 bucks, I definitely walk away with an Arc B570.
+
+182
+00:12:32,760 --> 00:12:35,240
+Listen, it's got 10 gigs of VRAM on it.
+
+183
+00:12:35,240 --> 00:12:41,080
+It's $250. It's got pretty decent performance at both 1080p and 1440p, especially with
+
+184
+00:12:41,080 --> 00:12:46,640
+upscaling at 1440p. I think that would be a good GPU for most folks out there, but I
+
+185
+00:12:46,640 --> 00:12:49,240
+know some people are afraid of the Intel Arc drivers.
+
+186
+00:12:49,240 --> 00:12:52,000
+And yes, the upscaler, it's not quite as good.
+
+187
+00:12:52,000 --> 00:12:56,960
+However, it does seem like Intel is committed to back porting their upscalers as they
+
+188
+00:12:56,960 --> 00:13:00,960
+come out with new versions. So, I would feel pretty good about that and know that you'll
+
+189
+00:13:00,960 --> 00:13:03,960
+probably get whatever advancements are in the future out there.
+
+190
+00:13:03,960 --> 00:13:08,800
+If you want to go with something Nvidia or AMD instead, you want either FSR 4 or DLSS
+
+191
+00:13:08,800 --> 00:13:15,300
+4 or 4.5, which I understand, you're probably going to spend closer to $300 if not $350.
+
+192
+00:13:15,440 --> 00:13:18,839
+I think the best choice of those is honestly the 960 XT.
+
+193
+00:13:18,839 --> 00:13:24,520
+It's the fastest GPU. It's got FSR 4.1, which is just in my opinion just as good as
+
+194
+00:13:24,520 --> 00:13:29,080
+4.5 right now. And the price is right.
+
+195
+00:13:29,080 --> 00:13:33,120
+$330. It's kind of in between the 5050 and the 5060.
+
+196
+00:13:33,120 --> 00:13:36,080
+But if you want to also just go ahead and buy the 5060, I mean that's what people on
+
+197
+00:13:36,080 --> 00:13:38,640
+Amazon do right now. I wouldn't actually blame you.
+
+198
+00:13:38,640 --> 00:13:43,839
+Before we jump in the best 1440p GPU in 2026 is under $500, which we'll talk about in
+
+199
+00:13:43,839 --> 00:13:47,440
+just a moment, let's talk about should you buy new or should you buy used and how should
+
+200
+00:13:47,440 --> 00:13:50,440
+you decide on both and how how should we compare those cards?
+
+201
+00:13:50,440 --> 00:13:54,160
+Jason, if we look at this, man, those used values are just smashing.
+
+202
+00:13:54,160 --> 00:13:58,360
+The only two new GPUs that meet these criteria right now, you're Jason.
+
+203
+00:13:58,360 --> 00:14:04,080
+Why would anybody buy a brand new 960 XT or Arc B580 when they can get some of these
+
+204
+00:14:04,080 --> 00:14:08,640
+used values? Well, that's because we're only looking at price to performance.
+
+205
+00:14:08,640 --> 00:14:12,240
+We're not valuing the fact that the new cards have a warranty.
+
+206
+00:14:12,240 --> 00:14:13,720
+They've never been used before.
+
+207
+00:14:13,720 --> 00:14:17,560
+It's not like they've been sitting in a rig for 4 years and they have 4 years less useful
+
+208
+00:14:17,560 --> 00:14:21,360
+life to them. And on top of that, if they break, you can either turn return them to
+
+209
+00:14:21,360 --> 00:14:25,920
+the retailer within a certain period or you can of course get warranty service on them.
+
+210
+00:14:25,920 --> 00:14:27,800
+So, those are things to take into account.
+
+211
+00:14:27,800 --> 00:14:31,480
+I typically use a 40% discount for used cards.
+
+212
+00:14:31,480 --> 00:14:34,400
+So, I'm going to add another column in right here.
+
+213
+00:14:34,400 --> 00:14:37,079
+This is a adjusted price to performance.
+
+214
+00:14:37,079 --> 00:14:40,760
+Based on this value here, you can actually adjust this in the spreadsheet if you want
+
+215
+00:14:40,760 --> 00:14:44,480
+and it'll change the values. And I want a 40% discount.
+
+216
+00:14:44,480 --> 00:14:50,400
+So, if we resort this, boom. Suddenly the new cards look a lot better in terms of price
+
+217
+00:14:50,400 --> 00:14:53,480
+to performance. Now, you can decide to use these values or not use them.
+
+218
+00:14:53,480 --> 00:14:54,560
+I'm going to go ahead and use them.
+
+219
+00:14:54,560 --> 00:14:59,200
+So, then what's the best 1440p GPU in 2026 under $500 US?
+
+220
+00:14:59,200 --> 00:15:04,360
+So, 12 gigs or more VRAM and 55 average FPS or higher.
+
+221
+00:15:04,360 --> 00:15:10,480
+Right now, the two new values I think rise to the top and I think the RX 960 XT 16 GB
+
+222
+00:15:10,480 --> 00:15:15,600
+is the best budget 1440p graphics card right now at 440 is the cheapest one.
+
+223
+00:15:15,600 --> 00:15:20,480
+That's the ASRock Challenger, but there are a number of other models 10 or $15 away
+
+224
+00:15:20,480 --> 00:15:24,240
+from that. So, the good news is you can actually buy quite a couple different models.
+
+225
+00:15:24,240 --> 00:15:27,940
+I like the Sapphire Pulse right now for a little closer to $450.
+
+226
+00:15:28,040 --> 00:15:33,120
+I love that. If you only have about $300, the Arc B580, we've already talked about some
+
+227
+00:15:33,120 --> 00:15:36,720
+of its shortcomings versus some of the 8 GB GPUs out there.
+
+228
+00:15:36,720 --> 00:15:39,300
+If you do want to consider
+
+229
+00:15:41,600 --> 00:15:45,920
+an older graphics card, I would probably pick up an RTX 3080 12 GB.
+
+230
+00:15:45,920 --> 00:15:50,720
+3080 Ti is same performance, but costs $50 more because people value the Ti for some
+
+231
+00:15:50,720 --> 00:15:54,200
+reason. I would pick up a 3080 12 GB.
+
+232
+00:15:54,200 --> 00:15:57,480
+It has DLSS 4 on it. Really good FPS performance.
+
+233
+00:15:57,480 --> 00:16:02,000
+Faster than 960 XT. The only drawback, obviously, it's a little on the old side.
+
+234
+00:16:02,000 --> 00:16:06,440
+Remember those originally came out, I think it was 2021 when they introduced the 12
+
+235
+00:16:06,440 --> 00:16:11,120
+GB model. So, this card is probably somewhere between three and what, four years old?
+
+236
+00:16:11,120 --> 00:16:16,800
+Maybe five. Let's jump into the best 240 Hz 1440p GPU in 2026.
+
+237
+00:16:16,800 --> 00:16:22,440
+What are our criteria? At least 12 GB of VRAM and on top of that, we need at least 100
+
+238
+00:16:22,440 --> 00:16:26,800
+average FPS. Remember those average FPS are taken across a wide range of titles.
+
+239
+00:16:26,800 --> 00:16:30,320
+Typically 240 Hz are e-sports titles like CS2.
+
+240
+00:16:30,320 --> 00:16:34,280
+So, obviously if we turn down the settings to very, very basic, not ultra, we should
+
+241
+00:16:34,280 --> 00:16:39,240
+get tons and tons of FPS. And I have gone ahead and sorted this by adjusted price to
+
+242
+00:16:39,240 --> 00:16:43,520
+performance based on that 40% discount multiplier for used cards.
+
+243
+00:16:43,520 --> 00:16:48,560
+Look at that. I mean, the 9070 and the 9070 XT kind of crushing it, really.
+
+244
+00:16:48,560 --> 00:16:52,839
+And they've been bundling a lot of things like PSUs and coolers and other things to
+
+245
+00:16:52,839 --> 00:16:54,920
+get you to buy them and games, not to mention.
+
+246
+00:16:54,920 --> 00:17:00,440
+The RTX 5070 on the Nvidia side, I am shocked at the price to performance of this one.
+
+247
+00:17:00,440 --> 00:17:02,079
+I I will be honest about that.
+
+248
+00:17:02,079 --> 00:17:04,000
+I expected this one closer to the bottom.
+
+249
+00:17:04,000 --> 00:17:09,560
+So, if you want Nvidia and you don't mind getting 12 gigs of VRAM in 2026, I think that
+
+250
+00:17:09,560 --> 00:17:11,880
+is the viable option right now.
+
+251
+00:17:11,880 --> 00:17:17,439
+The used values here, I've got a just big challenge with in terms of like the 6950 XT,
+
+252
+00:17:17,439 --> 00:17:22,800
+7900 XT. Yeah, you can get them and you can even occasionally find them brand new, but
+
+253
+00:17:22,800 --> 00:17:26,720
+you're not going to get FSR 4.1 official support.
+
+254
+00:17:26,720 --> 00:17:30,560
+You can get it through OptiScaler and it does work pretty well, but you're not going
+
+255
+00:17:30,560 --> 00:17:33,880
+to get the official support for it and I think that's a little bit of a drawback.
+
+256
+00:17:33,880 --> 00:17:37,000
+And of course, the 5070 Ti I think is just completely off the table.
+
+257
+00:17:37,000 --> 00:17:40,400
+Insane pricing at $950 and look at the price to performance.
+
+258
+00:17:40,400 --> 00:17:45,600
+It's exploded, basically. The rest of this market here, I feel like the used market
+
+259
+00:17:45,600 --> 00:17:51,080
+is overvalued right now. It's just overvalued and so I have a problem with almost all
+
+260
+00:17:51,080 --> 00:17:55,280
+these used cards out there. I really thought we'd see like maybe a 4070 Ti Super at
+
+261
+00:17:55,280 --> 00:17:57,540
+a better price. $714
+
+262
+00:17:57,679 --> 00:18:01,420
+used for that. You could get that card for $714
+
+263
+00:18:01,480 --> 00:18:06,040
+2 years ago. So, don't tell me that a card that is now 2 years older is still worth
+
+264
+00:18:06,040 --> 00:18:08,160
+the same amount of money. That's kind of crazy.
+
+265
+00:18:08,160 --> 00:18:12,800
+I would go for the 9070 or 9070 XT, possibly the 5070 if you have to have Nvidia.
+
+266
+00:18:12,800 --> 00:18:15,720
+Moving over to the best 4K GPU in 2026.
+
+267
+00:18:15,720 --> 00:18:23,400
+So, we've got 16 GB or more of VRAM along with an FPS at 4K of 65 average FPS or higher.
+
+268
+00:18:23,400 --> 00:18:29,000
+And I have set the adjusted price to performance discount for 40% for used cards.
+
+269
+00:18:29,000 --> 00:18:30,919
+What does this chart telling me?
+
+270
+00:18:30,919 --> 00:18:36,760
+Go buy a 9070 or 9070 XT and just forget the rest of this overheated market.
+
+271
+00:18:36,760 --> 00:18:40,760
+Now, let's talk about some of these used values cuz you might be like, "Jason, I don't
+
+272
+00:18:40,760 --> 00:18:47,100
+understand. How are people trying to sell a 4070 Ti Super for $714?
+
+273
+00:18:47,320 --> 00:18:53,840
+That seems insane when you could get a 4070 Ti Super for about that price about 2 years
+
+274
+00:18:53,840 --> 00:18:56,679
+ago." Well, that's how overheated the market is right now.
+
+275
+00:18:56,679 --> 00:18:58,960
+People are a little bit crazy.
+
+276
+00:18:58,960 --> 00:19:03,679
+And in my experience with the used market, I've been doing this for quite a while, anything
+
+277
+00:19:03,679 --> 00:19:09,679
+especially like 70 Ti, 80 or 90 after it this Nvidia card tends to sell for kind of
+
+278
+00:19:09,679 --> 00:19:11,960
+bonkers prices. Look at the 3090 Ti.
+
+279
+00:19:11,960 --> 00:19:14,240
+It's not worth $1,000 anymore, folks.
+
+280
+00:19:14,240 --> 00:19:17,320
+Don't buy it for that. It's really, really terrible.
+
+281
+00:19:17,320 --> 00:19:22,159
+The 4090 selling for $2,300 when the MSRP on that was a lot less.
+
+282
+00:19:22,159 --> 00:19:27,080
+So, I would just avoid any of these super overheated market right now.
+
+283
+00:19:27,080 --> 00:19:31,440
+If you want 4K, there's basically three cards I think you should consider.
+
+284
+00:19:31,440 --> 00:19:36,280
+If you're somebody who considers value, I would get either the 9070 or 9070 XT, probably
+
+285
+00:19:36,280 --> 00:19:40,840
+leaning to the 9070 XT just to give myself a little bit more juice at 4K.
+
+286
+00:19:40,840 --> 00:19:44,440
+I'd skip the 5070 Ti because it's stupid overpriced right now.
+
+287
+00:19:44,440 --> 00:19:47,640
+Maybe by the end of the year we'll see some better pricing for it.
+
+288
+00:19:47,640 --> 00:19:50,840
+I'd skip the 5080 because it's also silly overpriced.
+
+289
+00:19:50,840 --> 00:19:54,520
+The only other one I would consider on here is if I have all the money, is I would consider
+
+290
+00:19:54,520 --> 00:19:57,640
+the 5090 because the 5090 is the fastest.
+
+291
+00:19:57,640 --> 00:20:03,440
+So, either I'm going to go for value, 9790 70 XT, probably 9790 XT again if I'm aiming
+
+292
+00:20:03,440 --> 00:20:07,360
+to play at 4K, or I'm going to go for the fastest, which is the 5090, and I'm just going
+
+293
+00:20:07,360 --> 00:20:11,760
+to spend all the money. Anybody in between there, it's really, really hard.
+
+294
+00:20:11,760 --> 00:20:16,360
+If you absolutely have to have Nvidia, like the best value Nvidia is is probably the
+
+295
+00:20:16,360 --> 00:20:22,240
+5070 Ti. So, I if you're like, "Jason, under no circumstances will I ever buy an AMD
+
+296
+00:20:22,240 --> 00:20:27,480
+Radeon card or anything other than Nvidia." I'd say the 5070 Ti is probably your best
+
+297
+00:20:27,480 --> 00:20:31,080
+bet. Other than that, I don't really see the rest of these as values right now.
+
+298
+00:20:31,080 --> 00:20:35,440
+I feel like the used market at the high end is overheated, kind of as always, but it's
+
+299
+00:20:35,440 --> 00:20:40,760
+extra overheated right now. But, there are stellar values right now at 9790 70 XT.
+
+300
+00:20:40,760 --> 00:20:43,800
+All right, links for all the graphics cards are down in the video description.
+
+301
+00:20:43,800 --> 00:20:47,360
+Check those out for current pricing and availability in your region.
+
+302
+00:20:47,360 --> 00:20:50,320
+If you got value out of this video, please give it a like, and of course, subscribe
+
+303
+00:20:50,320 --> 00:20:56,240
+for more cool PC content. Like, did you check out our best CPU and GPU combo in 2026?
+
+304
+00:20:56,240 --> 00:21:00,680
+It's not just enough to get the best GPU or the best CPU, what's the best CPU and GPU
+
+305
+00:21:00,680 --> 00:21:02,640
+combo that you can pick up right now?
+
+306
+00:21:02,640 --> 00:21:06,820
+Check it out, and we'll catch you on the next one.
+

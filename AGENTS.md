@@ -1,33 +1,33 @@
 # AGENTS.md
 
-Base de conhecimento para escolher o PC gamer de melhor custo-benefício, alimentada por vídeos de reviewers de hardware.
-O usuário manda links do YouTube (às vezes a transcrição colada), e cada vídeo vira evidência registrada aqui.
+Knowledge base for picking the best-value gaming PC, fed by hardware reviewers' videos.
+The user sends YouTube links (sometimes a pasted transcript), and each video becomes evidence recorded here.
 
-## Perfil do usuário
+## User profile
 
-- Joga em 1080p, no máximo 1440p.
-- Mora numa cidade onde o ambiente chega com frequência a 40°C. Testes de laboratório rodam a cerca de 21-22°C, então pese temperatura de CPU, VRM e GPU com essa margem.
-- Mora no Brasil. Os preços dos vídeos são em US$ (mercado dos EUA) e precisam ser confrontados com o mercado brasileiro.
-- Responda em português.
+- Plays at 1080p, 1440p at most.
+- Lives in a city where ambient temperature often reaches 40°C. Lab tests run at about 21-22°C, so weigh CPU, VRM and GPU temperatures with that margin.
+- Lives in Brazil. Video prices are in US$ (US market) and must be checked against the Brazilian market.
+- Every file in this repo is written in English. Reply to the user in Portuguese.
 
-## Fluxo para cada vídeo recebido
+## Workflow for each video
 
-1. **Transcrever.** Rode a skill `youtube-transcript` com `--out sources/transcripts`.
-   - Sem legenda (`no-captions`): use o texto colado pelo usuário, se houver, e anote na nota que a transcrição oficial está pendente.
-   - Transcrição colada sem link: ache o URL com `yt-dlp --flat-playlist --print "%(id)s | %(channel)s | %(title)s" "ytsearch5:<canal> <tema>"`, baixe e confirme que o texto bate antes de usar.
-   - Pronto quando a pasta do vídeo existe em `sources/transcripts/`, ou quando a pendência está anotada.
-2. **Ler a transcrição inteira**, não só o começo e a conclusão.
-3. **Escrever a nota** `videos/NN-slug.md`, com NN sequencial. Siga o formato das notas existentes (ex.: `videos/14-b850-roundup-sub-200.md`): metadados, setup de teste, tabelas de benchmark, conclusões do criador, relevância para a build.
-   - Pronto quando **todo número que o criador apresenta** está numa tabela: FPS, 1% low, %, °C, W, dB, MHz, pontuação, preço com moeda e data.
-4. **Atualizar a análise.** Adicione o vídeo à tabela do `README.md`. Se a evidência confirma, muda ou contradiz alguma decisão, atualize `analysis/build-recommendation.md` citando `(vídeo NN)`.
-   Mantenha a seção **Pendências** em dia.
-5. **Commitar** com Conventional Commits em inglês (ex.: `docs: add video 15 on PSU tier list`).
-6. **Responder ao usuário** com as conclusões novas do vídeo e o impacto na build.
+1. **Transcribe.** Run the `youtube-transcript` skill with `--out sources/transcripts`.
+   - No captions (`no-captions`): use the user's pasted text if any, and note in the video note that the official transcript is pending.
+   - Pasted transcript without a link: find the URL with `yt-dlp --flat-playlist --print "%(id)s | %(channel)s | %(title)s" "ytsearch5:<channel> <topic>"`, fetch it, and confirm the text matches before using it.
+   - Done when the video's folder exists in `sources/transcripts/`, or the pending item is noted.
+2. **Read the whole transcript**, past the intro and the conclusion. Long transcripts need several `Read` calls with `offset`.
+3. **Write the note** `videos/NN-slug.md`, NN sequential. Follow the existing notes' format (e.g. `videos/14-b850-roundup-sub-200.md`): metadata, test setup, benchmark tables, creator's conclusions, relevance to the build.
+   - Done when **every number the creator presents** sits in a table: FPS, 1% low, %, °C, W, dB, MHz, score, price with currency and date.
+4. **Update the analysis.** Add the video to the `README.md` table. When the evidence confirms, changes or contradicts a decision, update `analysis/build-recommendation.md` citing `(video NN)`.
+   Keep the **Open items** section current.
+5. **Commit** with Conventional Commits (e.g. `docs: add video 18 on PSU tier list`).
+6. **Reply to the user** with the video's new findings and their impact on the build.
 
-## Regras de evidência
+## Evidence rules
 
-- Cada afirmação na análise aponta para o vídeo que a sustenta.
-  O que vier do conhecimento do agente, e não de um vídeo, leva a marca "inferência" ou "conhecimento geral".
-- Quando dois vídeos se contradizem, registre os dois lados na análise em vez de escolher um em silêncio.
-- As legendas são automáticas (`en-orig`). Número ou nome ilegível vira nota explícita ("a transcrição automática corta o número"), nunca um valor chutado.
-- Dados antigos ficam, com a data do vídeo visível, porque preço e BIOS mudam com o tempo.
+- Every claim in the analysis points to the video that supports it.
+  Anything from the agent's own knowledge, not a video, is marked "inference" or "general knowledge".
+- When two videos disagree, record both sides in the analysis instead of silently picking one.
+- Captions are auto-generated (`en-orig`). An illegible number or name becomes an explicit note ("the auto-captions cut the number"), never a guessed value.
+- Old data stays, with the video date visible, because prices and BIOS change over time.
