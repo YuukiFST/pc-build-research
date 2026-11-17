@@ -25,6 +25,12 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 5. **Commit** with Conventional Commits (e.g. `docs: add video 18 on PSU tier list`).
 6. **Reply to the user** with the video's new findings and their impact on the build.
 
+## Workflow for a spreadsheet or other non-video source
+
+1. **Capture** the data into `sources/sheets/YYYYMMDD_slug/` as TSV, one file per tab. A sheet behind a Google login opens in the user's Chrome through the `browser-use` skill; read `htmlview/sheet?gid=<gid>` from the page, since `export?format=csv` fails on CORS. Decode meaning carried by cell colour into a column.
+2. **Write the note** `sheets/NN-slug.md`, NN sequential: source, update date, author and affiliate disclosure, legend, every row in tables, relevance to the build.
+3. **Update** `sheets/README.md`, the analysis (cite `(sheet NN)`), the root README builds and Open items, then commit, as for a video.
+
 ## Evidence rules
 
 - Every claim in the analysis points to the video that supports it.

@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 49.
+Updated 2026-11-17, based on videos 01 to 49 and sheet 01 (`sheets/`).
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
 > Hardware prices change over time and by region, so check current local prices before buying.
@@ -35,6 +35,7 @@ Brazilian prices have not been collected yet.
 | Cooler | **Thermalright Phantom Spirit 120 SE** (about US$40; silver non-RGB version about US$10 less) | Assassin Spirit V2 (about US$16) only in a cool room |
 | Motherboard | **ASRock B850 Pro-A** (ATX, US$140) or **ASRock B850M Pro RS** (mATX, US$150) | ASRock B850M Riptide WiFi (US$170) if Wi-Fi is needed; B650M Pro RS / B650 Steel Legend WiFi if B650 is cheaper |
 | Memory | 32GB DDR5-6000 CL30 | — |
+| SSD | **1TB-2TB PCIe 4.0 TLC** from sheet 01's "performance" tier (e.g. WD SN850X, Kingston KC3000, Lexar NM790) | Avoid QLC and variant-lottery models for the system drive (sheet 01) |
 | Power supply | 650 W, 80 Plus Gold, ATX 3.x, from a well-reviewed line (inference, no video yet) | — |
 | Case | Mesh front, 3+ fans | — |
 
@@ -194,6 +195,15 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 
 - Buy RAM and the GPU now; cases and motherboards can wait for deeper sales (video 20).
 
+### SSD
+
+- Sheet 01 (an SSD spreadsheet for the Brazilian market, updated 2026-11-15) is the only storage source so far. It rates drives by row colour, without published numbers, and its store links pay the author a commission.
+- **Pick:** a 1TB-2TB PCIe 4.0 TLC drive from the "performance" tier.
+  With DRAM: WD SN850X, Kingston KC3000 / Fury Renegade, Samsung 990 Pro. HMB but still "performance": Lexar NM790, HikSemi Future / Future Lite, Redragon Blaze, Teamgroup MP44 (not MP44L), WD SN7100 (sheet 01).
+- **Avoid for the system drive:** the "bulk storage / secondary" tier, mostly QLC (Netac NV7000-Q, Crucial P3 / P3 Plus, Samsung 870 QVO, Kingston NV2 2TB-4TB), and the Kingston NV3 and Teamgroup MP44L, whose parts vary by batch (sheet 01).
+- **PCIe 5.0:** the sheet's best Gen5 drive is the Samsung 9100 Pro (sheet 01). That Gen5 adds little to game loading over Gen4 and runs hot enough to want a heatsink in a 40°C room is general knowledge, not tested by any source here.
+- Prices: the sheet's Amazon BR prices are from July 2024, before the memory shortage (video 05), so they only show the ladder between models.
+
 ### Power supply
 
 - No PSU video yet. GPU board power: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41); Ryzen 5 7600 88 W all-core (video 34).
@@ -213,5 +223,7 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - [ ] AMD GPU temperatures under load: no video yet (Nvidia data in videos 48, 49).
 - [ ] Monitor: no video tests monitors yet; video 45 gives only the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns).
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
+- [ ] Brazilian SSD prices for the sheet 01 picks (1TB-2TB PCIe 4.0 TLC): the sheet has no current prices.
+- [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
 - [ ] Power supply and case: no videos yet (GPU power data in video 41).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

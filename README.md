@@ -11,7 +11,7 @@ Research to pick the best-value gaming PC at 1080p, 1440p and 4K, based on bench
 
 ## Recommended builds
 
-Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the cheaper), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, mesh-front case.
+Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the cheaper), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, **1TB-2TB PCIe 4.0 TLC SSD** (e.g. WD SN850X, Kingston KC3000, Lexar NM790), mesh-front case.
 
 | Resolution | GPU | Alternative |
 |---|---|---|
@@ -26,6 +26,8 @@ Power supply sizing is still an inference (no PSU video yet; GPU power draw come
 ## Layout
 
 - `videos/`: one note per video, indexed in [`videos/README.md`](videos/README.md), with test setup, benchmark numbers, the creator's conclusions and relevance to the build.
+- `sheets/`: one note per spreadsheet or other non-video source, indexed in [`sheets/README.md`](sheets/README.md).
 - `analysis/`: the consolidated recommendations, each decision linked to the videos that support it.
+- `sources/sheets/`: raw spreadsheet data as TSV, one folder per sheet snapshot.
 - `sources/transcripts/`: original transcripts (`transcript.md`, plus `transcript.srt` with timestamps). Captions are auto-generated, so names and numbers may carry recognition errors.
 - `AGENTS.md`: the workflow every agent follows when the user sends a video.
