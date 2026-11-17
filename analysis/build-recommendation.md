@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 49 and sheet 01 (`sheets/`).
+Updated 2026-11-17, based on videos 01 to 50 and sheet 01 (`sheets/`).
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
 > Hardware prices change over time and by region, so check current local prices before buying.
@@ -212,6 +212,7 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 ## Not affecting the build
 
 - RTX Spark laptop: poor for gaming, US$3,499 with performance near a desktop RTX 5060 (video 06).
+- Used GTX 1080 Ti: about RTX 4060 / RX 6600 XT performance with no RT hardware, at about 280 W; US$150-200 used in the US in April 2024 (video 50). Not a pick: it is less efficient than the RDNA 4 cards in a 40°C room, and Brazilian used prices are unchecked.
 
 ## Open items
 

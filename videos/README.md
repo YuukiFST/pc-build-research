@@ -53,3 +53,4 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 47 | RX 9070 XT review | optimum | 2025-03-05 | [note](47-optimum-rx-9070-xt-review.md) |
 | 48 | RTX 5070 Ti review | optimum | 2025-02-19 | [note](48-optimum-rtx-5070-ti-review.md) |
 | 49 | RTX 5080 review | optimum | 2025-01-29 | [note](49-optimum-rtx-5080-review.md) |
+| 50 | GTX 1080 Ti and GTX 1080 revisit and history | Gamers Nexus | 2024-04-06 | [note](50-gn-gtx-1080-ti-revisit-2024.md) |
