@@ -38,7 +38,7 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 31 | 5800X3D and 5700X3D revisit 2026 | Hardware Unboxed | 2026-01-13 | [note](31-hub-5800x3d-5700x3d-revisit-2026.md) |
 | 32 | Ryzen 7 5700X3D review | Gamers Nexus | 2024-02-03 | [note](32-gn-5700x3d-review.md) |
 | 33 | 5700X3D vs 7500F vs 7600X | Ancient Gameplays | 2024-05-12 | [note](33-ag-5700x3d-vs-7500f-vs-7600x.md) |
-| 35 | 5700X3D vs 7700X3D vs Core Ultra 5 250K | Ancient Gameplays | 2026-07-16 | transcript pending (HTTP 429) |
+| 35 | 5700X3D vs 7700X3D vs Core Ultra 5 250K Plus | Ancient Gameplays | 2026-07-16 | [note](35-ag-5700x3d-vs-7700x3d-vs-250k.md) |
 | 36 | 5500X3D vs 7600X vs Core Ultra 5 250K | Ancient Gameplays | 2026-06-13 | [note](36-ag-5500x3d-vs-7600x-vs-250k.md) |
 | 37 | Core Ultra 7 265K review | Gamers Nexus | 2024-10-27 | [note](37-gn-ultra-7-265k-review.md) |
 | 38 | Core Ultra 7 265K review | Hardware Unboxed | 2024-10-25 | [note](38-hub-ultra-7-265k-review.md) |

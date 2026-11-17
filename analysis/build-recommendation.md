@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 44 (video 35 pending).
+Updated 2026-11-17, based on videos 01 to 44.
 
 > **Prices:** every price here is the US price quoted in a video on that video's date.
 > Hardware prices change over time and by region, so check current local prices before buying.
@@ -109,7 +109,8 @@ Brazilian prices have not been collected yet.
 - 7600X3D (US$249) or 7500X3D (US$228) for RX 9070-class GPUs; the 7800X3D/7700X3D costs about US$100 more and is worth it only on sale (video 20).
 - 7800X3D over 7600X3D: 0% (FFXIV), 5.4% (Stellaris), 7.2% (F1 24), 9% (BG3), 19% (Starfield) for US$150-180 more; GN says the 7600X3D gets "most of" the 7800X3D (video 43). Supports video 20, except in CPU-heavy games like Starfield.
 - 9800X3D over 7800X3D: +3.4% to +26.9% per game, about 16% in CPU-heavy titles; worth it only near price parity (video 30).
-- Gaming power: 7600X3D 34-43 W, 7800X3D 43-69 W, 9800X3D 54-99 W (videos 30, 43). Lower draw helps in a 40°C room (inference).
+- 7700X3D vs 7800X3D: the 7800X3D is 5% faster single-thread and 7% multi-thread, and the 7700X3D is "very close" in most games; at July 2026 US prices the 7800X3D costs only US$10 more (US$340 vs US$330), and the creator calls the 7700X3D a good buy only at US$299 or less (video 35).
+- Gaming power: 7600X3D 34-43 W, 7800X3D 43-69 W, 9800X3D 54-99 W (videos 30, 43); 7700X3D about 80 W vs 140-150 W for the Core Ultra 5 250K Plus (video 35). Lower draw helps in a 40°C room (inference).
 - ASRock boards and X3D chips: see the motherboard section before planning an X3D upgrade.
 
 **5700X3D (AM4) alternative:**
@@ -120,6 +121,7 @@ Brazilian prices have not been collected yet.
 - The 5800X3D (US$350) and Core i7-14700K (US$370) tie on DDR4-3600 at 177 FPS (12-game average); both make sense only for someone who already owns DDR4, not for a new build (video 22).
 - Gaming gap to AM5 is near zero: the 5800X3D is 1% behind the 9600X at medium and level at ultra, and the 5700X3D is 5% behind the 5800X3D (video 31, January 2026). A stock 7500F gives 94% of the 5700X3D; a tuned 7500F is up to 8% ahead and the 7600X 10-12% ahead (video 33). The 5700X3D beats the 7600X in Baldur's Gate 3 and trails in Siege (video 32).
 - The winner flips by game: AM4 X3D in cache-heavy games (BG3, ACC, MSFS), DDR5 in bandwidth-heavy games, and Zen 4 has better 1% lows in several games (videos 31, 33).
+- Across generations of X3D the gap is larger: the 7700X3D is 30% ahead of the 5700X3D at 1080p (16-game average on an RX 7900 XTX), but at 1440p the 5700X3D still averages 150 FPS (video 35).
 - Every creator recommends AM5 for a new build because of the upgrade path (videos 31, 32, 33), but in June 2026 a cheap AM4 system cost about what the DDR5 alone cost, which makes it "a valid stopgap until RAM prices fall" (video 36).
 - B550 boards for a 5700X3D (2020 tests, Ryzen 9 at 140 W): MSI B550M Pro-VDH WiFi (best value) and ASRock B550M Pro4; MSI B550M Bazooka is the coolest cheap board. Avoid the Asus Prime B550M-A (103-109°C) and the Gigabyte B550M DS3H, which the creator rules out for high ambient (video 25). At US$180: B550 Tomahawk, Gaming Edge WiFi, Aorus Pro; the Aorus Elite runs 7-17°C hotter than the Pro (video 26).
   These are 2020 prices and BIOS; a 5700X3D needs a newer BIOS (general knowledge).
@@ -190,7 +192,7 @@ Brazilian prices have not been collected yet.
 - [ ] Compare total AM5 cost (7500F/7600 + B850 + DDR5) with AM4 (5700X3D/5600X3D + B550 + DDR4) in Brazil. Gaming performance is near parity (videos 31, 33), so price decides; B550 VRM data now exists but is from 2020 (videos 25, 26).
 - [ ] ASRock B850M Challenger WiFi (mATX, US$130): no thermal data yet (video 21); video 27 measured an ATX B850 Challenger WiFi.
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given the disagreement between videos 21 and 27.
-- [ ] Video 35 (`T-FbG2oW0JA`, Ancient Gameplays, R7 5700X3D vs R7 7700X3D vs Core U5 250K, 2026-07-16): transcript download hit HTTP 429 twice; retry later.
+- [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429.
 - [ ] GPU temperatures under load: no video yet.
 - [ ] Power supply and case: no videos yet (GPU power data in video 41).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).
