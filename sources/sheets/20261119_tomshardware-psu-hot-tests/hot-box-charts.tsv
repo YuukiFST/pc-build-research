@@ -1,0 +1,37 @@
+unit	chart	load_w	primary_heatsink_c	secondary_heatsink_c	noise_dba	note
+Montech Titan PLA 750W	hot heatsink	40	57.5	61.7		read from chart, about +-1
+Montech Titan PLA 750W	hot heatsink	300	64.5	69.5		read from chart
+Montech Titan PLA 750W	hot heatsink	400	63.7	68.3		read from chart
+Montech Titan PLA 750W	hot heatsink	500	67	71.5		read from chart
+Montech Titan PLA 750W	hot heatsink	600	69.5	75		read from chart
+Montech Titan PLA 750W	hot heatsink	750	77	82.5		read from chart
+Montech Titan PLA 750W	cold heatsink	40	34.4	37		read from chart
+Montech Titan PLA 750W	cold heatsink	400	44	47.6		read from chart
+Montech Titan PLA 750W	cold heatsink	750	48	51.8		read from chart
+Montech Titan PLA 750W	hot noise	150			32.4	read from chart
+Montech Titan PLA 750W	hot noise	400			37	read from chart
+Montech Titan PLA 750W	hot noise	500			44.5	read from chart
+Montech Titan PLA 750W	hot noise	600			50	read from chart
+Montech Titan PLA 750W	hot noise	750			54.3	read from chart
+Montech Titan PLA 750W	cold noise	225			31.6	read from chart; fan off below
+Montech Titan PLA 750W	cold noise	500			34.5	read from chart
+Montech Titan PLA 750W	cold noise	750			46.5	read from chart
+Cooler Master MWE Gold 850 V3	hot heatsink	40	79	78		read from chart
+Cooler Master MWE Gold 850 V3	hot heatsink	180	73	72.5		read from chart
+Cooler Master MWE Gold 850 V3	hot heatsink	400	79	78		read from chart
+Cooler Master MWE Gold 850 V3	hot heatsink	600	86	85		read from chart
+Cooler Master MWE Gold 850 V3	hot heatsink	700	95	94		read from chart
+Cooler Master MWE Gold 850 V3	hot heatsink	850	112.5	111		read from chart
+Cooler Master MWE Gold 850 V3	hot noise	170			34	read from chart
+Cooler Master MWE Gold 850 V3	hot noise	400			42	read from chart
+Cooler Master MWE Gold 850 V3	hot noise	500			49	read from chart
+Cooler Master MWE Gold 850 V3	hot noise	600			54.5	read from chart
+Cooler Master MWE Gold 850 V3	hot noise	850			57.3	read from chart
+be quiet! System Power 11 550W	hot heatsink	30	67.3	66		read from chart
+be quiet! System Power 11 550W	hot heatsink	200	72.3	70.5		read from chart
+be quiet! System Power 11 550W	hot heatsink	400	79.5	77.5		read from chart
+be quiet! System Power 11 550W	hot heatsink	550	86	84		read from chart
+be quiet! System Power 11 550W	hot noise	30			34	read from chart
+be quiet! System Power 11 550W	hot noise	300			40	read from chart
+be quiet! System Power 11 550W	hot noise	400			43.7	read from chart
+be quiet! System Power 11 550W	hot noise	550			49.7	read from chart

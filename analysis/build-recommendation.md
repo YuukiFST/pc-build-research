@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-06 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-07 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -423,6 +423,11 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - The Kyber 750 report confirms the 85°C Teapo bulk capacitor TecLab criticised (videos 93, 99) and a 13.7 ms PWR_OK hold-up, under the ATX 16 ms minimum (general knowledge): avoid it.
   The Kyber II fixes the capacitor but the store unit (KYBER750G-BKCTW, "KYBER SuperFrame") is probably the first Kyber (inference).
 - Thermalright SG-750S and be quiet! System Power 11 have no Cybenetics entry.
+- **Tom's Hardware hot box, about 45°C (sheet 07):** the closest lab condition to a 40°C room in any source here; it reports heatsink temperatures, not TecLab's hotspot, so the °C do not compare across labs.
+  - Montech Titan PLA 750W (Seasonic): 77 / 82.5°C heatsinks at 750 W, 26 mV max ripple, OPP 146% hot, 10-year warranty, Editor's Choice. Sold out at TerabyteShop on 2026-11-19; the 1000 W model costs R$ 1,299.98 at KaBuM!.
+  - MWE Gold 850 V3 (same Lite-On series as the 750 V3): 79°C heatsinks at 400 W, 86°C at 600 W, 112.5°C at 850 W; 52 mV ripple; "thermally stressed in harsh environments". At the build's 300-450 W, the 750 V3 carries a larger share of its rating and likely runs hotter (inference).
+  - System Power 11 550W: old HEC platform, Teapo bulk cap, sleeve-bearing fan, 86°C heatsinks at full load, efficiency down 1.7% in the hot box. The 750 W model is untested (inference from the sibling).
+  - No Tom's review exists for the Pichau Cluster, XPG Kyber 750, Thermalright SG-750S or MWE Gold 750 V3.
 
 #### 40°C and low-voltage evidence
 
@@ -498,7 +503,9 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [x] Brazilian SSD prices for the sheet 01 picks: sheet 02 (2026-11-19).
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
-- [ ] Power supply bench tests for the cheaper 750 W units in sheet 05: Thermalright SG-750S and be quiet! System Power 11 U 750W have no data at all; Cooler Master MWE Gold 750 V3 has Cybenetics data (sheet 06) but no hotspot, hot OPP or primary capacitor.
+- [ ] Power supply bench tests for the cheaper 750 W units in sheet 05: Thermalright SG-750S has no data at all; be quiet! System Power 11 U 750W only through its 550 W sibling (sheet 07); Cooler Master MWE Gold 750 V3 has Cybenetics data (sheet 06) and an 850 W sibling hot-box test (sheet 07), but no test of its own at 45°C.
+- [ ] Pichau Cluster 750W at high ambient: no hot-box test exists (TecLab 24°C, Cybenetics 28-32°C plus OPP at 41.9°C); a Tom's Hardware-style 45°C run would settle it.
+- [ ] Montech Titan PLA 750W: the best hot-box result here (sheet 07), sold out in Brazil on 2026-11-19; recheck stock and price.
 - [ ] XPG Kyber KYBER750G-BKCTW: confirm whether it is the first Kyber (85°C Teapo bulk cap) or the Kyber II (sheet 06).
 - [ ] Power supply: current warranty for the Pichau Cluster 750W, Gamemax GX700 and Rise Mode Zeus 650 (prices now in sheet 02); the Gamemax GX750 and Gamdias Cyclops 750B are not on sale on meupc.net.
 - [ ] Power supply: only one 50°C hot-box test exists (video 109, on a unit outside the shortlist); no shortlisted unit has a hot-box or 90 V test.

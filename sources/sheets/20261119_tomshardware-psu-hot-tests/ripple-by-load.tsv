@@ -1,0 +1,10 @@
+unit	rail	20pct_mv	50pct_mv	75pct_mv	100pct_mv	cl1_mv	cl2_mv
+Montech Titan PLA 750W	12V	12	18	22	26	26	18
+Montech Titan PLA 750W	5V	16	16	18	20	16	20
+Montech Titan PLA 750W	3.3V	16	12	16	20	16	18
+Cooler Master MWE Gold 850 V3	12V	24	30	34	52	50	28
+Cooler Master MWE Gold 850 V3	5V	14	14	20	22	14	22
+Cooler Master MWE Gold 850 V3	3.3V	12	14	18	22	14	22
+be quiet! System Power 11 550W	12V	16	20	32	48	36	22
+be quiet! System Power 11 550W	5V	18	14	24	30	20	30
+be quiet! System Power 11 550W	3.3V	18	16	22	30	20	26
