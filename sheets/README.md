@@ -7,3 +7,4 @@ Spreadsheets and other non-video sources, cited in the analysis as `(sheet NN)`.
 | 01 | Best SSDs for the Brazilian market, by store and tier | Not named (Amazon coupon `RANGELPRIME`) | 2026-11-15 | [01-ssd-spreadsheet.md](01-ssd-spreadsheet.md) |
 | 02 | Brazilian prices and availability of the build parts on meupc.net | meupc.net (price comparison; affiliate links) | 2026-11-19 | [02-meupc-brazil-prices-2026-11.md](02-meupc-brazil-prices-2026-11.md) |
 | 03 | Sapphire RX 9070 GRE Pulse review: 25-game FPS, temperatures, power | TechPowerUp (W1zzard) | 2026-06-01 | [03-tpu-rx-9070-gre-pulse-review.md](03-tpu-rx-9070-gre-pulse-review.md) |
+| 04 | Asus RX 9060 XT Prime OC 16GB price, Black November promotion | TerabyteShop (store page) | 2026-11-19 | [04-terabyte-rx-9060-xt-prime-oc-price.md](04-terabyte-rx-9060-xt-prime-oc-price.md) |
