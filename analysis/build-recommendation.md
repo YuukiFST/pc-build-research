@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-05 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-06 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -21,7 +21,7 @@ Every part below is on meupc.net with a store price on 2026-11-19 (sheet 02); pa
 
 **Power supply by resolution:** 650-750 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build.
 GPU board power measured by GN: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41).
-Pick for a hot room: **Pichau Cluster 750W** (R$ 445.99, sheet 02; hotspot 69-75°C at 100-110% in TecLab's lab, clean OPP, native 12VHPWR; video 97); value alternatives Gamemax GX700 (R$ 379.99) and Rise Mode Zeus 650 (R$ 354.90) (videos 106, 112; sheet 02). Wattage still sized by inference; unit quality now from TecLab bench tests (videos 93-144).
+Pick for a hot room: **Pichau Cluster 750W** (R$ 445.99, sheet 02; hotspot 69-75°C at 100-110% in TecLab's lab, clean OPP, native 12VHPWR; video 97); value alternatives Cooler Master MWE Gold 750 V3 (R$ 369.99 on sale, 5-year warranty; 65.5 mV ripple on Cybenetics, sheets 05, 06), Gamemax GX700 (R$ 379.99) and Rise Mode Zeus 650 (R$ 354.90) (videos 106, 112; sheet 02). Wattage still sized by inference; unit quality now from TecLab bench tests (videos 93-144).
 
 The rest of this file is the evidence behind the shared parts and the 1440p choice the user needs.
 
@@ -40,7 +40,7 @@ Brazilian prices: meupc.net PIX prices on 2026-11-19 (sheet 02).
 | Motherboard | **ASRock B850M Pro-A** (mATX, R$ 899.99); the ATX B850 Pro-A is not on meupc.net | ASRock B850M Pro RS (R$ 1,418.86) for its larger VRM heatsinks; ASRock B850M Steel Legend WiFi (R$ 1,748.90) for Wi-Fi in place of the B850M Riptide WiFi (video 14); **Gigabyte B850M Gaming X WiFi6E** (R$ 1,378.89) for a Ryzen 9000 or X3D (videos 14, 27, 78) |
 | Memory | **32GB (2x16) DDR5-5200 CL40**, Corsair Vengeance CMK32GX5M2B5200C40 (R$ 4,190.00), chosen by the user for value | Corsair Vengeance DDR5-6000 CL36 (R$ 4,655.00, R$ 465 more) for 1440p high refresh or an X3D; DDR5-6000 CL30 (R$ 5,499.99) costs R$ 1,310 more. Cost of 5200: about 0-12% depending on how CPU-bound the game is (videos 145, 147; see Memory) |
 | SSD | **Lexar NM790 1TB** (LNM790X001T-RNNNG, R$ 1,299.99), sheet 01 "performance" tier | ADATA Legend 900 1TB (R$ 1,339.99); Kingston KC3000 2TB (R$ 2,999.99) for 2TB. Avoid QLC and variant-lottery models (sheet 01) |
-| Power supply | **Pichau Cluster 750W** (R$ 445.99; Gold, ATX 3.x, lowest hotspot of the 650-850 W units TecLab tested; 1-year warranty at review) (video 97) | Gamemax GX700 (R$ 379.99, video 112); Rise Mode Zeus 650 (R$ 354.90, video 106); avoid Montech AP650, Corsair CV650, Gigabyte P650B (videos 129, 117, 120) |
+| Power supply | **Pichau Cluster 750W** (R$ 445.99; Gold, ATX 3.x, lowest hotspot of the 650-850 W units TecLab tested; 1-year warranty at review) (video 97) | Cooler Master MWE Gold 750 V3 (R$ 369.99 on sale, 5-year warranty, quieter but 65.5 mV ripple; sheets 05, 06); Gamemax GX700 (R$ 379.99, video 112); Rise Mode Zeus 650 (R$ 354.90, video 106); avoid XPG Kyber 750 (85°C bulk cap, sheet 06), Montech AP650, Corsair CV650, Gigabyte P650B (videos 129, 117, 120) |
 | Case | **Montech XR** (R$ 359.99); the Lancool 207 has no store price (last R$ 619.89 PIX on 2026-10-25) | Fractal Design North (R$ 1,599.99), GN's best overall case; buy the Lancool 207 if it returns near its last price (video 92) |
 
 **Total (PIX, 2026-11-19, sheet 02):** shared parts R$ 8,596.32; with the RX 9070 GRE **R$ 13,396.31**, with the RX 9060 XT 16GB R$ 12,496.31 on the sheet 04 promotion (R$ 12,596.31 at R$ 3,999.99), with the RX 9070 XT R$ 14,896.31.
@@ -406,10 +406,23 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - **Value alternatives:** Gamemax GX700/GX750 Gold (videos 112, 113) and the Rise Mode Zeus 650 with low ripple and a Chemi-Con primary (video 106); Gamdias Cyclops 750B at R$339 for a tight budget (video 95).
 - **Brazilian prices quoted in the videos are 2021-2025 and stale.** On 2026-11-19 meupc.net listed the Pichau Cluster 750W at R$ 445.99, Gamemax GX700 R$ 379.99, Rise Mode Zeus 650W R$ 354.90 and MSI MAG A850GL R$ 699.00; the Gamemax GX750 had no store price, and the Duex Pulse 800W, Galax Omega 850W, Leadex III Gold 650 and Gamdias Cyclops 750B were not listed (sheet 02).
   meupc.net lists only the Duex Pulse **Pro** line, which no video here tests, so it does not replace the Pulse 800W.
-- **Cheaper untested 750 W units (sheet 05, 2026-11-19, Black Friday prices):** Thermalright SG-750S R$ 339.99 (Gold, 1 y), Cooler Master MWE Gold 750 V3 R$ 369.99 (Gold, 5 y), be quiet! System Power 11 U 750W R$ 379.99 (Bronze, 5 y), XPG Kyber 750W R$ 389.99 (Gold, 1 y), all R$ 56-106 below the Cluster.
-  None has a bench test here, so the Cluster stays the hot-room pick on its measured hotspot (video 97).
-  The Kyber line carries a record: TecLab's earlier Kyber 750 shut down by over-temperature at 100% load (hotspot about 149-150°C) and had 85°C capacitors advertised as 105°C (videos 93, 99); the ATX 3.1 revision is untested.
-  The MWE Gold 750 V3 is the strongest candidate on paper (Gold, ATX 3.1, 5-year warranty, R$ 76 less) but needs a test before it replaces the Cluster (inference).
+- **Cheaper 750 W units (sheet 05, 2026-11-19, Black Friday prices):** Thermalright SG-750S R$ 339.99 (Gold, 1 y), Cooler Master MWE Gold 750 V3 R$ 369.99 (Gold, 5 y), be quiet! System Power 11 U 750W R$ 379.99 (Bronze, 5 y), XPG Kyber 750W R$ 389.99 (Gold, 1 y), all R$ 56-106 below the Cluster.
+  None has a TecLab test; Cybenetics covers two of them (sheet 06), and the Cluster stays the hot-room pick.
+- **Cybenetics, 750 W, 115V (sheet 06):**
+
+| Unit | Avg efficiency | Noise | 12V ripple, full load | OPP hot | Hold-up / PWR_OK | Bulk cap | Score (rank of 1,216) |
+|---|---|---|---|---|---|---|---|
+| **Pichau Cluster 750W** | 88.37% | 27.51 dBA | **29.52 mV** | **123.29% @ 41.9°C** | 21.7 / 18.9 ms | not listed | 78.92 (815) |
+| Cooler Master MWE Gold 750 V3 (as GXII 750W) | 89.25% (Platinum) | **24.27 dBA** | **65.50 mV** | not tested | 22.7 / 19.0 ms | not listed | 78.02 (865) |
+| XPG Kyber 750 | 88.92% | 29.50 dBA | 40.73 mV | 129.09% @ 37.65°C | 15.3 / 13.7 ms | **Teapo, 85°C** | 76.38 (922) |
+| XPG Kyber II 750W | 88.86% | 29.32 dBA | 30.64 mV | 118.65% @ 43.5°C | 18.8 / 14.7 ms | Toshin Kogyo, 105°C | 83.43 (477) |
+
+- The Cluster's Cybenetics ripple and OPP agree with TecLab's 21-22 mV and 923 W (video 97); its weak points there are a 140 A inrush and a rifle-bearing fan without semi-passive mode (sheet 06).
+- The MWE Gold 750 V3 is quieter and more efficient, but its 12V ripple is over twice the Cluster's and above TecLab's 60 mV pass line (videos 97, 117; applying one lab's threshold to another lab's number is inference), and its OPP was not tested hot.
+  It is the value alternative with the longest warranty, not a hot-room upgrade.
+- The Kyber 750 report confirms the 85°C Teapo bulk capacitor TecLab criticised (videos 93, 99) and a 13.7 ms PWR_OK hold-up, under the ATX 16 ms minimum (general knowledge): avoid it.
+  The Kyber II fixes the capacitor but the store unit (KYBER750G-BKCTW, "KYBER SuperFrame") is probably the first Kyber (inference).
+- Thermalright SG-750S and be quiet! System Power 11 have no Cybenetics entry.
 
 #### 40°C and low-voltage evidence
 
@@ -485,7 +498,8 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [x] Brazilian SSD prices for the sheet 01 picks: sheet 02 (2026-11-19).
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
-- [ ] Power supply bench tests (ripple, hotspot at 100-110%, OPP behaviour, primary capacitor) for the cheaper 750 W units in sheet 05: Cooler Master MWE Gold 750 V3, Thermalright SG-750S, XPG Kyber 750W ATX 3.1 (KYBER750G-BKCTW), be quiet! System Power 11 U 750W.
+- [ ] Power supply bench tests for the cheaper 750 W units in sheet 05: Thermalright SG-750S and be quiet! System Power 11 U 750W have no data at all; Cooler Master MWE Gold 750 V3 has Cybenetics data (sheet 06) but no hotspot, hot OPP or primary capacitor.
+- [ ] XPG Kyber KYBER750G-BKCTW: confirm whether it is the first Kyber (85°C Teapo bulk cap) or the Kyber II (sheet 06).
 - [ ] Power supply: current warranty for the Pichau Cluster 750W, Gamemax GX700 and Rise Mode Zeus 650 (prices now in sheet 02); the Gamemax GX750 and Gamdias Cyclops 750B are not on sale on meupc.net.
 - [ ] Power supply: only one 50°C hot-box test exists (video 109, on a unit outside the shortlist); no shortlisted unit has a hot-box or 90 V test.
 - [ ] TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93-144. Reading them needs the video frames (no ffmpeg on this machine).

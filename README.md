@@ -45,7 +45,8 @@ AM4 (Ryzen 7 5700X3D + B550 + DDR4) costs R$ 495 less for CPU, board and RAM tha
 
 Each pick, with the videos that support it, the disagreements between sources and the open items: [`analysis/build-recommendation.md`](analysis/build-recommendation.md).
 Power supply: **Pichau Cluster 750W** for a hot room, Gamemax GX700 Gold or Rise Mode Zeus 650 for value; units to avoid and the TecLab bench data are in the analysis (videos 93-144). Wattage is sized by inference from GPU power draw (video 41).
-Cheaper 750 W units on Black Friday sale (Cooler Master MWE Gold 750 V3 R$ 369.99 with a 5-year warranty, Thermalright SG-750S R$ 339.99, XPG Kyber 750W, be quiet! System Power 11) have no bench test here, so they do not replace the Cluster yet ([sheet 05](sheets/05-psu-750w-store-prices.md)).
+Cheaper 750 W units were on Black Friday sale ([sheet 05](sheets/05-psu-750w-store-prices.md)); Cybenetics data ([sheet 06](sheets/06-cybenetics-750w-psus.md)) keeps the Cluster ahead for a hot room, with 29.5 mV of 12V ripple and a clean OPP at 41.9°C.
+The Cooler Master MWE Gold 750 V3 (R$ 369.99, 5-year warranty) is quieter and more efficient but has 65.5 mV of ripple, so it is the value alternative; avoid the XPG Kyber 750 (85°C bulk capacitor); the Thermalright SG-750S and be quiet! System Power 11 have no test data.
 
 ## Layout
 

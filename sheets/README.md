@@ -9,3 +9,4 @@ Spreadsheets and other non-video sources, cited in the analysis as `(sheet NN)`.
 | 03 | Sapphire RX 9070 GRE Pulse review: 25-game FPS, temperatures, power | TechPowerUp (W1zzard) | 2026-06-01 | [03-tpu-rx-9070-gre-pulse-review.md](03-tpu-rx-9070-gre-pulse-review.md) |
 | 04 | Asus RX 9060 XT Prime OC 16GB price, Black November promotion | TerabyteShop (store page) | 2026-11-19 | [04-terabyte-rx-9060-xt-prime-oc-price.md](04-terabyte-rx-9060-xt-prime-oc-price.md) |
 | 05 | 750 W power supply prices: Thermalright SG-750S, CM MWE Gold 750 V3, be quiet! System Power 11, XPG Kyber 750 | Pichau, TerabyteShop (store pages) | 2026-11-19 | [05-psu-750w-store-prices.md](05-psu-750w-store-prices.md) |
+| 06 | Cybenetics reports: Pichau Cluster 750W, CM MWE Gold 750 V3, XPG Kyber 750 and Kyber II 750W | Cybenetics Ltd | 2026-11-19 (reports 2023-08 to 2025-10) | [06-cybenetics-750w-psus.md](06-cybenetics-750w-psus.md) |
