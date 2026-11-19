@@ -150,3 +150,8 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 147 | Ryzen 7000 and Alder Lake, DDR5-5200 vs 6000 | eTeknix | 2022-10-04 | [note](147-eteknix-ryzen-7000-ddr5-5200-vs-6000.md) |
 | 148 | Fast RAM not worth it in the 2026 memory crisis | Linus Tech Tips | 2026-02-26 | [note](148-ltt-stop-wasting-money-on-fancy-ram.md) |
 | 149 | DDR5-7200 vs 6400 vs 4800 for gaming (Intel) | JayzTwoCents | 2024-02-21 | [note](149-jayz-ddr5-7200-vs-4800-gaming.md) |
+| 150 | RX 7900 XTX vs RX 9070 XT vs RTX 5080 | Ancient Gameplays | 2025-04-12 | [note](150-ag-rx-7900-xtx-vs-rx-9070-xt-vs-rtx-5080.md) |
+| 151 | Ryzen 5 5600X vs 7500F vs 8400F | Ancient Gameplays | 2024-06-14 | [note](151-ag-5600x-vs-7500f-vs-8400f.md) |
+| 152 | RX 6950 XT vs RX 7900 GRE vs RX 9070 | Ancient Gameplays | 2025-04-22 | [note](152-ag-rx-6950-xt-vs-rx-7900-gre-vs-rx-9070.md) |
+| 153 | Ryzen 7 5800X3D vs Ryzen 7 7700X | Ancient Gameplays | 2022-11-11 | [note](153-ag-5800x3d-vs-7700x.md) |
+| 154 | 5800X3D on DDR4 vs 9600X/9700X/265K on DDR5 | Lock Gamer Hardware | 2026-07-03 | [note](154-lockgamer-5800x3d-ddr4-vs-ddr5.md) |

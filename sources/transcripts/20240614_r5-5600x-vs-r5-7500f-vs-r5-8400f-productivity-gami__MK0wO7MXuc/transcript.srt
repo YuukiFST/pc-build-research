@@ -1,0 +1,808 @@
+1
+00:00:10,400 --> 00:00:14,480
+hello guys this sh plays and once again we're recording outside and yeah it's actually
+
+2
+00:00:14,480 --> 00:00:19,240
+kind of windy but I'm I still decided to record outside I mean it's a different scenario
+
+3
+00:00:19,240 --> 00:00:23,519
+different scene as for to this video we have another CPU comparison we had some before
+
+4
+00:00:23,519 --> 00:00:29,199
+where I started doing productivity and gaming benchmarks and now actually the that damn
+
+5
+00:00:29,199 --> 00:00:36,200
+chicken is listening to me and doing its thing exactly we had some videos
+
+6
+00:00:36,200 --> 00:00:43,879
+like that before with a 5700 x3d versus 5800 x3d versus 7800 x3d
+
+7
+00:00:43,879 --> 00:00:51,879
+we had other video with a 7500f as well and now we have the 7500f versus the 8400f
+
+8
+00:00:51,879 --> 00:00:59,120
+different Generations the 7500f versus the 8 the 8400f obviously but the later generation
+
+9
+00:00:59,120 --> 00:01:05,159
+of the 8,000 series is is actually just an APU without integrated graphics and we know
+
+10
+00:01:05,159 --> 00:01:09,600
+that apus usually have lower cach and cash makes a lot of difference in gaming and some
+
+11
+00:01:09,600 --> 00:01:15,960
+other tasks so the point is to see how it fares and since the 5600x is still one of
+
+12
+00:01:15,960 --> 00:01:21,799
+the most used CPUs nowadays I just decided to keep it or at least to put it in between
+
+13
+00:01:21,799 --> 00:01:29,119
+those two in order to test it as well so 5600x versus 7500 F versus 8,400 F
+
+14
+00:01:29,119 --> 00:01:36,720
+and damn that that that little chicken is really messing with me and believe me usually
+
+15
+00:01:36,720 --> 00:01:41,520
+um the chicken doesn't do this or the the [ __ ] not that [ __ ] that you're thinking
+
+16
+00:01:41,520 --> 00:01:48,640
+about but yeah usually he or she usually they don't do this uh but now it's
+
+17
+00:01:48,640 --> 00:01:52,560
+happening because I'm talking here and they they're listening to me but anyway as for
+
+18
+00:01:52,560 --> 00:01:56,500
+pricing in America we have the 5600 x at
+
+19
+00:01:56,520 --> 00:02:01,920
+$137 which is actually a pretty decent price for it brings to the table then we have
+
+20
+00:02:01,920 --> 00:02:08,280
+the 7500 F not in American stores not from what I know but you can buy it in AliExpress
+
+21
+00:02:08,280 --> 00:02:10,979
+and you can get it for a whooping
+
+22
+00:02:11,200 --> 00:02:16,959
+$133 and for this price it is already a killer deal a massive killer deal for the am5
+
+23
+00:02:16,959 --> 00:02:23,920
+socket and then we have the 8400 F released some time ago for $169 and by the way thank
+
+24
+00:02:23,920 --> 00:02:28,760
+you AMD for sending me the 8,400 F by the way thank you and as for the European prices
+
+25
+00:02:28,760 --> 00:02:36,239
+we have the 5600 X at €13 the 7500 F can be bought in our stores
+
+26
+00:02:36,239 --> 00:02:38,620
+and we have it as low
+
+27
+00:02:38,760 --> 00:02:43,180
+as62 and the 88400 F at
+
+28
+00:02:43,280 --> 00:02:50,400
+€57 so this means that in America we actually have the the 7500 F cheaper than the 8400
+
+29
+00:02:50,400 --> 00:02:55,959
+F and in Europe the prices are basically the same in between the 7500 F and the 8,400
+
+30
+00:02:55,959 --> 00:03:02,519
+F and of course in Europe the 5600x is much less expensive expensive at €6 of course
+
+31
+00:03:02,519 --> 00:03:07,700
+it is from the the P socket but once again 116
+
+32
+00:03:07,840 --> 00:03:14,480
+yeah3 so it's also a very good deal so after all which CPU should you pick let's find
+
+33
+00:03:14,480 --> 00:03:20,959
+out right after today's sponsor today's video sponsor is gvg Mo bringing you lots of
+
+34
+00:03:20,959 --> 00:03:26,879
+software deals like Windows 10 Windows 11 office 2019 or 2021 with a new windows 11
+
+35
+00:03:26,879 --> 00:03:32,000
+design and for all of these you can use my skg discount for 30% off getting a Windows
+
+36
+00:03:32,000 --> 00:03:37,879
+11 serial key for $22 and the Windows 10 1 for only 15 then use the key on your Windows
+
+37
+00:03:37,879 --> 00:03:41,500
+settings and you'll have an activated
+
+38
+00:03:41,680 --> 00:03:44,819
+system so benchmarks
+
+39
+00:03:46,720 --> 00:03:48,220
+[Music]
+
+40
+00:04:16,280 --> 00:04:21,280
+starting with productivity benchmarks we have Photoshop and budget Benchmark in Photoshop
+
+41
+00:04:21,280 --> 00:04:27,400
+of course in this case things are pretty well scaled with the 8400f being around 12%
+
+42
+00:04:27,400 --> 00:04:34,479
+faster than the 5600x and the 7500 F being around 11% faster than the 8,400 F
+
+43
+00:04:34,479 --> 00:04:40,380
+and 25% faster than the 5600 x which seems about
+
+44
+00:04:40,400 --> 00:04:45,600
+right with Premiere things are more or less the same once again with the 7500 F being
+
+45
+00:04:45,600 --> 00:04:52,800
+10% faster than the 8400 F and 18% faster than the 5600 x which is honestly
+
+46
+00:04:52,800 --> 00:04:58,880
+not that much for a whole generational upgrade to be worth it but that's just my opinion
+
+47
+00:04:58,880 --> 00:05:00,539
+of course
+
+48
+00:05:01,000 --> 00:05:05,639
+as we go to blender things get more in line with what they should be with the 7500 F
+
+49
+00:05:05,639 --> 00:05:13,160
+being 26% faster than the 5600x and with the 88400 F still delivering a decent 16% increase
+
+50
+00:05:13,160 --> 00:05:19,960
+over the 5600x and considering the 8400f is an APU without the integrated Graphics it
+
+51
+00:05:19,960 --> 00:05:27,319
+is actually not bad cinen chart 24 also shows the IPC increase with both Zen 4 CPUs
+
+52
+00:05:27,319 --> 00:05:33,280
+compared to the 5600x that is and three that doesn't even pass the 100 points Mark while
+
+53
+00:05:33,280 --> 00:05:41,199
+the 7 the 7500 F sorry reaches 114 being 18% faster in single core and 27%
+
+54
+00:05:41,199 --> 00:05:47,759
+faster in multi-core performance which is a nice uplift considering how cheap it is
+
+55
+00:05:47,759 --> 00:05:52,039
+and to finalize the productivity benchmarks we have seven zip and one of the things
+
+56
+00:05:52,039 --> 00:05:57,280
+that was improved the most with the N4 CPUs was the compression values maybe due to
+
+57
+00:05:57,280 --> 00:06:02,560
+having double the L2 Kosh or simply because they're using the dr5 still if you look
+
+58
+00:06:02,560 --> 00:06:09,720
+for the 5600 x versus the 8400f here you can see that surprisingly the 5600x
+
+59
+00:06:09,720 --> 00:06:15,919
+is virtually on par with the 8400 F in terms of decompression but when it comes to compression
+
+60
+00:06:15,919 --> 00:06:22,960
+the 8400 f is 19% faster with the 7500f obviously being the best of both
+
+61
+00:06:22,960 --> 00:06:27,740
+worlds and with this all seen let's now move to the gaming benchmarks
+
+62
+00:06:29,480 --> 00:06:30,980
+[Music]
+
+63
+00:06:35,039 --> 00:06:39,280
+firstly we start with a s cors and you might be thinking damn this guy made a mistake
+
+64
+00:06:39,280 --> 00:06:46,280
+I mean the 8,400 F can't be slower than the 5600x well it is and it is slower because
+
+65
+00:06:46,280 --> 00:06:53,560
+it only features 16 megab L3 Kos as the 8400f is literally a zen4 Apu without
+
+66
+00:06:53,560 --> 00:06:58,199
+integrated graphics and we all know how cash is important from the performance numbers
+
+67
+00:06:58,199 --> 00:07:04,720
+that we see for example with the x3d CPUs also the 8400f overclocking results made no
+
+68
+00:07:04,720 --> 00:07:10,199
+difference in games so I did not include them here but they'll be included in the averages
+
+69
+00:07:10,199 --> 00:07:16,759
+chart in the end so don't worry as for the numbers well the 7500f is 28% faster than
+
+70
+00:07:16,759 --> 00:07:24,039
+the 5600 x that is also 3% faster than the 8400f even without any
+
+71
+00:07:24,039 --> 00:07:30,560
+overclocking which is quite embarrassing if you ask me and speaking of embarrassing
+
+72
+00:07:30,560 --> 00:07:37,520
+look at this just look at this the 5600 x in Call Of Duty Modern Warfare 2 is up to
+
+73
+00:07:37,520 --> 00:07:44,960
+18% faster than the 8400 f a newer CPU on a newer and more expensive platform
+
+74
+00:07:44,960 --> 00:07:49,440
+this is how much difference the L3 Kos makes in gaming and that is seen by looking at
+
+75
+00:07:49,440 --> 00:07:56,080
+the 7500 F which is up to 38% faster than the 8400 F in the style with both using Zen
+
+76
+00:07:56,080 --> 00:07:57,580
+4
+
+77
+00:07:58,000 --> 00:08:02,159
+architecture as we go to Counter Strike to even the Russian kids would pick a bottle
+
+78
+00:08:02,159 --> 00:08:09,400
+of vodka over the 8400f I mean the older 5600 x is pushing up to 33%
+
+79
+00:08:09,400 --> 00:08:15,159
+more FPS which is mindblowing for an older generation CPU with the same number of cores
+
+80
+00:08:15,159 --> 00:08:20,960
+and lower frequencies this is once again how much difference cash makes and the 7500
+
+81
+00:08:20,960 --> 00:08:28,120
+F of course is 19% faster than the 5600x and a whooping 59% faster
+
+82
+00:08:28,120 --> 00:08:30,740
+than the 8400 X
+
+83
+00:08:31,479 --> 00:08:37,000
+damn Hogwarts Legacy is the first game where the 8400 F actually pulls its weight and
+
+84
+00:08:37,000 --> 00:08:43,560
+performs at least on par with a 5600x even having half the L3 cash being 6% faster with
+
+85
+00:08:43,560 --> 00:08:50,440
+ram twick versus Ram twick with a 7500f being much Superior delivering 27 FPS more being
+
+86
+00:08:50,440 --> 00:08:52,860
+in this case 22%
+
+87
+00:08:53,680 --> 00:08:59,000
+faster Microsoft flight simulator takes us back to the previous cases where the 8400
+
+88
+00:08:59,000 --> 00:09:04,279
+f is actually actually slower than the 5600 x and that happens because this game loves
+
+89
+00:09:04,279 --> 00:09:10,720
+Kash and having only like 16 megab of L3 is definitely a huge handicap for the 8,400
+
+90
+00:09:10,720 --> 00:09:18,120
+F with it delivering only 87% of the 5600 X's performance and 74%
+
+91
+00:09:18,120 --> 00:09:24,240
+of the 7500 F's performance which is quite laughable considering the 7500 F usually
+
+92
+00:09:24,240 --> 00:09:31,079
+costs the same or less bishers ghost of new ween is actually a pretty CPU intensive
+
+93
+00:09:31,079 --> 00:09:37,399
+title in the village areas of course with the 8400 F now finally outmatching the 5600x
+
+94
+00:09:37,399 --> 00:09:43,600
+by 4% and with a 7500 F being obviously the clear winner as it should delivering almost
+
+95
+00:09:43,600 --> 00:09:49,420
+22 FPS over the 5600 x being also 22%
+
+96
+00:09:50,360 --> 00:09:56,240
+faster in Hitman 3 it seems the 8,400 F can once again handle its own but I was expecting
+
+97
+00:09:56,240 --> 00:10:03,120
+a lot better from a CPU that costs $170 and is at least one generation above still it
+
+98
+00:10:03,120 --> 00:10:10,519
+is slower than the 5600x by 6 FPS while the 7500 f is pushing 180 being around
+
+99
+00:10:10,519 --> 00:10:16,200
+32% faster than the other two and for people running High refresh rate panels going
+
+100
+00:10:16,200 --> 00:10:23,360
+from 130 to 180 FPS is pretty noticeable believe me and Starfield is a
+
+101
+00:10:23,360 --> 00:10:28,480
+very GPU intensive title but in some parts like the big cities it smashes the CPU as
+
+102
+00:10:28,480 --> 00:10:33,040
+well f funny enough it seems that the game doesn't really care much about L3 Kos and
+
+103
+00:10:33,040 --> 00:10:39,279
+I say this because the 8,400 f is 6% faster than the 5600 x here which is actually nice
+
+104
+00:10:39,279 --> 00:10:46,399
+with a 7500 F being the only one able to push almost 110 FPS being 177%
+
+105
+00:10:46,399 --> 00:10:52,019
+faster than the 8400f and 23% faster than the 5600
+
+106
+00:10:52,560 --> 00:10:58,360
+x The Last of Us Part One is another title where the 8400 F does fairly well being on
+
+107
+00:10:58,360 --> 00:11:05,320
+average 6% faster than the 5600x like in some other titles but most importantly 18%
+
+108
+00:11:05,320 --> 00:11:12,680
+faster than the 5600 X's best results in the 1% lows indicating a way smoother gameplay
+
+109
+00:11:12,680 --> 00:11:19,040
+but once again the top dog is the 7500 F that delivers almost 150 FPS while the others
+
+110
+00:11:19,040 --> 00:11:22,300
+stay below the 130 FPS
+
+111
+00:11:22,560 --> 00:11:28,279
+mark and it seems there are some titles where the 8,400 F at least matches the 5600x
+
+112
+00:11:28,279 --> 00:11:35,320
+even with half the L3 Kash and believe me Far Cry 6 loves Kash here the 8400f is virtually
+
+113
+00:11:35,320 --> 00:11:41,360
+on par with the 5600x not winning but at least on bar while delivering a bit more 1%
+
+114
+00:11:41,360 --> 00:11:48,480
+lows maybe due to ddr5 with a 7500 F steam rolling both of them being 25% faster
+
+115
+00:11:48,480 --> 00:11:54,139
+than the 8,400 F and 23% faster than the 5600
+
+116
+00:11:54,560 --> 00:12:00,279
+x but the tables do turn once again as soon as we go to the league of of Legends and
+
+117
+00:12:00,279 --> 00:12:03,920
+there is actually odd to see these results because this game doesn't really care much
+
+118
+00:12:03,920 --> 00:12:10,839
+about cash from what I tested and in terms of IPC the 8,400 F actually bats the 5600x
+
+119
+00:12:10,839 --> 00:12:16,120
+quite easily so cash on this CPU needs to be really really throttling the rest in order
+
+120
+00:12:16,120 --> 00:12:23,279
+to be this bad in this game here the 5600 x for example is 27% faster
+
+121
+00:12:23,279 --> 00:12:30,560
+on average and the 7500 FS higher 1% lows than the 8,400 fs on averages being
+
+122
+00:12:30,560 --> 00:12:37,680
+70% faster in the averages and 57% faster in the 1% lows what a massive difference
+
+123
+00:12:37,680 --> 00:12:43,800
+we get here as for Spider-Man the 8400 F fars pretty well here and since I know this
+
+124
+00:12:43,800 --> 00:12:49,600
+game loves the extra bandwidth of the dr5 that might be what's put what puts it on par
+
+125
+00:12:49,600 --> 00:12:56,040
+with the 5600 x as for the 7500 f it isn't that much faster than the others here delivering
+
+126
+00:12:56,040 --> 00:13:02,120
+only around 18 FPS more than the 8400 death in this specific scenario of course and
+
+127
+00:13:02,120 --> 00:13:06,320
+in this same specific scenario it wouldn't really make much of a difference although
+
+128
+00:13:06,320 --> 00:13:12,160
+the higher 1% lows are always welcomed although when we enabled rate racing differences
+
+129
+00:13:12,160 --> 00:13:18,959
+get a bit larger with the 8,400 F now being 10% faster than the 5600 x and 14% slower
+
+130
+00:13:18,959 --> 00:13:20,820
+than the 7500
+
+131
+00:13:21,199 --> 00:13:26,720
+F reaching the final line we have total Warhammer 3 and this game even in the battle
+
+132
+00:13:26,720 --> 00:13:33,000
+benchmarks tends to get kind of GPU bottling most times even with the 7900 XTX but what
+
+133
+00:13:33,000 --> 00:13:39,040
+we need to look into are the 1% lows for example the 8400f is slightly slower than the
+
+134
+00:13:39,040 --> 00:13:45,760
+5600x here but at the same time it also has slightly better 1% lows while the 7500 f
+
+135
+00:13:45,760 --> 00:13:52,320
+is only 4% faster than the 5600x due to a GPU bottom L like I told you before but it
+
+136
+00:13:52,320 --> 00:13:59,759
+delivers 54% more FPS in the 1% lose which is actually insane for a CPU that costs
+
+137
+00:13:59,759 --> 00:14:01,259
+130
+
+138
+00:14:02,120 --> 00:14:08,279
+bucks and now we have the 14 games average and as promised I deliver the 8400 F overclocking
+
+139
+00:14:08,279 --> 00:14:13,680
+results as you see overclocking the 8,400 F to safe levels at least with my sample that
+
+140
+00:14:13,680 --> 00:14:20,120
+might not be that great leads us to a mere 12 not 12 2% performance increase still putting
+
+141
+00:14:20,120 --> 00:14:26,000
+it below the 5600x on a general picture in some games it is equal or slightly faster
+
+142
+00:14:26,000 --> 00:14:32,959
+but besides productivity the 8400 f is just a bad buy for its price and especially when
+
+143
+00:14:32,959 --> 00:14:40,079
+we have the 7500 f for like 130 or 140 bucks that blows the other two CPUs
+
+144
+00:14:40,079 --> 00:14:47,240
+out of the water being up to 29% faster than the 5600x which is not a bad jump in performance
+
+145
+00:14:47,240 --> 00:14:53,480
+not at all and T ice the cake we have the power draw results taken with Hardware info
+
+146
+00:14:53,480 --> 00:15:00,240
+64 we have Idol in Gray single c in orange and multicord in Black if we compare things
+
+147
+00:15:00,240 --> 00:15:05,920
+solely in terms of performance per Watts the 8400f is actually pretty nice as it performed
+
+148
+00:15:05,920 --> 00:15:12,240
+better than the 5600 x in all productivity scenarios while using let's say 55 Watts
+
+149
+00:15:12,240 --> 00:15:17,839
+less overclock versus overclock which is quite nice and even in single core performance
+
+150
+00:15:17,839 --> 00:15:24,759
+and idle the differences are well are quite big percentage wise the 7500 F does consume
+
+151
+00:15:24,759 --> 00:15:29,880
+more power at idol and single core when tweaked but it is actually still below the 5600x
+
+152
+00:15:29,880 --> 00:15:35,040
+in multicore power draw while being much faster so I would say that the only Pro that
+
+153
+00:15:35,040 --> 00:15:39,880
+I can see with the 8400 f is the power efficiency but it could simply get a cheaper
+
+154
+00:15:39,880 --> 00:15:47,079
+and faster 7500 f underclock it and still get better performance so I see
+
+155
+00:15:47,079 --> 00:15:51,819
+not a big Point here but well let's move to the final
+
+156
+00:15:54,600 --> 00:16:00,279
+thoughts and well guys as you saw the results are quite interesting actually uh and
+
+157
+00:16:00,279 --> 00:16:05,639
+well I knew from the beginning that the 8,400 F would be slower than the 7500 F because
+
+158
+00:16:05,639 --> 00:16:12,319
+both are using the zen4 architecture but at the same time the the 8400f since it is
+
+159
+00:16:12,319 --> 00:16:18,160
+completely an APU basically different structure an APU monolithic die versus the the
+
+160
+00:16:18,160 --> 00:16:24,759
+MCM die so monolithic die on 4 nanometers versus the 5 nanometers on the 7500 F but
+
+161
+00:16:24,759 --> 00:16:28,720
+at the same time the Boost clocks are lower because it is an APU and it doesn't bring
+
+162
+00:16:28,720 --> 00:16:33,759
+into integrated Graphics but it it was made to bring integrated graphics and that means
+
+163
+00:16:33,759 --> 00:16:39,279
+that it has only half of the L3 cach and we know from the x3d CPU results that we have
+
+164
+00:16:39,279 --> 00:16:44,759
+in other videos that the Kos L3 cash especially helps a lot in several scenarios so
+
+165
+00:16:44,759 --> 00:16:49,759
+I knew for a fact that the 7500 F would be faster and buy quite a lot due to the to
+
+166
+00:16:49,759 --> 00:16:55,600
+having double the L3 cach and higher frequencies what I didn't know was that in some
+
+167
+00:16:55,600 --> 00:17:02,639
+cases the 5600x with lower ddr4 basically 3200 MHz would be
+
+168
+00:17:02,639 --> 00:17:08,919
+able to actually beat the 8,400 F in some games in productivity the 8400f is obviously
+
+169
+00:17:08,919 --> 00:17:15,720
+faster as you saw but in some games the 5600x was actually faster and I never saw that
+
+170
+00:17:15,720 --> 00:17:20,520
+coming and at the prices that we currently have these CPUs I mean there's no reason
+
+171
+00:17:20,520 --> 00:17:28,360
+absolutely no reason to get the 8,400 F especially when you can get a 7500 f for $133
+
+172
+00:17:28,360 --> 00:17:35,559
+or €62 basically the same price as the 8400f or even cheaper than the 8400f
+
+173
+00:17:35,559 --> 00:17:40,919
+but of course way way better in terms of performance in terms of productivity and especially
+
+174
+00:17:40,919 --> 00:17:46,059
+in terms of gaming performance I mean once again the 5600 x costs
+
+175
+00:17:46,400 --> 00:17:53,520
+$137 which is the same as the 7500 de 7500 F in AliExpress but if we go to Europe the
+
+176
+00:17:53,520 --> 00:18:00,640
+5600 x is like €3 and it performs faster than the 8400 F in some games so once again
+
+177
+00:18:00,640 --> 00:18:07,600
+there's absolutely no reason to pick the 8400 F over the other CPUs none I don't know
+
+178
+00:18:07,600 --> 00:18:13,799
+what AMD was thinking about this the Apu without igpu makes no sense to me really no
+
+179
+00:18:13,799 --> 00:18:20,559
+sense to me it doesn't have an an npu like the 8600 G and the 8700g it doesn't have
+
+180
+00:18:20,559 --> 00:18:24,679
+gaming performance because it lacks cash I don't know what's the point of this CPU when
+
+181
+00:18:24,679 --> 00:18:30,640
+you can get the 7500 F or even for like 20 bucks more than the 7600 non X which will
+
+182
+00:18:30,640 --> 00:18:37,039
+be even better than the 7500 F and of course will completely blow the the 8,400 F out
+
+183
+00:18:37,039 --> 00:18:41,600
+of the water for like 20 bucks more I don't know what MD was thinking but once again
+
+184
+00:18:41,600 --> 00:18:46,919
+there's no reason to get the 8,400 F either stay with your 5600 x or if you want a mild
+
+185
+00:18:46,919 --> 00:18:54,000
+upgrade to am5 just get the 7500 F or the 7600 NX overall better performance and
+
+186
+00:18:54,000 --> 00:18:57,679
+lower price and well guys that's all for today's video thank you very much for watching
+
+187
+00:18:57,679 --> 00:19:01,320
+don't forget hit like subscribe and share this video and of course the audio quality
+
+188
+00:19:01,320 --> 00:19:05,640
+won't be as as good as it was before because I'm using the the camera's microphone well
+
+189
+00:19:05,640 --> 00:19:10,760
+well it's actually a road microphone but it isn't that great uh and it is connected
+
+190
+00:19:10,760 --> 00:19:15,600
+to the camera of course while usually I use the Blue Ember microphone uh but well I
+
+191
+00:19:15,600 --> 00:19:19,280
+hope you still enjoy the video leave your comment in the comment section let me know
+
+192
+00:19:19,280 --> 00:19:25,720
+which CPU would you get and why which one do you prefer would you actually upgrade from
+
+193
+00:19:25,720 --> 00:19:31,440
+the 5600 x to the 7500f would you you or would you not and by the way let me know as
+
+194
+00:19:31,440 --> 00:19:38,000
+well um what do you think about the 5600x versus 8,400 F results because that those
+
+195
+00:19:38,000 --> 00:19:43,000
+on surprised me I wasn't expecting that once again thank you for watching and see you
+
+196
+00:19:43,000 --> 00:19:45,340
+in the next video guys
+
+197
+00:19:49,530 --> 00:19:51,030
+[Music]
+
+198
+00:19:56,280 --> 00:19:58,780
+cheers Downy
+
+199
+00:20:00,900 --> 00:20:02,400
+[Music]
+
+200
+00:20:03,360 --> 00:20:04,860
+hell
+
+201
+00:20:05,159 --> 00:20:07,659
+sh sh
+
+202
+00:20:08,930 --> 00:20:10,430
+[Music]
+

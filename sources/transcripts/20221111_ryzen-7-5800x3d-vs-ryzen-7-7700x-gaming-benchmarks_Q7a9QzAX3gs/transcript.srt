@@ -1,0 +1,784 @@
+1
+00:00:00,000 --> 00:00:06,240
+Because you can't build a wall high enough to keep out a a a a a vaccine.
+
+2
+00:00:06,240 --> 00:00:10,880
+The vaccine can stop the spread of these disease.
+
+3
+00:00:10,880 --> 00:00:18,240
+Today's video sponsor is GG Mall featuring Black Friday deals with 10% discount on peripherals
+
+4
+00:00:18,240 --> 00:00:21,880
+such as mice, mechanical keyboards, and gamepads.
+
+5
+00:00:21,880 --> 00:00:28,040
+And as usual with 25% off across several products when using my SKG discount code, making
+
+6
+00:00:28,040 --> 00:00:31,660
+a Windows 10 serial key only $16.
+
+7
+00:00:31,760 --> 00:00:35,120
+After the payment you'll receive the key in your account and all you need to do is to
+
+8
+00:00:35,120 --> 00:00:41,940
+introduce it in your Windows settings and bam, you have an activated system.
+
+9
+00:00:45,680 --> 00:00:47,000
+Hello guys, this is GG Gameplay's.
+
+10
+00:00:47,000 --> 00:00:49,960
+I'm Fabio Pesco and welcome to my channel.
+
+11
+00:00:49,960 --> 00:00:53,920
+As for today's video we have a CPU comparison, the first one in months actually.
+
+12
+00:00:53,920 --> 00:00:59,560
+The last one was the 5600X versus the 12600K, link in the description as well.
+
+13
+00:00:59,560 --> 00:01:06,640
+But today we actually have the 7700X, so the Ryzen 7 7700X versus the Ryzen
+
+14
+00:01:06,640 --> 00:01:13,720
+7 5800X 3D. So the kind of the mid-tier in terms of of overall performance of the
+
+15
+00:01:13,720 --> 00:01:20,600
+Zen 4 architecture, so of the AM5 socket versus the top dog in terms of gaming on the
+
+16
+00:01:20,600 --> 00:01:26,800
+AM4 socket. Okay, the only difference is that the Ryzen the Ryzen 7 5800X 3D actually
+
+17
+00:01:26,800 --> 00:01:34,160
+has a lot more L3 cache than the than all the other CPUs actually that are non-3D, okay?
+
+18
+00:01:34,160 --> 00:01:39,280
+So the same amount of cores and the same amount of threads with the 7700X having way
+
+19
+00:01:39,280 --> 00:01:46,160
+more L2 cache, actually double the L2 cache on the 5800X, but with the 5800X actually
+
+20
+00:01:46,160 --> 00:01:50,000
+having way more L3 cache than the 7700X.
+
+21
+00:01:50,000 --> 00:01:56,880
+I do believe it is 96 megabytes once again versus the the 32 megabytes L3 cache on the
+
+22
+00:01:56,880 --> 00:02:01,680
+7700X, okay? So which CPU is better overall?
+
+23
+00:02:01,680 --> 00:02:03,920
+Which one is better for gaming?
+
+24
+00:02:03,920 --> 00:02:11,080
+If you're having an AM AM4 motherboard, do you upgrade to the 5800X 3D or do you
+
+25
+00:02:11,080 --> 00:02:14,920
+actually upgrade to a new CPU like the 7700X?
+
+26
+00:02:14,920 --> 00:02:22,580
+If you're building a new computer, do you build one with a 5800X or one with a 7700X?
+
+27
+00:02:22,640 --> 00:02:26,600
+These are the doubts that I'm hopefully putting away with this video.
+
+28
+00:02:26,600 --> 00:02:28,580
+Let's go to the benchmarks.
+
+29
+00:03:03,080 --> 00:03:06,040
+Today's first game is Far Cry 6 using high settings.
+
+30
+00:03:06,040 --> 00:03:10,520
+I'll be only showing the 1080p results even though I tested at 1440p as well because
+
+31
+00:03:10,520 --> 00:03:17,360
+with CPUs as powerful as these ones, my RX 6800 would simply bottleneck at 1440p.
+
+32
+00:03:17,360 --> 00:03:21,920
+So we would actually be seeing GPU results instead of the CPU ones.
+
+33
+00:03:21,920 --> 00:03:28,880
+Although I am presenting different RAM combos with the 5800X 3D using 3200 MHz and 3600
+
+34
+00:03:28,880 --> 00:03:37,180
+MHz, both CL16 and the 7700X using 6000 CL36 and CL32.
+
+35
+00:03:37,480 --> 00:03:43,000
+Far Cry 6 is pretty CPU dependent and memory sensitive with both CPUs benefiting from
+
+36
+00:03:43,000 --> 00:03:48,960
+tweaked RAM configurations. Overall the 7700X is slightly faster with a lead of eight
+
+37
+00:03:48,960 --> 00:03:55,800
+average FPS and 11 FPS in the 1% lows, which is not bad considering how strong the 5800X
+
+38
+00:03:55,800 --> 00:04:01,960
+3D is in terms of gaming. For a matter of perspective, a normal 5800X would be pushing
+
+39
+00:04:01,960 --> 00:04:03,820
+around 120
+
+40
+00:04:03,920 --> 00:04:09,320
+average FPS here. With increased L3 cache putting this CPU almost on par with a recently
+
+41
+00:04:09,320 --> 00:04:11,500
+released 7700X.
+
+42
+00:04:13,840 --> 00:04:18,680
+In Horizon Zero Dawn using the high settings preset, both CPUs are so fast that they
+
+43
+00:04:18,680 --> 00:04:25,840
+leave my RX 6800 with GPU bottleneck at around 203 average FPS, meaning that any
+
+44
+00:04:25,840 --> 00:04:32,080
+of these CPUs could push this game at high settings to over 2000 FPS, which is just
+
+45
+00:04:32,080 --> 00:04:36,400
+insane taking in consideration this is an open world title.
+
+46
+00:04:36,400 --> 00:04:40,440
+And of course Smart Access Memory did an important job here by pushing the frame rates,
+
+47
+00:04:40,440 --> 00:04:46,420
+but still these CPUs are just behemoths in terms of gaming in their own socket.
+
+48
+00:04:47,560 --> 00:04:53,000
+Cyberpunk 2077 is a heavily GPU sided title and both of these CPUs are pretty capable
+
+49
+00:04:53,000 --> 00:04:59,600
+of running it at over 130 average FPS, leading once again to a GPU bottleneck.
+
+50
+00:04:59,600 --> 00:05:03,680
+I do believe that these CPUs would be able to push even more FPS if needed.
+
+51
+00:05:03,680 --> 00:05:09,640
+And if you're getting a newer GPU like for example the RTX 4000 or the RX 7000 series,
+
+52
+00:05:09,640 --> 00:05:16,180
+you know that these CPUs can definitely push more than 130 FPS if needed.
+
+53
+00:05:17,000 --> 00:05:22,080
+CS:GO is one of those titles with a really old game engine and a really annoying community
+
+54
+00:05:22,080 --> 00:05:28,360
+where a random 12-years-old will outmatch you and your $2000 PC with a slightly overclocked
+
+55
+00:05:28,360 --> 00:05:33,320
+toaster. Since this game does not take any advantage from the increased L3 cache capacity
+
+56
+00:05:33,320 --> 00:05:41,240
+of the 5800X 3D, the same is quite slower than the 7700X by around 200 average FPS,
+
+57
+00:05:41,240 --> 00:05:48,600
+which is insane. Bringing the lower FPS points on the 5800X 3D with around 350 FPS
+
+58
+00:05:48,600 --> 00:05:55,440
+to around 500 and sometimes even more on the 7700X, which is a must for people wanting
+
+59
+00:05:55,440 --> 00:05:59,740
+those juicy FPS numbers all the damn time.
+
+60
+00:06:00,600 --> 00:06:04,200
+Marvel's Spider-Man Remastered is now using the high settings preset.
+
+61
+00:06:04,200 --> 00:06:08,280
+This is one of the most recent titles that has brought several CPUs to their knees.
+
+62
+00:06:08,280 --> 00:06:14,280
+And at 1080p not even these two CPUs can bottleneck my RX 6800, which once again shows
+
+63
+00:06:14,280 --> 00:06:16,960
+how CPU intensive this game can be.
+
+64
+00:06:16,960 --> 00:06:22,920
+And this is why the 5800X 3D is actually quite faster than the 7700X even though it
+
+65
+00:06:22,920 --> 00:06:28,520
+is running at 1 GHz less. That's how much difference the L3 cache makes in terms of
+
+66
+00:06:28,520 --> 00:06:34,920
+repeated workloads with the 7700X getting higher 1% lows once we tweak the memory timings,
+
+67
+00:06:34,920 --> 00:06:38,060
+but still getting lower averages.
+
+68
+00:06:39,080 --> 00:06:44,520
+Civilization 6 is also a pretty CPU intensive title that does not only care about IPC,
+
+69
+00:06:44,520 --> 00:06:49,560
+but also core count. Since both of these CPUs have the same core count of eight cores
+
+70
+00:06:49,560 --> 00:06:55,100
+and 16 threads, the results are close with a slight advantage to the 7700X.
+
+71
+00:06:55,160 --> 00:07:00,840
+Although the L3 cache does help here as the 5800X would be pushing way less frame rates,
+
+72
+00:07:00,840 --> 00:07:03,480
+possibly around the 220 mark.
+
+73
+00:07:03,480 --> 00:07:08,440
+Still nobody's going to play a game like this at over 200 FPS as it just makes no sense
+
+74
+00:07:08,440 --> 00:07:10,060
+at all.
+
+75
+00:07:10,400 --> 00:07:14,400
+Now we have The Riftbreaker using high settings in the CPU benchmark.
+
+76
+00:07:14,400 --> 00:07:20,720
+In this game the 7700X takes the lead with a 15 FPS advantage both on average and 1%
+
+77
+00:07:20,720 --> 00:07:26,880
+lows. The 5800X 3D is still delivering 150, which is still crazy good.
+
+78
+00:07:26,880 --> 00:07:31,680
+Once again bear in mind that the non-3D version of this chip would perform considerably
+
+79
+00:07:31,680 --> 00:07:36,540
+slower. Overall amazing results for both CPUs.
+
+80
+00:07:36,920 --> 00:07:42,280
+Hitman 3 is another CPU heavy title due to all the AI, but most importantly due to all
+
+81
+00:07:42,280 --> 00:07:45,200
+the destruction physics in the Dartmoor benchmark.
+
+82
+00:07:45,200 --> 00:07:52,400
+Once again the 7700X outperforms the AM4 top dog by 17 average FPS and 11 FPS
+
+83
+00:07:52,400 --> 00:07:58,600
+in the 1% lows. Although the 7700X was only eight average FPS faster than the 5800X
+
+84
+00:07:58,600 --> 00:08:03,020
+3D when using the DR5 6000 CL36.
+
+85
+00:08:03,120 --> 00:08:08,320
+And it was only when decreasing the timings to CL32 that it managed to deliver a bigger
+
+86
+00:08:08,320 --> 00:08:14,480
+difference. The 5800X 3D also benefited a bit from the higher frequency RAM, but only
+
+87
+00:08:14,480 --> 00:08:16,660
+in the 1% lows.
+
+88
+00:08:17,320 --> 00:08:21,520
+Now we have Need for Speed Heat and believe it or not this is one of the most difficult
+
+89
+00:08:21,520 --> 00:08:25,520
+to run titles that you can find in terms of racing games.
+
+90
+00:08:25,520 --> 00:08:28,560
+This of course if you're aiming for high FPS numbers.
+
+91
+00:08:28,560 --> 00:08:33,479
+Even in this situation using high settings, both the CPUs are still bottlenecked here
+
+92
+00:08:33,479 --> 00:08:40,599
+with a 7700X being outperformed by the 5800X 3D in almost every situation.
+
+93
+00:08:40,599 --> 00:08:46,800
+Being the only exception when using the DR5 6000 CL32 on the 7700X.
+
+94
+00:08:46,800 --> 00:08:49,960
+And even there it had lower 1% lows.
+
+95
+00:08:49,960 --> 00:08:53,620
+Overall great results for both CPUs here.
+
+96
+00:08:53,880 --> 00:08:58,520
+Rainbow Six Extraction is our final game of today using Vulcan and high settings with
+
+97
+00:08:58,520 --> 00:09:03,640
+100% render scale. This game usually brings pretty solid results in most scenarios,
+
+98
+00:09:03,640 --> 00:09:10,240
+although in this case the stock 7700X did have lower FPS and it was outside of the margin
+
+99
+00:09:10,240 --> 00:09:15,720
+of error, which is strange. As for all the other tests, both CPUs can push the GPU to
+
+100
+00:09:15,720 --> 00:09:20,000
+its max even at 1080p and only high settings.
+
+101
+00:09:20,000 --> 00:09:23,920
+Meaning that both of these CPUs will be more than fine if you're aiming to play at below
+
+102
+00:09:23,920 --> 00:09:29,340
+300 FPS, which is basically 99% of gamers.
+
+103
+00:09:30,280 --> 00:09:34,400
+The final tests are the synthetic ones with Cinebench R23.
+
+104
+00:09:34,400 --> 00:09:40,680
+Because although the 5800X 3D is very close to the 7700X in terms of gaming performance,
+
+105
+00:09:40,680 --> 00:09:44,600
+when it comes to professional workloads things actually change.
+
+106
+00:09:44,600 --> 00:09:50,720
+By the way, don't see the 5800X 3D undervolt or using the curve optimizer at least because
+
+107
+00:09:50,720 --> 00:09:56,600
+with my motherboard any settings that I change will lead to lower overall performance.
+
+108
+00:09:56,600 --> 00:10:03,320
+So that's why. In terms of multi-threading ability, the 7700X completely annihilates
+
+109
+00:10:03,320 --> 00:10:10,600
+the 5800X 3D with 6,000 points more with the same exact core count.
+
+110
+00:10:10,600 --> 00:10:15,840
+Just insane. Meaning that in any professional situation like photo or video editing,
+
+111
+00:10:15,840 --> 00:10:22,880
+rendering, compressing and decompressing, the 7700X will just be massively faster.
+
+112
+00:10:22,880 --> 00:10:25,640
+In terms of temperatures, we do have an interesting scenario.
+
+113
+00:10:25,640 --> 00:10:29,600
+Like I told you before, I simply can't undervolt a CPU without getting considerably
+
+114
+00:10:29,600 --> 00:10:34,200
+lower scores. And that same applies to Curve Optimizer, and that's why you only have
+
+115
+00:10:34,200 --> 00:10:40,300
+one test here. At stock, the 7700X immediately goes up to 94.5°.
+
+116
+00:10:41,000 --> 00:10:46,000
+In multi-threading workloads, of course, which is completely fine because they do not
+
+117
+00:10:46,000 --> 00:10:53,720
+throttle at all. And also, AMD states that they can work 24/7 at 95° with no issues.
+
+118
+00:10:53,720 --> 00:10:59,080
+But, doing the simple undervolting with manual overclock across all cores to just 100
+
+119
+00:10:59,080 --> 00:11:04,000
+MHz less than the usual boost, actually delivers better multi-threading scores than
+
+120
+00:11:04,000 --> 00:11:11,160
+stock, obviously, with way lower temperatures, decreasing 15° in single core and 14°
+
+121
+00:11:11,160 --> 00:11:18,140
+in multi-core, putting it on the 5800X 3D levels, but on a weaker air cooling solution.
+
+122
+00:11:18,960 --> 00:11:23,640
+And this is where the 5700X shines, the power draw.
+
+123
+00:11:23,640 --> 00:11:26,540
+These values were measured using HWinfo64
+
+124
+00:11:26,600 --> 00:11:30,400
+and are the maximum power draw achieved in all these workloads.
+
+125
+00:11:30,400 --> 00:11:37,640
+The stock 7700X is pushing around 27 W more than the 5800X 3D in terms of multi-threading,
+
+126
+00:11:37,640 --> 00:11:41,040
+which is actually nothing considering the huge performance increase.
+
+127
+00:11:41,040 --> 00:11:46,120
+But, as soon as we tweak it, we actually get similar power draw in terms of multi-core
+
+128
+00:11:46,120 --> 00:11:53,760
+and lower power draw in single core with 37 W versus 55 W on the 5800X 3D.
+
+129
+00:11:53,760 --> 00:11:59,120
+Overall, if we take prices out of the equation, the 7700X is an outstanding product
+
+130
+00:11:59,120 --> 00:12:03,680
+for a mid-ground in between gaming and professional workloads, bringing lower power
+
+131
+00:12:03,680 --> 00:12:08,900
+draw than the previous generation with way better overall performance.
+
+132
+00:12:13,120 --> 00:12:18,080
+Well, well, well, guys. In terms of the conclusion, well, I must tell you right away
+
+133
+00:12:18,080 --> 00:12:25,240
+that the 5800X 3D is an exceptional an exceptional CPU part
+
+134
+00:12:25,240 --> 00:12:27,040
+in terms of gaming performance.
+
+135
+00:12:27,040 --> 00:12:32,560
+Not all games do benefit from the 3D cache, from the from the actual increase in L3
+
+136
+00:12:32,560 --> 00:12:37,800
+cache. Basically, the 3D V-Cache just means that the L3 cache is stacked vertically
+
+137
+00:12:37,800 --> 00:12:39,720
+instead of horizontally, okay?
+
+138
+00:12:39,720 --> 00:12:43,680
+So, they can put more cache in a in a tinier space.
+
+139
+00:12:43,680 --> 00:12:46,520
+That's what the the 3D V-Cache actually is.
+
+140
+00:12:46,520 --> 00:12:51,440
+And the difference in L3 cache does a lot of difference in gaming performance because
+
+141
+00:12:51,440 --> 00:12:55,400
+usually games do a lot of repetitive tasks, okay?
+
+142
+00:12:55,400 --> 00:13:01,200
+Repetitive calls and so on. And if you have more L3 cache, most of those repetitive
+
+143
+00:13:01,200 --> 00:13:07,920
+calls will be on the L3 cache instead of of being interchanged in between the CPU and
+
+144
+00:13:07,920 --> 00:13:14,080
+RAM, okay? And if you have And of course, the L3 cache is way way faster than than any
+
+145
+00:13:14,080 --> 00:13:15,960
+kind of RAM that we have so far.
+
+146
+00:13:15,960 --> 00:13:19,200
+And that's why the FPS are way higher as well.
+
+147
+00:13:19,200 --> 00:13:25,360
+So, repetitive tasks, the the ones that can be on the on the L3 cache will be on the
+
+148
+00:13:25,360 --> 00:13:31,080
+L3 cache. And since the L3 cache is way way easier to access and way faster to access,
+
+149
+00:13:31,080 --> 00:13:33,200
+it will bring higher FPS in games.
+
+150
+00:13:33,200 --> 00:13:35,800
+This is a really really fast explanation, okay?
+
+151
+00:13:35,800 --> 00:13:40,000
+And that's why the 5800X 3D is an amazing CPU.
+
+152
+00:13:40,000 --> 00:13:44,760
+Now, questions. Should you upgrade to the 5800X 3D or not?
+
+153
+00:13:44,760 --> 00:13:49,400
+Now, if you already have an AM an AM4 motherboard and you're running, for example, a
+
+154
+00:13:49,400 --> 00:13:54,720
+Ryzen 3000 series or even if you're running a Ryzen 5000 series like, let's say, the
+
+155
+00:13:54,720 --> 00:14:01,800
+5600X or the 5600 or even the 5500, well, then you definitely should upgrade to
+
+156
+00:14:01,800 --> 00:14:08,880
+the 5800X 3D because it will be a long time before the the 5800X 3D
+
+157
+00:14:08,880 --> 00:14:10,839
+gets to be the bottleneck, okay?
+
+158
+00:14:10,839 --> 00:14:16,959
+You may you may actually have to upgrade two or three GPU generations in order to make
+
+159
+00:14:16,959 --> 00:14:23,040
+the 5800X 3D the bottleneck in terms of gaming performance due to how fast it is and
+
+160
+00:14:23,040 --> 00:14:25,240
+due to the 3D V-Cache as well, okay?
+
+161
+00:14:25,240 --> 00:14:31,839
+So, it has eight cores, 16 threads, 3D V-Cache, and it is a behemoth in terms of gaming
+
+162
+00:14:31,839 --> 00:14:33,339
+performance.
+
+163
+00:14:33,360 --> 00:14:39,959
+So, if you have already an AM4 motherboard, just upgrade to the 5800X 3D without having
+
+164
+00:14:39,959 --> 00:14:44,760
+to interchange anything in your computer, and you'll have a CPU for years.
+
+165
+00:14:44,760 --> 00:14:48,920
+Now, if you're building a new computer, that's a different scenario.
+
+166
+00:14:48,920 --> 00:14:53,079
+Because if you are building a new computer, you actually want to get a computer that
+
+167
+00:14:53,079 --> 00:14:59,320
+you can upgrade later. And if you're going for the 5800X 3D on an AM4 motherboard, it
+
+168
+00:14:59,320 --> 00:15:05,000
+means that your upgradeability is already taken down because you won't be able to get
+
+169
+00:15:05,000 --> 00:15:11,560
+a stronger CPU on that AM4 socket because the socket is now dead, and AMD is transitioning
+
+170
+00:15:11,560 --> 00:15:17,640
+to the AM5 one. What it means is that if you actually spend more money and upgrade to
+
+171
+00:15:17,640 --> 00:15:25,040
+a to a newer AM5 socket with a CPU like, for example, the 7700X or the 7600X
+
+172
+00:15:25,040 --> 00:15:29,200
+for equal gaming performance and way better multi-threading performance, as you saw,
+
+173
+00:15:29,200 --> 00:15:35,240
+because the 7000 series are way way better in terms of professional workloads.
+
+174
+00:15:35,240 --> 00:15:40,560
+So, if you want to go for Blender, if you want to go for Photoshop, um Adobe Premiere
+
+175
+00:15:40,560 --> 00:15:47,440
+Pro, compression, decompression on 7-Zip, these CPUs, the 7000 series, are just amazing
+
+176
+00:15:47,440 --> 00:15:54,640
+performance. As you saw in Cinebench R23, it goes from 40 yes, 15,000 points
+
+177
+00:15:54,640 --> 00:16:01,060
+with a 5800X 3D to 21,000 points on the 7700X
+
+178
+00:16:01,120 --> 00:16:07,120
+with the same core and thread count, which is just an insane boost in terms of multi-threading
+
+179
+00:16:07,120 --> 00:16:12,680
+performance. So, yes, if you want something to actually use in terms of workloads, professional
+
+180
+00:16:12,680 --> 00:16:16,040
+workloads, the 7700X is what you want.
+
+181
+00:16:16,040 --> 00:16:21,520
+And once again, in terms of upgradeability, you just want indeed to put a bit more money
+
+182
+00:16:21,520 --> 00:16:27,120
+here and go with an AM5 motherboard, a 7000 series, and DDR5.
+
+183
+00:16:27,120 --> 00:16:31,880
+This because with an AM5 motherboard, you'll be able to upgrade your CPU for, let's
+
+184
+00:16:31,880 --> 00:16:37,320
+say, like three or four more generations like it happened on the AM4 motherboards.
+
+185
+00:16:37,320 --> 00:16:41,060
+For example, people buying an AM4 motherboard in 2017
+
+186
+00:16:41,240 --> 00:16:46,280
+are still able to use this CPU this CPU, the 5800X 3D.
+
+187
+00:16:46,280 --> 00:16:53,200
+They are still able to use the top-dog AM4 CPU on a motherboard from 2017, and that
+
+188
+00:16:53,200 --> 00:16:56,920
+is just crazy. The same will most likely happen with the AM5 motherboard.
+
+189
+00:16:56,920 --> 00:17:02,140
+So, in three or four years, you'll still be able to use your current motherboard
+
+190
+00:17:02,200 --> 00:17:08,120
+for a a CPU that will be released in three or four years, meaning that your upgrade
+
+191
+00:17:08,120 --> 00:17:13,839
+path will be way way better instead of getting this CPU for the performance right now
+
+192
+00:17:13,839 --> 00:17:19,679
+while killing your upgrade path because you're already on the top dog of the AM4 socket.
+
+193
+00:17:19,679 --> 00:17:21,360
+And well, guys, that's all for this video.
+
+194
+00:17:21,360 --> 00:17:24,600
+Thanks a lot for watching. Don't forget to like, subscribe, and share this video, and
+
+195
+00:17:24,600 --> 00:17:28,439
+see you in the next one. Once again, thank you a lot for watching and supporting the
+
+196
+00:17:28,439 --> 00:17:31,300
+channel. Ciao.
+

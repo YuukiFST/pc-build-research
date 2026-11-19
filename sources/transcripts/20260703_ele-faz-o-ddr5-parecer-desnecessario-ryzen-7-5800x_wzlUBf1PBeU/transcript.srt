@@ -1,0 +1,1256 @@
+1
+00:00:00,000 --> 00:00:03,760
+PC DDR4 em 2026, será que faz sentido isso ainda, galera?
+
+2
+00:00:03,760 --> 00:00:06,360
+Pelo amor de Deus, né? Você ainda tá montando PC com DDR4?
+
+3
+00:00:06,360 --> 00:00:09,520
+Já chegou o DDR5, mas será que compensa montar com o DDR5?
+
+4
+00:00:09,520 --> 00:00:13,320
+E se eu disser para você que ainda temos um processador que é capaz de entregar performance
+
+5
+00:00:13,320 --> 00:00:17,600
+da nova geração com memórias DDR4 na plataforma AM4.
+
+6
+00:00:17,600 --> 00:00:22,460
+Obviamente, eu estou falando do rei, o Ryzen 7 5800X3D,
+
+7
+00:00:22,520 --> 00:00:26,600
+que inclusive está voltando na edição comemorativa de 10 anos da AMD, que basicamente
+
+8
+00:00:26,600 --> 00:00:29,560
+vai ser o mesmo processador com um selinho de edição comemorativa.
+
+9
+00:00:29,560 --> 00:00:31,240
+>> Tá brigando comigo e brigadinho.
+
+10
+00:00:31,240 --> 00:00:34,680
+>> Mas será que a plataforma AM4, que já tá completando 10 anos, ainda consegue entregar
+
+11
+00:00:34,680 --> 00:00:37,720
+uma boa performance com o Ryzen 7 5800X3D?
+
+12
+00:00:37,720 --> 00:00:41,840
+Será que o 5800X3D faz sentido mesmo com a disponibilidade e os preços que a gente tem
+
+13
+00:00:41,840 --> 00:00:47,480
+encontrado? E quais processadores da nova geração seriam equivalentes a um 5800X3D?
+
+14
+00:00:47,480 --> 00:00:49,240
+Compensa investir em DDR4 ainda?
+
+15
+00:00:49,240 --> 00:00:52,960
+Ou em DDR5? Será que vai ter 5800X3D para vocês comprarem e fazer upgrade?
+
+16
+00:00:52,960 --> 00:00:55,160
+Qual que é a performance que você vai ter nos jogos atuais?
+
+17
+00:00:55,160 --> 00:00:59,320
+>> Não sei. >> E eu sei que você tá aí reclamando: "Ah, mas o 5800X3D tá muito caro.
+
+18
+00:00:59,320 --> 00:01:01,560
+Ah, o 5800X3D tá difícil de encontrar".
+
+19
+00:01:01,560 --> 00:01:03,480
+E isso pode ser inclusive proposital.
+
+20
+00:01:03,480 --> 00:01:09,480
+Se você tá completamente por fora, o Ryzen 7 5800X3D não é só um processador, um 5800X3D
+
+21
+00:01:09,480 --> 00:01:15,000
+com mais letras e números. O X3D ele diz respeito ao empilhamento de cache 3D que a
+
+22
+00:01:15,000 --> 00:01:18,000
+AMD introduziu na plataforma AM4.
+
+23
+00:01:18,000 --> 00:01:22,220
+Agora a gente tem o 7800X3D, o 9800X3D, 9850X3D
+
+24
+00:01:22,960 --> 00:01:26,840
+2 Dual Edition e vai ter mais um monte com empilhamento de cache 3D.
+
+25
+00:01:26,840 --> 00:01:30,000
+Mas o balão de ensaio foi o Ryzen 7 5800X3D.
+
+26
+00:01:30,000 --> 00:01:37,320
+Depois nós tivemos outras versões como o Ryzen 7 5700X3D, o Ryzen 5 5500X3D e o 5600X3D.
+
+27
+00:01:37,320 --> 00:01:41,160
+Alguns deles chegaram no Brasil, acho que só o 5600X3D que não chegou, mas eles foram
+
+28
+00:01:41,160 --> 00:01:46,480
+embora rapidamente. Isso porque a AMD não teve suprimento suficiente desses processadores
+
+29
+00:01:46,480 --> 00:01:51,240
+no mercado. E o que aconteceu é que o 5800X3D chegou a valores exorbitantes, às vezes
+
+30
+00:01:51,240 --> 00:01:53,520
+mais caro que processadores da nova geração.
+
+31
+00:01:53,520 --> 00:01:55,320
+E é aí que eu quero justamente testar.
+
+32
+00:01:55,320 --> 00:02:00,120
+Será que compensa a gente comprar um 5800X3D, seja ele custando quanto for, ou montar
+
+33
+00:02:00,120 --> 00:02:02,540
+uma plataforma da nova geração?
+
+34
+00:02:02,720 --> 00:02:05,720
+Espera, vou falar já do bendito do preço das DDR5.
+
+35
+00:02:05,720 --> 00:02:09,640
+Eu estou escutando aí. Ou de repente montar uma plataforma mais antiga com DDR4.
+
+36
+00:02:09,640 --> 00:02:11,640
+É claro, a gente precisa falar do preço.
+
+37
+00:02:11,640 --> 00:02:14,640
+O preço da memória, dependendo de quanto você assiste, vai mudar bastante.
+
+38
+00:02:14,640 --> 00:02:21,120
+Mas desde o lançamento das memórias DDR5 e das plataformas como a M5 e as LGA18, essa
+
+39
+00:02:21,120 --> 00:02:25,880
+aí da Intel, que nome horroroso, desde então está difícil montar DDR5 porque o preço
+
+40
+00:02:25,880 --> 00:02:30,680
+da memória subiu. É claro que antes da loucura do da IA e todos os preços subindo, ainda
+
+41
+00:02:30,680 --> 00:02:33,000
+dava para comparar DDR4 com DDR5.
+
+42
+00:02:33,000 --> 00:02:36,880
+A DDR5 estava quase chegando naquela linha de transição onde a DDR4 vai começando a
+
+43
+00:02:36,880 --> 00:02:41,320
+ficar muito caro porque está saindo de linha e DDR5 vai ficando mais barato porque está
+
+44
+00:02:41,320 --> 00:02:43,800
+sendo vendido em mais volume, sendo produzido em mais volume.
+
+45
+00:02:43,800 --> 00:02:46,560
+Infelizmente tudo isso foi por água abaixo com a inteligência artificial.
+
+46
+00:02:46,560 --> 00:02:50,560
+Muito obrigado Elon Musk, obrigado aí Google, obrigado a Amazon, todo mundo que contribuiu
+
+47
+00:02:50,560 --> 00:02:52,280
+para a gente não ter acesso à tecnologia.
+
+48
+00:02:52,280 --> 00:02:56,120
+E nós chegamos na situação de infelizmente DDR4 precisar voltar à ativa.
+
+49
+00:02:56,120 --> 00:02:59,100
+Falei, já estava quase pendurando as chuteiras.
+
+50
+00:02:59,160 --> 00:03:00,320
+Pode voltar para o campo lá, filho.
+
+51
+00:03:00,320 --> 00:03:01,400
+Não, mas eu estou aposentando.
+
+52
+00:03:01,400 --> 00:03:03,000
+Não, vai vai jogar mais um tempo.
+
+53
+00:03:03,000 --> 00:03:09,680
+Ah, então resolvi comparar plataformas com DDR5 e DDR4 para ver se faz diferença a performance
+
+54
+00:03:09,680 --> 00:03:15,600
+e aí você vai avaliar se vale a pena montar a plataforma mais velha com AM4 e 5800X3D,
+
+55
+00:03:15,600 --> 00:03:19,640
+se você encontrar ou mesmo um processador X3D, ou partir para nova geração justamente
+
+56
+00:03:19,640 --> 00:03:24,480
+porque talvez você não encontre mais o 5800X3D ou nenhum processador X3D AM4 para comprar.
+
+57
+00:03:24,480 --> 00:03:30,880
+Processo aqui nós utilizamos três plataformas, uma X570 para o 5800X3D, a Z890 para
+
+58
+00:03:30,880 --> 00:03:35,680
+o Core Ultra 7 e para a plataforma AM5 nós utilizamos uma X870.
+
+59
+00:03:35,680 --> 00:03:41,080
+Os testes foram feitos em DDR4, a gente utilizou ali é 32 GB 3600 megatransfers para
+
+60
+00:03:41,080 --> 00:03:45,840
+a plataforma AM4 e para DDR5 todos estão utilizando Corsair Dominator 6000 megatransfers.
+
+61
+00:03:45,840 --> 00:03:50,160
+A refrigeração dos processadores foi feita pelo H150i da Corsair, ou seja, todos eles
+
+62
+00:03:50,160 --> 00:03:54,520
+utilizando a mesma solução para resfriamento e a fonte foi uma HX1500i.
+
+63
+00:03:54,520 --> 00:03:59,360
+Para o armazenamento nós utilizamos um Corsair MP600 de 4 TB e a placa de vídeo utilizada
+
+64
+00:03:59,360 --> 00:04:04,560
+foi uma RTX 5090, que sim, é como a gente testa CPUs, inclusive, com qualidades mais
+
+65
+00:04:04,560 --> 00:04:08,280
+baixas. Dá para você testar de outros jeitos, mas esse é um jeito de você não limitar
+
+66
+00:04:08,280 --> 00:04:13,080
+o CPU pela placa de vídeo. Mas lembra desse detalhe, porque ele vai te cobrar lá na
+
+67
+00:04:13,080 --> 00:04:17,160
+frente. Então, eu vou falar sobre ele, mas antes vamos falar dos resultados, né?
+
+68
+00:04:17,160 --> 00:04:21,239
+>> Mano, você já foi ver o preço oficial do Windows e sentiu um golpe no bolso?
+
+69
+00:04:21,239 --> 00:04:23,840
+É, então, não é lá muito convidativo, né?
+
+70
+00:04:23,840 --> 00:04:26,320
+Mas dá para fazer diferente e economizar uma grana.
+
+71
+00:04:26,320 --> 00:04:30,080
+Na ativação aqui do sistema eu adquiri a chave pela GVG Mall, porque usando o código
+
+72
+00:04:30,080 --> 00:04:34,080
+LOCK o Windows 11 Pro sai cerca de 26 dólares.
+
+73
+00:04:34,080 --> 00:04:36,000
+Bem mais em conta que o preço oficial.
+
+74
+00:04:36,000 --> 00:04:38,160
+A chave é enviada rapidamente após a compra.
+
+75
+00:04:38,160 --> 00:04:40,000
+Inseriu a chave, sistema ativado.
+
+76
+00:04:40,000 --> 00:04:41,760
+Processo direto, sem enrolação.
+
+77
+00:04:41,760 --> 00:04:46,840
+E se você usa Office, o Office 2016 Pro também sai por volta de 29 [música] dólares
+
+78
+00:04:46,840 --> 00:04:51,720
+usando o mesmo código. Entrega digital, pagamento seguro, suporte 24 horas.
+
+79
+00:04:51,720 --> 00:04:55,600
+Eu faria esse acordo. Se você também já sabe, o código é LOCK.
+
+80
+00:04:55,600 --> 00:05:00,440
+E atenção, evite sites falsos, por isso todos os links oficiais estão na descrição e
+
+81
+00:05:00,440 --> 00:05:03,520
+no comentário fixado. Vai nessa [música] e bora voltar para o vídeo.
+
+82
+00:05:03,520 --> 00:05:05,520
+>> Porque assim, os resultados são no mínimo curiosos.
+
+83
+00:05:05,520 --> 00:05:08,960
+É bom lembrar que a gente está comparando aqui um CPU com uma plataforma de 10 anos,
+
+84
+00:05:08,960 --> 00:05:13,280
+ou seja, tecnicamente você consegue colocar numa placa mãe de 2016 o 5800X3D.
+
+85
+00:05:13,280 --> 00:05:17,680
+Não que você deva fazer isso, mas dá para você colocar numa boa X370 e ainda sair utilizando
+
+86
+00:05:17,680 --> 00:05:21,280
+numa X470 ou numa B450 boa e utilizar esse carinha.
+
+87
+00:05:21,280 --> 00:05:25,560
+Esses aqui são processadores novos, plataforma AM5, que deve durar pelo menos uns 10
+
+88
+00:05:25,560 --> 00:05:29,360
+anos também. E a LGA, que bom, vamos deixar para lá, não vai durar muito tempo, mas
+
+89
+00:05:29,360 --> 00:05:30,960
+que é uma plataforma mais recente.
+
+90
+00:05:30,960 --> 00:05:36,360
+E claro que sendo a inteligência artificial culpada por nós termos praticamente perdido
+
+91
+00:05:36,360 --> 00:05:39,360
+acesso ao hardware, eu comecei por inteligência artificial para ver o que que esses
+
+92
+00:05:39,360 --> 00:05:42,720
+processadores fazem, para ver se de repente não estão comprando 5800X3D porque ele é
+
+93
+00:05:42,720 --> 00:05:47,200
+sensacional em IA. Bom, pelo menos aqui na na no trabalho que nós fizemos não.
+
+94
+00:05:47,200 --> 00:05:52,560
+Eu rodei aqui o benchmark do Procyon para inteligência artificial e aí assim, o 5800X3D
+
+95
+00:05:52,560 --> 00:05:58,240
+não foi lá grande coisa. Ele ficou, tipo assim, sei lá, uns 50, 60% atrás dos outros
+
+96
+00:05:58,240 --> 00:06:03,960
+processadores. Ou eles foram 50, 60% mais rápido, com destaque aí para o 265K para o
+
+97
+00:06:03,960 --> 00:06:09,040
+9700X. O consumo dele foi ok, se você não pensar na performance.
+
+98
+00:06:09,040 --> 00:06:11,520
+O foi muito legal, isso aqui é o consumo da plataforma toda, tá?
+
+99
+00:06:11,520 --> 00:06:15,080
+Rodando o Premiere, que é um software de edição de vídeo, rodamos aqui o benchmark do
+
+100
+00:06:15,080 --> 00:06:20,000
+Procyon também e o 9700X ficou na frente, com 8 cores e 16 threads contra os 20 cores
+
+101
+00:06:20,000 --> 00:06:22,320
+e 20 threads do Core Ultra 7 265K.
+
+102
+00:06:22,320 --> 00:06:26,680
+Só uma ressalva, eu não testei com o novo Core Ultra 7 270K Plus, porque eu não tenho
+
+103
+00:06:26,680 --> 00:06:29,040
+ele ainda nesse momento e nem o 250K Plus.
+
+104
+00:06:29,040 --> 00:06:32,080
+Mas sim, eles seriam os candidatos perfeitos.
+
+105
+00:06:32,080 --> 00:06:35,440
+O 9600X também não se saiu mal, mas a verdade é que ninguém aqui se saiu mal.
+
+106
+00:06:35,440 --> 00:06:38,880
+Mesmo ficando atrás, a diferença ali foi na casa dos 10%, né?
+
+107
+00:06:38,880 --> 00:06:43,960
+Então, o 9700X fez 10% mais performance do que o 5800X3D, que aqui aparentemente CPU
+
+108
+00:06:43,960 --> 00:06:47,160
+não influencia tanto assim, pelo menos não nessas tarefas.
+
+109
+00:06:47,160 --> 00:06:50,080
+Quer dizer, influencia que se você colocar o 9950X, ele vai muito bem.
+
+110
+00:06:50,080 --> 00:06:53,240
+E o consumo para executar essa tarefa aqui da plataforma como um todo, lembrando que
+
+111
+00:06:53,240 --> 00:06:57,919
+daí envolve basicamente outros componentes, não só o CPU, bateu ali na casa dos 470W
+
+112
+00:06:57,919 --> 00:07:03,880
+com o 9700X, 450, 375 com 265K e 410 com 5800X3D.
+
+113
+00:07:03,880 --> 00:07:09,480
+Blender, que é um software para renderização 3D, aí o 265K macetou todo mundo ali, fez
+
+114
+00:07:09,480 --> 00:07:14,480
+1 minuto e 7 a tarefa e enquanto que o 5800X3D levou 2 minutos e 48 para fazer.
+
+115
+00:07:14,480 --> 00:07:18,120
+E para ser justo, é pelo menos só 20 segundos mais lento do que o 9600X.
+
+116
+00:07:18,120 --> 00:07:21,320
+Isso não te serve de muita coisa, porque é uma tarefa de benchmark, mas você pode pegar
+
+117
+00:07:21,320 --> 00:07:25,760
+aqui o percentual e saber quantos por cento o processador vai renderizar mais rápido
+
+118
+00:07:25,760 --> 00:07:30,200
+ou mais lento. E no consumo, de novo, o 265K ficou na frente de todo mundo, de um jeito
+
+119
+00:07:30,200 --> 00:07:33,800
+não muito bom, né? Assim, a plataforma com ele consumiu 335W.
+
+120
+00:07:33,800 --> 00:07:35,280
+Pelo menos ele entregou a performance, né?
+
+121
+00:07:35,280 --> 00:07:40,320
+No Cinebench R24 no multi thread, aqui o 265K, de novo, atropelou todo mundo.
+
+122
+00:07:40,320 --> 00:07:45,000
+O 5800X3D, curiosamente, ele ficou empatado quase, ou pelo menos muito próximo do 9600X,
+
+123
+00:07:45,000 --> 00:07:48,600
+o que mostra que aquele negócio de "ai, mais cores e threads importa mais" e não é bem
+
+124
+00:07:48,600 --> 00:07:52,320
+por aí, porque a gente tem o IPC, ou seja, teve o aumento eh de uma geração para outra,
+
+125
+00:07:52,320 --> 00:07:57,920
+a gente tá falando já de duas gerações depois, ou até mais, né, depois do 5700, 5800X3D,
+
+126
+00:07:57,920 --> 00:08:01,680
+5700X3D também. E aqui um processador de oito cores e 16 threads que ficou basicamente
+
+127
+00:08:01,680 --> 00:08:04,960
+empatado com o de seis cores e 12 threads, então quantidade de cores e threads não é
+
+128
+00:08:04,960 --> 00:08:09,360
+tudo. De qualquer forma, aqui o 265K ficou muito à frente, né, no multi e no single
+
+129
+00:08:09,360 --> 00:08:14,320
+thread o 265K continua batendo também, então o Cinebench ele domina.
+
+130
+00:08:14,320 --> 00:08:18,040
+Quem diria, né, Intel ganhando no Cinebench, que era um lugar que só a AMD que ganhava.
+
+131
+00:08:18,040 --> 00:08:23,320
+Por outro lado, o 5800X3D, apesar de um single baixo, ele fica ali na casa dos 40, 45%
+
+132
+00:08:23,320 --> 00:08:27,880
+atrás dos processadores da nova geração, mas isso aqui é um benchmark sintético, ele,
+
+133
+00:08:27,880 --> 00:08:31,520
+obviamente, é para um software de renderização, mas vocês querem ver em jogos, né?
+
+134
+00:08:31,520 --> 00:08:35,599
+Pois é. Então vamos ver em games como é que rodou, porque no Alan Wake 2, rodando aqui
+
+135
+00:08:35,599 --> 00:08:41,440
+no preset baixo em 1080p, 5800X3D bateu em todo mundo, 160 de média e 116 de mínima.
+
+136
+00:08:41,440 --> 00:08:47,440
+E o mais próximo é o 9700X com 147 de média e 111 de mínima, o que significa uma vantagem
+
+137
+00:08:47,440 --> 00:08:51,720
+aí de uns 10% em relação aos processadores da geração anterior, é bastante coisa considerando
+
+138
+00:08:51,720 --> 00:08:55,320
+que ele é um processador mais antigo e rodando com memórias mais lentas.
+
+139
+00:08:55,320 --> 00:08:59,360
+Battlefield 6 é um jogo que não tinha no lançamento do 5800X3D, provavelmente a gente
+
+140
+00:08:59,360 --> 00:09:03,240
+devia estar no Battlefield 5, também conhecido como o último Battlefield ruim, não,
+
+141
+00:09:03,240 --> 00:09:04,520
+penúltimo Battlefield ruim, né?
+
+142
+00:09:04,520 --> 00:09:09,400
+E aqui o 9700X ele consegue entregar uma boa performance, 147 de média e 109 de mínima,
+
+143
+00:09:09,400 --> 00:09:13,880
+mas quem bate é o 5800X3D com 157 de média e 112 de mínima.
+
+144
+00:09:13,880 --> 00:09:18,560
+Não é quem entregou de fato a melhor performance, porque um jogo competitivo ele acaba
+
+145
+00:09:18,560 --> 00:09:22,920
+eh tirando o maior proveito de uma mínima mais estável, que é o caso do 265K, mas em
+
+146
+00:09:22,920 --> 00:09:27,040
+relação à performance todos ficaram muito próximos, oscilação ali na casa dos 10% também,
+
+147
+00:09:27,040 --> 00:09:30,480
+o que tá muito bom, ou seja, todo mundo vai entregar uma excelente performance com um
+
+148
+00:09:30,480 --> 00:09:34,440
+FPS bem alto. CS 2 é outro jogo que eu acho que não tinha também no lançamento, que
+
+149
+00:09:34,440 --> 00:09:36,560
+eu acho que era o Global Offensive ainda.
+
+150
+00:09:36,560 --> 00:09:40,440
+E aqui, curiosamente, o 5800X3D bate e bate forte em todo mundo.
+
+151
+00:09:40,440 --> 00:09:44,320
+A média ele empata com o 9700X que é um processador de oito cores e 16 threads da nova
+
+152
+00:09:44,320 --> 00:09:48,680
+geração que já seria por si só surpreendente, mas ele bate na mínima todo mundo por
+
+153
+00:09:48,680 --> 00:09:53,560
+uma boa margem. Então a gente tá falando de 25% mais ou menos ali na mínima de margem.
+
+154
+00:09:53,560 --> 00:09:55,760
+Então excelente performance do 5800X3D.
+
+155
+00:09:55,760 --> 00:09:57,520
+Todo mundo entrega uma boa performance aqui.
+
+156
+00:09:57,520 --> 00:10:00,000
+O 265K nem tanto, mas tá ali também.
+
+157
+00:10:00,000 --> 00:10:03,480
+Enquanto que o nosso amigo aqui entrega uma performance muito boa inclusive nas mínimas.
+
+158
+00:10:03,480 --> 00:10:05,760
+Cyberpunk 2077 não é competitivo.
+
+159
+00:10:05,760 --> 00:10:09,320
+Mas rodando aqui tudo no preset médio em Full HD sem ray tracing dá pra gente ter uma
+
+160
+00:10:09,320 --> 00:10:11,800
+noção do impacto de um empilhamento de cache 3D.
+
+161
+00:10:11,800 --> 00:10:16,480
+Olha só as mínimas do 5800X3D batendo e batendo muito os demais concorrentes, mas na
+
+162
+00:10:16,480 --> 00:10:20,400
+média também empurrou ali na casa dos 200 FPS enquanto todo mundo travou na casa dos
+
+163
+00:10:20,400 --> 00:10:23,440
+160 de média e 100, 105 na mínima.
+
+164
+00:10:23,440 --> 00:10:28,480
+Uma vantagem de 20 a 25% ali, o que é bastante coisa se comparado com as gerações anteriores.
+
+165
+00:10:28,480 --> 00:10:30,080
+E lembra que eu falei que tem a questão do GPU?
+
+166
+00:10:30,080 --> 00:10:32,320
+Então segura aí que a gente vai falar sobre ela daqui a pouco.
+
+167
+00:10:32,320 --> 00:10:35,680
+Aqui no Fortnite ele meio que escalou conforme era o esperado.
+
+168
+00:10:35,680 --> 00:10:39,360
+É, rodando no preset médio em 1080p o 5800X3D acaba ficando atrás.
+
+169
+00:10:39,360 --> 00:10:40,720
+Fala, mas não é como como esperado?
+
+170
+00:10:40,720 --> 00:10:42,200
+Não, como esperado por gerações, né?
+
+171
+00:10:42,200 --> 00:10:44,160
+Tipo, de geração ele ficou atrás das mais novas.
+
+172
+00:10:44,160 --> 00:10:48,120
+Ainda é uma excelente performance, tá 412 de média e 326 de mínima, mas é uma performance
+
+173
+00:10:48,120 --> 00:10:49,760
+mais baixa do que os concorrentes.
+
+174
+00:10:49,760 --> 00:10:54,040
+Com exceção do 265K que por algum motivo não desencanta nesse jogo, mas tem mínimas
+
+175
+00:10:54,040 --> 00:10:57,960
+melhores do que todo mundo. Então todo mundo aqui ganhou alguma estrelinha de alguma
+
+176
+00:10:57,960 --> 00:11:02,520
+coisa. Horizon Forbidden West que é um porte de console aí rodando no preset médio em
+
+177
+00:11:02,520 --> 00:11:07,720
+Full HD. 5800X3D teve a mesma performance do 265K na média, na mínima foi pior, assim
+
+178
+00:11:07,720 --> 00:11:10,000
+como todos os processadores da AMD acabaram perdendo pra ele.
+
+179
+00:11:10,000 --> 00:11:13,280
+E o 9600X curiosamente teve uma performance abaixo aqui, né?
+
+180
+00:11:13,280 --> 00:11:15,720
+159 de média e 107 de mínima.
+
+181
+00:11:15,720 --> 00:11:21,160
+Mas os concorrentes do 5800X3D ficam ali só 5, 10% mais à frente dele em relação à média
+
+182
+00:11:21,160 --> 00:11:23,040
+ou mínima. Então tá muito boa performance.
+
+183
+00:11:23,040 --> 00:11:26,000
+Indiana Jones and the Great Circle ele tá aqui porque ele é um jogo bem pesado, inclusive
+
+184
+00:11:26,000 --> 00:11:29,640
+ele é pesado pra GPU, mas a gente consegue ver até onde os processadores vão empurrar.
+
+185
+00:11:29,640 --> 00:11:30,760
+E aqui a A tem um caso curioso.
+
+186
+00:11:30,760 --> 00:11:34,840
+Ele tá rodando no preset médio em full HD, e apesar das médias ficarem muito próximas,
+
+187
+00:11:34,840 --> 00:11:40,320
+né, a oscilação é de uns 10, 12 FPS, a mínima do 5800X3D é melhor do que todo mundo
+
+188
+00:11:40,320 --> 00:11:44,960
+por boa margem. Então, mesmo em jogos que são limitados por GPU ou limitados pelo próprio
+
+189
+00:11:44,960 --> 00:11:49,560
+motor gráfico, você pode ganhar na estabilidade nesse caso aqui com o 3D V-Cache, que
+
+190
+00:11:49,560 --> 00:11:50,960
+eu acho que é a única coisa que tá fazendo diferença.
+
+191
+00:11:50,960 --> 00:11:53,440
+A gente comparar com os demais é a única coisa que justifica, né?
+
+192
+00:11:53,440 --> 00:11:58,160
+Nem o 265K que foi bem nos outros jogos foi bem aqui, ou pelo menos bem na mínima, igual
+
+193
+00:11:58,160 --> 00:12:02,280
+o 5800X3D. Starfield para todo o público que joga Starfield, na verdade é só porque
+
+194
+00:12:02,280 --> 00:12:05,880
+o motor gráfico é um dos poucos que a gente tem diferente aqui para testar, e aqui o
+
+195
+00:12:05,880 --> 00:12:11,000
+CPU faz diferença. O 5800X3D fez média de 117, mínima de 93 e bateu todos os processadores
+
+196
+00:12:11,000 --> 00:12:15,560
+da nova geração. A diferença ali na casa dos 10 a 20, 25% é bem grande, né?
+
+197
+00:12:15,560 --> 00:12:19,880
+O 9600X, de novo, teve uma performance meio abaixo ali, e o 9700X acabou escalando,
+
+198
+00:12:19,880 --> 00:12:23,280
+apesar de terem o mesmo, a mesma arquitetura, a gente conseguiu ver um ganho.
+
+199
+00:12:23,280 --> 00:12:28,320
+O 265K ficou pelo menos empatado ali praticamente com o 9700X, mas o 5800X3D é quem
+
+200
+00:12:28,320 --> 00:12:31,080
+vence. Star Wars Outlaws é um jogo bem pesado, né?
+
+201
+00:12:31,080 --> 00:12:35,480
+E aqui, utilizando os CPUs, a gente viu uma diferença razoável.
+
+202
+00:12:35,480 --> 00:12:38,360
+O processador da Intel é quem saiu na frente, mas comparado a todos os da AMD com a
+
+203
+00:12:38,360 --> 00:12:40,280
+geração anterior, eles estão muito próximos.
+
+204
+00:12:40,280 --> 00:12:45,800
+O 5800X3D teve, fez mínima ali de 62 FPS, o que pode significar que o jogo não faz um
+
+205
+00:12:45,800 --> 00:12:50,080
+aproveitamento tão bom do empilhamento de cache 3D, ou que os outros processadores AM4
+
+206
+00:12:50,080 --> 00:12:52,480
+tão ferrado nesse jogo e vão fazer mínimas bem piores.
+
+207
+00:12:52,480 --> 00:12:54,240
+Infelizmente, é a alternativa número B.
+
+208
+00:12:54,240 --> 00:12:57,760
+Todos conseguiram entregar uma boa média, inclusive com o 5800X3D ficando próximo da
+
+209
+00:12:57,760 --> 00:13:00,640
+média dos processadores da nova geração, perdendo só ali na mínima.
+
+210
+00:13:00,640 --> 00:13:05,120
+The Last of Us Part II, outro porte de console aí, o 265K aqui disparou na frente, por
+
+211
+00:13:05,120 --> 00:13:10,160
+algum motivo ele faz 177 de média e 137 de mínima, mas o 5800X3D entrega uma excelente
+
+212
+00:13:10,160 --> 00:13:13,839
+performance, inclusive se equiparando com os processadores da nova geração.
+
+213
+00:13:13,839 --> 00:13:17,360
+A média de consumo do sistema rodando com esses processadores é o sistema todo, não
+
+214
+00:13:17,360 --> 00:13:20,960
+é só o processador, ficou ali na casa dos 470, 480 de consumo.
+
+215
+00:13:20,960 --> 00:13:24,360
+Existe uma diferença, mas ela é ínfima, então o sistema com qualquer um dos processadores
+
+216
+00:13:24,360 --> 00:13:26,080
+vai consumir mais mais menos a mesma coisa.
+
+217
+00:13:26,080 --> 00:13:29,880
+Em relação à temperatura, o 5800X3D ele é um pouco mais esquentado, né?
+
+218
+00:13:29,880 --> 00:13:33,520
+Ele é de uma geração anterior, é a primeira geração do empilhamento de cache 3D, então
+
+219
+00:13:33,520 --> 00:13:37,240
+o cache ainda fica ali em cima, não fica colado no substrato, enfim, tem várias questões
+
+220
+00:13:37,240 --> 00:13:41,320
+técnicas e ele é um pouco mais esquentado do que os processadores mais novos, até por
+
+221
+00:13:41,320 --> 00:13:43,480
+conta de questões de TDP e tudo mais.
+
+222
+00:13:43,480 --> 00:13:48,000
+Mas essa construção do empilhamento de cache que mudou no 9800X3D, por exemplo, ajudou
+
+223
+00:13:48,000 --> 00:13:51,000
+bastante os processadores com empilhamento de cache 3D.
+
+224
+00:13:51,000 --> 00:13:54,200
+Aqui a gente usou o mesmo water cooler, então significa que você vai ter uma temperatura
+
+225
+00:13:54,200 --> 00:13:56,800
+final um pouco maior. Não muito, mas um pouco maior.
+
+226
+00:13:56,800 --> 00:13:59,960
+Então cuidado aí na hora de comprar o cooler, lembrando que nenhum deles aqui vem com
+
+227
+00:13:59,960 --> 00:14:03,640
+cooler box. Entendeu? Mas lembra que eu falei para vocês a questão da placa de vídeo?
+
+228
+00:14:03,640 --> 00:14:07,200
+E sim, eu testei com a 5090. Eu tenho fé que um dia a gente vai ter uma placa com performance
+
+229
+00:14:07,200 --> 00:14:11,720
+de 5090, só que custando o que custa uma 5060, por exemplo, nas gerações futuras e aí
+
+230
+00:14:11,720 --> 00:14:14,520
+a gente vai ver como que esses processadores vão empurrar outras placas também.
+
+231
+00:14:14,520 --> 00:14:18,160
+Quando você sobe o preset, a qualidade gráfica do jogo, é claro que você acaba jogando
+
+232
+00:14:18,160 --> 00:14:19,520
+o peso também no processador.
+
+233
+00:14:19,520 --> 00:14:22,520
+Então não adianta acreditar que falar: "Ai, nossa, então quer dizer que vai rodar com
+
+234
+00:14:22,520 --> 00:14:26,480
+esse FPS?" Não. Se você mudou a qualidade gráfica, também vai pesar um pouco no CPU.
+
+235
+00:14:26,480 --> 00:14:29,880
+Dito isso, o que é interessante aqui é que os processadores tiveram uma média muito
+
+236
+00:14:29,880 --> 00:14:31,360
+próxima, a mínima muito próxima.
+
+237
+00:14:31,360 --> 00:14:35,040
+A diferença entre eles ali oscilou entre 4 ou 6%.
+
+238
+00:14:35,040 --> 00:14:39,920
+E isso é bom, mostra que, primeiro, o 5800X3D envelheceu muito bem, então quem fez a
+
+239
+00:14:39,920 --> 00:14:43,200
+compra fez uma excelente compra, porque o processador consegue entregar performance
+
+240
+00:14:43,200 --> 00:14:47,960
+da nova geração, empurrar inclusive uma 5090, porque se isso aqui em Full HD está dando,
+
+241
+00:14:47,960 --> 00:14:50,240
+ele tem margem para empurrar resoluções mais altas.
+
+242
+00:14:50,240 --> 00:14:53,480
+É claro que, por exemplo, no Star Wars Outlaws, onde ele está perto dos 60 na mínima,
+
+243
+00:14:53,480 --> 00:14:56,200
+talvez ele dê uma dê uma deslizada.
+
+244
+00:14:56,200 --> 00:14:59,000
+E é por isso que é legal a gente ver nesse teste para ver qual que é a margem que ele
+
+245
+00:14:59,000 --> 00:15:03,839
+tem para quando você perder com qualidade gráfica e com maior eh processamento necessário.
+
+246
+00:15:03,839 --> 00:15:06,640
+Mas não é exatamente isso o ponto que eu quero reforçar para vocês.
+
+247
+00:15:06,640 --> 00:15:10,800
+Porque assim, é meio óbvio que quem comprou o 5800X3D ou quem puder comprar o 5800X3D
+
+248
+00:15:10,800 --> 00:15:14,960
+fez um excelente negócio. A questão toda é a disponibilidade e preço desse produto.
+
+249
+00:15:14,960 --> 00:15:19,000
+Se não tiver e não der para comprar e se você quiser esta performance, você fala assim:
+
+250
+00:15:19,000 --> 00:15:20,920
+"Não, eu quero essa performance que eu vi aqui.
+
+251
+00:15:20,920 --> 00:15:24,480
+Eu não quero menos, eu não quero um 5700X, eu não quero um 5600, eu não quero nada,
+
+252
+00:15:24,480 --> 00:15:29,040
+eu quero essa performance, que é a melhor possível com memórias DDR4 na plataforma M4.
+
+253
+00:15:29,040 --> 00:15:33,000
+Bom, aí você vai ter que esperar a AMD lançar outro processador, vai ter que ter volume
+
+254
+00:15:33,000 --> 00:15:36,760
+disso aqui ou de repente ter um 5700X3D que fica muito próximo, ou você vai ter que
+
+255
+00:15:36,760 --> 00:15:40,760
+partir para nova geração e sim, eu sei, o preço das memórias DDR5 tá muito caro, mas
+
+256
+00:15:40,760 --> 00:15:44,400
+de novo, desde o começo o preço das memórias DDR5 nunca foram tão completos.
+
+257
+00:15:44,400 --> 00:15:47,720
+Eu vou pedir para vocês darem uma ajudada aí nos comentários e colocar o preço da plataforma.
+
+258
+00:15:47,720 --> 00:15:53,120
+Compara aí se você for montar com plataforma M4 com 5800X3D da vida e montar com um
+
+259
+00:15:53,120 --> 00:15:58,220
+processador AM5 ou LGA 18. Isso.
+
+260
+00:15:58,960 --> 00:16:01,680
+Qual seria o custo final e qual que compensaria?
+
+261
+00:16:01,680 --> 00:16:04,120
+Porque em performance vocês já viram, é basicamente a mesma.
+
+262
+00:16:04,120 --> 00:16:07,520
+E a questão da GPU é, quando você colocar sua placa de vídeo, essa performance vai ficar
+
+263
+00:16:07,520 --> 00:16:11,960
+nivelada, essa diferença de 8, 10% ela praticamente não vai existir ou você não vai
+
+264
+00:16:11,960 --> 00:16:15,840
+perceber, a não ser que você vai jogar competitivo onde a GPU não limite, mas se você
+
+265
+00:16:15,840 --> 00:16:19,160
+tá procurando um CPU para empurrar a sua plataforma, para acompanhar a sua placa de
+
+266
+00:16:19,160 --> 00:16:21,360
+vídeo, qualquer um desses processadores vai conseguir.
+
+267
+00:16:21,360 --> 00:16:25,240
+Por isso que eu pergunto, se você for montar do zero agora, você vai montar AM5 que
+
+268
+00:16:25,240 --> 00:16:28,600
+vai ter mais 10 anos de longevidade aí, provavelmente, pelo tanto que a gente teve com
+
+269
+00:16:28,600 --> 00:16:32,520
+a M4 e depois pensar em fazer upgrade, vai pegar o da Intel que entrega uma boa performance
+
+270
+00:16:32,520 --> 00:16:35,160
+agora e vamos deixar para lá, né, porque você vai precisar fazer upgrade de plataforma
+
+271
+00:16:35,160 --> 00:16:38,880
+depois, mas consegue entregar um bom custo-benefício, ou um 5800X3D custando o que ele
+
+272
+00:16:38,880 --> 00:16:43,000
+custar. Porque aí o preço da memória acaba morrendo, porque esse processador por vezes
+
+273
+00:16:43,000 --> 00:16:44,839
+ele tá custando muito mais caro do que esses.
+
+274
+00:16:44,839 --> 00:16:48,480
+A última vez que eu vi disponível ele tava quase o dobro do preço ou mais do que o dobro
+
+275
+00:16:48,480 --> 00:16:51,760
+do preço de um 9600X que entrega a mesma performance.
+
+276
+00:16:51,760 --> 00:16:55,000
+Ai, mas o preço da memória. >> De novo esse papo.
+
+277
+00:16:55,000 --> 00:16:58,280
+>> Mas será que não é o suficiente para você compensar e conseguir pegar um kit de memória
+
+278
+00:16:58,280 --> 00:17:01,920
+DDR5? Essa resposta vai variar muito do tempo, por isso que eu quero a participação
+
+279
+00:17:01,920 --> 00:17:05,760
+de vocês. A parte mais interessante é que o que virou uma prova de conceito da AMD,
+
+280
+00:17:05,760 --> 00:17:09,199
+que eles queriam só testar, provavelmente, né, vamos ver se nós fizéssemos negocinho
+
+281
+00:17:09,199 --> 00:17:13,319
+se vai ser bom, acabou se provando ser um grande desafio para a própria AMD, porque
+
+282
+00:17:13,319 --> 00:17:15,459
+esse carinha aqui
+
+283
+00:17:16,800 --> 00:17:18,560
+Esse aqui dói, dói mais para cair.
+
+284
+00:17:18,560 --> 00:17:21,439
+Esse carinha aqui basicamente tá dando trabalho para a própria AMD.
+
+285
+00:17:21,439 --> 00:17:22,920
+Eles criaram uma concorrência interna.
+
+286
+00:17:22,920 --> 00:17:26,720
+Isso pode explicar a falta de disponibilidade desse processador.
+
+287
+00:17:26,720 --> 00:17:30,000
+Porque se eles lançarem em maior quantidade, principalmente com o preço de memória tão
+
+288
+00:17:30,000 --> 00:17:34,360
+alto, quem quiser um processador gamer ou entusiasta, pouco vai se importar em comprar
+
+289
+00:17:34,360 --> 00:17:38,880
+um processador DDR5. É claro, tem questão da longevidade e tudo mais, aplicações profissionais
+
+290
+00:17:38,880 --> 00:17:43,180
+e tal, mas vocês viram que o 5800X3D, mesmo para cenários que supostamente
+
+291
+00:17:43,360 --> 00:17:44,880
+ele não ia bem, ele acaba indo bem.
+
+292
+00:17:44,880 --> 00:17:49,320
+>> Caramba. >> Isso pode explicar porque que não tem tanto 5500X3D, nem 5800X3D, nem
+
+293
+00:17:49,320 --> 00:17:53,200
+5700X3D, nem nada X3D para a gente na plataforma AM4.
+
+294
+00:17:53,200 --> 00:17:54,480
+Eu não preciso nem falar, né?
+
+295
+00:17:54,480 --> 00:17:58,320
+Aliás, o 250K Plus é um processador que é um excelente custo-benefício, mas ainda esbarra
+
+296
+00:17:58,320 --> 00:18:00,320
+na mesma questão das memórias DDR5.
+
+297
+00:18:00,320 --> 00:18:02,280
+E você, compraria DDR5 ou DDR4?
+
+298
+00:18:02,280 --> 00:18:03,240
+Qual que foi o cenário que você escolheu?
+
+299
+00:18:03,240 --> 00:18:05,760
+Você comprou um 5800X3D? Você quer comprar?
+
+300
+00:18:05,760 --> 00:18:08,080
+Quanto que você pagaria? Quanto que você quer pagar quanto nesse aqui?
+
+301
+00:18:08,080 --> 00:18:10,760
+Deixa aí nos comentários, aproveita, deixa o like, se inscreve no canal e clica no sininho
+
+302
+00:18:10,760 --> 00:18:12,120
+para receber notificações de novos vídeos.
+
+303
+00:18:12,120 --> 00:18:15,920
+Vai ter comparativo aqui de todos os processadores X3D, todas as gerações, pelo menos,
+
+304
+00:18:15,920 --> 00:18:19,480
+né? Da primeira, segunda e terceira geração de empilhamento [música] de cache 3D para
+
+305
+00:18:19,480 --> 00:18:22,080
+ver como é que envelheceu esses processadores.
+
+306
+00:18:22,080 --> 00:18:23,960
+Quer ver mais? Se inscreve aí no canal.
+
+307
+00:18:23,960 --> 00:18:25,840
+Vou ficando por aqui, valeu, falou.
+
+308
+00:18:25,840 --> 00:18:27,540
+E até a próxima.
+
+309
+00:18:29,000 --> 00:18:30,640
+Mas que espanco, né, meu Deus?
+
+310
+00:18:30,640 --> 00:18:35,620
+Pior que é dependendo do cenário, eles até que
+
+311
+00:18:39,080 --> 00:18:41,420
+Baixa o preço dessas memórias.
+
+312
+00:18:42,240 --> 00:18:44,520
+Tem um probleminha, não tem jeito, velho.
+
+313
+00:18:44,520 --> 00:18:46,920
+Não posso nem mostrar as ideias idiotas.
+
+314
+00:18:46,920 --> 00:18:48,420
+Puts.
+
