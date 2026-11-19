@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-10 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-11 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -298,6 +298,10 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
   Single towers sit about 58-60°C over ambient at 123 W (videos 84, 88, 90), roughly 98-100°C in a 40°C room, past AM5's 95°C limit (inference); a 7500F/7600 at 88 W stays below that, but a dual tower keeps the margin.
 - **Hardware Busters Cooler Bench (sheet 08, 24 air coolers, Ryzen 9 7900X at 176-205 W, 25°C chamber):** every air cooler ends at 92.0-95.3°C and 5,049-5,205 MHz, a 3% clock spread, because AM5 boosts to its temperature limit. The Phantom Spirit 120 SE is not in it.
   Tested relatives: Thermalright Peerless Assassin 140 Black (S tier, 99.48% of the reference, 32.7 dBA, US$42.39), ARCTIC Freezer 36 (B tier, 95.79%, 30.5 dBA, US$30.54), DeepCool AK400 (A tier). At 88 W (video 34) the 7600 sits far below that load, which agrees with "the cooler does not change FPS" (video 07; inference).
+- **Hardware Busters bench at real-use noise (sheet 11, 7900X, 25°C):** at 25 dBA the Peerless Assassin 140 Black reaches 102.49% of the FSP MP7 (fourth of 24), the ARCTIC Freezer 36 Black 99.00% (ninth), the Cooler Master Hyper 212 3DHP Black 97.85% and its ARGB version 94.24%; at 30 dBA 103.50%, 98.95% and no result for the Hyper 212 3DHP, which cannot get that loud.
+  Every air cooler ends at 93.4-95.3°C and within a 3.5% clock spread at 25 dBA.
+  The Phantom Spirit 120 SE, the Phantom Spirit 120 EVO and the Peerless Assassin 120 have no Hardware Busters review and no Cybenetics report (50 reports checked, sheet 11).
+  **Disagreement on the Freezer 36 on AMD:** within 1% of the FSP MP7 on Hardware Busters' 7900X (sheet 11) vs "struggles" on a 7600X (video 08) and "fell behind on the 200 W AMD bench" (video 84).
 - **40°C ambient:** CPU temperature rises with ambient (GN reports "over ambient", video 05). That adds about 15-18°C to lab numbers and erases the box cooler's margin.
   The box cooler (Wraith Stealth) figures are general knowledge, not from the videos.
 
@@ -481,7 +485,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
   Available: **Montech XR** (R$ 359.99), which GN placed behind the 207 among sub-US$100 cases without numbers (video 92); Fractal Design North (R$ 1,599.99), GN's best overall (video 92); Montech X5 (R$ 399.99) and Lancool 217 (R$ 999.99) have no thermal test here.
   Pick the Montech XR for value and the North when the budget allows, since in a 40°C room case airflow passes straight to the parts (video 87); buy the 207 if it returns near R$ 620.
 - **TechPowerUp case bench (sheet 10, gaming test, i5-12600K + RTX 4080/4070, normalized to a 20°C room):** Montech XR 62.2°C CPU / 78.5°C GPU / 47.2 dBA; Lancool 207 49.1 / 70.6 / 44.5; Montech Air 903 Max 51.2 / 71.2 / 45.6; Air 903 Base 51.7 / 73.1 / 46.5; Montech X5 47.6 / 70.0 / 51.7; Cooler Master MasterBox 600 48.1 / 70.1 / 46.3.
-  This closes "Montech XR thermals": it sits in the bottom third of about a hundred cases, 13.1°C (CPU) and 7.9°C (GPU) behind the Lancool 207, which agrees with GN placing it behind the 207 (video 92).
+  This closes "Montech XR thermals": it sits in the bottom third of TechPowerUp's chart, 13.1°C (CPU) and 7.9°C (GPU) behind the Lancool 207, which agrees with GN placing it behind the 207 (video 92).
   The X5 is the coolest finalist but the loudest at 51.7 dBA under its own fan curve; the Air 903 Max is within 1.5°C / 0.6°C of the 207 at 1.1 dBA more.
   In a 40°C room these become about 82°C CPU and 98°C GPU probe readings in the XR vs about 71°C and 91°C in the Air 903 Max (inference: +20°C on TechPowerUp's 20°C baseline, video 87).
 - Antec C8 ARGB (US$150; about US$100 without fans): excellent GPU, weak CPU in its stock layout. Fractal North / North XL: best overall, price cut by the captions. Avoid the Corsair 6500D/6500X (US$200, later about US$150), worse than the C8 (video 92).
@@ -520,7 +524,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [x] Brazilian SSD prices for the sheet 01 picks: sheet 02 (2026-11-19).
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
 - [ ] Power supply bench tests for the cheaper 750 W units in sheet 05: Thermalright SG-750S has no data at all; be quiet! System Power 11 U 750W only through its 550 W sibling (sheet 07); Cooler Master MWE Gold 750 V3 has Cybenetics data (sheet 06) and an 850 W sibling hot-box test (sheet 07), but no test of its own at 45°C.
-- [ ] Cooler: Thermalright Phantom Spirit 120 SE has no Hardware Busters / Cybenetics test (sheet 08); Brazilian prices for the Peerless Assassin 140 Black and ARCTIC Freezer 36, both tested there, are unchecked.
+- [ ] Cooler: Thermalright Phantom Spirit 120 SE has no Hardware Busters review or Cybenetics report (sheets 08, 11); a noise-normalized test of the Phantom Spirit 120 SE vs the ARCTIC Freezer 36 on an AM5 CPU near 88 W would settle whether the R$ 160 cheaper Freezer 36 is enough (videos 08, 84 and sheet 11 disagree).
 - [ ] Pichau Cluster 750W at high ambient: no hot-box test exists (TecLab 24°C, Cybenetics 28-32°C plus OPP at 41.9°C); a Tom's Hardware-style 45°C run would settle it.
 - [ ] Montech Titan PLA 750W: the best hot-box result here (sheet 07), sold out in Brazil on 2026-11-19; recheck stock and price.
 - [ ] XPG Kyber KYBER750G-BKCTW: confirm whether it is the first Kyber (85°C Teapo bulk cap) or the Kyber II (sheet 06).
