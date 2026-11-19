@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-11 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-12 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -36,14 +36,14 @@ Brazilian prices: meupc.net PIX prices on 2026-11-19 (sheet 02).
 |---|---|---|
 | CPU | **Ryzen 5 7600** (AM5, R$ 999.99); the 7500F is not on meupc.net | Ryzen 5 9600X (R$ 1,111.00, 11% more, inside video 19's rule) only with the non-ASRock board below; AM4 Ryzen 7 5700X3D (R$ 2,471.00) saves only about R$ 500 now (see "AM4 vs AM5 in Brazil") |
 | GPU | **Radeon RX 9070 GRE 12GB**, Gigabyte Gaming OC (R$ 4,799.99) | RX 9060 XT 16GB (Asus Prime OC R$ 3,899.99 on promotion, sheet 04; R$ 3,999.99 otherwise) to save; RX 9070 XT (R$ 6,299.99) if the Gigabyte GRE sells out. Not the Arc B580 (see GPU section) |
-| Cooler | **Thermalright Phantom Spirit 120 SE** (R$ 400.37) | Peerless Assassin 120 Black (R$ 512.13) only if it drops below the SE (video 84) |
+| Cooler | **Thermalright Phantom Spirit 120 SE** (R$ 400.37); kept on 2026-11-19 (sheets 11, 12) | ARCTIC Freezer 36 (R$ 239.99) to save R$ 160, tested on Hardware Busters but weak on AMD in videos 08 and 84; Peerless Assassin 120 Black (R$ 512.13) only if it drops below the SE (video 84) |
 | Motherboard | **ASRock B850M Pro-A** (mATX, R$ 899.99); the ATX B850 Pro-A is not on meupc.net | ASRock B850M Pro RS (R$ 1,418.86) for its larger VRM heatsinks; ASRock B850M Steel Legend WiFi (R$ 1,748.90) for Wi-Fi in place of the B850M Riptide WiFi (video 14); **Gigabyte B850M Gaming X WiFi6E** (R$ 1,378.89) for a Ryzen 9000 or X3D (videos 14, 27, 78) |
 | Memory | **32GB (2x16) DDR5-5200 CL40**, Corsair Vengeance CMK32GX5M2B5200C40 (R$ 4,190.00), chosen by the user for value | Corsair Vengeance DDR5-6000 CL36 (R$ 4,655.00, R$ 465 more) for 1440p high refresh or an X3D; DDR5-6000 CL30 (R$ 5,499.99) costs R$ 1,310 more. Cost of 5200: about 0-12% depending on how CPU-bound the game is (videos 145, 147; see Memory) |
 | SSD | **Lexar NM790 1TB** (LNM790X001T-RNNNG, R$ 1,299.99), sheet 01 "performance" tier | ADATA Legend 900 1TB (R$ 1,339.99); Kingston KC3000 2TB (R$ 2,999.99) for 2TB. Avoid QLC and variant-lottery models (sheet 01) |
 | Power supply | **Pichau Cluster 750W** (R$ 445.99; Gold, ATX 3.x, lowest hotspot of the 650-850 W units TecLab tested; 1-year warranty at review) (video 97) | Cooler Master MWE Gold 750 V3 (R$ 369.99 on sale, 5-year warranty, quieter but 65.5 mV ripple; sheets 05, 06); Gamemax GX700 (R$ 379.99, video 112); Rise Mode Zeus 650 (R$ 354.90, video 106); avoid XPG Kyber 750 (85°C bulk cap, sheet 06), Montech AP650, Corsair CV650, Gigabyte P650B (videos 129, 117, 120) |
-| Case | **Montech XR** (R$ 359.99); the Lancool 207 has no store price (last R$ 619.89 PIX on 2026-10-25) | Fractal Design North (R$ 1,599.99), GN's best overall case; buy the Lancool 207 if it returns near its last price (video 92) |
+| Case | **Montech Air 903 Max** (R$ 499.99, sheet 12); changed from the Montech XR on 2026-11-19 (sheet 10) | Montech X5 (R$ 399.99) if noise matters less; Cooler Master MasterBox 600 (R$ 639.99); buy the Lancool 207 if it returns near its last price, R$ 619.89 (video 92; sheets 10, 12) |
 
-**Total (PIX, 2026-11-19, sheet 02):** shared parts R$ 8,596.32; with the RX 9070 GRE **R$ 13,396.31**, with the RX 9060 XT 16GB R$ 12,496.31 on the sheet 04 promotion (R$ 12,596.31 at R$ 3,999.99), with the RX 9070 XT R$ 14,896.31.
+**Total (PIX, 2026-11-19, sheets 02, 12):** shared parts R$ 8,736.32; with the RX 9070 GRE **R$ 13,536.31**, with the RX 9060 XT 16GB R$ 12,636.31 on the sheet 04 promotion (R$ 12,736.31 at R$ 3,999.99), with the RX 9070 XT R$ 15,036.31.
 
 ## Evidence by decision
 
@@ -302,6 +302,10 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
   Every air cooler ends at 93.4-95.3°C and within a 3.5% clock spread at 25 dBA.
   The Phantom Spirit 120 SE, the Phantom Spirit 120 EVO and the Peerless Assassin 120 have no Hardware Busters review and no Cybenetics report (50 reports checked, sheet 11).
   **Disagreement on the Freezer 36 on AMD:** within 1% of the FSP MP7 on Hardware Busters' 7900X (sheet 11) vs "struggles" on a 7600X (video 08) and "fell behind on the 200 W AMD bench" (video 84).
+- **Decision (2026-11-19): keep the Phantom Spirit 120 SE (R$ 400.37, sheet 12).** The best written data (sheet 11) still does not cover it.
+  The cheaper tested coolers in Brazil are the ARCTIC Freezer 36 (R$ 239.99, 99.00% at 25 dBA) and the Cooler Master Hyper 212 3DHP (R$ 189.99, 94.24-97.85% at 25 dBA by version, unclear which one meupc.net lists); the Peerless Assassin 140 Black is not sold on meupc.net.
+  The Freezer 36 meets the "tested and cheaper" bar on Hardware Busters, but two videos that test it next to the Phantom Spirit place it behind on AMD (videos 08, 84), while no video places anything ahead of the Phantom Spirit (videos 04, 07, 08); with the sources split, the R$ 160 saving does not outweigh the direct evidence for the current part.
+  The Phantom Spirit is 154 mm tall (sheet 12), under every case finalist's limit (165-180 mm, sheet 10).
 - **40°C ambient:** CPU temperature rises with ambient (GN reports "over ambient", video 05). That adds about 15-18°C to lab numbers and erases the box cooler's margin.
   The box cooler (Wraith Stealth) figures are general knowledge, not from the videos.
 
@@ -479,15 +483,18 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 
 ### Case and airflow
 
-- **Pick: Lian Li Lancool 207** (US$80, 2x140 front and 2x120 bottom intake under the GPU). At full fan speed it ties the Antec Flux Pro: CPU 38°C / P-cores 42°C, GPU 38.2°C, GPU memory 41°C over ambient, VRM 21°C and RAM 17°C, the best GN has measured. At equal noise (27 dBA at 1 m) the Flux Pro wins; the 207 reads CPU 41 / 45°C there (video 92).
+- **Best tested: Lian Li Lancool 207**, the pick wherever it is sold (US$80, 2x140 front and 2x120 bottom intake under the GPU). At full fan speed it ties the Antec Flux Pro: CPU 38°C / P-cores 42°C, GPU 38.2°C, GPU memory 41°C over ambient, VRM 21°C and RAM 17°C, the best GN has measured. At equal noise (27 dBA at 1 m) the Flux Pro wins; the 207 reads CPU 41 / 45°C there (video 92).
   Weak points: the tool-less side panel closes only with tidy cables, and the PSU has little clearance above the desk (video 92).
 - **Brazil, 2026-11-19 (sheet 02):** the Lancool 207 has no store price on meupc.net (last lowest R$ 619.89 PIX at KaBuM! on 2026-10-25); the Antec C8, Flux Pro and Phanteks XT Pro have none either.
   Available: **Montech XR** (R$ 359.99), which GN placed behind the 207 among sub-US$100 cases without numbers (video 92); Fractal Design North (R$ 1,599.99), GN's best overall (video 92); Montech X5 (R$ 399.99) and Lancool 217 (R$ 999.99) have no thermal test here.
-  Pick the Montech XR for value and the North when the budget allows, since in a 40°C room case airflow passes straight to the parts (video 87); buy the 207 if it returns near R$ 620.
+  Superseded on 2026-11-19 by the TechPowerUp data below: the Montech XR is no longer the pick.
 - **TechPowerUp case bench (sheet 10, gaming test, i5-12600K + RTX 4080/4070, normalized to a 20°C room):** Montech XR 62.2°C CPU / 78.5°C GPU / 47.2 dBA; Lancool 207 49.1 / 70.6 / 44.5; Montech Air 903 Max 51.2 / 71.2 / 45.6; Air 903 Base 51.7 / 73.1 / 46.5; Montech X5 47.6 / 70.0 / 51.7; Cooler Master MasterBox 600 48.1 / 70.1 / 46.3.
   This closes "Montech XR thermals": it sits in the bottom third of TechPowerUp's chart, 13.1°C (CPU) and 7.9°C (GPU) behind the Lancool 207, which agrees with GN placing it behind the 207 (video 92).
   The X5 is the coolest finalist but the loudest at 51.7 dBA under its own fan curve; the Air 903 Max is within 1.5°C / 0.6°C of the 207 at 1.1 dBA more.
   In a 40°C room these become about 82°C CPU and 98°C GPU probe readings in the XR vs about 71°C and 91°C in the Air 903 Max (inference: +20°C on TechPowerUp's 20°C baseline, video 87).
+- **Decision (2026-11-19): Montech Air 903 Max, R$ 499.99 PIX (sheet 12).** R$ 140 over the XR buys 11.0°C (CPU) and 7.3°C (GPU) less and 1.6 dBA less noise; it takes a 180 mm cooler, a 400 mm GPU and mATX boards (sheet 10).
+  The Montech X5 (R$ 399.99) runs 3.6°C / 1.2°C cooler than the Air 903 Max but 6.1 dBA louder on its own curve; with noise a stated priority, the Air 903 Max wins (inference: no equal-noise test exists).
+  The MasterBox 600 (R$ 639.99) is 3.1°C / 1.1°C cooler for R$ 140 more and 0.7 dBA louder. The Lancool 207 (49.1 / 70.6°C, 44.5 dBA) stays the best tested case but has no store price.
 - Antec C8 ARGB (US$150; about US$100 without fans): excellent GPU, weak CPU in its stock layout. Fractal North / North XL: best overall, price cut by the captions. Avoid the Corsair 6500D/6500X (US$200, later about US$150), worse than the C8 (video 92).
 - 2025 previews without thermal tests: Montech X5 ATX (US$70-75, 3x140 + 1x120), Montech X5M mATX (US$60, 4x120), Phanteks G37A (US$60, 3x120), Lian Li Lancool 4 (US$130, 6 fans), Thermalright TRM10 and Lian Li Vector 100 Mini (US$45, no fans); pre-tariff target prices (video 89). GN says a new case at US$60 or less loses to a used one (video 92).
 - **Airflow rules:** mesh front plus bottom intake over a ventilated shroud wins GN's tests (video 92). Aim for neutral to slightly positive pressure, with intake fans spinning faster than exhaust; check with incense smoke at the panel gaps (video 87).
@@ -501,7 +508,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 ## Open items
 
 - [x] Brazilian prices: collected from meupc.net on 2026-11-19 (sheet 02); re-check before buying, since they change daily.
-- [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, 7800X3D (not searched), ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Arc B570 (not searched); check KaBuM!, Pichau, Terabyte or AliExpress directly.
+- [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, 7800X3D (not searched), ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Thermalright Peerless Assassin 140 Black (not found, sheet 12), Arc B570 (not searched); check KaBuM!, Pichau, Terabyte or AliExpress directly.
 - [x] Compare total AM5 cost with AM4 in Brazil: AM4 is R$ 495 cheaper than the AM5 pick with DDR5-5200 on 2026-11-19 (sheet 02); see "AM4 vs AM5 in Brazil". B550 VRM data is from 2020 (videos 25, 26).
 - [x] Memory speed on non-X3D Zen 4: videos 145-149 (0.4-12% from DDR5-5200 to 6000 CL30, by how CPU-bound the test is).
 - [ ] Memory: DDR5-5200 CL40 vs DDR5-6000 CL36 spoken on a Ryzen 5 7600/7500F with a mid-range GPU at 1080p/1440p; and whether the Corsair 5200 CL40 kit runs 6000 by hand.
@@ -537,4 +544,5 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Cases at equal noise: TechPowerUp runs each case on its own fan curve; a noise-normalized test of the Montech X5 vs Air 903 Max would show whether the X5's 3.6°C CPU lead survives at 45 dBA.
 - [ ] MaxMyBuild (sheet 09): the origin of its Ryzen 5 7600 and 7500F scores, and why its 1080p GPU scores sit 9-10 points above Tom's 1080p Ultra; ask the site or find the Tom's table version it used.
 - [ ] RX 9070 GRE vs RX 9060 XT 16GB gap: TechPowerUp +31-35%, Tom's +23-29%, MaxMyBuild +18-24% (sheets 03, 09); a third full-suite review at 1080p would settle whether the GRE still wins per R$ at 1080p.
+- [ ] Cooler Master Hyper 212 3DHP on meupc.net (MAY-T2HP-217PA-R1, R$ 189.99): confirm whether it is the "Black" (97.85% at 25 dBA) or the "Black ARGB" (94.24%) that Hardware Busters tested (sheets 11, 12).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).
