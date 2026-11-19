@@ -33,24 +33,35 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 ## Workflow for a spreadsheet or other non-video source
 
 1. **Capture** the data into `sources/sheets/YYYYMMDD_slug/` as TSV, one file per tab. A sheet behind a Google login opens in the user's Chrome through the `browser-use` skill; read `htmlview/sheet?gid=<gid>` from the page, since `export?format=csv` fails on CORS. Decode meaning carried by cell colour into a column.
-   Written reviews and store prices follow the same path when no video covers a topic. The user named TechPowerUp, Gamers Nexus articles, the Cybenetics fan and PSU databases, Tom's Hardware and Hardware Busters.
-   TechPowerUp pages download with `curl`, and their charts are PNGs under `tpucdn.com/review/<slug>/images/`, which you read as images.
-   Tom's Hardware PSU reviews add a ~45°C hot-box test, the closest lab match to the user's room (sheet 07). Pages download with `curl`; charts are PNGs under `cdn.mos.cms.futurecdn.net/<id>.png`; the review index is `tomshardware.com/pc-components/power-supplies/reviews`.
-   Hardware Busters (`hwbusters.com`, the Cybenetics author's site) has PSU and cooler reviews, and its Cooler Bench in "Best Cooler Picks" ranks every air cooler on one Ryzen 9 7900X (sheet 08). `curl` fails its TLS handshake on this machine, so read it in Chrome and fetch chart images from the page.
-   Cybenetics (`cybenetics.com/index.php?option=psu-performance-database`) and the stores (Terabyte, Pichau, KaBuM!) return HTTP 403 to `curl`, so read them in Chrome. In the Cybenetics database, type into the "Brand or model" box (`.ppt-search input`); each report under `/evaluations/psus/<id>/` has a 115V/230V toggle, so record both (sheet 06).
+   Written reviews and store prices follow the same path; pick and read them as in **Written sources** below.
    Save the read values as TSV, never guessed ones.
 2. **Write the note** `sheets/NN-slug.md`, NN sequential: source, update date, author and affiliate disclosure, legend, every row in tables, relevance to the build.
 3. **Update** `sheets/README.md`, the analysis (cite `(sheet NN)`), the root README builds and Open items, then commit, as for a video.
+
+## Written sources
+
+Search these when no video note answers a decision, before naming the topic to the user (Evidence rules).
+Record what you find as a sheet, as in the workflow above.
+
+| Source | Covers | Access |
+|---|---|---|
+| TechPowerUp (`techpowerup.com/review/`) | GPU reviews: FPS per game, temperatures, noise, power (sheet 03) | `curl`; chart PNGs under `tpucdn.com/review/<slug>/images/`, read as images |
+| Tom's Hardware (`tomshardware.com/pc-components/power-supplies/reviews`) | PSU reviews with a ~45°C hot-box test, the closest lab match to the user's room (sheet 07) | `curl`; chart PNGs under `cdn.mos.cms.futurecdn.net/<id>.png` |
+| Hardware Busters (`hwbusters.com`, by the Cybenetics author) | PSU and cooler reviews; "Best Cooler Picks" holds the Cooler Bench, every air cooler on one Ryzen 9 7900X, plus a tier list (sheet 08); "Best PSU Picks" not read yet | Chrome only (`curl` fails the TLS handshake); fetch chart images from the page |
+| Cybenetics PSU database (`cybenetics.com/index.php?option=psu-performance-database`) | Efficiency, noise, ripple, hold-up, OPP hot and cold, parts list per PSU (sheet 06) | Chrome only (HTTP 403); type into "Brand or model" (`.ppt-search input`); each report `/evaluations/psus/<id>/` has a 115V/230V toggle, record both |
+| Gamers Nexus articles (`gamersnexus.net`) | Written versions of GN's CPU, GPU, cooler and case tests | not tried yet |
+| Stores: meupc.net, TerabyteShop, Pichau, KaBuM! | Brazilian PIX prices and stock (sheets 02, 04, 05) | Chrome only (HTTP 403 or a browser-only API) |
 
 ## Evidence rules
 
 - Skip every video from the **PC Builder** channel: it publishes recommendations without benchmarks. Check the channel (`yt-dlp --skip-download --print "%(channel)s"`) before transcribing, and tell the user which links were skipped. Its former notes (17, 20, 21) were removed.
 
-- **Missing evidence goes to the user as a topic.** When a decision has no video behind it (an untested part, a comparison no video measures, a claim marked "inference" or "general knowledge"), name the topic to the user in one line, with the parts and what to measure (e.g. "DDR5-5200 CL40 vs DDR5-6000 CL30 on a Ryzen 5 7600, FPS and 1% lows").
+- **Missing evidence: written sources first, then the user.** When a decision has no video behind it (an untested part, a comparison no video measures, a claim marked "inference" or "general knowledge"), search the **Written sources** for it and record what you find.
+  Still nothing: name the topic to the user in one line, with the parts and what to measure (e.g. "DDR5-5200 CL40 vs DDR5-6000 CL30 on a Ryzen 5 7600, FPS and 1% lows").
   The user searches for videos from relevant channels and sends the links; do not pick the videos yourself.
-  List each requested topic in the analysis **Open items** until a video answers it.
-- Every claim in the analysis points to the video that supports it.
-  Anything from the agent's own knowledge, not a video, is marked "inference" or "general knowledge".
+  List each requested topic in the analysis **Open items** until a video or sheet answers it.
+- Every claim in the analysis points to the video or sheet that supports it.
+  Anything from the agent's own knowledge, not a video or sheet, is marked "inference" or "general knowledge".
 - When two videos disagree, record both sides in the analysis instead of silently picking one.
 - Captions are auto-generated (`en-orig`). An illegible number or name becomes an explicit note ("the auto-captions cut the number"), never a guessed value.
 - Old data stays, with the video date visible, because prices and BIOS change over time.
