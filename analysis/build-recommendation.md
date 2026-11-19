@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-09 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-10 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -480,6 +480,10 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - **Brazil, 2026-11-19 (sheet 02):** the Lancool 207 has no store price on meupc.net (last lowest R$ 619.89 PIX at KaBuM! on 2026-10-25); the Antec C8, Flux Pro and Phanteks XT Pro have none either.
   Available: **Montech XR** (R$ 359.99), which GN placed behind the 207 among sub-US$100 cases without numbers (video 92); Fractal Design North (R$ 1,599.99), GN's best overall (video 92); Montech X5 (R$ 399.99) and Lancool 217 (R$ 999.99) have no thermal test here.
   Pick the Montech XR for value and the North when the budget allows, since in a 40°C room case airflow passes straight to the parts (video 87); buy the 207 if it returns near R$ 620.
+- **TechPowerUp case bench (sheet 10, gaming test, i5-12600K + RTX 4080/4070, normalized to a 20°C room):** Montech XR 62.2°C CPU / 78.5°C GPU / 47.2 dBA; Lancool 207 49.1 / 70.6 / 44.5; Montech Air 903 Max 51.2 / 71.2 / 45.6; Air 903 Base 51.7 / 73.1 / 46.5; Montech X5 47.6 / 70.0 / 51.7; Cooler Master MasterBox 600 48.1 / 70.1 / 46.3.
+  This closes "Montech XR thermals": it sits in the bottom third of about a hundred cases, 13.1°C (CPU) and 7.9°C (GPU) behind the Lancool 207, which agrees with GN placing it behind the 207 (video 92).
+  The X5 is the coolest finalist but the loudest at 51.7 dBA under its own fan curve; the Air 903 Max is within 1.5°C / 0.6°C of the 207 at 1.1 dBA more.
+  In a 40°C room these become about 82°C CPU and 98°C GPU probe readings in the XR vs about 71°C and 91°C in the Air 903 Max (inference: +20°C on TechPowerUp's 20°C baseline, video 87).
 - Antec C8 ARGB (US$150; about US$100 without fans): excellent GPU, weak CPU in its stock layout. Fractal North / North XL: best overall, price cut by the captions. Avoid the Corsair 6500D/6500X (US$200, later about US$150), worse than the C8 (video 92).
 - 2025 previews without thermal tests: Montech X5 ATX (US$70-75, 3x140 + 1x120), Montech X5M mATX (US$60, 4x120), Phanteks G37A (US$60, 3x120), Lian Li Lancool 4 (US$130, 6 fans), Thermalright TRM10 and Lian Li Vector 100 Mini (US$45, no fans); pre-tariff target prices (video 89). GN says a new case at US$60 or less loses to a used one (video 92).
 - **Airflow rules:** mesh front plus bottom intake over a ventilated shroud wins GN's tests (video 92). Aim for neutral to slightly positive pressure, with intake fans spinning faster than exhaust; check with incense smoke at the panel gaps (video 87).
@@ -497,7 +501,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [x] Compare total AM5 cost with AM4 in Brazil: AM4 is R$ 495 cheaper than the AM5 pick with DDR5-5200 on 2026-11-19 (sheet 02); see "AM4 vs AM5 in Brazil". B550 VRM data is from 2020 (videos 25, 26).
 - [x] Memory speed on non-X3D Zen 4: videos 145-149 (0.4-12% from DDR5-5200 to 6000 CL30, by how CPU-bound the test is).
 - [ ] Memory: DDR5-5200 CL40 vs DDR5-6000 CL36 spoken on a Ryzen 5 7600/7500F with a mid-range GPU at 1080p/1440p; and whether the Corsair 5200 CL40 kit runs 6000 by hand.
-- [ ] Montech XR thermals: GN placed it behind the Lancool 207 without numbers (video 92); find a test before relying on it in a 40°C room.
+- [x] Montech XR thermals: TechPowerUp measured 62.2°C CPU / 78.5°C GPU in its gaming test at 20°C, 13.1°C / 7.9°C behind the Lancool 207 (sheet 10).
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given video 27's warning.
 - [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429 (still 429 with `--lang en` on 2026-11-17).
 - [ ] Video 155 (`Grq-yoIzRNA`, Ancient Gameplays, RX 7800 XT vs RTX 5070 vs RX 9070): transcript blocked by HTTP 429 on 2026-11-19; fetch and write the note.
@@ -525,7 +529,8 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93-144. Reading them needs the video frames (no ffmpeg on this machine).
 - [ ] Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen. Video 126 (PCYes Electro V2 500W) has no captions and its forum thread is gone; dropped at the user's request.
 - [ ] Video 144: the line name "Mac One" is as captioned and unconfirmed; check the real brand at KaBuM.
-- [ ] Cases: the 2025 budget cases (Montech X5/X5M, Phanteks G37A, Lancool 4) have no thermal tests here (video 89); the Lancool 207 had no store price on meupc.net on 2026-11-19 (sheet 02).
+- [ ] Cases: the Montech X5 is now tested (sheet 10); the X5M, Phanteks G37A and Lancool 4 still have no thermal test (no TechPowerUp or Hardware Busters review found on 2026-11-19); the Lancool 207 had no store price on meupc.net on 2026-11-19 (sheet 02).
+- [ ] Cases at equal noise: TechPowerUp runs each case on its own fan curve; a noise-normalized test of the Montech X5 vs Air 903 Max would show whether the X5's 3.6°C CPU lead survives at 45 dBA.
 - [ ] MaxMyBuild (sheet 09): the origin of its Ryzen 5 7600 and 7500F scores, and why its 1080p GPU scores sit 9-10 points above Tom's 1080p Ultra; ask the site or find the Tom's table version it used.
 - [ ] RX 9070 GRE vs RX 9060 XT 16GB gap: TechPowerUp +31-35%, Tom's +23-29%, MaxMyBuild +18-24% (sheets 03, 09); a third full-suite review at 1080p would settle whether the GRE still wins per R$ at 1080p.
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

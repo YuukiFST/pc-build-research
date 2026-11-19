@@ -1,0 +1,17 @@
+case	cpu_c_gaming	gpu_c_gaming	noise_dba_load	chart_read	note
+Montech XR	62.2	78.5	47.2	lancool-207 and montech-x5 charts	
+Montech XR Wood	52.4	74.4	51.5	montech-x5 charts	different fan set from the XR
+Montech X5	47.6	70.0	51.7	montech-x5 charts	
+Montech Air 903 Base	51.7	73.1	46.5	lancool-207 and montech-x5 charts	
+Montech Air 903 Max	51.2	71.2	45.6	lancool-207 and montech-x5 charts	
+Cooler Master MasterBox 600	48.1	70.1	46.3	lancool-207 and montech-x5 charts	
+Lian Li Lancool 207	49.1	70.6	44.5	lancool-207 and montech-x5 charts	
+Lian Li Lancool 216 RGB	53.5	75.1	44.9	lancool-207 and montech-x5 charts	
+Lian Li Lancool 217	45.2	71.2		montech-x5 charts	labelled "Fan CPU Mode"; noise row not found
+NZXT H5 Flow RGB (2024)	51.7	71.1	46.1	lancool-207 and montech-x5 charts	RGB version; meupc.net sells the non-RGB CC-H52FW-01
+Montech Sky Two GX	54.3	74.3	45.3	lancool-207 and montech-x5 charts	
+Montech Sky Two	54.9	74.7	44.8	lancool-207 and montech-x5 charts	
+Thermaltake Ceres 300 TG ARGB	54.1	72.8	46.1	lancool-207 and montech-x5 charts	
+Fractal Design North	61.2	77.1	45.3	lancool-207 and montech-x5 charts	
+Fractal Design North XL	52.5	73.9	45.9	lancool-207 and montech-x5 charts	
+Antec C8	70.1	74.4	46.7	lancool-207 and montech-x5 charts	

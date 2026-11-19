@@ -1,0 +1,7 @@
+case	review_date	msrp_usd	form_factors	max_cpu_cooler_mm	max_gpu_mm	max_psu_mm	fans_preinstalled	source
+Montech XR	2024-09-25	63.90	Mini-ITX, Micro-ATX, ATX	175	420	230	2x 120 mm reverse (side) + 1x 120 mm rear	https://www.techpowerup.com/review/montech-xr/
+Montech X5	2025-07-31	75	E-ATX (SSI-CEB), ATX, microATX, Mini-ITX	165	410	230	3x 140 mm ARGB front + 1x 120 mm ARGB rear	https://www.techpowerup.com/review/montech-x5/
+Montech Air 903 Base	2024-01-29	65	Mini-ITX, Micro-ATX, ATX, E-ATX	180	400	240	2x 140 mm front + 1x 140 mm rear	https://www.techpowerup.com/review/montech-air-903-base/
+Montech Air 903 Max	2023-10-20	79.99	Mini-ITX, Micro-ATX, ATX, E-ATX	180	400	240	3x 140 mm front + 1x 140 mm rear; ARGB controller and PWM hub	https://www.techpowerup.com/review/montech-air-903-max/
+Cooler Master MasterBox 600	2024-08-12	99.99	Mini-ITX, Micro-ATX, ATX, E-ATX (305 x 277 mm)	170	360 (410 without front radiator)	170 (210 without HDD cage)	3x 140 mm SickleFlow ARGB front (650-1800 RPM) + 1x 120 mm CF120 ARGB rear (650-1200 RPM)	https://www.techpowerup.com/review/cooler-master-masterbox-600/
+Lian Li Lancool 207	2024-10-04	79.99 (black), 84.99 (white)	Mini-ITX, Micro-ATX, ATX	167	410	160	2x 140 mm x 30 mm ARGB front + 2x 120 mm bottom	https://www.techpowerup.com/review/lian-li-lancool-207/
