@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 144 and sheets 01-02 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 149 and sheets 01-02 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -38,7 +38,7 @@ Brazilian prices: meupc.net PIX prices on 2026-11-19 (sheet 02).
 | GPU | **Radeon RX 9070 GRE 12GB**, Gigabyte Gaming OC (R$ 4,799.99) | RX 9060 XT 16GB (R$ 3,999.99) to save; RX 9070 XT (R$ 6,299.99) if the Gigabyte GRE sells out. Not the Arc B580 (see GPU section) |
 | Cooler | **Thermalright Phantom Spirit 120 SE** (R$ 400.37) | Peerless Assassin 120 Black (R$ 512.13) only if it drops below the SE (video 84) |
 | Motherboard | **ASRock B850M Pro-A** (mATX, R$ 899.99); the ATX B850 Pro-A is not on meupc.net | ASRock B850M Pro RS (R$ 1,418.86) for its larger VRM heatsinks; ASRock B850M Steel Legend WiFi (R$ 1,748.90) for Wi-Fi in place of the B850M Riptide WiFi (video 14); **Gigabyte B850M Gaming X WiFi6E** (R$ 1,378.89) for a Ryzen 9000 or X3D (videos 14, 27, 78) |
-| Memory | **32GB (2x16) DDR5-5200 CL40**, Corsair Vengeance CMK32GX5M2B5200C40 (R$ 4,190.00), chosen by the user for value | Corsair Vengeance DDR5-6000 CL36 (R$ 4,655.00, R$ 465 more) for 1440p high refresh or an X3D; DDR5-6000 CL30 (R$ 5,499.99) costs R$ 1,310 more. No video here measures 5200 vs 6000 (see Memory) |
+| Memory | **32GB (2x16) DDR5-5200 CL40**, Corsair Vengeance CMK32GX5M2B5200C40 (R$ 4,190.00), chosen by the user for value | Corsair Vengeance DDR5-6000 CL36 (R$ 4,655.00, R$ 465 more) for 1440p high refresh or an X3D; DDR5-6000 CL30 (R$ 5,499.99) costs R$ 1,310 more. Cost of 5200: about 0-12% depending on how CPU-bound the game is (videos 145, 147; see Memory) |
 | SSD | **Lexar NM790 1TB** (LNM790X001T-RNNNG, R$ 1,299.99), sheet 01 "performance" tier | ADATA Legend 900 1TB (R$ 1,339.99); Kingston KC3000 2TB (R$ 2,999.99) for 2TB. Avoid QLC and variant-lottery models (sheet 01) |
 | Power supply | **Pichau Cluster 750W** (R$ 445.99; Gold, ATX 3.x, lowest hotspot of the 650-850 W units TecLab tested; 1-year warranty at review) (video 97) | Gamemax GX700 (R$ 379.99, video 112); Rise Mode Zeus 650 (R$ 354.90, video 106); avoid Montech AP650, Corsair CV650, Gigabyte P650B (videos 129, 117, 120) |
 | Case | **Montech XR** (R$ 359.99); the Lancool 207 has no store price (last R$ 619.89 PIX on 2026-10-25) | Fractal Design North (R$ 1,599.99), GN's best overall case; buy the Lancool 207 if it returns near its last price (video 92) |
@@ -328,9 +328,24 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - In Brazil a 16GB (2x8) DDR5-6000 CL30 kit costs R$ 5,354.50, almost the price of 32GB (sheet 02), so the 16GB stopgap saves nothing there; buy 32GB.
 - **Pick changed on 2026-11-19 to DDR5-5200 CL40** (Corsair Vengeance CMK32GX5M2B5200C40, R$ 4,190.00; the gray CMK32GX5M2B5200Z40 is R$ 4,033.53 at a single store), at the user's call on value: R$ 1,310 less than DDR5-6000 CL30 and R$ 465 less than 6000 CL36 (sheet 02).
   Timings 40-40-40-77 at 1.25 V; meupc.net does not say whether either kit carries an EXPO profile.
-- **No video here measures DDR5 speed on AM5.** The sources only point at 6000: "grab a 32 gig 6000 MHz kit and call it a day" and do not spend more on speed (video 45); DDR5-6000 CL30 worked on every B850 tested (video 14); video 70 ran CL36 kits.
-  That DDR5-6000 is Zen 4's sweet spot and that 5200 CL40 costs a few percent in CPU-bound games is general knowledge, not evidence here; at GPU-bound 1080p/1440p with a 9060 XT 16GB or 9070 GRE the gap should be small (inference from video 03).
-  For 1440p high refresh or an X3D, where the CPU sets the frame rate (video 45), the R$ 465 step to DDR5-6000 CL36 is the safer buy.
+**DDR5 speed on Zen 4 (videos 145-149):**
+
+| Source | CPU, GPU | Comparison | Result |
+|---|---|---|---|
+| video 145 (HUB, 2024) | Ryzen 7 7700X, RTX 4090, 1080p | DDR5-5200 (spec) vs 6000 CL30 | **+12%** for 6000 over 13 games; +17-22% in Hogwarts, Spider-Man, Homeworld 3, Baldur's Gate 3; Hogwarts 1% lows +29% |
+| video 145 | Ryzen 7 7800X3D, same | same | +4% |
+| video 146 (AG, 2023) | Ryzen 7 7700X, RX 7900 XTX | 4800 CL38 to tuned 6000 CL30 | 17-27% in CPU-bound games; average about 20 FPS at 1080p, +13% at 1440p; 5200 CL40 figures on screen only |
+| video 147 (eTeknix, 2022) | Ryzen 5 7600X, RTX 3090 | DDR5-5200 vs 6000 | **+0.4%** game average; +8.3% in Cyberpunk; Shadow of the Tomb Raider lower on 6000 |
+| video 148 (LTT, 2026) | 9800X3D, 9950X, 14900K, 285K | 4800 to 8400 | "almost no difference" at typical settings; no numbers spoken |
+| video 149 (Jayz, 2024) | i9-13900K, RTX 4080 Super | 4800 CL40 vs 7200 CL34 | Shadow of the Tomb Raider -7% at 1080p, -5% at 1440p, 0% at 4K; nothing once RT made it GPU-bound |
+
+- **Sources disagree on a non-X3D Zen 4 CPU:** about 12% in CPU-bound 1080p tests on an RTX 4090 (video 145) vs 0.4% on a 7600X with an RTX 3090 (video 147).
+  The gap tracks how CPU-bound the test is: the slower the GPU and the higher the resolution, the smaller the loss (videos 145, 146, 149).
+- The Ryzen 5 7600 is non-X3D Zen 4 like the 7700X and 7600X, so expect it inside that 0-12% range, near the low end with an RX 9060 XT 16GB or RX 9070 GRE at 1080p/1440p, and toward the high end at 1440p high refresh (inference).
+- **An X3D upgrade later cuts the gap to about 4%** (video 145; "maybe 5% at most", video 146; video 148), so the DDR5-5200 kit ages well with an X3D.
+- **Price decides at 2026 prices:** both 2022-2024 "buy 6000 CL30" verdicts rest on a small premium (videos 145, 146); at a US$200-300 premium LTT can no longer recommend fast RAM (video 148), and in Brazil the 6000 CL30 kit costs 31% more (sheet 02).
+- **Rule:** keep DDR5-5200 CL40 for the 1080p/1440p builds with the 9060 XT 16GB or 9070 GRE; at 1440p high refresh with the 9070 XT, where the CPU sets the frame rate (video 45), take DDR5-6000 CL36 (R$ 465 more) or CL30.
+- Untested here: the DDR5-5200 CL40 vs 6000 CL36 gap on its own (video 146 shows the configs on screen only), and whether this 5200 kit runs 6000 by hand.
 
 
 ### SSD
@@ -437,7 +452,8 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [x] Brazilian prices: collected from meupc.net on 2026-11-19 (sheet 02); re-check before buying, since they change daily.
 - [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, 7800X3D (not searched), ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Arc B570 (not searched); check KaBuM!, Pichau, Terabyte or AliExpress directly.
 - [x] Compare total AM5 cost with AM4 in Brazil: AM4 is R$ 495 cheaper than the AM5 pick with DDR5-5200 on 2026-11-19 (sheet 02); see "AM4 vs AM5 in Brazil". B550 VRM data is from 2020 (videos 25, 26).
-- [ ] Memory: DDR5-5200 CL40 vs DDR5-6000 CL36/CL30 on a Ryzen 5 7600, untested here; it decides what the R$ 465-1,310 saving costs in FPS. Also check whether the 5200 kit runs 6000 by hand.
+- [x] Memory speed on non-X3D Zen 4: videos 145-149 (0.4-12% from DDR5-5200 to 6000 CL30, by how CPU-bound the test is).
+- [ ] Memory: DDR5-5200 CL40 vs DDR5-6000 CL36 spoken on a Ryzen 5 7600/7500F with a mid-range GPU at 1080p/1440p; and whether the Corsair 5200 CL40 kit runs 6000 by hand.
 - [ ] Montech XR thermals: GN placed it behind the Lancool 207 without numbers (video 92); find a test before relying on it in a 40°C room.
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given video 27's warning.
 - [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429 (still 429 with `--lang en` on 2026-11-17).

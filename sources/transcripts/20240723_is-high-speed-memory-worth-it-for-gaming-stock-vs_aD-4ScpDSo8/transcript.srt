@@ -1,0 +1,616 @@
+1
+00:00:00,540 --> 00:00:02,040
+[Music]
+
+2
+00:00:05,600 --> 00:00:09,880
+the first thing you should do upon completing any new PC build is update the bias and
+
+3
+00:00:09,880 --> 00:00:15,200
+upon updating the bias load the XMP or Expo settings for your memory at that point you
+
+4
+00:00:15,200 --> 00:00:19,880
+have the basics covered and you should be good to go updating your bars is a good idea
+
+5
+00:00:19,880 --> 00:00:24,560
+and really a best practice as boards often ship with outdated bars revisions and by
+
+6
+00:00:24,560 --> 00:00:29,080
+updating you can benefit from numerous bug fixes and often stuff like Ram compatibility
+
+7
+00:00:29,080 --> 00:00:34,440
+improves over time as the manufacturer has more time to test and validate more kits
+
+8
+00:00:34,440 --> 00:00:38,800
+and they might even further tune settings for certain kits that they had previously
+
+9
+00:00:38,800 --> 00:00:43,239
+tested and that could provide better performance Andor stability now depending on the
+
+10
+00:00:43,239 --> 00:00:47,640
+memory kit you purchase loading the memory profile in the B can boost gaming performance
+
+11
+00:00:47,640 --> 00:00:52,160
+quite dramatically especially when compared to the official memory specifications and
+
+12
+00:00:52,160 --> 00:00:56,719
+let's talk a bit about that for a moment but before we do today's sponsor spot is brought
+
+13
+00:00:56,719 --> 00:01:04,040
+to you by antec and their brand new C7 AR RGB midtower ATX case this beauty cost just
+
+14
+00:01:04,040 --> 00:01:09,320
+$140 us and is available in either a black or white design But whichever model you choose
+
+15
+00:01:09,320 --> 00:01:14,400
+you'll be able to view all of your glorious Hardware thanks to a 270° panoramic display
+
+16
+00:01:14,400 --> 00:01:19,280
+featuring 4mm tempered glass panels but it's not just about the Aesthetics offering
+
+17
+00:01:19,280 --> 00:01:24,240
+a multi-directional air intake design with fine mesh paneling the C7 also supports up
+
+18
+00:01:24,240 --> 00:01:31,479
+to 10 fans and simultaneous installation of 360 mm radiators in the top and side included
+
+19
+00:01:31,479 --> 00:01:38,640
+are three 120 mm pwm and argb reverse fans along with a single 120 mm fan in the rear
+
+20
+00:01:38,640 --> 00:01:42,759
+also included is a controller that can synchronize lighting effects and fan speeds with
+
+21
+00:01:42,759 --> 00:01:47,520
+your motherboard installations are Breeze thanks to the screw free and clip handle design
+
+22
+00:01:47,520 --> 00:01:51,479
+while the back connect motherboard interface allows for easy Cable Management there
+
+23
+00:01:51,479 --> 00:01:56,479
+is much more to the C7 AR argb so for more information please check the link in the
+
+24
+00:01:56,479 --> 00:02:01,759
+video description okay so memory specifications can be a point of great confusion for
+
+25
+00:02:01,759 --> 00:02:06,719
+novice PC Builders this is because the official memory support that aimed an Intel note
+
+26
+00:02:06,719 --> 00:02:11,760
+on their spec pages is often much lower than the memory you will see most Gamers using
+
+27
+00:02:11,760 --> 00:02:17,680
+as well as reviewers and other PC enthusiasts generally speaking AMD zen4 processors
+
+28
+00:02:17,680 --> 00:02:22,640
+will comfortably run at ddr5 6000 and this has been deemed as The Sweet Spot because
+
+29
+00:02:22,640 --> 00:02:26,800
+it's the maximum frequency that all processors can achieve while still allowing for
+
+30
+00:02:26,800 --> 00:02:32,800
+a one:1 ratio with the memory and memory controller of the CPU but if you go and look
+
+31
+00:02:32,800 --> 00:02:39,400
+at the product specifications page for a part such as the ryzen 77800 X 3D AMD notes
+
+32
+00:02:39,400 --> 00:02:46,480
+a maximum memory speed of ddr5 5200 when using two memory modules or sticks each
+
+33
+00:02:46,480 --> 00:02:51,920
+with a single rank or four dual rank modules but what's confusing here is if you scroll
+
+34
+00:02:51,920 --> 00:02:57,400
+down the page AMD then show that all of their gaming benchmarks are done using G skills
+
+35
+00:02:57,400 --> 00:03:04,560
+ddr5 6000 cl3 memory with Expo loaded of course so what is it
+
+36
+00:03:04,560 --> 00:03:10,400
+is the maximum ddr5 memory speed 5200 as these specs on the product page suggests or
+
+37
+00:03:10,400 --> 00:03:16,200
+6000 as the footnote indicates is possible and probably even recommended for Peak gaming
+
+38
+00:03:16,200 --> 00:03:21,799
+performance the truth is AMD recommend DDR 56000 is the sweet spot as it does provide
+
+39
+00:03:21,799 --> 00:03:27,720
+the best performance but will only officially support ddr5 speeds up to 5200 so that
+
+40
+00:03:27,720 --> 00:03:32,640
+means if you happen to be running into stability issues with memory speeds above 5200
+
+41
+00:03:32,640 --> 00:03:37,760
+that's sort of a you problem and you'll need to dial down the memory speed realistically
+
+42
+00:03:37,760 --> 00:03:43,959
+all AMD zen4 CPUs should operate just fine at DDR 56000 but there are other factors
+
+43
+00:03:43,959 --> 00:03:49,000
+at play here such as motherboard support and of course the memory kit itself when zen4
+
+44
+00:03:49,000 --> 00:03:54,439
+first arrived for example running at DDR 56000 on a number of boards was quite difficult
+
+45
+00:03:54,439 --> 00:03:59,439
+though those issues were eventually ironed out I should also note that it's not just
+
+46
+00:03:59,439 --> 00:04:04,840
+a who officially supports much lower speeds than they recommend or Benchmark at Intel
+
+47
+00:04:04,840 --> 00:04:09,519
+does the exact same thing so the question is should you just play it safe and stick
+
+48
+00:04:09,519 --> 00:04:15,959
+with the official memory specs or go for the maximum stock performance with XMP and
+
+49
+00:04:15,959 --> 00:04:21,239
+expo well today we're going to find out with a few gaming benchmarks as usual all CPU
+
+50
+00:04:21,239 --> 00:04:27,120
+gaming benchmarks will be conducted at 10p using a GeForce RTX 490 and if you believe
+
+51
+00:04:27,120 --> 00:04:31,360
+yourself to be a PC Enthusiast but don't understand why review was test this way please
+
+52
+00:04:31,360 --> 00:04:36,440
+check the videos Linked In the description as they explain the basics of CPU benchmarking
+
+53
+00:04:36,440 --> 00:04:41,440
+and why things are done pretty well universally the way they are testing at 1440p or
+
+54
+00:04:41,440 --> 00:04:47,759
+4K just becomes an RTX 4090 Benchmark and at that point the data is completely useless
+
+55
+00:04:47,759 --> 00:04:52,240
+at least when discussing the subject at hand failing that disclaimer though if you still
+
+56
+00:04:52,240 --> 00:04:58,960
+believe CPU limited CPU benchmarking is useless click away now okay let's get into the
+
+57
+00:04:58,960 --> 00:05:00,460
+graphs
+
+58
+00:05:00,680 --> 00:05:05,479
+bolers Gate 3 highlights what we've always known about zen4 processors those with 3D
+
+59
+00:05:05,479 --> 00:05:11,000
+vcash are far less sensitive to memory performance in this example the 7800 x3d saw
+
+60
+00:05:11,000 --> 00:05:17,080
+just a 3% Improvement when using the faster DDR 56000 memory whereas the 7700x enjoyed
+
+61
+00:05:17,080 --> 00:05:23,039
+a massive 20% uplift the 7700x isn't that dissimilar to the Intel processors though
+
+62
+00:05:23,039 --> 00:05:28,639
+the 14700 Cas so a 14% performance bump when going from the base spec memory to DDR
+
+63
+00:05:28,639 --> 00:05:35,759
+57200 and the 12700 K are largest 177% jump from the base spec memory which is DDR 54800
+
+64
+00:05:35,759 --> 00:05:40,560
+in the case of 12th gen and then to DDR 56400 which is a pretty common memory speed
+
+65
+00:05:40,560 --> 00:05:46,319
+for 12g processor to achieve without compromising stability The Last of Us Part One
+
+66
+00:05:46,319 --> 00:05:51,560
+isn't a terribly memory sensitive title the 7800 X 3D saw almost no change in performance
+
+67
+00:05:51,560 --> 00:05:56,680
+from the base memory to the OC memory and the same was also true for the core I 714
+
+68
+00:05:56,680 --> 00:06:02,280
+700k the 12 700k was 8% % faster with the higher clocked memory and as we found in the
+
+69
+00:06:02,280 --> 00:06:07,360
+past the 12th gen processors are more memory sensitive than the 14th gen models and
+
+70
+00:06:07,360 --> 00:06:13,080
+this is due to the smaller L2 and L3 cache capacities of those 12th gen Parts testing
+
+71
+00:06:13,080 --> 00:06:19,440
+with cyp Punk 2077 Phantom Liberty we see a 4% increase for the 7800x 3D with the faster
+
+72
+00:06:19,440 --> 00:06:25,479
+ddr5 memory and then a much larger 9% increase for the 7700 X still overall those gains
+
+73
+00:06:25,479 --> 00:06:31,240
+aren't huge unless you need to push past 140 FPS you'll probably end up being mostly
+
+74
+00:06:31,240 --> 00:06:36,840
+GPU Limited in this title at least with these higher end CPUs we also saw a similar
+
+75
+00:06:36,840 --> 00:06:43,319
+3% increase for the 14700 K and then a 7% increase for the 12700 K though I should note
+
+76
+00:06:43,319 --> 00:06:49,560
+that the slower ddr5 4800 memory really did hurt the 1% lows of the 12 Gen processor
+
+77
+00:06:49,560 --> 00:06:56,199
+reducing them by 14% Hogwarts Legacy is a very sensitive game though we do have some
+
+78
+00:06:56,199 --> 00:07:03,199
+unexpected results the 14700 K wasn't a R de faster with the ddr5 7200 memory just 9%
+
+79
+00:07:03,199 --> 00:07:08,720
+faster on average which is the same margin seen when comparing the 1% lows the 7800
+
+80
+00:07:08,720 --> 00:07:14,080
+x3d on the other hand that was 10% faster on average using the DDR 56000 memory but
+
+81
+00:07:14,080 --> 00:07:21,360
+21% faster for those 1% lows the 7700x also saw a 17% increase to the average frame
+
+82
+00:07:21,360 --> 00:07:27,240
+rate and a massive 29% Improvement to the 1% lows and then the 12700 K that was also
+
+83
+00:07:27,240 --> 00:07:32,720
+20% faster for the average frame rate and then 31% faster for the 1% lows so similar
+
+84
+00:07:32,720 --> 00:07:38,280
+margins to that of the standard Zen 4 Parts the ACC results are also interesting as
+
+85
+00:07:38,280 --> 00:07:44,319
+here the 7700x 14 700k and 12 700k all saw similar performance gains using the higher
+
+86
+00:07:44,319 --> 00:07:51,000
+clocked ddr5 memory around an 8 to 12% boost was seen the 7800 x3d on the other hand
+
+87
+00:07:51,000 --> 00:07:57,120
+that saw a mere 2% Improvement Spider-Man remasters a game that we've known for a long
+
+88
+00:07:57,120 --> 00:08:02,159
+time is extremely sensitive to memory B bandwidth with ddr5 offering huge performance
+
+89
+00:08:02,159 --> 00:08:08,280
+gains over ddr4 and in this example we see that even the 7800 x3d is enjoying the increased
+
+90
+00:08:08,280 --> 00:08:13,960
+memory bandwidth boosting the average by 9% but that's nothing compared to the 17% increase
+
+91
+00:08:13,960 --> 00:08:21,039
+the 7700 xor with a 21% boost to the 1% lows the core I 714 700k though wasn't
+
+92
+00:08:21,039 --> 00:08:27,800
+too phased here with ddr5 5600 or 7200 the performance was much the same with near identical
+
+93
+00:08:27,800 --> 00:08:33,360
+1% lows and just a 4% Improvement for the average frame rate the 1% lows weren't drastically
+
+94
+00:08:33,360 --> 00:08:39,680
+improve for the 12 700k either though we did see a 133% boost to the average frame rate
+
+95
+00:08:39,680 --> 00:08:44,200
+the performance gains in home World 3 appear quite consistent with the only exception
+
+96
+00:08:44,200 --> 00:08:49,279
+being the 7700x which saw a 22% Improvement to the average frame rate and the rest are
+
+97
+00:08:49,279 --> 00:08:55,519
+around 9% interestingly the 7800 X 3D and 12700 K saw similar performance gains from
+
+98
+00:08:55,519 --> 00:09:01,000
+the base spec to The Sweet Spot configuration and a plague toil requium the 7700x though
+
+99
+00:09:01,000 --> 00:09:06,800
+it really suffered with the slower memory as DDR 56000 provided a 16% boost to the average
+
+100
+00:09:06,800 --> 00:09:13,279
+frame rate and then we see a mere 4% uplift for the 14700 K typically speaking Counter
+
+101
+00:09:13,279 --> 00:09:18,079
+Strike 2 isn't that memory sensitive and here we're looking at just a 3% increase for
+
+102
+00:09:18,079 --> 00:09:25,320
+the ryzen 7 7800x 3D and then 6% faster for the 7700x and 4% for the 14700 K
+
+103
+00:09:25,320 --> 00:09:30,240
+the 12 700k did see a 10% Improvement which is reasonable but still not massive when
+
+104
+00:09:30,240 --> 00:09:33,740
+going from DDR 54800 to
+
+105
+00:09:33,839 --> 00:09:39,760
+6,400 the Starfield results vary quite a bit depending on the CPU used the 7800 x30
+
+106
+00:09:39,760 --> 00:09:45,560
+and 14700 k for example saw almost no difference in performance while the 7700x was
+
+107
+00:09:45,560 --> 00:09:52,880
+10% faster on average and the 12 700k 8% faster the 7800 x3d and 14 700k
+
+108
+00:09:52,880 --> 00:09:59,000
+also saw a small 4 to 5% gain in Horizon forbidden West when paired with the higher
+
+109
+00:09:59,000 --> 00:10:06,040
+clock memory the 7700x on the other hand that was 12% faster and the 12700 K 10%
+
+110
+00:10:06,040 --> 00:10:10,920
+faster now Hitman 3 shows similar performance Trends to many of the games we've already
+
+111
+00:10:10,920 --> 00:10:16,640
+looked at for example the 7800x 3D and 14700 K don't see that much of a performance
+
+112
+00:10:16,640 --> 00:10:21,240
+difference and really overall this isn't a particularly memory sensitive title especially
+
+113
+00:10:21,240 --> 00:10:26,920
+given that it is an older game now so I guess that makes sense the 7700x was 6% faster
+
+114
+00:10:26,920 --> 00:10:33,560
+on average and the 12700 K 10% faster fter so again not big margins there and finally
+
+115
+00:10:33,560 --> 00:10:39,240
+we have Watch Dogs Legion and again the 7800 X3 and 14700 K see almost no performance
+
+116
+00:10:39,240 --> 00:10:45,639
+difference between the Bas and OC memory the 7700x that was 9% faster and the 12 700k
+
+117
+00:10:45,639 --> 00:10:51,480
+133% faster so some difference there but again it's not massive okay so here's a look
+
+118
+00:10:51,480 --> 00:10:57,399
+at the 13 game average data calculated using the geoman and as you can see the performance
+
+119
+00:10:57,399 --> 00:11:02,720
+of the 7800x 3D Ty typically isn't affected all that much by memory speed with just
+
+120
+00:11:02,720 --> 00:11:09,360
+a 4% increase SE to the average when using ddr5 6000 the performance of the 7700x on
+
+121
+00:11:09,360 --> 00:11:14,720
+the other hand was improved by three times when using the same DDR 56000 memory with
+
+122
+00:11:14,720 --> 00:11:19,920
+a 12% Improvement to the average frame rate surprisingly the 14700 K was similar to
+
+123
+00:11:19,920 --> 00:11:26,480
+the 7800x 3D with just a 4% boost while the older 12700 K was 11% faster so similar
+
+124
+00:11:26,480 --> 00:11:32,320
+margins there when compared to the 2 AMD processors used in this testing so there you
+
+125
+00:11:32,320 --> 00:11:37,279
+have it depending on the CPU and of course the games you play memory speed can make
+
+126
+00:11:37,279 --> 00:11:42,639
+a big difference now I know there's the whole CPU limited CPU benchmarking angle that
+
+127
+00:11:42,639 --> 00:11:47,440
+will be a point of contention for some but really if your GPU for example can only render
+
+128
+00:11:47,440 --> 00:11:52,000
+60 FPS and Starfield at your desired resolution and quality settings then the fact that
+
+129
+00:11:52,000 --> 00:11:57,120
+your CPU and memory combo can deliver over 100 FPS it's not terribly useful at least
+
+130
+00:11:57,120 --> 00:12:02,079
+not right now of course you can upgrade your GPU knowing that your existing Hardware
+
+131
+00:12:02,079 --> 00:12:06,959
+can handle that upgrade those details aside though the main thing to consider here is
+
+132
+00:12:06,959 --> 00:12:11,680
+the price how much does it cost to purchase the higher clocked memory and there's some
+
+133
+00:12:11,680 --> 00:12:16,279
+good news there you really shouldn't be building a zen4 based system without using ddr5
+
+134
+00:12:16,279 --> 00:12:24,000
+6000 C30 memory as a 32 GB kit costs as little as $85 us and at most $15
+
+135
+00:12:24,000 --> 00:12:31,120
+US meanwhile bpec DDR 55200 C 40 memory that cost $8 us with the absolute
+
+136
+00:12:31,120 --> 00:12:39,120
+cheapest 32 GB kit of ddr5 memory you can get it's 4,800 sale 46 stuff it costs $7 us
+
+137
+00:12:39,120 --> 00:12:43,920
+so it really is an extremely small premium to pay and I guess that's why we and AMD
+
+138
+00:12:43,920 --> 00:12:51,279
+call DDR 56,000 cell 30 Sweet Spot memory for zen4 processors likewise DDR 57200
+
+139
+00:12:51,279 --> 00:12:57,760
+isn't terribly expensive either at $115 to $130 and while at the extreme end that's
+
+140
+00:12:57,760 --> 00:13:04,760
+an 85% premium over the cheapest 32 GB ddr5 kits we can find you will see similar results
+
+141
+00:13:04,760 --> 00:13:10,000
+with ddr5 6000 C30 memory so it still makes sense to get the more premium higher clock
+
+142
+00:13:10,000 --> 00:13:14,639
+to lower latency memory kits that said right now we're not recommending Intel's 13th
+
+143
+00:13:14,639 --> 00:13:19,760
+and 14th generation processes due to the yet to be addressed widespread stability issues
+
+144
+00:13:19,760 --> 00:13:24,079
+Intel has provided a recent update on that but it won't be until next month that we
+
+145
+00:13:24,079 --> 00:13:28,920
+know if that update actually solves the problem so yeah we're not recommending at this
+
+146
+00:13:28,920 --> 00:13:33,320
+point in time but the data for the 14 700k was included more out of Interest than anything
+
+147
+00:13:33,320 --> 00:13:38,320
+else and of course this isn't a CPU buying guide and that is going to do it for this
+
+148
+00:13:38,320 --> 00:13:41,399
+video If you enjoyed it you know what to do subscribe do all that stuff we also have
+
+149
+00:13:41,399 --> 00:13:45,240
+float plane patreon check those out if you're interested you get access to our exclusive
+
+150
+00:13:45,240 --> 00:13:50,079
+monthly live streams Discord server behind the scenes content and Q&A stuff so yeah
+
+151
+00:13:50,079 --> 00:13:53,959
+lot of cool things there but if you're not interested perfectly fine not going to hold
+
+152
+00:13:53,959 --> 00:14:00,220
+it against you this one time thanks for watching I'm your host Steve see you next time
+
+153
+00:14:01,600 --> 00:14:03,100
+[Music]
+
+154
+00:14:13,560 --> 00:14:15,060
+[Music]
+

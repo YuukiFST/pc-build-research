@@ -1,0 +1,900 @@
+1
+00:00:00,000 --> 00:00:04,620
+so when we released our ryzen 7000 series content we had a few hiccups along the way
+
+2
+00:00:04,620 --> 00:00:09,780
+our RTX 3090 died halfway through testing comparison processors which actually pushed
+
+3
+00:00:09,780 --> 00:00:15,120
+us back about a week or so we then had issues with resizable bar but we got there in
+
+4
+00:00:15,120 --> 00:00:21,300
+the end but there was one small issue we tested the likes of the ryzen 9's 7900x and
+
+5
+00:00:21,300 --> 00:00:28,320
+ryzen 570 600x using our Corsair Dominator Platinum RGB 32 gigabyte 5200
+
+6
+00:00:28,320 --> 00:00:34,380
+megahertz kit even though AMD sent us a shiny g-skill 6000 megahertz kit that was made
+
+7
+00:00:34,380 --> 00:00:39,840
+for AMD and apparently was The Sweet Spot for performance luckily that brings us to
+
+8
+00:00:39,840 --> 00:00:44,579
+today where we're able to produce some more content and see if going from 5200 megahertz
+
+9
+00:00:44,579 --> 00:00:49,620
+to 6000 megahertz is really worth it but before we get into that here's a quick word
+
+10
+00:00:49,620 --> 00:00:51,600
+from this video sponsor
+
+11
+00:00:52,680 --> 00:00:57,480
+well Auntie what are you watching it's uh it's not what you think
+
+12
+00:00:59,820 --> 00:01:03,840
+oh thank you it's the new AOC AG 493ucx
+
+13
+00:01:04,700 --> 00:01:11,939
+49 inches of pure performance and a refresh rate of 120 hertz it's so fast you
+
+14
+00:01:11,939 --> 00:01:17,040
+can even do two at a time what you can connect two devices at a time and split the screen
+
+15
+00:01:17,040 --> 00:01:23,100
+with freesync premium Pro a 32 to 9 aspect ratio and a built-in KVM will be finished
+
+16
+00:01:23,100 --> 00:01:27,540
+in no time gaming I mean what what did you think I mean get your mind out the gutter
+
+17
+00:01:27,540 --> 00:01:31,020
+and click the link in the description to find out more so scrolling for our YouTube
+
+18
+00:01:31,020 --> 00:01:35,340
+comments and feedback across social media saw quite a few people getting up in arms
+
+19
+00:01:35,340 --> 00:01:40,439
+about the fact that we didn't test using a 6000 megahertz kit and being an honest person
+
+20
+00:01:40,439 --> 00:01:45,840
+I want to tell you why due to the issues we had as mentioned time was a bit should we
+
+21
+00:01:45,840 --> 00:01:50,159
+say restrictive and because we already had testing data in our Monumental spreadsheet
+
+22
+00:01:50,159 --> 00:01:54,600
+for all of the order Lake processes that we'd already looked at we continued and just
+
+23
+00:01:54,600 --> 00:01:59,159
+used that data which meant we only had to actually test the two new ryzen processors
+
+24
+00:01:59,159 --> 00:02:03,899
+using the same memory Our intention was to always retest once we had more time using
+
+25
+00:02:03,899 --> 00:02:09,119
+6000 megahertz memory which brings us to today well it's not rocket science to say that
+
+26
+00:02:09,119 --> 00:02:13,680
+6000 megahertz memory is going to be faster than 5200 megahertz it's all about what
+
+27
+00:02:13,680 --> 00:02:19,020
+kind of increase in performance we actually see not only on ryzen 7000 series but also
+
+28
+00:02:19,020 --> 00:02:24,900
+on Intel's 12th generation processors which is where things get a bit screwed up AMD
+
+29
+00:02:24,900 --> 00:02:29,400
+made it clear from the get-go that 6000 megahertz is The Sweet Spot and while there
+
+30
+00:02:29,400 --> 00:02:34,200
+are some Brands releasing 7200 megahertz kits gets to a point where you have to ask
+
+31
+00:02:34,200 --> 00:02:39,420
+is the juice really worth the squeeze what I mean is if the extra money is really worth
+
+32
+00:02:39,420 --> 00:02:43,379
+the extra performance so hopefully once we get through all these benchmarks that's something
+
+33
+00:02:43,379 --> 00:02:49,200
+we can address because DDR R5 on the older Lake platform is slightly different it's
+
+34
+00:02:49,200 --> 00:02:53,700
+more about the applications and games and what ones need bigger memory bandwidth because
+
+35
+00:02:53,700 --> 00:02:58,080
+latency isn't really affected due to the memory controller and Order Lake not being
+
+36
+00:02:58,080 --> 00:03:02,220
+able to run with a one-to-one ratio so I think that's going to throw up some interesting
+
+37
+00:03:02,220 --> 00:03:09,360
+results it might not be as clear-cut as we think because AMD having a sweet spot an
+
+38
+00:03:09,360 --> 00:03:13,500
+Intel just thriving off the fastest memory possible there's an argument between both
+
+39
+00:03:13,500 --> 00:03:18,720
+ends of the spectrum and of course whether the extra cost with higher end and higher
+
+40
+00:03:18,720 --> 00:03:23,159
+speed kits is actually really worth it depending on the platform you're on and if the
+
+41
+00:03:23,159 --> 00:03:27,120
+extra performance is even there in the first place so speaking of performance let's
+
+42
+00:03:27,120 --> 00:03:32,220
+get into it and to test for am5 we use the gigabyte auris x670e motherboard with the
+
+43
+00:03:32,220 --> 00:03:39,599
+813b BIOS and for Intel we use the MSI z690 unifier with the 7d28v17 bios for
+
+44
+00:03:39,599 --> 00:03:45,420
+the memory we use the Corsair Dominator Platinum RGB ddr5 32 gig 5200 megahertz kit
+
+45
+00:03:45,420 --> 00:03:49,799
+that we've used for all of our previous testing as well as the g-skill Trident Z5 Neo
+
+46
+00:03:49,799 --> 00:03:55,319
+32 gig 6000 megahertz Expo kit that was sent out by AMD for all of our testing we use
+
+47
+00:03:55,319 --> 00:04:02,159
+the Zotac GeForce RTX 3090 Trinity with resizable bar enabled and use the Nvidia 516.94
+
+48
+00:04:02,159 --> 00:04:07,560
+driver for both kits we ran them at their default XMP or Expo profiles to get the fairest
+
+49
+00:04:07,560 --> 00:04:11,879
+light for light comparison straight out of the box and or game data was recorded using
+
+50
+00:04:11,879 --> 00:04:17,639
+cat frame X 1.6.9 so test systems out the way let's get into the testing and if you
+
+51
+00:04:17,639 --> 00:04:21,120
+want to see all of our chart data you can do so over on patreon where you've got access
+
+52
+00:04:21,120 --> 00:04:25,080
+to that as well as a ton of other benefits the link for that is down below and it helps
+
+53
+00:04:25,080 --> 00:04:28,919
+like you wouldn't believe so that we can continue to provide accurate and completely
+
+54
+00:04:28,919 --> 00:04:32,880
+unbiased content to you so starting with superpower and straight away we do see a decent
+
+55
+00:04:32,880 --> 00:04:37,740
+amount of time shaved off the 7900x showing the real impact the faster memory has with
+
+56
+00:04:37,740 --> 00:04:42,840
+the 7600x and the Intel order like CPUs however the gain in time wasn't as significant
+
+57
+00:04:42,840 --> 00:04:48,240
+potentially pointing to a stronger memory controller on the 7900x moving on to W Prime
+
+58
+00:04:48,240 --> 00:04:52,440
+and looking at 32m and we actually see very little movement in this test though to get
+
+59
+00:04:52,440 --> 00:04:57,180
+a better picture we have to look at the 1024m test but even here we see a real mixed
+
+60
+00:04:57,180 --> 00:05:02,699
+bag of results firstly with the 7900x we see a 5 increase in the time to calculate when
+
+61
+00:05:02,699 --> 00:05:08,160
+using faster memory while the 7600x sees a slight dropping calculation time and Intel
+
+62
+00:05:08,160 --> 00:05:12,900
+results are skewed due to the ecors being enabled looking at 7-Zip and again we see
+
+63
+00:05:12,900 --> 00:05:18,180
+a small gain in performance with a 6.9 uplift in the compression test though only a
+
+64
+00:05:18,180 --> 00:05:24,720
+two percent increase for decompression both on the 7900x funnily enough the 12900k actually
+
+65
+00:05:24,720 --> 00:05:29,940
+saw the highest leap in performance in the decompression test of around 11 but again
+
+66
+00:05:29,940 --> 00:05:34,560
+only around two percent in the decompression test moving on to age of 64 and as you'd
+
+67
+00:05:34,560 --> 00:05:38,400
+expect the throughput when looking at read speeds increased dramatically by around 14
+
+68
+00:05:38,400 --> 00:05:45,780
+on the 12900k the same on the 12 600k and a slightly smaller 12 on the 7900x while
+
+69
+00:05:45,780 --> 00:05:51,720
+these 7600x while it did increase in performance it was only by 0.8 the right test more
+
+70
+00:05:51,720 --> 00:05:56,400
+than made up for it with the 7600x seeing a 16 increase in throughput well this time
+
+71
+00:05:56,400 --> 00:06:02,520
+the 7900x only saw an 8.7 increase in bandwidth which is still very much welcomed while
+
+72
+00:06:02,520 --> 00:06:09,900
+both the 12600k and 12 900k saw similar gains between 13 to 14 over the 5200 megahertz
+
+73
+00:06:09,900 --> 00:06:14,460
+kit looking at the copy speeds and it's a very similar story to the read speeds where
+
+74
+00:06:14,460 --> 00:06:20,580
+the Intel's holding strong performance uplifts of 14 to 15 while the 7900x increases
+
+75
+00:06:20,580 --> 00:06:26,340
+its throughput by 12 but the 7600x just struggles to increase to a substantial level
+
+76
+00:06:26,340 --> 00:06:33,240
+seeing only a 3.5 increase in performance in terms of latency both the 7900x and 12900k
+
+77
+00:06:33,240 --> 00:06:40,020
+showed a similar decrease in milliseconds of around 14 while both the 7600x and 12600k
+
+78
+00:06:40,020 --> 00:06:45,720
+saw slightly lower decreases between eight to nine percent overall though the 7900 X
+
+79
+00:06:45,720 --> 00:06:50,880
+managed to keep its lead ahead of the 12900k and the same for the 7600x compared to
+
+80
+00:06:50,880 --> 00:06:55,800
+the 12 600k for blender we saw that extra memory speed didn't really assist in any significant
+
+81
+00:06:55,800 --> 00:07:00,660
+way with only less than three percent increases on both Intel chips and less than a
+
+82
+00:07:00,660 --> 00:07:06,060
+0.5 percent uplift on both ryzen 7000 CPUs instead eventually we actually start to see
+
+83
+00:07:06,060 --> 00:07:09,600
+a decrease when looking at single core performance though timings are likely what's
+
+84
+00:07:09,600 --> 00:07:13,919
+at play here in the multi-core testing we actually start to see performance declining
+
+85
+00:07:13,919 --> 00:07:19,740
+on the 7900x and not much in it with the 7600x while both Intel CPUs showed a small
+
+86
+00:07:19,740 --> 00:07:24,660
+performance increase with the faster kit but only by less than two percent Corona was
+
+87
+00:07:24,660 --> 00:07:29,340
+another test where it seemed that the 7900x was potentially already at its Peak Performance
+
+88
+00:07:29,340 --> 00:07:34,919
+as we see no change while the 7600x sees a second shaved off but could be treated as
+
+89
+00:07:34,919 --> 00:07:40,500
+margin of error in terms of the 12900k and 12600k we do see a few more seconds shaved
+
+90
+00:07:40,500 --> 00:07:44,340
+off the render time showing that they both still have some extra performance locked
+
+91
+00:07:44,340 --> 00:07:48,300
+inside when paired with the right components looking at the Rays per second while we
+
+92
+00:07:48,300 --> 00:07:52,560
+do see uplifting performance on the 7000 series processors it's only by less than one
+
+93
+00:07:52,560 --> 00:08:00,300
+percent on the 7900x and 1.8 percent on the 7600x while both the 12900k and 12600k
+
+94
+00:08:00,300 --> 00:08:06,660
+see much bigger jumps of 4.8 percent and 6.7 respectively in keyshot viewer again we
+
+95
+00:08:06,660 --> 00:08:11,160
+see both Intel chips with a bigger uplifting performance seeing the 12900k increase
+
+96
+00:08:11,160 --> 00:08:17,940
+by around 2.4 percent and the 12 600k by 3.6 so not massive numbers but compared to
+
+97
+00:08:17,940 --> 00:08:25,199
+the 0.2 uplift on the 7900x and 0.4 percent increase on the 7600x it's quite a sizable
+
+98
+00:08:25,199 --> 00:08:31,740
+difference moving over to v-ray and we again see a small uplift of 2.5 on the 12 600k
+
+99
+00:08:31,740 --> 00:08:38,339
+and 2.9 on the flagship 12 900k while AMD 7600x only comes in ever so slightly better
+
+100
+00:08:38,339 --> 00:08:43,800
+in performance that could be deemed margin of error and the 7900x actually decreases
+
+101
+00:08:43,800 --> 00:08:49,320
+in performance by 1.4 maybe amd's claim for 6000 megahertz memory being The Sweet Spot
+
+102
+00:08:49,320 --> 00:08:54,420
+isn't that sweet after all moving on to 3D mod firestrike and we see some interesting
+
+103
+00:08:54,420 --> 00:08:59,880
+results as the physics score and the 12900k increases by just over 7 with the faster
+
+104
+00:08:59,880 --> 00:09:05,279
+memory which in turn sees the overall score also increased by 4.6 but that's about as
+
+105
+00:09:05,279 --> 00:09:11,399
+far as the good news goes as the 7900x sees a decrease in performance the 7600 XC is
+
+106
+00:09:11,399 --> 00:09:16,680
+less than a one percent Improvement and the 12 600k the same as we went into 3D Mark
+
+107
+00:09:16,680 --> 00:09:21,120
+times file we see a bit of a mixed bag with the 12900k seeing just under a five percent
+
+108
+00:09:21,120 --> 00:09:25,860
+uplift with the faster memory while the 12600 case is a much smaller increase of just
+
+109
+00:09:25,860 --> 00:09:29,880
+under 1 percent but where things get really interesting is when we look at the ryzen
+
+110
+00:09:29,880 --> 00:09:35,399
+7000 series with the 7600x giving us a four percent uplift in the overall score while
+
+111
+00:09:35,399 --> 00:09:41,459
+the 7900x shoots forward by a whopping 10.8 percent when comparing to the slower 5200
+
+112
+00:09:41,459 --> 00:09:45,240
+megahertz memory looking at geekbench and starting with a single core performance the
+
+113
+00:09:45,240 --> 00:09:49,980
+biggest uplift that we see again is from the 12900k with an improvement of 6.3 percent
+
+114
+00:09:49,980 --> 00:09:55,980
+over the slower ddr5 kit while both AMD CPUs did see an uplift it was only by around
+
+115
+00:09:55,980 --> 00:10:02,339
+0.8 percent while the 12 600k sorry slightly better but still fairly insignificant 1.3
+
+116
+00:10:02,339 --> 00:10:06,180
+percent when moving to the faster kit when looking at the multi-core performance we
+
+117
+00:10:06,180 --> 00:10:11,580
+again see a strong gain from the 12900k of six percent though the 7900x does fight back
+
+118
+00:10:11,580 --> 00:10:17,040
+and manages to keep its lead over the 12900k with a 5.6 improvement with the faster
+
+119
+00:10:17,040 --> 00:10:23,279
+ddr5 kit the 7600x does give some improvements but only with a 2.2 uplift while the
+
+120
+00:10:23,279 --> 00:10:29,040
+12600k sees much larger gains of just over 7 further cementing its lead over the similar
+
+121
+00:10:29,040 --> 00:10:33,959
+ryzen CPU in PC Mark 10 we saw some impressive games across the board though some were
+
+122
+00:10:33,959 --> 00:10:39,240
+better than others while the 7600x or a 5.2 percent increase in performance when moving
+
+123
+00:10:39,240 --> 00:10:45,300
+to the faster kit the 7900x saw a slightly better Improvement of 7.6 which helps push
+
+124
+00:10:45,300 --> 00:10:50,820
+past both Intel counterparts though they did try fighting back with a 9.6 uplift on
+
+125
+00:10:50,820 --> 00:10:57,899
+the 12600k and a massive 13 Improvement for the 12900k though the 7900x still ends up
+
+126
+00:10:57,899 --> 00:11:02,220
+sitting just over three percent ahead of it as we move into Google octane we again see
+
+127
+00:11:02,220 --> 00:11:06,600
+some pretty strange results where on both the higher end AMD and Intel parts we actually
+
+128
+00:11:06,600 --> 00:11:12,420
+see performance dipping lower on the faster 6000 megahertz kit while the lower end 7600x
+
+129
+00:11:12,420 --> 00:11:18,000
+and 12600k see what is typical with a faster memory providing better performance for
+
+130
+00:11:18,000 --> 00:11:22,140
+Mozilla Kraken every CPU provided better performance with a faster memory kit but of
+
+131
+00:11:22,140 --> 00:11:26,100
+less than two percent across the board there's nothing that would ever really be noticeable
+
+132
+00:11:26,100 --> 00:11:30,420
+even on a longer form test that uses this benchmark's way of testing finally when looking
+
+133
+00:11:30,420 --> 00:11:34,860
+at web expert we see the 12600k giving us the biggest gain in performance of around
+
+134
+00:11:34,860 --> 00:11:41,760
+2.4 percent while the 7600x didn't change with the faster memory the 7900x and 12900k
+
+135
+00:11:41,760 --> 00:11:48,300
+both increase their score by 1.5 and 2.3 respectively while the 7900x still holds on
+
+136
+00:11:48,300 --> 00:11:52,800
+to its top spot so moving on to games and starting with Assassin's Creed Valhalla where
+
+137
+00:11:52,800 --> 00:11:58,079
+in a strange turn of events the 12 600k manages to further secure its lead with a one
+
+138
+00:11:58,079 --> 00:12:02,279
+percent uplift in performance which isn't anything to really shout home about but it's
+
+139
+00:12:02,279 --> 00:12:08,700
+more of a game than what we saw from both the 7600x and 7900x looking at cyberpunk 2077
+
+140
+00:12:08,700 --> 00:12:13,500
+and we see some pretty decent gains overall with the 7600x seeing the biggest uplift
+
+141
+00:12:13,500 --> 00:12:19,260
+in performance of 8.3 percent which now puts it just ahead of the 7900x though the uplift
+
+142
+00:12:19,260 --> 00:12:25,200
+of 6.9 given to the 12600k manages to allow it to take the top spot between all processors
+
+143
+00:12:25,200 --> 00:12:30,899
+tested today to f122 we saw a bit of an anomaly with the 12 600k where it actually dropped
+
+144
+00:12:30,899 --> 00:12:36,000
+around 15 in performance and multiple retests garnered similar results too so I can
+
+145
+00:12:36,000 --> 00:12:39,540
+only assume there is a bug of some kind between the game and the hardware now the other
+
+146
+00:12:39,540 --> 00:12:45,120
+chips also saw small increases with the 12 900k seeing an uplift of 3.7 which still
+
+147
+00:12:45,120 --> 00:12:49,860
+wasn't enough to overthrow the 7900x which while it saw higher averages and she saw
+
+148
+00:12:49,860 --> 00:12:54,899
+the one percent lows dropped ever so slightly in Far Cry 6 the 7900x and the two Intel
+
+149
+00:12:54,899 --> 00:12:59,639
+CPUs also gains of around two percent when moving up to the faster memory while the
+
+150
+00:12:59,639 --> 00:13:04,860
+7600x are a much smaller gain of 0.8 percent again pointing fingers at a potentially
+
+151
+00:13:04,860 --> 00:13:09,839
+weaker memory controller as we look at Forza Horizon 5 we do see gains but nothing of
+
+152
+00:13:09,839 --> 00:13:14,639
+significance across both of the ryzen chips while the 12600 case is the biggest Improvement
+
+153
+00:13:14,639 --> 00:13:20,399
+in performance of 4.3 percent though the 12900k still tops our charts the faster memory
+
+154
+00:13:20,399 --> 00:13:24,420
+in Horizon zero Dawn did make a small Improvement of around two percent on both the
+
+155
+00:13:24,420 --> 00:13:29,820
+7900x and 76 600x but with frame rate so high to start with it's not going to be something
+
+156
+00:13:29,820 --> 00:13:34,440
+you'd even notice the bigger takeaway from the faster memory is kind of how I end out
+
+157
+00:13:34,440 --> 00:13:39,060
+the one percent lows and increase them by up to 4.5 percent in some cases depending
+
+158
+00:13:39,060 --> 00:13:43,500
+on the CPU we saw pretty consistent increases in performance in Microsoft Flight Sim
+
+159
+00:13:43,500 --> 00:13:48,540
+with the 12900k actually seeing the biggest uplift of just under seven percent though
+
+160
+00:13:48,540 --> 00:13:54,899
+now we actually see the 7600x overtaking the 7900x for that top spot and again some
+
+161
+00:13:54,899 --> 00:14:01,019
+pretty sizable increases in the one percent lows such as the 7900x with a huge 10 gain
+
+162
+00:14:01,019 --> 00:14:06,300
+both the 12900k and 7900x are a dip in performance on the averages in Red Dead Redemption
+
+163
+00:14:06,300 --> 00:14:12,360
+while the lower end 7600x and 12 600k and she saw an increase in performance when using
+
+164
+00:14:12,360 --> 00:14:17,279
+the faster g-skill 6000 megahertz memory though all processors performed within the
+
+165
+00:14:17,279 --> 00:14:20,940
+same margin of each other shadow of the Tomb Raider was another title where we saw a
+
+166
+00:14:20,940 --> 00:14:25,139
+dipping performance with a faster memory on all processors tested with the biggest drop
+
+167
+00:14:25,139 --> 00:14:30,000
+evident on the 7 600x now when new process is launched it's not completely out of the
+
+168
+00:14:30,000 --> 00:14:33,899
+spectrum that performance could improve through updates that can harness more power
+
+169
+00:14:33,899 --> 00:14:38,100
+so we could expect this to change at a later date finally in Watchdog Legions we see
+
+170
+00:14:38,100 --> 00:14:42,420
+the higher end parts with the largest gains overall with the 12900k coming in with an
+
+171
+00:14:42,420 --> 00:14:47,880
+8 increase in performance with the faster memory and the 7900x following behind with
+
+172
+00:14:47,880 --> 00:14:54,360
+a 5.7 uplift though it's not enough to get close to 166 FPS that we see from the 12900k
+
+173
+00:14:54,360 --> 00:15:00,600
+with that 6000 megahertz memory so the ryzen 7000 series I don't want to talk kind of
+
+174
+00:15:00,600 --> 00:15:05,459
+too much about them specifically because we said enough about all that in our 7600x
+
+175
+00:15:05,459 --> 00:15:10,980
+and 7900x content that's on the channel but what we set out to do today was to kind
+
+176
+00:15:10,980 --> 00:15:16,260
+of find out if the supposed sweet spot is actually worth it and as always there's a
+
+177
+00:15:16,260 --> 00:15:20,360
+metric ton of data that we've gone through and it all sounds pretty daunting because
+
+178
+00:15:20,360 --> 00:15:25,980
+kind of some figures are up some are down and some are just well they just frankly don't
+
+179
+00:15:25,980 --> 00:15:30,720
+make sense in an Ideal World faster performing memories should see performance uplifts
+
+180
+00:15:30,720 --> 00:15:35,100
+but a lot of that comes down to if the game or application is written to kind of harness
+
+181
+00:15:35,100 --> 00:15:39,959
+the extra performance and of course have the individual processor handles faster speed
+
+182
+00:15:39,959 --> 00:15:46,500
+memory too one thing was kind of I guess extremely clear and that is that the higher
+
+183
+00:15:46,500 --> 00:15:52,019
+end parts from both AMD and Intel do harness that extra power a little bit better in
+
+184
+00:15:52,019 --> 00:15:58,079
+fact on both the 12900k and the 7900x we see a performance gain of around 1.9 while
+
+185
+00:15:58,079 --> 00:16:04,440
+the lower end 7600x sees a smaller increase of around 0.4 percent and the 12 600k shows
+
+186
+00:16:04,440 --> 00:16:09,779
+a dip in performance of around one percent now what is clear to see though is that the
+
+187
+00:16:09,779 --> 00:16:16,620
+7600x isn't that far away from the 7900x and 12900k overall when looking at the average
+
+188
+00:16:16,620 --> 00:16:21,480
+FPS and the same for the overall comparison of one percent lows now I made it pretty
+
+189
+00:16:21,480 --> 00:16:27,000
+clear on my 7600x video that it's an okay processor but wasn't good enough to fend off
+
+190
+00:16:27,000 --> 00:16:32,040
+Intel's 12600k which you'd already been out for quite some time and coming in for around
+
+191
+00:16:32,040 --> 00:16:36,120
+the same price I guess I was just expecting more for the money and that was kind of
+
+192
+00:16:36,120 --> 00:16:41,160
+the Crux of this whole video you'll be in Market 2 in the sense of buying faster memory
+
+193
+00:16:41,160 --> 00:16:44,899
+but you're not exactly getting much more for it especially when the price increase from
+
+194
+00:16:44,899 --> 00:16:51,540
+5200 megahertz memory to 6000 megahertz is around 53 or so both in the UK and the US
+
+195
+00:16:51,540 --> 00:16:57,300
+now I get it AMD said pretty clearly that 6000 megahertz is The Sweet Spot and I get
+
+196
+00:16:57,300 --> 00:17:01,620
+their logic and kind of thinking behind it as it offers good performance for a balanced
+
+197
+00:17:01,620 --> 00:17:08,220
+budget when looking at every speed of ddr5 from 4800 megahertz to 7200 megahertz because
+
+198
+00:17:08,220 --> 00:17:13,520
+yeah it's kind of somewhere in the middle so I get their argument but on the same hand
+
+199
+00:17:13,520 --> 00:17:18,839
+5200 megahertz is still more than enough if you're willing to lose 1.9 in performance
+
+200
+00:17:18,839 --> 00:17:23,760
+but save over 50 from a value standpoint now this is especially clear when looking at
+
+201
+00:17:23,760 --> 00:17:27,720
+the cost per frame with the cost of the processor and memory added into the equation
+
+202
+00:17:27,720 --> 00:17:33,720
+and we can significantly see that the 5200 megahertz memory on all processors offers
+
+203
+00:17:33,720 --> 00:17:40,140
+up Superior value for money in the UK with the 7600x and 7900x offering up similar costs
+
+204
+00:17:40,140 --> 00:17:45,780
+on the 5200 megahertz memory while the 6000 megahertz memory just adds what feels like
+
+205
+00:17:45,780 --> 00:17:51,419
+unnecessary costs it's exactly the same in the US market too with the 12 600k actually
+
+206
+00:17:51,419 --> 00:17:58,140
+offering slightly better value to the 7600x but truthfully there isn't much in it in
+
+207
+00:17:58,140 --> 00:18:03,720
+it again we see some big growth with the 6000 megahertz kits with all processors my
+
+208
+00:18:03,720 --> 00:18:08,460
+big argument is that the 53 saved as an average could be better spent in other areas
+
+209
+00:18:08,460 --> 00:18:15,419
+like buying the 7700x instead of the 7600x which is only 33 more expensive or buying
+
+210
+00:18:15,419 --> 00:18:20,760
+a faster SSD or putting the money towards a better GPU or something what I'm trying
+
+211
+00:18:20,760 --> 00:18:25,020
+to get at is that you have options and buying faster memory because it's being branded
+
+212
+00:18:25,020 --> 00:18:30,840
+as The Sweet Spot only takes performance into consideration before you go for kind of
+
+213
+00:18:30,840 --> 00:18:35,640
+faster memory that ends up offering diminishing returns in terms of performance but
+
+214
+00:18:35,640 --> 00:18:39,000
+they never actually look at pricing while doing these calculations and that's where
+
+215
+00:18:39,000 --> 00:18:44,100
+I think a lot of this has maybe been lost in translation so the key takeaway here is
+
+216
+00:18:44,100 --> 00:18:50,220
+that yes faster memory does give you improved performance that's uh well that's a given
+
+217
+00:18:50,220 --> 00:18:55,860
+but does that make it worth it most definitely not so buy what is within your budget
+
+218
+00:18:55,860 --> 00:19:00,960
+and use your budget wisely and yeah that's gonna do it for this video so let me know
+
+219
+00:19:00,960 --> 00:19:04,980
+in the comments section below did the results surprise you what do you think about AMD
+
+220
+00:19:04,980 --> 00:19:09,299
+claiming that 6000 megahertz is The Sweet Spot does it all now seem to be smoke and
+
+221
+00:19:09,299 --> 00:19:12,900
+mirrors I'm actually interested to see what you think and if you like this video then
+
+222
+00:19:12,900 --> 00:19:16,200
+a liking the sub to the channel would be amazing and if you love what we do then our
+
+223
+00:19:16,200 --> 00:19:20,039
+patreon is down below where you'll get access to a ton of other e-technic space content
+
+224
+00:19:20,039 --> 00:19:24,840
+and access to an exclusive area on our Discord so definitely check that out and uh hopefully
+
+225
+00:19:24,840 --> 00:19:29,400
+I'll see you there outside I'll see you in the next one see you later guys bye-bye
+

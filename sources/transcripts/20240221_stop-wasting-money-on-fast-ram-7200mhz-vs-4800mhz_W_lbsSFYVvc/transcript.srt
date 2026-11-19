@@ -1,0 +1,820 @@
+1
+00:00:00,080 --> 00:00:04,160
+too bad today's video isn't sponsored by crucial because we're going to be talking about
+
+2
+00:00:04,160 --> 00:00:11,559
+how crucial DDR Ram is to your system but how much Fury you can feel if you overspend
+
+3
+00:00:11,559 --> 00:00:15,120
+on that although that's not a crucial brand but you get it dad jokes and puns aside
+
+4
+00:00:15,120 --> 00:00:20,119
+today we're going to talk about ddr5 very fast speeds versus base speeds on gaming PCs
+
+5
+00:00:20,119 --> 00:00:24,939
+and whether or not you're just throwing money away by getting really fast
+
+6
+00:00:24,960 --> 00:00:30,960
+Ram the vonic x24k LED projector is the world's first projector designed for Xbox consoles
+
+7
+00:00:30,960 --> 00:00:36,200
+featuring screen sizes up to 120 in Native refresh rates up to 240 HZ built-in Harmon
+
+8
+00:00:36,200 --> 00:00:40,640
+Card and speakers and low latency gaming modes the x24k gaming projector from vsonic
+
+9
+00:00:40,640 --> 00:00:45,160
+delivers a truly customizable experience for both gaming and HDR Cinema to see our full
+
+10
+00:00:45,160 --> 00:00:49,800
+length video covering features and user experiences follow the links in the description
+
+11
+00:00:49,800 --> 00:00:55,039
+below it's not a new topic it's a topic that tends to come up all the time especially
+
+12
+00:00:55,039 --> 00:01:00,000
+as RAM sort of progresses i' I've done this topic on DDR3 ddr4 and we're doing it now
+
+13
+00:01:00,000 --> 00:01:04,199
+ddr5 and I already said in the intro we're talking about for gaming PCs specifically
+
+14
+00:01:04,199 --> 00:01:11,000
+gaming PCs whether or not having very fast Ram gives you any sort of benefit compared
+
+15
+00:01:11,000 --> 00:01:17,280
+to slower Ram so what we did uh well what I did anyway for the comparisons is I compared
+
+16
+00:01:17,280 --> 00:01:24,759
+7200 MHz 32 GB uh sets of ram versus base clock speeds at 4,800
+
+17
+00:01:24,759 --> 00:01:32,159
+so if you guys don't know base clocks ddr5 J deck specifications are 4800 MHz cl40
+
+18
+00:01:32,159 --> 00:01:39,759
+versus 7200 MHz at CL 34 but we also threw in their 6,400 MHz Ram at CL 38
+
+19
+00:01:39,759 --> 00:01:42,920
+so what you're going to see right here are a couple of different things compared to
+
+20
+00:01:42,920 --> 00:01:47,399
+sort of get like a slow medium and fast now one thing to point out too is the fact that
+
+21
+00:01:47,399 --> 00:01:52,040
+Ram pricing is all over the place and this video is not specifically talking about the
+
+22
+00:01:52,040 --> 00:01:57,000
+capacity of RAM and how that affects your gaming the capacity of ram should have no
+
+23
+00:01:57,000 --> 00:02:02,039
+impact on your gaming whatsoever unless your graphics card Ram is so low in terms of
+
+24
+00:02:02,039 --> 00:02:07,880
+GD gddr RAM available to the graphics chip that it's doing Swap all the time with the
+
+25
+00:02:07,880 --> 00:02:12,280
+system Ram then you're going to notice terrible performance because system Ram is significantly
+
+26
+00:02:12,280 --> 00:02:16,840
+slower than the ram that you find on your graphics card and not to mention that interface
+
+27
+00:02:16,840 --> 00:02:20,120
+between graphics card going through the PCI all the way through the chipset into the
+
+28
+00:02:20,120 --> 00:02:25,120
+RAM and then back to the graphics card is extremely slow um but you can see right here
+
+29
+00:02:25,120 --> 00:02:30,300
+prices all over the place 7200 MHz dims can cost you as much as300 or $400
+
+30
+00:02:30,360 --> 00:02:34,760
+although they've started coming down a bit because now they're up to like what 8400
+
+31
+00:02:34,760 --> 00:02:39,360
+MHz Ram which isn't even guaranteed to run on your CPU by the way this probably most
+
+32
+00:02:39,360 --> 00:02:43,080
+guaranteed to run on Intel CPU AMD is still a bit picky when it comes to Ram speeds
+
+33
+00:02:43,080 --> 00:02:49,080
+even things that are Expo but um it is an overclock because the printed speeds on your
+
+34
+00:02:49,080 --> 00:02:52,920
+RAM are not the speeds that are going to load when you put it in your system and turn
+
+35
+00:02:52,920 --> 00:02:57,840
+it on you've got to go and enable either the XMP profile the docp profile for the ryzen
+
+36
+00:02:57,840 --> 00:03:02,760
+processors that are older than than uh am5 or on the am5 processors what they refer
+
+37
+00:03:02,760 --> 00:03:10,120
+to now as in AMD Expo profiles but you can see pricing here is $230 for a 5200 MHz
+
+38
+00:03:10,120 --> 00:03:14,440
+dim on that Fury that's that's a complete ripoff but you can find Ram also extremely
+
+39
+00:03:14,440 --> 00:03:19,799
+cheap as much as like 100 bucks for 32 GB of like slower Ram like 5200 MHz or whatever
+
+40
+00:03:19,799 --> 00:03:23,200
+but Ram pricing is all over the place which is why people get extremely confused they're
+
+41
+00:03:23,200 --> 00:03:27,560
+like why is this one $5 more this one's $20 more and it's slower it's just stuff is
+
+42
+00:03:27,560 --> 00:03:33,879
+all over the place so what I did was I took what I consider to be a a high-end GPU but
+
+43
+00:03:33,879 --> 00:03:38,159
+not so high-end that we're going to bottleneck everything so I took a 4080 super yeah
+
+44
+00:03:38,159 --> 00:03:45,120
+I know that's that's almost a 4090 but not quite to be honest I just 490s are so unobtanium
+
+45
+00:03:45,120 --> 00:03:48,720
+for most people at that point it's not even worth talking about even though the 480
+
+46
+00:03:48,720 --> 00:03:53,720
+super is still pretty unobtanium for most people and I ran it through our a few of our
+
+47
+00:03:53,720 --> 00:03:58,200
+benchmarks both synthetics as well as track benchmarks to see whether or not we get
+
+48
+00:03:58,200 --> 00:04:04,040
+any sort of uplift in performance in either 1080P 1440p and 4K so let's go ahead and
+
+49
+00:04:04,040 --> 00:04:11,120
+get started with some of our synthetics so 3D Mark Port Royal is a um
+
+50
+00:04:11,120 --> 00:04:16,000
+it's a a benchmarking tool that's designed specifically for like GPU drag racing I mean
+
+51
+00:04:16,000 --> 00:04:20,440
+sure it gives you a number but it it's basically just about comparing one GPU to another
+
+52
+00:04:20,440 --> 00:04:27,160
+comparing overclocks and it's extremely efficient what I mean by that is it's not loading
+
+53
+00:04:27,160 --> 00:04:32,360
+it's not waiting on the CPU to have to really do much the entire process is is stored
+
+54
+00:04:32,360 --> 00:04:37,360
+entirely in Ram to make it as fast as possible so the CPU is pretty much doing nothing
+
+55
+00:04:37,360 --> 00:04:41,520
+during this test and that's pretty obvious that it's not uh the ram is having no effect
+
+56
+00:04:41,520 --> 00:04:47,680
+on the performance either as you can see we've got the 7200 MHz RAM on the top at 18676
+
+57
+00:04:47,680 --> 00:04:55,000
+the 40 the 4,800 in the middle at 18598 and then the 6,400 in the uh bottom at
+
+58
+00:04:55,000 --> 00:04:59,280
+18545 now all three of these scores are actually margin of error because when you start
+
+59
+00:04:59,280 --> 00:05:05,520
+dealing with very fast graphics cards very not so much in Port Royal and times spy but
+
+60
+00:05:05,520 --> 00:05:10,280
+as the frame rates get really high even though it's stored entirely in system Ram background
+
+61
+00:05:10,280 --> 00:05:14,000
+tasks can have a huge effect on some of these these numbers so I could have ran this
+
+62
+00:05:14,000 --> 00:05:18,400
+test 10 times and probably gotten three or different orders of all three cards all 10
+
+63
+00:05:18,400 --> 00:05:22,600
+times because they're so close uh in this type of test I mean the difference between
+
+64
+00:05:22,600 --> 00:05:29,240
+18676 and 18545 would be absolutely impossible to determine when watching the test I
+
+65
+00:05:29,240 --> 00:05:34,039
+mean talking down to the tth of a frame per second average change that is giving these
+
+66
+00:05:34,039 --> 00:05:39,440
+score differences if we move over to a Time spy extreme which is just a rasterization
+
+67
+00:05:39,440 --> 00:05:45,199
+test there's no P there's no RT in there you can see once again we've got which is really
+
+68
+00:05:45,199 --> 00:05:50,600
+weird and you're going to see this trend as we go forward here the 7200s on top at 14730
+
+69
+00:05:50,600 --> 00:05:56,039
+4,800 MHz in the middle at 14714 so we're talking 16 points difference between these
+
+70
+00:05:56,039 --> 00:06:02,319
+two and then 300 points lower almost 3 00 points is the 6400 but one thing I want to
+
+71
+00:06:02,319 --> 00:06:05,080
+point out before we move on to these tests cuz you're going to notice some weird anomalies
+
+72
+00:06:05,080 --> 00:06:11,880
+here is the fact that the 6400 MHz Ram is being uh run by our tforce team group tforce
+
+73
+00:06:11,880 --> 00:06:19,240
+RGB Ram this is a CL 38 I believe yes it's a CL 38 so it's running 6,400 MHz at CL 38
+
+74
+00:06:19,240 --> 00:06:26,319
+which is the timing versus our Trident Z5 7200 MHz uh kit for the 7200 and
+
+75
+00:06:26,319 --> 00:06:30,560
+the 4800 so we took the max speed on this one ran the test and then we dropped it to
+
+76
+00:06:30,560 --> 00:06:36,319
+base clocks for the jde specifications which is 4,800 MHz at cl40 um for the rest of
+
+77
+00:06:36,319 --> 00:06:41,319
+the test so the 6400 keep in mind is the team group where I guess technically if we
+
+78
+00:06:41,319 --> 00:06:44,639
+should have we should have just run this in the middle setting we wanted to compare
+
+79
+00:06:44,639 --> 00:06:49,120
+it to our normal bench marking Hardware that we use to see how much does timing really
+
+80
+00:06:49,120 --> 00:06:56,319
+take effect because the Trident is CL 34 and these are CL 38
+
+81
+00:06:56,319 --> 00:07:01,000
+so now you're kind of seeing where memory timings can start to really sort of play in
+
+82
+00:07:01,000 --> 00:07:06,280
+versus the actual um memory like Max Speed itself but it's important to keep in mind
+
+83
+00:07:06,280 --> 00:07:12,879
+though at the 4800 it's at cl40 not cl34 so if we had run 4800 cl34 we probably would
+
+84
+00:07:12,879 --> 00:07:20,780
+have seen it be even farther ahead but anyway this this 14486 versus the
+
+85
+00:07:21,080 --> 00:07:28,000
+14714 um again there's a myate of things that it could have been to give that sort of
+
+86
+00:07:28,000 --> 00:07:32,479
+a differential and that thing is about synthetic benchmarks they're intended to show
+
+87
+00:07:32,479 --> 00:07:36,080
+how little things can give big effects in the numbers that's part of the reason why
+
+88
+00:07:36,080 --> 00:07:40,639
+it's like a drag racing tool but if we start moving into actual gaming and we look at
+
+89
+00:07:40,639 --> 00:07:48,360
+resolutions this is what we get and I don't know why this is the case but the RTX 480
+
+90
+00:07:48,360 --> 00:07:55,800
+super at 4800 MHz stock speeds on the Trident was fastest
+
+91
+00:07:55,800 --> 00:08:03,080
+in 1080p by 5 FPS like a significant margin which is really odd the fact that at
+
+92
+00:08:03,080 --> 00:08:10,360
+4,800 uh or the 480 at 7200 was 5 FPS lower if you look at our 1080 our 1440p
+
+93
+00:08:10,360 --> 00:08:17,120
+numbers though margin of error 2 FPS that's like not even 1% it's barely 1% of of what
+
+94
+00:08:17,120 --> 00:08:21,560
+it's actually just barely over 1% of the overall score a million different things that
+
+95
+00:08:21,560 --> 00:08:26,280
+could be that could be Windows background updates might have checked is there an update
+
+96
+00:08:26,280 --> 00:08:31,199
+that little check could have affected that but if you look at 4K entirely untouched
+
+97
+00:08:31,199 --> 00:08:37,800
+the 4800 or the 480 at 6400 257 a significant difference right there and this right
+
+98
+00:08:37,800 --> 00:08:43,560
+here between these two could quite honestly be the cl34 versus CL 38 to be honest but
+
+99
+00:08:43,560 --> 00:08:51,080
+if we look at our 1440p numbers again 191 versus 194 3 FPS and then 103 and 4K
+
+100
+00:08:51,080 --> 00:08:55,440
+so slightly slower overall on the team group Ram which I thought was interesting but
+
+101
+00:08:55,440 --> 00:08:59,600
+Borderlands is also a very heavily aimed the optimized title Nvidia is definitely gotten
+
+102
+00:08:59,600 --> 00:09:04,120
+faster at it but it's it's always been weird on Nvidia titles if we move on to cyberpunk
+
+103
+00:09:04,120 --> 00:09:11,200
+no RT the 4080 at 6,400 MHz was our fastest 1080p at 204 but if we look at our
+
+104
+00:09:11,200 --> 00:09:18,279
+1440p and our 4K numbers they're actually slower than the 7200 MHz Ram at 126 and 58
+
+105
+00:09:18,279 --> 00:09:23,360
+cyberpunk is another strange title um it's we can run the test five times in a row and
+
+106
+00:09:23,360 --> 00:09:27,959
+get five different variants in one or two FPS performance changes it's just the way
+
+107
+00:09:27,959 --> 00:09:31,680
+that title is it's frustrating but it is just the way it is and then you can see down
+
+108
+00:09:31,680 --> 00:09:39,000
+here our 4800 MHz um 1 FPS better in 1440 versus 7200 and then exactly
+
+109
+00:09:39,000 --> 00:09:44,680
+the same in 4k but you can see a couple of FPS Improvement when it comes to the 7200
+
+110
+00:09:44,680 --> 00:09:50,040
+here can explain why the 6400 beat it with slower timings or I should say looser timings
+
+111
+00:09:50,040 --> 00:09:54,680
+but it is what it is but as soon as you turn on RT now we're GPU bound right we're very
+
+112
+00:09:54,680 --> 00:09:59,940
+GPU bound because the GPU is having to do all the all that um that post-processing
+
+113
+00:10:00,000 --> 00:10:05,079
+which means the CPU is not trying to deal with 200 frames per second it's dealing with
+
+114
+00:10:05,079 --> 00:10:11,640
+half that at 103 frames per second 103 103 and 102 again the 4800 on top margin of error
+
+115
+00:10:11,640 --> 00:10:18,000
+this is 100% margin of error here 65 versus 66 and 1440 32 32 and then 31 down here
+
+116
+00:10:18,000 --> 00:10:24,040
+in 4k at the bottom 64 versus 66 and 65 102 103 103 so all three of those tests are
+
+117
+00:10:24,040 --> 00:10:29,200
+a wash it's just margin of error whatever one process in the background might have triggered
+
+118
+00:10:29,200 --> 00:10:35,320
+and started in the middle of this test um is probably what led to these couple of differences
+
+119
+00:10:35,320 --> 00:10:40,800
+Shadow the Tomb Raider is a interesting one to look at here because it actually shows
+
+120
+00:10:40,800 --> 00:10:46,399
+an proper linear change with frequency and it's fun because it's an older title and
+
+121
+00:10:46,399 --> 00:10:50,839
+it's an older title that has actually increased its engine limits over time very rarely
+
+122
+00:10:50,839 --> 00:10:56,120
+do game developers ever increase the engine capacity it used to be 200 FPS now it's
+
+123
+00:10:56,120 --> 00:11:03,279
+over 300 as you can see but our 4080 super with 7200 MHz at 308 FPS we saw
+
+124
+00:11:03,279 --> 00:11:09,200
+an improvement of 10 FPS versus the 6400 probably again the timings as well as the just
+
+125
+00:11:09,200 --> 00:11:14,800
+super fast transfer rates um and then n 1080p down here all the way down to 287 for
+
+126
+00:11:14,800 --> 00:11:22,519
+the 4,800 and if we look we see that same linear Improvement in 1440p 248 257 261
+
+127
+00:11:22,519 --> 00:11:27,040
+then in 4k we see it doesn't matter because we're not waiting on the CPU at all there
+
+128
+00:11:27,040 --> 00:11:31,880
+so you're seeing now in games that are achievable at very high frame rates is where
+
+129
+00:11:31,880 --> 00:11:37,480
+you might start to see some measurable difference in Ram speed versus um resolution
+
+130
+00:11:37,480 --> 00:11:40,920
+at that point so as the resolution gets higher and there's more load on the GPU and
+
+131
+00:11:40,920 --> 00:11:44,839
+it's more GPU bound the less benefit to having faster Ram is going to be we turn on
+
+132
+00:11:44,839 --> 00:11:50,639
+rate tracing exact same story as you can see although at 1440p it's pretty much a wash
+
+133
+00:11:50,639 --> 00:11:57,720
+189 188 188 because again GPU bound RT is on much lower frame rates but you can see
+
+134
+00:11:57,720 --> 00:12:03,560
+the 7200 pulled out quite ahead 255 versus 246 again no one is going to notice that
+
+135
+00:12:03,560 --> 00:12:06,839
+with their eyeballs period you are going to notice that with your wallet though in the
+
+136
+00:12:06,839 --> 00:12:11,600
+difference of price between the RAM and then even the slowest 4,800 MHz Ram is running
+
+137
+00:12:11,600 --> 00:12:18,639
+239 and 1080p but look at the 4K and 1440p numbers absolutely dead even
+
+138
+00:12:18,639 --> 00:12:25,240
+moving on to Forza which is my last title here um you can see once again a nominal Improvement
+
+139
+00:12:25,240 --> 00:12:32,360
+of 7200 MHz Ram over the 4,800 uh the same Ram kit at base JX speads 1440p
+
+140
+00:12:32,360 --> 00:12:38,880
+is a is a dead heat 4K exactly the same same thing moving on here with the 6400 and
+
+141
+00:12:38,880 --> 00:12:43,139
+slightly slower timing or looser timings at CL 38
+
+142
+00:12:43,160 --> 00:12:48,560
+197 178 and 136 exactly the same so that's where we kind of stopped the testing CU we
+
+143
+00:12:48,560 --> 00:12:53,600
+we had our patterns really start to to show there and this is not to say fast Ram is
+
+144
+00:12:53,600 --> 00:12:59,480
+not beneficial to you it's just if we're talking specifically in the discussion of Gaming
+
+145
+00:12:59,480 --> 00:13:06,199
+it comes entirely down to multiple factors one what resolution are you running if you're
+
+146
+00:13:06,199 --> 00:13:11,040
+running 1440p or higher it is very unlikely that you are going to notice any sort of
+
+147
+00:13:11,040 --> 00:13:18,199
+performance difference with 7200 MHz or higher versus base clock speeds of ddr5 at 4800
+
+148
+00:13:18,199 --> 00:13:24,240
+now ddr5 is significantly faster than ddr4 if we did these tests again with ddr4 you
+
+149
+00:13:24,240 --> 00:13:29,440
+might notice a little bit more of an improvement of the faster ddr4 speeds as we go
+
+150
+00:13:29,440 --> 00:13:34,560
+up the stack in a faster graphics card because of just the ddr5 base clocks are so fast
+
+151
+00:13:34,560 --> 00:13:39,000
+versus ddr4 maybe we'll do this test again if you want me to with ddr4 s off in the
+
+152
+00:13:39,000 --> 00:13:43,160
+comments below maybe we'll try and make that one even more exaggerated by putting like
+
+153
+00:13:43,160 --> 00:13:48,880
+a 4090 that's overclocked on like a ryzen CPU or an Intel 12th gen or something with
+
+154
+00:13:48,880 --> 00:13:54,040
+ddr4 and see what happens there um this is also a 139k I forgot to mention at the start
+
+155
+00:13:54,040 --> 00:13:58,800
+of this video so it's already a very fast multi-threaded CPU that is running AI overclock
+
+156
+00:13:58,800 --> 00:14:04,959
+as well um if you are doing multiple things with your system if you are doing like any
+
+157
+00:14:04,959 --> 00:14:10,519
+sort of video editing or uh photo editing and such you might find that capacity is more
+
+158
+00:14:10,519 --> 00:14:14,839
+important to you than speed of the ram Because unless you're doing tasks that are stored
+
+159
+00:14:14,839 --> 00:14:19,480
+entirely in the ram we're having how fast that data can be swapped out of the ram is
+
+160
+00:14:19,480 --> 00:14:23,959
+more important than how much data the ram has to hold then faster Ram speeds at lower
+
+161
+00:14:23,959 --> 00:14:27,880
+capacity might be important to you you might have you might say okay I'm dealing with
+
+162
+00:14:27,880 --> 00:14:33,800
+something that is this program is very notorious for needing fast Ram go SE with 32
+
+163
+00:14:33,800 --> 00:14:39,279
+gabt of 7200 or 7,400 or something but if you're dealing with high amounts of data that's
+
+164
+00:14:39,279 --> 00:14:44,199
+stored in RAM for editing purposes might make more sense to go with 64 GB of RAM and
+
+165
+00:14:44,199 --> 00:14:48,560
+drop it down to like 6,000 MHz because the capacity at that point is more important
+
+166
+00:14:48,560 --> 00:14:53,639
+than the transfer speed but when it comes to gaming this is not this is the same story
+
+167
+00:14:53,639 --> 00:15:01,240
+being retold over and over and over fast Ram is very difficult to even notice
+
+168
+00:15:01,240 --> 00:15:05,800
+without it being in a chart form unless you're dealing with like lower resolutions like
+
+169
+00:15:05,800 --> 00:15:12,079
+1080p with very fast graphics cards which are already a terrible value proposition to
+
+170
+00:15:12,079 --> 00:15:16,880
+go with low resolution and high-end Graphics unless you're again running a very specific
+
+171
+00:15:16,880 --> 00:15:22,160
+type of game that needs those super ridiculous frame rates um that there's that's such
+
+172
+00:15:22,160 --> 00:15:26,639
+a niche group versus the general consumer that that's not even worth going into as as
+
+173
+00:15:26,639 --> 00:15:30,880
+a reason why I would ever pair a 40 90 with a 1080p monitor or something stupid like
+
+174
+00:15:30,880 --> 00:15:34,759
+that and then pairing it with very fast Ram but that's the only time you're going to
+
+175
+00:15:34,759 --> 00:15:39,839
+notice any sort of difference so my recommendation to you would honestly be save the
+
+176
+00:15:39,839 --> 00:15:44,279
+money if we go back to like new egg or something here let's just see cuz I'm curious
+
+177
+00:15:44,279 --> 00:15:50,319
+now what kind of deals we can find on RAM if we look up ddr5 and again this is very
+
+178
+00:15:50,319 --> 00:15:55,279
+specific to ddr5 uh for this particular test I'll do ddr4 if you guys want to see it
+
+179
+00:15:55,279 --> 00:16:00,639
+if we look at 32 GB capacities which is quite honestly the most common kit you're going
+
+180
+00:16:00,639 --> 00:16:07,000
+to find because um ddr5 16 gab dims are like the standard right finding 8 gigabyte dims
+
+181
+00:16:07,000 --> 00:16:13,000
+are actually harder than finding 16 gab dims so if we look now at um I don't know if
+
+182
+00:16:13,000 --> 00:16:20,079
+we just sort by Price lowest price um here's team group V Vulcan 32 GB
+
+183
+00:16:20,079 --> 00:16:27,120
+$ 5687 199 that would be a great set of ram to put in your system that's
+
+184
+00:16:27,120 --> 00:16:32,319
+cost effective fast fast enough that you're never going to notice a difference enough
+
+185
+00:16:32,319 --> 00:16:36,399
+capacity to where you could still do video editing photo editing and such and have 32
+
+186
+00:16:36,399 --> 00:16:41,639
+gigabytes available to you you're just not getting the the RGB aspect or anything to
+
+187
+00:16:41,639 --> 00:16:45,600
+it which I think most people are truly not going to care about but if you did want RGB
+
+188
+00:16:45,600 --> 00:16:51,560
+spend $2 more and here it is right here the tforce Delta which has RGB it's 5600 and
+
+189
+00:16:51,560 --> 00:16:57,639
+still 32 GB of RAM so the point is you could easily easily overspend you could probably
+
+190
+00:16:57,639 --> 00:17:02,240
+overspend enough on your RAM that the price difference of going to more reasonable Ram
+
+191
+00:17:02,240 --> 00:17:09,600
+might actually bump your CPU up one spec maybe from like a 13400 F to like a 13600 K
+
+192
+00:17:09,600 --> 00:17:13,240
+which would be arguably a bigger Improvement in your system overall than going with
+
+193
+00:17:13,240 --> 00:17:18,760
+fast ramp the old days of I'm upgrading my memory and my system so I can have a faster
+
+194
+00:17:18,760 --> 00:17:25,240
+system are long gone unless You Were Somehow running so far below the standard like
+
+195
+00:17:25,240 --> 00:17:29,120
+like let's say you're running 8 GB of system Ram then you're going to have bigger problems
+
+196
+00:17:29,120 --> 00:17:33,120
+in gaming at that point your whole system is probably going to feel sluggish on that
+
+197
+00:17:33,120 --> 00:17:38,120
+um but yeah the the old the old adage of I added Ram to my system to make it faster
+
+198
+00:17:38,120 --> 00:17:42,000
+is really not a thing anymore so don't overspend on your RAM and don't let these Ram
+
+199
+00:17:42,000 --> 00:17:45,140
+companies that put out 82 different kits
+
+200
+00:17:45,480 --> 00:17:51,640
+with varying prices between 80 bucks to $800 fool you don't overspend on your RAM it's
+
+201
+00:17:51,640 --> 00:17:54,919
+the easiest place to waste money all right guys thanks for watching like I said if you
+
+202
+00:17:54,919 --> 00:17:59,000
+want me to do the DDR video comparison so you can see how that looks which might have
+
+203
+00:17:59,000 --> 00:18:03,039
+a little bit more tangible difference because of the slower speeds of ddr4 then we'll
+
+204
+00:18:03,039 --> 00:18:06,000
+do that just sound off down below give this video a like And subscribe if you're new
+
+205
+00:18:06,000 --> 00:18:09,659
+around here and as always we'll see you in the next one
+

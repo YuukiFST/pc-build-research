@@ -1,0 +1,528 @@
+1
+00:00:02,778 --> 00:00:05,018
+It would seem that this RAM crisis is not ending.
+
+2
+00:00:05,018 --> 00:00:11,828
+Earlier in the day, a customer's wallet was violently attacked in a local computer store.
+
+3
+00:00:11,828 --> 00:00:14,490
+Special correspondent Riley Murdoch is on site .
+
+4
+00:00:14,490 --> 00:00:17,807
+Thank you, Lionus. It's chaos .
+
+5
+00:00:17,807 --> 00:00:19,711
+There are affected customers everywhere.
+
+6
+00:00:19,711 --> 00:00:24,312
+Excuse me. Excuse me, sir. I see you're holding a high-speed DDR5 kit .
+
+7
+00:00:24,312 --> 00:00:28,318
+Can you explain why you paid extra for this instead of a slower kit ?
+
+8
+00:00:28,318 --> 00:00:33,189
+I don't know, man. Um, everyone tells me I need the most expensive equipment, but it's
+
+9
+00:00:33,189 --> 00:00:36,873
+so expensive. I'm just glad they didn't take my other kidney.
+
+10
+00:00:36,873 --> 00:00:41,463
+Should we tell them? Are you a player, sir?
+
+11
+00:00:41,463 --> 00:00:47,558
+Yes. So we have some great news for you, because we tested four processors at eight
+
+12
+00:00:47,558 --> 00:00:52,649
+different DDR5 speeds running at speeds as slow as 4,800 megatransfers per second.
+
+13
+00:00:52,649 --> 00:00:57,374
+And it turns out you may not need to spend as much on memory as you thought.
+
+14
+00:00:57,374 --> 00:01:00,400
+Oh, that doesn't sound great.
+
+15
+00:01:00,889 --> 00:01:02,786
+Luckily he was born with two of them.
+
+16
+00:01:02,786 --> 00:01:08,804
+But hey, it's not all bad. Let me cheer you up with this transition to our sponsor.
+
+17
+00:01:08,804 --> 00:01:10,539
+Can we ask him for help? Synergy.
+
+18
+00:01:10,539 --> 00:01:15,628
+Synergy allows you to use a keyboard and mouse to control multiple computers on your
+
+19
+00:01:15,628 --> 00:01:19,364
+local network. You can even do things like copy and paste between computers.
+
+20
+00:01:19,364 --> 00:01:22,828
+Discover them with our link in the video description.
+
+21
+00:01:22,828 --> 00:01:28,571
+The TLDDR from our extensive testing is that, while some processors obviously benefit
+
+22
+00:01:28,571 --> 00:01:34,956
+from faster memory, AMD's recent statement that its popular X3D gaming processors perform
+
+23
+00:01:34,956 --> 00:01:39,177
+very well even with the slowest memory seems fairly accurate.
+
+24
+00:01:39,177 --> 00:01:43,368
+We found that with
+
+25
+00:01:43,797 --> 00:01:46,798
+typical resolutions and gaming settings, there was almost no difference between kits
+
+26
+00:01:46,798 --> 00:01:52,239
+running at standard or JDEX speeds and faster overclocked gaming RAM.
+
+27
+00:01:52,263 --> 00:01:55,229
+This will not completely solve the problem.
+
+28
+00:01:55,229 --> 00:01:59,649
+Even the slowest memory modules have been impacted by recent price increases, but hey,
+
+29
+00:01:59,649 --> 00:02:01,490
+at least it gives us some options.
+
+30
+00:02:01,490 --> 00:02:05,207
+Let's see how much we could compromise on in terms of performance.
+
+31
+00:02:05,207 --> 00:02:11,962
+Let's start with Intel, where unfortunately the story is not as rosy as that of AMD's
+
+32
+00:02:11,962 --> 00:02:17,645
+X3D chips. We chose a latest generation model and a current model, and we used our standard
+
+33
+00:02:17,645 --> 00:02:22,123
+laboratory test benches. The tests actually took forever, because we had to use the
+
+34
+00:02:22,123 --> 00:02:25,803
+same memory kit on each platform, which meant replacing a lot of RAM.
+
+35
+00:02:25,803 --> 00:02:28,028
+Let's start with the game on Raptor Lake.
+
+36
+00:02:28,028 --> 00:02:34,032
+If we strictly examine our geometric mean across all games in 1080p, it is quite clear
+
+37
+00:02:34,032 --> 00:02:36,365
+that our 14900K loves fast DDR5.
+
+38
+00:02:36,365 --> 00:02:41,905
+So, if your grandmother made a strategic investment in DDR5 last year and you can get
+
+39
+00:02:41,905 --> 00:02:45,630
+a transfer of 8,400 megabytes per second in CL40, she'll go to the moon.
+
+40
+00:02:45,630 --> 00:02:49,888
+At least in some games like Ashes of the Benchmark, Cyberpunk and Red Dead Redemption
+
+41
+00:02:49,888 --> 00:02:55,350
+2. The good news is that as long as you don't pair it with the slowest kit you can find,
+
+42
+00:02:55,350 --> 00:03:00,710
+it won't suffer too much. As for Intel's new Core Ultra 285K , good news, it couldn't
+
+43
+00:03:00,710 --> 00:03:06,821
+even run our fastest kit. And for the rest, as long as you're using something faster
+
+44
+00:03:06,821 --> 00:03:09,614
+than JDK, don't worry.
+
+45
+00:03:10,209 --> 00:03:14,594
+When we look at the 1% drops, there is at most a handful of FPS difference in each game
+
+46
+00:03:14,594 --> 00:03:19,012
+at the resolution we tested, to the point that I would say that unless you have an FPS
+
+47
+00:03:19,012 --> 00:03:23,484
+counter in a corner, you will never notice the difference.
+
+48
+00:03:23,760 --> 00:03:27,467
+And this is especially true as your in-game resolution and detail increase.
+
+49
+00:03:27,467 --> 00:03:31,943
+Now you're probably wondering at this point, if these differences are so small, why
+
+50
+00:03:31,943 --> 00:03:35,687
+did all of you testers act as if RAM speed was important before?
+
+51
+00:03:35,687 --> 00:03:38,023
+It's all about context,
+
+52
+00:03:38,166 --> 00:03:43,828
+guys. When we were talking about 20 or 30 dollars to get a few percent performance improvement
+
+53
+00:03:43,828 --> 00:03:47,219
+on your $ 1,500 or $2,000 gaming PC, it was obvious.
+
+54
+00:03:47,219 --> 00:03:50,013
+Who doesn't want to get their money's worth?
+
+55
+00:03:50,013 --> 00:03:52,291
+But we're not talking about 20 or 30 dollars.
+
+56
+00:03:52,291 --> 00:03:56,262
+We're talking about $200 or $300 for a faster kit.
+
+57
+00:03:56,262 --> 00:03:58,687
+This changes everything. Or not?
+
+58
+00:03:58,687 --> 00:04:01,658
+Perhaps productivity will tell a different story.
+
+59
+00:04:01,658 --> 00:04:07,492
+Okay, not in Blender. But our GDAU compilation test finds a decent improvement with
+
+60
+00:04:07,492 --> 00:04:12,740
+faster memory on the 14900K. And this is not a completely isolated case.
+
+61
+00:04:12,740 --> 00:04:18,291
+Although many of our productivity tests mirror our gaming tests on current and next-generation
+
+62
+00:04:18,291 --> 00:04:22,421
+Intel chips, there are a significant number of results here where spending much more
+
+63
+00:04:22,421 --> 00:04:27,246
+on your memory can lead to a significant difference in performance to the point that,
+
+64
+00:04:27,246 --> 00:04:32,036
+if you're making money with your machine, you should consider buying a high-speed, low-latency
+
+65
+00:04:32,036 --> 00:04:38,097
+kit, even at today's exorbitant price, which is exactly the problem consumers are facing
+
+66
+00:04:38,097 --> 00:04:44,315
+right now. You want to play video games and you need to budget accordingly.
+
+67
+00:04:44,315 --> 00:04:46,663
+Well, the Joe Workstation user doesn't play games.
+
+68
+00:04:46,663 --> 00:04:49,250
+He wants to compile his code faster.
+
+69
+00:04:49,250 --> 00:04:53,377
+He therefore submits a request to the IT department, which replies: " Yes, if it can
+
+70
+00:04:53,377 --> 00:04:55,094
+make you more productive, go ahead.
+
+71
+00:04:55,094 --> 00:04:58,384
+" We will also be publishing a supplementary article on lttabs.com which will delve
+
+72
+00:04:58,384 --> 00:05:01,528
+a little deeper into the professional use cases that could benefit from it and those
+
+73
+00:05:01,528 --> 00:05:06,553
+that will not. Speaking of business, check out the new sand-colored technical trousers
+
+74
+00:05:06,553 --> 00:05:10,418
+on ltstore.com. It offers many features with numerous hidden pockets while allowing
+
+75
+00:05:10,418 --> 00:05:14,680
+you to be stylish at work. Let's move on to something else and talk a little about AMD.
+
+76
+00:05:14,680 --> 00:05:19,452
+Don't you like it when the company clock displays the exact numbers twice a day?
+
+77
+00:05:19,452 --> 00:05:23,920
+Just look at these beautifully aligned graphics on our 9800 X3D.
+
+78
+00:05:23,920 --> 00:05:26,450
+Okay, there is a bit of variance.
+
+79
+00:05:26,450 --> 00:05:32,628
+Our 4800 megabit per second transfer kit comes in last place and the 6000 megabit transfer
+
+80
+00:05:32,628 --> 00:05:34,691
+CL30 remains the best choice.
+
+81
+00:05:34,691 --> 00:05:40,001
+But enable ray tracing or increase the resolution and things become even more aesthetically
+
+82
+00:05:40,001 --> 00:05:44,661
+pleasing than before. As with Intel, Cyberpunk and Ashes show the biggest difference
+
+83
+00:05:44,661 --> 00:05:48,605
+in our 1080p results, but the gap is much smaller.
+
+84
+00:05:48,605 --> 00:05:54,436
+Realistically, there are cases where using 16GB modules versus 24GB modules will make
+
+85
+00:05:54,436 --> 00:05:56,100
+as much difference, or even more.
+
+86
+00:05:56,100 --> 00:06:01,741
+The 3dB cache is a winner. As for the regular cache, it could also be a winner.
+
+87
+00:06:01,741 --> 00:06:07,464
+It turns out that while our 9950X stumbled a bit with our slowest JDK kit, overall,
+
+88
+00:06:07,464 --> 00:06:13,416
+as long as you can get your hands on something, anything with an expo profile set, you
+
+89
+00:06:13,416 --> 00:06:15,371
+probably won't notice a difference.
+
+90
+00:06:15,371 --> 00:06:19,718
+Especially at the risk of sounding like a broken record, at the risk of sounding like
+
+91
+00:06:19,718 --> 00:06:24,124
+a broken record. Especially if you increase the details in your game or if you increase
+
+92
+00:06:24,124 --> 00:06:28,753
+your resolution to 4K. Moving on to productivity, we have a similar story to what we
+
+93
+00:06:28,753 --> 00:06:31,223
+saw at Intel, just through a different lens.
+
+94
+00:06:31,223 --> 00:06:35,991
+The JDK kit is certainly the slowest, which demonstrates that overclocked memory has
+
+95
+00:06:35,991 --> 00:06:39,337
+a reason to exist, but not at current prices.
+
+96
+00:06:39,337 --> 00:06:44,344
+Beyond that, there have been occasional cases where faster memory , or in particular
+
+97
+00:06:44,344 --> 00:06:48,852
+optimized memory working in sync with AMD's Infinity Fabric with low latencies, has
+
+98
+00:06:48,852 --> 00:06:53,971
+yielded measurable gains. But apart from these specific use cases , such as GDAU, the
+
+99
+00:06:53,971 --> 00:06:57,144
+differences won't be enough to ruin your day.
+
+100
+00:06:57,144 --> 00:07:00,237
+So, in conclusion, don't be like that.
+
+101
+00:07:00,237 --> 00:07:04,523
+If you are a gamer and high-speed memory is available for a slight price difference,
+
+102
+00:07:04,523 --> 00:07:09,140
+it can be a very smart move, especially if you are using an older Intel platform.
+
+103
+00:07:09,140 --> 00:07:14,583
+But for now, I simply can't recommend it, especially to the tens of thousands of you
+
+104
+00:07:14,583 --> 00:07:16,177
+who buy X3D processors for gaming.
+
+105
+00:07:16,177 --> 00:07:20,342
+By the way, we'll have X3D processors and all the stuff we've used on our test benches
+
+106
+00:07:20,342 --> 00:07:24,341
+linked in the video description if you want to try something out for your next rig.
+
+107
+00:07:24,341 --> 00:07:26,847
+Don't expect to find good deals on RAM there.
+
+108
+00:07:26,847 --> 00:07:32,235
+As for non-gamers, I truly sympathize with the professionals in the craft industry right
+
+109
+00:07:32,235 --> 00:07:38,440
+now. People who work from home need faster RAM, or especially a lot of RAM.
+
+110
+00:07:38,440 --> 00:07:44,317
+It's hard to worry too much about corporate workstation budgets, but if you're an Atom
+
+111
+00:07:44,317 --> 00:07:46,114
+developer or
+
+112
+00:07:46,357 --> 00:07:49,814
+contract creative professional, this is a really tough time to need an upgrade.
+
+113
+00:07:49,814 --> 00:07:54,128
+The only good news I have for you is that you can save a few dollars on your budget
+
+114
+00:07:54,128 --> 00:07:58,430
+for now, and then with the money saved, you will hopefully get something a little faster
+
+115
+00:07:58,430 --> 00:08:06,060
+once the bubble bursts. That would be good at any time .
+
+116
+00:08:06,060 --> 00:08:12,885
+Alright. Well, I imagine that's not the case yet, but in the meantime, here's a message
+
+117
+00:08:12,885 --> 00:08:17,418
+from our sponsor, Synergy. If you have multiple computers on your local network and
+
+118
+00:08:17,418 --> 00:08:21,371
+need to switch between systems to work, you should try Synergy.
+
+119
+00:08:21,371 --> 00:08:26,053
+They allow you to use a single keyboard and mouse to control multiple computers.
+
+120
+00:08:26,053 --> 00:08:31,542
+And you can move your cursor between devices as well as copy and paste.
+
+121
+00:08:31,542 --> 00:08:35,453
+And unlike KVM switching, there are no of those few seconds of waiting.
+
+122
+00:08:35,453 --> 00:08:39,351
+It supports keyboard shortcuts, TLS encryption, and clipboard sharing.
+
+123
+00:08:39,351 --> 00:08:41,157
+Synergy is not a subscription service.
+
+124
+00:08:41,157 --> 00:08:43,482
+There are no recurring payments.
+
+125
+00:08:43,482 --> 00:08:47,405
+Simply choose the one of their three levels that best suits your needs and you're good
+
+126
+00:08:47,405 --> 00:08:50,398
+to go. Ultimately, it's just less clutter and confusion.
+
+127
+00:08:50,398 --> 00:08:54,720
+With Synergy, a keyboard and mouse are all you need to control all the computers in
+
+128
+00:08:54,720 --> 00:08:59,710
+your setup. Get 50% off by using the code LT at checkout with our link below.
+
+129
+00:08:59,710 --> 00:09:04,569
+If you enjoyed this video, don't forget to watch the last time we did this, but with
+
+130
+00:09:04,569 --> 00:09:09,596
+DDR4 . So, if you want to buy an older 12th or 13th generation Intel chip and pair it
+
+131
+00:09:09,596 --> 00:09:14,187
+with some nice, sophisticated DDR4, you can decide for yourself the exact amount to
+
+132
+00:09:14,187 --> 00:09:15,687
+spend.
+

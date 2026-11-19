@@ -1,0 +1,968 @@
+1
+00:00:00,180 --> 00:00:05,783
+Okay guys, before we start the video, I want to tell you a few very important things,
+
+2
+00:00:05,783 --> 00:00:11,328
+the first being: don't skip the introduction, because it contains important information
+
+3
+00:00:11,328 --> 00:00:17,015
+that could help you understand the benchmarks you'll see in the middle part of the video,
+
+4
+00:00:17,015 --> 00:00:21,822
+okay? It will help them and they will need it, such as IS, which stands for Enhanced
+
+5
+00:00:21,822 --> 00:00:25,011
+Secondary Times , basically adjusted RAM memory .
+
+6
+00:00:25,011 --> 00:00:30,889
+Additionally, I bought a RAM kit specifically for this video because, as I posted in
+
+7
+00:00:30,889 --> 00:00:37,548
+the community a few days ago announcing that I was making this video, some of you asked
+
+8
+00:00:37,548 --> 00:00:40,940
+me to add a 6000 CL30 or 6000 CL32.
+
+9
+00:00:40,940 --> 00:00:48,362
+And the only kit I had was the one for my computer, which is this one, from G.Skill,
+
+10
+00:00:48,362 --> 00:00:52,546
+and it's 6000 CL 36-36-36-76 at 1.35V.
+
+11
+00:00:52,546 --> 00:00:59,641
+It has Samsung chips, and unlike DDR4 where Samsung chips
+
+12
+00:00:59,641 --> 00:01:05,007
+were the best, with DDR5 Hynix chips are the best.
+
+13
+00:01:05,007 --> 00:01:12,452
+I paid 259 euros for this a year ago.
+
+14
+00:01:12,452 --> 00:01:19,652
+And the recent kit I bought because you asked once again for CL30 or
+
+15
+00:01:19,652 --> 00:01:22,962
+CL32 with 6000 MHz cost 150 euros.
+
+16
+00:01:22,962 --> 00:01:28,858
+So, it's over 100 euros less than this kit was a year ago, and in fact, it's better.
+
+17
+00:01:28,858 --> 00:01:32,181
+And it 's better because it allows for much lower secondary times, which generally leads
+
+18
+00:01:32,181 --> 00:01:33,978
+to higher overall performance, right?
+
+19
+00:01:33,978 --> 00:01:36,459
+So , in this video I'm using two RAM kits.
+
+20
+00:01:36,459 --> 00:01:40,993
+I'm using this one and I'm using that one on the computer, which is the Hynix kit.
+
+21
+00:01:40,993 --> 00:01:47,162
+So, the Hynix kit is only available in IS 6000 CL30 values, right?
+
+22
+00:01:47,162 --> 00:01:51,992
+And all other results are with this kit starting with 6000 CL36.
+
+23
+00:01:51,992 --> 00:01:56,324
+Then we have the improved times and secondary times with this kit as well.
+
+24
+00:01:56,324 --> 00:02:01,487
+And then, we have the reduced times with the reduced frequency as well.
+
+25
+00:02:01,487 --> 00:02:06,690
+I also made a video like this a few months ago, but I made some mistakes there regarding
+
+26
+00:02:06,690 --> 00:02:09,533
+the Ryzen 7000 series in the explanation part.
+
+27
+00:02:09,533 --> 00:02:15,612
+So I made this video to fix that and bring you more data , more games, and this time
+
+28
+00:02:15,612 --> 00:02:21,327
+without a GPU bottleneck, since we now have the 7900 XTX instead of the 6800, okay?
+
+29
+00:02:21,327 --> 00:02:26,197
+That's basically it. And as always, let's start with a brief explanation of what DDR
+
+30
+00:02:26,197 --> 00:02:33,165
+is, how it works, how frequency works in Ryzen processors, Infinity Fabric, memory speeds,
+
+31
+00:02:33,165 --> 00:02:36,311
+everything, and then we'll move directly to the benchmarks.
+
+32
+00:02:36,311 --> 00:02:41,124
+But first, today's sponsor is Maximum Settings , a cloud gaming service where you won't
+
+33
+00:02:41,124 --> 00:02:44,948
+need to spend thousands of dollars to upgrade your PC or a personal nuclear power plant
+
+34
+00:02:44,948 --> 00:02:48,080
+to boot your system. Just do it.
+
+35
+00:02:48,080 --> 00:02:53,632
+And for just 9.95 Canadian dollars a month, you can play the latest games on your computer
+
+36
+00:02:53,632 --> 00:02:55,765
+, even if your hardware isn't ready.
+
+37
+00:02:55,765 --> 00:03:02,272
+And if you don't play that much, well, you can simply use the hourly system for just
+
+38
+00:03:02,272 --> 00:03:07,804
+0.35 Canadian dollars. Sign up today to get your complete Linux gaming PC without resource
+
+39
+00:03:07,804 --> 00:03:12,600
+sharing and start enjoying high-level gaming on any PC.
+
+40
+00:03:12,600 --> 00:03:19,702
+Ryzen CPUs were launched in 2017 and brought us a new architecture called Zen that included
+
+41
+00:03:19,702 --> 00:03:23,959
+an evolution of HyperTransport called Infinity Fabric.
+
+42
+00:03:23,959 --> 00:03:29,492
+Today, it is used in all Ryzen CPUs on the market and even in AMD's current RDNA 3 GPUs
+
+43
+00:03:29,492 --> 00:03:32,600
+that feature a multi-module design.
+
+44
+00:03:32,600 --> 00:03:37,314
+Regarding frequencies, the Infinity Fabric frequency is usually directly linked to the
+
+45
+00:03:37,314 --> 00:03:42,657
+frequency of your DDR RAM. So, for example, imagine you have DDR4 3200.
+
+46
+00:03:42,657 --> 00:03:48,826
+DDR stands for " double data rate," which means the actual frequency of your RAM is
+
+47
+00:03:48,826 --> 00:03:53,487
+actually half of that 3200. In this case, 1600 MHz.
+
+48
+00:03:53,487 --> 00:03:58,965
+And that's because 3200 represents megatransfers per second, not MHz.
+
+49
+00:03:58,965 --> 00:04:01,857
+But that's a topic for another video.
+
+50
+00:04:01,857 --> 00:04:06,947
+All Ryzen CPUs known so far use Infinity Fabric, which means that usually when using
+
+51
+00:04:06,947 --> 00:04:10,925
+these CPUs, a higher RAM frequency means a higher Infinity Fabric frequency.
+
+52
+00:04:10,925 --> 00:04:16,537
+And a higher Infinity Fabric frequency should, technically, lead to higher performance.
+
+53
+00:04:16,537 --> 00:04:19,958
+The amount, however, depends on the generation of Ryzen you are using.
+
+54
+00:04:19,958 --> 00:04:24,552
+Older generations will get a bigger boost because they have higher internal latencies,
+
+55
+00:04:24,552 --> 00:04:30,278
+while newer generations don't seem to benefit as much due to architectural improvements.
+
+56
+00:04:30,278 --> 00:04:35,214
+The first and second generation of Ryzen CPUs had a sort of limit, where you couldn't
+
+57
+00:04:35,214 --> 00:04:40,158
+simply exceed a certain RAM frequency due to the IMC, the integrated memory controller,
+
+58
+00:04:40,158 --> 00:04:42,995
+and of course, the poor optimization of Infinity Fabric.
+
+59
+00:04:42,995 --> 00:04:49,346
+That limit used to be around 3200 MHz in the early days, and went up to 3400 MHz with
+
+60
+00:04:49,346 --> 00:04:53,600
+some BIOS updates when using Samsung B-die kits.
+
+61
+00:04:53,600 --> 00:04:59,755
+The third generation brought us the ability to use RAM frequencies up to 5000 MHz, but
+
+62
+00:04:59,755 --> 00:05:06,655
+as soon as you went above 3800 MHz, Infinity Fabric would decouple and become half the
+
+63
+00:05:06,655 --> 00:05:08,315
+actual frequency of your RAM.
+
+64
+00:05:08,315 --> 00:05:15,249
+So, using DDR4 5000 would actually mean your Infinity Fabric frequency would be 1250
+
+65
+00:05:15,249 --> 00:05:21,113
+MHz instead of the usual 2500, making it much lower than when using DDR4 3800.
+
+66
+00:05:21,113 --> 00:05:28,448
+That would result in an Infinity Fabric frequency of 1900 MHz, making DDR4
+
+67
+00:05:28,448 --> 00:05:32,058
+3800 with its much tighter latencies preferable.
+
+68
+00:05:32,058 --> 00:05:37,916
+With the fifth generation, internal latencies were reduced, CCXs (core complexes) were
+
+69
+00:05:37,916 --> 00:05:42,483
+eliminated, and all cores were placed within a single CCD, with access to the full 32
+
+70
+00:05:42,483 --> 00:05:47,809
+MB of L3 cache, so the frequency of the RAM and Infinity Fabric no longer mattered as
+
+71
+00:05:47,809 --> 00:05:51,405
+much as before. And of course, we also
+
+72
+00:05:51,860 --> 00:05:57,328
+had BIOS and microcode updates that allowed Infinity Fabric to reach 2000 MHz, making
+
+73
+00:05:57,328 --> 00:06:01,720
+it possible to run DDR4 at over 3800 MHz on a Ryzen processor.
+
+74
+00:06:01,720 --> 00:06:06,360
+Although the factory voltage had to be increased considerably and, generally, the total
+
+75
+00:06:06,360 --> 00:06:12,184
+gains did not justify it. After a few years, the seventh generation was launched with
+
+76
+00:06:12,184 --> 00:06:17,445
+the Zen 4 architecture, which brought many improvements along with the use of DDR5 .
+
+77
+00:06:17,445 --> 00:06:22,914
+With this generation, Infinity Fabric was improved and now works completely out of sync
+
+78
+00:06:22,914 --> 00:06:28,377
+with the RAM frequency, constantly operating at a base 2000 MHz, with the possibility
+
+79
+00:06:28,377 --> 00:06:32,294
+of slight overclocking even if you use the slowest RAM kit available.
+
+80
+00:06:32,294 --> 00:06:37,554
+But that doesn't mean performance won't improve when using higher frequencies.
+
+81
+00:06:37,554 --> 00:06:42,714
+Because, although the Infinity Fabric frequency is out of sync, the memory controller
+
+82
+00:06:42,714 --> 00:06:47,609
+frequency is not, and a higher RAM frequency implies a higher memory controller frequency,
+
+83
+00:06:47,609 --> 00:06:52,441
+more bandwidth and, generally, lower latency, which in theory should translate into
+
+84
+00:06:52,441 --> 00:06:54,234
+higher performance.
+
+85
+00:06:55,053 --> 00:07:00,354
+Regarding RAM frequency, you are limited to around 6000 MT/s in DDR5, which is the optimum
+
+86
+00:07:00,354 --> 00:07:07,375
+point recommended by AMD; Some CPU memory controllers can handle up to 6400 MT/s,
+
+87
+00:07:07,375 --> 00:07:10,747
+but most don't reach that high.
+
+88
+00:07:10,747 --> 00:07:16,117
+Now, will lower-frequency RAM kits perform significantly worse than the recommended
+
+89
+00:07:16,117 --> 00:07:21,459
+optimum of 6000 MT/s in this Ryzen 7000 series, or will they be very close in performance,
+
+90
+00:07:21,459 --> 00:07:25,646
+given that the Infinity Fabric frequency is now different?
+
+91
+00:07:25,646 --> 00:07:31,577
+When we start testing Far Cry 6, we can immediately see the performance differences,
+
+92
+00:07:31,577 --> 00:07:36,461
+since the game is quite CPU-dependent, if you want to increase those FPS figures, of
+
+93
+00:07:36,461 --> 00:07:42,051
+course. For example, the two low-end kits only achieve an average of 154 FPS at 1080p
+
+94
+00:07:42,051 --> 00:07:49,291
+and an average of 148 FPS at 1440p, while the 6000 CL30 kit with improved sub-timings
+
+95
+00:07:49,291 --> 00:07:56,614
+does an excellent job at 1080p: 8.4% faster than the 6000 CL32 kit and 20%
+
+96
+00:07:56,614 --> 00:08:00,224
+faster than the slowest RAM configuration .
+
+97
+00:08:00,224 --> 00:08:06,325
+And by using ray tracing, the game still relies heavily on the CPU and now benefits
+
+98
+00:08:06,325 --> 00:08:08,586
+much more from the improved sub-timings.
+
+99
+00:08:08,586 --> 00:08:14,150
+The results of the 6000 CL32 are not much better because the RAM kit has Samsung chips
+
+100
+00:08:14,150 --> 00:08:19,394
+that can barely reduce sub-timings, while the Hynix kit, as seen above, is very easy
+
+101
+00:08:19,394 --> 00:08:21,973
+to adjust, even though it is quite inexpensive .
+
+102
+00:08:21,973 --> 00:08:23,924
+Excellent and interesting results here.
+
+103
+00:08:23,924 --> 00:08:29,961
+When we turn to Call of Duty, we can see that timings only make a difference up to a
+
+104
+00:08:29,961 --> 00:08:33,059
+certain point, and that the game prefers higher frequencies.
+
+105
+00:08:33,059 --> 00:08:38,289
+At 1080p, both the CL32 and CL30 settings were stuck at an average of 299 FPS , although
+
+106
+00:08:38,289 --> 00:08:45,553
+there was still a slight CPU bottleneck, meaning the much better sub-times on the
+
+107
+00:08:45,553 --> 00:08:48,978
+CL30 setting made absolutely no difference there.
+
+108
+00:08:48,978 --> 00:08:54,930
+This still applies even at 1440p, where any value equal to or greater than 5600 MHz
+
+109
+00:08:54,930 --> 00:08:57,421
+obtains virtually the same results.
+
+110
+00:08:57,421 --> 00:09:02,965
+Final thoughts on this game: well, anything above 5600 MHz will be more than enough.
+
+111
+00:09:02,965 --> 00:09:09,769
+In Hogwarts Legacy, even using ultra settings, we can see how much the game relies on
+
+112
+00:09:09,769 --> 00:09:16,293
+the CPU and RAM. At 1080p, we got a 7% performance increase by adjusting the timings
+
+113
+00:09:16,293 --> 00:09:22,280
+on the Samsung kit, and a 12% increase by adjusting the Hynix 6000 CL30 kit, which is
+
+114
+00:09:22,280 --> 00:09:29,157
+quite a lot, actually. Once again, this game seems to be much more sensitive to timing
+
+115
+00:09:29,157 --> 00:09:34,829
+than frequency, as even going from 4800 CL38 to 6000 CL36 made less of a difference
+
+116
+00:09:34,829 --> 00:09:37,691
+than adjusting the timing to CL32.
+
+117
+00:09:37,691 --> 00:09:44,127
+Very interesting. Now we're testing Counter-Strike 2, keeping in mind that this is not
+
+118
+00:09:44,127 --> 00:09:47,367
+yet the official version and performance may vary slightly.
+
+119
+00:09:47,367 --> 00:09:53,077
+And of course, this is gameplay, so we must consider a margin of error of at least 3%.
+
+120
+00:09:53,077 --> 00:09:57,950
+But even with a larger margin of error, we can see how much better the 6000 CL30 configuration
+
+121
+00:09:57,950 --> 00:10:03,349
+is with improved sub-times, meaning that this game cares much more about sub-times and
+
+122
+00:10:03,349 --> 00:10:05,994
+latency than bandwidth and frequency itself.
+
+123
+00:10:05,994 --> 00:10:11,380
+If you want the highest possible FPS in CS 2 with a Ryzen 7000 series, I advise you
+
+124
+00:10:11,380 --> 00:10:17,211
+to get an affordable 6000 CL30 EX kit and adjust the sub-times, as the performance increase
+
+125
+00:10:17,211 --> 00:10:23,581
+will be very good as long as you don't have a bottleneck in the GPU.
+
+126
+00:10:23,581 --> 00:10:28,374
+Spider-Man Remastered is another one of those titles that is very easily limited by
+
+127
+00:10:28,374 --> 00:10:31,216
+the CPU, and that also applies to RAM.
+
+128
+00:10:31,216 --> 00:10:36,005
+For example, switching from DDR4 to DDR5 in the new Intel CPUs makes a big difference,
+
+129
+00:10:36,005 --> 00:10:38,224
+as demonstrated by Hardware Unboxed.
+
+130
+00:10:38,224 --> 00:10:44,797
+But anyway, in terms of our results, 5600 to 6000 MHz seems to be the midpoint for this
+
+131
+00:10:44,797 --> 00:10:49,597
+title. But as we've seen, you can definitely get more FPS by improving the sub-times.
+
+132
+00:10:49,597 --> 00:10:54,628
+The difference is definitely smaller than I expected here, but it's always welcome.
+
+133
+00:10:54,628 --> 00:10:59,093
+The best configuration is 23% faster than the slowest.
+
+134
+00:10:59,093 --> 00:11:04,996
+And I thought things would be different when using ray tracing, but the hierarchies
+
+135
+00:11:04,996 --> 00:11:09,864
+remain, with the best setting being 24% faster than the worst at 1080p.
+
+136
+00:11:09,864 --> 00:11:16,209
+Once again, if you have anything above 5600 MHz CL14, you'll be perfectly fine in this
+
+137
+00:11:16,209 --> 00:11:22,021
+game. But if you want those extra frames, you can always adjust your latencies and sub-latencies.
+
+138
+00:11:22,021 --> 00:11:27,107
+Now we have Riftbreaker with an integrated CPU performance test.
+
+139
+00:11:27,107 --> 00:11:33,276
+In this game we have an almost perfect scale between all levels, where even the slowest
+
+140
+00:11:33,276 --> 00:11:36,891
+manages to deliver more than 150 FPS on average.
+
+141
+00:11:36,891 --> 00:11:42,020
+However, the best combination is still 21% faster at both resolutions.
+
+142
+00:11:42,020 --> 00:11:46,808
+But if you use a normal 6000 MHz kit, well, you won't really notice any differences
+
+143
+00:11:46,808 --> 00:11:52,284
+in the game unless you have the FPS counter running all the time.
+
+144
+00:11:52,284 --> 00:11:55,254
+However, when ray tracing was activated, things got a little crazy.
+
+145
+00:11:55,254 --> 00:11:59,885
+At 1440p we were basically limited by the GPU all the time, and that's why the results
+
+146
+00:11:59,885 --> 00:12:06,361
+were more stable. But at 1080p, somehow the 5200 and 5600 CL40 configurations delivered
+
+147
+00:12:06,361 --> 00:12:12,729
+more FPS, almost on par with the best configurations with improved sub-latencies, which
+
+148
+00:12:12,729 --> 00:12:19,152
+makes no sense. But hey, even if we ignore the averages, the 1% minimum is still quite
+
+149
+00:12:19,152 --> 00:12:23,953
+a bit higher with improved sub-latencies, which is always a good thing.
+
+150
+00:12:23,953 --> 00:12:29,459
+Hitman 3 is another test where the results are much more variable than they should be,
+
+151
+00:12:29,459 --> 00:12:33,418
+with some executions delivering higher results than others.
+
+152
+00:12:33,418 --> 00:12:37,223
+Under normal circumstances, I would never try a game like this, but I know this game
+
+153
+00:12:37,223 --> 00:12:41,399
+loves fast combinations of CPU and RAM, so I did it anyway.
+
+154
+00:12:41,399 --> 00:12:48,452
+Overall, the fastest setting is 26% faster than the slowest at 1080p, and
+
+155
+00:12:48,452 --> 00:12:52,427
+27% faster at 1440p, which is a significant improvement.
+
+156
+00:12:52,427 --> 00:12:59,377
+Although, as always, anything above 5600 CL14 will be perfectly fine.
+
+157
+00:12:59,640 --> 00:13:03,155
+Now, with Need for Speed ​​ Unbound playing the "head spin" street race .
+
+158
+00:13:03,155 --> 00:13:07,547
+Remember that this is a game, so it's normal to have a larger margin of error.
+
+159
+00:13:07,547 --> 00:13:14,880
+At 1080p, we have an almost perfect scaling up to 6000 CL32 which was somehow a little
+
+160
+00:13:14,880 --> 00:13:17,799
+slower than the normal 6000 CL36 XMP.
+
+161
+00:13:17,799 --> 00:13:20,840
+But once again, perhaps due to a larger margin of error.
+
+162
+00:13:20,840 --> 00:13:25,854
+Aside from that, everything scales quite well, taking advantage of the game's frequency
+
+163
+00:13:25,854 --> 00:13:32,386
+and latency. At 1080p, there's a 17% performance increase over the slowest setting,
+
+164
+00:13:32,386 --> 00:13:38,501
+which is noticeable for those who play at higher refresh rates.
+
+165
+00:13:38,501 --> 00:13:41,838
+With PUBG, things are different from previous games.
+
+166
+00:13:41,838 --> 00:13:48,598
+It seems that this game, at least with this CPU, doesn't care much about RAM, and even
+
+167
+00:13:48,598 --> 00:13:54,831
+the weakest configurations don't offer much more performance than the standard DDR5
+
+168
+00:13:54,831 --> 00:14:00,555
+5600 CL40, with the 4800 CL38 and 5200 CL40 being the only ones with slightly worse
+
+169
+00:14:00,555 --> 00:14:06,377
+performance. And even there, the difference was small.
+
+170
+00:14:06,377 --> 00:14:10,052
+And coming to the final line, we have The Last of Us with high settings.
+
+171
+00:14:10,052 --> 00:14:14,634
+If you didn't know, this game is quite CPU-dependent in some areas, although it has
+
+172
+00:14:14,634 --> 00:14:17,031
+improved a lot with recent patches.
+
+173
+00:14:17,031 --> 00:14:22,519
+And even with a Ryzen 7 7700X, RAM can make a slight difference.
+
+174
+00:14:22,519 --> 00:14:28,655
+Even so, if you're not playing at more than 130 FPS on average, the RAM won't make a
+
+175
+00:14:28,655 --> 00:14:35,433
+difference at all, since even low-end DDR5 4800 CL38 can achieve more than 136 FPS on
+
+176
+00:14:35,433 --> 00:14:42,462
+average, meaning you might get a little more performance, but generally you
+
+177
+00:14:42,462 --> 00:14:47,922
+won't. And now we have the averages, where the percentages in green are those in which
+
+178
+00:14:47,922 --> 00:14:51,784
+the difference with respect to the slowest RAM configuration exceeds 10%.
+
+179
+00:14:51,784 --> 00:14:56,219
+As you can see, at 1080p, even with the budget Hynix kit with the sub-timings adjusted,
+
+180
+00:14:56,219 --> 00:14:58,760
+you can see the Buildzoid video about it.
+
+181
+00:14:58,760 --> 00:15:04,481
+We get almost 20 FPS more on average than with the 48 CL38 kit, and even at 1440p, where
+
+182
+00:15:04,481 --> 00:15:09,004
+there is sometimes a GPU bottleneck, we have a 13% increase in performance.
+
+183
+00:15:09,004 --> 00:15:16,528
+I mean, it's not much more than the regular CL36 kits, but if you find them really
+
+184
+00:15:16,528 --> 00:15:20,817
+cheap, like the G.Skill Flare X5, it's a win-win
+
+185
+00:15:21,494 --> 00:15:23,130
+situation, definitely.
+
+186
+00:15:23,184 --> 00:15:24,684
+And
+
+187
+00:15:24,738 --> 00:15:29,017
+the final charts are those that observe current prices, starting with Newegg US.
+
+188
+00:15:29,017 --> 00:15:34,633
+To begin with, the kit with the best price-performance ratio is the 5600 CL40, since
+
+189
+00:15:34,633 --> 00:15:41,568
+we can find an offer for $75, which results in a cost per frame of $0.37 .
+
+190
+00:15:41,568 --> 00:15:47,378
+The second cheapest kit is also the fastest and easiest to adjust, delivering an average
+
+191
+00:15:47,378 --> 00:15:54,961
+of 230 FPS at 1080p and with a cost per frame of only $0.51, which is
+
+192
+00:15:54,961 --> 00:15:59,888
+great. Prices in Portugal, which is in Europe by the way, are much closer than US prices,
+
+193
+00:15:59,888 --> 00:16:04,567
+making the slower RAM kits deliver the best cost per frame on average, even though they
+
+194
+00:16:04,567 --> 00:16:10,106
+are considerably slower. At the 1% lows, things change a bit, as the two fastest kits
+
+195
+00:16:10,106 --> 00:16:12,740
+offer the best cost- per-frame values.
+
+196
+00:16:12,740 --> 00:16:16,280
+I would definitely choose the
+
+197
+00:16:18,509 --> 00:16:20,731
+G.Skill Flare X5 6000 CL32 or CL30 kit and that's it.
+
+198
+00:16:20,731 --> 00:16:25,472
+They're cheap, easy to adjust, and at the end of the day, they can give you the best
+
+199
+00:16:25,472 --> 00:16:32,734
+performance. But anyway , let's move on to the conclusion.
+
+200
+00:16:32,734 --> 00:16:37,829
+And well, guys, in conclusion, as you saw , the Hynix kit is actually the best you can
+
+201
+00:16:37,829 --> 00:16:40,724
+get with AMD Expo and a bunch of timings.
+
+202
+00:16:40,724 --> 00:16:47,356
+In fact, I used Buildzoid's video to create my own sub-timings because I couldn't make
+
+203
+00:16:47,356 --> 00:16:51,819
+the same ones as him, but I did use some very close to them.
+
+204
+00:16:51,819 --> 00:16:55,770
+So the sub-times are very close to that and, as you can see, the performance increased
+
+205
+00:16:55,770 --> 00:17:02,687
+a lot , okay? It's not due to the main timings, because the main timings on this Hynix
+
+206
+00:17:02,687 --> 00:17:05,959
+kit are actually 30 38 38 98 or 78 or something like that.
+
+207
+00:17:05,959 --> 00:17:11,186
+So, the main times are higher than those of the Samsung kit I had before.
+
+208
+00:17:11,186 --> 00:17:18,473
+Basically, the times you see in the CL32 configuration are something like 32 33 33,
+
+209
+00:17:18,473 --> 00:17:25,552
+while these are 30 38 38. The main times are higher, but since the sub-times can
+
+210
+00:17:25,552 --> 00:17:29,915
+be reduced significantly compared to the Samsung chip, the overall performance will
+
+211
+00:17:29,915 --> 00:17:35,292
+be much better, because the Ryzen 7000 series values lower times, you understand?
+
+212
+00:17:35,292 --> 00:17:41,750
+Unless they use, for example, an X3D processor, which will not have noticeable improvements
+
+213
+00:17:41,750 --> 00:17:46,711
+overall, maybe 5% at most, because they have much more cache.
+
+214
+00:17:46,711 --> 00:17:52,553
+Therefore, there are far fewer transfers between RAM and the CPU, okay?
+
+215
+00:17:52,553 --> 00:17:58,599
+So, the RAM frequency and timings don't make as much of a difference as they do with
+
+216
+00:17:58,599 --> 00:18:04,244
+a 7700X, for example. But generally speaking, what RAM kit or what frequency and timings
+
+217
+00:18:04,244 --> 00:18:09,824
+should I choose? In my humble opinion, there is no reason not to choose, at least for
+
+218
+00:18:09,824 --> 00:18:15,154
+a Ryzen 7000 series, a Hynix kit like the one I chose, for example, the G.Skill Flare
+
+219
+00:18:15,154 --> 00:18:19,176
+X5. There's no reason not to choose one of those kits, okay?
+
+220
+00:18:19,176 --> 00:18:24,752
+They're cheap, they're easy to use, 32 GB for a few euros or let's say 140 dollars,
+
+221
+00:18:24,752 --> 00:18:29,599
+because in the United States they're actually cheaper, sorry.
+
+222
+00:18:29,599 --> 00:18:35,940
+The CL32 is also very good and is about $10 or $20 cheaper too.
+
+223
+00:18:35,940 --> 00:18:41,293
+They're cheap, they're easy to adjust using the Buildzoid video, again, you can do it
+
+224
+00:18:41,293 --> 00:18:44,454
+easily and you'll have your system perfectly stable.
+
+225
+00:18:44,454 --> 00:18:51,917
+It also fixed, since it has AMD Expo, a problem where my motherboard sometimes
+
+226
+00:18:51,917 --> 00:18:53,830
+wouldn't boot after restarting.
+
+227
+00:18:53,830 --> 00:18:57,975
+It was because the kit only used XMP 3, you understand?
+
+228
+00:18:57,975 --> 00:19:01,576
+The motherboard simply didn't like the kit very much, and that's what happened, okay?
+
+229
+00:19:01,576 --> 00:19:05,663
+With this kit, the Flare X5 with AMD Expo works perfectly.
+
+230
+00:19:05,663 --> 00:19:11,117
+I can restart it several times and it will work flawlessly, which is a very good thing.
+
+231
+00:19:11,117 --> 00:19:15,337
+The motherboard is also a bit bad, but hey, it was the RAM kit after all .
+
+232
+00:19:15,337 --> 00:19:17,354
+And I guess that's all for today's video.
+
+233
+00:19:17,354 --> 00:19:18,434
+Thank you so much for watching.
+
+234
+00:19:18,434 --> 00:19:19,920
+Don't forget to like, subscribe, and share.
+
+235
+00:19:19,920 --> 00:19:21,694
+And leave your comment in the comments section.
+
+236
+00:19:21,694 --> 00:19:27,025
+Tell me what you think about the actual performance gains, whether they're worth it
+
+237
+00:19:27,025 --> 00:19:32,170
+or not, because in my previous video, yes, in my previous video I talked about cost
+
+238
+00:19:32,170 --> 00:19:38,062
+per frame and so on, and DDR5 prices were much, much higher than they are now.
+
+239
+00:19:38,062 --> 00:19:42,926
+So RAM is cheap. You could buy a better kit.
+
+240
+00:19:42,926 --> 00:19:48,713
+It's just my opinion. Thank you so much for watching and see you in the next video.
+
+241
+00:20:14,000 --> 00:20:15,500
+Hello.
+
+242
+00:20:30,763 --> 00:20:32,002
+Hey.
+

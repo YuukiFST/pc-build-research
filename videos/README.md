@@ -145,3 +145,8 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 142 | PSU: Husky 950W Platinum and Husky Sledger 850W | TecLab | 2025-09-12 | [note](142-teclab-husky-950w-850w.md) |
 | 143 | PSU: KBM! Gaming FN650 650W | Wendell Temas Diversos | 2024-11-30 | [note](143-wendell-kbm-gaming-fn650-650w.md) |
 | 144 | PSU: "Mac One" PSU line, 500W to 1250W | TecLab | 2026-03-02 | [note](144-teclab-mac-one-500w-1250w.md) |
+| 145 | Memory speed, stock spec vs EXPO/XMP | Hardware Unboxed | 2024-07-23 | [note](145-hub-memory-speed-stock-vs-expo.md) |
+| 146 | DDR5-4800 to 6000 on a Ryzen 7 7700X | Ancient Gameplays | 2023-06-20 | [note](146-ag-ddr5-4800-to-6000-ryzen-7700x.md) |
+| 147 | Ryzen 7000 and Alder Lake, DDR5-5200 vs 6000 | eTeknix | 2022-10-04 | [note](147-eteknix-ryzen-7000-ddr5-5200-vs-6000.md) |
+| 148 | Fast RAM not worth it in the 2026 memory crisis | Linus Tech Tips | 2026-02-26 | [note](148-ltt-stop-wasting-money-on-fancy-ram.md) |
+| 149 | DDR5-7200 vs 6400 vs 4800 for gaming (Intel) | JayzTwoCents | 2024-02-21 | [note](149-jayz-ddr5-7200-vs-4800-gaming.md) |

@@ -26,6 +26,8 @@ Shared parts (R$ 8,596.32): **Ryzen 5 7600** (R$ 999.99), **Thermalright Phantom
 The **Arc B580 is no longer recommended**: about 60 FPS at 1440p (video 15), 15-34% behind even the RX 9060 XT 8GB (videos 16, 56), and weak in Unreal Engine games (video 57).
 The RX 9060 XT 8GB saves only R$ 600 over the 16GB, so it is out too.
 
+DDR5-5200 CL40 instead of 6000 CL30 saves R$ 1,310 and costs 0.4-12% in games, depending on how CPU-bound they are (videos 145-149); it stays for the 1080p and 1440p builds, and the 1440p high-refresh build takes DDR5-6000.
+
 ASRock AM5 boards carry reports of dead Ryzen 9000 CPUs, still after a BIOS fix (videos 27, 78); they stay the pick for a Ryzen 5 7600, but a Ryzen 9000 or X3D upgrade goes with the Gigabyte B850M Gaming X WiFi6E (R$ 1,378.89).
 AM4 (Ryzen 7 5700X3D + B550 + DDR4) costs R$ 495 less for CPU, board and RAM than AM5 with the DDR5-5200 kit with near-equal gaming performance (videos 31, 33), at the cost of the upgrade path.
 
