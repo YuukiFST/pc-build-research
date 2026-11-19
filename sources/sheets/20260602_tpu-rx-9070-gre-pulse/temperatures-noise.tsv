@@ -1,0 +1,4 @@
+card	idle_gpu_c	idle_noise	gaming_gpu_c	gaming_hotspot_c	gaming_memory_c	gaming_noise_dba	gaming_rpm	gaming_power_w
+Acer RX 9070 GRE Nitro	34	Fan Stop	56	83	84	35.9	1742	245
+ASRock RX 9070 GRE Steel Legend	35	Fan Stop	54	79	68	31.4	1464	255
+Sapphire RX 9070 GRE Pulse	36	Fan Stop	58	75	72	27.1	1306	244

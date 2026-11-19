@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 154 and sheets 01-02 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-03 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -14,9 +14,9 @@ Every part below is on meupc.net with a store price on 2026-11-19 (sheet 02); pa
 
 | Resolution | GPU (R$, sheet 02) | CPU | Evidence |
 |---|---|---|---|
-| **1080p** | RX 9060 XT 16GB (R$ 3,999.99: Sapphire Pulse, PowerColor Reaper, Asus Dual White) | Ryzen 5 7600 | Changed on 2026-11-19: the Arc B580 left the picks as too weak for current games (user's decision); see "Arc B580: dropped from the picks". The 9060 XT 8GB costs only R$ 600 (15%) less than the 16GB (sheet 02), 13 of 19 games use over 8GB at 1080p ultra (video 57), and the 8GB card collapses once VRAM spills (video 65). The 9060 XT beats the RTX 5060 (videos 01, 18). |
-| **1440p** | RX 9070 GRE 12GB (Gigabyte Gaming OC, R$ 4,799.99); RX 9060 XT 16GB to save R$ 800 | Ryzen 5 7600 | The GRE is the creator's top 1440p pick, near 100 FPS at 1440p ultra (videos 15, 23), for 20% more than the 9060 XT 16GB (sheet 02). Only the Gigabyte GRE sits near R$ 5,000; every other GRE costs R$ 6,494 or more, above an RX 9070 XT, so if the Gigabyte sells out, step to the 9070 XT (sheet 02). |
-| **1440p high refresh** | RX 9070 XT 16GB (R$ 6,299.99); RX 9070 16GB (R$ 5,799.99) if the XT premium passes 15% | Ryzen 5 7600; an X3D to chase high FPS | Changed on 2026-11-19: the XT is 12% faster over 52 games and worth it at a premium of 15% or less (video 82); in Brazil it costs 8.6% more than the 9070 (sheet 02). The 9070 does about 140 FPS at 1440p medium (video 15). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs the 7600X3D (R$ 1,489.99, sheet 02) getting "most of" the 7800X3D (video 43); see the CPU section. |
+| **1080p** | RX 9070 GRE 12GB (Gigabyte Gaming OC, R$ 4,799.99); RX 9060 XT 16GB (R$ 3,999.99) if the budget stops below R$ 4,800 | Ryzen 5 7600 | Changed on 2026-11-19 (second time): the GRE averages 125.2 FPS at 1080p over 25 games vs 95.4 for the 9060 XT 16GB (+31%), and costs less per frame in Brazil, R$ 38.34 vs R$ 41.93 (sheet 03, sheet 02); TechPowerUp rates it good for high-refresh 1080p. The Arc B580 left the picks as too weak for current games (user's decision; 72.2 FPS at 1080p, sheet 03); see "Arc B580: dropped from the picks". The 9060 XT 8GB saves only R$ 600 over the 16GB (sheet 02), and 13 of 19 games use over 8GB at 1080p ultra (video 57). |
+| **1440p** | RX 9070 GRE 12GB (Gigabyte Gaming OC, R$ 4,799.99); RX 9060 XT 16GB to save R$ 800 | Ryzen 5 7600 | 92.0 FPS at 1440p over 25 games at max settings, 34.5% over the 9060 XT 16GB (68.4) for 20% more money, and 12GB hits no VRAM limit at 1080p/1440p in current games (sheet 03); the creator's top 1440p pick (videos 15, 23). Only the Gigabyte GRE sits near R$ 5,000; every other GRE costs R$ 6,494 or more, above an RX 9070 XT, so if the Gigabyte sells out, step to the 9070 XT (sheet 02). |
+| **1440p high refresh** | RX 9070 XT 16GB (R$ 6,299.99); RX 9070 16GB (R$ 5,799.99) if the XT premium passes 15% | Ryzen 5 7600; an X3D to chase high FPS | Changed on 2026-11-19: the XT is 12% faster over 52 games and worth it at a premium of 15% or less (video 82); in Brazil it costs 8.6% more than the 9070 (sheet 02), and TechPowerUp's 2026 suite puts it 8.5% ahead at 1440p (118.6 vs 109.3 FPS), the same price per frame (sheet 03). The 9070 does about 140 FPS at 1440p medium (video 15). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs the 7600X3D (R$ 1,489.99, sheet 02) getting "most of" the 7800X3D (video 43); see the CPU section. |
 | **4K** | RX 9070 XT 16GB: XFX Swift (R$ 6,299.99) or XFX Mercury OC (R$ 7,099.99) for a hot room | Ryzen 5 7600 | 9070 XT is the value pick (videos 16, 18), "the only high-end card worth buying" at about US$800 (video 23). Within 4% of the RTX 5070 Ti at native 4K over 52 games while the 5070 Ti costs about 40% more (video 80). For the heat: Mercury has the coolest hotspot (76°C) and is among the fastest; Swift runs at 79°C hotspot with cool memory but is 4-6% slower; PowerColor Hellhound (R$ 6,399.99) is the US best value but weak in noise-normalized thermals; avoid the ASRock Steel Legend and Gigabyte Gaming (video 75). The PowerColor Reaper (R$ 6,299.99) was not in video 75. At native 4K the CPU stops limiting the GPU (video 03), but with DLSS Balanced the 9800X3D is still 17-21% ahead of a 7700X (video 66). |
 
 **Power supply by resolution:** 650-750 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build.
@@ -85,6 +85,9 @@ Brazilian prices: meupc.net PIX prices on 2026-11-19 (sheet 02).
 - 9060 XT 16GB costing about as much as a 9070 GRE 12GB (about US$530 in video 15): buy the **9070 GRE**. It has 75% of the 9070 XT's cores and is near 100 FPS at 1440p ultra; it is the creator's new default recommendation (video 15).
 - Tight budget: the **RX 9060 XT 16GB** is the floor of the build. The Arc B580 is no longer a budget pick (see "Arc B580: dropped from the picks").
 - Brazil, 2026-11-19: 9060 XT 16GB R$ 3,999.99 vs 9070 GRE R$ 4,799.99, a 20% premium, with the GRE in only one model at that price (sheet 02).
+- **TechPowerUp 2026 suite (sheet 03, 25 games, max settings, 9800X3D):** 1440p average FPS 9060 XT 16GB 68.4, 9070 GRE 92.0, RX 9070 109.3, RX 9070 XT 118.6, Arc B580 53.6; 1080p 95.4, 125.2, 146.4, 156.5, 72.2.
+  R$ per 1440p frame (sheet 02 prices): 9060 XT 16GB 58.48, **GRE 52.17**, 9070 53.06, 9070 XT 53.12. The GRE is the value pick at both 1080p and 1440p; the 9060 XT 16GB only saves absolute money.
+  GRE Pulse: 58°C GPU, 75°C hotspot, 72°C memory, 27.1 dBA, 244 W gaming, idle 8 W; ASRock Steel Legend 54 / 79 / 68°C, 31.4 dBA, 255 W; Acer Nitro 56 / 83 / 84°C, 35.9 dBA, 245 W (lab ambient not stated). About +10% from overclocking.
 - The sources disagree on the B580's CPU driver overhead: still present on slow CPUs in December 2025 (video 18) vs fixed by November 2026 (video 15). Video 56 (September 2025) reconciles them: driver 7028 removed it in 8 of 10 games on a Ryzen 5 5600, but a Ryzen 5 2600 still loses 9-40% and Horizon Zero Dawn Remastered still loses 21% on the 5600. With a Ryzen 5 7600 this matters little either way.
 - The sources disagree on the B580's gap to the 9060 XT 8GB: 15-20% (video 16) vs 27-34% on the 10-game average, by CPU (video 56).
 
@@ -463,7 +466,9 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given video 27's warning.
 - [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429 (still 429 with `--lang en` on 2026-11-17).
 - [ ] Video 155 (`Grq-yoIzRNA`, Ancient Gameplays, RX 7800 XT vs RTX 5070 vs RX 9070): transcript blocked by HTTP 429 on 2026-11-19; fetch and write the note.
-- [ ] RX 9070 GRE benchmarks: the 1440p pick still rests on tier lists (video 15); video 152 tests the old RX 7900 GRE, not the 9070 GRE; video 71 tests 55 games but its FPS are on-screen overlays only, not in the transcript. Read them from the video frames or find a review that speaks them.
+- [x] RX 9070 GRE benchmarks: TechPowerUp's Sapphire Pulse review, 25 games (sheet 03).
+- [ ] Gigabyte RX 9070 GRE Gaming OC (the only GRE near R$ 4,800) temperatures and noise: TechPowerUp tested the Sapphire Pulse, ASRock Steel Legend and Acer Nitro only.
+- [ ] (superseded) RX 9070 GRE benchmarks: video 152 tests the old RX 7900 GRE, not the 9070 GRE; video 71 tests 55 games but its FPS are on-screen overlays only, not in the transcript. Read them from the video frames or find a review that speaks them.
 - [x] HUB's announced RX 9070 XT vs RTX 5070 Ti driver-overhead test (video 59): now video 83, but it tests only a 9800X3D and a Ryzen 5 5600.
 - [ ] Nvidia CPU overhead on Zen 4 (7500F/7600) and on AM4 X3D: video 83 skipped both.
 - [ ] If buying an ASRock board with a planned Ryzen 9000 upgrade: confirm the newest BIOS and whether failures continue (video 78).

@@ -1,0 +1,11 @@
+state	gpu_clock_mhz	gpu_clock_range_mhz	memory_clock_mhz	gpu_voltage_v	voltage_range_v
+Idle	2	0-7	58 (1-174)	0.040	0.039-0.040
+Multi-Monitor	0	0-2	1126 (54-1538)	0.070	0.039-0.783
+Video Playback	63	56-72	1141 (909-1338)	0.453	0.420-0.479
+Furmark	2147	2136-2166	2238	0.741	0.726-0.760
+Gaming (Cyberpunk 2077)	2836	2827-2843	2238	0.936	0.912-0.958
+Gaming (Stalker 2)	3053	3046-3068	2238	1.006	0.975-1.034
+Gaming (Spider-Man 2)	3087	3079-3095	2238	1.033	0.978-1.068
+Ray Tracing (Cyberpunk 2077)	2405	0-2843	2119 (51-2238)	0.821	0.044-0.955
+V-Sync (Cyberpunk 2077)	2866	2439-3089	2238	0.990	0.621-1.069
+Gaming (25 Games)	2991	2791-3235	2238	0.992	0.912-1.098

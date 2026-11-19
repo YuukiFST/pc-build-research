@@ -18,10 +18,12 @@ Shared parts (R$ 8,596.32): **Ryzen 5 7600** (R$ 999.99), **Thermalright Phantom
 
 | Resolution | GPU (R$) | Alternative | Build total (R$) |
 |---|---|---|---|
-| 1080p | RX 9060 XT 16GB (3,999.99) | RX 9070 GRE for R$ 800 more | 12,596.31 |
+| 1080p | RX 9070 GRE 12GB, Gigabyte Gaming OC (4,799.99) | RX 9060 XT 16GB (3,999.99) if the budget stops below R$ 4,800 | 13,396.31 |
 | 1440p | RX 9070 GRE 12GB, Gigabyte Gaming OC (4,799.99) | RX 9060 XT 16GB to save; RX 9070 XT if this GRE sells out (other GREs cost more than a 9070 XT) | 13,396.31 |
 | 1440p high refresh | RX 9070 XT 16GB (6,299.99) | RX 9070 (5,799.99) if the XT costs over 15% more; an X3D CPU to chase high FPS (7600X3D R$ 1,489.99); DDR5-6000 CL36 for R$ 465 more | 14,896.31 |
 | 4K | RX 9070 XT 16GB: XFX Swift (6,299.99) or XFX Mercury OC (7,099.99) for a hot room | PowerColor Hellhound (6,399.99) | 14,896.31-15,696.31 |
+
+The GRE averages 125.2 FPS at 1080p and 92.0 at 1440p over 25 games of 2026, 31-35% over the RX 9060 XT 16GB, and costs less per frame in Brazil (TechPowerUp, [sheet 03](sheets/03-tpu-rx-9070-gre-pulse-review.md)).
 
 The **Arc B580 is no longer recommended**: about 60 FPS at 1440p (video 15), 15-34% behind even the RX 9060 XT 8GB (videos 16, 56), and weak in Unreal Engine games (video 57).
 The RX 9060 XT 8GB saves only R$ 600 over the 16GB, so it is out too.

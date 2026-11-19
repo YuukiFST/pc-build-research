@@ -1,0 +1,1064 @@
+1
+00:00:00,340 --> 00:00:01,840
+Oh, Linus Sebastian is remoting in from Texas to present our next award of the evening.
+
+2
+00:00:05,460 --> 00:00:07,779
+(Crowd cheering) And the Least Crap GPU of 2025 Award goes to
+
+3
+00:00:11,179 --> 00:00:12,679
+AMD for the Radeon 9070 XT.
+
+4
+00:00:16,100 --> 00:00:17,600
+That's right, folks. After fumbling for years, AMD has finally figured out how to manufacture and
+
+5
+00:00:22,539 --> 00:00:24,039
+price a GPU that will actually sell.
+
+6
+00:00:25,699 --> 00:00:27,199
+And all it took for this to happen was for NVIDIA to slip on a banana peel
+
+7
+00:00:30,219 --> 00:00:31,719
+fall down an elevator shaft (crashing) , and then have a piano dropped on them.
+
+8
+00:00:34,139 --> 00:00:35,639
+As for the 9070 non-XT,
+
+9
+00:00:36,959 --> 00:00:38,459
+it's also here. In all seriousness though, at
+
+10
+00:00:40,979 --> 00:00:42,479
+$599 and $550, both of these cards are well priced, capable of both 4K gaming and
+
+11
+00:00:48,020 --> 00:00:49,520
+actually good ray tracing, and even add AI-powered upscaling capabilities.
+
+12
+00:00:53,219 --> 00:00:54,719
+But as per AMD's long proud tradition, they also come with caveats, like
+
+13
+00:00:58,479 --> 00:00:59,979
+performance and productivity and power consumption.
+
+14
+00:01:01,939 --> 00:01:03,439
+With that said, if they can stay in stock, I think we're going to be able to look past those little details
+
+15
+00:01:07,640 --> 00:01:09,140
+toward a brighter future for gamers and a bright segue to our sponsor.
+
+16
+00:01:14,339 --> 00:01:15,839
+Are you waiting for that box to hit me? Our sponsor
+
+17
+00:01:16,520 --> 00:01:18,020
+War Thunder is waiting for you to heat up their
+
+18
+00:01:18,499 --> 00:01:19,999
+comprehensive vehicle combat game. Take control of more than 2,500 tanks, planes, helicopters, and
+
+19
+00:01:23,419 --> 00:01:24,919
+ships. Go download and join over 70 million players for free now. Others are-
+
+20
+00:01:36,459 --> 00:01:37,959
+AMD says these cards, they're for high resolution gaming. So
+
+21
+00:01:40,439 --> 00:01:41,939
+let's talk 1080p later and jump right into 1440p rasterization, where,
+
+22
+00:01:45,339 --> 00:01:46,839
+wow does the 9070 XT ever make NVIDIA look like a bunch of greedy buffoons. It nearly
+
+23
+00:01:51,540 --> 00:01:53,040
+matches the performance of the RTX 5070 Ti while coming in $150
+
+24
+00:01:57,659 --> 00:01:59,159
+below the MSRP of that card, which of course
+
+25
+00:02:01,419 --> 00:02:02,919
+is an imaginary price that no gamer has ever paid. Even the lesser
+
+26
+00:02:06,119 --> 00:02:07,619
+non-XT variant looks decent here, going blow-for-blow with the 5070 across all of our benchmarks.
+
+27
+00:02:12,919 --> 00:02:14,419
+We even got the occasional clear win for AMD, like in Alan Wake 2, where the
+
+28
+00:02:17,699 --> 00:02:19,199
+non-XT beats the non-Ti by a whopping 17%.
+
+29
+00:02:23,039 --> 00:02:24,539
+The only definitive loss for AMD in our suite
+
+30
+00:02:26,059 --> 00:02:27,559
+was in Black Myth: Wukong, where the Ti beats the XT by around 9%. But
+
+31
+00:02:31,579 --> 00:02:33,079
+the second (laughs) you factor in the price, AMD's small L turns into a big W.
+
+32
+00:02:37,939 --> 00:02:39,439
+In our Vulcan benchmark, Red Dead Redemption 2, we do see some worrying issues in frame pacing, where
+
+33
+00:02:43,539 --> 00:02:45,039
+both of the new cards drop in ranking because of their poor 1% lows, despite solid average FPS. So
+
+34
+00:02:49,739 --> 00:02:51,239
+hopefully this is something that AMD's team can work on post-launch. Overall though,
+
+35
+00:02:54,699 --> 00:02:56,199
+we're off to a great start. The 9070 XT is a clear winner in performance
+
+36
+00:03:00,059 --> 00:03:01,559
+and value. And as for the 9070, well, it's about as bad a deal as the RTX 5070, at least on paper. And we'll talk a
+
+37
+00:03:08,659 --> 00:03:10,159
+bit more about our theory as to why later.
+
+38
+00:03:11,559 --> 00:03:13,059
+First, I want to talk about 4K, because unlike NVIDIA, AMD gave
+
+39
+00:03:15,999 --> 00:03:17,499
+their $550 cards sufficient VRAM for ultra HD gaming.
+
+40
+00:03:21,219 --> 00:03:22,719
+Sure, it's GDDR6 and not GDDR7, but
+
+41
+00:03:25,659 --> 00:03:27,159
+faster memory is gonna be irrelevant when you don't have the capacity to keep up.
+
+42
+00:03:29,899 --> 00:03:31,399
+And there is no better illustration of this than the way that the 9070 extends its lead
+
+43
+00:03:35,079 --> 00:03:36,579
+at higher resolutions, especially when we look at the all important
+
+44
+00:03:39,079 --> 00:03:40,579
+1% lows, which is what determines the smoothness of your gameplay.
+
+45
+00:03:43,859 --> 00:03:45,359
+Look at Last of Us Part One here. The 9070 leads by a whopping 23% over the RTX 5070.
+
+46
+00:03:52,359 --> 00:03:55,019
+Why? Well, look at the VRAM usage. On the 5070, it's
+
+47
+00:03:57,279 --> 00:03:58,779
+full, which results in these gameplay hitches that you see here.
+
+48
+00:04:00,959 --> 00:04:02,459
+Compare that to the 9070 or to NVIDIA's own cards that do have 16 gigs, and those hitches disappear.
+
+49
+00:04:08,799 --> 00:04:10,299
+And I mean, sure, not everyone has a 4K monitor, and these limitations
+
+50
+00:04:12,299 --> 00:04:13,799
+don't rear their heads in every game, or even most games, but
+
+51
+00:04:16,479 --> 00:04:17,979
+still, it's kind of embarrassing when you're supposed to be the
+
+52
+00:04:19,039 --> 00:04:20,539
+market leader in gaming GPUs, right? Overall, the 9000 series does fall a bit short of true
+
+53
+00:04:25,999 --> 00:04:27,499
+60 FPS, 4K ultra gaming. And in our tests, it did not achieve the
+
+54
+00:04:32,019 --> 00:04:33,519
+lofty margins over the 7900 GRE that AMD promised in their slides. But we're not that disappointed
+
+55
+00:04:38,659 --> 00:04:40,159
+yet, because AMD included ray tracing in their averages, and that
+
+56
+00:04:43,559 --> 00:04:45,059
+is a very different story with these new cards. Before we look at those results though, let's dive into
+
+57
+00:04:49,279 --> 00:04:50,779
+what AMD has done to bring about this generational leap in performance.
+
+58
+00:04:53,439 --> 00:04:54,939
+To me, the most impressive thing is shrinkage.
+
+59
+00:04:56,259 --> 00:04:57,759
+The new monolithic die that underpins both the 9070 and 9070 XT should have been codenamed
+
+60
+00:05:00,599 --> 00:05:02,099
+Frightened Turtle. It's built on TSMC's N4C process node, and it crams
+
+61
+00:05:04,879 --> 00:05:06,379
+92% as many transistors as the 7900 XTX into just two-thirds of the die area.
+
+62
+00:05:10,959 --> 00:05:12,459
+This, along with some major improvements in performance per CU, is what makes these cards
+
+63
+00:05:15,019 --> 00:05:16,519
+such a compelling value. Diving deeper into the
+
+64
+00:05:17,299 --> 00:05:18,799
+compute engine, we see vastly improved matrix operations with support for more
+
+65
+00:05:20,599 --> 00:05:22,099
+data types, a new dynamic register allocator, and improvements to the scheduler.
+
+66
+00:05:24,859 --> 00:05:26,359
+Combine this with dual SIMD 32 vector units, overhauled
+
+67
+00:05:27,599 --> 00:05:29,099
+AI accelerators, and beefed up ray tracing capabilities, and you get
+
+68
+00:05:30,339 --> 00:05:31,839
+a card that can do a lot of calculations all at once, especially when it comes to
+
+69
+00:05:34,819 --> 00:05:36,319
+ray tracing and AI. But wait, there is more.
+
+70
+00:05:37,919 --> 00:05:39,419
+Both cards get an improved media engine, which provides a considerable improvement for
+
+71
+00:05:42,099 --> 00:05:43,599
+low bitrate encoding during streaming.
+
+72
+00:05:44,059 --> 00:05:46,919
+YouTube's compression might make this impossible to see, but to the human eye, these Twitch optimized recordings of Returnal,
+
+73
+00:05:49,819 --> 00:05:51,319
+there's a clear improvement over the 7900 XTX.
+
+74
+00:05:53,779 --> 00:05:55,279
+And it's even difficult to distinguish AMD
+
+75
+00:05:55,739 --> 00:05:57,239
+from NVIDIA's NVENC encoding. We'll talk more about encoding later, but it's really great to see AMD
+
+76
+00:06:00,399 --> 00:06:01,899
+finally catching up here. But where AMD is still behind is in 422 hardware encoding and decoding, which
+
+77
+00:06:06,519 --> 00:06:08,019
+could make this a less desirable option for professional video creators, but
+
+78
+00:06:10,059 --> 00:06:11,559
+it's unlikely to matter for non-pros.
+
+79
+00:06:12,019 --> 00:06:13,519
+Another slight disappointment compared to the RTX 50 series is AMD's DisplayPort 2.1a,
+
+80
+00:06:17,419 --> 00:06:18,919
+which are only UHBR 13.5 rather than UHBR 20.
+
+81
+00:06:21,399 --> 00:06:22,899
+So these new cards can still do 4K 240 hertz, but they will rely on display stream compression to do so.
+
+82
+00:06:26,659 --> 00:06:28,159
+Not a huge deal to me. I find it nigh imperceptible, but your mileage may vary.
+
+83
+00:06:30,719 --> 00:06:32,219
+Enough specs. Let's talk ray tracing, where both the new cards beat the 7900 XTX,
+
+84
+00:06:36,879 --> 00:06:38,379
+a card that was well received at a thousand US dollars. Too bad they don't fare quite as well against NVIDIA.
+
+85
+00:06:42,699 --> 00:06:44,199
+In Alan Wake 2, the 9070 keeps up with the 5070, showing
+
+86
+00:06:47,039 --> 00:06:48,539
+just how bad the 5070 is, but the 5070 Ti provides substantially better performance than the 9070 XT, giving
+
+87
+00:06:55,419 --> 00:06:56,919
+NVIDIA one clear win for their overpriced 50 series cards, or
+
+88
+00:07:00,879 --> 00:07:02,379
+one win so far. In the heavily path traced
+
+89
+00:07:04,079 --> 00:07:05,579
+Black Myth: Wukong, the 9000 cards handily outclass the 7000
+
+90
+00:07:08,699 --> 00:07:10,199
+series, but fall substantially behind NVIDIA's latest. And
+
+91
+00:07:13,059 --> 00:07:14,559
+as for F1 24, AMD looks great across the board here, while the 5070
+
+92
+00:07:18,839 --> 00:07:20,339
+gets beaten by its own predecessor, the 4070 SUPER. It-
+
+93
+00:07:24,819 --> 00:07:26,319
+The clown show. Removing Black Myth: Wukong from the equation, the 9070 family
+
+94
+00:07:29,899 --> 00:07:31,399
+is neck and neck with the competition, showing that AMD
+
+95
+00:07:33,099 --> 00:07:34,599
+is no longer two generations behind in ray tracing. With that said, Black Myth: Wukong
+
+96
+00:07:39,179 --> 00:07:40,679
+does in fact exist, and shows that AMD is
+
+97
+00:07:43,039 --> 00:07:44,539
+still one generation behind, which may
+
+98
+00:07:45,279 --> 00:07:46,779
+matter in future games. And even in AMD's
+
+99
+00:07:48,499 --> 00:07:49,999
+own tech demo, we can see that their path tracing implementations struggle with boiling artifacts and
+
+100
+00:07:53,939 --> 00:07:55,439
+ghosting that reminds me more of last gen's ray reconstruction. Hey, but here's hoping that AMD
+
+101
+00:08:00,019 --> 00:08:01,519
+can continue to catch up and maybe even surpass NVIDIA in the future. Maybe?
+
+102
+00:08:05,659 --> 00:08:08,367
+A guy can dream. Hey, did we leave out 1080p raster?
+
+103
+00:08:09,308 --> 00:08:10,808
+We ran those numbers, so damn it, I want them in the video.
+
+104
+00:08:11,967 --> 00:08:13,467
+Even if the story remains largely the same, the 5070 Ti is still a pretty bad deal. It
+
+105
+00:08:17,728 --> 00:08:19,228
+does win, but its margin of victory is so
+
+106
+00:08:20,688 --> 00:08:22,188
+small compared to the pricing chasm between these cards that it's
+
+107
+00:08:23,527 --> 00:08:25,027
+really hard to recommend. So if you are looking for an overkill
+
+108
+00:08:26,687 --> 00:08:28,187
+1080p upgrade, the 9070 XT looks like a great way to push huge FPS numbers in esports titles.
+
+109
+00:08:33,767 --> 00:08:35,267
+Or any title, if you don't mind a little AI upscaling.
+
+110
+00:08:36,787 --> 00:08:38,287
+AMD said at one point that they don't think
+
+111
+00:08:38,747 --> 00:08:40,247
+AI is necessary for upscaling, and they could get the same results using more traditional means.
+
+112
+00:08:42,907 --> 00:08:44,407
+Ah, spoken like a company that did not have AI figured out yet.
+
+113
+00:08:46,308 --> 00:08:47,808
+The good news is that AMD has used their slow start to squeeze a
+
+114
+00:08:48,907 --> 00:08:50,407
+lot of image quality out of temporal upscaling,
+
+115
+00:08:51,168 --> 00:08:52,668
+and now that they've added their proprietary
+
+116
+00:08:52,828 --> 00:08:54,328
+FP8 machine learning model to improve upscaling even further, the results are
+
+117
+00:08:56,927 --> 00:08:58,427
+very impressive. Compared to FSR 3.1, we see reductions in artifacting and improvements in the
+
+118
+00:09:01,447 --> 00:09:02,947
+rendering of fine lines. There are a few instances where it even beats DLSS 4,
+
+119
+00:09:05,667 --> 00:09:07,167
+like with these butterflies in Horizon Forbidden West. On FSR 3, there's unsightly
+
+120
+00:09:09,587 --> 00:09:11,087
+trailing and dissolving, and on DLSS 4, they just kind of are blurry.
+
+121
+00:09:13,207 --> 00:09:14,707
+But with FSR 4, they appear much crisp and
+
+122
+00:09:15,427 --> 00:09:16,927
+clearer than either of the other technologies. Sure, when you look closely, the artifacts are still
+
+123
+00:09:19,487 --> 00:09:20,987
+there, but it's a marked improvement. Just like haloing around detailed character models, it's very
+
+124
+00:09:23,847 --> 00:09:25,347
+heavily reduced, and motion is just
+
+125
+00:09:25,567 --> 00:09:27,067
+sharper in general. I would say that at least when upscaling to
+
+126
+00:09:27,847 --> 00:09:29,347
+4K, I found the image quality of FSR 4 to be no more distracting than that of DLSS 4.
+
+127
+00:09:32,487 --> 00:09:33,987
+But none of the reduced image quality trade-offs matter if we don't get better performance.
+
+128
+00:09:36,687 --> 00:09:38,187
+And compared to DLSS, FSR gives a less substantial performance uplift
+
+129
+00:09:40,827 --> 00:09:42,327
+at each quality setting than NVIDIA, in both The Last of Us Part One and in Horizon Zero Dawn.
+
+130
+00:09:46,227 --> 00:09:47,727
+But we do see that AMD's Frame Gen provides a better
+
+131
+00:09:48,847 --> 00:09:50,347
+uplift than NVIDIA's solution, which indicates that FSR 3.1 Frame Gen has
+
+132
+00:09:53,087 --> 00:09:54,587
+less overhead than NVIDIA's Multi-Frame Gen. While AMD doesn't quite match NVIDIA yet, this is the
+
+133
+00:09:57,967 --> 00:09:59,467
+most competitive their upscaler has been
+
+134
+00:10:01,027 --> 00:10:02,527
+ever, except support is a problem. Even though you can use the driver to force the updated FSR 4
+
+135
+00:10:06,947 --> 00:10:08,447
+model in games with FSR 3.0, AMD just has
+
+136
+00:10:09,087 --> 00:10:10,587
+less games that use FSR 3.0. And unlike DLSS 4.0, older cards are not able to take advantage of the
+
+137
+00:10:14,387 --> 00:10:15,887
+new machine learning-enhanced upscaling, and AMD still
+
+138
+00:10:17,207 --> 00:10:18,707
+doesn't have a competitor for Multi-Frame Gen yet. However,
+
+139
+00:10:19,767 --> 00:10:21,267
+FSR 4.0 does have Frame Gen, but it makes use of E- FSR 3.1's Frame Gen implementation.
+
+140
+00:10:25,087 --> 00:10:26,587
+But you can bring Frame Gen to any game using AMD's driver level fluid motion frames.
+
+141
+00:10:29,327 --> 00:10:30,827
+Now on version 2.1, but even with the additional decimal point, AFMF still sucks.
+
+142
+00:10:34,507 --> 00:10:36,007
+Without game integration, you get all these weird
+
+143
+00:10:36,367 --> 00:10:37,867
+UI issues, and overlays get mangled with motion-heavy heck in even motion-light scenes.
+
+144
+00:10:41,347 --> 00:10:42,847
+Let's be real. It's just frame interpolation, and no
+
+145
+00:10:43,527 --> 00:10:45,027
+number of fancy names can change that. And if the use case for NVIDIA's Frame Gen was
+
+146
+00:10:47,087 --> 00:10:48,587
+already weak, AFMF feels like it exists only so AMD can say, "Actually,
+
+147
+00:10:51,707 --> 00:10:53,207
+we support Frame Gen in way more games." But no, it's gar- no one wants it. It's, uh, I don't know. Who cares?
+
+148
+00:10:59,767 --> 00:11:01,267
+Despite the swath of shareholder approved AI junk in their latest driver software,
+
+149
+00:11:05,787 --> 00:11:07,287
+AMD falls pretty well short of the mark here. There are some
+
+150
+00:11:09,867 --> 00:11:11,367
+great gen-over-gen improvements in computer vision, but even the
+
+151
+00:11:13,987 --> 00:11:15,487
+4070 SUPER manages a sizeable lead over the 9070 XT.
+
+152
+00:11:19,167 --> 00:11:20,667
+The generational gains are even more apparent in Stable Diffusion, but the story remains the same.
+
+153
+00:11:24,907 --> 00:11:26,407
+Finally, there's AI text generation, and I bet AMD wishes
+
+154
+00:11:29,327 --> 00:11:30,827
+an AI could rewrite these benchmark results (laughs) where the new cards fail to improve
+
+155
+00:11:34,467 --> 00:11:35,967
+substantially over last gen, and get absolutely dunked on by NVIDIA
+
+156
+00:11:38,167 --> 00:11:39,667
+regardless of which model you're using.
+
+157
+00:11:40,887 --> 00:11:42,387
+The one silver lining is that either of these cards
+
+158
+00:11:44,507 --> 00:11:46,007
+can run all the same models that the 5080 can, and can run some that the 5070 cannot
+
+159
+00:11:51,607 --> 00:11:53,107
+thanks to AMD's generous
+
+160
+00:11:53,807 --> 00:11:55,307
+16 gigs of VRAM. I mean, it's only generous compared to NVIDIA, but
+
+161
+00:11:59,087 --> 00:12:00,587
+thank you, guys. Don't be too thankful though. AMD still needs to impress in content creation, where
+
+162
+00:12:05,147 --> 00:12:07,887
+they do okay. For video editing, the 9070 and 70XT
+
+163
+00:12:08,967 --> 00:12:10,467
+provide good, but not exceptional performance in Premiere Pro and DaVinci Resolve.
+
+164
+00:12:13,847 --> 00:12:15,347
+And in Blender, the 9070 and 70XT perform about on-par with the
+
+165
+00:12:18,267 --> 00:12:19,767
+flagships from AMD's last generation, but they still just
+
+166
+00:12:22,107 --> 00:12:23,607
+don't really get anywhere close to NVIDIA thanks to optics rendering.
+
+167
+00:12:26,047 --> 00:12:27,547
+Yeah, uh, there was a transition that I was written that made more sense before we had to record this.
+
+168
+00:12:29,887 --> 00:12:31,387
+Speaking of updates, we have some encoder
+
+169
+00:12:33,027 --> 00:12:34,527
+testing for you. While AMD has made strides to improve their encoder, they still
+
+170
+00:12:37,027 --> 00:12:38,527
+fall behind in quality compared to NVIDIA and Intel, especially at lower bit rates in H264.
+
+171
+00:12:42,487 --> 00:12:43,987
+For this encoding test, we only set the bitrate
+
+172
+00:12:45,087 --> 00:12:46,587
+and no other parameters. Depending on what encoder tweaks are used, any of these cards
+
+173
+00:12:49,227 --> 00:12:50,727
+could have improved quality compared to our tests, but the simplest way to improve quality is use AV1.
+
+174
+00:12:55,427 --> 00:12:56,927
+But sadly, we've excluded the 7000 series from our results due to a hardware bug. The good news is
+
+175
+00:13:01,047 --> 00:13:02,547
+everyone outputs better quality in AV1, and AMD is sadly still in last place.
+
+176
+00:13:05,407 --> 00:13:06,907
+Whew. We are almost there. Let's talk power and thermals.
+
+177
+00:13:09,847 --> 00:13:11,347
+Over the past several generations,
+
+178
+00:13:11,507 --> 00:13:13,007
+AMD has made some substantial improvements to efficiency, and
+
+179
+00:13:14,447 --> 00:13:15,947
+in their announcement day didn't really talk much about it. I guess they were being
+
+180
+00:13:17,647 --> 00:13:19,147
+modest? In F124, the 9070 pulls lower power on average than the 5070, but with
+
+181
+00:13:22,747 --> 00:13:24,247
+less stable power delivery, having transient spikes as high as 321 watts.
+
+182
+00:13:28,527 --> 00:13:30,027
+Speaking of which, the 9070 XT has a massive spike to 426 watts, and its average is 309
+
+183
+00:13:34,107 --> 00:13:35,607
+watts, which is already higher than its rated TBP of 305 watts.
+
+184
+00:13:38,427 --> 00:13:39,927
+And that propensity for pulling profuse power can be found in Kombuster, where both AMD cards
+
+185
+00:13:43,367 --> 00:13:44,867
+also use more than their rated total board power on average.
+
+186
+00:13:46,887 --> 00:13:48,387
+But AMD is allowing some partner cards to use a higher
+
+187
+00:13:50,007 --> 00:13:51,507
+power budget, so I guess this isn't fully out of spec, but
+
+188
+00:13:53,567 --> 00:13:55,067
+I would definitely recommend you stick with the manufacturer recommended power supply capacity, and
+
+189
+00:13:58,367 --> 00:13:59,867
+I recommend you check out PSC Circuit if you need to make an upgrade decision.
+
+190
+00:14:01,327 --> 00:14:02,827
+Lots of good info there. Thankfully, despite the power
+
+191
+00:14:03,447 --> 00:14:04,947
+draw, thermals seem to be under control on our provided Sapphire
+
+192
+00:14:06,047 --> 00:14:07,547
+Pulse samples. I'm sure in part to their use of
+
+193
+00:14:08,287 --> 00:14:09,787
+PTM7950, which you can buy for yourself over at lttstore.com. That's a, uh,
+
+194
+00:14:12,887 --> 00:14:14,387
+double plug, double whammy. Self-promo, baby!
+
+195
+00:14:15,047 --> 00:14:16,547
+AMD doesn't feel the need to hide GPU
+
+196
+00:14:17,047 --> 00:14:18,547
+hotspot metrics like NVIDIA does, and in Kombuster, we see that Sapphire's coolers provide ample
+
+197
+00:14:22,127 --> 00:14:23,627
+thermal headroom, which is good. And they're a little big. They're not obnoxious, but you know, come on.
+
+198
+00:14:26,927 --> 00:14:28,427
+It does allow the cards to stay much cooler than, say, the 5070 or the 6700XT in F124.
+
+199
+00:14:32,787 --> 00:14:34,287
+So if you're coming from an older card, you can confidently upgrade to either the 9070 or the
+
+200
+00:14:36,307 --> 00:14:37,807
+9070XT and know you'll get a solid improvement in raster performance
+
+201
+00:14:40,107 --> 00:14:41,607
+and ray tracing, which is a big plus for
+
+202
+00:14:42,147 --> 00:14:43,647
+folks who are on older ray tracing cards, like the
+
+203
+00:14:44,567 --> 00:14:46,067
+2000 series, or if you're coming from the 6000 series on AMD.
+
+204
+00:14:48,067 --> 00:14:49,567
+It's just, it's good. It's good. It's cool. It's nice. We like it. We're happy. I, they could be cheaper.
+
+205
+00:14:53,227 --> 00:14:54,727
+They could be, they could be cheaper.
+
+206
+00:14:54,847 --> 00:14:56,347
+There's kinda two conclusions here, a short one and a long one. The short one is that the 9070XT is
+
+207
+00:15:01,507 --> 00:15:03,007
+a winner. If AMD can keep this thing in stock, and you have $600 to spend on a gaming GPU,
+
+208
+00:15:07,407 --> 00:15:08,907
+you are gonna love this thing, and NVIDIA needs to respond
+
+209
+00:15:10,867 --> 00:15:12,367
+now, or AMD might actually take some real market share for a change.
+
+210
+00:15:14,967 --> 00:15:16,467
+The long conclusion is that it seems like AMD's trying to eat their cake and have it too here.
+
+211
+00:15:20,107 --> 00:15:21,607
+See, the XT's 599 price point is giving real
+
+212
+00:15:23,967 --> 00:15:25,467
+good guy AMD vibes, but the 9070 non-XT's price is giving
+
+213
+00:15:29,187 --> 00:15:30,687
+maximize margins while GPUs are in short supply vibes.
+
+214
+00:15:33,287 --> 00:15:34,787
+By matching the 5070 in both price and performance, unfortunately, you've also matched it in
+
+215
+00:15:39,827 --> 00:15:41,327
+value, and let's be real. The 5070 is
+
+216
+00:15:43,707 --> 00:15:45,207
+not a great value. Once nobody buys the non-XT because the XT is
+
+217
+00:15:48,767 --> 00:15:50,267
+so much better for just 50 more dollars, you're gonna end up dropping the price on this thing
+
+218
+00:15:54,147 --> 00:15:55,647
+after the reputational damage has already been done to it.
+
+219
+00:15:58,087 --> 00:15:59,587
+Did you guys learn nothing from the terrible initial reception to the 7900XT?
+
+220
+00:16:02,967 --> 00:16:04,467
+And it's not like you have just
+
+221
+00:16:05,487 --> 00:16:06,987
+reputation for days to give up. You have nothing to compete in the high-end.And sure, 85% of gamers
+
+222
+00:16:12,983 --> 00:16:14,483
+do buy cards under $700. I'm sure that's true.
+
+223
+00:16:15,864 --> 00:16:17,364
+But without a high-end card at all, you're giving up precious mindshare.
+
+224
+00:16:20,743 --> 00:16:22,243
+I mean, we didn't even bother to compare the 9000 Series against NVIDIA's
+
+225
+00:16:25,344 --> 00:16:26,844
+last gen flagship, the 4090, let alone their new flagship. And yes, 16 gigs of VRAM at 550 bucks is nice.
+
+226
+00:16:33,543 --> 00:16:35,043
+But it's a bummer that the cheapest way to get more VRAM in your lineup is still a last generation 7900 XT.
+
+227
+00:16:41,503 --> 00:16:43,003
+If you have no plans to compete in the high-end, we need you guys
+
+228
+00:16:45,203 --> 00:16:46,703
+dominating the mid-range and enthusiast segments, especially because your
+
+229
+00:16:49,443 --> 00:16:50,943
+non-gaming performance, still kinda lacking.
+
+230
+00:16:53,463 --> 00:16:54,963
+Another thing that we need to acknowledge in our longer conclusion
+
+231
+00:16:56,283 --> 00:16:57,783
+is the PlayStation-shaped elephant in the room. As impressive as these cards are, there is still
+
+232
+00:17:01,663 --> 00:17:03,163
+a strong argument to be made that PC gaming has just plain gotten
+
+233
+00:17:05,623 --> 00:17:07,123
+too expensive when you can pick up an all-in-one gaming box that will already run at 4K
+
+234
+00:17:10,903 --> 00:17:12,403
+for less than the MSRP of a 9070, and even lesser if you buy it secondhand.
+
+235
+00:17:17,383 --> 00:17:18,883
+Sure, you'll pay more for games and online services in the long run, but
+
+236
+00:17:21,123 --> 00:17:22,623
+boy, is it ever a reasonable upfront cost. But hey, maybe the best is yet to come on the discrete GPU side.
+
+237
+00:17:27,883 --> 00:17:29,383
+AMD has announced that 9060 cards will be coming in Q2
+
+238
+00:17:31,223 --> 00:17:32,723
+and those could provide even better value, assuming of course that AMD doesn't launch them at a
+
+239
+00:17:36,663 --> 00:17:38,163
+high price in order to maximize margin for those ones, which
+
+240
+00:17:39,943 --> 00:17:41,443
+grosses me out just thinking about it. What I'm not grossed out by is ending this video saying that this is
+
+241
+00:17:45,443 --> 00:17:46,943
+truly probably the best GPU launch of the year, and save for Intel's B580, perhaps the best launch of the past
+
+242
+00:17:52,323 --> 00:17:53,823
+several years, if they can keep it in stock. But
+
+243
+00:17:56,383 --> 00:17:57,883
+as per usual, for you, the consumer, there is no
+
+244
+00:17:59,203 --> 00:18:00,703
+single right answer, just what's right for you. So, whether you wanna go with these new cards or
+
+245
+00:18:04,203 --> 00:18:05,703
+pay extra for team green, or go for a console, all the power to you. And all the power to our sponsor!
+
+246
+00:18:11,503 --> 00:18:14,243
+In the United States- ... every 60 seconds that pass, you lose
+
+247
+00:18:15,003 --> 00:18:16,503
+one minute of life. But do you know how to have infinite lives?
+
+248
+00:18:18,103 --> 00:18:19,603
+Download our sponsor, War Thunder. It's the most
+
+249
+00:18:20,043 --> 00:18:21,543
+comprehensive vehicle combat game. You can blow up or be blown up over and over. During research, over 90% of
+
+250
+00:18:26,483 --> 00:18:27,983
+car accidents happens when the cars are moving.
+
+251
+00:18:29,583 --> 00:18:31,083
+But do you know how not to get into the car accident?
+
+252
+00:18:32,643 --> 00:18:34,143
+Download War Thunder again. Take control of more than 2,500
+
+253
+00:18:35,603 --> 00:18:37,103
+old and new tanks, planes and ships from 10 major
+
+254
+00:18:38,383 --> 00:18:39,883
+nations. Whatever happens, you'll always be safe in your room.
+
+255
+00:18:41,383 --> 00:18:42,883
+If you skip your daily coffee run, after a month, you will have enough for 30
+
+256
+00:18:45,143 --> 00:18:46,643
+coffees. But do you know what's even better?
+
+257
+00:18:47,443 --> 00:18:48,943
+Downloading War Thunder for free on PC, consoles and mobile, over
+
+258
+00:18:50,823 --> 00:18:52,323
+70 million players are on the battlefield
+
+259
+00:18:52,943 --> 00:18:54,443
+waiting for you. That's way more friends than you will meet at a coffee shop.
+
+260
+00:18:56,143 --> 00:18:57,643
+Thanks for watching, guys. We are pretty tired from doing back to back to back to back
+
+261
+00:19:00,383 --> 00:19:01,883
+GPU launches. A massive shout-out to
+
+262
+00:19:03,103 --> 00:19:04,603
+you for watching, uh, and of course, to our labs
+
+263
+00:19:05,543 --> 00:19:07,043
+team, our editors, our camera team, our writers, uh, everyone for being part of it.
+
+264
+00:19:09,643 --> 00:19:11,143
+I think there's a little time to breathe. Wait, 9060 in Q2? Okay.
+
+265
+00:19:13,063 --> 00:19:14,563
+Okay, no. I... Oh, and 5060, I guess, is coming.
+
+266
+00:19:16,043 --> 00:19:17,543
+Well, whatever. If you like this video, check out, uh, bl- bl- bl- bl- I don't know, 5080 review.
+

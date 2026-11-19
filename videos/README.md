@@ -155,3 +155,5 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 152 | RX 6950 XT vs RX 7900 GRE vs RX 9070 | Ancient Gameplays | 2025-04-22 | [note](152-ag-rx-6950-xt-vs-rx-7900-gre-vs-rx-9070.md) |
 | 153 | Ryzen 7 5800X3D vs Ryzen 7 7700X | Ancient Gameplays | 2022-11-11 | [note](153-ag-5800x3d-vs-7700x.md) |
 | 154 | 5800X3D on DDR4 vs 9600X/9700X/265K on DDR5 | Lock Gamer Hardware | 2026-07-03 | [note](154-lockgamer-5800x3d-ddr4-vs-ddr5.md) |
+| 156 | RX 9070 and RX 9070 XT review | Linus Tech Tips | 2025-03-05 | [note](156-ltt-rx-9070-and-9070-xt-review.md) |
+| 157 | RX 9070 XT review (Sapphire Pulse) | Gamers Nexus | 2025-03-05 | [note](157-gn-rx-9070-xt-review-sapphire-pulse.md) |

@@ -1,0 +1,1480 @@
+1
+00:00:00,080 --> 00:00:04,520
+no today there's some real competition now the shortest version of this review up front
+
+2
+00:00:04,520 --> 00:00:10,639
+is that the 970 XT and the 5070 TI go back and forth a lot depending on the game especially
+
+3
+00:00:10,639 --> 00:00:15,040
+in rasterization rate tracing Nvidia still holds an advantage so the quick version is
+
+4
+00:00:15,040 --> 00:00:22,039
+at 4K Ras without RT for the recap the 970 XT and the 5070 TI are often within 6% of
+
+5
+00:00:22,039 --> 00:00:27,760
+each other on either side that's in F1 cyber Punk Resident Evil 4 Starfield Total War
+
+6
+00:00:27,760 --> 00:00:32,719
+Warhammer 3 dragons DOA 2 f 1440p and 1080p we saw similar results depending on the
+
+7
+00:00:32,719 --> 00:00:36,640
+game sometimes the 970 XD can close the gap a little bit if it's behind there sometimes
+
+8
+00:00:36,640 --> 00:00:40,640
+it pulls ahead a little bit just depends on the situation now interestingly because
+
+9
+00:00:40,640 --> 00:00:47,840
+the 5070 TI is basically a 4080 V is it 3 or four we're going to go with four
+
+10
+00:00:47,840 --> 00:00:50,879
+it depends how you count the ti that was UN launched but anyway because basically a
+
+11
+00:00:50,879 --> 00:00:55,359
+4080 which is therefore basically a 480 super that means there's instances where the
+
+12
+00:00:55,359 --> 00:01:00,440
+970 XT is getting really close to the 4080 super I think there might have been one where
+
+13
+00:01:00,440 --> 00:01:04,600
+it passed it but we'll talk about that in raay tracing it's all over the place so this
+
+14
+00:01:04,600 --> 00:01:08,960
+is sort of the downside to it where Andy's got some real strengths of this one it's
+
+15
+00:01:08,960 --> 00:01:14,200
+also got some real still present downsides so an RT AMD has improved massively over
+
+16
+00:01:14,200 --> 00:01:18,479
+its prior generation the 970 XT definitely gets uplift over the 7,000 Series in most
+
+17
+00:01:18,479 --> 00:01:24,159
+instances for RT Nvidia is fiercely competitive here still uh and AMD for example gets
+
+18
+00:01:24,159 --> 00:01:30,119
+absolutely crushed in blackm myth who K with Ray tracing against Nvidia but it is actually
+
+19
+00:01:30,119 --> 00:01:36,000
+more competitive now in mixed RT workload games or sort of mediumweight RT uh situations
+
+20
+00:01:36,000 --> 00:01:39,920
+depending on what they are so nvidia's biggest strengths remain in its feature set generally
+
+21
+00:01:39,920 --> 00:01:44,360
+rate tracing efficiency in particular power consumption is pretty effective for what's
+
+22
+00:01:44,360 --> 00:01:49,159
+output the features get difficult to measure for example do we measure MFG as multiframe
+
+23
+00:01:49,159 --> 00:01:54,159
+generation or as multi failure generation anyway that's the fastest possible recap of
+
+24
+00:01:54,159 --> 00:01:57,840
+this review nvidia's had a busy 3 months destroying the hype that it built for the 50
+
+25
+00:01:57,840 --> 00:02:01,600
+Series it really had a lot of ups and downs that launched I mean for example on the
+
+26
+00:02:01,600 --> 00:02:03,100
+positive
+
+27
+00:02:03,119 --> 00:02:08,399
+side but on the negative side there's been things like the melting 12vt high power cables
+
+28
+00:02:08,399 --> 00:02:13,879
+the missing RS the the missing RS on the other C that they didn't disclose until after
+
+29
+00:02:13,879 --> 00:02:17,800
+they were discovered the paper launch the fact that the prices aren't real even from
+
+30
+00:02:17,800 --> 00:02:24,200
+its own first parties the line on stage about the 5070 versus the 4090 and actually
+
+31
+00:02:24,200 --> 00:02:28,480
+we're going to be here all day if we list all the issues so let's just move to the 970
+
+32
+00:02:28,480 --> 00:02:32,239
+XT review before that this video is brought to you by the montac hyperflow series of
+
+33
+00:02:32,239 --> 00:02:36,840
+liquid coolers the montac hyperflow aims to compete with other affordable liquid coolers
+
+34
+00:02:36,840 --> 00:02:41,000
+by fighting on price to Performance in our testing cooler performance was comparable
+
+35
+00:02:41,000 --> 00:02:46,040
+to others in its class the AR argb hyperflow has an illuminated pump block with RGB
+
+36
+00:02:46,040 --> 00:02:51,200
+LED fans that have quality rubber bumpers for vibration damping the cooler has a six-year
+
+37
+00:02:51,200 --> 00:02:55,519
+warranty and supports all modern Intel and AMD sockets and you can learn more at the
+
+38
+00:02:55,519 --> 00:02:58,599
+link in the description below we're to keep this one really focused today let's start
+
+39
+00:02:58,599 --> 00:03:03,239
+with the basics and these are RX 970 and 970 XT launch the day after this video goes
+
+40
+00:03:03,239 --> 00:03:06,760
+up we already posted separate videos going into the specs and the architecture of the
+
+41
+00:03:06,760 --> 00:03:11,120
+cards so we'll link that below but the quick recap is this AMD has made major changes
+
+42
+00:03:11,120 --> 00:03:15,280
+architecturally for the rdna 4 generation which is this one there's two cards there's
+
+43
+00:03:15,280 --> 00:03:19,760
+the 97 in the 970 XD there's probably going to be another card later that's lower end
+
+44
+00:03:19,760 --> 00:03:24,080
+the basic specs of the cards today might feel familiar to the Vega era the cards are
+
+45
+00:03:24,080 --> 00:03:30,720
+divided by a 56 cuu or compute unit and a 64 cuu model with today's focusing on the
+
+46
+00:03:30,720 --> 00:03:36,040
+64 and no not that one we'll review the 9070 later today as well so check back for that
+
+47
+00:03:36,040 --> 00:03:41,680
+later today for TDP AMD markets them as 220 Watt and 304 Watts with board Partners having
+
+48
+00:03:41,680 --> 00:03:46,720
+room to scale beyond that we'll test this today as well AMD is using gdr 6 memory at
+
+49
+00:03:46,720 --> 00:03:53,519
+16 GB capacity at 20 GBS per second and on a 256bit bust for both cards the vram alone
+
+50
+00:03:53,519 --> 00:03:57,319
+will be advantageous in heavier RT workloads something we talked about yesterday in
+
+51
+00:03:57,319 --> 00:04:02,120
+the 5070 review the architecture's biggest overhaul that we're aware of has been in
+
+52
+00:04:02,120 --> 00:04:06,560
+Ray tracing MD has doubled the ray intersection rate moved to two RT accelerated blocks
+
+53
+00:04:06,560 --> 00:04:12,480
+with a shared 128 kiloby memory moved to bb8 and introduced oriented bounding boxes
+
+54
+00:04:12,480 --> 00:04:17,239
+or obbs to reduce or eliminate false positives and ra triangle and Ray box intersections
+
+55
+00:04:17,239 --> 00:04:21,160
+AMD has also introduced a dedicated Ray transform block to help with transformation
+
+56
+00:04:21,160 --> 00:04:25,479
+and again this is all stuff that AMD really needs to improve on because Nvidia has successfully
+
+57
+00:04:25,479 --> 00:04:30,720
+sort of manufactured a category it's really good at which is real-time R Trac in and
+
+58
+00:04:30,720 --> 00:04:35,919
+Intel even again sort of makes AMD look bad in some of those situations with the 7,000
+
+59
+00:04:35,919 --> 00:04:40,280
+Series so they needed to make some ground here and uh and we'll be looking at that today
+
+60
+00:04:40,280 --> 00:04:44,560
+now for pricing this is a little difficult lately because it's just like nothing but
+
+61
+00:04:44,560 --> 00:04:51,919
+for the card that you might remember as being built entirely upon and lies 490
+
+62
+00:04:51,919 --> 00:04:59,280
+performance at 549 impossible without the Four Tops four ter
+
+63
+00:04:59,280 --> 00:05:06,759
+Ops of AI we did a quick look at Newegg for what was in stock and
+
+64
+00:05:06,759 --> 00:05:11,880
+it was there was nothing it was all gone so when we checked New Egg yesterday the only
+
+65
+00:05:11,880 --> 00:05:19,639
+card that was between $450 and $650 sold first party and not refurbished
+
+66
+00:05:19,639 --> 00:05:26,520
+was the 7800 XT this is madness and if it were about 10 years ago I'd probably kick
+
+67
+00:05:26,520 --> 00:05:31,400
+a video card off the table and yell something about Sparta but Madness nonetheless there's
+
+68
+00:05:31,400 --> 00:05:37,080
+just nothing there the 970 XT and the 970 both should be within this range tomorrow
+
+69
+00:05:37,080 --> 00:05:41,800
+in theory so we'll have to check back for that they are also likely to get scalped like
+
+70
+00:05:41,800 --> 00:05:47,360
+Nvidia what may help is that there are rumors of Greater Supply than the 50 Series and
+
+71
+00:05:47,360 --> 00:05:53,919
+likewise they may be less desirable in the AI at home segment than the 509s for example
+
+72
+00:05:53,919 --> 00:05:57,680
+so because the reviews go up before launch we can't know the scalper or the availability
+
+73
+00:05:57,680 --> 00:06:03,160
+situation right now as we film this so uh you'll get to you'll get to watch and find
+
+74
+00:06:03,160 --> 00:06:07,280
+out but we'll do a follow-up to talk about all that and see how the uh the launch shook
+
+75
+00:06:07,280 --> 00:06:11,599
+out either way we normally dedicate an entire section to talking about the various different
+
+76
+00:06:11,599 --> 00:06:17,680
+Alternatives right now at the same price the short version is that there are none isn't
+
+77
+00:06:17,680 --> 00:06:22,680
+that fun there's no options uh and so that makes the section very short anyway we're
+
+78
+00:06:22,680 --> 00:06:27,000
+just trying to keep this simple today so let's go straight into the numbers Dragon stma
+
+79
+00:06:27,000 --> 00:06:32,000
+2 at 4K is a remarkably strong sh for the 970 XT so we'll start here this is going to
+
+80
+00:06:32,000 --> 00:06:37,160
+go back and forth a bit in this Benchmark the 970 XT ran at 70 FPS average Landing it
+
+81
+00:06:37,160 --> 00:06:43,000
+between the 480 and the 3090 TI that means that even taking MSRP at face value for both
+
+82
+00:06:43,000 --> 00:06:50,280
+cards the $600 970 XT is achieving 95% of the performance of the $750 RTX 570 TI
+
+83
+00:06:50,280 --> 00:06:56,080
+Prime but at 80% of the MSRP we want to caution that this result doesn't always happen
+
+84
+00:06:56,080 --> 00:07:01,280
+the next game it doesn't sometimes a 970 XT is worse than a 50 70 so it depends on the
+
+85
+00:07:01,280 --> 00:07:04,800
+game but this is a great start the frame time pacing is also comparable meaning that
+
+86
+00:07:04,800 --> 00:07:08,800
+the frame to frame interval is not noticeably different to a human player the 970 XT
+
+87
+00:07:08,800 --> 00:07:16,039
+leads the 700 XT by 14.8% here the lead over the 570 is 24% at 70 fps to 56 FPS
+
+88
+00:07:16,039 --> 00:07:22,240
+at 1440p the RX 970 XT nearly ties the Nvidia RTX 570 TI the ladder of which only leads
+
+89
+00:07:22,240 --> 00:07:27,280
+by 3% it's measurable but you'd never notice this difference just like the 3% of Truth
+
+90
+00:07:27,280 --> 00:07:32,960
+was measurable in nvidia's 570 equal 490 but you'd never notice that difference either
+
+91
+00:07:32,960 --> 00:07:37,840
+the lows are also within variance the 5070 TI is basically an RTX 480 V3 or 4 depending
+
+92
+00:07:37,840 --> 00:07:42,440
+on how you count them that means the 970 XT is also punching close to 480 super levels
+
+93
+00:07:42,440 --> 00:07:47,720
+the 480 super was a $1,000 MSRP card that replaced a clinically insane $1,200 MP card
+
+94
+00:07:47,720 --> 00:07:52,199
+before it giving us some perspective here the last gen Flagship makes us wish that AMD
+
+95
+00:07:52,199 --> 00:07:57,560
+had something one step higher as well the 700 XTX still leads the new 970 XT holding
+
+96
+00:07:57,560 --> 00:08:04,240
+an 8% Advantage here against the new 5070 the 970 XT leads by 21% the 700 GRE posts
+
+97
+00:08:04,240 --> 00:08:10,159
+an even larger Gap to the 9070 XT as for owners on cards like the 2070 or 2070 super
+
+98
+00:08:10,159 --> 00:08:15,080
+here this might be a good upgrade at 1080p the 970 XT maintained its relative positioning
+
+99
+00:08:15,080 --> 00:08:21,240
+against the 5070 TI it's now at 145 FPS average to the 151 result on the $750 MSRP Nvidia
+
+100
+00:08:21,240 --> 00:08:27,240
+model available on sale for only $150 more we've never seen an inverse sale where the
+
+101
+00:08:27,240 --> 00:08:32,680
+price goes up but as they say so bold strategy cotton let's see if it pays off for them
+
+102
+00:08:32,680 --> 00:08:37,479
+the 700 XT ran at 134 FPS average in the dragon stock with 2 1080p Benchmark given the
+
+103
+00:08:37,479 --> 00:08:42,519
+9070 XT and uplift of 8% as for the 7800 XTX it's still technically ahead of the new
+
+104
+00:08:42,519 --> 00:08:47,080
+flagship rdna 4 card but only by 8% now for Final Fantasy I want to have a very clear
+
+105
+00:08:47,080 --> 00:08:51,480
+disclosure here the numbers we're getting are repeatable they are however lower than
+
+106
+00:08:51,480 --> 00:08:55,640
+what AMD is presenting in its public slide deck and they don't really align with the
+
+107
+00:08:55,640 --> 00:09:00,160
+other nonr Trace performance numbers that we've collected so we re and everything we've
+
+108
+00:09:00,160 --> 00:09:04,000
+been looking into it and we're getting the same results that's why we're going to present
+
+109
+00:09:04,000 --> 00:09:08,839
+them however we do want to be clear that they appear to be outliers and uh so we're
+
+110
+00:09:08,839 --> 00:09:12,800
+going to dig into these some more and just see if anything changes thus far we're getting
+
+111
+00:09:12,800 --> 00:09:17,320
+the same results repeatedly I spoke with d b and he saw similar results in one of the
+
+112
+00:09:17,320 --> 00:09:21,760
+games he tested we'll update you all in a hardware news or the 9070 review or something
+
+113
+00:09:21,760 --> 00:09:25,959
+we don't think it's our test setup because it is repeating on both of the cards but
+
+114
+00:09:25,959 --> 00:09:29,680
+it might be something to do with the particular scene that where benchmark marketing
+
+115
+00:09:29,680 --> 00:09:33,120
+or something like that so anyway we're going to dig into this but let's present the
+
+116
+00:09:33,120 --> 00:09:39,120
+numbers as they came out for now at 4K the 97 XT landed at 68 FPS average unfortunately
+
+117
+00:09:39,120 --> 00:09:45,880
+for AMD that means that the 970 XT is worse than the 570 here the 570 leads the 970
+
+118
+00:09:45,880 --> 00:09:52,920
+XD by 13.6% with it 78 FPS average the 570 TI leads by a staggering 43% at 97
+
+119
+00:09:52,920 --> 00:09:59,079
+fps to 68 whereas Dragon Aqua 2 was a strong position for AMD it's weak in this game
+
+120
+00:09:59,079 --> 00:10:04,320
+it all depends on the game itself at 1440p the 970 XT ended up at only 2 FPS above the
+
+121
+00:10:04,320 --> 00:10:09,480
+700 GRE architecturally the improvements just aren't helping here the 570 TI ends up
+
+122
+00:10:09,480 --> 00:10:16,160
+at 187 FPS average leading the 970 XD by 34% 570 leads it by 10% let's show how much
+
+123
+00:10:16,160 --> 00:10:20,760
+of a tennis match it really is and go back and forth again Resident Evil 4 swings it
+
+124
+00:10:20,760 --> 00:10:26,920
+back the other way at 4K the 970x now holds a 103 FPS average Landing it nearly tied
+
+125
+00:10:26,920 --> 00:10:31,440
+with the 480 super that's a great spot for ry's card which it needs after that Final
+
+126
+00:10:31,440 --> 00:10:37,440
+Fantasy showing we just saw the 970 XT leads the 700 XT marginally and leads the 570
+
+127
+00:10:37,440 --> 00:10:44,639
+by 31% the 570 TI leads the 970 XT by 3 and 1.5% with the 7900 XTX 23%
+
+128
+00:10:44,639 --> 00:10:50,600
+ahead at 1440p the 970 XT continues to rank alongside Nvidia the 970 XT is about 5 FPS
+
+129
+00:10:50,600 --> 00:10:55,360
+short of the 570 TI making for a measurable but undetectable difference to a human just
+
+130
+00:10:55,360 --> 00:11:00,480
+like the measurable but undetectable difference between all of nvidia's 8,00 480 cards
+
+131
+00:11:00,480 --> 00:11:05,040
+that it's remade but all of that is assuming the 5070 TI has all of its RS if it doesn't
+
+132
+00:11:05,040 --> 00:11:09,839
+then we'd see anywhere from like a 6 to 12% change in the performance TN the 480 super
+
+133
+00:11:09,839 --> 00:11:15,959
+leads the 970 XT by 5% here the 7800 XTX was also once a $1,000 card and itself leads
+
+134
+00:11:15,959 --> 00:11:23,040
+the 970 XT by 20% with its 232 FPS result against the new 570 the 970 XT holds a 27%
+
+135
+00:11:23,040 --> 00:11:28,079
+Advantage at 1080p the 970 XT clocked higher frame rate than the 700 XT and landed just
+
+136
+00:11:28,079 --> 00:11:34,399
+below the 5070 TI the 80 leads the 970 XT by 15% which isn't all that much when considering
+
+137
+00:11:34,399 --> 00:11:38,920
+we've all been GID into thinking a 80 takes the place of a 1080 TI or something it's
+
+138
+00:11:38,920 --> 00:11:42,720
+not the high-end it's like a mid-range card since we just alternated to a title where
+
+139
+00:11:42,720 --> 00:11:47,480
+the XT looks better let's bring it back maybe the other way Blackmouth won tends to
+
+140
+00:11:47,480 --> 00:11:52,360
+favor Nvidia both with and without RT enabled we'll see if that remains true with the
+
+141
+00:11:52,360 --> 00:11:58,519
+new architecture at 4K the 570 TI leads the 970 XT by 12% here it's not as big of a
+
+142
+00:11:58,519 --> 00:12:04,000
+gap as it could be we'll see how that maintains an RT but against the 5070 the 970 XT
+
+143
+00:12:04,000 --> 00:12:09,440
+is at least ahead by 14% compared to the prior generation the 970 XT is about the same
+
+144
+00:12:09,440 --> 00:12:14,040
+as a 4070 TI super the 700 XTX is a few percentage points higher frame rate than the
+
+145
+00:12:14,040 --> 00:12:20,040
+970 XT at 1440p the 970 xt's 83 FPS average result is matched with good pacing on the
+
+146
+00:12:20,040 --> 00:12:24,720
+1% and 0.1% lows it's not better than its neighbors in a meaningful way but is a keeping
+
+147
+00:12:24,720 --> 00:12:31,920
+pce properly the 5070 TI leads the 970 XT by 5% and the 580 leads it by 177% probably
+
+148
+00:12:31,920 --> 00:12:36,800
+calling the 80's existence into question more than really anything else here and again
+
+149
+00:12:36,800 --> 00:12:42,199
+that's one with all of the robs there the 570 ran at 72 FPS average so the 970 XT is
+
+150
+00:12:42,199 --> 00:12:48,399
+about 10 FPS higher that also had the 570 above the 7800 XT which the 970 XT has now
+
+151
+00:12:48,399 --> 00:12:54,160
+vaulted past at 1080p the scaling shifts the 970 XT closer the 7800 XTX the two are
+
+152
+00:12:54,160 --> 00:12:59,199
+functionally equal in all three metrics here the 5070 TI outranks the 970 XT on a technicality
+
+153
+00:12:59,199 --> 00:13:03,920
+but not in an observable way 1080p seems to squish all these together Starfield is up
+
+154
+00:13:03,920 --> 00:13:09,160
+now this one flips it again at 4K the 970 XT leads the 55070 ti by about 2 FPS just
+
+155
+00:13:09,160 --> 00:13:12,920
+like we've said elsewhere this is a measurable but irrelevant difference you wouldn't
+
+156
+00:13:12,920 --> 00:13:18,160
+notice the 2 FPS you probably would notice the cost difference though the 970 XT actually
+
+157
+00:13:18,160 --> 00:13:23,760
+roughly equals the 480 super here and isn't that distant from the 580 both the 570 TI
+
+158
+00:13:23,760 --> 00:13:28,600
+and the 970 XT are a threat to the 580s already questionable existence at 1440p the
+
+159
+00:13:28,600 --> 00:13:33,639
+970 XT is again between the 5070 TI and the 480 super roughly tying the ladder the 7800
+
+160
+00:13:33,639 --> 00:13:39,519
+XTX has a 6% lead over the 970 XT here the 570 NTI which is still not equivalent to
+
+161
+00:13:39,519 --> 00:13:46,920
+an RTX 490 continues to not be equivalent to an RTX 490 wow truly wondrous technology
+
+162
+00:13:46,920 --> 00:13:52,800
+we never could have predicted that at 1080p the 970 XT now holds a 127 FPS average with
+
+163
+00:13:52,800 --> 00:13:58,880
+lows at 68 and 46 that plans it right between the 700 XTX and the 570 TI there's not
+
+164
+00:13:58,880 --> 00:14:03,680
+much difference between these three in this test 4080 super actually isn't that different
+
+165
+00:14:03,680 --> 00:14:07,959
+either and the 90 shows that we do have a little bit more CPU head room here and actually
+
+166
+00:14:07,959 --> 00:14:12,320
+so does the 490 for that matter which continues to not be a 5070 just in case we hadn't
+
+167
+00:14:12,320 --> 00:14:16,000
+mentioned it dlight 2 is up next this is one of the heavier games in our test suite
+
+168
+00:14:16,000 --> 00:14:21,959
+at 4K the 970 XT ran at 62 FPS average which has it just ahead of the 3090 TI it's also
+
+169
+00:14:21,959 --> 00:14:28,120
+11% ahead of the 5070 the 5070 TI leads the 970 XT by 12% in this test which matches
+
+170
+00:14:28,120 --> 00:14:34,120
+its gain in tests were held in advantage in other words the 970 XT achieves 89% of the
+
+171
+00:14:34,120 --> 00:14:39,880
+performance at 80% of the listed MSRP we're reviewing this before the 970 XTS go on
+
+172
+00:14:39,880 --> 00:14:44,000
+sale so we can't know how much to adjust for for street price so using the only one
+
+173
+00:14:44,000 --> 00:14:48,759
+there's any control for that's kind of how it shakes out at 1440p the 570 TI beats the
+
+174
+00:14:48,759 --> 00:14:55,920
+970 XT at 130 fps to 118 or about a 10% uplift to the 55070 ti the 480 super
+
+175
+00:14:55,920 --> 00:15:01,360
+is a few frames above that the 570 is down at 106 FPS average resulting in an advantage
+
+176
+00:15:01,360 --> 00:15:07,560
+for the 970 XT of 11% it's equidistant between them AMD has also improved on it 7900
+
+177
+00:15:07,560 --> 00:15:13,880
+XT model the 6700 XT is way down at 61 FPS average so users on that tier of Hardware
+
+178
+00:15:13,880 --> 00:15:17,839
+could experience nearly a doubling in frame rate in some tests we've been rerunning
+
+179
+00:15:17,839 --> 00:15:22,800
+cyberpunk Phantom Liberty on a newer version for all tests so this chart is sparse the
+
+180
+00:15:22,800 --> 00:15:29,000
+970 XT ran at 53 FPS average giving it a lead over the 570 TI's 50 FPS average of 5.8
+
+181
+00:15:29,000 --> 00:15:35,680
+% against the 5070 the 970 XD is ahead by 29% maybe more noteworthy is that the 970
+
+182
+00:15:35,680 --> 00:15:41,440
+XD is technically ahead of the 480 the 7900 XTX meanwhile remains about 9% higher average
+
+183
+00:15:41,440 --> 00:15:47,480
+frame rate than the 970 XT at 1440p the 970 XT climbs to a playable 109 FPS average
+
+184
+00:15:47,480 --> 00:15:52,680
+in Phantom Liberty this is without upscaling or frame generation just Organic Farm Fresh
+
+185
+00:15:52,680 --> 00:15:59,920
+frames the 970 XT ends up basically tied with the 570 TI slightly leading the 4080
+
+186
+00:15:59,920 --> 00:16:04,880
+and notably leading the 570 we haven't rerun amd's older stuff in this one yet time
+
+187
+00:16:04,880 --> 00:16:08,880
+for raay tracing this is where AMD will really need to prove itself AMD spent a lot
+
+188
+00:16:08,880 --> 00:16:12,800
+of time talking about its improvements to ra tracing blocks and its recent press briefings
+
+189
+00:16:12,800 --> 00:16:16,720
+so they're clearly aware of the deficit we'll start with the worst case scenario it
+
+190
+00:16:16,720 --> 00:16:21,160
+should get better from here Blackmouth hukan has worked best on Nvidia Hardware since
+
+191
+00:16:21,160 --> 00:16:27,079
+its launch especially in R tracing at 4K with upscaling and R raced the 970 XT ran with
+
+192
+00:16:27,079 --> 00:16:32,000
+our settings at 29 FPS average playability isn't important to us right now just the
+
+193
+00:16:32,000 --> 00:16:36,000
+relative scaling we'll get to the lower resolutions in a minute with these settings
+
+194
+00:16:36,000 --> 00:16:43,079
+the 570 ends up ahead by a large 38% at 40 fps to 29 the 570 TI is 78% ahead
+
+195
+00:16:43,079 --> 00:16:48,839
+of the 970 XD this is amd's absolute worst case scenario against last generation AMD
+
+196
+00:16:48,839 --> 00:16:54,959
+is at least posting large gains the 970 XT outperforms the 700 XTX by 45% climbing from
+
+197
+00:16:54,959 --> 00:17:00,680
+20 to 29 FPS that is a substantial gain especially considering the XTX was often slightly
+
+198
+00:17:00,680 --> 00:17:06,360
+ahead of the 970 XT in raster but obviously there are situations especially games like
+
+199
+00:17:06,360 --> 00:17:11,360
+this where you still will have to just heavily weigh Nvidia if RT and this type of game
+
+200
+00:17:11,360 --> 00:17:17,240
+matters a lot to you against the 7800 XT there was an enormous 84% uplift in performance
+
+201
+00:17:17,240 --> 00:17:22,480
+it's undeniable that AMD is improving in RT at 1440p upscale the 970 XT ran at about
+
+202
+00:17:22,480 --> 00:17:29,400
+the levels of the RTX 390 the 570 now is 37% ahead so about the same as last resolution
+
+203
+00:17:29,400 --> 00:17:35,120
+with the 570 TI 66% ahead reduced from before the gain on the 970 XT over the 700 XTX
+
+204
+00:17:35,120 --> 00:17:41,120
+is 45% so the same at 1080p upscale the 9xt held 73 FPS average and climbed past the
+
+205
+00:17:41,120 --> 00:17:46,520
+3090 it's now approaching the 3090 TI which came out 3 years ago and had no formal MSRP
+
+206
+00:17:46,520 --> 00:17:51,280
+at launch uh it just sold for whatever in that period kind of like today I guess and
+
+207
+00:17:51,280 --> 00:17:56,039
+it was typically close to $2,000 but occasionally 1500 so that's your context the 570
+
+208
+00:17:56,039 --> 00:18:03,159
+is now 32% ahead down from 37% 4 the 570 TI is down to 53% ahead still huge but
+
+209
+00:18:03,159 --> 00:18:07,919
+a gradual reduction step by step from the 4K upscaled gains of 78% let's look at something
+
+210
+00:18:07,919 --> 00:18:12,039
+more balanced Dragon Dogma 2 is a game we'd play with r tracing enabled we do think
+
+211
+00:18:12,039 --> 00:18:16,640
+it looks better but it's not nearly as heavy an implementation cyber Punker black myth
+
+212
+00:18:16,640 --> 00:18:22,919
+in Dragon Dogma 2 with r tracing and at 4K the RX 970 XT ran at 61 FPS average this
+
+213
+00:18:22,919 --> 00:18:29,679
+has it ahead of the RTX 570 is 49 FPS result by 26% the 570 TI leads the 97 XT marginally
+
+214
+00:18:29,679 --> 00:18:36,760
+and by 2 FPS or 3.6% the 700 XTX is about 5 FPS ahead of the 970 XD definitely a
+
+215
+00:18:36,760 --> 00:18:41,360
+healthier position than Blackmouth but also not as impressively heavy at 1440p the 970
+
+216
+00:18:41,360 --> 00:18:47,240
+XT ran at 103 FPS average and tied the 570 TI almost exactly again this is heavier on
+
+217
+00:18:47,240 --> 00:18:52,200
+raster than RT but this is a better result than historically for AMD previously the
+
+218
+00:18:52,200 --> 00:18:58,960
+7900 GRE was below the new 570 with the 7800 XT about the same as a 4070 TI super 1080p
+
+219
+00:18:58,960 --> 00:19:04,520
+the 970 XD as still right around the 5070 TI and the 470 TI super d light 2 is up next
+
+220
+00:19:04,520 --> 00:19:09,240
+tested at 4K with upscaling as the game is relatively heavy the 970 XT landed at 46
+
+221
+00:19:09,240 --> 00:19:14,480
+FPS average which puts it tied with the 7800 XTX and just behind the 390 TI AMD still
+
+222
+00:19:14,480 --> 00:19:19,520
+has a deficit in RTS compared to its Nvidia competition with the 55070 ti leading by
+
+223
+00:19:19,520 --> 00:19:25,799
+24% that's not as obscene as the Gap in black myth but it's still an undeniable victory
+
+224
+00:19:25,799 --> 00:19:32,000
+for NVIDIA the RTX 570 ran at 44 f FPS average here so the 970 XT is about 6% ahead
+
+225
+00:19:32,000 --> 00:19:39,280
+1440p has the 970 XT at 89 FPS average and Ty the 4070 TI super and 3090 TI it's marginally
+
+226
+00:19:39,280 --> 00:19:44,919
+ahead of the 700 XTX though they're functionally equal the 5070 TI leads the 9970 XT
+
+227
+00:19:44,919 --> 00:19:50,600
+by 16% now down from 24% at the higher resolution the 480 super and Fe were tied with
+
+228
+00:19:50,600 --> 00:19:56,840
+each other and aren't distant from the 5070 TI at 1080p the 970 XT ran at 129 FPS average
+
+229
+00:19:56,840 --> 00:20:03,000
+the 570 TI maintains a lead here but it's now reduced to 99.4% those are some huge reductions
+
+230
+00:20:03,000 --> 00:20:07,799
+in its Advantage as the resolution comes down so Nvidia is still ahead but has lost
+
+231
+00:20:07,799 --> 00:20:12,080
+significant ground here Resident Evil 4 is up now at 4K with r tracing and upscaling
+
+232
+00:20:12,080 --> 00:20:18,120
+the 970 XT performs at parody with 570 TI this is another of the lighter weight RT titles
+
+233
+00:20:18,120 --> 00:20:23,200
+so broadly speaking thus far games with fewer RT features implemented that lean more
+
+234
+00:20:23,200 --> 00:20:29,840
+heavily on raster allow AMD to compete better the 970 XT leads the 5070 by 27% with
+
+235
+00:20:29,840 --> 00:20:36,400
+the 7900 XTX leading the 970 XT and this one by 16% at 1440p upscaled the 970 XT ran
+
+236
+00:20:36,400 --> 00:20:42,480
+at 180 FPS average and allowed the 5070 TI a marginal Victory the 9070 XT improved upon
+
+237
+00:20:42,480 --> 00:20:47,720
+the 700 XT but not the XTX cyberp Punk is up next we'll start with the heaviest workload
+
+238
+00:20:47,720 --> 00:20:53,120
+and scale down from there 4K and RT Ultra tends to destroy cards with lower vram capacity
+
+239
+00:20:53,120 --> 00:20:59,000
+like the 5070 with its 0.1% lows cards like the 2070 and 2070 super have been removed
+
+240
+00:20:59,000 --> 00:21:03,440
+this time since they were unplayable and their results were just noise anyway one could
+
+241
+00:21:03,440 --> 00:21:07,720
+be better than the other just because neither can play the game the 970 XT landed at
+
+242
+00:21:07,720 --> 00:21:14,039
+22 FPS average in a relative sense what matters is that the 5070 TI's lead is 23.5%
+
+243
+00:21:14,039 --> 00:21:20,200
+the 970 XT leads the 570 by 26% in average FPS but 570 has massive stuttering problems
+
+244
+00:21:20,200 --> 00:21:25,600
+due to insufficient vram as it depletes and actually we showed some video of the screen
+
+245
+00:21:25,600 --> 00:21:30,960
+when we were running this game test in our 570 review it gets really bad the longer
+
+246
+00:21:30,960 --> 00:21:36,120
+you play it just it can't keep up bring RT down to medium but still at 4K the 970 XT
+
+247
+00:21:36,120 --> 00:21:41,000
+runs at 28 FPS average and lands between the 700 XTX and the 480 it's a much better
+
+248
+00:21:41,000 --> 00:21:47,480
+spot to be in this puts the 5070 TI ahead by 10% down from 24% at Ultra you could then
+
+249
+00:21:47,480 --> 00:21:51,279
+get to a playable frame rate with upscaling or by dropping the resolution you can see
+
+250
+00:21:51,279 --> 00:21:56,320
+Nvidia getting embarrassed by its own choices once again the 4070 TI and 570 are both
+
+251
+00:21:56,320 --> 00:22:01,840
+crumbling and the 0.1% lows which is a direct result of the low vrm capacity this low
+
+252
+00:22:01,840 --> 00:22:07,000
+0.1% value manifest has stuttery frame delivery and inconsistent frame time pacing at
+
+253
+00:22:07,000 --> 00:22:14,039
+1080p but back to RT Ultra the 970 XT ran at 71 FPS average 61 1% low and 58 0.1%
+
+254
+00:22:14,039 --> 00:22:19,480
+lows the 570 encroaches on this result at 64 FPS average although the 970 XT has a slight
+
+255
+00:22:19,480 --> 00:22:25,520
+advantage in 0.1% lows the 570 TI leads the 970 XT here by 20% finally for cyber Punk
+
+256
+00:22:25,520 --> 00:22:31,039
+tested at 1080P and RT medium the 970 XT ran at 92 FPS average that reduces the 5070
+
+257
+00:22:31,039 --> 00:22:36,360
+TI's lead back down to 12% from the 20% we saw with the RT Ultra uh and same resolution
+
+258
+00:22:36,360 --> 00:22:40,039
+test we're getting into Power efficiency testing now efficiency benchmarks are a combination
+
+259
+00:22:40,039 --> 00:22:43,960
+of power consumption and performance so you'll get to see both in this testing we perform
+
+260
+00:22:43,960 --> 00:22:49,039
+the test with a pmd2 sitting as an interposer between the PCI slot and the power cables
+
+261
+00:22:49,039 --> 00:22:52,799
+capturing just the GPU power consumption and isolation we'll start with Final Fantasy
+
+262
+00:22:52,799 --> 00:22:57,279
+14 as usual for this section however this won't reflect well on the 970 XT due to the
+
+263
+00:22:57,279 --> 00:23:01,679
+overall lower performance this title the 970 XT ends up toward the bottom of this chart
+
+264
+00:23:01,679 --> 00:23:07,000
+its power draw was 310 Watts here pulling less than the 430 of the 7800 XTX but also
+
+265
+00:23:07,000 --> 00:23:11,520
+producing a lower frame rate this drags down the efficiency planted between the XTX
+
+266
+00:23:11,520 --> 00:23:17,640
+and the 390 TI the 700 XT was more efficient in this particular test with the 570 likewise
+
+267
+00:23:17,640 --> 00:23:23,440
+significantly improved on the 970 XT Nvidia remains advantaged in efficiency 1440p has
+
+268
+00:23:23,440 --> 00:23:27,720
+more cards on the chart the 9970 XT ends up improved upon the efficiency of the 6600
+
+269
+00:23:27,720 --> 00:23:35,120
+XT and the 6700 XT up at 0.45 FPS per watt but still worse than the prior XTX
+
+270
+00:23:35,120 --> 00:23:40,679
+7900 XT and nvidia's entire modern lineup the 570 TI is 62% more efficient than the
+
+271
+00:23:40,679 --> 00:23:46,240
+970 XT here up had 0.73 FPS per watt it's not a good result for AMD it's burning a lot
+
+272
+00:23:46,240 --> 00:23:50,960
+of power to produce the output it is here's a better test for the 970 XT an f124 at
+
+273
+00:23:50,960 --> 00:23:56,240
+4K with r tracing the 970 XT ran at 0.18 FPS per watt these results round to the second
+
+274
+00:23:56,240 --> 00:24:00,080
+place so different bar sizes for the same numbers normal it just means that the hidden
+
+275
+00:24:00,080 --> 00:24:05,320
+digits are separating them anyway the 970 XT is more efficient than the 570 and significantly
+
+276
+00:24:05,320 --> 00:24:11,120
+more efficient than amd's prior 700 XT this massive uplift and flip over the prior raster
+
+277
+00:24:11,120 --> 00:24:14,720
+Final Fantasy charts comes as a combination of improved performance of the power with
+
+278
+00:24:14,720 --> 00:24:19,880
+the large rate tracing uplift that AMD saw generationally Nvidia 570 TI however remains
+
+279
+00:24:19,880 --> 00:24:25,440
+more efficient than the 970 XT at 0.20 FPS per watt but this is much closer than it
+
+280
+00:24:25,440 --> 00:24:30,720
+was previously and now only has an 11% uplift that's it's more normal at 1080p but still
+
+281
+00:24:30,720 --> 00:24:36,799
+an f124 with rt the 97 XT ran at 311 watts and scored 0.51 FPS per watt that puts it
+
+282
+00:24:36,799 --> 00:24:42,679
+ahead of the RTX 460 the Intel b580 and 42% improved on the prior 7900 XT so that's
+
+283
+00:24:42,679 --> 00:24:49,159
+good Nvidia 570 TI It maintains an advantage though at 266 watts and 0.62 FPS per watt
+
+284
+00:24:49,159 --> 00:24:53,559
+or a 22% Improvement in fps per watt that benefit mostly comes from its lower power
+
+285
+00:24:53,559 --> 00:24:58,200
+draw to produce comparable performance Dragon stock with two with rt and at 1440p is
+
+286
+00:24:58,200 --> 00:25:03,039
+up now the 970 XT consumed 311 Watts during the course of this testing and calculated
+
+287
+00:25:03,039 --> 00:25:08,480
+to a 0.33 FPS per watt result which makes it better than the 700 XT and worse than the
+
+288
+00:25:08,480 --> 00:25:14,480
+5070 TI despite amd's gains overall Nvidia retains its advantage and efficiency and
+
+289
+00:25:14,480 --> 00:25:18,600
+output for the power used AMD had to get performance before it could get efficiency
+
+290
+00:25:18,600 --> 00:25:22,360
+though as these two are part of the same formula we think their focus should remain
+
+291
+00:25:22,360 --> 00:25:26,440
+on pumping the performance numbers with the hope to balance out the efficiency calculation
+
+292
+00:25:26,440 --> 00:25:30,880
+on that side of the formula instead star field at 1440p is up now this is without rate
+
+293
+00:25:30,880 --> 00:25:34,440
+tracing so this is rasterized and it's one of the titles that AMD does better in the
+
+294
+00:25:34,440 --> 00:25:41,240
+970 XT pulled 310 Watts again here landing at 0.34 FPS per watt and just ahead of the
+
+295
+00:25:41,240 --> 00:25:48,679
+b570 and 7800 XT the 570 and 5070 TI are both more efficient with the 5070 TI in particular
+
+296
+00:25:48,679 --> 00:25:54,559
+keeping a massive Improvement at 0.48 FPS per watt the performance is comparable on
+
+297
+00:25:54,559 --> 00:25:59,799
+the 970 XD and the 570 TI here meaning that most of that efficiency benefit comes from
+
+298
+00:25:59,799 --> 00:26:05,039
+nvidia's card pulling just 209 watts to produce basically the same amount of work this
+
+299
+00:26:05,039 --> 00:26:10,200
+is a good comparison because they're effectively ISO work or controlled for a a nearly
+
+300
+00:26:10,200 --> 00:26:16,000
+fixed output and so we've eliminated that last variable of performance Nvidia is simply
+
+301
+00:26:16,000 --> 00:26:20,919
+more effective per watt consumed whether that matters for you is up to you but we'll
+
+302
+00:26:20,919 --> 00:26:24,640
+talk about that in the conclusion AMD is definitely winning in the cost per frame category
+
+303
+00:26:24,640 --> 00:26:29,799
+so sort of that value perspective but AMD has won there for a while not news the thing
+
+304
+00:26:29,799 --> 00:26:33,279
+that really matters is if they're winning by enough and that's why it was so important
+
+305
+00:26:33,279 --> 00:26:37,720
+that am to get the price right here Nvidia currently has about 90% of the discret GPU
+
+306
+00:26:37,720 --> 00:26:41,600
+Market AMD has the remaining 10 intels at about zero and that's why it's so important
+
+307
+00:26:41,600 --> 00:26:47,279
+for consumers that AMD and one day Intel uh are able to really compete with Nvidia now
+
+308
+00:26:47,279 --> 00:26:53,760
+at the same time AMD and Intel shouldn't get pity purchases just because someone should
+
+309
+00:26:53,760 --> 00:26:58,279
+compete with Nvidia they still have to earn it so we'll see how the street prices Shake
+
+310
+00:26:58,279 --> 00:27:02,720
+Scout for the 970 XT and again the 5070 TI has a problem where even its partners aren't
+
+311
+00:27:02,720 --> 00:27:07,440
+hitting MSRP so consumers are getting scalped by the likes of MSI as a quick recap of
+
+312
+00:27:07,440 --> 00:27:12,279
+performance in rasterization performance and at 4K amd's 970 XT is commonly within the
+
+313
+00:27:12,279 --> 00:27:17,880
+range of 5 to 6% of the 5070 TI with a few breakouts like d light 2 and blackm myth
+
+314
+00:27:17,880 --> 00:27:23,559
+non-rt where the 570 TI has about a 12% advantage over the 970 XT as we said earlier
+
+315
+00:27:23,559 --> 00:27:28,279
+our Final Fantasy 14 results just don't match what AMD presented but we also run the
+
+316
+00:27:28,279 --> 00:27:32,640
+newest version of The Benchmark across all resolutions and all games that we looked
+
+317
+00:27:32,640 --> 00:27:37,440
+at performance of the 9070 XT approaches levels of the 7900 XTX and some benchmarks
+
+318
+00:27:37,440 --> 00:27:42,440
+and is commonly around 7900 XT levels but often between them broadly speaking the 970
+
+319
+00:27:42,440 --> 00:27:48,399
+XT beats the 570 non TI and these charts shows the summary of some of the 4K and 1440p
+
+320
+00:27:48,399 --> 00:27:54,120
+results we have against the 5070 TI uh the non-ti is obviously below this these charts
+
+321
+00:27:54,120 --> 00:27:59,440
+illustrate the percent improvement from a 970 XT to a 57 TI or in other words if the
+
+322
+00:27:59,440 --> 00:28:03,919
+bar is positive and going to the right then that's a 570 TI Victory if it's going to
+
+323
+00:28:03,919 --> 00:28:08,360
+the left then that's where the 970 XT was ahead as for ra tracing performance and videos
+
+324
+00:28:08,360 --> 00:28:12,880
+ahead almost universally in our testing in black myth it's not even a competition if
+
+325
+00:28:12,880 --> 00:28:17,840
+you really wanted to play that particular game and you decided you need RT for it with
+
+326
+00:28:17,840 --> 00:28:22,399
+these heavy settings you'd basically need Nvidia in cyberp Punk AMD Narrows the Gap
+
+327
+00:28:22,399 --> 00:28:26,799
+from previous generations but Nvidia maintains a large advantage in games like Dragon
+
+328
+00:28:26,799 --> 00:28:32,000
+stwa 2 with rt the 970 XT looks much more competitive the extra vram is useful in some
+
+329
+00:28:32,000 --> 00:28:36,919
+heavy situations such as in cyberpunk RT with ultra settings where the 5070 starts to
+
+330
+00:28:36,919 --> 00:28:41,559
+struggle under vram load and our efficiency testing Nvidia maintains an advantage overall
+
+331
+00:28:41,559 --> 00:28:46,240
+this is derived from both FPS and power and in many of these cases the lower power draw
+
+332
+00:28:46,240 --> 00:28:50,159
+serves as the stronger part of nvidia's side of the equation rather than performance
+
+333
+00:28:50,159 --> 00:28:54,640
+we think amd's focus on performance before power is The Right Move power is okay for
+
+334
+00:28:54,640 --> 00:28:58,559
+them it can obviously be better but running lower power wouldn't be worth losing potentially
+
+335
+00:28:58,559 --> 00:29:02,320
+everywhere on performance we think they made the right decision on this Balancing Act
+
+336
+00:29:02,320 --> 00:29:06,080
+and they can try to bring the power down later and this back and forth we describing
+
+337
+00:29:06,080 --> 00:29:10,360
+is why it's been so critical for AMD to get its pricing right in situations where a
+
+338
+00:29:10,360 --> 00:29:15,240
+purchasing decision between AMD and Nvidia is unclear for the average consumer not most
+
+339
+00:29:15,240 --> 00:29:19,519
+people watching this necessarily but we're talking Mass Market who don't even know we
+
+340
+00:29:19,519 --> 00:29:24,000
+exist then Nvidia will often remain sort of the default choice in the minds of those
+
+341
+00:29:24,000 --> 00:29:29,279
+consumers unless AMD really gives them a reason to be paid attention too and for AMD
+
+342
+00:29:29,279 --> 00:29:35,480
+to really get noticed it has to win in big ways either in price or in performance but
+
+343
+00:29:35,480 --> 00:29:40,600
+ideally both with the 970 XT we think $600 is the minimum that they had to hit so there's
+
+344
+00:29:40,600 --> 00:29:46,120
+a lot of support for what AMD is doing right now it is good that they came down to 600
+
+345
+00:29:46,120 --> 00:29:51,440
+uh it's just that we do have to keep in mind what types of cards these are and Nvidia
+
+346
+00:29:51,440 --> 00:29:54,720
+at any moment I mean they're it's a powerful company they kind of snap their fingers
+
+347
+00:29:54,720 --> 00:30:00,360
+and change the pricing so 600 was the minimum uh to get some ground swell and attention
+
+348
+00:30:00,360 --> 00:30:04,120
+that was positive and it worked if you look around online AMD leading up to the launch
+
+349
+00:30:04,120 --> 00:30:08,039
+here has had a lot of positive ground swell and positive attention and that's a good
+
+350
+00:30:08,039 --> 00:30:11,919
+thing it achieved that much and there's been a lot of enthusiasm over the last few days
+
+351
+00:30:11,919 --> 00:30:18,480
+over the 9070 series which is also good and a good part of that is in no small part
+
+352
+00:30:18,480 --> 00:30:23,320
+thanks to Nvidia up everything they touch it's like the midest touch except everything
+
+353
+00:30:23,320 --> 00:30:28,360
+they touch is it turns into a up of some kind and this is benefiting AMD right now in
+
+354
+00:30:28,360 --> 00:30:32,200
+a big way so for pricing just briefly we would have liked to see the 970 XT a little
+
+355
+00:30:32,200 --> 00:30:36,120
+bit cheaper the main reason is we'd like to see AMD like really kick in the doors I
+
+356
+00:30:36,120 --> 00:30:42,120
+mean this is the opportunity to maximize impact because of nvidia's external screw-ups
+
+357
+00:30:42,120 --> 00:30:45,840
+and uh so a little bit cheaper would have helped them there for appealing to mass Market
+
+358
+00:30:45,840 --> 00:30:50,600
+we're not talking like the sort of core audience that GN has and the core audience that
+
+359
+00:30:50,600 --> 00:30:56,120
+maybe reddits PC Master race or whatever has uh but really that mainstream like someone
+
+360
+00:30:56,120 --> 00:31:02,960
+builds a computer once every five or 10 years or whatever walks into a Best Buy and
+
+361
+00:31:02,960 --> 00:31:07,720
+you really got to get the attention of that person if you're AMD to grow the market
+
+362
+00:31:07,720 --> 00:31:12,760
+share rapidly uh to just start generating that momentum the reason it's so much more
+
+363
+00:31:12,760 --> 00:31:17,679
+important now than normally is because of nvidia's screw up the 9070 we'll talk about
+
+364
+00:31:17,679 --> 00:31:21,399
+that separately but that price is weird that that price doesn't make a whole lot of
+
+365
+00:31:21,399 --> 00:31:26,919
+sense it is an upsell it looks like they're trying to push people to the XT maybe um
+
+366
+00:31:26,919 --> 00:31:31,600
+but that one uh we'll talk about that in a separate review so that's for this one thanks
+
+367
+00:31:31,600 --> 00:31:33,279
+for watching as always subscribe for more go to store.
+
+368
+00:31:33,279 --> 00:31:37,039
+gam access.net to support us directly we'll have a lot more to say about these cards
+
+369
+00:31:37,039 --> 00:31:40,320
+so we'll do some follow-ups as we see how the priceing situation shakes out in real
+
+370
+00:31:40,320 --> 00:31:44,059
+time and subscribe for more we'll see you all next time
+

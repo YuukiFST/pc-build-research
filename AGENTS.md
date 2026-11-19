@@ -33,6 +33,9 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 ## Workflow for a spreadsheet or other non-video source
 
 1. **Capture** the data into `sources/sheets/YYYYMMDD_slug/` as TSV, one file per tab. A sheet behind a Google login opens in the user's Chrome through the `browser-use` skill; read `htmlview/sheet?gid=<gid>` from the page, since `export?format=csv` fails on CORS. Decode meaning carried by cell colour into a column.
+   Written reviews follow the same path when no video covers a topic. The user named TechPowerUp, Gamers Nexus articles and the Cybenetics fan database.
+   TechPowerUp pages download with `curl`, and their charts are PNGs under `tpucdn.com/review/<slug>/images/`, which you read as images.
+   Save the read values as TSV, never guessed ones.
 2. **Write the note** `sheets/NN-slug.md`, NN sequential: source, update date, author and affiliate disclosure, legend, every row in tables, relevance to the build.
 3. **Update** `sheets/README.md`, the analysis (cite `(sheet NN)`), the root README builds and Open items, then commit, as for a video.
 
