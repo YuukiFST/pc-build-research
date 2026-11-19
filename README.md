@@ -10,16 +10,16 @@ Best-value gaming PC for 1080p and 1440p in a 40°C room in Brazil, picked from 
 
 | Resolution | GPU | Build total (R$) | Why |
 |---|---|---|---|
-| 1080p | RX 9070 GRE 12GB (R$ 4,799.99) | 13,396.31 | 125.2 FPS vs 95.4 for the 9060 XT 16GB over 25 games (+31%); cheaper per frame, R$ 38.34 vs 40.88 (sheets 03, 04) |
-| 1440p | RX 9070 GRE 12GB (R$ 4,799.99) | 13,396.31 | 92.0 FPS vs 68.4 (+34.5%) for 23% more money; R$ 52.17 vs 57.02 per frame; 12GB hits no VRAM limit at 1440p (sheet 03); top 1440p pick (videos 15, 23) |
-| 1440p high refresh | RX 9070 XT 16GB (R$ 6,299.99) + DDR5-6000 CL36 | 15,361.31 | XT 12% faster over 52 games, worth it at ≤15% premium (video 82); costs 8.6% more than the RX 9070 (sheet 02); CPU-bound, so faster RAM pays (videos 45, 145-149) |
-| 4K | RX 9070 XT 16GB (R$ 6,299.99) | 14,896.31 | Within 4% of the RTX 5070 Ti at native 4K, which costs about 40% more (video 80) |
+| 1080p | RX 9070 GRE 12GB (R$ 4,799.99) | 13,396.31 | 125.2 FPS vs 95.4 for the 9060 XT 16GB over 25 games (+31%); cheaper per frame, R$ 38.34 vs 40.88 (sheets 03, 04); MaxMyBuild's smaller +18% gap makes them tie per R$ (sheet 09), but it publishes no method |
+| 1440p | RX 9070 GRE 12GB (R$ 4,799.99) | 13,396.31 | 92.0 FPS vs 68.4 (+34.5%) for 23% more money; R$ 52.17 vs 57.02 per frame; 12GB hits no VRAM limit at 1440p (sheet 03); top 1440p pick (videos 15, 23); MaxMyBuild agrees, R$ 94.86 vs 97.80 per score point (sheet 09) |
+| 1440p high refresh | RX 9070 XT 16GB (R$ 6,299.99) + DDR5-6000 CL36 | 15,361.31 | XT 12% faster over 52 games, worth it at ≤15% premium (video 82); costs 8.6% more than the RX 9070 (sheet 02); cheapest RDNA 4 card per score point at 1440p, R$ 91.70 (sheet 09); CPU-bound, so faster RAM pays (videos 45, 145-149) |
+| 4K | RX 9070 XT 16GB (R$ 6,299.99) | 14,896.31 | Within 4% of the RTX 5070 Ti at native 4K, which costs about 40% more (video 80); first per dollar at 4K on MaxMyBuild, R$ 109.37 per score point in Brazil (sheet 09) |
 
 ## Shared parts (R$ 8,596.32)
 
 | Part | Pick (R$) | Why |
 |---|---|---|
-| CPU | Ryzen 5 7600 (999.99) | Same gaming speed as the 7500F, which meupc.net lacks (video 19) |
+| CPU | Ryzen 5 7600 (999.99) | Same gaming speed as the 7500F, which meupc.net lacks (video 19); the 9600X is only 3% cheaper per MaxMyBuild point and needs a non-ASRock board (sheet 09, video 78) |
 | Cooler | Thermalright Phantom Spirit 120 SE (400.37) | No cooler from US$40 to US$100+ consistently beats it (videos 04, 07); 24 air coolers on a 200 W Ryzen 9 7900X differ by only 3% in clock (sheet 08), and the 7600 draws 88 W (video 34) |
 | Motherboard | ASRock B850M Pro-A, mATX (899.99) | 8x 50A VRM, same board as the Pro RS without the larger heatsinks (video 14) |
 | Memory | 32GB (2x16) DDR5-5200 CL40, Corsair CMK32GX5M2B5200C40 (4,190.00) | R$ 1,310 less than 6000 CL30 for 0.4-12% fewer FPS, least at GPU-bound 1080p/1440p (videos 145-149) |

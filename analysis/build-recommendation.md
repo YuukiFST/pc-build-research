@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-08 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-09 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -89,6 +89,12 @@ Brazilian prices: meupc.net PIX prices on 2026-11-19 (sheet 02).
 - **TechPowerUp 2026 suite (sheet 03, 25 games, max settings, 9800X3D):** 1440p average FPS 9060 XT 16GB 68.4, 9070 GRE 92.0, RX 9070 109.3, RX 9070 XT 118.6, Arc B580 53.6; 1080p 95.4, 125.2, 146.4, 156.5, 72.2.
   R$ per 1440p frame (sheet 02 prices): 9060 XT 16GB 58.48 (57.02 at the sheet 04 promotion), **GRE 52.17**, 9070 53.06, 9070 XT 53.12. The GRE is the value pick at both 1080p and 1440p; the 9060 XT 16GB only saves absolute money.
   GRE Pulse: 58°C GPU, 75°C hotspot, 72°C memory, 27.1 dBA, 244 W gaming, idle 8 W; ASRock Steel Legend 54 / 79 / 68°C, 31.4 dBA, 255 W; Acer Nitro 56 / 83 / 84°C, 35.9 dBA, 245 W (lab ambient not stated). About +10% from overclocking.
+- **MaxMyBuild cross-check (sheet 09, 2026-11-19):** an aggregator whose GPU scores claim Tom's Hardware as the source; at 1440p and 4K they match Tom's raster table within 2 points, at 1080p they sit 9-10 points above it, and no date or method is published.
+  R$ per score point (own calculation, sheet 02 prices): 1440p GRE 94.86 vs 9060 XT 16GB 97.80, RX 9070 94.93, **RX 9070 XT 91.70**; 1080p GRE 69.57 vs **9060 XT 16GB 68.49**.
+  It confirms the GRE over the 9060 XT 16GB at 1440p and the XT for 1440p high refresh and 4K (cheapest RDNA 4 card per point at both, first per dollar at 4K in the US).
+  **Disagreement on the GRE's lead over the 9060 XT 16GB:** TechPowerUp +31.2% at 1080p and +34.5% at 1440p (sheet 03), Tom's +22.8% / +28.9%, MaxMyBuild +18.2% / +23.7% (sheet 09).
+  With MaxMyBuild's gap the two cards tie per point at 1080p in Brazil (the 9060 XT 16GB is 1.6% cheaper); with TechPowerUp's the GRE is 8.6% cheaper per frame.
+  The pick stays on TechPowerUp, which publishes its games, settings and test PC; MaxMyBuild publishes none.
 - The sources disagree on the B580's CPU driver overhead: still present on slow CPUs in December 2025 (video 18) vs fixed by November 2026 (video 15). Video 56 (September 2025) reconciles them: driver 7028 removed it in 8 of 10 games on a Ryzen 5 5600, but a Ryzen 5 2600 still loses 9-40% and Horizon Zero Dawn Remastered still loses 21% on the 5600. With a Ryzen 5 7600 this matters little either way.
 - The sources disagree on the B580's gap to the 9060 XT 8GB: 15-20% (video 16) vs 27-34% on the 10-game average, by CPU (video 56).
 
@@ -193,6 +199,10 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - **Brazil, 2026-11-19 (sheet 02):** the 7500F is not on meupc.net; Ryzen 5 7600 R$ 999.99, 7600X R$ 1,068.99, 9600X R$ 1,111.00, 7600X3D R$ 1,489.99.
   The 9600X costs 11% more than the 7600, inside the "about US$20 more" rule below, but it is Ryzen 9000, the family in the ASRock death reports (video 78): take it only with a non-ASRock board such as the Gigabyte B850M Gaming X WiFi6E (R$ 1,378.89, R$ 479 more than the ASRock B850M Pro-A).
   With a GPU-bound 1080p/1440p build (video 03), that R$ 590 total is better spent on the GPU (inference).
+- **MaxMyBuild CPU value chart (sheet 09, 1080p, scores from Tom's Hardware, 9850X3D = 100):** 7500F 61.0, 7600 63.4, 7600X 67.3, 9600X 72.6, 7600X3D 79.3, 7800X3D 85.6, 9800X3D 97.0.
+  In Brazil (own calculation, sheet 02 prices) the 9600X costs R$ 15.30 per point, the 7600 R$ 15.77 and the 7600X R$ 15.88, a 3% spread; the 7600X3D R$ 18.79.
+  The 9600X's +14.5% score for +11.1% price agrees with video 19 (about 10% faster); it does not overturn the pick, since the 7600's score is not in Tom's current table (origin unknown) and the 9600X adds R$ 479 for a non-ASRock board.
+  In the US view the 7600 ranks 58 of 128 only because its US boxed price (US$225.99) sits above the 9600X (US$172.55); the 7500F ranks first.
 - The 7600 is "a 7500F with integrated graphics and a stock cooler" (video 19).
   This build uses an aftermarket cooler, so the stock cooler adds nothing; the iGPU helps only for troubleshooting without a GPU (general knowledge).
 - The 7500F class shows a mild bottleneck with an RX 9070 / RTX 5070 at 1080p and none at 1440p (video 19).
@@ -516,4 +526,6 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen. Video 126 (PCYes Electro V2 500W) has no captions and its forum thread is gone; dropped at the user's request.
 - [ ] Video 144: the line name "Mac One" is as captioned and unconfirmed; check the real brand at KaBuM.
 - [ ] Cases: the 2025 budget cases (Montech X5/X5M, Phanteks G37A, Lancool 4) have no thermal tests here (video 89); the Lancool 207 had no store price on meupc.net on 2026-11-19 (sheet 02).
+- [ ] MaxMyBuild (sheet 09): the origin of its Ryzen 5 7600 and 7500F scores, and why its 1080p GPU scores sit 9-10 points above Tom's 1080p Ultra; ask the site or find the Tom's table version it used.
+- [ ] RX 9070 GRE vs RX 9060 XT 16GB gap: TechPowerUp +31-35%, Tom's +23-29%, MaxMyBuild +18-24% (sheets 03, 09); a third full-suite review at 1080p would settle whether the GRE still wins per R$ at 1080p.
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).
