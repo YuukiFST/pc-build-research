@@ -33,8 +33,10 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 ## Workflow for a spreadsheet or other non-video source
 
 1. **Capture** the data into `sources/sheets/YYYYMMDD_slug/` as TSV, one file per tab. A sheet behind a Google login opens in the user's Chrome through the `browser-use` skill; read `htmlview/sheet?gid=<gid>` from the page, since `export?format=csv` fails on CORS. Decode meaning carried by cell colour into a column.
-   Written reviews follow the same path when no video covers a topic. The user named TechPowerUp, Gamers Nexus articles and the Cybenetics fan database.
+   Written reviews and store prices follow the same path when no video covers a topic. The user named TechPowerUp, Gamers Nexus articles, the Cybenetics fan and PSU databases, and Tom's Hardware.
    TechPowerUp pages download with `curl`, and their charts are PNGs under `tpucdn.com/review/<slug>/images/`, which you read as images.
+   Tom's Hardware PSU reviews add a ~45°C hot-box test, the closest lab match to the user's room (sheet 07). Pages download with `curl`; charts are PNGs under `cdn.mos.cms.futurecdn.net/<id>.png`; the review index is `tomshardware.com/pc-components/power-supplies/reviews`.
+   Cybenetics (`cybenetics.com/index.php?option=psu-performance-database`) and the stores (Terabyte, Pichau, KaBuM!) return HTTP 403 to `curl`, so read them in Chrome. In the Cybenetics database, type into the "Brand or model" box (`.ppt-search input`); each report under `/evaluations/psus/<id>/` has a 115V/230V toggle, so record both (sheet 06).
    Save the read values as TSV, never guessed ones.
 2. **Write the note** `sheets/NN-slug.md`, NN sequential: source, update date, author and affiliate disclosure, legend, every row in tables, relevance to the build.
 3. **Update** `sheets/README.md`, the analysis (cite `(sheet NN)`), the root README builds and Open items, then commit, as for a video.
