@@ -27,6 +27,7 @@
 | ASRock B850M Riptide WiFi | not found | — | — | **missing** |
 | 32GB DDR5-6000 CL30 | Corsair Vengeance CMK32GX5M2B6000C30 | 5,499.99 | 6,470.58 | priced |
 | 32GB DDR5-6000 CL30 | Kingston Fury Beast KF560C30BBEK2-32 | 6,459.99 | 7,599.90 | priced |
+| 32GB DDR5 (value, added on the user's tip) | Corsair Vengeance CMK32GX5M2B5200C40, DDR5-5200 CL40 (40-40-40-77, 1.25 V) | 4,190.00 | 4,190.00 | priced; also R$ 4,194.57 and R$ 4,269.99 at other stores |
 | WD SN850X 1TB | WDS100T2X0E | 2,498.99 | 2,939.90 | priced |
 | Kingston KC3000 1TB | SKC3000S/1024G | 2,035.06 | 2,035.06 | priced |
 | Lexar NM790 1TB | LNM790X001T-RNNNG | 1,299.99 | 1,529.40 | priced |
@@ -94,6 +95,13 @@
 | Board (AM4) | Pichau B550M Pro-VDH | 583.00 | 583.00 | Pichau's own board, not the MSI model |
 | Memory | Corsair Vengeance 32GB DDR5-6000 CL36 (CMK32GX5M2E6000C36) | 4,655.00 | 4,655.00 | |
 | Memory | G.Skill Trident Z5 Neo 32GB DDR5-6000 CL30-38 (F5-6000J3038F16GX2-TZ5NR) | 5,799.99 | 5,799.99 | |
+| Memory | Corsair Vengeance 32GB DDR5-5200 CL40, gray (CMK32GX5M2B5200Z40) | 4,033.53 | 4,033.53 | single store |
+| Memory | Corsair Vengeance 32GB DDR5-5200 CL40, white (CMK32GX5M2B5200C40W) | 4,359.87 | 4,359.87 | |
+| Memory | Corsair Vengeance 32GB DDR5-5600 CL40 (CMK32GX5M2B5600C40) | 4,399.99 | 4,399.99 | |
+| Memory | Corsair Vengeance 32GB DDR5-6000 CL38 (CMK32GX5M2B6000C38) | 4,916.68 | 4,916.68 | |
+| Memory | Corsair Vengeance 32GB DDR5-6000 CL40 (CMK32GX5M2B6000C40) | 4,951.24 | 4,951.24 | |
+| Memory | Corsair Vengeance 32GB DDR5-6000 CL28 (CMK32GX5M2B6000C28) | 5,199.99 | 5,777.70 | cheaper than the CL30 kit |
+| Memory | Corsair Vengeance RGB 32GB DDR5-6200 CL36 (CMH32GX5M2B6200C36) | 4,699.99 | 5,529.30 | |
 | Memory | Kingston Fury Beast 16GB DDR5-6000 CL30 kit (KF560C30BBEK2-16) | 5,354.50 | 5,354.50 | 2x 8GB, priced near the 32GB kits |
 | Memory | Kingston Fury Beast 16GB DDR5-6000 CL30 single (KF560C30BBEA-16) | 2,749.99 | 3,235.28 | |
 | Memory (AM4) | Corsair Vengeance LPX 32GB DDR4-3200 CL16 (CMK32GX4M2E3200C16) | 2,203.15 | 2,203.15 | |
@@ -122,9 +130,10 @@
 |---|---|---|
 | AM5, CL30 | Ryzen 5 7600 999.99 + ASRock B850M Pro-A 899.99 + Corsair DDR5-6000 CL30 5,499.99 | **7,399.97** |
 | AM5, CL36 | same with Corsair DDR5-6000 CL36 4,655.00 | **6,554.98** |
+| AM5, DDR5-5200 | same with Corsair DDR5-5200 CL40 4,190.00 | **6,089.98** |
 | AM4 | Ryzen 7 5700X3D 2,471.00 + MSI B550M Pro-VDH WiFi 920.75 + Corsair DDR4-3200 CL16 2,203.15 | **5,594.90** |
 
-- AM4 is R$ 960.08 cheaper than AM5 with CL36 memory and R$ 1,805.07 cheaper with CL30.
+- AM4 is R$ 495.08 cheaper than AM5 with the DDR5-5200 kit, R$ 960.08 with DDR5-6000 CL36 and R$ 1,805.07 with CL30.
 - Memory is now the most expensive part of the AM5 platform: the 32GB DDR5 kit costs more than five times the Ryzen 5 7600.
 
 ## Relevance to the build
@@ -136,5 +145,5 @@
   - The RX 9060 XT 8GB saves only R$ 600 over the 16GB, so the 8GB card has no place in the build (videos 57, 65).
   - The RX 9070 GRE makes sense only in the Gigabyte Gaming OC at R$ 4,799.99; the other GRE models cost more than an RX 9070 XT.
 - **Ryzen 5 9600X:** R$ 111.01 (11.1%) over the 7600, inside the 9600X rule of video 19 (about US$20 more on a US$150 CPU). But the 9600X is Ryzen 9000, the family named in the ASRock CPU death reports (video 78), so it pairs with the Gigabyte B850M Gaming X WiFi6E, not with an ASRock board.
-- **AM4 vs AM5:** with near-equal gaming performance (videos 31, 33), the R$ 960-1,805 gap now favours AM4 on price; see the analysis for the trade-off.
+- **AM4 vs AM5:** with near-equal gaming performance (videos 31, 33), the gap is R$ 495-1,805 depending on the DDR5 kit; see the analysis for the trade-off.
 - **Bias:** meupc.net earns commissions on purchases through its links, and the listed price is the best price at one moment; check stock and seller before buying.

@@ -34,16 +34,16 @@ Brazilian prices: meupc.net PIX prices on 2026-11-19 (sheet 02).
 
 | Part | Pick (R$, sheet 02) | Alternative |
 |---|---|---|
-| CPU | **Ryzen 5 7600** (AM5, R$ 999.99); the 7500F is not on meupc.net | Ryzen 5 9600X (R$ 1,111.00, 11% more, inside video 19's rule) only with the non-ASRock board below; AM4 Ryzen 7 5700X3D (R$ 2,471.00) if DDR5 is prohibitive (see "AM4 vs AM5 in Brazil") |
+| CPU | **Ryzen 5 7600** (AM5, R$ 999.99); the 7500F is not on meupc.net | Ryzen 5 9600X (R$ 1,111.00, 11% more, inside video 19's rule) only with the non-ASRock board below; AM4 Ryzen 7 5700X3D (R$ 2,471.00) saves only about R$ 500 now (see "AM4 vs AM5 in Brazil") |
 | GPU | **Radeon RX 9070 GRE 12GB**, Gigabyte Gaming OC (R$ 4,799.99) | RX 9060 XT 16GB (R$ 3,999.99) to save; RX 9070 XT (R$ 6,299.99) if the Gigabyte GRE sells out. Not the Arc B580 (see GPU section) |
 | Cooler | **Thermalright Phantom Spirit 120 SE** (R$ 400.37) | Peerless Assassin 120 Black (R$ 512.13) only if it drops below the SE (video 84) |
 | Motherboard | **ASRock B850M Pro-A** (mATX, R$ 899.99); the ATX B850 Pro-A is not on meupc.net | ASRock B850M Pro RS (R$ 1,418.86) for its larger VRM heatsinks; ASRock B850M Steel Legend WiFi (R$ 1,748.90) for Wi-Fi in place of the B850M Riptide WiFi (video 14); **Gigabyte B850M Gaming X WiFi6E** (R$ 1,378.89) for a Ryzen 9000 or X3D (videos 14, 27, 78) |
-| Memory | **32GB (2x16) DDR5-6000 CL30**, Corsair Vengeance CMK32GX5M2B6000C30 (R$ 5,499.99) | Corsair Vengeance DDR5-6000 CL36 (R$ 4,655.00) to save R$ 845; no video here measures CL30 vs CL36 |
+| Memory | **32GB (2x16) DDR5-5200 CL40**, Corsair Vengeance CMK32GX5M2B5200C40 (R$ 4,190.00), chosen by the user for value | Corsair Vengeance DDR5-6000 CL36 (R$ 4,655.00, R$ 465 more) for 1440p high refresh or an X3D; DDR5-6000 CL30 (R$ 5,499.99) costs R$ 1,310 more. No video here measures 5200 vs 6000 (see Memory) |
 | SSD | **Lexar NM790 1TB** (LNM790X001T-RNNNG, R$ 1,299.99), sheet 01 "performance" tier | ADATA Legend 900 1TB (R$ 1,339.99); Kingston KC3000 2TB (R$ 2,999.99) for 2TB. Avoid QLC and variant-lottery models (sheet 01) |
 | Power supply | **Pichau Cluster 750W** (R$ 445.99; Gold, ATX 3.x, lowest hotspot of the 650-850 W units TecLab tested; 1-year warranty at review) (video 97) | Gamemax GX700 (R$ 379.99, video 112); Rise Mode Zeus 650 (R$ 354.90, video 106); avoid Montech AP650, Corsair CV650, Gigabyte P650B (videos 129, 117, 120) |
 | Case | **Montech XR** (R$ 359.99); the Lancool 207 has no store price (last R$ 619.89 PIX on 2026-10-25) | Fractal Design North (R$ 1,599.99), GN's best overall case; buy the Lancool 207 if it returns near its last price (video 92) |
 
-**Total (PIX, 2026-11-19, sheet 02):** shared parts R$ 9,906.31 (R$ 9,061.32 with CL36 memory); with the RX 9070 GRE **R$ 14,706.30**, with the RX 9060 XT 16GB R$ 13,906.30, with the RX 9070 XT R$ 16,206.30.
+**Total (PIX, 2026-11-19, sheet 02):** shared parts R$ 8,596.32; with the RX 9070 GRE **R$ 13,396.31**, with the RX 9060 XT 16GB R$ 12,596.31, with the RX 9070 XT R$ 14,896.31.
 
 ## Evidence by decision
 
@@ -242,13 +242,14 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 
 | Platform | CPU + board + 32GB RAM | Total (R$) |
 |---|---|---|
-| AM5, CL30 | Ryzen 5 7600 999.99 + ASRock B850M Pro-A 899.99 + DDR5-6000 CL30 5,499.99 | 7,399.97 |
-| AM5, CL36 | same with DDR5-6000 CL36 4,655.00 | 6,554.98 |
+| AM5, DDR5-6000 CL30 | Ryzen 5 7600 999.99 + ASRock B850M Pro-A 899.99 + DDR5-6000 CL30 5,499.99 | 7,399.97 |
+| AM5, DDR5-6000 CL36 | same with DDR5-6000 CL36 4,655.00 | 6,554.98 |
+| AM5, DDR5-5200 CL40 (pick) | same with DDR5-5200 CL40 4,190.00 | 6,089.98 |
 | AM4 | Ryzen 7 5700X3D 2,471.00 + MSI B550M Pro-VDH WiFi 920.75 + DDR4-3200 CL16 2,203.15 | 5,594.90 |
 
-- AM4 saves R$ 960 (vs AM5 with CL36) to R$ 1,805 (vs CL30) for near-equal gaming performance (videos 31, 33); the MSI B550M Pro-VDH WiFi was the best-value B550 in 2020 tests (video 25).
+- AM4 saves R$ 495 against the AM5 pick with DDR5-5200 (R$ 960 against DDR5-6000 CL36, R$ 1,805 against CL30) for near-equal gaming performance (videos 31, 33); the MSI B550M Pro-VDH WiFi was the best-value B550 in 2020 tests (video 25).
 - AM5 keeps the upgrade path (videos 12, 31, 32, 33), and DDR5 bought now carries over to a later X3D; AM4 is "a valid stopgap until RAM prices fall" (video 36).
-- The pick stays AM5, since every creator recommends it for a new build; AM4 is the documented way to cut about R$ 1,000-1,800 if the budget is fixed.
+- The pick stays AM5, since every creator recommends it for a new build; with the DDR5-5200 kit the AM4 saving shrinks to about R$ 500, which no longer pays for losing the upgrade path (inference).
   The 5700X3D on PCIe 4.0 with a 16GB GPU loses little (video 65); with the 12GB GRE, spill is less likely at 1080p/1440p (inference).
 
 **Avoid:** Ryzen 5 5500 (PCIe 3.0, games like a 3600, worsens Nvidia overhead) (video 01).
@@ -322,10 +323,14 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 |---|---|---|---|
 | Dec 2025 | about US$350 (16GB 2x8 about US$200) | — | video 74 |
 | Jul 2026 | from US$400 | from US$190 | video 22 |
-| 2026-11-19 (Brazil) | R$ 5,499.99 CL30 (Corsair Vengeance); R$ 4,655.00 CL36; R$ 6,459.99 Kingston Fury Beast CL30 | R$ 2,203.15 (Corsair Vengeance LPX 3200 CL16) | sheet 02 |
+| 2026-11-19 (Brazil) | R$ 4,190.00 DDR5-5200 CL40 (Corsair Vengeance, pick); R$ 4,655.00 DDR5-6000 CL36; R$ 5,499.99 DDR5-6000 CL30; R$ 6,459.99 Kingston Fury Beast 6000 CL30 | R$ 2,203.15 (Corsair Vengeance LPX 3200 CL16) | sheet 02 |
 
 - In Brazil a 16GB (2x8) DDR5-6000 CL30 kit costs R$ 5,354.50, almost the price of 32GB (sheet 02), so the 16GB stopgap saves nothing there; buy 32GB.
-- CL30 vs CL36: no video here measures the gap; the CL36 kit saves R$ 845 (sheet 02). Video 70 ran CL36 kits.
+- **Pick changed on 2026-11-19 to DDR5-5200 CL40** (Corsair Vengeance CMK32GX5M2B5200C40, R$ 4,190.00; the gray CMK32GX5M2B5200Z40 is R$ 4,033.53 at a single store), at the user's call on value: R$ 1,310 less than DDR5-6000 CL30 and R$ 465 less than 6000 CL36 (sheet 02).
+  Timings 40-40-40-77 at 1.25 V; meupc.net does not say whether either kit carries an EXPO profile.
+- **No video here measures DDR5 speed on AM5.** The sources only point at 6000: "grab a 32 gig 6000 MHz kit and call it a day" and do not spend more on speed (video 45); DDR5-6000 CL30 worked on every B850 tested (video 14); video 70 ran CL36 kits.
+  That DDR5-6000 is Zen 4's sweet spot and that 5200 CL40 costs a few percent in CPU-bound games is general knowledge, not evidence here; at GPU-bound 1080p/1440p with a 9060 XT 16GB or 9070 GRE the gap should be small (inference from video 03).
+  For 1440p high refresh or an X3D, where the CPU sets the frame rate (video 45), the R$ 465 step to DDR5-6000 CL36 is the safer buy.
 
 
 ### SSD
@@ -431,8 +436,8 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 
 - [x] Brazilian prices: collected from meupc.net on 2026-11-19 (sheet 02); re-check before buying, since they change daily.
 - [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, 7800X3D (not searched), ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Arc B570 (not searched); check KaBuM!, Pichau, Terabyte or AliExpress directly.
-- [x] Compare total AM5 cost with AM4 in Brazil: AM4 is R$ 960-1,805 cheaper on 2026-11-19 (sheet 02); see "AM4 vs AM5 in Brazil". B550 VRM data is from 2020 (videos 25, 26).
-- [ ] Memory: CL30 vs CL36 DDR5-6000 gaming gap, untested here; it decides whether the R$ 845 CL36 saving costs FPS.
+- [x] Compare total AM5 cost with AM4 in Brazil: AM4 is R$ 495 cheaper than the AM5 pick with DDR5-5200 on 2026-11-19 (sheet 02); see "AM4 vs AM5 in Brazil". B550 VRM data is from 2020 (videos 25, 26).
+- [ ] Memory: DDR5-5200 CL40 vs DDR5-6000 CL36/CL30 on a Ryzen 5 7600, untested here; it decides what the R$ 465-1,310 saving costs in FPS. Also check whether the 5200 kit runs 6000 by hand.
 - [ ] Montech XR thermals: GN placed it behind the Lancool 207 without numbers (video 92); find a test before relying on it in a 40°C room.
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given video 27's warning.
 - [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429 (still 429 with `--lang en` on 2026-11-17).
