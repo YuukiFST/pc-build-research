@@ -1,45 +1,49 @@
 # Build recommendations by resolution
 
-Updated 2026-11-17, based on videos 01 to 144 and sheet 01 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 144 and sheets 01-02 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
-> **Prices:** every price here is the US price quoted in a video on that video's date.
+> **Prices:** US$ prices are the US prices quoted in a video on that video's date.
+> R$ prices are the PIX prices on meupc.net on 2026-11-19 (sheet 02), a one-day snapshot of the Brazilian market.
 > Hardware prices change over time and by region, so check current local prices before buying.
 
 ## Builds by resolution
 
 The CPU platform, cooler, motherboard and memory are shared; the GPU changes with resolution.
+Every part below is on meupc.net with a store price on 2026-11-19 (sheet 02); parts the site lacks were replaced with equivalents from the same videos.
 
-| Resolution | GPU | CPU | Evidence |
+| Resolution | GPU (R$, sheet 02) | CPU | Evidence |
 |---|---|---|---|
-| **1080p** | Arc B580 12GB; RX 9060 XT 8GB only if priced near it (Arc B570 10GB to save) | Ryzen 5 7500F / 7600 | Changed in November 2026: the 9060 XT 8GB costs about US$500 and the creator says avoid it (video 23); "top of C tier, overpriced" (video 15). The B580 sits near US$300 (videos 15, 23). In late 2025 the 9060 XT 8GB was the pick at US$270-290 (videos 16, 18) and beats the RTX 5060 (videos 01, 18). B580 launch reviews and the 2025 driver fix: see "Arc B580 in detail" (videos 51-56). |
-| **1440p** | RX 9070 GRE 12GB; RX 9060 XT 16GB if clearly cheaper (Arc B580 to save) | Ryzen 5 7500F / 7600 | Changed in November 2026: the 9060 XT 16GB costs about US$650 (video 23) to US$500-600 (video 15), while the GRE is expected at about US$550 and is the creator's top 1440p pick (videos 15, 23). The 9060 XT 16GB was the best value at US$350-370 (videos 16, 18) and is still "great at MSRP" (video 23). |
-| **1440p high refresh** | RX 9070 16GB | Ryzen 5 7500F / 7600; an X3D to chase high FPS | 9070 about 140 FPS at 1440p medium (video 15), 13% faster than the RTX 5070 (video 16), "buy without hesitation" at US$650-700 (video 23). Against the 9070 XT: buy the XT only if it costs at most 15% more, since it is 12% faster over 52 games (video 82). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs the 7600X3D getting "most of" the 7800X3D (video 43); see the CPU section. |
-| **4K** | RX 9070 XT 16GB | Ryzen 5 7500F / 7600 | 9070 XT is the value pick (videos 16, 18), "the only high-end card worth buying" at about US$800 (video 23). Within 4% of the RTX 5070 Ti at native 4K over 52 games while the 5070 Ti costs about 40% more (video 80). Pick an XFX Mercury/Swift or Sapphire Nitro+/Pure for the heat; avoid the ASRock Steel Legend and Gigabyte Gaming (video 75). At native 4K the CPU stops limiting the GPU (video 03), but with DLSS Balanced the 9800X3D is still 17-21% ahead of a 7700X (video 66). |
+| **1080p** | RX 9060 XT 16GB (R$ 3,999.99: Sapphire Pulse, PowerColor Reaper, Asus Dual White) | Ryzen 5 7600 | Changed on 2026-11-19: the Arc B580 left the picks as too weak for current games (user's decision); see "Arc B580: dropped from the picks". The 9060 XT 8GB costs only R$ 600 (15%) less than the 16GB (sheet 02), 13 of 19 games use over 8GB at 1080p ultra (video 57), and the 8GB card collapses once VRAM spills (video 65). The 9060 XT beats the RTX 5060 (videos 01, 18). |
+| **1440p** | RX 9070 GRE 12GB (Gigabyte Gaming OC, R$ 4,799.99); RX 9060 XT 16GB to save R$ 800 | Ryzen 5 7600 | The GRE is the creator's top 1440p pick, near 100 FPS at 1440p ultra (videos 15, 23), for 20% more than the 9060 XT 16GB (sheet 02). Only the Gigabyte GRE sits near R$ 5,000; every other GRE costs R$ 6,494 or more, above an RX 9070 XT, so if the Gigabyte sells out, step to the 9070 XT (sheet 02). |
+| **1440p high refresh** | RX 9070 XT 16GB (R$ 6,299.99); RX 9070 16GB (R$ 5,799.99) if the XT premium passes 15% | Ryzen 5 7600; an X3D to chase high FPS | Changed on 2026-11-19: the XT is 12% faster over 52 games and worth it at a premium of 15% or less (video 82); in Brazil it costs 8.6% more than the 9070 (sheet 02). The 9070 does about 140 FPS at 1440p medium (video 15). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs the 7600X3D (R$ 1,489.99, sheet 02) getting "most of" the 7800X3D (video 43); see the CPU section. |
+| **4K** | RX 9070 XT 16GB: XFX Swift (R$ 6,299.99) or XFX Mercury OC (R$ 7,099.99) for a hot room | Ryzen 5 7600 | 9070 XT is the value pick (videos 16, 18), "the only high-end card worth buying" at about US$800 (video 23). Within 4% of the RTX 5070 Ti at native 4K over 52 games while the 5070 Ti costs about 40% more (video 80). For the heat: Mercury has the coolest hotspot (76°C) and is among the fastest; Swift runs at 79°C hotspot with cool memory but is 4-6% slower; PowerColor Hellhound (R$ 6,399.99) is the US best value but weak in noise-normalized thermals; avoid the ASRock Steel Legend and Gigabyte Gaming (video 75). The PowerColor Reaper (R$ 6,299.99) was not in video 75. At native 4K the CPU stops limiting the GPU (video 03), but with DLSS Balanced the 9800X3D is still 17-21% ahead of a 7700X (video 66). |
 
 **Power supply by resolution:** 650-750 W 80 Plus Gold for 1080p/1440p builds; 750-850 W for the RX 9070 XT build.
 GPU board power measured by GN: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41).
-Pick for a hot room: **Pichau Cluster 750W** (hotspot 69-75°C at 100-110% in TecLab's lab, clean OPP, native 12VHPWR; video 97); value alternatives Gamemax GX700/GX750 Gold and Rise Mode Zeus 650 (videos 106, 112, 113). Wattage still sized by inference; unit quality now from TecLab bench tests (videos 93-144).
+Pick for a hot room: **Pichau Cluster 750W** (R$ 445.99, sheet 02; hotspot 69-75°C at 100-110% in TecLab's lab, clean OPP, native 12VHPWR; video 97); value alternatives Gamemax GX700 (R$ 379.99) and Rise Mode Zeus 650 (R$ 354.90) (videos 106, 112; sheet 02). Wattage still sized by inference; unit quality now from TecLab bench tests (videos 93-144).
 
 The rest of this file is the evidence behind the shared parts and the 1440p choice the user needs.
 
 ## User build (1080p, 1440p at most, 40°C ambient)
 
 User constraints: plays at 1080p, 1440p at most, in a city where ambient temperature often reaches 40°C.
-Brazilian prices have not been collected yet.
+Brazilian prices: meupc.net PIX prices on 2026-11-19 (sheet 02).
 
 ### Parts
 
-| Part | Pick | Alternative |
+| Part | Pick (R$, sheet 02) | Alternative |
 |---|---|---|
-| CPU | **Ryzen 5 7500F or Ryzen 5 7600** (AM5), whichever is cheaper | Ryzen 5 9600X if it costs about US$20 more than the 7600 or less; AM4 X3D (5700X3D/5600X3D) if DDR5 + an AM5 board are prohibitive |
-| GPU | **Radeon RX 9070 GRE 12GB** at November 2026 prices | RX 9060 XT 16GB if clearly cheaper than the GRE; Arc B580 12GB to save money (see GPU section) |
-| Cooler | **Thermalright Phantom Spirit 120 SE** (about US$40; silver non-RGB version about US$10 less) | Assassin Spirit V2 (about US$16) only in a cool room |
-| Motherboard | **ASRock B850 Pro-A** (ATX, US$140) or **ASRock B850M Pro RS** (mATX, US$150) | ASRock B850M Riptide WiFi (US$170) if Wi-Fi is needed; B650M Pro RS / B650 Steel Legend WiFi if B650 is cheaper |
-| Memory | 32GB DDR5-6000 CL30 | — |
-| SSD | **1TB-2TB PCIe 4.0 TLC** from sheet 01's "performance" tier (e.g. WD SN850X, Kingston KC3000, Lexar NM790) | Avoid QLC and variant-lottery models for the system drive (sheet 01) |
-| Power supply | **Pichau Cluster 750W** (Gold, ATX 3.x, lowest hotspot of the 650-850 W units TecLab tested; 1-year warranty at review) (video 97) | Gamemax GX700 / GX750 Gold (videos 112, 113); Rise Mode Zeus 650 or Gamdias Cyclops 750B on a tight budget (videos 106, 95); avoid Montech AP650, Corsair CV650, Gigabyte P650B (videos 129, 117, 120) |
-| Case | **Lian Li Lancool 207** (US$80, 4 fans; ties the best case tested at full fan speed) (video 92) | Antec Flux Pro (about US$180) for better thermals at equal noise (videos 89, 92); Antec C8 ARGB (US$150) for a cooler GPU (video 92) |
+| CPU | **Ryzen 5 7600** (AM5, R$ 999.99); the 7500F is not on meupc.net | Ryzen 5 9600X (R$ 1,111.00, 11% more, inside video 19's rule) only with the non-ASRock board below; AM4 Ryzen 7 5700X3D (R$ 2,471.00) if DDR5 is prohibitive (see "AM4 vs AM5 in Brazil") |
+| GPU | **Radeon RX 9070 GRE 12GB**, Gigabyte Gaming OC (R$ 4,799.99) | RX 9060 XT 16GB (R$ 3,999.99) to save; RX 9070 XT (R$ 6,299.99) if the Gigabyte GRE sells out. Not the Arc B580 (see GPU section) |
+| Cooler | **Thermalright Phantom Spirit 120 SE** (R$ 400.37) | Peerless Assassin 120 Black (R$ 512.13) only if it drops below the SE (video 84) |
+| Motherboard | **ASRock B850M Pro-A** (mATX, R$ 899.99); the ATX B850 Pro-A is not on meupc.net | ASRock B850M Pro RS (R$ 1,418.86) for its larger VRM heatsinks; ASRock B850M Steel Legend WiFi (R$ 1,748.90) for Wi-Fi in place of the B850M Riptide WiFi (video 14); **Gigabyte B850M Gaming X WiFi6E** (R$ 1,378.89) for a Ryzen 9000 or X3D (videos 14, 27, 78) |
+| Memory | **32GB (2x16) DDR5-6000 CL30**, Corsair Vengeance CMK32GX5M2B6000C30 (R$ 5,499.99) | Corsair Vengeance DDR5-6000 CL36 (R$ 4,655.00) to save R$ 845; no video here measures CL30 vs CL36 |
+| SSD | **Lexar NM790 1TB** (LNM790X001T-RNNNG, R$ 1,299.99), sheet 01 "performance" tier | ADATA Legend 900 1TB (R$ 1,339.99); Kingston KC3000 2TB (R$ 2,999.99) for 2TB. Avoid QLC and variant-lottery models (sheet 01) |
+| Power supply | **Pichau Cluster 750W** (R$ 445.99; Gold, ATX 3.x, lowest hotspot of the 650-850 W units TecLab tested; 1-year warranty at review) (video 97) | Gamemax GX700 (R$ 379.99, video 112); Rise Mode Zeus 650 (R$ 354.90, video 106); avoid Montech AP650, Corsair CV650, Gigabyte P650B (videos 129, 117, 120) |
+| Case | **Montech XR** (R$ 359.99); the Lancool 207 has no store price (last R$ 619.89 PIX on 2026-10-25) | Fractal Design North (R$ 1,599.99), GN's best overall case; buy the Lancool 207 if it returns near its last price (video 92) |
+
+**Total (PIX, 2026-11-19, sheet 02):** shared parts R$ 9,906.31 (R$ 9,061.32 with CL36 memory); with the RX 9070 GRE **R$ 14,706.30**, with the RX 9060 XT 16GB R$ 13,906.30, with the RX 9070 XT R$ 16,206.30.
 
 ## Evidence by decision
 
@@ -79,9 +83,29 @@ Brazilian prices have not been collected yet.
 **Decision rule against the Brazilian price:**
 - 9060 XT 16GB still priced well below a 9070 GRE: buy the 9060 XT 16GB.
 - 9060 XT 16GB costing about as much as a 9070 GRE 12GB (about US$530 in video 15): buy the **9070 GRE**. It has 75% of the 9070 XT's cores and is near 100 FPS at 1440p ultra; it is the creator's new default recommendation (video 15).
-- Tight budget: **Arc B580 12GB** (about US$300). About 60 FPS average at 1440p and beats the 8GB cards at 1440p RT (video 15); similar to an RTX 5060 (video 16). It is about 15-20% slower than the 9060 XT 8GB (video 16).
+- Tight budget: the **RX 9060 XT 16GB** is the floor of the build. The Arc B580 is no longer a budget pick (see "Arc B580: dropped from the picks").
+- Brazil, 2026-11-19: 9060 XT 16GB R$ 3,999.99 vs 9070 GRE R$ 4,799.99, a 20% premium, with the GRE in only one model at that price (sheet 02).
 - The sources disagree on the B580's CPU driver overhead: still present on slow CPUs in December 2025 (video 18) vs fixed by November 2026 (video 15). Video 56 (September 2025) reconciles them: driver 7028 removed it in 8 of 10 games on a Ryzen 5 5600, but a Ryzen 5 2600 still loses 9-40% and Horizon Zero Dawn Remastered still loses 21% on the 5600. With a Ryzen 5 7600 this matters little either way.
 - The sources disagree on the B580's gap to the 9060 XT 8GB: 15-20% (video 16) vs 27-34% on the 10-game average, by CPU (video 56).
+
+#### Arc B580: dropped from the picks (2026-11-19)
+
+The user judges the Arc B580 too weak for current games, and the evidence already recorded here points the same way:
+
+| Evidence | Source |
+|---|---|
+| About 60 FPS average at 1440p across a large game aggregate | video 15 |
+| 15-20% slower than the RX 9060 XT 8GB | video 16 |
+| 27-34% slower than the RX 9060 XT 8GB on the 10-game average, by CPU | video 56 |
+| 7 Unreal Engine titles in the bottom 10 against the RTX 5050; Mafia: The Old Country -24%, below 60 FPS with upscaling; The Alters -13%, Arc Raiders -8 to -10% | video 57 |
+| XeSS missing in some 2025 games (Kingdom Come Deliverance 2), falling back to FSR 3 / 2.2, "very bad at 1080p" | video 57 |
+| Weak or broken in Gears 5 (-34%), Halo Infinite (-31%), Black Ops 6 and Rainbow Six Siege (-22%), Starfield frame times, Hunt: Showdown stutter, Skull and Bones (does not load) | videos 52, 55 |
+
+- **The other side:** ScatterVolt ranks the B580 top of S tier as the "budget hero" at about US$300 (video 15), and HUB found the choice against a US$270-300 9060 XT 8GB "difficult" after driver 7028 (video 56).
+  That verdict is about value at a US$250-300 budget; this build's floor is now the RX 9060 XT 16GB.
+- **Brazil, 2026-11-19:** B580 from R$ 2,349.99 (ONIX) vs R$ 3,999.99 for the 9060 XT 16GB, 70% more (sheet 02).
+  The B580 stays only as a last resort for a budget that cannot reach the 9060 XT 16GB; the Arc B570 and RX 9060 XT 8GB leave the build too.
+- The launch data below stays for reference.
 
 #### Arc B580 in detail (videos 51-56)
 
@@ -107,7 +131,7 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - Weak games: Gears 5 (-34%), Halo Infinite (-31%), Black Ops 6 and Rainbow Six Siege (-22%), Starfield (bad frame times), Hunt: Showdown (stutter), Skull and Bones (does not load) (videos 52, 55). Competitive shooters favour the 4060 (video 55).
 - Resizable BAR is mandatory (video 51); every AM5 board supports it (general knowledge).
 - Drivers at launch: 2 issues found by GN vs over 40 at the Alchemist launch (video 52); HUB rates stability "good, not flawless" and wants a 20% discount over the 4060/7600 to cover the risk (videos 53, 55).
-- After the fix, HUB calls the choice between a US$250 B580 and a US$270 9060 XT 8GB "difficult", and would pick the B580 if the 9060 XT costs US$300 (video 56). In November 2026 the 9060 XT 8GB costs about US$500 (video 23), so the B580 stays the 1080p pick.
+- After the fix, HUB calls the choice between a US$250 B580 and a US$270 9060 XT 8GB "difficult", and would pick the B580 if the 9060 XT costs US$300 (video 56). In November 2026 the 9060 XT 8GB costs about US$500 (video 23); the B580 was the 1080p pick on that basis until 2026-11-19, when it was dropped (see above).
 - Keep a B580 on driver 7028 or newer: the fix is per game (video 56).
 - **40°C ambient:** 62°C at 21°C ambient becomes roughly 80°C at 40°C (inference). The 35 W idle draw adds heat to a hot room (inference from video 52's number).
 - The sources disagree on the 8GB 9060 XT: best sub-US$300 pick in late 2025 (videos 16, 18) vs "top of C tier, overpriced" (video 15) and "basically a 5060 with x16, avoid" at US$500 (video 23) in November 2026.
@@ -149,7 +173,7 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - The Arc B580 Limited Edition runs at 62°C at 21°C ambient (video 53); the RTX 5070 Ti runs in the low 60s °C at 21°C ambient (video 48) and the RTX 5080 peaks at 65°C at 25°C ambient (video 49). For a 40°C room the 9070's lower draw means less heat in the room (inference).
 - Avoid list in November 2026 (video 23): RTX 5050 (US$400), RTX 5060 (US$440), RTX 5060 Ti 16GB, RTX 5070 (US$900), RTX 5070 Ti (US$1,350), RTX 5080 (US$2,000).
 
-### CPU: Ryzen 5 7500F or 7600
+### CPU: Ryzen 5 7600 (7500F where sold)
 
 **7500F vs 7600 vs 9600X (video 19, US$ November 2026, 1080p averages):**
 
@@ -160,6 +184,9 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 | Ryzen 5 7600X | B (bottom) | 170 | 135 |
 | Ryzen 5 9600X | A | 170-180 (under 150 on sale) | 145 |
 
+- **Brazil, 2026-11-19 (sheet 02):** the 7500F is not on meupc.net; Ryzen 5 7600 R$ 999.99, 7600X R$ 1,068.99, 9600X R$ 1,111.00, 7600X3D R$ 1,489.99.
+  The 9600X costs 11% more than the 7600, inside the "about US$20 more" rule below, but it is Ryzen 9000, the family in the ASRock death reports (video 78): take it only with a non-ASRock board such as the Gigabyte B850M Gaming X WiFi6E (R$ 1,378.89, R$ 479 more than the ASRock B850M Pro-A).
+  With a GPU-bound 1080p/1440p build (video 03), that R$ 590 total is better spent on the GPU (inference).
 - The 7600 is "a 7500F with integrated graphics and a stock cooler" (video 19).
   This build uses an aftermarket cooler, so the stock cooler adds nothing; the iGPU helps only for troubleshooting without a GPU (general knowledge).
 - The 7500F class shows a mild bottleneck with an RX 9070 / RTX 5070 at 1080p and none at 1440p (video 19).
@@ -211,6 +238,19 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 - B550 boards for a 5700X3D (2020 tests, Ryzen 9 at 140 W): MSI B550M Pro-VDH WiFi (best value) and ASRock B550M Pro4; MSI B550M Bazooka is the coolest cheap board. Avoid the Asus Prime B550M-A (103-109°C) and the Gigabyte B550M DS3H, which the creator rules out for high ambient (video 25). At US$180: B550 Tomahawk, Gaming Edge WiFi, Aorus Pro; the Aorus Elite runs 7-17°C hotter than the Pro (video 26).
   These are 2020 prices and BIOS; a 5700X3D needs a newer BIOS (general knowledge).
 
+**AM4 vs AM5 in Brazil (sheet 02, PIX, 2026-11-19):**
+
+| Platform | CPU + board + 32GB RAM | Total (R$) |
+|---|---|---|
+| AM5, CL30 | Ryzen 5 7600 999.99 + ASRock B850M Pro-A 899.99 + DDR5-6000 CL30 5,499.99 | 7,399.97 |
+| AM5, CL36 | same with DDR5-6000 CL36 4,655.00 | 6,554.98 |
+| AM4 | Ryzen 7 5700X3D 2,471.00 + MSI B550M Pro-VDH WiFi 920.75 + DDR4-3200 CL16 2,203.15 | 5,594.90 |
+
+- AM4 saves R$ 960 (vs AM5 with CL36) to R$ 1,805 (vs CL30) for near-equal gaming performance (videos 31, 33); the MSI B550M Pro-VDH WiFi was the best-value B550 in 2020 tests (video 25).
+- AM5 keeps the upgrade path (videos 12, 31, 32, 33), and DDR5 bought now carries over to a later X3D; AM4 is "a valid stopgap until RAM prices fall" (video 36).
+- The pick stays AM5, since every creator recommends it for a new build; AM4 is the documented way to cut about R$ 1,000-1,800 if the budget is fixed.
+  The 5700X3D on PCIe 4.0 with a 16GB GPU loses little (video 65); with the 12GB GRE, spill is less likely at 1080p/1440p (inference).
+
 **Avoid:** Ryzen 5 5500 (PCIe 3.0, games like a 3600, worsens Nvidia overhead) (video 01).
 
 ### Latency and competitive play
@@ -241,6 +281,10 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 
 ### Motherboard: ASRock B850 with power stages
 
+- **Brazil, 2026-11-19 (sheet 02):** the ATX B850 Pro-A and the B850M Riptide WiFi are not on meupc.net.
+  Replacements: **ASRock B850M Pro-A** (R$ 899.99), "the same board as the Pro RS without the larger heatsinks", 8x 50A (video 14); B850M Pro RS R$ 1,418.86; B850M Steel Legend WiFi (R$ 1,748.90), the white Riptide with the same 12x 60A (video 14).
+  A Ryzen 5 7600 draws 88 W (video 34), far below the 9950X load the Pro RS held at 77°C (video 14), so the smaller heatsinks should not matter even at 40°C (inference).
+  Non-ASRock pick for a Ryzen 9000 or X3D: Gigabyte B850M Gaming X WiFi6E (R$ 1,378.89; 10x 60A, no power limit, video 14; "next best mATX", video 27). The ASRock B850M-X costs R$ 1,699.00, more than the Pro RS, and has a 160 W limit (video 27): skip it.
 - AMD ended B650 production; B850 is the default going forward (video 14).
 - ASRock B850 Pro RS: 54°C with a Ryzen 9 9950X. The B850 Pro-A (US$140) has the same 14x 80A VRM and placed at the top (video 14).
 - ASRock B850M Pro RS: 77°C with no power limit (video 14). In November 2025 it costs US$130 and is the creator's "best value B850", running a 9950X with no power limit; the B850 Pro-A "can handle the 9950X with ease" (video 27).
@@ -271,13 +315,17 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - An 8GB GPU changes the answer: in Spider-Man 2 with 16GB RAM the 16GB RX 9060 XT gave +35% average and +70% 1% lows over the 8GB card, which leaned on system RAM; in Marvel Rivals 16GB RAM spilled to the page file (video 74).
 - 8GB RAM is not viable: every game stuttered (video 74), and three games would not launch (video 70).
 - Both creators call 32GB the sweet spot and 16GB acceptable for a tight budget (videos 70, 74).
-- Rule for the build: keep 32GB; if DDR5 prices force 16GB (2x8), pair it only with a 12GB+ GPU (B580 or better) and plan to replace the kit later, since four sticks run slower on AM5 (general knowledge). Four sticks also gave odd results in video 70.
+- Rule for the build: keep 32GB; if DDR5 prices force 16GB (2x8), pair it only with a 12GB+ GPU and plan to replace the kit later, since four sticks run slower on AM5 (general knowledge). Four sticks also gave odd results in video 70.
 - GN reports RAM up to 500% pricier than a month earlier (video 05), and the memory crisis also lifted 16GB GPU prices (video 15). **This may tip the balance to AM4.**
 
 | Date | 32GB DDR5 | 32GB DDR4 | Source |
 |---|---|---|---|
 | Dec 2025 | about US$350 (16GB 2x8 about US$200) | — | video 74 |
 | Jul 2026 | from US$400 | from US$190 | video 22 |
+| 2026-11-19 (Brazil) | R$ 5,499.99 CL30 (Corsair Vengeance); R$ 4,655.00 CL36; R$ 6,459.99 Kingston Fury Beast CL30 | R$ 2,203.15 (Corsair Vengeance LPX 3200 CL16) | sheet 02 |
+
+- In Brazil a 16GB (2x8) DDR5-6000 CL30 kit costs R$ 5,354.50, almost the price of 32GB (sheet 02), so the 16GB stopgap saves nothing there; buy 32GB.
+- CL30 vs CL36: no video here measures the gap; the CL36 kit saves R$ 845 (sheet 02). Video 70 ran CL36 kits.
 
 
 ### SSD
@@ -288,6 +336,9 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - **Avoid for the system drive:** the "bulk storage / secondary" tier, mostly QLC (Netac NV7000-Q, Crucial P3 / P3 Plus, Samsung 870 QVO, Kingston NV2 2TB-4TB), and the Kingston NV3 and Teamgroup MP44L, whose parts vary by batch (sheet 01).
 - **PCIe 5.0:** the sheet's best Gen5 drive is the Samsung 9100 Pro (sheet 01). That Gen5 adds little to game loading over Gen4 and runs hot enough to want a heatsink in a 40°C room is general knowledge, not tested by any source here.
 - Prices: the sheet's Amazon BR prices are from July 2024, before the memory shortage (video 05), so they only show the ladder between models.
+- **Brazil, 2026-11-19 (sheet 02), 1TB "performance" tier:** Lexar NM790 R$ 1,299.99 (LNM790X001T-RNNNG; the RNNNU SKU costs R$ 1,899.00), ADATA Legend 900 R$ 1,339.99, Samsung 990 Pro R$ 1,978.37, Kingston KC3000 R$ 2,035.06, Kingston Fury Renegade R$ 2,324.68, WD SN850X R$ 2,498.99, WD SN7100 R$ 2,591.75.
+  2TB: KC3000 R$ 2,999.99, Legend 900 R$ 3,349.00, SN850X R$ 3,599.00; NM790 2TB has no store price.
+  Pick the **NM790 1TB**: the cheapest "performance" drive, almost half the SN850X.
 
 ### Power supply
 
@@ -324,7 +375,8 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 
 - **Best match for a 40°C room: Pichau Cluster 750W** (video 97): the lowest hotspot of the 650-850 W units, Nichicon 105°C primary, LLC + DC-DC, clean OPP and native 12VHPWR. Weak points: 1-year warranty at review time, and TecLab advised its OEM. Duex Pulse 800W shares the OEM and runs as cool (70 / 74°C) but lacks 12VHPWR (video 137).
 - **Value alternatives:** Gamemax GX700/GX750 Gold (videos 112, 113) and the Rise Mode Zeus 650 with low ripple and a Chemi-Con primary (video 106); Gamdias Cyclops 750B at R$339 for a tight budget (video 95).
-- **Brazilian prices quoted are 2021-2025 and stale; every one needs a current check.**
+- **Brazilian prices quoted in the videos are 2021-2025 and stale.** On 2026-11-19 meupc.net listed the Pichau Cluster 750W at R$ 445.99, Gamemax GX700 R$ 379.99, Rise Mode Zeus 650W R$ 354.90 and MSI MAG A850GL R$ 699.00; the Gamemax GX750 had no store price, and the Duex Pulse 800W, Galax Omega 850W, Leadex III Gold 650 and Gamdias Cyclops 750B were not listed (sheet 02).
+  meupc.net lists only the Duex Pulse **Pro** line, which no video here tests, so it does not replace the Pulse 800W.
 
 #### 40°C and low-voltage evidence
 
@@ -362,6 +414,9 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 
 - **Pick: Lian Li Lancool 207** (US$80, 2x140 front and 2x120 bottom intake under the GPU). At full fan speed it ties the Antec Flux Pro: CPU 38°C / P-cores 42°C, GPU 38.2°C, GPU memory 41°C over ambient, VRM 21°C and RAM 17°C, the best GN has measured. At equal noise (27 dBA at 1 m) the Flux Pro wins; the 207 reads CPU 41 / 45°C there (video 92).
   Weak points: the tool-less side panel closes only with tidy cables, and the PSU has little clearance above the desk (video 92).
+- **Brazil, 2026-11-19 (sheet 02):** the Lancool 207 has no store price on meupc.net (last lowest R$ 619.89 PIX at KaBuM! on 2026-10-25); the Antec C8, Flux Pro and Phanteks XT Pro have none either.
+  Available: **Montech XR** (R$ 359.99), which GN placed behind the 207 among sub-US$100 cases without numbers (video 92); Fractal Design North (R$ 1,599.99), GN's best overall (video 92); Montech X5 (R$ 399.99) and Lancool 217 (R$ 999.99) have no thermal test here.
+  Pick the Montech XR for value and the North when the budget allows, since in a 40°C room case airflow passes straight to the parts (video 87); buy the 207 if it returns near R$ 620.
 - Antec C8 ARGB (US$150; about US$100 without fans): excellent GPU, weak CPU in its stock layout. Fractal North / North XL: best overall, price cut by the captions. Avoid the Corsair 6500D/6500X (US$200, later about US$150), worse than the C8 (video 92).
 - 2025 previews without thermal tests: Montech X5 ATX (US$70-75, 3x140 + 1x120), Montech X5M mATX (US$60, 4x120), Phanteks G37A (US$60, 3x120), Lian Li Lancool 4 (US$130, 6 fans), Thermalright TRM10 and Lian Li Vector 100 Mini (US$45, no fans); pre-tariff target prices (video 89). GN says a new case at US$60 or less loses to a used one (video 92).
 - **Airflow rules:** mesh front plus bottom intake over a ventilated shroud wins GN's tests (video 92). Aim for neutral to slightly positive pressure, with intake fans spinning faster than exhaust; check with incense smoke at the panel gaps (video 87).
@@ -374,26 +429,29 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 
 ## Open items
 
-- [ ] Brazilian prices: Ryzen 5 7500F, 7600, 9600X, 7500X3D/7600X3D/7800X3D, Ryzen 7 5700X3D, Ryzen 5 5600X3D, RX 9060 XT 8GB/16GB, RX 9070 GRE, Arc B580/B570, the listed B850/B650 boards, 32GB DDR5-6000 and 32GB DDR4-3200/3600.
-- [ ] Compare total AM5 cost (7500F/7600 + B850 + DDR5) with AM4 (5700X3D/5600X3D + B550 + DDR4) in Brazil. Gaming performance is near parity (videos 31, 33), so price decides; B550 VRM data now exists but is from 2020 (videos 25, 26).
+- [x] Brazilian prices: collected from meupc.net on 2026-11-19 (sheet 02); re-check before buying, since they change daily.
+- [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, 7800X3D (not searched), ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Arc B570 (not searched); check KaBuM!, Pichau, Terabyte or AliExpress directly.
+- [x] Compare total AM5 cost with AM4 in Brazil: AM4 is R$ 960-1,805 cheaper on 2026-11-19 (sheet 02); see "AM4 vs AM5 in Brazil". B550 VRM data is from 2020 (videos 25, 26).
+- [ ] Memory: CL30 vs CL36 DDR5-6000 gaming gap, untested here; it decides whether the R$ 845 CL36 saving costs FPS.
+- [ ] Montech XR thermals: GN placed it behind the Lancool 207 without numbers (video 92); find a test before relying on it in a 40°C room.
 - [ ] If an X3D upgrade is planned: pick a non-ASRock B850 with good VRM data, given video 27's warning.
 - [ ] Video 35 (`T-FbG2oW0JA`): the note uses the transcript the user pasted; fetch the official one with the script once YouTube stops returning HTTP 429 (still 429 with `--lang en` on 2026-11-17).
 - [ ] RX 9070 GRE benchmarks: the 1440p pick still rests on tier lists (video 15); video 71 tests 55 games but its FPS are on-screen overlays only, not in the transcript. Read them from the video frames or find a review that speaks them.
 - [x] HUB's announced RX 9070 XT vs RTX 5070 Ti driver-overhead test (video 59): now video 83, but it tests only a 9800X3D and a Ryzen 5 5600.
 - [ ] Nvidia CPU overhead on Zen 4 (7500F/7600) and on AM4 X3D: video 83 skipped both.
 - [ ] If buying an ASRock board with a planned Ryzen 9000 upgrade: confirm the newest BIOS and whether failures continue (video 78).
-- [ ] Arc B580 (PCIe 4.0 x8, video 52) on a PCIe 3.0 slot: untested here; relevant to the AM4 alternative. On PCIe 3.0 its x8 link equals PCIe 2.0 x16 bandwidth (lane math from video 73), so expect losses once VRAM spills (inference).
+- [x] Moot since the B580 left the picks (2026-11-19). Arc B580 (PCIe 4.0 x8, video 52) on a PCIe 3.0 slot: untested here; relevant to the AM4 alternative. On PCIe 3.0 its x8 link equals PCIe 2.0 x16 bandwidth (lane math from video 73), so expect losses once VRAM spills (inference).
 - [ ] Windows 11 24H2 gain on Zen 4 (7500F/7600): video 60 tests only the 9700X and 14700K.
-- [ ] AMD GPU temperatures under load: RX 9070 XT partner cards now covered (video 75); RX 9070, 9070 GRE and 9060 XT partner cards and partner B580 models are still untested here.
-- [ ] Arc B580 overhead on a Ryzen 5 7500F/7600 after driver 7028: video 56 tested only a 5600, 2600 and 9800X3D.
+- [ ] AMD GPU temperatures under load: RX 9070 XT partner cards now covered (video 75); RX 9070, 9070 GRE (the Gigabyte Gaming OC is the only one near R$ 5,000, sheet 02) and 9060 XT partner cards are still untested here; the PowerColor Reaper 9070 XT was missing from video 75.
+- [x] Moot since the B580 left the picks (2026-11-19). Arc B580 overhead on a Ryzen 5 7500F/7600 after driver 7028: video 56 tested only a 5600, 2600 and 9800X3D.
 - [ ] Monitor: no video tests monitors yet; video 45 gives only the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns).
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
-- [ ] Brazilian SSD prices for the sheet 01 picks (1TB-2TB PCIe 4.0 TLC): the sheet has no current prices.
+- [x] Brazilian SSD prices for the sheet 01 picks: sheet 02 (2026-11-19).
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
-- [ ] Power supply: Brazilian prices and current warranty for the Pichau Cluster 750W, Gamemax GX700/GX750, Rise Mode Zeus 650 and Gamdias Cyclops 750B (video prices are 2021-2025).
+- [ ] Power supply: current warranty for the Pichau Cluster 750W, Gamemax GX700 and Rise Mode Zeus 650 (prices now in sheet 02); the Gamemax GX750 and Gamdias Cyclops 750B are not on sale on meupc.net.
 - [ ] Power supply: only one 50°C hot-box test exists (video 109, on a unit outside the shortlist); no shortlisted unit has a hot-box or 90 V test.
 - [ ] TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93-144. Reading them needs the video frames (no ffmpeg on this machine).
 - [ ] Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen. Video 126 (PCYes Electro V2 500W) has no captions and its forum thread is gone; dropped at the user's request.
 - [ ] Video 144: the line name "Mac One" is as captioned and unconfirmed; check the real brand at KaBuM.
-- [ ] Cases: the 2025 budget cases (Montech X5/X5M, Phanteks G37A, Lancool 4) have no thermal tests here (video 89); Brazilian prices for the Lancool 207 unchecked.
+- [ ] Cases: the 2025 budget cases (Montech X5/X5M, Phanteks G37A, Lancool 4) have no thermal tests here (video 89); the Lancool 207 had no store price on meupc.net on 2026-11-19 (sheet 02).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

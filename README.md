@@ -4,26 +4,33 @@ Research to pick the best-value gaming PC at 1080p, 1440p and 4K, based on bench
 
 > [!WARNING]
 > **This repository records research, not current prices.**
-> Every price quoted here is the price a reviewer stated in a video, in that video's country and on that video's date (mostly US dollars, US market).
+> Every US$ price is the price a reviewer stated in a video, in that video's country and on that video's date (mostly US market); every R$ price is a one-day snapshot from meupc.net (sheet 02).
 > Hardware prices change from month to month and from region to region, and 2025-2026 saw large swings from the memory shortage.
 > **Checking current prices in your own region before buying is your responsibility.**
 > A pick that is the best value here can stop being one when local prices differ.
 
 ## Recommended builds
 
-Shared parts: **Ryzen 5 7500F or 7600** (AM5, same gaming performance; buy the cheaper), **Thermalright Phantom Spirit 120 SE**, **ASRock B850 Pro-A** (ATX) or **B850M Pro RS** (mATX), **32GB DDR5-6000 CL30**, **1TB-2TB PCIe 4.0 TLC SSD** (e.g. WD SN850X, Kingston KC3000, Lexar NM790), **Lian Li Lancool 207** case (mesh front, bottom intake), **Pichau Cluster 750W** power supply (Gold, ATX 3.x).
+Every part below was on sale on [meupc.net](https://meupc.net/build) on 2026-11-19; prices are the PIX price that day ([sheet 02](sheets/02-meupc-brazil-prices-2026-11.md)).
+Parts the site lacked (Ryzen 5 7500F, ASRock B850 Pro-A ATX, B850M Riptide WiFi, Lian Li Lancool 207) were replaced with equivalents backed by the same videos.
 
-| Resolution | GPU | Alternative |
-|---|---|---|
-| 1080p | Arc B580 12GB | RX 9060 XT 8GB only if priced near the B580; Arc B570 10GB to save money |
-| 1440p | RX 9070 GRE 12GB | RX 9060 XT 16GB if clearly cheaper than the GRE; Arc B580 12GB to save money |
-| 1440p high refresh | RX 9070 16GB | RX 9070 XT if it costs at most 15% more; an X3D instead of the 7500F/7600 to chase high FPS (7800X3D, or 7600X3D/7500X3D for value) |
-| 4K | RX 9070 XT 16GB (XFX Mercury/Swift or Sapphire Nitro+/Pure for a hot room) | RX 9070 16GB |
+Shared parts (R$ 9,906.31): **Ryzen 5 7600** (R$ 999.99), **Thermalright Phantom Spirit 120 SE** (R$ 400.37), **ASRock B850M Pro-A** (mATX, R$ 899.99), **32GB DDR5-6000 CL30** Corsair Vengeance (R$ 5,499.99; CL36 R$ 4,655.00), **Lexar NM790 1TB** PCIe 4.0 TLC (R$ 1,299.99), **Montech XR** case (R$ 359.99), **Pichau Cluster 750W** power supply (Gold, ATX 3.x, R$ 445.99).
 
-ASRock AM5 boards carry reports of dead Ryzen 9000 CPUs, still after a BIOS fix (videos 27, 78); they stay the pick for a Ryzen 5 7500F/7600, but weigh a non-ASRock board if a Ryzen 9000 or X3D upgrade is planned.
+| Resolution | GPU (R$) | Alternative | Build total (R$) |
+|---|---|---|---|
+| 1080p | RX 9060 XT 16GB (3,999.99) | RX 9070 GRE for R$ 800 more | 13,906.30 |
+| 1440p | RX 9070 GRE 12GB, Gigabyte Gaming OC (4,799.99) | RX 9060 XT 16GB to save; RX 9070 XT if this GRE sells out (other GREs cost more than a 9070 XT) | 14,706.30 |
+| 1440p high refresh | RX 9070 XT 16GB (6,299.99) | RX 9070 (5,799.99) if the XT costs over 15% more; an X3D CPU to chase high FPS (7600X3D R$ 1,489.99) | 16,206.30 |
+| 4K | RX 9070 XT 16GB: XFX Swift (6,299.99) or XFX Mercury OC (7,099.99) for a hot room | PowerColor Hellhound (6,399.99) | 16,206.30-17,006.30 |
+
+The **Arc B580 is no longer recommended**: about 60 FPS at 1440p (video 15), 15-34% behind even the RX 9060 XT 8GB (videos 16, 56), and weak in Unreal Engine games (video 57).
+The RX 9060 XT 8GB saves only R$ 600 over the 16GB, so it is out too.
+
+ASRock AM5 boards carry reports of dead Ryzen 9000 CPUs, still after a BIOS fix (videos 27, 78); they stay the pick for a Ryzen 5 7600, but a Ryzen 9000 or X3D upgrade goes with the Gigabyte B850M Gaming X WiFi6E (R$ 1,378.89).
+AM4 (Ryzen 7 5700X3D + B550 + DDR4) costs R$ 960-1,805 less for CPU, board and RAM with near-equal gaming performance (videos 31, 33), at the cost of the upgrade path.
 
 Each pick, with the videos that support it, the disagreements between sources and the open items: [`analysis/build-recommendation.md`](analysis/build-recommendation.md).
-Power supply: **Pichau Cluster 750W** for a hot room, Gamemax GX700/GX750 Gold or Rise Mode Zeus 650 for value; units to avoid and the TecLab bench data are in the analysis (videos 93-144). Wattage is sized by inference from GPU power draw (video 41).
+Power supply: **Pichau Cluster 750W** for a hot room, Gamemax GX700 Gold or Rise Mode Zeus 650 for value; units to avoid and the TecLab bench data are in the analysis (videos 93-144). Wattage is sized by inference from GPU power draw (video 41).
 
 ## Layout
 
