@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-04 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-05 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -406,6 +406,10 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - **Value alternatives:** Gamemax GX700/GX750 Gold (videos 112, 113) and the Rise Mode Zeus 650 with low ripple and a Chemi-Con primary (video 106); Gamdias Cyclops 750B at R$339 for a tight budget (video 95).
 - **Brazilian prices quoted in the videos are 2021-2025 and stale.** On 2026-11-19 meupc.net listed the Pichau Cluster 750W at R$ 445.99, Gamemax GX700 R$ 379.99, Rise Mode Zeus 650W R$ 354.90 and MSI MAG A850GL R$ 699.00; the Gamemax GX750 had no store price, and the Duex Pulse 800W, Galax Omega 850W, Leadex III Gold 650 and Gamdias Cyclops 750B were not listed (sheet 02).
   meupc.net lists only the Duex Pulse **Pro** line, which no video here tests, so it does not replace the Pulse 800W.
+- **Cheaper untested 750 W units (sheet 05, 2026-11-19, Black Friday prices):** Thermalright SG-750S R$ 339.99 (Gold, 1 y), Cooler Master MWE Gold 750 V3 R$ 369.99 (Gold, 5 y), be quiet! System Power 11 U 750W R$ 379.99 (Bronze, 5 y), XPG Kyber 750W R$ 389.99 (Gold, 1 y), all R$ 56-106 below the Cluster.
+  None has a bench test here, so the Cluster stays the hot-room pick on its measured hotspot (video 97).
+  The Kyber line carries a record: TecLab's earlier Kyber 750 shut down by over-temperature at 100% load (hotspot about 149-150°C) and had 85°C capacitors advertised as 105°C (videos 93, 99); the ATX 3.1 revision is untested.
+  The MWE Gold 750 V3 is the strongest candidate on paper (Gold, ATX 3.1, 5-year warranty, R$ 76 less) but needs a test before it replaces the Cluster (inference).
 
 #### 40°C and low-voltage evidence
 
@@ -481,6 +485,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [x] Brazilian SSD prices for the sheet 01 picks: sheet 02 (2026-11-19).
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
+- [ ] Power supply bench tests (ripple, hotspot at 100-110%, OPP behaviour, primary capacitor) for the cheaper 750 W units in sheet 05: Cooler Master MWE Gold 750 V3, Thermalright SG-750S, XPG Kyber 750W ATX 3.1 (KYBER750G-BKCTW), be quiet! System Power 11 U 750W.
 - [ ] Power supply: current warranty for the Pichau Cluster 750W, Gamemax GX700 and Rise Mode Zeus 650 (prices now in sheet 02); the Gamemax GX750 and Gamdias Cyclops 750B are not on sale on meupc.net.
 - [ ] Power supply: only one 50°C hot-box test exists (video 109, on a unit outside the shortlist); no shortlisted unit has a hot-box or 90 V test.
 - [ ] TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93-144. Reading them needs the video frames (no ffmpeg on this machine).
