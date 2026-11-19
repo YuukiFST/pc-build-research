@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-07 (`sheets/`).
+Updated 2026-11-19, based on videos 01 to 157 and sheets 01-08 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -286,6 +286,8 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - **Older GN rankings (videos 84, 88, 90):** best overall 2024 ID-Cooling Frozen A720 (US$55, 55.2°C over ambient at 200 W, 1°C ahead of the Peerless Assassin 120); best cheap SE-214-XT (US$15, 58°C over ambient at 123 W, cannot hold 250 W); best at equal noise Liquid Freezer III and Noctua NH-D15 G2 (US$150) (video 84). In 2023 the Thermalright Peerless Assassin (US$34) was best overall at 56°C over ambient at 200 W (video 88). The 2022 Deepcool AK400 (US$35) sat within error of the Assassin Spirit and NH-U12S Redux, 58-59°C over ambient at 123 W (video 90); Deepcool was banned from the US market in 2024 (video 84).
   None tests the Phantom Spirit 120 SE by name; the Phantom Spirit EVO did not beat the Peerless Assassin 120 and has louder fans (video 84). The Peerless Assassin 120 is the equal alternative if priced lower in Brazil.
   Single towers sit about 58-60°C over ambient at 123 W (videos 84, 88, 90), roughly 98-100°C in a 40°C room, past AM5's 95°C limit (inference); a 7500F/7600 at 88 W stays below that, but a dual tower keeps the margin.
+- **Hardware Busters Cooler Bench (sheet 08, 24 air coolers, Ryzen 9 7900X at 176-205 W, 25°C chamber):** every air cooler ends at 92.0-95.3°C and 5,049-5,205 MHz, a 3% clock spread, because AM5 boosts to its temperature limit. The Phantom Spirit 120 SE is not in it.
+  Tested relatives: Thermalright Peerless Assassin 140 Black (S tier, 99.48% of the reference, 32.7 dBA, US$42.39), ARCTIC Freezer 36 (B tier, 95.79%, 30.5 dBA, US$30.54), DeepCool AK400 (A tier). At 88 W (video 34) the 7600 sits far below that load, which agrees with "the cooler does not change FPS" (video 07; inference).
 - **40°C ambient:** CPU temperature rises with ambient (GN reports "over ambient", video 05). That adds about 15-18°C to lab numbers and erases the box cooler's margin.
   The box cooler (Wraith Stealth) figures are general knowledge, not from the videos.
 
@@ -504,6 +506,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [x] Brazilian SSD prices for the sheet 01 picks: sheet 02 (2026-11-19).
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
 - [ ] Power supply bench tests for the cheaper 750 W units in sheet 05: Thermalright SG-750S has no data at all; be quiet! System Power 11 U 750W only through its 550 W sibling (sheet 07); Cooler Master MWE Gold 750 V3 has Cybenetics data (sheet 06) and an 850 W sibling hot-box test (sheet 07), but no test of its own at 45°C.
+- [ ] Cooler: Thermalright Phantom Spirit 120 SE has no Hardware Busters / Cybenetics test (sheet 08); Brazilian prices for the Peerless Assassin 140 Black and ARCTIC Freezer 36, both tested there, are unchecked.
 - [ ] Pichau Cluster 750W at high ambient: no hot-box test exists (TecLab 24°C, Cybenetics 28-32°C plus OPP at 41.9°C); a Tom's Hardware-style 45°C run would settle it.
 - [ ] Montech Titan PLA 750W: the best hot-box result here (sheet 07), sold out in Brazil on 2026-11-19; recheck stock and price.
 - [ ] XPG Kyber KYBER750G-BKCTW: confirm whether it is the first Kyber (85°C Teapo bulk cap) or the Kyber II (sheet 06).

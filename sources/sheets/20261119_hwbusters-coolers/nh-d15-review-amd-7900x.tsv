@@ -1,0 +1,64 @@
+chart	noise_level	cooler	value	unit
+relative_performance	20 dBA	Arctic Liquid Freezer III 420 A-RGB	115.23	%
+relative_performance	20 dBA	Arctic Liquid Freezer III 360 A-RGB	112.23	%
+relative_performance	20 dBA	Arctic Liquid Freezer III 280 A-RGB	103.85	%
+relative_performance	20 dBA	Noctua NH-D15	100	%
+relative_performance	20 dBA	Enermax LIQMAXFLO 360mm	99.88	%
+relative_performance	20 dBA	Scythe MUGEN 6 Black Edition	93.92	%
+relative_performance	20 dBA	Noctua NH-D12L chromax.black	90.23	%
+relative_performance	25 dBA	Arctic Liquid Freezer III 420 A-RGB	116.03	%
+relative_performance	25 dBA	Arctic Liquid Freezer III 360 A-RGB	109.71	%
+relative_performance	25 dBA	Arctic Liquid Freezer III 280 A-RGB	105.39	%
+relative_performance	25 dBA	Enermax LIQMAXFLO 360mm	105.17	%
+relative_performance	25 dBA	Noctua NH-D15	100	%
+relative_performance	25 dBA	Scythe MUGEN 6 Black Edition	95.05	%
+relative_performance	25 dBA	Noctua NH-D12L chromax.black	92.84	%
+relative_performance	30 dBA	Arctic Liquid Freezer III 420 A-RGB	119.22	%
+relative_performance	30 dBA	Arctic Liquid Freezer III 360 A-RGB	116.26	%
+relative_performance	30 dBA	Arctic Liquid Freezer III 280 A-RGB	107.32	%
+relative_performance	30 dBA	Enermax LIQMAXFLO 360mm	106.73	%
+relative_performance	30 dBA	Noctua NH-D15	100	%
+relative_performance	30 dBA	Scythe MUGEN 6 Black Edition	96.47	%
+relative_performance	30 dBA	Noctua NH-D12L chromax.black	93.88	%
+relative_performance	full speed	Arctic Liquid Freezer III 420 A-RGB	120.87	%
+relative_performance	full speed	Arctic Liquid Freezer III 360 A-RGB	116.5	%
+relative_performance	full speed	Enermax LIQMAXFLO 360mm	107.93	%
+relative_performance	full speed	Arctic Liquid Freezer III 280 A-RGB	107.66	%
+relative_performance	full speed	Noctua NH-D15	100	%
+relative_performance	full speed	Scythe MUGEN 6 Black Edition	97.5	%
+relative_performance	full speed	Noctua NH-D12L chromax.black	94.08	%
+cpu_temp	20 dBA	Arctic Liquid Freezer III 420 A-RGB	92.01	C
+cpu_temp	20 dBA	Arctic Liquid Freezer III 360 A-RGB	92.8	C
+cpu_temp	20 dBA	Arctic Liquid Freezer III 280 A-RGB	94.72	C
+cpu_temp	20 dBA	Scythe MUGEN 6 Black Edition	95.26	C
+cpu_temp	20 dBA	Noctua NH-D15	95.28	C
+cpu_temp	20 dBA	Noctua NH-D12L chromax.black	95.39	C
+cpu_temp	20 dBA	Enermax LIQMAXFLO 360mm	95.74	C
+cpu_temp	30 dBA	Arctic Liquid Freezer III 420 A-RGB	89.68	C
+cpu_temp	30 dBA	Arctic Liquid Freezer III 360 A-RGB	90.89	C
+cpu_temp	30 dBA	Arctic Liquid Freezer III 280 A-RGB	92.6	C
+cpu_temp	30 dBA	Enermax LIQMAXFLO 360mm	93.09	C
+cpu_temp	30 dBA	Scythe MUGEN 6 Black Edition	95.26	C
+cpu_temp	30 dBA	Noctua NH-D15	95.28	C
+cpu_temp	30 dBA	Noctua NH-D12L chromax.black	95.37	C
+cpu_temp	full speed	Arctic Liquid Freezer III 420 A-RGB	88.89	C
+cpu_temp	full speed	Arctic Liquid Freezer III 360 A-RGB	90.59	C
+cpu_temp	full speed	Enermax LIQMAXFLO 360mm	91.2	C
+cpu_temp	full speed	Arctic Liquid Freezer III 280 A-RGB	91.47	C
+cpu_temp	full speed	Noctua NH-D12L chromax.black	95.24	C
+cpu_temp	full speed	Scythe MUGEN 6 Black Edition	95.26	C
+cpu_temp	full speed	Noctua NH-D15	95.28	C
+cpu_freq	30 dBA	Arctic Liquid Freezer III 420 A-RGB	5238.42	MHz
+cpu_freq	30 dBA	Arctic Liquid Freezer III 360 A-RGB	5223.34	MHz
+cpu_freq	30 dBA	Arctic Liquid Freezer III 280 A-RGB	5214.63	MHz
+cpu_freq	30 dBA	Enermax LIQMAXFLO 360mm	5204.35	MHz
+cpu_freq	30 dBA	Noctua NH-D15	5145.77	MHz
+cpu_freq	30 dBA	Scythe MUGEN 6 Black Edition	5111.07	MHz
+cpu_freq	30 dBA	Noctua NH-D12L chromax.black	5108.75	MHz
+cpu_watt	30 dBA	Arctic Liquid Freezer III 420 A-RGB	205	W
+cpu_watt	30 dBA	Arctic Liquid Freezer III 360 A-RGB	203.19	W
+cpu_watt	30 dBA	Enermax LIQMAXFLO 360mm	191.75	W
+cpu_watt	30 dBA	Arctic Liquid Freezer III 280 A-RGB	191.42	W
+cpu_watt	30 dBA	Noctua NH-D15	185.98	W
+cpu_watt	30 dBA	Scythe MUGEN 6 Black Edition	180.58	W
+cpu_watt	30 dBA	Noctua NH-D12L chromax.black	176.02	W

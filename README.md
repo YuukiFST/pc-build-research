@@ -20,7 +20,7 @@ Best-value gaming PC for 1080p and 1440p in a 40°C room in Brazil, picked from 
 | Part | Pick (R$) | Why |
 |---|---|---|
 | CPU | Ryzen 5 7600 (999.99) | Same gaming speed as the 7500F, which meupc.net lacks (video 19) |
-| Cooler | Thermalright Phantom Spirit 120 SE (400.37) | No cooler from US$40 to US$100+ consistently beats it (videos 04, 07) |
+| Cooler | Thermalright Phantom Spirit 120 SE (400.37) | No cooler from US$40 to US$100+ consistently beats it (videos 04, 07); 24 air coolers on a 200 W Ryzen 9 7900X differ by only 3% in clock (sheet 08), and the 7600 draws 88 W (video 34) |
 | Motherboard | ASRock B850M Pro-A, mATX (899.99) | 8x 50A VRM, same board as the Pro RS without the larger heatsinks (video 14) |
 | Memory | 32GB (2x16) DDR5-5200 CL40, Corsair CMK32GX5M2B5200C40 (4,190.00) | R$ 1,310 less than 6000 CL30 for 0.4-12% fewer FPS, least at GPU-bound 1080p/1440p (videos 145-149) |
 | SSD | Lexar NM790 1TB (1,299.99) | Cheapest "performance" tier drive, almost half the WD SN850X (sheets 01, 02) |
