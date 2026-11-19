@@ -40,6 +40,9 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 
 - Skip every video from the **PC Builder** channel: it publishes recommendations without benchmarks. Check the channel (`yt-dlp --skip-download --print "%(channel)s"`) before transcribing, and tell the user which links were skipped. Its former notes (17, 20, 21) were removed.
 
+- **Missing evidence goes to the user as a topic.** When a decision has no video behind it (an untested part, a comparison no video measures, a claim marked "inference" or "general knowledge"), name the topic to the user in one line, with the parts and what to measure (e.g. "DDR5-5200 CL40 vs DDR5-6000 CL30 on a Ryzen 5 7600, FPS and 1% lows").
+  The user searches for videos from relevant channels and sends the links; do not pick the videos yourself.
+  List each requested topic in the analysis **Open items** until a video answers it.
 - Every claim in the analysis points to the video that supports it.
   Anything from the agent's own knowledge, not a video, is marked "inference" or "general knowledge".
 - When two videos disagree, record both sides in the analysis instead of silently picking one.
