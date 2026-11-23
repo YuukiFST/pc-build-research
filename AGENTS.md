@@ -25,7 +25,7 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 2. **Read the whole transcript**, past the intro and the conclusion. Long transcripts need several `Read` calls with `offset`.
 3. **Write the note** `videos/NN-slug.md`, NN sequential. Follow the existing notes' format (e.g. `videos/14-b850-roundup-sub-200.md`): metadata, test setup, benchmark tables, creator's conclusions, relevance to the build.
    - Done when **every number the creator presents** sits in a table: FPS, 1% low, %, °C, W, dB, MHz, score, price with currency and date.
-4. **Update the analysis.** Add the video to the index table in `videos/README.md` (the root `README.md` lists no individual videos). When the evidence confirms, changes or contradicts a decision, update `analysis/build-recommendation.md` citing `(video NN)`, and keep the README's per-resolution builds (1080p, 1440p, 1440p high refresh, 4K) in sync with it.
+4. **Update the analysis.** Add the video to the index table in `videos/README.md` (the root `README.md` lists no individual videos). When the evidence confirms, changes or contradicts a decision, update `analysis/build-recommendation.md` citing `(video NN)`, and keep `analysis/builds.md` and the README's build tables in sync with it (the README stays minimal: hot places, BRL, no country).
    Keep the **Open items** section current.
 5. **Commit** with Conventional Commits (e.g. `docs: add video 18 on PSU tier list`).
 6. **Reply to the user** with the video's new findings and their impact on the build.
@@ -36,7 +36,7 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
    Written reviews and store prices follow the same path; pick and read them as in **Written sources** below.
    Save the read values as TSV, never guessed ones.
 2. **Write the note** `sheets/NN-slug.md`, NN sequential: source, update date, author and affiliate disclosure, legend, every row in tables, relevance to the build.
-3. **Update** `sheets/README.md`, the analysis (cite `(sheet NN)`), the root README builds and Open items, then commit, as for a video.
+3. **Update** `sheets/README.md`, the analysis (cite `(sheet NN)`), `analysis/builds.md`, the root README builds and Open items, then commit, as for a video.
 
 ## Written sources
 

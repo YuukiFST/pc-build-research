@@ -4,7 +4,7 @@ Updated 2026-11-23, based on videos 01 to 195 and sheets 01-15 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
-> Build totals by budget use meupc.net on 2026-11-23 (sheet 15); see "Builds by budget" and the README matrix.
+> Build totals by budget use meupc.net on 2026-11-23 (sheet 15); see "Builds by budget" and the matrix in `builds.md`.
 > Other R$ prices are the PIX prices on meupc.net on 2026-11-19 (sheet 02), a one-day snapshot of the Brazilian market; the RX 9060 XT 16GB is the TerabyteShop promotion price the same day (sheet 04).
 > Hardware prices change over time and by region, so check current local prices before buying.
 
@@ -28,7 +28,7 @@ The rest of this file is the evidence behind the shared parts and the 1440p choi
 
 ## Builds by budget
 
-The matrix (R$ 5,000 to 20,000 by use) and its parts are in the README; prices in sheet 15. The decisions behind it:
+The matrix (R$ 5,000 to 20,000 by use) and its parts are in `builds.md`; prices in sheet 15. The decisions behind it:
 
 - **Base CPU on AM5:** the 7600X at R$ 1,049.99, R$ 110 under the 7600 (sheet 15) and 2-3% faster over 12 games (video 187). Its higher heat in a 40°C room is not measured here; the Phantom Spirit stays.
 - **Up to R$ 10,000:** Ryzen 5 5600 + GRE + 16GB DDR4 (R$ 9,868.83) over 5600 + RX 9060 XT 16GB + 32GB (R$ 9,621.99, 512GB SSD): the GPU sets the frame rate at 1440p (video 79) and 16GB holds in 12 of 13 games (video 74). Radeon suits the slow CPU (videos 01, 79, 83).
