@@ -1,0 +1,944 @@
+1
+00:00:00,080 --> 00:00:04,200
+before starting this video I just want to let you know that AMD kind of played safe
+
+2
+00:00:04,200 --> 00:00:09,000
+with the gaming results that they've shown for the 9800 X 3D so we're not only going
+
+3
+00:00:09,000 --> 00:00:14,240
+to have some very interesting results in terms of gaming and productivity but also lower
+
+4
+00:00:14,240 --> 00:00:21,119
+temperatures than the 7800x 3D which is a win-win situation like to the sponsor gvg
+
+5
+00:00:21,119 --> 00:00:27,679
+more bringing you lots of software deals like Windows 10 Windows 11 office 2019 or 2021
+
+6
+00:00:27,679 --> 00:00:32,079
+with a new windows 11 design and for all of the you can use my skg discount code for
+
+7
+00:00:32,079 --> 00:00:38,719
+30% off getting a Windows 11 serial key for $22 and the windows 101 for only 15 then
+
+8
+00:00:38,719 --> 00:00:43,379
+use the key on your Windows settings and you'll have an activated
+
+9
+00:00:43,440 --> 00:00:48,280
+system now to give you some perspective of the things and parts that I used I want to
+
+10
+00:00:48,280 --> 00:00:56,039
+thank AMD for sending the ryzen 7 9800 X 3D of course and ASRock X 870 taii
+
+11
+00:00:56,039 --> 00:01:01,440
+and the 32 GB gskill kit that I used in this video as can be seen and they also sent
+
+12
+00:01:01,440 --> 00:01:06,479
+a Samsung nvme with a Windows version that they used for testing and I thought it would
+
+13
+00:01:06,479 --> 00:01:13,320
+be Windows 11 2422 but no as soon as I installed the the nvme disc I found out that
+
+14
+00:01:13,320 --> 00:01:18,840
+they were using Windows 1123 Al 2 so I cleaned that up and installed the 242 2 in order
+
+15
+00:01:18,840 --> 00:01:23,560
+to have all CPUs tested with the same Windows version of course and by the way in terms
+
+16
+00:01:23,560 --> 00:01:28,759
+of ram kits they are different of course but all the timings and sub timings are set
+
+17
+00:01:28,759 --> 00:01:32,759
+manually meaning that even even though they're different they're the same since the
+
+18
+00:01:32,759 --> 00:01:39,119
+timings and sub timings once again are set manually to have the most stable results
+
+19
+00:01:39,119 --> 00:01:46,280
+possible okay okay okay as for the 9800x 3D improvements it brings all the bells and
+
+20
+00:01:46,280 --> 00:01:52,240
+whistles do and five brings like the tsmc 4 nanom lithography double bandwidth for the
+
+21
+00:01:52,240 --> 00:01:57,719
+AVX 512 instructions and all those things but what really makes the CPU different is
+
+22
+00:01:57,719 --> 00:02:02,600
+the 3D cach because previous ly it was put on top of the CCD which is where the cores
+
+23
+00:02:02,600 --> 00:02:08,239
+are meaning that the cores had to pass the heat through the cach and then to the IHS
+
+24
+00:02:08,239 --> 00:02:13,440
+but now AMD changed the 3D cach to the bottom of the CCD meaning that the CCD is now
+
+25
+00:02:13,440 --> 00:02:18,040
+closer to the IHS making it way easier to cool as you can see passing now on the screen
+
+26
+00:02:18,040 --> 00:02:22,640
+I have a classic nocta d5s or something like that with only one fan and I'm still able
+
+27
+00:02:22,640 --> 00:02:28,440
+to game with a 98 Android X 3D at low temperatures and even if we go to more CPU demanding
+
+28
+00:02:28,440 --> 00:02:32,560
+games I can still have it perform very well with this cooler with ambient temperatures
+
+29
+00:02:32,560 --> 00:02:39,440
+of around 21° which was impossible for the 7800x 3D that would make my noock to just
+
+30
+00:02:39,440 --> 00:02:43,180
+ramp up the fence speeds all the time so kind
+
+31
+00:02:43,760 --> 00:02:49,200
+of and moving the 3D cach to the bottom not only allow the AMD to increase the frequencies
+
+32
+00:02:49,200 --> 00:02:55,400
+of course but also the power limits which also led to the official unlocked overclocking
+
+33
+00:02:55,400 --> 00:02:58,800
+which is one of those things that we could do with the previous chips as well using
+
+34
+00:02:58,800 --> 00:03:03,080
+curve Optimizer but but it wasn't officially supported but well now that you know a
+
+35
+00:03:03,080 --> 00:03:06,220
+bit of what's changed let's go to the benchmarks
+
+36
+00:03:10,300 --> 00:03:11,800
+[Music]
+
+37
+00:03:17,160 --> 00:03:18,660
+[Applause]
+
+38
+00:03:29,700 --> 00:03:31,200
+[Music]
+
+39
+00:03:37,480 --> 00:03:41,720
+starting with the productivity benchmarks we have photoshop with budget Benchmark and
+
+40
+00:03:41,720 --> 00:03:47,680
+this test uses the CPU a lot more than Premiere as Premier uses both CPU and GPU here
+
+41
+00:03:47,680 --> 00:03:54,560
+the 7800x 3D was only 12% faster than the 5800 X 3D which was kind of a minimal difference
+
+42
+00:03:54,560 --> 00:04:02,319
+but the 9800x 3D is 23% faster than the 78 00 X 3D making it also
+
+43
+00:04:02,319 --> 00:04:09,480
+38% faster than the 5800 X 3D and I stated before Premier isn't really
+
+44
+00:04:09,480 --> 00:04:15,840
+that CPU demanding and is more like a mixed workload in between CPU and GPU with a 7800x
+
+45
+00:04:15,840 --> 00:04:23,160
+3D being a mere 9% faster than the 5800 X 3D but with a 9800x 3D being
+
+46
+00:04:23,160 --> 00:04:30,440
+12% faster than the 7800x 3D making it also 22% faster than the 5800
+
+47
+00:04:30,440 --> 00:04:37,840
+X 3D and if you thought the differences were big look at blender where the 9800 x3d
+
+48
+00:04:37,840 --> 00:04:45,000
+absolutely murders the 7800 x3d being 29% faster with the same exact settings
+
+49
+00:04:45,000 --> 00:04:52,080
+and the same exact Ram kit making it also a whooping 64% faster than the 5800 X
+
+50
+00:04:52,080 --> 00:04:58,840
+3D making it like a huge upgrade for people using the CPU for blender of course cine
+
+51
+00:04:58,840 --> 00:05:04,720
+bench also shows some very good results for the 9800x 3D that is now 30% faster than
+
+52
+00:05:04,720 --> 00:05:11,560
+the 7800x 3D in multicore and 18% faster in single core which again is considerably
+
+53
+00:05:11,560 --> 00:05:18,120
+higher a considerably higher difference sorry than what AMD was showing and it gets
+
+54
+00:05:18,120 --> 00:05:23,520
+even better as we go into AI with a UL Pro sign computer vision Benchmark that is mostly
+
+55
+00:05:23,520 --> 00:05:29,080
+about machine learning and while the 7800 x3d was barely faster than the previous x3d
+
+56
+00:05:29,080 --> 00:05:36,160
+CPU the 9800x 3D is 40% faster than the 7800x 3D which
+
+57
+00:05:36,160 --> 00:05:40,479
+is insane this also makes me think that AMD could be doing some interesting stuff with
+
+58
+00:05:40,479 --> 00:05:45,960
+FSR 4 like if you have an AMD CPU and GPU the processing could be done or happening
+
+59
+00:05:45,960 --> 00:05:50,960
+in both at the same time making the cost of upscaling and frame generation much lower
+
+60
+00:05:50,960 --> 00:05:57,400
+and that would be awesome and to finalize the productivity benchmarks we have compression
+
+61
+00:05:57,400 --> 00:06:02,199
+and decompression with seven zip which show shows improvements as well but nothing really
+
+62
+00:06:02,199 --> 00:06:09,000
+relevant still the 9800x 3D presents a 16% Improvement in decompression and 177% in
+
+63
+00:06:09,000 --> 00:06:14,500
+compression compared to the previous generation which is acceptable I
+
+64
+00:06:16,710 --> 00:06:18,210
+[Music]
+
+65
+00:06:20,319 --> 00:06:25,440
+guess now the part that most of you wanted to see and we start with a set Corsa where
+
+66
+00:06:25,440 --> 00:06:30,759
+we already have a massive performance uplift if we think that the 78 Android X 3D was
+
+67
+00:06:30,759 --> 00:06:36,160
+already the golden standard for gaming we have the 98 Andro X 3D pushing things even
+
+68
+00:06:36,160 --> 00:06:43,360
+further being up to 23% faster than the 7800x 3D and 54% faster
+
+69
+00:06:43,360 --> 00:06:49,479
+than the 5800 X 3D giving people an actual good reason to move past the 58 Andro X 3D
+
+70
+00:06:49,479 --> 00:06:51,340
+and the am4
+
+71
+00:06:51,680 --> 00:06:56,280
+platform The Witcher 3 is one of the benchmarks that I just added since people were
+
+72
+00:06:56,280 --> 00:07:01,599
+always asking for it testing in novra one of the most CPU intensive if not the most
+
+73
+00:07:01,599 --> 00:07:08,039
+CPU intensive City in the game and once again the 9800 x3d just does a phenomenal job
+
+74
+00:07:08,039 --> 00:07:13,599
+in this game the 7800 x3d was already 24% faster than the previous generation and I
+
+75
+00:07:13,599 --> 00:07:19,840
+believe that's mostly due to moving to the dr5 but the 9800x 3D is 16% faster than the
+
+76
+00:07:19,840 --> 00:07:25,560
+7800x 3D with the same exact memory and even if you don't care about averages at all
+
+77
+00:07:25,560 --> 00:07:30,580
+you have the smoother gameplay with considerably higher 1% lows
+
+78
+00:07:31,240 --> 00:07:36,080
+Counter Strike 2 also had a significant uplift and this means that if you have a 9800
+
+79
+00:07:36,080 --> 00:07:43,120
+x3d you can kill your opponent 15% faster than those peasants with a 7800 x3d or die
+
+80
+00:07:43,120 --> 00:07:49,479
+39% faster to the Casual player with a 5800 X 3D that you can't stop dying to overall
+
+81
+00:07:49,479 --> 00:07:55,400
+the 9800 X 3D doesn't really make a huge difference here but definitely makes it the
+
+82
+00:07:55,400 --> 00:08:00,379
+most powerful CPU in the world for Counter Strike 2
+
+83
+00:08:00,720 --> 00:08:05,599
+and hogwart's Legacy isn't much different I believe I should have tested it here with
+
+84
+00:08:05,599 --> 00:08:11,759
+high settings or with FSR as the 9800x 3D was being GPU bottom lacked in like 50% of
+
+85
+00:08:11,759 --> 00:08:17,520
+The Benchmark which makes it look slower than it actually is in this case only 7% faster
+
+86
+00:08:17,520 --> 00:08:23,680
+than the 7800 x3d but again when I retest these CPUs I'll be using a stronger GPU so
+
+87
+00:08:23,680 --> 00:08:29,520
+it will be fine I guess as for Microsoft flight simulator I can say that testing it
+
+88
+00:08:29,520 --> 00:08:34,880
+in the same exact part as I did before granted me lower results and I believe this is
+
+89
+00:08:34,880 --> 00:08:40,919
+due to the game's updates plus the changing to Windows 1124 half 2 here we have the
+
+90
+00:08:40,919 --> 00:08:48,680
+7800 X 3D performing 15% better than the previous generation and the 9800x 3D 20%
+
+91
+00:08:48,680 --> 00:08:54,600
+better than the 7800x 3D raising the bar over the previous generation once more if you're
+
+92
+00:08:54,600 --> 00:09:00,560
+considering upgrading from your 58 Andro X 3D for example you now know that the 9800
+
+93
+00:09:00,560 --> 00:09:07,760
+x3d delivers 133% higher 1% lows than the 5800 x3d does
+
+94
+00:09:07,760 --> 00:09:14,880
+in the averages that's how insane the CPU is and bishers ghost of new ween is another
+
+95
+00:09:14,880 --> 00:09:20,079
+game that I enjoyed a lot it uses an real Engine 5 and is mostly GPU bound but when
+
+96
+00:09:20,079 --> 00:09:25,360
+you come to the bigger towns it gets really really CPU demanding and this is where the
+
+97
+00:09:25,360 --> 00:09:33,279
+faster CPUs shine with a 9800 x3d being 19 % faster than the 7800x 3D that was already
+
+98
+00:09:33,279 --> 00:09:39,200
+24% faster than the 5800 X 3D this means that if you have a capable enough GPU or if
+
+99
+00:09:39,200 --> 00:09:46,320
+you're using FSR to get more FPS going from the 5800 X 3D to the 9800 x3d would make
+
+100
+00:09:46,320 --> 00:09:53,700
+you go from 126 to 190 FPS with the same
+
+101
+00:09:54,120 --> 00:10:00,160
+GPU and remember back then in the productivity tasks where we had the 9800 X3 murdering
+
+102
+00:10:00,160 --> 00:10:05,680
+the other two CPUs well Hitman 3 is a very demanding game CPU wise too and that's why
+
+103
+00:10:05,680 --> 00:10:13,040
+the 9800 x3d is 25% faster than the 7800x 3D that was barely faster
+
+104
+00:10:13,040 --> 00:10:18,440
+than the 5800 X 3D and again even if you don't really care about those High average
+
+105
+00:10:18,440 --> 00:10:24,040
+FPS the difference in 1% lows is already worth it going from the usual mid 70s with
+
+106
+00:10:24,040 --> 00:10:31,579
+the other two CPUs to 102 FPS with a 9800x 3D a 33%
+
+107
+00:10:32,040 --> 00:10:37,000
+increase home World 3 is another new addition to the Benchmark Suite as it is really
+
+108
+00:10:37,000 --> 00:10:43,240
+CP intensive when the galactic battles start here we see the 7800x 3D being 24% faster
+
+109
+00:10:43,240 --> 00:10:48,079
+than the previous generation which is already okay but still delivering 1% lows below
+
+110
+00:10:48,079 --> 00:10:54,760
+the 60 average FPS Mark below the 60 FPS Mark sorry I mean 55 FPS is okayish kind of
+
+111
+00:10:54,760 --> 00:11:01,959
+okayish but if we look at the 9800 x3d we have it being only 16% faster than the 7800
+
+112
+00:11:01,959 --> 00:11:09,680
+X 3D but delivering 22% higher 1% lows pushing the numbers from 55 to 67
+
+113
+00:11:09,680 --> 00:11:15,920
+FPS a much more enjoyable experience if you ask me and as we move to The Last of Us
+
+114
+00:11:15,920 --> 00:11:22,120
+I finally managed to hit a GPU bottleneck most of the time with a 9800x 3D something
+
+115
+00:11:22,120 --> 00:11:29,519
+that was well at least that almost never happened before here the 9800 x3d is only 6%
+
+116
+00:11:29,519 --> 00:11:33,920
+faster than the 78 Android X 3D once again due to the GPU bottom L but if you look at
+
+117
+00:11:33,920 --> 00:11:39,079
+the 1% lows and in case you don't know the closer the 1% lows are to the averages the
+
+118
+00:11:39,079 --> 00:11:45,040
+smoother the gameplay will be we have a 20% increase meaning your gameplay will be considerably
+
+119
+00:11:45,040 --> 00:11:47,700
+smoother with a new AMD
+
+120
+00:11:47,959 --> 00:11:53,279
+CPU and Far Cry 6 is about the same we finally have a CPU that is able to make the GPU
+
+121
+00:11:53,279 --> 00:11:58,079
+bottom L happen in this game even though we were using ultra settings and rate racing
+
+122
+00:11:58,079 --> 00:12:05,200
+that's how CPU d this game is here the 9800 x3d was only 6% faster than the 7800 X
+
+123
+00:12:05,200 --> 00:12:11,440
+3D due to the GPU Bott NE once again but with 18% higher 1% lows bringing a smoother
+
+124
+00:12:11,440 --> 00:12:16,760
+gameplay experience of course and by the way the 9800 X 3D here even with the GPU bottom
+
+125
+00:12:16,760 --> 00:12:24,720
+NE of course is 29% faster than the 5800 X 3D which already performs very well in this
+
+126
+00:12:24,720 --> 00:12:30,480
+game cyberpunk 2077 is also a new addition but now test in the middle of the city with
+
+127
+00:12:30,480 --> 00:12:36,199
+crowd density set to high to really push the CPUs and again the difference is Big with
+
+128
+00:12:36,199 --> 00:12:41,839
+the 7800 x3d being 25% faster than the previous generation which is actually a good
+
+129
+00:12:41,839 --> 00:12:49,279
+difference for a single generation and the 9800 x3d being 16% faster than the 7800 x3d
+
+130
+00:12:49,279 --> 00:12:55,399
+20% if we count with a cure of Optimizer with plus 100 MHz of course it might not seem
+
+131
+00:12:55,399 --> 00:13:00,519
+much but people willing to pay for the 9800 x3d the difference will be noticeable in
+
+132
+00:13:00,519 --> 00:13:04,180
+terms of overall FPS numbers and
+
+133
+00:13:04,199 --> 00:13:09,160
+smoothness Spider-Man remastered according to amd's reviewers guide was having massive
+
+134
+00:13:09,160 --> 00:13:15,040
+issues with the 9800 X 3D of course making it perform really really poor even when compared
+
+135
+00:13:15,040 --> 00:13:21,959
+to the 5800 X 3D for example although AMD was testing it with Windows 1123 half 2 while
+
+136
+00:13:21,959 --> 00:13:28,560
+I tested it with Windows 1124 half 2 and my results were quite different with a 78 and
+
+137
+00:13:28,560 --> 00:13:34,440
+X 3D being barely faster than the 5800 X 3D delivering way higher 1% lows though but
+
+138
+00:13:34,440 --> 00:13:41,959
+with the 9800 X 3D not only performing well but also 15% faster than the 7800x
+
+139
+00:13:41,959 --> 00:13:49,040
+3D on average and most importantly 26% better in the 1% lows and by the way sorry about
+
+140
+00:13:49,040 --> 00:13:55,240
+stuttering with the x3d x3d x3d but this is really hard for me as my native language
+
+141
+00:13:55,240 --> 00:14:00,000
+is Portuguese of course but it doesn't really stop here and now we have the weight racing
+
+142
+00:14:00,000 --> 00:14:07,639
+results and somehow again somehow the 7800 X 3D is lower than the 5800
+
+143
+00:14:07,639 --> 00:14:13,079
+X 3D here and you might think there are some issues but I tested this before and the
+
+144
+00:14:13,079 --> 00:14:20,440
+7800 X 3D was only on par with the 5800 X 3D months ago as well so this is kind of normal
+
+145
+00:14:20,440 --> 00:14:27,560
+I guess as for the 9800x 3D we have a mild uplift in the 1% lows as well with a 21%
+
+146
+00:14:27,560 --> 00:14:32,160
+increase in the averages making me think once again there was something wrong with these
+
+147
+00:14:32,160 --> 00:14:38,600
+chipset drivers mixed with Windows 1123 half 2 getting closer to the final line we have
+
+148
+00:14:38,600 --> 00:14:43,360
+plag tail requium tested now in the CD areas as well and this is another game where
+
+149
+00:14:43,360 --> 00:14:47,880
+I need to start testing it maybe with quality mode instead of ultra quality in order
+
+150
+00:14:47,880 --> 00:14:55,600
+to push the CPU a bit more because as you can see both the 9800 X 3D and 7900x 7800x
+
+151
+00:14:55,600 --> 00:15:02,639
+3D sorry are hitting a GPU bottleneck at around 174 FPS which is way more than 99%
+
+152
+00:15:02,639 --> 00:15:08,399
+of players worldwide will aim at of course looking it from another perspective for this
+
+153
+00:15:08,399 --> 00:15:15,440
+game even the 5800 X 3D will do an outstanding job delivering over 150 average FPS in
+
+154
+00:15:15,440 --> 00:15:22,519
+the more populated areas of the game which are also well the heavier ones
+
+155
+00:15:22,519 --> 00:15:27,519
+and the final game is also a new addition Need for Speed and bound and I really like
+
+156
+00:15:27,519 --> 00:15:32,120
+this game for CPU testing as uses the frostbite engine so you can kind of look at these
+
+157
+00:15:32,120 --> 00:15:37,199
+results and see what the difference would be with other EA games like battlefield for
+
+158
+00:15:37,199 --> 00:15:44,240
+example and I was blown away when I saw the 9800 x3d pushing almost 300 FPS in
+
+159
+00:15:44,240 --> 00:15:49,959
+the same part where I saw most of the 9,000 Series CPUs pushing around 180 and that
+
+160
+00:15:49,959 --> 00:15:55,199
+blew my mind and again almost no one needs such a higher number of course but this shows
+
+161
+00:15:55,199 --> 00:16:00,240
+how much CPU power we can get from this new generation especially to achieve a smoother
+
+162
+00:16:00,240 --> 00:16:07,480
+gameplay in this case the 7800 X 3D was already 23% faster than the 5800 X 3D and the
+
+163
+00:16:07,480 --> 00:16:15,180
+9800x 3D pushes the difference to another 177% very good performance
+
+164
+00:16:15,480 --> 00:16:20,480
+here and as for the average FPS we have the results been considerably higher than what
+
+165
+00:16:20,480 --> 00:16:26,360
+MD said it would be MD stated it would be on average 8% in gaming 8% better in gaming
+
+166
+00:16:26,360 --> 00:16:31,759
+of course with around 20% in some games games and it seems the results were very real
+
+167
+00:16:31,759 --> 00:16:35,959
+as they tested most of games in a GPU bottom like scenario and the ones showing around
+
+168
+00:16:35,959 --> 00:16:42,040
+20% increase were confirmed here to deliver those same 20% in some cases even more so
+
+169
+00:16:42,040 --> 00:16:48,680
+overall we saw our 9800x 3D performing on average 15% better than the 7800 x3d in terms
+
+170
+00:16:48,680 --> 00:16:55,480
+of gaming with the same Ram configuration and 36% better than the 5800 X 3D which in
+
+171
+00:16:55,480 --> 00:17:01,920
+my opinion makes it a worthy upgrade path for the 5800 X 3D users at least if you really
+
+172
+00:17:01,920 --> 00:17:05,380
+want those higher frame rates or smoother
+
+173
+00:17:06,120 --> 00:17:11,799
+gameplay and finishing with the power draw test we have the 7800 x3d being exceptional
+
+174
+00:17:11,799 --> 00:17:15,959
+in that scenario as it brought around the same power draw in Idol and single core as
+
+175
+00:17:15,959 --> 00:17:22,520
+the 5800 X 3D while also delivering lower multi-core power draw the 9800 X 3D also brings
+
+176
+00:17:22,520 --> 00:17:27,720
+around the same Idol and single Core Power dra as a 7800 X 3D which is actually quite
+
+177
+00:17:27,720 --> 00:17:34,400
+nice but cons consumes 41 Watts more in multicore but honestly to me it doesn't really
+
+178
+00:17:34,400 --> 00:17:39,559
+matter it does consume more power in multicore of course but it isn't only quite faster
+
+179
+00:17:39,559 --> 00:17:46,840
+as it is also way cooler than the 7800 X 3D due to now having the 3D cach not on top
+
+180
+00:17:46,840 --> 00:17:51,640
+but in the bottom of the course which makes it of course way easier to cool and if you
+
+181
+00:17:51,640 --> 00:17:56,120
+want to talk about official overclocking support I don't really think it is worth it
+
+182
+00:17:56,120 --> 00:18:02,760
+especially for gaming I only did a mild plus 100 MHz with Cur Optimizer set to minus5
+
+183
+00:18:02,760 --> 00:18:08,400
+and even then the multicord power draw went up to 150 wats while delivering a slight
+
+184
+00:18:08,400 --> 00:18:14,799
+performance increase but let's talk a bit about but let's talk a bit more about that
+
+185
+00:18:14,799 --> 00:18:16,460
+in the
+
+186
+00:18:17,440 --> 00:18:22,600
+conclusion so as you've seen this CPU not only performs better or considerably better
+
+187
+00:18:22,600 --> 00:18:27,520
+depending on the Benchmark gaming productivity whatever but it also is way easier to
+
+188
+00:18:27,520 --> 00:18:31,039
+cool off meaning that you don't really need to have a top-of-the-line cooler anymore
+
+189
+00:18:31,039 --> 00:18:37,280
+just to cool off your CPU I mean even with my NR Max 360 mm aiio cooler that is considerably
+
+190
+00:18:37,280 --> 00:18:42,720
+better than the knocked away air cooler on my main build as soon as I run a CPU heavier
+
+191
+00:18:42,720 --> 00:18:49,760
+game yeah the 7800 x3d jumps to around 70 75° and again with a much better CPU
+
+192
+00:18:49,760 --> 00:18:56,080
+Cooler and higher fan noise while the 9800 X 3D on a decent air cooler is able to maintain
+
+193
+00:18:56,080 --> 00:19:00,039
+much lower temperatures overall and in a matter of fact that's one of the main reasons
+
+194
+00:19:00,039 --> 00:19:05,720
+I never had an x3d CPU on my main build because I really like air coolers and I didn't
+
+195
+00:19:05,720 --> 00:19:11,120
+and I absolutely dis like the noise so having the the the CPU fan just ramping up and
+
+196
+00:19:11,120 --> 00:19:16,600
+down all the time because of the CPU is a big nope for me but gladly I can now have
+
+197
+00:19:16,600 --> 00:19:23,200
+the 9800 X 3D there and it performs very well with really really low noise levels which
+
+198
+00:19:23,200 --> 00:19:29,320
+is great so we have a CPU with around the same MSRP as the 7800 X 3D but with better
+
+199
+00:19:29,320 --> 00:19:35,120
+performance in gaming much better performance in productivity and way easier to cool
+
+200
+00:19:35,120 --> 00:19:39,360
+putting it on the upgrade path for most people but especially for people let's say with
+
+201
+00:19:39,360 --> 00:19:45,720
+a 5700x 3D people with the 5800 X 3D and even people that have the money to spend and
+
+202
+00:19:45,720 --> 00:19:53,280
+they want the absolute best they can go even from the 7800x 3D to the 9800 9800 x3d
+
+203
+00:19:53,280 --> 00:19:58,200
+sorry because even though the performance uh the performance increase is uh is around
+
+204
+00:19:58,200 --> 00:20:04,039
+like 50 15 14 15% in most scenarios I mean in terms of productivity it is way better
+
+205
+00:20:04,039 --> 00:20:08,640
+and in terms of cooling alone it is way easier to cool as well so it's a win-win situation
+
+206
+00:20:08,640 --> 00:20:13,120
+once again if you have the money to spend if you're still on the am4 platform with an
+
+207
+00:20:13,120 --> 00:20:20,200
+am4 CPU like the 5600x the let's say or even an Intel CPU like the 12600 K and so
+
+208
+00:20:20,200 --> 00:20:24,360
+on if you just want to have a better better performance system and you really want to
+
+209
+00:20:24,360 --> 00:20:31,679
+go into am5 yes the 9800 x3d is definitely the way to go if you have the money
+
+210
+00:20:31,679 --> 00:20:38,360
+to buy it otherwise you can go with cheaper with cheaper Parts like the 7800 X3 3D or
+
+211
+00:20:38,360 --> 00:20:43,760
+I mean if your GPU just isn't powerful enough just stay with the M4 and upgrade to the
+
+212
+00:20:43,760 --> 00:20:49,360
+5700 x3d which is the best price performance CPU that you can get right now of course
+
+213
+00:20:49,360 --> 00:20:53,200
+on am4 and well guys I guess that's all for today's video thank you very much for watching
+
+214
+00:20:53,200 --> 00:20:57,919
+don't forget H like subscribe and share this video as that really helps a lot and as
+
+215
+00:20:57,919 --> 00:21:02,600
+usual yeah I really enjoyed making this video and more videos will come I will also
+
+216
+00:21:02,600 --> 00:21:08,280
+compare it to the 9700x to see how it performs productivity gaming wise and so on but
+
+217
+00:21:08,280 --> 00:21:14,640
+in terms of the of the gaming performance that we've got yeah the 9800 X 3D is much
+
+218
+00:21:14,640 --> 00:21:19,080
+more than what AMD said it would be it performs really really better in some case scenarios
+
+219
+00:21:19,080 --> 00:21:24,039
+and at the same time once again way easier to cool it does consume a bit more power
+
+220
+00:21:24,039 --> 00:21:30,760
+in multicore but that's about it everything performance-wise it's a win-win situation
+
+221
+00:21:30,760 --> 00:21:35,600
+so should you get it or not well if you have the money to upgrade big yes if you are
+
+222
+00:21:35,600 --> 00:21:40,679
+still on M4 and want to upgrade to a better CPU big yes it is better to spend a bit
+
+223
+00:21:40,679 --> 00:21:46,559
+more and get the 9800 x3d compared to other 90,000 series CPUs we we're still going
+
+224
+00:21:46,559 --> 00:21:53,520
+to wait for the for the 9900 x3d and the 9950 x3d as they are set to bring cash on both
+
+225
+00:21:53,520 --> 00:21:58,679
+ccds instead of just one so in terms of gaming performance that can actually be very
+
+226
+00:21:58,679 --> 00:22:05,880
+very interesting but well for now for the price that it is definitely big yes once again
+
+227
+00:22:05,880 --> 00:22:09,440
+thank you very much for watching and see you in the next video guys leave your comment
+
+228
+00:22:09,440 --> 00:22:12,440
+in the comment section and let me know what you thought about the benchmarks what you
+
+229
+00:22:12,440 --> 00:22:18,000
+thought about the video the editing the noise um the echo just let me know in the comment
+
+230
+00:22:18,000 --> 00:22:23,200
+section and let me know if you are going to buy a 9800 X 3D or not and if you thought
+
+231
+00:22:23,200 --> 00:22:29,260
+it would be better or worse see you in the comment section I guess cheers
+
+232
+00:22:31,410 --> 00:22:32,910
+[Music]
+
+233
+00:22:38,039 --> 00:22:41,580
+we got Downy boo
+
+234
+00:22:42,780 --> 00:22:44,280
+[Music]
+
+235
+00:22:52,160 --> 00:22:53,660
+[Music]
+
+236
+00:22:58,679 --> 00:23:01,430
+oh [Music]
+

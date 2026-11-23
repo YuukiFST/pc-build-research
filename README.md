@@ -23,8 +23,8 @@ Check: with no frame cap, GPU usage below about 90% means the CPU is the limit (
 
 | Games | Limit | Spend on |
 |---|---|---|
-| Single-player AAA at high/ultra, ray tracing, Fortnite Epic | GPU | GPU; a 5800X3D or Ryzen 5 7600 is enough (videos 31, 59, 79; sheet 14) |
-| Valorant, CS2, Fortnite Performance mode | CPU | X3D CPU; CS2 still gains from the GPU (RX 9070 XT +14% over the 9070 at 1440p medium, video 82) |
+| Single-player AAA at high/ultra, ray tracing, Fortnite Epic | GPU | GPU; a 5800X3D or Ryzen 5 7600 is enough (videos 31, 59, 79, 160, 161; sheet 14) |
+| Valorant, CS2, Rainbow Six Siege, Fortnite Performance mode | CPU (at 1440p Siege on an RX 9070 is GPU-limited, video 79) | X3D CPU; CS2 still gains from the GPU (RX 9070 XT +14% over the 9070 at 1440p medium, video 82) |
 | Overwatch | CPU at low settings (general knowledge); GPU-sensitive at Epic | Depends on the preset (video 80) |
 | Space Marine 2, Battlefield 6 | Often CPU, even with a mid-range GPU | X3D CPU (videos 02, 79) |
 
@@ -44,7 +44,8 @@ Check: with no frame cap, GPU usage below about 90% means the CPU is the limit (
 \* Measured on a 9800X3D (sheet 03), so slower CPUs gain less where they limit.
 
 \** Against a Ryzen 5 7600X on an RTX 5090 at 1080p (sheet 14): the ceiling, not the result on a 9060 XT.
-CS2 at highest settings: 7800X3D +5% (1% lows +13%), 9800X3D +9% (+18%); at competitive settings the 9800X3D leads a 7700X by 24% (video 66, RTX 4090).
+The size varies by test: 9800X3D over 7800X3D +8-10% (video 02) or +15% (video 158); Siege 7800X3D +18% over the 5800X3D (video 160).
+CS2 (varies a lot between runs) at highest settings: 7800X3D +5% (1% lows +13%), 9800X3D +9% (+18%); at competitive settings the 9800X3D leads a 7700X by 24% (video 66, RTX 4090).
 On an RX 9070 in four games the 9800X3D leads a 7600X by 8% at 1080p and 3% at 1440p ultra (sheet 14, low-weight source).
 
 **Not worth it:** an X3D for GPU-bound play (R$ 1,130-1,600 for single-digit gains), an RX 9070 XT only for Valorant or Fortnite Performance mode (inference), the 7700X3D (dearer and slower than the 7800X3D) and the 9850X3D (R$ 1,350 over the 9800X3D for 1%) (sheets 13, 14).

@@ -157,3 +157,8 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 154 | 5800X3D on DDR4 vs 9600X/9700X/265K on DDR5 | Lock Gamer Hardware | 2026-07-03 | [note](154-lockgamer-5800x3d-ddr4-vs-ddr5.md) |
 | 156 | RX 9070 and RX 9070 XT review | Linus Tech Tips | 2025-03-05 | [note](156-ltt-rx-9070-and-9070-xt-review.md) |
 | 157 | RX 9070 XT review (Sapphire Pulse) | Gamers Nexus | 2025-03-05 | [note](157-gn-rx-9070-xt-review-sapphire-pulse.md) |
+| 158 | Ryzen 7 5800X3D vs 7800X3D vs 9800X3D | Ancient Gameplays | 2024-11-06 | [note](158-ag-5800x3d-vs-7800x3d-vs-9800x3d.md) |
+| 159 | Ryzen 7 9800X3D review | optimum | 2024-11-06 | [note](159-optimum-9800x3d-review.md) |
+| 160 | Ryzen 7 7800X3D vs 5800X3D (Siege, Fortnite) | Hardware Unboxed | 2023-06-07 | [note](160-hub-7800x3d-vs-5800x3d.md) |
+| 161 | Ryzen 5 5600X3D vs 5700X3D vs 5800X3D | Hardware Unboxed | 2024-02-20 | [note](161-hub-5600x3d-vs-5700x3d-vs-5800x3d.md) |
+| 162 | Ryzen 5 5600X3D review | Gamers Nexus | 2023-07-06 | [note](162-gn-5600x3d-review.md) |

@@ -1,0 +1,536 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,640 --> 00:00:10,240
+welcome back to Harbor unbox today we're comparing the 3 x3d chips that now exist on
+
+3
+00:00:10,240 --> 00:00:17,400
+the am4 platform the ryzen 55600 x3d ryzen 75700 X 3D and then of course the
+
+4
+00:00:17,400 --> 00:00:24,119
+ryzen 7 5800 X 3D now technically most of you will only have access to the ryzen 7 models
+
+5
+00:00:24,119 --> 00:00:29,720
+as the 5600 x3d is a Micro Center exclusive that can currently be had for just $200
+
+6
+00:00:29,720 --> 00:00:35,200
+us though it has been available in some pretty incredible combo deals in the past today's
+
+7
+00:00:35,200 --> 00:00:39,160
+sponsor spot is brought to you by thermog Grizzly and their Crow sheet graphine thermal
+
+8
+00:00:39,160 --> 00:00:43,800
+pads which are an excellent alternative to Thermal pastes they offer very high thermal
+
+9
+00:00:43,800 --> 00:00:49,280
+conductivity with no liquid components so they can't dry out and therefore don't degrade
+
+10
+00:00:49,280 --> 00:00:55,199
+over time like pastes and even liquid Metals Crow sheet is very easy to use it's extremely
+
+11
+00:00:55,199 --> 00:01:00,359
+durable and is available in a range of sizes to suit most applications I personally
+
+12
+00:01:00,359 --> 00:01:04,519
+done some high-end GPU testing with Crow sheet and the results were impressive very
+
+13
+00:01:04,519 --> 00:01:09,560
+similar in fact to that of liquid metal but without the mess and of course no risk of
+
+14
+00:01:09,560 --> 00:01:15,119
+drying out so for more information please check the link in the video description then
+
+15
+00:01:15,119 --> 00:01:22,759
+we have the ryzen7 5700x 3D which can be had for $250 us that's the MSRP and it is available
+
+16
+00:01:22,759 --> 00:01:29,920
+worldwide along with the $300 us 5800 x3d now a number of presumably us-based
+
+17
+00:01:29,920 --> 00:01:34,200
+viewers who have access to all three parts have requested that we compare all of them
+
+18
+00:01:34,200 --> 00:01:38,720
+to see which model offers the best value specifically for gaming so that's what we'll
+
+19
+00:01:38,720 --> 00:01:43,119
+be doing today as a side note for those of you not interested in gaming there's a good
+
+20
+00:01:43,119 --> 00:01:48,399
+chance that you don't actually require a 3D vcash enabled processor and instead of best
+
+21
+00:01:48,399 --> 00:01:53,640
+off just looking at a base model but for gaming especially more CPU limited gaming the
+
+22
+00:01:53,640 --> 00:01:59,640
+x3d parts are amazing and models such as the newly released 5700 x3d offer am4 owners
+
+23
+00:01:59,640 --> 00:02:05,320
+a quick and easy upgrade that can N Them substantially higher frame rates so for testing
+
+24
+00:02:05,320 --> 00:02:12,239
+we will be focusing on CPU limited gaming as we are evaluating CPU performance not system
+
+25
+00:02:12,239 --> 00:02:17,599
+or GPU performance and this isn't done in an effort to convince you to upgrade rather
+
+26
+00:02:17,599 --> 00:02:22,959
+that's for you to work out for yourself is your current CPU limiting your gaming performance
+
+27
+00:02:22,959 --> 00:02:27,840
+and there are a number of ways to determine this for example monitoring GPU load while
+
+28
+00:02:27,840 --> 00:02:33,599
+gaming or checking to see if frame rate increase as you lower the resolution now the
+
+29
+00:02:33,599 --> 00:02:37,840
+idea of CPU limited testing is to show you what the real performance differences are
+
+30
+00:02:37,840 --> 00:02:44,920
+between two products there's no point GPU limiting the ryzen 53600 and ryzen 75700
+
+31
+00:02:44,920 --> 00:02:52,519
+X 3D with a GeForce RTX 3060 as that'll likely lead to 100% GPU limited testing
+
+32
+00:02:52,519 --> 00:02:57,519
+and obviously both CPUs will deliver the same levels of performance under those conditions
+
+33
+00:02:57,519 --> 00:03:04,280
+and this completely hides the fact that when C limited the 5700 x3d is 50% faster on
+
+34
+00:03:04,280 --> 00:03:10,560
+average than the ryzen 53600 and this might not necessarily make the 5700 x3d better
+
+35
+00:03:10,560 --> 00:03:16,200
+value than the 3600 but at least you can correctly evaluate the value of each product
+
+36
+00:03:16,200 --> 00:03:20,799
+when you know what the real performance differences are anyway I have a video that goes
+
+37
+00:03:20,799 --> 00:03:25,840
+in depth on this topic so if you want to learn more I'll link that in the video description
+
+38
+00:03:25,840 --> 00:03:30,220
+for now let's dive into the benchmarks to see how these CPUs compare
+
+39
+00:03:30,920 --> 00:03:36,480
+first up we have Boulders Gate 3 and here all three am4 x3d processors deliver similar
+
+40
+00:03:36,480 --> 00:03:42,640
+performance at around 130 FPS and despite having two fewer cores the 5600 x30 was able
+
+41
+00:03:42,640 --> 00:03:47,200
+to match the 8 core variance and the higher core clock certainly helped it keep Pace
+
+42
+00:03:47,200 --> 00:03:48,980
+with the 5700
+
+43
+00:03:49,159 --> 00:03:55,920
+x3d when compared to the non-3d vcash models we saw a 25 to 30% performance uplift with
+
+44
+00:03:55,920 --> 00:04:01,200
+the 5600 x30 offering the biggest gain over its standard VAR variant also for those
+
+45
+00:04:01,200 --> 00:04:07,239
+of you using something like a ryzen 53600 the 3D vcash models on the am4 platform offer
+
+46
+00:04:07,239 --> 00:04:14,680
+over a 60% performance uplift in this title next up we have cyberpunk 2077 Phantom Liberty
+
+47
+00:04:14,680 --> 00:04:19,359
+which is a little more CPU intensive and while it doesn't Max out the 6 core 5600 x
+
+48
+00:04:19,359 --> 00:04:25,960
+3D we still do see some performance benefit with the8 core models the 5700 x3d for example
+
+49
+00:04:25,960 --> 00:04:33,120
+was 3% faster than the 5600 x3d while the 5800 x3d was 7% faster and
+
+50
+00:04:33,120 --> 00:04:38,360
+this time we're looking at a 22 to 26% performance Improvement for the x3d models over
+
+51
+00:04:38,360 --> 00:04:45,400
+their standard variants the 5600 x3d was also 56% faster than the ryzen 5 3600 so
+
+52
+00:04:45,400 --> 00:04:51,080
+a big upgrade on offer here for those of you still using the older third gen ryzen 5
+
+53
+00:04:51,080 --> 00:04:57,560
+model Hogwarts Legacy is a very CPU limited game though this is mostly due to poor optimization
+
+54
+00:04:57,560 --> 00:05:02,919
+unfortunately and as a result the x3d models aren't utilized as well as they could be
+
+55
+00:05:02,919 --> 00:05:08,000
+and nor are the 8 core processors the 5600 x3d for example was slightly faster than
+
+56
+00:05:08,000 --> 00:05:13,520
+the 5700 x3d simply because it clocks a little bit higher meaning that although performance
+
+57
+00:05:13,520 --> 00:05:20,759
+is heavily CPU limited when using the 5700 X 3D the extra cores sadly aren't being
+
+58
+00:05:20,759 --> 00:05:26,560
+utilized moving on to Star Wars Jedi Survivor we find more of the same really the 5600
+
+59
+00:05:26,560 --> 00:05:33,560
+x3d is able to match the 5700 x3d and 5800 x3d so all three models delivered comparable
+
+60
+00:05:33,560 --> 00:05:39,720
+performance that said the 5600 x3d did lag behind the 5700 x3d when looking at the 1%
+
+61
+00:05:39,720 --> 00:05:44,280
+lows so it's interesting to see that when increasing processing efficiency with the
+
+62
+00:05:44,280 --> 00:05:50,080
+larger L3 cache that does help to mitigate a lack of cause then when compared to the
+
+63
+00:05:50,080 --> 00:05:56,139
+standard models the x3d chips are offering between 23 and 29% greater
+
+64
+00:05:56,199 --> 00:06:00,919
+performance ACC is another game that's often CPU Li limited but not in the sense that
+
+65
+00:06:00,919 --> 00:06:06,479
+it fully utilizes High Core count CPUs rather like the vast majority of modern games
+
+66
+00:06:06,479 --> 00:06:12,680
+it is still primary thread dependent and as a result the 5600 x3d performs very well
+
+67
+00:06:12,680 --> 00:06:19,720
+and is able to match the 5800 x3d making it 6% faster than the 5700x 3D purely because
+
+68
+00:06:19,720 --> 00:06:24,919
+it clocks a bit higher the game is Cash sensitive though and as a result the 3D vcash
+
+69
+00:06:24,919 --> 00:06:30,400
+models are around 40% faster you're also looking at an almost 80% % performance uplift
+
+70
+00:06:30,400 --> 00:06:34,340
+from the ryzen 5 3600 to the 5600
+
+71
+00:06:34,960 --> 00:06:40,240
+x3d next up we have Spider-Man remastered and this title can benefit from the extra
+
+72
+00:06:40,240 --> 00:06:45,280
+cause depending on what the base CPU performance is in the case of Zen 3 we're looking
+
+73
+00:06:45,280 --> 00:06:52,560
+at a mere 4% uplift from the 5800 X versus the 5600x and then a 7% increase
+
+74
+00:06:52,560 --> 00:06:59,360
+from the 5600 x3d to the 5800 x3d by far the biggest gains though come from an increas
+
+75
+00:06:59,360 --> 00:07:06,599
+ined L3 cache capacity with the x3d chips offering up to 23% more performance the results
+
+76
+00:07:06,599 --> 00:07:11,680
+in a plague toil requim are interesting as here the 5700x 3D struggles to outperform
+
+77
+00:07:11,680 --> 00:07:17,840
+the standard 5700x as it would appear as though clock speed is the primary limitation
+
+78
+00:07:17,840 --> 00:07:25,360
+the 5600 x 3D though is 15% faster than its non-3d variant while the 5800 X 3D is 12%
+
+79
+00:07:25,360 --> 00:07:31,919
+faster than the 5800 X this also meant due to its higher operating frequency the 5600x
+
+80
+00:07:31,919 --> 00:07:38,720
+3D was slightly faster than the 5700x 3D in this title moving on to Assassin's Creed
+
+81
+00:07:38,720 --> 00:07:45,360
+Mirage here we have a title that does favor the 5800 x3d over the 5600 x3d handing the
+
+82
+00:07:45,360 --> 00:07:51,039
+8 core Model A 12% performance Advantage though the 1% lows were still quite comparable
+
+83
+00:07:51,039 --> 00:07:58,720
+the 5700 X 3D was also able to beat the high clocked 5600 x3d though only by a 4% margin
+
+84
+00:07:58,720 --> 00:08:02,919
+now when compared comp to the base models the x3d variants were generally around 30%
+
+85
+00:08:02,919 --> 00:08:08,639
+faster so a good uplift there and then we see the 5600 x3d was also 56% faster than
+
+86
+00:08:08,639 --> 00:08:10,699
+the ryzen 5
+
+87
+00:08:10,879 --> 00:08:16,280
+3600 performance in Watchdogs Legion is pretty consistent across the zen3 parts you're
+
+88
+00:08:16,280 --> 00:08:22,680
+looking at around 155 FPS on average with the x3d models or 116 FPS with the standard
+
+89
+00:08:22,680 --> 00:08:29,879
+models so just over a 30% boost there with the 3D vcash the 5600x 3D was also 68 % faster
+
+90
+00:08:29,879 --> 00:08:35,380
+than the ryzen 53600 and slightly faster than the newer ryzen 57600
+
+91
+00:08:35,599 --> 00:08:40,919
+X last up we have Hitman 3 and as we've seen time and time again core count for these
+
+92
+00:08:40,919 --> 00:08:45,640
+zen3 processors doesn't appear to matter cach capacity and clock speeds on the other
+
+93
+00:08:45,640 --> 00:08:50,839
+hand are far more important when it comes to FPS performance for example the 5600 x
+
+94
+00:08:50,839 --> 00:08:57,640
+3D match the performance of the 5800 X 3D almost exactly making it 177% faster than
+
+95
+00:08:57,640 --> 00:09:04,519
+the standard 5800 X or 30% faster when comparing 1% lows okay so here's the 12 game
+
+96
+00:09:04,519 --> 00:09:09,640
+average data and as you'd probably expect based on what we just saw the 5600 x3d is
+
+97
+00:09:09,640 --> 00:09:16,839
+able to match the 5700 x3d and 5800 x3d technically it is 2% faster than the 5700
+
+98
+00:09:16,839 --> 00:09:23,880
+x3d and then 3% slower than the 5800 x3d so really the same level of performance now
+
+99
+00:09:23,880 --> 00:09:30,000
+for those of you still running a part like the ryzen 53600 the newly released 5 00 x3d
+
+100
+00:09:30,000 --> 00:09:35,079
+will offer around 50% more gaming performance when CPU limited of course so that's pretty
+
+101
+00:09:35,079 --> 00:09:41,800
+incredible for $250 us it's also worth noting that the 5700 x3d along with the 5600
+
+102
+00:09:41,800 --> 00:09:48,560
+x3d and 5800 x3d were on par with the Horizon 57600 X and although the new am5 processor
+
+103
+00:09:48,560 --> 00:09:54,160
+is slightly cheaper the memory and motherboard will cost more therefore if you want
+
+104
+00:09:54,160 --> 00:10:00,320
+to receive a noteworthy upgrade from the am4 x3d chips with am5 you really need to opt
+
+105
+00:10:00,320 --> 00:10:06,820
+for the much more expensive 7800 x3d which was on average 31% faster than the 5800
+
+106
+00:10:07,000 --> 00:10:13,519
+x3d in terms of value the 5600 x 3D is pretty hard to beat at $200 given that it basically
+
+107
+00:10:13,519 --> 00:10:20,120
+matched or even edged out the 5700 x3d in all of our gaming tests the 5700 x3d does
+
+108
+00:10:20,120 --> 00:10:25,600
+cost around 25% more and it came nowhere near delivering that kind of performance gain
+
+109
+00:10:25,600 --> 00:10:31,640
+the problem is though this six core version It's a Micro Center exclusive so that means
+
+110
+00:10:31,640 --> 00:10:35,959
+most of you won't have access to it so the fact that it's pretty great value that'll
+
+111
+00:10:35,959 --> 00:10:42,399
+just be annoying that said you are getting 33% more calls with the 5700 X 3D for just
+
+112
+00:10:42,399 --> 00:10:48,160
+$50 more again it's a 25% price increase and while that didn't prove particularly useful
+
+113
+00:10:48,160 --> 00:10:53,639
+in the gaming tests this model will surely age better in any case it's the cheapest
+
+114
+00:10:53,639 --> 00:10:59,240
+x3d processor most of you will have access to and at $250 us I think it's a pretty pretty
+
+115
+00:10:59,240 --> 00:11:05,000
+great deal and again that is for people who are already invested in the am4 platform
+
+116
+00:11:05,000 --> 00:11:10,000
+the 5800 x3d which is essentially the same CPU but with a clock speed Advantage it costs
+
+117
+00:11:10,000 --> 00:11:15,399
+20% more and offers just 5% more performance on average so naturally you'd just be best
+
+118
+00:11:15,399 --> 00:11:21,000
+off buying the 5700x 3D it's also an excellent option for those of you running a Zen
+
+119
+00:11:21,000 --> 00:11:28,079
+3 or older CPU as we saw on average a 52% increase over the ryzen 5 3600
+
+120
+00:11:28,079 --> 00:11:34,399
+and that's a sign ific performance increase that's well worth $250 us again for am4
+
+121
+00:11:34,399 --> 00:11:40,079
+owners who are CPU limited of course and as a side note you're also getting ryzen 7
+
+122
+00:11:40,079 --> 00:11:45,920
+7600 X like performance without having to spend big money on an am5 motherboard and
+
+123
+00:11:45,920 --> 00:11:53,720
+ddr5 memory anyway you now know how the 5600 x3d 5700 x3d and 5800
+
+124
+00:11:53,720 --> 00:11:58,680
+X 3D compare in today's games and I'm glad that is the last time at least for this video
+
+125
+00:11:58,680 --> 00:12:05,320
+that I I have to say x3d so anyway hopefully this video satisfies those of you who requested
+
+126
+00:12:05,320 --> 00:12:09,320
+this content and if it did check us out on float plan patreon if you haven't already
+
+127
+00:12:09,320 --> 00:12:13,639
+because you'll get some pretty cool perks there and we do q&as live streams behind the
+
+128
+00:12:13,639 --> 00:12:17,600
+scenes content Discord server cool stuff there check it out if you're interested but
+
+129
+00:12:17,600 --> 00:12:21,199
+if not that is perfectly fine and I would like to thank you for watching this video
+
+130
+00:12:21,199 --> 00:12:24,180
+I'm your host Steve see you again next
+
+131
+00:12:26,370 --> 00:12:27,870
+[Music]
+
+132
+00:12:27,880 --> 00:12:29,380
+time
+
+133
+00:12:30,580 --> 00:12:32,080
+[Music]
+
+134
+00:12:38,340 --> 00:12:39,840
+[Music]
+

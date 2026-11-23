@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-23, based on videos 01 to 157 and sheets 01-14 (`sheets/`).
+Updated 2026-11-23, based on videos 01 to 162 and sheets 01-14 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -285,12 +285,17 @@ The README "Upgrade paths" tables hold the builds; this is the evidence.
   **Sources disagree:** GN takes the 9800X3D only near 7800X3D price parity (video 30), and it costs 28% more here. The whole-build view picks it, since board and memory are already paid. The 7800X3D draws 58 W against 80 W (sheet 14).
 - **CS2:** 9800X3D 626 vs 7700X 505 FPS at competitive settings (video 66); 9800X3D +10% over the 7800X3D at medium (video 02). The 5800X3D stops scaling at about an RTX 4070 (video 45). The GPU also matters: +14% from the 9070 to the XT at 1440p medium (video 82).
 - **Fortnite:** Performance mode hits a CPU limit of about 700 FPS on a 9800X3D, where the 9070 XT edges an RTX 5090 by 3% at 1440p; Epic with Lumen runs at 76 FPS native 1440p, GPU-bound (video 59).
+- **Benchmark quality (user's note):** CS2 and Valorant vary a lot between runs, so their figures are indicative; Rainbow Six Siege in its benchmark is the better esports yardstick.
+  Siege: 7800X3D +18% over the 5800X3D (649 vs 548 FPS, RTX 4090 1080p, video 160; the user names the game); 9850X3D about 60% over the 5800X3D (video 02); on an RX 9070 at 1080p medium the 5800X3D about matches a 7600X, and at 1440p medium all CPUs tie (video 79).
+- **X3D generations, sources disagree on size:** 7800X3D over 5800X3D +18% (video 160), +20-24% (video 02), +31% (video 161); 9800X3D over 7800X3D +8-10% (video 02), +15% (video 158), 0 to about 20% by game (video 159).
+- **The 5800X3D in GPU-bound play:** the 7800X3D lead shrinks to 12% at 1440p and 4% at 4K on an RTX 4090, and Fortnite Epic ties (video 160); Cyberpunk at 1440p high is GPU-limited on an RTX 4090 (video 159). On a slower 9070 XT the gap shrinks further (inference).
+  HUB still rejects AM4 for a new build when the 7800X3D platform costs 35-40% more (video 160); here it costs 44% more than the 5800X3D's, and the 7600 platform 21% more (sheets 02, 13).
 - **Valorant:** over 500 FPS at 4K max on a 9070 XT (video 80); no CPU scaling recorded. Video 01 says the CPU matters more than the GPU.
 - **Overwatch:** GPU-sensitive at Epic (video 80); no CPU scaling recorded. CPU-bound at low settings is general knowledge.
 - **Latency disagreement:** video 45 ranks the GPU above the CPU for latency even in CPU-bound esports, so the 9060 XT is the FPS-per-R$ choice, not the lowest-latency one.
 - **Platform:** 5800X3D 1,899.99 + B550M 920.75 + DDR4 2,203.15 = R$ 5,023.89 vs R$ 6,089.98 for the 7600 platform, R$ 1,066.09 less (sheets 02, 13). This reopens AM4 for GPU-bound play and updates "AM4 vs AM5 in Brazil" above; AM5 stays the default for its upgrade path.
 - **Memory:** DDR5-6000 CL38 is R$ 30 below 5200 CL40 at KaBuM! (sheet 13); a 7800X3D gains about 4% from 6000 CL30 over 5200 (video 145). The CL38 kit itself is untested here.
-- **Heat:** sheet 14 reads 60.3°C (9800X3D) and 67.2°C (7800X3D) in games; a 40°C room adds about the ambient difference (inference).
+- **Heat:** sheet 14 reads 60.3°C (9800X3D) and 67.2°C (7800X3D) in games, video 158 agrees the 9800X3D is easier to cool, video 159 finds them about equal with 15-25 W more from the 9800X3D; a 40°C room adds about the ambient difference (inference).
 
 ### Latency and competitive play
 
@@ -564,6 +569,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] MaxMyBuild (sheet 09): the origin of its Ryzen 5 7600 and 7500F scores, and why its 1080p GPU scores sit 9-10 points above Tom's 1080p Ultra; ask the site or find the Tom's table version it used.
 - [ ] RX 9070 GRE vs RX 9060 XT 16GB gap: TechPowerUp +31-35%, Tom's +23-29%, MaxMyBuild +18-24% (sheets 03, 09); a third full-suite review at 1080p would settle whether the GRE still wins per R$ at 1080p.
 - [ ] Cooler Master Hyper 212 3DHP on meupc.net (MAY-T2HP-217PA-R1, R$ 189.99): confirm whether it is the "Black" (97.85% at 25 dBA) or the "Black ARGB" (94.24%) that Hardware Busters tested (sheets 11, 12).
+- [ ] Rainbow Six Siege benchmark: Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D in one test on a 9060 XT or 9070 class GPU (video 160 uses an RTX 4090 and no 9800X3D).
 - [ ] Valorant and Overwatch: FPS and 1% lows on Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D at 1080p competitive settings, with a 9060 XT or 9070 class GPU (a web search on 2026-11-23 found no reliable source).
 - [ ] CS2 and Fortnite Performance mode: the same CPUs on an RX 9060 XT 16GB, to show whether it limits a 9800X3D.
 - [ ] Refresh GPU, AM4 board and DDR4 prices (2026-11-19) on meupc.net, and read PC Build Wizard's GPU, CPU, board and PSU lists, once the browser connection works (sheet 13).
