@@ -1,6 +1,6 @@
 # pc-build-research
 
-Best-value gaming PC for 1080p and 1440p in a 40°C room in Brazil, picked from hardware reviewers' benchmarks.
+Best-value gaming PC for 1080p and 1440p in a 40°C room, picked from hardware reviewers' benchmarks.
 
 > [!WARNING]
 > Build totals are meupc.net PIX prices from 2026-11-23 ([sheet 15](sheets/15-meupc-budget-prices.md)); part prices in the evidence, GPU model and alternatives tables may be from 2026-11-19 (sheets 02, 04, 05, 12); US$ prices are what a reviewer quoted on the video's date.
