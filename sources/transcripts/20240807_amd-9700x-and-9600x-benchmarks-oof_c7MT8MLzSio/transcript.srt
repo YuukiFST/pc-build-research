@@ -1,0 +1,1008 @@
+1
+00:00:00,440 --> 00:00:05,520
+okay here we go the first two CPUs of amd's four new CPUs that are coming out the 9600
+
+2
+00:00:05,520 --> 00:00:12,599
+X and 9700x embargos have just lifted we spent the last 3 days at least
+
+3
+00:00:12,599 --> 00:00:19,100
+of testing multiple CPUs regression testing at older generations to see how the new
+
+4
+00:00:19,439 --> 00:00:25,519
+Zen five apparently I forgot how to quotations how Zen 5 architecture really Stacks
+
+5
+00:00:25,519 --> 00:00:28,740
+up um spoiler alert
+
+6
+00:00:31,759 --> 00:00:34,710
+it's a [Music]
+
+7
+00:00:40,160 --> 00:00:44,059
+CPU hey j
+
+8
+00:00:44,239 --> 00:00:45,739
+j
+
+9
+00:00:47,840 --> 00:00:53,899
+j what we got work to do yeah I'm playing World of
+
+10
+00:00:54,840 --> 00:00:58,760
+Warships World of Warships is the free-to-play naval strategy game where you command
+
+11
+00:00:58,760 --> 00:01:02,879
+the most iconic and Famous warships from World War I and World War II recreated with
+
+12
+00:01:02,879 --> 00:01:06,520
+stunning detail and accuracy build your Fleet while participating in various game types
+
+13
+00:01:06,520 --> 00:01:10,119
+while upgrading your ship's Arsenal along the way new players who sign up using my link
+
+14
+00:01:10,119 --> 00:01:14,000
+below will receive an exclusive starter pack to get you up and running quickly by receiving
+
+15
+00:01:14,000 --> 00:01:18,880
+7 Days Premium Time 1 million credits 300 to blooms and the tier five premium ship the
+
+16
+00:01:18,880 --> 00:01:22,920
+exitor so what are you guys waiting for start syncing ships of World of Warships by
+
+17
+00:01:22,920 --> 00:01:25,979
+head in the description below and getting your
+
+18
+00:01:28,439 --> 00:01:33,799
+freebi so uh AMD is calling this Zen 5 which I think is kind of interesting and I'm
+
+19
+00:01:33,799 --> 00:01:36,720
+trying not going to make this a long talking head video I'm sure you guys have seen
+
+20
+00:01:36,720 --> 00:01:39,439
+all the stuff we're going to talk about in terms of specs those videos have already
+
+21
+00:01:39,439 --> 00:01:42,119
+been made we've already talked about the specs we've already talked about what makes
+
+22
+00:01:42,119 --> 00:01:46,240
+Zen 5 we already talked about some of the architecture lifts um we have their charts
+
+23
+00:01:46,240 --> 00:01:49,560
+and then we have our own that we're comparing sort of against and there's I have some
+
+24
+00:01:49,560 --> 00:01:55,640
+real eyebrow raises um on some of these numbers so let's just sort of talk about the
+
+25
+00:01:55,640 --> 00:02:01,479
+CPUs that we compared it to because if we talk about price point first of all I I've
+
+26
+00:02:01,479 --> 00:02:04,439
+I'm going to say this right off the bat I think AMD is a little off the mark on their
+
+27
+00:02:04,439 --> 00:02:08,319
+pricing and they were off the mark on their pricing in the 7,000 series as well in this
+
+28
+00:02:08,319 --> 00:02:12,980
+particular price point for instance the 9600 X cost
+
+29
+00:02:13,000 --> 00:02:18,599
+$279 that's not a very cheap CPU I mean anything under like $200 and Below that's a
+
+30
+00:02:18,599 --> 00:02:24,480
+cheap CPU so $279 is a fairly decent price CPU how back in the day that was like the
+
+31
+00:02:24,480 --> 00:02:29,160
+top tier CPU the four core eight thread type CPUs from Intel and AMD anyway moving on
+
+32
+00:02:29,160 --> 00:02:32,019
+and the 97 00x is
+
+33
+00:02:32,440 --> 00:02:36,879
+$359 so if we look at pricing right now though this is like definitely in my opinion
+
+34
+00:02:36,879 --> 00:02:41,400
+almost a Smoking Gun of things to consider when it comes to whether or not 9,000 Series
+
+35
+00:02:41,400 --> 00:02:45,400
+is even going to be worth it to you so this the current pricing right now this chart
+
+36
+00:02:45,400 --> 00:02:50,640
+includes current pricing on Amazon us I can't see what prices are where you guys are
+
+37
+00:02:50,640 --> 00:02:55,599
+necessarily Amazon us current pricing for previous gen stuff and currently launched
+
+38
+00:02:55,599 --> 00:02:59,599
+stuff like the 13th and 14th gen Intel we're comparing it to which by the way we have
+
+39
+00:02:59,599 --> 00:03:04,159
+to compare it to it whether or not Intel is um too much of a risk for you right now
+
+40
+00:03:04,159 --> 00:03:07,000
+that's up to you to decide but we need to compare it to the competition so that's why
+
+41
+00:03:07,000 --> 00:03:12,280
+they're they're on here so anyway moving on um we're comparing it to 7,000 series obviously
+
+42
+00:03:12,280 --> 00:03:16,319
+the new 9,000 Series pricing is on there at launch price because they Haven an adjusted
+
+43
+00:03:16,319 --> 00:03:20,040
+yet but all the other prices have adjusted so it's worth talking about current price
+
+44
+00:03:20,040 --> 00:03:27,560
+not launch price 7600 X is currently 198 when it initially launched it was $299
+
+45
+00:03:27,560 --> 00:03:33,760
+so we're talking a 102 or $101 drop that's significant because that's like 30% less
+
+46
+00:03:33,760 --> 00:03:37,159
+expensive today than it was when it first came out keep that in mind when we compare
+
+47
+00:03:37,159 --> 00:03:44,200
+these on the chart later 13600 K comes in at $229 so that's currently $50 less
+
+48
+00:03:44,200 --> 00:03:50,439
+than the launch price of the 60 or 9600 X that's coming out essentially today/ tomorrow
+
+49
+00:03:50,439 --> 00:03:57,480
+9600 X at 279 the original launch price of the 7700x was
+
+50
+00:03:57,480 --> 00:04:04,680
+$399 at 400 bucks so the 9700x at 90 at 359 is actually a pretty big reduction
+
+51
+00:04:04,680 --> 00:04:09,200
+versus where it was in last generation but the problem is these still put them more
+
+52
+00:04:09,200 --> 00:04:13,879
+expensive than their Intel counterparts with the exception of the 14700 K coming in
+
+53
+00:04:13,879 --> 00:04:20,160
+at $381 remember Intel pricing has adjusted it is adjusting some more even as we deal
+
+54
+00:04:20,160 --> 00:04:25,000
+with like stock drops on Intel and current landscape of people being afraid of 13th
+
+55
+00:04:25,000 --> 00:04:30,080
+and 14th gen uh SKS so as you can see for pricing this is what you want want to keep
+
+56
+00:04:30,080 --> 00:04:34,680
+in mind so when we talk about specs here you can see the 9600 X has the same core count
+
+57
+00:04:34,680 --> 00:04:41,120
+same thread count as the 7600 X and the 9700x the same 8 core 16 thread and six core
+
+58
+00:04:41,120 --> 00:04:47,520
+12 thread respectively for these two parts with Max boost up to 5.5 and 5.4 GHz 40 megabyte
+
+59
+00:04:47,520 --> 00:04:54,800
+cach on the 9700x 38 megabyte cache on the 9600 X but a significant drop in power so
+
+60
+00:04:54,800 --> 00:04:59,759
+their tdps are at 65 Watts um we'll talk about power draw real quick during our testing
+
+61
+00:04:59,759 --> 00:05:05,639
+they drew 65 Watts at least what was being reported as the consumption of the CPU uh
+
+62
+00:05:05,639 --> 00:05:10,240
+socket itself so 65 Watts which meant the thermals on these were actually very very
+
+63
+00:05:10,240 --> 00:05:17,600
+cool like 60 to 65 uh de C on full multi-threaded workloads single core stuff was bouncing
+
+64
+00:05:17,600 --> 00:05:21,400
+all around because that's just how it works with AMD higher voltage at lower frequencies
+
+65
+00:05:21,400 --> 00:05:25,800
+for stability you'll see the frequencies bounce around you don't need a big cooler to
+
+66
+00:05:25,800 --> 00:05:29,520
+cool these guys they are not power hungry it's not like the Intel stuff we've been dealing
+
+67
+00:05:29,520 --> 00:05:33,440
+with so before we go ahead and start comparing to the charts that AMD has here because
+
+68
+00:05:33,440 --> 00:05:36,759
+one of the things we're looking for is like their marketing did they mislead you in
+
+69
+00:05:36,759 --> 00:05:41,360
+any way um I'm going to show our charts right now I'll put them up we'll just show them
+
+70
+00:05:41,360 --> 00:05:44,319
+on the screen for a few seconds with some cool music you can pause them and look at
+
+71
+00:05:44,319 --> 00:05:47,600
+them and we'll come back to them and we'll talk about each chart individually if you're
+
+72
+00:05:47,600 --> 00:05:51,759
+interested on what we experience with those uh I highly recommend you stick around we
+
+73
+00:05:51,759 --> 00:05:57,400
+have some use case scenarios to talk about here some crashing blue screen memory stuff
+
+74
+00:05:57,400 --> 00:06:00,919
+that we experienced kind of at all when it came to the 9 ,000 series anyway another
+
+75
+00:06:00,919 --> 00:06:05,199
+thing to point out is these charts are going to be aligned left to right from price
+
+76
+00:06:05,199 --> 00:06:08,960
+so the same order you saw them in price is the same order they will stay in as we go
+
+77
+00:06:08,960 --> 00:06:12,680
+from chart to chart so that'll make it easier to track which CPUs are performing better
+
+78
+00:06:12,680 --> 00:06:16,160
+than others they won't rearrange on you that's something I asked you guys what you you'd
+
+79
+00:06:16,160 --> 00:06:19,360
+want to see us change in our charts that's what we did and it actually works very well
+
+80
+00:06:19,360 --> 00:06:23,860
+it's easy to keep track of stuff so with that said here's the performance
+
+81
+00:06:24,590 --> 00:06:26,090
+[Music]
+
+82
+00:06:57,599 --> 00:06:59,099
+sh
+
+83
+00:07:00,550 --> 00:07:02,050
+[Music]
+
+84
+00:07:13,320 --> 00:07:14,820
+[Music]
+
+85
+00:07:27,639 --> 00:07:29,139
+sh
+
+86
+00:07:34,080 --> 00:07:36,840
+okay so I'm going to start with handbrake because to me this is the one that really
+
+87
+00:07:36,840 --> 00:07:44,000
+stood out as I'm comparing their numbers so they showed the 9700x versus a 14700 K being
+
+88
+00:07:44,000 --> 00:07:51,159
+42% faster I mean it says all results are up to C GN
+
+89
+00:07:51,159 --> 00:07:56,319
+uh r07 which is their footnotes we can't find their settings our settings by the way
+
+90
+00:07:56,319 --> 00:08:02,240
+we did uh x264 encoder and it was significantly different than that I mean I didn't
+
+91
+00:08:02,240 --> 00:08:06,360
+convert this into percentages but you can see we seconds to take a three I think it
+
+92
+00:08:06,360 --> 00:08:12,800
+was like a 3 minute and 33 second somewhere around there 4K video of mine to uh transcode
+
+93
+00:08:12,800 --> 00:08:18,800
+it down to 1080P and how many seconds did it take to do that now our 14700 k at Intel
+
+94
+00:08:18,800 --> 00:08:24,319
+profile this is the Intel extreme profile the 253 watt limited the latest bios the latest
+
+95
+00:08:24,319 --> 00:08:30,120
+micro code changes that are available today for Intel was 63 seconds to code that that
+
+96
+00:08:30,120 --> 00:08:37,240
+was actually pretty fast the 9700x took 93 or 50% longer which is
+
+97
+00:08:37,240 --> 00:08:45,040
+weird to us it took 50% more time for us to transcode that not 42% faster
+
+98
+00:08:45,040 --> 00:08:49,160
+so we don't know what their settings are and their footnotes don't even say so it's
+
+99
+00:08:49,160 --> 00:08:53,279
+hard for us to try and recreate that test to see what the deal is there but if we scroll
+
+100
+00:08:53,279 --> 00:09:00,480
+down to their handbreak of the 14600 K versus the 9600 X they say their their skew
+
+101
+00:09:00,480 --> 00:09:07,600
+is 94% faster that's saying nearly twice as fast or half the speed or half
+
+102
+00:09:07,600 --> 00:09:14,480
+the time to do handbreak that was not our experience we got 78 seconds on the 14600
+
+103
+00:09:14,480 --> 00:09:21,560
+K and 111 seconds on our 9600 X again x264 encoder I don't
+
+104
+00:09:21,560 --> 00:09:25,760
+know maybe if there's a different encoder setting they're using that more favors AMD
+
+105
+00:09:25,760 --> 00:09:29,760
+but this was almost more like an outof thebox handbrake type of preset so unless you're
+
+106
+00:09:29,760 --> 00:09:33,600
+going there and really tweaking stuff I don't know how they're getting to that anyway
+
+107
+00:09:33,600 --> 00:09:37,079
+I just wanted to throw that one out there cuz that was a crazy outlier now when we compare
+
+108
+00:09:37,079 --> 00:09:42,120
+7000 series to 9000 Series single core we'll talk about CCH r24 you can see the single
+
+109
+00:09:42,120 --> 00:09:47,240
+core threaded per or single core performance and 9,000 Series talks about increased
+
+110
+00:09:47,240 --> 00:09:51,839
+uh single and dual core performance or one and two core thread workloads um to have
+
+111
+00:09:51,839 --> 00:09:57,040
+a significant bump and we do see that we see that here on our on our single thread test
+
+112
+00:09:57,040 --> 00:10:00,800
+as we move forward here um and the most that's probably going to be because of the fact
+
+113
+00:10:00,800 --> 00:10:05,880
+that they do have a 100 MHz uh boost on or boost bump over previous generations so that
+
+114
+00:10:05,880 --> 00:10:10,959
+would obviously increase um not the IPC but the performance right we didn't lock down
+
+115
+00:10:10,959 --> 00:10:14,480
+the frequencies to see what IPC really looks like we just did out of the box testing
+
+116
+00:10:14,480 --> 00:10:18,000
+to to see what the out of the box experience is so single thread looks really good in
+
+117
+00:10:18,000 --> 00:10:24,120
+cinebench r24 but as soon as we go to multi-threaded it they just crash they fall down
+
+118
+00:10:24,120 --> 00:10:28,800
+in their face now the reason for that is going to be that the both SKS have a thread
+
+119
+00:10:28,800 --> 00:10:34,800
+disadvantage AG versus the Intel counterparts um in the same price points if you will
+
+120
+00:10:34,800 --> 00:10:37,839
+if we can even call it that we're just stacking them up tier wise even based on the
+
+121
+00:10:37,839 --> 00:10:43,200
+way AMD shows it should be um multi-threaded workload not great I mean we went from
+
+122
+00:10:43,200 --> 00:10:49,120
+a 7600 X to a 9600 X from 850 to 915 so I mean that's not even a 10% Improvement right
+
+123
+00:10:49,120 --> 00:10:56,240
+there um if we look at the 7700x that was a 1087 versus the 9700 X's 1140 as you
+
+124
+00:10:56,240 --> 00:11:00,600
+can see though if we if that chart being align left to right you see that 13600 K is
+
+125
+00:11:00,600 --> 00:11:04,639
+looking pretty good at that price point being the second to the least expensive CPU
+
+126
+00:11:04,639 --> 00:11:09,920
+of the bunch of eight right here performing better than everything around it right there
+
+127
+00:11:09,920 --> 00:11:14,680
+um moving on to cinem R23 though an older workload in single-threaded performance you
+
+128
+00:11:14,680 --> 00:11:19,160
+can see it's very very good it's very good I mean you can see the improvement from previous
+
+129
+00:11:19,160 --> 00:11:26,720
+gen to current gen 1925 on the 7600 X to a 259 in 9600 X that's that's actually
+
+130
+00:11:26,720 --> 00:11:33,320
+looking really good and the 7700x from a 196 67 up to a 2197 that's a pretty big jump
+
+131
+00:11:33,320 --> 00:11:37,600
+but again as soon as we go multi-threading at that that thread count disadvantage whether
+
+132
+00:11:37,600 --> 00:11:45,200
+they're ecores or not on Intel side you see uh a nominal jump so a 7600 X from a
+
+133
+00:11:45,200 --> 00:11:52,880
+15,34 up to a 16,930 x and then 7700x at 19476
+
+134
+00:11:52,880 --> 00:11:59,519
+jumping up to a 20, 352 so very marginal jump right there and if we compare the price
+
+135
+00:11:59,519 --> 00:12:03,800
+that these are going to cost today versus what the previous generation is costing now
+
+136
+00:12:03,800 --> 00:12:08,200
+it it's kind of a hard sell currently if you ask me so moving on to blender which is
+
+137
+00:12:08,200 --> 00:12:14,760
+a uh R Trac and rendering type of a CPU test um again very nominal jump between 7,000
+
+138
+00:12:14,760 --> 00:12:17,880
+series and 9,000 Series again these are multi-threaded tests so that's why they don't
+
+139
+00:12:17,880 --> 00:12:23,440
+look as I guess impressive as you look at the multi-core test um again that 13600 K
+
+140
+00:12:23,440 --> 00:12:27,079
+just raising its hand saying hey I'm all the way down here towards the bottom on price
+
+141
+00:12:27,079 --> 00:12:31,199
+but look at my performance here I was definitely hoping for more on the multicore stuff
+
+142
+00:12:31,199 --> 00:12:38,240
+especially at this mid-range um and for $279 and $359 respectively you as
+
+143
+00:12:38,240 --> 00:12:41,680
+we went through the tests I was becoming a a little bit more disappointed okay so geekbench
+
+144
+00:12:41,680 --> 00:12:45,680
+single threaded score this is where you can see the 9,000 Series actually comes out
+
+145
+00:12:45,680 --> 00:12:50,959
+ahead as the winner single thread no surprise there the single thread on Zen 5 is looking
+
+146
+00:12:50,959 --> 00:12:55,040
+real good it just needs more of them as far as I'm concerned cuz as soon as we go to
+
+147
+00:12:55,040 --> 00:13:01,279
+the multi-threaded you can see they fall back down again because they're uh 16 core
+
+148
+00:13:01,279 --> 00:13:05,360
+or 16 thread and 12 threads are just having a heck of a time keeping up with the 20
+
+149
+00:13:05,360 --> 00:13:11,720
+thread and 28 thread variants in residing in the same price point as these two CPUs
+
+150
+00:13:11,720 --> 00:13:16,639
+on Times by extreme CPU test just not great nothing really worth riding home about there
+
+151
+00:13:16,639 --> 00:13:20,440
+and then the gaming test we did two titles here we did shadow of the Tomb Raider this
+
+152
+00:13:20,440 --> 00:13:27,399
+is 1080p um medium settings no resolution scaling no RTX we just wanted to create a
+
+153
+00:13:27,399 --> 00:13:31,639
+situation where we could take a Founders Edition 490 max out the power limit max out
+
+154
+00:13:31,639 --> 00:13:35,440
+the fan curve make the GPU run as fast as possible no overclock out of the box settings
+
+155
+00:13:35,440 --> 00:13:40,240
+but still and then see how the CPU is able to handle that many frames being thrown at
+
+156
+00:13:40,240 --> 00:13:46,199
+it so interestingly enough the 7600 X and 7700x which are previous gen had the exact
+
+157
+00:13:46,199 --> 00:13:52,639
+same average FPS at 229 not bad but as you can see compared to the 287 we're getting
+
+158
+00:13:52,639 --> 00:13:57,959
+say on the 14 700k at 287 that that means clearly there's a bottleneck happening here
+
+159
+00:13:57,959 --> 00:14:03,440
+cuz the exact same G CPU was put on the AMD CPU and then when we compared the generations
+
+160
+00:14:03,440 --> 00:14:07,800
+we just simply on the same exact system take the CPU out put the new CPU in make sure
+
+161
+00:14:07,800 --> 00:14:11,720
+all the drivers and everything are loaded correctly and then run the test again and
+
+162
+00:14:11,720 --> 00:14:18,040
+measure the differences now interestingly enough the 9700x and the 9600 X have an uplift
+
+163
+00:14:18,040 --> 00:14:24,199
+in performance so from 229 to 250 and 249 respectively but again interestingly enough
+
+164
+00:14:24,199 --> 00:14:28,560
+exactly the same nearly exactly the same I one FPS difference that's obviously within
+
+165
+00:14:28,560 --> 00:14:32,959
+margin of there and running the test over and over getting the same FPS so it's interesting
+
+166
+00:14:32,959 --> 00:14:39,480
+how the bottleneck moved up but the the tier difference between the 9700x and 9600 X
+
+167
+00:14:39,480 --> 00:14:42,320
+didn't really make a difference there even though there is a slight boost difference
+
+168
+00:14:42,320 --> 00:14:47,360
+when it comes to those single core performances so obviously this this title's definitely
+
+169
+00:14:47,360 --> 00:14:51,560
+taking advantage of that one thread and two thread performance uplift that we're talking
+
+170
+00:14:51,560 --> 00:14:56,199
+about from generational improvement from 7,000 series to 9,000 Series um but as you
+
+171
+00:14:56,199 --> 00:15:01,079
+can see even versus the 13600 k which I've already mentioned looks real good in a as
+
+172
+00:15:01,079 --> 00:15:05,680
+a value proposition compared to all of the other CPUs on the chart it's even beating
+
+173
+00:15:05,680 --> 00:15:12,000
+out the 9700x at 252 average FPS sure it's only 2 FPS but as soon as we go over to cyberpunk
+
+174
+00:15:12,000 --> 00:15:17,920
+2077 what I showed here is I showed average FPS based on the built-in Benchmark run
+
+175
+00:15:17,920 --> 00:15:22,160
+and the minimum FPS now the minimum FPS is not a 1% low as far as I can tell I believe
+
+176
+00:15:22,160 --> 00:15:25,759
+it's just the lowest reported frame so you can kind of throw that out if you want it
+
+177
+00:15:25,759 --> 00:15:29,800
+could be a many things causing it we just thought it was interesting to show because
+
+178
+00:15:29,800 --> 00:15:34,800
+we kind of felt like uh actually sort of shows on the Intel systems that minimum FPS
+
+179
+00:15:34,800 --> 00:15:39,040
+and that average are farther apart mostly because the average FPS on the Intel is that
+
+180
+00:15:39,040 --> 00:15:44,440
+much farther ahead so it's one thing to note right there but if we look at the minimum
+
+181
+00:15:44,440 --> 00:15:51,600
+FPS on our AMD CPUs versus the Intel CPUs it's like 40 FPS difference but anywhere
+
+182
+00:15:51,600 --> 00:15:56,160
+between 30 to 40 FPS difference on the minimum and the minimum really tells a big story
+
+183
+00:15:56,160 --> 00:16:00,040
+not just the average maximum or excuse me the average didn't look great on there in
+
+184
+00:16:00,040 --> 00:16:04,319
+fact what's interesting is 7,000 series and 9,000 Series were nearly identical across
+
+185
+00:16:04,319 --> 00:16:08,160
+the board on their numbers so that just means the cyberpunk title definitely favors
+
+186
+00:16:08,160 --> 00:16:15,199
+Intel in this type of test so that's the the way that CPU test went for the 7,000 series
+
+187
+00:16:15,199 --> 00:16:20,120
+versus 9000 and versus 13th and 14th gen let's talk about the stuff we experienced while
+
+188
+00:16:20,120 --> 00:16:25,480
+using it and I did sanity check against other creators that were doing benchmarking
+
+189
+00:16:25,480 --> 00:16:30,519
+to see if some of the stuff we were dealing with is was out of the norm for instance
+
+190
+00:16:30,519 --> 00:16:37,319
+our 99000 series CPUs both of them the 9600 X and 9700x both experienced random either
+
+191
+00:16:37,319 --> 00:16:43,880
+blue screens or full system restarts not a power cycle but just a it's like we hit the
+
+192
+00:16:43,880 --> 00:16:48,839
+restart button in Windows and it just restarts itself when initializing these tests
+
+193
+00:16:48,839 --> 00:16:53,920
+using the desktop and moving around it was fine but initializing the stress test is
+
+194
+00:16:53,920 --> 00:16:58,480
+what was causing these restarts so the 9600s X when I was testing that with cinebench
+
+195
+00:16:58,480 --> 00:17:03,360
+R2 4 every time I started not every time two times in a row when I started the multi-threaded
+
+196
+00:17:03,360 --> 00:17:07,640
+test it would blue screen restart and then I could get through the test just fine and
+
+197
+00:17:07,640 --> 00:17:12,839
+then I'd go to single core start it crash restart the system and then it would run fine
+
+198
+00:17:12,839 --> 00:17:18,280
+um we did experience uh a significant amount of crashing as well though on our 7600
+
+199
+00:17:18,280 --> 00:17:21,880
+X when Phil was trying to do handbrake it continued to crash every time he would launch
+
+200
+00:17:21,880 --> 00:17:26,400
+it he finally got it to pass we have to put an asterisk next to this too because we
+
+201
+00:17:26,400 --> 00:17:32,200
+are using a pre-launched bios for our azck taichi which is what our testing is on now
+
+202
+00:17:32,200 --> 00:17:37,320
+the 7,000 series with the exception of the 7600 X on handbreak was solid I didn't have
+
+203
+00:17:37,320 --> 00:17:42,000
+any problems the Expo 2 profile ran just fine I was starting to wonder if all these
+
+204
+00:17:42,000 --> 00:17:46,039
+crashes were abnormal some of the other creators I talked to said yes they were experiencing
+
+205
+00:17:46,039 --> 00:17:49,840
+Ram problems they were experienc I think Steve told me he couldn't get Expo to run on
+
+206
+00:17:49,840 --> 00:17:56,919
+any of his uh 7600 X at all like no no no Ram would run above base clock so he thinks
+
+207
+00:17:56,919 --> 00:17:59,200
+at least when we were talking he thought there might have been something up with that
+
+208
+00:17:59,200 --> 00:18:02,120
+CPU I don't know how that turned out you have to watch this video to see I'm sure you've
+
+209
+00:18:02,120 --> 00:18:06,120
+already watched it probably it definitely reminded me of what sometimes it feels like
+
+210
+00:18:06,120 --> 00:18:11,799
+when a new architecture comes out from AMD when it comes to Ram stuff now my 7950 x3d
+
+211
+00:18:11,799 --> 00:18:15,760
+I said I couldn't run 6,000 on I'm running on just fine right now because I was able
+
+212
+00:18:15,760 --> 00:18:21,000
+to get sub timing set up uh through a different Expo profile that has been Rock Solid
+
+213
+00:18:21,000 --> 00:18:25,720
+but the 9000 Series stuff seems to be extremely finicky at the moment and I'm hoping
+
+214
+00:18:25,720 --> 00:18:30,200
+another bios revision will fix some of this because the 7,000 stuff has been really
+
+215
+00:18:30,200 --> 00:18:33,840
+solid with the exception of the handbrake thing we talked about um through all of our
+
+216
+00:18:33,840 --> 00:18:38,159
+tests and didn't give us any weirdness but 9,000 Series did on the same bios and these
+
+217
+00:18:38,159 --> 00:18:42,799
+are bios provided by AMD including chipset drivers and fresh windows installs all this
+
+218
+00:18:42,799 --> 00:18:49,559
+stuff it's just the the weirdness persists now it's really hard to ignore the fact that
+
+219
+00:18:49,559 --> 00:18:54,840
+AMD has made amazing strides on their power efficiency to get faster CPU across the
+
+220
+00:18:54,840 --> 00:19:02,280
+board than 7,000 series at 65 watt TDP versus 105 watt TDP that's that's worth
+
+221
+00:19:02,280 --> 00:19:06,760
+talking about because that shows they are definitely on the path to efficiency however
+
+222
+00:19:06,760 --> 00:19:11,159
+does that matter to you if if intel doesn't deserve your business right now this might
+
+223
+00:19:11,159 --> 00:19:14,400
+be all you're stuck with but if you look at these charts and you go back through them
+
+224
+00:19:14,400 --> 00:19:17,960
+you're going to see that it's really hard to ignore that if you're shopping in this
+
+225
+00:19:17,960 --> 00:19:24,360
+tier of product to ignore the 13600 K when all the Intel problems are sorted out when
+
+226
+00:19:24,360 --> 00:19:29,240
+they're sorted out hopefully they'll be sorted out eventually to to where we can be
+
+227
+00:19:29,240 --> 00:19:35,080
+comfortable again the 13600 K is really what looks like the winner in these charts like
+
+228
+00:19:35,080 --> 00:19:37,840
+we were talking about it here internally it's like dude if you look at these charts
+
+229
+00:19:37,840 --> 00:19:41,320
+and the fact that they're ordered left to right based on price and you keep seeing a
+
+230
+00:19:41,320 --> 00:19:47,520
+peak on the left you got to pay attention to that so the 13600 K might be worth it to
+
+231
+00:19:47,520 --> 00:19:54,360
+someone it's got 20 threads 6 P cores 8 e cores says 125 watt it pulled 168 even on
+
+232
+00:19:54,360 --> 00:20:01,080
+the Intel profile with the updated bios so that is worth talking about um the other
+
+233
+00:20:01,080 --> 00:20:07,120
+CPUs like the Intel CPUs are pulling 180 Watts so the 14600 K is pulling 180 Watts 125
+
+234
+00:20:07,120 --> 00:20:13,960
+watt TTP and the 137 and 147 are pulling 253 so obviously these require more cooling
+
+235
+00:20:13,960 --> 00:20:17,520
+they require beef for your coolers not just your coolers but your chassis cooling needs
+
+236
+00:20:17,520 --> 00:20:21,720
+to be good the AMD part you can know is going to run un like a hyper 212 and be perfectly
+
+237
+00:20:21,720 --> 00:20:27,880
+fine so anyway that's our test those are our benchmarks I feel like AMD is struggling
+
+238
+00:20:27,880 --> 00:20:33,240
+in this mid tier CPU price point I think something about their architecture is causing
+
+239
+00:20:33,240 --> 00:20:37,440
+them to have these high prices because I feel like their top tier Parts compete much
+
+240
+00:20:37,440 --> 00:20:45,159
+better at the price point against say a 139 14900 K versus a 950x 9 9900x
+
+241
+00:20:45,159 --> 00:20:50,360
+or the previous 7950 X and 7900x I think the competition up there that's going to be
+
+242
+00:20:50,360 --> 00:20:57,400
+fierce I think however down here at the 600 and 700 x range I I just feel
+
+243
+00:20:57,400 --> 00:21:01,159
+like a lot's lacking there if only we had that single core performance as you could
+
+244
+00:21:01,159 --> 00:21:08,320
+see with way more cores which is what we're going to get with the 9900 X and 950x then
+
+245
+00:21:08,320 --> 00:21:13,080
+we'll see a real Smackdown potentially happening we got to wait and see because as you
+
+246
+00:21:13,080 --> 00:21:16,919
+know those two CPUs are coming a week after this one all right guys thanks for watching
+
+247
+00:21:16,919 --> 00:21:20,679
+you saw the data right here obviously go and watch all your your favorite data collectors
+
+248
+00:21:20,679 --> 00:21:26,919
+to see how their results are um the handbrake one it's an outlier um at least specifically
+
+249
+00:21:26,919 --> 00:21:32,320
+regarding their charts so I'm not too sure what that is all about maybe AMD just doesn't
+
+250
+00:21:32,320 --> 00:21:36,400
+like the x264 encoder I don't know but I think most people would be doing transcoding
+
+251
+00:21:36,400 --> 00:21:39,840
+on a GPU anyway so it may not matter all that much at least in that test all right guys
+
+252
+00:21:39,840 --> 00:21:43,580
+thanks for watching and as always we'll see you in the next one
+

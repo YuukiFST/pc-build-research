@@ -180,3 +180,9 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 178 | 9800X3D X3D Turbo vs Core Ultra 9 285K 200S Boost | Hardware Unboxed | 2025-10-21 | [note](178-hub-9800x3d-turbo-vs-285k-200s.md) |
 | 179 | Core Ultra 9 285K vs Core i9-14900K, 45 games | Hardware Unboxed | 2024-12-10 | [note](179-hub-285k-vs-14900k-45-games.md) |
 | 180 | Ryzen 7 5800X3D vs Core i9-12900K rematch, DDR4 and DDR5 | Hardware Unboxed | 2026-04-08 | [note](180-hub-5800x3d-vs-12900k-2026.md) |
+| 181 | 7600X3D (simulated) vs 7800X3D, 7900X3D and 7950X3D | Hardware Unboxed | 2024-03-28 | [note](181-hub-7600x3d-simulated-vs-7800x3d-7900x3d.md) |
+| 182 | Ryzen 5 7600X launch review | Hardware Unboxed | 2022-09-26 | [note](182-hub-7600x-review.md) |
+| 183 | Ryzen 7 9700X and Ryzen 5 9600X benchmarks | JayzTwoCents | 2024-08-07 | [note](183-jayz-9700x-9600x-benchmarks.md) |
+| 184 | Ryzen 5 9600X launch review | Hardware Unboxed | 2024-08-08 | [note](184-hub-9600x-review.md) |
+| 185 | Ryzen 7 9700X launch review | Hardware Unboxed | 2024-08-07 | [note](185-hub-9700x-review.md) |
+| 186 | Ryzen 7 7700X3D review | Hardware Unboxed | 2026-07-16 | [note](186-hub-7700x3d-review.md) |

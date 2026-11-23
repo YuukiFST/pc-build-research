@@ -1,0 +1,692 @@
+1
+00:00:00,540 --> 00:00:02,040
+[Music]
+
+2
+00:00:06,040 --> 00:00:12,320
+today we are taking our first look at the ryzen 7 9700 X from AMD this is their new
+
+3
+00:00:12,320 --> 00:00:19,560
+8 core 16 thread Zen 5 Bas CPU designed to replace the 7700x now pricing
+
+4
+00:00:19,560 --> 00:00:26,720
+has been set at $360 us which is 10% less than the MSRP of the 7700x so that seems
+
+5
+00:00:26,720 --> 00:00:33,000
+pretty good one problem though it is24 % more expensive than the current retail price
+
+6
+00:00:33,000 --> 00:00:39,200
+of the 7700x which is just $290 us so that's a pretty big premium for the New Zen 5
+
+7
+00:00:39,200 --> 00:00:44,640
+model but AMD has claimed a 16% IPC Improvement and most of the gains will have to be
+
+8
+00:00:44,640 --> 00:00:52,399
+IPC related as the 9700x is clocked just 2% higher than the 7700x that means the 9700x
+
+9
+00:00:52,399 --> 00:00:59,559
+clocks as high as 5.5 GHz with a 65 wat TDP and then can clock as low as 3.8 GHz
+
+10
+00:00:59,559 --> 00:01:06,600
+for the B in total there's 8 MB of L2 cache 1 mb per core with a shared 32 MB L3
+
+11
+00:01:06,600 --> 00:01:12,479
+cache as was the case with the 7700x the maximum safe operating temperature or TJ Maxx
+
+12
+00:01:12,479 --> 00:01:19,560
+has been set at 95° and the official maximum memory speed is DDR 55600 but you can
+
+13
+00:01:19,560 --> 00:01:26,040
+of course overclock higher AMD says it's important to note that the TJ Maxx is the max
+
+14
+00:01:26,040 --> 00:01:31,320
+safe operating temperature not the absolute Max temperature so that is to say these
+
+15
+00:01:31,320 --> 00:01:38,000
+processors are designed to run at TJ Maxx 24/7 without risk of damage or deterioration
+
+16
+00:01:38,000 --> 00:01:44,880
+at 95° it is still operating within specification there was some talk that Zen 5 would
+
+17
+00:01:44,880 --> 00:01:49,520
+support higher memory speeds but AMD tells us that ddr5 6000 is going to be the sweet
+
+18
+00:01:49,520 --> 00:01:56,680
+spot with all CPUs capable of an fclk of 2,000 MHz AMD says going above 2,000 MHz
+
+19
+00:01:56,680 --> 00:02:01,280
+May compromise stability or decouple the fabric clock from the memory clock which will
+
+20
+00:02:01,280 --> 00:02:07,039
+result in suboptimal performance depending on how high the memory frequency is AMD also
+
+21
+00:02:07,039 --> 00:02:13,520
+made it clear that for best performance run the memory and IMC at a 1:1 ratio and for
+
+22
+00:02:13,520 --> 00:02:19,599
+this DDR 56000 is best or The Sweet Spot as it's often referred to so that means memory
+
+23
+00:02:19,599 --> 00:02:25,440
+support for Zen 5 is very similar to zen4 just get yourself a good quality ddr5 6000
+
+24
+00:02:25,440 --> 00:02:29,599
+kit and this is how we will be testing speaking of which we should probably just get
+
+25
+00:02:29,599 --> 00:02:34,000
+to it now here's a look at the cinebench multicore performance and I'm not sure what
+
+26
+00:02:34,000 --> 00:02:41,080
+to make of this the 9700x is a whole 2% faster than the 7700x in this test and
+
+27
+00:02:41,080 --> 00:02:44,680
+that's really not much of a performance uplift it also means that for these multi-core
+
+28
+00:02:44,680 --> 00:02:49,980
+workloads AMD is still well behind Intel's core i54
+
+29
+00:02:50,239 --> 00:02:56,920
+600k now despite the almost identical multicore performance that of the 7700x the 9700x
+
+30
+00:02:56,920 --> 00:03:01,680
+is 10% faster when looking at single core performance and that's a reasonable Improvement
+
+31
+00:03:01,680 --> 00:03:06,920
+and it could mean good things for gaming but of course we will get to that soon before
+
+32
+00:03:06,920 --> 00:03:10,440
+we do though here's the total system power consumption numbers when running the cinebench
+
+33
+00:03:10,440 --> 00:03:16,799
+all core workload the 9700x averaged just 221 wats which is a 27 watt saving when compared
+
+34
+00:03:16,799 --> 00:03:23,440
+to the 7700x and that works out to be an 11% reduction moving on to the 7zip file manager
+
+35
+00:03:23,440 --> 00:03:28,840
+testing and we'll start with the compression results here the 9700x was actually 3%
+
+36
+00:03:28,840 --> 00:03:34,760
+slower than the 7700x so that's an extremely disappointing result it was also slightly
+
+37
+00:03:34,760 --> 00:03:39,959
+slower for the decompression workload trailing by 1 1 half% margin so it's not much
+
+38
+00:03:39,959 --> 00:03:44,319
+slower but I think the fact that it's not a good bit faster is a real problem and a
+
+39
+00:03:44,319 --> 00:03:51,360
+woring sign for the 9700x the blender open data results go unchanged 129 samples
+
+40
+00:03:51,360 --> 00:03:57,799
+per minute for both the 7700x and 9700x making the New Zen 5 processor 11% slower than
+
+41
+00:03:57,799 --> 00:03:59,900
+the core I 54600
+
+42
+00:04:01,079 --> 00:04:06,360
+interestingly when running the corona 10 Benchmark we find that the 9700x is 11% faster
+
+43
+00:04:06,360 --> 00:04:10,799
+than the 7700x so a decent uplift there and I was really hoping that we would see a
+
+44
+00:04:10,799 --> 00:04:16,840
+lot more of this moving on to photoshop we see that the 9700x is 3% faster than the
+
+45
+00:04:16,840 --> 00:04:23,400
+7700x in this test making it the fastest CPU tested so a good result overall but also
+
+46
+00:04:23,400 --> 00:04:28,800
+very disappointing when compared to the part it's meant to be replacing the 9700 X was
+
+47
+00:04:28,800 --> 00:04:35,440
+also faster in Premier Pro This Time by a 6% margin which again it's not amazing but
+
+48
+00:04:35,440 --> 00:04:40,960
+it's also a lot better than 3% so I guess we'll take it still when compared to the 4600k
+
+49
+00:04:40,960 --> 00:04:46,320
+it was 2% slower okay time for the gaming benchmarks and we'll start with Boulders Gate
+
+50
+00:04:46,320 --> 00:04:53,560
+3 and boy does this look disappointing the 9700 X is a mere 2% faster than the
+
+51
+00:04:53,560 --> 00:05:00,680
+7700x going from 113 to 115 FPS so that's a sweet FPS boost
+
+52
+00:05:00,680 --> 00:05:07,240
+right there uh let's just hope this is an outlier and we'll move on sadly though it
+
+53
+00:05:07,240 --> 00:05:12,240
+seems bolders Gate 3 wasn't an outlier testing with The Last of Us Part One we see that
+
+54
+00:05:12,240 --> 00:05:19,319
+the 9700 X is actually slower yeah slower than the 7700 XY 3% margin
+
+55
+00:05:19,319 --> 00:05:23,400
+I reran this test multiple times I tried several different motherboards and memory kits
+
+56
+00:05:23,400 --> 00:05:27,960
+but one thing remained consistent for the section of the game that we're testing the
+
+57
+00:05:27,960 --> 00:05:35,080
+9700 X was slower than the 7700x so that is very poor performance moving on to
+
+58
+00:05:35,080 --> 00:05:41,199
+cyber Punk 2077 Phantom Liberty the 9700x is at least faster than the 7700x here by
+
+59
+00:05:41,199 --> 00:05:47,759
+a few frames so a mere 2% Improvement and that is a disappointing Improvement for sure
+
+60
+00:05:47,759 --> 00:05:53,160
+but as I said at least it's faster in this example Performance in Hogwarts Legacy is
+
+61
+00:05:53,160 --> 00:05:59,120
+much the same using either the 7700x or 9700x so no improvement here then it's also
+
+62
+00:05:59,120 --> 00:06:03,680
+disappointing to see that we're only looking at core i7 at 12 700k light performance
+
+63
+00:06:03,680 --> 00:06:09,160
+in this example the ACC results are actually pretty good actually they're really good
+
+64
+00:06:09,160 --> 00:06:15,120
+the 9700x is a good bit faster than the 7700x which is obviously what we want to see
+
+65
+00:06:15,120 --> 00:06:20,479
+in this example the average frame rate was improved by 18% which is a significant uplift
+
+66
+00:06:20,479 --> 00:06:26,639
+and it gets the 9700x pretty close to the 14900 K the Spider-Man remaster results though
+
+67
+00:06:26,639 --> 00:06:32,560
+are less impressive but at least we're still looking at a 5% boost averaging 153 FPS
+
+68
+00:06:32,560 --> 00:06:37,680
+though that is 12 700 K light performance so it's not amazing for a nextg product the
+
+69
+00:06:37,680 --> 00:06:44,080
+9700 X also looks strong in home World 3 despite being just 3% faster than the 7700x
+
+70
+00:06:44,080 --> 00:06:49,319
+it did match the average frame rate of the 1400k with much better 1% lows for whatever
+
+71
+00:06:49,319 --> 00:06:56,280
+reason the Intel CPUs tank here when it comes to 1% lows the 9700x also looks strong
+
+72
+00:06:56,280 --> 00:07:02,560
+in a plague Tower requin but again it was just 3% faster than the 7700x so a few frames
+
+73
+00:07:02,560 --> 00:07:07,180
+better than the 14900 K but much slower than the 7800x
+
+74
+00:07:07,440 --> 00:07:13,639
+3D can a strike two provides us with a rare example where the 9700x is double digits
+
+75
+00:07:13,639 --> 00:07:19,840
+faster than the 7700x averaging 536 frames per second and that meant it was slower than
+
+76
+00:07:19,840 --> 00:07:27,039
+only the 7800 X 3D now I'm sure you'll see some reviews of the 9700 X where it's faster
+
+77
+00:07:27,039 --> 00:07:31,879
+than the 7700 X in Starfield but those reviews we'll probably be testing with different
+
+78
+00:07:31,879 --> 00:07:35,479
+quality settings or a different section of the game they're certainly not wrong it's
+
+79
+00:07:35,479 --> 00:07:40,080
+just a different way of going about it after many retests though this is the best we
+
+80
+00:07:40,080 --> 00:07:45,900
+saw from the 9700x under our test conditions so a 4% loss to the
+
+81
+00:07:46,319 --> 00:07:51,879
+7700x next up we have Horizon forbidden West and this is another example where the 9700x
+
+82
+00:07:51,879 --> 00:07:57,680
+and 7700x are very similar in terms of gaming performance with the older 7700 X offering
+
+83
+00:07:57,680 --> 00:08:05,440
+a few extra frames so super disappointing stuff here from AMD especially after 2 years
+
+84
+00:08:05,440 --> 00:08:12,240
+the 9700x was a whole per faster in Hitman 3 taking us from 238 frames a second to 241
+
+85
+00:08:12,240 --> 00:08:18,440
+frames per second so pretty riveting stuff finally we have Watch Dogs Legion and with
+
+86
+00:08:18,440 --> 00:08:24,319
+it another example where the 7700 X is slightly faster than the 9700x it is worth noting
+
+87
+00:08:24,319 --> 00:08:28,360
+though that we base our data here on an average of six runs for this test as the first
+
+88
+00:08:28,360 --> 00:08:33,519
+few runs are heavily fated for some reason anyway at the end of the day both CPUs delivered
+
+89
+00:08:33,519 --> 00:08:40,279
+similar performance in this test so across the 13 games we tested the 9700 X was a grand
+
+90
+00:08:40,279 --> 00:08:47,399
+total of 3% faster than the 7700x that's it so it basically caught the core
+
+91
+00:08:47,399 --> 00:08:55,040
+I 514 600k AMD claimed in their review guide that the 9700x is 9% faster than the 14700
+
+92
+00:08:55,040 --> 00:09:00,680
+K across the games they tested but we found it to be 5% slower now I have discussed
+
+93
+00:09:00,680 --> 00:09:06,160
+my findings at length with AMD and they didn't seem to think my data was off for the
+
+94
+00:09:06,160 --> 00:09:11,440
+sample of games that I tested maybe 1 to 2% lower than what they were seeing internally
+
+95
+00:09:11,440 --> 00:09:16,120
+though they were unwilling to share that internal data but the point is I expect you'll
+
+96
+00:09:16,120 --> 00:09:22,480
+see reviews reporting the 9700 X to be anywhere from 3 to 6% faster than the 7700x depending
+
+97
+00:09:22,480 --> 00:09:29,040
+on the games and quality settings use for testing and that is super disappointing now
+
+98
+00:09:29,040 --> 00:09:32,920
+here's a quick look at total system power consumption when gaming but please note I
+
+99
+00:09:32,920 --> 00:09:37,160
+didn't have time to add all of the CPUs to this data set but we do have the important
+
+100
+00:09:37,160 --> 00:09:43,519
+parts such as the 9700x and 7700x and as you can see the 9700x only reduced total system
+
+101
+00:09:43,519 --> 00:09:50,000
+usage by 16 Watts that's a 3% reduction of course that is a 26% saving when compared
+
+102
+00:09:50,000 --> 00:09:56,760
+to the 14900 K which was limited to 253 wats in our test but relative to zen4 the gains
+
+103
+00:09:56,760 --> 00:10:02,480
+aren't that impressive we saw a 23 watt reduction in total system usage when testing
+
+104
+00:10:02,480 --> 00:10:09,560
+with The Last of Us Part One as the 9700x dropped to 491 Watts from 514 Watts with the
+
+105
+00:10:09,560 --> 00:10:14,920
+7700x so in this example that's a 4% reduction in power usage it's not nothing but also
+
+106
+00:10:14,920 --> 00:10:20,560
+it's certainly not exciting now big deal was made of PBO for the 9700x because it's
+
+107
+00:10:20,560 --> 00:10:26,000
+a 65 watt part so there's meant to be head room but I'm not really seeing it sure the
+
+108
+00:10:26,000 --> 00:10:30,680
+cinebench multicore score was increased by 9% which is nice nice though the single core
+
+109
+00:10:30,680 --> 00:10:35,920
+performance does go unchanged as it's not power limited and we see that PBO also increases
+
+110
+00:10:35,920 --> 00:10:42,240
+the total system usage by 25% so that 9% boost certainly comes at a cost but as for
+
+111
+00:10:42,240 --> 00:10:48,760
+gaming there's very little to be gained at best I found a 4% increase but most of the
+
+112
+00:10:48,760 --> 00:10:52,980
+titles we were looking at more like a 2% increase or
+
+113
+00:10:53,040 --> 00:10:57,160
+thereabouts here's a quick look at the cost per frame when calculating just the cost
+
+114
+00:10:57,160 --> 00:11:02,920
+of the CPU and at this point I should probably mention that AMD is asking $360 us for
+
+115
+00:11:02,920 --> 00:11:09,480
+the 9700x making it 24% more costly than the 7700x which obviously isn't great given
+
+116
+00:11:09,480 --> 00:11:14,480
+it was just 3% faster and average in our gaming tests so when just factoring in the
+
+117
+00:11:14,480 --> 00:11:21,040
+cost of the CPU alone the 9700x wound up costing 21% more per frame than the 7700x and
+
+118
+00:11:21,040 --> 00:11:26,980
+11% more than the 7800x 3D so you'd obviously just buy the 7800x
+
+119
+00:11:27,120 --> 00:11:33,040
+3D now if we factor in the cost of a decent motherboard and 32 GB memory kit the 9700x
+
+120
+00:11:33,040 --> 00:11:39,399
+still ends up costing 11% more per frame than the 7700x it's also 133% more costly than
+
+121
+00:11:39,399 --> 00:11:43,839
+the 7800 X 3D so again if you're interested in gaming you'd still just get the 7800x
+
+122
+00:11:43,839 --> 00:11:51,000
+3D so there you have it um yeah Zen 5 it's a bit of a flop in my opinion
+
+123
+00:11:51,000 --> 00:11:56,240
+in fact it's kind of giving me Intel 11th gen Vibes so that's not good and look sure
+
+124
+00:11:56,240 --> 00:12:01,480
+it's it's a little bit faster while using a little a little bit less power but overall
+
+125
+00:12:01,480 --> 00:12:06,560
+after 2 years it's much the same and making matters worse is that price premium if the
+
+126
+00:12:06,560 --> 00:12:13,720
+9700x was slotting at the same $290 us asking price as the 7700x I guess
+
+127
+00:12:13,720 --> 00:12:19,760
+sure that's fine it's a small upgrade nothing to get excited about it certainly wouldn't
+
+128
+00:12:19,760 --> 00:12:26,279
+be bad or it'd be a lot less bad but at a 24% premium AMD can just keep this thing I
+
+129
+00:12:26,279 --> 00:12:31,680
+have no interest in the 9700 X at this point in time AMD seemed a bit lost with this
+
+130
+00:12:31,680 --> 00:12:36,199
+release they made a pretty big deal out of zen5 during the compex trade show despite
+
+131
+00:12:36,199 --> 00:12:40,800
+having very little to show for themselves though we had hoped for more given the IPC
+
+132
+00:12:40,800 --> 00:12:47,519
+claims but when it came to gaming very little was revealed and I guess we now know why
+
+133
+00:12:47,519 --> 00:12:52,040
+for me personally the last week has been very frustrating trying to work out if what
+
+134
+00:12:52,040 --> 00:12:57,040
+we were seeing from the 9700x was accurate did we have a defective chip or was there
+
+135
+00:12:57,040 --> 00:13:02,480
+something wrong with our test system AMD gave us no guidance on how the 9700x should
+
+136
+00:13:02,480 --> 00:13:08,279
+compare relative to the 7700x and despite asking them directly several times I only
+
+137
+00:13:08,279 --> 00:13:14,480
+received very vague answers as best as I can tell after speaking with AMD our results
+
+138
+00:13:14,480 --> 00:13:21,839
+relative to the 7700x are accurate maybe 1 to 2% down on what AMD is saying but thereabouts
+
+139
+00:13:21,839 --> 00:13:27,000
+so how AMD handled this was very frustrating and their review guide made no comparison
+
+140
+00:13:27,000 --> 00:13:31,720
+of the 7700x which is a crucial oversight but I'm sure they did that deliberately but
+
+141
+00:13:31,720 --> 00:13:37,480
+yeah this is the CPU the 9700x is replacing and instead they compared it to the 14700
+
+142
+00:13:37,480 --> 00:13:41,399
+K and the results there really could be anything because of the memory AMD was using
+
+143
+00:13:41,399 --> 00:13:46,240
+the power profiles all that stuff so not really relevant or useful data for reviewers
+
+144
+00:13:46,240 --> 00:13:52,040
+trying to work out if their 9700 X is behaving as expected as I noted earlier I'm sure
+
+145
+00:13:52,040 --> 00:13:57,160
+you'll come across some reviews with larger margins favoring the 9700x over the 7700x
+
+146
+00:13:57,160 --> 00:14:01,079
+when compared to what we've shown you but again that will largely come down to the list
+
+147
+00:14:01,079 --> 00:14:06,000
+of games used for testing how the games are tested as in the location and of course
+
+148
+00:14:06,000 --> 00:14:10,600
+the quality settings used but based on what AMD tells us you shouldn't see margins that
+
+149
+00:14:10,600 --> 00:14:15,560
+are significantly larger than what we've shown the 9700x just isn't that much faster
+
+150
+00:14:15,560 --> 00:14:21,399
+than the 7700x at least not across a good sample of games but please if you do see a
+
+151
+00:14:21,399 --> 00:14:27,320
+review Outlet who has the 9700x 2% faster in a game where we had it 2% slower their
+
+152
+00:14:27,320 --> 00:14:31,720
+results probably aren't wrong in fact they're almost certainly not as I said it'll come
+
+153
+00:14:31,720 --> 00:14:37,759
+down to the test location and the settings used also keep in mind 2% nether Direction
+
+154
+00:14:37,759 --> 00:14:43,000
+can be just a few frames so when it's this tight you will see some small movement in
+
+155
+00:14:43,000 --> 00:14:49,800
+either Direction all of that said I'm a bit miffed by how slow the 9700 X is it all
+
+156
+00:14:49,800 --> 00:14:55,480
+seems rather pointless and I can't imagine those upcoming x3d chips expected later this
+
+157
+00:14:55,480 --> 00:15:00,440
+year are going to be all that impressive given what we've seen here it was also shocking
+
+158
+00:15:00,440 --> 00:15:07,160
+to find that the 9700x was actually slower than the 7700x in some games and even some
+
+159
+00:15:07,160 --> 00:15:12,000
+applications and it's this inconsistent performance that makes the 9700x particularly
+
+160
+00:15:12,000 --> 00:15:18,360
+bad in my opinion but let's be real here it is underwhelming at best so I'm leaving
+
+161
+00:15:18,360 --> 00:15:25,360
+my week-long experience with the 9700 X feeling extremely disappointed there's really
+
+162
+00:15:25,360 --> 00:15:30,600
+very little if anything to get excited about here and the introdu of this part it really
+
+163
+00:15:30,600 --> 00:15:36,759
+changes nothing you just go ahead and still buy a 7700x or a 7800x 3D as both parts
+
+164
+00:15:36,759 --> 00:15:42,519
+offer far better value and in the case of the 7800 X 3D it's significantly faster while
+
+165
+00:15:42,519 --> 00:15:48,199
+costing just $20 more so that's not great anyway let me know what you think about the
+
+166
+00:15:48,199 --> 00:15:54,079
+9700x and always make sure to watch multiple reviews to form your opinion on this one
+
+167
+00:15:54,079 --> 00:15:56,920
+because I'll be doing the same thing I want to check out what everyone else had to say
+
+168
+00:15:56,920 --> 00:16:03,839
+about this if they are as disappointed as I was but yeah it's G to do it for now um
+
+169
+00:16:03,839 --> 00:16:07,920
+like subscribe if you enjoyed the content uh we have float playing patreon check that
+
+170
+00:16:07,920 --> 00:16:12,079
+out if you're interested but yeah otherwise I'm happy to be done with this one I'm your
+
+171
+00:16:12,079 --> 00:16:15,060
+host Steve see you next time
+
+172
+00:16:16,710 --> 00:16:18,210
+[Music]
+
+173
+00:16:28,680 --> 00:16:30,180
+[Music]
+

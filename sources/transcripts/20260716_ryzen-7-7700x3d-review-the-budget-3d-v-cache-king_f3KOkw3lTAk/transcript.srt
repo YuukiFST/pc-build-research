@@ -1,0 +1,964 @@
+1
+00:00:00,000 --> 00:00:06,000
+Today, we're taking a look at AMD's latest 3D V-Cache enabled processor, the Ryzen 7
+
+2
+00:00:06,000 --> 00:00:13,080
+7700X 3D, a slightly down-clocked version of the 7800X 3D at a more affordable $330
+
+3
+00:00:13,080 --> 00:00:18,920
+US price point, which is a nice 27% discount when comparing the MSRP pricing.
+
+4
+00:00:18,920 --> 00:00:25,440
+But, the 7800X 3D has been commonly found for less than $400 US, so where does that
+
+5
+00:00:25,440 --> 00:00:27,540
+leave this new model?
+
+6
+00:00:30,130 --> 00:00:31,630
+>> [music]
+
+7
+00:00:32,200 --> 00:00:36,880
+>> Okay, so while AMD might have released their first Zen 4 desktop CPUs 4 years ago
+
+8
+00:00:36,880 --> 00:00:43,120
+now, and the 7800X 3D 3 years ago, you might think it's a bit odd that in 2026 we're
+
+9
+00:00:43,120 --> 00:00:48,920
+getting a new Zen 4 based processor, but come on, you should be used to this by now.
+
+10
+00:00:48,920 --> 00:00:53,600
+And I fully expect they'll be still releasing new bend variants in the year 2030.
+
+11
+00:00:53,600 --> 00:00:57,880
+And I'm not even convinced we won't see another AM4 processor later this year.
+
+12
+00:00:57,880 --> 00:01:02,160
+Today's sponsor spot is brought to you by ASUS and their new Neo motherboard lineup,
+
+13
+00:01:02,160 --> 00:01:09,560
+including the TUF Gaming X870 Pro Wi-Fi 7 Neo, ROG Strix B850 Gaming Neo, and ROG Strix
+
+14
+00:01:09,560 --> 00:01:15,400
+X870E Gaming Neo. Built for AMD's AM5 platform, the Neo range has been refreshed with
+
+15
+00:01:15,400 --> 00:01:19,960
+upgraded power delivery to ensure maximum stability for the latest Ryzen processors.
+
+16
+00:01:19,960 --> 00:01:24,320
+ASUS has also improved the building experience with their easy PC do-it-yourself features,
+
+17
+00:01:24,320 --> 00:01:28,600
+including PCIe Q-Release, which allows you to remove your graphics card quickly without
+
+18
+00:01:28,600 --> 00:01:30,400
+fighting with the retention clip.
+
+19
+00:01:30,400 --> 00:01:34,760
+The Neo series also includes enhanced AI networking features, intelligent CPU cooling
+
+20
+00:01:34,760 --> 00:01:39,400
+optimization, and redesigned memory pathways to improve signal quality, helping users
+
+21
+00:01:39,400 --> 00:01:42,160
+to get more out of their high-speed DDR5 memory.
+
+22
+00:01:42,160 --> 00:01:45,920
+So, whether you're putting together a new system or upgrading your platform, learn more
+
+23
+00:01:45,920 --> 00:01:50,820
+about the ASUS Neo motherboard range via the link in the video description.
+
+24
+00:01:51,840 --> 00:01:58,080
+Anyway, the 7700X 3D is really just a down-clocked version of the legendary Ryzen 7800X
+
+25
+00:01:58,080 --> 00:02:04,880
+3D. So, the base clock has dropped from 4.2 GHz down to 4 GHz, and that's a 5% reduction.
+
+26
+00:02:04,880 --> 00:02:10,080
+And then the boost clock has dropped from 5 GHz down to 4.5 GHz, and that's a larger
+
+27
+00:02:10,080 --> 00:02:14,360
+10% reduction. Other than that though, everything else remains the same.
+
+28
+00:02:14,360 --> 00:02:22,740
+You still get 96 MB of L3 cache, a 120 W TDP rating, and eight cores with 16 threads.
+
+29
+00:02:22,760 --> 00:02:26,080
+At this point, I think it's best to just go over the benchmark data, and then we'll
+
+30
+00:02:26,080 --> 00:02:30,560
+discuss whether or not the 7700X 3D makes sense for $330 US.
+
+31
+00:02:30,560 --> 00:02:35,720
+So, let's get into it. Before we get into the blue bar graphs, here's a quick side-by-side
+
+32
+00:02:35,720 --> 00:02:42,140
+comparison with the 7800X 3D running an all-core workload in Cinebench 2026.
+
+33
+00:02:42,680 --> 00:02:50,000
+Under full load, the 7800X 3D clocked to 4.85 GHz, while the 7700X 3D clocked
+
+34
+00:02:50,000 --> 00:02:57,560
+to 4.55 GHz, making the 7800X 3D 7% faster in this test, or at least it clocked 7% higher.
+
+35
+00:02:57,560 --> 00:03:02,680
+Then, when looking at the maximum recorded frequency seen during the single-core test,
+
+36
+00:03:02,680 --> 00:03:06,100
+the 7800X 3D clocked to 5.05
+
+37
+00:03:06,120 --> 00:03:13,360
+GHz, whereas the 7700X 3D reached 4.55 GHz, meaning the original model clocked
+
+38
+00:03:13,360 --> 00:03:15,540
+11% higher.
+
+39
+00:03:15,640 --> 00:03:20,640
+Now, the 7% increase in core clocks for the all-core workload increased power usage
+
+40
+00:03:20,640 --> 00:03:25,320
+by 7% going from 85 W to 91 W.
+
+41
+00:03:25,320 --> 00:03:31,540
+This also saw the peak core operating temperature increase from 75° to 80°.
+
+42
+00:03:31,680 --> 00:03:33,880
+So, everything's behaving as advertised.
+
+43
+00:03:33,880 --> 00:03:39,340
+The 7700X 3D is merely a down-clocked 7800X 3D.
+
+44
+00:03:39,560 --> 00:03:43,360
+Starting with Rainbow Six Siege, we see when it using the medium quality settings that
+
+45
+00:03:43,360 --> 00:03:50,360
+the 7700X 3D is 8% slower than the 7800X 3D, which actually made it slower than the
+
+46
+00:03:50,360 --> 00:03:55,460
+7600X 3D, delivering performance to the 7500X3D.
+
+47
+00:03:56,320 --> 00:04:02,000
+Then, when compared to the 270K Plus, it was 6% faster and 21% faster than the 250K
+
+48
+00:04:02,000 --> 00:04:07,840
+Plus. Using the Ultra Plus preset increased the GPU bottleneck, and now the 7700X3D
+
+49
+00:04:07,840 --> 00:04:10,540
+is able to roughly match the 7600X3D,
+
+50
+00:04:10,840 --> 00:04:14,500
+coming in just 3% slower than the 7800X3D.
+
+51
+00:04:15,040 --> 00:04:20,120
+Though, it was 10% slower than the 9800X3D for those of you who are wondering.
+
+52
+00:04:20,120 --> 00:04:25,120
+Using these higher visual quality settings remains 6% faster than the 270K Plus and
+
+53
+00:04:25,120 --> 00:04:32,980
+24% faster than the 250K Plus, while it also offered a 27% increase over the old 5800X3D.
+
+54
+00:04:33,880 --> 00:04:39,120
+Next up, let's dive in to Marvel Rivals, tested using the built-in benchmark.
+
+55
+00:04:39,120 --> 00:04:46,200
+At 1080p with the medium preset, the 7700X3D averaged 216 FPS with 1% lows
+
+56
+00:04:46,200 --> 00:04:52,720
+of 165 FPS. This positions it right in the mix with Intel's latest lineup, sitting just
+
+57
+00:04:52,720 --> 00:04:58,600
+ahead of the Core Ultra 5 250K Plus, while trailing the Core Ultra 7 at 270K Plus by
+
+58
+00:04:58,600 --> 00:05:03,380
+a hair. It also fell roughly 10% behind the 7800X3D
+
+59
+00:05:03,640 --> 00:05:07,280
+when looking at the average frame rates, while maintaining a comfortable lead over the
+
+60
+00:05:07,280 --> 00:05:09,500
+six-core 7600X3D,
+
+61
+00:05:09,560 --> 00:05:12,780
+and then thoroughly outpacing the aging 5800X3D
+
+62
+00:05:12,960 --> 00:05:14,860
+by over 20%.
+
+63
+00:05:15,080 --> 00:05:19,600
+Then, when we crank up the visual settings to 1080p with the Ultra Plus preset, the
+
+64
+00:05:19,600 --> 00:05:24,800
+margins between these chips shrinks dramatically as the GPU takes on the heavier load,
+
+65
+00:05:24,800 --> 00:05:27,440
+resulting in more GPU-bound results.
+
+66
+00:05:27,440 --> 00:05:35,080
+The 7700X3D, for example, delivered 149 FPS on average with 116 FPS for the 1% lows,
+
+67
+00:05:35,080 --> 00:05:38,500
+making it just 4% slower than the 7800X3D.
+
+68
+00:05:39,680 --> 00:05:44,200
+Next up, let's dive into Horizon Zero Dawn Remastered, again tested using the built-in
+
+69
+00:05:44,200 --> 00:05:50,280
+benchmark. At 1080p with the medium settings, the Ryzen 7 7700X3D puts up a strong showing,
+
+70
+00:05:50,280 --> 00:05:55,280
+averaging 232 FPS with 1% lows of 150 FPS.
+
+71
+00:05:55,280 --> 00:05:59,280
+And this lands it firmly in the upper echelon of our graph, sitting comfortably ahead
+
+72
+00:05:59,280 --> 00:06:01,700
+of the 6-core 7600X3D
+
+73
+00:06:02,040 --> 00:06:05,320
+and outpacing Intel's 270K Plus.
+
+74
+00:06:05,320 --> 00:06:11,160
+It also trailed the 7800X3D by a minor 4% margin while maintaining an impressive 19%
+
+75
+00:06:11,160 --> 00:06:13,580
+lead over the older 5800X3D.
+
+76
+00:06:14,680 --> 00:06:18,280
+As you'd expect, cranking up the visual settings with the very high preset increased
+
+77
+00:06:18,280 --> 00:06:21,800
+the GPU bottleneck, and this narrowed the performance gap.
+
+78
+00:06:21,800 --> 00:06:28,640
+As a result, the 7700X3D allowed for a very respectable 198 FPS on average with a stable
+
+79
+00:06:28,640 --> 00:06:35,200
+121 FPS 1% low result, and that allowed it to remain within arm's reach of the 7800X3D's
+
+80
+00:06:35,200 --> 00:06:40,340
+210 FPS while extending its lead over the mid-range alternatives.
+
+81
+00:06:40,640 --> 00:06:46,440
+In the heavily CPU-bound city districts of Baldur's Gate 3, like all 3D V-Cache enabled
+
+82
+00:06:46,440 --> 00:06:49,520
+processors, the 7700X3D thrives.
+
+83
+00:06:49,520 --> 00:06:54,880
+With the medium settings, the processor delivered 197 FPS on average, allowing it to
+
+84
+00:06:54,880 --> 00:07:02,000
+completely dominate the Intel options, beating the 270K Plus by an incredible 35% margin.
+
+85
+00:07:02,000 --> 00:07:06,919
+Then we're moving up to the ultra preset data, the performance profile scales beautifully.
+
+86
+00:07:06,919 --> 00:07:12,919
+The 7700X3D keeps the experience exceptionally smooth with 163 FPS on average, offering
+
+87
+00:07:12,919 --> 00:07:16,260
+essentially identical performance to the 7600X3D
+
+88
+00:07:16,440 --> 00:07:19,300
+while sitting comfortably ahead of the 5800X3D
+
+89
+00:07:19,320 --> 00:07:22,680
+and then crushing the Arrow Lake chips yet again.
+
+90
+00:07:22,680 --> 00:07:26,520
+Next up, let's dive into Cyberpunk 2077 Phantom Liberty.
+
+91
+00:07:26,520 --> 00:07:30,840
+Here we tested in-game rather than using the built-in benchmark, and with the medium
+
+92
+00:07:30,840 --> 00:07:37,360
+preset, the 7700X3D puts up a really strong showing, averaging 203 FPS with 1% lows
+
+93
+00:07:37,360 --> 00:07:44,680
+of 148 FPS. And this comfortably edged out past the 7600 X3D, though it was
+
+94
+00:07:44,680 --> 00:07:51,160
+7% slower than the 7800 X3D. It also cleared the Intel competition, putting a noticeable
+
+95
+00:07:51,160 --> 00:07:57,240
+gap between itself and both the 270K plus and 250K plus, while beating the older 5800
+
+96
+00:07:57,240 --> 00:08:03,920
+X3D by a 13% margin. When we switch gears by enabling the ray tracing ultra preset,
+
+97
+00:08:03,920 --> 00:08:09,480
+the massive graphical load shifts the focus once again to the GPU, causing the entire
+
+98
+00:08:09,480 --> 00:08:11,440
+stack to compress dramatically.
+
+99
+00:08:11,440 --> 00:08:16,000
+With this heavy GPU bottleneck in place, the 7700 X3D actually matched the real-world
+
+100
+00:08:16,000 --> 00:08:21,760
+gaming performance of the flagship 9800 X3D, and keep in mind we are using an RTX 5090
+
+101
+00:08:21,760 --> 00:08:25,460
+at just 1080p, so you could apply this universally.
+
+102
+00:08:25,560 --> 00:08:30,320
+And it means for those of you chasing maximum visual quality, the CPU can become a lot
+
+103
+00:08:30,320 --> 00:08:35,640
+less important. Moving on to Battlefield 6, and we'll again start with the medium data.
+
+104
+00:08:35,640 --> 00:08:41,000
+The 7700 X3D allowed for 181 FPS on average, putting it effectively on par with the
+
+105
+00:08:41,000 --> 00:08:43,140
+7600 X3D.
+
+106
+00:08:43,159 --> 00:08:47,200
+Then with the overkill preset enabled, we find similar results, though these slightly
+
+107
+00:08:47,200 --> 00:08:51,880
+more GPU-limited test conditions did allow the 7700 X3D to close the gap to the 7800
+
+108
+00:08:51,880 --> 00:08:59,500
+X3D. It averaged 191 FPS, coming in just 4% slower than the 7800 X3D.
+
+109
+00:09:00,080 --> 00:09:06,240
+In Space Marine 2, using the medium preset, the 7700 X3D hits a solid sweet spot, securing
+
+110
+00:09:06,240 --> 00:09:11,980
+121 FPS on average with 1% lows of 103 FPS.
+
+111
+00:09:12,040 --> 00:09:16,240
+This allowed it to comfortably distance itself from the 270K plus, while keeping a steady
+
+112
+00:09:16,240 --> 00:09:19,400
+lead over the six-core, 7600 X3D.
+
+113
+00:09:19,400 --> 00:09:25,120
+The 7800 X3D did pull away by a 10% margin, and this showcases the value of its higher
+
+114
+00:09:25,120 --> 00:09:28,820
+core clock speeds in this CPU-bound scenario.
+
+115
+00:09:29,160 --> 00:09:33,360
+Then when shifting to the ultra quality preset, the field compresses as the GPU starts
+
+116
+00:09:33,360 --> 00:09:36,120
+to become the primary performance limiting component.
+
+117
+00:09:36,120 --> 00:09:42,360
+Still, the 7700 X3D does well with 116 FPS on average, reducing its deficit against
+
+118
+00:09:42,360 --> 00:09:46,580
+the 7800X3D to a negligible margin.
+
+119
+00:09:47,000 --> 00:09:49,520
+Next up, we have The Last of Us Part II Remastered.
+
+120
+00:09:49,520 --> 00:09:56,000
+The medium preset data sees the 7700X3D delivering a highly playable 180 FPS average.
+
+121
+00:09:56,000 --> 00:10:00,120
+But, what's interesting to note here is that Intel's Arrow Lake series takes a notable
+
+122
+00:10:00,120 --> 00:10:05,160
+command in this title. The 250K Plus, for example, beat out the majority of the X3D
+
+123
+00:10:05,160 --> 00:10:12,640
+stack. The 7700X3D performs virtually identical to the 7800X3D and 7600X3D here,
+
+124
+00:10:12,640 --> 00:10:16,580
+demonstrating that cache scaling hits the wall early on.
+
+125
+00:10:16,640 --> 00:10:19,520
+Stepping up to the very high preset reinforces this.
+
+126
+00:10:19,520 --> 00:10:26,340
+The 7700X3D hit an average of 173 FPS, and that perfectly matched the 7600X3D,
+
+127
+00:10:26,560 --> 00:10:31,100
+while trailing the 7800X3D by just a single frame.
+
+128
+00:10:31,600 --> 00:10:36,780
+Next, we have Spider-Man testing with the medium preset allowing the 7700X3D
+
+129
+00:10:36,800 --> 00:10:44,580
+to stretch its legs, achieving a 217 FPS average, which placed it just behind the 7600X3D
+
+130
+00:10:44,960 --> 00:10:48,520
+and slightly ahead of the 270K Plus.
+
+131
+00:10:48,520 --> 00:10:50,880
+Then, we have the ultimate ray tracing data.
+
+132
+00:10:50,880 --> 00:10:55,600
+And here, an interesting phenomenon occurs, where the Intel chips handle the engine's
+
+133
+00:10:55,600 --> 00:11:00,480
+high overhead settings incredibly well, pushing the Core Ultra 7 270K Plus to the top
+
+134
+00:11:00,480 --> 00:11:03,820
+of our chart with 109 FPS.
+
+135
+00:11:03,839 --> 00:11:05,940
+Meanwhile, the 7700X3D
+
+136
+00:11:06,160 --> 00:11:11,600
+delivered 89 FPS on average, placing it right in the middle of the X3D pack.
+
+137
+00:11:11,600 --> 00:11:17,880
+Moving on to Mafia The Old Country with the medium preset, the 7700X3D averaged 130
+
+138
+00:11:17,880 --> 00:11:24,200
+FPS. However, in this title, Intel's Arrow Lake architecture holds a slight performance
+
+139
+00:11:24,200 --> 00:11:30,300
+edge with the 250K Plus and 270K Plus carving out a minor lead over the 7700X3D,
+
+140
+00:11:31,160 --> 00:11:34,500
+which ran practically neck and neck with the 7600X3D.
+
+141
+00:11:35,040 --> 00:11:39,860
+However, it did still hold a massive 20% advantage over the 5800X3D.
+
+142
+00:11:40,800 --> 00:11:45,120
+Then jumping up to the epic preset introduces an intense GPU bottleneck where virtually
+
+143
+00:11:45,120 --> 00:11:47,480
+all modern chips are flattened out.
+
+144
+00:11:47,480 --> 00:11:54,800
+The 7700X3D hit 101 FPS on average, performing identically to that of the 270K plus
+
+145
+00:11:54,800 --> 00:11:58,060
+while sitting just a frame behind the 7800X3D.
+
+146
+00:12:00,040 --> 00:12:05,960
+Switching gears to the racing simulation ACC, we see the massive pool of 3D V-Cache
+
+147
+00:12:05,960 --> 00:12:09,080
+proves to almost be a cheat code for performance.
+
+148
+00:12:09,080 --> 00:12:15,800
+Using the medium preset, the 7700X3D screams ahead with 264 FPS on average, allowing
+
+149
+00:12:15,800 --> 00:12:22,400
+it to decimate Intel's flagship 270K plus by a staggering 25% margin.
+
+150
+00:12:22,400 --> 00:12:25,820
+But of course, it did trail its bigger brother, the 7800X3D,
+
+151
+00:12:25,840 --> 00:12:30,760
+by just under a 10% margin. Then with the epic preset, the story remains much the same.
+
+152
+00:12:30,760 --> 00:12:36,720
+The 7700X3D delivered a superb 216 FPS on average, which allowed it to stay tightly
+
+153
+00:12:36,720 --> 00:12:41,800
+clustered with the rest of these N4 X3D chips while leaving the Intel lineup far behind
+
+154
+00:12:41,800 --> 00:12:43,980
+in the rearview mirror.
+
+155
+00:12:44,160 --> 00:12:50,160
+Now, Borderlands 4 serves as a textbook example of a heavily GPU limited game, even
+
+156
+00:12:50,160 --> 00:12:56,800
+at 1080p. Using an RTX 5090 with the medium preset, this graph is remarkably flat with
+
+157
+00:12:56,800 --> 00:12:58,460
+the 7700X3D
+
+158
+00:12:58,560 --> 00:13:02,420
+averaging 158 FPS to match the 7600X3D
+
+159
+00:13:02,560 --> 00:13:06,380
+while sitting just two FPS behind the 7800X3D.
+
+160
+00:13:07,080 --> 00:13:12,720
+This behavior solidifies entirely with the badass preset, resulting in almost entirely
+
+161
+00:13:12,720 --> 00:13:19,500
+GPU bound data. The 7700X3D delivered 102 FPS on average, matching the 9800X3D,
+
+162
+00:13:19,720 --> 00:13:22,940
+7800X3D, and 7600X3D
+
+163
+00:13:23,200 --> 00:13:25,300
+frame for frame.
+
+164
+00:13:25,720 --> 00:13:27,520
+Finally, we have Arc Raiders.
+
+165
+00:13:27,520 --> 00:13:33,880
+using the medium preset. The 7700X3D manages an average of 234 FPS, handing it a slight
+
+166
+00:13:33,880 --> 00:13:40,320
+edge over the 270K Plus, while the 7800X3D manages a healthy 10% lead.
+
+167
+00:13:40,320 --> 00:13:45,680
+Cranking the game up with the epic preset naturally tightens the margins, but the 7700X3D
+
+168
+00:13:45,680 --> 00:13:51,520
+did remain very strong, pushing 220 FPS on average, which again meant it was 10% slower
+
+169
+00:13:51,520 --> 00:13:56,580
+than the 7800X3D, but faster than the 270K Plus.
+
+170
+00:13:56,840 --> 00:14:03,040
+Okay, so across the 13 games tested, the 7700X3D was found to be 7% slower than the
+
+171
+00:14:03,040 --> 00:14:04,540
+7800X3D
+
+172
+00:14:04,600 --> 00:14:08,700
+on average, making it 15% slower than the 9800X3D.
+
+173
+00:14:09,360 --> 00:14:13,540
+In turn, that made it just 3% faster than the 7600X3D
+
+174
+00:14:13,920 --> 00:14:17,200
+and 6% faster than the 270K Plus.
+
+175
+00:14:17,200 --> 00:14:21,560
+Those margins did shrink with the more GPU-limited maximum quality settings, where it
+
+176
+00:14:21,560 --> 00:14:29,400
+trailed the 7800X3D by just a 4% margin and beat the 270K Plus by a mere 3% margin.
+
+177
+00:14:29,400 --> 00:14:33,680
+Now, taking the average data from the medium quality results, here's a look at the cost
+
+178
+00:14:33,680 --> 00:14:40,000
+per frame data. So, we're just factoring in the current retail price for each processor.
+
+179
+00:14:40,000 --> 00:14:42,320
+Now, there are a few interesting takeaways here.
+
+180
+00:14:42,320 --> 00:14:46,839
+Firstly, if you could just buy the CPU and be gaming, so you didn't require anything
+
+181
+00:14:46,839 --> 00:14:52,320
+else, then the Core Ultra 5 250K Plus would be the part to get if you cared about value.
+
+182
+00:14:52,320 --> 00:14:58,240
+It's almost 30% cheaper per frame than the 7700X3D, while offering considerably stronger
+
+183
+00:14:58,240 --> 00:15:00,339
+productivity performance.
+
+184
+00:15:00,880 --> 00:15:06,320
+But, here's how each CPU stacks up in terms of value when making a platform upgrade.
+
+185
+00:15:06,320 --> 00:15:10,740
+For the AM5 and Arrow Lake processors, we're going with a $170
+
+186
+00:15:10,760 --> 00:15:18,400
+X870 or Z890 motherboard with 16 GB of DDR5 memory for $230 US.
+
+187
+00:15:18,400 --> 00:15:25,000
+The 5800X3D, on the other hand, can be paired with a $100 B550 board and 16 GB of DDR4
+
+188
+00:15:25,000 --> 00:15:32,520
+for $130 US. Tallying all of those numbers up, the 7700X 3D ends up costing 8% more
+
+189
+00:15:32,520 --> 00:15:39,960
+than the 250K plus per frame while matching the value of the 7500X 3D and 270K plus.
+
+190
+00:15:39,960 --> 00:15:45,120
+So, when factoring in the price of a decent motherboard and just 16 GB of DDR5 memory,
+
+191
+00:15:45,120 --> 00:15:52,080
+the 7700X 3D is a great value gaming CPU for $330 US though that does depend on how
+
+192
+00:15:52,080 --> 00:15:55,400
+cheap you can get the 7800X 3D.
+
+193
+00:15:55,400 --> 00:16:00,280
+We also see that the 5800X 3D makes more sense once you factor in the cheaper AM4 motherboards
+
+194
+00:16:00,280 --> 00:16:05,360
+and as I said, a decent B550 board can still be had for $100 while 16 GB of DDR4 costs
+
+195
+00:16:05,360 --> 00:16:10,300
+just $130 US and that takes the total package to $580
+
+196
+00:16:10,760 --> 00:16:15,200
+meaning that in terms of cost per frame, the 5800X 3D ends up being better value than
+
+197
+00:16:15,200 --> 00:16:20,640
+even the 250K plus. But my advice is if you were to invest in one of these dead platforms,
+
+198
+00:16:20,640 --> 00:16:26,160
+I'd recommend the 250K plus package over the 5800X 3D as you're not only getting better
+
+199
+00:16:26,160 --> 00:16:30,240
+gaming performance, but you are getting considerably better productivity performance
+
+200
+00:16:30,240 --> 00:16:32,260
+with newer features.
+
+201
+00:16:32,400 --> 00:16:39,240
+Right, so as expected, the 7700X 3D is around 4 to 7% slower than the 7800X 3D depending
+
+202
+00:16:39,240 --> 00:16:43,520
+on the game and the test conditions, but given that it does clock 10% lower for core
+
+203
+00:16:43,520 --> 00:16:48,056
+heavy workloads, around a 7% reduction for gaming is a pretty safe bet.
+
+204
+00:16:48,056 --> 00:16:53,080
+>> [snorts] >> Now, as a result of the lower core clocks, power usage was slightly reduced
+
+205
+00:16:53,080 --> 00:16:58,520
+and because the same thermal interface material has been used, we saw a 5° reduction
+
+206
+00:16:58,520 --> 00:17:01,220
+in peak operating temperatures.
+
+207
+00:17:01,360 --> 00:17:08,400
+Given that, if the 7700X 3D costs 10% less than the 7800X 3D, then it's worth buying.
+
+208
+00:17:08,400 --> 00:17:13,439
+At current typical retail prices, it will be around 20% cheaper, but we have seen the
+
+209
+00:17:13,439 --> 00:17:20,600
+7800X 3D regularly down around $360 US which would make the 7700X3D just
+
+210
+00:17:20,600 --> 00:17:25,360
+8% cheaper. So, you will have to monitor pricing in your region to see if this new bin
+
+211
+00:17:25,360 --> 00:17:28,020
+version is actually worth buying.
+
+212
+00:17:28,079 --> 00:17:33,440
+For most of this year, the 7800X3D has been priced around $380 US.
+
+213
+00:17:33,440 --> 00:17:37,640
+There have been some drops to $360 US at select retailers.
+
+214
+00:17:37,640 --> 00:17:43,320
+And late last year, just before memory prices got stupid, it dropped as low as $320
+
+215
+00:17:43,320 --> 00:17:45,840
+US, which was an insane deal.
+
+216
+00:17:45,840 --> 00:17:52,520
+So, while the 7700X3D is a good option at $330 US in the current market, it's not super
+
+217
+00:17:52,520 --> 00:17:56,560
+exciting given that we have had better deals within the last year.
+
+218
+00:17:56,560 --> 00:18:00,000
+But, the good news is AMD does often drop pricing pretty quickly.
+
+219
+00:18:00,000 --> 00:18:04,560
+The 9700 GRE, for example, has already been spotted for $500 US.
+
+220
+00:18:04,560 --> 00:18:09,680
+So, I can't imagine it'll be too long before we see the 7700X3D retailing for down around
+
+221
+00:18:09,680 --> 00:18:16,320
+$300, possibly even lower. Of course, spoiling the potential party is DRAM pricing.
+
+222
+00:18:16,320 --> 00:18:21,320
+With no end in sight to that disaster, it is hard to get excited about anything right
+
+223
+00:18:21,320 --> 00:18:26,160
+now, least of all CPUs based on a 3-year-old product.
+
+224
+00:18:26,160 --> 00:18:31,240
+So, that's the 7700X3D. Let me know what you think about it in the comments section
+
+225
+00:18:31,240 --> 00:18:35,640
+below, and I'll be sure to read your comments, and yeah, see what you think about this
+
+226
+00:18:35,640 --> 00:18:39,800
+one. I'm not sure there'll be too many of you that'll be rushing out to buy this because,
+
+227
+00:18:39,800 --> 00:18:44,200
+well, if you're already on AM5, you probably have a similar performing CPU for gaming,
+
+228
+00:18:44,200 --> 00:18:46,920
+which is wouldn't be worth the upgrade from maybe a 7600.
+
+229
+00:18:46,920 --> 00:18:50,920
+But, anyway, let me let me know in the comments, and as I said, I'll read those.
+
+230
+00:18:50,920 --> 00:18:53,320
+In the meantime, you can also like the video.
+
+231
+00:18:53,320 --> 00:18:55,320
+You can subscribe for more content.
+
+232
+00:18:55,320 --> 00:18:57,440
+And we have the join button on Patreon.
+
+233
+00:18:57,440 --> 00:19:00,800
+So, signing up to either one of those will give you access to our exclusive Discord
+
+234
+00:19:00,800 --> 00:19:03,840
+server, monthly live streams, behind-the-scenes content, and Q&A stuff.
+
+235
+00:19:03,840 --> 00:19:06,200
+So, check that out if you're interested.
+
+236
+00:19:06,200 --> 00:19:08,320
+If not, that's perfectly fine.
+
+237
+00:19:08,320 --> 00:19:10,520
+And I would like to thank you for watching this video.
+
+238
+00:19:10,520 --> 00:19:11,600
+I'm your host, [music] Steve.
+
+239
+00:19:11,600 --> 00:19:13,780
+See you again next time.
+
+240
+00:19:18,053 --> 00:19:19,553
+>> [music]
+
+241
+00:19:22,638 --> 00:19:24,138
+[music]
+

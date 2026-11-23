@@ -1,0 +1,808 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,799 --> 00:00:13,040
+welcome back to Harbor unbox today we are testing the ryzen 9 7900 X 3D it was released
+
+3
+00:00:13,040 --> 00:00:18,840
+a little over a year ago now so the timing feels right seriously though this was never
+
+4
+00:00:18,840 --> 00:00:24,320
+a CPU that I was interested in because at $600 us it just didn't make sense just six
+
+5
+00:00:24,320 --> 00:00:29,560
+cores with access to that 3D vcash and we knew this even without reviewing it because
+
+6
+00:00:29,560 --> 00:00:35,960
+well we knew we needed to know about this series with the 7800 x3d and 7950 x3d not
+
+7
+00:00:35,960 --> 00:00:41,960
+only that but AMD also only sampled the 7800 x3d and 7950 x3d they didn't sample this
+
+8
+00:00:41,960 --> 00:00:47,120
+one which meant if we wanted to get the 7900 x3d we were going to have to part with
+
+9
+00:00:47,120 --> 00:00:52,640
+$600 us and as I said we kind of already knew that that was a CPU that at that price
+
+10
+00:00:52,640 --> 00:00:57,160
+just wasn't worth buying so we we didn't buy it and also at the time there was just
+
+11
+00:00:57,160 --> 00:01:02,680
+more interesting products to cover but anyway it's a year on now and we're finally looking
+
+12
+00:01:02,680 --> 00:01:07,400
+at it but before we do today's sponsor spot is brought to you by thermal take and their
+
+13
+00:01:07,400 --> 00:01:13,600
+CT e600 midtower case as part of their centralized thermal efficiency series it features
+
+14
+00:01:13,600 --> 00:01:17,960
+a dual chamber design making it big on the inside with loads of room for not just building
+
+15
+00:01:17,960 --> 00:01:24,439
+a new pc but also managing all the cables with ease the CTE e600 includes a PCI 4.0
+
+16
+00:01:24,439 --> 00:01:29,320
+Riser cable and floating GPU bracket for vertical GPU mounting and can support up to
+
+17
+00:01:29,320 --> 00:01:36,479
+40 18 120 mm fans or 12 140 mm fans and despite the unique design uses high quality
+
+18
+00:01:36,479 --> 00:01:41,200
+materials including tool-free perforated mesh and tempered glass there's also room for
+
+19
+00:01:41,200 --> 00:01:47,520
+up to a 420 mm Radiator in the front rear bottom and all back tray allowing for plenty
+
+20
+00:01:47,520 --> 00:01:53,020
+of customization and cooling so for more information please check the link in the video
+
+21
+00:01:53,119 --> 00:01:58,000
+description okay so as I've made pretty clear at this point $600 us that thing's just
+
+22
+00:01:58,000 --> 00:02:04,240
+not worth buying you were better off going with the 7950 X 3D for $700 us it was a mere
+
+23
+00:02:04,240 --> 00:02:10,080
+177% price increase it landed a 33% more Cs and more crucially for gaming you got the
+
+24
+00:02:10,080 --> 00:02:17,280
+two extra 3D vcash enabled cores like what you get with the 7800x 3D alternatively
+
+25
+00:02:17,280 --> 00:02:24,000
+you can get the 7800x 3D that was available upon launch for $450 us so Not only was
+
+26
+00:02:24,000 --> 00:02:28,760
+it a lot cheaper than this thing but it was guaranteed to deliver better gaming performance
+
+27
+00:02:28,760 --> 00:02:35,920
+as it packed 8 3D vcash enabled cores all in the one CCD whereas the 7900 X 3D
+
+28
+00:02:35,920 --> 00:02:41,560
+was limited just six cores uh with the 3dv cache in the primary CCD whereas the secondary
+
+29
+00:02:41,560 --> 00:02:46,280
+six core CCD didn't have the 3D V cache so there was scheduling issues there all kinds
+
+30
+00:02:46,280 --> 00:02:51,680
+of problems that would compromise performance or could so that was that really well
+
+31
+00:02:51,680 --> 00:02:57,200
+until the pricing changed of course and changed it has in a rather big way the 7800
+
+32
+00:02:57,200 --> 00:03:04,360
+X 3D can now be had for as little as $370 us and the 7950 x3d $580
+
+33
+00:03:04,360 --> 00:03:09,760
+which is near enough to a 20% discount for both parts but those aren't the biggest discounts
+
+34
+00:03:09,760 --> 00:03:17,000
+the 7900 X 3D has seen 35% slashed off its price dropping to just $390
+
+35
+00:03:17,000 --> 00:03:24,040
+us making it a mere $20 more than the 7800 x3d but it packs an additional four cores
+
+36
+00:03:24,040 --> 00:03:30,080
+and this pricing adjustment has caused many of you to pause and consider the 7900 x3d
+
+37
+00:03:30,080 --> 00:03:33,680
+the only problem being there's very little Benchmark data online as this part never
+
+38
+00:03:33,680 --> 00:03:39,280
+had a review program so I finally went out and got one and then threw our battery of
+
+39
+00:03:39,280 --> 00:03:45,599
+gaming benchmarks at it to see how it compares to not just the 7950 x3d and 7800 x3d
+
+40
+00:03:45,599 --> 00:03:51,599
+but also the rest of the ryzen 7000 series for testing we're using the gigabyte x670
+
+41
+00:03:51,599 --> 00:03:56,959
+orus Master motherboard running the latest F22 bios and for the memory we have a 32
+
+42
+00:03:56,959 --> 00:04:04,000
+GB ddr5 6000 cl30 hit then for the GPU we're of course using the GeForce RTX 490
+
+43
+00:04:04,000 --> 00:04:08,200
+as it's our best tool for measuring the gaming performance of CPUs and this means we'll
+
+44
+00:04:08,200 --> 00:04:12,920
+also be testing at 1080p if you don't understand why reviewers test this way and you'd
+
+45
+00:04:12,920 --> 00:04:16,840
+like to learn more then we do have a video in the description that you can check out
+
+46
+00:04:16,840 --> 00:04:21,280
+rather than waste time explaining all the benchmarking Basics here okay let's get in
+
+47
+00:04:21,280 --> 00:04:27,880
+the data first up is Boulders Gate 3 and this has been a great title for the x3d chips
+
+48
+00:04:27,880 --> 00:04:34,560
+the 7800 x3d for example was 52% faster than the 7700x and that's obviously a very big
+
+49
+00:04:34,560 --> 00:04:40,320
+margin however whereas the non-3d vcash parts are all quite similar in terms of performance
+
+50
+00:04:40,320 --> 00:04:47,720
+the faster x3d variants see more variance in the results the 7800 x3d and 7950 x3d delivered
+
+51
+00:04:47,720 --> 00:04:54,800
+similar performance but the 7900 x3d was slightly slower trailing by a 7% margin and
+
+52
+00:04:54,800 --> 00:05:00,360
+this is because there's less 3D vcash enabled cores just six rather than eight and the
+
+53
+00:05:00,360 --> 00:05:07,440
+game is scheduled to only run on the 3D vcash enabled cores so the CCD with the 3D vcash
+
+54
+00:05:07,440 --> 00:05:13,600
+out of Interest though I did disable the non-3d vcash CCD on the 7900 X 3D creating
+
+55
+00:05:13,600 --> 00:05:20,319
+what would be a 7600 x3d if such a part existed and doing so further reduce the performance
+
+56
+00:05:20,319 --> 00:05:26,800
+as presumably the second CCD was being used to handle background tasks or really anything
+
+57
+00:05:26,800 --> 00:05:34,199
+not relating to Boulders Gate 3 even so the 7600 x3d if it existed would be almost 30%
+
+58
+00:05:34,199 --> 00:05:41,039
+faster than a 7950 X in this example moving on to cyberpunk 2077 Phantom Liberty we
+
+59
+00:05:41,039 --> 00:05:45,680
+start to see some examples of why it's hard to predict the performance of these processors
+
+60
+00:05:45,680 --> 00:05:52,440
+the Dual CC design of the 7950 x3d costs it some performance here as the 7800 x3d is
+
+61
+00:05:52,440 --> 00:05:59,199
+up to 6% faster but reducing the 3D vcash core count to six further reduces performance
+
+62
+00:05:59,199 --> 00:06:07,620
+here as the 7900 x3d was good for 171 FPS making it 12% slower than the 7800
+
+63
+00:06:07,639 --> 00:06:13,599
+x3d then if we again disable the second CCD on the 7950 x3d again effectively making
+
+64
+00:06:13,599 --> 00:06:19,280
+what would be a 7600 x3d performance actually improves by 6% as we're no longer paying
+
+65
+00:06:19,280 --> 00:06:24,840
+a penalty for the cross CCD communication as those additional slower cores aren't useful
+
+66
+00:06:24,840 --> 00:06:29,840
+in this example still it's a bit all over the place but essentially for maximum performance
+
+67
+00:06:29,840 --> 00:06:35,880
+you want eight 3D vcash enabled cores and with scheduling not being perfect here ideally
+
+68
+00:06:35,880 --> 00:06:42,039
+you want just a single core complex di next up we have Hogwarts Legacy and performance
+
+69
+00:06:42,039 --> 00:06:46,720
+here does improve with additional cores not significantly so but we are seeing better
+
+70
+00:06:46,720 --> 00:06:54,120
+performance with the 7900 x3d and 7950 x3d over the 7800 x3d for example and the simulated
+
+71
+00:06:54,120 --> 00:07:00,160
+7600 x3d is slower again we also saw similar performance Trends with the non 3D vcash
+
+72
+00:07:00,160 --> 00:07:07,440
+models the 7900x 3D was 4% faster than the 7800x 3D in this example so not a massive
+
+73
+00:07:07,440 --> 00:07:13,199
+margin but this is the first example we have seen where the 12 core part is faster for
+
+74
+00:07:13,199 --> 00:07:18,440
+gaming the Star Wars Jedi Survivor results are interesting as here the 7800x 3D and
+
+75
+00:07:18,440 --> 00:07:24,680
+7950 x3d delivered similar performance the 7950 x3d was just 3% faster when comparing
+
+76
+00:07:24,680 --> 00:07:30,840
+the average frame rate however the 7800 x30 was still 11% faster than than the 179900
+
+77
+00:07:30,840 --> 00:07:37,280
+x3d as here we see that the game does benefit from having eight 3D vcash enabled cores
+
+78
+00:07:37,280 --> 00:07:43,840
+this performance deficit wasn't as pronounced with the slower non-3d vcash CPUs now
+
+79
+00:07:43,840 --> 00:07:48,919
+ACC is a game that doesn't utilize core heavy CPUs that well but it does benefit from
+
+80
+00:07:48,919 --> 00:07:55,080
+improved cach performance and we see that here with the x3d chips again the 7800x 3D
+
+81
+00:07:55,080 --> 00:08:02,080
+and 7950 x3d are very similar in terms of performance and while the 7900 x3d isn't far
+
+82
+00:08:02,080 --> 00:08:07,879
+off the mark it did slip a little bit coming in 4% slower than the 7800 x3d so not a
+
+83
+00:08:07,879 --> 00:08:12,479
+big deal there but just a little bit slower interestingly though if we do disable the
+
+84
+00:08:12,479 --> 00:08:18,879
+second CCD on the 7900 x3d again creating a 7600 x3d if there was such a thing performance
+
+85
+00:08:18,879 --> 00:08:24,800
+does fall away further and that's not something I expected to see in this example Spider-Man
+
+86
+00:08:24,800 --> 00:08:29,919
+remastered sees little in the way of a performance benefit with the x3d chips we are
+
+87
+00:08:29,919 --> 00:08:34,680
+using rate tracing here which does limit the performance of the RTX 490 but we are still
+
+88
+00:08:34,680 --> 00:08:41,760
+typically looking at over 150 FPS the 7900 x3d is comparable to the 7800 x3d
+
+89
+00:08:41,760 --> 00:08:47,600
+and 7950 x3d and we see when're disabling the second non 3D vcash enabled CCD that the
+
+90
+00:08:47,600 --> 00:08:52,339
+performance does decline in this example particularly so for the 1%
+
+91
+00:08:52,640 --> 00:08:57,720
+lows now this is a bit of an odd one that caused me more than a few headaches resulting
+
+92
+00:08:57,720 --> 00:09:03,720
+in multiple clean Windows installation in an effort to fix the 7900 X 3D's performance
+
+93
+00:09:03,720 --> 00:09:09,440
+testing with a plague tail requium saw the 7900 x3d massively underperforming to the
+
+94
+00:09:09,440 --> 00:09:15,040
+degree that doesn't really make sense for a few reasons firstly duel ccds don't appear
+
+95
+00:09:15,040 --> 00:09:20,800
+to be an issue here is the 7950 x3d was able to match the 7800 x3d but also having just
+
+96
+00:09:20,800 --> 00:09:25,720
+six cores with access to the 3D vcash doesn't appear to be an issue as disabling the
+
+97
+00:09:25,720 --> 00:09:30,680
+second CCD on the 17900 x3d resulted in pretty great performance with the simulated
+
+98
+00:09:30,680 --> 00:09:37,920
+7600 x3d But it gets even more confusing as we do see similar margins with the non
+
+99
+00:09:37,920 --> 00:09:44,720
+3D vcash parts and in particular the 7900x is weaker than you'd expect trailing even
+
+100
+00:09:44,720 --> 00:09:51,640
+the 7600 X though this time the 7700x was faster than the 7950 X so that does appear
+
+101
+00:09:51,640 --> 00:09:57,640
+to be a dual CCD issue but as for why the 12 core parts are so slow this has to be some
+
+102
+00:09:57,640 --> 00:10:02,120
+sort of scheduling issue with this particular particular title The Assassin's Creed
+
+103
+00:10:02,120 --> 00:10:06,959
+Mirage results on the other hand are pretty easy to explain with the x3d parts it's
+
+104
+00:10:06,959 --> 00:10:11,640
+quite clear that having eight cores with access to the larger L3 buffer results in around
+
+105
+00:10:11,640 --> 00:10:17,519
+a 10% performance boost then without the 3D V cache all zen4 parts cap out at around
+
+106
+00:10:17,519 --> 00:10:24,260
+175 to 176 FPS regardless of the core count or
+
+107
+00:10:24,440 --> 00:10:28,600
+configuration and it's a similar story when testing with Watchdog Legion again having
+
+108
+00:10:28,600 --> 00:10:33,959
+an additional two cores with access to the larger 3D vcash boost performance by around
+
+109
+00:10:33,959 --> 00:10:39,760
+15% so if you're going to purchase an x3d processor for maximum gaming performance you
+
+110
+00:10:39,760 --> 00:10:46,720
+ideally want to do so with a model packing eight cores per CCD Hitman 3 has more interesting
+
+111
+00:10:46,720 --> 00:10:51,399
+results for us firstly this game doesn't benefit significantly from the additional L3
+
+112
+00:10:51,399 --> 00:10:57,060
+cache the 7800 x3d for example is just 10% faster than the standard
+
+113
+00:10:57,079 --> 00:11:03,680
+7700x then we see that the game run at around 230 FPS with six zen4 cores and around
+
+114
+00:11:03,680 --> 00:11:10,959
+240 FPS with eight cores or 260 FPS if you add in the 3D vcash however
+
+115
+00:11:10,959 --> 00:11:16,839
+with just six 3D vcash enabled cores performance is capped at 245 FPS and then if you
+
+116
+00:11:16,839 --> 00:11:22,279
+add in some scheduling issues into the mix as is the case with the 7900 x3d performance
+
+117
+00:11:22,279 --> 00:11:27,120
+drops to what we see with the standard 7600 X so the results are a bit all over the
+
+118
+00:11:27,120 --> 00:11:32,040
+place here the Counter-Strike two results are also quite strange mostly because there
+
+119
+00:11:32,040 --> 00:11:37,360
+is a noticeable performance uplift from the single CCD models such as the 7600 X and
+
+120
+00:11:37,360 --> 00:11:44,519
+7700x to the Dual CCD models in the 7900x and 750x it would seem as though scheduling
+
+121
+00:11:44,519 --> 00:11:49,680
+is working really well here the game is running on one CCD while background tasks are
+
+122
+00:11:49,680 --> 00:11:54,920
+all taken care of by the second it's a bit like how APO enhances Intel's p and E core
+
+123
+00:11:54,920 --> 00:12:00,519
+design and we see a similar effect with the x3d parts though here the simulated 7600
+
+124
+00:12:00,519 --> 00:12:06,519
+x3d is a bit slower than the 7800 x3d as the 8 core enabled 3D vcash part is able to
+
+125
+00:12:06,519 --> 00:12:13,680
+reach New Heights though the 7900 X3 is still faster again if only by a small margin
+
+126
+00:12:13,680 --> 00:12:18,040
+finally we have Call of Duty Modern Warfare 3 and these results are probably the most
+
+127
+00:12:18,040 --> 00:12:22,480
+straightforward to explain in short the game benefits from having more CES with the
+
+128
+00:12:22,480 --> 00:12:28,240
+duel CCD design and I believe this is down to scheduling working well again the game
+
+129
+00:12:28,240 --> 00:12:33,639
+runs in one SE CD with everything else taken care of by the other giving the 12 and
+
+130
+00:12:33,639 --> 00:12:39,920
+16 core Parts an advantage whether that be with or without 3D vcash in short the 7900
+
+131
+00:12:39,920 --> 00:12:45,920
+x3d does well here delivering a small 4% boost over the 7800 x3d though it was just
+
+132
+00:12:45,920 --> 00:12:48,820
+5% faster than the standard
+
+133
+00:12:49,399 --> 00:12:55,279
+7900x now here's a look at the 12 game average and the results look pretty much as expected
+
+134
+00:12:55,279 --> 00:13:00,440
+the 3D vcash really helps to accelerate gaming performance and it works best when eight
+
+135
+00:13:00,440 --> 00:13:08,240
+cores can access the larger L3 buffer as is the case for the 7800 x30 and 7950 x3d
+
+136
+00:13:08,240 --> 00:13:12,440
+the 7900 x3d on the other hand it isn't nearly as good when it comes to Peak gaming
+
+137
+00:13:12,440 --> 00:13:18,079
+performance despite performance overall still being very good after all the 7800 x3d
+
+138
+00:13:18,079 --> 00:13:24,040
+and 7150 x3d were only around 7% faster on average though they do look much more impressive
+
+139
+00:13:24,040 --> 00:13:31,680
+when compared to the non 3D models for example the 7800 x3d was 24% faster than the
+
+140
+00:13:31,680 --> 00:13:39,120
+7700x while the 7900x 3 was 177% faster than the 7900x so still an impressive
+
+141
+00:13:39,120 --> 00:13:44,639
+uplift but not as significant as you might have expected so there you have it the results
+
+142
+00:13:44,639 --> 00:13:49,920
+overall aren't terribly surprising it makes sense that the 7900 x3d isn't nearly as
+
+143
+00:13:49,920 --> 00:13:57,199
+potent as the 7800 x3d or 7950 x3d for gaming also my sincere apologies
+
+144
+00:13:57,199 --> 00:14:01,880
+for the amount of times you've heard me say x3d in this video I did try to keep that
+
+145
+00:14:01,880 --> 00:14:07,600
+to a minimum but yeah pretty tricky for this sort of content anyway with just six cores
+
+146
+00:14:07,600 --> 00:14:13,120
+enabled or six cores able to access the 3D vcash the performance overall you know it
+
+147
+00:14:13,120 --> 00:14:17,800
+was still excellent but there's certainly a performance penalty to pay there and while
+
+148
+00:14:17,800 --> 00:14:24,680
+not massive for those of you primarily gaming the 7800 X 3D does make more sense frankly
+
+149
+00:14:24,680 --> 00:14:30,440
+I've never been that Keen on the 7950 X 3D really both CC should have been armed with
+
+150
+00:14:30,440 --> 00:14:36,320
+3D vcash that would have been a killer product but even so it can still be every bit
+
+151
+00:14:36,320 --> 00:14:41,360
+as fast as the 7800 x3d for gaming though in some instances you might have to tackle
+
+152
+00:14:41,360 --> 00:14:47,440
+the scheduling issues manually with a program such as process lasso the 7900 x3d still
+
+153
+00:14:47,440 --> 00:14:52,759
+has the same scheduling issues as the 7950 x3d at least in some games with the added
+
+154
+00:14:52,759 --> 00:14:58,199
+bonus of the six core penalty so again while performance overall is excellent It's Not
+
+155
+00:14:58,199 --> 00:15:03,399
+Without its quirks the Dual CCD x3d chips were always a bit odd with just one of the
+
+156
+00:15:03,399 --> 00:15:08,880
+ccds featuring the 3D vcash and typically speaking the larger L3 cache is most useful
+
+157
+00:15:08,880 --> 00:15:13,759
+for improving CPU limited gaming though I'm sure there are application workloads out
+
+158
+00:15:13,759 --> 00:15:18,680
+there that also benefit from more L3 cache we just haven't come across them and admittedly
+
+159
+00:15:18,680 --> 00:15:23,199
+productivity testing isn't really the focus of what we do here at Harbor unboxed the
+
+160
+00:15:23,199 --> 00:15:29,160
+point is though the most optimal zen4 processor for gaming is the 7800 X 3D it ensures
+
+161
+00:15:29,160 --> 00:15:34,519
+maximum performance in all games at least relative to other zen4 processors there are
+
+162
+00:15:34,519 --> 00:15:39,800
+certainly examples where the 12 and 16 core models are faster but with a heavy Reliance
+
+163
+00:15:39,800 --> 00:15:45,120
+on AMD software scheduling the results end up being a bit all over the place and this
+
+164
+00:15:45,120 --> 00:15:51,639
+makes the 7950 x3d and 7900 x3d Niche products in my opinion is they really only make
+
+165
+00:15:51,639 --> 00:15:55,699
+sense for people who are serious about gaming on their productivity
+
+166
+00:15:55,759 --> 00:16:02,839
+workstations that said with the 7900 X 3D priced at just $390 right now
+
+167
+00:16:02,839 --> 00:16:09,240
+it's the exact same price as the 7900x so you obviously wouldn't buy the non-3d version
+
+168
+00:16:09,240 --> 00:16:16,000
+moreover the 7950 X costs $550 right now and that's a 40% price hike for a 33% increase
+
+169
+00:16:16,000 --> 00:16:23,279
+in core count and then if you want the 7950 x3d it's almost 50% more than the 7900
+
+170
+00:16:23,279 --> 00:16:30,319
+x3d so while I would normally recommend you avoid the 7900 X 3D it's a seriously interesting
+
+171
+00:16:30,319 --> 00:16:37,480
+part at $390 but even so I'm not exactly sure who I'd recommend buy it if your focus
+
+172
+00:16:37,480 --> 00:16:43,759
+is gaming then the 7800 x3d is not only faster but also slightly cheaper so for gaming
+
+173
+00:16:43,759 --> 00:16:48,720
+just get that it's a simpler solution that ensures maximum game performance as you avoid
+
+174
+00:16:48,720 --> 00:16:54,360
+the Dual CCD scheduling headaches the 700 x 3D makes the most sense in my opinion as
+
+175
+00:16:54,360 --> 00:16:59,860
+a productivity processor so works best for productivity application
+
+176
+00:17:00,000 --> 00:17:04,959
+but then in that instance you are less likely to benefit from the 3D vcash it seems
+
+177
+00:17:04,959 --> 00:17:09,760
+to mostly enhance gaming performance not universally but that's where it seems to be
+
+178
+00:17:09,760 --> 00:17:17,280
+of most benefit but then the standard 7900x it's priced at $390 as well so
+
+179
+00:17:17,280 --> 00:17:21,919
+if you're looking at a 12 core part a zen4 part for productivity purposes you might
+
+180
+00:17:21,919 --> 00:17:26,319
+as well just get that big L3 cache because essentially you're getting it for free as
+
+181
+00:17:26,319 --> 00:17:32,880
+the 700x 3D and 700x cost the same am out so yeah in that situation why not it really
+
+182
+00:17:32,880 --> 00:17:40,240
+is amd's best value Zen 4 based productivity CPU right now and well that's that so
+
+183
+00:17:40,240 --> 00:17:45,440
+bit of a niche product uh again can't really recommend it for gaming because there are
+
+184
+00:17:45,440 --> 00:17:51,679
+better solutions for gaming such as the 7800 X 3D and if you want to game and do productivity
+
+185
+00:17:51,679 --> 00:17:57,480
+then yeah probably worth paying the premium for the 7950 X 3D depending on you know
+
+186
+00:17:57,480 --> 00:18:02,360
+if time is money and all that on the productivity side anyway bit of a bit of an odd
+
+187
+00:18:02,360 --> 00:18:06,240
+tough recommendation on this one but of course let me know what you guys think about
+
+188
+00:18:06,240 --> 00:18:12,039
+the 7900 x3d at its new $390 us price point I mean it's not an official price point
+
+189
+00:18:12,039 --> 00:18:15,760
+it certainly could go back up but it is currently at that price and has been for a little
+
+190
+00:18:15,760 --> 00:18:21,720
+while now uh and it's one of the more discounted Zen 4 processors so yeah let me know
+
+191
+00:18:21,720 --> 00:18:27,000
+what you think very keen to get your feedback and is it something you were considering
+
+192
+00:18:27,000 --> 00:18:32,400
+are you still considering it do these results change your opinion about it in any way
+
+193
+00:18:32,400 --> 00:18:36,679
+let me know I'll read uh but yeah that's going to do it for this one float plane patreon
+
+194
+00:18:36,679 --> 00:18:40,120
+if you want to get more harun box goodness you can sign up to either one of those you
+
+195
+00:18:40,120 --> 00:18:43,520
+get access to our monthly live stream Tim and I get together and answer your questions
+
+196
+00:18:43,520 --> 00:18:47,240
+live and talk about whatever interesting things have been happening throughout the month
+
+197
+00:18:47,240 --> 00:18:53,000
+we do behind the scenes content q&as and we have an awesome Discord server great community
+
+198
+00:18:53,000 --> 00:18:58,159
+over there if you want to talk Tech and well basically anything else uh yeah that's
+
+199
+00:18:58,159 --> 00:19:01,700
+going to do it I'm your host Dave see you next
+
+200
+00:19:03,740 --> 00:19:05,240
+[Music]
+
+201
+00:19:15,700 --> 00:19:17,200
+[Music]
+
+202
+00:19:21,080 --> 00:19:22,580
+time
+

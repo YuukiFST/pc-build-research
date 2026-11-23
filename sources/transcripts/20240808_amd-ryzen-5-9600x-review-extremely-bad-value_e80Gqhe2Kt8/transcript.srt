@@ -1,0 +1,552 @@
+1
+00:00:00,540 --> 00:00:02,040
+[Music]
+
+2
+00:00:05,879 --> 00:00:10,639
+having now reviewed the ryzen 7 9700x and being utterly disappointed with the results
+
+3
+00:00:10,639 --> 00:00:17,520
+it's time to see if somehow the ryzon 59600 is any better it's pretty hard to imagine
+
+4
+00:00:17,520 --> 00:00:23,039
+this one's going to go a different way but the 9700x situation was so bad that I'm going
+
+5
+00:00:23,039 --> 00:00:28,080
+to let myself be delusional for a brief period just so I can maybe feel excited about
+
+6
+00:00:28,080 --> 00:00:33,920
+new pc Harware again it's been a long time guys given I can only be positive about a
+
+7
+00:00:33,920 --> 00:00:38,079
+dumpster fire for so long let's quickly go over the specifications and then we'll get
+
+8
+00:00:38,079 --> 00:00:44,920
+into The Benchmark data the 9600 X like the 7600 X is a 6 core 12 thread processor it
+
+9
+00:00:44,920 --> 00:00:51,520
+can clock up to 5.4 GHz which is 100 MHz higher than the 7600 X but it still has a 32
+
+10
+00:00:51,520 --> 00:00:57,160
+MB L3 cache and really the only major differences here will be seen at an architectural
+
+11
+00:00:57,160 --> 00:01:02,320
+level but today we're not interested in architect Cal deep Dives the time for that has
+
+12
+00:01:02,320 --> 00:01:09,320
+passed we now want to know what the 9600 X has to offer amd's priced it at $280 us which
+
+13
+00:01:09,320 --> 00:01:16,479
+is a 40% premium over the current asking price of the 7600 X So based on that it's
+
+14
+00:01:16,479 --> 00:01:21,360
+hard to imagine this is going to work out well in terms of value and at the current
+
+15
+00:01:21,360 --> 00:01:27,479
+price the 9600 X could very easily be dead on arrival so let's get into the benchmarks
+
+16
+00:01:27,479 --> 00:01:34,200
+to find out actually before we do I'd just like to note a mistake in my 9700 X review
+
+17
+00:01:34,200 --> 00:01:40,640
+the cinebench 2024 power graph had the 9700x consuming roughly 20 WS more than it should
+
+18
+00:01:40,640 --> 00:01:44,399
+now this doesn't change much it certainly doesn't change our thoughts about the 9700
+
+19
+00:01:44,399 --> 00:01:50,759
+X but it's important to get this data right so here is the correct data now I will say
+
+20
+00:01:50,759 --> 00:01:55,960
+it's been quite surprising to see how many AMD fans and even a lot of the reviewers
+
+21
+00:01:55,960 --> 00:01:59,939
+gushing over the apparent power efficiency of the 9700x
+
+22
+00:01:59,960 --> 00:02:05,880
+when compared to the 7700x the problem with that though is the 7700x was never an efficient
+
+23
+00:02:05,880 --> 00:02:11,959
+part to begin with it ran well outside of Zen 4's efficiency window and to address this
+
+24
+00:02:11,959 --> 00:02:18,920
+AMD released the ryzen 77700 so the nonex version which we much preferred as the performance
+
+25
+00:02:18,920 --> 00:02:25,680
+was similar but Power efficiency was much improved so if you compare the 9700x with
+
+26
+00:02:25,680 --> 00:02:33,360
+the 7700 non X so both the 65 Parts the 9700x is 7%
+
+27
+00:02:33,360 --> 00:02:40,640
+faster while using the same level of power so that's it guys zen5 is about 7% more
+
+28
+00:02:40,640 --> 00:02:46,640
+power efficient than Zen 4 it's an improvement for sure but it's a fairly small one
+
+29
+00:02:46,640 --> 00:02:52,720
+and it doesn't come anywhere near justifying the current price premium for Zen 5 and
+
+30
+00:02:52,720 --> 00:02:57,400
+of course the gaming performance is still extremely underwhelming there's simply no
+
+31
+00:02:57,400 --> 00:03:02,920
+getting around that fact here's a quick look at how the 9600 X behaved in cinebench
+
+32
+00:03:02,920 --> 00:03:08,239
+under an all core workload it's a standard clock frequency of 5.1 GHz with a peak operating
+
+33
+00:03:08,239 --> 00:03:15,120
+temperature of 67° and then under a single core load hit the advertised 5.4 GHz now
+
+34
+00:03:15,120 --> 00:03:20,400
+running the cinebench multicore test we see that the new 9600 X is 7% faster than the
+
+35
+00:03:20,400 --> 00:03:26,080
+7600 X so not a massive uplift but it is a lot better than the 2% we saw from the 9700x
+
+36
+00:03:26,080 --> 00:03:31,080
+over the 7700x the only other issue here being that much older Parts such as the core
+
+37
+00:03:31,080 --> 00:03:37,879
+i52 600k are still faster now the big gain for ryzon 5 processors can be seen when measuring
+
+38
+00:03:37,879 --> 00:03:44,439
+single core performance in cinebench here the 9600 X is 10% faster than the 7600 X which
+
+39
+00:03:44,439 --> 00:03:49,920
+is great but sadly as we found with the 9700 X this didn't seem to help with gaming
+
+40
+00:03:49,920 --> 00:03:54,400
+performance and of course we will look at that in a moment before we do though we'll
+
+41
+00:03:54,400 --> 00:03:58,239
+take a quick look at total system consumption from the cinebench multicore test and
+
+42
+00:03:58,239 --> 00:04:05,640
+we see the 9600 X also reduced power usage by 7% so it was 7% faster while using 7%
+
+43
+00:04:05,640 --> 00:04:11,360
+less energy and that's pretty good but what isn't good is the szip file manager performance
+
+44
+00:04:11,360 --> 00:04:18,320
+here the 9600 X is slightly slower than the 7600 X so going backwards seems less than
+
+45
+00:04:18,320 --> 00:04:22,960
+ideal and it's the same story when measuring the decompression performance the 9600
+
+46
+00:04:22,960 --> 00:04:30,199
+X is 4% slower than the 7600 X so again that's not good performance in the blender
+
+47
+00:04:30,199 --> 00:04:36,360
+open data Benchmark moves forward which is a positive sign though only by a 5% margin
+
+48
+00:04:36,360 --> 00:04:41,440
+the small performance uplift was only enough to just see the 9600 X roughly match the
+
+49
+00:04:41,440 --> 00:04:47,759
+12600 K the corona 10 Benchmark results are really surprising because here the 9600
+
+50
+00:04:47,759 --> 00:04:54,479
+X is 16% faster than the 7600 X that's a big performance uplift and it put the 9600
+
+51
+00:04:54,479 --> 00:05:01,120
+X ahead of the 12600 K though it was still miles behind the 14600 k still great gains
+
+52
+00:05:01,120 --> 00:05:07,240
+here and I hope we see more of it looking at the Photoshop results we find a mild 6%
+
+53
+00:05:07,240 --> 00:05:12,479
+uplift for the 9600 X over The 7600 X which was enough to deliver one of the best results
+
+54
+00:05:12,479 --> 00:05:18,160
+of any desktop processor so a good result overall but a pretty weak performance uplift
+
+55
+00:05:18,160 --> 00:05:23,800
+when compared to the part it's meant to be replacing the gains in premere Pro are even
+
+56
+00:05:23,800 --> 00:05:30,520
+worse here the 9600 X is offering just a 1% improvement over the 7600 X so you're getting
+
+57
+00:05:30,520 --> 00:05:35,020
+basically the same performance meaning there's really nothing to see
+
+58
+00:05:35,080 --> 00:05:42,639
+here and sadly it looks like the 9600 X has very little to offer over the 7600 X
+
+59
+00:05:42,639 --> 00:05:47,800
+when it comes to gaming just a 4% Improvement is seen when testing with Boulders Gate
+
+60
+00:05:47,800 --> 00:05:52,479
+3 now in the last of part one we're actually seeing a 4% performance regression with
+
+61
+00:05:52,479 --> 00:05:59,720
+the 9600 X dropping from 168 FPS produced by the 7600 X to just 162 FPS
+
+62
+00:05:59,720 --> 00:06:07,440
+yes so that's very bad the 9600 X was also slower than the 7600 X in our cyberpunk 2077
+
+63
+00:06:07,440 --> 00:06:13,880
+test trailing by a 2% margin so another very poor result there also as observed in The
+
+64
+00:06:13,880 --> 00:06:19,520
+Last of Us Part One the 1% lows are much weaker than expected with the 9600 X down by
+
+65
+00:06:19,520 --> 00:06:26,360
+a 7% margin when compared to the 7600 X shockingly the 9600 X is also slower than the
+
+66
+00:06:26,360 --> 00:06:32,639
+7600 X in Hogwarts Legacy Down 2 FPS here which as a 2% reduction so really bad gaming
+
+67
+00:06:32,639 --> 00:06:39,280
+results so far ACC was a good title for the 9700x and the same is also true of the 9600
+
+68
+00:06:39,280 --> 00:06:45,319
+X the zen5 architecture works really well in this example and here the 9600 X was 19%
+
+69
+00:06:45,319 --> 00:06:50,160
+faster than the 7600 X so a massive performance uplift I just wish this was more of
+
+70
+00:06:50,160 --> 00:06:57,319
+the norm and less of an extreme outlier the 9600 X was faster than the 7600 X in Spider-Man
+
+71
+00:06:57,319 --> 00:07:03,520
+remastered though only by a 3 % margin so not exactly anything to get excited about
+
+72
+00:07:03,520 --> 00:07:08,639
+and it's the same story in home World 3 here the 9600 X is offering a mere 3% improvement
+
+73
+00:07:08,639 --> 00:07:15,639
+over the 7600 X that's it a plague tail requium shows the typical 3% uplift for us this
+
+74
+00:07:15,639 --> 00:07:23,400
+saw the 9600 X through put 149 FPS whereas the 7600 X was limited to 145 FPS so
+
+75
+00:07:23,400 --> 00:07:29,720
+yeah another very small difference there now the 9700 X was 10% faster than the 7700
+
+76
+00:07:29,720 --> 00:07:35,479
+X in our counter- strike 2 Benchmark but despite that the 9600 X is just 2% faster than
+
+77
+00:07:35,479 --> 00:07:42,479
+the 7600 X so I'm not sure why the 9600 X isn't providing similar gains to the 9700x
+
+78
+00:07:42,479 --> 00:07:49,560
+here as I expected it would so I guess more disappointing results speaking of disappointing
+
+79
+00:07:49,560 --> 00:07:54,800
+we have another game in Starfield where the 9600 X is slightly slower than the 7600
+
+80
+00:07:54,800 --> 00:07:59,620
+X just a single frame slower but obviously that is a disappointing result
+
+81
+00:08:00,120 --> 00:08:04,039
+Horizon forbidden West provides us with another example where the 9600 X manages to
+
+82
+00:08:04,039 --> 00:08:09,919
+be slower than the 7600 X this time reducing performance by a 3% margin and then we
+
+83
+00:08:09,919 --> 00:08:14,960
+see we're looking at identical performance in Hitman 3 between the 9600 X and 7600 X
+
+84
+00:08:14,960 --> 00:08:20,479
+which is what we saw with the8 core models then finally we have Watchdog Legion and
+
+85
+00:08:20,479 --> 00:08:26,599
+here the 9600 X is a mere 1% faster than the 7600 X so performance overall is basically
+
+86
+00:08:26,599 --> 00:08:32,560
+identical no improvement now here's a look at the 13 game average and boy are these
+
+87
+00:08:32,560 --> 00:08:39,719
+results depressing the new zen5 9600 X is and wait for it 1% faster than
+
+88
+00:08:39,719 --> 00:08:46,360
+the 7600 X across the 13 games we test with this is an embarrassing result for AMD and
+
+89
+00:08:46,360 --> 00:08:53,080
+a highly depressing result for PC enthusiasts I'm really not sure what else to say about
+
+90
+00:08:53,080 --> 00:08:58,320
+this now power consumption World gaming isn't that impressive either sure the 9600 X
+
+91
+00:08:58,320 --> 00:09:03,720
+was 4% faster than the 7600 X in Boulders Gate 3 but it also saw a 7% increase in total
+
+92
+00:09:03,720 --> 00:09:09,880
+system consumption meanwhile it was slower in cyber Punk 2077 but still saw total system
+
+93
+00:09:09,880 --> 00:09:13,800
+consumption increase by a few perc and then we have the last of us part one where the
+
+94
+00:09:13,800 --> 00:09:19,440
+9600 X was 4% slower than the 7600 X and it only reduced the total system consumption
+
+95
+00:09:19,440 --> 00:09:26,940
+by 2% so very disappointing results overall and well that seems to be the theme of this
+
+96
+00:09:27,320 --> 00:09:32,320
+review okay so here's a look at the cost per frame for the relevant CPUs and as you
+
+97
+00:09:32,320 --> 00:09:39,040
+can see the 7600 X is the value King costing just $137 per frame making it nearly 30%
+
+98
+00:09:39,040 --> 00:09:44,279
+better value than the 7700x and that means it's also nearly 30% better value than the
+
+99
+00:09:44,279 --> 00:09:51,399
+9600 X so what I'm saying is the 9600 X sucks at $280 us it's really
+
+100
+00:09:51,399 --> 00:09:57,800
+poor value and you'd be worlds better off just getting the 7700x end of story and even
+
+101
+00:09:57,800 --> 00:10:02,440
+if you're factoring the platform cost the 9600 X is still terrible coming in at an almost
+
+102
+00:10:02,440 --> 00:10:10,240
+20% premium over the 7600 X and more expensive than both these 7700x and 7800 X 3D
+
+103
+00:10:10,240 --> 00:10:16,519
+it's crazy to think that for just $100 us more you can get the 7800x 3D so there you
+
+104
+00:10:16,519 --> 00:10:22,240
+have it the suck is strong with this one in a nutshell what makes the ryzen 5 9600 x
+
+105
+00:10:22,240 --> 00:10:26,959
+a bad product is the fact that it's often slower than its predecessor and yet somehow
+
+106
+00:10:26,959 --> 00:10:32,279
+costs 40% more there is absolutely no reason why anyone should or would buy this product
+
+107
+00:10:32,279 --> 00:10:38,320
+it is a complete flop for productivity the ryzon 77700 x is much better and it costs
+
+108
+00:10:38,320 --> 00:10:43,320
+about the same amount and for gaming the 7600 X is basically the same thing or for $100
+
+109
+00:10:43,320 --> 00:10:48,560
+more just get the 700 x 3D if you want the ultimate gaming experience I didn't bother
+
+110
+00:10:48,560 --> 00:10:52,920
+including PBO data in this video with it enabled the data was about the same sometimes
+
+111
+00:10:52,920 --> 00:10:58,680
+I saw a 1 to 3% Improvement but overall much the same the PBO default setting is a complete
+
+112
+00:10:58,680 --> 00:11:03,839
+non-event just like the 9600 X in my opinion zen5 is quickly shaping up to be a bit
+
+113
+00:11:03,839 --> 00:11:08,279
+of a disaster for AMD initially it seemed as though they thought they had a real winner
+
+114
+00:11:08,279 --> 00:11:13,480
+on their hands but it's now clear zen5 is anything but a winner the architectural changes
+
+115
+00:11:13,480 --> 00:11:19,040
+they made did very little for the most part and while we did see some positive examples
+
+116
+00:11:19,040 --> 00:11:23,480
+we saw more where performance actually regressed it seems clear now that AMD didn't
+
+117
+00:11:23,480 --> 00:11:27,800
+evaluate the situation well enough the only way to have any kind of success with Zen
+
+118
+00:11:27,800 --> 00:11:32,320
+5 would have been to increase core counts meaning products like the 9600 X should have
+
+119
+00:11:32,320 --> 00:11:36,880
+started at eight cores and that really should have been the minimum so at least Zen
+
+120
+00:11:36,880 --> 00:11:41,920
+5 would have had that over Zen 4 as many of you will know I'm not one to focus on core
+
+121
+00:11:41,920 --> 00:11:47,279
+count I really don't have an issue with AMD selling a six core processor for $280 in
+
+122
+00:11:47,279 --> 00:11:51,959
+2024 but if they're going to do so they need to make it much faster than the model that
+
+123
+00:11:51,959 --> 00:11:57,680
+came before the 7600 X for example look it wasn't very good at the $300 MSRP but at
+
+124
+00:11:57,680 --> 00:12:04,360
+$200 it's a great price product sadly though the 9600 X just couldn't build upon that
+
+125
+00:12:04,360 --> 00:12:11,120
+success the only way AMD could have made a six core CPU work in 2024 was to offer much
+
+126
+00:12:11,120 --> 00:12:16,279
+more performance at a similar price but that clearly isn't what has happened really
+
+127
+00:12:16,279 --> 00:12:21,800
+though even if they offered the 9700x at $280 I wouldn't have been that amazed given
+
+128
+00:12:21,800 --> 00:12:28,399
+it's barely faster than the 7700x which can be had for $290 but that would have at least
+
+129
+00:12:28,399 --> 00:12:34,079
+been something a bit of extra performance at a slight discount after 2 years that is
+
+130
+00:12:34,079 --> 00:12:39,680
+certainly not exciting but at least we'd be moving forward as it stands the ryzen 5
+
+131
+00:12:39,680 --> 00:12:45,600
+9600 X in my opinion is a bad joke at $280 us as I said no one should be entertaining
+
+132
+00:12:45,600 --> 00:12:49,760
+it at that price and that being the case there really isn't much more to say about the
+
+133
+00:12:49,760 --> 00:12:54,920
+9600 X right now this is the first time I have been truly disappointed with a new generation
+
+134
+00:12:54,920 --> 00:13:01,079
+of ryzen products but I suppose AMD had a good run I guess if you liked the video you
+
+135
+00:13:01,079 --> 00:13:07,000
+know what to do thumbs up subscribe do all that stuff and yeah I I not much more to
+
+136
+00:13:07,000 --> 00:13:10,779
+say on this one I'm your host Steve see you next time
+
+137
+00:13:12,020 --> 00:13:13,520
+[Music]
+
+138
+00:13:23,980 --> 00:13:25,480
+[Music]
+
