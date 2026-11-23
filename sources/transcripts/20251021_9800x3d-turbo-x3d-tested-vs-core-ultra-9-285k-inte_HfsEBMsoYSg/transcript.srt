@@ -1,0 +1,972 @@
+1
+00:00:00,360 --> 00:00:01,860
+[Music]
+
+2
+00:00:05,680 --> 00:00:11,920
+Roughly this time last year, I compared the 9800 X 3D and 285K across a massive range
+
+3
+00:00:11,920 --> 00:00:13,759
+of games. I think it was 45 games.
+
+4
+00:00:13,759 --> 00:00:19,840
+So quite a lot there. And I found on average the Ryzen 7 processor was 24% faster.
+
+5
+00:00:19,840 --> 00:00:24,000
+Since then though, Intel has rolled out a number of updates along with a new one-click
+
+6
+00:00:24,000 --> 00:00:26,960
+overclocking feature called 200S Boost.
+
+7
+00:00:26,960 --> 00:00:30,960
+So, I felt it was time that we revisited this comparison to see if Intel's made any
+
+8
+00:00:30,960 --> 00:00:36,000
+improvements. But before we get into it, today's video is brought to you by Insta 360
+
+9
+00:00:36,000 --> 00:00:40,399
+and their new Link 2 4K webcam, now available in white.
+
+10
+00:00:40,399 --> 00:00:44,800
+This unit features a high performance/2-in sensor, delivering crisp 4K video with an
+
+11
+00:00:44,800 --> 00:00:50,559
+AI powered audio algorithm, providing great audio quality via the built-in microphone.
+
+12
+00:00:50,559 --> 00:00:56,640
+Building on the original Link, the Link 2 also has, you guessed it, AI tracking for
+
+13
+00:00:56,640 --> 00:01:01,440
+individuals and groups, as well as gesture control and autoframing.
+
+14
+00:01:01,440 --> 00:01:05,119
+It now also offers modes such as customizable backgrounds and effects.
+
+15
+00:01:05,119 --> 00:01:09,200
+So, if you, like me, are sick of the Harbor and Box Studio, you can dip down to your
+
+16
+00:01:09,200 --> 00:01:12,000
+local coffee shop and just hang out and relax.
+
+17
+00:01:12,000 --> 00:01:18,240
+The 4K 30fps camera offers excellent video quality, even in low light situations such
+
+18
+00:01:18,240 --> 00:01:21,759
+as this. nice and dark now. I think I look pretty good on the screen.
+
+19
+00:01:21,759 --> 00:01:27,119
+Still nice and clear. So really for a cost effective solution, the image quality is
+
+20
+00:01:27,119 --> 00:01:31,040
+amazing and can probably really only be bested by something like a professional digital
+
+21
+00:01:31,040 --> 00:01:37,280
+SLR. The Link 2 is also equipped with a gimbal, making it perfect for demos and presentations.
+
+22
+00:01:37,280 --> 00:01:39,840
+Alen, get out of my presentation.
+
+23
+00:01:39,840 --> 00:01:42,799
+It also pairs perfectly with the new Wave speaker phone.
+
+24
+00:01:42,799 --> 00:01:46,640
+So for more information, please click the link in the video description.
+
+25
+00:01:46,640 --> 00:01:51,119
+Okay, so for this testing I have a dozen games, mostly newly released or updated titles,
+
+26
+00:01:51,119 --> 00:01:56,640
+and I'll be testing each of them using two quality presets, typically medium and ultra.
+
+27
+00:01:56,640 --> 00:02:02,240
+For the Intel Core Ultra 9 to85K, the Asus ROG Maxima 890 Heroes being used with the
+
+28
+00:02:02,240 --> 00:02:08,720
+latest BAS version 2201 and CU DIM DDR58200 memory from GSkill.
+
+29
+00:02:08,720 --> 00:02:10,640
+I will be testing two configurations.
+
+30
+00:02:10,640 --> 00:02:15,520
+one simply with XMPP loaded, so in an out of the box type configuration with high-speed
+
+31
+00:02:15,520 --> 00:02:21,280
+memory, and then a second using the 200S boost feature, which clocks the memory at 8,000,
+
+32
+00:02:21,280 --> 00:02:25,360
+adjusts a few voltages, and raises the frequency of the die to die and unccore fabric
+
+33
+00:02:25,360 --> 00:02:30,000
+clock interconnects. This is very much a one-click overclocking option that should work
+
+34
+00:02:30,000 --> 00:02:31,920
+for most Core Ultra processors.
+
+35
+00:02:31,920 --> 00:02:36,080
+Though, be aware, it's certainly not guaranteed to work, despite the fact that it doesn't
+
+36
+00:02:36,080 --> 00:02:38,080
+void your warranty if you enable it.
+
+37
+00:02:38,080 --> 00:02:39,840
+But that doesn't mean it is guaranteed to work.
+
+38
+00:02:39,840 --> 00:02:44,080
+And in fact, on that note, I have a pair of 285K processors, one of which works just
+
+39
+00:02:44,080 --> 00:02:49,120
+fine, while the second crashes with this feature enabled, and this is a recently purchased
+
+40
+00:02:49,120 --> 00:02:54,879
+retail chip. Again, enabling 200s doesn't void your warranty, but it's also not guaranteed
+
+41
+00:02:54,879 --> 00:02:58,959
+by Intel to work. It's just a nice one-click option that might let you extract some
+
+42
+00:02:58,959 --> 00:03:04,959
+additional performance. Unlike 200s Boost, which is an official Intel option, some AM5
+
+43
+00:03:04,959 --> 00:03:09,920
+motherboards now support a one-click overclocking feature called X3D Turbo.
+
+44
+00:03:09,920 --> 00:03:13,680
+Though, as I said, this isn't an official AMD overclocking option.
+
+45
+00:03:13,680 --> 00:03:18,640
+AMD's official one-click OC feature is PBO or Precision Boost Overdrive, which we've
+
+46
+00:03:18,640 --> 00:03:20,480
+already looked at several times in the past.
+
+47
+00:03:20,480 --> 00:03:26,560
+So, for this test, I want to add in the X3D Turbo data set using the Gigabyte X870 Orus
+
+48
+00:03:26,560 --> 00:03:33,599
+Master. again using the latest BIOS with DDR5 6000 CL30 memory like 200S
+
+49
+00:03:33,599 --> 00:03:38,799
+Boost X3D Turbo isn't guaranteed to work and while I'm yet to find an AM5 processor
+
+50
+00:03:38,799 --> 00:03:43,040
+that crashes with X3D Turbo enabled there is almost certainly going to be some chips
+
+51
+00:03:43,040 --> 00:03:47,200
+out there that will become unstable with this option enabled it really comes down to
+
+52
+00:03:47,200 --> 00:03:52,480
+the silicon lottery in short Gigabytes implementation of this feature disables the second
+
+53
+00:03:52,480 --> 00:03:59,360
+CCD on a dual CCD part of course like the 9950X 3D But for single CCD chips like the
+
+54
+00:03:59,360 --> 00:04:04,959
+9800X 3D, it just disables SMT or simultaneous multi-threading and tightens up a few
+
+55
+00:04:04,959 --> 00:04:09,519
+memory timings which can boost gaming performance, but it can also do at the cost of
+
+56
+00:04:09,519 --> 00:04:14,319
+stability. So anyway, we'll see how that turns out in terms of performance in a moment.
+
+57
+00:04:14,319 --> 00:04:20,160
+Finally, for all of the testing, I'm using the ROG Astral GeForce RTX 5090 to help reduce
+
+58
+00:04:20,160 --> 00:04:25,680
+the GPU bottleneck as this is a CPU focused test and therefore we wish to look at CPU
+
+59
+00:04:25,680 --> 00:04:30,220
+gaming performance. So, let's go do that right now.
+
+60
+00:04:30,479 --> 00:04:35,199
+For the Marvel Rivals and Rainbow Six Siege testing, I've added some CAM 2 data using
+
+61
+00:04:35,199 --> 00:04:40,000
+DDR5 9600 memory with the Core Ultra 9285K.
+
+62
+00:04:40,000 --> 00:04:44,000
+But unfortunately, this memory frequency does force a Gear 4 mode, which really does
+
+63
+00:04:44,000 --> 00:04:48,080
+hurt memory latency. So although we do have much more memory bandwidth, the latency
+
+64
+00:04:48,080 --> 00:04:52,160
+is negatively affected for this configuration, which is why gaming performance goes
+
+65
+00:04:52,160 --> 00:04:53,660
+backwards.
+
+66
+00:04:53,759 --> 00:05:00,620
+Now, when using the medium preset, the 285K allowed for 194 FPS on average using DDR58200.
+
+67
+00:05:01,199 --> 00:05:08,000
+And once we enable 200S, this improved the result by 1.5% to 197 FPS.
+
+68
+00:05:08,000 --> 00:05:14,880
+The 9800X 3D on the other hand allowed for 242 FPS, making it 25% faster than the 25K
+
+69
+00:05:14,880 --> 00:05:18,880
+when comparing the stock out of the box performance with the memory profile loaded,
+
+70
+00:05:18,880 --> 00:05:24,960
+of course. Then toggling on the X3D Turbo option boosted performance by a further 6%
+
+71
+00:05:24,960 --> 00:05:32,000
+to 257 FPS, which means when comparing the one-click OC options, the 9800 X3D ends
+
+72
+00:05:32,000 --> 00:05:37,919
+up being 30% faster. Now, switching to the ultra preset, we become much more GPU limited,
+
+73
+00:05:37,919 --> 00:05:42,240
+and as a result, the performance margins between these two CPUs is massively reduced.
+
+74
+00:05:42,240 --> 00:05:48,000
+Here, the 9800X 3D was just 7% faster at average, and the one-click OC options had little
+
+75
+00:05:48,000 --> 00:05:52,960
+effect on the results. Moving on to Rainbow Six Siege, using the medium preset, the
+
+76
+00:05:52,960 --> 00:06:00,560
+285K allowed for 488 FPS, and enabling 200s only improved this result by a mere 4%.
+
+77
+00:06:00,560 --> 00:06:04,960
+This means when comparing the stock performance but with memory profiles loaded, the
+
+78
+00:06:04,960 --> 00:06:09,419
+9800 X3D was 18% faster than the 285K.
+
+79
+00:06:09,600 --> 00:06:13,840
+Interestingly, enabling X3D Turbo improved performance by 10%.
+
+80
+00:06:13,840 --> 00:06:21,600
+Meaning when enabling the OC features, the 9800 X3D ended up 25% faster, achieving 634
+
+81
+00:06:21,600 --> 00:06:27,120
+FPS on average. Again, we see when enabling the maximum quality preset, the margins
+
+82
+00:06:27,120 --> 00:06:33,340
+are reduced. But even so, the 9800 X3D was still 14% faster than the 285K.
+
+83
+00:06:33,600 --> 00:06:38,240
+Assassin's Creed Shadows is generally a more GPU limited title, even with the dialed
+
+84
+00:06:38,240 --> 00:06:42,400
+down medium settings. But even so, when using the medium preset, we see that the 9800
+
+85
+00:06:42,400 --> 00:06:48,240
+X3 was 18% faster. And we also see that the one-click OC option only boosted performance
+
+86
+00:06:48,240 --> 00:06:54,080
+for each CPU by a mere 2%. Interestingly, when switching to the ultra high preset, the
+
+87
+00:06:54,080 --> 00:07:00,240
+9800 X3D extends its lead out to 25%, though again the OC options don't really do anything
+
+88
+00:07:00,240 --> 00:07:05,360
+here. Horizon Zero Dawn Remaster was tested using the built-in benchmark.
+
+89
+00:07:05,360 --> 00:07:10,720
+And here, the 9800X 3D was 34% faster when using the medium preset.
+
+90
+00:07:10,720 --> 00:07:16,000
+And again, the one-click overclocking options did little to nothing to both CPUs.
+
+91
+00:07:16,000 --> 00:07:21,520
+Switching to the very high preset still saw the 9800 X3D lead by a 35% margin.
+
+92
+00:07:21,520 --> 00:07:27,120
+Though this time 200S did help the 285K, boosting performance by 5%.
+
+93
+00:07:27,120 --> 00:07:32,319
+But even so, when using the OC option for both parts, the 9800 X3D still wound up being
+
+94
+00:07:32,319 --> 00:07:37,840
+29% faster. Moving on to Cyberpunk 2077 Phantom Liberty.
+
+95
+00:07:37,840 --> 00:07:42,960
+When testing with the medium settings, we see that the 9800 X380 is 42% faster than
+
+96
+00:07:42,960 --> 00:07:50,240
+the 285K, allowing for 234 FPS on average opposed to just 165 FPS.
+
+97
+00:07:50,240 --> 00:07:54,960
+The one-click OC options didn't do much for the average frame rate, but 200s did improve
+
+98
+00:07:54,960 --> 00:07:58,240
+the 1% lows of the 285K by 5%.
+
+99
+00:07:58,240 --> 00:08:03,039
+While X3D Turbo improved the 9800 X3D by 12%.
+
+100
+00:08:03,039 --> 00:08:06,720
+However, when we switch over to the rate tracing results, which are technically more
+
+101
+00:08:06,720 --> 00:08:11,900
+CPU demanding, we find that even at 1080p, the limits of the RTX5090
+
+102
+00:08:11,919 --> 00:08:17,759
+are found before the limits of the CPU, reducing the 9800X 3D's lead to an 8% margin
+
+103
+00:08:17,759 --> 00:08:20,800
+due to the stronger GPU bottleneck.
+
+104
+00:08:20,800 --> 00:08:22,960
+Next up, we have Space Marine 2.
+
+105
+00:08:22,960 --> 00:08:27,199
+And we see when using the medium preset that the 285K caps performance at just over
+
+106
+00:08:27,199 --> 00:08:35,039
+100 FPS, whereas the 9800 X3D was good for 145 fps, a 37% performance increase.
+
+107
+00:08:35,039 --> 00:08:41,360
+We also see that enabling 200S does next to nothing for the 285K, while X3D Turbo improved
+
+108
+00:08:41,360 --> 00:08:44,959
+the 9800 X3D to the tune of 9%.
+
+109
+00:08:44,959 --> 00:08:50,700
+Making the Ryzen 7 part 48% faster when comparing the overclocked options.
+
+110
+00:08:50,720 --> 00:08:54,160
+It's a very similar story when using the ultra preset here.
+
+111
+00:08:54,160 --> 00:09:00,160
+The 9800 X3D is slightly more GPU limited, but overall still ended up being 30% faster
+
+112
+00:09:00,160 --> 00:09:04,860
+or 42% faster when comparing the one-click OC options.
+
+113
+00:09:05,120 --> 00:09:08,800
+Performance in The Last of Us Part Two Remastered is very competitive.
+
+114
+00:09:08,800 --> 00:09:14,320
+So then the 25K does very well here, basically matching the 9800 X3D.
+
+115
+00:09:14,320 --> 00:09:18,640
+Using the medium settings, the 9800 X3D was just 8% faster when comparing the average
+
+116
+00:09:18,640 --> 00:09:22,800
+frame rate, though it was 17% faster for the 1% lows.
+
+117
+00:09:22,800 --> 00:09:27,200
+Then, when testing with the very high preset, the 285K is able to roughly match the
+
+118
+00:09:27,200 --> 00:09:33,980
+9800 X3D when using the 200S option, as this improved performance by 5%.
+
+119
+00:09:34,240 --> 00:09:40,720
+Next, we have Spider-Man 2. And here the 9800X 3D was again dominant, allowing for 245
+
+120
+00:09:40,720 --> 00:09:44,940
+FPS, a 28% increase over the 285K.
+
+121
+00:09:45,200 --> 00:09:50,000
+The 200S feature only improved the 285K's performance by a mere 2%.
+
+122
+00:09:50,000 --> 00:09:55,920
+While X3D Turbo was equally useless, only boosting performance by 2%.
+
+123
+00:09:55,920 --> 00:10:00,560
+Switching to the ultimate ray tracing preset is again technically more CPU demanding
+
+124
+00:10:00,560 --> 00:10:04,320
+than the medium settings, but it's also significantly more GPU demanding.
+
+125
+00:10:04,320 --> 00:10:10,560
+And as a result, we find the limits of the RTX5090 first, resulting in heavily GPUbound
+
+126
+00:10:10,560 --> 00:10:15,839
+data. And therefore, the performance between the 25K and 9800 X 3D ends up being much
+
+127
+00:10:15,839 --> 00:10:17,579
+the same.
+
+128
+00:10:17,760 --> 00:10:23,519
+Moving on to Mafia, the Old Country, we see when using the medium preset that the 9800X
+
+129
+00:10:23,519 --> 00:10:30,720
+3D is just 7% faster than the 285K, though it was 25% faster when comparing 1% lows.
+
+130
+00:10:30,720 --> 00:10:36,000
+We also see that X3D Turbo and 200S do next to nothing in this title.
+
+131
+00:10:36,000 --> 00:10:39,839
+Then switching to the Epic preset, we see the data becomes much more GPU limited.
+
+132
+00:10:39,839 --> 00:10:44,720
+And now the 9800 X3D is just 6% faster when comparing the average frame rate.
+
+133
+00:10:44,720 --> 00:10:48,959
+Though it was still 16% faster for the 1% lows.
+
+134
+00:10:48,959 --> 00:10:54,880
+ACC is a title that always runs extremely well on AMD's 3D Vcash processors, and the
+
+135
+00:10:54,880 --> 00:11:01,600
+9800X 3D is no exception. Here it was 81% faster than the 285K when using the medium
+
+136
+00:11:01,600 --> 00:11:08,720
+preset. The 285K did see a 6% performance boost when enabling 200s, but X3D Turbo also
+
+137
+00:11:08,720 --> 00:11:14,959
+boosted the 9800 X3D by 5%. Using the Epic settings sees very similar results here.
+
+138
+00:11:14,959 --> 00:11:22,000
+The 9800 X3D was 89% faster, allowing for 269 FPS opposed just
+
+139
+00:11:22,000 --> 00:11:29,040
+142 FPS. The 9800 X3D is an absolute brute in Boulders Gate 3, allowing
+
+140
+00:11:29,040 --> 00:11:32,459
+for a completely unnecessary 262
+
+141
+00:11:32,560 --> 00:11:39,420
+FPS on average with the medium settings, an insane 94% increase over the 285K.
+
+142
+00:11:39,600 --> 00:11:45,519
+Here we see the 200S feature did improve the 285K's 1% lows by an impressive 12%, while
+
+143
+00:11:45,519 --> 00:11:50,240
+X3D Turbo also boosted the 9800 X3D by 12%.
+
+144
+00:11:50,240 --> 00:11:55,920
+Even with the ultra preset enabled, the 9800 X3D was still 88% faster on average.
+
+145
+00:11:55,920 --> 00:12:01,260
+And in this example, X3D Turbo boosted performance by a further 6%.
+
+146
+00:12:01,440 --> 00:12:03,760
+Finally, we have Counter Strike 2.
+
+147
+00:12:03,760 --> 00:12:10,639
+And here, the 285K is limited to around 360 FPS, seen when using both the medium and
+
+148
+00:12:10,639 --> 00:12:16,800
+very high quality settings. The 9800 X 3D, on the other hand, was 52% faster with the
+
+149
+00:12:16,800 --> 00:12:19,279
+medium settings when looking at the average frame rate.
+
+150
+00:12:19,279 --> 00:12:23,120
+and 51% faster for the 1% lows.
+
+151
+00:12:23,120 --> 00:12:28,800
+Even when increasing the GPU load with the very high preset, the 9800 X3D still wound
+
+152
+00:12:28,800 --> 00:12:35,120
+up being 26% faster on average with 48% greater 1% lows.
+
+153
+00:12:35,120 --> 00:12:39,680
+Now, if we take a look at the average performance seen across the 12 games tested, we
+
+154
+00:12:39,680 --> 00:12:45,839
+see that the 9800 X 3D was 35% faster using the medium settings and 26% faster when
+
+155
+00:12:45,839 --> 00:12:48,560
+using the high/ ultra settings.
+
+156
+00:12:48,560 --> 00:12:55,120
+We also saw on average a 3% increase when using Intel's 200S boost feature, while X3D
+
+157
+00:12:55,120 --> 00:12:57,600
+Turbo offered a 3 to 4% increase.
+
+158
+00:12:57,600 --> 00:13:00,380
+So, both are very underwhelming.
+
+159
+00:13:00,639 --> 00:13:08,000
+Now, a real advantage the 285K has over the 9800 X3D for gaming is its multi-core performance.
+
+160
+00:13:08,000 --> 00:13:13,600
+And while the 9950X 3D does address this, we're not looking at that part for this comparison.
+
+161
+00:13:13,600 --> 00:13:18,000
+So, when measuring the shader compilation times, we see that for The Last of Us Part
+
+162
+00:13:18,000 --> 00:13:25,360
+One, the 285K was 28% faster than 32% faster in Stalker 2 and Marvel Rivals.
+
+163
+00:13:25,360 --> 00:13:29,360
+So, at least when it comes to compiling shaders, you will have a much better experience
+
+164
+00:13:29,360 --> 00:13:33,600
+with the 285K, or a much shorter coffee break.
+
+165
+00:13:33,600 --> 00:13:37,360
+So, there you have it. Sadly, nothing's really changed since the introduction of the
+
+166
+00:13:37,360 --> 00:13:41,920
+Core Ultra series. There have been some updates that address performance related issues
+
+167
+00:13:41,920 --> 00:13:48,000
+in select games, but overall the gap to the 9800 X3D has remained much the same.
+
+168
+00:13:48,000 --> 00:13:54,079
+And for example, in my day one review, the 9800 X3D was on average 33% faster, and that
+
+169
+00:13:54,079 --> 00:13:59,199
+was based on 14 games that focused heavily on CPUbound gaming.
+
+170
+00:13:59,199 --> 00:14:04,880
+Then a year ago, when looking more broadly across 45 games, the 9800 X3D was still much
+
+171
+00:14:04,880 --> 00:14:08,160
+faster, 24% faster in that example.
+
+172
+00:14:08,160 --> 00:14:12,720
+And the reason the margin was reduced for that data set was due to the inclusion of
+
+173
+00:14:12,720 --> 00:14:18,160
+more GPU limited testing, as not all games are that heavy on the CPU.
+
+174
+00:14:18,160 --> 00:14:23,360
+Now, with this updated set of results, we found the 9800 X3D to be on average 35% faster
+
+175
+00:14:23,360 --> 00:14:28,320
+when using medium settings and then 26% faster using what are often, but not always
+
+176
+00:14:28,320 --> 00:14:33,920
+more GPU limited settings. So, the medium quality data aligns with our day one review
+
+177
+00:14:33,920 --> 00:14:37,600
+and the ultra data with the 45 game sample.
+
+178
+00:14:37,600 --> 00:14:43,199
+I guess the point is whichever way you want to slice it, the 9800X 3D is still much
+
+179
+00:14:43,199 --> 00:14:46,959
+faster than the 25K when it comes to gaming.
+
+180
+00:14:46,959 --> 00:14:50,399
+Intel's new 200S boost option doesn't change any of this.
+
+181
+00:14:50,399 --> 00:14:54,560
+Or really, it doesn't even help as you'll still see a similar uplift for a part like
+
+182
+00:14:54,560 --> 00:15:01,019
+the 9800 X3D when using an option such as X3D Turbo or PBO.
+
+183
+00:15:01,279 --> 00:15:06,160
+Highspeed CU DIM also isn't a silver bullet, and this was proven way back when we first
+
+184
+00:15:06,160 --> 00:15:08,160
+reviewed the Core Ultra series.
+
+185
+00:15:08,160 --> 00:15:13,760
+Unfortunately, the super high-speed Cam 2 memory doesn't help either, as the ratio required
+
+186
+00:15:13,760 --> 00:15:17,839
+to run that memory increases latency, which is bad for gaming.
+
+187
+00:15:17,839 --> 00:15:22,880
+Another angle that often comes up with these CPU comparisons is overclocking, and unfortunately,
+
+188
+00:15:22,880 --> 00:15:27,600
+it's become a very divisive subject over the past few years, and as a result, reliable
+
+189
+00:15:27,600 --> 00:15:32,160
+information has become increasingly difficult to find, not just regarding the benchmark
+
+190
+00:15:32,160 --> 00:15:37,120
+numbers, but also the actual settings to use to achieve those alleged numbers.
+
+191
+00:15:37,120 --> 00:15:41,040
+And I found, in my opinion, one of the best resources right now for getting this sort
+
+192
+00:15:41,040 --> 00:15:46,720
+of information is Scatterbencher, an unbiased overclocking resource that not only provides
+
+193
+00:15:46,720 --> 00:15:51,600
+great results, but also acts as a guide for how to achieve those results.
+
+194
+00:15:51,600 --> 00:15:53,839
+It's a massively underrated overclocking channel.
+
+195
+00:15:53,839 --> 00:15:57,920
+So, if you are interested in the overclocking side of things, I'll provide a link in
+
+196
+00:15:57,920 --> 00:16:01,180
+the video description so you can go check out Scatterbencher.
+
+197
+00:16:01,360 --> 00:16:05,600
+Unfortunately though, Scatterbencher hasn't found any miracle settings that turn the
+
+198
+00:16:05,600 --> 00:16:11,360
+285K into a gaming beast. There's certainly some degree of overclocking headroom, providing
+
+199
+00:16:11,360 --> 00:16:16,639
+you have good enough silicon, but most of the impressive gains are enjoyed by productivity
+
+200
+00:16:16,639 --> 00:16:19,120
+applications rather than games.
+
+201
+00:16:19,120 --> 00:16:24,720
+I did follow his extensive guide with my good 285K and found very underwhelming gaming
+
+202
+00:16:24,720 --> 00:16:28,720
+results. Scatterbencher also reports gaming performance, though he does so using an
+
+203
+00:16:28,720 --> 00:16:31,759
+RTX 2080 Ti, which is a bit of an odd choice.
+
+204
+00:16:31,759 --> 00:16:34,240
+Probably one thing I would like to see him change.
+
+205
+00:16:34,240 --> 00:16:39,279
+But in any case, for Counterstrike 2, performance was boosted by a mere 7%, 3% in Blackm
+
+206
+00:16:39,279 --> 00:16:45,120
+Wukong, and then 1% in Returnal, 3% in Tomb Raider, and 2% in Final Fantasy.
+
+207
+00:16:45,120 --> 00:16:49,680
+My own results using an RTX 5090 really weren't much better and really weren't that
+
+208
+00:16:49,680 --> 00:16:52,959
+much better than what we've seen here using 200S boost.
+
+209
+00:16:52,959 --> 00:16:57,920
+In fact, Scatterbencher now recommends users enable the 200S boost feature and then
+
+210
+00:16:57,920 --> 00:17:01,519
+increase the all core ratio while trying to undervolt it a bit.
+
+211
+00:17:01,519 --> 00:17:05,839
+So, pretty straightforward stuff and therefore there isn't any special settings that
+
+212
+00:17:05,839 --> 00:17:09,520
+you can tinker with that make the 285K go burr.
+
+213
+00:17:09,520 --> 00:17:13,760
+I've also tinkered with the memory tuning and while this seems to yield the best results,
+
+214
+00:17:13,760 --> 00:17:17,500
+the gains are again very underwhelming with my DDR58200
+
+215
+00:17:17,600 --> 00:17:24,319
+kit and they get the 285K nowhere near the 9800 X3D and that is of course a stock 9800
+
+216
+00:17:24,319 --> 00:17:27,199
+X3D, so no effort required there.
+
+217
+00:17:27,199 --> 00:17:32,160
+Of course, the big advantage of the Core Ultra 9285K is its strong productivity performance.
+
+218
+00:17:32,160 --> 00:17:35,419
+And while easily matched by the 9950X3D,
+
+219
+00:17:35,600 --> 00:17:40,799
+the Ryzen 9 processor does typically cost a lot more money, a little over 30% more at
+
+220
+00:17:40,799 --> 00:17:46,480
+this point in time. So there is some value in the 285K for those of you looking at probably
+
+221
+00:17:46,480 --> 00:17:48,400
+what's more of an allrounder.
+
+222
+00:17:48,400 --> 00:17:51,360
+And the Z890 platform is excellent.
+
+223
+00:17:51,360 --> 00:17:56,400
+Well, there is the little issue of upgradability, of course, and platform longevity
+
+224
+00:17:56,400 --> 00:18:00,640
+has been a major issue over on the Intel side of things, and it's one that we really
+
+225
+00:18:00,640 --> 00:18:03,600
+hope they're able to address with their next socket.
+
+226
+00:18:03,600 --> 00:18:06,460
+As it stands now though, LJ1851,
+
+227
+00:18:06,720 --> 00:18:11,840
+the socket used by the Core Ultra 200 series, is expected to be dead at this point,
+
+228
+00:18:11,840 --> 00:18:16,320
+only seeing an Arrow Lake refresh, so no new architectures.
+
+229
+00:18:16,320 --> 00:18:20,640
+So, recommending anyone invest in this platform now is a pretty tough proposition.
+
+230
+00:18:20,640 --> 00:18:24,960
+At least it is for me. I'd either wait to see what Intel has for us next with a future
+
+231
+00:18:24,960 --> 00:18:30,559
+generation or jump on AM5 now and hope that AMD can deliver the goods with Zen 6 and
+
+232
+00:18:30,559 --> 00:18:34,160
+possibly even Zen 7 if the rumors are correct.
+
+233
+00:18:34,160 --> 00:18:36,799
+Anyway, that is going to do it for this video.
+
+234
+00:18:36,799 --> 00:18:38,240
+If you liked it, you know what to do.
+
+235
+00:18:38,240 --> 00:18:39,840
+You can subscribe for more content.
+
+236
+00:18:39,840 --> 00:18:42,880
+We also have the join button or Patreon if you want to get more Hour Box goodness.
+
+237
+00:18:42,880 --> 00:18:45,679
+We have a exclusive Discord server for members only.
+
+238
+00:18:45,679 --> 00:18:49,200
+We do monthly live streams. There's Q&A stuff and behind the scenes content.
+
+239
+00:18:49,200 --> 00:18:52,240
+So check that out if you're interested, but if not, it's perfectly fine.
+
+240
+00:18:52,240 --> 00:18:54,080
+And I would like to thank you for watching this video.
+
+241
+00:18:54,080 --> 00:18:57,419
+I'm your host, Steve. See you again next time.
+
+242
+00:18:59,110 --> 00:19:00,610
+[Music]
+
+243
+00:19:11,080 --> 00:19:12,580
+[Music]
+

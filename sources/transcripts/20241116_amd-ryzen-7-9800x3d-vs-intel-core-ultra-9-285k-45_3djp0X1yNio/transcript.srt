@@ -1,0 +1,552 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,640 --> 00:00:11,519
+today we're re-reviewing the core Ultra 9 285k no I'm just kidding we're actually throwing
+
+3
+00:00:11,519 --> 00:00:15,799
+Intel's latest Flagship CPU to the wolves and by that I mean comparing it head-to-head
+
+4
+00:00:15,799 --> 00:00:22,279
+with the ryzen 7 9800 X 3D in 45 games but just quickly before we get into the data
+
+5
+00:00:22,279 --> 00:00:27,359
+today's sponsor spot is brought to you by MSI and their GeForce RTX 40 series graphics
+
+6
+00:00:27,359 --> 00:00:33,879
+cards including the brand new stalker 2 Edition RTX 4070 TI super this special edition
+
+7
+00:00:33,879 --> 00:00:38,840
+model is based on msi's gaming slim design meaning it occupies just two expansion slots
+
+8
+00:00:38,840 --> 00:00:44,760
+and comes with upgraded Torx 5.0 fans and tri frozer 3 cooling as this is the stalker
+
+9
+00:00:44,760 --> 00:00:49,559
+2 Edition it comes with a stunning theme design complete with a custom shroud that's
+
+10
+00:00:49,559 --> 00:00:54,440
+ready for the exclusion Zone as well as an included game Redemption nvidia's ad love
+
+11
+00:00:54,440 --> 00:00:59,079
+lace gpus are the best way to enjoy rate tracing with improved more realistic visuals
+
+12
+00:00:59,079 --> 00:01:03,600
+and Lighting in the L and greatest games like stalker 2 black myth Wukong Allen wake
+
+13
+00:01:03,600 --> 00:01:10,360
+2 and cyberpunk 2077 plus there support for AI power dss3 frame generation and reflex
+
+14
+00:01:10,360 --> 00:01:15,200
+so for more information please check the link in the video description what I want to
+
+15
+00:01:15,200 --> 00:01:19,040
+know is how do they compare across a massive range of games or rather how much faster
+
+16
+00:01:19,040 --> 00:01:24,079
+is the 9800 x3d across a massive range of games and for this video I will be sticking
+
+17
+00:01:24,079 --> 00:01:28,079
+to the new format that we introduced with the last comparison so rather than just show
+
+18
+00:01:28,079 --> 00:01:32,280
+you the individual results for around a doz of the titles tested and then the margins
+
+19
+00:01:32,280 --> 00:01:36,640
+for the rest of the results I'm going to show you the results for five games at a time
+
+20
+00:01:36,640 --> 00:01:41,320
+that way we can show you the FPS data for every single one of the games tested also
+
+21
+00:01:41,320 --> 00:01:48,200
+as usual all CPU gaming benchmarks will be conducted at 1080p using a GeForce RTX 490
+
+22
+00:01:48,200 --> 00:01:51,479
+and if you'd like to learn more about why this is actually the best way to evaluate
+
+23
+00:01:51,479 --> 00:01:55,680
+CPU performance for games today and in the future I have a few videos Linked In the
+
+24
+00:01:55,680 --> 00:02:01,039
+description that you can check out to learn more okay let's get in the graphs for our
+
+25
+00:02:01,039 --> 00:02:04,479
+first batch of games let's start from the top with The Last of Us Part One and this
+
+26
+00:02:04,479 --> 00:02:10,119
+is an example where the 285k does quite well and as a result the 9800 X 3D is just 5%
+
+27
+00:02:10,119 --> 00:02:16,120
+faster which is really a negligible margin also in this example both CPUs were extremely
+
+28
+00:02:16,120 --> 00:02:22,519
+fast though you'd expect that from Flagship Parts unfortunately the 285k stinks in cyberp
+
+29
+00:02:22,519 --> 00:02:30,239
+Punk 2077 choking the RTX 490 down to just 151 FPS and as a result the ryzen 7 Pro
+
+30
+00:02:30,239 --> 00:02:37,280
+was an incredible 45% faster the 9800 x3d also crushes the 285k in Hogwarts
+
+31
+00:02:37,280 --> 00:02:42,080
+Legacy delivering 43% greater performance and somehow the margins are even more brutal
+
+32
+00:02:42,080 --> 00:02:48,959
+in ACC where the AMD processor enjoys a 75% margin things do dramatically improve for
+
+33
+00:02:48,959 --> 00:02:54,440
+Intel though and Spider-Man remaster but even so the 9800 x30 is still seen to be 15%
+
+34
+00:02:54,440 --> 00:03:01,319
+faster now moving on we have Boulders Gate 3 and here the 9800 x3d is 30 4% faster going
+
+35
+00:03:01,319 --> 00:03:08,400
+from 131 FPS up to 176 FPS the margins are even more extreme in home
+
+36
+00:03:08,400 --> 00:03:14,680
+World 3 here the 9800 x3d is 58% faster when comparing to the average frame rate and
+
+37
+00:03:14,680 --> 00:03:21,760
+an incredible 17% faster when looking at the 1% lows the 285k was
+
+38
+00:03:21,760 --> 00:03:28,840
+also unexpectedly slow in a plague toil requium rendering just 123 FPS on average
+
+39
+00:03:28,840 --> 00:03:36,239
+whereas the 98 x3d was good for 195 FPS and that's another massive 59% performance
+
+40
+00:03:36,239 --> 00:03:42,519
+increase the 9800 X 3D was also much faster in Microsoft flight simulator 2020 allowing
+
+41
+00:03:42,519 --> 00:03:49,560
+for 95 FPS on average that's a 34% uplift over the 285k the 285k though did put in
+
+42
+00:03:49,560 --> 00:03:56,280
+one of its best performances in Starfield though even here the 9800 x3d was 10% faster
+
+43
+00:03:56,280 --> 00:04:01,319
+moving on to Horizon forbidden West we find another rare example where the 285k performs
+
+44
+00:04:01,319 --> 00:04:06,760
+really well coming in just a few percents slower than the 9800 x3d though it doesn't
+
+45
+00:04:06,760 --> 00:04:14,319
+fare nearly as well in Horizon zero Dawn where the 9800 x3d is seen to be 29% faster
+
+46
+00:04:14,319 --> 00:04:20,120
+the ryzen processor was also 46% faster in Watchdogs Legion and 28% faster in Far Cry
+
+47
+00:04:20,120 --> 00:04:26,600
+6 though the margin is next to nothing in throne and Liberty next we have Hitman 3 and
+
+48
+00:04:26,600 --> 00:04:32,960
+here amd's latest 3D vcash processor is just 7% faster with both CPUs delivering significantly
+
+49
+00:04:32,960 --> 00:04:38,080
+higher performance than is required to enjoy this older game I've also updated the kisto
+
+50
+00:04:38,080 --> 00:04:44,080
+protocol Benchmark to a less GPU bound test and as a result the 9800 x3d is 42% faster
+
+51
+00:04:44,080 --> 00:04:49,360
+than the 285k we're also seeing a 24% increase in shut off the Tomb Raider and as was
+
+52
+00:04:49,360 --> 00:04:54,080
+the case in Hitman 3 Performance in this example is much higher than is actually required
+
+53
+00:04:54,080 --> 00:04:58,520
+but it's a good Benchmark tool for comparing the gaming performance of these two processors
+
+54
+00:04:58,520 --> 00:05:03,800
+then we see that performance in Halo infinite and Warhammer 3 are near enough to identical
+
+55
+00:05:03,800 --> 00:05:08,960
+the next set of results starts with Black Ops 6 and here the 9800 X 3D was 19% faster
+
+56
+00:05:08,960 --> 00:05:14,120
+so again although the 285k is more than capable in this example it's problematic that
+
+57
+00:05:14,120 --> 00:05:19,240
+the ryzen 7 part is so much faster suggesting that it will age a lot better we're also
+
+58
+00:05:19,240 --> 00:05:26,800
+seeing similar gains for the 9800 x3d over the 285k in Borderlands 3 21% in this example
+
+59
+00:05:26,800 --> 00:05:31,840
+then we see that the 285k gets slammed in the rift breaker where the 3D vcash part is
+
+60
+00:05:31,840 --> 00:05:39,000
+a whopping 42% faster Remnant 2 plays at relatively low frame rates on the 285k at
+
+61
+00:05:39,000 --> 00:05:43,919
+least for a highend part and the 30% increase here for the 9800 x3d certainly won't
+
+62
+00:05:43,919 --> 00:05:48,800
+go unnoticed by those with high refresh rate monitors then we have another smashing
+
+63
+00:05:48,800 --> 00:05:55,919
+in Star Wars Joo Survivor where the 9800 X 3D is seen to be 45% faster and here we
+
+64
+00:05:55,919 --> 00:06:00,639
+have yet more data those of you after the ultimate performance in War Thunder will be
+
+65
+00:06:00,639 --> 00:06:07,080
+disappointed with the 285k as 266 FPS it isn't anything special in this title and it
+
+66
+00:06:07,080 --> 00:06:10,940
+also means that the 9800 x3d was nearly 50%
+
+67
+00:06:11,199 --> 00:06:17,240
+faster however performance in skull and bones returnal and Ratchet and Clank Rift apart
+
+68
+00:06:17,240 --> 00:06:21,840
+is all much the same so there's no real winner here then we see a 19% uplift for the
+
+69
+00:06:21,840 --> 00:06:29,120
+9800 x3d In Dying Light too the 9800 X 3D was also only slightly faster in fora
+
+70
+00:06:29,120 --> 00:06:34,160
+Horizon 5 though it was 21% faster in fora Motorsport and then we see the core Ultra
+
+71
+00:06:34,160 --> 00:06:39,919
+9 processor gets completely annihilated in Gears 5 render just 180 FPS with 1% lows
+
+72
+00:06:39,919 --> 00:06:47,080
+of 101 FPS making the 9800 x3d 62% faster we also see more mild gains in
+
+73
+00:06:47,080 --> 00:06:53,360
+Ghost of sushima and Hunt Showdown though the 9800 x30 was comfortably faster in both
+
+74
+00:06:53,360 --> 00:06:59,879
+examples here we see that the Zen 5 ryzen processor crushes the 285k by a 27% mark in
+
+75
+00:06:59,879 --> 00:07:06,039
+World War Z and 18% in f124 we're also seeing a similar margin in Rainbow Six Siege
+
+76
+00:07:06,039 --> 00:07:10,720
+where the ryzen processor enabled 26% greater performance and then 30% greater performance
+
+77
+00:07:10,720 --> 00:07:15,919
+in Counter Strike to then we have fortnite and sadly I was unable to get this game to
+
+78
+00:07:15,919 --> 00:07:21,919
+run on the 285k due to a compatibility issue with the easy anti-che I did report this
+
+79
+00:07:21,919 --> 00:07:26,160
+issue to Intel a little over a week ago now and they tell me they're working on a solution
+
+80
+00:07:26,160 --> 00:07:30,539
+with epic games so hopefully it'll be working soon
+
+81
+00:07:30,800 --> 00:07:35,319
+then finally we have the last set of results starting with Assassin's Creed Mirage where
+
+82
+00:07:35,319 --> 00:07:42,599
+the 9800 x3d leads by a comfortable 22% margin pushing frame rates above 200 FPS interestingly
+
+83
+00:07:42,599 --> 00:07:47,840
+when comparing the average frame rate in valella the 800 x3d was just 5% faster but
+
+84
+00:07:47,840 --> 00:07:53,560
+a massive 64% faster when looking at the 1% lows and this data is based on a three-run
+
+85
+00:07:53,560 --> 00:08:00,039
+average Space Marine 2 is a seriously CPU limited game so the additional 27% performance
+
+86
+00:08:00,039 --> 00:08:05,199
+offered by the 9800 x3d is a big deal and it'll be fully realized by those who are using
+
+87
+00:08:05,199 --> 00:08:11,159
+High refresh rate displays likewise Star Wars Outlaws is a very CPU demanding game but
+
+88
+00:08:11,159 --> 00:08:16,240
+in this example the 9800x 3D was just 5% faster and then finally we have Dragon Age
+
+89
+00:08:16,240 --> 00:08:23,479
+the vard and here the 9800 x3d was 15% faster so here's how the ryzen 7
+
+90
+00:08:23,479 --> 00:08:30,840
+9800 x3d and core Ultra 9 285k compare head-to-head across the 45 games tested
+
+91
+00:08:30,840 --> 00:08:35,080
+there's really no examples where the ryzen processor was slower anything within a 5%
+
+92
+00:08:35,080 --> 00:08:41,039
+margin I deemed to be a tie and one to 3% isn't statistically significant now across
+
+93
+00:08:41,039 --> 00:08:46,959
+the 45 games we found that the 9800 x3d was on average 24% faster which is quite a bit
+
+94
+00:08:46,959 --> 00:08:52,320
+lower than our review data but then the review does Focus heavily on CPU limited gaming
+
+95
+00:08:52,320 --> 00:08:56,800
+in this example we do have quite a few games that are more GPU limited than CPU limited
+
+96
+00:08:56,800 --> 00:09:02,920
+such as forsa Horizon 5 for example what is troubling though for the 285k is how many
+
+97
+00:09:02,920 --> 00:09:08,480
+games there were where the margin exceeded 40% hopefully this is something Intel can
+
+98
+00:09:08,480 --> 00:09:13,519
+address but I fear the 285k just might not be that great for games now if we look at
+
+99
+00:09:13,519 --> 00:09:19,120
+the 1% lows we see that overall the margin is much the same with the 9800 x3d offering
+
+100
+00:09:19,120 --> 00:09:24,399
+29% greater 1% lows on average and for the most part we're looking at Double Digit gains
+
+101
+00:09:24,399 --> 00:09:30,240
+but overall the averages and 1% lows do tell a similar story okay so to say that was
+
+102
+00:09:30,240 --> 00:09:36,480
+a one-sided bashing and AMD was holding the 3D vcash Hammer would be to State the obvious
+
+103
+00:09:36,480 --> 00:09:42,160
+but yeah the 285k got annihilated and I don't have a 285k box because Intel never sends
+
+104
+00:09:42,160 --> 00:09:46,079
+retail packaging probably something you want to look into Intel cuz I've apart from
+
+105
+00:09:46,079 --> 00:09:50,200
+the processor itself I don't really have anything to sit here to let you guys know that
+
+106
+00:09:50,200 --> 00:09:55,120
+285k versus 900 x3d anyway it's probably a small detail but yeah having a retail box
+
+107
+00:09:55,120 --> 00:10:02,040
+would be nice for b-roll and yeah these sort of purposes anyway you might think uh saying
+
+108
+00:10:02,040 --> 00:10:05,279
+that this thing absolutely annihilated smashed crushed defeated all language I've used
+
+109
+00:10:05,279 --> 00:10:10,680
+throughout this video is a bit over the top and after all the 285k did deliver perfectly
+
+110
+00:10:10,680 --> 00:10:15,399
+acceptable gaming performance in most of the titles tested but also we are talking about
+
+111
+00:10:15,399 --> 00:10:20,920
+Intel's latest not necessarily greatest but latest most high-end CPU and it's certainly
+
+112
+00:10:20,920 --> 00:10:27,600
+not cheap at $630 us now sure it is a much better productivity CPU but that's not the
+
+113
+00:10:27,600 --> 00:10:34,079
+battle the 9800 x3d is is designed to fight it is a gaming CPU and as it stands it's
+
+114
+00:10:34,079 --> 00:10:39,760
+the best gaming CPU with the next best thing being aimed his previous generation 7800
+
+115
+00:10:39,760 --> 00:10:46,200
+x3d worse still for the 285k we're expecting the 9950 x3d early next year and there's
+
+116
+00:10:46,200 --> 00:10:50,920
+a good chance it will take the productivity Crown away from the 285k though as it currently
+
+117
+00:10:50,920 --> 00:10:55,519
+stands I'm not even sure the 285k has that onor that's because the 950x is certainly
+
+118
+00:10:55,519 --> 00:11:00,600
+faster in a good number of productivity workloads anyway head back to gaming if you're
+
+119
+00:11:00,600 --> 00:11:05,440
+after the best of the best when it comes to CPU performance Intel no longer even gets
+
+120
+00:11:05,440 --> 00:11:10,519
+a look and that's pretty shocking I don't think there's too much hope for the 285k either
+
+121
+00:11:10,519 --> 00:11:16,279
+the 9800 x3d is just too fast Intel has admitted they missed the mark with arrow Lake
+
+122
+00:11:16,279 --> 00:11:21,120
+and have promised performance fixes by December so next month but I'm not really sure
+
+123
+00:11:21,120 --> 00:11:26,320
+what to expect there Intel's Robert HCK has publicly stated that certain combinations
+
+124
+00:11:26,320 --> 00:11:31,639
+of B and Os level settings created issues that hampered performance and I certainly
+
+125
+00:11:31,639 --> 00:11:36,160
+think there are a number of Windows scheduling issues that can be addressed and should
+
+126
+00:11:36,160 --> 00:11:40,399
+stabilize the performance across a wide range of games there's also the compatibility
+
+127
+00:11:40,399 --> 00:11:44,680
+issues with stuff like easy antiche which need to be fixed and I'm sure they will be
+
+128
+00:11:44,680 --> 00:11:49,880
+shortly anyway I'm aware of Intel's statements surrounding aate performance so if they
+
+129
+00:11:49,880 --> 00:11:54,519
+do manage to get out some kind of update before years and you can rest assur I'll retest
+
+130
+00:11:54,519 --> 00:11:58,680
+everything that you've seen here and that is going to do it for this comparison if you
+
+131
+00:11:58,680 --> 00:12:02,040
+enjoyed the video like subscribe do the YouTube stuff we also have the join button if
+
+132
+00:12:02,040 --> 00:12:05,800
+you want to become a har boxed member there's also patreon where you can do that as
+
+133
+00:12:05,800 --> 00:12:09,440
+well either we'll give you access to our exclusive Discord server monthly live streams
+
+134
+00:12:09,440 --> 00:12:13,600
+behind the scenes content and Q&A stuff so check that out if you're interested but if
+
+135
+00:12:13,600 --> 00:12:17,120
+not that perfectly fine and I would like to thank you for watching this video I'm your
+
+136
+00:12:17,120 --> 00:12:19,980
+host Steve see you again next time
+
+137
+00:12:21,380 --> 00:12:22,880
+[Music]
+
+138
+00:12:33,350 --> 00:12:34,850
+[Music]
+

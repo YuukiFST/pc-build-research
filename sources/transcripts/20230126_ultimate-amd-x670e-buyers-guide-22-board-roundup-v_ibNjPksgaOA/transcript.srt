@@ -1,0 +1,864 @@
+1
+00:00:00,780 --> 00:00:02,280
+foreign
+
+2
+00:00:02,470 --> 00:00:03,970
+[Music]
+
+3
+00:00:06,500 --> 00:00:14,460
+boxed so as you can probably tell I've been Gathering X 670 x 670e motherboards
+
+4
+00:00:14,460 --> 00:00:18,660
+I've been doing that for a few months now this this content has been quite a few months
+
+5
+00:00:18,660 --> 00:00:25,800
+in the making lots of motherboards uh I think 22 in total so countless hours of testing
+
+6
+00:00:25,800 --> 00:00:30,240
+setting up Building Systems taking apart it's been a lot of work but I've been doing
+
+7
+00:00:30,240 --> 00:00:34,440
+it so we can look at stuff like vram thermal performance to see if all of these boards
+
+8
+00:00:34,440 --> 00:00:39,780
+can handle the ryzen 9 at 7950x without any kind of thermal throttling issues and that's
+
+9
+00:00:39,780 --> 00:00:44,100
+something we ran into with a number of x570 motherboards just a few years ago now as
+
+10
+00:00:44,100 --> 00:00:48,840
+I've noted this took a tremendous amount of work tremendous amount of time apologies
+
+11
+00:00:48,840 --> 00:00:52,920
+to those of you who have been requesting this content non-stop over the last few months
+
+12
+00:00:52,920 --> 00:00:57,480
+but I've done it as quickly as I could amongst all the other product releases we've
+
+13
+00:00:57,480 --> 00:01:04,739
+had anyway on hand we have pretty much every single x670 X 670e motherboard all
+
+14
+00:01:04,739 --> 00:01:09,780
+said and done I've tested 22 boards uh four from ASRock four from gigabyte four from
+
+15
+00:01:09,780 --> 00:01:15,960
+MSI and then 10 from Asus not sure ysus have so many more boards than the other three
+
+16
+00:01:15,960 --> 00:01:20,880
+brands who knows I don't know maybe the question is why the other three brands have
+
+17
+00:01:20,880 --> 00:01:27,060
+so few boards not sure what the situation is but we have a lot to go over Asus is the
+
+18
+00:01:27,060 --> 00:01:32,159
+only brand to offer a mini RTX x670e board and they're also the only brand to offer
+
+19
+00:01:32,159 --> 00:01:39,240
+a Micro ATX x670 board so that means we have one Mini ITX one Micro ATX and 20 agx
+
+20
+00:01:39,240 --> 00:01:43,860
+boards on hand for testing now normally I would go over each board individually talk
+
+21
+00:01:43,860 --> 00:01:47,700
+about the key features the heat sinks the vrm components all that sort of stuff but
+
+22
+00:01:47,700 --> 00:01:52,200
+we do have 22 boards so spending a few minutes on each one just really isn't going to
+
+23
+00:01:52,200 --> 00:01:56,280
+be feasible for this video so what we'll do is we'll quickly jump into the vrm thermal
+
+24
+00:01:56,280 --> 00:02:01,740
+testing then brush over some specs in a comparison table before making some board recommendations
+
+25
+00:02:01,740 --> 00:02:07,740
+so let's get into it okay so first let's talk about the test conditions for this testing
+
+26
+00:02:07,740 --> 00:02:13,620
+I've built a dedicated system inside the Corsair iq7000x case and parent we have the
+
+27
+00:02:13,620 --> 00:02:21,540
+HX 1000 power supply and then for cooling the Corsa IQ h170i Elite caplex the iq7000x
+
+28
+00:02:21,540 --> 00:02:27,660
+has been configured with a single rear 140 millimeter exhaust fan and three a 140 millimeter
+
+29
+00:02:27,660 --> 00:02:33,180
+intake fans so the stock configuration for this case then in the top we have the h170i
+
+30
+00:02:33,180 --> 00:02:38,940
+420 millimeter radiator with three 140 millimeter exhaust fans this is a pretty high
+
+31
+00:02:38,940 --> 00:02:44,220
+in configuration airflow is good and in a 21 degree room I'd say this is an optimal
+
+32
+00:02:44,220 --> 00:02:48,660
+setup for recording temperatures I'm using a digital thermometer with k-type thermocouples
+
+33
+00:02:48,660 --> 00:02:53,280
+and are reporting the peak rear PCB temperature finally I'm not reporting delta T over
+
+34
+00:02:53,280 --> 00:02:57,540
+ambient instead I maintain a room temperature of 21 degrees and to ensure a consistent
+
+35
+00:02:57,540 --> 00:03:02,459
+ambient temperature a thermocouple is positioned next to the test system now normally
+
+36
+00:03:02,459 --> 00:03:07,260
+I'd test a range of CPUs to see how the boards handle varying loads but with all x670
+
+37
+00:03:07,260 --> 00:03:12,239
+boards bordering on Extreme Overkill when it comes to their vrm design I've just used
+
+38
+00:03:12,239 --> 00:03:18,720
+the ryzen 9 7950x for all of the testing as for the stress test I will be using cinebench
+
+39
+00:03:18,720 --> 00:03:23,760
+R23 which has been looped for an hour at which point I'm reporting the maximum PCB temperature
+
+40
+00:03:23,760 --> 00:03:29,580
+again recorded using k-type thermocouples Okay so the good news is you don't have to
+
+41
+00:03:29,580 --> 00:03:35,099
+worry about vrm thermals with x670 motherboards not even a little bit in the past we've
+
+42
+00:03:35,099 --> 00:03:40,379
+seen boards that should perform fairly well fail miserably in this testing but that
+
+43
+00:03:40,379 --> 00:03:44,700
+is certainly not the case here now a few things to note though any temperature below
+
+44
+00:03:44,700 --> 00:03:49,080
+80 degrees is to be considered very cool and this is because vrm temperatures really
+
+45
+00:03:49,080 --> 00:03:53,400
+only start to become a concern when they exceed 90 degrees and even then they're still
+
+46
+00:03:53,400 --> 00:03:58,260
+10 to 20 degrees worth of Headroom before most boards will thermal throttle below 80
+
+47
+00:03:58,260 --> 00:04:03,659
+degrees is very safe and will never present an issue so all x670 boards are well within
+
+48
+00:04:03,659 --> 00:04:07,980
+safe limits I should also stress that there's really no difference between a board running
+
+49
+00:04:07,980 --> 00:04:14,040
+at say 56 degrees and then one at 67 or even 76 degrees performance will be identical
+
+50
+00:04:14,040 --> 00:04:18,359
+assuming the same operating parameters so frequency and timings therefore you wouldn't
+
+51
+00:04:18,359 --> 00:04:23,400
+necessarily purchase say the aorus master over the Tai Chi because the gigabytes board
+
+52
+00:04:23,400 --> 00:04:28,199
+vrm ran four degrees cooler you would buy whichever one of these boards offers you the
+
+53
+00:04:28,199 --> 00:04:33,120
+best price and features because The vrm Thermals are now irrelevant that said if two
+
+54
+00:04:33,120 --> 00:04:36,960
+products do occupy the same price point but one runs significantly cooler than the other
+
+55
+00:04:36,960 --> 00:04:42,720
+that could be reason to buy one over the other for example the gigabyte x670 aorus Elite
+
+56
+00:04:42,720 --> 00:04:48,900
+ax that ran at just 57 degrees and at 290 dollars shares the same price tag as the Asus
+
+57
+00:04:48,900 --> 00:04:55,259
+Prime x670-p Wi-Fi which did still run at a very satisfactory 66 degrees but that is
+
+58
+00:04:55,259 --> 00:04:59,520
+a lot warmer than what we saw with the gigabyte board so if all else is equal then I'd
+
+59
+00:04:59,520 --> 00:05:04,800
+recommended the aorus elite ax also for those of you wondering why I didn't bother overclocking
+
+60
+00:05:04,800 --> 00:05:10,080
+the 7950x to increase the vram load further I didn't bother because it's a bit pointless
+
+61
+00:05:10,080 --> 00:05:15,060
+all boards will easily handle any overclock 7950x and really most of you are probably
+
+62
+00:05:15,060 --> 00:05:19,979
+far more into interested in undervolting am5 processes than you are overclocking so
+
+63
+00:05:19,979 --> 00:05:25,080
+all said and done vram thermals are not a concern for x670 Shoppers and based on the
+
+64
+00:05:25,080 --> 00:05:29,340
+results here should be de-prioritized instead potential buyers should focus on the price
+
+65
+00:05:29,340 --> 00:05:34,680
+and of course features so let's go do that for those of you looking at spending 300
+
+66
+00:05:34,680 --> 00:05:40,380
+or less on an x670 board there are over half a dozen options the cheapest of which is
+
+67
+00:05:40,380 --> 00:05:46,560
+the ASRock x670e PG lightning and it also happens to be an x670 extreme motherboard
+
+68
+00:05:46,560 --> 00:05:52,560
+as far as entry level x670 motherboards go the ASRock x670 EPG lightning and gigabyte
+
+69
+00:05:52,560 --> 00:05:59,880
+x670 gaming X are in my opinion the best options msi's Pro x670-p Wi-Fi
+
+70
+00:05:59,880 --> 00:06:04,080
+it's also a decent board though it doesn't really do anything to justify the price premium
+
+71
+00:06:04,080 --> 00:06:09,840
+over the gaming X the MSI board is also priced to compete with asrock's x670e Pro RS
+
+72
+00:06:09,840 --> 00:06:16,080
+which is another extreme board offering PCI Express 5.0 to the primary pcie slot along
+
+73
+00:06:16,080 --> 00:06:21,780
+with the primary m.2 slot you also get a pre-installed IO shield with the pro RS and
+
+74
+00:06:21,780 --> 00:06:28,500
+an upgradable m.2 Wi-Fi 6E module the MSI board has a better vrm on paper but in reality
+
+75
+00:06:28,500 --> 00:06:32,699
+just a degree celsius separated them with the 7950x
+
+76
+00:06:32,880 --> 00:06:40,199
+then from 300 to 350 there are three options from Asus and ASRock the ASRock x670e
+
+77
+00:06:40,199 --> 00:06:45,720
+steel legend that comes in at 300 and then we have the Asus tough gaming x670e plus
+
+78
+00:06:45,720 --> 00:06:53,460
+Wi-Fi at 330 and the Asus Prime x670e Pro Wi-Fi at 350 the
+
+79
+00:06:53,460 --> 00:06:58,080
+tough gaming and Prime are basically the same product the prime just gets an extra m.2
+
+80
+00:06:58,080 --> 00:07:02,520
+heatsink onboard buttons for power and reset and easy to access release for the pcie
+
+81
+00:07:02,520 --> 00:07:07,560
+retention mechanism and better RGB lighting hard to say if all of that's worth the extra
+
+82
+00:07:07,560 --> 00:07:12,419
+20 though in terms of value the steel Legend offers basically everything you'll find
+
+83
+00:07:12,419 --> 00:07:17,160
+on the tough gaming so at 30 U.S it's a good deal and at a 50 saving from the prime
+
+84
+00:07:17,160 --> 00:07:21,900
+Pro it's probably the better option here as well so unless Asus can get the prime Pro
+
+85
+00:07:21,900 --> 00:07:27,419
+within 20 of the steel Legend I'd just go with the ASRock board from there pricing jumps
+
+86
+00:07:27,419 --> 00:07:34,500
+up to four hundred and twenty dollars for the Asus Rog strix x670e a gaming 440 for
+
+87
+00:07:34,500 --> 00:07:42,419
+the Asus Rog strix x670e F gaming and then 480 for the MSI MPG x670e
+
+88
+00:07:42,419 --> 00:07:49,500
+carbon there's also the 460 Asus Rog strix x670e I gaming but that's an
+
+89
+00:07:49,500 --> 00:07:54,960
+ITX board and it is the only x670e ITX port on the market so I guess if you want an
+
+90
+00:07:54,960 --> 00:08:00,240
+ITX board with amd's Flagship chipset then it really goes without saying you'd buy this
+
+91
+00:08:00,240 --> 00:08:06,539
+Asus model the Rog strix x670e I gaming though it is a very impressive ITX motherboard
+
+92
+00:08:06,539 --> 00:08:12,780
+using 10 110 amp power set just for the v-core it ran very cool and a lot features active
+
+93
+00:08:12,780 --> 00:08:17,160
+cooling it was always very quiet in our testing admittedly though I did test it under
+
+94
+00:08:17,160 --> 00:08:22,080
+these same conditions as all other boards so in a cramped ITX case it will likely run
+
+95
+00:08:22,080 --> 00:08:25,199
+a little bit hotter than what we're showing here but I am confident that it's up to
+
+96
+00:08:25,199 --> 00:08:31,159
+the task you also get usb4 support 10 ports on the i o panel high quality external audio
+
+97
+00:08:31,159 --> 00:08:37,979
+2m.2 ports 2.5 gigabit Lan and Wi-Fi 6E so it's a super well equipped igx motherboard
+
+98
+00:08:37,979 --> 00:08:45,260
+but of course it's not exactly cheap as for the strix x670e-a and strix
+
+99
+00:08:45,260 --> 00:08:50,760
+x670e-f these are essentially the same motherboards with just different styling the
+
+100
+00:08:50,760 --> 00:08:55,680
+f is an all black design so very stealthy looking while the a features a lot of white
+
+101
+00:08:55,680 --> 00:08:59,820
+and silver elements mostly on the motherboard's heatsinks so in terms of pricing the
+
+102
+00:08:59,820 --> 00:09:05,100
+a which costs 20 less is the best value option here but if you want that stealthy look
+
+103
+00:09:05,100 --> 00:09:10,580
+then you'll have to Cuff up the extra dough for the f alternatively there's the MSI
+
+104
+00:09:10,580 --> 00:09:16,500
+x670e carbon which costs even more at 480 and the main reason for spending more on this
+
+105
+00:09:16,500 --> 00:09:22,500
+board is to receive pcie 5.0 support for the primary and secondary pcie times 16 slots
+
+106
+00:09:22,500 --> 00:09:27,600
+along with the primary and secondary m.2 Slots of course when using both of these devices
+
+107
+00:09:27,600 --> 00:09:32,820
+the bandwidth is halved which isn't an issue when using PCI 5.0 Hardware but it is a
+
+108
+00:09:32,820 --> 00:09:38,640
+little bit of a problem for PCI 4.0 devices still if you were to use PCI Express 5.0
+
+109
+00:09:38,640 --> 00:09:43,800
+devices this configuration would make the most sense as both devices would receive times
+
+110
+00:09:43,800 --> 00:09:50,180
+a PCI 5.0 bandwidth which is 32 gigabytes per second in comparison the Asus Rog strix
+
+111
+00:09:50,180 --> 00:09:56,640
+x670e F gaming connects its secondary PCO times 16 slot to the chipset which is a lot
+
+112
+00:09:56,640 --> 00:10:02,399
+cheaper to wire in but it does limit you to pcie 4.0 times 4 bandwidth so just 8 gigabytes
+
+113
+00:10:02,399 --> 00:10:06,779
+per second of bandwidth there for the secondary slot essentially both boards have roughly
+
+114
+00:10:06,779 --> 00:10:10,800
+the same amount of pcie bandwidth the carbon just does a better job of spreading the
+
+115
+00:10:10,800 --> 00:10:15,779
+bandwidth across multiple slots while almost 90 percent of the PCI bandwidth of the
+
+116
+00:10:15,779 --> 00:10:22,200
+F gaming is eaten up by the primary pcie 5.0 times 16 slot so therefore I guess you
+
+117
+00:10:22,200 --> 00:10:26,940
+could argue the carbon is a more future-proof motherboard that will support future generations
+
+118
+00:10:26,940 --> 00:10:32,220
+of am5 Hardware better but whether or not that's worth paying a 40 to 60 us premium
+
+119
+00:10:32,220 --> 00:10:37,080
+for right now well it's hard to say but it is the most affordable x670e motherboard
+
+120
+00:10:37,080 --> 00:10:44,459
+to offer this configuration that said the Asus Rog strix x670e e-gaming is only 20 more
+
+121
+00:10:44,459 --> 00:10:51,720
+it offers the same PCI configuration an extra pcie 5.0 m.2 slot and more USB 3.2
+
+122
+00:10:51,720 --> 00:10:57,180
+ports so let's take a look at the next price range which does start at 500 and that
+
+123
+00:10:57,180 --> 00:11:03,720
+opens you up to not just the Asus Rog strix x670e e-gaming but also the gigabyte x670e
+
+124
+00:11:03,720 --> 00:11:10,800
+RS master and ASRock x670e Tai Chi there's also the assume is Rog Crosshair x670e
+
+125
+00:11:10,800 --> 00:11:17,700
+Gene for 510 but that's a Micro ATX board it's the only Micro ATX x70 board so like
+
+126
+00:11:17,700 --> 00:11:22,560
+the ITX version it kind of just wins by default if you want a Micro ATX x670 motherboard
+
+127
+00:11:22,560 --> 00:11:28,920
+and of course it is a x670e version and it's an extreme motherboard in more ways than
+
+128
+00:11:28,920 --> 00:11:35,279
+one the 16 teamed 110 amp power stages for the v-core vrm and no joke there's two pcie
+
+129
+00:11:35,279 --> 00:11:42,360
+5.0 m.2 slots usb4 support loads of USB ports onboard buttons debug LED code
+
+130
+00:11:42,360 --> 00:11:49,620
+2.5 gigabit Lan and Wi-Fi 6. it's an impressive but also Ultra expensive m80x motherboard
+
+131
+00:11:49,620 --> 00:11:55,320
+as for the other three options I think the least impressive is the x670e aorus master
+
+132
+00:11:55,320 --> 00:12:00,600
+at 500 it's really not a significant upgrade over the Aus Elite ax despite costing a
+
+133
+00:12:00,600 --> 00:12:05,700
+little over 70 more which is obviously a very significant cost increase of course it
+
+134
+00:12:05,700 --> 00:12:11,339
+is an x670 extreme board so you do get PC CIA 5.0 for the primary pcie slot so that's
+
+135
+00:12:11,339 --> 00:12:17,940
+nice there's also a second pcie 5.0 m.2 slot and the vrm has been upgraded with 105
+
+136
+00:12:17,940 --> 00:12:22,500
+amp power stages from the 60 amp models used by the aorus elite but really that's going
+
+137
+00:12:22,500 --> 00:12:27,600
+to be of benefit to very few users perhaps a much bigger problem for the aorus master
+
+138
+00:12:27,600 --> 00:12:35,160
+is the fact that for the same price the Asus Rog strix x670e e-gaming and ASRock x670e
+
+139
+00:12:35,160 --> 00:12:40,019
+Tai Chi are just better equipped for one both boards wire in their primary and secondary
+
+140
+00:12:40,019 --> 00:12:46,139
+PCI times 16 Slots of the CPU for PCI 5.0 bandwidth the e-gaming is the most affordable
+
+141
+00:12:46,139 --> 00:12:52,500
+x670e motherboard to provide three pcie 5.0 enabled m.2 slots while the Tai Chi supports
+
+142
+00:12:52,500 --> 00:12:59,459
+USB 4 and 8 SATA ports frankly picking between the Asus Rog strix x670e e-gaming and
+
+143
+00:12:59,459 --> 00:13:04,800
+ASRock x670e Tai Chi is very difficult they're both excellent boards albeit Mighty expensive
+
+144
+00:13:04,800 --> 00:13:11,639
+at 500 but they're equally good in my opinion now in the 700-ish price range we have
+
+145
+00:13:11,639 --> 00:13:18,779
+the Asus Rog Crosshair x670e Hero at 680 and the MSI Meg x670e
+
+146
+00:13:18,779 --> 00:13:25,860
+Ace and gigabyte x678 orus extreme at 700 the Aus extreme kind of suffers the
+
+147
+00:13:25,860 --> 00:13:29,880
+same fate as the aorus master it just doesn't do anything special to justify the price
+
+148
+00:13:29,880 --> 00:13:34,920
+it's certainly a very nice motherboard but the competing MSI and Asus boards just offer
+
+149
+00:13:34,920 --> 00:13:41,459
+more for some reason gigabytes spent their PCI 5.0 Budget on m.2 drives limiting pcie
+
+150
+00:13:41,459 --> 00:13:48,899
+support to a single time 16 slot so while I guess four PCI 5.0 m.2 slots are nice I'd
+
+151
+00:13:48,899 --> 00:13:54,000
+rather have the flexibility of having more pcie slots the Crosshair hero for example
+
+152
+00:13:54,000 --> 00:14:01,019
+offers two pcie 5.0 times 16 slots with two onboard PCI 5.0 m.2s as well
+
+153
+00:14:01,019 --> 00:14:07,920
+as a single PCI 5.0 expansion card supporting an additional m.2 slot meanwhile the MSI
+
+154
+00:14:07,920 --> 00:14:14,760
+Ace that packs an impressive three pcie 5.0 times 16 slots capable of a pcie 5.0 times
+
+155
+00:14:14,760 --> 00:14:22,260
+8 times 8 times 4 configuration and a single onboard PCI 5.0 m.2 slot along with a pcla
+
+156
+00:14:22,260 --> 00:14:28,620
+5.0 expansion card supporting an additional m.2 slots providing half a dozen m.2s in
+
+157
+00:14:28,620 --> 00:14:35,639
+total the ACE also packs a possible 17 USB 3.2 ports while the Crosshair hero provides
+
+158
+00:14:35,639 --> 00:14:40,920
+usb4 support for me though the fact that you get 10 gigabit Lam with the ace is a nice
+
+159
+00:14:40,920 --> 00:14:45,660
+bonus and although the aorus extreme also includes 10 gigabit Lan it falls short when
+
+160
+00:14:45,660 --> 00:14:51,420
+it comes to USB and pcie support in my opinion so of these 700 boards I believe the
+
+161
+00:14:51,420 --> 00:14:57,720
+MSI Meg x670es is the best option here thanks to its Superior pcie configuration m.2
+
+162
+00:14:57,720 --> 00:15:02,760
+support USB support when compared to the aorus extreme and network support when compared
+
+163
+00:15:02,760 --> 00:15:08,160
+to the Crosshair hero then finally we have the super stupid expensive motherboards the
+
+164
+00:15:08,160 --> 00:15:15,120
+Asus Rog Crosshair x670extreme at one thousand dollars and the we don't care at all
+
+165
+00:15:15,120 --> 00:15:22,199
+at this point MSI Meg x670e Godlike at thirteen hundred dollars so if
+
+166
+00:15:22,199 --> 00:15:27,600
+for some reason 700 us isn't crazy enough for an am5 motherboard Asus and MSI have you
+
+167
+00:15:27,600 --> 00:15:32,100
+covered the Godlike is really an awesome looking motherboard but I'm not really sure
+
+168
+00:15:32,100 --> 00:15:35,940
+what it offers over the ace other than the fact that it's yeah a really awesome looking
+
+169
+00:15:35,940 --> 00:15:42,180
+motherboard with a couple of nice features it costs 500 more so that's an 86 price hike
+
+170
+00:15:42,180 --> 00:15:46,980
+and I'm just not exactly sure why other than yeah like I said it kind of looks cool
+
+171
+00:15:46,980 --> 00:15:52,920
+the i o panel features one less USB type-c and one less type A and for that trade-off
+
+172
+00:15:52,920 --> 00:15:58,139
+it picks up a 2.5 gigabit Lan in addition to the 10 gigabit Lan other than that though
+
+173
+00:15:58,139 --> 00:16:03,420
+the pcie and m.2 configuration is the same so that is to say very good but it is the
+
+174
+00:16:03,420 --> 00:16:09,300
+same as the 700 MSI board the only real difference between the ace and Godlike is the
+
+175
+00:16:09,300 --> 00:16:15,060
+vrm and the ace already packs a stupid Overkill vrm that being the case I'm not really
+
+176
+00:16:15,060 --> 00:16:22,260
+sure what to say about the godlikes 24 105 amp power stage vehicle I'm not quite
+
+177
+00:16:22,260 --> 00:16:26,279
+sure why this board has enough power delivery for about half a dozen ryzen 9 processors
+
+178
+00:16:26,279 --> 00:16:31,800
+but it does the Godlike also really isn't worth the 300 premium AT commands over the
+
+179
+00:16:31,800 --> 00:16:37,740
+Crosshair extreme but then it's not worth the 600 premium it commands over the ace likewise
+
+180
+00:16:37,740 --> 00:16:42,779
+the Crosshair extreme isn't worth the 300 over the ace either at the end of the day
+
+181
+00:16:42,779 --> 00:16:47,399
+though if you want the most extreme x670 motherboard for the sake of bragging rights
+
+182
+00:16:47,399 --> 00:16:51,839
+or whatever either of these motherboards will work they're equally ridiculous you could
+
+183
+00:16:51,839 --> 00:16:58,920
+say well there you have it vrm thermals for basically every x670 X 670e motherboard
+
+184
+00:16:58,920 --> 00:17:03,600
+on the market along with my own personal breakdown and recommendations at each price
+
+185
+00:17:03,600 --> 00:17:10,679
+point and in fact let's quickly recap my picks so I can say x 670 or x670e
+
+186
+00:17:10,679 --> 00:17:15,419
+another thousand times apologies for that it's just sort of the way it is the best value
+
+187
+00:17:15,419 --> 00:17:22,500
+x670e boards include the ASRock x670 EPG lightning and gigabyte x670 gaming X along
+
+188
+00:17:22,500 --> 00:17:29,220
+with the ASRock x670 Pro RS and ASRock x670e steel Legend the best mid-range options
+
+189
+00:17:29,220 --> 00:17:36,360
+which sadly cost around 500 us include the MSI MPG x670 carbon Wi-Fi and Asus Rog
+
+190
+00:17:36,360 --> 00:17:44,340
+strix x670e e-gaming both are equally good along with the ASRock x670e Tai Chi
+
+191
+00:17:44,340 --> 00:17:50,820
+also in the same price range is the Asus Rog strix x670e I gaming Wi-Fi which wins the
+
+192
+00:17:50,820 --> 00:17:56,460
+award for the best x670e mini RTX motherboard by default as it's the only option and
+
+193
+00:17:56,460 --> 00:18:01,380
+then we have the Asus Rog Crosshair xx70 Gene which does the same for the best Micro
+
+194
+00:18:01,380 --> 00:18:08,640
+ATX motherboard again it's the only matx model then for the best high-end x670e motherboard
+
+195
+00:18:08,640 --> 00:18:16,200
+it's quite simply the MSI Meg x670e Ace the stupid expensive Asus Rog Crosshair xx70
+
+196
+00:18:16,200 --> 00:18:21,960
+extreme and MSI Meg x670e Godlike are of course excellent motherboards I just can't
+
+197
+00:18:21,960 --> 00:18:26,460
+justify the asking prices especially in the case of the Godlike at the end of the day
+
+198
+00:18:26,460 --> 00:18:33,000
+the good news being that there are no bad x670 X 670e motherboards a sure prices might
+
+199
+00:18:33,000 --> 00:18:37,380
+be a bit hard to swallow or really very hard to swallow but there are no Duds at least
+
+200
+00:18:37,380 --> 00:18:41,580
+and that's a pretty rare thing when reviewing an entire motherboard series and something
+
+201
+00:18:41,580 --> 00:18:44,880
+we've been trying to do for a while now so I really hope you found this content useful
+
+202
+00:18:44,880 --> 00:18:50,460
+and expect similar content covering the b650 boards we'll also have some Intel motherboard
+
+203
+00:18:50,460 --> 00:18:54,780
+roundups coming up soon as well but yeah there's a lot of b650 boards and I do plan
+
+204
+00:18:54,780 --> 00:18:58,799
+to cover pretty well all of them again so I think it's almost twice what you're seeing
+
+205
+00:18:58,799 --> 00:19:03,539
+here anyway as you can do it for this one hope you enjoyed the the or appreciate the
+
+206
+00:19:03,539 --> 00:19:06,660
+time and effort that went into this one like I guess enjoy the the content and hopefully
+
+207
+00:19:06,660 --> 00:19:10,200
+it was useful for those of you buying one of these motherboards I won't say the chipset
+
+208
+00:19:10,200 --> 00:19:15,240
+name if it was useful please do like subscribe because there's more am5 motherboard
+
+209
+00:19:15,240 --> 00:19:19,320
+and Intel motherboard content to come up we also have float plan and patreon if you'd
+
+210
+00:19:19,320 --> 00:19:23,640
+like to support our work and get some cool perks in return we have a a members Discord
+
+211
+00:19:23,640 --> 00:19:27,539
+Channel we have a members live stream to myself get together and do that once a month
+
+212
+00:19:27,539 --> 00:19:31,740
+we have q a stuff behind the scenes content a lot of cool stuff there so check it out
+
+213
+00:19:31,740 --> 00:19:35,280
+if you're interested but if not that is perfectly fine and I would like to thank you
+
+214
+00:19:35,280 --> 00:19:40,860
+for watching this content I'm your host Dave see you next time
+
+215
+00:19:42,790 --> 00:19:44,290
+[Music]
+
+216
+00:19:54,750 --> 00:19:56,250
+[Music]
+

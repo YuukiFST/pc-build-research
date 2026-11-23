@@ -1,0 +1,860 @@
+1
+00:00:00,000 --> 00:00:04,040
+You just knew it wouldn't be too long before we had another video dedicated to the Ryzen
+
+2
+00:00:04,040 --> 00:00:05,860
+7 5800X3D.
+
+3
+00:00:05,880 --> 00:00:10,640
+And frankly, I should probably apologize and this is only the second video of 2026.
+
+4
+00:00:10,640 --> 00:00:12,320
+That's less than one a month.
+
+5
+00:00:12,320 --> 00:00:17,080
+And then, well, truth be told, this isn't really a dedicated 5800X3D video.
+
+6
+00:00:17,080 --> 00:00:22,180
+I've actually done more Core i9 12900K testing for this one.
+
+7
+00:00:24,890 --> 00:00:29,120
+>> [music] >> That's because you guys have been hitting me up in the comments section
+
+8
+00:00:29,120 --> 00:00:31,840
+asking for this comparison for months now.
+
+9
+00:00:31,840 --> 00:00:33,440
+So, I finally got around to doing it.
+
+10
+00:00:33,440 --> 00:00:37,720
+It's done. For some reason, there has been a lot of you that wanted an updated gaming
+
+11
+00:00:37,720 --> 00:00:41,080
+benchmark between the 5800X3D and 12900K.
+
+12
+00:00:41,080 --> 00:00:45,640
+And you specifically wanted to see the Core i9 tested with DDR4 memory.
+
+13
+00:00:45,640 --> 00:00:51,600
+So, I've gone back and tested it with DDR4 3600 and super fast DDR5 7200 memory.
+
+14
+00:00:51,600 --> 00:00:56,280
+So, you've got both of those data points for the 12900K to compare directly with the
+
+15
+00:00:56,280 --> 00:01:00,240
+5800X3D, which is of course using DDR4 3600 memory.
+
+16
+00:01:00,240 --> 00:01:05,080
+But, before we get into it, today's video is brought to you by UGREEN and their brand
+
+17
+00:01:05,080 --> 00:01:11,280
+new Fine Cam Pro 4K webcam. The Fine Cam Pro features a half-inch Sony sensor, which
+
+18
+00:01:11,280 --> 00:01:17,600
+delivers crisp 4K video up to 30 FPS, while also being capable of 60 FPS at 1080p.
+
+19
+00:01:17,600 --> 00:01:21,440
+It has exceptional low-light performance, while also supporting gesture controls, which
+
+20
+00:01:21,440 --> 00:01:24,000
+are becoming popular amongst modern webcams.
+
+21
+00:01:24,000 --> 00:01:29,040
+Face detection autofocus ensures snappy precise focusing, and auto face exposure works
+
+22
+00:01:29,040 --> 00:01:33,200
+as an intelligent fill light, keeping your face well-lit in less than ideal lighting
+
+23
+00:01:33,200 --> 00:01:39,080
+situations. The Fine Cam Pro also houses a dual mic array, providing an all-in-one audio-visual
+
+24
+00:01:39,080 --> 00:01:43,800
+solution for those who like a minimalistic setup, as well as a built-in privacy cover
+
+25
+00:01:43,800 --> 00:01:47,880
+for instant protection. Among many other features, this camera also has seven built-in
+
+26
+00:01:47,880 --> 00:01:53,000
+filter modes and supports a vertical orientation, perfect for mobile content creation.
+
+27
+00:01:53,000 --> 00:01:57,440
+If you'd like to learn more about UGREEN's Fine Cam Pro 4K AI webcam, check out the
+
+28
+00:01:57,440 --> 00:02:00,200
+links and discounts in the video description.
+
+29
+00:02:00,200 --> 00:02:04,320
+So, unfortunately, you can no longer purchase the 5800X3D, and this has been the case
+
+30
+00:02:04,320 --> 00:02:08,200
+for quite a while now. And even the binned 5700X3D is no more.
+
+31
+00:02:08,200 --> 00:02:11,240
+So, pretty sad times for AM4 owners.
+
+32
+00:02:11,240 --> 00:02:16,080
+There is, of course, the Ryzen 5 5500X3D, which we just had a look at.
+
+33
+00:02:16,080 --> 00:02:18,640
+It has started popping up in China, which is where I got mine from.
+
+34
+00:02:18,640 --> 00:02:22,320
+It's meant to be a Latin America exclusive, but yeah, it's started popping up in other
+
+35
+00:02:22,320 --> 00:02:25,680
+regions. So, maybe that's something that you can be on the lookout for if you have one
+
+36
+00:02:25,680 --> 00:02:28,840
+of those older AM4 processors and you're in need of an upgrade.
+
+37
+00:02:28,840 --> 00:02:31,760
+But, that won't be the focus of today's video, of course.
+
+38
+00:02:31,760 --> 00:02:37,400
+As for Intel, you can still buy many of the 12th gen models, such as the Core i9 12900K,
+
+39
+00:02:37,400 --> 00:02:43,440
+but it costs $390 US over at Newegg, while you're looking at more like $500 locally
+
+40
+00:02:43,440 --> 00:02:46,600
+here in Australia. So, given that, I doubt many of you are interested in that particular
+
+41
+00:02:46,600 --> 00:02:51,520
+part, especially given something like a Ryzen 7 9700X can be had for roughly the same
+
+42
+00:02:51,520 --> 00:02:54,880
+price locally or even less over in the US.
+
+43
+00:02:54,880 --> 00:02:58,760
+So, I say the interest from viewers here is to see how things played out for those who
+
+44
+00:02:58,760 --> 00:03:06,019
+were faced with the option of a 5800X3D or 12900K for flagship gaming back in 2022.
+
+45
+00:03:06,160 --> 00:03:09,920
+At the time, I did put together a 40-game benchmark comparing these processors and found
+
+46
+00:03:09,920 --> 00:03:15,720
+the 5800X3D was just a mere 1% faster on average, though that data was based on the
+
+47
+00:03:15,720 --> 00:03:21,239
+12900K using DDR5 memory. Today, we're once again comparing them, but this time the
+
+48
+00:03:21,239 --> 00:03:26,360
+Core i9 will be tested with both DDR5 and DDR4 3600 memory.
+
+49
+00:03:26,360 --> 00:03:29,180
+So, let's get into the data.
+
+50
+00:03:29,880 --> 00:03:33,880
+Starting with Rainbow Six Siege, we'll focus on the medium quality settings.
+
+51
+00:03:33,880 --> 00:03:41,000
+And as you can see, the 12900K armed with DDR5 is good for 417 FPS, and that made it
+
+52
+00:03:41,000 --> 00:03:43,700
+4% faster than the 5800X3D.
+
+53
+00:03:44,120 --> 00:03:49,480
+However, if you're using DDR4 memory, the Core i9 ends up being slower, and now the
+
+54
+00:03:49,480 --> 00:03:53,200
+Ryzen 7 processor is 10% faster.
+
+55
+00:03:53,200 --> 00:03:58,440
+We're only looking at 5800X like performance from the 12900K when both CPUs are using
+
+56
+00:03:58,440 --> 00:04:06,380
+DDR4 3600 memory, meaning the Core i9 is 15% faster in this example if you give it DDR5.
+
+57
+00:04:07,240 --> 00:04:11,720
+Moving on to Battlefield 6, this is another game where the 12900K is just ahead of the
+
+58
+00:04:11,720 --> 00:04:17,000
+5800X 3D, at least when looking at the average frame rate where it's 3% faster.
+
+59
+00:04:17,000 --> 00:04:22,400
+Though we are seeing a far more substantial 18% increase for the 1% lows.
+
+60
+00:04:22,400 --> 00:04:28,440
+But once again, if we limit the Core i9 with DDR4 memory, performance drops off considerably
+
+61
+00:04:28,440 --> 00:04:31,980
+and now it's only slightly faster than the 5800X.
+
+62
+00:04:32,480 --> 00:04:38,640
+This means the 5800X 3D was 23% faster than the DDR4 enabled Core i9 when using the
+
+63
+00:04:38,640 --> 00:04:42,560
+medium settings and then 21% faster with the overkill preset.
+
+64
+00:04:42,560 --> 00:04:48,040
+It also meant that the 12900K was almost 30% faster in both examples when using DDR5
+
+65
+00:04:48,040 --> 00:04:50,700
+memory opposed to DDR4.
+
+66
+00:04:51,040 --> 00:04:55,919
+AMD's 3D V-Cache technology has proven to work very well in our ratings and we're seeing
+
+67
+00:04:55,919 --> 00:05:02,200
+another example of that here with the 5800X 3D, which was 22% faster than the 12900K.
+
+68
+00:05:02,200 --> 00:05:05,820
+And that's a DDR5 enabled 12900K.
+
+69
+00:05:06,480 --> 00:05:12,880
+If we were to use DDR4 memory with the Core i9, the 5800X 3D ends up 35% faster delivering
+
+70
+00:05:12,880 --> 00:05:18,860
+comparable performance to the much newer 9700X and Core i9 285K.
+
+71
+00:05:19,480 --> 00:05:24,280
+Interestingly, DDR5 doesn't help the 12900K all that much in this title offering an
+
+72
+00:05:24,280 --> 00:05:27,580
+11% performance uplift over DDR4.
+
+73
+00:05:28,200 --> 00:05:32,880
+Borderlands 4 is a more GPU limited title, so we'll stick with the medium quality data
+
+74
+00:05:32,880 --> 00:05:39,120
+here. In this example, the 12900K was up to 8% faster than the 5800X 3D when using DDR5
+
+75
+00:05:39,120 --> 00:05:42,780
+memory then slightly slower with DDR4.
+
+76
+00:05:42,800 --> 00:05:48,040
+So comparable performance between these two CPUs regardless of the configuration used
+
+77
+00:05:48,040 --> 00:05:51,860
+and this applies even more so with the Bad Ass preset.
+
+78
+00:05:52,520 --> 00:05:56,880
+Moving on to Marvel Rivals, in this example, the 12900K was slightly faster than the
+
+79
+00:05:56,880 --> 00:06:02,600
+5800X3D, delivering 3% greater performance with the medium preset, and then 6% with
+
+80
+00:06:02,600 --> 00:06:07,720
+ultra. Those results, they were achieved with DDR5 memory, and when switching to DDR4,
+
+81
+00:06:07,720 --> 00:06:14,320
+the tables turn, and now the 5800X3D is 11 to 17% faster than the Core i9, depending
+
+82
+00:06:14,320 --> 00:06:22,040
+on the quality settings. And that means the 12900K was 18 to 21% faster using DDR5 memory
+
+83
+00:06:22,040 --> 00:06:25,340
+when compared to DDR4 in this title.
+
+84
+00:06:25,520 --> 00:06:29,919
+Baldur's Gate 3 is another game that's known to really benefit from AMD's 3D V-Cache
+
+85
+00:06:29,919 --> 00:06:34,940
+technology, and that's demonstrated by none better than the 9800X3D.
+
+86
+00:06:35,520 --> 00:06:42,820
+Still, the 5800X3D is also extremely nippy here, matching and even beating the 14900K,
+
+87
+00:06:43,000 --> 00:06:46,020
+though it does fall behind for the 1% lows.
+
+88
+00:06:46,040 --> 00:06:52,020
+It is, however, able to match the 1% lows of the DDR5 enabled 12900K
+
+89
+00:06:52,080 --> 00:06:56,560
+while delivering substantially greater average frame rates, 27% greater with the medium
+
+90
+00:06:56,560 --> 00:06:59,800
+settings, and then 13% greater with ultra.
+
+91
+00:06:59,800 --> 00:07:04,720
+But if we limit the 12900K to the use of DDR4 memory, performance drops further, and
+
+92
+00:07:04,720 --> 00:07:11,919
+now the 5800X3D is 61% faster with the medium settings and 39% faster with ultra.
+
+93
+00:07:11,919 --> 00:07:18,340
+This meant that the 12900K was 23 to 27% faster with DDR5 memory opposed to DDR4.
+
+94
+00:07:19,080 --> 00:07:23,800
+Next up, we have Cyberpunk 2077 Phantom Liberty, and this is another example where the
+
+95
+00:07:23,800 --> 00:07:28,840
+5800X3D really shines, particularly using the lower quality settings.
+
+96
+00:07:28,840 --> 00:07:31,080
+Take the medium preset data for example.
+
+97
+00:07:31,080 --> 00:07:37,080
+Here, the 5800X3D is slightly ahead of the 9700X, making it 7% faster than the DDR5
+
+98
+00:07:37,080 --> 00:07:43,780
+enabled 12900K, and then 25% faster when limiting the Core i9 with DDR4 memory.
+
+99
+00:07:44,040 --> 00:07:49,080
+But, if we switch to the ray tracing ultra preset, the game becomes a lot more GPU demanding,
+
+100
+00:07:49,080 --> 00:07:51,720
+while also requiring more of your CPU.
+
+101
+00:07:51,720 --> 00:07:56,040
+But, it's a balancing act, and typically you will run into the GPU limits first.
+
+102
+00:07:56,040 --> 00:08:02,520
+In this example though, using an RTX 5090, the 5800X3D is only able to match the DDR5
+
+103
+00:08:02,520 --> 00:08:09,940
+enabled 12900K, though it was 19% faster when pairing the 12900K with DDR4 memory.
+
+104
+00:08:10,120 --> 00:08:14,000
+Counter-Strike 2 is not a memory sensitive title, though the 3D V-Cache does help to
+
+105
+00:08:14,000 --> 00:08:17,800
+boost performance, and as a result, the 12900K performed much the same using either
+
+106
+00:08:17,800 --> 00:08:22,840
+DDR4 or DDR5 memory. And this is the first example we're seeing of this.
+
+107
+00:08:22,840 --> 00:08:27,800
+It also meant that the 5800X3D was considerably faster, delivering around 26% greater
+
+108
+00:08:27,800 --> 00:08:32,260
+performance. And in this example, that meant it was comparable to the 14900K.
+
+109
+00:08:33,080 --> 00:08:37,760
+Space Marine 2 is a very CPU limited title, and we see this at relatively low frame
+
+110
+00:08:37,760 --> 00:08:39,520
+rates compared to other titles.
+
+111
+00:08:39,520 --> 00:08:43,719
+So, anything that can boost CPU performance is of great benefit here, and we're seeing
+
+112
+00:08:43,719 --> 00:08:48,880
+that with the 12900K, which was up to 22% faster when using DDR5 memory.
+
+113
+00:08:48,880 --> 00:08:52,300
+And this configuration allowed it to match the 5800X3D.
+
+114
+00:08:53,360 --> 00:08:57,960
+Moving on to Mafia: The Old Country, we see quite a spread in the results here.
+
+115
+00:08:57,960 --> 00:09:04,839
+And when armed with DDR5 memory, the 12900K is very impressive, averaging 124 FPS using
+
+116
+00:09:04,839 --> 00:09:09,380
+the medium settings, making it 15% faster than the 5800X3D,
+
+117
+00:09:09,440 --> 00:09:12,480
+and then 11% faster using the epic preset.
+
+118
+00:09:12,480 --> 00:09:18,960
+But, if we limit the 12900K with DDR4 memory, the 5800X3D ends up 14% faster with the
+
+119
+00:09:18,960 --> 00:09:25,760
+medium settings, and 10% faster with epic, making the Core i9 up to 31% faster with
+
+120
+00:09:25,760 --> 00:09:27,260
+DDR5.
+
+121
+00:09:27,720 --> 00:09:32,560
+ACC is another title where AMD's 3D V-Cache performs wonders, and this has allowed the
+
+122
+00:09:32,560 --> 00:09:39,920
+5800X3D to match the 14900K in this example, making it massively faster than the 1200k
+
+123
+00:09:39,920 --> 00:09:46,600
+even when using DDR5 memory. For example, the 5800X3D was 27% faster with the medium
+
+124
+00:09:46,600 --> 00:09:50,240
+settings and then 25% faster with the epic settings.
+
+125
+00:09:50,240 --> 00:09:55,640
+And then when compared to the DDR4 configuration for the 1200k, it's an insane 61 to
+
+126
+00:09:55,640 --> 00:09:58,340
+67% faster.
+
+127
+00:09:58,760 --> 00:10:03,400
+Spider-Man 2 is a very memory sensitive title, especially when enabling ray tracing,
+
+128
+00:10:03,400 --> 00:10:08,760
+and we see that here with the 1200k, which was almost 30% faster using DDR5 opposed
+
+129
+00:10:08,760 --> 00:10:14,640
+to DDR4 memory. The results here are quite interesting because the 5800X3D is able to
+
+130
+00:10:14,640 --> 00:10:21,040
+almost match the DDR5 enabled 1200k using the medium settings as it was just 6% slower
+
+131
+00:10:21,040 --> 00:10:27,780
+while delivering 14% greater performance when compared to the Core i9's DDR4 configuration.
+
+132
+00:10:28,000 --> 00:10:33,560
+But when we switch to the ultimate ray tracing preset, the 5800X3D, like all DDR4 enabled
+
+133
+00:10:33,560 --> 00:10:39,920
+CPUs, it really struggles with just 72 FPS on average, the same level of performance
+
+134
+00:10:39,920 --> 00:10:48,300
+seen from the 1200k using DDR4, making the DDR5 configuration 31% faster than the 5800X3D.
+
+135
+00:10:49,280 --> 00:10:54,760
+The second last game tested is Horizon Zero Dawn Remastered, and here the 5800X3D was
+
+136
+00:10:54,760 --> 00:11:01,440
+able to beat the DDR5 enabled 1200k using the medium preset by a 6% margin while matching
+
+137
+00:11:01,440 --> 00:11:03,320
+it with the very high preset.
+
+138
+00:11:03,320 --> 00:11:09,960
+Then when compared to the 1200k using the same DDR4 memory, the 5800X3D was 23% faster
+
+139
+00:11:09,960 --> 00:11:14,820
+with the medium settings and 25% faster with the very high settings.
+
+140
+00:11:14,960 --> 00:11:19,760
+Finally, we have The Last of Us Part Two Remastered, and in this example, the 1200k
+
+141
+00:11:19,760 --> 00:11:25,800
+is slightly ahead of the 5800X3D when using DDR5 memory, 5% with the medium settings
+
+142
+00:11:25,800 --> 00:11:28,760
+and then 9% using the very high settings.
+
+143
+00:11:28,760 --> 00:11:34,600
+But we see when using DDR4 memory with the 1200k, it does end up again quite a bit slower.
+
+144
+00:11:34,600 --> 00:11:40,240
+And this saw the 5800X3D end up 12% faster with the medium settings and then 7% faster
+
+145
+00:11:40,240 --> 00:11:42,620
+with the very high settings.
+
+146
+00:11:43,560 --> 00:11:46,600
+Okay, so here's a look at the 14-game average data.
+
+147
+00:11:46,600 --> 00:11:53,040
+And as you can see, the 5800X3D did come out on top beating the DDR5 enabled 12900K
+
+148
+00:11:53,040 --> 00:11:58,920
+by a mere 5% using the medium settings and then just a percent with the ultra settings.
+
+149
+00:11:58,920 --> 00:12:00,960
+So, performance overall is very similar.
+
+150
+00:12:00,960 --> 00:12:06,800
+Though, if you were to use the 12900K with DDR4 memory, the 5800X3D would be quite a
+
+151
+00:12:06,800 --> 00:12:12,900
+bit faster. 25% with the medium settings and then 19% using the ultra settings.
+
+152
+00:12:13,120 --> 00:12:16,720
+Before wrapping up this video, I went back and looked over my conclusion from 4 years
+
+153
+00:12:16,720 --> 00:12:20,680
+ago comparing these two CPUs across 40 games.
+
+154
+00:12:20,680 --> 00:12:25,280
+I noted that in my day-one review featuring eight games, that the 12900K using high-speed
+
+155
+00:12:25,280 --> 00:12:29,980
+DDR5 memory was just 2 and 1/2% faster than the 5800X3D.
+
+156
+00:12:30,240 --> 00:12:35,480
+While in the updated 40-game benchmark, that margin actually went in favor of the 5800X3D.
+
+157
+00:12:35,480 --> 00:12:39,600
+Well, a slight advantage anyway, it ended up being like a percent or so faster.
+
+158
+00:12:39,600 --> 00:12:43,880
+So, needless to say, whichever way you slice it, these two CPUs, back when we tested
+
+159
+00:12:43,880 --> 00:12:49,240
+them, were very competitive. Fast forward to today, and we see when using these same
+
+160
+00:12:49,240 --> 00:12:53,900
+ultra quality settings but in much newer games, that the 5800X3D
+
+161
+00:12:54,080 --> 00:12:58,200
+and a DDR5 enabled 12900K are still neck and neck.
+
+162
+00:12:58,200 --> 00:13:01,000
+As the Ryzen 7 part was just 1% faster.
+
+163
+00:13:01,000 --> 00:13:05,839
+Though, it was 5% faster based on the medium quality data, but still, that is a very
+
+164
+00:13:05,839 --> 00:13:13,120
+small margin. Now, going back 4 years ago now, I estimated based on available data that
+
+165
+00:13:13,120 --> 00:13:18,920
+had the 12900K been paired with DDR4 memory, that the 5800X3D would have been around
+
+166
+00:13:18,920 --> 00:13:23,960
+8% faster. And that was accurate information based on the games we had available at
+
+167
+00:13:23,960 --> 00:13:28,240
+the time. But But course, back then games weren't able to utilize the additional bandwidth
+
+168
+00:13:28,240 --> 00:13:31,600
+of DDR5 memory as well as the games of today do.
+
+169
+00:13:31,600 --> 00:13:35,000
+And that's sort of like what we're seeing today with a game like Counter-Strike 2 cuz
+
+170
+00:13:35,000 --> 00:13:39,560
+of course not all games are able to utilize DDR5 memory.
+
+171
+00:13:39,560 --> 00:13:43,280
+And this was pretty logical I thought as those games were developed considering the
+
+172
+00:13:43,280 --> 00:13:46,760
+bandwidth constraints of systems available at the time.
+
+173
+00:13:46,760 --> 00:13:51,680
+Today however, games have become more demanding and as a result DDR5 does offer a real
+
+174
+00:13:51,680 --> 00:13:57,840
+advantage over DDR4, which is why we saw on average a 17 to 19% performance increase
+
+175
+00:13:57,840 --> 00:14:02,840
+for the 12900K when moving from DDR4 to DDR5 memory.
+
+176
+00:14:02,840 --> 00:14:09,520
+And consequently, the 5800X3D is no longer only marginally faster than 12900K when both
+
+177
+00:14:09,520 --> 00:14:15,680
+are utilizing the same DDR4 3600 memory as the much larger L3 cache of the X3D part
+
+178
+00:14:15,680 --> 00:14:19,900
+helps it to mitigate the bandwidth limitations imposed by DDR4.
+
+179
+00:14:20,240 --> 00:14:24,680
+This is further substantiated by the observation that the 5800X3D's performance relative
+
+180
+00:14:24,680 --> 00:14:30,240
+to the standard 5800X has only increased since its initial release, rising from approximately
+
+181
+00:14:30,240 --> 00:14:37,280
+23% faster with identical memory in our inaugural review to a range of 27 to 31%
+
+182
+00:14:37,280 --> 00:14:40,220
+faster in this updated testing.
+
+183
+00:14:40,320 --> 00:14:43,280
+My conclusion 4 years ago now was pretty straightforward.
+
+184
+00:14:43,280 --> 00:14:48,839
+I recommended the 5800X3D for gamers looking for a no-fuss option that maximizes gaming
+
+185
+00:14:48,839 --> 00:14:53,080
+performance without going stupid on pricing and power draw.
+
+186
+00:14:53,080 --> 00:14:58,680
+I noted that the 12900K had the advantage of platform support as LGA 1700 was expected
+
+187
+00:14:58,680 --> 00:15:03,120
+to support at least one more CPU generation, whereas we were at the end of the road
+
+188
+00:15:03,120 --> 00:15:08,800
+for AM4. Of course, the Core i9 and i7 processors for that matter had a big advantage
+
+189
+00:15:08,800 --> 00:15:14,280
+when it came to productivity performance, but I also noted the 5800X3D it wasn't a productivity
+
+190
+00:15:14,280 --> 00:15:19,920
+CPU and instead AMD tackled productivity performance with their Ryzen 9 parts.
+
+191
+00:15:19,920 --> 00:15:23,100
+So, that just became a different conversation.
+
+192
+00:15:23,280 --> 00:15:26,400
+For gaming, the 5800X3D has held up really well.
+
+193
+00:15:26,400 --> 00:15:30,760
+Though, so too has the 12900K, at least when using DDR5 memory.
+
+194
+00:15:30,760 --> 00:15:34,880
+I think this updated data has proven there really was no wrong option here.
+
+195
+00:15:34,880 --> 00:15:39,200
+Other than maybe pairing the expensive Core i9 processor with a DDR4 motherboard and
+
+196
+00:15:39,200 --> 00:15:43,320
+memory. That's probably proven to be a bit of a questionable choice, at least for those
+
+197
+00:15:43,320 --> 00:15:47,840
+of you gaming. But, had you opted for DDR5, it's held up really well.
+
+198
+00:15:47,840 --> 00:15:52,600
+Though, DDR5 pricing was pretty horrific in 2021, much like today.
+
+199
+00:15:52,600 --> 00:15:57,360
+And this was true for most of 2022 as well, leading up to the release of AMD's Zen 4
+
+200
+00:15:57,360 --> 00:16:03,000
+processors. The fact that the 5800X3D has aged as well as it has, using DDR4 memory
+
+201
+00:16:03,000 --> 00:16:08,160
+on the AM4 platform, where it's provided countless users with a golden upgrade opportunity,
+
+202
+00:16:08,160 --> 00:16:10,920
+it's why so many consider it to be the goat.
+
+203
+00:16:10,920 --> 00:16:13,320
+And with that, I'm going to end this video.
+
+204
+00:16:13,320 --> 00:16:15,000
+If you liked it, you know what to do.
+
+205
+00:16:15,000 --> 00:16:20,040
+Subscribe for more content. We do have more of these comparisons coming up, so yeah.
+
+206
+00:16:20,040 --> 00:16:21,120
+Make sure you subscribe for that.
+
+207
+00:16:21,120 --> 00:16:24,560
+And also, if you want to get more Hardware Unboxed goodness, we have the join button
+
+208
+00:16:24,560 --> 00:16:28,760
+or Patreon. Either one of those will give you access to our exclusive Discord server.
+
+209
+00:16:28,760 --> 00:16:31,880
+There's monthly live streams, Q&A stuff, and behind-the-scenes content.
+
+210
+00:16:31,880 --> 00:16:34,040
+So, check that out if you're interested.
+
+211
+00:16:34,040 --> 00:16:35,240
+If not, that's perfectly fine.
+
+212
+00:16:35,240 --> 00:16:36,960
+And I would like to thank you for watching this video.
+
+213
+00:16:36,960 --> 00:16:40,100
+I'm your host, Steve. See you again next time.
+
+214
+00:16:43,471 --> 00:16:44,971
+>> [music]
+
+215
+00:16:51,331 --> 00:16:52,831
+[music]
+

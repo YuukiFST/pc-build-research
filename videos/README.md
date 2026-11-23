@@ -169,3 +169,14 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 167 | Zen 4 memory scaling and manual tuning | Hardware Unboxed | 2023-02-18 | [note](167-hub-zen4-memory-scaling-tuned.md) |
 | 168 | Ryzen 9 7950X3D memory scaling | Hardware Unboxed | 2023-03-02 | [note](168-hub-7950x3d-memory-scaling.md) |
 | 169 | Ryzen 9 9950X3D review | Hardware Unboxed | 2025-03-11 | [note](169-hub-9950x3d-review.md) |
+| 170 | X670E buyers guide, 22 boards and VRM temperatures | Hardware Unboxed | 2023-01-26 | [note](170-hub-x670e-22-board-vrm-roundup.md) |
+| 171 | CPU/GPU scaling, 7600X vs 9800X3D on RTX 5090, 5080, RX 9070 and 9060 XT | Hardware Unboxed | 2025-07-21 | [note](171-hub-cpu-gpu-scaling-7600x-9800x3d.md) |
+| 172 | RTX 4070 Ti + Ryzen 5 7600 vs RTX 4070 + 7800X3D | Hardware Unboxed | 2024-01-12 | [note](172-hub-4070ti-7600-vs-4070-7800x3d.md) |
+| 173 | Ryzen 5 7600 + RX 7700 XT build guide | Hardware Unboxed | 2024-05-25 | [note](173-hub-7600-rx7700xt-build-guide.md) |
+| 174 | Ryzen 7 7800X3D vs Core i9-14900K, power profiles | Hardware Unboxed | 2024-06-15 | [note](174-hub-7800x3d-vs-14900k-power-profiles.md) |
+| 175 | 9800X3D vs 7800X3D, 45 games | Hardware Unboxed | 2024-11-09 | [note](175-hub-9800x3d-vs-7800x3d-45-games.md) |
+| 176 | 9800X3D vs Core i9-14900K, 45 games | Hardware Unboxed | 2024-12-05 | [note](176-hub-9800x3d-vs-14900k-45-games.md) |
+| 177 | 9800X3D vs Core Ultra 9 285K, 45 games | Hardware Unboxed | 2024-11-16 | [note](177-hub-9800x3d-vs-285k-45-games.md) |
+| 178 | 9800X3D X3D Turbo vs Core Ultra 9 285K 200S Boost | Hardware Unboxed | 2025-10-21 | [note](178-hub-9800x3d-turbo-vs-285k-200s.md) |
+| 179 | Core Ultra 9 285K vs Core i9-14900K, 45 games | Hardware Unboxed | 2024-12-10 | [note](179-hub-285k-vs-14900k-45-games.md) |
+| 180 | Ryzen 7 5800X3D vs Core i9-12900K rematch, DDR4 and DDR5 | Hardware Unboxed | 2026-04-08 | [note](180-hub-5800x3d-vs-12900k-2026.md) |

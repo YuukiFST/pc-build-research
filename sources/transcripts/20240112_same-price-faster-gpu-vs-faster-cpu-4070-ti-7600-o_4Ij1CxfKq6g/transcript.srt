@@ -1,0 +1,496 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,839 --> 00:00:09,679
+welcome back to Har unbox today we're exploring a question that was asked in a recent
+
+3
+00:00:09,679 --> 00:00:17,279
+Q&A Series in short a viewer asked to myself if buying a ryzen 5 7600 with a 4070 TI
+
+4
+00:00:17,279 --> 00:00:23,519
+would be a better option than going with the ryzen 7 700 x3d with the 4070 TI as both
+
+5
+00:00:23,519 --> 00:00:28,840
+Hardware combos cost roughly the same amount in other words should you go with the faster
+
+6
+00:00:28,840 --> 00:00:35,440
+GPU or the faster CPU so to find out I have benchmarked both combos but before we get
+
+7
+00:00:35,440 --> 00:00:40,680
+into it today's sponsor spot is brought to you by U green and their new lineup of nexe
+
+8
+00:00:40,680 --> 00:00:46,760
+pro series Chargers the nexe Pro Mini offers 65 WS of fast charging from a single port
+
+9
+00:00:46,760 --> 00:00:53,280
+and can charge up to three devices at once via two USB C ports and one USB type a port
+
+10
+00:00:53,280 --> 00:00:59,199
+or for super fast charging the nexo pro 100 W charger offers not only additional power
+
+11
+00:00:59,199 --> 00:01:06,320
+but also the ability to charge devices such as a Mac Pro from 0 to 86% in just 60
+
+12
+00:01:06,320 --> 00:01:12,040
+minutes but if that's not enough the nexo Pro 160 has you covered with Hyper fast 140
+
+13
+00:01:12,040 --> 00:01:18,439
+W charging from a single port All U green nexo Pro Chargers feature air pyra and Gan
+
+14
+00:01:18,439 --> 00:01:23,520
+Infinity technology to allow very impressive charging from a very compact unit and are
+
+15
+00:01:23,520 --> 00:01:28,040
+compatible with all modern smartphones tablets and laptops if you'd like to see the
+
+16
+00:01:28,040 --> 00:01:32,200
+rest of the nexe pro lineup then for more information please check the links in the
+
+17
+00:01:32,200 --> 00:01:36,960
+video description okay so traditionally we've typically recommended that Gamers on a
+
+18
+00:01:36,960 --> 00:01:43,119
+budget use the minac strategy so that is to say spend as little as possible on basically
+
+19
+00:01:43,119 --> 00:01:49,640
+everything with the exception of the GPU where you spend as much of the budget as possible
+
+20
+00:01:49,640 --> 00:01:53,079
+however this isn't always the best option depending on the games you play there are
+
+21
+00:01:53,079 --> 00:01:58,280
+a lot of games that are CPU bound such as city builders realtime strategy and competitive
+
+22
+00:01:58,280 --> 00:02:03,200
+shooters for these games games upgrading your GPU might result in little to no extra
+
+23
+00:02:03,200 --> 00:02:08,440
+performance depending on the CPU that you're currently using still the ryzen 57600 it's
+
+24
+00:02:08,440 --> 00:02:14,360
+hardly a weak CPU so the 7800 x3d is less likely to offer a performance Advantage with
+
+25
+00:02:14,360 --> 00:02:20,840
+a current generation mid-range GPU and yes the RTX 4070 series is still mid-range even
+
+26
+00:02:20,840 --> 00:02:25,239
+if the price doesn't necessarily reflect that when compared to what we've seen historically
+
+27
+00:02:25,239 --> 00:02:29,840
+anyway I don't want to go down that rabbit hole so let's move on now the idea for this
+
+28
+00:02:29,840 --> 00:02:34,519
+test came about from a question we were asked in a recent Q&A series which of course
+
+29
+00:02:34,519 --> 00:02:39,959
+we did answer with it depends but it really does depend are you playing your AAA titles
+
+30
+00:02:39,959 --> 00:02:45,280
+at higher resolutions and if so the age old mmax strategy would be the way to go but
+
+31
+00:02:45,280 --> 00:02:49,640
+if for example you're playing competitive Shooters using competitive quality settings
+
+32
+00:02:49,640 --> 00:02:57,200
+then you could easily end up CPU limited and in that scenario the 7800x 3D RTX 470 combo
+
+33
+00:02:57,200 --> 00:03:02,360
+would come out on top at least this is what what we've seen in past tests using various
+
+34
+00:03:02,360 --> 00:03:06,840
+different CPU and GPU configurations and I thought a quick updated test looking at the
+
+35
+00:03:06,840 --> 00:03:11,440
+specific Hardware combination that was pitched to us that would be an interesting idea
+
+36
+00:03:11,440 --> 00:03:17,959
+now for reference when paired with a high-end CPU such as the 7800 x3d the 4070 TI is
+
+37
+00:03:17,959 --> 00:03:25,519
+generally 20% faster than the standard 4070 at 1080P and then 25% faster at 440p and
+
+38
+00:03:25,519 --> 00:03:32,439
+4K then on the CPU front the 7800 x3d is on average 30% faster than the 7600 though
+
+39
+00:03:32,439 --> 00:03:37,720
+results here vary wildly depending on the game used for testing speaking of testing
+
+40
+00:03:37,720 --> 00:03:43,400
+both configurations have been paired with ddr5 6000 C30 memory on the gigabyte x670
+
+41
+00:03:43,400 --> 00:03:49,760
+orus Master using the latest f21a bars revision okay that's everything you need to know
+
+42
+00:03:49,760 --> 00:03:56,959
+let's get into it starting with Avatar we see that at 1080p the 4072 combo is much faster
+
+43
+00:03:56,959 --> 00:04:03,120
+delivering 32% greater performance then at 1440p the margin increases to 35% and we
+
+44
+00:04:03,120 --> 00:04:09,000
+see a similar margin at 4K so for visually demanding single player games that you absolutely
+
+45
+00:04:09,000 --> 00:04:13,799
+want to play using the highest visual settings possible maxing out on your GPU is the
+
+46
+00:04:13,799 --> 00:04:19,359
+way to go now Starfield is a much more interesting single player game from a hardware
+
+47
+00:04:19,359 --> 00:04:26,440
+requirements perspective as it is very CPU intensive still the 76470 ti combo was faster
+
+48
+00:04:26,440 --> 00:04:33,680
+but this time only by a 14% margin at 1080p then 18% at 1440p and 24% at 4K so
+
+49
+00:04:33,680 --> 00:04:37,639
+given what we saw in Avatar you'd probably expect the margins in Starfield using the
+
+50
+00:04:37,639 --> 00:04:43,400
+ultra quality preset to be much more in the 4070 TI's favor The Last of Us Part One
+
+51
+00:04:43,400 --> 00:04:49,479
+is also very CPU heavy and as a result the 7800x 3D combo does better than expected
+
+52
+00:04:49,479 --> 00:04:55,639
+at all tested resolutions the 7600 47 TI combo offered around 20% greater performance
+
+53
+00:04:55,639 --> 00:04:59,919
+so it was clearly faster but again the margins were much smaller than what was when
+
+54
+00:04:59,919 --> 00:05:05,919
+testing with Avatar now for testing Star Wars Jo Survivor we've enabled rracing as that
+
+55
+00:05:05,919 --> 00:05:11,759
+increases the CPU load and we see that at 1080p this does hand the 7800 x3d a small
+
+56
+00:05:11,759 --> 00:05:18,680
+performance Advantage however at the more GPU limited 1440p resolution the 4072 enjoys
+
+57
+00:05:18,680 --> 00:05:24,840
+a clear Advantage delivering 27% more performance the 4072 though also appears to be
+
+58
+00:05:24,840 --> 00:05:30,919
+coming memory limited as in memory bandwidth Limited at the 4K resolution and just 177%
+
+59
+00:05:30,919 --> 00:05:37,720
+faster than the 470 Marvel Spider-Man remastered was also tested with Raad tracing enabled
+
+60
+00:05:37,720 --> 00:05:43,560
+and this allowed the 7800x 3D 470 combo to deliver more performance at 1080P and even
+
+61
+00:05:43,560 --> 00:05:50,759
+1440p this time though once we jump up to the 4K resolution the 7600 470 TI combo was
+
+62
+00:05:50,759 --> 00:05:56,680
+22% faster realistically though both configurations are enabling High refresh rate performance
+
+63
+00:05:56,680 --> 00:06:03,639
+and for most the 7600 472 combo is going to be more than acceptable at 1440p despite
+
+64
+00:06:03,639 --> 00:06:10,520
+being slightly slower than the 7800x 3D 470 combo Now Call of Duty war zone that was
+
+65
+00:06:10,520 --> 00:06:16,039
+tested in the solo Battle Royale mode so in-game testing which can be difficult to replicate
+
+66
+00:06:16,039 --> 00:06:21,759
+in a multiplayer title but after a three-run average these are the results to my surprise
+
+67
+00:06:21,759 --> 00:06:28,840
+the 7647 TI combo was generally faster though the 7800x 3D did enable better 1%
+
+68
+00:06:28,840 --> 00:06:34,319
+lows at 1080p now because this game is very difficult to test the drop I used was light
+
+69
+00:06:34,319 --> 00:06:39,440
+on action so I could actually make the Benchmark pass without being eliminated and therefore
+
+70
+00:06:39,440 --> 00:06:43,840
+it's unlikely to be the most demanding section of a given match you could also tweak
+
+71
+00:06:43,840 --> 00:06:48,000
+the visual settings further to make the performance more CPU bound but with the basic
+
+72
+00:06:48,000 --> 00:06:53,199
+preset and our test area you're generally going to be better off with a faster GPU at
+
+73
+00:06:53,199 --> 00:06:57,840
+least when comparing these two combinations of Hardware thanks to the replay feature
+
+74
+00:06:57,840 --> 00:07:03,039
+it is possible to Benchmark sweaty end games in fortnite so that's what I've done here
+
+75
+00:07:03,039 --> 00:07:09,840
+at 1080p the 7800x 3D 470 combo delivered 50% more performance so that is a massive
+
+76
+00:07:09,840 --> 00:07:16,199
+uplift and we also saw a 65% increase in 1% lows which most competent Gamers will absolutely
+
+77
+00:07:16,199 --> 00:07:21,360
+notice so this is a good example where the stronger CPU is the way to go and even at
+
+78
+00:07:21,360 --> 00:07:28,000
+1440p the 7800 x3d was up to 38% faster and again this difference will be noticed it's
+
+79
+00:07:28,000 --> 00:07:32,800
+not until we jump up to the 4 resolution at the 40 72i hits the lead though only by
+
+80
+00:07:32,800 --> 00:07:37,360
+a very slim margin it's also worth noting that many fortnite gamers will opt for the
+
+81
+00:07:37,360 --> 00:07:41,879
+lowest possible quality settings for a competitive Advantage so there is still room
+
+82
+00:07:41,879 --> 00:07:44,539
+to make the game even more CPU
+
+83
+00:07:46,199 --> 00:07:53,199
+limited I got one kill the final then last up we have Counter Strike two and here the
+
+84
+00:07:53,199 --> 00:08:00,960
+7800x 3D 472 I was slightly faster at 1080P and then slightly slower at 4 14 40p
+
+85
+00:08:00,960 --> 00:08:05,919
+in fact it wasn't until we hit the 4K resolution that the 407 TI combo was able to offer
+
+86
+00:08:05,919 --> 00:08:11,120
+a substantial 29% performance increase again it would be possible to make the game more
+
+87
+00:08:11,120 --> 00:08:15,840
+CPU limited by using lower quality settings but I think medium provides a good balance
+
+88
+00:08:15,840 --> 00:08:22,080
+here and both configurations did deliver over 300 FPS even at 1440p so there you have
+
+89
+00:08:22,080 --> 00:08:27,000
+it as expected allocating more of the budget towards the GPU will enable a higher level
+
+90
+00:08:27,000 --> 00:08:32,680
+of gaming performance in most games especially modern AAA single player titles though
+
+91
+00:08:32,680 --> 00:08:38,479
+do keep in mind this is only true to a point the ryzen 57600 it is still a very powerful
+
+92
+00:08:38,479 --> 00:08:45,040
+gaming CPU delivering similar gaming performance that of the 5800 X 3D or the core i54
+
+93
+00:08:45,040 --> 00:08:52,279
+600k for example this means if you were to compare the 7800 x3d and RTX 470 to say
+
+94
+00:08:52,279 --> 00:08:59,079
+the ryzen 55600 and RTX 470 TI the results wouldn't have been nearly as favorable for
+
+95
+00:08:59,079 --> 00:09:03,880
+the higher-end GPU combo of course the point of this comparison was that both Hardware
+
+96
+00:09:03,880 --> 00:09:08,360
+combinations could be purchased for roughly the same price which is why the viewer asking
+
+97
+00:09:08,360 --> 00:09:13,959
+the question wasn't sure which combo was worth investing in as dominant as the RTX 470
+
+98
+00:09:13,959 --> 00:09:20,160
+TI combo was there was one example we came across where the 7800 x3d and RTX 470 worked
+
+99
+00:09:20,160 --> 00:09:25,320
+much better and that example was fortnite now if you're a single player gamer you play
+
+100
+00:09:25,320 --> 00:09:30,839
+games such as Avatar Allen wake 2 Starfield and so on you might be wondering why anyone
+
+101
+00:09:30,839 --> 00:09:36,600
+would need more than 280 FPS in fortnite and that's a fair question in that example
+
+102
+00:09:36,600 --> 00:09:41,880
+though was the 1% lows that were of most concern but even so there are multiple benefits
+
+103
+00:09:41,880 --> 00:09:46,399
+to higher frame rates overall assuming you have the Monitor and I suppose skill set
+
+104
+00:09:46,399 --> 00:09:50,680
+to take advantage of it moreover you'll likely come up against some scenarios within
+
+105
+00:09:50,680 --> 00:09:55,760
+the game that are more heavily reliant on the CPU than what we were able to test here
+
+106
+00:09:55,760 --> 00:10:00,360
+and the same also applies to Counter-Strike 2 and War Zone there are certainly more
+
+107
+00:10:00,360 --> 00:10:04,240
+games I could have tested that would have shown results like what we saw in fortnite
+
+108
+00:10:04,240 --> 00:10:09,480
+an obvious example would be say something like Starcraft 2 which is incredibly CPU limited
+
+109
+00:10:09,480 --> 00:10:14,600
+especially endgame or 4v4 matches with large unit counts but the point of this test
+
+110
+00:10:14,600 --> 00:10:19,839
+wasn't to spend days or even weeks testing my entire games library but rather to demonstrate
+
+111
+00:10:19,839 --> 00:10:24,680
+that depending on the game and how you like to play it one configuration can deliver
+
+112
+00:10:24,680 --> 00:10:29,680
+better results than the other but again typically speaking the minac strategy does work
+
+113
+00:10:29,680 --> 00:10:33,800
+well and that is going to do it for this video if you do like it you know what to do
+
+114
+00:10:33,800 --> 00:10:39,240
+also subscribe for more content because we do have a lot more GPU related content and
+
+115
+00:10:39,240 --> 00:10:42,760
+even CPU related content coming up on the channel very shortly you're not going to want
+
+116
+00:10:42,760 --> 00:10:46,440
+to miss all of that also there's float plane and patreon you can subscribe to either
+
+117
+00:10:46,440 --> 00:10:50,880
+one of those services and that will give you more Harbor unbox goodness access to stuff
+
+118
+00:10:50,880 --> 00:10:55,519
+like exclusive monthly live streams for members only Discord server for members only
+
+119
+00:10:55,519 --> 00:10:59,200
+behind the scenes content Q&A stuff a lot of cool things there so check that out if
+
+120
+00:10:59,200 --> 00:11:02,639
+interested but if not that is perfectly fine and I would like to thank you for watching
+
+121
+00:11:02,639 --> 00:11:06,339
+this video I'm your host Steve see you next
+
+122
+00:11:08,530 --> 00:11:10,030
+[Music]
+
+123
+00:11:20,490 --> 00:11:21,990
+[Music]
+
+124
+00:11:25,839 --> 00:11:27,339
+time
+

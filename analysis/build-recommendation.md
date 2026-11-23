@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-23, based on videos 01 to 169 and sheets 01-14 (`sheets/`).
+Updated 2026-11-23, based on videos 01 to 180 and sheets 01-14 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -281,14 +281,17 @@ The README "Upgrade paths" tables hold the builds; this is the evidence.
   With an RX 9070 it trails the 9800X3D by 9% at 1080p, and with a 9060 XT 16GB at 1440p all CPUs tie (video 79).
   A 9070 XT gains 25-29% over the GRE (sheet 03) for R$ 1,500, against 3-8% from a 9800X3D over a 7600X on an RX 9070 (sheet 14) for R$ 1,600.
 - **Exceptions:** Space Marine 2 stays CPU-limited (9800X3D 130 FPS vs about 90 at 1080p medium, video 79). GeForce cards lose more on a slower CPU: in Hitman from a 9800X3D to a 7600 the RTX 5070 drops 44% and the 9060 XT 25% (video 01).
-- **CPU-bound: the 7800X3D (changed on 2026-11-23, was the 9800X3D).** With the RX 9070 GRE it costs R$ 14,666.21, R$ 1,129.90 over the base build.
-  The 9800X3D adds R$ 470 (28% on the CPU, 3% on the build) for +5% in Siege, +5-10% in CS2, +1% in Marvel Rivals and +8% on average, all on an RTX 5090 (video 165); an RX 9070 GRE shrinks that (inference).
-  HUB picks the 7800X3D even at a 20% premium (video 165), and GN takes the 9800X3D only near parity (video 30). It also draws 58 W against 80 W (sheet 14).
-  **Other side:** video 158 measures +15%, and sheet 14 up to +8.9 points over a 7600X for that R$ 470. Take the 9800X3D for 360 Hz and up.
-- **Is the 7600 enough?** A Ryzen 5 5600 gives 446 FPS in Siege at 1080p medium on an RX 9070, where the 7600X and 5800X3D are about equal and faster (video 79). So keep the base build for monitors up to 240 Hz (inference), and buy the X3D for 1% lows and higher refresh.
-  What an AM5 X3D adds when CPU-bound: the slower 7500X3D is +17% over a 7600X in Siege medium and about +20% in CS2 (video 163).
+- **Esports: the Ryzen 5 7600 + RX 9070 GRE is the default (changed again on 2026-11-23); the X3D is a step for named games only.**
+  On an RX 9070, faster than the GRE, a 9800X3D ties a 7600X in Siege at 1080p medium (about 500 FPS each, derived) and Marvel Rivals, and leads by 8% on the 4-game average, all of it from Space Marine 2 (video 171, matching video 79). The GPU is the limit, so an X3D buys nothing there.
+  **Where the X3D pays:** Fortnite 1080p end game +50% average and +65% 1% lows, from an RTX 4070 + 7800X3D against a 4070 Ti + 7600 (video 172), Space Marine 2 +33-40% (video 171), and CS2 a little at 1080p medium (video 172). The GeForce driver overhead inflates the Fortnite figure (inference).
+  **Other side:** the creator says the Siege benchmark is less CPU-demanding than real matches (video 171); the user prefers it as a yardstick. Low settings and a 360 Hz monitor would raise the gain (inference).
+- **Which X3D: the 7800X3D.** With the GRE it costs R$ 14,666.21, R$ 1,129.90 over the base. The 9800X3D adds R$ 470 for Siege +4-5%, Fortnite +8%, CS2 +5-13%, Rivals +1%, +8% average over 45 and 12 games (videos 165, 175; RTX 4090/5090); on a GRE less (inference).
+  **Other side:** video 158 measures +15% and sheet 14 up to +8.9 points over a 7600X. The 9800X3D gains only for 360 Hz and up.
+- **Is the 7600 enough?** A Ryzen 5 5600 gives 446 FPS in Siege at 1080p medium on an RX 9070 and the 7600X is faster (video 79), so yes for 240 Hz and higher in Siege (inference). When CPU-bound the slower 7500X3D is +17% over a 7600X in Siege medium and about +20% in CS2, on an RTX 5090 (video 163).
+  An X3D step from the 7600 later needs a non-ASRock board for a 9000X3D chip (video 78) and only the CPU price for a 7800X3D: buy the base now and upgrade if Fortnite needs it (inference).
+- **X3D Turbo on Gigabyte AM5 boards:** Siege +10%, Rivals +6% on an RTX 5090, not guaranteed stable (video 178).
 - **Esports GPU: the RX 9070 GRE, unchanged (user's decision).** The 1080p pick is already enough; the 9060 XT build is the cheaper option, not the esports default. Videos 45 and 164 rank the GPU first for latency, which argues against going below it and not for a GPU upgrade over it here.
-- **Esports RAM: do not pay for faster memory; pay for the X3D.** DDR5-5200 CL40 to 6000 CL30 gives an X3D about +4% (videos 145, 168) and a 7700X +12-17% (videos 145, 167, 168). CL30 costs about R$ 1,260-1,310 more (sheets 02, 13), more than the whole 7800X3D step.
+- **Esports RAM: do not pay for faster memory.** DDR5-5200 CL40 to 6000 CL30 gives an X3D about +4% (videos 145, 168) and a 7700X +12-17% (videos 145, 167, 168). CL30 costs about R$ 1,260-1,310 more (sheets 02, 13), more than the whole 7800X3D step.
   Timings count more than frequency: 6000 CL40 loses 6-12% to CL30 on a 7700X (video 167), and in CS2 6000 CL40 and 5600 CL38 are only a few percent behind CL30 on a 9700X (video 166). So the 6000 CL38 kit is bought only because it is R$ 30 cheaper (sheet 13), and 5200 CL40 is equivalent on an X3D (inference).
   Keep 32GB as 2x16GB. No test here measures 6000 CL38 or any kit on a 7600 with a GRE.
 - **Latency between CPUs is small:** 5800X3D vs 7950X3D about 1 ms in Overwatch 2, and 0.5 ms vs a 7950X in Valorant, on an RTX 4090 (video 164).
@@ -580,9 +583,9 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] MaxMyBuild (sheet 09): the origin of its Ryzen 5 7600 and 7500F scores, and why its 1080p GPU scores sit 9-10 points above Tom's 1080p Ultra; ask the site or find the Tom's table version it used.
 - [ ] RX 9070 GRE vs RX 9060 XT 16GB gap: TechPowerUp +31-35%, Tom's +23-29%, MaxMyBuild +18-24% (sheets 03, 09); a third full-suite review at 1080p would settle whether the GRE still wins per R$ at 1080p.
 - [ ] Cooler Master Hyper 212 3DHP on meupc.net (MAY-T2HP-217PA-R1, R$ 189.99): confirm whether it is the "Black" (97.85% at 25 dBA) or the "Black ARGB" (94.24%) that Hardware Busters tested (sheets 11, 12).
-- [ ] Rainbow Six Siege benchmark: Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D in one test on a 9060 XT or 9070 class GPU (video 160 uses an RTX 4090 and no 9800X3D).
+- [x] Rainbow Six Siege benchmark: 7600X, 5800X3D and 9800X3D on an RX 9070 and 9060 XT (videos 79, 171); the 7800X3D is missing, but the 9800X3D above it already ties the 7600X.
 - [ ] Valorant and Overwatch: FPS and 1% lows on Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D at 1080p competitive settings, with a 9060 XT or 9070 class GPU (a web search on 2026-11-23 found no reliable source).
-- [ ] CS2 and Fortnite Performance mode: the same CPUs on an RX 9070 GRE or RX 9070 at 1080p, to show whether it limits an X3D.
+- [ ] CS2 at low settings and Fortnite Performance mode: 7600 vs 7800X3D on an RX 9070 GRE, RX 9070 or other Radeon at 1080p, to show whether it limits an X3D.
 - [ ] DDR5-6000 CL38 vs 5200 CL40 on a Ryzen 5 7600 and a 7800X3D, 1080p esports, FPS and 1% lows.
 - [ ] Refresh GPU, AM4 board and DDR4 prices (2026-11-19) on meupc.net, and read PC Build Wizard's GPU, CPU, board and PSU lists, once the browser connection works (sheet 13).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

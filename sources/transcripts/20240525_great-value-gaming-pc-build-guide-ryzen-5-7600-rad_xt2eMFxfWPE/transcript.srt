@@ -1,0 +1,728 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,680 --> 00:00:09,719
+I haven't done one of these in what feels like years now it probably has been years
+
+3
+00:00:09,719 --> 00:00:14,719
+so it is about time we put together a complete system build guide for you so let's go
+
+4
+00:00:14,719 --> 00:00:19,199
+do that and for this one we're going to build a gaming PC that's both cost effective
+
+5
+00:00:19,199 --> 00:00:24,480
+and I think you'll agree looks great something you can be proud of something that invokes
+
+6
+00:00:24,480 --> 00:00:28,199
+a bit of excitement whenever you walk in the room and see it I think this thing does
+
+7
+00:00:28,199 --> 00:00:32,360
+exactly that so we'll start by going over all the individual components then we'll look
+
+8
+00:00:32,360 --> 00:00:36,960
+at things like thermals how it performs and yeah all the good stuff that gets you guys
+
+9
+00:00:36,960 --> 00:00:41,600
+excited about building new PCS but before we do today's sponsor spot is brought to you
+
+10
+00:00:41,600 --> 00:00:45,600
+by thermal Grizzly and they cryos sheet graphine thermal pads which are an excellent
+
+11
+00:00:45,600 --> 00:00:50,920
+alternative to Thermal pastes they offer very high thermal conductivity with no liquid
+
+12
+00:00:50,920 --> 00:00:56,199
+components so they can't dry out and therefore don't degrade over time like pastes and
+
+13
+00:00:56,199 --> 00:01:02,000
+even liquid Metals Crow sheet is very easy to use it's extremely durable and is available
+
+14
+00:01:02,000 --> 00:01:06,920
+in a range of sizes to suit most applications I've personally done some high-end GPU
+
+15
+00:01:06,920 --> 00:01:11,159
+testing with Crow sheet and the results were impressive very similar in fact to that
+
+16
+00:01:11,159 --> 00:01:16,320
+of liquid metal but without the mess and of course no risk of drying out so for more
+
+17
+00:01:16,320 --> 00:01:19,460
+information please check the link in the video
+
+18
+00:01:19,560 --> 00:01:25,400
+description okay so let's start with the CPU the ryzen 57600 this is an obvious choice
+
+19
+00:01:25,400 --> 00:01:31,439
+for the build as it's both affordable and very powerful at $190 us is one of the cheapest
+
+20
+00:01:31,439 --> 00:01:36,759
+am5 processors and really it is the cheapest model you should bother with the 85g and
+
+21
+00:01:36,759 --> 00:01:43,680
+8400f are both very average and not worth the asking price in my opinion in terms of
+
+22
+00:01:43,680 --> 00:01:50,360
+gaming performance the 7600 is very similar to the 5800 X 3D which is the flagship am4
+
+23
+00:01:50,360 --> 00:01:56,159
+gaming processor but with the ryzen 57600 being an am5 processor it will afford buyers
+
+24
+00:01:56,159 --> 00:02:00,799
+a nice upgrade path you're also looking at having to spend around $90 us more to get
+
+25
+00:02:00,799 --> 00:02:07,719
+the 8 core version the ryzen 77700 and while a good processor for those strictly gaming
+
+26
+00:02:07,719 --> 00:02:14,120
+the 7600 is a better value deal so that's the processor sorted now we need to find a
+
+27
+00:02:14,120 --> 00:02:20,239
+motherboard the best option here for our particular build is the azrock b650 PG lightning
+
+28
+00:02:20,239 --> 00:02:25,120
+and there are a few reasons for this firstly we want an affordable b650 motherboard
+
+29
+00:02:25,120 --> 00:02:30,360
+it also ideally needs to be an ATX board as this will be a midtower system and it has
+
+30
+00:02:30,360 --> 00:02:35,760
+to be a board that we've tested and proven not to be crap the PG lightning ticks all
+
+31
+00:02:35,760 --> 00:02:42,800
+of those boxes at $150 US it's relatively affordable for a b650 motherboard the 1460
+
+32
+00:02:42,800 --> 00:02:49,680
+amp power stage vcore configuration works very well powering even the ryzen 9 7950 x
+
+33
+00:02:49,680 --> 00:02:56,959
+with ease now initially I had planned on using the MSI Pro b650 DS WiFi
+
+34
+00:02:56,959 --> 00:03:02,200
+as it is $10 cheaper in tick many of the same boxes however the MSI board does run very
+
+35
+00:03:02,200 --> 00:03:09,120
+hot with the 750x under an all core workload hitting 113° for the vrm and while performance
+
+36
+00:03:09,120 --> 00:03:13,920
+was still excellent as the system didn't thermal throttle for just $10 us more the azrock
+
+37
+00:03:13,920 --> 00:03:19,599
+board gets those temps down by a little over 40° and this is because it uses power stages
+
+38
+00:03:19,599 --> 00:03:25,599
+rather than cheap discrete mosfets so although the MSI model technically gets a pass
+
+39
+00:03:25,599 --> 00:03:31,159
+and will work well with most ryzen processors very well with the 7600 for example I
+
+40
+00:03:31,159 --> 00:03:36,959
+feel for $10 more the azrock power delivery is worth investing in as it is of significantly
+
+41
+00:03:36,959 --> 00:03:42,239
+higher quality that said the azrock board doesn't include WiFi whereas the MSI board
+
+42
+00:03:42,239 --> 00:03:47,439
+includes Wi-Fi 6E but of course you can include Wi-Fi on any motherboard for a small
+
+43
+00:03:47,439 --> 00:03:53,099
+price but that additional cost might push you towards the pro B 650s
+
+44
+00:03:53,120 --> 00:03:58,840
+Wi-Fi so in summary I'm going with the azck b650 PG lightning for its Superior power
+
+45
+00:03:58,840 --> 00:04:05,360
+delivery but if you never plan on buying a ryzen 9 processor now in the future the MSI
+
+46
+00:04:05,360 --> 00:04:12,400
+Pro b650 swifi should suffice and at $140 us it's the most affordable ATX
+
+47
+00:04:12,400 --> 00:04:19,639
+b650 motherboard on the market right now as for the memory I recommend low latency ddr5
+
+48
+00:04:19,639 --> 00:04:27,479
+6000 stuff for zen4 processors especially the non-3d vcash models like the ryzen 57600
+
+49
+00:04:27,479 --> 00:04:35,080
+for all of our am5 test systems we use G skills ddr5 6000 C30 Triton Z5 Neo RGB
+
+50
+00:04:35,080 --> 00:04:40,840
+32 GB memory which can currently be purchased for $110 us or alternatively there's team
+
+51
+00:04:40,840 --> 00:04:48,080
+groups team T Force Delta RGB ddr5 6000 cell 3032 GB kit for $105
+
+52
+00:04:48,080 --> 00:04:52,919
+us so depending on pricing and availability in your region either of these kits should
+
+53
+00:04:52,919 --> 00:04:57,240
+work well and for this build I've picked up both of them so you can see both of them
+
+54
+00:04:57,240 --> 00:05:00,900
+in action how they look and how they suit this build
+
+55
+00:05:01,360 --> 00:05:07,680
+now for the storage I've gone with Team group's Team cardia a440 Pro 2 TB SSD this is
+
+56
+00:05:07,680 --> 00:05:14,080
+a Gen 4 Time 4 nvme SSD with a dam cache and it supports sequential read speeds of up
+
+57
+00:05:14,080 --> 00:05:20,000
+to 7,400 megabytes per second with right speeds of 6,900 megabytes per second with an
+
+58
+00:05:20,000 --> 00:05:25,000
+endurance rating of, 14400 terabytes of written data so this model has been selected
+
+59
+00:05:25,000 --> 00:05:29,720
+for its excellent performance along with its affordable price tag though availability
+
+60
+00:05:29,720 --> 00:05:34,919
+in the US looks quite limited right now but it was at least cited at $95 us earlier
+
+61
+00:05:34,919 --> 00:05:41,039
+in the year here in Australia availability is good and it can be had for $250 AUD which
+
+62
+00:05:41,039 --> 00:05:48,319
+is a very competitive price for example dless 2 tab ssds they start at just shy of $200
+
+63
+00:05:48,319 --> 00:05:53,199
+Australian as for the graphics card this is an important item of any gaming build and
+
+64
+00:05:53,199 --> 00:05:58,000
+sadly there are a few good options this generation at least in terms of value and what
+
+65
+00:05:58,000 --> 00:06:04,000
+they offer over the previous generation that said I have unexpectedly chosen the radon
+
+66
+00:06:04,000 --> 00:06:10,280
+RX 7700 XT a product that I didn't give a particularly positive day one review though
+
+67
+00:06:10,280 --> 00:06:15,400
+that's not uncommon for radio gpus as they typically launch at less desirable price
+
+68
+00:06:15,400 --> 00:06:19,680
+tags than what you'll actually find them for months or sometimes even weeks after they
+
+69
+00:06:19,680 --> 00:06:26,080
+first go on sale in the case of the 7700 XT it was released at $450 us which isn't a
+
+70
+00:06:26,080 --> 00:06:31,240
+great price for that product but today they can be had for as little as3 $180 us and
+
+71
+00:06:31,240 --> 00:06:35,880
+that's a far better price for such a product my recommendation here is to go with the
+
+72
+00:06:35,880 --> 00:06:39,759
+cheapest model you can find and then just quickly confirm that there's nothing particularly
+
+73
+00:06:39,759 --> 00:06:43,639
+wrong with that model by checking out a few reviews though I think you should be pretty
+
+74
+00:06:43,639 --> 00:06:49,440
+safe there for our build I picked up the azrock Phantom gaming 7700 XT which can be
+
+75
+00:06:49,440 --> 00:06:53,880
+had for $410 or at least it could be at the time of making this video I've just checked
+
+76
+00:06:53,880 --> 00:06:59,000
+quickly and it has crept back up to $450 us and I'd avoid it at that price but I'm sure
+
+77
+00:06:59,000 --> 00:07:05,000
+it will head back down towards $400 soon but not to worry azrock does have the Challenger
+
+78
+00:07:05,000 --> 00:07:10,919
+version which is a dual fan model and that can be had right now for $380 us so I recommend
+
+79
+00:07:10,919 --> 00:07:17,400
+getting that model instead and just lastly sadly there isn't really a gForce competitor
+
+80
+00:07:17,400 --> 00:07:24,360
+at this price point the 8 GB RTX 4060 TI is a bad joke in my opinion and while the 16
+
+81
+00:07:24,360 --> 00:07:29,539
+GB model is much better you're looking at having to spend upwards of $460
+
+82
+00:07:29,960 --> 00:07:36,720
+making the azrock Challenger 7700 XT a better deal in my opinion now for powering everything
+
+83
+00:07:36,720 --> 00:07:44,080
+I've gone with the cink regulator gold ATX 3.0 850 W power supply
+
+84
+00:07:44,080 --> 00:07:50,560
+because it tests well and at $130 us it's very affordable it was also just $180 AUD
+
+85
+00:07:50,560 --> 00:07:56,280
+here in Australia so a good value option in either the us or Australia also if you do
+
+86
+00:07:56,280 --> 00:08:02,000
+opt for a G4 series graphics card there is a 12v High powerered connector and all cables
+
+87
+00:08:02,000 --> 00:08:07,599
+are fully blacked out they're 100% modular and the unit itself is very compact at just
+
+88
+00:08:07,599 --> 00:08:14,680
+140 mm long then for the case we have the fantex XT view dgb in Black
+
+89
+00:08:14,680 --> 00:08:19,879
+I was pretty shocked how affordable this thing is just $80 us for what is a seriously
+
+90
+00:08:19,879 --> 00:08:26,960
+goodlook case included a 310 mm RGB fans side and front glass panels
+
+91
+00:08:26,960 --> 00:08:32,719
+which look stunning and loads of room for radiator support then finally we have the
+
+92
+00:08:32,719 --> 00:08:38,279
+cooling options and frankly you don't need to do anything here as the ryzen 57600 comes
+
+93
+00:08:38,279 --> 00:08:43,560
+with a box cooler but like all box coolers it's not particularly great so I recommend
+
+94
+00:08:43,560 --> 00:08:49,320
+getting the Arctic freeza 36 CPU Cooler in Black because it looks good it works way
+
+95
+00:08:49,320 --> 00:08:55,440
+better than the Box cooler oh and it's pretty cheap as well just $37 us and somehow
+
+96
+00:08:55,440 --> 00:09:01,320
+we can buy it locally here in Australia for as little as $40 AUD so it's a great deal
+
+97
+00:09:01,320 --> 00:09:07,640
+in Australia probably less so in the US but it will keep the 7600 cool and quiet while
+
+98
+00:09:07,640 --> 00:09:13,480
+looking nice in your system the Frieza 36 really is a great quality product it looks
+
+99
+00:09:13,480 --> 00:09:18,680
+good performs well and the installation is a breeze the way the fans connect to the
+
+100
+00:09:18,680 --> 00:09:23,399
+heat sink is exceptionally welld designed certainly the easiest and best method I've
+
+101
+00:09:23,399 --> 00:09:28,120
+come across for attaching fans to a tower style heat sink it's well worth spending a
+
+102
+00:09:28,120 --> 00:09:34,399
+little bit extra here to get some something of this quality now that said I have tried
+
+103
+00:09:34,399 --> 00:09:39,600
+to convince a few friends that all they needed for a particular build is a modest air
+
+104
+00:09:39,600 --> 00:09:46,000
+cooler but very few of them have listened so if you're like my mates you want an AO
+
+105
+00:09:46,000 --> 00:09:51,279
+because reasons that don't necessarily need to make sense and if that is the case then
+
+106
+00:09:51,279 --> 00:09:58,079
+the Arctic liquid freezer 3240 mm is a great option for this build and should you upgrade
+
+107
+00:09:58,079 --> 00:10:02,920
+the CPU it might even end up making sense in any case I do have this cooler on hand
+
+108
+00:10:02,920 --> 00:10:07,519
+so I can show you what it looks like in the system and how it performs and then just
+
+109
+00:10:07,519 --> 00:10:14,680
+for a fun third crazy option I got the team group siren Duo 360 argb CPU
+
+110
+00:10:14,680 --> 00:10:21,240
+and SSD AIO because why not we can do it uh I'm not necessarily recommending that you
+
+111
+00:10:21,240 --> 00:10:25,839
+do uh this unit only comes in white for example and it's much more expensive so probably
+
+112
+00:10:25,839 --> 00:10:29,200
+doesn't make sense for this particular build but as I said we have it so why not install
+
+113
+00:10:29,200 --> 00:10:34,560
+it and see how it looks and of course how it performs I think it does look pretty amazing
+
+114
+00:10:34,560 --> 00:10:39,920
+even though sadly there is no black option so the white does look a little bit out of
+
+115
+00:10:39,920 --> 00:10:44,639
+place in this particular build but I still think overall it looks pretty neat okay time
+
+116
+00:10:44,639 --> 00:10:48,920
+for some testing and we'll start with the Box cooler after 30 minutes of all core load
+
+117
+00:10:48,920 --> 00:10:56,200
+using cin bench the Box cooler saw a peak temperature of 98° with a fan speed of 2550
+
+118
+00:10:56,200 --> 00:11:02,720
+RPM which is pretty loud the vrm also peaked at 46° which is actually very cool but
+
+119
+00:11:02,720 --> 00:11:08,040
+of course we are using a low powerered CPU and this is a very powerful VOR vrm so those
+
+120
+00:11:08,040 --> 00:11:12,639
+results are pretty well expected overall the system did work well in this configuration
+
+121
+00:11:12,639 --> 00:11:19,880
+and would be perfectly fine for gaming however the Arctic friezer 36 did look much
+
+122
+00:11:19,880 --> 00:11:25,480
+better and more importantly performed way better dropping the peak CPU temperature down
+
+123
+00:11:25,480 --> 00:11:33,399
+to just 79° with a fan speed of only 1,400 RPM making the system extremely quiet underload
+
+124
+00:11:33,399 --> 00:11:38,760
+the vrm once again picked at 46° so I'd say an optimal configuration in terms of price
+
+125
+00:11:38,760 --> 00:11:45,880
+and performance then with the Arctic liquid freezer 3 240 mm AO installed this
+
+126
+00:11:45,880 --> 00:11:52,160
+system looks stunning though it does cost quite a bit more at $100 us and is certainly
+
+127
+00:11:52,160 --> 00:11:57,600
+overkill for this build we're also only looking at a 3° reduction in Peak operating
+
+128
+00:11:57,600 --> 00:12:03,120
+temperature for the CPU and it was only a whisker quieter though it does dump almost
+
+129
+00:12:03,120 --> 00:12:07,839
+all of the heat generated by the CPU out of the case so that's a bonus for the other
+
+130
+00:12:07,839 --> 00:12:13,959
+components also the vrm fan on the Block did reduce the peak vrm temperature to just
+
+131
+00:12:13,959 --> 00:12:19,519
+41° so a nice looking component that does work well but it probably isn't worth spending
+
+132
+00:12:19,519 --> 00:12:24,160
+twice as much when compared to the air cooler despite how well it works and how good
+
+133
+00:12:24,160 --> 00:12:29,720
+it looks but again that'll be up to you to decide then we have the extreme kind of dumb
+
+134
+00:12:29,720 --> 00:12:35,720
+Overkill option the team group siren Duo 360 which would be more useful had we gone
+
+135
+00:12:35,720 --> 00:12:42,320
+with a higher end CPU and maybe a PCI 5.0 SSD in any case it does look very good and
+
+136
+00:12:42,320 --> 00:12:48,839
+performance was also great though not amazing compared to the much cheaper 240 mm option
+
+137
+00:12:48,839 --> 00:12:55,600
+what the siren Joo 360 does do really well is cool the SSD the team cardia a440 Pro
+
+138
+00:12:55,600 --> 00:13:02,240
+2 TB SSD that we were using picked at just 30 8° under extreme load with the liquid
+
+139
+00:13:02,240 --> 00:13:07,600
+cooler which is very impressive in comparison if we were to use just the heat sink included
+
+140
+00:13:07,600 --> 00:13:13,920
+with the azrock motherboard it would Peak at 79° and performance overall was quite similar
+
+141
+00:13:13,920 --> 00:13:20,040
+though I did see more consistent results in Crystal dis Mark when using the liquid cooler
+
+142
+00:13:20,040 --> 00:13:25,040
+with the Arctic freezer 36 configuration we did see excellent GPU temperatures after
+
+143
+00:13:25,040 --> 00:13:32,440
+an hour of gaming load the ack Phantom gaming 7700 XT saw a peak GPU hotspot temperature
+
+144
+00:13:32,440 --> 00:13:38,839
+of just 77° which is very good and the memory peaked at just 76° meanwhile the vrm never
+
+145
+00:13:38,839 --> 00:13:44,880
+went above 57° and all of these results were achieved with a fan speed of only 940 RPM
+
+146
+00:13:44,880 --> 00:13:49,920
+so very impressive stuff there now when it comes to gaming performance you're best off
+
+147
+00:13:49,920 --> 00:13:54,320
+looking at our ryzen 5 7600 review and then all the content that followed that review
+
+148
+00:13:54,320 --> 00:14:00,600
+to check out how that CPU performs and likewise the radon RX 77 XT review and followup
+
+149
+00:14:00,600 --> 00:14:04,759
+content to see how that performs so I'm not going to waste a heap of time here showing
+
+150
+00:14:04,759 --> 00:14:09,199
+you gameplay using settings that you might not be interested in so here's a look at
+
+151
+00:14:09,199 --> 00:14:14,240
+Ratchet and Clank playing at 1440p using the very high preset and depending on the scene
+
+152
+00:14:14,240 --> 00:14:19,199
+we're looking at around 80 to 90 FPS but typically closer to 90 FPS so a pretty good
+
+153
+00:14:19,199 --> 00:14:23,920
+experience overall there then with Horizon forbidden West we're looking at between 60
+
+154
+00:14:23,920 --> 00:14:29,680
+and 80 FPS at 40 40p using the very high preset which is the highest preset in the game
+
+155
+00:14:29,680 --> 00:14:34,920
+and this is native 1440p performance so enabling FSR so some form of upscaling or lowering
+
+156
+00:14:34,920 --> 00:14:39,240
+the quality preset will boost performance further then finally here's a quick look at
+
+157
+00:14:39,240 --> 00:14:45,399
+cyberpunk 2077 Phantom Liberty using the high preset at the native 1440p resolution
+
+158
+00:14:45,399 --> 00:14:50,440
+and we're again looking at between 60 and 80 FPS so again decent performance overall
+
+159
+00:14:50,440 --> 00:14:56,240
+and you'd certainly be able to crack the 100 FPS barrier with a medium preset or some
+
+160
+00:14:56,240 --> 00:15:02,320
+upscaling enabled all things consider considered for just shy of $1,200 us or $2,000
+
+161
+00:15:02,320 --> 00:15:06,600
+Aussie I think this is a pretty great looking system and it certainly works very well
+
+162
+00:15:06,600 --> 00:15:13,600
+for 14 40p gaming and it should also offer a very good path for future upgrades that
+
+163
+00:15:13,600 --> 00:15:17,959
+said it is worth noting that AMD will be announcing or we expect they'll be announcing
+
+164
+00:15:17,959 --> 00:15:22,600
+their upcoming Zen 5 Series in the next few weeks so might be worth just waiting to
+
+165
+00:15:22,600 --> 00:15:27,199
+see how that one pans out though I don't think there'll be too much on offer at this
+
+166
+00:15:27,199 --> 00:15:30,880
+particular price point finally I should just note that none of the hardware featur in
+
+167
+00:15:30,880 --> 00:15:35,880
+this video was sponsored I personally picked all of the components so they're all of
+
+168
+00:15:35,880 --> 00:15:39,839
+my own choosing they're what I wanted to recommend for this build and again it was based
+
+169
+00:15:39,839 --> 00:15:44,319
+on their performance and how they look and how well they all go together and I'm very
+
+170
+00:15:44,319 --> 00:15:48,639
+very happy with how this system turned out but I just want to make that clear that this
+
+171
+00:15:48,639 --> 00:15:53,880
+uh not not sponsored so we've we've picked it based on our own testing and that of other
+
+172
+00:15:53,880 --> 00:15:59,040
+trusted sources anyway that is going to do it for this video thank you for watching
+
+173
+00:15:59,040 --> 00:16:02,360
+if you'd like to get more Harbor unbox goodness we have float plane or patreon you can
+
+174
+00:16:02,360 --> 00:16:05,600
+sign to either one of those things you'll get access to our exclusive Discord server
+
+175
+00:16:05,600 --> 00:16:09,279
+where you can ask Tim myself and out the other members anything about your upcoming
+
+176
+00:16:09,279 --> 00:16:13,360
+build what components you'd like to use or if any of these components aren't available
+
+177
+00:16:13,360 --> 00:16:17,040
+what you should use instead stuff like that we also do monthly live streams where we
+
+178
+00:16:17,040 --> 00:16:21,600
+address questions live behind the scenes content Q&A stuff there's a lot of cool things
+
+179
+00:16:21,600 --> 00:16:25,920
+there so check that out if you're interested briff knot that is perfectly fine and I
+
+180
+00:16:25,920 --> 00:16:30,740
+would like to thank you for watching this video I'm your host Steve see you next time
+
+181
+00:16:32,450 --> 00:16:33,950
+[Music]
+
+182
+00:16:44,410 --> 00:16:45,910
+[Music]
+

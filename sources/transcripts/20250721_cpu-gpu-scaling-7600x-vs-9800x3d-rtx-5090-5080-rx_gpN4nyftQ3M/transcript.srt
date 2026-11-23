@@ -1,0 +1,1172 @@
+1
+00:00:00,390 --> 00:00:01,890
+[Music]
+
+2
+00:00:05,759 --> 00:00:07,200
+Time for a new benchmark series.
+
+3
+00:00:07,200 --> 00:00:12,719
+You guys have beenounding me for some CPU GPU scaling updated testing for quite a long
+
+4
+00:00:12,719 --> 00:00:16,000
+time now. So, I've decided let's go and do that.
+
+5
+00:00:16,000 --> 00:00:20,000
+I've got quite a few comparisons in the works which will include some fan favorites
+
+6
+00:00:20,000 --> 00:00:26,939
+like the Ryzen 7 5800X 3D as well as Intel's recently discounted Core Ultra 7265K.
+
+7
+00:00:27,039 --> 00:00:29,279
+So, you can expect all of that data shortly.
+
+8
+00:00:29,279 --> 00:00:34,960
+For now though, to get the ball rolling and setting the bar, we have the Ryzen 7 9800
+
+9
+00:00:34,960 --> 00:00:39,200
+X3D, which I'll be comparing with the Ryzen 5 7600X.
+
+10
+00:00:39,200 --> 00:00:43,520
+And this will provide us some interesting insight into where those X3D CPUs offer the
+
+11
+00:00:43,520 --> 00:00:46,879
+biggest gains. And you know what else is interesting?
+
+12
+00:00:46,879 --> 00:00:53,039
+Today's video is brought to you by Insta3 and their Link 2 and Link 2C 4K webcams.
+
+13
+00:00:53,039 --> 00:00:57,440
+Both models feature a high performance half-inch sensor delivering crisp 4K video with
+
+14
+00:00:57,440 --> 00:01:02,000
+an AI powered audio algorithm that provides pretty great sound quality via the built-in
+
+15
+00:01:02,000 --> 00:01:06,560
+microphone. Building on the original Link, the Link 2 series includes AI tracking for
+
+16
+00:01:06,560 --> 00:01:11,040
+individuals and groups, autoframing, and gesture controls, which are pretty neat.
+
+17
+00:01:11,040 --> 00:01:12,939
+Check it out.
+
+18
+00:01:12,960 --> 00:01:17,680
+It also now offers modes such as customizable backgrounds, bouquet, even like a natural
+
+19
+00:01:17,680 --> 00:01:20,799
+blur. So, really adds versatility to every use case.
+
+20
+00:01:20,799 --> 00:01:24,159
+The Link 2, which is the one we're using right now, is equipped with a gimbal, which
+
+21
+00:01:24,159 --> 00:01:29,439
+is perfect for dynamic use cases like teaching or demos, while the Link 2C omits the
+
+22
+00:01:29,439 --> 00:01:32,400
+gimbal, which leans more into the conference call space.
+
+23
+00:01:32,400 --> 00:01:36,960
+With various AI features, both new and improved, on offer here, and a very userfriendly
+
+24
+00:01:36,960 --> 00:01:41,280
+desktop app experience, achieving the perfect presentation for you really couldn't be
+
+25
+00:01:41,280 --> 00:01:45,759
+much simpler. So, if you'd like to get your hands on one of these new Insta 360 link
+
+26
+00:01:45,759 --> 00:01:50,159
+2 series cameras, check out the links in the description for a special Amazon Prime
+
+27
+00:01:50,159 --> 00:01:52,799
+Day offer. Back to you, Steve.
+
+28
+00:01:52,799 --> 00:01:58,000
+Okay, so the inclusion of the Ryzen 7 9800X 3D is pretty straightforward as it sets
+
+29
+00:01:58,000 --> 00:01:59,759
+the benchmark for everything else.
+
+30
+00:01:59,759 --> 00:02:04,399
+Now, the Ryzen 5 7600X, that might seem like a bit more of an odd choice, but for a
+
+31
+00:02:04,399 --> 00:02:10,640
+long time, the Ryzen 5 7600 or 7500F were the best value gaming CPUs the AM5 platform
+
+32
+00:02:10,640 --> 00:02:18,319
+had to offer. And the 7600X roughly represents the performance of the 7500F, 7600, 9600,
+
+33
+00:02:18,319 --> 00:02:22,800
+and 9600X. They're all very similar in terms of gaming performance.
+
+34
+00:02:22,800 --> 00:02:24,720
+So, for this testing, we have four games.
+
+35
+00:02:24,720 --> 00:02:27,760
+And I know just four, that's not a lot, but hear me out.
+
+36
+00:02:27,760 --> 00:02:32,720
+These four games have been tested using two different quality presets, medium and ultra,
+
+37
+00:02:32,720 --> 00:02:36,160
+at three resolutions with four different GPUs.
+
+38
+00:02:36,160 --> 00:02:41,680
+That means a single game has 48 data points, each of which is of course based on a three-run
+
+39
+00:02:41,680 --> 00:02:47,280
+average. Therefore, a huge amount of testing is required for just a single game.
+
+40
+00:02:47,280 --> 00:02:51,200
+And as a result, it generates half a dozen graphs to go over.
+
+41
+00:02:51,200 --> 00:02:55,040
+So that being the case, it takes a tremendous amount of time to test just four games.
+
+42
+00:02:55,040 --> 00:02:58,080
+and it also takes a long time to go over all the data.
+
+43
+00:02:58,080 --> 00:03:02,480
+Now, outside of the medium and ultra presets along with the three resolutions being
+
+44
+00:03:02,480 --> 00:03:08,800
+1080p, 1440p, and 4K, we also have four tiers of GPUs, and they include the GeForce
+
+45
+00:03:08,800 --> 00:03:13,739
+RTX 5090, RTX 5080, RX970,
+
+46
+00:03:14,159 --> 00:03:21,840
+and 9060 XT 16 GB. Normally, I would just stick with Nvidia GPUs, but with the RX970
+
+47
+00:03:21,840 --> 00:03:27,519
+being quite popular and the 9060 XT6 GB looking like the best value choice right now,
+
+48
+00:03:27,519 --> 00:03:30,799
+I thought it might make sense to include those Radeon GPUs.
+
+49
+00:03:30,799 --> 00:03:37,040
+Plus, the RTX 5080 and RX970 data might give us some insight into whether or not the
+
+50
+00:03:37,040 --> 00:03:39,440
+driver overhead thing is still an issue.
+
+51
+00:03:39,440 --> 00:03:44,640
+So, let's get in the data. First up, we're looking at performance in Rainbow Six Siege,
+
+52
+00:03:44,640 --> 00:03:48,560
+which is a competitive shooter, and we'll be using the medium quality preset, but with
+
+53
+00:03:48,560 --> 00:03:51,440
+the render scale manually set to 100%.
+
+54
+00:03:51,440 --> 00:03:53,599
+And we have the 1080p data here.
+
+55
+00:03:53,599 --> 00:04:00,640
+Using the RTX 5090, we see that the 9800X 3D is 30% faster, and it did deliver a whopping
+
+56
+00:04:00,640 --> 00:04:07,680
+575 FPS. Of course, the 7600 is still very impressive, a length of 446 FPS,
+
+57
+00:04:07,680 --> 00:04:09,920
+which will be enough for most gamers.
+
+58
+00:04:09,920 --> 00:04:14,239
+Then using the RTX 5080, the 7600X performance remained much the same.
+
+59
+00:04:14,239 --> 00:04:18,880
+A few extra frames were rendered, but we're talking about a 1% deviation, which is within
+
+60
+00:04:18,880 --> 00:04:24,560
+the margin of error. The real change here can be seen when using the 9800X 3D, as the
+
+61
+00:04:24,560 --> 00:04:29,340
+average frame rate dropped by 4% and the 1% lows by 17%.
+
+62
+00:04:29,440 --> 00:04:34,960
+Now, when switching to the Radeon RX970, something unusual happens, though not unexpected,
+
+63
+00:04:34,960 --> 00:04:39,360
+as we have now well documented the Nvidia overhead issue when using DirectX12.
+
+64
+00:04:39,360 --> 00:04:42,479
+And this still happens to be a problem even with Blackwell.
+
+65
+00:04:42,479 --> 00:04:47,520
+What we're seeing here is a 10% drop in performance when using the 9800X 3D when compared
+
+66
+00:04:47,520 --> 00:04:50,639
+to what we saw with the RTX 5080.
+
+67
+00:04:50,639 --> 00:04:56,060
+But when using the 7600X, performance is actually 10% higher using the RX970
+
+68
+00:04:56,160 --> 00:05:00,560
+as the reduced overhead of the Radeon GPU helps boost the performance of the Ryzen 5
+
+69
+00:05:00,560 --> 00:05:08,000
+processor. In fact, this saw the 7600X and RX970 combo deliver 12% greater performance
+
+70
+00:05:08,000 --> 00:05:12,060
+when compared to using the RTX 5090.
+
+71
+00:05:12,320 --> 00:05:17,680
+Then once we drop down to the 9060 XT 16 GB, the results become heavily GPU limited
+
+72
+00:05:17,680 --> 00:05:23,440
+and as a result both CPUs were capped at just under 340 frames pers.
+
+73
+00:05:23,440 --> 00:05:27,280
+Now moving up to 1440p does change the results quite a bit.
+
+74
+00:05:27,280 --> 00:05:33,440
+Firstly, the RTX5090 data is less CPU limited even with the 9800 X3D.
+
+75
+00:05:33,440 --> 00:05:39,180
+And as a result, the X3D processor is now 33% faster than the 7600X.
+
+76
+00:05:39,440 --> 00:05:44,800
+Then moving to the RTX 5080 sees performance become almost entirely GPU limited as both
+
+77
+00:05:44,800 --> 00:05:48,539
+CPUs are able to throughput over 400fps.
+
+78
+00:05:48,720 --> 00:05:54,300
+This increase in resolution also knocks the RX970 down to 356fps,
+
+79
+00:05:55,039 --> 00:06:00,639
+resulting in GPU limited data, just as we saw previously with the 9060 XT.
+
+80
+00:06:00,639 --> 00:06:04,960
+And as a result, the Nvidia overhead issue cannot be seen anymore and therefore isn't
+
+81
+00:06:04,960 --> 00:06:09,759
+a problem for these specific hardware configurations using these quality settings.
+
+82
+00:06:09,759 --> 00:06:14,080
+Now, at 4K, even with the medium quality settings, the results have become entirely
+
+83
+00:06:14,080 --> 00:06:18,800
+GPU limited. It is worth noting that I am using the built-in benchmark for testing Rainbow
+
+84
+00:06:18,800 --> 00:06:23,280
+Six Siege. And this is because testing in game is extremely difficult, at least to produce
+
+85
+00:06:23,280 --> 00:06:28,319
+reliable data. And although the built-in benchmark is highly accurate in the sense that
+
+86
+00:06:28,319 --> 00:06:32,720
+it is very repeatable, it's not as CPU demanding as a lot of the real gameplay.
+
+87
+00:06:32,720 --> 00:06:38,400
+So, do keep that in mind. Anyway, using this test, we find the results at 4K to be very
+
+88
+00:06:38,400 --> 00:06:43,900
+much GPU limited with the RTX 5090 maxing out at 370fps.
+
+89
+00:06:44,720 --> 00:06:50,400
+And that being the case, the 9800X 3D and 7600X are able to provide the same level of
+
+90
+00:06:50,400 --> 00:06:51,900
+performance.
+
+91
+00:06:52,000 --> 00:06:57,440
+Okay, now we're switching to the Ultra Plus preset, which defaults to a 100% render
+
+92
+00:06:57,440 --> 00:06:59,199
+scale, so we haven't had to adjust that.
+
+93
+00:06:59,199 --> 00:07:02,400
+And once again, we'll be starting with the 1080p data.
+
+94
+00:07:02,400 --> 00:07:07,680
+Even when using these higher quality settings, the 9800 X 3D is still 27% faster than
+
+95
+00:07:07,680 --> 00:07:11,440
+the 7600X when using the RTX 5090.
+
+96
+00:07:11,440 --> 00:07:17,280
+However, when switching to the RTX 5080, that margin is reduced to just 4%.
+
+97
+00:07:17,280 --> 00:07:24,000
+While we see no difference in performance using the RX 9070 and 9060 XT, jumping up
+
+98
+00:07:24,000 --> 00:07:29,360
+to 1440p creates a situation where almost all the data is GPU limited.
+
+99
+00:07:29,360 --> 00:07:36,800
+Even when using the RTX 5090, the 9800X 3D is a mere 5% faster than the 7600X or 9%
+
+100
+00:07:36,800 --> 00:07:39,680
+faster when looking at the 1% lows.
+
+101
+00:07:39,680 --> 00:07:47,120
+But when using the RTX 5080, RX970, or 9060 XT, the results are all 100% GPU
+
+102
+00:07:47,120 --> 00:07:52,220
+limited, and therefore both CPUs enable the same level of performance.
+
+103
+00:07:52,479 --> 00:07:57,440
+Finally, at 4K with the Ultra Plus settings, the results are now all completely GPU
+
+104
+00:07:57,440 --> 00:08:03,919
+limited. As here, the RTX 5090 maxed out at 238 FPS, which is a frame rate that both
+
+105
+00:08:03,919 --> 00:08:09,840
+CPUs can easily throughput. So, needless to say, we're also GPU limited with the RTX
+
+106
+00:08:09,840 --> 00:08:17,440
+5080, RX970, and 9060 XT. Moving on to a single player title, Kingdom Come: Deliverance
+
+107
+00:08:17,440 --> 00:08:22,879
+2. And this is a game that you'd typically play using the highest possible visual settings.
+
+108
+00:08:22,879 --> 00:08:28,319
+Therefore, if you own an RTX 5090, there is virtually no chance you're playing at 1080p,
+
+109
+00:08:28,319 --> 00:08:31,199
+and you certainly wouldn't be doing so with the medium settings.
+
+110
+00:08:31,199 --> 00:08:32,959
+So, this test is more for science.
+
+111
+00:08:32,959 --> 00:08:39,580
+And we find under these conditions that the 9800X 3D is 37% faster than the 7600X.
+
+112
+00:08:39,680 --> 00:08:43,680
+That margin is reduced to 11% with the RTX 5080.
+
+113
+00:08:43,680 --> 00:08:48,560
+Though the 9800 X3D did produce 22% higher, 1% lows.
+
+114
+00:08:48,560 --> 00:08:54,720
+Then, as we move down to the RX970 and 9060 XT, the results once again become entirely
+
+115
+00:08:54,720 --> 00:09:00,959
+GPU limited. Naturally, increasing the resolution to 1440p increases the GPU load.
+
+116
+00:09:00,959 --> 00:09:07,120
+But even so, with the RTX5090, the 9800 X3D is still 24% faster.
+
+117
+00:09:07,120 --> 00:09:12,320
+Then with the RTX5080, the average frame rates come together, though the X3D chip is
+
+118
+00:09:12,320 --> 00:09:15,920
+still 17% faster when looking at the 1% lows.
+
+119
+00:09:15,920 --> 00:09:20,800
+Then we have the RX970, which drops down to around 150 FPS.
+
+120
+00:09:20,800 --> 00:09:25,519
+And given both CPUs can easily throughput this level of performance, the results become
+
+121
+00:09:25,519 --> 00:09:30,640
+100% GPU limited. And of course, the same applies to the 9060 XT.
+
+122
+00:09:30,640 --> 00:09:34,959
+Then at 4K, using the medium settings, we've pretty well found the limits of the RTX
+
+123
+00:09:34,959 --> 00:09:40,880
+5090, even with the 7600X, which was just 2% slower than the 9800X 3D for the average
+
+124
+00:09:40,880 --> 00:09:44,240
+frame rate and 6% slower for the 1% lows.
+
+125
+00:09:44,240 --> 00:09:51,360
+Beyond that, all the testing is 100% GPU limited and therefore the 7600X and 9800X 3D
+
+126
+00:09:51,360 --> 00:09:54,380
+delivered the same level of performance.
+
+127
+00:09:54,800 --> 00:09:59,200
+Now for the ultra quality settings, and again we'll start with the 1080p data here.
+
+128
+00:09:59,200 --> 00:10:06,320
+The RTX 5090 maxes out at 225 FPS when paired with the 9800 X3D, making that
+
+129
+00:10:06,320 --> 00:10:09,839
+configuration 15% faster than the 7600X.
+
+130
+00:10:09,839 --> 00:10:15,680
+But when we drop down to the RTX 5080, it's only the 1% lows where the 9800 X3 offers
+
+131
+00:10:15,680 --> 00:10:18,959
+any advantage. Here it is 9% faster.
+
+132
+00:10:18,959 --> 00:10:25,760
+Then once we get down to the RX970 and 9060 XT, performance is identical using either
+
+133
+00:10:25,760 --> 00:10:30,320
+CPU because once again, the data is heavily GPU limited.
+
+134
+00:10:30,320 --> 00:10:33,839
+Moving up to 1440p places additional load on the GPUs.
+
+135
+00:10:33,839 --> 00:10:38,480
+And now even the RTX 5080 is capping out with the Ryzen 5 processor.
+
+136
+00:10:38,480 --> 00:10:43,440
+And as a result, we're looking at the same level of performance using the RTX 5080,
+
+137
+00:10:43,440 --> 00:10:49,839
+RX970, and 9060 XT. And that being the case, you won't be shocked to learn that at 4K,
+
+138
+00:10:49,839 --> 00:10:56,880
+we are entirely GPU limited, as even the RTX 5090 is good for just over 120 FPS.
+
+139
+00:10:56,880 --> 00:10:59,600
+So, let's move on to our next game.
+
+140
+00:10:59,600 --> 00:11:04,000
+And like Rainbow Six Siege, Marvel Rivals is a competitive shooter.
+
+141
+00:11:04,000 --> 00:11:09,040
+So, gamers are more likely to prioritize frame rates here over visuals, and therefore,
+
+142
+00:11:09,040 --> 00:11:13,760
+the medium quality settings make sense, even for those of you with high-end GPUs, like
+
+143
+00:11:13,760 --> 00:11:15,420
+the RTX5090.
+
+144
+00:11:15,839 --> 00:11:21,760
+At 1080p, the 9800X 380 was almost 40% faster than the 7600X.
+
+145
+00:11:21,760 --> 00:11:24,399
+That's an insane performance increase.
+
+146
+00:11:24,399 --> 00:11:29,200
+That said, dropping down to the RTX 5080 reduced that margin to just 7%.
+
+147
+00:11:29,200 --> 00:11:34,720
+And then we see no performance difference using the RX970 and 9060 XT.
+
+148
+00:11:34,720 --> 00:11:40,800
+Increasing the resolution to 1440p reduced the margin with the RTX5090 to just 18% in
+
+149
+00:11:40,800 --> 00:11:46,320
+favor of the 9800 X3D. But beyond that, we're looking at heavily GPU limited data and
+
+150
+00:11:46,320 --> 00:11:52,380
+therefore the 9800X 3D and 7600X delivered the same level of performance.
+
+151
+00:11:52,399 --> 00:11:57,360
+Then at 4K, using the medium settings, the 9800 X3D boosted the average frame rate with
+
+152
+00:11:57,360 --> 00:12:03,519
+the RTX5090 by a mere 5%. Though 1% lows were improved by 13%.
+
+153
+00:12:03,519 --> 00:12:08,399
+Still, once we downgrade to the RTX 5080, there is no difference to be seen between
+
+154
+00:12:08,399 --> 00:12:13,980
+these two processors and therefore the same also applies to the Radeon GPUs.
+
+155
+00:12:14,160 --> 00:12:18,959
+Now, increasing the visual quality with the ultra preset also increases GPU load.
+
+156
+00:12:18,959 --> 00:12:25,920
+And now at 1080p, we find that the 9800 X3 is just 21% faster than the 7600X or 26%
+
+157
+00:12:25,920 --> 00:12:28,240
+faster when looking at the 1% lows.
+
+158
+00:12:28,240 --> 00:12:34,160
+Outside of the RTX 5090, though, we see no change in performance as once again the results
+
+159
+00:12:34,160 --> 00:12:39,680
+end up heavily GPU limited. Then at 1440p, the GPU bottleneck tightens the results up
+
+160
+00:12:39,680 --> 00:12:44,800
+further. Here we're only seeing a performance advantage for the 9800X 3D when using
+
+161
+00:12:44,800 --> 00:12:46,620
+the RTX5090.
+
+162
+00:12:46,720 --> 00:12:52,320
+just a 5% increase in this example, but beyond that, the results are all GPU limited,
+
+163
+00:12:52,320 --> 00:12:57,660
+and therefore, we see no difference between the 9800 X 3D and 7600X.
+
+164
+00:12:58,240 --> 00:13:01,680
+Finally, we have Marvel Rivals 4K Ultra data.
+
+165
+00:13:01,680 --> 00:13:05,120
+And as you might have expected, we're very much GPU limited here.
+
+166
+00:13:05,120 --> 00:13:08,220
+Just 90 FPS from the RTX5090,
+
+167
+00:13:08,480 --> 00:13:15,519
+59 FPS for the RTX 5080, 44 FPS for the RX970, and then 27 FPS for the 9060
+
+168
+00:13:15,519 --> 00:13:17,019
+XT.
+
+169
+00:13:17,440 --> 00:13:22,639
+Finally, we have Space Marine 2 in this game is extremely CPU demanding, and as a consequence,
+
+170
+00:13:22,639 --> 00:13:26,240
+these results are very different to what we've seen so far.
+
+171
+00:13:26,240 --> 00:13:29,360
+This is both a single and multiplayer title.
+
+172
+00:13:29,360 --> 00:13:33,040
+And while I wouldn't say it's a highly competitive game in the sense that it requires
+
+173
+00:13:33,040 --> 00:13:38,639
+super high frame rates, high refresh rate performance is obviously still ideal, especially
+
+174
+00:13:38,639 --> 00:13:41,440
+if you've spent a lot of money on a high-end system.
+
+175
+00:13:41,440 --> 00:13:48,320
+And for that, you will require a very fast CPU such as the 9800 X3D, which was 41% faster
+
+176
+00:13:48,320 --> 00:13:50,139
+than the 7600X.
+
+177
+00:13:50,240 --> 00:13:55,680
+The Ryzen 5 processor was only able to drive just over 90 FPS in our Horde battle test,
+
+178
+00:13:55,680 --> 00:14:02,639
+which is an acceptable frame rate, but the 9800 X3D, that could go as high as 130 FPS
+
+179
+00:14:02,639 --> 00:14:05,680
+for a truly high refresh rate experience.
+
+180
+00:14:05,680 --> 00:14:11,040
+Now, because this data is for the most part CPU limited, we saw the exact same results
+
+181
+00:14:11,040 --> 00:14:14,320
+using the RTX 5080 as we did the 5090.
+
+182
+00:14:14,320 --> 00:14:18,459
+And in fact, it was a similar story even with the RX970.
+
+183
+00:14:19,199 --> 00:14:22,959
+Performance only starts to drop away with the 9060 XT.
+
+184
+00:14:22,959 --> 00:14:27,279
+But even here, the 9800 X3D was still 22% faster.
+
+185
+00:14:27,279 --> 00:14:29,600
+So, a solid performance increase.
+
+186
+00:14:29,600 --> 00:14:35,839
+And even at 1440p, we find that the 9800 X3D is a little over 40% faster than the 7600
+
+187
+00:14:35,839 --> 00:14:40,000
+when paired with the RTX 5090 or 5080.
+
+188
+00:14:40,000 --> 00:14:45,680
+That margin is reduced to 31% with the RX970, which is obviously still a very significant
+
+189
+00:14:45,680 --> 00:14:51,199
+margin. Though this time the performance equalizes using the 9060 XT.
+
+190
+00:14:51,199 --> 00:14:58,240
+And even at 4K, the 9800 X3D was 43% faster than the 7600X when paired
+
+191
+00:14:58,240 --> 00:15:02,320
+with the 5090 and then 17% faster with the 5080.
+
+192
+00:15:02,320 --> 00:15:08,240
+But this time, performance does equalize with the RX970 and therefore the 9060 XT.
+
+193
+00:15:08,240 --> 00:15:14,160
+Now, if we enable the ultra quality preset, we still find that the 9800 X3D is much
+
+194
+00:15:14,160 --> 00:15:17,519
+faster than the 7600X, at least at 1080p.
+
+195
+00:15:17,519 --> 00:15:24,560
+This time using the RTX5090, the X3D part was 41% faster and then 39% faster using the
+
+196
+00:15:24,560 --> 00:15:29,980
+RTX 5080. It was also 33% faster with the RX970,
+
+197
+00:15:30,079 --> 00:15:34,399
+though performance was much the same with the 9060 XT.
+
+198
+00:15:34,399 --> 00:15:38,959
+Once again, we see that even at 1440p, this time using the ultra settings, that the
+
+199
+00:15:38,959 --> 00:15:46,320
+9800 X3 is 37% faster using the RTX5090 and 36% faster with the RTX
+
+200
+00:15:46,320 --> 00:15:53,680
+5080. Then with the RX970, the margin is reduced to 13% before we end up heavily GPU
+
+201
+00:15:53,680 --> 00:15:57,019
+limited with the 9060 XT.
+
+202
+00:15:57,120 --> 00:16:02,800
+Finally, at 4K with the game's visuals maxed out, it's only the RTX5090 that sees a
+
+203
+00:16:02,800 --> 00:16:07,759
+difference in performance between these two CPUs, as it can still push well over 100
+
+204
+00:16:07,759 --> 00:16:12,160
+FPS, making the 9800 X 3D 34% faster.
+
+205
+00:16:12,160 --> 00:16:17,120
+But if you're using the RTX 5080 or something slower, with these quality settings, you
+
+206
+00:16:17,120 --> 00:16:23,100
+are going to end up GPU limited with either the 9800X 3D or 7600X.
+
+207
+00:16:23,680 --> 00:16:28,240
+Finally, we have the four game average calculated using the geo mean, which truth be
+
+208
+00:16:28,240 --> 00:16:31,440
+told isn't particularly useful given that I only tested four games.
+
+209
+00:16:31,440 --> 00:16:35,600
+Pretty lazy, I know, but if I skip over the average results, there's always a good amount
+
+210
+00:16:35,600 --> 00:16:37,519
+of you who will rage in the comments.
+
+211
+00:16:37,519 --> 00:16:39,680
+So, I'm just trying to avoid that.
+
+212
+00:16:39,680 --> 00:16:44,639
+Anyway, across the four games tested at 1080p using the medium settings, we saw on average
+
+213
+00:16:44,639 --> 00:16:50,959
+a 37% increase for the 9800X 3D when paired with the RTX 5090.
+
+214
+00:16:50,959 --> 00:16:57,600
+Then with the RTX 5080, that margin is reduced to 20% and then just 8% with the RX970.
+
+215
+00:16:57,600 --> 00:17:03,600
+Though surprisingly, we still saw a 5% increase using the 9060 XT despite much of that
+
+216
+00:17:03,600 --> 00:17:11,280
+data being GPU limited. Then at 1440p, the 9800 X 3D was 29% faster than the 7600X
+
+217
+00:17:11,280 --> 00:17:14,140
+when both CPUs were paired with the RTX5090.
+
+218
+00:17:14,400 --> 00:17:20,079
+That margin was then slashed to 10% using the RTX 5080 and then down to 7% with the
+
+219
+00:17:20,079 --> 00:17:21,579
+RX970.
+
+220
+00:17:21,679 --> 00:17:25,839
+And then it's completely neutralized when using the 9060 XT.
+
+221
+00:17:25,839 --> 00:17:30,320
+Finally, at 4K using the medium settings, we're looking at a 10% increase in average
+
+222
+00:17:30,320 --> 00:17:37,360
+for the 9800X 3D when using the RTX 5090, 4% with the RTX 5080, and
+
+223
+00:17:37,360 --> 00:17:42,620
+then nothing with the RX970, and then of course the 9060 XT.
+
+224
+00:17:42,799 --> 00:17:49,039
+Now, when switching to the ultra preset data at 1080p, the 9800 X3 was 26% faster with
+
+225
+00:17:49,039 --> 00:17:50,700
+the RTX5090,
+
+226
+00:17:50,880 --> 00:17:57,120
+10% faster when using the RTX 5080, 8% faster with the RX970, and then performance is
+
+227
+00:17:57,120 --> 00:18:02,640
+the same using the 9060 XT. The 1440p data then is what you'd expect.
+
+228
+00:18:02,640 --> 00:18:06,640
+It ends up a little more GPU limited where compared to what was seen at 1080p.
+
+229
+00:18:06,640 --> 00:18:14,320
+using the RTX 5090. The 9800 X3D was 11% faster, 9% faster with the 5080,
+
+230
+00:18:14,320 --> 00:18:17,100
+3% faster with the RX970
+
+231
+00:18:17,280 --> 00:18:21,980
+before we become entirely GPU limited with the 9060 XT.
+
+232
+00:18:22,080 --> 00:18:26,480
+Then finally at 4K using the ultra quality preset, we saw for the most part very little
+
+233
+00:18:26,480 --> 00:18:31,039
+difference in performance between the 7600X and 9800 X3D.
+
+234
+00:18:31,039 --> 00:18:36,480
+on average just an 8% increase using the RTX5090 and then nothing with the other three
+
+235
+00:18:36,480 --> 00:18:37,980
+GPUs.
+
+236
+00:18:38,559 --> 00:18:44,960
+So there you have it, the 7600X and 9800 X3 tested across a wide range of settings with
+
+237
+00:18:44,960 --> 00:18:47,919
+four tiers of different graphics card performance.
+
+238
+00:18:47,919 --> 00:18:52,080
+As you might expect, how these CPUs compare does depend heavily on the game and the
+
+239
+00:18:52,080 --> 00:18:56,240
+quality settings used. Generally speaking though, if you're playing competitive shooters,
+
+240
+00:18:56,240 --> 00:19:01,200
+in most instances you will end up being CPU limited, whereas AAA single player games
+
+241
+00:19:01,200 --> 00:19:04,640
+they'll usually be GPU limited, but not always.
+
+242
+00:19:04,640 --> 00:19:06,640
+We had two great examples of this.
+
+243
+00:19:06,640 --> 00:19:12,080
+One being Kingdom Come Deliverance 2, where the ultra quality data at 1440p was entirely
+
+244
+00:19:12,080 --> 00:19:15,520
+GPU limited, even with the RTX 5090.
+
+245
+00:19:15,520 --> 00:19:20,320
+So, in this sort of game, the priority really is on GPU performance, at least if you
+
+246
+00:19:20,320 --> 00:19:25,440
+have a CPU equal to or greater than a Ryzen 57600, which admittedly is quite a powerful
+
+247
+00:19:25,440 --> 00:19:32,240
+CPU. So, for this sort of game, upgrading to the 9800 X3D is a waste of time and money
+
+248
+00:19:32,240 --> 00:19:34,640
+as you won't see any additional performance.
+
+249
+00:19:34,640 --> 00:19:38,640
+Though, one caveat being that in more CPU demanding sections of the game, that could
+
+250
+00:19:38,640 --> 00:19:44,240
+change. Now, a game that is very CPU demanding, and I know for a fact that I am testing
+
+251
+00:19:44,240 --> 00:19:48,160
+a CPU demanding section of the game, is Space Marine 2.
+
+252
+00:19:48,160 --> 00:19:54,160
+This time at 1440p with the ultra settings, the 9800 X 3D was significantly faster than
+
+253
+00:19:54,160 --> 00:20:00,640
+the 7600X. 37% faster for those of you using an RTX 5080 or better, which would only
+
+254
+00:20:00,640 --> 00:20:04,000
+include the RTX 4090 and 5090.
+
+255
+00:20:04,000 --> 00:20:10,700
+That margin is then reduced to 13% with the RX970, but still that's a reasonable increase.
+
+256
+00:20:10,720 --> 00:20:15,679
+Therefore, ideally, you will want to know how much faster the 9800 X3D can be when compared
+
+257
+00:20:15,679 --> 00:20:21,200
+to the 7600X. Not that I think you'd necessarily be tossing up between a CPU that currently
+
+258
+00:20:21,200 --> 00:20:25,200
+costs $450 US and one that costs $190 US.
+
+259
+00:20:25,200 --> 00:20:31,600
+The $450 option is typically for those after the best of the best, while the $190 option
+
+260
+00:20:31,600 --> 00:20:34,240
+is more for those looking to get the most bang for their buck.
+
+261
+00:20:34,240 --> 00:20:36,720
+And those two things rarely overlap.
+
+262
+00:20:36,720 --> 00:20:42,720
+But if we look at my day one review data for the 9800 X3D, we see that across 14 games,
+
+263
+00:20:42,720 --> 00:20:48,480
+it was on average 38% faster than the 7600X, whereas this data showed it to be up to
+
+264
+00:20:48,480 --> 00:20:54,400
+43% faster and then 37% faster on average when looking at the 1080p medium data using
+
+265
+00:20:54,400 --> 00:20:56,780
+the RTX 5090.
+
+266
+00:20:56,799 --> 00:21:04,860
+The point is, when CPU limited, the 9800X 3D can be around 40% faster than the 7600X.
+
+267
+00:21:04,960 --> 00:21:09,440
+But depending on the games you play and how you play them, that margin may not be achieved
+
+268
+00:21:09,440 --> 00:21:15,440
+right now. Though, expect to be more commonplace in the future as the kind of CPU load
+
+269
+00:21:15,440 --> 00:21:18,720
+we see in Space Marine 2 becomes more the norm.
+
+270
+00:21:18,720 --> 00:21:23,760
+At the end of the day though, it's important for you to understand what your CPU demands
+
+271
+00:21:23,760 --> 00:21:29,200
+are. And you can work this out by looking at the games you play and how you play them.
+
+272
+00:21:29,200 --> 00:21:33,520
+Also, as a side note, we did see some interesting examples of CPU overhead issues with
+
+273
+00:21:33,520 --> 00:21:37,760
+the Blackwell GPUs, most notably of which was seen in Rainbow Six Siege.
+
+274
+00:21:37,760 --> 00:21:41,120
+So, if you'd like me to investigate this further, please do let me know in the comments
+
+275
+00:21:41,120 --> 00:21:45,600
+section and I'll look at adding the Ryzen 5 5600 to the mix as that should give us a
+
+276
+00:21:45,600 --> 00:21:50,240
+really good idea of, you know, how much this issue affects slower CPUs.
+
+277
+00:21:50,240 --> 00:21:52,880
+For now though, I am done with this comparison.
+
+278
+00:21:52,880 --> 00:21:55,039
+But like I said, there is much more to come.
+
+279
+00:21:55,039 --> 00:21:58,799
+So, if you enjoyed this format, you like these benchmarks, then make sure you are subscribed
+
+280
+00:21:58,799 --> 00:22:03,120
+because I will be releasing many more of them over the coming weeks and months.
+
+281
+00:22:03,120 --> 00:22:05,120
+So, pretty exciting stuff, I reckon.
+
+282
+00:22:05,120 --> 00:22:09,039
+Also, if you'd like to become a Harbor Unbox member, we have the join button or Patreon.
+
+283
+00:22:09,039 --> 00:22:10,240
+You can sign up to either one of those.
+
+284
+00:22:10,240 --> 00:22:12,559
+And I dropped some early graphs and things.
+
+285
+00:22:12,559 --> 00:22:15,760
+I've actually put some graphs in there looking at the overhead issue for some of the
+
+286
+00:22:15,760 --> 00:22:18,320
+testing I've already done that wasn't featured in this video.
+
+287
+00:22:18,320 --> 00:22:20,400
+So, you can see that on our Discord.
+
+288
+00:22:20,400 --> 00:22:24,000
+And we also do live streams, behind the scenes content, and Q&A stuff.
+
+289
+00:22:24,000 --> 00:22:27,120
+So, yeah, like I said, check that out if you're interested, but if not, that is perfectly
+
+290
+00:22:27,120 --> 00:22:30,159
+fine. And of course, I would like to thank you for watching this video.
+
+291
+00:22:30,159 --> 00:22:33,500
+I'm your host, Steve. See you again next time.
+
+292
+00:22:34,830 --> 00:22:36,330
+[Music]
+
+293
+00:22:46,570 --> 00:22:48,070
+[Music]
+

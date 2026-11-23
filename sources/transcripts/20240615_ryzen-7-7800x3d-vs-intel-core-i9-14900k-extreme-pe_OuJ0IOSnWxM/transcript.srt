@@ -1,0 +1,800 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,600 --> 00:00:09,519
+I'm going to assume at this point that you are aware of the stability issues Intel on
+
+3
+00:00:09,519 --> 00:00:14,559
+its board Partners have run into with some 13th and 14th gen processes primarily the
+
+4
+00:00:14,559 --> 00:00:21,680
+core I9 139k and, 1400k now the simplest explanation that I can provide is this Intel
+
+5
+00:00:21,680 --> 00:00:25,800
+doesn't clearly communicate to their Partners what the default operating specifications
+
+6
+00:00:25,800 --> 00:00:31,640
+are for their CPUs and instead provide a series of guidelines but even then those are
+
+7
+00:00:31,640 --> 00:00:36,360
+just guidelines and in reality board makers have been free to really do whatever they
+
+8
+00:00:36,360 --> 00:00:41,600
+want and do whatever they want they have but before we get into that today's sponsor
+
+9
+00:00:41,600 --> 00:00:47,960
+spot is brought to you by ug green and their new nexe x 160 W charger their most advanced
+
+10
+00:00:47,960 --> 00:00:52,399
+solution yet featuring electronic stacking technology enabling a more compact design
+
+11
+00:00:52,399 --> 00:00:57,800
+that's both lighter and more powerful in fact it's 21% smaller than their original 140
+
+12
+00:00:57,800 --> 00:01:03,920
+W USBC version with four port it provides fast charging via a trio of USB type- C ports
+
+13
+00:01:03,920 --> 00:01:09,840
+and a single type a port for a combined output of 160 wats allowing you to fast charge
+
+14
+00:01:09,840 --> 00:01:14,680
+your laptop mobile phone and tablet at the same time it also includes fast charging
+
+15
+00:01:14,680 --> 00:01:21,640
+for MacBooks with the PD 3.1 protocol allowing a single USBC port to pump out 140 ws
+
+16
+00:01:21,640 --> 00:01:26,079
+and with thermal guard protection system 2.0 it protects your devices from short circuit
+
+17
+00:01:26,079 --> 00:01:30,079
+over voltage over temperature and over current so for more information please please
+
+18
+00:01:30,079 --> 00:01:35,640
+check the link in the video description okay so unlike AMD Intel doesn't certify their
+
+19
+00:01:35,640 --> 00:01:40,880
+motherboards despite having their logo slapped on the box and with no ENC specifications
+
+20
+00:01:40,880 --> 00:01:45,640
+where that be to power limits R safety settings the entire platform has become a bit
+
+21
+00:01:45,640 --> 00:01:50,520
+of a mess now we recently spoke with some of Intel's Partners which gave us some pretty
+
+22
+00:01:50,520 --> 00:01:55,479
+great insight into these issues and a number of the engineers that we spoke to were
+
+23
+00:01:55,479 --> 00:01:59,600
+all too happy to spill the beans so if you did miss that content do go check it out
+
+24
+00:01:59,600 --> 00:02:05,159
+with started to get a pretty good idea of what's going on here and how Intel plans on
+
+25
+00:02:05,159 --> 00:02:09,360
+tackling it or really doesn't plan on tackling it they seem to just be wanting to shift
+
+26
+00:02:09,360 --> 00:02:14,519
+the blame but in any case we've started to see a number of bar updates rolled out to
+
+27
+00:02:14,519 --> 00:02:20,879
+update LGA 1700 motherboards to make them now in Spec though Intel did promise that
+
+28
+00:02:20,879 --> 00:02:25,160
+this mess would be fully addressed by the end of May and that never really happened
+
+29
+00:02:25,160 --> 00:02:29,040
+that said we have at least got some clarification of what the board Partners will be
+
+30
+00:02:29,040 --> 00:02:34,160
+implementing moving forward it seems as though the core I9 Parts such as the 13900 K
+
+31
+00:02:34,160 --> 00:02:41,440
+and 14900 K will run at 253 wats for pl1 and pl2 despite some z790 motherboards currently
+
+32
+00:02:41,440 --> 00:02:46,640
+using the Intel performance profile by default with their latest beta boss revisions
+
+33
+00:02:46,640 --> 00:02:52,040
+the performance profile will reduce the long duration power limit to just 125 wats which
+
+34
+00:02:52,040 --> 00:02:57,640
+isn't great and does result in around a 15% performance decline for core heavy workloads
+
+35
+00:02:57,640 --> 00:03:03,319
+when compared to what we see at 253 3 Watts Now intel has communicated to board partners
+
+36
+00:03:03,319 --> 00:03:10,599
+that setting pl1 to 125 watts is what they call Standard while 253 watts is
+
+37
+00:03:10,599 --> 00:03:16,040
+recommended initially MSI went with 125 watts for their default profile and in fact
+
+38
+00:03:16,040 --> 00:03:20,239
+at the time of filming this that is still the case but they do tell me they will be
+
+39
+00:03:20,239 --> 00:03:27,599
+opting for the recommended 253 WT profile in a future bias update so months later
+
+40
+00:03:27,599 --> 00:03:32,680
+we finally have some power Prof files from Intel though it's not entirely clear how
+
+41
+00:03:32,680 --> 00:03:37,920
+they will be implemented yet as we said MSI is walking back their current implementation
+
+42
+00:03:37,920 --> 00:03:41,760
+but in spite of that I have decided to Benchmark the gaming performance of both the
+
+43
+00:03:41,760 --> 00:03:47,680
+performance and extreme profiles using the core i 94900 k and I'll be comparing that
+
+44
+00:03:47,680 --> 00:03:53,959
+data to the ryzen 7 7800 x3d so regardless of what configuration motherboard manufacturers
+
+45
+00:03:53,959 --> 00:03:59,360
+ultimately go with you will have the results for both of Intel's profiles now about
+
+46
+00:03:59,360 --> 00:04:04,000
+a month guy did a similar thing but at the time it was unclear what was going to happen
+
+47
+00:04:04,000 --> 00:04:08,560
+we didn't test the performance profile as that wasn't yet a thing basically we still
+
+48
+00:04:08,560 --> 00:04:13,439
+need to hear from Intel but a lot of you guys wanted to know how the updated profiles
+
+49
+00:04:13,439 --> 00:04:17,280
+would affect performance and back then it was called a baseline profile anyway we did
+
+50
+00:04:17,280 --> 00:04:21,840
+that testing and it is now outdated still most of the information in that video was
+
+51
+00:04:21,840 --> 00:04:26,160
+accurate and it was certainly accurate at the time but with official information now
+
+52
+00:04:26,160 --> 00:04:30,759
+having come out of Intel I didn't want to risk confusing viewers with that now outdated
+
+53
+00:04:30,759 --> 00:04:35,800
+video so I have deleted it since it was getting around 5,000 views per day still which
+
+54
+00:04:35,800 --> 00:04:42,080
+is very good this updated version though well this should be it regardless of how LJ
+
+55
+00:04:42,080 --> 00:04:47,600
+1700 boards end up being configured they will use either Intel performance or extreme
+
+56
+00:04:47,600 --> 00:04:54,880
+profile for testing I'm using the MSI MPG z790 carbon Wi-Fi motherboard with bass version
+
+57
+00:04:54,880 --> 00:05:02,280
+7D 89 V1 C2 and the core I 914 900k will be paired with ddr5 7200
+
+58
+00:05:02,280 --> 00:05:09,600
+cell 34 memory the ryzen 7 7800 x3d has been paired with 32 GB of ddr5 6000 cell 30
+
+59
+00:05:09,600 --> 00:05:15,440
+memory now the reason we've gone with faster memory for Intel is because all LGA 1700
+
+60
+00:05:15,440 --> 00:05:22,479
+CPS that we've tested appear to work perfectly using 7200 memory while am5 processors
+
+61
+00:05:22,479 --> 00:05:28,960
+are limited to DDR 56000 for Optimal Performance as this allows for a 1:1 ratio with
+
+62
+00:05:28,960 --> 00:05:33,600
+the memory control controller and d and AMD themselves claimed that this is the sweet
+
+63
+00:05:33,600 --> 00:05:40,400
+spot for zen4 processors finally in total I've tested 24 games using the RTX 4090 at
+
+64
+00:05:40,400 --> 00:05:45,960
+1080P 1440p and 4K and we'll go over the individual data for about half a dozen of the
+
+65
+00:05:45,960 --> 00:05:52,800
+games tested before getting into the big breakdown graphs okay let's get into it we'll
+
+66
+00:05:52,800 --> 00:05:56,479
+start by looking at the Assassin's Creed Mirage results and here we see when using the
+
+67
+00:05:56,479 --> 00:06:03,639
+extreme profile so 253 Watts that the 14900 K is just 4% slower than the 7800 x3d
+
+68
+00:06:03,639 --> 00:06:08,759
+or 8% slower when looking at the 1% lows then when using the performance profile the
+
+69
+00:06:08,759 --> 00:06:14,759
+average frame rate of the 14 900k drops by a further 4% but it's the 1% lows that suffer
+
+70
+00:06:14,759 --> 00:06:20,880
+the biggest hit dropping by 10% and this means the 7800 x30 is now on average 8% faster
+
+71
+00:06:20,880 --> 00:06:27,080
+than the power limited 14900 K using the performance profile and up to 20% faster when
+
+72
+00:06:27,080 --> 00:06:34,479
+comparing those 1% lows moving on to cyberpunk 2077 we find that the 7800x 3D is 8%
+
+73
+00:06:34,479 --> 00:06:40,440
+faster than the 14900 K using the extreme profile and 15% faster when limiting the Intel
+
+74
+00:06:40,440 --> 00:06:46,000
+processor to the performance profile that means we're seeing around a 5% reduction of
+
+75
+00:06:46,000 --> 00:06:51,319
+performance for the I9 when using the performance profile next up we have home World
+
+76
+00:06:51,319 --> 00:06:58,560
+3 and here the 7800 x30 leads the 14900 K by an 8% margin or 15% if we limit the I9
+
+77
+00:06:58,560 --> 00:07:03,000
+to the performance Pro profile and that means there's a reasonable 7% uplift from the
+
+78
+00:07:03,000 --> 00:07:09,160
+performance to extreme profiles for the 14900 K Counter Strike 2 isn't a core heavy
+
+79
+00:07:09,160 --> 00:07:14,240
+title so the power profiles here don't really make much difference running the 149k
+
+80
+00:07:14,240 --> 00:07:19,080
+using either the performance or ex stream modes yields the same result or near enough
+
+81
+00:07:19,080 --> 00:07:26,199
+to the same and that means that the 7800 x30 was around 12 to 15% faster here now
+
+82
+00:07:26,199 --> 00:07:31,639
+one of the newest games added to our list is senu Saga hellblade 2 though this isn't
+
+83
+00:07:31,639 --> 00:07:37,680
+a game that really tests top tier CPUs and as a result the 7800 x3d and 14900 K were
+
+84
+00:07:37,680 --> 00:07:43,479
+very comparable the performance profile did drop the, 1400k down just below the 7800x
+
+85
+00:07:43,479 --> 00:07:49,960
+3D but we're only talking about a 5% reduction here Horizon forbidden West is another
+
+86
+00:07:49,960 --> 00:07:54,720
+game that isn't particularly CPU demanding at least not with Flagship gaming processors
+
+87
+00:07:54,720 --> 00:08:01,319
+the 7800 X 3D was just 5% faster than the 14900 K or 6% % faster if you limit the core
+
+88
+00:08:01,319 --> 00:08:06,280
+I9 to the performance profile so overall a very similar performance between these two
+
+89
+00:08:06,280 --> 00:08:13,000
+CPUs regardless of the power configuration next up we have a plagu tower requium and
+
+90
+00:08:13,000 --> 00:08:20,240
+this one is easily won by the 7800 x3d delivering up to 14% greater performance at 1080p
+
+91
+00:08:20,240 --> 00:08:24,120
+we also have another example where the performance profile doesn't hurt the frame rate
+
+92
+00:08:24,120 --> 00:08:28,780
+all that much just a 2% hit to the averages
+
+93
+00:08:29,639 --> 00:08:34,880
+wats leacy another game that the 7800x 3D performs very well in this time outpacing
+
+94
+00:08:34,880 --> 00:08:41,120
+the 14900 K by a 12% margin this is also another example where the performance and extreme
+
+95
+00:08:41,120 --> 00:08:46,920
+profiles deliver similar results so limiting the power of the, 1400k it's not really
+
+96
+00:08:46,920 --> 00:08:51,680
+an issue here the Ratchet and Clank Rift apart performance is very competitive though
+
+97
+00:08:51,680 --> 00:08:56,920
+we are seeing a hit to the 1% lows of the, 1400k when using the performance profile
+
+98
+00:08:56,920 --> 00:09:04,079
+6% at 10dp for example overall though the 14900 K and 7800 x3d are very comparable in
+
+99
+00:09:04,079 --> 00:09:09,360
+this title finally we're going to look at Starfield and this one plays slightly better
+
+100
+00:09:09,360 --> 00:09:14,600
+on the 14900 k at least when looking at the average frame rate interestingly the 7800
+
+101
+00:09:14,600 --> 00:09:19,320
+x3d is able to slightly nudge ah head for the 1% lows but I think it is fair to say
+
+102
+00:09:19,320 --> 00:09:22,700
+that overall the experience is very
+
+103
+00:09:23,079 --> 00:09:28,240
+similar okay so here's a look at the average performance seen across the 24 games tested
+
+104
+00:09:28,240 --> 00:09:34,200
+the 7800x 3D was an average 6% faster than the 14900 K when running the extreme profile
+
+105
+00:09:34,200 --> 00:09:39,160
+on the core I9 processor so that's a fairly typical margin that we've come to expect
+
+106
+00:09:39,160 --> 00:09:45,839
+when testing a wide range of games now if you were to limit the 14900 K to Intel's performance
+
+107
+00:09:45,839 --> 00:09:51,640
+profile the 7800 x30 would be 9% faster on average or 11% faster when looking at the
+
+108
+00:09:51,640 --> 00:09:57,959
+1% lows this also means that on average we saw just a 3% difference between the performance
+
+109
+00:09:57,959 --> 00:10:02,440
+and extreme profiles AC cross our testing of course there were examples where the margin
+
+110
+00:10:02,440 --> 00:10:06,519
+was much greater than this but there were also plenty of examples where the margin was
+
+111
+00:10:06,519 --> 00:10:12,160
+next to nothing so running the performance profile won't likely result in a noticeable
+
+112
+00:10:12,160 --> 00:10:16,600
+performance decline when gaming which I suppose is great but realistically there's no
+
+113
+00:10:16,600 --> 00:10:21,640
+reason not to use the advertised extreme profile that Intel has used previously for
+
+114
+00:10:21,640 --> 00:10:23,660
+all of their in-house
+
+115
+00:10:23,800 --> 00:10:29,640
+benchmarking as we just saw the 7800 x3d was 6% faster on average across the 24 games
+
+116
+00:10:29,640 --> 00:10:35,000
+tested and here's a look at the margins across those games as usual the biggest win
+
+117
+00:10:35,000 --> 00:10:40,839
+for the ryzen processor came in ACC where it was 33% faster but we also saw big wins
+
+118
+00:10:40,839 --> 00:10:46,160
+in Star Wars Judi Survivor Boulders Gate 3 a plague toil reum Hogwarts Legacy and Counter
+
+119
+00:10:46,160 --> 00:10:52,680
+Strike 2 what we didn't see was a single example of the 7800 X 3D was slow up by more
+
+120
+00:10:52,680 --> 00:10:58,880
+than a 5% margin meaning the worst results for AMD were seen when testing in Starfield
+
+121
+00:10:58,880 --> 00:11:06,200
+ghosted suima and Dragon Dogma 2 now when running the 14900 K using the performance
+
+122
+00:11:06,200 --> 00:11:11,519
+mode the 7800 x3d was worst case just 2% slower so in other words when the rise and
+
+123
+00:11:11,519 --> 00:11:16,320
+processor does lose the performance ends up being about the same finally here's a look
+
+124
+00:11:16,320 --> 00:11:20,519
+at the 14900 K running the extreme profile compared to the performance profile and on
+
+125
+00:11:20,519 --> 00:11:26,120
+average it was just 3% FAS using the high up power extreme mode with the biggest margin
+
+126
+00:11:26,120 --> 00:11:31,519
+reaching 7% in home World 3 which is probably the CPU demanding game here for the most
+
+127
+00:11:31,519 --> 00:11:36,760
+part though we were only looking at a difference of a few perc now one of the biggest
+
+128
+00:11:36,760 --> 00:11:42,120
+advantages of the 125 W performance profile is of course power consumption and although
+
+129
+00:11:42,120 --> 00:11:48,839
+still miles worse than the 7800 x3d it is a noteworthy Improvement for example in Starfield
+
+130
+00:11:48,839 --> 00:11:53,959
+the 1400k delivered similar FPS performance using either profile but the performance
+
+131
+00:11:53,959 --> 00:12:01,279
+profile reduced total system usage by a massive 15% shaving wats off the system usage
+
+132
+00:12:01,279 --> 00:12:07,279
+and that's still a 25% increase over the 7800x 3D for similar FPS performance but still
+
+133
+00:12:07,279 --> 00:12:12,160
+it's a great efficiency Improvement here for gaming that said the improvements will
+
+134
+00:12:12,160 --> 00:12:16,600
+vary from game to game and in Assassin's Creed Mirage we're only looking at a 6% reduction
+
+135
+00:12:16,600 --> 00:12:21,160
+in power usage which is a lot less impressive given that the average frame rate also
+
+136
+00:12:21,160 --> 00:12:28,079
+dropped by 4% and the 1% lows by 10% then we see a 12% reduction in The Last of Us Part
+
+137
+00:12:28,079 --> 00:12:34,000
+One which is nice though that's still 25% more power than what the 7800 X 3D used for
+
+138
+00:12:34,000 --> 00:12:39,480
+a similar level of performance looking at a few more games we saw an 8% reduction in
+
+139
+00:12:39,480 --> 00:12:44,839
+power usage for the, 1400k with the performance profile in cyberpunk 2077 and that meant
+
+140
+00:12:44,839 --> 00:12:50,160
+it still used 18% more power than the 7800 X 3D which isn't great for Intel given the
+
+141
+00:12:50,160 --> 00:12:57,480
+3D vcash part was 15% faster the 14900 K saw its power usage reduced by 12%
+
+142
+00:12:57,480 --> 00:13:03,240
+down to 485 Wat for the entire system in Spider-Man which again is nice but it's still
+
+143
+00:13:03,240 --> 00:13:08,839
+a 35% increase from what we see with the 7800x 3D and that particular part averaged
+
+144
+00:13:08,839 --> 00:13:15,399
+just 358 Watts finally when testing with Ratchet and Clank Rift apart the power usage
+
+145
+00:13:15,399 --> 00:13:20,800
+was extreme for either profile that is either Intel profile switching to the performance
+
+146
+00:13:20,800 --> 00:13:26,639
+mode only reduced total system usage by 4% and overall we did see a similar level of
+
+147
+00:13:26,639 --> 00:13:32,519
+FPS performance and sadly this does mean even with the performance profile the total
+
+148
+00:13:32,519 --> 00:13:39,760
+system usage is 43% higher than that of the 7800x 3D so there you have it for
+
+149
+00:13:39,760 --> 00:13:44,560
+gaming not a lot has changed really which isn't that surprising given that Intel has
+
+150
+00:13:44,560 --> 00:13:50,639
+always tested their 12th 13th and 14th gen CPUs using what we now call the extreme profile
+
+151
+00:13:50,639 --> 00:13:58,199
+so pl1 equals pl2 at 253 Watts power consumption at 253 watts is still
+
+152
+00:13:58,199 --> 00:14:04,199
+it's high extreme you could say because you know the CPU is sucking down 253 watts and
+
+153
+00:14:04,199 --> 00:14:10,040
+that is a lot of power for a desktop CPU and certainly much more than the 7800 x3d as
+
+154
+00:14:10,040 --> 00:14:14,720
+we just saw in our power testing although the performance mode did D back power consumption
+
+155
+00:14:14,720 --> 00:14:19,519
+by reasonable margin for only a very small performance decrease the end result still
+
+156
+00:14:19,519 --> 00:14:25,480
+wasn't great especially relative to what we saw from the ryzon 7 7800 X 3D having the
+
+157
+00:14:25,480 --> 00:14:32,040
+ability to load a more power efficient 125 W profile for the 1400k is kind of nice but
+
+158
+00:14:32,040 --> 00:14:38,399
+I'm also not sure why Intel has this specification for these Flagship kcq Parts after
+
+159
+00:14:38,399 --> 00:14:43,320
+all if you want a more efficient processor just buy the nonk models it'll save you a
+
+160
+00:14:43,320 --> 00:14:48,839
+fair chunk of change as well this does cause us to question Intel's intentions here
+
+161
+00:14:48,839 --> 00:14:53,279
+and having recently spoken with multiple Engineers from Intel's board Partners we have
+
+162
+00:14:53,279 --> 00:14:58,480
+speculated that Intel is using the performance profile to dodge any potential RMA requests
+
+163
+00:14:58,480 --> 00:15:04,279
+from customer customers we've been told in no uncertain terms that some Intel Core I9
+
+164
+00:15:04,279 --> 00:15:09,320
+processors that have been running without power and safety elments have suffered silicon
+
+165
+00:15:09,320 --> 00:15:14,199
+degradation and this is the reason why many of them have started to run into stability
+
+166
+00:15:14,199 --> 00:15:19,440
+issues using even the extreme profile and there have been many online reports of just
+
+167
+00:15:19,440 --> 00:15:24,399
+that so for Intel having the ability to tell those users that they must run the performance
+
+168
+00:15:24,399 --> 00:15:29,680
+profile to solve their stability issues is a nice get out of jail free card and while
+
+169
+00:15:29,680 --> 00:15:35,440
+we yet to have any evidence that this is going on it seems like the most plausible explanation
+
+170
+00:15:35,440 --> 00:15:40,519
+for why Intel's now mandating their Partners include the performance profile on all
+
+171
+00:15:40,519 --> 00:15:47,160
+LJ 1700 motherboards regardless of what we think might be going on the performance profile
+
+172
+00:15:47,160 --> 00:15:53,120
+need not exist for unlocked Z series motherboards using unlocked kcq processors the
+
+173
+00:15:53,120 --> 00:16:00,079
+minimum configuration here should be the one Intel advertisers so pl1 equal pl2 at 253
+
+174
+00:16:00,079 --> 00:16:05,319
+Watts anything short of that is completely unacceptable as for how all this new information
+
+175
+00:16:05,319 --> 00:16:11,279
+changes our past reviews and recommendations it doesn't gaming performance isn't significantly
+
+176
+00:16:11,279 --> 00:16:15,480
+different to what we've shown in the past nor is power efficiency and we still believe
+
+177
+00:16:15,480 --> 00:16:21,360
+the 7800 x3d is the better overall gaming CPU especially in terms of value given it
+
+178
+00:16:21,360 --> 00:16:28,199
+cost just $340 us right now pretty great bargain that the 14900 K on the other hand
+
+179
+00:16:28,199 --> 00:16:33,199
+that costs consider considerably more at $550 us and while it is a much better productivity
+
+180
+00:16:33,199 --> 00:16:38,639
+CPU if that's what you're after the 7950 x3d might be worth considering given it's recently
+
+181
+00:16:38,639 --> 00:16:44,759
+dropped down to just $500 US the point is we never really recommended the, 1400k or
+
+182
+00:16:44,759 --> 00:16:50,440
+even the 1300 Gamers they just cost too much they use way too much power and as a result
+
+183
+00:16:50,440 --> 00:16:57,079
+they do run very hot and of course the LGA 1700 platform it has no future look they're
+
+184
+00:16:57,079 --> 00:17:02,319
+by no means bad gaming CPU so just want to stress that point in fact in terms of gaming
+
+185
+00:17:02,319 --> 00:17:07,319
+performance they're actually really good but with a part such as the 7800x 3D costing
+
+186
+00:17:07,319 --> 00:17:12,880
+much less and it is typically a bit faster the choice has always been pretty obvious
+
+187
+00:17:12,880 --> 00:17:19,240
+AMD has also just announced extended am5 support to 2027 plus so that is great news
+
+188
+00:17:19,240 --> 00:17:23,640
+for those of you who have already invested in the platform finally if you've just purchased
+
+189
+00:17:23,640 --> 00:17:27,959
+a cor9 processor or you've been running one for some time without an issue just make
+
+190
+00:17:27,959 --> 00:17:32,400
+sure you're using the your extreme profile and you should be right moving forward if
+
+191
+00:17:32,400 --> 00:17:37,480
+you have been suffering stability issues and the extreme profile is still unstable then
+
+192
+00:17:37,480 --> 00:17:42,039
+you really should be seeking a replacement CPU as running at the performance profile
+
+193
+00:17:42,039 --> 00:17:46,120
+is unacceptable and that is going to do it for this video if you liked it you know what
+
+194
+00:17:46,120 --> 00:17:49,760
+to do subscribe for more content and if you want some more Harbor unbox goodness we
+
+195
+00:17:49,760 --> 00:17:53,559
+do a float plane or patreon signing up to either one of those gives you access to our
+
+196
+00:17:53,559 --> 00:17:58,360
+exclusive Discord server monthly live streams behind the scenes content and some Q&A
+
+197
+00:17:58,360 --> 00:18:02,440
+stuff so so check that out if you're interested but if not that is perfectly fine and
+
+198
+00:18:02,440 --> 00:18:07,220
+I would like to thank you for watching this video I'm your host Steve see you next time
+
+199
+00:18:08,700 --> 00:18:10,200
+[Music]
+
+200
+00:18:20,660 --> 00:18:22,160
+[Music]
+
