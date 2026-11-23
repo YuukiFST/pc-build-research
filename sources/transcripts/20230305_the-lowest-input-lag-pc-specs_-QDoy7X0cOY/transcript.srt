@@ -1,0 +1,608 @@
+1
+00:00:00,000 --> 00:00:04,740
+okay so here's a question if you want the lowest latency gaming system possible what
+
+2
+00:00:04,740 --> 00:00:09,900
+parts do you use is it better to go with an AMD CPU or something from Intel how about
+
+3
+00:00:09,900 --> 00:00:15,540
+the GPU or the memory type ddr4 versus ddr5 for example believe it or not this is something
+
+4
+00:00:15,540 --> 00:00:19,500
+that I actually don't know the answer to because I've never tested it you know we've
+
+5
+00:00:19,500 --> 00:00:23,039
+benchmarked all of this Hardware before of course in terms of frame rate and gaming
+
+6
+00:00:23,039 --> 00:00:27,480
+performance but the latency aspect is what I really want to focus on today now when
+
+7
+00:00:27,480 --> 00:00:31,500
+we're talking about latency we're essentially talking about input lag that's simply
+
+8
+00:00:31,500 --> 00:00:35,940
+the delay between your keyboard and mouse inputs and the output on your monitor think
+
+9
+00:00:35,940 --> 00:00:39,600
+of a mouse click for example and the time it takes for that to register as a gunshot
+
+10
+00:00:39,600 --> 00:00:43,980
+on your screen so that would include the latency of your mouse the processing latency
+
+11
+00:00:43,980 --> 00:00:48,600
+of the PC and the game that you're playing and then finally the latency of your display
+
+12
+00:00:48,600 --> 00:00:53,100
+so for example if you're playing a really well optimized game like valorent or OverWatch
+
+13
+00:00:53,100 --> 00:00:57,840
+2 on a really really fast gaming system you can have this entire pipeline done between
+
+14
+00:00:57,840 --> 00:01:03,239
+5 and 10 milliseconds which is a blazingly quick like at that point your inputs feel
+
+15
+00:01:03,239 --> 00:01:07,799
+pretty much instant and just super super responsive but at the slow end you could be
+
+16
+00:01:07,799 --> 00:01:13,140
+looking at 20 30 maybe even 40 milliseconds you know for that entire end-to-end chain
+
+17
+00:01:13,140 --> 00:01:17,340
+and at that point your inputs are just completely out of sync so I think we'd all agree
+
+18
+00:01:17,340 --> 00:01:21,600
+finding the hardware that leads to the most responsive inputs that's a pretty exciting
+
+19
+00:01:21,600 --> 00:01:26,040
+concept and what we're focusing on today is exclusively the PC portion of that latency
+
+20
+00:01:26,040 --> 00:01:30,720
+chain so excluding the latency of your peripherals which are for the most part static
+
+21
+00:01:30,720 --> 00:01:34,820
+and focusing on the part that makes the biggest difference now with the new 360 Hertz
+
+22
+00:01:34,820 --> 00:01:39,600
+pg27aqn from Asus with nvidia's reflex analyzer we can actually break this down into
+
+23
+00:01:39,600 --> 00:01:46,860
+parts so here we have the RTX 4090 3090 and 1060 in OverWatch 2 at 1440p latency
+
+24
+00:01:46,860 --> 00:01:51,119
+of the mouse to start with is a database average but for the most part would be a pretty
+
+25
+00:01:51,119 --> 00:01:56,100
+static value then we have the PC latency which has massive massive differences and then
+
+26
+00:01:56,100 --> 00:02:00,960
+at the end we have the latency of your display which is also mostly stat but it does
+
+27
+00:02:00,960 --> 00:02:05,280
+actually reduce the more frames that you're rendering which does make sense then adding
+
+28
+00:02:05,280 --> 00:02:09,720
+it all up we get the end to end latency which is essentially the total input lag that
+
+29
+00:02:09,720 --> 00:02:14,400
+you'd be feeling from the mouse click and what you see on screen and yeah there are
+
+30
+00:02:14,400 --> 00:02:19,260
+pretty big differences even between the 3090 and the 4090 most people would assume that
+
+31
+00:02:19,260 --> 00:02:24,360
+a 3090 would be brutally overkill for a game like OverWatch myself included but surprisingly
+
+32
+00:02:24,360 --> 00:02:28,620
+we're getting a four millisecond faster experience with the 4090 which amounts to about
+
+33
+00:02:28,620 --> 00:02:33,660
+a 30 reduction and here's what that looks like when we test even more gpus and also
+
+34
+00:02:33,660 --> 00:02:38,220
+include the frame rate in the picture so average and one percent FPS on the right there
+
+35
+00:02:38,220 --> 00:02:44,099
+and the latency over on the left as frame rate goes up input lag goes down and PC latency
+
+36
+00:02:44,099 --> 00:02:49,739
+again that's effectively the processing latency of your CPU GPU and game combined and
+
+37
+00:02:49,739 --> 00:02:53,879
+I've measured that here with nvidia's frame view software frameview is a bit of a hit
+
+38
+00:02:53,879 --> 00:02:58,620
+and miss on AMD gpus which is why there aren't any included here but we will talk about
+
+39
+00:02:58,620 --> 00:03:03,540
+those at the end for our final battle so again something I did not expect here was how
+
+40
+00:03:03,540 --> 00:03:08,220
+much an RTX 4090 would actually have the performance Improvement in an Esports title
+
+41
+00:03:08,220 --> 00:03:12,599
+when looking at latency personally I thought it would be almost identical here to a
+
+42
+00:03:12,599 --> 00:03:17,940
+4070 TI or a 3090 but clearly there is an improvement even if it is a small one but
+
+43
+00:03:17,940 --> 00:03:21,659
+what about another input lag sensitive game like modern warfare 2.
+
+44
+00:03:21,659 --> 00:03:25,800
+well very positive scaling again and about what you'd expect with these sort of frame
+
+45
+00:03:25,800 --> 00:03:29,700
+rate increases one way to think of this chart is the right side showing the smoothness
+
+46
+00:03:29,700 --> 00:03:34,500
+of the game and the left side showing the responsiveness so clearly there is a very
+
+47
+00:03:34,500 --> 00:03:39,840
+strong relationship with low input lag and high frame rates one last game here f122
+
+48
+00:03:39,840 --> 00:03:44,819
+another game which is very dependent on Fast well-timed inputs and exactly the scaling
+
+49
+00:03:44,819 --> 00:03:48,659
+that you'd expect here after seeing those two previous games so if you're currently
+
+50
+00:03:48,659 --> 00:03:54,299
+on a GTX 1080 TI and you're planning to upgrade to a 4070 TI you'd see roughly double
+
+51
+00:03:54,299 --> 00:03:58,860
+the frame rate and half the input lag and that's about the same as going from a 1060
+
+52
+00:03:58,860 --> 00:04:04,140
+to a 1080 TI slightly more than double the FPS and slightly more than half the input
+
+53
+00:04:04,140 --> 00:04:11,040
+lag but going from a 2080 TI to a 4090 we still see almost half the input lag 18.3 milliseconds
+
+54
+00:04:11,040 --> 00:04:16,739
+to 9.5 but this time not with double the FPS and there's a good reason why we're seeing
+
+55
+00:04:16,739 --> 00:04:22,079
+this the more Overkill your GPU is the less work it has to do in other words it's not
+
+56
+00:04:22,079 --> 00:04:27,000
+pinned at a hundred percent constantly queuing up frames and causing a delay so although
+
+57
+00:04:27,000 --> 00:04:31,919
+a 4090 sounds like a ridiculous waste of money for an Esports machine and it mostly
+
+58
+00:04:31,919 --> 00:04:37,440
+is clearly that lower GPU usage is doing something now the cool thing is we can actually
+
+59
+00:04:37,440 --> 00:04:43,800
+artificially create this lower GPU usage and zero render queue state for our GPU just
+
+60
+00:04:43,800 --> 00:04:48,180
+by clicking a couple of settings in the nvidia's control panel you'll find the low latency
+
+61
+00:04:48,180 --> 00:04:52,380
+mode that I'd recommend setting to ultra and if your game supports it enabling the option
+
+62
+00:04:52,380 --> 00:04:56,880
+for reflex so remember that total setup latency chart that I showed you earlier from
+
+63
+00:04:56,880 --> 00:05:01,440
+OverWatch here's what that looks like when enabling nvidia's re Flex the more bottlenecked
+
+64
+00:05:01,440 --> 00:05:06,479
+you are by your GPU the bigger an impact this setting will have our GTX 1060 for example
+
+65
+00:05:06,479 --> 00:05:12,060
+sees a 25 millisecond reduction in total latency and so with the PC latency now just
+
+66
+00:05:12,060 --> 00:05:18,300
+15 milliseconds that's roughly the level of a 2080 TI with reflex off 3090 still sees
+
+67
+00:05:18,300 --> 00:05:22,800
+a bit of a reduction three milliseconds saved there but since the 4090 is already getting
+
+68
+00:05:22,800 --> 00:05:27,900
+the benefits of lower GPU usage and no render queue simply by being pure Overkill we
+
+69
+00:05:27,900 --> 00:05:31,500
+don't see much of a reduction there at all now the reason I didn't enable these settings
+
+70
+00:05:31,500 --> 00:05:35,220
+to begin with is because most people still aren't using them I don't know if people
+
+71
+00:05:35,220 --> 00:05:39,360
+are just kind of like have this phobia of enabling settings and thinking that it's going
+
+72
+00:05:39,360 --> 00:05:43,139
+to add some sort of processing delay or something like that it's definitely not that
+
+73
+00:05:43,139 --> 00:05:46,440
+these are very helpful settings when it comes to input lag and of course if you're on
+
+74
+00:05:46,440 --> 00:05:50,820
+an AMD GPU they have their anti-lag which works in a very similar way and you'll find
+
+75
+00:05:50,820 --> 00:05:54,539
+that within their driver menu in the end though the more powerful GPU that you can get
+
+76
+00:05:54,539 --> 00:05:58,740
+your hands on the better even if it feels like you have enough frame rate input lag
+
+77
+00:05:58,740 --> 00:06:03,660
+will continue to scale down but how do things look on the CPU side of things what does
+
+78
+00:06:03,660 --> 00:06:08,100
+the difference look like there well to be honest CPUs are in a really good spot to the
+
+79
+00:06:08,100 --> 00:06:13,979
+point where something mid-range like a 5800 X 3D or 13600k is not far off at all from
+
+80
+00:06:13,979 --> 00:06:19,020
+something that sits technically at the top of the charts like a 7950x3d in OverWatch
+
+81
+00:06:19,020 --> 00:06:24,479
+2 for example all CPUs paired here with the RTX 4090 with reflex enabled there's about
+
+82
+00:06:24,479 --> 00:06:30,900
+a one millisecond difference between the 5800 X 3D and the new 7950x 3D also note here
+
+83
+00:06:30,900 --> 00:06:36,660
+that I've used slightly faster memory as well for that new ryzen 9 chip ddr5 6000cl36
+
+84
+00:06:36,660 --> 00:06:40,979
+there and ddr4 3600cl16 for the older ryzen 7.
+
+85
+00:06:40,979 --> 00:06:45,720
+there's even less of a difference when looking at f122 both in terms of frame rate one
+
+86
+00:06:45,720 --> 00:06:52,680
+percent lows and input lag 5800 X 3D vs 7950x 3D basically no difference at all and
+
+87
+00:06:52,680 --> 00:06:59,340
+that also goes for the AMD 7700 the Intel 13900k and probably the 13600k as well in
+
+88
+00:06:59,340 --> 00:07:04,319
+value learned again most CPUs are pretty well in line with each other 7950 here was
+
+89
+00:07:04,319 --> 00:07:08,639
+half a millisecond faster than the 5800 and it's also worth pointing out that yeah if
+
+90
+00:07:08,639 --> 00:07:14,400
+you're on an older CPU like the ever popular ryzen 2600 or 3600 there are some big frame
+
+91
+00:07:14,400 --> 00:07:18,539
+rate improvements and reasonable input lag improvements to be had by swapping to something
+
+92
+00:07:18,539 --> 00:07:24,360
+a bit newer so if we are looking for the fastest CPU that is technically the 7950x 3D
+
+93
+00:07:24,360 --> 00:07:28,979
+in cyberpunk here we're seeing over a 40 Improvement in the lowest one percent of frame
+
+94
+00:07:28,979 --> 00:07:34,020
+rate but as we've seen at this point the input lag savings over the 5800x3d are pretty
+
+95
+00:07:34,020 --> 00:07:39,840
+slim about two milliseconds all up the 7950x3d though in its current state is a bit
+
+96
+00:07:39,840 --> 00:07:44,520
+weird some games like cyberpunk show the performance that we'd expect from a 3D V cache
+
+97
+00:07:44,520 --> 00:07:48,479
+processor and in other games like Modern Warfare 2 there's no benefit of that extra
+
+98
+00:07:48,479 --> 00:07:54,479
+L3 cache at all so at this point I wanted to see if I could try and fix the 7950x3d
+
+99
+00:07:54,479 --> 00:07:58,740
+and try and screws a bit more performance out of it I tried disabling the first CCD
+
+100
+00:07:58,740 --> 00:08:03,360
+I tried disabling the second one I also tried amd's curve Optimizer which is essentially
+
+101
+00:08:03,360 --> 00:08:08,699
+a 200 megahertz overclock at the same voltages and also tried faster ddr5 memory with
+
+102
+00:08:08,699 --> 00:08:13,139
+tuned sub timings and the results are pretty interesting so do maternal for example
+
+103
+00:08:13,139 --> 00:08:17,460
+one of those games which I tested which just doesn't show any scaling at all over the
+
+104
+00:08:17,460 --> 00:08:22,379
+standard 7950x and this is basically down to Windows and the chipset driver not taking
+
+105
+00:08:22,379 --> 00:08:27,840
+advantage of the upgrades of that the new CPU has in fact here the 3D chip is a little
+
+106
+00:08:27,840 --> 00:08:33,779
+bit slower than the standard 7950x and even by disabling the 8 core CCD that has the
+
+107
+00:08:33,779 --> 00:08:38,580
+extra L3 cache we get the same results but by disabling the other eight cores manually
+
+108
+00:08:38,580 --> 00:08:43,260
+we do improve things and we can even squeeze out a few more FPS with some faster memory
+
+109
+00:08:43,260 --> 00:08:48,240
+in OverWatch 2 on the other hand Windows is utilizing the extra V cache properly by
+
+110
+00:08:48,240 --> 00:08:52,860
+automatically disabling the second CCD and so manually doing it ourselves basically
+
+111
+00:08:52,860 --> 00:08:57,540
+gives us the same result this is where curve Optimizer is the way to go because at the
+
+112
+00:08:57,540 --> 00:09:01,680
+moment there doesn't seem to be a way to enable both curve Optimizer and disabling the
+
+113
+00:09:01,680 --> 00:09:06,779
+second CCD at the same time then in Modern Warfare 2 switching either of the ccd's off
+
+114
+00:09:06,779 --> 00:09:11,700
+is just a waste of time and surprisingly here even with faster timings on our ddr5 and
+
+115
+00:09:11,700 --> 00:09:17,339
+curve Optimizer enabled we're not able to beat the average FPS of the 5800x3g or really
+
+116
+00:09:17,339 --> 00:09:22,140
+improve things much at all although technically PC latency was a tiny bit faster it
+
+117
+00:09:22,140 --> 00:09:28,019
+is a seriously mixed bag of results when tuning and fiddling with the 7950x3d but how
+
+118
+00:09:28,019 --> 00:09:32,339
+do things look on the Intel kind of tuning side of things well disabling the e-cors
+
+119
+00:09:32,339 --> 00:09:36,480
+for the most part seem to make things slightly worse with disabling hyper threading
+
+120
+00:09:36,480 --> 00:09:41,279
+also a bit of a waste of time on this game in particular running the same tuned ddr5
+
+121
+00:09:41,279 --> 00:09:46,140
+timings is what we did with the 7950x3d performance pretty much the lines up but the
+
+122
+00:09:46,140 --> 00:09:50,580
+ryzen chip here is technically a tiny bit faster we see basically the same thing in
+
+123
+00:09:50,580 --> 00:09:55,140
+Modern Warfare 2 disabling the e-cores just resulted in worse performance disabling
+
+124
+00:09:55,140 --> 00:10:00,240
+hyper threading gives us a small bump this time around and the tuned ddr5 improves a
+
+125
+00:10:00,240 --> 00:10:05,459
+little bit more versus the 6000 cl36 with default timings that we used at stock okay
+
+126
+00:10:05,459 --> 00:10:12,000
+so ryzen 7950x3d curve Optimizer enabled tuned ddr5 locked in the final battle that
+
+127
+00:10:12,000 --> 00:10:18,480
+I wanted to lay out here was the RTX 4090 versus amd's 7900 XTX for this I turned to
+
+128
+00:10:18,480 --> 00:10:25,320
+The Reflex analyzer on the pg27aqn and manually logged 100 samples on either setup basically
+
+129
+00:10:25,320 --> 00:10:30,420
+the same thing in OverWatch 2 not really much between them 4090 was a half millisecond
+
+130
+00:10:30,420 --> 00:10:35,160
+faster there and then roughly one millisecond faster in valorent to be honest that's
+
+131
+00:10:35,160 --> 00:10:40,260
+about the difference that I'd expect I mean the 4090 is a more powerful GPU but it's
+
+132
+00:10:40,260 --> 00:10:45,060
+a nice sanity check nonetheless to ensure that one isn't wildly slower or faster than
+
+133
+00:10:45,060 --> 00:10:50,279
+the other both GPU makers have their pipelines pretty dialed in I would still lean towards
+
+134
+00:10:50,279 --> 00:10:54,180
+the Nvidia side of things for this generation though especially if you're playing Esports
+
+135
+00:10:54,180 --> 00:10:59,519
+titles power consumption is a lot better than AMD at the moment and their reflex implementation
+
+136
+00:10:59,519 --> 00:11:04,380
+can be superior to amd's anti-lag okay so that was a lot of testing but let's wrap things
+
+137
+00:11:04,380 --> 00:11:10,200
+up the most impactful portion of PC latency is your GPU then second to that is your
+
+138
+00:11:10,200 --> 00:11:14,820
+CPU then memory and then you can probably extract a percent or two when it comes to
+
+139
+00:11:14,820 --> 00:11:19,620
+tweaking the CPU settings or memory timings and stuff like that so simply prioritize
+
+140
+00:11:19,620 --> 00:11:24,300
+things in that order as for the fastest lowest latency combination of hardware at the
+
+141
+00:11:24,300 --> 00:11:31,200
+moment that would be the AMD ryzen 7950x3d with curve Optimizer enabled or ccd2 disabled
+
+142
+00:11:31,200 --> 00:11:36,360
+depending on the game the RTX 4090 with low latency mode or reflex and a high speed
+
+143
+00:11:36,360 --> 00:11:42,839
+dual rank ddr5 kit with tuned sub timings however as we saw swapping that 7950x3d with
+
+144
+00:11:42,839 --> 00:11:49,440
+a 5800x30 or a 13600k that'll get you within a millisecond or two most of the time and
+
+145
+00:11:49,440 --> 00:11:53,820
+you will be saving a bunch of cash as well so yeah I can't exactly sit here with a straight
+
+146
+00:11:53,820 --> 00:11:59,519
+face and recommend the 7950x 3D when those two options cost less than half but are with
+
+147
+00:11:59,519 --> 00:12:04,260
+within a few percent especially if you're interested in reducing input lag that few
+
+148
+00:12:04,260 --> 00:12:09,420
+hundred dollars saved can buy you a faster GPU which as we saw will have a much greater
+
+149
+00:12:09,420 --> 00:12:13,079
+impact but yeah that is pretty much it hopefully you all enjoyed this one or found it
+
+150
+00:12:13,079 --> 00:12:16,260
+interesting I'll keep some links Down Below in the description if you are looking for
+
+151
+00:12:16,260 --> 00:12:20,279
+a bit of an upgrade otherwise huge thanks for watching and I'll see you all in the next
+
+152
+00:12:20,279 --> 00:12:21,779
+one
+

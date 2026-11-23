@@ -1,0 +1,996 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,600 --> 00:00:10,400
+4 months have passed since the release of AMD is extremely impressive ryzen 7 9800 X
+
+3
+00:00:10,400 --> 00:00:15,080
+3D and it seems the market still can't get enough of that thing supply has been reasonable
+
+4
+00:00:15,080 --> 00:00:20,199
+but it's the demand that has been incredible and because it's yet another highly in
+
+5
+00:00:20,199 --> 00:00:26,720
+demand product that's using the same tsmc N4 process unfortunately the 9800 x3d is fighting
+
+6
+00:00:26,720 --> 00:00:32,840
+Supply with countless other in demand products as a result even today the 9800x 3D is
+
+7
+00:00:32,840 --> 00:00:37,480
+often out of stock though at the time of making this video newegg.com doeses have stock
+
+8
+00:00:37,480 --> 00:00:43,800
+and is selling them for $480 us but they also note that the 9800x 3D is their number
+
+9
+00:00:43,800 --> 00:00:49,960
+one bestselling CPU now the reason for this extreme popularity is pretty simple the
+
+10
+00:00:49,960 --> 00:00:57,399
+9800 x3d is the world's fastest gaming processor without exception and at $480 us
+
+11
+00:00:57,399 --> 00:01:02,480
+it is very affordable when compared to even at the most basic graphics card the only
+
+12
+00:01:02,480 --> 00:01:07,680
+issue with the 9800 X 3D is that it's not particularly impressive for productivity workloads
+
+13
+00:01:07,680 --> 00:01:13,560
+so for those who want to work and play Parts such as the older 7950 X 3D or the core
+
+14
+00:01:13,560 --> 00:01:21,159
+Ultra 925k have been better choices but today that changes with the release of the 950x
+
+15
+00:01:21,159 --> 00:01:28,600
+3D along with its sidekick the 19900 x3d the 19950 x3d is a 16 core 32
+
+16
+00:01:28,600 --> 00:01:34,159
+thread zen4 based Pro processor featuring two 8 core ccds and one of them has been armed
+
+17
+00:01:34,159 --> 00:01:41,000
+with amd's 3D vcash technology and it's set to cost $700 us the exact same MSRP as the
+
+18
+00:01:41,000 --> 00:01:48,719
+previous generation 7950 X 3D the 12 core 24 thread 9900 x3d is set to cost $600
+
+19
+00:01:48,719 --> 00:01:54,759
+us so again the same MSRP as the previous generation version now I have heard that the
+
+20
+00:01:54,759 --> 00:02:00,240
+initial supply of these new parts is quite good particularly for highend CPUs but but
+
+21
+00:02:00,240 --> 00:02:04,920
+as was the case with the 9800 x3d I can't imagine there's going to be anywhere near
+
+22
+00:02:04,920 --> 00:02:09,679
+enough Supply to meet the demand so getting your hands on one is no doubt going to be
+
+23
+00:02:09,679 --> 00:02:15,959
+quite tricky at least within the next month or so amd's only sent out the 950x 3D for
+
+24
+00:02:15,959 --> 00:02:20,920
+review and frankly that's the only part that really makes sense here for a few reasons
+
+25
+00:02:20,920 --> 00:02:28,239
+firstly the 9900x 3D is just 16% cheaper than the 950x 3D yet it packs 25% fuel
+
+26
+00:02:28,239 --> 00:02:34,360
+core so right away that's not a great deal but worse still just six cores have direct
+
+27
+00:02:34,360 --> 00:02:40,800
+access to the larger 3D vcash making the 9900 X ready less effective for gamers in a
+
+28
+00:02:40,800 --> 00:02:46,200
+sense that it's essentially an expensive six core processor so in my opinion unless
+
+29
+00:02:46,200 --> 00:02:51,879
+offered at a 30% discount relative to the 9950 x3d it's not even worth considering the
+
+30
+00:02:51,879 --> 00:02:58,120
+9900 x3d and this is ultimately why AMD has opted to avoid sending this part out for
+
+31
+00:02:58,120 --> 00:03:03,239
+review you might also find it a bit strange that we're only getting these zen4 dual
+
+32
+00:03:03,239 --> 00:03:10,879
+CCD 3D vcash enabled parts now some 4 months after the release of the 9800 x3d
+
+33
+00:03:10,879 --> 00:03:14,840
+it's possible supply has played a role here but it could also be the fact that AMD has
+
+34
+00:03:14,840 --> 00:03:20,280
+worked on improving the scheduling for their dual CCD processors to avoid the 950x 3D
+
+35
+00:03:20,280 --> 00:03:25,720
+running into situations in games where it's miles behind the 9800 x3d and this is because
+
+36
+00:03:25,720 --> 00:03:31,000
+the wrong CCD would be used or too much cross CCD communication is occuring ing helping
+
+37
+00:03:31,000 --> 00:03:35,319
+to improve this problem and hopefully solving it AMD has updated their provisioning
+
+38
+00:03:35,319 --> 00:03:40,360
+packages services and 3D vcash performance Optimizer and along with those updates they're
+
+39
+00:03:40,360 --> 00:03:45,760
+also implementing an application compatibility database the provisioning packager services
+
+40
+00:03:45,760 --> 00:03:51,360
+is quite a big deal as it should mean you no longer have to reinstall Windows in order
+
+41
+00:03:51,360 --> 00:03:56,360
+for your new ryzen processor to work correctly though AMD does still recommend a fresh
+
+42
+00:03:56,360 --> 00:04:01,760
+install anyway the service monitors the processor and if it detects a change in CPU
+
+43
+00:04:01,760 --> 00:04:08,200
+name core count logical process account or L3 cach amount it will automatically uninstall
+
+44
+00:04:08,200 --> 00:04:12,959
+and then reinstall the service is designed to optimize CPU power and performance of
+
+45
+00:04:12,959 --> 00:04:18,919
+dual CCD processors when gaming like the 950x 3D and it does this using a combination
+
+46
+00:04:18,919 --> 00:04:24,320
+of power and frequency optimization along with core parking when using the windows game
+
+47
+00:04:24,320 --> 00:04:29,759
+mode power profile now these optimizations may be dynamically applied to specific power
+
+48
+00:04:29,759 --> 00:04:34,479
+profiles typically when an application is launched when the operating system detects
+
+49
+00:04:34,479 --> 00:04:41,440
+that the user is playing a game it Parks the calls on the non 3D vcash enabled CCD making
+
+50
+00:04:41,440 --> 00:04:47,960
+those Calles temporarily unavailable to the OS then there's the AMD 3D vcash performance
+
+51
+00:04:47,960 --> 00:04:53,400
+Optimizer this improves the performance of ryzen 9 3D vcash enabled processors for both
+
+52
+00:04:53,400 --> 00:04:58,800
+gaming and non-gaming tasks by dynamically changing the favored processor CES based
+
+53
+00:04:58,800 --> 00:05:03,199
+on the application you're running when playing a game for example the operating system
+
+54
+00:05:03,199 --> 00:05:08,160
+favors the cores connected to the larger L3 cache and then conversely when not gaming
+
+55
+00:05:08,160 --> 00:05:12,960
+it favors the CES with the highest frequency it's also worth noting this software doesn't
+
+56
+00:05:12,960 --> 00:05:20,280
+Park cores finally there's the brand new AMD application compatibility database
+
+57
+00:05:20,280 --> 00:05:26,400
+which requires both a new bios and a chipset driver the compatibility database is designed
+
+58
+00:05:26,400 --> 00:05:31,160
+to tackle problematic games that can't be fully addressed by by the AMD provisioning
+
+59
+00:05:31,160 --> 00:05:37,520
+packages service and it will support all dual CCD models currently the database includes
+
+60
+00:05:37,520 --> 00:05:43,560
+optimizations for games such as Deus X mankind divided Dying Light 2 Far Cry 6 Metro
+
+61
+00:05:43,560 --> 00:05:50,680
+Exodus Total War 3 Kingdoms Total War Warhammer 3 and Wolfenstein young blood so a
+
+62
+00:05:50,680 --> 00:05:55,800
+lot of effort has gone into ensuring that when it comes to gaming the 9950 x3d should
+
+63
+00:05:55,800 --> 00:06:01,280
+be every bit as fast as the 9800 x3d so so I look forward to seeing if that's indeed
+
+64
+00:06:01,280 --> 00:06:06,440
+the case with the 12 games we use for our testing in Day One reviews and then later
+
+65
+00:06:06,440 --> 00:06:10,280
+I'd like to explore this with a 40 to 50 game Benchmark but that'll be something for
+
+66
+00:06:10,280 --> 00:06:15,639
+the future for now let's go over the data that we do have first up let's take a look
+
+67
+00:06:15,639 --> 00:06:21,840
+at how the 950x 3D behaves out of the box with nothing more than the Expo settings applied
+
+68
+00:06:21,840 --> 00:06:27,160
+after half an hour of looping the cinebench multicore test we recorded an average core
+
+69
+00:06:27,160 --> 00:06:34,280
+clock frequency of 5,085 MHz and a peak CPU temperature of 84° these results were
+
+70
+00:06:34,280 --> 00:06:41,440
+recorded in an ATX case using a 360 mm AIO for enabling PBO I did this manually in the
+
+71
+00:06:41,440 --> 00:06:46,080
+bar and I've also benchmarked this configuration which you'll see in the following graphs
+
+72
+00:06:46,080 --> 00:06:53,240
+using the advanced PBO options the PPT TDC and EDC were all manually maxed out the PBO
+
+73
+00:06:53,240 --> 00:06:58,479
+scaler was set to 10 times the Boost clock override was set to plus 200 MHz and the
+
+74
+00:06:58,479 --> 00:07:04,240
+curve optimizer was set to -20 under these conditions I saw an average clock frequency
+
+75
+00:07:04,240 --> 00:07:11,479
+of 5,227 MHz so a mere 3% frequency increase over stock however because we're using
+
+76
+00:07:11,479 --> 00:07:18,400
+a negative curve Optimizer the peak CPU temperature dropped from 84° to just 78° and
+
+77
+00:07:18,400 --> 00:07:24,560
+this is because the average package power dropped from 193 wat down to 186 wat finally
+
+78
+00:07:24,560 --> 00:07:30,120
+I've also benchmarked the 950x 3D using the ECO mode and this slashed the the all core
+
+79
+00:07:30,120 --> 00:07:33,819
+frequency by almost 30% down to
+
+80
+00:07:33,919 --> 00:07:41,080
+3,633 mahz and as a result we saw a peak CPU temperature of just 61° with a package
+
+81
+00:07:41,080 --> 00:07:43,340
+power of just 88
+
+82
+00:07:43,440 --> 00:07:48,960
+wats okay time for the cinebench multicore performance and out of the box the 950x 3D
+
+83
+00:07:48,960 --> 00:07:56,080
+is good for 2,448 points making it 4% faster than the standard 9950 XR
+
+84
+00:07:56,080 --> 00:08:00,960
+testing though to be fully transparent I haven't had a chance to update all of my data
+
+85
+00:08:00,960 --> 00:08:06,800
+so the 950x data hasn't been updated using the latest chipset drivers so keep that in
+
+86
+00:08:06,800 --> 00:08:14,039
+mind now when compared to the 285k the 950x 3D was just 3% slower
+
+87
+00:08:14,039 --> 00:08:19,919
+and my 285k data is up to date it's also worth noting that when compared to the 9800
+
+88
+00:08:19,919 --> 00:08:26,680
+X 3D we're looking at a 77% performance boost and then finally when enabling the max
+
+89
+00:08:26,680 --> 00:08:33,519
+PBO we saw a tiny 3% performance boost and then the power conservative eco mode reduced
+
+90
+00:08:33,519 --> 00:08:39,240
+performance by 25% and we'll look at power consumption there in a moment as for the
+
+91
+00:08:39,240 --> 00:08:43,039
+single core performance That Remains the Same as what we've seen previously from the
+
+92
+00:08:43,039 --> 00:08:49,680
+950x with 141 points and the same performance was produced using PBO while just a single
+
+93
+00:08:49,680 --> 00:08:55,399
+point was dropped with the ECO mode and this means when compared to the 285k the 950x
+
+94
+00:08:55,399 --> 00:09:01,040
+3D was 6% slower for single core performance in this particular world workload now when
+
+95
+00:09:01,040 --> 00:09:06,920
+it comes to power consumption we measured 229 wats across the EPS 12vt rails so the
+
+96
+00:09:06,920 --> 00:09:14,279
+same power draw as the 950x and 795x and thanks to a negative offset PBO did slightly
+
+97
+00:09:14,279 --> 00:09:20,600
+reduce power consumption the Eco Mode which saw performance drop by 25% did manage to
+
+98
+00:09:20,600 --> 00:09:27,399
+reduce power consumption by almost 60% so the Eco Mode is considerably more power efficient
+
+99
+00:09:27,399 --> 00:09:32,640
+as the name suggests it's impressive to see that for the same power draw as the 9600
+
+100
+00:09:32,640 --> 00:09:39,600
+X you're getting 87% more performance in this test next up we have the 7zip file manager
+
+101
+00:09:39,600 --> 00:09:46,959
+compression test and here the 950x 3D dominates beating the 7950 X 3D by a 7%
+
+102
+00:09:46,959 --> 00:09:53,399
+margin and the 950x by a 15% margin which is also a similar margin that we see between
+
+103
+00:09:53,399 --> 00:09:56,820
+the 9700x and 9800x
+
+104
+00:09:56,839 --> 00:10:04,279
+3D not only that but using the eco mode saw the 950x 3D still able to match the 950x
+
+105
+00:10:04,279 --> 00:10:11,040
+making it just 4% slower than the 285k while sipping power then for decompression performance
+
+106
+00:10:11,040 --> 00:10:18,560
+the 950x 3D is comparable to the 950x and 750x making it 31% faster
+
+107
+00:10:18,560 --> 00:10:25,360
+than the 285k in fact when limited to the Eco Mode the 950x 3D is just 2% slower than
+
+108
+00:10:25,360 --> 00:10:32,200
+the 285k so AMD is crushing Intel in this work workload moving on to the blender results
+
+109
+00:10:32,200 --> 00:10:40,480
+the 950x 3D again tops the charts this time coming in just 4% faster than the 285k and
+
+110
+00:10:40,480 --> 00:10:47,360
+950x enabling eco mode kills performance dropping these samples per minute to 202 an
+
+111
+00:10:47,360 --> 00:10:53,720
+almost 30% reduction from stock though that's roughly twice the performance of the 9600
+
+112
+00:10:53,720 --> 00:11:00,320
+X for a similar power drawer the 950x 3D is also a chart topper in Corona beating Intel's
+
+113
+00:11:00,320 --> 00:11:07,760
+25k by a 13% margin and the previous generation 7950 X by a 20% margin enabling
+
+114
+00:11:07,760 --> 00:11:13,519
+Max PBO only boosted performance by a further 4% but that did result in the best performance
+
+115
+00:11:13,519 --> 00:11:19,399
+we've seen from a mainstream platform at least to date Photoshop doesn't take advantage
+
+116
+00:11:19,399 --> 00:11:25,000
+of core heavy CPUs very well so the 950x 3D doesn't really offer anything over the 9800
+
+117
+00:11:25,000 --> 00:11:29,720
+X 3D in this example in fact out of the box it was slightly slower still compared to
+
+118
+00:11:29,720 --> 00:11:37,040
+the 285k the 950x 3D was almost 20% faster so a big margin there Premier
+
+119
+00:11:37,040 --> 00:11:42,200
+Pro does a better job of utilizing the higher core count CPUs though not nearly to the
+
+120
+00:11:42,200 --> 00:11:49,680
+same degree as the 3D rendering tests anyway the 950x 3D was 5% slower than the 285k
+
+121
+00:11:49,680 --> 00:11:56,959
+here though it was able to match the 14900 K when running the low powerered eco mode
+
+122
+00:11:56,959 --> 00:12:01,200
+okay time for the gaming benchmarks and we'll start with Star Wars Jedi Survivor here
+
+123
+00:12:01,200 --> 00:12:07,560
+the 950x 3D was able to match the 9800 x3d which is a great result though really to
+
+124
+00:12:07,560 --> 00:12:15,079
+be expected given that the 7950 X 3D match the 7800x 3D this does point to the 9950
+
+125
+00:12:15,079 --> 00:12:20,320
+x3d being a significantly better allrounder especially for those of you who also want
+
+126
+00:12:20,320 --> 00:12:26,480
+highend gaming performance for your workstation as the 9950 x30 is 52% faster than the
+
+127
+00:12:26,480 --> 00:12:34,079
+285k here the 79 x3d and 7800 x3d were also comparable in The Last of Us Part One
+
+128
+00:12:34,079 --> 00:12:41,240
+and the same is true of the 9950 x3d and 9800 x3d with the Dual CCD zen4 part
+
+129
+00:12:41,240 --> 00:12:48,399
+allaying for 210 FPS making it just 7% fast than the 285k in this example
+
+130
+00:12:48,399 --> 00:12:55,600
+now the cyberpunk 2077 results are interesting here the 950x 3D allowed for 216 FPS
+
+131
+00:12:55,600 --> 00:13:01,720
+making it just 1% slower than the 9800 x3d so in other words performance was much the
+
+132
+00:13:01,720 --> 00:13:09,040
+same and that's a great result because the 7950 X 3D is 8% slower than the 7800 x3d
+
+133
+00:13:09,040 --> 00:13:13,560
+and we've seen a bit of this in the past where the Dual CCD model can be anywhere from
+
+134
+00:13:13,560 --> 00:13:19,000
+a bit slower to a lot slower for gaming and AMD has been working to solve this and it
+
+135
+00:13:19,000 --> 00:13:23,240
+looks like they're finally getting there scheduling issues weren't a problem for the
+
+136
+00:13:23,240 --> 00:13:30,360
+7950 x3d and ACC as here we can see it matched the 7800 x3d and the same is true
+
+137
+00:13:30,360 --> 00:13:36,240
+of the 9950 x3d which was able to match or really even nudge ahead slightly of the 9800
+
+138
+00:13:36,240 --> 00:13:43,320
+x3d delivering chart topping results this also meant that the 950x 3D was an insane
+
+139
+00:13:43,320 --> 00:13:50,440
+77% faster than the 25k in this game Remnant 2 is another game where previously
+
+140
+00:13:50,440 --> 00:13:56,560
+we didn't see any scheduling issues so the 19950 x3d performed as expected delivering
+
+141
+00:13:56,560 --> 00:14:03,720
+a few more frames than the 9800 x3d making it 33% faster than the 285k
+
+142
+00:14:03,720 --> 00:14:10,800
+the 950x 3D was a beast in home World 3 despite slipping behind the 9800 x30 by
+
+143
+00:14:10,800 --> 00:14:17,839
+a small 4% margin but that's an excellent result given the 7950 x3d which was a massive
+
+144
+00:14:17,839 --> 00:14:25,120
+25% slower than the 7800 x3d and this also meant that the 9950 x3d was 52%
+
+145
+00:14:25,120 --> 00:14:32,279
+faster than the 285k the 79 50 x3d had some frame pacing issues in a plague tail
+
+146
+00:14:32,279 --> 00:14:38,160
+requium and as a result ended up trailing the 7800 x3d by a 6% margin When comparing
+
+147
+00:14:38,160 --> 00:14:44,480
+the average frame rate and 20% slower for the 1% lows the 950x 3D on the other hand
+
+148
+00:14:44,480 --> 00:14:51,079
+behaves like a 9800 x3d delivering the same excellent performance making it 58% faster
+
+149
+00:14:51,079 --> 00:14:57,199
+than the 285k by the way I have gone back and retested the 285k and sadly in examples
+
+150
+00:14:57,199 --> 00:15:02,920
+like this where the performance was horrible Intel has been unable to improve upon this
+
+151
+00:15:02,920 --> 00:15:09,480
+situation the 7950 x3d was only slightly slower than the 7800 x3d and Counter Strike
+
+152
+00:15:09,480 --> 00:15:15,240
+2 but whatever the issue was here it's been cleared up with the 9950 x3d which matched
+
+153
+00:15:15,240 --> 00:15:22,800
+the 9800 x3d basically exactly and this also made it 29% faster than the 285k
+
+154
+00:15:22,800 --> 00:15:27,480
+the previous generation CPUs didn't suffer any major scheduling issues in Starfield
+
+155
+00:15:27,480 --> 00:15:34,360
+so unsurprisingly the 19 50 x3d performs like a 9800 x3d here making it 11% faster than
+
+156
+00:15:34,360 --> 00:15:41,839
+the 285k next up we have Space Marine 2 and here the 9950 x3d is delivering 9800
+
+157
+00:15:41,839 --> 00:15:48,519
+x3d light performance which is great news as the 7950 x3d was 10% slower than the 7800
+
+158
+00:15:48,519 --> 00:15:56,040
+x3d in this title this also means when compared to the 285k the 950x 3D is 25%
+
+159
+00:15:56,040 --> 00:16:02,240
+faster the Hitman 3 results are really surprising because here the 9950 x3d is actually
+
+160
+00:16:02,240 --> 00:16:09,279
+6% faster than the 9800 x3d allowing for 36 FPS a 14% boost over
+
+161
+00:16:09,279 --> 00:16:16,399
+the 285k that's also a great result as the 7950 X 3D was 4% slower than
+
+162
+00:16:16,399 --> 00:16:23,560
+the 7800 x3d finally we have Watchdog Legion and here the 950x 3D was 3%
+
+163
+00:16:23,560 --> 00:16:30,600
+faster than the 9800 x3d making it a massive 39% faster than the 285k so
+
+164
+00:16:30,600 --> 00:16:37,000
+overall excellent gaming performance from the 950x 3D now when it comes to power consumption
+
+165
+00:16:37,000 --> 00:16:44,040
+the 950 x3d consumed 44% more power than the 9800 x3d in cyberpunk 2077 and this
+
+166
+00:16:44,040 --> 00:16:51,240
+s it match the core I9 12900 K consuming just 8% less power than the 285k
+
+167
+00:16:51,240 --> 00:16:56,720
+but let's look at Power efficiency when factoring in the FPS results here we can see
+
+168
+00:16:56,720 --> 00:17:03,600
+that in terms of power efficiency the 950x 3D is comparable to the 9600 X and 7600 X
+
+169
+00:17:03,600 --> 00:17:10,480
+making it 35% more power efficient than the 285k in this example still it was 48% less
+
+170
+00:17:10,480 --> 00:17:17,760
+efficient than the 9800 x3d though that Gap was reduced to 177% when using the Eco Mode
+
+171
+00:17:17,760 --> 00:17:24,600
+measuring power usage in the last ofice part one saw the 950x 3D consume 32% more power
+
+172
+00:17:24,600 --> 00:17:31,760
+than the 9800 x3d but 14% less than the 285 K so let's see how that works out when calculating
+
+173
+00:17:31,760 --> 00:17:38,840
+for efficiency the 9950 x30 is comparable to the 5800 x3d or 7600 X when
+
+174
+00:17:38,840 --> 00:17:45,679
+it comes to power efficiency making it around 30% less efficient than the 9800 x3d and
+
+175
+00:17:45,679 --> 00:17:51,960
+37% less efficient than the 7950 x3d still when compared to the 285k we're looking at
+
+176
+00:17:51,960 --> 00:17:58,080
+an almost 20% Improvement in efficiency okay so here's look at the 12 game average data
+
+177
+00:17:58,080 --> 00:18:05,120
+and really no surprises here the 950x 3D is a beast taking out top spot delivering
+
+178
+00:18:05,120 --> 00:18:11,640
+basically the same performance as the class leading 9800x 3D even in the Eco Mode it
+
+179
+00:18:11,640 --> 00:18:18,720
+was on average 8% faster than the 7800 x3d and 31% faster than the 285k
+
+180
+00:18:18,720 --> 00:18:24,080
+overall we're only looking at a 1.4% performance Boost from PBO at least across the
+
+181
+00:18:24,080 --> 00:18:28,799
+games we tested but this improved power efficiency so it might be worth looking into
+
+182
+00:18:28,799 --> 00:18:35,440
+too overall though amazing performance and amazingly consistent performance for a dual
+
+183
+00:18:35,440 --> 00:18:42,720
+CCD processor it looks as though AMD has finally got there gigabyte made a big deal
+
+184
+00:18:42,720 --> 00:18:48,159
+out of the x3d turbo mode when they first added it to their bios making some impressive
+
+185
+00:18:48,159 --> 00:18:52,880
+claims about performance gains though at the time no one really knew what it did since
+
+186
+00:18:52,880 --> 00:18:58,240
+then we've leared that it's mostly a useless feature that no one would really use just
+
+187
+00:18:58,240 --> 00:19:04,320
+given how practical it is in short what it does is disable the second CCD entirely along
+
+188
+00:19:04,320 --> 00:19:11,480
+with smt support taking apart like the 950x 3D from a 16 core 32 thread processor down
+
+189
+00:19:11,480 --> 00:19:16,600
+to an 8 core 8 thread processor gigabyte is also tuning some of the memory timings for
+
+190
+00:19:16,600 --> 00:19:21,120
+better gaming performance so what all this does is ensure that the game is running on
+
+191
+00:19:21,120 --> 00:19:27,440
+the CCD with the 3D vcash while removing smt from the equation which is a feature that
+
+192
+00:19:27,440 --> 00:19:32,640
+can sometimes hurt gaming performance though we found that overall leaving it enabled
+
+193
+00:19:32,640 --> 00:19:38,440
+is of net benefit the major problem with this feature is that it can only be enabled
+
+194
+00:19:38,440 --> 00:19:43,280
+within the BIOS as in you have to completely reset the system every time you want to
+
+195
+00:19:43,280 --> 00:19:47,200
+enable or disable it and therefore it's not something that you can quickly or easily
+
+196
+00:19:47,200 --> 00:19:53,200
+toggle on and off within windows before and after launching a game for example if a
+
+197
+00:19:53,200 --> 00:19:57,720
+toggle option was possible then this would be an amazing and very practical feature
+
+198
+00:19:57,720 --> 00:20:03,600
+but sadly that is not the case with the x3d turbo mode enabled we saw a 3% Improvement
+
+199
+00:20:03,600 --> 00:20:08,240
+on average across the Dozen games tested with some really impressive uplifts seen in
+
+200
+00:20:08,240 --> 00:20:13,960
+titles such as home World 3 and Space Marine 2 but we also saw significant performance
+
+201
+00:20:13,960 --> 00:20:19,320
+regressions in other titles such as Starfield and The Last of Us Part One now for those
+
+202
+00:20:19,320 --> 00:20:25,880
+of you just interested in gaming the 1950x 3D doesn't make much sense from a cost perspective
+
+203
+00:20:25,880 --> 00:20:31,120
+given it cost $700 us and delivered very similar gaming performance to the much cheaper
+
+204
+00:20:31,120 --> 00:20:37,240
+9800 x3d of course if you don't care about cost then there's really no reason not to
+
+205
+00:20:37,240 --> 00:20:44,080
+get the 9950 x3d over say the 9800 x3d as they should effectively deliver the same gaming
+
+206
+00:20:44,080 --> 00:20:50,600
+performance but if you care about value and are still seeking high-end performance then
+
+207
+00:20:50,600 --> 00:20:57,880
+the 9800 x30 or even 7800 x3d are going to make more sense still for a higher core
+
+208
+00:20:57,880 --> 00:21:04,960
+count CPU the 950x 3D is really the best allrounder solution generally matching or beating
+
+209
+00:21:04,960 --> 00:21:10,960
+the productivity performance of the core Ultra 9 285k while completely smashing it for
+
+210
+00:21:10,960 --> 00:21:16,240
+gaming performance and value just quickly G skill recently sent over the new Trident
+
+211
+00:21:16,240 --> 00:21:23,320
+Z5 Neo RGB ddr5 6000 C 26 36 3696 memory kit so
+
+212
+00:21:23,320 --> 00:21:28,320
+I thought why not see how it works with the 950x 3D of course we're well aware that
+
+213
+00:21:28,320 --> 00:21:33,559
+one of the key benefits of these 3D vcash processors is that they're generally not particularly
+
+214
+00:21:33,559 --> 00:21:38,919
+memory sensitive so unsurprisingly we are seeing very little in the way of a performance
+
+215
+00:21:38,919 --> 00:21:45,080
+uplift with the lower latency memory kit and this is good news because 32 GB C 30 kits
+
+216
+00:21:45,080 --> 00:21:51,960
+can be had for under $100 us so the memory component here is relatively affordable so
+
+217
+00:21:51,960 --> 00:21:57,799
+there you have it the new ryzen 9 950x 3D and for me this one's an easy recommendation
+
+218
+00:21:57,799 --> 00:22:02,919
+with very few caveats I think it's fair to say that it has cemented itself as the best
+
+219
+00:22:02,919 --> 00:22:07,679
+allrounder for those of you who want the ultimate performance of both work and play
+
+220
+00:22:07,679 --> 00:22:11,919
+that said if productivity is your focus then there's a good chance the 950x 3D will
+
+221
+00:22:11,919 --> 00:22:17,240
+be the best option outside of you know like a super expensive thread Ripper processor
+
+222
+00:22:17,240 --> 00:22:23,120
+in a workload like cinebench the 950x 3D and 285k were neck and neck with the ryzen
+
+223
+00:22:23,120 --> 00:22:28,240
+processor consuming a little over 10% less power I'd say in general they're going to
+
+224
+00:22:28,240 --> 00:22:33,159
+be quite competitive for productivity workloads but of course it's best to research
+
+225
+00:22:33,159 --> 00:22:37,799
+the performance and the applications that you'll actually be using where things become
+
+226
+00:22:37,799 --> 00:22:44,120
+dire for Intel is gaming and I never thought I'd say that but here we are with the 950x
+
+227
+00:22:44,120 --> 00:22:50,559
+3D offering on average 35% more performance which is a mind-blowing margin and really
+
+228
+00:22:50,559 --> 00:22:56,039
+unlike anything we've seen before when comparing AMD and Intel processors certainly
+
+229
+00:22:56,039 --> 00:22:59,500
+prior to the release of the 9800 X3
+
+230
+00:22:59,679 --> 00:23:04,080
+it does look as though AMD has been able to completely address the scheduling issues
+
+231
+00:23:04,080 --> 00:23:09,480
+of their 3D vcash enabled dual CCD processors at least based on the small sample of
+
+232
+00:23:09,480 --> 00:23:15,080
+games I was able to test in time for this review of course I'll have to look much more
+
+233
+00:23:15,080 --> 00:23:20,360
+closely at a larger sample of games in future content but for now I'd just suggest going
+
+234
+00:23:20,360 --> 00:23:25,320
+around and looking at as many reviews as you can because collectively they should cover
+
+235
+00:23:25,320 --> 00:23:32,200
+a good number of games but what all this looks to mean is buying a dual CCD processor
+
+236
+00:23:32,200 --> 00:23:38,520
+with 3D vcash technology is a far less dicey proposition for those of you that also
+
+237
+00:23:38,520 --> 00:23:43,880
+like to game or at the very least you no longer have to spend any time messing around
+
+238
+00:23:43,880 --> 00:23:48,960
+with third party applications and an effort to manually correct scheduling issues the
+
+239
+00:23:48,960 --> 00:23:54,919
+950x 3D is by far the best dual CCD processor that we've seen from AMD yet you know
+
+240
+00:23:54,919 --> 00:24:01,480
+what they say it just works and extremely well and with that I am done with this review
+
+241
+00:24:01,480 --> 00:24:05,360
+if you liked it give it a thumbs up subscribe all that sort of stuff we'll probably
+
+242
+00:24:05,360 --> 00:24:10,440
+have a big Benchmark with the 950x 3D and a ton of games just to see how that scheduling
+
+243
+00:24:10,440 --> 00:24:15,279
+pans out when we test many more titles but until then we also have the join button on
+
+244
+00:24:15,279 --> 00:24:18,960
+patreon if you want to become a hard run boxed member get access to our exclusive Discord
+
+245
+00:24:18,960 --> 00:24:23,960
+server monthly live streams behind the scenes content and Q&A stuff but if not that's
+
+246
+00:24:23,960 --> 00:24:27,919
+perfectly fine and I would like to thank you for watching this video I'm your host Steve
+
+247
+00:24:27,919 --> 00:24:30,100
+see you next next time
+
+248
+00:24:31,550 --> 00:24:33,050
+[Music]
+
+249
+00:24:43,510 --> 00:24:45,010
+[Music]
+

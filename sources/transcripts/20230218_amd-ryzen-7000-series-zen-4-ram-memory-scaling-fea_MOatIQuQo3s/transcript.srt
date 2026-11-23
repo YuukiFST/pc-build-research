@@ -1,0 +1,596 @@
+1
+00:00:00,780 --> 00:00:02,280
+foreign
+
+2
+00:00:02,570 --> 00:00:04,070
+[Music]
+
+3
+00:00:05,899 --> 00:00:10,920
+box today we are taking a detailed look at memory scaling and memory tuning performance
+
+4
+00:00:10,920 --> 00:00:18,240
+with amd's ryzen 7000 series now recently I compared the ryzen 7 700x and core I9 1300k
+
+5
+00:00:18,240 --> 00:00:22,920
+using a range of memory and found that whilst N4 does perform really well with premium
+
+6
+00:00:22,920 --> 00:00:28,740
+low latency ddr56000 gaming performance does drop off quite considerably with lower
+
+7
+00:00:28,740 --> 00:00:34,739
+clocked higher latency memory such as affordable ddr5 5200 for example so in this video
+
+8
+00:00:34,739 --> 00:00:38,700
+I want to take an even deeper look at memory performance with zen4 and even test some
+
+9
+00:00:38,700 --> 00:00:42,420
+manually tuned configurations to see just how much extra performance those of you willing
+
+10
+00:00:42,420 --> 00:00:47,340
+to Tinker around in the Bios can extract we've got over a dozen individual memory configurations
+
+11
+00:00:47,340 --> 00:00:52,920
+to go over including four manually tuned configurations now to save me a lot of time
+
+12
+00:00:52,920 --> 00:00:57,059
+messing around I reached out to renowned overclock a buildzoid from the actually hardcore
+
+13
+00:00:57,059 --> 00:01:01,260
+overclocking YouTube channel for some help buildzoid was willing to help and sent over
+
+14
+00:01:01,260 --> 00:01:07,439
+what he calls his low effort single rank highness a slash M9 AI timings which he says
+
+15
+00:01:07,439 --> 00:01:14,280
+should work with any of the currently available heinek's based ddr5 kits at ddr5 6000
+
+16
+00:01:14,340 --> 00:01:17,820
+. for those of you interested here's what those timings look like and for comparison
+
+17
+00:01:17,820 --> 00:01:24,960
+I've included the G skill Triton Z5 near RGB ddr5 6000 cell 30 Corsair Dominator platinum
+
+18
+00:01:24,960 --> 00:01:29,640
+ddr5 6000cl30 and Kingston Fury Beast
+
+19
+00:01:29,720 --> 00:01:34,799
+ddr56000cl40 memory there's more than half a dozen other kits included featuring various
+
+20
+00:01:34,799 --> 00:01:38,520
+frequencies and timings and we'll go over all of that data in a moment but before we
+
+21
+00:01:38,520 --> 00:01:44,100
+do please note that the ryzen 7 7700x and GeForce RTX 490 were used for this testing
+
+22
+00:01:44,100 --> 00:01:50,340
+on the gigabyte x670 aorus Master motherboard using the latest f8 bios supporting a
+
+23
+00:01:50,340 --> 00:01:56,040
+GSAT 1.0.0.4 and that motherboard is relevant as the motherboard's responsible for configuring
+
+24
+00:01:56,040 --> 00:02:02,579
+quite a few of the memory timings okay let's get into the data right so bear with me
+
+25
+00:02:02,579 --> 00:02:06,360
+as we go over these results I know there's a lot of data points here but we should be
+
+26
+00:02:06,360 --> 00:02:10,800
+able to make sense of it firstly the tuned results will jump out at you as they're highlighted
+
+27
+00:02:10,800 --> 00:02:16,620
+in yellow and the first highlighted result is for the ddr5 6000cl30 kit that we use
+
+28
+00:02:16,620 --> 00:02:21,239
+for all of us N4 testing but with buildzoid's timings applied when compared to the stock
+
+29
+00:02:21,239 --> 00:02:25,260
+configuration on the aorus master the manually tuned timings improved performance by
+
+30
+00:02:25,260 --> 00:02:31,860
+just two percent so the g-skilled Trident Z Neo ddr5 6000 cell 30 kit is very well tuned
+
+31
+00:02:31,860 --> 00:02:37,440
+out of the box on this board the Corsair Dominator Platinum ddr56000cl30 kit not so
+
+32
+00:02:37,440 --> 00:02:44,160
+much though as performance there dropped by five percent going from 168 to 160 FPS then
+
+33
+00:02:44,160 --> 00:02:50,160
+we have gigabytes aorus RGB ddr5 6000cl40 memory which allowed for 149 FPS and this
+
+34
+00:02:50,160 --> 00:02:55,860
+is the weakest of the ddr5 6000 kits basically matching Kingston's Fury Beast both around
+
+35
+00:02:55,860 --> 00:03:02,700
+11 slower than the G skill Trident Z5 Neo now we have four ddr5 5600 configurations
+
+36
+00:03:02,700 --> 00:03:09,360
+to go over using low latency cl28 memory from g-skill it's their flare X5 stuff I have
+
+37
+00:03:09,360 --> 00:03:14,940
+the single rank 32 gigabyte kit and the Dual rank 64 gigabyte kit and while the Dual
+
+38
+00:03:14,940 --> 00:03:19,680
+rank kit can be faster the performance difference is minimal and much smaller than what
+
+39
+00:03:19,680 --> 00:03:25,140
+we see with ddr4 as ddr5 has more ranks to begin with what's interesting to note here
+
+40
+00:03:25,140 --> 00:03:31,560
+is that Zen 4 appears to struggle with ddr5 5600 even the ultra low latency memory as
+
+41
+00:03:31,560 --> 00:03:36,239
+the infinity fabric is clocked too low however if we manually tune these secondary timings
+
+42
+00:03:36,239 --> 00:03:42,120
+performance of the Dual rank kit is boosted by 12 and the single rank kit by nine percent
+
+43
+00:03:42,120 --> 00:03:46,739
+in fact it appears at least in this example using watchdog's Legion that memory timings
+
+44
+00:03:46,739 --> 00:03:51,180
+are by far the most important factor when it comes to zenforce gaming performance this
+
+45
+00:03:51,180 --> 00:03:56,280
+is evident when looking at the tuned ddr550 200 configuration which has clocked 13 lower
+
+46
+00:03:56,280 --> 00:04:01,920
+than the 6000 kits but with the tighter memory timings is just five percent slower not
+
+47
+00:04:01,920 --> 00:04:07,920
+only that but if we take the G skill ddr5 6000cl30 kit and clock it down to 5200 we're
+
+48
+00:04:07,920 --> 00:04:13,379
+only looking at a seven percent reduction in performance however if we test with the
+
+49
+00:04:13,379 --> 00:04:19,320
+Corsair Dominator Platinum ddr5 5200 cell 40 and cl36 kits performance does Fall Away
+
+50
+00:04:19,320 --> 00:04:25,560
+quite dramatically dropping by up to 10 percent when compared to the cl30 5200 configuration
+
+51
+00:04:25,560 --> 00:04:32,520
+and 14 from the tuned configuration next up we have Hitman 3 and from this point on
+
+52
+00:04:32,520 --> 00:04:36,479
+we won't pour over all the data for every game rather I'll just highlight some of the
+
+53
+00:04:36,479 --> 00:04:40,740
+more interesting aspects for example we're looking at a low single digit performance
+
+54
+00:04:40,740 --> 00:04:45,780
+variance between the fastest and slowest tuned memory configurations so going from 5200
+
+55
+00:04:45,780 --> 00:04:52,800
+to 6000 net it is just a three percent uplift however the stock ddr56000 kits are an
+
+56
+00:04:52,800 --> 00:04:57,000
+eight percent variation in performance from the slowest to the fastest get tested and
+
+57
+00:04:57,000 --> 00:05:02,580
+this time we're seeing no difference between the single and dual rank ddr5 5600 memory
+
+58
+00:05:02,580 --> 00:05:07,320
+now as we found in the recent Zen 4 versus Raptor like memory scaling video Horizon
+
+59
+00:05:07,320 --> 00:05:11,699
+zero Dawn isn't at all memory latency sensitive and that's probably why ryzen does so
+
+60
+00:05:11,699 --> 00:05:15,419
+well in this game whatever the case though we're looking at just a nine percent performance
+
+61
+00:05:15,419 --> 00:05:21,540
+improvement from ddr5 4800 to the tuned 6000 kit so basically memory doesn't matter
+
+62
+00:05:21,540 --> 00:05:26,340
+in this test oddly though we do see an improvement with dual rank over single rank memory
+
+63
+00:05:26,340 --> 00:05:31,680
+albeit a mere three percent uplift but that's unexpected given the rest of the results
+
+64
+00:05:31,680 --> 00:05:35,880
+now shadow of the Tomb Raider is a very memory sensitive game but it's important to
+
+65
+00:05:35,880 --> 00:05:40,500
+know when you're comparing results from various media Outlets that the shadow of the
+
+66
+00:05:40,500 --> 00:05:45,960
+Tomb Raider built-in Benchmark is very bad for testing CPU and therefore memory performance
+
+67
+00:05:45,960 --> 00:05:51,720
+it's primarily a GPU a limited Benchmark only the village section towards the end of
+
+68
+00:05:51,720 --> 00:05:56,340
+the built-in Benchmark starts to stress your CPU but not enough that it can influence
+
+69
+00:05:56,340 --> 00:06:00,360
+the overall results so realistically for testing shot of the Tomb Raider it should be
+
+70
+00:06:00,360 --> 00:06:04,919
+done in game and we do that in the village section which is very CPU demanding so that's
+
+71
+00:06:04,919 --> 00:06:08,520
+what you're seeing here not the built-in Benchmark results but rather actual in-game
+
+72
+00:06:08,520 --> 00:06:14,940
+gameplay and here the tuned ddr56000cl30 memory resulted in a five percent performance
+
+73
+00:06:14,940 --> 00:06:20,940
+boost moreover we're looking at eight percent increase from cell 40 to cell 30 ddr56000
+
+74
+00:06:20,940 --> 00:06:25,800
+now for those of you willing to tune your memory the difference between ddr5 5600 cell
+
+75
+00:06:25,800 --> 00:06:32,639
+28 and ddr5 6000cl30 is basically nothing at most the 6000 stuff was a percent faster
+
+76
+00:06:32,639 --> 00:06:37,979
+in fact it was just two and a half percent faster than the tuned ddr5 5200 so again
+
+77
+00:06:37,979 --> 00:06:42,360
+it's the memory timings that appear to be the biggest issue for gaming at least in titles
+
+78
+00:06:42,360 --> 00:06:46,680
+like shadow of the Tomb Raider the rift breaker is also very sensitive to memory performance
+
+79
+00:06:46,680 --> 00:06:52,259
+though bandwidth also appears to be at a premium here in the case of the ddr56000 memory
+
+80
+00:06:52,259 --> 00:06:57,539
+we're seeing a nine percent improvement from the cr40 stuff to the tuned cl30 kit or
+
+81
+00:06:57,539 --> 00:07:04,380
+as we see a much larger 17 increase from ddr5 50 200 cell 40 to tune 5200 cell 30.
+
+82
+00:07:04,380 --> 00:07:07,979
+we're also looking at around a four percent Improvement when moving from single rank
+
+83
+00:07:07,979 --> 00:07:13,560
+to dual rank memory a plateau Requiem responds very positively to memory tuning and
+
+84
+00:07:13,560 --> 00:07:18,720
+we see a number of interesting results here firstly with the ddr56000 kits cell 30 memory
+
+85
+00:07:18,720 --> 00:07:23,340
+isn't much faster than cl40 which is at odds with most of the testing we've done so
+
+86
+00:07:23,340 --> 00:07:28,139
+far here we're seeing just a six percent Improvement for the lower latency cl30 memory
+
+87
+00:07:28,139 --> 00:07:33,360
+however tuning that memory booster performance by 8 which is one of the biggest gains
+
+88
+00:07:33,360 --> 00:07:37,500
+we've seen for the tun 6000 memory and it's quite surprising given what we've seen with
+
+89
+00:07:37,500 --> 00:07:42,840
+the stock configurations we also see that the cl28 5600 memory responds even better
+
+90
+00:07:42,840 --> 00:07:48,479
+here we're looking at a 14 increase from the Expo settings to buildzoids manually tuned
+
+91
+00:07:48,479 --> 00:07:54,479
+timings but once again once we get down to 5200 speeds we're looking at just a two percent
+
+92
+00:07:54,479 --> 00:07:58,199
+increase for the tuned profile at least when looking at the average frame rate which
+
+93
+00:07:58,199 --> 00:08:02,099
+appears to be bandwidth limited the one percent lows though are still improved by seven
+
+94
+00:08:02,099 --> 00:08:07,800
+percent so both dram latency and bandwidth are important for performance in this title
+
+95
+00:08:07,800 --> 00:08:12,300
+now Spider-Man remastered is a title that we know to be very memory sensitive and in
+
+96
+00:08:12,300 --> 00:08:17,940
+particular loves memory bandwidth even so the tuned ddr5200 configuration does really
+
+97
+00:08:17,940 --> 00:08:24,479
+well with 129 FPS on average making the 6000 configuration nine percent faster then
+
+98
+00:08:24,479 --> 00:08:31,319
+if we compare the Expo settings for the 5200 and 6000 cl30 memory we see a 10 improvement
+
+99
+00:08:31,319 --> 00:08:37,080
+with the higher clocked kit still just buying ddr56000 doesn't ensure maximum performance
+
+100
+00:08:37,080 --> 00:08:43,020
+as we're looking at a 12 increase from the slower cl40 kit to the cell 30 kit we use
+
+101
+00:08:43,020 --> 00:08:48,839
+for testing also stock the cell 28 5600 kits were quite slow but once manually tuned
+
+102
+00:08:48,839 --> 00:08:51,779
+we did see up to a 20 Improvement
+
+103
+00:08:51,959 --> 00:08:56,399
+it's also worth noting that the memory we use for testing was almost 20 faster than
+
+104
+00:08:56,399 --> 00:09:01,920
+a cl3650 200 kit so a massive difference there and another clear example that you really
+
+105
+00:09:01,920 --> 00:09:05,279
+need to pay attention to the memory you use with Zen 4.
+
+106
+00:09:05,279 --> 00:09:09,899
+finally we have the Callisto protocol and this is a new addition to our testing though
+
+107
+00:09:09,899 --> 00:09:14,820
+here it doesn't appear to be all that memory sensitive the tuned ddr5 6000cl30 kit for
+
+108
+00:09:14,820 --> 00:09:18,899
+example only improved performance by two and a half percent and we see a similar margin
+
+109
+00:09:18,899 --> 00:09:24,959
+when clocking it at 5200 that said the cl28 5600 kit did see up to an eight percent
+
+110
+00:09:24,959 --> 00:09:29,640
+increase when tuned so there are some nice gains to be had there so there you have it
+
+111
+00:09:29,640 --> 00:09:34,500
+when CPU bound memory can make a big difference with Zen 4 and with next-gen games seemingly
+
+112
+00:09:34,500 --> 00:09:39,660
+pushing even the faster CPUs to their limits claiming your game at 4K and therefore
+
+113
+00:09:39,660 --> 00:09:44,700
+CPU performance doesn't matter probably not the best strategy while it's true that in
+
+114
+00:09:44,700 --> 00:09:48,540
+most instances you will be primarily GPU limited especially if you play single player
+
+115
+00:09:48,540 --> 00:09:53,040
+games and are only targeting say 60 FPS but don't be so short-sighted to think that
+
+116
+00:09:53,040 --> 00:09:58,440
+memory performance doesn't matter because inevitably before too long probably will so
+
+117
+00:09:58,440 --> 00:10:01,740
+getting the right memory could save you in the future at the very least it can lead
+
+118
+00:10:01,740 --> 00:10:06,240
+to a better gaming experience today which it certainly does in many instances especially
+
+119
+00:10:06,240 --> 00:10:11,820
+if you're targeting those higher refresh rates for example across the eight games tested
+
+120
+00:10:11,820 --> 00:10:17,640
+the 7700x was on average 12 percent faster using ddr5 6000cl30 memory when compared
+
+121
+00:10:17,640 --> 00:10:23,880
+to ddr5 5200 cl36 and that's a significant difference and in select titles that margin
+
+122
+00:10:23,880 --> 00:10:29,640
+was as high as 20 percent now although this data was collected at 1080p using RTX 49er
+
+123
+00:10:29,640 --> 00:10:33,779
+you can expect to see similar margins in multiplayer titles using competitive quality
+
+124
+00:10:33,779 --> 00:10:39,779
+settings or even demanding single player games when aiming for say 144 FPS or more I
+
+125
+00:10:39,779 --> 00:10:43,740
+should simply lower the visual quality settings to enable that frame rate making those
+
+126
+00:10:43,740 --> 00:10:49,019
+FPS targets possible with a lesser GPU at the end of the day the difference in price
+
+127
+00:10:49,019 --> 00:10:55,440
+between an entry-level ddr5 5200cl40 kit and a good quality ddr5 6000 kit it's about
+
+128
+00:10:55,440 --> 00:11:01,980
+30 U.S so just do yourself a favor and pick up the higher quality memory after all we're
+
+129
+00:11:01,980 --> 00:11:06,180
+not talking about budget builds here so ensuring maximum performance now and in the
+
+130
+00:11:06,180 --> 00:11:12,000
+future is probably worth such a small investment also if you're really keen on extracting
+
+131
+00:11:12,000 --> 00:11:16,140
+more performance with the memory you do have manually tuning the timings can be a good
+
+132
+00:11:16,140 --> 00:11:21,300
+way to boost performance on average we extracted an additional 10 from the ddr5 5600
+
+133
+00:11:21,300 --> 00:11:27,600
+cl28 kit and that particular memory costs just 140 us for a 32 gigabyte kit the timings
+
+134
+00:11:27,600 --> 00:11:32,519
+used are also very conservative or low effort as buildzoid would put it all the Micron
+
+135
+00:11:32,519 --> 00:11:37,140
+kits I tried managed those timings and passed an overnight stress test though I recommend
+
+136
+00:11:37,140 --> 00:11:41,160
+providing some active cooling if you're going to do this especially if you plan on stressing
+
+137
+00:11:41,160 --> 00:11:45,899
+them for hours on end as ddr5 can get rather hot also if you'd like to learn more about
+
+138
+00:11:45,899 --> 00:11:50,279
+memory tuning and overclocking in general then I highly recommend checking out the actually
+
+139
+00:11:50,279 --> 00:11:55,560
+hardcore overclocking YouTube channel buildzoid really knows his stuff and that is going
+
+140
+00:11:55,560 --> 00:11:58,800
+to do it for this one thanks for watching again if you'd like to support the channel
+
+141
+00:11:58,800 --> 00:12:04,620
+well first of all do one of those uh also we have float plane Patron so up to either
+
+142
+00:12:04,620 --> 00:12:08,220
+one of those things you'll get access to exclusive Discord server where yeah a members
+
+143
+00:12:08,220 --> 00:12:12,360
+only Channel very cool place to talk Tech Tim and I do a monthly live stream for members
+
+144
+00:12:12,360 --> 00:12:16,680
+that's behind the scenes content q a stuff a lot of cool things there so if you're interested
+
+145
+00:12:16,680 --> 00:12:20,220
+check it out but if not that is perfectly fine and I would like to thank you for watching
+
+146
+00:12:20,220 --> 00:12:23,700
+this video I'm your host Dave see you next time
+
+147
+00:12:25,300 --> 00:12:26,800
+[Music]
+
+148
+00:12:34,040 --> 00:12:36,540
+thank you
+
+149
+00:12:37,270 --> 00:12:38,770
+[Music]
+

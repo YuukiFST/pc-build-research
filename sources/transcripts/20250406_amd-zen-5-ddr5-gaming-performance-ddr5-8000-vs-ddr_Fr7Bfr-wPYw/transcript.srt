@@ -1,0 +1,624 @@
+1
+00:00:02,250 --> 00:00:03,750
+[Music]
+
+2
+00:00:05,759 --> 00:00:10,880
+If you're thinking of upgrading to AMD's current AM5 platform, you're probably researching
+
+3
+00:00:10,880 --> 00:00:16,480
+not just which CPU to buy along with the supporting motherboard, but also which DDR5
+
+4
+00:00:16,480 --> 00:00:21,359
+memory kit you'll need. Now, to date, we've reviewed and tested all AM5 processors along
+
+5
+00:00:21,359 --> 00:00:26,480
+with countless 600 and 800 series motherboards, but it's been some time since I had
+
+6
+00:00:26,480 --> 00:00:28,080
+a look at memory performance.
+
+7
+00:00:28,080 --> 00:00:33,120
+So today we have a bit of a quick update for you because I've got Gskill's new low latency
+
+8
+00:00:33,120 --> 00:00:37,200
+CL26 memory along with the DDR58000 configuration.
+
+9
+00:00:37,200 --> 00:00:40,079
+So we can check out what performance looks like there.
+
+10
+00:00:40,079 --> 00:00:46,879
+Now since the introduction of AM5, we've benchmarked using GSkill's Triton Neo RGB DDR5
+
+11
+00:00:46,879 --> 00:00:53,199
+6000 CL30 memory using a 32 GB kit which currently costs $110 US.
+
+12
+00:00:53,199 --> 00:00:57,280
+So a very reasonable price though you can get similar memory kits much cheaper now.
+
+13
+00:00:57,280 --> 00:00:59,359
+and we'll talk about that soon.
+
+14
+00:00:59,359 --> 00:01:04,080
+AMD did initially provide this memory to reviewers for evaluating the performance of
+
+15
+00:01:04,080 --> 00:01:10,240
+Zen 4, claiming it enabled optimal performance while also stating that DDR56000 was
+
+16
+00:01:10,240 --> 00:01:14,000
+the sweet spot. And this certainly was true for Zen 4.
+
+17
+00:01:14,000 --> 00:01:18,640
+With the release of Zen 5 though, the messaging from AMD did get a little bit wishy-washy.
+
+18
+00:01:18,640 --> 00:01:23,840
+They still claimed that DDR56000 was the sweet spot and recommended reviewers use the
+
+19
+00:01:23,840 --> 00:01:29,759
+same DDR56000 CL30 memory for all of their testing, but they also promoted the new,
+
+20
+00:01:29,759 --> 00:01:35,200
+and I'm doing new in quotation marks cuz it's really refreshed 800 series motherboards
+
+21
+00:01:35,200 --> 00:01:41,280
+by claiming that the X870 boards would provide the best performance thanks to support
+
+22
+00:01:41,280 --> 00:01:43,020
+for DDR58000.
+
+23
+00:01:44,000 --> 00:01:46,079
+This was confusing for a few reasons.
+
+24
+00:01:46,079 --> 00:01:50,640
+Most notably of which was the fact that 800 series chipsets were really just 600 series
+
+25
+00:01:50,640 --> 00:01:54,640
+chipsets with a new name. They were refreshed for Zen 5.
+
+26
+00:01:54,640 --> 00:02:01,759
+So if an X870 motherboard supports DDR580 memory, this should also be true of an X670
+
+27
+00:02:01,759 --> 00:02:06,560
+board. And in fact, it has since been proven that that is indeed the case.
+
+28
+00:02:06,560 --> 00:02:11,120
+However, it gets a little more complicated than that because DDR58000 support is limited
+
+29
+00:02:11,120 --> 00:02:15,760
+by the motherboard, not the Zen 5 memory controller or the chipset.
+
+30
+00:02:15,760 --> 00:02:18,620
+For example, when testing every single
+
+31
+00:02:18,840 --> 00:02:24,319
+X870/x870e motherboard, I found that only around half of the 21 boards that I tested
+
+32
+00:02:24,319 --> 00:02:30,720
+worked with DDR58000, while the rest were unstable or simply failed to boot at all.
+
+33
+00:02:30,720 --> 00:02:37,440
+All of that testing was of course conducted using the same Ryzen 9 9950X CPU and DDR58000
+
+34
+00:02:37,440 --> 00:02:40,640
+memory kit. So the limiting factor there was the motherboard.
+
+35
+00:02:40,640 --> 00:02:45,519
+It's possible some of these boards could achieve DDR58000 support with a BIOS update,
+
+36
+00:02:45,519 --> 00:02:48,160
+but we've not been able to confirm this yet.
+
+37
+00:02:48,160 --> 00:02:54,160
+So as it stands, DDR58000 isn't ideal for X870 motherboards as AMD claimed.
+
+38
+00:02:54,160 --> 00:02:58,640
+And from what we've seen in the past, it's not necessarily even an optimal configuration
+
+39
+00:02:58,640 --> 00:03:02,800
+performance. But we'll take another updated look at this today.
+
+40
+00:03:02,800 --> 00:03:09,360
+The reason why DDR58000 isn't necessarily faster or much faster than DDR56000 despite
+
+41
+00:03:09,360 --> 00:03:15,280
+a 33% increase in theoretical bandwidth is due to the frequency at which the integrated
+
+42
+00:03:15,280 --> 00:03:18,319
+memory controller within the IO die can operate at.
+
+43
+00:03:18,319 --> 00:03:24,720
+When using DDR56000 memory, for example, the memory clock is 30,000 MGHertz, and this
+
+44
+00:03:24,720 --> 00:03:29,840
+can be matched by the ULK, the unified memory controller clock frequency.
+
+45
+00:03:29,840 --> 00:03:33,040
+And this sets the speed for the integrated memory controller.
+
+46
+00:03:33,040 --> 00:03:38,799
+So, in short, this configuration allows the DDR5 memory and integrated memory controller
+
+47
+00:03:38,799 --> 00:03:44,060
+to run at a 1:1 ratio at 30,000 MHz.
+
+48
+00:03:44,159 --> 00:03:50,000
+But when going beyond a DDR5 memory clock frequency of 3000 MHz, the integrated memory
+
+49
+00:03:50,000 --> 00:03:53,360
+controller is forced to run at a 2:1 ratio.
+
+50
+00:03:53,360 --> 00:03:57,760
+And this is because it can't exceed 3,000 MHz and maintain stability.
+
+51
+00:03:57,760 --> 00:04:01,040
+Or at least this will be true for the majority of silicon.
+
+52
+00:04:01,040 --> 00:04:07,760
+And this means when using DDR58000, which has a memory clock frequency of 4,000 MHz,
+
+53
+00:04:07,760 --> 00:04:13,680
+the memory controller defaults to a 2:1 ratio, which sees it operate at just 2,000 MHz.
+
+54
+00:04:13,680 --> 00:04:17,739
+So 33% lower than what is achieved with
+
+55
+00:04:18,199 --> 00:04:23,919
+DDR56000. However, the additional memory bandwidth that DDR58000 provides can overcome
+
+56
+00:04:23,919 --> 00:04:28,800
+the penalty of the 2:1 ratio, sometimes resulting in better performance.
+
+57
+00:04:28,800 --> 00:04:33,520
+That is assuming you have an AM5 motherboard that is stable at this frequency.
+
+58
+00:04:33,520 --> 00:04:39,520
+So, to find out, today we're comparing the Ryzen 7 9700X using DDR58000 along with a
+
+59
+00:04:39,520 --> 00:04:44,880
+number of 6000 configurations, one of which is based on GSkill's new CL26 memory.
+
+60
+00:04:44,880 --> 00:04:48,960
+And I'll also include a base spec 5600 configuration.
+
+61
+00:04:48,960 --> 00:04:53,759
+I'm sure many of you are keen to see these results with a CPU such as the 9800 X3D,
+
+62
+00:04:53,759 --> 00:04:57,919
+but I didn't bother including this CPU as it's a lot of extra work and we already know
+
+63
+00:04:57,919 --> 00:05:01,440
+this processor isn't sensitive to memory performance.
+
+64
+00:05:01,440 --> 00:05:05,040
+And this was most recently explored with the 9950X 3D.
+
+65
+00:05:05,040 --> 00:05:09,520
+So DDR5 performance is more of an issue for the non 3D processors.
+
+66
+00:05:09,520 --> 00:05:16,400
+So let's get in the data. Starting with Cyberpunk 2077 at 1080p, we're seeing as much
+
+67
+00:05:16,400 --> 00:05:22,000
+as a 12% performance improvement from the 6000 CL30 memory used for our reviews when
+
+68
+00:05:22,000 --> 00:05:27,840
+compared to the DDR58000 configuration, which did end up delivering the best results.
+
+69
+00:05:27,840 --> 00:05:32,960
+though it was only 2% faster than the new CL 266000 memory.
+
+70
+00:05:32,960 --> 00:05:36,880
+Quite unexpectedly though, we only saw a very little difference in performance between
+
+71
+00:05:36,880 --> 00:05:43,800
+the CL 40 and CL 306000 configurations and even the 5600 memory configuration was right
+
+72
+00:05:43,800 --> 00:05:49,199
+there. Now, if we lower the frame rate to just over 100 FPS by increasing the resolution
+
+73
+00:05:49,199 --> 00:05:55,759
+to 4K, the performance deficit from the slowest to fastest configuration is just 5%.
+
+74
+00:05:55,759 --> 00:06:01,039
+though we do see a much larger 13% margin when looking at the 1% lows.
+
+75
+00:06:01,039 --> 00:06:06,319
+The other single player game that we've used for testing here is Horizon Zero Dawn Remastered.
+
+76
+00:06:06,319 --> 00:06:08,960
+And here we're seeing quite a wide spread of results.
+
+77
+00:06:08,960 --> 00:06:16,319
+The 6000 CL30 review memory averaged 169 FPS, making it 5% faster than the official
+
+78
+00:06:16,319 --> 00:06:22,160
+base spec memory. Still, if we were to opt for DDR5 8000, that provided an additional
+
+79
+00:06:22,160 --> 00:06:28,720
+7% performance over the review memory, hitting 180 FPS, though it was only just 2% faster
+
+80
+00:06:28,720 --> 00:06:35,360
+than the new CL26000 stuff. Again, if we increase the GPU load by switching to the 4K
+
+81
+00:06:35,360 --> 00:06:39,840
+resolution, the margins are greatly reduced, and now the 8000 memory is just 5% faster
+
+82
+00:06:39,840 --> 00:06:42,319
+than the 5600 base configuration.
+
+83
+00:06:42,319 --> 00:06:48,880
+We're also seeing at most a 6% increase from the 6000 CL30 review memory to the 8000
+
+84
+00:06:48,880 --> 00:06:52,639
+stuff and just a 1% increase for the average frame rate.
+
+85
+00:06:52,639 --> 00:06:57,120
+Now, for competitive multiplayer shooters where you're more likely to lower the GPU
+
+86
+00:06:57,120 --> 00:07:02,000
+load by using medium to low quality settings, memory performance can make a bigger difference
+
+87
+00:07:02,000 --> 00:07:06,080
+as these conditions are more likely to see frame rates CPU limited.
+
+88
+00:07:06,080 --> 00:07:11,440
+Testing with Marvel Rivals at 1080p saw a 17% increase in 1% lows when going from the
+
+89
+00:07:11,440 --> 00:07:17,599
+base spec 5600 memory all the way up to DDR58000 while the average frame rate improved
+
+90
+00:07:17,599 --> 00:07:22,960
+by 9%. That said, as good as the DDR58000 performance was, we were able to replicate
+
+91
+00:07:22,960 --> 00:07:27,919
+similar results with the DDR56000 CL26 memory.
+
+92
+00:07:27,919 --> 00:07:32,160
+Now, scaling at 4K was a bit unusual as we only saw performance fall away when using
+
+93
+00:07:32,160 --> 00:07:38,440
+the DDR56000 CL40 memory. And performance here was comparable to the base spec 5600
+
+94
+00:07:38,440 --> 00:07:41,280
+stuff. Lastly, we have Counterstrike 2.
+
+95
+00:07:41,280 --> 00:07:47,120
+And here, the DDR58000 and CL266000 memory again delivered similar performance.
+
+96
+00:07:47,120 --> 00:07:51,199
+And really, the same was also true of the CL28 memory.
+
+97
+00:07:51,199 --> 00:07:56,639
+We're also only looking at a 4% improvement when going from CL30 memory to the premium
+
+98
+00:07:56,639 --> 00:08:03,840
+8000 kit. Again, 6000 CL40 and 5600 CL38 produced similar
+
+99
+00:08:03,840 --> 00:08:08,000
+results, though they were only a few% slower than the review memory.
+
+100
+00:08:08,000 --> 00:08:12,639
+Then at 4K, the data becomes almost entirely GPU limited as all configurations were
+
+101
+00:08:12,639 --> 00:08:16,560
+good for over 450 fps. So, there you have it.
+
+102
+00:08:16,560 --> 00:08:23,039
+As expected, when CPU limited, DDR5 memory can improve performance of AMD's latest generation
+
+103
+00:08:23,039 --> 00:08:28,560
+Zen 5 processors. Though, I'd say based on what we've seen here, Zen 5 isn't as memory
+
+104
+00:08:28,560 --> 00:08:32,000
+sensitive as previous generation Ryzen processors.
+
+105
+00:08:32,000 --> 00:08:38,080
+The new CL26 memory, for example, at most provided a 9% uplift over the CL30 memory,
+
+106
+00:08:38,080 --> 00:08:42,560
+which is the memory we used to evaluate Zen 5's performance in our day one reviews and
+
+107
+00:08:42,560 --> 00:08:45,279
+all the follow-up content that we've done since then.
+
+108
+00:08:45,279 --> 00:08:49,519
+And that's a pretty big uplift, but for the most part, the gains were really more four
+
+109
+00:08:49,519 --> 00:08:52,560
+to 5%, which I think is to be expected.
+
+110
+00:08:52,560 --> 00:08:58,240
+Then with DDR58,000, that was also up to 12% faster than the review memory.
+
+111
+00:08:58,240 --> 00:09:04,560
+Though when compared to the CL26 stuff, so the low latency DDR56000 memory, the performance
+
+112
+00:09:04,560 --> 00:09:11,600
+was very similar. So DDR56000, CL26, and DDR58000, CL38, you can expect
+
+113
+00:09:11,600 --> 00:09:14,000
+pretty similar gaming performance.
+
+114
+00:09:14,000 --> 00:09:17,519
+Again, stuff like memory performance is really only going to matter for those of you
+
+115
+00:09:17,519 --> 00:09:22,720
+playing competitive shooters or games that tend to be more CPU limited than GPU limited.
+
+116
+00:09:22,720 --> 00:09:26,959
+So that means for GPUheavy single player titles such as Indiana Jones and the Great
+
+117
+00:09:26,959 --> 00:09:32,240
+Circle, Alen Wakeake 2 or Horizon Zero Dawn, for example, premium memory is generally
+
+118
+00:09:32,240 --> 00:09:35,839
+going to offer you very little in the way of additional performance.
+
+119
+00:09:35,839 --> 00:09:41,200
+Meaning you are better off going with sweet spot memory which we believe to be DDR56000
+
+120
+00:09:41,200 --> 00:09:42,700
+CL30.
+
+121
+00:09:42,959 --> 00:09:49,040
+Looking exclusively at 32 GB kits, it's quite clear that DDR55600 isn't worth the small
+
+122
+00:09:49,040 --> 00:09:55,680
+savings it offers, as a decent kit will cost you $80 US, while a good quality 6000 CL30
+
+123
+00:09:55,680 --> 00:10:02,880
+kit is only $10 more. However, the CL28 kits, they jump up to $120 US, while
+
+124
+00:10:02,880 --> 00:10:07,519
+the new CL26 kits are at least $180 US.
+
+125
+00:10:07,519 --> 00:10:13,040
+So, they're clearly not worth paying twice as much for when compared to the CL30 kits.
+
+126
+00:10:13,040 --> 00:10:18,959
+You're also looking at having to spend $170 US on DDR58000 memory, though, you might
+
+127
+00:10:18,959 --> 00:10:22,959
+come across the odd kit, which is quite a bit cheaper than that, but still much more
+
+128
+00:10:22,959 --> 00:10:24,860
+expensive than
+
+129
+00:10:24,920 --> 00:10:30,000
+CL36000. So, as has been the case since the release of Zen 4, we recommend you pair
+
+130
+00:10:30,000 --> 00:10:34,880
+your AM5 processor with DDR5 6000 CL30 memory.
+
+131
+00:10:34,880 --> 00:10:38,959
+And as a side note, I've previously tested many more memory configurations with the
+
+132
+00:10:38,959 --> 00:10:46,079
+Ryzen 77y700X in eight games using the RTX 4090 and I found similar results.
+
+133
+00:10:46,079 --> 00:10:51,760
+The DDR56000 CL30 memory used for our reviews provides optimal performance and even
+
+134
+00:10:51,760 --> 00:10:56,320
+when manually tuned using timings from Build Zoid, performance was only improved by
+
+135
+00:10:56,320 --> 00:11:04,279
+a further 4% on average. As for the new low latency DDR5 6000 CL26
+
+136
+00:11:04,279 --> 00:11:09,360
+memory, hopefully this stuff ends up being much more competitively priced in the near
+
+137
+00:11:09,360 --> 00:11:13,839
+future because there are certainly some nice performance benefits to be had, but right
+
+138
+00:11:13,839 --> 00:11:18,560
+now the price premium heavily outweighs any of those performance benefits.
+
+139
+00:11:18,560 --> 00:11:24,320
+As a side note, I'm also about to start testing every single AMD B850 motherboard.
+
+140
+00:11:24,320 --> 00:11:29,279
+It's going to be quite interesting to see what DDR58000 support looks like there.
+
+141
+00:11:29,279 --> 00:11:33,519
+So, it'll be some time before I get that content out, but I am about to start testing.
+
+142
+00:11:33,519 --> 00:11:37,040
+So, fingers crossed it's in the next 2 months or so.
+
+143
+00:11:37,040 --> 00:11:40,399
+For now, though, we are done with this quick little memory update.
+
+144
+00:11:40,399 --> 00:11:47,040
+Hopefully, you guys enjoyed the brief look at CL26 performance and and the DDR58000
+
+145
+00:11:47,040 --> 00:11:49,200
+stuff. Um, if you did, we've got the join button.
+
+146
+00:11:49,200 --> 00:11:52,959
+Oh, actually, no, sorry. If you did, I guess like the video.
+
+147
+00:11:52,959 --> 00:11:59,120
+You can like it, give it the thumbs up, subscribe for more content in the future.
+
+148
+00:11:59,120 --> 00:12:02,079
+And if you want more Harbor and Box goodness, we have the join button.
+
+149
+00:12:02,079 --> 00:12:05,680
+I got ahead of myself. And Patreon, either one of those works.
+
+150
+00:12:05,680 --> 00:12:09,839
+You'll get access to our exclusive Discord server, monthly live streams, Q&A stuff,
+
+151
+00:12:09,839 --> 00:12:11,279
+and behind the scenes content.
+
+152
+00:12:11,279 --> 00:12:13,040
+So check that out if you're interested.
+
+153
+00:12:13,040 --> 00:12:15,040
+But if not, just give it a thumbs up.
+
+154
+00:12:15,040 --> 00:12:18,459
+I'm your host, Steve. See you next time.
+
+155
+00:12:20,230 --> 00:12:21,730
+[Music]
+
+156
+00:12:32,200 --> 00:12:33,700
+[Music]
+

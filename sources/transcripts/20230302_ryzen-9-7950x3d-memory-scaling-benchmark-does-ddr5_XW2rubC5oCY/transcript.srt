@@ -1,0 +1,596 @@
+1
+00:00:05,840 --> 00:00:06,880
+Welcome back to Hardware Unboxed.
+
+2
+00:00:06,880 --> 00:00:11,940
+Today we're taking a look at memory scaling performance with the new Ryzen 9 7950X3D.
+
+3
+00:00:11,960 --> 00:00:15,980
+And after recently doing the same thing with the Ryzen 7 7700X,
+
+4
+00:00:16,040 --> 00:00:20,320
+I found that these standard Zen 4 processors are extremely sensitive to memory bandwidth
+
+5
+00:00:20,320 --> 00:00:27,400
+and latency, seeing on average 17% greater gaming performance using DDR5 6000 CL30 opposed
+
+6
+00:00:27,400 --> 00:00:30,300
+to DDR5 5200 CL40.
+
+7
+00:00:30,400 --> 00:00:34,840
+This is an issue for Zen 4 as Intel's Raptor Lake architecture isn't nearly as memory
+
+8
+00:00:34,840 --> 00:00:40,280
+sensitive. The Core i9 13900K, for example, saw just a 3% performance improvement from
+
+9
+00:00:40,280 --> 00:00:46,880
+5200 to 6000 DDR5 memory, making Zen 4 around six times more memory sensitive in that
+
+10
+00:00:46,880 --> 00:00:52,240
+example. Mind you, Ryzen sensitivity to memory performance isn't a new thing, and this
+
+11
+00:00:52,240 --> 00:00:56,460
+has been an issue since Zen was first introduced back in 2017.
+
+12
+00:00:56,720 --> 00:01:01,000
+The best solution to this issue was discovered a year ago when AMD introduced the Ryzen
+
+13
+00:01:01,000 --> 00:01:02,940
+7 5800X3D,
+
+14
+00:01:03,400 --> 00:01:09,920
+increasing the L3 cache capacity over the standard model by three times to 96 MB.
+
+15
+00:01:09,920 --> 00:01:15,440
+Now, for our day one 5800X3D review, I found that on average going from DDR4 3200 to
+
+16
+00:01:15,440 --> 00:01:21,600
+3800 only improved performance by 2%, but I did note that in more demanding games the
+
+17
+00:01:21,600 --> 00:01:26,360
+margin could be as much as 5%, which, admittedly for Zen 3, was still quite a small
+
+18
+00:01:26,360 --> 00:01:30,140
+difference. Now, the reason why the 5800X3D
+
+19
+00:01:30,200 --> 00:01:36,840
+is far sensitive than the 5800X was entirely down to the larger L3 cache, which reduced
+
+20
+00:01:36,840 --> 00:01:40,200
+how often the CPU had to work out of system memory.
+
+21
+00:01:40,200 --> 00:01:44,480
+Of course, this isn't a permanent fix for Zen 3's DRAM latency issue as games continue
+
+22
+00:01:44,480 --> 00:01:49,200
+to become more and more demanding, but it does mean the 3D V-Cache model will always
+
+23
+00:01:49,200 --> 00:01:53,680
+have a significant performance advantage, but in future we're likely to continue to
+
+24
+00:01:53,680 --> 00:01:56,920
+benefit more and more from faster memory.
+
+25
+00:01:56,920 --> 00:02:00,080
+So, the same will also be true of the 7950X 3D.
+
+26
+00:02:00,080 --> 00:02:04,080
+It's possible memory performance will be less relevant for this part today when compared
+
+27
+00:02:04,080 --> 00:02:09,520
+to the 7950X, but without question, you'll still want the best memory possible as future
+
+28
+00:02:09,520 --> 00:02:13,040
+games will become more demanding than those we see today.
+
+29
+00:02:13,040 --> 00:02:18,920
+In any case, I want to see if and how memory scaling differs between Zen 4 and Zen 4
+
+30
+00:02:18,920 --> 00:02:23,320
+3D V-Cache in today's games. So, let's go look into that.
+
+31
+00:02:23,320 --> 00:02:27,440
+And just quickly, this testing was conducted using our new AM5 test system built inside
+
+32
+00:02:27,440 --> 00:02:34,520
+the Corsair 4000D Airflow case using the iCUE H150i Elite LCD XT liquid cooler,
+
+33
+00:02:34,520 --> 00:02:40,520
+RM1200X Shift power supply, and 4 TB MP600 Pro XT SSD.
+
+34
+00:02:40,520 --> 00:02:44,720
+So, a big thank you to Corsair for helping us out with all of that hardware.
+
+35
+00:02:44,720 --> 00:02:48,360
+And also used for testing is the GeForce 4090 at 1080p.
+
+36
+00:02:48,360 --> 00:02:52,240
+And if you'd like to learn more about why we test at this low resolution, I'll provide
+
+37
+00:02:52,240 --> 00:02:56,200
+a link to a video in the description that explains this test method.
+
+38
+00:02:56,200 --> 00:03:01,640
+The Ryzen processors were paired with the Gigabyte X670E AORUS MASTER and the Core i9
+
+39
+00:03:01,640 --> 00:03:06,680
+13900K with the MSI MPG Z790 Carbon Wi-Fi.
+
+40
+00:03:06,680 --> 00:03:09,440
+Okay, let's get into the graphs.
+
+41
+00:03:09,440 --> 00:03:14,840
+First up, we have Watch Dogs: Legion and here, the 7950X 3D saw a 10% increase in performance
+
+42
+00:03:14,840 --> 00:03:19,959
+from the base spec 5200 memory to our 6000 CL30 test memory.
+
+43
+00:03:19,959 --> 00:03:24,760
+And that's still quite a large performance uplift, especially given that the 13900K
+
+44
+00:03:24,760 --> 00:03:30,120
+saw just a 2% increase. Though, interestingly, performance did fall away much more sharply
+
+45
+00:03:30,120 --> 00:03:33,920
+when pairing the Intel CPU with DDR5 4800.
+
+46
+00:03:33,920 --> 00:03:41,000
+However, when compared to the 7700X, the 3D V-Cache enabled 7950X did scale much better
+
+47
+00:03:41,000 --> 00:03:48,280
+as the 7700X saw a 19% performance improvement when upgrading from 5200 to low latency
+
+48
+00:03:48,280 --> 00:03:54,240
+6000 memory. So, this is a clear sign that the larger L3 cache is helping to minimize
+
+49
+00:03:54,240 --> 00:03:57,360
+Zen 4's reliance on memory performance.
+
+50
+00:03:57,360 --> 00:04:01,800
+Previously, we found that Horizon Zero Dawn isn't a very memory sensitive title, as
+
+51
+00:04:01,800 --> 00:04:07,560
+the 7700X saw just a 7% boost when upgrading from DDR5 5200 to 6000.
+
+52
+00:04:07,560 --> 00:04:11,360
+That was by far one of the smallest performance uplifts we observed.
+
+53
+00:04:11,360 --> 00:04:15,600
+That margin was halved with the 7950X3D to just 3%.
+
+54
+00:04:15,600 --> 00:04:20,320
+Again, providing more clear evidence that the 3D V-Cache part is far less reliant on
+
+55
+00:04:20,320 --> 00:04:26,320
+system memory and much closer to the scaling behavior of the Raptor Lake CPU.
+
+56
+00:04:26,320 --> 00:04:30,680
+Now, Shadow of the Tomb Raider is a very CPU demanding title that saw performance slashed
+
+57
+00:04:30,680 --> 00:04:33,919
+on the 7700X when using the slower memory.
+
+58
+00:04:33,919 --> 00:04:40,480
+DDR5 6000 CL 30 was 18% faster than 5200 CL 40, and that's a significant performance
+
+59
+00:04:40,480 --> 00:04:42,560
+difference for memory to make.
+
+60
+00:04:42,560 --> 00:04:47,480
+Yet, the same memory saw the Core i9 performance improve by a mere 3%.
+
+61
+00:04:47,480 --> 00:04:52,160
+That's a startling performance difference that was somewhat replicated by the 3D V-Cache
+
+62
+00:04:52,160 --> 00:04:54,100
+enabled 7950X3D,
+
+63
+00:04:54,520 --> 00:05:00,400
+as that saw just a 5% improvement when moving from 5200 to 6000 memory.
+
+64
+00:05:00,400 --> 00:05:04,480
+Here, we're witnessing very similar performance trends in The Riftbreaker.
+
+65
+00:05:04,480 --> 00:05:10,960
+Here, the 13900K was 8% faster using the 6000 memory, while the 7700X saw a massive
+
+66
+00:05:10,960 --> 00:05:16,440
+17% improvement. The 7950X3D, on the other hand, that saw a mere 2% uplift.
+
+67
+00:05:16,440 --> 00:05:19,880
+So, basically, the same scaling witnessed with the Intel processor.
+
+68
+00:05:19,880 --> 00:05:21,840
+That is a massive improvement.
+
+69
+00:05:21,840 --> 00:05:27,660
+So, in this example, the 7950X3D's reliance on memory was heavily reduced.
+
+70
+00:05:27,840 --> 00:05:32,080
+Moving on, we have A Plague Tale: Requiem, and this is a new, very CPU demanding game,
+
+71
+00:05:32,080 --> 00:05:36,360
+and it's yet another example where the 7700X really struggled with the higher latency,
+
+72
+00:05:36,360 --> 00:05:43,080
+lower bandwidth memory, seeing an almost 20% uplift when moving from 5200 to 6000.
+
+73
+00:05:43,080 --> 00:05:48,840
+The 13900K, on the other hand, that just saw a mere 3% uplift, and the 7950X3D, a 6%
+
+74
+00:05:48,840 --> 00:05:54,820
+uplift, which is twice that of the Core i9, but roughly three times less than the 7700X.
+
+75
+00:05:55,480 --> 00:06:00,040
+Marvel's Spider-Man Remastered is another new and very CPU-demanding game, and in this
+
+76
+00:06:00,040 --> 00:06:06,360
+example, the Ryzen 7 7700X saw a massive 21% performance improvement when moving from
+
+77
+00:06:06,360 --> 00:06:13,440
+DDR5 5200 to 6000. Intel's 13900K, on the other hand, saw just a 4% uplift,
+
+78
+00:06:13,440 --> 00:06:17,960
+again, proving that Zen 4 is significantly more memory sensitive.
+
+79
+00:06:17,960 --> 00:06:20,540
+However, the new 7950X3D,
+
+80
+00:06:20,600 --> 00:06:26,440
+that saw a mere 2% increase, making it less memory sensitive than even Intel's 13900K
+
+81
+00:06:26,440 --> 00:06:32,840
+in this example. Though, like the 13900K, performance did drop off with DDR5 4800, something
+
+82
+00:06:32,840 --> 00:06:35,520
+we didn't see as much with the 7700X.
+
+83
+00:06:35,520 --> 00:06:39,200
+Instead, performance appeared to just bottom out much sooner.
+
+84
+00:06:39,200 --> 00:06:41,720
+And last up, we have The Callisto Protocol.
+
+85
+00:06:41,720 --> 00:06:48,880
+And here, the 13900K saw a 5% improvement when upgrading from 5200 to 6000 memory, whereas
+
+86
+00:06:48,880 --> 00:06:53,760
+the 7700X saw a much more substantial 14% improvement.
+
+87
+00:06:53,760 --> 00:07:00,280
+Meanwhile, the 7950X3D reduced that margin to just 7%, half that of the 7700X, and remarkably
+
+88
+00:07:00,280 --> 00:07:02,620
+similar to the 13900K.
+
+89
+00:07:03,400 --> 00:07:06,919
+Now, when comparing the average performance just seen across the seven games tested,
+
+90
+00:07:06,919 --> 00:07:13,000
+we find that on average, the 13900K saw just a 3% performance improvement when moving
+
+91
+00:07:13,000 --> 00:07:20,080
+from 5200 to 6000 memory, whereas the 7700X saw a far more substantial 17%
+
+92
+00:07:20,080 --> 00:07:26,400
+increase. The 7950X3D, on the other hand, saw a mere 4% increase when going from 5200
+
+93
+00:07:26,400 --> 00:07:30,400
+to 6000, so a very similar margin to that of the 13900K.
+
+94
+00:07:30,400 --> 00:07:35,800
+And again, this highlights just how less reliant these 3D V-Cache chips are when compared
+
+95
+00:07:35,800 --> 00:07:39,720
+to the standard models. Also, I haven't mentioned this yet, but I'm sure it'll come
+
+96
+00:07:39,720 --> 00:07:42,080
+up in the the so I'll address it now.
+
+97
+00:07:42,080 --> 00:07:46,720
+The Zen 4 processors don't typically work above DDR5 6000.
+
+98
+00:07:46,720 --> 00:07:49,400
+So, that's why we've only tested up to 6000.
+
+99
+00:07:49,400 --> 00:07:54,520
+All Zen 4 CPUs will work at DDR5 6000, providing the motherboard's BIOS is in order.
+
+100
+00:07:54,520 --> 00:08:00,320
+Some will do 6200, and the best silicon will be able to do 6400, but that is the max
+
+101
+00:08:00,320 --> 00:08:04,400
+speed. And we only like to benchmark conditions that all silicon can support, which
+
+102
+00:08:04,400 --> 00:08:09,400
+is why we max out Raptor Lake at 7200 and Zen 4 at 6000.
+
+103
+00:08:09,400 --> 00:08:15,480
+So, as we found with the Ryzen 7 5800X3D a year ago now, 3D V-Cache CPUs are far less
+
+104
+00:08:15,480 --> 00:08:18,520
+memory sensitive when compared to the standard models.
+
+105
+00:08:18,520 --> 00:08:21,960
+Also, for those of you wondering if scaling is somehow different between these single
+
+106
+00:08:21,960 --> 00:08:26,080
+and dual CCD Zen 4 processors, the answer is no.
+
+107
+00:08:26,080 --> 00:08:30,160
+But to prove that, I went back and ran the 7950X through a number of the games, and
+
+108
+00:08:30,160 --> 00:08:34,039
+here's a look at the Shadow of the Tomb Raider results, one of the more memory sensitive
+
+109
+00:08:34,039 --> 00:08:36,080
+tests included in this video.
+
+110
+00:08:36,080 --> 00:08:40,159
+In short, frame rate performance and memory scaling is virtually identical between the
+
+111
+00:08:40,159 --> 00:08:44,800
+7950X and 7700X, and we saw this in all of the games we looked at.
+
+112
+00:08:44,800 --> 00:08:48,680
+So, the good news is you'll run into less memory-related performance issues with the
+
+113
+00:08:48,680 --> 00:08:50,180
+7950X3D
+
+114
+00:08:50,320 --> 00:08:55,880
+when compared to the 7950X or any other Zen 4 part without 3D V-Cache.
+
+115
+00:08:55,880 --> 00:09:00,760
+The bad news, if you can call it that, is that none of this really matters, as we don't
+
+116
+00:09:00,760 --> 00:09:06,360
+recommend you pair an expensive AM5 processor with anything other than DDR5 6000 CL30
+
+117
+00:09:06,360 --> 00:09:12,000
+memory. Ideally, the G.Skill Trident Z5 Neo stuff, as it ensures the best performance
+
+118
+00:09:12,000 --> 00:09:15,080
+for Zen 4 now and in the future.
+
+119
+00:09:15,080 --> 00:09:18,600
+Not only that, but premium DDR5 memory is now very affordable.
+
+120
+00:09:18,600 --> 00:09:23,400
+Basically, it's cheaper than an X670 motherboard and much cheaper than a CPU like the
+
+121
+00:09:23,400 --> 00:09:27,880
+7950X3D. So, why bother saving a few bucks on the memory?
+
+122
+00:09:27,880 --> 00:09:34,060
+For example, the cheapest DDR5 5232 GB kit costs $115.
+
+123
+00:09:34,200 --> 00:09:37,080
+It's a Team T-Force Vulcan CL40 kit.
+
+124
+00:09:37,080 --> 00:09:43,480
+But for $20 more, you can buy a G.Skill Flare X X5 DDR5 6000 CL 36 kit.
+
+125
+00:09:43,480 --> 00:09:49,760
+And then for an additional $10, you can get G.Skill's Ripjaws S5 DDR5 6000 CL 32 kit.
+
+126
+00:09:49,760 --> 00:09:54,200
+And look, the premium stuff we use for testing that does cost $175, but you can get
+
+127
+00:09:54,200 --> 00:10:01,400
+a similar spec kit such as the Team T-Force Delta RGB DDR5 6000 CL 30 for $155, or
+
+128
+00:10:01,400 --> 00:10:08,440
+the $145 G.Skill Ripjaws S5 DDR5 5600 CL 28, which can be tuned up
+
+129
+00:10:08,440 --> 00:10:11,920
+and made even faster than the stuff we tested with.
+
+130
+00:10:11,920 --> 00:10:16,440
+But really, when you consider the fact that the premium G.Skill Trident Z5 Neo DDR5
+
+131
+00:10:16,440 --> 00:10:22,520
+6000 CL 30 memory that we use for testing currently costs just $60 more than base spec
+
+132
+00:10:22,520 --> 00:10:24,700
+DDR5 5200,
+
+133
+00:10:24,800 --> 00:10:29,320
+it's a no-brainer. Do yourself a favor and get the good stuff, regardless of whether
+
+134
+00:10:29,320 --> 00:10:32,160
+or not you buy a 3D V-Cache processor.
+
+135
+00:10:32,160 --> 00:10:35,960
+As for memory tuning, sadly I didn't have time to delve into that for this content,
+
+136
+00:10:35,960 --> 00:10:38,160
+but it is something that I'll cover in the near future.
+
+137
+00:10:38,160 --> 00:10:42,680
+But spoiler alert, based on what we've seen here, you should really only expect a very
+
+138
+00:10:42,680 --> 00:10:46,320
+small performance boost of a few frames for these 3D V-Cache parts.
+
+139
+00:10:46,320 --> 00:10:49,200
+So, it's almost certainly going to be a non-event.
+
+140
+00:10:49,200 --> 00:10:51,640
+And with that, I am going to wrap this one up.
+
+141
+00:10:51,640 --> 00:10:56,120
+And I will be back soon though with some big CPU benchmarks, so make sure you are subscribed
+
+142
+00:10:56,120 --> 00:10:59,839
+for that. Also, if you'd like to become a Hardware Canucks community member, we do have
+
+143
+00:10:59,839 --> 00:11:02,720
+Floatplane or Patreon. Links for those in the video description.
+
+144
+00:11:02,720 --> 00:11:06,680
+Either one of those will give you access to our exclusive Discord server, monthly live
+
+145
+00:11:06,680 --> 00:11:10,720
+streams with Tim and myself, Q&As, and behind-the-scenes content.
+
+146
+00:11:10,720 --> 00:11:13,839
+So, yeah, check that out if you're interested, but if not, that is perfectly fine.
+
+147
+00:11:13,839 --> 00:11:15,960
+And I would like to thank you for watching this video.
+
+148
+00:11:15,960 --> 00:11:18,980
+I'm your host Steve. See you next [music] time.
+
+149
+00:11:39,600 --> 00:11:41,100
+Mhm.
+

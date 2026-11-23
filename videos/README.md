@@ -162,3 +162,10 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 160 | Ryzen 7 7800X3D vs 5800X3D (Siege, Fortnite) | Hardware Unboxed | 2023-06-07 | [note](160-hub-7800x3d-vs-5800x3d.md) |
 | 161 | Ryzen 5 5600X3D vs 5700X3D vs 5800X3D | Hardware Unboxed | 2024-02-20 | [note](161-hub-5600x3d-vs-5700x3d-vs-5800x3d.md) |
 | 162 | Ryzen 5 5600X3D review | Gamers Nexus | 2023-07-06 | [note](162-gn-5600x3d-review.md) |
+| 163 | Ryzen 5 7500X3D vs 7600X, 7800X3D and 9600X | Hardware Unboxed | 2025-12-23 | [note](163-hub-7500x3d-review.md) |
+| 164 | the lowest input lag PC specs | optimum | 2023-03-05 | [note](164-optimum-lowest-input-lag-specs.md) |
+| 165 | Ryzen 7 7800X3D vs 9800X3D, which to buy | Hardware Unboxed | 2025-09-18 | [note](165-hub-7800x3d-vs-9800x3d.md) |
+| 166 | Zen 5 memory: DDR5-8000 vs 6000 CL26, CL30 and CL40 | Hardware Unboxed | 2025-04-06 | [note](166-hub-zen5-ddr5-8000-vs-6000-cl26.md) |
+| 167 | Zen 4 memory scaling and manual tuning | Hardware Unboxed | 2023-02-18 | [note](167-hub-zen4-memory-scaling-tuned.md) |
+| 168 | Ryzen 9 7950X3D memory scaling | Hardware Unboxed | 2023-03-02 | [note](168-hub-7950x3d-memory-scaling.md) |
+| 169 | Ryzen 9 9950X3D review | Hardware Unboxed | 2025-03-11 | [note](169-hub-9950x3d-review.md) |

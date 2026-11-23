@@ -1,0 +1,784 @@
+1
+00:00:05,440 --> 00:00:09,280
+It's time for another new AMD processor review.
+
+2
+00:00:09,280 --> 00:00:13,759
+I swear AMD is now binning CPUs faster than Intel can sell them.
+
+3
+00:00:13,759 --> 00:00:17,820
+This time we have the Ryzen 5 7500X3D.
+
+4
+00:00:18,160 --> 00:00:24,960
+So, this is a new BIN 3D Vcash model of a BIND 3D Vcash model.
+
+5
+00:00:24,960 --> 00:00:29,439
+So, that model would be the 7600X 3D, which we're actually yet to look at.
+
+6
+00:00:29,439 --> 00:00:33,820
+And well, that's a bended version of the 7800 X3D.
+
+7
+00:00:33,920 --> 00:00:39,600
+The 7800 X3D is, of course, the CPU that many of you already know and love, released
+
+8
+00:00:39,600 --> 00:00:46,879
+back in mid 2023. It's an 8 core Zen 4 processor packing a massive 128 MGB L3
+
+9
+00:00:46,879 --> 00:00:51,440
+cache. Then last year, we got the 7600X 3D.
+
+10
+00:00:51,440 --> 00:00:56,320
+Well, sort of. This one was an exclusive to certain retailers such as MicroEnter in
+
+11
+00:00:56,320 --> 00:01:01,600
+the US as an instore only item or at Mind Factory over in Germany.
+
+12
+00:01:01,600 --> 00:01:06,159
+That said, I was able to purchase one over on AliExpress, so I'll be able to test that
+
+13
+00:01:06,159 --> 00:01:11,740
+soon. Before that though, I have been able to acquire the 7500X3D
+
+14
+00:01:12,320 --> 00:01:17,680
+as it's available here locally in Australia as a retail CPU, which is a bit odd as it
+
+15
+00:01:17,680 --> 00:01:21,840
+is meant to be an OEM only part, meaning you shouldn't just be able to purchase it like
+
+16
+00:01:21,840 --> 00:01:25,759
+I have. Instead, you'd have to buy something like a pre-built system.
+
+17
+00:01:25,759 --> 00:01:28,640
+But yeah, I was able to buy a retail box version.
+
+18
+00:01:28,640 --> 00:01:35,680
+Go figure. Anyway, it cost me $430 Australian, around 33% less than that of the 7800
+
+19
+00:01:35,680 --> 00:01:39,900
+X3D, which currently costs $640 Australian.
+
+20
+00:01:39,920 --> 00:01:46,640
+And that also makes the 7500 X3D about $100 Australian more than the 7600X.
+
+21
+00:01:46,640 --> 00:01:49,520
+So, it's going to be interesting to see how those two compare.
+
+22
+00:01:49,520 --> 00:01:54,399
+But before we get to that, today's video is brought to you by Insta3 and their link
+
+23
+00:01:54,399 --> 00:01:57,680
+to 4K webcam, now available in white.
+
+24
+00:01:57,680 --> 00:02:02,159
+Building on the original Link, the Link 2 includes AI tracking for individuals and groups,
+
+25
+00:02:02,159 --> 00:02:05,200
+autoframing, and auto gesture controls.
+
+26
+00:02:05,200 --> 00:02:10,959
+For a webcam, it has fantastic autofocus with no focus pulsing, which is a major plus.
+
+27
+00:02:10,959 --> 00:02:15,360
+It also now offers modes such as customizable backgrounds, adding versatility to every
+
+28
+00:02:15,360 --> 00:02:19,520
+use case. The Link 2 is equipped with a gimbal, making it perfect for presentations,
+
+29
+00:02:19,520 --> 00:02:23,040
+meetings, group calls, and any situation where you might be moving around.
+
+30
+00:02:23,040 --> 00:02:28,800
+The 4K 30fps sensor offers excellent performance even in low light situations, and you
+
+31
+00:02:28,800 --> 00:02:33,200
+can really only get better performance out of something like a digital SLR camera.
+
+32
+00:02:33,200 --> 00:02:37,680
+With various AI features and a user-friendly desktop app, achieving the perfect presentation's
+
+33
+00:02:37,680 --> 00:02:41,280
+a breeze. It also pairs perfectly with the new Wave speaker phone.
+
+34
+00:02:41,280 --> 00:02:45,180
+So, for more information, please click the links in the video description.
+
+35
+00:02:47,280 --> 00:02:51,360
+Okay, so before we jump into the blue bar graphs, just a few quick details regarding
+
+36
+00:02:51,360 --> 00:02:53,180
+the 7500X3D
+
+37
+00:02:53,200 --> 00:02:54,700
+specifications.
+
+38
+00:02:54,800 --> 00:02:59,360
+Like the 7600X 3D, it packs six cores with 12 threads.
+
+39
+00:02:59,360 --> 00:03:06,080
+But this time, the cores boost to a maximum frequency of 4.5 GHz, 200 MHz lower than
+
+40
+00:03:06,080 --> 00:03:12,720
+that of the 7600X 3D, and then 500 MHz lower than the 7800X 3D.
+
+41
+00:03:12,720 --> 00:03:18,640
+Also, when compared to the 7600X, we're looking at a massive 800 MHz frequency reduction.
+
+42
+00:03:18,640 --> 00:03:24,080
+So, that 96 MGAB L3 cache is going to be doing a lot of the heavy lifting.
+
+43
+00:03:24,080 --> 00:03:30,239
+For testing, we are using our standard AM5 test system featuring 32 GB of DDR5 6000
+
+44
+00:03:30,239 --> 00:03:33,840
+CL30 memory and the GeForce RTX 5090.
+
+45
+00:03:33,840 --> 00:03:38,000
+I'm not going to explain why we test this way for this video, but if you are curious,
+
+46
+00:03:38,000 --> 00:03:42,560
+we have plenty of content on the channel that explains CPU testing and why this method
+
+47
+00:03:42,560 --> 00:03:46,560
+makes the most sense. Okay, let's just get into the results.
+
+48
+00:03:46,560 --> 00:03:50,000
+Actually, before we jump straight into the blue bar graphs, here's a look at how the
+
+49
+00:03:50,000 --> 00:03:55,760
+7500 X3D behaves during a heavy allcore workload using Cinebench.
+
+50
+00:03:55,760 --> 00:04:01,439
+Stock, it maintained an average core clock frequency of 4.43 43 GHz with a peak single
+
+51
+00:04:01,439 --> 00:04:08,560
+core frequency of 4.55 GHz. And when using a 360 mm all-in-one liquid cooler, we saw
+
+52
+00:04:08,560 --> 00:04:15,040
+a peak CPU temperature of 76°, which is pretty typical of these AMD Ryzen 5 processors,
+
+53
+00:04:15,040 --> 00:04:19,280
+at least those that use solder rather than thermal paste.
+
+54
+00:04:19,280 --> 00:04:24,000
+As for performance in Cinebench, as you might have expected, a lowly clocked six core
+
+55
+00:04:24,000 --> 00:04:29,199
+12thread Zen4 processor, it's not exactly a beast when it comes to productivity performance,
+
+56
+00:04:29,199 --> 00:04:35,120
+scoring just 792 points, making it the slowest modern processor that we've checked out.
+
+57
+00:04:35,120 --> 00:04:37,919
+The single core performance is also very weak.
+
+58
+00:04:37,919 --> 00:04:45,100
+It does beat the 5800 X3D, though be aware the 3D vcache is of no benefit in Cinebench.
+
+59
+00:04:45,440 --> 00:04:50,400
+The 3D Vcash also doesn't really help when it comes to shader compilation performance.
+
+60
+00:04:50,400 --> 00:04:57,520
+And as a result, the 7500X 3D takes 14 to 16% longer to compile shaders when compared
+
+61
+00:04:57,520 --> 00:05:00,540
+to the already quite slow 7600X.
+
+62
+00:05:00,960 --> 00:05:05,600
+Of course, most games will allow you to play while the shaders are compiling, but this
+
+63
+00:05:05,600 --> 00:05:09,020
+often results in stuttery frame rates.
+
+64
+00:05:09,039 --> 00:05:13,199
+Okay, so moving into the gaming benchmarks and we'll start with Rainbow Six Siege using
+
+65
+00:05:13,199 --> 00:05:20,000
+the medium preset here. The 7500X 3D managed to match the 9600X, making it 17% faster
+
+66
+00:05:20,000 --> 00:05:24,560
+than the 7600X and 24% faster than the 14600 K.
+
+67
+00:05:24,560 --> 00:05:28,400
+So a good result for a more budget focused processor.
+
+68
+00:05:28,400 --> 00:05:32,160
+Using the Ultra Plus preset, it again matched the 9600X.
+
+69
+00:05:32,160 --> 00:05:38,240
+Though under these more GPU limited conditions, it was just 13% faster than the 7600X
+
+70
+00:05:38,240 --> 00:05:42,720
+and then just 5% slower than the 7800X 3D.
+
+71
+00:05:42,720 --> 00:05:48,960
+The 7500X 3D was quite a bit slower than the 7800 X3D and Marvel Rivals when using the
+
+72
+00:05:48,960 --> 00:05:55,039
+medium settings, trailing by an 18% margin, coming in just 5% faster than the 9600X
+
+73
+00:05:55,039 --> 00:05:58,060
+and 10% faster than the 7600X.
+
+74
+00:05:58,160 --> 00:06:02,560
+Then when using the more GPU limited ultra preset, it roughly matched the performance
+
+75
+00:06:02,560 --> 00:06:09,919
+of the 14600 K, making it just 8% faster than the 7600X, but also just 8% slower
+
+76
+00:06:09,919 --> 00:06:13,020
+than the 7800X 3D.
+
+77
+00:06:13,360 --> 00:06:17,840
+Assassin's Creed Shadows is a heavily GPU limited game when using a modern processor,
+
+78
+00:06:17,840 --> 00:06:24,479
+and as a result, the 7500 X3D was able to match the 7800 X3D using both the medium and
+
+79
+00:06:24,479 --> 00:06:30,300
+ultra high settings. Still, that did make it around 10% faster than the 7600X.
+
+80
+00:06:31,039 --> 00:06:33,600
+Moving on to Horizon Zero Dawn Remastered.
+
+81
+00:06:33,600 --> 00:06:39,680
+Using the medium settings, the 7500X 3D was 13% slower than the 7800 X 3D, but also
+
+82
+00:06:39,680 --> 00:06:46,220
+13 to 15% faster than the 9600X, 14600K, and 7600X.
+
+83
+00:06:46,720 --> 00:06:51,280
+Then when switching to the very high preset, we see that the 7500X 3D competes more
+
+84
+00:06:51,280 --> 00:06:58,160
+closely with the 14600 K, making it 16% faster than the 7600X and then 17% slower than
+
+85
+00:06:58,160 --> 00:07:01,020
+the 7800X 3D.
+
+86
+00:07:01,039 --> 00:07:03,440
+Next up, we have Cyberpunk 2077.
+
+87
+00:07:03,440 --> 00:07:10,000
+And here the 7500X 3D is 12% faster than the 7600X when using the medium settings and
+
+88
+00:07:10,000 --> 00:07:13,680
+then 9% faster using the ray tracing ultra preset.
+
+89
+00:07:13,680 --> 00:07:20,240
+So, fairly mild gains, but also impressive given that the 7500 X3D is clocked 800 MGHertz
+
+90
+00:07:20,240 --> 00:07:26,560
+lower. And it was also just 12% slower than the 7800 X3D when using the medium settings
+
+91
+00:07:26,560 --> 00:07:29,919
+and then just 5% with RA tracing enabled.
+
+92
+00:07:29,919 --> 00:07:36,240
+The 7500X 3D performed very well in Counterstrike 2, delivering around 20% greater performance
+
+93
+00:07:36,240 --> 00:07:43,120
+when compared to the 7600X and even moved ahead of the Zen 5 base 9600X, which performs
+
+94
+00:07:43,120 --> 00:07:48,240
+very well in this title. The CPU Heavy Space Marine 2 doesn't benefit massively from
+
+95
+00:07:48,240 --> 00:07:53,599
+the 3D vcache of the 7500X 3D, though it is still of benefit, just not as much as you
+
+96
+00:07:53,599 --> 00:07:56,560
+might expect for such a CPU limited title.
+
+97
+00:07:56,560 --> 00:08:01,919
+It's the massive clock speed deficit that really hurts the 7500 X3D here, which is why
+
+98
+00:08:01,919 --> 00:08:06,139
+it's only 15 to 16% faster than the 7600X.
+
+99
+00:08:06,160 --> 00:08:10,560
+Whereas the 7800 X 3D is much faster than the 7700X, for example.
+
+100
+00:08:10,560 --> 00:08:15,199
+Though the 7700 X isn't included here, but we have tested it in the past.
+
+101
+00:08:15,199 --> 00:08:22,000
+The 3D V cache did enable the 7500 X3D to beat the 14600 K despite it still being 16%
+
+102
+00:08:22,000 --> 00:08:24,539
+slower than the 7800X3D.
+
+103
+00:08:25,919 --> 00:08:30,560
+Testing with The Last of Us Part 2 remastered shows that the 3D VC cache really helps
+
+104
+00:08:30,560 --> 00:08:32,800
+to improve 1% low performance.
+
+105
+00:08:32,800 --> 00:08:38,800
+For example, the 7500X 3D was just 6% faster than the 7600X when comparing the average
+
+106
+00:08:38,800 --> 00:08:45,040
+frame rate, but a massive 25% faster when looking at 1% lows.
+
+107
+00:08:45,040 --> 00:08:52,160
+the 9600X 14600 K and 225F all throughput just shy of 190 FPS in Spider-Man
+
+108
+00:08:52,160 --> 00:08:58,399
+2 when using the medium preset and this meant that the 7500X 3D was 16% faster allowing
+
+109
+00:08:58,399 --> 00:09:05,760
+for 215 FPS and that also made it just 6% slower than the 7800 X3D.
+
+110
+00:09:05,760 --> 00:09:11,040
+All of that said though, when using the ultimate ray tracing preset, the 7500X 3D is
+
+111
+00:09:11,040 --> 00:09:17,180
+limited to the same level of performance seen from the 7600X and 9600X.
+
+112
+00:09:17,920 --> 00:09:23,120
+The inclusion of the 3D Vcache only manages to offset the reduction in core clock frequency
+
+113
+00:09:23,120 --> 00:09:26,800
+for the 7500X 3D in Mafia the Old Country.
+
+114
+00:09:26,800 --> 00:09:30,800
+As here it was only able to match the 9600X and 7600X.
+
+115
+00:09:30,800 --> 00:09:35,200
+Though we are looking at considerably better 1% low performance when using the epic
+
+116
+00:09:35,200 --> 00:09:36,700
+preset.
+
+117
+00:09:36,959 --> 00:09:42,320
+ACC loves 3D vcache and doesn't require a huge amount of CPU processing power.
+
+118
+00:09:42,320 --> 00:09:50,080
+So unsurprisingly the 7500 X3D crushes it, allowing for 260 FPS using the medium preset,
+
+119
+00:09:50,080 --> 00:09:56,620
+making it 21% faster than the 9600X and 31% faster than the 7600X.
+
+120
+00:09:56,640 --> 00:10:02,399
+It was also just 11% slower than the 7800 X3D, and we saw similar scaling using the
+
+121
+00:10:02,399 --> 00:10:04,300
+Epic preset.
+
+122
+00:10:04,560 --> 00:10:08,959
+Finally, we have Boulders Gate 3, and this is another game that works really well with
+
+123
+00:10:08,959 --> 00:10:15,760
+AMD's 3D Vcash technology. And as a result, the lowly clocked six core 7500X 3D does
+
+124
+00:10:15,760 --> 00:10:23,440
+very well, boosting performance from the 7600X by 34% to 172 FPS,
+
+125
+00:10:23,440 --> 00:10:28,540
+making it around 20% faster than the 14600 K and 9600X.
+
+126
+00:10:29,120 --> 00:10:33,040
+Now, here we have the 12 game average data calculated using the Geomine.
+
+127
+00:10:33,040 --> 00:10:37,920
+And here we see that when used in the medium settings, the 7500 X3D was on average just
+
+128
+00:10:37,920 --> 00:10:44,880
+11% slower than the 7800 X3D, which is impressive given its clock 10% lower with 25%
+
+129
+00:10:44,880 --> 00:10:49,600
+fewer cores. And that strongly suggests that it's the reduced clock frequency that's
+
+130
+00:10:49,600 --> 00:10:52,959
+the primary reason for this reduction in performance.
+
+131
+00:10:52,959 --> 00:11:00,240
+It was also 10% faster than the 9600X and 16% faster than the 14600 K and
+
+132
+00:11:00,240 --> 00:11:01,740
+7600X.
+
+133
+00:11:02,079 --> 00:11:07,600
+Then when using the ultra settings, it was on average just 7% slower than the 7800 X3D,
+
+134
+00:11:07,600 --> 00:11:11,420
+but also just 13% faster than the 7600X.
+
+135
+00:11:12,000 --> 00:11:17,440
+Okay, so in terms of value, the 7500 X3D, it's not amazing at the current asking price
+
+136
+00:11:17,440 --> 00:11:22,079
+here in Australia. I paid $430, which is still the current asking price.
+
+137
+00:11:22,079 --> 00:11:27,120
+And while that does make it considerably better value than the 7800X 3D, reducing the
+
+138
+00:11:27,120 --> 00:11:34,720
+cost per frame by 25%, it's also far worse value than our best value option, the 7500F,
+
+139
+00:11:34,720 --> 00:11:38,320
+costing nearly 70% more per frame.
+
+140
+00:11:38,320 --> 00:11:42,720
+If we ignore the 7500F, though, which has to be purchased via AliExpress, but there's
+
+141
+00:11:42,720 --> 00:11:49,440
+really no issue doing so, and that $210 Australian price includes delivery to your door.
+
+142
+00:11:49,440 --> 00:11:55,760
+if we ignore it. Anyway, the 7500X 3D is only 10% more expensive per frame when compared
+
+143
+00:11:55,760 --> 00:12:00,560
+to the 7600X. So, not a bad premium for that extra performance.
+
+144
+00:12:00,560 --> 00:12:06,639
+Even so, though, I think the 7500X 3D does need to drop down to under $400 Australian
+
+145
+00:12:06,639 --> 00:12:10,320
+for it to be an exciting option for lower-end builds.
+
+146
+00:12:10,320 --> 00:12:14,800
+After all, in the gaming benchmarks featured in this video, we're looking almost exclusively
+
+147
+00:12:14,800 --> 00:12:21,200
+at CPU limited data. And even then, the 7500X 3D was on average just 21% faster than
+
+148
+00:12:21,200 --> 00:12:26,480
+the 7500F while costing a little over twice as much.
+
+149
+00:12:26,480 --> 00:12:31,200
+Finally, out of interest, I also overclocked my retail 7500X 3D processor.
+
+150
+00:12:31,200 --> 00:12:36,639
+Setting a positive 200 MHz boost with a negative voltage offset of minus15.
+
+151
+00:12:36,639 --> 00:12:40,320
+Going to minus 20, for example, would cause the system to crash.
+
+152
+00:12:40,320 --> 00:12:44,060
+This boosted the allcore frequency to 4,725
+
+153
+00:12:44,240 --> 00:12:46,800
+MHz in the Cinebench multi-core workload.
+
+154
+00:12:46,800 --> 00:12:51,360
+A 7% increase in frequency with no change to power consumption.
+
+155
+00:12:51,360 --> 00:12:56,240
+The 7% increase in frequency boosted the Cinebench score by a predictable 6%.
+
+156
+00:12:56,240 --> 00:13:01,440
+So, not exactly exciting stuff, but it did get the 7500 X3D pretty close to the multi-core
+
+157
+00:13:01,440 --> 00:13:06,800
+performance of the 5800 X3D. The single core gains though were even weaker.
+
+158
+00:13:06,800 --> 00:13:12,079
+Just a 4% uplift there. The good news is though that this extra performance doesn't
+
+159
+00:13:12,079 --> 00:13:16,959
+come at the cost of increased power usage thanks to the -15 voltage offset.
+
+160
+00:13:16,959 --> 00:13:22,300
+So we're looking at just 66 W for 842 points in Cinebench.
+
+161
+00:13:22,320 --> 00:13:26,880
+Oddly though, some of the games that we tested did respond very well to this overclock
+
+162
+00:13:26,880 --> 00:13:31,920
+as the 7500 X3D appeared to boost better during these workloads, improving performance
+
+163
+00:13:31,920 --> 00:13:37,019
+in Horizon Zero Dawn Remastered, for example, by as much as 11%.
+
+164
+00:13:37,040 --> 00:13:41,920
+That said, the gains in most of the games were more typically around 6 to 7% as seen
+
+165
+00:13:41,920 --> 00:13:46,959
+here in Marvel Rivals. So again, not really anything to get too excited about, and it's
+
+166
+00:13:46,959 --> 00:13:50,320
+probably not worth risking stability for.
+
+167
+00:13:50,320 --> 00:13:56,480
+So then the 7500X 3D, it's not amazing at the current price, but it's also a nice option
+
+168
+00:13:56,480 --> 00:14:00,480
+to have, I guess. And if pricing does improve, it could end up being a steal for those
+
+169
+00:14:00,480 --> 00:14:03,360
+of you jumping on the AM5 platform.
+
+170
+00:14:03,360 --> 00:14:07,040
+Though I'm not really sure how many of you would be doing that right now given the state
+
+171
+00:14:07,040 --> 00:14:12,880
+of DDR5 pricing. It's certainly not something you'd be upgrading or sidegrading to from
+
+172
+00:14:12,880 --> 00:14:17,760
+an existing AM5 processor. So it really is only an option for those of you upgrading
+
+173
+00:14:17,760 --> 00:14:23,760
+to the AM5 platform. So perhaps by the time DDR5 pricing finally recovers, AMD will
+
+174
+00:14:23,760 --> 00:14:29,680
+be pushing out all the 7500X 3D stock at a heavy discount, much like what they've been
+
+175
+00:14:29,680 --> 00:14:33,199
+doing with the 7500F. We can only hope, right?
+
+176
+00:14:33,199 --> 00:14:35,600
+And there's also the 7600X 3D.
+
+177
+00:14:35,600 --> 00:14:37,839
+I know some of you will be asking why I haven't reviewed that.
+
+178
+00:14:37,839 --> 00:14:42,240
+Are we going to review it? Well, we will review it, but the reason why we haven't reviewed
+
+179
+00:14:42,240 --> 00:14:45,600
+it is because you can't actually purchase it in Australia.
+
+180
+00:14:45,600 --> 00:14:48,720
+So, for now, you're just going to have to check pricing and availability of all of these
+
+181
+00:14:48,720 --> 00:14:52,959
+models in your region to decide which one is best for you.
+
+182
+00:14:52,959 --> 00:14:58,560
+But, as I said, I have managed to purchase a 7600X 3D now, and I'll get a review out
+
+183
+00:14:58,560 --> 00:15:03,360
+as soon as I can. But for now, that is going to do it for this video.
+
+184
+00:15:03,360 --> 00:15:05,120
+If you liked it, you know what to do.
+
+185
+00:15:05,120 --> 00:15:10,000
+Subscribe for more content because I said I have purchased a 7600X 3D now successfully
+
+186
+00:15:10,000 --> 00:15:13,519
+overseas. It is coming my way and I'll be able to test that out.
+
+187
+00:15:13,519 --> 00:15:16,720
+But it'll just be a slightly faster version of this CPU.
+
+188
+00:15:16,720 --> 00:15:20,959
+And that information will be useful for those of you that can actually get a 7600X 3D.
+
+189
+00:15:20,959 --> 00:15:25,279
+But again, a lot of you have been requesting it, so I've done my best to get one.
+
+190
+00:15:25,279 --> 00:15:27,279
+Uh, we also have the join button on Patreon.
+
+191
+00:15:27,279 --> 00:15:30,480
+If you want to become a Harbor Unboxed member, you can sign up to either one of those
+
+192
+00:15:30,480 --> 00:15:34,880
+things. It'll give you access to our exclusive Discord server, monthly live streams,
+
+193
+00:15:34,880 --> 00:15:36,800
+Q&A stuff, and behind the scenes content.
+
+194
+00:15:36,800 --> 00:15:40,320
+So, check that out if you're interested, but if not, that's perfectly fine.
+
+195
+00:15:40,320 --> 00:15:42,399
+And I would like to thank you for watching this video.
+
+196
+00:15:42,399 --> 00:15:45,820
+I'm your host, Steve. See you again next time.
+

@@ -1,0 +1,652 @@
+1
+00:00:00,360 --> 00:00:01,860
+[Music]
+
+2
+00:00:05,520 --> 00:00:11,440
+Last week, I took an updated look at performance between the Ryzen 5 9600X and 7600X
+
+3
+00:00:11,440 --> 00:00:16,400
+to see if Zen 5 had improved over the past year relative to Zen 4 for gaming.
+
+4
+00:00:16,400 --> 00:00:19,359
+And the answer, unfortunately, was predictably no.
+
+5
+00:00:19,359 --> 00:00:24,560
+The 9600X was 3 to 6% faster on average depending on the quality settings used.
+
+6
+00:00:24,560 --> 00:00:27,840
+So, very similar to what we'd found originally.
+
+7
+00:00:27,840 --> 00:00:31,660
+In that video, I included the Ryzen 7 9800X3D
+
+8
+00:00:31,760 --> 00:00:36,559
+purely as an indicator for whether or not the results were GPU limited.
+
+9
+00:00:36,559 --> 00:00:42,399
+But this did prompt many of you to request a comparison between the 7800 X3D and 9800
+
+10
+00:00:42,399 --> 00:00:47,680
+X3D. Not just for a look at how the Zen 4 and Zen 5 architectures compare when using
+
+11
+00:00:47,680 --> 00:00:53,920
+3D Vcash, but more because there appears to still be a good supply of 7800 X3Ds on the
+
+12
+00:00:53,920 --> 00:00:59,359
+market. And they are quite a bit cheaper than the 9800 X3D in most regions.
+
+13
+00:00:59,359 --> 00:01:03,680
+And therefore, many of you want to know if it's worth spending more on the Zen 5 version
+
+14
+00:01:03,680 --> 00:01:06,799
+or save some money with the older Zen 4 model.
+
+15
+00:01:06,799 --> 00:01:08,560
+Well, today we're going to find out.
+
+16
+00:01:08,560 --> 00:01:13,360
+But before we do that, today's video is brought to you by Arctic and their return to
+
+17
+00:01:13,360 --> 00:01:19,920
+the case market with the Extender VG EATX midtower case featuring vertical GPU support.
+
+18
+00:01:19,920 --> 00:01:24,320
+Designed to deliver maximum performance while still offering a visually impressive design,
+
+19
+00:01:24,320 --> 00:01:28,000
+the Extender VG is perfect for high-end builds that you want to show off.
+
+20
+00:01:28,000 --> 00:01:32,880
+The panoramic glass panels perfectly showcase your hardware, while the pre-installed
+
+21
+00:01:32,880 --> 00:01:38,640
+high-performance P12 and P14 Pro ARGB fans make sure it all stays cool.
+
+22
+00:01:38,640 --> 00:01:45,520
+Inside, you can fit a pair of 420 mm radiators and graphics cards as long as 360 mm
+
+23
+00:01:45,520 --> 00:01:48,560
+in either a vertical or horizontal configuration.
+
+24
+00:01:48,560 --> 00:01:53,439
+The Extender VG is available in white, black, and even a mirror black finish.
+
+25
+00:01:53,439 --> 00:01:57,740
+So, for more information, please check the link in the video description.
+
+26
+00:01:57,920 --> 00:02:04,240
+Okay, so roughly this time last year, I did compare the 9800 X3D and 7800 X3D and found
+
+27
+00:02:04,240 --> 00:02:11,440
+that the newer Zen 5 model was an average just 8% faster across 45 games at 1080p
+
+28
+00:02:11,440 --> 00:02:14,220
+using an RTX 4090.
+
+29
+00:02:14,239 --> 00:02:18,560
+So, for the most part, there really wasn't much in it, though we did see some much larger
+
+30
+00:02:18,560 --> 00:02:23,599
+gains in a few select titles such as Starfield, Hogwarts Legacy, and The Last of Us
+
+31
+00:02:23,599 --> 00:02:25,660
+Part One, for example.
+
+32
+00:02:25,680 --> 00:02:29,920
+So, based on that previous and very in-depth testing, it's fair to say that for the
+
+33
+00:02:29,920 --> 00:02:33,519
+most part, the 9800 X3D really isn't that much faster.
+
+34
+00:02:33,519 --> 00:02:38,959
+But just to be sure, I've added the 7800 X3D to our most up-to-date data, covering 12
+
+35
+00:02:38,959 --> 00:02:43,680
+games. So, let's quickly go over the numbers and then evaluate the current pricing in
+
+36
+00:02:43,680 --> 00:02:49,340
+a number of regions. Of course, for this updated testing, we're using the RTX5090
+
+37
+00:02:49,360 --> 00:02:56,239
+along with the latest BIOS for our X870 motherboard and DDR56000 CL30 memory.
+
+38
+00:02:56,239 --> 00:02:59,180
+Okay, let's get into it.
+
+39
+00:02:59,200 --> 00:03:04,239
+Starting with Marvel Rivals, we see almost no difference between these two X3D chips.
+
+40
+00:03:04,239 --> 00:03:07,680
+Just a 1% uplift for the 9800 X3D.
+
+41
+00:03:07,680 --> 00:03:11,519
+And this margin was seen using both the medium and ultra presets.
+
+42
+00:03:11,519 --> 00:03:13,599
+So, nothing to really see here.
+
+43
+00:03:13,599 --> 00:03:18,560
+Oddly, we actually saw a bigger performance difference between the nonX3D 6 core parts.
+
+44
+00:03:18,560 --> 00:03:20,640
+So, that's a little bit unexpected.
+
+45
+00:03:20,640 --> 00:03:25,280
+The 9800 X3D was only slightly faster in Rainbow Six Siege X, boosting performance by
+
+46
+00:03:25,280 --> 00:03:30,560
+just 5%. And this margin was seen using both the medium and Ultra Plus presets.
+
+47
+00:03:30,560 --> 00:03:35,200
+This is another example where the margin between Zen 4 and Zen 5 was actually larger
+
+48
+00:03:35,200 --> 00:03:38,620
+using the non 3D Vcash models.
+
+49
+00:03:38,799 --> 00:03:43,440
+Assassin's Creed Shadows is more of a typical single player title like Blackmth Wukong
+
+50
+00:03:43,440 --> 00:03:48,799
+for example. And by that I mean it's not terribly CPU demanding and is instead much
+
+51
+00:03:48,799 --> 00:03:53,440
+more GPUheavy. So as a result we see very little difference between the Zen 4 and Zen
+
+52
+00:03:53,440 --> 00:03:56,299
+5 processors in this example.
+
+53
+00:03:56,799 --> 00:04:01,920
+Testing with Horizon Zero Dawn Remastered saw the 9800 X3D delivering around 10% more
+
+54
+00:04:01,920 --> 00:04:04,480
+performance than the 7800 X3D.
+
+55
+00:04:04,480 --> 00:04:07,680
+So this is more what we typically expect to see.
+
+56
+00:04:07,680 --> 00:04:12,640
+We're looking at just a 7% increase in Cyberpunk 2077 using the medium preset and then
+
+57
+00:04:12,640 --> 00:04:16,560
+just a 2% increase with the ray tracing ultra preset.
+
+58
+00:04:16,560 --> 00:04:21,519
+So although ray tracing does increase the CPU load, if the CPU is fast enough, you'll
+
+59
+00:04:21,519 --> 00:04:23,840
+reach the limits of the GPU first.
+
+60
+00:04:23,840 --> 00:04:29,759
+And that's exactly what's happened here as the RTX 5090 caps out at just 130 fps at
+
+61
+00:04:29,759 --> 00:04:31,259
+1080p.
+
+62
+00:04:31,520 --> 00:04:37,280
+Space Marine 2 is a very CPU demanding title, but even so, the 9800 X3D was just 9%
+
+63
+00:04:37,280 --> 00:04:43,680
+faster than the 7800 X3D when using the medium preset and then 7% faster using ultra.
+
+64
+00:04:43,680 --> 00:04:46,800
+So, not exactly amazing gains there.
+
+65
+00:04:46,800 --> 00:04:51,680
+Previously, we saw that The Last of Us Part 1 provided the 9800X 3D with its biggest
+
+66
+00:04:51,680 --> 00:04:54,400
+win, and this was seen about a year ago.
+
+67
+00:04:54,400 --> 00:04:58,560
+The margins in The Last of Us Part 2 remastered, though, aren't quite as impressive,
+
+68
+00:04:58,560 --> 00:05:03,100
+though. The 9800 X3D is still around 10% faster.
+
+69
+00:05:03,120 --> 00:05:08,000
+The 9800 X3D was 7% faster in Spider-Man 2 using the medium settings.
+
+70
+00:05:08,000 --> 00:05:13,039
+However, it was 11% faster when using the maximum in-game settings as this actually
+
+71
+00:05:13,039 --> 00:05:17,360
+increases the workload for not just the GPU, but also the CPU.
+
+72
+00:05:17,360 --> 00:05:22,620
+And it's here that the 9800 X3D pulls out its biggest win in this title.
+
+73
+00:05:22,639 --> 00:05:28,080
+We're only looking at up to a 3% performance boost from the 9800 X3D in Mafia: The Old
+
+74
+00:05:28,080 --> 00:05:33,759
+Country, though the game does quickly become GPU limited using the epic quality settings.
+
+75
+00:05:33,759 --> 00:05:40,800
+Now, the 9800 X3D was 13% faster than the 7800 X3D and ACC when using the medium settings.
+
+76
+00:05:40,800 --> 00:05:44,960
+And again, we find that the CPU workload increases with the higher preset.
+
+77
+00:05:44,960 --> 00:05:49,120
+And this is seen when switching to Epic, which extended the lead for the Zen 5 part,
+
+78
+00:05:49,120 --> 00:05:54,479
+now out to an 18% margin. So, that's the biggest margin we've seen so far, and not that
+
+79
+00:05:54,479 --> 00:05:58,960
+dissimilar to the 20% highs seen in the previous 45 game benchmark.
+
+80
+00:05:58,960 --> 00:06:05,759
+And speaking of 20% gains, the 9800 X3D is blazing fast in BouldersGate 3, delivering
+
+81
+00:06:05,759 --> 00:06:11,600
+exactly 20% more performance than the 7800 X3D when using the medium preset and then
+
+82
+00:06:11,600 --> 00:06:18,539
+23% when using ultra. So, a commanding lead here for the Zen 5 part.
+
+83
+00:06:18,560 --> 00:06:20,160
+Finally, we have Counterstrike 2.
+
+84
+00:06:20,160 --> 00:06:25,759
+And here the 9800 X3 was 10% faster using the medium preset and then just 5% faster
+
+85
+00:06:25,759 --> 00:06:30,880
+with very high. So a decent performance uplift especially when using the medium preset
+
+86
+00:06:30,880 --> 00:06:34,699
+which in this example does reduce the GPU bottleneck.
+
+87
+00:06:34,880 --> 00:06:41,520
+Okay, so previously across 45 games I found that the 9800 X3D was on average 8% faster.
+
+88
+00:06:41,520 --> 00:06:47,759
+And in this updated 12 game sample, you won't believe it, but the 9800 X3D is 8% faster
+
+89
+00:06:47,759 --> 00:06:51,120
+than the 7800 X3D when using the medium settings.
+
+90
+00:06:51,120 --> 00:06:54,880
+And wait for it, 8% faster when using the ultra settings.
+
+91
+00:06:54,880 --> 00:06:58,880
+So yeah, on average looks to be 8% faster.
+
+92
+00:06:58,880 --> 00:07:02,479
+Now, just quickly, when it comes to shader compilation performance, we saw next to no
+
+93
+00:07:02,479 --> 00:07:07,599
+difference between the 9600X and 7600X for the Marvel Rivals test.
+
+94
+00:07:07,599 --> 00:07:13,039
+But despite that, the 9800 X3D was 5% faster than the 7800 X3D.
+
+95
+00:07:13,039 --> 00:07:16,479
+Certainly not a massive margin, but look, it is a margin.
+
+96
+00:07:16,479 --> 00:07:22,560
+Likewise, the 9600X was just 3% faster than the 7600X when it came to shader compilation
+
+97
+00:07:22,560 --> 00:07:28,560
+performance in The Last of Us Part One, whereas the 9800 X3D was 14% faster than the
+
+98
+00:07:28,560 --> 00:07:32,880
+7800X 3D. So quite a significant improvement there.
+
+99
+00:07:32,880 --> 00:07:38,639
+Despite that though, we only saw a very mild 4% improvement for the 9800 X3D in Stalker
+
+100
+00:07:38,639 --> 00:07:40,860
+2: Heart of Chernobyl.
+
+101
+00:07:41,039 --> 00:07:47,039
+So, as was the case a year ago, the 9800 X3D still looks to be just 8% faster than the
+
+102
+00:07:47,039 --> 00:07:52,240
+7800 X3D, which in my opinion is an unimpressive generational gain.
+
+103
+00:07:52,240 --> 00:07:56,080
+And it makes the 9800 X3D a bit boring in that sense.
+
+104
+00:07:56,080 --> 00:08:00,000
+But also, the 9800 X3D has been anything but boring.
+
+105
+00:08:00,000 --> 00:08:02,000
+There's loads of hype for this part.
+
+106
+00:08:02,000 --> 00:08:05,520
+And I think that's just because it is the world's fastest gaming CPU.
+
+107
+00:08:05,520 --> 00:08:08,720
+So I guess any gains there are noteworthy.
+
+108
+00:08:08,720 --> 00:08:11,360
+Also, AMD played the game quite well here.
+
+109
+00:08:11,360 --> 00:08:17,199
+So a rare strategic move from the red team that didn't end in a dumpster fire type situation.
+
+110
+00:08:17,199 --> 00:08:21,840
+And the strategy was to help the 9800 X3D right out of the gate.
+
+111
+00:08:21,840 --> 00:08:28,080
+AMD preemptively cut supply of the 7800 X3D, making it appear as though that part had
+
+112
+00:08:28,080 --> 00:08:33,440
+been discontinued leading up to the release of the 9800 X3D and therefore nullifying
+
+113
+00:08:33,440 --> 00:08:37,599
+the price advantage of the previous generation part, given that you could no longer
+
+114
+00:08:37,599 --> 00:08:40,640
+get it, so price is null and void.
+
+115
+00:08:40,640 --> 00:08:45,839
+Now, what happened here was just months before the 9800 X3D was set to arrive and reviews
+
+116
+00:08:45,839 --> 00:08:52,000
+would appear online, the 7800 X3D was retailing for as low as $340 US.
+
+117
+00:08:52,000 --> 00:08:54,080
+That's an insane bargain at that price.
+
+118
+00:08:54,080 --> 00:08:56,779
+And this was available in mid2024.
+
+119
+00:08:57,200 --> 00:09:02,620
+And this was a really big problem for AMD as they wanted to ask $480
+
+120
+00:09:02,640 --> 00:09:10,720
+US for the 9800X 3D. That's a 41% premium for a part that's not even 10% faster on average.
+
+121
+00:09:10,720 --> 00:09:14,320
+So, that was not going to go down well, and AMD knew it.
+
+122
+00:09:14,320 --> 00:09:21,120
+Just months prior, the 9600X and 9700 X bombed hard as they cost considerably more than
+
+123
+00:09:21,120 --> 00:09:27,279
+the existing Zen 4 parts while offering very little in the way of additional performance.
+
+124
+00:09:27,279 --> 00:09:34,399
+Now wise to this problem, AMD artificially dried up the 7800 X3D supply, causing pricing
+
+125
+00:09:34,399 --> 00:09:41,600
+for remaining stock to skyrocket in early August from the lows of $340 US to at least
+
+126
+00:09:41,600 --> 00:09:47,040
+$450 US by the time the 9800 X3D arrived in November.
+
+127
+00:09:47,040 --> 00:09:52,560
+It wasn't until April the following year that the 7800 X3D started to drop in price
+
+128
+00:09:52,560 --> 00:09:56,560
+before hitting the recent low of $340 US last month.
+
+129
+00:09:56,560 --> 00:10:00,640
+though it is back up at $360 US right now.
+
+130
+00:10:00,640 --> 00:10:06,399
+Still, $360 US is a very good price for the 7800 X3D, especially when you're typically
+
+131
+00:10:06,399 --> 00:10:13,360
+looking at having to spend around $480 US, a 33% premium for the 9800 X3D.
+
+132
+00:10:13,360 --> 00:10:19,600
+So, with the 7800 X3D in seemingly strong supply right now at near record low prices,
+
+133
+00:10:19,600 --> 00:10:24,800
+I get why so many of you are asking me right now if it's worth buying in favor of the
+
+134
+00:10:24,800 --> 00:10:29,600
+9800 X3D. And the answer is quite simply yes.
+
+135
+00:10:29,600 --> 00:10:32,800
+Like, do that. Get it while you can.
+
+136
+00:10:32,800 --> 00:10:38,720
+We're very likely looking at a 5800 X3D type situation, meaning availability won't last
+
+137
+00:10:38,720 --> 00:10:41,839
+forever. So, don't risk missing out.
+
+138
+00:10:41,839 --> 00:10:46,160
+I'm sure at some point though in the future the 9800 X3D will see similar discounts.
+
+139
+00:10:46,160 --> 00:10:51,200
+So, it's not quite the same situation and it won't be as dire as AM4 because there will
+
+140
+00:10:51,200 --> 00:10:53,839
+be more processors released on AM5.
+
+141
+00:10:53,839 --> 00:10:57,760
+But if you're desperately in need of a better gaming performance right now from your
+
+142
+00:10:57,760 --> 00:11:04,880
+CPU, then really nothing holds a candle to the value of the 7800 X3D at these lower
+
+143
+00:11:04,880 --> 00:11:10,240
+340 US, $360 US price points across most regions right now.
+
+144
+00:11:10,240 --> 00:11:14,079
+Now, the 9800 X3D costs at least 30% more.
+
+145
+00:11:14,079 --> 00:11:19,200
+The only outlier from the large regions that I checked out was the UK, where the 9800
+
+146
+00:11:19,200 --> 00:11:25,120
+X3D costs about 20% more. But even then, I still feel like the 7800 X3D is the better
+
+147
+00:11:25,120 --> 00:11:31,200
+value choice because while the 9800 X3D can deliver up to 20% better gaming performance,
+
+148
+00:11:31,200 --> 00:11:33,680
+you're typically looking at less than 10%.
+
+149
+00:11:33,680 --> 00:11:38,320
+So, paying such a large price premium for the newer Zen 5 part, it doesn't really make
+
+150
+00:11:38,320 --> 00:11:44,959
+sense right now. So then the best value high-end AM5 CPU available right now is the
+
+151
+00:11:44,959 --> 00:11:51,040
+7800 X3D. And I'm sure if it was available for these low prices when the 9800 X3D was
+
+152
+00:11:51,040 --> 00:11:56,160
+first launched, reviews and public perception would have been far less positive towards
+
+153
+00:11:56,160 --> 00:12:00,079
+the Zen 5 part. And that is going to do it for this video.
+
+154
+00:12:00,079 --> 00:12:01,920
+If you enjoyed it, do the thing.
+
+155
+00:12:01,920 --> 00:12:05,360
+Subscribe for more content. And we also have the join button or Patreon if you want
+
+156
+00:12:05,360 --> 00:12:06,800
+to become a Harbor Box member.
+
+157
+00:12:06,800 --> 00:12:10,639
+It will give you access to our exclusive Discord server, monthly live streams, Q&A stuff,
+
+158
+00:12:10,639 --> 00:12:12,160
+and behind the scenes content.
+
+159
+00:12:12,160 --> 00:12:15,360
+So, check that out if you're interested, but if not, that's perfectly fine.
+
+160
+00:12:15,360 --> 00:12:17,200
+And I would like to thank you for watching this video.
+
+161
+00:12:17,200 --> 00:12:20,540
+I'm your host, Steve. See you again next time.
+
+162
+00:12:21,580 --> 00:12:23,080
+[Music]
+
+163
+00:12:33,550 --> 00:12:35,050
+[Music]
+

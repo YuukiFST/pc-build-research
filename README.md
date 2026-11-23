@@ -35,20 +35,24 @@ Check: with no frame cap, GPU usage below about 90% means the CPU is the limit (
 | GPU-bound | Base | Ryzen 5 7600 + RX 9070 GRE | 13,536.31 | 125.2 FPS 1080p / 92.0 1440p* | Start here |
 | GPU-bound | Cheapest step up | Ryzen 7 5800X3D (AM4) + RX 9070 XT | 13,970.22 | up to +25% / +29%* for R$ 434 | Best FPS per R$; no CPU upgrade path |
 | GPU-bound | Step up with a future | Ryzen 5 7600 + RX 9070 XT | 15,036.31 | up to +25% / +29%* for R$ 1,500 | Recommended on AM5 |
-| CPU-bound | Base | Ryzen 5 7600 + RX 9060 XT 16GB | 12,736.31 | reference | Start here |
-| CPU-bound | First X3D | Ryzen 7 7800X3D + RX 9060 XT 16GB | 13,866.21 | up to +13% FPS, +16% 1% lows** for R$ 1,130 | Lowest CPU power of the two (58 W vs 80 W) |
-| CPU-bound | Top | Ryzen 7 9800X3D + RX 9060 XT 16GB | 14,336.21 | up to +22% FPS, +24% 1% lows** for R$ 1,600 | **Recommended**: the last R$ 470 buys 8% over the 7800X3D |
+| Esports | Base, up to 240 Hz (inference) | Ryzen 5 7600 + RX 9070 GRE (the 1080p build) | 13,536.31 | reference | Start here |
+| Esports | Step up | **Ryzen 7 7800X3D + RX 9070 GRE** | 14,666.21 | up to +13% FPS, +16% 1% lows** for R$ 1,130 | **Recommended**: X3D, 58 W, slow RAM costs it only about 4% (videos 163, 165, 168) |
+| Esports | Top, 360 Hz and up | Ryzen 7 9800X3D + RX 9070 GRE | 15,136.21 | +5% Siege, +5-10% CS2 over the 7800X3D (RTX 5090, video 165) for R$ 470 | Only to chase the last frames |
 | Mixed | Balanced | Ryzen 7 7800X3D + RX 9070 XT | 16,166.21 | both | For both kinds of game |
 | Mixed | Maximum | Ryzen 7 9800X3D + RX 9070 XT | 16,636.21 | both | Only R$ 470 over the 7800X3D |
 
 \* Measured on a 9800X3D (sheet 03), so slower CPUs gain less where they limit.
 
-\** Against a Ryzen 5 7600X on an RTX 5090 at 1080p (sheet 14): the ceiling, not the result on a 9060 XT.
-The size varies by test: 9800X3D over 7800X3D +8-10% (video 02) or +15% (video 158); Siege 7800X3D +18% over the 5800X3D (video 160).
+\** Against a Ryzen 5 7600X on an RTX 5090 at 1080p (sheet 14): the ceiling, not the result on an RX 9070 GRE.
+The size varies by test: 9800X3D over 7800X3D +8% (video 165), +8-10% (video 02) or +15% (video 158); Siege 7800X3D +18% over the 5800X3D (video 160).
 CS2 (varies a lot between runs) at highest settings: 7800X3D +5% (1% lows +13%), 9800X3D +9% (+18%); at competitive settings the 9800X3D leads a 7700X by 24% (video 66, RTX 4090).
 On an RX 9070 in four games the 9800X3D leads a 7600X by 8% at 1080p and 3% at 1440p ultra (sheet 14, low-weight source).
 
 **Not worth it:** an X3D for GPU-bound play (R$ 1,130-1,600 for single-digit gains), an RX 9070 XT only for Valorant or Fortnite Performance mode (inference), the 7700X3D (dearer and slower than the 7800X3D) and the 9850X3D (R$ 1,350 over the 9800X3D for 1%) (sheets 13, 14).
+
+**Esports parts (same GPU as the 1080p build):** change the CPU, not the GPU.
+RAM stays a cheap 32GB (2x16) kit: DDR5-6000 CL38 while it is the cheaper one (R$ 4,239.99, sheet 13), else 5200 CL40.
+6000 CL30 gives an X3D about 4% over 5200 CL40 (videos 145, 168) for over R$ 1,200; on a Ryzen 5 7600 it gives up to 12-17% when CPU-bound, but the 7800X3D step costs less and gains 1% lows too (videos 145, 163, 167, 168).
 
 ### Totals by CPU and GPU (R$)
 
