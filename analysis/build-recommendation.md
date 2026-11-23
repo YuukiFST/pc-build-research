@@ -1,10 +1,11 @@
 # Build recommendations by resolution
 
-Updated 2026-11-23, based on videos 01 to 186 and sheets 01-14 (`sheets/`).
+Updated 2026-11-23, based on videos 01 to 190 and sheets 01-15 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
-> R$ prices are the PIX prices on meupc.net on 2026-11-19 (sheet 02), a one-day snapshot of the Brazilian market; the RX 9060 XT 16GB is the TerabyteShop promotion price the same day (sheet 04).
+> Build totals by budget use meupc.net on 2026-11-23 (sheet 15); see "Builds by budget" and the README matrix.
+> Other R$ prices are the PIX prices on meupc.net on 2026-11-19 (sheet 02), a one-day snapshot of the Brazilian market; the RX 9060 XT 16GB is the TerabyteShop promotion price the same day (sheet 04).
 > Hardware prices change over time and by region, so check current local prices before buying.
 
 ## Builds by resolution
@@ -24,6 +25,18 @@ GPU board power measured by GN: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W 
 Pick for a hot room: **Pichau Cluster 750W** (R$ 445.99, sheet 02; hotspot 69-75°C at 100-110% in TecLab's lab, clean OPP, native 12VHPWR; video 97); value alternatives Cooler Master MWE Gold 750 V3 (R$ 369.99 on sale, 5-year warranty; 65.5 mV ripple on Cybenetics, sheets 05, 06), Gamemax GX700 (R$ 379.99) and Rise Mode Zeus 650 (R$ 354.90) (videos 106, 112; sheet 02). Wattage still sized by inference; unit quality now from TecLab bench tests (videos 93-144).
 
 The rest of this file is the evidence behind the shared parts and the 1440p choice the user needs.
+
+## Builds by budget
+
+The matrix (R$ 5,000 to 20,000 by use) and its parts are in the README; prices in sheet 15. The decisions behind it:
+
+- **Base CPU on AM5:** the 7600X at R$ 1,049.99, R$ 110 under the 7600 (sheet 15) and 2-3% faster over 12 games (video 187). Its higher heat in a 40°C room is not measured here; the Phantom Spirit stays.
+- **Up to R$ 10,000:** Ryzen 5 5600 + GRE + 16GB DDR4 (R$ 9,868.83) over 5600 + RX 9060 XT 16GB + 32GB (R$ 9,621.99, 512GB SSD): the GPU sets the frame rate at 1440p (video 79) and 16GB holds in 12 of 13 games (video 74). Radeon suits the slow CPU (videos 01, 79, 83).
+  **Other side:** video 79 says a 5600 can disappoint even with an RX 9070, and the creator of video 74 prefers 32GB at normal prices; video 160 rejects AM4 for new builds.
+- **5500X3D (R$ 1,476.00):** +R$ 646 over the 5600, above a 5600X by 14-23% (video 36, see video 69), but it does not fit beside the GRE under R$ 10,000.
+- **Rejected low-cost CPUs:** 8400F, 12400F and 225F (videos 187, 189, 190), 5500 (video 01).
+- **Up to R$ 15,000 the 9070 XT fits** (R$ 14,919.75): +29% FPS at 1440p over the GRE for R$ 1,500 (sheet 03). The GRE stays the 1080p and esports pick.
+- **Above R$ 15,000:** only an X3D for CPU-bound 1440p has support. An RTX 5070 Ti costs R$ 3,000 more than a 9070 XT (48%) for about 4-5% (video 80, sheet 03).
 
 ## User build (1080p, 1440p at most, 40°C ambient)
 
@@ -291,12 +304,18 @@ The README "Upgrade paths" tables hold the builds; this is the evidence.
   An X3D step from the 7600 later needs a non-ASRock board for a 9000X3D chip (video 78) and only the CPU price for a 7800X3D: buy the base now and upgrade if Fortnite needs it (inference).
 - **X3D Turbo on Gigabyte AM5 boards:** Siege +10%, Rivals +6% on an RTX 5090, not guaranteed stable (video 178).
 - **Yardstick for the Ryzen 5 7600: Siege and Fortnite (user's choice).** The 7600 plays like the 7600X: "functionally tied" in every game, identical in Siege (video 34, RTX 3090 Ti). So 7600X results stand in for it.
+  Video 187 tests the 7600 directly on an RTX 5090: 2-3% behind the 7600X over 12 games, 2% ahead of the 7500F, and the three tightly grouped in Siege. That refines video 34's tie without changing the index.
   Space Marine 2 is not used: the user doubts it is a CPU benchmark. The data here is mixed: the 9800X3D leads by 33-41% on an RTX 5090, 5080 and RX 9070, but a 9060 XT at 1440p ties (video 171). It is no esports title either way.
 
   | Siege, 1080p medium, RTX 5090, 7600X = 100 | Index | FPS if 7600X = 446 | Source |
   |---|---|---|---|
   | Ryzen 5 7600 / 7600X | 100 | 446 | video 171, 34 |
-  | Ryzen 5 9600X, 7500X3D | 117 | about 522 | videos 44, 163 |
+  | Ryzen 5 9600X, 7500X3D | 117 | about 522 | videos 44, 163, 187 |
+  | Ryzen 5 9500F | 110 | about 491 (469 spoken) | video 188 |
+  | Ryzen 5 7500F | 95-100 | about 423-446 (398 at ultra+ in video 189) | tight group (video 187); -5% derived from video 188; sources differ |
+  | Ryzen 5 7400F | 90-95 | about 400-423 | 7500F -5 to -6% (video 187) |
+  | Core Ultra 5 225F | about 75-79 | over 300 spoken | 7500F / 1.27 (video 190) |
+  | Core i5-12400F | about 70-74 | 301 spoken | 7500F / 1.35 (video 189) |
   | Ryzen 7 7700X3D | 113-117 | 504-522 | -8% vs 7800X3D, but also "7500X3D level" (video 186); the two routes differ |
   | Ryzen 5 7600X3D | above the 7700X3D, under about 123 | about 520 to 548 | video 186 |
   | Ryzen 7 7800X3D | 123 | about 548 | 9800X3D / 1.05 (videos 171, 165) |
@@ -573,7 +592,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 ## Open items
 
 - [x] Brazilian prices: collected from meupc.net on 2026-11-19 (sheet 02); re-check before buying, since they change daily.
-- [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Thermalright Peerless Assassin 140 Black (not found, sheet 12), Arc B570 (not searched); check KaBuM!, Pichau, Terabyte or AliExpress directly.
+- [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Thermalright Peerless Assassin 140 Black (not found, sheet 12), i5-12400F, 7400F, 9500F (no page read in sheet 15); check KaBuM!, Pichau, Terabyte or AliExpress directly.
 - [x] Compare total AM5 cost with AM4 in Brazil: AM4 is R$ 495 cheaper than the AM5 pick with DDR5-5200 on 2026-11-19 (sheet 02); see "AM4 vs AM5 in Brazil". B550 VRM data is from 2020 (videos 25, 26).
 - [x] Memory speed on non-X3D Zen 4: videos 145-149 (0.4-12% from DDR5-5200 to 6000 CL30, by how CPU-bound the test is).
 - [ ] Memory: DDR5-5200 CL40 vs DDR5-6000 CL36 spoken on a Ryzen 5 7600/7500F with a mid-range GPU at 1080p/1440p; and whether the Corsair 5200 CL40 kit runs 6000 by hand.
@@ -614,5 +633,8 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Valorant and Overwatch: FPS and 1% lows on Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D at 1080p competitive settings, with a 9060 XT or 9070 class GPU (a web search on 2026-11-23 found no reliable source).
 - [ ] CS2 at low settings and Fortnite Performance mode: 7600 vs 7800X3D on an RX 9070 GRE, RX 9070 or other Radeon at 1080p, to show whether it limits an X3D.
 - [ ] DDR5-6000 CL38 vs 5200 CL40 on a Ryzen 5 7600 and a 7800X3D, 1080p esports, FPS and 1% lows.
-- [ ] Refresh GPU, AM4 board and DDR4 prices (2026-11-19) on meupc.net, and read PC Build Wizard's GPU, CPU, board and PSU lists, once the browser connection works (sheet 13).
+- [x] Refresh GPU, AM4 board and DDR4 prices on meupc.net: sheet 15 (2026-11-23).
+- [ ] Ryzen 5 5600 with 16GB (2x8) DDR4-3200 vs 32GB, on a GRE or RX 9070, 1080p and 1440p FPS and 1% lows; and a 5600 in Fortnite end game.
+- [ ] Ryzen 5 7600X temperature and power at high ambient against the 7600.
+- [ ] Read PC Build Wizard's GPU, CPU, board and PSU lists, once the browser connection works (sheet 13).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

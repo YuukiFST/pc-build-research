@@ -186,3 +186,7 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 184 | Ryzen 5 9600X launch review | Hardware Unboxed | 2024-08-08 | [note](184-hub-9600x-review.md) |
 | 185 | Ryzen 7 9700X launch review | Hardware Unboxed | 2024-08-07 | [note](185-hub-9700x-review.md) |
 | 186 | Ryzen 7 7700X3D review | Hardware Unboxed | 2026-07-16 | [note](186-hub-7700x3d-review.md) |
+| 187 | Ryzen 5 roundup: 8400F, 7400F, 7500F, 7600, 7600X and 9600X | Hardware Unboxed | 2025-10-04 | [note](187-hub-ryzen-5-roundup.md) |
+| 188 | Ryzen 5 9500F review | Hardware Unboxed | 2025-11-08 | [note](188-hub-9500f.md) |
+| 189 | Ryzen 5 7500F vs Core i5-12400F | Hardware Unboxed | 2025-11-11 | [note](189-hub-7500f-vs-12400f.md) |
+| 190 | Core Ultra 5 225F gaming benchmarks | Hardware Unboxed | 2025-12-13 | [note](190-hub-225f.md) |

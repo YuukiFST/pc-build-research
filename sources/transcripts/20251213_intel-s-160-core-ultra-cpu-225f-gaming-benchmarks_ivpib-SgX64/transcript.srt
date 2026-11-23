@@ -1,0 +1,848 @@
+1
+00:00:05,440 --> 00:00:09,679
+Today we're doing a thing that almost no one's asked for, which might seem a bit odd,
+
+2
+00:00:09,679 --> 00:00:14,400
+and I guess it is, but I bought one of these because curiosity finally got the better
+
+3
+00:00:14,400 --> 00:00:20,560
+of me. And by one of these, I mean Intel's Core Ultra 5225 processor, and I went with
+
+4
+00:00:20,560 --> 00:00:24,800
+the F model because, well, that seemed appropriate for this content.
+
+5
+00:00:24,800 --> 00:00:31,039
+Anyway, 12 months ago now, Intel quietly squeaked out a range of locked non-Kore ultra
+
+6
+00:00:31,039 --> 00:00:37,920
+processors and the cheapest of which is the 225F and it currently retails for $160 US.
+
+7
+00:00:37,920 --> 00:00:42,000
+So about $30 cheaper than AMD's Ryzen 5 9600X.
+
+8
+00:00:42,000 --> 00:00:47,440
+But with this one, you're getting 10 cores, 6P cores, and then 4 E cores.
+
+9
+00:00:47,440 --> 00:00:51,660
+So what is the deal with the 225F?
+
+10
+00:00:51,680 --> 00:00:55,520
+But before we get to that, today's sponsor spot is brought to you by Gigabyte and their
+
+11
+00:00:55,520 --> 00:00:58,480
+Orus Radeon RX 9070 XT Elite.
+
+12
+00:00:58,480 --> 00:01:03,280
+One of the most feature- packed 9070 XTs on the market and arguably the best looking
+
+13
+00:01:03,280 --> 00:01:09,360
+thanks to the RGB halo design, a triple ring lighting effect that provides unique visuals.
+
+14
+00:01:09,360 --> 00:01:12,400
+But the Orus Elite isn't just a flashy looking graphics card.
+
+15
+00:01:12,400 --> 00:01:17,360
+It packs a massive vapor chamber cooler that allows it to sustain the highest core clocks
+
+16
+00:01:17,360 --> 00:01:19,759
+of any 970TXT that we've tested.
+
+17
+00:01:19,759 --> 00:01:21,759
+and we've tested pretty much all of them.
+
+18
+00:01:21,759 --> 00:01:25,520
+This resulted in some of the best out of- the- box performance and combine that with
+
+19
+00:01:25,520 --> 00:01:29,680
+the strong feature set which includes dual BIOS support, massive aluminium back plate
+
+20
+00:01:29,680 --> 00:01:35,200
+with pass through area, dual HDMI outputs, ARGB lighting, a GPU support that includes
+
+21
+00:01:35,200 --> 00:01:39,280
+a wide range of adjustment, and you have a real winner, which is why we recommend checking
+
+22
+00:01:39,280 --> 00:01:45,520
+out Gigabytes Orus Radeon RX 9070 XT Elite via the link in the video description.
+
+23
+00:01:45,520 --> 00:01:50,079
+Okay, so admittedly it's probably not a good sign that we're only bothering to look
+
+24
+00:01:50,079 --> 00:01:54,159
+at the 225F now, almost a year after it was first introduced.
+
+25
+00:01:54,159 --> 00:01:56,000
+But there is a reason for that.
+
+26
+00:01:56,000 --> 00:01:58,079
+Well, two main reasons really.
+
+27
+00:01:58,079 --> 00:02:01,360
+First and foremost, no one's really asked for it.
+
+28
+00:02:01,360 --> 00:02:04,960
+There's been virtually zero interest in this product from our audience.
+
+29
+00:02:04,960 --> 00:02:09,039
+So, a little less demand than what we've seen from the KQ parts.
+
+30
+00:02:09,039 --> 00:02:15,840
+Anyway, when compared to the K SQU parts like the 245K, the 225F still packs 6P cores,
+
+31
+00:02:15,840 --> 00:02:20,480
+though they are clocked 6% lower when comparing boost clocks and then 21% lower for
+
+32
+00:02:20,480 --> 00:02:25,520
+the base clocks. The Ecore count has been reduced from 8 to just four.
+
+33
+00:02:25,520 --> 00:02:29,680
+And because the Core Ultra series dropped hyperthreading, there's just 10 cores and
+
+34
+00:02:29,680 --> 00:02:35,760
+10 threads in total. The Ecore clock frequency has also been reduced by 4% for the boost
+
+35
+00:02:35,760 --> 00:02:38,560
+clocks and then 25% for the base clocks.
+
+36
+00:02:38,560 --> 00:02:44,879
+And these clock speed reductions have reduced the base TDP from 125 watts down to 65
+
+37
+00:02:44,879 --> 00:02:51,599
+watts. While the max turbo TDP has dropped from 159 W down to 121 W.
+
+38
+00:02:51,599 --> 00:02:58,400
+So a 24% reduction there. Finally, the smart cache capacity has been reduced by 17%
+
+39
+00:02:58,400 --> 00:03:02,300
+down from 24 MGB to 20 MGB.
+
+40
+00:03:02,400 --> 00:03:07,739
+Now, when it comes to the price, the 225F has an MSRP of $221
+
+41
+00:03:08,080 --> 00:03:13,840
+US, but back when it was first released, you could expect to pay more like $250 US,
+
+42
+00:03:13,840 --> 00:03:16,879
+which was a truly horrible price for this part.
+
+43
+00:03:16,879 --> 00:03:19,599
+So, it makes sense that none of you were interested in it.
+
+44
+00:03:19,599 --> 00:03:23,680
+Even so, I had planned to buy one and check it out, but I ended up being preoccupied
+
+45
+00:03:23,680 --> 00:03:29,440
+with other content and just never got around to testing out Intel's latest budget offerings.
+
+46
+00:03:29,440 --> 00:03:34,879
+Anyway, just one month after its release, the price was dropped to $230 US.
+
+47
+00:03:34,879 --> 00:03:37,120
+So technically still above MSRP.
+
+48
+00:03:37,120 --> 00:03:41,519
+But then 4 months later in June, it dropped down to $220 US.
+
+49
+00:03:41,519 --> 00:03:47,920
+And then it tanked to $200 US in late July before hitting its current price of $160
+
+50
+00:03:47,920 --> 00:03:51,680
+US in early October, where it's remained since.
+
+51
+00:03:51,680 --> 00:03:56,159
+At this price, it's certainly one of Intel's better budget options, coming in just $20
+
+52
+00:03:56,159 --> 00:04:03,519
+over the 12400F and $20 under the 12600 K with parts like the 14400F priced
+
+53
+00:04:03,519 --> 00:04:11,519
+at $200. From AMD, there is the 7500F at $145, the 7600X $180,
+
+54
+00:04:11,519 --> 00:04:14,780
+and the 9600X at $190.
+
+55
+00:04:15,040 --> 00:04:20,560
+So, I'm keen to see how the 225F stacks up against those parts in our gaming benchmarks.
+
+56
+00:04:20,560 --> 00:04:24,000
+But before that, I'll quickly go over some productivity results.
+
+57
+00:04:24,000 --> 00:04:28,960
+Just to be clear, this isn't a detailed review of the Core Ultra 5 225F.
+
+58
+00:04:28,960 --> 00:04:31,520
+We've already done that for the 245K.
+
+59
+00:04:31,520 --> 00:04:35,360
+I'm more interested in the gaming performance of this budget CPU.
+
+60
+00:04:35,360 --> 00:04:40,320
+So, if anything, consider this a mini review with a heavy focus on gaming.
+
+61
+00:04:40,320 --> 00:04:45,520
+Okay, let's get into it. Starting with the Cinebench single core performance, we see
+
+62
+00:04:45,520 --> 00:04:52,160
+the 225F produced a score of 123 points, placing it roughly on par with the 14600K and
+
+63
+00:04:52,160 --> 00:04:58,080
+7600X, and that made it 10% slower than the 245K, which isn't really a particularly
+
+64
+00:04:58,080 --> 00:05:03,340
+great sign for gaming given that the 245K isn't the best gaming CPU.
+
+65
+00:05:03,600 --> 00:05:08,560
+Then when it comes to multi-core performance, the 225F fizzles out, which is another
+
+66
+00:05:08,560 --> 00:05:13,440
+worrying sign because if anything, the saving grace for the Corlra series has been the
+
+67
+00:05:13,440 --> 00:05:16,560
+value it delivers for productivity tasks.
+
+68
+00:05:16,560 --> 00:05:23,199
+But with the 225F coming in slightly slower than the Ryzen 5 7600X, that is a very worrying
+
+69
+00:05:23,199 --> 00:05:27,440
+sign. And given what we just saw in Cinebench, it comes as little surprise to see that
+
+70
+00:05:27,440 --> 00:05:33,919
+the 225F is only able to match the performance of the 12600K in the 7-zip file manager
+
+71
+00:05:33,919 --> 00:05:39,039
+compression benchmark. And sadly, the decompression performance is even worse, coming
+
+72
+00:05:39,039 --> 00:05:47,100
+in 11% slower than the old 12600 K, making it 20% slower than the Ryzen 5 7600X.
+
+73
+00:05:47,120 --> 00:05:52,160
+and multi-core performance is probably most important for the majority of gamers when
+
+74
+00:05:52,160 --> 00:05:54,560
+it comes to shader compilation.
+
+75
+00:05:54,560 --> 00:05:58,240
+But even here, the 225F is pretty underwhelming.
+
+76
+00:05:58,240 --> 00:06:03,600
+Certainly not bad, but only able to roughly match the performance of the six core Ryzen
+
+77
+00:06:03,600 --> 00:06:05,100
+processors.
+
+78
+00:06:05,600 --> 00:06:09,520
+Okay, so time for the gaming benchmarks and we'll start with Rainbow Six Siege.
+
+79
+00:06:09,520 --> 00:06:13,039
+And damn are these results a little bit tragic.
+
+80
+00:06:13,039 --> 00:06:18,560
+Sure, over 300 FPS on average is mighty impressive performance, but relative to the
+
+81
+00:06:18,560 --> 00:06:21,360
+competition, it is very underwhelming.
+
+82
+00:06:21,360 --> 00:06:26,960
+Firstly, we're talking about just a 6 to8% uplift over the 12400F, and that meant the
+
+83
+00:06:26,960 --> 00:06:34,000
+14600K was 27% faster when using the medium settings and 23% faster with the ultra plus
+
+84
+00:06:34,000 --> 00:06:40,960
+settings. Not only that, but the Ryzen 57500F was 27% faster with the medium settings
+
+85
+00:06:40,960 --> 00:06:45,120
+and then 32% faster when using ultra plus.
+
+86
+00:06:45,120 --> 00:06:51,680
+The results in Marvel Rivals are better, but even so, the 225F is thoroughly unimpressive
+
+87
+00:06:51,680 --> 00:06:57,120
+once again, beating the 12400F by just an 11% margin using the medium settings and then
+
+88
+00:06:57,120 --> 00:07:04,560
+12% with the ultra settings. And that meant the 14600 K was 15% faster, while the 9600X
+
+89
+00:07:04,560 --> 00:07:10,699
+was 20% faster using the medium settings and then 12% faster with the ultra settings.
+
+90
+00:07:10,800 --> 00:07:16,560
+Assassin's Creed Shadows is a heavily GPU limited title when using modern CPUs, and
+
+91
+00:07:16,560 --> 00:07:23,039
+this largely applies even with the 225F, though it did come in slightly behind the 12400F
+
+92
+00:07:23,039 --> 00:07:26,319
+by a few frames, but overall very similar performance.
+
+93
+00:07:26,319 --> 00:07:31,580
+Horizon Zero Dawn Remastered saw the 225F throughput
+
+94
+00:07:31,680 --> 00:07:37,599
+162 FPS using the medium settings and that made it just 9% faster than the 12400F while
+
+95
+00:07:37,599 --> 00:07:41,280
+the older 14600 K was 13% faster.
+
+96
+00:07:41,280 --> 00:07:46,960
+Then we have the Ryzen 5 7500F which was 7% faster with the medium settings and then
+
+97
+00:07:46,960 --> 00:07:50,780
+just 3% faster when using the very high settings.
+
+98
+00:07:50,800 --> 00:07:55,360
+Testing with Cyberpunk 2077 Phantom Liberty, we find very disappointing results from
+
+99
+00:07:55,360 --> 00:08:00,479
+the 225F. Just 7 to 8% better than the 12400F.
+
+100
+00:08:00,479 --> 00:08:07,039
+And this meant the 14600K was 11% faster using the medium settings and a massive 23%
+
+101
+00:08:07,039 --> 00:08:10,720
+faster with the ray tracing ultra preset.
+
+102
+00:08:10,720 --> 00:08:16,160
+The 7500F was also 18% faster with the medium settings and then 15% faster with the
+
+103
+00:08:16,160 --> 00:08:20,479
+ray tracing ultra preset. Next up, we have Counterstrike 2.
+
+104
+00:08:20,479 --> 00:08:26,479
+And with it, another set of disappointing results for the Core Ultra 5 225F as it was
+
+105
+00:08:26,479 --> 00:08:31,840
+only up to 12% faster than the 12400F across this data set.
+
+106
+00:08:31,840 --> 00:08:38,399
+And that made the 14600K 15% faster, while the 7500F was 28% faster with the medium
+
+107
+00:08:38,399 --> 00:08:43,019
+settings and 22% faster when using the very high preset.
+
+108
+00:08:43,120 --> 00:08:47,680
+Space Marine 2 is a very CPU demanding game, which is why we see little to no difference
+
+109
+00:08:47,680 --> 00:08:50,240
+in performance between the medium and ultra settings.
+
+110
+00:08:50,240 --> 00:08:53,279
+That's because the results are entirely CPUbound.
+
+111
+00:08:53,279 --> 00:08:57,040
+The good news is the 225F isn't terrible here.
+
+112
+00:08:57,040 --> 00:09:01,920
+The bad news though, it's not particularly good either, offering just 8 to 10% better
+
+113
+00:09:01,920 --> 00:09:04,160
+performance than the old 12400F.
+
+114
+00:09:04,160 --> 00:09:07,519
+The 7500F was also four to 5% faster.
+
+115
+00:09:07,519 --> 00:09:11,920
+Certainly not a big margin, but it is a previous generation budget part.
+
+116
+00:09:11,920 --> 00:09:17,200
+It's also worth noting how impressive the 14600 K is here, especially with the ultra
+
+117
+00:09:17,200 --> 00:09:21,899
+preset beating the 9600X by an 8% margin.
+
+118
+00:09:21,920 --> 00:09:26,720
+The 225F performed well enough in The Last of Us Part Two Remastered, matching the performance
+
+119
+00:09:26,720 --> 00:09:28,620
+of the 7500F.
+
+120
+00:09:28,720 --> 00:09:35,680
+So although that made it faster than the 12400F, the 14600 K was still up to 13% faster.
+
+121
+00:09:35,680 --> 00:09:41,519
+Though the Core i5 processor was also faster than AMD's entire six core range, at least
+
+122
+00:09:41,519 --> 00:09:43,760
+the models that we've tested here.
+
+123
+00:09:43,760 --> 00:09:45,920
+The Spider-Man 2 results are interesting.
+
+124
+00:09:45,920 --> 00:09:50,240
+Firstly, when using the medium quality preset, the 225F looks great.
+
+125
+00:09:50,240 --> 00:09:57,200
+Maxing out performance at 187 FPS to match the 9600X and 14600 K, making it 10% faster
+
+126
+00:09:57,200 --> 00:10:04,399
+than the 7500F. So then that makes this the first real win over the budget Ryzen 5 processor.
+
+127
+00:10:04,399 --> 00:10:10,240
+But when we switch to the more CPU demanding ultimate ray tracing settings, the 225F
+
+128
+00:10:10,240 --> 00:10:15,360
+starts to struggle with weaker than expected 1% lows while only matching the average
+
+129
+00:10:15,360 --> 00:10:21,760
+frame rate of the 7500F. Again, the 14600 K was impressive here, beating the 9600X by
+
+130
+00:10:21,760 --> 00:10:27,500
+a 9% margin and the 225F by a 16% margin.
+
+131
+00:10:27,680 --> 00:10:32,880
+The 225F was back to delivering disappointing results in Mafia the Old Country using
+
+132
+00:10:32,880 --> 00:10:35,120
+the more CPU limited medium settings.
+
+133
+00:10:35,120 --> 00:10:39,100
+The 225F was 15% faster than the 12400F,
+
+134
+00:10:39,440 --> 00:10:44,560
+but that wasn't enough to catch the Ryzen 5 processors or the 14600 K.
+
+135
+00:10:44,560 --> 00:10:47,360
+The 7500F, for example, was 16% faster.
+
+136
+00:10:47,360 --> 00:10:49,519
+So, a big performance difference there.
+
+137
+00:10:49,519 --> 00:10:54,240
+That said, switching to the GPU limited epic settings allowed the 225F to match the
+
+138
+00:10:54,240 --> 00:10:56,540
+Ryzen 5 processors.
+
+139
+00:10:56,640 --> 00:10:59,440
+The ACC results are also very disappointing here.
+
+140
+00:10:59,440 --> 00:11:03,100
+The 225F was only able to match the 12400F,
+
+141
+00:11:03,120 --> 00:11:09,740
+making the 7500F almost 30% faster in both the medium and epic quality tests.
+
+142
+00:11:10,160 --> 00:11:12,320
+Finally, we have BouldersGate 3.
+
+143
+00:11:12,320 --> 00:11:17,600
+And this is a particularly bad title for the 225F as it managed to come in slower than
+
+144
+00:11:17,600 --> 00:11:19,579
+even the 12400F,
+
+145
+00:11:19,600 --> 00:11:25,200
+making the 7500F 12% faster when using the medium settings and then just 6% faster with
+
+146
+00:11:25,200 --> 00:11:27,260
+the ultra settings.
+
+147
+00:11:27,839 --> 00:11:31,519
+Okay, so here's the 12 game average calculated using the geomine.
+
+148
+00:11:31,519 --> 00:11:36,480
+And as you can see, when it comes to gaming performance, the 225F leaves a lot to be
+
+149
+00:11:36,480 --> 00:11:42,240
+desired from a current generation processor priced even at $160 US.
+
+150
+00:11:42,240 --> 00:11:47,360
+When compared to the old 12400F, we're looking at a mere 7 to 9% performance improvement
+
+151
+00:11:47,360 --> 00:11:49,600
+on average depending on the quality settings.
+
+152
+00:11:49,600 --> 00:11:54,959
+And that means the 7500F was 13% faster with the medium settings and then 9% faster
+
+153
+00:11:54,959 --> 00:11:57,420
+using the ultra settings.
+
+154
+00:11:57,440 --> 00:12:03,839
+You're also looking at 17% better performance on average from the 14600 K or up to 24%
+
+155
+00:12:03,839 --> 00:12:06,620
+greater performance with the 9600X.
+
+156
+00:12:07,120 --> 00:12:10,639
+I'm really not sure who has worse timing, Intel or me.
+
+157
+00:12:10,639 --> 00:12:14,560
+I guess it doesn't really matter, but it's fair to say neither of us did too well in
+
+158
+00:12:14,560 --> 00:12:21,120
+this one. I can't imagine Intel sold too many 225Fs or 225s at this point.
+
+159
+00:12:21,120 --> 00:12:25,519
+And with DRM pricing going through the roof, they're unlikely to pick up in demand.
+
+160
+00:12:25,519 --> 00:12:29,760
+And therefore, I don't imagine there are many of you actually watching this video.
+
+161
+00:12:29,760 --> 00:12:35,200
+So, unless Intel drops this thing to $100 US or less and DDR5 pricing falls through
+
+162
+00:12:35,200 --> 00:12:38,320
+the floor, then I'd say we're both screwed on this one.
+
+163
+00:12:38,320 --> 00:12:40,880
+Anyway, let's not focus on that too much.
+
+164
+00:12:40,880 --> 00:12:43,519
+In fact, I'd rather we forgot about it all together.
+
+165
+00:12:43,519 --> 00:12:49,019
+So, swiftly moving on, what else can I say about the Core Ultra 5 225F?
+
+166
+00:12:49,920 --> 00:12:55,279
+Not a lot, I'm afraid. As I've already alluded to, ignoring the current DRAM crisis,
+
+167
+00:12:55,279 --> 00:13:02,079
+even at $160 US, the 225F just isn't a compelling product for anyone really.
+
+168
+00:13:02,079 --> 00:13:06,720
+Which explains why after nearly a year on shelves, I can count the number of requests
+
+169
+00:13:06,720 --> 00:13:10,320
+I've received to check this product out on one hand.
+
+170
+00:13:10,320 --> 00:13:16,959
+No one's picking up the 225F as an inslot upgrade because if you already own an LJ 1851
+
+171
+00:13:16,959 --> 00:13:21,040
+motherboard, you presumably already have a Core Ultra CPU.
+
+172
+00:13:21,040 --> 00:13:24,779
+And if that's the case, it'll be better than the 225F.
+
+173
+00:13:24,959 --> 00:13:30,399
+So, the only potential customers for the 225F are budget builders looking at performing
+
+174
+00:13:30,399 --> 00:13:35,120
+a platform upgrade or building an entirely new PC from the ground up.
+
+175
+00:13:35,120 --> 00:13:39,279
+If you're looking at doing either one of those things and are happy doing so while investing
+
+176
+00:13:39,279 --> 00:13:44,000
+in a dead platform, there have been much better alternatives from Intel in this price
+
+177
+00:13:44,000 --> 00:13:49,120
+range available over the past 12 months, like the Core i5 14600K, which was selling
+
+178
+00:13:49,120 --> 00:13:53,600
+for as little as $175 US just a week or two ago.
+
+179
+00:13:53,600 --> 00:13:58,399
+Oddly, that part appears to be back up at $210 US, but even there, I'd probably buy
+
+180
+00:13:58,399 --> 00:14:00,380
+it over a 225F.
+
+181
+00:14:00,560 --> 00:14:06,079
+The best budget option for gamers though is still the Ryzen 5 7500F which is still very
+
+182
+00:14:06,079 --> 00:14:09,760
+cheap in a number of regions including here in Australia where you can currently have
+
+183
+00:14:09,760 --> 00:14:13,519
+it delivered to your door for $210 Australian.
+
+184
+00:14:13,519 --> 00:14:21,019
+Whereas the 225F on the other hand is $260 Australian while the 14600 K is $360
+
+185
+00:14:21,040 --> 00:14:23,980
+and the 9600X $370.
+
+186
+00:14:25,120 --> 00:14:30,399
+So, if we didn't have access to the 7500F here in Australia, the 225F would actually
+
+187
+00:14:30,399 --> 00:14:35,600
+be a lot more appealing as the 9600X costs a little over 40% more.
+
+188
+00:14:35,600 --> 00:14:38,959
+Whereas in the US, it's just a 20% premium.
+
+189
+00:14:38,959 --> 00:14:44,800
+In short though, for gamers, the 7500F was 13% faster on average according to our medium
+
+190
+00:14:44,800 --> 00:14:48,399
+quality data, while the 9600X was 24% faster.
+
+191
+00:14:48,399 --> 00:14:53,040
+And both are supported on a current generation platform with an upgrade path.
+
+192
+00:14:53,040 --> 00:14:57,120
+So, that makes the 225F a really tough cell.
+
+193
+00:14:57,120 --> 00:14:59,660
+For those interested in multi-core/productivity
+
+194
+00:14:59,680 --> 00:15:06,399
+performance, the 225F at best matches the 9600X, though it is generally a bit slower.
+
+195
+00:15:06,399 --> 00:15:09,120
+So, that's the 225F in a nutshell.
+
+196
+00:15:09,120 --> 00:15:14,079
+It needs to be significantly cheaper to even consider purchasing, just like every other
+
+197
+00:15:14,079 --> 00:15:16,959
+Core Ultra processor that we've looked at to date.
+
+198
+00:15:16,959 --> 00:15:21,120
+And on that disappointing note, I am going to end this video.
+
+199
+00:15:21,120 --> 00:15:24,720
+Um, if you liked it, give it a like, subscribe.
+
+200
+00:15:24,720 --> 00:15:28,720
+Probably not going to be doing any more uh Cultra 5 content for a while.
+
+201
+00:15:28,720 --> 00:15:32,240
+I don't think there'll be too much more demand for looking at the other models like
+
+202
+00:15:32,240 --> 00:15:34,880
+the 235 and all that sort of stuff.
+
+203
+00:15:34,880 --> 00:15:38,320
+But yeah, you can subscribe for other content cuz we'll no doubt do that.
+
+204
+00:15:38,320 --> 00:15:40,800
+And we also have the join button or Patreon.
+
+205
+00:15:40,800 --> 00:15:44,079
+Sign up to either one of those things will give you access to our exclusive Discord
+
+206
+00:15:44,079 --> 00:15:47,839
+server. There's monthly live streams, Q&A stuff, and behind the scenes content.
+
+207
+00:15:47,839 --> 00:15:49,920
+So check that out if you're interested.
+
+208
+00:15:49,920 --> 00:15:51,519
+If not, that's perfectly fine.
+
+209
+00:15:51,519 --> 00:15:53,360
+And I would like to thank you for watching this video.
+
+210
+00:15:53,360 --> 00:15:56,860
+I'm your host, Steve. See you next time.
+
+211
+00:15:58,931 --> 00:16:00,431
+[music]
+
+212
+00:16:03,516 --> 00:16:05,016
+[music]
+
