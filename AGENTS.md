@@ -51,6 +51,8 @@ Record what you find as a sheet, as in the workflow above.
 | Cybenetics PSU database (`cybenetics.com/index.php?option=psu-performance-database`) | Efficiency, noise, ripple, hold-up, OPP hot and cold, parts list per PSU (sheet 06) | Chrome only (HTTP 403); type into "Brand or model" (`.ppt-search input`); each report `/evaluations/psus/<id>/` has a 115V/230V toggle, record both |
 | Gamers Nexus articles (`gamersnexus.net`) | Written versions of GN's CPU, GPU, cooler and case tests | not tried yet |
 | MaxMyBuild (`maxmybuild.com/benchmarks/`) | GPU performance per dollar (1080p/1440p/4K) and per watt, CPU performance per dollar at 1080p; scores taken from Tom's Hardware's hierarchies, US/DE/UK prices; cross-check only, its 1080p GPU scores and Ryzen 5 7600/7500F scores do not match Tom's (sheet 09) | `curl` gets the text only; the tables load in the browser, so read them in Chrome (`?resolution=1080p\|1440p\|4k`). Tom's Hardware's own hierarchies (`/reviews/gpu-hierarchy,4388.html`, `/reviews/cpu-hierarchy,4312.html`) open with `curl` |
+| PC Build Wizard (`x.com/pcbuildwizard`) | Brazilian deals with 90-day low and median prices (sheet 13); price evidence only | `curl` gets the five latest posts; the rest needs a logged-in browser |
+| KaBuM! search (`kabum.com.br/busca/<query>`) | Prices and sellers (sheet 13) | plain HTTP; JSON in `__NEXT_DATA__` |
 | Stores: meupc.net, TerabyteShop, Pichau, KaBuM! | Brazilian PIX prices and stock (sheets 02, 04, 05) | Chrome only (HTTP 403 or a browser-only API) |
 
 ## Evidence rules

@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-19, based on videos 01 to 157 and sheets 01-12 (`sheets/`).
+Updated 2026-11-23, based on videos 01 to 157 and sheets 01-14 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -273,6 +273,25 @@ All launch reviews tested on a Ryzen 7 9800X3D at the US$249-250 MSRP of Decembe
 
 **Avoid:** Ryzen 5 5500 (PCIe 3.0, games like a 3600, worsens Nvidia overhead) (video 01).
 
+### CPU-bound or GPU-bound: where the next R$ goes (2026-11-23)
+
+The README "Upgrade paths" tables hold the builds; this is the evidence.
+
+- **GPU-bound: a 5800X3D is enough.** It is about a 7600X on the 4-game geomean (video 79), within 1% of a 9600X over 14 games (video 31) and 2.6% ahead of a 7600X at 1080p (sheet 14).
+  With an RX 9070 it trails the 9800X3D by 9% at 1080p, and with a 9060 XT 16GB at 1440p all CPUs tie (video 79).
+  A 9070 XT gains 25-29% over the GRE (sheet 03) for R$ 1,500, against 3-8% from a 9800X3D over a 7600X on an RX 9070 (sheet 14) for R$ 1,600.
+- **Exceptions:** Space Marine 2 stays CPU-limited (9800X3D 130 FPS vs about 90 at 1080p medium, video 79). GeForce cards lose more on a slower CPU: in Hitman from a 9800X3D to a 7600 the RTX 5070 drops 44% and the 9060 XT 25% (video 01).
+- **CPU-bound: the 9800X3D.** The platform costs R$ 1,130 over the 7600's with a 7800X3D and R$ 1,600 with a 9800X3D. The first step buys up to 12.7% (R$ 89 per point), the last R$ 470 up to 8.9 more points (R$ 53 per point) (sheets 13, 14).
+  **Sources disagree:** GN takes the 9800X3D only near 7800X3D price parity (video 30), and it costs 28% more here. The whole-build view picks it, since board and memory are already paid. The 7800X3D draws 58 W against 80 W (sheet 14).
+- **CS2:** 9800X3D 626 vs 7700X 505 FPS at competitive settings (video 66); 9800X3D +10% over the 7800X3D at medium (video 02). The 5800X3D stops scaling at about an RTX 4070 (video 45). The GPU also matters: +14% from the 9070 to the XT at 1440p medium (video 82).
+- **Fortnite:** Performance mode hits a CPU limit of about 700 FPS on a 9800X3D, where the 9070 XT edges an RTX 5090 by 3% at 1440p; Epic with Lumen runs at 76 FPS native 1440p, GPU-bound (video 59).
+- **Valorant:** over 500 FPS at 4K max on a 9070 XT (video 80); no CPU scaling recorded. Video 01 says the CPU matters more than the GPU.
+- **Overwatch:** GPU-sensitive at Epic (video 80); no CPU scaling recorded. CPU-bound at low settings is general knowledge.
+- **Latency disagreement:** video 45 ranks the GPU above the CPU for latency even in CPU-bound esports, so the 9060 XT is the FPS-per-R$ choice, not the lowest-latency one.
+- **Platform:** 5800X3D 1,899.99 + B550M 920.75 + DDR4 2,203.15 = R$ 5,023.89 vs R$ 6,089.98 for the 7600 platform, R$ 1,066.09 less (sheets 02, 13). This reopens AM4 for GPU-bound play and updates "AM4 vs AM5 in Brazil" above; AM5 stays the default for its upgrade path.
+- **Memory:** DDR5-6000 CL38 is R$ 30 below 5200 CL40 at KaBuM! (sheet 13); a 7800X3D gains about 4% from 6000 CL30 over 5200 (video 145). The CL38 kit itself is untested here.
+- **Heat:** sheet 14 reads 60.3°C (9800X3D) and 67.2°C (7800X3D) in games; a 40°C room adds about the ambient difference (inference).
+
 ### Latency and competitive play
 
 Video 45 (optimum, June 2026) ranks parts by how much they improve responsiveness: GPU, monitor refresh rate, analog keyboard, mouse, CPU; mousepad, headphones and RAM last.
@@ -508,7 +527,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 ## Open items
 
 - [x] Brazilian prices: collected from meupc.net on 2026-11-19 (sheet 02); re-check before buying, since they change daily.
-- [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, 7800X3D (not searched), ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Thermalright Peerless Assassin 140 Black (not found, sheet 12), Arc B570 (not searched); check KaBuM!, Pichau, Terabyte or AliExpress directly.
+- [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Thermalright Peerless Assassin 140 Black (not found, sheet 12), Arc B570 (not searched); check KaBuM!, Pichau, Terabyte or AliExpress directly.
 - [x] Compare total AM5 cost with AM4 in Brazil: AM4 is R$ 495 cheaper than the AM5 pick with DDR5-5200 on 2026-11-19 (sheet 02); see "AM4 vs AM5 in Brazil". B550 VRM data is from 2020 (videos 25, 26).
 - [x] Memory speed on non-X3D Zen 4: videos 145-149 (0.4-12% from DDR5-5200 to 6000 CL30, by how CPU-bound the test is).
 - [ ] Memory: DDR5-5200 CL40 vs DDR5-6000 CL36 spoken on a Ryzen 5 7600/7500F with a mid-range GPU at 1080p/1440p; and whether the Corsair 5200 CL40 kit runs 6000 by hand.
@@ -545,4 +564,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] MaxMyBuild (sheet 09): the origin of its Ryzen 5 7600 and 7500F scores, and why its 1080p GPU scores sit 9-10 points above Tom's 1080p Ultra; ask the site or find the Tom's table version it used.
 - [ ] RX 9070 GRE vs RX 9060 XT 16GB gap: TechPowerUp +31-35%, Tom's +23-29%, MaxMyBuild +18-24% (sheets 03, 09); a third full-suite review at 1080p would settle whether the GRE still wins per R$ at 1080p.
 - [ ] Cooler Master Hyper 212 3DHP on meupc.net (MAY-T2HP-217PA-R1, R$ 189.99): confirm whether it is the "Black" (97.85% at 25 dBA) or the "Black ARGB" (94.24%) that Hardware Busters tested (sheets 11, 12).
+- [ ] Valorant and Overwatch: FPS and 1% lows on Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D at 1080p competitive settings, with a 9060 XT or 9070 class GPU (a web search on 2026-11-23 found no reliable source).
+- [ ] CS2 and Fortnite Performance mode: the same CPUs on an RX 9060 XT 16GB, to show whether it limits a 9800X3D.
+- [ ] Refresh GPU, AM4 board and DDR4 prices (2026-11-19) on meupc.net, and read PC Build Wizard's GPU, CPU, board and PSU lists, once the browser connection works (sheet 13).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).
