@@ -33,6 +33,19 @@
 - The DDR5-5200 Z40 kit is R$ 60.14 under the C40 kit (3,939.01); same capacity, speed and CL by part number.
 - One RTX 5070 Ti listing (Gigabyte "RTX 5070 16 GB") is mislabelled by the site and was ignored.
 
+## LGA1700 DDR4 and extra CPUs (same day, for video 195)
+
+Raw data: `lga1700-and-cpus.tsv` (B760M boards and CPUs, every page in the sitemap that matched; the memory type in brackets is read from the page).
+
+| Part | PIX R$ |
+|---|---|
+| Core i5-14400F / i5-14600KF / i7-12700KF | 979.99 / 1,299.99 / 1,499.99 |
+| Core Ultra 5 250KF Plus / 250K | 1,299.99 / 1,379.99 |
+| Ryzen 5 5600X / Ryzen 7 5700X | 999.39 / 999.99 |
+| B760M DDR4: MSI B760M-E Pro / MSI PRO B760M-A WiFi / Asus Prime B760M-K D4 | 669.99 / 679.99 / 681.90 |
+
+- CPU + board: i5-14600KF with the MSI PRO B760M-A WiFi R$ 1,979.98; 5800X3D with the MSI B550M Pro-VDH WiFi R$ 2,748.89 (R$ 768.91 more). No B760 board has VRM data here.
+
 ## Floor of a new build
 
 A Ryzen 5 5600 (with its own cooler, whose presence was not checked), MSI B550M Pro-VDH, 16GB DDR4, NM790 512GB, Montech X5 and MWE Gold 750 V3 cost R$ 4,348.85 without a GPU.

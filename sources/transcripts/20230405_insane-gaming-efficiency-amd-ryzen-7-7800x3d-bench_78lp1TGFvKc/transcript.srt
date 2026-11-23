@@ -1,0 +1,1080 @@
+1
+00:00:00,780 --> 00:00:02,280
+foreign
+
+2
+00:00:02,470 --> 00:00:03,970
+[Music]
+
+3
+00:00:06,080 --> 00:00:13,139
+books today we are finally able to check out the Zen 4 3D v-cash CPU that you're actually
+
+4
+00:00:13,139 --> 00:00:20,760
+interested in the ryzen 7 7800x3d and boy is it fast and extremely power efficient but
+
+5
+00:00:20,760 --> 00:00:25,199
+before we get to all the exciting graphs today's sponsor spot is brought to you by power
+
+6
+00:00:25,199 --> 00:00:30,599
+color and their Red Devil RX 7900 series of graphics cards designed for 4K gaming the
+
+7
+00:00:30,599 --> 00:00:34,860
+Red Devil series ensures Optimal Performance with low temperatures and Whisper quiet
+
+8
+00:00:34,860 --> 00:00:39,180
+operation and although cool and quiet gaming is the priority power color aren't afraid
+
+9
+00:00:39,180 --> 00:00:43,500
+to do it in style allowing Gamers to customize the look of their Red Devil 7900 series
+
+10
+00:00:43,500 --> 00:00:49,260
+graphics card with devil skins they're uniquely designed back plates devil Skins are
+
+11
+00:00:49,260 --> 00:00:53,340
+extremely easy to attach with pre-installed magnets and currently Gamers can choose
+
+12
+00:00:53,340 --> 00:00:58,020
+from the generative skin for a hellish appearance or the intrusive skin for those of
+
+13
+00:00:58,020 --> 00:01:01,920
+you who are after something a bit more subtle so for more information please check the
+
+14
+00:01:01,920 --> 00:01:06,780
+link in the video description now for whatever reason AMD decided that it would be a
+
+15
+00:01:06,780 --> 00:01:13,939
+good idea to delay the release of the 7800x3d and instead lead with the 7950x 3D and
+
+16
+00:01:13,939 --> 00:01:20,640
+17900x3d both of which arrived back in February the 7150x3d was by no means a bad product
+
+17
+00:01:20,640 --> 00:01:25,020
+but it's a very Niche product it doesn't really makes sense from a pure gaming standpoint
+
+18
+00:01:25,020 --> 00:01:30,360
+certainly not in terms of value anyway with just one of the two ccds armed with 3D V
+
+19
+00:01:30,360 --> 00:01:36,540
+cash the 16 core 7050x3d is heavily reliant on Windows to address the correct core complex
+
+20
+00:01:36,540 --> 00:01:42,060
+die and that didn't always happen and it still doesn't therefore to ensure maximum performance
+
+21
+00:01:42,060 --> 00:01:47,159
+gamers are best off disabling the second CCD and the BIOS essentially turning the 7950x
+
+22
+00:01:47,159 --> 00:01:54,360
+3D into a 7800x 3D but paying 700 us for the privilege thankfully the 7800x
+
+23
+00:01:54,360 --> 00:02:00,060
+3D is now here so rather than paying 700 us for the 16 core version and then turning
+
+24
+00:02:00,060 --> 00:02:06,899
+it into a 7800 X 3D you can now buy the 7800 X 3D for 450 us so that is a much better
+
+25
+00:02:06,899 --> 00:02:12,540
+situation for interested buyers the 7800 X 3D is actually a really interesting Prospect
+
+26
+00:02:12,540 --> 00:02:18,480
+at 450 as that makes it just fifty dollars more than the 7700x but also 120 more than
+
+27
+00:02:18,480 --> 00:02:24,239
+the non-x version so the plain old ryzen 7 700 it's also so price to compete with the
+
+28
+00:02:24,239 --> 00:02:30,599
+core i7 13700k which can currently be had for 420 while the more desirable 13 to 100K
+
+29
+00:02:30,599 --> 00:02:37,560
+is up around 580 U.S now for this review I've had to update all of our already very
+
+30
+00:02:37,560 --> 00:02:41,940
+fresh data and this is because Nvidia recently changed the way their GeForce drivers
+
+31
+00:02:41,940 --> 00:02:46,980
+behave by disabling resizable bar in games such as Horizon zero Dawn and I believe Spider-Man
+
+32
+00:02:46,980 --> 00:02:51,900
+remastered as well and this has resulted in big performance gains for Intel CPUs in
+
+33
+00:02:51,900 --> 00:02:55,319
+those games and there are also a few other small performance changes here and there
+
+34
+00:02:55,319 --> 00:03:00,840
+so I just decided to retest everything including the am4 and am5 processor so this was
+
+35
+00:03:00,840 --> 00:03:05,400
+a massive undertaking with not a whole lot of time to do it so along with the latest
+
+36
+00:03:05,400 --> 00:03:10,500
+GeForce drivers using the RTX 4090 I've also updated all of the board's boss revisions
+
+37
+00:03:10,500 --> 00:03:17,459
+and I've moved the LJ 1700 test system over to the gigabyte z790 RS Elite ax motherboard
+
+38
+00:03:17,459 --> 00:03:23,940
+using ddr5 7200 cell 34 memory as for the am5 test system that's still using the gigabyte
+
+39
+00:03:23,940 --> 00:03:29,760
+x670e aorus Master with ddr56000cl30 memory as that is the fastest memory that will
+
+40
+00:03:29,760 --> 00:03:35,879
+work with all as N4 processors okay let's get into the data right so before we jump
+
+41
+00:03:35,879 --> 00:03:41,040
+into the Benchmark graphs here's a look at clock behavior of the 7800x3d in cinebench
+
+42
+00:03:41,040 --> 00:03:46,319
+R23 all-core workload under this load the CPU sustained an average clock frequency of
+
+43
+00:03:46,319 --> 00:03:51,060
+4.8 gigahertz and a peak operating temperature of 84 degrees which is very cool for
+
+44
+00:03:51,060 --> 00:03:55,860
+a zen4 processor then running just the single core test we saw a sustained frequency
+
+45
+00:03:55,860 --> 00:04:00,239
+of 5 gigahertz that's just 200 megahertz over what we saw for the all-core workload
+
+46
+00:04:00,239 --> 00:04:04,260
+and the peak operating temperature dropped down to 66 degrees so pretty good results
+
+47
+00:04:04,260 --> 00:04:09,900
+there though it is only a single core workload okay so when running the all core workload
+
+48
+00:04:09,900 --> 00:04:16,019
+in cinebench R23 the 7800x 380 is seen to be eight percent slower than the 7700x and
+
+49
+00:04:16,019 --> 00:04:22,740
+a massive 21 slower than the 13600k and then 37 slower than the 13700k so in terms of
+
+50
+00:04:22,740 --> 00:04:27,300
+value this will be a pretty poor offering for productivity and at this price point you'd
+
+51
+00:04:27,300 --> 00:04:30,479
+certainly be better off with the core i7 13700k
+
+52
+00:04:30,900 --> 00:04:35,400
+the biggest drawback of the 3D V cache technology is the fact that the course typically
+
+53
+00:04:35,400 --> 00:04:40,020
+have to clock lower the 7950x3d was able to get around this by running the cinebench
+
+54
+00:04:40,020 --> 00:04:46,020
+R23 single core workload on the second higher clocked non-3dv cache enabled CCD but
+
+55
+00:04:46,020 --> 00:04:52,740
+the 7800x3d doesn't have that luxury so the single core score drops to just 1816 points
+
+56
+00:04:52,740 --> 00:04:58,800
+which is a 30 Boost from the 5800x 3D but eight percent slower than the 7700x
+
+57
+00:04:59,100 --> 00:05:05,900
+now despite everything we just saw in Photoshop 2022 the 7800x 3D performs quite well
+
+58
+00:05:05,900 --> 00:05:12,360
+matching the 7950x3d with a score of 1481 points though that meant it was still five
+
+59
+00:05:12,360 --> 00:05:18,960
+percent slower than the 7700x now I suspect that the 7950x3d is using the 3D V cache
+
+60
+00:05:18,960 --> 00:05:23,940
+enabled CD for this workload which is why the 7800x threaded offered a similar level
+
+61
+00:05:23,940 --> 00:05:29,340
+of performance moving on we have the blender open data Benchmark and this is a core
+
+62
+00:05:29,340 --> 00:05:34,080
+heavy workload that isn't efficiently accelerated by Intel's e-cors and as a result
+
+63
+00:05:34,080 --> 00:05:40,500
+the 13600k was just 11 faster in this example though the 13700k did Maul the 7800 X
+
+64
+00:05:40,500 --> 00:05:45,720
+3D by a whopping 44 margin so again if you're interested in productivity performance
+
+65
+00:05:45,720 --> 00:05:51,539
+then the 7800 X3 it's just not going to be for you this is a pure gaming CPU unless
+
+66
+00:05:51,539 --> 00:05:55,860
+of course your workload does benefit from having a 3D V cache which isn't the case here
+
+67
+00:05:55,860 --> 00:06:01,500
+in blender where the 700x3d is really impressive is when it comes to power consumption
+
+68
+00:06:01,500 --> 00:06:07,080
+the 13 600k for example it was 11 faster in this Benchmark but for that extra performance
+
+69
+00:06:07,080 --> 00:06:13,020
+we saw a whopping 52 increase in total system power consumption and that is total system
+
+70
+00:06:13,020 --> 00:06:18,479
+power consumption the 13700k on the other hand that was 44 faster but here we can see
+
+71
+00:06:18,479 --> 00:06:24,840
+it consumes 89 more power and that again is total system power so in terms of efficiency
+
+72
+00:06:24,840 --> 00:06:31,979
+the 7950x30 is actually amazing here and the 7800x30 is also great for the levels
+
+73
+00:06:31,979 --> 00:06:37,199
+of performance it delivers okay on to some gaming benchmarks and quite disappointingly
+
+74
+00:06:37,199 --> 00:06:43,620
+the 7950x30 is still broken in The factorio Benchmark now if you manually disable the
+
+75
+00:06:43,620 --> 00:06:49,139
+second CCD it can match what we're seeing here from the 7800x3d but failing to do so
+
+76
+00:06:49,139 --> 00:06:55,080
+sees the game Run on the second CCD and performance is drastically reduced anyway this
+
+77
+00:06:55,080 --> 00:07:00,539
+is a good example of the performance related issues you can avoid with the 7800x3d so
+
+78
+00:07:00,539 --> 00:07:05,880
+having just a single 3D vcash enabled CCD means the game or program always has access
+
+79
+00:07:05,880 --> 00:07:12,840
+to the larger L3 cache so in this example the 7800x30 is 22 faster than the 5800x3d
+
+80
+00:07:12,840 --> 00:07:20,400
+55 faster than the 13900k 72 percent faster than the 13700k and 77 faster
+
+81
+00:07:20,400 --> 00:07:22,440
+than the 7700x
+
+82
+00:07:22,680 --> 00:07:27,660
+next up we have Hogwarts Legacy with Ray tracing enabled and here these 7800 X 3D does
+
+83
+00:07:27,660 --> 00:07:32,699
+quite well edging out the 1300k by three percent margin so performance overall is much
+
+84
+00:07:32,699 --> 00:07:38,099
+the same between these two parts when compared to the simile price 13 700k you are getting
+
+85
+00:07:38,099 --> 00:07:43,979
+a much more noteworthy 11 performance boost meanwhile the 7950x 3D is clocked a little
+
+86
+00:07:43,979 --> 00:07:48,180
+more aggressively resulting in a minor three percent performance bump over the 7800
+
+87
+00:07:48,180 --> 00:07:53,699
+X 3D as for power consumption I'm going to show total system usage as I feel this is
+
+88
+00:07:53,699 --> 00:07:58,199
+more relevant to someone looking at buying this CPU or any CPU for that matter these
+
+89
+00:07:58,199 --> 00:08:02,580
+results are heavily influenced by performance as in how many frames the RTX 49ing is
+
+90
+00:08:02,580 --> 00:08:07,440
+able to spit out so do keep that in mind having said all of that though the 7800x30
+
+91
+00:08:07,440 --> 00:08:13,860
+was three percent faster than the 1300k in this game while using 20 less power and again
+
+92
+00:08:13,860 --> 00:08:18,840
+that is total system usage not just CPU package power or something like that so that
+
+93
+00:08:18,840 --> 00:08:22,680
+is a big deal when it comes to Thermal output and just the general consumption of the
+
+94
+00:08:22,680 --> 00:08:28,860
+computer now moving on to Spider-Man remastered here the 7800x 3D is again very impressive
+
+95
+00:08:28,860 --> 00:08:35,640
+they're not quite as impressive as the 7950x3d was again the slightly higher clock 7950x3d
+
+96
+00:08:35,640 --> 00:08:39,500
+was able to deliver four percent greater performance in this example hitting an impressive
+
+97
+00:08:39,500 --> 00:08:46,560
+164 FPS even so the 7200 X 380 was nine percent faster than the 1300k and remember
+
+98
+00:08:46,560 --> 00:08:51,600
+the core I9 processor has been paired with ddr5 7200 memory which really helps in this
+
+99
+00:08:51,600 --> 00:08:56,339
+bandwidth sensitive game and here's another look at total system power consumption in
+
+100
+00:08:56,339 --> 00:09:02,760
+Spider-Man the 7800x 3D saw total system load hit 339 Watts which is a 28 reduction
+
+101
+00:09:02,760 --> 00:09:07,560
+when compared to the 13900k which is quite incredible given that the AMD processor was
+
+102
+00:09:07,560 --> 00:09:12,300
+nine percent faster now I've been asked by some members of the driving simulator Community
+
+103
+00:09:12,300 --> 00:09:17,580
+to change the way that I test ACC moving away from the medium preset towards epic so
+
+104
+00:09:17,580 --> 00:09:21,779
+that's what I've done here and this has led to some interesting results which verify
+
+105
+00:09:21,779 --> 00:09:27,720
+what some Sim races have been reporting whereas the 13900k and 7950x3d when neck and
+
+106
+00:09:27,720 --> 00:09:32,820
+neck using the medium settings the more demanding epic settings indeed hand these N4
+
+107
+00:09:32,820 --> 00:09:40,080
+part a massive 31 win oddly though the 7950x 3D is 11 faster than the 7800x
+
+108
+00:09:40,080 --> 00:09:45,060
+3D which is a much bigger margin than I was expecting to see but after triple checking
+
+109
+00:09:45,060 --> 00:09:50,820
+the results they are accurate even so this meant that the 7800x 3D is 18 faster than
+
+110
+00:09:50,820 --> 00:09:57,839
+the 1300k 21 fast and the 5800 X 3D 25 faster than the 13700k and
+
+111
+00:09:57,839 --> 00:10:03,839
+38 faster than the 7700x sadly I haven't gone back and recorded power usage for this
+
+112
+00:10:03,839 --> 00:10:07,560
+particular game as this was something I went back and looked at for half a dozen of
+
+113
+00:10:07,560 --> 00:10:11,760
+the games tested before running out of time so I guess six games will have to do for
+
+114
+00:10:11,760 --> 00:10:17,100
+those power figures and next up we do have Shadow of the Tomb Raider and here the 7800x30
+
+115
+00:10:17,100 --> 00:10:23,640
+was the fastest CPU tested pumping at an impressive 330 FPS making it six percent faster
+
+116
+00:10:23,640 --> 00:10:30,540
+than the 7950x30 and 13 faster than the 13900k we're also looking at a rather substantial
+
+117
+00:10:30,540 --> 00:10:33,899
+27 boost over the 7700x
+
+118
+00:10:34,320 --> 00:10:40,080
+now I did measure total system usage for this game and here the 7800 X 3D configuration
+
+119
+00:10:40,080 --> 00:10:45,360
+consumes slightly more power than the 7700x a four percent rise but remember we did
+
+120
+00:10:45,360 --> 00:10:50,459
+see a 27 increase in performance so the 3D V cash part was significantly more efficient
+
+121
+00:10:50,459 --> 00:10:57,660
+it also consumed 21 less power than the 13900k despite delivering 13 more
+
+122
+00:10:57,660 --> 00:11:03,060
+performance so while the 1300k was quite impressive in terms of performance power efficiency
+
+123
+00:11:03,060 --> 00:11:10,140
+is just horrible as we found previously in the 7950x 3D review that CPU
+
+124
+00:11:10,140 --> 00:11:14,459
+just kind of sucks in Tom Clancy's Rainbow Six extraction and AMD hasn't been able to
+
+125
+00:11:14,459 --> 00:11:19,140
+address this issue the 7800 X 3D on the other hand well that ran just fine although
+
+126
+00:11:19,140 --> 00:11:24,240
+performance is really no better than the 7700x at least it's not worse I guess it was
+
+127
+00:11:24,240 --> 00:11:28,680
+also nine percent faster than the 13900k though I think it is fair to say that every
+
+128
+00:11:28,680 --> 00:11:35,040
+CPU tested here was more than fast enough the 3D V cache enabled zenforce CPUs are brutally
+
+129
+00:11:35,040 --> 00:11:42,000
+fast in Watchdogs Legion with the 7800 x 30 pumping out 211 FPS making it just one and
+
+130
+00:11:42,000 --> 00:11:48,720
+a half percent slower than the 7950x3d but 15 faster than the 1300k and then 19 faster
+
+131
+00:11:48,720 --> 00:11:56,579
+the 13 700k and 5800x3d we're also looking at a 25 boost over the 7700x
+
+132
+00:11:57,000 --> 00:12:01,860
+now Hitman 3 this game doesn't run particularly well on zenfor processes at least relative
+
+133
+00:12:01,860 --> 00:12:07,200
+to Intel's Raptor leg series the 7800x 3D for example was just four percent faster than
+
+134
+00:12:07,200 --> 00:12:13,019
+the 7700x and that meant it was 11 slow on the 1300k and eight percent slower than the
+
+135
+00:12:13,019 --> 00:12:18,959
+13 700k so not a great result here for amd's new 3D V cash part that said if we look
+
+136
+00:12:18,959 --> 00:12:23,519
+at power consumption the 7800 X 3D still looks pretty good despite the lack loss to
+
+137
+00:12:23,519 --> 00:12:30,779
+FPS performance pushing total system usage to 416 Watts meant that the 7800x 3D configuration
+
+138
+00:12:30,779 --> 00:12:38,160
+consumed 26 less power than the 1300k and 21 less than the 13 700k
+
+139
+00:12:38,220 --> 00:12:43,440
+even with the recent update to the GeForce drivers which disable resizable bar in Horizon
+
+140
+00:12:43,440 --> 00:12:50,700
+zero Dawn for Intel processors the 7800 X 3D was still faster than the 1300k delivering
+
+141
+00:12:50,700 --> 00:12:54,959
+six percent more performance in this example not exactly a huge difference but previous
+
+142
+00:12:54,959 --> 00:13:00,839
+GeForce drivers did hand AMD a very significant advantage in this game the 7800 X 380
+
+143
+00:13:00,839 --> 00:13:06,000
+was also just seven percent faster than the 7700x so 3D V cash really isn't helping
+
+144
+00:13:06,000 --> 00:13:13,019
+much here cyberpunk 2077 has been tested with Ray tracing enabled and here the 7800x3d
+
+145
+00:13:13,019 --> 00:13:18,600
+basically matched the 7150x3d while producing similar numbers to that of the 1300k though
+
+146
+00:13:18,600 --> 00:13:23,399
+the one percent lows were a bit stronger for the AMD processor still we are mostly GPU
+
+147
+00:13:23,399 --> 00:13:27,959
+Limited in this test but with a strong call for more RT benchmarks and our CPU reviews
+
+148
+00:13:27,959 --> 00:13:32,940
+we decided to make some changes here that said I did still test the game using the medium
+
+149
+00:13:32,940 --> 00:13:37,139
+preset with rt disabled and while I won't bother showing those results here I will report
+
+150
+00:13:37,139 --> 00:13:41,820
+that scaling was pretty much the same as what we're looking at what is interesting are
+
+151
+00:13:41,820 --> 00:13:45,899
+the power consumption results despite delivering basically identical performance that
+
+152
+00:13:45,899 --> 00:13:53,579
+of the 1300k the core I9 system consumed 25 more power than the 7800x3d
+
+153
+00:13:53,579 --> 00:13:58,920
+system and that is a shocking difference it has to be said like Hitman 3 the rift breaker
+
+154
+00:13:58,920 --> 00:14:04,200
+is a game where zn4 processors aren't particularly impressive here the 7800x3d managed
+
+155
+00:14:04,200 --> 00:14:09,899
+225 FPS on average making the 13 700k two percent faster which does mean that performance
+
+156
+00:14:09,899 --> 00:14:14,459
+between these two parts was basically identical but it also means that the 1300k was
+
+157
+00:14:14,459 --> 00:14:19,680
+eight percent faster again not horrible margins by any means but the new 3D V cash part
+
+158
+00:14:19,680 --> 00:14:24,839
+was slower here another bad title for the new 3D V cash processors is Counter-Strike
+
+159
+00:14:24,839 --> 00:14:30,180
+Global Offensive basically the game doesn't require any more L3 cache the standard processors
+
+160
+00:14:30,180 --> 00:14:35,100
+have more than enough for this game rather the issue here is CPU frequency so clocking
+
+161
+00:14:35,100 --> 00:14:41,519
+the 7800x3d slower resulted in a massive 19 performance loss to the 7700x
+
+162
+00:14:42,240 --> 00:14:48,000
+last up we have a plague tail Requiem and here the 7800x 3D is fine though I suspect
+
+163
+00:14:48,000 --> 00:14:53,100
+we're again system bottlenecked around 150 FPS it was basically able to match the Raptor
+
+164
+00:14:53,100 --> 00:14:59,699
+Lake Parts offering a mold 14 boost over the standard Zen 4 part and this example Intel's
+
+165
+00:14:59,699 --> 00:15:05,760
+core I9 13 100K push total system uses just 16 higher than the 7800x 3D and while that
+
+166
+00:15:05,760 --> 00:15:10,620
+was still a 73 watt increase in power draw it's by no means the worst result that we've
+
+167
+00:15:10,620 --> 00:15:15,060
+seen but of course given that performance was basically identical consuming an additional
+
+168
+00:15:15,060 --> 00:15:21,959
+73 watts is not a good result for Intel okay so here's the 12 game average the 7800x
+
+169
+00:15:21,959 --> 00:15:27,420
+3D basically matched the 7950x 3D in the end making it just three percent faster than
+
+170
+00:15:27,420 --> 00:15:32,699
+the 1300k so while that's technically a win for AMD I think it is fair to say that overall
+
+171
+00:15:32,699 --> 00:15:37,560
+performance is much the same the 13900k gains around five percent more performance on
+
+172
+00:15:37,560 --> 00:15:43,139
+average when going from ddr5 6400 to 7200 memory so if we would appear the Intel processor
+
+173
+00:15:43,139 --> 00:15:48,060
+with the more affordable ddr5 memory the 7800 X 3D would be around seven to eight percent
+
+174
+00:15:48,060 --> 00:15:53,279
+faster when compared to the 13700k we're looking at a six percent performance uplift
+
+175
+00:15:53,279 --> 00:15:58,680
+which is still pretty small overall and then just an 11 boost over the standard 7700x
+
+176
+00:15:58,680 --> 00:16:03,839
+of course there are examples where the performance uplift was far more substantial but
+
+177
+00:16:03,839 --> 00:16:08,399
+there are also examples where we saw basically no performance uplift you might also
+
+178
+00:16:08,399 --> 00:16:12,480
+find this graph interesting here's a look at the total system power consumption averaged
+
+179
+00:16:12,480 --> 00:16:16,620
+across the six games where we looked at power usage I've also included the average frame
+
+180
+00:16:16,620 --> 00:16:20,279
+rate performance for the six games that we're looking at and as you can see on average
+
+181
+00:16:20,279 --> 00:16:25,579
+the 7800 X 3D was just two and a half percent faster than the 1300k in this data set
+
+182
+00:16:25,579 --> 00:16:32,519
+but the core I9 processor pushed total system consumption 28 higher then when compared
+
+183
+00:16:32,519 --> 00:16:38,820
+to the 7700x the 7800x30 was on average 13 faster on these games while using about four
+
+184
+00:16:38,820 --> 00:16:45,180
+percent less power so the 70 hour x 3D isn't just very fast for gaming it's also extremely
+
+185
+00:16:45,180 --> 00:16:50,040
+power efficient okay time for some cost per Frame data and right off the bat I'm gonna
+
+186
+00:16:50,040 --> 00:16:53,940
+have to highlight the fact that I'm not including the cheaper but just as effective
+
+187
+00:16:53,940 --> 00:16:59,040
+non-x ryzen processors and there are a few reasons for this firstly adding another three
+
+188
+00:16:59,040 --> 00:17:03,540
+processors of the testing would have required time that I simply didn't have and on
+
+189
+00:17:03,540 --> 00:17:08,160
+top of that I'd then have to include the non-k Intel processors and before you know
+
+190
+00:17:08,160 --> 00:17:12,959
+it the total number of CPUs tested has quickly doubled having said I love that though
+
+191
+00:17:12,959 --> 00:17:17,040
+if the data was vital to this review I would have included it but realistically most
+
+192
+00:17:17,040 --> 00:17:22,140
+people considering something like the 7800x 3D for gaming are after a non-compromised
+
+193
+00:17:22,140 --> 00:17:26,939
+type solution and therefore will likely only be considering a high-end CPU that offers
+
+194
+00:17:26,939 --> 00:17:32,100
+maximum performance you can also make your own pricing adjustments the 7700 for example
+
+195
+00:17:32,100 --> 00:17:36,600
+it's about five percent slower than the 7700x so just reduce the performance shown here
+
+196
+00:17:36,600 --> 00:17:43,919
+from 199 fps to say 190 FPS and then recalculate with your updated pricing anyway comparing
+
+197
+00:17:43,919 --> 00:17:48,960
+with the higher end models the 7800 X 3D comes out at a cost per frame of two dollars
+
+198
+00:17:48,960 --> 00:17:56,039
+and three cents placing it alongside the 7700x and 13700k in terms of value this also
+
+199
+00:17:56,039 --> 00:18:03,780
+means that it's 25 better value than the 13900k and 36 better value than the 7950x 3D
+
+200
+00:18:03,780 --> 00:18:08,100
+that said though we should probably recalculate with the motherboard and memory pricing
+
+201
+00:18:08,100 --> 00:18:13,799
+included so a total system cost analysis then with am5 you're faced with having to pay
+
+202
+00:18:13,799 --> 00:18:20,520
+at least 260 us for an entry level x670e motherboard while usable b650 boards start
+
+203
+00:18:20,520 --> 00:18:25,980
+at 140 but since I want to compare high-end platforms and Intel z690 and z790 pricing
+
+204
+00:18:25,980 --> 00:18:30,780
+is much the same at around 200 I thought it was only fair to evaluate the cost per frame
+
+205
+00:18:30,780 --> 00:18:38,220
+of am5 using an x670e motherboard so for am5 I'm using the 260 us ASRock
+
+206
+00:18:38,220 --> 00:18:43,020
+x670 EPG lightning which I know to be a good motherboard and then of course we're factoring
+
+207
+00:18:43,020 --> 00:18:48,840
+in the price of ddr5 6000cl30 memory which comes out at 140 right now then for Intel
+
+208
+00:18:48,840 --> 00:18:55,860
+there are multiple z690 and z790 motherboards available for 200 us while the ddr5 7200
+
+209
+00:18:55,860 --> 00:19:01,380
+memory that we use to achieve these results cost 205 us and this means you could save
+
+210
+00:19:01,380 --> 00:19:06,480
+around six dollars on the Intel build by opting for ddr5 6400 but performance will be
+
+211
+00:19:06,480 --> 00:19:12,720
+reduced by around five percent also you can save 120 us on the AMD a M5 built by going
+
+212
+00:19:12,720 --> 00:19:16,980
+with an entry level b650 board but you'll be dropping a large number of features by
+
+213
+00:19:16,980 --> 00:19:23,039
+doing so so with those values all punched into our graph this is what we find the 7800x
+
+214
+00:19:23,039 --> 00:19:29,340
+3D combo comes out to a cost of 3.84 cents making it one of the best value high-end
+
+215
+00:19:29,340 --> 00:19:34,799
+combos or rather the best value high in combo it's a few percent cheaper than the 13700k
+
+216
+00:19:34,799 --> 00:19:41,880
+and it's 17 cheaper than the 13900k saving you around 135 U.S so there you have it the
+
+217
+00:19:41,880 --> 00:19:47,039
+ryzen 7800 X 3D is one of the fastest gaming CPUs on the market right now it's also
+
+218
+00:19:47,039 --> 00:19:52,919
+the most power efficient while offering a higher level of value at 450 U.S there are
+
+219
+00:19:52,919 --> 00:19:57,960
+certainly better value deals out there such as the ryzen 7 700 non-x or the even the
+
+220
+00:19:57,960 --> 00:20:03,240
+7600 but they're also slower so when it comes to sort of top tier gaming performance
+
+221
+00:20:03,240 --> 00:20:08,400
+the value of the 70 hour x 3D just can't be beaten right now you could also throw this
+
+222
+00:20:08,400 --> 00:20:12,960
+thing on the absolute cheapest am5 motherboard you can find we're talking around a hundred
+
+223
+00:20:12,960 --> 00:20:18,179
+dollars here and the 7800x ready will still perform as shown in this review and that's
+
+224
+00:20:18,179 --> 00:20:24,059
+not something you can say about the core I9 1300k which is a mosfet imploder on low
+
+225
+00:20:24,059 --> 00:20:28,799
+end boards well that's not necessarily true you just heavily power limited which will
+
+226
+00:20:28,799 --> 00:20:34,860
+degrade performance and don't get me wrong the 13900k is still a mighty impressive processor
+
+227
+00:20:34,860 --> 00:20:40,860
+and a terrific gaming CPU but it's not without its flaws the need for expensive ddr5
+
+228
+00:20:40,860 --> 00:20:45,660
+memory to roughly match the 7800 X 3D does hurt its value although it has to be said
+
+229
+00:20:45,660 --> 00:20:50,160
+it will still get reasonably close with much cheaper memory so as I see it the real
+
+230
+00:20:50,160 --> 00:20:55,080
+issue here is power consumption and of course platform longevity those total system
+
+231
+00:20:55,080 --> 00:21:00,299
+power figures when gaming were quite shocking and they explain why the 13900k still
+
+232
+00:21:00,299 --> 00:21:05,940
+manages to run so hot in demanding games it just sucks down a tremendous amount of power
+
+233
+00:21:05,940 --> 00:21:12,059
+for a CPU when it comes to productivity though the 1300k is simply in a different league
+
+234
+00:21:12,059 --> 00:21:17,940
+as is the 13700 okay though I should note both are extremely power hungry for all core
+
+235
+00:21:17,940 --> 00:21:22,080
+productivity workloads and they really do need to be power limited and at that point
+
+236
+00:21:22,080 --> 00:21:28,260
+I think you're better served by the 7950x or 7950x3d which typically deliver a similar
+
+237
+00:21:28,260 --> 00:21:34,020
+level of performance to that of a non-power limited i7 or I9 while reducing total system
+
+238
+00:21:34,020 --> 00:21:39,480
+usage by half which is a staggering difference and then there's platform support spending
+
+239
+00:21:39,480 --> 00:21:46,020
+200 on an LGA 1700 board to pair it with a 1300k means your next CPU upgrade will require
+
+240
+00:21:46,020 --> 00:21:51,840
+a new motherboard and this won't necessarily be the case with a 260 dollar am5 board
+
+241
+00:21:51,840 --> 00:21:56,400
+and this goes a long way in helping you swallow that price premium I still don't like
+
+242
+00:21:56,400 --> 00:22:01,500
+it I think am5 boards are far too expensive especially those x670 boards but the fact
+
+243
+00:22:01,500 --> 00:22:07,500
+that a Zen 5cp will be a viable upgrade on the same board should end up being a seriously
+
+244
+00:22:07,500 --> 00:22:12,480
+big deal but I guess we'll find out next year and then support beyond that not entirely
+
+245
+00:22:12,480 --> 00:22:15,780
+sure but I think we will get another CPU series on that board but of course we will
+
+246
+00:22:15,780 --> 00:22:19,679
+have to wait and see what AMD does there at the end of the day though I think it is
+
+247
+00:22:19,679 --> 00:22:25,559
+quite clear to say that arguing about which is the fastest gaming CPU is just a complete
+
+248
+00:22:25,559 --> 00:22:31,980
+waste of time these new Zen 4 3D V cache parts or the core I9 1300k it very much is
+
+249
+00:22:31,980 --> 00:22:37,860
+a waste of time the definition of time wasting in my opinion they're just both very
+
+250
+00:22:37,860 --> 00:22:43,440
+fast CPUs and there's no chance any gamer will be able to tell them apart when actually
+
+251
+00:22:43,440 --> 00:22:47,340
+gaming unless they stick their hand in the case I suppose then you might notice that
+
+252
+00:22:47,340 --> 00:22:53,100
+extra 100 Watts or so of the I9 in short the ryzen 7 at 70 hour x 30 has impressed me
+
+253
+00:22:53,100 --> 00:22:59,460
+with its performance but I'm certainly not blown away it's not miles more powerful than
+
+254
+00:22:59,460 --> 00:23:04,140
+processes we already had but I guess if anything's blowing me away it's how power efficient
+
+255
+00:23:04,140 --> 00:23:09,600
+this thing is but how much Gamers actually care about that kind of hard to say I guess
+
+256
+00:23:09,600 --> 00:23:13,380
+that's something that will pull with the audience after these reviews go live just to
+
+257
+00:23:13,380 --> 00:23:18,120
+get a bit of a feel for that and I guess that's where I will end this review if you
+
+258
+00:23:18,120 --> 00:23:22,380
+enjoyed it give a lot of those subscribe for more people can have heaps of benchmarks
+
+259
+00:23:22,380 --> 00:23:27,000
+coming up with this CPU probably do like a 30 plus game Benchmark comparing it with
+
+260
+00:23:27,000 --> 00:23:34,140
+maybe the 5800 X 3D various Intel CPUs heap of content coming up around this processor
+
+261
+00:23:34,140 --> 00:23:38,159
+so yeah make sure you subscribe for that also if you'd like to become a hardware box
+
+262
+00:23:38,159 --> 00:23:41,580
+Community member you can sign up to floatplane or patreon either one of those will give
+
+263
+00:23:41,580 --> 00:23:46,080
+you access to our exclusive Discord server for members only monthly live stream or two
+
+264
+00:23:46,080 --> 00:23:50,039
+and myself are going to ask us questions live we'll answer those q a series will be
+
+265
+00:23:50,039 --> 00:23:54,480
+doing much the same but not live and behind the scenes content so yeah a lot of cool
+
+266
+00:23:54,480 --> 00:23:57,960
+stuff there check it out if you're interested but if not that's perfectly fine and I
+
+267
+00:23:57,960 --> 00:24:02,580
+would like to thank you for watching this video I'm your host Dave see you next time
+
+268
+00:24:04,740 --> 00:24:06,240
+[Music]
+
+269
+00:24:13,220 --> 00:24:15,720
+thank you
+
+270
+00:24:16,440 --> 00:24:17,940
+foreign
+

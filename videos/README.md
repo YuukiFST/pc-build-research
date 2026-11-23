@@ -190,3 +190,8 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 188 | Ryzen 5 9500F review | Hardware Unboxed | 2025-11-08 | [note](188-hub-9500f.md) |
 | 189 | Ryzen 5 7500F vs Core i5-12400F | Hardware Unboxed | 2025-11-11 | [note](189-hub-7500f-vs-12400f.md) |
 | 190 | Core Ultra 5 225F gaming benchmarks | Hardware Unboxed | 2025-12-13 | [note](190-hub-225f.md) |
+| 191 | RX 9070 and 9070 XT partner models overview | Gamers Nexus | 2025-03-08 | [note](191-gn-rx-9070-partner-cards.md) |
+| 192 | Ryzen 7 7800X3D review | Hardware Unboxed | 2023-04-05 | [note](192-hub-7800x3d-review.md) |
+| 193 | Ryzen 5 5600X3D vs Ryzen 7 5800X3D | Hardware Unboxed | 2023-08-22 | [note](193-hub-5600x3d-vs-5800x3d.md) |
+| 194 | Ryzen 7 9800X3D at native 4K (April Fools satire, real data) | Hardware Unboxed | 2025-04-01 | [note](194-hub-9800x3d-4k-satire.md) |
+| 195 | Best CPU deals, Black Friday 2026 | Hardware Unboxed | 2026-11-23 | [note](195-hub-best-cpu-deals-nov-2026.md) |

@@ -1,0 +1,676 @@
+1
+00:00:00,780 --> 00:00:02,280
+foreign
+
+2
+00:00:02,570 --> 00:00:04,070
+[Music]
+
+3
+00:00:05,960 --> 00:00:13,080
+box today we're taking a look at the ryzen 5 5600x 3D a CPU that I suspect many gamers
+
+4
+00:00:13,080 --> 00:00:17,760
+are going to be a bit upset that amd's releasing despite it being rather good and I
+
+5
+00:00:17,760 --> 00:00:23,460
+think that's the problem you see ever since the release of the 5800x3d budget Gamers
+
+6
+00:00:23,460 --> 00:00:28,740
+have been wishing for a cheaper six core version but sadly it didn't really make sense
+
+7
+00:00:28,740 --> 00:00:33,780
+for AMD to create such a product but before I explain why today's sponsor spot is brought
+
+8
+00:00:33,780 --> 00:00:37,980
+to you by skytech Gaming and their collaboration with Intel and Signal RGB to create
+
+9
+00:00:37,980 --> 00:00:43,260
+a Diablo 4 inspired PC which we're giving away to one lucky gamer this one-of-a-kind
+
+10
+00:00:43,260 --> 00:00:47,640
+Masterpiece features swirling potions that react with your health and resources in real
+
+11
+00:00:47,640 --> 00:00:53,219
+time this is made possible by the signal RGB app which synchronizes RGB devices from
+
+12
+00:00:53,219 --> 00:00:58,620
+any brand to bring you a cohesive lighting experience the hand-painted chest also contains
+
+13
+00:00:58,620 --> 00:01:05,460
+a 13th gen Intel Core i5 13600k and GeForce RTX 4070 so to enter the giveaway click
+
+14
+00:01:05,460 --> 00:01:08,970
+the Link in the video description [Music]
+
+15
+00:01:09,180 --> 00:01:14,640
+now it didn't really make sense for AMD to create a 6 core x3d CPU until they had accumulated
+
+16
+00:01:14,640 --> 00:01:20,159
+enough defective 5800x 3D silicon at which point they could isolate the defective cores
+
+17
+00:01:20,159 --> 00:01:25,439
+and sell them as six core versions the problem is though the supply of defective 500x
+
+18
+00:01:25,439 --> 00:01:31,439
+3DS is rather limited and that's why I took AMD a little over a year to stockpile enough
+
+19
+00:01:31,439 --> 00:01:36,540
+to release the 5600x 3D and even then Supply is still very limited evidenced by the
+
+20
+00:01:36,540 --> 00:01:43,079
+fact that this is a Us exclusive to be sold via just a single retailer and that retailer
+
+21
+00:01:43,079 --> 00:01:48,840
+is Micro Center so unless you live in the US and a Micro Center is conveniently located
+
+22
+00:01:48,840 --> 00:01:55,860
+your chances of getting a 5600x 3D well they're pretty slim that said if you do
+
+23
+00:01:55,860 --> 00:02:00,360
+happen to meet those requirements you probably won't want one anyway and that's because
+
+24
+00:02:00,360 --> 00:02:05,820
+they cost 230 U.S which at first that seems like a pretty great deal that is Until you
+
+25
+00:02:05,820 --> 00:02:13,319
+realize that Micro Center is somehow selling 5800x3 days for just 260 dollars US I'm
+
+26
+00:02:13,319 --> 00:02:16,860
+really not sure how Micro Center does it they're clearly doing some kind of behind the
+
+27
+00:02:16,860 --> 00:02:23,459
+scenes deals with AMD as the next best price right now for a 5800 X 3D is 330 us over
+
+28
+00:02:23,459 --> 00:02:28,980
+on Amazon and that's about as cheap as I've seen this part at other retailers anyway
+
+29
+00:02:28,980 --> 00:02:36,239
+loads of you have been begging for a 5600x 3D review and I'll be honest I'm not
+
+30
+00:02:36,239 --> 00:02:41,280
+super interested in this product from a consumer standpoint despite organizing one from
+
+31
+00:02:41,280 --> 00:02:45,840
+the US at quite a large cost and this is because as I've explained this just makes no
+
+32
+00:02:45,840 --> 00:02:51,480
+sense to purchase you just get the 5800 X 380 for 30 more and on top of that the vast
+
+33
+00:02:51,480 --> 00:02:57,660
+majority of our audience can't even buy it anyway also we've benchmarked am4 processors
+
+34
+00:02:57,660 --> 00:03:02,879
+to death here at Harbor unboxed over the last year and in particular the 5800x 3D has
+
+35
+00:03:02,879 --> 00:03:07,920
+seen a lot of Benchmark action so that being the case I've decided that I won't be doing
+
+36
+00:03:07,920 --> 00:03:12,239
+our standard sort of review format and instead I'll be comparing it head to head with
+
+37
+00:03:12,239 --> 00:03:17,640
+the only CPU that I think really matters the 5800x 3D at this point we know exactly
+
+38
+00:03:17,640 --> 00:03:22,980
+how the 5800x3d compares to basically everything so we might as well just compare the
+
+39
+00:03:22,980 --> 00:03:29,280
+5600 x 3D with it so let's just go ahead and do that for testing the am4 CPUs were installed
+
+40
+00:03:29,280 --> 00:03:36,360
+on the MSI MPG x570s carbon Max Wi-Fi using ddr4 3600cl14 memory then for
+
+41
+00:03:36,360 --> 00:03:42,060
+the graphics card we're again using the Asus Rog strix RTX 4090 OC Edition which has
+
+42
+00:03:42,060 --> 00:03:48,360
+been benchmarked at 1080P 1440p and 4K so let's get into it first up we have Spider-Man
+
+43
+00:03:48,360 --> 00:03:54,299
+remastered and here the 5800x 3D delivered 16 more frames on average at 1080p with 8
+
+44
+00:03:54,299 --> 00:03:59,040
+stronger one percent lows we're then looking at similar scaling at 1440p as the game
+
+45
+00:03:59,040 --> 00:04:04,080
+is still CPU limited but by the time we hit the 4K resolution the game does become entirely
+
+46
+00:04:04,080 --> 00:04:09,420
+GPU Limited now enabling Ray tracing can increase the CPU load and while I'm sure it
+
+47
+00:04:09,420 --> 00:04:14,340
+does here it also increases the GPU load though interestingly the results here do still
+
+48
+00:04:14,340 --> 00:04:20,760
+look mostly CPU limited even at 4K but all said and done the 5800x380 was up to seven
+
+49
+00:04:20,760 --> 00:04:25,560
+percent faster now shut off the Tomb Raider is a very CPU demanding game especially
+
+50
+00:04:25,560 --> 00:04:29,820
+the village section that we use for testing and interestingly although the one percent
+
+51
+00:04:29,820 --> 00:04:35,520
+lows are much the same using either CPU the average frame rate was 14 greater for the
+
+52
+00:04:35,520 --> 00:04:42,000
+5800 X 3D at 1080p though that margin was reduced to 6 at 1440p and then eliminated
+
+53
+00:04:42,000 --> 00:04:45,900
+at the GPU limited 4K resolution
+
+54
+00:04:45,960 --> 00:04:50,699
+The Last of Us Part One punishes CPUs with its constant texture streaming resulting
+
+55
+00:04:50,699 --> 00:04:57,780
+in 70 to 80 usage for the 5800x 3D and this saw the 5600x380 at near 100
+
+56
+00:04:57,780 --> 00:05:02,820
+capacity for most of our test and as a result the 8 core model was quite a bit faster
+
+57
+00:05:02,820 --> 00:05:07,740
+especially when looking at the one percent lows at 1080p the average frame rate for
+
+58
+00:05:07,740 --> 00:05:13,919
+the 5800x3d was 13 greater but it was the 20 increase to the one percent lows that was
+
+59
+00:05:13,919 --> 00:05:19,380
+most noticeable now the 5600 x 3D was certainly very playable in this game but you could
+
+60
+00:05:19,380 --> 00:05:23,880
+potentially extract much more performance with the 8 core model depending on your GPU
+
+61
+00:05:23,880 --> 00:05:30,180
+and the quality settings used moving on to a plague Tower Requiem we see that the 5800x30
+
+62
+00:05:30,180 --> 00:05:36,780
+is up to 10 percent faster at 1080P and then 12 faster at 1440p so both the 1080P and
+
+63
+00:05:36,780 --> 00:05:42,360
+1440p data is very CPU limited but then of course once we do hit that 4K resolution
+
+64
+00:05:42,360 --> 00:05:48,300
+the results become heavily GPU Limited and then moving on we have Hogwarts Legacy and
+
+65
+00:05:48,300 --> 00:05:53,699
+this is another example where the data is heavily CPU limited but the 5600x3d was able
+
+66
+00:05:53,699 --> 00:05:58,740
+to match the one percent lows of the 5800x 3D which is a bit surprising and especially
+
+67
+00:05:58,740 --> 00:06:03,120
+given that it was nine percent slower when looking at the average frame rate and even
+
+68
+00:06:03,120 --> 00:06:07,520
+at the 4K resolution the game is still largely CPU bound though I should note that the
+
+69
+00:06:07,520 --> 00:06:14,580
+7800x 3D and core I9 13900k are able to Max the RTX 4090 out at
+
+70
+00:06:14,580 --> 00:06:16,380
+100 FPS
+
+71
+00:06:16,560 --> 00:06:21,539
+then with Ray tracing enabled we're heavily CPU limited as the RTX 490 should be good
+
+72
+00:06:21,539 --> 00:06:28,800
+for 63 FPS 4K 76 FPS at 1440p and then at 1080p we are yet to test a stock CPU
+
+73
+00:06:28,800 --> 00:06:34,800
+that can drive more than 78 FPS what we do know though is that in this example the extra
+
+74
+00:06:34,800 --> 00:06:40,080
+cause of the 5800 X 3D aren't helping suggesting that we are heavily limited by the
+
+75
+00:06:40,080 --> 00:06:47,220
+primary thread moving on we set the 5600x 3D maxed out 134 FPS in Star Wars Jedi
+
+76
+00:06:47,220 --> 00:06:52,500
+Survivor allowing the 8 core model to deliver an additional 10 performance at 1080p
+
+77
+00:06:52,500 --> 00:06:58,800
+hitting 147 FPS though the one percent lows were improved by 14 in this example now
+
+78
+00:06:58,800 --> 00:07:04,199
+the 1440p results are much more GPU limited here the 5800 X 3D was just four percent
+
+79
+00:07:04,199 --> 00:07:10,259
+faster and then as you'd expect based on that we are completely GPU Limited at 4K
+
+80
+00:07:10,440 --> 00:07:16,259
+the Watchdogs Legion results are very similar at 1080p the 5800x380 was 9 faster than
+
+81
+00:07:16,259 --> 00:07:21,479
+11 faster at 1440p these certainly aren't massive margins and the six core processor
+
+82
+00:07:21,479 --> 00:07:27,240
+was very usable but also right now the 5800x30 costs just 13 more at least based on
+
+83
+00:07:27,240 --> 00:07:32,819
+the Micro Center pricing so you might as well just get that we also see a similar thing
+
+84
+00:07:32,819 --> 00:07:38,639
+in Resident Evil 4 here the 5800x 3D is eight percent faster at 1080P and seven percent
+
+85
+00:07:38,639 --> 00:07:44,039
+faster at 40 and 40p and then of course we see no difference at the heavily GPU limited
+
+86
+00:07:44,039 --> 00:07:49,979
+4K resolution we're also seeing more of the same in Halo infinite the 5800 X 3D was
+
+87
+00:07:49,979 --> 00:07:54,780
+just seven to eight percent faster at 1080P and then six percent faster at 1440p before
+
+88
+00:07:54,780 --> 00:08:01,020
+the results became heavily GPU Limited at 4K so the extra cores are helping here but
+
+89
+00:08:01,020 --> 00:08:06,539
+in this example they don't make a world of difference the Callisto protocol also sees
+
+90
+00:08:06,539 --> 00:08:12,539
+a small performance Advantage when using the 5800x 3D over the 5600x 3D just five to
+
+91
+00:08:12,539 --> 00:08:18,900
+six percent at 1080p in this example and then up to 5 at 1440p of course at 4K we're
+
+92
+00:08:18,900 --> 00:08:24,419
+again GPU limited so performance is much the same the Far Cry 6 results they do look
+
+93
+00:08:24,419 --> 00:08:30,060
+very familiar here we are again looking at very typical margins with the 5800 x 30 winning
+
+94
+00:08:30,060 --> 00:08:36,120
+by six to seven percent at 1080P and then we see similar margins at 1440p and you guessed
+
+95
+00:08:36,120 --> 00:08:41,399
+it we are once again heavily GPU Limited at the 4K resolution
+
+96
+00:08:41,580 --> 00:08:46,260
+we're also seeing up to six percent more performance from the 5800x30 and Call of Duty
+
+97
+00:08:46,260 --> 00:08:51,540
+Modern Warfare 2 and then just four percent at 1440p and then nothing at 4K so very
+
+98
+00:08:51,540 --> 00:08:58,920
+similar performance figures here from the 5800 X 3D and new 5600x 3D and Hitman 3 it
+
+99
+00:08:58,920 --> 00:09:03,540
+has more of the same for us six percent more performance at 1080P and 1440p with nothing
+
+100
+00:09:03,540 --> 00:09:08,459
+to see at 4K here we can see that Boulder's Gate 3 doesn't provide a challenge for either
+
+101
+00:09:08,459 --> 00:09:14,160
+of these 3D V cache CPUs with both delivering around 300 FPS at 1080P and here the 8
+
+102
+00:09:14,160 --> 00:09:18,779
+core model was just five percent faster now we still have more than half a dozen games
+
+103
+00:09:18,779 --> 00:09:22,860
+to go over but we're now getting to the point where the margins are less than five percent
+
+104
+00:09:22,860 --> 00:09:27,540
+so rather than bore you with all of that data let's just take a look at the big breakdown
+
+105
+00:09:27,540 --> 00:09:34,680
+graphs okay so on average across the 26 configurations tested the 5800 X 3D was just
+
+106
+00:09:34,680 --> 00:09:40,500
+six percent faster than the 5600x 3D now if we remove the obviously GPU limited results
+
+107
+00:09:40,500 --> 00:09:45,360
+and anything that saw a margin of five percent or less the 5800 X 380 becomes nine percent
+
+108
+00:09:45,360 --> 00:09:51,000
+faster so not a big difference there that said though given that it only costs 13 more
+
+109
+00:09:51,000 --> 00:09:56,399
+right now you might as well just get the eight core model and enjoy those extra cores
+
+110
+00:09:56,399 --> 00:10:00,839
+interestingly the margin overall is slightly smaller when focusing on the one percent
+
+111
+00:10:00,839 --> 00:10:07,980
+lows and we see just three titles with double digit margins then at 1440p the 5800x
+
+112
+00:10:07,980 --> 00:10:12,720
+3D was just five percent faster on average so not a big difference here and as you would
+
+113
+00:10:12,720 --> 00:10:17,040
+expect for the most part the margins did shrink at the higher resolution as performance
+
+114
+00:10:17,040 --> 00:10:21,839
+became more GPU limited there was also just a four percent margin when looking at the
+
+115
+00:10:21,839 --> 00:10:26,279
+one percent lows though the 5800 X 3D was still a good bit faster in fortnite using
+
+116
+00:10:26,279 --> 00:10:33,060
+Ray tracing and The Last of Us Part One then finally at 4K the 5800x 3D was just one
+
+117
+00:10:33,060 --> 00:10:37,800
+percent faster average because of course for almost every single test we were 100 GPU
+
+118
+00:10:37,800 --> 00:10:44,160
+limited the 4K data in my opinion it's basically worthless but a disturbing amount of
+
+119
+00:10:44,160 --> 00:10:49,500
+people do demand that we include these results so here they are what the hell I'm providing
+
+120
+00:10:49,500 --> 00:10:54,120
+them I guess I gave in of course it's the same story when looking at the one percent
+
+121
+00:10:54,120 --> 00:10:59,519
+lows because again we're just measuring GPU performance here and we really have no idea
+
+122
+00:10:59,519 --> 00:11:04,980
+which CPU is the best just based on the 4K data alone that is in fact this data highlights
+
+123
+00:11:04,980 --> 00:11:10,140
+just how foolish 4K CPU results are because based on this data you just assumed that
+
+124
+00:11:10,140 --> 00:11:14,880
+the 5800x 3D is a waste of money and you might as well just save the thirty dollars
+
+125
+00:11:14,880 --> 00:11:21,180
+and get the 5600 x 3D and that'd be a big old yikes if that was your conclusion so there
+
+126
+00:11:21,180 --> 00:11:26,700
+you have it the 5600 x 3D it's a cool concept but sadly at current prices it doesn't
+
+127
+00:11:26,700 --> 00:11:33,240
+make sense had it been released alongside the 5800x 380 it would have cost 300 us well
+
+128
+00:11:33,240 --> 00:11:37,680
+that is assuming that AMD matched the MSRP of the original part so I suppose in the
+
+129
+00:11:37,680 --> 00:11:43,920
+case of the 5800x30 that's slotted in at the original 450 usmsrp of the 5800x and that
+
+130
+00:11:43,920 --> 00:11:49,519
+being the case the 5600 x 3D that should have come in at the same 300 us price as the
+
+131
+00:11:49,519 --> 00:11:55,680
+5600x and had that been the case it would have cost 33 less making it a very attractive
+
+132
+00:11:55,680 --> 00:12:00,660
+option for Budget Gamers the problem is it made no sense for AMD to make such a product
+
+133
+00:12:00,660 --> 00:12:06,180
+because doing so would have seen them selling x3d CPUs for 300 that could have just
+
+134
+00:12:06,180 --> 00:12:12,779
+been sold for 450 and well that just makes no sense really the only chance of the 5600x
+
+135
+00:12:12,779 --> 00:12:17,760
+3D to exist was what ultimately happened AMD stockpile defective dies until they had
+
+136
+00:12:17,760 --> 00:12:23,220
+enough silicon to release a limited run of 6 core models of course the problem now being
+
+137
+00:12:23,220 --> 00:12:28,980
+that as of March the 5800 X 3D has been selling for as low as 300 and over the past
+
+138
+00:12:28,980 --> 00:12:34,380
+few months has dipped below 300 at certain retailers and right now at the time of filming
+
+139
+00:12:34,380 --> 00:12:40,620
+this video both b h and Newegg are selling 5800x 3DS for 330 U.S which is just over
+
+140
+00:12:40,620 --> 00:12:46,920
+40 more expensive than the 5600x 380 at Micro Center and that would make the 5600 x
+
+141
+00:12:46,920 --> 00:12:51,480
+380 a decent deal and probably worth buying but of course that's ignoring the fact that
+
+142
+00:12:51,480 --> 00:12:58,620
+Micro Center also sells the 5800 X 380 for just 260 dollars so if you ignore Micro Center's
+
+143
+00:12:58,620 --> 00:13:05,100
+own 5800x 3D deal then sure the 5600x380 looks pretty good but you can only buy the
+
+144
+00:13:05,100 --> 00:13:10,740
+5600 x 3D at Micro Center so that being the case you would just buy the 5800x 3D making
+
+145
+00:13:10,740 --> 00:13:16,019
+the 5600x 3D completely pointless at the end of the day though this was a fun exercise
+
+146
+00:13:16,019 --> 00:13:22,800
+that allowed us to see how A6 core Zen 3 3D V cash CPU compared to the 5800 X 3D for
+
+147
+00:13:22,800 --> 00:13:28,380
+gaming and it turns out six cores is still fine who would have thought it might be interesting
+
+148
+00:13:28,380 --> 00:13:35,160
+to see how the 5600x 3D compares to the 5600x but if it's anything like the 5800 X 3D
+
+149
+00:13:35,160 --> 00:13:41,339
+versus 5800x which it will be you can expect around a 15 uplift across a massive range
+
+150
+00:13:41,339 --> 00:13:46,260
+of games with some titles showing upwards of 40 gains with others showing no performance
+
+151
+00:13:46,260 --> 00:13:50,760
+Improvement at all anyway if you're already on the im4 platform and you're looking for
+
+152
+00:13:50,760 --> 00:13:55,500
+a cost-effective CPU upgrade for gaming then getting yourself one of those cheap 5800
+
+153
+00:13:55,500 --> 00:14:01,079
+X 3D CPUs is the way to go everyone else is just better off looking at amd's newer am5
+
+154
+00:14:01,079 --> 00:14:06,180
+or Intel's LJ 1700 platforms and that is going to do it for this one if you enjoyed
+
+155
+00:14:06,180 --> 00:14:10,920
+the video you know what to do subscribe for more content also because we have some more
+
+156
+00:14:10,920 --> 00:14:15,240
+new CPU content coming up later this week and I haven't mentioned it yet but you might
+
+157
+00:14:15,240 --> 00:14:20,040
+have noticed I'm wearing a new meme merch the it depends hoodie you can get that over
+
+158
+00:14:20,040 --> 00:14:24,600
+at our store so hardrambox.com check that out if you're interested unfortunately at
+
+159
+00:14:24,600 --> 00:14:28,680
+this point in time it is only available for those of you based in the us but we are
+
+160
+00:14:28,680 --> 00:14:32,940
+working on making our merch more available and yeah it's been a slow process but anyway
+
+161
+00:14:32,940 --> 00:14:37,980
+this looks pretty cool the 8-Bit uh it depends me merch check that out if you're interested
+
+162
+00:14:37,980 --> 00:14:42,000
+also we have float plane and patreon you can sign up to either one of those things and
+
+163
+00:14:42,000 --> 00:14:47,040
+get access to more Hardware unbox goodness we do a monthly live stream for members we
+
+164
+00:14:47,040 --> 00:14:51,420
+have a disco server behind the scenes content q a stuff a lot of cool things there check
+
+165
+00:14:51,420 --> 00:14:54,240
+it out if you're interested but if not that's perfectly fine and I would like to thank
+
+166
+00:14:54,240 --> 00:14:58,680
+you for watching this video I'm your host Dave see you next time
+
+167
+00:15:00,110 --> 00:15:01,610
+[Music]
+
+168
+00:15:08,779 --> 00:15:11,279
+thank you
+
+169
+00:15:12,070 --> 00:15:13,570
+[Music]
+

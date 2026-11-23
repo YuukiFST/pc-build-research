@@ -33,13 +33,15 @@ Every build uses the Lexar NM790 1TB (1,349.99).
 
 | Build | Evidence | Limit to know |
 |---|---|---|
-| A | GRE 125.2 FPS at 1080p, 92.0 at 1440p ultra on a 9800X3D (sheet 03). A 5600 on an RX 9070 loses about 6% to a 5800X3D at 1080p ultra and 10% across all CPUs at 1440p ultra; Siege 446 FPS at 1080p medium (video 79). Fortnite Performance mode well over 300 FPS on a 9070 XT (video 83). 16GB is enough in 12 of 13 games (video 74) and matches 32GB at equal timings (video 70) | 5600 up to 21% behind a 5800X3D at 1080p medium on an RX 9070 (video 79). 16GB fails in Mafia: The Old Country (video 74). Both RAM tests are DDR5; DDR4 is an inference. No AM4 future beyond X3D |
+| A | GRE 125.2 FPS at 1080p, 92.0 at 1440p ultra on a 9800X3D (sheet 03). A 5600 on an RX 9070 loses about 6% to a 5800X3D at 1080p ultra and 10% across all CPUs at 1440p ultra; Siege 446 FPS at 1080p medium (video 79). Fortnite Performance mode well over 300 FPS on a 9070 XT (video 83). 16GB is enough in 12 of 13 games (video 74) and matches 32GB at equal timings (video 70) | Cheapest CPU HUB still calls worth buying (video 195). 5600 up to 21% behind a 5800X3D at 1080p medium on an RX 9070 (video 79). 16GB fails in Mafia: The Old Country (video 74). Both RAM tests are DDR5; DDR4 is an inference. No AM4 future beyond X3D |
 | B | GRE as above; a 7600X ties a 9800X3D in Siege (derived) and Rivals at 1080p on an RX 9070 (video 171) | Fortnite end game: at least 50% behind a 7800X3D in one GeForce test (video 172) |
 | C | 156.5 FPS at 1080p, 118.6 at 1440p on a 9800X3D (sheet 03); 65.8 at 4K ultra (Tom's, sheet 09); within 4% of an RTX 5070 Ti at 4K (video 80). At 4K an RX 9070 gives the same FPS on a 7600X and a 9800X3D (video 171) | For 1440p high refresh, DDR5-6000 CL36 raises it to R$ 15,629.88 |
 | D | Fortnite +50% (1% lows +65%) over a 7600 (video 172); Siege +23% ceiling on an RTX 5090 (videos 165, 171) | Equal to B where the GRE is the limit |
 | E | Siege +4-5%, Fortnite +8%, CS2 +5-13% over the 7800X3D on an RTX 4090/5090 (videos 165, 175) | R$ 470 for the last frames; it already fits in R$ 15,000 |
 | F | On an RX 9070 the 9800X3D leads a 7600X by 7% at 1440p medium and 3% at ultra (video 171); ceiling +29% on an RTX 5090 | Small gain over C for R$ 1,509 |
-| G | 5800X3D about a 7600X in games (video 79), GPU-limited at 4K | R$ 947 less than C; no upgrade path |
+| G | 5800X3D about a 7600X in games (video 79), GPU-limited at 4K; a 9800X3D is +3% over it at 4K on an RTX 5090 (video 194) | R$ 947 less than C; no upgrade path. A Core i5-14600KF on a DDR4 B760 board would make it R$ 13,204.03 at similar gaming speed (videos 31, 195), but DDR4-3200 speed, heat at 40°C and the board VRM are untested |
+
+**Timing:** HUB advises against building now if you can wait: Nova Lake in Q1 2027 and Zen 6 later should lower prices (video 195).
 
 **Why the cells are empty:**
 

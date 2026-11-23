@@ -1,0 +1,388 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,920 --> 00:00:12,400
+Back when I first reviewed the Ryzen 7 9800 X3D, I contributed to all the hoo-ha around
+
+3
+00:00:12,400 --> 00:00:16,320
+that product, showing it to be on average 11% faster for gaming when compared to the
+
+4
+00:00:16,320 --> 00:00:23,519
+7800 X3D, 27% faster than the Core i9400K, 33% faster than the Core
+
+5
+00:00:23,519 --> 00:00:31,119
+Ultra 9285K, 39% faster than the much loved 5800 X3D, and 41%
+
+6
+00:00:31,119 --> 00:00:33,500
+faster than the Core i9
+
+7
+00:00:34,120 --> 00:00:36,880
+12900K. But that was all at 1080p.
+
+8
+00:00:36,880 --> 00:00:40,879
+And I've since learned that that's not how these CPUs should be tested.
+
+9
+00:00:40,879 --> 00:00:45,280
+Now, look, I have to admit I did initially push back against the criticism.
+
+10
+00:00:45,280 --> 00:00:50,000
+Uh it was difficult to admit that we'd misled our audience into thinking they needed
+
+11
+00:00:50,000 --> 00:00:53,920
+the 9800 X3D for the ultimate gaming experience.
+
+12
+00:00:53,920 --> 00:00:58,800
+Because after all, most of you are playing at resolutions greater than 1080p, which
+
+13
+00:00:58,800 --> 00:01:04,320
+explains why so many viewers were up in arms about the lack of 4K benchmarking.
+
+14
+00:01:04,320 --> 00:01:09,920
+So, after making multiple videos defending our choice for lowresolution CPU testing,
+
+15
+00:01:09,920 --> 00:01:12,960
+I'm finally willing to admit that I was wrong.
+
+16
+00:01:12,960 --> 00:01:15,760
+And, you know, better late than never, right?
+
+17
+00:01:15,760 --> 00:01:21,759
+So, today we're re-evaluating the gaming performance of the 9800 X3D at 4K, the way
+
+18
+00:01:21,759 --> 00:01:23,920
+it is meant to be benchmarked.
+
+19
+00:01:23,920 --> 00:01:26,799
+And no, I'm not talking about 4K with upscaling.
+
+20
+00:01:26,799 --> 00:01:28,240
+I've already made that mistake.
+
+21
+00:01:28,240 --> 00:01:30,320
+And boy, was it not wellreceived.
+
+22
+00:01:30,320 --> 00:01:34,560
+So, I'm relieved to inform you that we are testing at native 4K.
+
+23
+00:01:34,560 --> 00:01:37,360
+None of that fake resolution trickery nonsense.
+
+24
+00:01:37,360 --> 00:01:43,439
+True 4K, all of the pixels. So, then let's get into all the glorious blue bar graphs,
+
+25
+00:01:43,439 --> 00:01:50,479
+shall we? Starting with Marvel Rivals, we see that the RTX5090 is good for 105 fps at
+
+26
+00:01:50,479 --> 00:01:57,920
+4K. And that means the 9800 X3D is just 4% faster than the 5800 X3D or 11%
+
+27
+00:01:57,920 --> 00:02:01,200
+faster if we look at those 1% lows.
+
+28
+00:02:01,200 --> 00:02:07,520
+But also that meant the 9800 X3D was a mere 1 12% faster than processors such as the
+
+29
+00:02:07,520 --> 00:02:14,560
+14900 K and 7800 X3D. So, pretty unimpressive results then from the new Zen 5based 3D
+
+30
+00:02:14,560 --> 00:02:20,480
+Vcash processor. The performance gains in Blackm Wukong at 4K with ray tracing enabled
+
+31
+00:02:20,480 --> 00:02:22,560
+are even less impressive here.
+
+32
+00:02:22,560 --> 00:02:28,560
+All CPUs allowed for just 34 fps with the same 25 fps 1% lows.
+
+33
+00:02:28,560 --> 00:02:33,760
+So, you might as well just buy the 7600X for console like gaming.
+
+34
+00:02:33,760 --> 00:02:36,239
+It's the same story in Indiana Jones and the Great Circle.
+
+35
+00:02:36,239 --> 00:02:42,480
+The 9800 X3D is no faster than the 7600X or 5800 X3D at 4K.
+
+36
+00:02:42,480 --> 00:02:46,640
+So, real world testing shows no performance gains.
+
+37
+00:02:46,640 --> 00:02:51,280
+Now, in a setto Corsa Evo, we're looking at well over 100 FPS.
+
+38
+00:02:51,280 --> 00:02:58,080
+And yet, the 9800X 3D is again no faster than the 7600X and 5800X 3D.
+
+39
+00:02:58,080 --> 00:03:03,260
+And I doubt anyone wants to play a video game like this at more than 120 fps.
+
+40
+00:03:03,360 --> 00:03:08,879
+Ratchet and Clank Rift Apart is also limited to just 100 fps at native 4K using the
+
+41
+00:03:08,879 --> 00:03:11,040
+very high quality ray tracing settings.
+
+42
+00:03:11,040 --> 00:03:14,319
+And again, the 9800X 3D offers nothing here.
+
+43
+00:03:14,319 --> 00:03:20,080
+So, I guess you could just get the 7600X or possibly an even slower/ cheaper CPU and
+
+44
+00:03:20,080 --> 00:03:23,120
+spend the money you save on some RGB goodness.
+
+45
+00:03:23,120 --> 00:03:25,920
+Balen says that's what he'd do anyway.
+
+46
+00:03:25,920 --> 00:03:32,239
+Starfield does max out the 5800 X3D, but even so, the 9800 X3D was just 8% faster on
+
+47
+00:03:32,239 --> 00:03:39,840
+average. So, nothing like the 39% average seen in our previous misleading 1080p testing.
+
+48
+00:03:39,840 --> 00:03:45,360
+We all know Cyberpunk 2077 Phantom Liberty plays best at sub60 fps frame rates.
+
+49
+00:03:45,360 --> 00:03:51,120
+So, again, the 9800 X3 isn't required here, as the RTX 5090 is only good for 50 fps
+
+50
+00:03:51,120 --> 00:03:54,480
+on average when using the Ultra RT preset.
+
+51
+00:03:54,480 --> 00:03:59,040
+And at this level of performance can be unlocked with a 7600X.
+
+52
+00:03:59,040 --> 00:04:03,280
+The lower the frame rate, the better an inoake 2, as this allows for that cinematic
+
+53
+00:04:03,280 --> 00:04:10,319
+feel. So 33 FPS on average is great and it means the 7600X is as good as the 9800X
+
+54
+00:04:10,319 --> 00:04:16,720
+3D. Avatar though will create some head spins at almost 90 FPS and you can unlock this
+
+55
+00:04:16,720 --> 00:04:21,600
+extreme level of performance with even the 7600X and 5800X 3D.
+
+56
+00:04:21,600 --> 00:04:28,400
+So again, yet another example where the 9800 X3D is unnecessary, useless even.
+
+57
+00:04:28,400 --> 00:04:33,280
+Now, despite playing at 4K with the GPU limited RT settings enabled, Hogwarts Legacy
+
+58
+00:04:33,280 --> 00:04:35,600
+is still pretty hard on the 285K.
+
+59
+00:04:35,600 --> 00:04:40,320
+I'm not sure why the Core Ultra 9 processor so bad here, but after multiple retests
+
+60
+00:04:40,320 --> 00:04:44,080
+using both Windows 11 23H2 and 24H2.
+
+61
+00:04:44,080 --> 00:04:49,360
+These are the best results I received, and it saw the 9800 X3 offering a 15% performance
+
+62
+00:04:49,360 --> 00:04:54,720
+boost, though it could only match the 7800 X3D, so still a bit useless there.
+
+63
+00:04:54,720 --> 00:04:58,560
+Stalker 2 also doesn't require a 9800 X3D.
+
+64
+00:04:58,560 --> 00:05:04,880
+You can render 74 fps with a 285K, 14900K, or 7800 X3D.
+
+65
+00:05:04,880 --> 00:05:09,759
+So, whichever one of those you think has the coolest looking retail packaging, probably
+
+66
+00:05:09,759 --> 00:05:15,520
+just get that. Star Wars Outlaws is another game that's mostly GPU limited in our testing,
+
+67
+00:05:15,520 --> 00:05:21,280
+and therefore, the 9800 X30 isn't nearly as good as we first thought, delivering similar
+
+68
+00:05:21,280 --> 00:05:24,560
+performance to all other CPUs tested.
+
+69
+00:05:24,560 --> 00:05:27,840
+Finally, we have Microsoft Flight Simulator 2024.
+
+70
+00:05:27,840 --> 00:05:33,680
+And here the 9800 X3D allowed for 84 FPS which is the same performance seen from the
+
+71
+00:05:33,680 --> 00:05:40,919
+7800 X3D and this made it up to 5% faster than the 7600X and 5800
+
+72
+00:05:40,919 --> 00:05:47,280
+X3D. So there we go. Under real world test conditions using a GPU most people are realistically
+
+73
+00:05:47,280 --> 00:05:49,759
+going to buy because it's the best.
+
+74
+00:05:49,759 --> 00:05:56,080
+The 9800 X3D is just 3% faster on average than the 7600X or 5800X 3D.
+
+75
+00:05:56,080 --> 00:05:58,400
+So, that's pretty disappointing stuff.
+
+76
+00:05:58,400 --> 00:06:03,520
+What this tells us though, what we've learned here, what we can glean from these results
+
+77
+00:06:03,520 --> 00:06:08,800
+that we wouldn't have known otherwise is that if you want to game at around 60 fps,
+
+78
+00:06:08,800 --> 00:06:13,919
+the CPU doesn't really matter too much, and the 9800 X3D isn't as good as all those
+
+79
+00:06:13,919 --> 00:06:18,800
+reviews told you. And worse still, you might have actually wasted your money if you
+
+80
+00:06:18,800 --> 00:06:23,840
+bought the 9800X 3D. So, let's go look at the cost per frame data to confirm if that's
+
+81
+00:06:23,840 --> 00:06:30,000
+true or not. Well, in terms of value, the 9800X 3D, it's not very good.
+
+82
+00:06:30,000 --> 00:06:34,960
+It's 55% more expensive per frame than the 7600X.
+
+83
+00:06:34,960 --> 00:06:37,360
+So, just get the Ryzen 5 processor.
+
+84
+00:06:37,360 --> 00:06:41,360
+The 7600X really is the ultimate gaming CPU.
+
+85
+00:06:41,360 --> 00:06:48,479
+Similar performance to the 9800X 3D, 7800X 3D, 14900K, and 285K,
+
+86
+00:06:48,479 --> 00:06:55,199
+but it's loads cheaper. And that's why at the end of 2024, we named it as the best budget
+
+87
+00:06:55,199 --> 00:06:59,039
+CPU for new system builds. So, we were at least right about that.
+
+88
+00:06:59,039 --> 00:07:02,720
+But maybe we should have said the best gaming CPU, period.
+
+89
+00:07:02,720 --> 00:07:07,039
+So, there you have it. The 9800 X3D is far too expensive for what it is.
+
+90
+00:07:07,039 --> 00:07:14,160
+And under realworld 4K gaming conditions, it is no faster than previous generation CPUs.
+
+91
+00:07:14,160 --> 00:07:20,080
+It's almost like if you're GPU limited, CPU performance doesn't really matter.
+
+92
+00:07:20,080 --> 00:07:25,520
+And I'm glad it's now on me to determine just how GPU limited your GPU limited gaming
+
+93
+00:07:25,520 --> 00:07:29,840
+should be. And I've decided as GPU limited as possible.
+
+94
+00:07:29,840 --> 00:07:32,080
+So with that, I'm going to end the video.
+
+95
+00:07:32,080 --> 00:07:35,580
+I'm your host, Steve. See you again next time.
+
+96
+00:07:37,090 --> 00:07:38,590
+[Music]
+
+97
+00:07:48,860 --> 00:07:50,360
+[Music]
+

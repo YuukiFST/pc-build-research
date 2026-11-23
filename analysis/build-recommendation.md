@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-23, based on videos 01 to 190 and sheets 01-15 (`sheets/`).
+Updated 2026-11-23, based on videos 01 to 195 and sheets 01-15 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -34,6 +34,14 @@ The matrix (R$ 5,000 to 20,000 by use) and its parts are in the README; prices i
 - **Up to R$ 10,000:** Ryzen 5 5600 + GRE + 16GB DDR4 (R$ 9,868.83) over 5600 + RX 9060 XT 16GB + 32GB (R$ 9,621.99, 512GB SSD): the GPU sets the frame rate at 1440p (video 79) and 16GB holds in 12 of 13 games (video 74). Radeon suits the slow CPU (videos 01, 79, 83).
   **Other side:** video 79 says a 5600 can disappoint even with an RX 9070, and the creator of video 74 prefers 32GB at normal prices; video 160 rejects AM4 for new builds.
 - **5500X3D (R$ 1,476.00):** +R$ 646 over the 5600, above a 5600X by 14-23% (video 36, see video 69), but it does not fit beside the GRE under R$ 10,000.
+- **DDR4 gaming CPU, candidate:** the Core i5-14600KF (R$ 1,299.99) matches the 5800X3D (R$ 1,899.99) in games (video 195; video 31: 5800X3D +2% medium, equal at the highest presets), and CPU + board cost R$ 768.91 less (sheet 15).
+  **Other side:** video 31 tested the 14600K on fast DDR5. On DDR4-3600 CL14 the 14700K only ties the 5800X3D and the 14600K is at most 10% slower (video 22); 14th-gen gaming loses about 16% from DDR5-7200 to DDR4 (video 22), and the 5800X3D uses about 20% less gaming power than a 14700K.
+  It does not replace build G until DDR4-3200, power and VRM data exist. LGA1700 is also a dead platform.
+- **5700X (R$ 999.99):** a bit faster than the 5600 (video 195), but it takes build A to R$ 10,038.83, over the cap.
+- **Wait or buy:** video 195 advises waiting for Nova Lake (Q1 2027) and Zen 6; NAND fell about 20% in recent weeks.
+- **4K CPU choice:** a 9800X3D is +3% over a 7600X or 5800X3D on an RTX 5090 (video 194, satire with real data; agrees with videos 79, 171).
+- **RX 9070 XT models:** the Nitro+ and Taichi use 12V-2x6, which GN dislikes at this power; the Reaper is a 41 mm two-slot card with no measured temperature (video 191).
+- **7800X3D:** 84°C in Cinebench all-core and full gaming speed on the cheapest AM5 boards (video 192); its CS:GO loss to the 7700X (-19%) predates CS2.
 - **Rejected low-cost CPUs:** 8400F, 12400F and 225F (videos 187, 189, 190), 5500 (video 01).
 - **Up to R$ 15,000 the 9070 XT fits** (R$ 14,919.75): +29% FPS at 1440p over the GRE for R$ 1,500 (sheet 03). The GRE stays the 1080p and esports pick.
 - **Above R$ 15,000:** only an X3D for CPU-bound 1440p has support. An RTX 5070 Ti costs R$ 3,000 more than a 9070 XT (48%) for about 4-5% (video 80, sheet 03).
@@ -635,6 +643,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] DDR5-6000 CL38 vs 5200 CL40 on a Ryzen 5 7600 and a 7800X3D, 1080p esports, FPS and 1% lows.
 - [x] Refresh GPU, AM4 board and DDR4 prices on meupc.net: sheet 15 (2026-11-23).
 - [ ] Ryzen 5 5600 with 16GB (2x8) DDR4-3200 vs 32GB, on a GRE or RX 9070, 1080p and 1440p FPS and 1% lows; and a 5600 in Fortnite end game.
+- [ ] Core i5-14600K/KF on DDR4-3200 CL16 vs 5800X3D and Ryzen 5 5600, 1080p/1440p FPS, 1% lows, gaming power and temperature; and VRM tests of cheap B760M DDR4 boards.
 - [ ] Ryzen 5 7600X temperature and power at high ambient against the 7600.
 - [ ] Read PC Build Wizard's GPU, CPU, board and PSU lists, once the browser connection works (sheet 13).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`).

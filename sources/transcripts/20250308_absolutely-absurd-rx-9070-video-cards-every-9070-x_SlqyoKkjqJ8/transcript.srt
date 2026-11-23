@@ -1,0 +1,1256 @@
+1
+00:00:00,040 --> 00:00:01,540
+[Music]
+
+2
+00:00:01,959 --> 00:00:07,120
+there's a new clown car in clown town and this time all of the AMD partner model gpus
+
+3
+00:00:07,120 --> 00:00:11,080
+are spilling out of it we've done these roundups a few times now for NVIDIA like with
+
+4
+00:00:11,080 --> 00:00:16,119
+the 50 Series and the 40 series where we round up all of the most absurd video card
+
+5
+00:00:16,119 --> 00:00:20,400
+launches but also talk about some of the useful things they're doing in the design process
+
+6
+00:00:20,400 --> 00:00:25,359
+now we're happy to see that the 970 XT is apparently interesting enough to amd's own
+
+7
+00:00:25,359 --> 00:00:31,240
+partners that they too have a clown car full of absurd marketing for video cards yon
+
+8
+00:00:31,240 --> 00:00:37,399
+is soaking its gpus in a perfume that smells like ocean water to match its waifu back
+
+9
+00:00:37,399 --> 00:00:43,559
+blade dual tough balls return with the Asus RX 970 XT fans azrock launched its video
+
+10
+00:00:43,559 --> 00:00:49,320
+discussing vrm electrical design to a backdrop of high BPM metal music and someone really
+
+11
+00:00:49,320 --> 00:00:53,600
+needs to check in on powercolor to see if they're okay over there because they have
+
+12
+00:00:53,600 --> 00:01:00,800
+literal paragraphs rambling on about how quote at its core lies the hellstone leading
+
+13
+00:01:00,800 --> 00:01:06,119
+Gamers through the darkness to Ultimate Victory on their marketing page about uh video
+
+14
+00:01:06,119 --> 00:01:11,600
+cards and power color your hell doesn't scare me I just spent all Thursday trying to
+
+15
+00:01:11,600 --> 00:01:16,880
+buy your gpus at MSRP I'm already in hell in this video we'll walk through the partner
+
+16
+00:01:16,880 --> 00:01:20,320
+models we'll talk about some of the interesting and actually good things they're doing
+
+17
+00:01:20,320 --> 00:01:23,560
+for their design there's actually some pretty cool stuff like for example the move to
+
+18
+00:01:23,560 --> 00:01:27,280
+more user serviceable fans is something we've always been excited about since I took
+
+19
+00:01:27,280 --> 00:01:33,159
+aart in XFX ghost 580 several years ago so there's some cool stuff there's also just
+
+20
+00:01:33,159 --> 00:01:38,280
+like with Nvidia and what we did there a lot of absurdity to talk about so that's where
+
+21
+00:01:38,280 --> 00:01:42,840
+we're going to get it to and separately we'll have something to say about availability
+
+22
+00:01:42,840 --> 00:01:48,240
+pretty soon but let's get into this one first with the clown car from clown town of
+
+23
+00:01:48,240 --> 00:01:50,840
+GPU Partners we brought you this video with store.
+
+24
+00:01:50,840 --> 00:01:55,040
+Gamers access.net head over to the store and grab one of our PC Building anti-static
+
+25
+00:01:55,040 --> 00:02:00,680
+mod mats for your next System Assembly project each featuring a huge 4T X 2T build grounding
+
+26
+00:02:00,680 --> 00:02:05,560
+straps with common ground point two scale DDR diagrams ethernet pinout diagrams screw
+
+27
+00:02:05,560 --> 00:02:10,319
+tracking and more if you're into tabletop gaming and E-Waste repurposing you might like
+
+28
+00:02:10,319 --> 00:02:15,120
+our inductor tabletop gaming dice each kit includes seven sharp edge resin dice with
+
+29
+00:02:15,120 --> 00:02:19,800
+E-Waste inductors embedded within them the kit includes a custom wooden box with latch
+
+30
+00:02:19,800 --> 00:02:24,400
+integrated roll tray and an included Goblin token card we made you can also grab one
+
+31
+00:02:24,400 --> 00:02:29,000
+of our snowflake the cat tabletop gaming dice kits with tiny snowflake Miniatures within
+
+32
+00:02:29,000 --> 00:02:34,120
+the dice Plus a snowflake card that we made finally you might like our project in soldering
+
+33
+00:02:34,120 --> 00:02:38,000
+mats which have been highly popular with the DIY community visit store.
+
+34
+00:02:38,000 --> 00:02:42,159
+gam x.net to grab any of these items back to the clown car up first we'll start with
+
+35
+00:02:42,159 --> 00:02:48,060
+msi's RX 970 series and here's the exclusive first look
+
+36
+00:02:48,200 --> 00:02:53,200
+oh okay right up front one interesting thing about this launch is the fact that MSI
+
+37
+00:02:53,200 --> 00:02:59,200
+is nowhere to be seen MSI was late to the RX 7000 series and made a statement to Hardware
+
+38
+00:02:59,200 --> 00:03:06,799
+Lux regarding uh brand Focus sounds kind of buzzwordy quote our focus is currently
+
+39
+00:03:06,799 --> 00:03:11,959
+actually more on the RTX cards nevertheless the collaboration with AMD is essential
+
+40
+00:03:11,959 --> 00:03:16,599
+and of the highest relevance for us we see a very positive development here especially
+
+41
+00:03:16,599 --> 00:03:21,680
+in the area of main boards and quote if that's not a backhanded compliment anyway it's
+
+42
+00:03:21,680 --> 00:03:26,560
+probably for the best seen as visiting msi's website results in it scalping its own
+
+43
+00:03:26,560 --> 00:03:32,799
+customers forcing bundles with a $700 power supply and also just breaking when more
+
+44
+00:03:32,799 --> 00:03:38,200
+than six people access it so maybe nothing of value was lost power color starts us off
+
+45
+00:03:38,200 --> 00:03:44,680
+and power color named its top arcs 970 XT and 970 the Red Devil asked me about the time
+
+46
+00:03:44,680 --> 00:03:49,640
+that power color sent an email to us begging us not to show the back blate on one of
+
+47
+00:03:49,640 --> 00:03:55,280
+their past Red Devil gpus because it had the wrong number of points on what was supposed
+
+48
+00:03:55,280 --> 00:03:59,099
+to be a pentagram on the back of the card
+
+49
+00:04:00,000 --> 00:04:05,519
+they've uh the the stuff that never sees the light of day is amazing just for the record
+
+50
+00:04:05,519 --> 00:04:12,799
+power color Penta five there's five of them so just so you don't accidentally
+
+51
+00:04:12,799 --> 00:04:18,880
+offend anyone next time quote the Red Devil emerges as the unparalleled force in gaming
+
+52
+00:04:18,880 --> 00:04:24,919
+pushing performance to its absolute Peak at its core lies the hellstone uh leading Gamers
+
+53
+00:04:24,919 --> 00:04:30,440
+through the darkness to Ultimate Victory introducing hellstone RGB like lighting ah
+
+54
+00:04:30,440 --> 00:04:35,639
+yes that's that's what I'd use the hellstone for if I were to rescue one from the depths
+
+55
+00:04:35,639 --> 00:04:42,280
+of Hell RGB lights forged in the fires of the underworld and inspired by the Cradle
+
+56
+00:04:42,280 --> 00:04:48,720
+of the rarest gems chat gbt I I mean the marketing department continues quote the Red
+
+57
+00:04:48,720 --> 00:04:53,960
+Devil hellstone exudes the beauty of crystals and the raw power of the Abyss its multifaceted
+
+58
+00:04:53,960 --> 00:04:58,639
+gem inspired design transforms light into an enchanting Ambiance the dazzling Crystal
+
+59
+00:04:58,639 --> 00:05:05,199
+draws attention and turns your PC into okay okay what what the [ __ ] are we actually
+
+60
+00:05:05,199 --> 00:05:11,280
+doing here it's got RGB lights in it got it that's really all we needed to know actually
+
+61
+00:05:11,280 --> 00:05:18,280
+what I'd really like to know is is the hellstone or the dark oblisk a higher frequency
+
+62
+00:05:18,280 --> 00:05:22,360
+that's what I want to know let's see how powercolor transitions away from hell hell
+
+63
+00:05:22,360 --> 00:05:29,800
+Stones Devils Darkness the abyss and back to selling the video cards they make dual
+
+64
+00:05:29,800 --> 00:05:32,860
+ball bearings that's
+
+65
+00:05:33,560 --> 00:05:36,460
+one hell of a
+
+66
+00:05:36,880 --> 00:05:42,560
+transition did you see what the card is a black and red 69 mm thick triple fan setup
+
+67
+00:05:42,560 --> 00:05:47,319
+with seven heat pipes that we think are 6 mm in diameter the flow through area appears
+
+68
+00:05:47,319 --> 00:05:51,800
+large at first glance but is actually mostly blocked off looking closely you can see
+
+69
+00:05:51,800 --> 00:05:56,560
+the blocked and unblocked portions there's all this writing about hell stones and hell
+
+70
+00:05:56,560 --> 00:06:02,160
+and abyss and really what they're trying to say is black black red and RGB it's got
+
+71
+00:06:02,160 --> 00:06:06,960
+three 8 Pin power connectors and suggests a crazy high minimum power supply requirement
+
+72
+00:06:06,960 --> 00:06:13,120
+of 900 watts power color says that this is based off of a system with a 750x but considering
+
+73
+00:06:13,120 --> 00:06:18,520
+we measured that CPU at 251 Watts fully loaded that's a ton of Headroom still the Red
+
+74
+00:06:18,520 --> 00:06:25,199
+Devil also has a dual Bios mode with OC and Silent settings dual vbios is often underutilized
+
+75
+00:06:25,199 --> 00:06:29,039
+by the companies that offer it but the best way to make use of the switch would be to
+
+76
+00:06:29,039 --> 00:06:33,639
+offer a meaningful power and fan speed drop with silent mode the Special Edition comes
+
+77
+00:06:33,639 --> 00:06:37,919
+with a metal key cap made to look like the GPU itself so that you don't have to open
+
+78
+00:06:37,919 --> 00:06:43,160
+your computer to shove your finger into fans repeatedly it also includes a graphics
+
+79
+00:06:43,160 --> 00:06:49,840
+card remover which when you click on it looks suspiciously like a pry bar that won't
+
+80
+00:06:49,840 --> 00:06:54,639
+cause any problems next is the hellhound in black or spectral white we lik the 7800
+
+81
+00:06:54,639 --> 00:06:59,759
+XD hellhound for its price previously of the new one power color says get ready quote
+
+82
+00:06:59,759 --> 00:07:04,599
+the hellhound has stood as the steadfast guardian of the gaming realm delivering unshakable
+
+83
+00:07:04,599 --> 00:07:11,240
+reliability and raw power to Gamers everywhere and quote and I don't know what that
+
+84
+00:07:11,240 --> 00:07:15,720
+means the card itself is smaller than the Red Devil with one fewer heat pipe and eight
+
+85
+00:07:15,720 --> 00:07:19,360
+pin power connector but a relatively unrestricted flow through area on the cooler the
+
+86
+00:07:19,360 --> 00:07:23,080
+minimum suggested power supply wattage for the hellhound is strangely 800 watts that's
+
+87
+00:07:23,080 --> 00:07:26,759
+100 Watts less than the Red Devil recommended power supply we'd have to see the power
+
+88
+00:07:26,759 --> 00:07:30,919
+draw of each to believe there's that much of a Divergence cuz that seems extremely unlikely
+
+89
+00:07:30,919 --> 00:07:35,199
+V bios rarely allows that much of a swin uh except for xoc bioses but we'd like to get
+
+90
+00:07:35,199 --> 00:07:39,479
+one in if so the hellhound like most modern gpus is using a phase change pad for its
+
+91
+00:07:39,479 --> 00:07:43,759
+thermal paste it has a dual V bio switch with OC and Silent modes which should just
+
+92
+00:07:43,759 --> 00:07:48,840
+affect fan speed and it uses a 10 plus1 vrm design the 12 layer PCB should help with
+
+93
+00:07:48,840 --> 00:07:53,199
+some of the management of heat and soak uh Power color is also using opposing rotation
+
+94
+00:07:53,199 --> 00:07:57,319
+for the outer and inner fans with the inner fan being smaller sometimes this helps just
+
+95
+00:07:57,319 --> 00:08:04,000
+depends on the card power colors at last 970 XT is the reaper completing the trifecta
+
+96
+00:08:04,000 --> 00:08:09,879
+of afterlife and death so it's either the most hated unit in Starcraft 2 or the true
+
+97
+00:08:09,879 --> 00:08:15,479
+early 2000s era gamer brand we've always wanted Now power color just needs to ship an
+
+98
+00:08:15,479 --> 00:08:21,000
+XFX style do not disturb I'm gaming door Haner and we're in fortunately We Don't Fear
+
+99
+00:08:21,000 --> 00:08:25,080
+the Reaper because it has a cleaner blackout look along with a true two slot profile
+
+100
+00:08:25,080 --> 00:08:29,919
+at 41 mm thick with back blade it's got a further reduced system power requirement of
+
+101
+00:08:29,919 --> 00:08:34,800
+750 watts where where are they getting this power it's 150 watts difference now and
+
+102
+00:08:34,800 --> 00:08:38,560
+as far as the marketing they must have run out of free chat GPT credits by the time
+
+103
+00:08:38,560 --> 00:08:42,519
+they got to this one because the reaper doesn't have much of the marketing at all all
+
+104
+00:08:42,519 --> 00:08:48,560
+three of power colors 970 XTS use phase change Tim the evj of AMD is next but but hopefully
+
+105
+00:08:48,560 --> 00:08:53,519
+without the quitting part Sapphire is bringing in its Nitro plus for both the 970 XT
+
+106
+00:08:53,519 --> 00:09:00,640
+and the 970 the Nitro plus has frame defense so that's it seems good it also specializes
+
+107
+00:09:00,640 --> 00:09:05,600
+in stealthiness it brings out Arrow curves and it has what everyone's been waiting for
+
+108
+00:09:05,600 --> 00:09:10,279
+the magnet plate and we still don't know how those work this is one of the most striking
+
+109
+00:09:10,279 --> 00:09:15,160
+new designs that's falling into the love it or hate it category the card is a 66 mm
+
+110
+00:09:15,160 --> 00:09:19,120
+thick triple fan solution and a champagne gold color with a decorative Grill bearing
+
+111
+00:09:19,120 --> 00:09:24,360
+a repeating triangle pattern if power color made this they'd probably call it the Illuminati
+
+112
+00:09:24,360 --> 00:09:28,880
+there's no power connector along the edge it's instead hidden underneath a false secondary
+
+113
+00:09:28,880 --> 00:09:33,480
+back plate that magnetically attaches to the true back blade surprisingly it's a 12vt
+
+114
+00:09:33,480 --> 00:09:37,800
+2x6 connector that attaches on the end of the PCB leaving the cable to route through
+
+115
+00:09:37,800 --> 00:09:41,399
+the flowthrough area of the cooler exiting towards the motherboard the intention is
+
+116
+00:09:41,399 --> 00:09:45,640
+to hide the cable and let it run directly into a cable grommet in the case but we think
+
+117
+00:09:45,640 --> 00:09:50,079
+this could make it easier to miss issues with cable contact you'd also need to really
+
+118
+00:09:50,079 --> 00:09:53,880
+pay attention to not pull on the power cable too much during Cable Management because
+
+119
+00:09:53,880 --> 00:09:58,200
+this Arrangement could make it possible to overly sideload the connector the tbp of
+
+120
+00:09:58,200 --> 00:10:02,959
+the Nitro plus 97 XT is 330 Watts so it's going to pull far less power than something
+
+121
+00:10:02,959 --> 00:10:07,640
+like a 590 at 575 but we wouldn't be totally shocked to see if one of these turns up
+
+122
+00:10:07,640 --> 00:10:11,959
+with damage from an insertion issue eventually or something due to the limited safety
+
+123
+00:10:11,959 --> 00:10:17,640
+margin but at least at 330 Watts the risk is reduced greatly Sapphire added fuses after
+
+124
+00:10:17,640 --> 00:10:21,320
+the power connector and depending on the amperage rating and how the circuit is designed
+
+125
+00:10:21,320 --> 00:10:25,480
+it's possible that they could be a safeguard against drastically imbalanced draw but
+
+126
+00:10:25,480 --> 00:10:31,519
+fear not because the Nitro plus is engineered good good that's good and it even has
+
+127
+00:10:31,519 --> 00:10:36,120
+cooling spelled out as just one massive word it's like the opposite to the tryhard approach
+
+128
+00:10:36,120 --> 00:10:41,040
+power color took just one gigantic word to describe what it does instead of writing
+
+129
+00:10:41,040 --> 00:10:46,240
+paragraphs of Dante's Inferno GPU Edition we like the Simplicity of knowing backplate
+
+130
+00:10:46,240 --> 00:10:52,160
+engineered argb output cooling sort of like some kind of tech haou Sapphire is using
+
+131
+00:10:52,160 --> 00:10:56,399
+honey well PTM 7950 phase change Tim as well has quick swap fans which are actually
+
+132
+00:10:56,399 --> 00:11:00,360
+genuinely cool we really like this design approach it's easier to do self-repair and
+
+133
+00:11:00,360 --> 00:11:04,120
+at least six composite heat Pipes make up the cooling system next up from Sapphire is
+
+134
+00:11:04,120 --> 00:11:08,959
+the pure also available in XT and non-xt versions it's got an all-white shroud and is
+
+135
+00:11:08,959 --> 00:11:13,399
+a similar size to the Nitro plus but it has two standard eight pin power connectors
+
+136
+00:11:13,399 --> 00:11:17,320
+in the usual location there's an RGB header in the flowthrough area on the end of the
+
+137
+00:11:17,320 --> 00:11:22,399
+PCB which allows for controlling the cards RGB lights via motherboard header like the
+
+138
+00:11:22,399 --> 00:11:27,800
+others it uses a PTM 7950 phase change Tim but the heat sink appears to have fewer heat
+
+139
+00:11:27,800 --> 00:11:32,440
+pipes than the Nitro plus Sapphire also equipped the pure with fuses seemingly using
+
+140
+00:11:32,440 --> 00:11:36,680
+one per eight pin connector the final Sapphire designs bear the pulse branding which
+
+141
+00:11:36,680 --> 00:11:41,160
+are the models we used in our reviews and then there's yes yes's done a lot of cool
+
+142
+00:11:41,160 --> 00:11:47,040
+things over the years they put cat shrouds on their video cards they they made that
+
+143
+00:11:47,040 --> 00:11:53,200
+case and if you're wondering where all the GPU Supply went well yesen put video cards
+
+144
+00:11:53,200 --> 00:11:54,940
+in the
+
+145
+00:11:56,360 --> 00:12:00,920
+ocean yes really said it all with this video video they've apparently been doing these
+
+146
+00:12:00,920 --> 00:12:05,639
+for a while too we just we never noticed it's a new channel to subscribe to it's part
+
+147
+00:12:05,639 --> 00:12:11,079
+of their decision to add perfumes and scents to video cards off the line and in this
+
+148
+00:12:11,079 --> 00:12:15,959
+instance for some reason they've decided they want the GPU to smell like the ocean that's
+
+149
+00:12:15,959 --> 00:12:21,160
+because this GPU came from Atlantis that's right nothing says electronics and metal
+
+150
+00:12:21,160 --> 00:12:25,880
+like brackish Port water we'll just talk about the gpus which we're pretty sure aren't
+
+151
+00:12:25,880 --> 00:12:31,199
+ocean waterproof but whatever the Sakura Atlantis is you just saw there with its baby
+
+152
+00:12:31,199 --> 00:12:36,959
+blue and baby pink shroud they say with quote colorful shell appearance end quote that's
+
+153
+00:12:36,959 --> 00:12:41,279
+supposed to shift the colors as you look at it from different angles If This Were Need
+
+154
+00:12:41,279 --> 00:12:45,160
+for Speed underground too it' be the pearlescent paint job it's unfortunate that it's
+
+155
+00:12:45,160 --> 00:12:49,519
+just on the shroud of the card since in most cases the Shroud will be facing down you
+
+156
+00:12:49,519 --> 00:12:54,720
+could vertical mount it but then you wouldn't be able to appreciate the back plates
+
+157
+00:12:54,720 --> 00:13:00,040
+uh we're sure the choice of back blate or pearlescence will be chosen WI L by the well
+
+158
+00:13:00,040 --> 00:13:05,880
+adjusted G gamers in our audience large portions of the two fans are blocked unfortunately
+
+159
+00:13:05,880 --> 00:13:10,399
+which will definitely affect performance but it looks interesting the pcbs and pcie
+
+160
+00:13:10,399 --> 00:13:15,680
+brackets are both white on these with a white PCB in particular showing an attention
+
+161
+00:13:15,680 --> 00:13:19,800
+for detail that we appreciate the color matching here to the credit's actually pretty
+
+162
+00:13:19,800 --> 00:13:24,199
+good this is something that yes's done well with Asus is bringing its tough design and
+
+163
+00:13:24,199 --> 00:13:29,320
+it's tough Balls to the RX 970 XT and that's good because if you buy anything anything
+
+164
+00:13:29,320 --> 00:13:33,320
+from Asus you'd better hope it's tough enough to not get any tiny blemishes that would
+
+165
+00:13:33,320 --> 00:13:38,199
+invalidate your warranty asus's page says the toughest quote built to last which again
+
+166
+00:13:38,199 --> 00:13:44,040
+is good because you won't get any after Sal support Asus says it has buffed cooling
+
+167
+00:13:44,040 --> 00:13:48,680
+I guess it's better than nerfed and the company says the tough will back you with quote
+
+168
+00:13:48,680 --> 00:13:55,759
+an arsenal of rugged reinforcements to cover your six sure whatever maybe we can Venture
+
+169
+00:13:55,759 --> 00:14:01,000
+into Power Keller's vision of hell with asus's self Grand in military themed video card
+
+170
+00:14:01,000 --> 00:14:05,639
+with quote military grade components and once again shout out to our service member
+
+171
+00:14:05,639 --> 00:14:10,360
+viewers who've told us exactly what military grade apparently means the tough is roughly
+
+172
+00:14:10,360 --> 00:14:14,920
+three slots thick and Visually extremely similar to the Nvidia 50 Series tough cards
+
+173
+00:14:14,920 --> 00:14:19,959
+with the gunmetal gray color but with three 8 Pin power connectors it features a dual
+
+174
+00:14:19,959 --> 00:14:25,160
+V bio switch and a moderately sized flowthrough area just like the Nvidia cards it also
+
+175
+00:14:25,160 --> 00:14:30,800
+has dual tough balls you never want just one tough ball that's bad news you got to go
+
+176
+00:14:30,800 --> 00:14:35,680
+into battle with at least two the prime is the only other 970 XT model that Asus has
+
+177
+00:14:35,680 --> 00:14:39,639
+shown at the time of writing it seems like it might be based on the same PCB as the
+
+178
+00:14:39,639 --> 00:14:44,519
+tough as it appears to have the same layout and dual bio switch but with a black Slimmer
+
+179
+00:14:44,519 --> 00:14:49,000
+2 and a half slot cooler unfortunately marketing phoned it in and made this one boring
+
+180
+00:14:49,000 --> 00:14:54,759
+for us a few puns about being Primal or primed and they've met their quota of retroactively
+
+181
+00:14:54,759 --> 00:14:59,519
+trying to make the name have an origin it does however have an advanced technology where
+
+182
+00:14:59,519 --> 00:15:06,839
+its fans produce no noise Asus calls it zero DB technology a yes zero DB
+
+183
+00:15:06,839 --> 00:15:13,839
+technology also known as off gigabyte is up next and gigabyte is bringing even less
+
+184
+00:15:13,839 --> 00:15:18,519
+fire for amd's gpus and Asus with just three total models across the entire lineup but
+
+185
+00:15:18,519 --> 00:15:22,040
+they actually look all right so it's not a total phone in however we're concerned about
+
+186
+00:15:22,040 --> 00:15:27,240
+the message gigabyte ascending with its uh ready to play high Banner slapped across
+
+187
+00:15:27,240 --> 00:15:32,000
+the top of the product pages maybe all those years of distracted Counter-Strike Source
+
+188
+00:15:32,000 --> 00:15:37,160
+teammates I had at 3:00 a.m. were using gigabyte Hardware gigabyte's Readiness for being
+
+189
+00:15:37,160 --> 00:15:41,800
+high is seen in all of its efforts they really committed to it for example the aoris
+
+190
+00:15:41,800 --> 00:15:49,040
+RX 970 XT Elite is a triple hawk fan wielding thermal gel Laden GPU with 38
+
+191
+00:15:49,040 --> 00:15:53,800
+pins quote shuttling through the aoris universe the iconic light slices through the
+
+192
+00:15:53,800 --> 00:15:59,480
+visual field while extreme speed leaves after images that culminate in a true one-of
+
+193
+00:15:59,480 --> 00:16:05,680
+aind symbol first of all once again I don't know what any of that means secondly we
+
+194
+00:16:05,680 --> 00:16:10,399
+were unaware that there's an entire gigabyte aor universe and frankly we want to learn
+
+195
+00:16:10,399 --> 00:16:15,160
+more quote the design focuses on extensive after images effects to convey an intense
+
+196
+00:16:15,160 --> 00:16:19,759
+sents of extreme speed on the front cover with the visuals converging into the fans
+
+197
+00:16:19,759 --> 00:16:24,079
+paired with a matte surface texture the overall appearance is imbued with a mysterious
+
+198
+00:16:24,079 --> 00:16:30,319
+yet Dynamic aura look we made fun of power color seemingly using chat GPT but but we
+
+199
+00:16:30,319 --> 00:16:34,360
+think gigabyte should start coming back to Earth we think the light effects behind the
+
+200
+00:16:34,360 --> 00:16:39,279
+fans are surprisingly tasteful but the cooler flow through area looks needlessly restricted
+
+201
+00:16:39,279 --> 00:16:43,920
+the gaming OC model is more subdued featuring a dark gray shroud with angled Corners
+
+202
+00:16:43,920 --> 00:16:48,279
+gigabyte really wants you to think it looks like armor actually they say quote the gaming
+
+203
+00:16:48,279 --> 00:16:53,480
+series draws the concepts from Mech Warriors blending the futuristic armor with mechanical
+
+204
+00:16:53,480 --> 00:16:59,720
+Aesthetics to deliver exceptional protection and Powerful durability okay quote unique
+
+205
+00:16:59,720 --> 00:17:04,940
+textures cover the curved surface paired with the layering of
+
+206
+00:17:05,000 --> 00:17:09,720
+opiant so I don't know what that that must be French or something that give the gaming
+
+207
+00:17:09,720 --> 00:17:16,480
+design a strong armor like identity quote like armor the exterior features a multi-layered
+
+208
+00:17:16,480 --> 00:17:21,839
+structure combined with varied surface material finishes and featuring a power armor
+
+209
+00:17:21,839 --> 00:17:27,400
+design with sliding side plate but gigabyte is responsible in its advertising it says
+
+210
+00:17:27,400 --> 00:17:32,080
+quote this animation is for ill ative purposes only actual product appearance may vary
+
+211
+00:17:32,080 --> 00:17:37,600
+ASRock is up next starting with the 970 XT taii it's three slots or 61 mm thick and
+
+212
+00:17:37,600 --> 00:17:43,080
+Visually in line with recent ASRock taii gpus with the gear Motif and translucent fans
+
+213
+00:17:43,080 --> 00:17:47,600
+the most interesting thing about it is the choice of a 12volt 2x6 power connector mounted
+
+214
+00:17:47,600 --> 00:17:52,720
+in the traditional location along the top edge of the PCB unlike sapphires Nitro plus
+
+215
+00:17:52,720 --> 00:17:57,159
+it's again an interesting decision we think that like with sapphires this connector
+
+216
+00:17:57,159 --> 00:18:01,960
+is guaranteed to have a very high high visibility failure at some point even on AMD
+
+217
+00:18:01,960 --> 00:18:06,240
+although they should be fewer in quantity than cards running at 575 Watts it's it's
+
+218
+00:18:06,240 --> 00:18:09,960
+still going to happen uh eight pins fail too it's just these are going to be really
+
+219
+00:18:09,960 --> 00:18:13,919
+visible it doesn't seem worth the association if it's not necessary which it isn't for
+
+220
+00:18:13,919 --> 00:18:18,640
+this power draw but whatever the cooler has eight heat pipes a generous flow through
+
+221
+00:18:18,640 --> 00:18:22,799
+cutout in the back blade and even has cutouts along the outside edge to allow some air
+
+222
+00:18:22,799 --> 00:18:27,520
+to more easily Escape there as well it's also got a hardware LED switch to outright
+
+223
+00:18:27,520 --> 00:18:33,559
+disable the RGB LEDs and a dual V bio switch asrock's marketing is thin they say the
+
+224
+00:18:33,559 --> 00:18:38,360
+back plate is stylish and no one can argue with those golden gears they claim the heat
+
+225
+00:18:38,360 --> 00:18:43,559
+sink fins are air deflecting which is technically true and that's the best kind of true
+
+226
+00:18:43,559 --> 00:18:48,240
+the metal frame is reinforced maybe giving the defense frame some competition its heat
+
+227
+00:18:48,240 --> 00:18:54,200
+pipes even work out a rock says they're Ultra fit ASRock says its fans spin for cooling
+
+228
+00:18:54,200 --> 00:18:59,640
+stop for silence which again is technically true if a bit literal they also say quote
+
+229
+00:18:59,640 --> 00:19:03,960
+the fan spins when the temperature goes high for the optimal Cooling and stops when
+
+230
+00:19:03,960 --> 00:19:08,440
+the temperature goes low for the complete silence the ASRock says more interestingly
+
+231
+00:19:08,440 --> 00:19:12,200
+azrock notes it's welding the heat pipe to the fins seemingly everywhere which actually
+
+232
+00:19:12,200 --> 00:19:16,600
+does help with thermals most high-end heat sinks do this it's not new but some of the
+
+233
+00:19:16,600 --> 00:19:19,720
+cheaper ones we've looked at over the years use pressfit instead and that does hurt
+
+234
+00:19:19,720 --> 00:19:25,280
+performance azrock also has quote nanothermal paste that's good it's better than micro
+
+235
+00:19:25,280 --> 00:19:30,480
+Pico or gigap paste beyond all of this we think the LED switch is one of the more useful
+
+236
+00:19:30,480 --> 00:19:35,960
+features dual V bios is nice for the redundancy as well the steel Legend is next available
+
+237
+00:19:35,960 --> 00:19:41,480
+on both standard and dark colorways they both drop the cogs and gears in favor of geometric
+
+238
+00:19:41,480 --> 00:19:46,440
+patterns use standard eight pin power connectors and have slightly slim down coolers
+
+239
+00:19:46,440 --> 00:19:50,679
+the airflow cutouts remain which is a positive and the a pin is also a positive the
+
+240
+00:19:50,679 --> 00:19:55,200
+steel Legend is a three- fan cooler ASRock says quote the fancy Outlook makes the graphic
+
+241
+00:19:55,200 --> 00:20:00,200
+card more legendary and visual it also helps to enhance Co in with the premium thermal
+
+242
+00:20:00,200 --> 00:20:05,559
+pads equipped backside end quote legendary visual aside we're happier to hear that azrock
+
+243
+00:20:05,559 --> 00:20:10,039
+put thermal pads between the PCB and the back plate this should be mandatory in a training
+
+244
+00:20:10,039 --> 00:20:14,520
+video of making a video card with a metal back plate just to not waste the surface area
+
+245
+00:20:14,520 --> 00:20:20,679
+ASRock also has a challenger model for only the 970 NXT which is a typical looking triple
+
+246
+00:20:20,679 --> 00:20:27,679
+fan card with a black shroud and RGB accents combined these give us quote more decoration
+
+247
+00:20:27,679 --> 00:20:31,880
+more Beauty end quote seems like a yes in marketing line we'll see how they duke it
+
+248
+00:20:31,880 --> 00:20:36,320
+out Acer is going back to the discreet GPU market for another round with its Nitro design
+
+249
+00:20:36,320 --> 00:20:43,520
+and no not that one we're left somewhat uh nonplused as to why Acer doesn't want to
+
+250
+00:20:43,520 --> 00:20:49,480
+differentiate its Nitro brand more from the sapphire incumbent Nitro plus brand but
+
+251
+00:20:49,480 --> 00:20:55,799
+hey that plus makes all the difference in a court regardless of the name it looks like
+
+252
+00:20:55,799 --> 00:21:01,559
+this one cooler design is shared across both the Acer 970 and the 970 XT for both the
+
+253
+00:21:01,559 --> 00:21:05,760
+standard and the OC variants of each it's another triple fan design with a dark gray
+
+254
+00:21:05,760 --> 00:21:10,200
+and silver aluminum shroud and a flowthrough area with a very large hexagonal mesh if
+
+255
+00:21:10,200 --> 00:21:14,679
+you call that maybe it's more like a grate or something Acer says you can quote fuel
+
+256
+00:21:14,679 --> 00:21:20,000
+your inner passions and quote ignit your inner gamer Ford power goes up to 340 watts
+
+257
+00:21:20,000 --> 00:21:25,240
+on the 970 xtv bios for the higher end of the cards allowing more Headroom than the
+
+258
+00:21:25,240 --> 00:21:30,520
+default power budget of about 300 to 310 Watts typically that might help with overclocking
+
+259
+00:21:30,520 --> 00:21:37,080
+Acer even brags about its Frost blade 4.0 fans that couple with quote o sorry it's not
+
+260
+00:21:37,080 --> 00:21:44,200
+funny it's very serious oxygen free heat pipes that's good it's uh it sure suck if
+
+261
+00:21:44,200 --> 00:21:50,360
+heat pipes had oxygen in them seen as they are literally vacuum sealed and welded shut
+
+262
+00:21:50,360 --> 00:21:54,720
+in fact I'm not sure we've ever encountered an oxygen rich heat pipe but we'll let you
+
+263
+00:21:54,720 --> 00:22:01,039
+know when we do anyway acter says its GPU also has 2 and a times longer lifespan capacitors
+
+264
+00:22:01,039 --> 00:22:04,919
+but it never says what it's two and a half times longer than is it 2 and a half times
+
+265
+00:22:04,919 --> 00:22:09,640
+longer than the lifespan of GPU Supply launch that wouldn't be very long Acer also claims
+
+266
+00:22:09,640 --> 00:22:15,400
+that it's quote faster with pcie 5.0 end quote which is technically true again but also
+
+267
+00:22:15,400 --> 00:22:19,200
+totally irrelevant we were not able to find a difference in testing in the very least
+
+268
+00:22:19,200 --> 00:22:23,559
+we're glad to see Acer sticking with discrete gpus its designs have shown promise like
+
+269
+00:22:23,559 --> 00:22:28,919
+the Acer bifrost for Intel that we reviewed some marketing memes aside Maybe there's
+
+270
+00:22:28,919 --> 00:22:33,600
+something to these XFX is launching a confusing Meer of 17 different cards between the
+
+271
+00:22:33,600 --> 00:22:39,400
+970 and 970 XT the lineup essentially boils down to three main cooler designs Mercury
+
+272
+00:22:39,400 --> 00:22:44,520
+the high-end Swift the lowend and the middle as Quicksilver which we assume they'll
+
+273
+00:22:44,520 --> 00:22:49,240
+sell at skate shops or something the Mercury line has standard models in black or white
+
+274
+00:22:49,240 --> 00:22:53,919
+with a prominent RGB strip across the top Edge we were unable to tell the difference
+
+275
+00:22:53,919 --> 00:22:58,799
+between the two black OC gaming Edition with RGB cards but they're listed with two different
+
+276
+00:22:58,799 --> 00:23:03,760
+part numbers maybe it's regional market distinction there's also a magnetic air version
+
+277
+00:23:03,760 --> 00:23:07,760
+of these but it actually means that they have magnetically attached fans that could
+
+278
+00:23:07,760 --> 00:23:12,760
+be swapped without tools which is great to see XFX did this with its old ghost models
+
+279
+00:23:12,760 --> 00:23:17,679
+years ago and we loved it on those cards makes replacement extremely easy the user can
+
+280
+00:23:17,679 --> 00:23:20,840
+do it without needing to send it in it was actually awesome they just send the fan out
+
+281
+00:23:20,840 --> 00:23:24,960
+in an envelope the magnets can apparently support up to a kilogram but this version
+
+282
+00:23:24,960 --> 00:23:29,960
+of The Fan will have red colored outer rings to distinguish them lastly for the Mercury
+
+283
+00:23:29,960 --> 00:23:34,760
+class there's a version with an all black shroud and a white only LED strip in place
+
+284
+00:23:34,760 --> 00:23:39,880
+of RGB the middle end quick silver class is entirely devoid of RGB but will be available
+
+285
+00:23:39,880 --> 00:23:44,840
+in both standard and magnetic air versions either black or white the main gimmic with
+
+286
+00:23:44,840 --> 00:23:50,120
+these is a set of removable so-called magnetic winds that can be customized seems like
+
+287
+00:23:50,120 --> 00:23:54,400
+XFX is making alternate colors of these available at some point in the future likely
+
+288
+00:23:54,400 --> 00:23:59,840
+as DLC the Swift class rounds out the lowend with simple all black and all white versions
+
+289
+00:23:59,840 --> 00:24:05,440
+of both the 970 and 970 XD no trick with these no magnetic air they're just graphics
+
+290
+00:24:05,440 --> 00:24:10,600
+cards so now we've unloaded two clown cars of clown cards and all that's left to do
+
+291
+00:24:10,600 --> 00:24:15,279
+is to see who's the ring leader of this Circus the first was all the board partners
+
+292
+00:24:15,279 --> 00:24:21,559
+of Nvidia and their absurd marketing and gpus and now AMD has risen to a level of popularity
+
+293
+00:24:21,559 --> 00:24:27,399
+with this generation that it too has Partners doing absurd things with their video cards
+
+294
+00:24:27,399 --> 00:24:31,679
+so uh we want get some of these in there's some genuinely interesting engineering going
+
+295
+00:24:31,679 --> 00:24:35,919
+on in some of these but personally the thing I'm most excited about always is just the
+
+296
+00:24:35,919 --> 00:24:41,840
+repairability of some of these devices so uh years and years ago when XFX made the RX
+
+297
+00:24:41,840 --> 00:24:46,600
+580 ghost I think it was I think that was the model that I'm thinking of at some point
+
+298
+00:24:46,600 --> 00:24:51,480
+I took it apart in a video for something and it really impressed me how easy those fans
+
+299
+00:24:51,480 --> 00:24:55,679
+were to replace and for whatever reason they just they didn't really appear that much
+
+300
+00:24:55,679 --> 00:25:01,320
+on cards it was a single screw it popped up you can pull it out it's pin the pad and
+
+301
+00:25:01,320 --> 00:25:05,600
+if you had a defect you emailed their support and they sent you a fan they didn't ask
+
+302
+00:25:05,600 --> 00:25:09,120
+you to send the whole video card in they just sent a fan and they were like do you feel
+
+303
+00:25:09,120 --> 00:25:14,600
+comfortable using a screwdriver replace it yourself here you go it's super easy so seeing
+
+304
+00:25:14,600 --> 00:25:19,240
+that approach to I think it was two cards in this Roundup that I can remember uh that's
+
+305
+00:25:19,240 --> 00:25:23,159
+pretty cool it's it's like a super helpful feature that hopefully you never have to
+
+306
+00:25:23,159 --> 00:25:27,080
+use most people won't but it's just nice to have that kind of thing and uh really add
+
+307
+00:25:27,080 --> 00:25:30,919
+some quality of life but then some of the other choices we question like going with
+
+308
+00:25:30,919 --> 00:25:34,919
+12vt high power at all when it's really not necessary for these cards that's it for
+
+309
+00:25:34,919 --> 00:25:38,760
+this one a lot of stuff coming up as always it's been a crazy couple weeks a lot of
+
+310
+00:25:38,760 --> 00:25:42,840
+fun though working on this stuff I wish the launches went smoother but at least they're
+
+311
+00:25:42,840 --> 00:25:46,320
+just starting to smooth out a little bit there's a CPU coming up maybe that'll kind
+
+312
+00:25:46,320 --> 00:25:49,760
+of go smoothly we'll see check back in subscribe for more go to store.
+
+313
+00:25:49,760 --> 00:25:54,039
+gamas access.net to support our work directly so that's it thanks for watching we'll
+
+314
+00:25:54,039 --> 00:25:56,100
+see you all next time
+
