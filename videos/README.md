@@ -2,6 +2,7 @@
 
 One note per video, numbered in the order the videos were added.
 The consolidated picks live in [`../analysis/build-recommendation.md`](../analysis/build-recommendation.md).
+Videos still waiting for a transcript, with their reserved numbers: [`pending-transcripts.md`](pending-transcripts.md).
 
 | # | Topic | Channel | Date | Note |
 |---|---|---|---|---|
