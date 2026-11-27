@@ -2,6 +2,7 @@
 
 How to run a build (limiters, VRR, V-Sync), how to read 1% lows across notes, and the monitor candidates.
 No build part is picked here: the builds are PC only.
+The step-by-step version for a user is [`guides/frame-limiter-and-latency.md`](../guides/frame-limiter-and-latency.md).
 
 ## Decision
 

@@ -56,6 +56,7 @@ Check prices before buying. Build D also depends on one RX 9070 GRE model at 4,7
 ## More
 
 - [Builds in detail](analysis/builds.md): the rule behind the table, evidence and limits of each build, other CPU and GPU combinations.
+- [Frame limiter, VRR and input latency](guides/frame-limiter-and-latency.md): how to set a cap, which limiter, Reflex and Anti-Lag, for Nvidia and Radeon.
 - [Analysis](analysis/README.md): one file per part, with every decision and its sources.
 - [Videos](videos/README.md) and [sheets](sheets/README.md): the evidence.
 - Prices: [`data/prices.tsv`](data/prices.tsv).

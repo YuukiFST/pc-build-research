@@ -4,6 +4,7 @@ Knowledge base for picking the best-value gaming PC, fed by hardware reviewers' 
 The user sends YouTube links (sometimes a pasted transcript), and each video becomes evidence recorded here.
 
 **Any question about a build or a part starts at `analysis/README.md`**: it maps the layers (sources, notes, one analysis file per part, prices, builds) and says how a build is derived.
+`guides/` holds step-by-step pages for the user derived from the analysis (e.g. `guides/frame-limiter-and-latency.md` from `analysis/display-and-settings.md`); a note that changes a rule behind a guide updates the guide in the same commit.
 
 ## User profile
 
