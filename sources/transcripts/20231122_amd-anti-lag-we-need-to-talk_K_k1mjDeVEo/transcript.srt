@@ -1,0 +1,804 @@
+1
+00:00:06,020 --> 00:00:07,520
+With Anti-Lag+ AMD recently introduced an answer to NVIDIA’s Reflex feature.
+
+2
+00:00:11,269 --> 00:00:12,769
+But why should you care?
+
+3
+00:00:12,970 --> 00:00:14,470
+Well, we all want our games to feel responsive and smooth.
+
+4
+00:00:16,800 --> 00:00:18,300
+And multiplayer games to have as little lag as possible.
+
+5
+00:00:20,150 --> 00:00:21,650
+To achieve that it is important to play at high frame rates,
+
+6
+00:00:23,410 --> 00:00:24,910
+which is why we try to exact as many frames per second from our graphics card as possible.
+
+7
+00:00:28,750 --> 00:00:30,250
+Now, for every frame the GPU renders the CPU must first process the data sent by
+
+8
+00:00:34,740 --> 00:00:36,240
+your mouse, keyboard, or controller.
+
+9
+00:00:38,020 --> 00:00:39,520
+And for multiplayer games it must also process the data you receive from the server.
+
+10
+00:00:43,180 --> 00:00:44,680
+Then it has to simulate the gameworld and prepare the data the graphics card needs
+
+11
+00:00:47,280 --> 00:00:48,780
+to render the next frame.
+
+12
+00:00:49,350 --> 00:00:50,850
+Besides that, the CPU also has to deal with all the other processes and applications that
+
+13
+00:00:54,070 --> 00:00:55,570
+are running in the background.
+
+14
+00:00:55,740 --> 00:00:57,240
+So, to get the highest frame rate possible, we need to max out our graphics card.
+
+15
+00:01:01,470 --> 00:01:02,970
+To achieve that our CPU must have the data for the next frame ready
+
+16
+00:01:05,110 --> 00:01:06,610
+by the time the GPU finished rendering the current frame.
+
+17
+00:01:08,780 --> 00:01:10,280
+We cannot have the graphics card wait for the CPU,
+
+18
+00:01:12,060 --> 00:01:13,560
+as that will reduce the frame rate.
+
+19
+00:01:14,740 --> 00:01:16,240
+So, we just need to get a CPU that is enough to fully utilize our GPU and all is good,
+
+20
+00:01:22,549 --> 00:01:25,210
+right? Well, sadly this creates a problem.
+
+21
+00:01:27,210 --> 00:01:28,710
+Now our CPU prepares more frames per second than the graphics card is able to render.
+
+22
+00:01:32,259 --> 00:01:33,759
+Which means that the graphics card is now a bottleneck for the CPU.
+
+23
+00:01:37,000 --> 00:01:38,500
+This render queue then creates backpressure in the game engine,
+
+24
+00:01:40,420 --> 00:01:41,920
+which we feel as an increase in system latency, as all the processing of the input data,
+
+25
+00:01:46,510 --> 00:01:48,010
+the server data and the simulation of the game world
+
+26
+00:01:49,670 --> 00:01:51,170
+takes place before the graphics card renders a frame.
+
+27
+00:01:54,299 --> 00:01:55,799
+Simply put, a maxed out graphics card increases the delay
+
+28
+00:01:57,150 --> 00:01:58,650
+between our input and the result showing up on the monitor.
+
+29
+00:02:00,560 --> 00:02:03,060
+So. We don’t want to be CPU limited, because we cannot get the highest frame rate
+
+30
+00:02:06,070 --> 00:02:07,570
+out of our graphics card then.
+
+31
+00:02:08,229 --> 00:02:09,729
+But we also don’t want to be GPU limited because that makes games less responsive.
+
+32
+00:02:13,680 --> 00:02:15,180
+So how can we fix this.
+
+33
+00:02:16,650 --> 00:02:18,150
+AMD and NVIDIA first tried to address this issue on the driver level
+
+34
+00:02:21,069 --> 00:02:22,569
+with AMD Anti-Lag and NVIDIA Ultra Low Latency
+
+35
+00:02:24,819 --> 00:02:26,319
+However, as I could show in many videos over the years,
+
+36
+00:02:28,569 --> 00:02:30,069
+these features are frankly a waste of time.
+
+37
+00:02:31,800 --> 00:02:33,300
+Turns out poking the game engine from the outside only results in marginal latency savings
+
+38
+00:02:36,650 --> 00:02:38,150
+that do not have a noticeable impact on our gaming experience.
+
+39
+00:02:40,900 --> 00:02:42,400
+NVIDIA eventually changed how they approach this issue,
+
+40
+00:02:44,590 --> 00:02:46,090
+and with Reflex they provided a solution that fixes the problem right where it occurs,
+
+41
+00:02:49,599 --> 00:02:51,099
+inside the game engine.
+
+42
+00:02:51,760 --> 00:02:53,260
+This is why Reflex can cut the system latency in half, in many games.
+
+43
+00:02:56,099 --> 00:02:57,599
+Now, how about AMDs new Anti-Lag+ Well, there is much to talk about but first
+
+44
+00:03:03,230 --> 00:03:04,730
+how did I test it.
+
+45
+00:03:05,349 --> 00:03:06,849
+For the monitor I used the 360Hz 1440p Asus PG27AQN
+
+46
+00:03:11,499 --> 00:03:12,999
+And while the PC is not the latest and greatest, it is still capable of maxing out the graphics
+
+47
+00:03:17,159 --> 00:03:18,659
+cards.
+
+48
+00:03:18,680 --> 00:03:20,180
+Now to avoid problems with the GPU drivers when switching between AMD and NVIDIA,
+
+49
+00:03:23,510 --> 00:03:25,010
+I decided to simply do a clean install of Windows 11 23H2 on 2 separate,
+
+50
+00:03:29,269 --> 00:03:30,769
+1 terrabyte M.2 SSDs from Samsung.
+
+51
+00:03:32,970 --> 00:03:34,470
+So, I had one SSD with a clean windows install and the AMD drivers for the RX 7600
+
+52
+00:03:40,340 --> 00:03:41,840
+and another with a clean windows install and the NVIDIA drivers for the RTX 4060Ti.
+
+53
+00:03:46,890 --> 00:03:48,390
+To measure the delay that you are affected by when playing a game
+
+54
+00:03:50,069 --> 00:03:51,569
+I have to test the entire end-to-end latency of a system.
+
+55
+00:03:54,200 --> 00:03:55,700
+For that I use the Display Latency Analyser Tool,
+
+56
+00:03:57,349 --> 00:03:58,849
+and I always run its software on a separate PC,
+
+57
+00:03:59,940 --> 00:04:01,440
+because it is easier to use and avoids that the software affects the PC I am testing on.
+
+58
+00:04:05,209 --> 00:04:06,709
+Besides that, this approach also puts some viewers concerns at ease,
+
+59
+00:04:09,100 --> 00:04:10,600
+because that way the software as no idea which GPU I test,
+
+60
+00:04:12,910 --> 00:04:14,410
+or what game I use.
+
+61
+00:04:14,909 --> 00:04:16,409
+I do not use AMDs System Lag or other System Latency overlays because these do not tell
+
+62
+00:04:20,299 --> 00:04:21,799
+the full story and in some cases are even misleading.
+
+63
+00:04:23,880 --> 00:04:25,380
+So, let’s see at some results already.
+
+64
+00:04:27,570 --> 00:04:29,070
+In Fortnite I measured an average system latency of 41.3ms at 126 frames per second with the
+
+65
+00:04:34,610 --> 00:04:36,110
+RX 7600 maxed out.
+
+66
+00:04:37,730 --> 00:04:39,230
+Setting the in-game frame rate limiter to 120 FPS reduced the system latency significantly.
+
+67
+00:04:44,280 --> 00:04:45,780
+For the next test I disabled the frame rate limiter and enabled Anti-Lag+ in the AMD Adrenalin
+
+68
+00:04:49,389 --> 00:04:50,889
+software.
+
+69
+00:04:50,930 --> 00:04:52,430
+This resulted in about the same latency reduction as with the in-game frame rate limiter, while
+
+70
+00:04:55,660 --> 00:04:57,160
+the frame rate was reduced by just 2 FPS.
+
+71
+00:04:59,150 --> 00:05:00,650
+With the RTX 4060Ti maxed out I measured an average system latency of 40.05ms at 132FPS.
+
+72
+00:05:07,020 --> 00:05:08,520
+With the in-game frame rate limiter set to 120,
+
+73
+00:05:12,460 --> 00:05:13,960
+the system latency was reduced significantly.
+
+74
+00:05:14,910 --> 00:05:16,410
+Then with the in-game frame rate limiter disabled, and NVIDIA’s Reflex set to on in the video
+
+75
+00:05:21,199 --> 00:05:22,699
+settings of Fortnite, we also see a massive system latency reduction
+
+76
+00:05:25,770 --> 00:05:27,270
+while we lost just 1 FPS.
+
+77
+00:05:28,220 --> 00:05:29,720
+So, I can already see some of you hitting the comment section asking:
+
+78
+00:05:32,590 --> 00:05:34,090
+If I just need enable the in-game frame rate limiter to cut the system latency in half,
+
+79
+00:05:37,680 --> 00:05:39,180
+then why do we even need Anti-Lag+ or Reflex?
+
+80
+00:05:41,510 --> 00:05:43,010
+Well, not every game comes with a built-in frame rate limiter,
+
+81
+00:05:45,630 --> 00:05:47,130
+and those which do might just allow you to choose from few of presets,
+
+82
+00:05:49,650 --> 00:05:51,150
+which can reduce your framerate significantly.
+
+83
+00:05:52,630 --> 00:05:54,130
+But more importantly the framerate limit that you set inside the game, is static.
+
+84
+00:05:58,319 --> 00:05:59,819
+If your PC cannot always maintain that frame rate,
+
+85
+00:06:01,320 --> 00:06:02,820
+then your graphics card will get maxed out occasionally,
+
+86
+00:06:04,240 --> 00:06:05,740
+and when that happens you will experience a sudden spike in system latency.
+
+87
+00:06:09,660 --> 00:06:11,160
+Simply put, you can think of both Anti-Lag+ and Reflex as dynamic frame rate limiters
+
+88
+00:06:14,910 --> 00:06:16,410
+which constantly adjust the frame rate limit to operate your graphics card on the razors
+
+89
+00:06:19,099 --> 00:06:20,599
+edge of almost being maxed out.
+
+90
+00:06:22,180 --> 00:06:23,680
+This is how you can maximise the frame rate, while at the same time avoiding that system
+
+91
+00:06:26,190 --> 00:06:27,690
+latency bump that occurs when the graphics card gets maxed out.
+
+92
+00:06:30,030 --> 00:06:31,530
+Which makes it the perfect solution to our problem.
+
+93
+00:06:33,310 --> 00:06:34,810
+Next, let’s look at Overwatch 2.
+
+94
+00:06:36,340 --> 00:06:37,840
+Without a frame rate limit I measured an average system latency of 50.75ms at 131 FPS with
+
+95
+00:06:42,490 --> 00:06:43,990
+the RX 7600 max out.
+
+96
+00:06:47,630 --> 00:06:49,130
+With the in-game Frame Rate limiter set to 6 frames below the maximum,
+
+97
+00:06:51,490 --> 00:06:52,990
+the system latency was cut in half.
+
+98
+00:06:54,410 --> 00:06:55,910
+Anti-Lag+ reduces the system latency significantly, but it gets beaten by the in-game frame rate
+
+99
+00:06:59,970 --> 00:07:02,470
+limiter. However, as I mentioned before, using a static frame rate limit has its downsides and further
+
+100
+00:07:05,530 --> 00:07:07,030
+optimization by AMD could improve this result.
+
+101
+00:07:08,280 --> 00:07:09,780
+When we then look at the results from the RTX 4060Ti,
+
+102
+00:07:12,840 --> 00:07:14,340
+we also see a 50% reduction with the in-game frame rate limiter.
+
+103
+00:07:17,180 --> 00:07:18,680
+And with NVIDIA’s Reflex, we get the same latency reduction while losing just 1 FPS.
+
+104
+00:07:23,900 --> 00:07:26,600
+Next is Apex Legends. With the RX 7600 max out I measured 32.41ms on average at 140FPS
+
+105
+00:07:32,539 --> 00:07:34,039
+With the frame rate limiter set to 134 by using the fps max startup parameter
+
+106
+00:07:39,060 --> 00:07:40,560
+The system latency was reduced by 1 third.
+
+107
+00:07:42,460 --> 00:07:43,960
+A result that Anti-Lag+ is sadly not able to achive.
+
+108
+00:07:47,220 --> 00:07:48,720
+With the RTX 4060Ti, we see Reflex again perform as well as the
+
+109
+00:07:51,870 --> 00:07:53,370
+in-game frame rate limiter, which is exactly what we want to see.
+
+110
+00:07:56,180 --> 00:07:57,680
+Then there is Counter Strike 2.
+
+111
+00:07:58,300 --> 00:07:59,800
+Currently it is not possible to use Anti-Lag+ with this game,
+
+112
+00:08:01,850 --> 00:08:03,350
+because valve blocked the driver, and so you cannot even launch the game.
+
+113
+00:08:06,520 --> 00:08:08,020
+More on that in a minute.
+
+114
+00:08:08,310 --> 00:08:09,810
+The results of the RTX 4060Ti are interesting, because Reflex reduces the system latency
+
+115
+00:08:14,320 --> 00:08:15,820
+more than the in-game framerate limiter.
+
+116
+00:08:17,210 --> 00:08:18,710
+I have done additional tests with other NVIDIA GPUs and on a different PC, where I have seen
+
+117
+00:08:22,360 --> 00:08:23,860
+the exact same behaviour.
+
+118
+00:08:24,060 --> 00:08:25,560
+So, this shows that Reflex and potentially Anti-Lag+ can outperform an in-game frame
+
+119
+00:08:30,191 --> 00:08:31,691
+rate limiter.
+
+120
+00:08:32,019 --> 00:08:33,519
+Now let’s compare Anti-Lag+ and Reflex
+
+121
+00:08:35,490 --> 00:08:36,990
+When it comes to the hardware requirements you need an RX 7000 series graphics card.
+
+122
+00:08:40,669 --> 00:08:42,169
+So you have to buy a new graphics card if you want to use this feature and AMD did not
+
+123
+00:08:44,870 --> 00:08:46,370
+explain why they cannot support older cards.
+
+124
+00:08:47,860 --> 00:08:49,360
+To me this requirement seems very strange, considering that Reflex works with any NVIDIA
+
+125
+00:08:53,050 --> 00:08:54,550
+GPU that has been released since 2014.
+
+126
+00:08:56,970 --> 00:08:58,470
+But not just their hardware requirements differ greatly,
+
+127
+00:08:59,450 --> 00:09:00,950
+the way how they integrate into the game does too.
+
+128
+00:09:03,230 --> 00:09:04,730
+Support for Anti-Lag+ is added by AMD, not the game developer.
+
+129
+00:09:07,360 --> 00:09:08,860
+AMD does that by injecting their code into the game engine and detouring dll functions.
+
+130
+00:09:13,510 --> 00:09:15,010
+NVIDIA on the other hand provides a software development kit that game developers can use
+
+131
+00:09:17,630 --> 00:09:19,130
+to add support for Reflex directly to their game
+
+132
+00:09:21,300 --> 00:09:22,800
+where NVIDIA also provides support with the integration and optimization.
+
+133
+00:09:25,829 --> 00:09:27,329
+Now, what are the risks of using either of these features.
+
+134
+00:09:29,700 --> 00:09:31,200
+The way how AMD decided to inject Anti-Lag+ into the game is basically the same as hacks
+
+135
+00:09:35,250 --> 00:09:36,750
+or cheat software attack a game, which not just might trigger Anti-Cheat protection,
+
+136
+00:09:40,579 --> 00:09:42,079
+it instantly did trigger Anti-Cheat and got players banned.
+
+137
+00:09:45,340 --> 00:09:46,840
+This is why valve blacklisted this driver and why AMD quickly released a new driver
+
+138
+00:09:49,790 --> 00:09:51,290
+where they disabled Anti-Lag+ entirely.
+
+139
+00:09:53,010 --> 00:09:54,510
+And it is still disabled in the current driver at the time that I make this video.
+
+140
+00:09:57,250 --> 00:09:58,750
+As far as I know this patch note is the only official statement from AMD about this incident.
+
+141
+00:10:03,280 --> 00:10:04,780
+I could not find any other communication from AMD – like an apology for getting players
+
+142
+00:10:07,950 --> 00:10:10,700
+banned. At the time of making this video I also don’t know if all players who got banned for enabling
+
+143
+00:10:13,779 --> 00:10:15,279
+Anti-Lag+ got their ban lifted or not.
+
+144
+00:10:17,550 --> 00:10:19,050
+Reflex on the other hand is implemented by the game developer
+
+145
+00:10:20,579 --> 00:10:22,079
+So there is no risk to have it trigger Anti-Cheat protection.
+
+146
+00:10:25,000 --> 00:10:26,500
+Now what are the pros of Anti-Lag+ over Reflex.
+
+147
+00:10:28,400 --> 00:10:29,900
+AMD can add support for any game they like, as they don’t have to involve the game developer.
+
+148
+00:10:34,650 --> 00:10:36,150
+AMD “just” has to spend the time and resources to find out where to inject their code into
+
+149
+00:10:40,130 --> 00:10:41,630
+the game and then rigorously test their integration
+
+150
+00:10:43,170 --> 00:10:44,670
+to make sure that they inject at the right place.
+
+151
+00:10:47,160 --> 00:10:48,660
+With Reflex we get a very clean integration into the game engine and the games options
+
+152
+00:10:51,760 --> 00:10:54,260
+menu. Reflex is also optimized by the game developer and NVIDIA to make sure that you get the highest
+
+153
+00:10:57,410 --> 00:10:58,910
+possible latency saving in every game that supports it.
+
+154
+00:11:01,079 --> 00:11:02,579
+Another huge benefit is that Reflex is supported by any NVIDIA GPU released since 2014.
+
+155
+00:11:09,000 --> 00:11:10,500
+And if you use Reflex together with a G-Sync monitor, then you don’t have to manually
+
+156
+00:11:13,250 --> 00:11:14,750
+cap the frame rate below the maximum refresh rate of the monitor.
+
+157
+00:11:17,290 --> 00:11:18,790
+Reflex takes care of that.
+
+158
+00:11:19,140 --> 00:11:20,640
+If you want to know more about that then you can find a link to my setup tutorial in the
+
+159
+00:11:23,040 --> 00:11:24,540
+description.
+
+160
+00:11:24,730 --> 00:11:26,230
+Now what downsides does Anti-Lag+ have.
+
+161
+00:11:28,070 --> 00:11:29,570
+Injecting Anti-Lag+ into the game does not only create the risk of getting banned,
+
+162
+00:11:32,650 --> 00:11:34,150
+Game updates can also degrade or even break Anti-Lag+ support depending on what the game
+
+163
+00:11:38,230 --> 00:11:41,089
+developer changed. Then there is the barrier to entry as you need the latest RDNA3 GPU to use Anti-Lag+
+
+164
+00:11:45,589 --> 00:11:47,089
+which makes absolutely no sense to me – and AMD did not explain why the requirement is
+
+165
+00:11:50,790 --> 00:11:52,290
+that high.
+
+166
+00:11:52,570 --> 00:11:54,070
+Performance wise there is inconsistency between games – but that could be improved with
+
+167
+00:11:56,670 --> 00:11:58,170
+further optimization.
+
+168
+00:11:58,630 --> 00:12:00,130
+The first-time activation of Anti-Lag+ inside the Adrenalin software requires a restart
+
+169
+00:12:03,399 --> 00:12:04,899
+of the entire game for Anti-Lag+ to work.
+
+170
+00:12:07,050 --> 00:12:08,550
+And if you own a FreeSync monitor then you must still use a frame rate limiter as Anti-Lag+
+
+171
+00:12:12,149 --> 00:12:13,649
+does not keep the frame rate inside the variable refresh rate range of the monitor.
+
+172
+00:12:18,160 --> 00:12:19,660
+Pretty much the only downside of Reflex when compared to Anti-Lag+
+
+173
+00:12:22,320 --> 00:12:23,820
+is that only the game developer can add support for this feature.
+
+174
+00:12:26,339 --> 00:12:27,839
+However, considering the risks and problems of AMDs approach, I am not sure if that even
+
+175
+00:12:31,930 --> 00:12:33,430
+is a downside.
+
+176
+00:12:33,520 --> 00:12:35,020
+So here is what I do not understand.
+
+177
+00:12:35,959 --> 00:12:37,459
+Why did it not occur to AMD that making Anti-Lag+ behave like a hack, is a problem.
+
+178
+00:12:41,860 --> 00:12:43,360
+And why did they not talk to the game developers before they enabled Anti-Lag+ for their multiplayer
+
+179
+00:12:46,900 --> 00:12:49,400
+games. AMD is already working with game developers to optimize their games for their GPUs and
+
+180
+00:12:53,389 --> 00:12:54,889
+implement their FSR upscaling technology.
+
+181
+00:12:56,510 --> 00:12:58,010
+So why did they decide to hack their way into the game to get Anti-Lag+ supported instead
+
+182
+00:13:02,130 --> 00:13:03,630
+of working with the game developer?
+
+183
+00:13:04,190 --> 00:13:05,690
+Surly it isn’t more work to help the game developer implement your latency mitigation
+
+184
+00:13:08,870 --> 00:13:10,370
+feature properly, than trying to figure out on your own where
+
+185
+00:13:12,380 --> 00:13:13,880
+to inject your feature into the game, test the integration,
+
+186
+00:13:15,899 --> 00:13:17,399
+then keep fixing it when a game update breaks the integration,
+
+187
+00:13:19,040 --> 00:13:20,540
+and also work with Anti-Cheat solution providers to not have them ban players for using Anti-Lag+.
+
+188
+00:13:26,639 --> 00:13:28,139
+In fact in 2021 I talked to an engineer from AMD about Anti-Lag, and how it gets beaten
+
+189
+00:13:32,240 --> 00:13:33,740
+by a simple in-game frame rate limiter.
+
+190
+00:13:34,810 --> 00:13:36,310
+I did suggest that for the Anti-Lag successor they should work with game developers to get
+
+191
+00:13:40,470 --> 00:13:41,970
+that feature integrated and optimized.
+
+192
+00:13:43,360 --> 00:13:44,860
+But back then I already felt that there was no interest in that which I found disappointing.
+
+193
+00:13:50,010 --> 00:13:51,510
+So for those of you who invested in an AMD GPU I just hope that the Counter Strike 2
+
+194
+00:13:54,920 --> 00:13:56,420
+bans were enough to wake up AMD.
+
+195
+00:13:57,240 --> 00:13:58,740
+They must lower the quite frankly silly hardware requirements of Anti-Lag+,
+
+196
+00:14:01,420 --> 00:14:02,920
+provide game developers with a software development kit
+
+197
+00:14:03,769 --> 00:14:05,269
+and work with them to integrate it properly.
+
+198
+00:14:07,230 --> 00:14:08,730
+As they have done and are still doing for other AMD exclusive features.
+
+199
+00:14:13,029 --> 00:14:14,360
+And that’s it for this video.
+
+200
+00:14:14,360 --> 00:14:15,860
+So until next time, have a nice day and take care.
+
+201
+00:14:17,350 --> 00:14:18,850
+My name is Chris and this was Battle(non)sense
+

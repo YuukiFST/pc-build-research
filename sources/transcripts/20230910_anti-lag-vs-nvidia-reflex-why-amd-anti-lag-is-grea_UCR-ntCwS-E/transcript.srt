@@ -1,0 +1,692 @@
+1
+00:00:00,000 --> 00:00:05,220
+this is NVIDIA reflex running in OverWatch 2 and Nvidia has been touting this feature
+
+2
+00:00:05,220 --> 00:00:09,720
+for a while because it helps with your latency with competitive games when you want
+
+3
+00:00:09,720 --> 00:00:15,780
+the fastest reaction times also Nvidia reflex has been used for frame generation in
+
+4
+00:00:15,780 --> 00:00:20,039
+order to bring the latency down on the system because frame generation will increase
+
+5
+00:00:20,039 --> 00:00:25,019
+your system latency as your system has to wait and hold back frames in order to generate
+
+6
+00:00:25,019 --> 00:00:30,960
+new ones and reflex is a latency reduction tool has been available in a lot of games
+
+7
+00:00:30,960 --> 00:00:37,739
+and it is also compatible with every Nvidia GPU all the way back to 900 series but AMD
+
+8
+00:00:37,739 --> 00:00:44,040
+is also releasing frame generation FSR 3.0 they run into an issue because AMD has only
+
+9
+00:00:44,040 --> 00:00:51,000
+had anti-lag the latency is just better on Nvidia gpus with reflex compared to anti-lag
+
+10
+00:00:51,000 --> 00:00:57,899
+AMD just recently released AMT anti-lag plus but they're also doing pretty big performance
+
+11
+00:00:57,899 --> 00:01:04,680
+claims going from 45ms seconds all the way to 25 down here but the important thing to
+
+12
+00:01:04,680 --> 00:01:11,880
+note here is that this is only compatible with RX 7000 series gpus and
+
+13
+00:01:11,880 --> 00:01:17,280
+newer which means that I can test it here for you guys today with the RX 7800 XT but
+
+14
+00:01:17,280 --> 00:01:21,479
+not that many people are going to be able to use anti-lag Plus in general but we're
+
+15
+00:01:21,479 --> 00:01:26,880
+going to get into that later in the video let's talk about reflex versus anti-lag and
+
+16
+00:01:26,880 --> 00:01:33,180
+more specifically anti-like plus here it's main competitor because latency testing is
+
+17
+00:01:33,180 --> 00:01:38,400
+very difficult and that's because latency isn't just affected by your overall like Mouse
+
+18
+00:01:38,400 --> 00:01:42,240
+input going to your computer getting you know calculated by windows and sent to your
+
+19
+00:01:42,240 --> 00:01:45,780
+DirectX to API to manage the processing for the game or whatever it's a little bit more
+
+20
+00:01:45,780 --> 00:01:50,820
+than that because latency also depends literally on the frame rate of your game but
+
+21
+00:01:50,820 --> 00:01:55,680
+if you're at higher fps's than it does go lower you get a faster response time that's
+
+22
+00:01:55,680 --> 00:02:00,659
+kind of what we talk about in games when we talk about faster performance that's why
+
+23
+00:02:00,659 --> 00:02:05,640
+my initial response of how to test this was actually to just cap the frame rate of the
+
+24
+00:02:05,640 --> 00:02:11,580
+game so that we get a consistent latency but as you look across with you know Reflex
+
+25
+00:02:11,580 --> 00:02:18,540
+on this middle one the latency is about the same going from here from 24 milliseconds
+
+26
+00:02:18,540 --> 00:02:25,680
+to 25 to 24. so the main issue with capping your frame rate in a game is is that
+
+27
+00:02:25,680 --> 00:02:30,540
+reflex and anti-lag don't actually have different latency when you cap it then another
+
+28
+00:02:30,540 --> 00:02:35,700
+issue that comes with trying to test latency on your PC is how do you actually show
+
+29
+00:02:35,700 --> 00:02:39,959
+it here as you guys can see I do have a latency measurement here and the overlay is
+
+30
+00:02:39,959 --> 00:02:44,760
+looking very similar to MSI afterburner but this is basically coming through an Intel's
+
+31
+00:02:44,760 --> 00:02:49,019
+monitoring software which is called Intel present one but I'm actually getting the whole
+
+32
+00:02:49,019 --> 00:02:54,239
+interface from a a software called CAP frame X so if you want to try this for yourself
+
+33
+00:02:54,239 --> 00:02:58,680
+you can but even this way of monitoring the system latency is different this is the
+
+34
+00:02:58,680 --> 00:03:03,120
+one I was using and it's called app application latencies this isn't the overall system
+
+35
+00:03:03,120 --> 00:03:08,459
+latency either you'd have to go to something like what Nvidia provides on their gpus
+
+36
+00:03:08,459 --> 00:03:13,080
+in general and that would be the performance overlay with the little render latency
+
+37
+00:03:13,080 --> 00:03:19,620
+and AMD only just introduced an option to do this with their software if you want to
+
+38
+00:03:19,620 --> 00:03:25,860
+check it but even that is the Nvidia one that's measuring latency the same latency as
+
+39
+00:03:25,860 --> 00:03:31,920
+the what AMD is measuring so you literally can't compare AMD to Nvidia directly because
+
+40
+00:03:31,920 --> 00:03:36,900
+you don't know if these are the same numbers in general all we can really do is compare
+
+41
+00:03:36,900 --> 00:03:41,819
+proportionally what is the percentage increase of getting all of these gains and then
+
+42
+00:03:41,819 --> 00:03:47,940
+compare this across Nvidia and AMD and see which brand gets proportionally better gains
+
+43
+00:03:47,940 --> 00:03:51,840
+with that we can finally get into the results so let's check them out and in OverWatch
+
+44
+00:03:51,840 --> 00:03:58,019
+2 according to nvidia's Overlay we're getting about a 32 percent reduction with reflex
+
+45
+00:03:58,019 --> 00:04:03,299
+plus boost by the way the average latency was calculated with five different random
+
+46
+00:04:03,299 --> 00:04:07,739
+points in the clip and without the Boost reflex didn't give that much of an advantage
+
+47
+00:04:07,739 --> 00:04:14,640
+compared to amd's anti-lag plus which got minus 38 on the latency which is good opposite
+
+48
+00:04:14,640 --> 00:04:20,100
+did beat out nvidia's in in this case what is interesting though in terms of FPS with
+
+49
+00:04:20,100 --> 00:04:26,160
+nvidia's reflex you do take a seven percent hit with the boost on and this one is the
+
+50
+00:04:26,160 --> 00:04:30,540
+one with the application latency which we will see application latency will generally
+
+51
+00:04:30,540 --> 00:04:36,180
+be not as dramatic because it's only one part of the entire hole but compared to amd's
+
+52
+00:04:36,180 --> 00:04:41,759
+anti-like plus you don't take as much of a performance hit with FPS using that I mean
+
+53
+00:04:41,759 --> 00:04:46,139
+in a game that's competitive like this you actually want latency and not higher FPS
+
+54
+00:04:46,139 --> 00:04:48,900
+so I don't think it makes that much a difference in this case but let's move on to the
+
+55
+00:04:48,900 --> 00:04:54,300
+next game and that would be fortnite where nvidia's reflex got a minus 11 reduction
+
+56
+00:04:54,300 --> 00:04:59,460
+as well as a minus 13 reduction with the Boost which isn't all that impressive in the
+
+57
+00:04:59,460 --> 00:05:04,380
+grand scheme of things but on the other hand amd's anti-lag got huge reductions in this
+
+58
+00:05:04,380 --> 00:05:11,100
+game minus 30 on the application latency in this case and about the same reduction FPS
+
+59
+00:05:11,100 --> 00:05:16,500
+performance is really not bad now unfortunately I wasn't able to get amd's a little
+
+60
+00:05:16,500 --> 00:05:20,759
+overlay working in this game so I can't use these system latencies from both both of
+
+61
+00:05:20,759 --> 00:05:25,199
+these companies but pretty impressive although in a very graphically demanding game
+
+62
+00:05:25,199 --> 00:05:31,560
+like cyberpunk nvidia's reflex kind of went crazy in this like a 50 reduction just with
+
+63
+00:05:31,560 --> 00:05:36,660
+the base one and the Boost you know 51 they're about the same same story for the application
+
+64
+00:05:36,660 --> 00:05:42,360
+latency which is usually lower but still huge reductions here across the board and the
+
+65
+00:05:42,360 --> 00:05:46,380
+FPS difference between them really wasn't anything significant were you like taking
+
+66
+00:05:46,380 --> 00:05:51,120
+a hit in order to do it but let's check out amt's anti-like plus and another graphically
+
+67
+00:05:51,120 --> 00:05:55,500
+demanding game but anti-like plus is not in cyberpunk so we're gonna check out last
+
+68
+00:05:55,500 --> 00:06:01,320
+of us part one where a 20 reduction wasn't all that impressive but we're gonna get into
+
+69
+00:06:01,320 --> 00:06:05,400
+this one a little bit later in the video because this is kind of an odd case now the
+
+70
+00:06:05,400 --> 00:06:10,259
+application latency was the same story here as well there can be certain cases where
+
+71
+00:06:10,259 --> 00:06:15,720
+anti-lag struggles a little bit more at least in the games that I've tested but overall
+
+72
+00:06:15,720 --> 00:06:22,199
+it's pretty impressive all this is cool but can you actually feel it in games and that's
+
+73
+00:06:22,199 --> 00:06:26,759
+what I did I went ahead and tried it real quick obviously this is always going to be
+
+74
+00:06:26,759 --> 00:06:31,020
+subjective here we have anti-lag off right now I'm just going to show you this to to
+
+75
+00:06:31,020 --> 00:06:36,600
+be completely sure adrenaline software anti-lag is right here and it it is off right
+
+76
+00:06:36,600 --> 00:06:42,900
+now we're at like seven milliseconds of latency uh I mean it feels pretty Snappy right
+
+77
+00:06:42,900 --> 00:06:46,860
+now I mean playing any game at 300 something FPS and let's go all the way up to plus
+
+78
+00:06:46,860 --> 00:06:50,699
+okay five milliseconds a little under five milliseconds of latency so we drop like two
+
+79
+00:06:50,699 --> 00:06:52,800
+milliseconds whoa
+
+80
+00:06:55,160 --> 00:06:58,139
+can I feel it
+
+81
+00:06:58,740 --> 00:07:04,740
+um well I can't really feel it like I think there's just a a little bit of a difference
+
+82
+00:07:04,740 --> 00:07:10,860
+and we've got the RTX 3080 in this I'm pointing the wrong one we got the RTX 3080 in
+
+83
+00:07:10,860 --> 00:07:15,180
+the system as you can see by the top left there and that means it's in video so that
+
+84
+00:07:15,180 --> 00:07:21,419
+means we have access to Nvidia reflex and not anti-like now right now it is a disabled
+
+85
+00:07:21,419 --> 00:07:26,880
+as you can see um something I do like about nvidia's software as compared to anti-like
+
+86
+00:07:26,880 --> 00:07:31,319
+plus you can enable or disable it within the game you don't have to go to a driver menu
+
+87
+00:07:31,319 --> 00:07:35,639
+in some ways that can be better or worse but I do kind of like those just in the settings
+
+88
+00:07:35,639 --> 00:07:40,500
+menu there can I feel it so right now we're at about 8.8 milliseconds or something in
+
+89
+00:07:40,500 --> 00:07:42,000
+there
+
+90
+00:07:42,180 --> 00:07:48,539
+um right like round eight let's see let's go ahead and turn it on just to enable plus
+
+91
+00:07:48,539 --> 00:07:52,979
+boost so this should be the lowest latency we have we're at like eight point something
+
+92
+00:07:52,979 --> 00:07:59,759
+there before we're down to eight flat so that's kind of interesting isn't it 20 FPS
+
+93
+00:07:59,759 --> 00:08:03,360
+more like a 25 FPS more
+
+94
+00:08:05,280 --> 00:08:10,440
+I'd say that's um definitely something to consider honestly like I said this was anti-lag
+
+95
+00:08:10,440 --> 00:08:18,000
+2 I could I could maybe feel like the the tiniest amount but with reflex dude
+
+96
+00:08:18,000 --> 00:08:23,520
+I I would be a hard-pressed to ever to notice a millisecond it's a freaking millisecond
+
+97
+00:08:23,520 --> 00:08:26,220
+do you know how fast that is
+
+98
+00:08:26,580 --> 00:08:30,840
+I don't think that's gonna push the needle if I'm being honest on the other hand I did
+
+99
+00:08:30,840 --> 00:08:36,539
+try nvidia's reflex in cyberpunk 2077 which is a much more graphically demanding game
+
+100
+00:08:36,539 --> 00:08:42,180
+which means you have higher latency and the proportional decreases in latency are probably
+
+101
+00:08:42,180 --> 00:08:46,440
+going to be more noticeable and that is basically exactly what I found when I turned
+
+102
+00:08:46,440 --> 00:08:51,779
+it on I could definitely feel that although with The Last of Us Part One and anti-like
+
+103
+00:08:51,779 --> 00:08:57,779
+plus on amd's 7800 XT it was kind of a different story so just check this out in my
+
+104
+00:08:57,779 --> 00:09:01,980
+experience so I I'm just having to our oh
+
+105
+00:09:02,000 --> 00:09:08,700
+whoa whoa this is my CPU getting maxed out I think that's what's going on actually AMD
+
+106
+00:09:08,700 --> 00:09:15,180
+anti-lag is off right now so the real question is can I tell latency in a game that's
+
+107
+00:09:15,180 --> 00:09:19,080
+more graphically demanding where the latency is typically higher anyways right now we're
+
+108
+00:09:19,080 --> 00:09:24,240
+at 1440p Native on the ultra settings let's go ahead and turn it on so just staring
+
+109
+00:09:24,240 --> 00:09:28,620
+standing staring here at this you know Bush here or whatever right about 18 milliseconds
+
+110
+00:09:28,620 --> 00:09:32,279
+so let's go ahead and turn it on nothing nothing changed
+
+111
+00:09:34,320 --> 00:09:37,860
+it's possible that that is because
+
+112
+00:09:38,279 --> 00:09:44,880
+I'm not GPU limited maybe I'm slightly CP limited you think if you want to have frame
+
+113
+00:09:44,880 --> 00:09:49,680
+generation on in a game which requires low latency so these kind of go in hand in hand
+
+114
+00:09:49,680 --> 00:09:55,019
+you basically need anti-like Plus to work properly in a game that you want to use frame
+
+115
+00:09:55,019 --> 00:10:00,899
+generation I don't know how that's gonna Bode for frame generation or especially even
+
+116
+00:10:00,899 --> 00:10:06,120
+the driver level frame generation AMD fluid motion frames that they're going to integrate
+
+117
+00:10:06,120 --> 00:10:10,200
+into adrenaline as well what if anti-like plus doesn't work properly in the game because
+
+118
+00:10:10,200 --> 00:10:14,339
+of whatever scenario you're in counter to one of the main reasons that you'd want to
+
+119
+00:10:14,339 --> 00:10:19,500
+use frame generation in the game it's because you would generally want to get around
+
+120
+00:10:19,500 --> 00:10:24,420
+a CPU limit is that is it going to be bad enough to not worry about has AMD taken this
+
+121
+00:10:24,420 --> 00:10:30,060
+into account and that's what got me wondering because so many games are very CPU demanding
+
+122
+00:10:30,060 --> 00:10:37,160
+nowadays like look I have a 5800 X 3D one of the fastest gaming CPUs in the planet
+
+123
+00:10:37,160 --> 00:10:44,220
+and just walking around star field here in New Atlantis can get CPU limited on that
+
+124
+00:10:44,220 --> 00:10:49,380
+jeep on that CPU not even at that high of frame rates in general what does this mean
+
+125
+00:10:49,380 --> 00:10:55,200
+for people that don't have that fast of a CPU not being able to use anti-like Plus or
+
+126
+00:10:55,200 --> 00:11:00,420
+whatever is it going to make fsr3 frame generation just feel terrible in these games
+
+127
+00:11:00,420 --> 00:11:05,579
+when you are your CPU limited and you can't get lower latency when you you move your
+
+128
+00:11:05,579 --> 00:11:10,740
+mouse and it's just gonna feel like a mushy mess also got me really thinking well does
+
+129
+00:11:10,740 --> 00:11:16,140
+Nvidia have the same issue on reflex and I actually found the same thing with nvidia's
+
+130
+00:11:16,140 --> 00:11:21,959
+reflex which when you think about it is kind of obvious when you're CPU limited it basically
+
+131
+00:11:21,959 --> 00:11:27,839
+brings the system closer to the highest frame rate latency that your CP would be capable
+
+132
+00:11:27,839 --> 00:11:33,420
+of actually doing if Nvidia was able to make Nvidia reflex work with frame generation
+
+133
+00:11:33,420 --> 00:11:40,380
+and dlss3 then my assumption would be that AMD wouldn't have any problems with anti-lag
+
+134
+00:11:40,380 --> 00:11:47,399
+or anti-like plus as well because I guess the latency is good enough for dlss3 I'm not
+
+135
+00:11:47,399 --> 00:11:52,380
+exactly sure and I don't have a 40 series card to test it anyways so but really really
+
+136
+00:11:52,380 --> 00:11:58,440
+what the big fear is with amd's anti-like plus it's actually not the tech I actually
+
+137
+00:11:58,440 --> 00:12:02,640
+think a lot of that's going to be perfectly fine and it's pretty impressive in the way
+
+138
+00:12:02,640 --> 00:12:07,019
+that it Stacks up against nvidia's long-standing reflex technology for latency but the
+
+139
+00:12:07,019 --> 00:12:14,579
+real problem is is that it's only limited to you know RX 7000 series gpus one
+
+140
+00:12:14,579 --> 00:12:19,320
+obviously that's the absolute latest stuff not many people are gonna have them but this
+
+141
+00:12:19,320 --> 00:12:26,519
+isn't direct contrast to fsr3 if we look on this other page on amd's website here on
+
+142
+00:12:26,519 --> 00:12:33,360
+supported products AMD is supporting gpus as far back as the RX 5700 but recommending
+
+143
+00:12:33,360 --> 00:12:40,019
+the 6000 series and above but also supporting nvidia's 20 series and recommending nvidia's
+
+144
+00:12:40,019 --> 00:12:46,740
+30 series graphics cards as well FSR 3.0 is going to be available on older gpus in general
+
+145
+00:12:46,740 --> 00:12:53,220
+the Nvidia gpus that they recommend you know nvidia's reflex lower latency technology
+
+146
+00:12:53,220 --> 00:13:00,600
+is supported on everything from 900 series and newer almost everybody can use reflex
+
+147
+00:13:00,600 --> 00:13:06,180
+technology like this only hurts AMD because AMD gpus are going to have to fall back
+
+148
+00:13:06,180 --> 00:13:12,060
+on the not as good normal anti-lag technology but it comes down to it it would actually
+
+149
+00:13:12,060 --> 00:13:17,519
+be more effective to if you didn't want to spend a bunch of money on amd's new gpus
+
+150
+00:13:17,519 --> 00:13:22,320
+you could actually just go to Nvidia this doesn't even help AMD sell their graphics
+
+151
+00:13:22,320 --> 00:13:26,820
+cards if you have one of those older AMD graphics cards that are stuck with using just
+
+152
+00:13:26,820 --> 00:13:32,940
+normal anti-lag you also probably have an older CPU as well one that might not be able
+
+153
+00:13:32,940 --> 00:13:39,540
+to run games fast enough to use anti-like plus so even if you again even if you did
+
+154
+00:13:39,540 --> 00:13:46,260
+want to upgrade to rx7000 series GPU it might not be worth upgrading to it because you
+
+155
+00:13:46,260 --> 00:13:51,480
+you get CPU Limited in the game you can't use it anyways if you're CPU slow to begin
+
+156
+00:13:51,480 --> 00:13:56,519
+with and games are only getting more and more CPU demanding to this day although a lot
+
+157
+00:13:56,519 --> 00:14:01,500
+of this could also be a problem that's going on with Nvidia reflex and Nvidia frame
+
+158
+00:14:01,500 --> 00:14:06,300
+generation as well and maybe I'm just not hearing about it because I don't own it or
+
+159
+00:14:06,300 --> 00:14:11,700
+anything that might come up with fsr3 especially with it being so backwards compatible
+
+160
+00:14:11,700 --> 00:14:16,980
+and wanting to support older gpus you might get really bad latency on older systems
+
+161
+00:14:16,980 --> 00:14:20,579
+that is kind of unavoidable in the grand scheme of things but don't get me wrong though
+
+162
+00:14:20,579 --> 00:14:26,279
+amd's anti-lag plus technology is really impressive and the fact that Nvidia has been
+
+163
+00:14:26,279 --> 00:14:31,980
+ahead on latency for so long I actually wasn't even sure if AMD was going to be able
+
+164
+00:14:31,980 --> 00:14:35,940
+to put up a good fight with it but it kind of seems like they only started to put in
+
+165
+00:14:35,940 --> 00:14:40,680
+a good fight once they actually needed it for frame generation but my only fear with
+
+166
+00:14:40,680 --> 00:14:46,440
+anti-like plus is that it kind of feels like it might be too little too late in terms
+
+167
+00:14:46,440 --> 00:14:53,360
+of latency improvements for AMD because it's only supported on those rx7000 series gpus
+
+168
+00:14:53,360 --> 00:14:58,800
+whereas Nvidia has been supporting this stuff for so freaking long this doesn't make
+
+169
+00:14:58,800 --> 00:15:04,440
+people want to buy AMD gpus but let me know what you think AMD still made very impressive
+
+170
+00:15:04,440 --> 00:15:09,120
+technology here something I didn't think they're going to be able to do and they caught
+
+171
+00:15:09,120 --> 00:15:15,240
+up with Nvidia I'd say in a lot of these cases here and uh that's about it y'all have
+
+172
+00:15:15,240 --> 00:15:19,260
+a great rest of your day and I'll see in the next video peace
+
+173
+00:15:24,890 --> 00:15:26,390
+[Music]
+

@@ -19,6 +19,7 @@ uvx yt-dlp --skip-download --no-warnings --print "%(channel)s | %(upload_date)s 
 | Ancient Gameplays | `@AncientGameplays` | Radeon and Ryzen benchmarks, memory tuning |
 | Hardware Accent | `@HardwareAccent` | Frame pacing, VRR, limiters |
 | optimum | `@optimumtech` | Latency, esports hardware |
+| Battle(non)sense | `@BattleNonSense` | Input latency: Reflex, Anti-Lag, VRR, FPS limiters |
 | Hardware Canucks | `@HardwareCanucks` | Coolers, cases, boards |
 | JayzTwoCents | `@Jayztwocents` | CPU and GPU launches |
 | ScatterVolt | `@ScatterVolt` | Tier lists with benchmarks |

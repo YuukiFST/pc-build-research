@@ -1,0 +1,1224 @@
+1
+00:00:00,040 --> 00:00:01,540
+[Music]
+
+2
+00:00:01,880 --> 00:00:06,319
+today reviewing the Intel Core Ultra 5 245k that is the actual name you can think of
+
+3
+00:00:06,319 --> 00:00:13,240
+this like a 15600 K which to be fair is not a much better name so the 245k uh it's $310
+
+4
+00:00:13,240 --> 00:00:18,880
+part 6p cores AE cores 14 threads there's no smt or hyperthreading on it and this is
+
+5
+00:00:18,880 --> 00:00:24,039
+going to be a really short and simple review today at least by our standards the 285k
+
+6
+00:00:24,039 --> 00:00:28,880
+review went up as well that is massive and it explores a lot of really important topics
+
+7
+00:00:28,880 --> 00:00:32,559
+with how the power is being routed through the motherboard that we tested with and goes
+
+8
+00:00:32,559 --> 00:00:37,520
+into 24 pin power ATX 12 volt being drawn there and some other stuff too but ultimately
+
+9
+00:00:37,520 --> 00:00:41,039
+our conclusion uh which you do need to watch that review for all the backstory but the
+
+10
+00:00:41,039 --> 00:00:45,760
+important parts were product's not ready for launch has a lot of really critical bugs
+
+11
+00:00:45,760 --> 00:00:49,039
+right now that are being found in the reviews process which is a terrible time to find
+
+12
+00:00:49,039 --> 00:00:52,920
+bugs because that means these parts are already out there they're already in retailers
+
+13
+00:00:52,920 --> 00:00:57,600
+hands and so motherboards for example that have issues they're going to ship with the
+
+14
+00:00:57,600 --> 00:01:02,640
+the problematic bioses uh where they exist such as ours where features aren't enabled
+
+15
+00:01:02,640 --> 00:01:06,240
+properly like they're supposed to be but anyway all that's in the 285k review that part
+
+16
+00:01:06,240 --> 00:01:10,080
+hasn't changed so all that still applies here we're just not going to recap it again
+
+17
+00:01:10,080 --> 00:01:15,040
+because of the same what is different is the pricing the value positioning uh Intel
+
+18
+00:01:15,040 --> 00:01:19,680
+and its big a claims are that efficiency's improved and power consumptions down for
+
+19
+00:01:19,680 --> 00:01:23,600
+the most part these are both accurate statements with uh some key details there that
+
+20
+00:01:23,600 --> 00:01:28,119
+will go over again now key comparisons against modern CPUs would include amd's entire
+
+21
+00:01:28,119 --> 00:01:33,920
+x3d lineup such as a especially the 5700x 3D so if you're on am4 that's still a phenomenal
+
+22
+00:01:33,920 --> 00:01:38,680
+upgrade path and then Additionally the 9600 X is kind of in the same price territory
+
+23
+00:01:38,680 --> 00:01:42,119
+Intel's prior generation Parts have gotten cheaper as well so we'll get into all that
+
+24
+00:01:42,119 --> 00:01:48,240
+but today uh we are applying it to the 245k looking at gaming production power and uh
+
+25
+00:01:48,240 --> 00:01:52,000
+making some determinations on if it's worth it before that this video is brought to
+
+26
+00:01:52,000 --> 00:01:56,799
+you by thermal take and the tower 600 case the tower 600 is a vertical case design with
+
+27
+00:01:56,799 --> 00:02:01,200
+thermal Tes unique showcase presentation which stands out out further with its separate
+
+28
+00:02:01,200 --> 00:02:05,840
+chassis stand kit that rotates the case for an angled showpiece the tower 600 is heavily
+
+29
+00:02:05,840 --> 00:02:11,319
+ventilated around the sides has a ton of radiator support including up to 420 mm Solutions
+
+30
+00:02:11,319 --> 00:02:16,080
+and offers two GPU mounting options for display and cooling optimization it also comes
+
+31
+00:02:16,080 --> 00:02:21,120
+in colors not commonly seen in cases learn more about the tower 600 at the link in the
+
+32
+00:02:21,120 --> 00:02:24,480
+description below all right so again this is going to be a hypercondensed review by
+
+33
+00:02:24,480 --> 00:02:28,560
+our standards the 285k review just to emphasize you do need to check it out if you want
+
+34
+00:02:28,560 --> 00:02:31,959
+the full picture everything Cu uh we're not going to repeat ourselves with everything
+
+35
+00:02:31,959 --> 00:02:36,400
+so let's start with the price comparison these prices were taken in the runup before
+
+36
+00:02:36,400 --> 00:02:40,640
+the reviews going live the prices may have changed by now uh but at least at the time
+
+37
+00:02:40,640 --> 00:02:44,800
+we're working on this here's how it lines up prices for both Intel's 13th and 14th series
+
+38
+00:02:44,800 --> 00:02:50,480
+CPUs have dropped recently as have some of AMD zen5 CPUs the 14700 K is as cheap as
+
+39
+00:02:50,480 --> 00:02:57,159
+$350 now which makes it a direct alternative to the 245k despite buying into an older
+
+40
+00:02:57,159 --> 00:03:01,440
+platform there's maybe an argument to be made there it has at least gotten micro code
+
+41
+00:03:01,440 --> 00:03:06,040
+updates that should resolve the major concerns but as we said in the 285k review uh
+
+42
+00:03:06,040 --> 00:03:09,319
+it's not going to be 100% clear until later because these things manifest over time
+
+43
+00:03:09,319 --> 00:03:15,080
+the 14600 K is $225 to $250 an now it's about the same price as am these 9600 X the
+
+44
+00:03:15,080 --> 00:03:19,760
+13600 K is dwindling in Supply but 225 bucks lately the 12900 K is also cheaper than
+
+45
+00:03:19,760 --> 00:03:26,239
+the 245k and despite being a pretty old platform it's maybe worth looking at uh technically
+
+46
+00:03:26,239 --> 00:03:30,840
+it's 280 to 300 bucks we've seen new EG do some pretty big discounts though amd's 5700
+
+47
+00:03:30,840 --> 00:03:37,760
+x3d is around $210 to $230 now making it a key upgrade pathway for am4 users and then
+
+48
+00:03:37,760 --> 00:03:42,799
+the 7800 x2d is priced out of this territory up at 480 bucks typically and keep in mind
+
+49
+00:03:42,799 --> 00:03:47,400
+that a 98 x2d or whatever they end up calling it is due out November 7th here's a slide
+
+50
+00:03:47,400 --> 00:03:52,720
+showing the basic specs from Intel the 285k is a 24 thread part has 8p cores 16 e cores
+
+51
+00:03:52,720 --> 00:03:57,400
+Intel ditch hper threading so it's just the two core counts combined for thread count
+
+52
+00:03:57,400 --> 00:04:03,519
+the 245k is a 14 thread part it has an advertised boost up to 5.2 GHz overall Intel
+
+53
+00:04:03,519 --> 00:04:07,360
+is heavily focusing on the power consumption reductions and efficiency improvements
+
+54
+00:04:07,360 --> 00:04:12,640
+but in addition to pre-launch issues that again lead us to the conclusion of not ready
+
+55
+00:04:12,640 --> 00:04:19,880
+for launch don't buy it right now uh the 245k we'll also see some of what the 285k
+
+56
+00:04:19,880 --> 00:04:25,440
+saw which is in some areas we saw regression in performance so uh the newer CPUs if
+
+57
+00:04:25,440 --> 00:04:30,080
+they drop power consumption part of that is also dropping the performance so we have
+
+58
+00:04:30,080 --> 00:04:36,440
+this really weird mix where Intel is conceding the thing they have obsessed over for
+
+59
+00:04:36,440 --> 00:04:43,720
+years uh often sort of in a in a flawed way but which is leadership performance
+
+60
+00:04:43,720 --> 00:04:47,840
+and they don't have that for the most part there's a couple areas that pretty competitive
+
+61
+00:04:47,840 --> 00:04:53,680
+like in blender uh rendering but in gaming not even close right now it's just it's all
+
+62
+00:04:53,680 --> 00:04:58,520
+x3d all the time that's kind of it so anyway the regression in performance complicates
+
+63
+00:04:58,520 --> 00:05:02,479
+efficiency efficiency is a calculation involving the power consumed during that specific
+
+64
+00:05:02,479 --> 00:05:07,520
+task and the result and so you need those two numbers to determine how efficient a thing
+
+65
+00:05:07,520 --> 00:05:12,639
+is uh sometimes you normalize for work as well we do that in some of these tests but
+
+66
+00:05:12,639 --> 00:05:18,160
+it's not a clean Improvement all the time uh because of this regressive performance
+
+67
+00:05:18,160 --> 00:05:22,880
+in a lot of these cases so let's start with the efficiency and again for all the detail
+
+68
+00:05:22,880 --> 00:05:26,960
+uh on how we're doing this now because we've changed the testing methodology check the
+
+69
+00:05:26,960 --> 00:05:30,960
+last two videos the most important part is that Asus is directing some power through
+
+70
+00:05:30,960 --> 00:05:35,560
+the ATX 12 volt cables on the 24 pin connectors now for some boards so we can't rely
+
+71
+00:05:35,560 --> 00:05:38,720
+purely on EPS 12 volt there's a lot of nuance to that we're going to leave all that
+
+72
+00:05:38,720 --> 00:05:42,240
+detail out here on the assumption that you get it in the longer review in seven zip
+
+73
+00:05:42,240 --> 00:05:47,039
+compression efficiency testing we measured the 245k with EPS 12 Vol and ATX 12 volt
+
+74
+00:05:47,039 --> 00:05:52,639
+at 108.1 Watts on average which produced a myips per watt rating of 11:30.
+
+75
+00:05:52,639 --> 00:05:59,400
+6 or another words 11:30. 6 million instructions per Jewel the 245k outranked the 285k
+
+76
+00:05:59,400 --> 00:06:03,680
+is of efficiency in the same test meaning that the 285k is beyond the optimum point
+
+77
+00:06:03,680 --> 00:06:08,680
+in the curve for efficiency it's still improved over the preceding 14900 K though the
+
+78
+00:06:08,680 --> 00:06:11,460
+14600 K scored 768.jpg
+
+79
+00:06:29,800 --> 00:06:36,080
+more efficient than the 14600 K adding the 5vt line includes IO and so isn't perfect
+
+80
+00:06:36,080 --> 00:06:41,680
+but even that is more efficient we talk about why we add both in the 285k review for
+
+81
+00:06:41,680 --> 00:06:47,639
+some of these tests AMD Remains The Leader with the 9600 X at 112.8 mips per watt with
+
+82
+00:06:47,639 --> 00:06:55,080
+the 5700 x3d at 1281 and the 7700 non X at 14362 7 tip decompression uses
+
+83
+00:06:55,080 --> 00:06:59,360
+power from the same test since we combine them but it has different scores in this one
+
+84
+00:06:59,360 --> 00:07:04,280
+the 245k held a score of 1090 mips per watt its actual myips throughput which we'll
+
+85
+00:07:04,280 --> 00:07:09,639
+show later is significantly behind the 14600 K so the efficiency percentage uplift is
+
+86
+00:07:09,639 --> 00:07:14,879
+dragged down by regressive performance despite the total power reduction the improvement
+
+87
+00:07:14,879 --> 00:07:20,919
+over the 14600 K's 8 21.9 result is 32.6% the closest score in myips throughput to this
+
+88
+00:07:20,919 --> 00:07:26,919
+is the 5800 x2d which is just outside of error the 5800 x2d and 245k are therefore completing
+
+89
+00:07:26,919 --> 00:07:31,639
+about the same output and are normalized in this way allowing the 5800 x2d a staggering
+
+90
+00:07:31,639 --> 00:07:38,240
+lead of 28% more efficiency than the 245k in balers Gate 3 efficiency the 245k ran at
+
+91
+00:07:38,240 --> 00:07:44,879
+71.5 watts and scored 1.3 FPS per watt that has it tied and efficiency with the r s7700
+
+92
+00:07:44,879 --> 00:07:50,400
+and it tied the 9700x which wasn't distant these three CPUs can be looked at as nearly
+
+93
+00:07:50,400 --> 00:07:55,520
+work normalized or FPS normalized in addition to scoring the same efficiency the 5800
+
+94
+00:07:55,520 --> 00:08:01,440
+x3d has a substantial frame rate lead and runs at only 65.7 watt giving it a 1.8 FPS
+
+95
+00:08:01,440 --> 00:08:07,919
+per watt result at 38.5% more efficient than the 245k the 5700 x2d has a larger lead
+
+96
+00:08:07,919 --> 00:08:13,639
+with its 51.1 watt result and is also typically cheaper though on an old platform now
+
+97
+00:08:13,639 --> 00:08:18,960
+with old IO support still it's impressive comparing the 245k to the 14600 K the lead
+
+98
+00:08:18,960 --> 00:08:26,000
+is 44% uplift in efficiency compared to the 0.9 FPS per watt result of the 146 14600
+
+99
+00:08:26,000 --> 00:08:29,840
+K also had a slightly lower frame rate in this one and Final Fantasy 14 Dawn Trail the
+
+100
+00:08:29,840 --> 00:08:35,800
+245k ran at 4.3 FPS per watt and 51.8 Watts putting it behind the 9600 X which has a
+
+101
+00:08:35,800 --> 00:08:40,159
+significantly higher frame rate but about a 10 to 11 watt higher power consumption it's
+
+102
+00:08:40,159 --> 00:08:45,519
+also ahead of the 14600 K the improvement over the 14600 K is 3.6 FPS per watt result
+
+103
+00:08:45,519 --> 00:08:52,680
+is 19% the 5700 x3d crushes here up at 7.7 FPS per watt and leading the 245k by
+
+104
+00:08:52,680 --> 00:08:57,080
+80% with thanks to its lower power and its higher frame rate as for why the lead for
+
+105
+00:08:57,080 --> 00:09:01,920
+the 245k over the 14600 K is not as significant as elsewhere it's because the frame
+
+106
+00:09:01,920 --> 00:09:06,920
+rate comes down for aerrow Lake here it's just not as good Dawn tril Final Fantasy in
+
+107
+00:09:06,920 --> 00:09:10,880
+general is problematic for this platform Stellaris shows us simulations per watt hour
+
+108
+00:09:10,880 --> 00:09:15,040
+so higher is better despite the test being in seconds Baseline with lower being better
+
+109
+00:09:15,040 --> 00:09:19,800
+we've done some math to convert it to simulations per wat hour in this test the 245k
+
+110
+00:09:19,800 --> 00:09:25,399
+ran at 53.5 watts and completes 1.9 simulations per wat hour that has it about tied
+
+111
+00:09:25,399 --> 00:09:30,240
+with the 5800 xvd which likewise is roughly tied in power consumption so these are good
+
+112
+00:09:30,240 --> 00:09:34,920
+direct comparisons the 5700 x3ds power consumption drop benefits it greatly here although
+
+113
+00:09:34,920 --> 00:09:40,399
+it slows down in simulation time its score is 2.4 simulations per wat hour or an improvement
+
+114
+00:09:40,399 --> 00:09:46,839
+over the 245k of 26% against the 14600 K the 245k improves by 46% this is one of the
+
+115
+00:09:46,839 --> 00:09:51,720
+stronger ones the 14600 K is slower in simulation time here contributing to that Gap
+
+116
+00:09:51,720 --> 00:09:55,640
+we look at maximum single core frequency under a cinebench workload first just to verify
+
+117
+00:09:55,640 --> 00:10:01,040
+that the CPU does what Intel advertises the 285k plotted about 5700 MHz during this
+
+118
+00:10:01,040 --> 00:10:08,480
+workload with the 14900 k at 6,000 MHz the 14600 K ran a maximum of about 5300 MHz
+
+119
+00:10:08,480 --> 00:10:14,959
+at any given period with the new 245k at 5200 MHz Max this is what Intel claims is the
+
+120
+00:10:14,959 --> 00:10:19,560
+maximum for the 245k so that's the bare minimum bar to clear and they have at least
+
+121
+00:10:19,560 --> 00:10:23,720
+done that this chart checks the PE cor boosting behavior in an all core workload we
+
+122
+00:10:23,720 --> 00:10:30,240
+measured the 285k at 5400 MHz on average here the 14900 K is most recent result fluctuated
+
+123
+00:10:30,240 --> 00:10:37,079
+around 5100 to 5200 MHz the 14600 K has a flat 5300 MHz P core average from the original
+
+124
+00:10:37,079 --> 00:10:43,959
+review and the 245k plots at 5,000 MHz for p cor boosting Dragon DOA 2 is up now in
+
+125
+00:10:43,959 --> 00:10:48,120
+this one the 245k ran a baseline of 955 FPS average that allowed it a slight lead over
+
+126
+00:10:48,120 --> 00:10:54,320
+the similarly priced 9700x at 91 FPS the 245k also technically outperforms the 14600
+
+127
+00:10:54,320 --> 00:10:59,279
+K although realistically they're about the same the cheaper and low power 5700 x3d out
+
+128
+00:10:59,279 --> 00:11:04,880
+performs at 245k by 8.4% with 103 FPS average that's a considerable lead considering
+
+129
+00:11:04,880 --> 00:11:09,839
+the price on the older platform with the x3d refreshed part moving to the 285k from
+
+130
+00:11:09,839 --> 00:11:15,560
+the 245k yields a 99.8% uplift but you should watch our 285k review for more Nuance
+
+131
+00:11:15,560 --> 00:11:20,760
+on that the price jump is so significant that especially for gaming first builds the
+
+132
+00:11:20,760 --> 00:11:26,120
+7800 x3d would make more sense for most people then the 285k so if you're considering
+
+133
+00:11:26,120 --> 00:11:31,160
+jumping that much in price you should look at other CPUs a o did nothing here f124 is
+
+134
+00:11:31,160 --> 00:11:38,680
+next the 245k ran at 307 FPS average here that has the 9700x 23% ahead at 378 FPS
+
+135
+00:11:38,680 --> 00:11:46,079
+the 5700 x3d 16% ahead at 355 FPS and the 14600 K 4% ahead with a 39 FPS
+
+136
+00:11:46,079 --> 00:11:53,040
+average intra architecture the 285k offers a 12% uplift at 344 FPS notables that the
+
+137
+00:11:53,040 --> 00:12:00,160
+245k outperforms include the 12 600k from 2021 at 13.7% % ahead
+
+138
+00:12:00,160 --> 00:12:05,680
+APO actually does something in this game sometimes sort of we talked about the exciting
+
+139
+00:12:05,680 --> 00:12:11,680
+1.2% gain in the 4900 K which we're sure the entire comment section will be completely
+
+140
+00:12:11,680 --> 00:12:17,000
+flooded with since it's so impressive no doubt many of you have scrolled down and immediately
+
+141
+00:12:17,000 --> 00:12:22,480
+right now you have begun typing things like wow I can't believe how many fractions of
+
+142
+00:12:22,480 --> 00:12:29,480
+a percent over 1.0 APO gives us you can literally see it well prepare your key boards
+
+143
+00:12:29,480 --> 00:12:36,120
+for comment the 245k gained 1.8 FPS average from APO some of that might even not be
+
+144
+00:12:36,120 --> 00:12:41,920
+margin of error groundbreaking stuff it's almost 0.6% because APO is so impressive you
+
+145
+00:12:41,920 --> 00:12:46,240
+can understand why we decided not to bother dedicating time running it for the 1440p
+
+146
+00:12:46,240 --> 00:12:51,000
+test of F1 we obviously just didn't want to embarrass everything else here at 1440p
+
+147
+00:12:51,000 --> 00:12:54,760
+the chart becomes truncated by the resolution increase the end result is largely the
+
+148
+00:12:54,760 --> 00:13:00,639
+same lower down the stack though The 245k Remains outflanked by the 13 600k the 14 600k
+
+149
+00:13:00,639 --> 00:13:05,800
+above it and encroached upon by the 12 600k below it these CPUs were already mostly
+
+150
+00:13:05,800 --> 00:13:10,160
+CPU bound and so they remain about the same here Final Fantasy 14 Dawn Trails up now
+
+151
+00:13:10,160 --> 00:13:16,120
+at 1080p the 245k ran at 220 FPS average this allowed the 9700x a staggering lead of
+
+152
+00:13:16,120 --> 00:13:23,240
+41% for a similar price the 7700x is cheaper than the 245k at $280 at the time of writing
+
+153
+00:13:23,240 --> 00:13:29,360
+and it produces a 265 FPS average result against other CPUs the 5700 x3d out performs
+
+154
+00:13:29,360 --> 00:13:36,920
+the 245k by 37% up at 301 FPS with the 14 600k leading it by 12% with its 248
+
+155
+00:13:36,920 --> 00:13:44,000
+FPS and the 285k leading by 22% at 270 FPS in our 285k review We noted that
+
+156
+00:13:44,000 --> 00:13:49,079
+Final Fantasy is one of Intel's worst generational titles between the 14 series and
+
+157
+00:13:49,079 --> 00:13:54,279
+the ultra 200 CPUs as for APO we were not able to pick up a difference outside of usual
+
+158
+00:13:54,279 --> 00:14:02,040
+margins the APO on result is 0.77% ahead of AP off which is
+
+159
+00:14:02,040 --> 00:14:09,320
+cool moving on at 1440p the 9700 X's lead is cut down to only and that only is doing
+
+160
+00:14:09,320 --> 00:14:14,440
+some very heavy lifting here 22% this is because of other limitations from the resolution
+
+161
+00:14:14,440 --> 00:14:19,639
+change but it shows that even at 1440p even with the GPU bind stepping in a bit the
+
+162
+00:14:19,639 --> 00:14:25,160
+245k is disadvantaged bers Gate 3 is up now tested in the densely populated city center
+
+163
+00:14:25,160 --> 00:14:31,160
+in act 3 the 245k ran at 92 to 93 FPS average here as a result the 9700x improves upon
+
+164
+00:14:31,160 --> 00:14:38,000
+its frame rate by 7% the 5700x 3D is 111 FPS result improves by 20% and the 14600 K
+
+165
+00:14:38,000 --> 00:14:45,519
+is behind the 245k and alongside the 9600 X the 245k leads the 14600 K by 6.2% here
+
+166
+00:14:45,519 --> 00:14:52,320
+this is at least better than we saw with the 14900 K and the 2 85k gaps the 14900 K
+
+167
+00:14:52,320 --> 00:14:58,279
+was also encroaching on memory limitations as evidenced by the 13700 K 13900 K bouncing
+
+168
+00:14:58,279 --> 00:15:03,920
+off the same limit and proven by the 285k with DDR 58600 pushing ahead talked about
+
+169
+00:15:03,920 --> 00:15:08,120
+that in the 285k review you should check it out as for the 285k is like for like lead
+
+170
+00:15:08,120 --> 00:15:13,800
+over the 245k that's 8% at 100 FPS average Stellaris is up next for something different
+
+171
+00:15:13,800 --> 00:15:17,839
+this one gives us simulation time in seconds rather than frame rate per second so it's
+
+172
+00:15:17,839 --> 00:15:23,519
+more base metric of time the 245k required 34.9 seconds to complete the simulation with
+
+173
+00:15:23,519 --> 00:15:28,440
+APO doing nothing for simulation time the result has the 245k just ahead of the 5800
+
+174
+00:15:28,440 --> 00:15:35,440
+x2d behind the 7700 NX and behind the new 9600 X zen5 does well on this particular Benchmark
+
+175
+00:15:35,440 --> 00:15:39,959
+against the 14600 K the 245k benefits from a simulation time requirement reduction of
+
+176
+00:15:39,959 --> 00:15:47,279
+4.6% the 245k also leads the 5700 x3d with a simulation time reduction of 8.9%
+
+177
+00:15:47,279 --> 00:15:52,800
+the 5700 x3d falls back from its reduced frequency here the 285k reduces the time requirement
+
+178
+00:15:52,800 --> 00:15:59,680
+from the 245k to 32 1/2 seconds or reducing the time uh required by about 7% Rainbow
+
+179
+00:15:59,680 --> 00:16:04,240
+Six Siege is next in the 285k review we showed this Frame time plot which we're showing
+
+180
+00:16:04,240 --> 00:16:08,680
+again now because it illustrates some Behavior where it appears as if frame time pacing
+
+181
+00:16:08,680 --> 00:16:13,480
+is a little more tuned on the 12 to 14 series CPUs than most the others we test including
+
+182
+00:16:13,480 --> 00:16:20,000
+AMD and this one here's the chart for the 245k the 245k ran at about 476 FPS average
+
+183
+00:16:20,000 --> 00:16:27,480
+allowing the 9700x a stagger and 31% Lead at 621 FPS the 5700 x3d ran at 526 FPS
+
+184
+00:16:27,480 --> 00:16:34,360
+or a 10% lead next to is the 14600 K at 517 FPS for a 9% advantage over the 245k intra
+
+185
+00:16:34,360 --> 00:16:41,399
+architecture the 285k leads the 245k by a noteworthy 22.6% although we still don't recommend
+
+186
+00:16:41,399 --> 00:16:45,680
+it against Alternatives mentioned in the 285k review it's at least a real Gap though
+
+187
+00:16:45,680 --> 00:16:51,360
+for the price Gap that's important toggling APO didn't change the 285k or the 245k though
+
+188
+00:16:51,360 --> 00:16:56,199
+that's not shown on this chart for because it's pointless loads remain reduced on some
+
+189
+00:16:56,199 --> 00:17:00,360
+architectures including aerrow Lake loading screen field is up now in this game the
+
+190
+00:17:00,360 --> 00:17:07,400
+245k ran at 121 FPS average the 9700x held a 117 FPS result within about 3% or so of
+
+191
+00:17:07,400 --> 00:17:13,160
+the 245k but technically behind the 5700 x3d is also slightly behind at 118 Intel's
+
+192
+00:17:13,160 --> 00:17:20,559
+own 14600 K breaks away at 127 FPS a 5% uplift over the 245k finally the new 285k
+
+193
+00:17:20,559 --> 00:17:26,120
+is about 18% ahead of the 245k similar to the gains we saw in Rainbow 6 toggle and APO
+
+194
+00:17:26,120 --> 00:17:30,360
+had no appreciable impact here time to move into production casting like with the 285k
+
+195
+00:17:30,360 --> 00:17:33,720
+we're going to keep this short and focused but dense with charts in blender with CPU
+
+196
+00:17:33,720 --> 00:17:38,240
+rendering the 245k required 12.6 minutes to complete a render of a single frame from
+
+197
+00:17:38,240 --> 00:17:43,720
+the GN video intro animation that has it about a minute faster than the 14600 K reducing
+
+198
+00:17:43,720 --> 00:17:51,320
+the time requirement by 7.4% the 245k is beaten by the 14700 k at 95 minutes or a 24%
+
+199
+00:17:51,320 --> 00:17:57,760
+reduction in time required the 14700 K is $350 as we write this which is a 133% increase
+
+200
+00:17:57,760 --> 00:18:02,960
+in price over the 45k if you want to look at it that way the 285k was a relatively impressive
+
+201
+00:18:02,960 --> 00:18:08,480
+performer in this test as well with only the 950x ahead of it this is one of the few
+
+202
+00:18:08,480 --> 00:18:13,600
+where AOL Lake does okay in competitive scenarios file compression with s zip has the
+
+203
+00:18:13,600 --> 00:18:20,640
+245k at 122,000 mips landed it behind the 13600 K and 14600 K the 13600 K
+
+204
+00:18:20,640 --> 00:18:27,880
+improves upon the 245k by 4.1% the 245k is just ahead of the 7700x at 9700x
+
+205
+00:18:27,880 --> 00:18:32,440
+and the 7800x 3D isn't far back but the extra cash doesn't benefit it in our production
+
+206
+00:18:32,440 --> 00:18:38,320
+Suite the 285k with DDR 58600 Illustrated that this particular test benefits from better
+
+207
+00:18:38,320 --> 00:18:43,520
+memory providing a large uplift over the Baseline 170k mips that tied the stock setup
+
+208
+00:18:43,520 --> 00:18:47,480
+with the 14700 K decompression doesn't benefit nearly as much from the memory improvement
+
+209
+00:18:47,480 --> 00:18:52,520
+but does benefit from the extra threads found on some CPUs the 14900 K to 285k comparison
+
+210
+00:18:52,520 --> 00:18:57,679
+is an easy example of this as is the presence of both of amd's 16 core SKS that are
+
+211
+00:18:57,679 --> 00:19:02,559
+kind of current at least at the top of the chart the 245k lands far down the chart just
+
+212
+00:19:02,559 --> 00:19:08,600
+ahead of the 5800 X 3D and behind the 5800 X and 7800x 3D the 5800 X illustrates that
+
+213
+00:19:08,600 --> 00:19:12,840
+the higher frequency is more beneficial to this test than the extra cash on the 58x
+
+214
+00:19:12,840 --> 00:19:20,280
+3D and the 245k ends up beaten by the 14600 K at 137,000 mips an increase of 16%
+
+215
+00:19:20,280 --> 00:19:26,559
+with the 13600 K similarly advantaged but older the 285k is 193k mips result has it
+
+216
+00:19:26,559 --> 00:19:32,320
+64% ahead of the 245k this is a similar lead to what we see from the 14900 K Over the
+
+217
+00:19:32,320 --> 00:19:38,440
+14600 K previously ultimately the 245k is beaten by several CPUs that are direct competitors
+
+218
+00:19:38,440 --> 00:19:45,799
+here including the 7700 non X the preceding 13700 K and 14600 K the 7800 X and the 9700x
+
+219
+00:19:45,799 --> 00:19:49,480
+chromium code compiles up now we explained the memory capacity change for high-end parts
+
+220
+00:19:49,480 --> 00:19:54,760
+and the frequency limit on the 950x in our 285k review in this one the 245k required
+
+221
+00:19:54,760 --> 00:20:00,400
+134 minutes to complete the compile that's tied with the 14600 K the time requirement
+
+222
+00:20:00,400 --> 00:20:06,159
+reduction for the 245k from the 9700x is 10% here with the ladder at 149 minutes it's
+
+223
+00:20:06,159 --> 00:20:11,880
+also predictably better than the 7800 x3d the 13700 K reduces the compile time to 105
+
+224
+00:20:11,880 --> 00:20:17,480
+minutes or reduction in time of 21% using the Puget Suite Adobe Premiere lands at 9824
+
+225
+00:20:17,480 --> 00:20:23,159
+points for the 245k that has the new CPU sandwiched by the 7900 and 7900 X above and
+
+226
+00:20:23,159 --> 00:20:29,799
+the 13600 K and 14600 K below with a more meaningful Gap over the 9700x and 7 00 x3d
+
+227
+00:20:29,799 --> 00:20:36,720
+the $250 i7 13700 K gives the 245k a serious run for its higher cost though at 10,6
+
+228
+00:20:36,720 --> 00:20:42,000
+2016 points the 285k posts a large uplift over the 245k at 15% higher in score it's
+
+229
+00:20:42,000 --> 00:20:45,559
+not the biggest change we've seen between the two but it's still meaningful this test
+
+230
+00:20:45,559 --> 00:20:50,280
+in general is one of the more favorable for AOL lake with 285k that's true too of the
+
+231
+00:20:50,280 --> 00:20:55,480
+245k in some ways but they are better value Alternatives like the 13700 K especially
+
+232
+00:20:55,480 --> 00:20:59,360
+now that Intel claims the micro code issue is fixed realistically there's not a great
+
+233
+00:20:59,360 --> 00:21:03,640
+way to prove that until we're a couple years down the line and we see what happens Adobe
+
+234
+00:21:03,640 --> 00:21:07,840
+Photoshop is dominated by AMD in the current iteration of the software and the Puget
+
+235
+00:21:07,840 --> 00:21:13,919
+test the 245k and 285k are far down the list both behind the 13700 K 14700 K and almost
+
+236
+00:21:13,919 --> 00:21:17,919
+everything modern from AMD it's not much of a contest here AMD just dominates in this
+
+237
+00:21:17,919 --> 00:21:21,080
+test right now so here's all it all breaks down first off we think you should wait a
+
+238
+00:21:21,080 --> 00:21:25,799
+week and see what happens when AMD launches its 9000 x3d part they haven't named it
+
+239
+00:21:25,799 --> 00:21:30,000
+right now at least I think it might be named when this video goes up but probably 9800
+
+240
+00:21:30,000 --> 00:21:36,320
+or something x3d that's supposed to come out November 7th and uh while waiting a week
+
+241
+00:21:36,320 --> 00:21:40,440
+also you can observe how AOL Lake may get improvements from Intel they're supposed to
+
+242
+00:21:40,440 --> 00:21:43,880
+issue more statements on some of the bugs that have been found by various reviewers
+
+243
+00:21:43,880 --> 00:21:48,840
+during the review process and we'll see if they actually make good on that in a meaningful
+
+244
+00:21:48,840 --> 00:21:54,279
+amount of time so that out of the way Intel has in fact reduced the power consumption
+
+245
+00:21:54,279 --> 00:21:59,840
+and it has improved the efficiency sometimes in very impressive ways which they've needed
+
+246
+00:21:59,840 --> 00:22:04,640
+that doesn't however mean that it makes sense to purchase it even catching the ATX 12vt
+
+247
+00:22:04,640 --> 00:22:09,520
+power changes on our Asus board the CPU is lower power consumption and higher efficiency
+
+248
+00:22:09,520 --> 00:22:13,440
+even when it sometimes regresses in performance some games saw improved performance
+
+249
+00:22:13,440 --> 00:22:18,240
+and lower power consumption like Stellaris which resulted in a larger uplift than areas
+
+250
+00:22:18,240 --> 00:22:23,080
+where we saw heavy performance regression like Final Fantasy 14 Dawn tril as compared
+
+251
+00:22:23,080 --> 00:22:27,919
+to things like the 14600 K in production workloads we saw a regression from the 14600
+
+252
+00:22:27,919 --> 00:22:32,960
+K and 7 Z compression though it still beats the 9700x here so at least that's something
+
+253
+00:22:32,960 --> 00:22:37,880
+uh and in decompression and a few other areas in Photoshop the 245k improved on the
+
+254
+00:22:37,880 --> 00:22:43,080
+14600 K technically but AMD still holds a massive lead in that particular test Premiere
+
+255
+00:22:43,080 --> 00:22:47,840
+was a cleaner victory for the 245k improving on the 14600 K and reducing power draw
+
+256
+00:22:47,840 --> 00:22:52,240
+blender looks better for something like the 285k overall where it's up with the 950x
+
+257
+00:22:52,240 --> 00:22:57,240
+and the 245k did okay in blender as well and then gaming had the 245k down around the
+
+258
+00:22:57,240 --> 00:23:03,600
+7700 levels in walers Gate 3 and ahead of the 9600 X but getting absolutely crushed
+
+259
+00:23:03,600 --> 00:23:10,480
+by the 5700 x3d the 5600x 3D obviously the 7800x 3D and although the 245k is relative
+
+260
+00:23:10,480 --> 00:23:15,760
+positioning against the 9600 X and the 14600 K flip-flopped in some games uh like in
+
+261
+00:23:15,760 --> 00:23:21,039
+F1 where it was remarkably non-competitive the 245k that is the global constant was
+
+262
+00:23:21,039 --> 00:23:27,440
+that x3d outperformed the 245k always and that's problem for Intel cuz this is the type
+
+263
+00:23:27,440 --> 00:23:33,279
+of CPU that is targeted at the gaming audience heavy production users uh are probably
+
+264
+00:23:33,279 --> 00:23:38,480
+looking for higher end parts where it can be afforded and if you can't afford a higher-end
+
+265
+00:23:38,480 --> 00:23:43,320
+part for a heavy production workload then there are lots of other Alternatives especially
+
+266
+00:23:43,320 --> 00:23:47,279
+last generation that are comparable in price and still very competitive so there's kind
+
+267
+00:23:47,279 --> 00:23:52,039
+of options on all sides of the 245k that do not necessarily include it fortunately for
+
+268
+00:23:52,039 --> 00:23:57,880
+Intel AMD doesn't have any modern platform x3d CPUs that are in this direct price range
+
+269
+00:23:57,880 --> 00:24:03,600
+the 78 00 x3d is priced out of this class uh until it replaces the 5700 x3d in price
+
+270
+00:24:03,600 --> 00:24:10,720
+with an am5 part Intel will at least have a fully modernized IO despite its disadvantages
+
+271
+00:24:10,720 --> 00:24:16,159
+elsewhere like in raw performance as compared to something like an am4 platform build
+
+272
+00:24:16,159 --> 00:24:22,480
+which also is just uh building into a a close to EOL ecosystem in theory there're still
+
+273
+00:24:22,480 --> 00:24:27,000
+making CPUs for it so who the hell knows be be covering an am4 CPU in like 15 years
+
+274
+00:24:27,000 --> 00:24:32,200
+and no one's gonna be surprised so uh anyway that's kind of where it lines up Intel's
+
+275
+00:24:32,200 --> 00:24:36,480
+strongest argument right now is efficiency the problem is like we talked about with
+
+276
+00:24:36,480 --> 00:24:43,840
+the 285k review uh in gaming AMD is more efficient and better with the x3d parts and
+
+277
+00:24:43,840 --> 00:24:48,360
+a lot of its other components too in non-gaming it's more efficient it's not necessarily
+
+278
+00:24:48,360 --> 00:24:52,399
+better so efficiency again because it includes uh performance and power Draw Something
+
+279
+00:24:52,399 --> 00:24:57,000
+Like 7800 x2d can be a lower performing part and something like szip uh compression
+
+280
+00:24:57,000 --> 00:25:01,039
+decompression but still be more efficient just because the power's so low so all it
+
+281
+00:25:01,039 --> 00:25:05,760
+comes back down to where does this CPU slot into the market right now we look at Value
+
+282
+00:25:05,760 --> 00:25:10,679
+always and our answer for that is nowhere we don't have a place for aake right now we
+
+283
+00:25:10,679 --> 00:25:15,200
+think you should wait definitely wait for Intel to get it together uh and Patch the
+
+284
+00:25:15,200 --> 00:25:18,840
+issues like again it has acknowledged them it's putting statements out whatever but
+
+285
+00:25:18,840 --> 00:25:22,720
+uh it's got to stop doing this with the unforced errors and launching things in this
+
+286
+00:25:22,720 --> 00:25:28,679
+way it just it looks like complete chaos over there um so to quickly recap a few things
+
+287
+00:25:28,679 --> 00:25:34,520
+there's too much Fierce competition too much price competition uh we did the power cost
+
+288
+00:25:34,520 --> 00:25:39,320
+savings calculations in the 285k review so even looking at the efficiency argument purely
+
+289
+00:25:39,320 --> 00:25:43,760
+and the power consumption argument and it still takes several years like in depending
+
+290
+00:25:43,760 --> 00:25:47,840
+on your power cost uh if you're at 50 cents a kilowatt hour which is really high compared
+
+291
+00:25:47,840 --> 00:25:52,720
+to what we pay then that would still be something like three years of 8 hours a day
+
+292
+00:25:52,720 --> 00:25:59,360
+gaming in a CPU heavy game nonstop to equate the difference of a 285k to 14 700k sort
+
+293
+00:25:59,360 --> 00:26:04,039
+of price savings in power cost excess that that's what you would need to do to to make
+
+294
+00:26:04,039 --> 00:26:07,919
+that value make sense and then again like we said the environmental stewardship angle
+
+295
+00:26:07,919 --> 00:26:12,919
+is addressed with if you're gaming by AMD because it's lower power anyway and so that's
+
+296
+00:26:12,919 --> 00:26:18,039
+the challenge for Intel a 245k is largely targeted at the gaming Market it has production
+
+297
+00:26:18,039 --> 00:26:22,559
+sort of crossover in use cases there's some areas where it looks okay in those but um
+
+298
+00:26:22,559 --> 00:26:28,720
+we don't recommend this right now and uh one they need to stop shipping bugs to it is
+
+299
+00:26:28,720 --> 00:26:34,159
+EMB battled on all sides by similarly priced competing options that's it so thanks for
+
+300
+00:26:34,159 --> 00:26:38,240
+watching subscribe for more we have a ton of stuff coming up as always and the 285k
+
+301
+00:26:38,240 --> 00:26:41,679
+review again I I really just want to sort of emphasize it because the power testing
+
+302
+00:26:41,679 --> 00:26:45,399
+we did in that it was really fun learned a lot and found some cool things out we're
+
+303
+00:26:45,399 --> 00:26:48,600
+going to apply it going forward so thanks for watching go to store.
+
+304
+00:26:48,600 --> 00:26:51,919
+Gamers a.net to help us out directly like by buying one of our silicone soldering mats
+
+305
+00:26:51,919 --> 00:26:55,200
+that I have on the table here in front of me one of our PC Building antistatic mod mats
+
+306
+00:26:55,200 --> 00:27:01,539
+and check back for the 9,000 x3d reviews and a week or so we'll see you all next time
+

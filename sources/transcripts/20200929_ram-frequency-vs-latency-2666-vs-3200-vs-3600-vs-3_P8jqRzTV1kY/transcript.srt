@@ -1,0 +1,824 @@
+1
+00:00:12,320 --> 00:00:14,700
+hello guys i should
+
+2
+00:00:14,920 --> 00:00:16,420
+give
+
+3
+00:00:18,160 --> 00:00:23,039
+hello guys this should be blaze i'm fabio pisco and welcome to my channel today's video
+
+4
+00:00:23,039 --> 00:00:29,599
+is a really really requested and awaited video by several people so a several amounts
+
+5
+00:00:29,599 --> 00:00:32,939
+of agglomerated persons
+
+6
+00:00:33,440 --> 00:00:36,380
+that turns into peoples
+
+7
+00:00:36,399 --> 00:00:40,640
+what the [ __ ] am i saying now seriously this video was requested by a lot of people
+
+8
+00:00:40,640 --> 00:00:46,800
+and since i tend to hear my community i'm doing it in this case already did it so i'm
+
+9
+00:00:46,800 --> 00:00:52,620
+showing it to you basically today's video is about frequency versus
+
+10
+00:00:56,840 --> 00:01:01,760
+latency don't forget that this kind of videos would be really really harder to make
+
+11
+00:01:01,760 --> 00:01:07,520
+if we hadn't the sponsor of today's video today's video is sponsored by gvg mall where
+
+12
+00:01:07,520 --> 00:01:13,200
+you can get a windows 10 serial key for only 17 and by using my discount code you get
+
+13
+00:01:13,200 --> 00:01:20,640
+a twenty percent off discount making it even less fourteen dollars after the payment
+
+14
+00:01:20,640 --> 00:01:25,040
+you'll receive the serial key and to activate it just go to your windows settings and
+
+15
+00:01:25,040 --> 00:01:32,140
+introduce that same key and voila you have an activated system for only 14
+
+16
+00:01:33,280 --> 00:01:37,840
+so guys without any further delays let's go don't forget hit like subscribe and share
+
+17
+00:01:37,840 --> 00:01:44,000
+this video because that really helps a lot and let's go first to a brief introduction
+
+18
+00:01:44,000 --> 00:01:49,259
+of how frequency and latency work and then to the
+
+19
+00:01:52,840 --> 00:01:54,340
+benchmarks
+
+20
+00:01:57,150 --> 00:01:58,650
+[Music]
+
+21
+00:02:01,840 --> 00:02:06,079
+when searching for ram kits to buy you'll be often be presented with several offers
+
+22
+00:02:06,079 --> 00:02:12,000
+with several information like frequencies and timings or cash latency the ram frequency
+
+23
+00:02:12,000 --> 00:02:17,760
+is vastly understood to be better as the numbers go up and that is mostly correct one
+
+24
+00:02:17,760 --> 00:02:22,080
+of the points you have to look out for is if your cpu and motherboard can actually run
+
+25
+00:02:22,080 --> 00:02:27,599
+those frequencies for example intel non-z motherboards like the b and h series can't
+
+26
+00:02:27,599 --> 00:02:35,680
+really run ram over 2666 or 2933 megahertz meaning that doesn't matter if you get a
+
+27
+00:02:35,680 --> 00:02:41,760
+megahertz kits because you won't be able to run it above those frequencies ryzen cpus
+
+28
+00:02:41,760 --> 00:02:46,640
+the ones we're using in this video work in a different way they have one thing called
+
+29
+00:02:46,640 --> 00:02:53,120
+infinity fabric which really resuming is where the data passes by so higher frequency
+
+30
+00:02:53,120 --> 00:02:59,599
+on that same infinity fabric will make data travel faster ends reducing the inner latencies
+
+31
+00:02:59,599 --> 00:03:04,239
+and getting more data transferred in the same amount of time although this may look
+
+32
+00:03:04,239 --> 00:03:09,840
+good the first two ryzen generations have a short imc limit which usually sits around
+
+33
+00:03:09,840 --> 00:03:16,319
+3 400 megahertz for the first gen and 3 600 megahertz for the second one which means
+
+34
+00:03:16,319 --> 00:03:21,920
+that in the best scenario you'll get around those frequencies at max the third gen the
+
+35
+00:03:21,920 --> 00:03:27,200
+one we're using has a way better imc but the infinity fabric won't do much more than
+
+36
+00:03:27,200 --> 00:03:34,480
+1900 megahertz which will be achieved with megahertz ram being 37 33
+
+37
+00:03:34,480 --> 00:03:40,720
+megahertz the sweet spot claimed by amd basically you can use more than 3800 megahertz
+
+38
+00:03:40,720 --> 00:03:46,640
+ram but the infinitive fabric will most likely decouple resulting in less performance
+
+39
+00:03:46,640 --> 00:03:51,120
+to know more about the infinity fabric and frequency difference in terms of performance
+
+40
+00:03:51,120 --> 00:03:56,959
+watch this video passing now with link in the description you won't be disappointed
+
+41
+00:03:56,959 --> 00:04:03,439
+now that we've talked a bit about frequencies what about timings what are they what
+
+42
+00:04:03,439 --> 00:04:09,120
+do they do basically in almost every case the lower they are the better the ram cast
+
+43
+00:04:09,120 --> 00:04:14,159
+latency column address strobe or synol is how many clock cycles it takes for the ram
+
+44
+00:04:14,159 --> 00:04:21,199
+module to access a specific set of data in one of its columns and the name or easily
+
+45
+00:04:21,199 --> 00:04:27,280
+talking how many cycles it takes for the ram to output data called from the cpu so for
+
+46
+00:04:27,280 --> 00:04:34,240
+example a cast 16 kit takes 16 ram clock cycles to complete the task you need to seek
+
+47
+00:04:34,240 --> 00:04:39,360
+a balance between both high frequencies are fine but they usually come with higher latencies
+
+48
+00:04:39,360 --> 00:04:45,360
+also for now the best kits in terms of overall performance being it latency or frequency
+
+49
+00:04:45,360 --> 00:04:51,759
+are the samsung b-die kits that are inside for example the 3200 megahertz cl 14 or the
+
+50
+00:04:51,759 --> 00:04:59,040
+4400 cl 90 kits for example in terms of ram you can actually measure its absolute latency
+
+51
+00:04:59,040 --> 00:05:05,520
+the formula is cl cast latency dividing by the frequency multiplying by 2 which are
+
+52
+00:05:05,520 --> 00:05:12,880
+the clock cycles and then multiplying by 1000 to move the results from seconds to nanoseconds
+
+53
+00:05:12,880 --> 00:05:19,759
+so these are the setups tested in this video and as you can see apart from 2666cl16
+
+54
+00:05:19,759 --> 00:05:25,199
+the absolute latencies are all really close to each other obviously the overall performance
+
+55
+00:05:25,199 --> 00:05:30,560
+and the system ram latency that you can see for example with ada64 will be dependent
+
+56
+00:05:30,560 --> 00:05:36,639
+not only on your ram timings but also on your cpu architecture for example intel cpus
+
+57
+00:05:36,639 --> 00:05:42,560
+tend to have way less latency than ryzen cpus with the same exact ram frequencies and
+
+58
+00:05:42,560 --> 00:05:48,160
+timings since the inner timings of the cpu are also lower so basically it's a mix of
+
+59
+00:05:48,160 --> 00:05:53,120
+several factors that lead to the final performance per se the performance that you'll
+
+60
+00:05:53,120 --> 00:05:55,660
+get the consumer
+
+61
+00:06:00,479 --> 00:06:05,280
+we had a lot more to talk about really a lot more but i think this is more than enough
+
+62
+00:06:05,280 --> 00:06:07,979
+so let's go to the awaited
+
+63
+00:06:14,360 --> 00:06:17,020
+benchmarks with their
+
+64
+00:06:18,840 --> 00:06:20,340
+nails
+
+65
+00:06:23,100 --> 00:06:24,600
+[Music]
+
+66
+00:06:32,840 --> 00:06:34,340
+oh
+
+67
+00:06:36,190 --> 00:06:37,690
+[Music]
+
+68
+00:06:44,890 --> 00:06:46,390
+[Music]
+
+69
+00:07:14,720 --> 00:07:19,199
+well today's first game is assassin's creed odyssey a game known to heavily rely on
+
+70
+00:07:19,199 --> 00:07:25,039
+cpu but that is also affected by ram and that can be seen in these results at 1080p
+
+71
+00:07:25,039 --> 00:07:32,240
+going from 2666 cl 16 to the vastly used 3 200 megahertz cl 16 ram brings
+
+72
+00:07:32,240 --> 00:07:38,639
+us a pretty good difference of around 6 average fps and 3 fps in the 1 lows which is
+
+73
+00:07:38,639 --> 00:07:45,759
+not bad at all the results get more or less maintained up to 37 33 megahertz cl 16
+
+74
+00:07:45,759 --> 00:07:51,440
+and the only big difference appears once we tune not only the timings but also the sub
+
+75
+00:07:51,440 --> 00:07:57,680
+timings which are also shown to be really important the 1440p results follow the same
+
+76
+00:07:57,680 --> 00:08:03,919
+trend and at 4k the results are all within the margin of error with lower timings giving
+
+77
+00:08:03,919 --> 00:08:08,139
+us better one percent lows moving on
+
+78
+00:08:10,319 --> 00:08:14,139
+something crawls out from behind the poster
+
+79
+00:08:15,440 --> 00:08:22,300
+and the ones that see it happen freak out and try to forget what they saw
+
+80
+00:08:24,639 --> 00:08:26,460
+i'm here
+
+81
+00:08:28,720 --> 00:08:31,500
+why did you bring me here
+
+82
+00:08:36,159 --> 00:08:41,839
+now with ramadi's control this game is heavily gpu dependent and unlike ac odyssey even
+
+83
+00:08:41,839 --> 00:08:49,120
+at around 130 average fps the bottleneck is still the gpu showing how well coded
+
+84
+00:08:49,120 --> 00:08:54,880
+the game is even at 1080p the difference from the slowest to the fastest ram is only
+
+85
+00:08:54,880 --> 00:09:02,399
+around 3 fps in the 1 lows which is virtually nothing at 1440p the results are the same
+
+86
+00:09:02,399 --> 00:09:06,459
+and the same obviously applies to the 4k
+
+87
+00:09:06,839 --> 00:09:08,339
+results
+
+88
+00:09:35,839 --> 00:09:41,040
+the third game is far cry new dawn i also picked this game since i know how it takes
+
+89
+00:09:41,040 --> 00:09:47,040
+the cpu in terms of ipc and latency so i thought this would be a good title to test
+
+90
+00:09:47,040 --> 00:09:53,279
+and i wasn't wrong at 1080p we can see a pretty good bump going from 26 66 megahertz
+
+91
+00:09:53,279 --> 00:10:00,640
+cl 16 to 3200 megahertz cl 16 and going to 37 33 megahertz with improved timings
+
+92
+00:10:00,640 --> 00:10:07,519
+and sub timings makes a huge difference even comparing to 3200 megahertz cl 16.
+
+93
+00:10:07,519 --> 00:10:12,880
+these frequencies and timings may look hard to achieve to the common mortal per se but
+
+94
+00:10:12,880 --> 00:10:19,839
+they aren't with the 3200 megahertz cl 14 samsung by kits you'll most likely get really
+
+95
+00:10:19,839 --> 00:10:26,800
+close results to this one so it is reachable for most people let's say 1440p follow
+
+96
+00:10:26,800 --> 00:10:33,279
+the same pattern as 1080p and 4k shows us once again that if you are playing at 60fps
+
+97
+00:10:33,279 --> 00:10:40,540
+or below the ram upgrade won't be worth it at all at least in this game of
+
+98
+00:10:44,839 --> 00:10:46,339
+course
+
+99
+00:11:08,000 --> 00:11:13,519
+now rainbow six siege gave us some really strange results maybe due to its 2020 benchmark
+
+100
+00:11:13,519 --> 00:11:20,000
+not being 100 solid or just maybe because it doesn't like or doesn't care much for lower
+
+101
+00:11:20,000 --> 00:11:27,440
+timings who knows the fact is that over 400 fps 5 fps would be only 1.25
+
+102
+00:11:27,440 --> 00:11:34,320
+percent so we can take that as a margin of error overall the results are pretty self-explanatory
+
+103
+00:11:34,320 --> 00:11:38,240
+but unlike some previous games rainbow six siege doesn't really care much about the
+
+104
+00:11:38,240 --> 00:11:43,680
+main timings and the performance is always within the margin of error the biggest difference
+
+105
+00:11:43,680 --> 00:11:48,880
+is at 1080p when we tune the sub timings but that same difference stopping relevant
+
+106
+00:11:48,880 --> 00:11:55,519
+at 1440p since it seems like we run into a gpu bottleneck at that point at 4k we still
+
+107
+00:11:55,519 --> 00:12:02,240
+get around 170 fps and the results are virtually the same meaning that if you are playing
+
+108
+00:12:02,240 --> 00:12:09,600
+rainbow 60 jet 170 fps or below let's say you don't need to care much about ram
+
+109
+00:12:09,600 --> 00:12:11,100
+moving
+
+110
+00:12:22,839 --> 00:12:24,339
+on
+
+111
+00:12:38,800 --> 00:12:44,160
+the division 2 is a really well optimized title in my opinion one of the few that ubisoft
+
+112
+00:12:44,160 --> 00:12:49,360
+actually has in terms of performance we can see that what changes the most as the ram
+
+113
+00:12:49,360 --> 00:12:55,120
+frequency and latency gets better isn't actually the average fps but the one percent
+
+114
+00:12:55,120 --> 00:13:02,320
+lows instead at 1080p we have a difference of 23 1 lows fps from 26
+
+115
+00:13:02,320 --> 00:13:09,519
+66 megahertz cl 16 to 37 33 megahertz with improved timings and sub timings while
+
+116
+00:13:09,519 --> 00:13:14,480
+that doesn't represent the majority of people it shows once again that people with high
+
+117
+00:13:14,480 --> 00:13:21,680
+refresh rate panels want to have the fastest ram they can at 1440p we get into
+
+118
+00:13:21,680 --> 00:13:26,600
+a gpu bottom lag meaning that if you have a decent cpu and are playing this game below
+
+119
+00:13:26,600 --> 00:13:33,040
+130 fps which will be almost everyone you won't need to care much about ram since this
+
+120
+00:13:33,040 --> 00:13:40,060
+game will run flawlessly anyway and that can be also reconfirmed by the 4k
+
+121
+00:13:46,839 --> 00:13:48,339
+results
+
+122
+00:14:08,160 --> 00:14:13,199
+now with the well-known cs go for a matter of comparing results with you guys i am using
+
+123
+00:14:13,199 --> 00:14:17,920
+the benchmark map presented in the workshop and as you can see since we're running into
+
+124
+00:14:17,920 --> 00:14:23,519
+a big number of average fps the differences can be noticed by the way just ignore the
+
+125
+00:14:23,519 --> 00:14:30,000
+one percent lows since the smokes in this map completely take the gpu to its knees think
+
+126
+00:14:30,000 --> 00:14:37,519
+that never and i repeat never happens in a real gameplay at 1080p i have around 36
+
+127
+00:14:37,519 --> 00:14:43,440
+average fps more going from the lowest to the highest performance configuration which
+
+128
+00:14:43,440 --> 00:14:49,199
+is not bad at all interestingly enough this is the first game that is cpu bounded and
+
+129
+00:14:49,199 --> 00:14:55,519
+did not get any kind of visible gains from the improved sub-timings being it at 1080p
+
+130
+00:14:55,519 --> 00:14:57,260
+or 1440p
+
+131
+00:14:57,360 --> 00:15:02,959
+at 4k the tendency is exactly the same this of course since we're still getting around
+
+132
+00:15:02,959 --> 00:15:10,639
+300 fps basically anything equal or over 3200 megahertz cl 16 will be completely
+
+133
+00:15:10,639 --> 00:15:12,779
+fine for this game
+
+134
+00:15:41,040 --> 00:15:46,639
+now with another competitive and vastly played game which is pubg pubg optimization
+
+135
+00:15:46,639 --> 00:15:52,399
+came a long way over the years since i remember correctly of playing it at 1080p medium
+
+136
+00:15:52,399 --> 00:15:59,440
+settings and my rx 580 couldn't even achieve 60 fps all times in terms of
+
+137
+00:15:59,440 --> 00:16:04,560
+results this is a really good scenario since at 1080p we can perfectly see the differences
+
+138
+00:16:04,560 --> 00:16:09,600
+between all frequencies and latencies the game doesn't seem to be latency sensitive
+
+139
+00:16:09,600 --> 00:16:16,480
+at least directly but it is sensitive to frequency and subtimings a lot the timings
+
+140
+00:16:16,480 --> 00:16:22,320
+just start to show a bit of difference at over 3600 megahertz and show even a bigger
+
+141
+00:16:22,320 --> 00:16:28,480
+difference once we improve the sub timings at 1440p we run into a gpu bottleneck and
+
+142
+00:16:28,480 --> 00:16:34,320
+only have a difference of roughly 9 average fps but the difference is still there and
+
+143
+00:16:34,320 --> 00:16:42,079
+it's the biggest one the one percent lows going from 2666 cl 16 to 3200
+
+144
+00:16:42,079 --> 00:16:49,360
+cl 16 gives us a boost of 22 fps which is massive in terms of the one percent lows
+
+145
+00:16:49,360 --> 00:16:55,680
+and will considerably improve the gameplay smoothness at 4k we only get a max of 78
+
+146
+00:16:55,680 --> 00:17:01,839
+average fps so it doesn't really matter what ramp frequency or latency you have as long
+
+147
+00:17:01,839 --> 00:17:04,339
+as it is dual channel
+
+148
+00:17:13,990 --> 00:17:15,490
+[Music]
+
+149
+00:17:17,439 --> 00:17:22,559
+the last game tested today is need for speed heat in the resort circuit this is one
+
+150
+00:17:22,559 --> 00:17:29,360
+of the most unoptimized racing games i've ever seen so it is great to test cpus and
+
+151
+00:17:29,360 --> 00:17:35,120
+ram frequencies i mean we can always take some good out of the bad things i assume take
+
+152
+00:17:35,120 --> 00:17:40,160
+in consideration that this is a gameplay so while i did my best to replicate the results
+
+153
+00:17:40,160 --> 00:17:46,160
+to the max small variations may occur as for the results this game is not just frequency
+
+154
+00:17:46,160 --> 00:17:51,760
+but also latency sensitive and that can be seen in the one percent lows being at 1080p
+
+155
+00:17:51,760 --> 00:17:57,440
+or 1440p we can see that the one percent loads usually increase as the latency gets
+
+156
+00:17:57,440 --> 00:18:03,679
+lower like i said there are small variations but overall that's what it's shown the
+
+157
+00:18:03,679 --> 00:18:09,120
+biggest example of that is the huge difference of ten average fps and five one percent
+
+158
+00:18:09,120 --> 00:18:16,640
+close fps just by tuning the timings and sub timings with the same frequency at 4k
+
+159
+00:18:16,640 --> 00:18:23,200
+we run into a gpu bottleneck and even an rx 5700 xt at medium settings will struggle
+
+160
+00:18:23,200 --> 00:18:29,520
+to get 60 average fps which is lame overall the results are all within the margin of
+
+161
+00:18:29,520 --> 00:18:34,320
+error meaning that if you play this game at 60 fps you won't need to care much about
+
+162
+00:18:34,320 --> 00:18:39,980
+ram so yeah that's basically it let's go now to the
+
+163
+00:18:40,840 --> 00:18:42,340
+conclusion
+
+164
+00:18:43,679 --> 00:18:50,000
+so guys what did you think about this video well i really think that you should like
+
+165
+00:18:50,000 --> 00:18:54,559
+it you should hit like because this video took a [ __ ] load of time so i'm really happy
+
+166
+00:18:54,559 --> 00:18:59,440
+that if that it finally ended and what we can see from the results is that according
+
+167
+00:18:59,440 --> 00:19:06,320
+to price um the the kit that you should buy at least uh unlike of course unlike you
+
+168
+00:19:06,320 --> 00:19:10,700
+are playing at a huge amount of fps numbers like let's say
+
+169
+00:19:10,720 --> 00:19:17,280
+300 or in some games in some really heavy games over 100 fps if you have for example
+
+170
+00:19:17,280 --> 00:19:23,039
+a 60hz monitor or a 75hz monitor you don't really need to care much about ram and you
+
+171
+00:19:23,039 --> 00:19:29,600
+can simply buy a cheap 3200 megahertz cl 16 kit but if you are playing with a high refresh
+
+172
+00:19:29,600 --> 00:19:35,360
+rate panel for example or if you just want to push the max fps possible or if you want
+
+173
+00:19:35,360 --> 00:19:42,320
+a higher one percent lows or so on uh well get the fastest kit you can so for example
+
+174
+00:19:42,320 --> 00:19:49,440
+you can grab a 4 400 megahertz cl 19 kit for around 100 and you can tweak it to
+
+175
+00:19:49,440 --> 00:19:55,679
+your needs so for example in my needs in this case the ryzen 5 3600 i tweaked it to
+
+176
+00:19:55,679 --> 00:20:03,120
+37 33 megahertz with really tight timings and sub timings so instead of using
+
+177
+00:20:03,120 --> 00:20:07,760
+the higher frequencies i actually decreased the timings decrease the frequencies also
+
+178
+00:20:07,760 --> 00:20:13,360
+but decreased a lot the timings and decreased a lot of sub timings giving us better
+
+179
+00:20:13,360 --> 00:20:19,360
+performance you can also do that on the 3200 megahertz cl 16 kits you can try and overclock
+
+180
+00:20:19,360 --> 00:20:26,320
+it or even um reduce the timings you can do it it's just harder because the samsung
+
+181
+00:20:26,320 --> 00:20:33,520
+b die kits the ones the 3200 cl 14 400 cl 19 and there are some more like usually the
+
+182
+00:20:33,520 --> 00:20:41,039
+36 3600 cl 16 16 16 16 36 are also be die usually
+
+183
+00:20:41,039 --> 00:20:47,440
+um so yeah you can actually tweak every ram kit but samsung by can be tweaked further
+
+184
+00:20:47,440 --> 00:20:52,480
+that's the only thing that that it can do over the others okay so it can reach higher
+
+185
+00:20:52,480 --> 00:20:59,039
+frequencies with lower timings that's all but basically they are almost the double they
+
+186
+00:20:59,039 --> 00:21:04,880
+are almost double the price of the usual kits the micro need i and so on so if you're
+
+187
+00:21:04,880 --> 00:21:09,679
+going for a new build maybe you want to chip out 50 bucks which is the difference from
+
+188
+00:21:09,679 --> 00:21:17,200
+the usual 3200 cl6 into the bide kit and maybe with those uh 50 bucks or 60 bucks
+
+189
+00:21:17,200 --> 00:21:24,240
+get a better gpu or get a better cpu um so yeah it depends a lot on what you want
+
+190
+00:21:24,240 --> 00:21:31,039
+actually but overall price performance 3200 megahertz cl 16 it is thanks a lot for watching
+
+191
+00:21:31,039 --> 00:21:36,400
+the video seriously don't forget that the new ancient gameplays merchandise is available
+
+192
+00:21:36,400 --> 00:21:42,400
+to buy we have these t-shirts with which are also pretty damn nice uh it seems like
+
+193
+00:21:42,400 --> 00:21:48,640
+kind of more orange-ish on the bottom but it's it has been fixed this spring actually
+
+194
+00:21:48,640 --> 00:21:54,960
+fixed this we have also pretty pretty awesome t-shirts like the evolution of men with
+
+195
+00:21:54,960 --> 00:22:00,240
+a pc master race symbol uh between many others with the ancient gameplay symbol and
+
+196
+00:22:00,240 --> 00:22:04,559
+and everything so if you really want to help the channel even more that you are doing
+
+197
+00:22:04,559 --> 00:22:10,799
+right now watching this video please get a shirt and well when you get the shirt actually
+
+198
+00:22:10,799 --> 00:22:16,400
+post it on the asian gameplays facebook page or maybe the instagram or maybe the twitter
+
+199
+00:22:16,400 --> 00:22:21,760
+because i would be glad to see you wearing those t-shirts thanks a lot for watching
+
+200
+00:22:21,760 --> 00:22:26,880
+like once again don't forget hit like subscribe and share this video and see you in
+
+201
+00:22:26,880 --> 00:22:33,500
+the next one which won't take that long thanks a lot one more
+
+202
+00:22:38,840 --> 00:22:40,340
+time
+
+203
+00:22:48,010 --> 00:22:49,510
+[Music]
+
+204
+00:22:52,840 --> 00:22:54,340
+okay
+
+205
+00:22:56,680 --> 00:22:58,180
+[Music]
+
+206
+00:23:16,080 --> 00:23:17,580
+you
+

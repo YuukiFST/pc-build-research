@@ -317,3 +317,23 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 312 | Duex Pulse 850W Gold, ATX 3.1, 12VHPWR | TecLab | 2024-07-18 | [note](312-teclab-duex-pulse-850.md) | open-items, psu |
 | 313 | Cooler Master MWE Gold 850 V3, gaming use with RTX 5070 | Wendell Temas Diversos | 2025-12-01 | [note](313-wendell-cooler-master-mwe-gold-850-v3.md) | open-items, psu |
 | 314 | Ryzen 5000 memory scaling, DDR4-2133 vs 3200 vs 4000 CL15 | optimum | 2020-11-08 | [note](314-optimum-ryzen-5000-memory-4000-cl15.md) | memory |
+| 315 | 1440p vs 1080p CPU testing, 9800X3D vs 5800X3D vs 3800X | Hardware Unboxed | 2026-04-18 | [note](315-hub-1440p-vs-1080p-cpu-testing.md) | cpu |
+| 316 | Ryzen 7 5700X3D vs Ryzen 5 7500F vs 7500X3D, 15 games | Ancient Gameplays | 2025-12-02 | [note](316-ag-5700x3d-vs-7500f-vs-7500x3d.md) | cpu |
+| 317 | Battlefield 6 multiplayer, 33-CPU test | Hardware Unboxed | 2025-10-13 | [note](317-hub-battlefield-6-33-cpu-test.md) | cpu |
+| 318 | Core Ultra 5 245K launch review vs 5700X3D | Gamers Nexus | 2024-10-25 | [note](318-gn-ultra-5-245k-review.md) | cpu |
+| 319 | Core Ultra 5 250K Plus review vs 5800X3D and 9600X | Hardware Unboxed | 2026-03-23 | [note](319-hub-ultra-5-250k-plus-review.md) | cpu |
+| 320 | Nvidia Reflex benchmarks and latency analyzer | Gamers Nexus | 2020-10-13 | [note](320-gn-nvidia-reflex-benchmarks-2020.md) | display-and-settings |
+| 321 | Nvidia Reflex tested on three GPUs | Hardware Unboxed | 2020-10-22 | [note](321-hub-nvidia-reflex-tested-2020.md) | display-and-settings |
+| 322 | AMD EXPO Ultra Low Latency memory, Computex claims | Hardware Unboxed | 2026-06-06 | [note](322-hub-expo-ultra-low-latency-memory.md) | memory, open-items |
+| 323 | DDR4 frequency vs latency, 2666 to 3733, Ryzen 5 3600 | Ancient Gameplays | 2020-09-29 | [note](323-ag-ram-frequency-vs-latency-ddr4.md) | memory |
+| 324 | DLSS vs FSR 1 input latency | Hardware Unboxed | 2021-09-17 | [note](324-hub-dlss-vs-fsr-input-latency.md) | display-and-settings |
+| 325 | AMD Anti-Lag+ vs Reflex vs in-game cap | Battle(non)sense | 2023-11-22 | [note](325-bns-anti-lag-plus-we-need-to-talk.md) | display-and-settings, open-items |
+| 326 | Anti-Lag+ vs Nvidia Reflex | Vex | 2023-09-10 | [note](326-vex-anti-lag-plus-vs-reflex.md) | display-and-settings |
+| 327 | G-Sync and Reflex setup | Battle(non)sense | 2020-09-26 | [note](327-bns-g-sync-and-reflex-setup.md) | display-and-settings |
+| 328 | G-Sync monitor setup guide | Battle(non)sense | 2020-08-19 | [note](328-bns-gsync-monitor-setup-guide.md) | display-and-settings |
+| 329 | FPS limiter latency with G-Sync and V-Sync | Battle(non)sense | 2017-01-20 | [note](329-bns-fps-limiter-lag-gsync-vsync.md) | display-and-settings |
+| 330 | FSR Redstone frame generation, image quality and latency | Gamers Nexus | 2025-12-10 | [note](330-gn-fsr-redstone-frame-gen-latency.md) | display-and-settings, open-items |
+| 331 | Nvidia Reflex Latency Analyzer first look | Battle(non)sense | 2020-10-13 | [note](331-bns-reflex-latency-analyzer-first-look.md) | README |
+| 332 | Input lag settings: frame cap, Reflex, G-Sync | optimum | 2022-04-18 | [note](332-optimum-input-lag-fps-settings.md) | display-and-settings |
+| 333 | FPS and refresh rate against latency consistency | Battle(non)sense | 2020-11-02 | [note](333-bns-fps-refresh-rate-latency-consistency.md) | display-and-settings |
+| 334 | Nvidia driver limiter vs RTSS vs in-engine | Battle(non)sense | 2020-01-11 | [note](334-bns-nvidia-limiter-vs-rtss-in-engine.md) | display-and-settings |

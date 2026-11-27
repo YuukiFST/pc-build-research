@@ -1,0 +1,592 @@
+1
+00:00:09,680 --> 00:00:10,500
+Welcome back to Hardware Unboxed.
+
+2
+00:00:10,500 --> 00:00:15,520
+[music] We are at the G.Skill booth at Computex 2026, and we have a few interesting
+
+3
+00:00:15,520 --> 00:00:17,880
+products here all relating to Ryzen.
+
+4
+00:00:17,880 --> 00:00:22,480
+So, perhaps those of you who are on AM4, obviously you're holding out with your DDR4
+
+5
+00:00:22,480 --> 00:00:26,440
+memory, but if DDR5 pricing does improve next year, who knows?
+
+6
+00:00:26,440 --> 00:00:30,600
+I'm not making any promises about that, but when pricing does improve, the things we're
+
+7
+00:00:30,600 --> 00:00:32,960
+about to look at will be relevant.
+
+8
+00:00:32,960 --> 00:00:35,200
+They'll be useful things for you.
+
+9
+00:00:35,200 --> 00:00:38,960
+Some of it is extra low latency or ultra low latency memory.
+
+10
+00:00:38,960 --> 00:00:42,840
+But before we get to that, and before we even look at this actively cooled memory, I
+
+11
+00:00:42,840 --> 00:00:48,280
+want to come to the Neo X. So, we looked at these last year from G.Skill.
+
+12
+00:00:48,280 --> 00:00:53,560
+They had a few wild colors. Unfortunately, it looks like the orange and greens, they
+
+13
+00:00:53,560 --> 00:00:55,200
+were very vibrant, they looked amazing.
+
+14
+00:00:55,200 --> 00:00:59,760
+You guys liked them. It seems like they're not bringing those crazy color modules to
+
+15
+00:00:59,760 --> 00:01:03,000
+market. And even the gloss white isn't coming.
+
+16
+00:01:03,000 --> 00:01:06,080
+We get the matte finish instead, which I think I prefer.
+
+17
+00:01:06,080 --> 00:01:08,680
+It absorbs the RGB lighting a bit better.
+
+18
+00:01:08,680 --> 00:01:09,920
+They glow, they look pretty good.
+
+19
+00:01:09,920 --> 00:01:13,280
+We can sort of see them in the system behind me, which we'll look at.
+
+20
+00:01:13,280 --> 00:01:16,560
+But yeah, these are the new Neo X RGB memory modules.
+
+21
+00:01:16,560 --> 00:01:19,000
+So, this is the matte white version.
+
+22
+00:01:19,000 --> 00:01:20,800
+How do they have that like that?
+
+23
+00:01:20,800 --> 00:01:25,160
+And then it comes also in a matte black, which I think looks really neat.
+
+24
+00:01:25,160 --> 00:01:27,800
+Not too bad with fingerprints, the matte ones.
+
+25
+00:01:27,800 --> 00:01:30,220
+But if you do like your fingerprints,
+
+26
+00:01:30,480 --> 00:01:34,760
+they also have Oh, this is already covered in fingerprints, but you can wipe that before
+
+27
+00:01:34,760 --> 00:01:36,160
+you put it back in your system.
+
+28
+00:01:36,160 --> 00:01:39,680
+So, that's the piano black or gloss black, whatever you want to call it.
+
+29
+00:01:39,680 --> 00:01:43,600
+Um, and yeah, they're all RGB, obviously, cuz it's the Neo X RGB memory.
+
+30
+00:01:43,600 --> 00:01:48,120
+Now, some other new memory that we'll take a look at is the active cooling technology.
+
+31
+00:01:48,120 --> 00:01:51,080
+So, this is a collaboration with Cooler Master.
+
+32
+00:01:51,080 --> 00:01:54,520
+Also, if you're hearing some loud pitched squealing noises in the background, nobody's
+
+33
+00:01:54,520 --> 00:01:57,880
+strangling Bailan. They're doing some Allen 2 overclocking.
+
+34
+00:01:57,880 --> 00:02:00,440
+So, they're letting some of that out of the bottles.
+
+35
+00:02:00,440 --> 00:02:02,520
+I I'm imagining that's what we're hearing.
+
+36
+00:02:02,520 --> 00:02:03,520
+So, a lot of that's going on.
+
+37
+00:02:03,520 --> 00:02:07,600
+Hopefully, the mics aren't picking it up cuz it's very very loud.
+
+38
+00:02:07,600 --> 00:02:09,399
+But, we'll push for we'll push on.
+
+39
+00:02:09,399 --> 00:02:15,840
+So, this is a collaboration with Cooler Master and it is actively cooled DDR5 memory.
+
+40
+00:02:15,840 --> 00:02:18,840
+So, those who overclock push their memory pretty hard.
+
+41
+00:02:18,840 --> 00:02:23,800
+These uh DDR5 does have a tendency to run very hot and this is one way of addressing
+
+42
+00:02:23,800 --> 00:02:30,240
+that. Possibly not the most practical in terms of compatibility because you will require
+
+43
+00:02:30,240 --> 00:02:35,080
+a four DIMM motherboard like what we have here and you will only be able to install
+
+44
+00:02:35,080 --> 00:02:40,260
+two modules, which honestly, that's what most people do, especially in the current economy.
+
+45
+00:02:40,360 --> 00:02:45,520
+But, overclocking memory and those who like to push the memory generally use dual DIMM
+
+46
+00:02:45,520 --> 00:02:51,640
+motherboards and these modules or this this configuration won't work on those boards.
+
+47
+00:02:51,640 --> 00:02:55,120
+So, overclocking memory that doesn't really work on overclocking motherboards.
+
+48
+00:02:55,120 --> 00:03:00,760
+Bit of an odd uh combination there, but they are working on a slimmer, low-profile version
+
+49
+00:03:00,760 --> 00:03:03,280
+that will work in the dual DIMM overclocking motherboards.
+
+50
+00:03:03,280 --> 00:03:07,720
+So, for those of you those mad overclockers out there, uh it seems like you will get
+
+51
+00:03:07,720 --> 00:03:11,040
+a version of this that will work on the overclocking focused boards.
+
+52
+00:03:11,040 --> 00:03:13,480
+Now, G.SKILL aren't selling these directly.
+
+53
+00:03:13,480 --> 00:03:17,880
+You'll purchase these via as I understand it Cooler Master kits.
+
+54
+00:03:17,880 --> 00:03:22,360
+So, perhaps you'll buy a kit with like a cooler, case, not quite sure, and then they'll
+
+55
+00:03:22,360 --> 00:03:26,239
+provide the memory in it, but depending on popularity, demand, all that sort of stuff,
+
+56
+00:03:26,239 --> 00:03:29,840
+it could be a product in the future that G.SKILL bring to their own lineup.
+
+57
+00:03:29,840 --> 00:03:31,880
+So, we'll have to see how that all plays out.
+
+58
+00:03:31,880 --> 00:03:37,400
+Now, one of the few actually interesting announcements that AMD made at Computex this
+
+59
+00:03:37,400 --> 00:03:41,480
+year is their Expo ultra-low latency memory.
+
+60
+00:03:41,480 --> 00:03:48,120
+Essentially, the SPD uh settings or timings that the you can write to the memory is
+
+61
+00:03:48,120 --> 00:03:53,440
+very limited for AMD. So, G.SKILL's been pushing AMD to give them more programmable
+
+62
+00:03:53,440 --> 00:03:58,360
+timings for their memory, leaving less reliance on the motherboard manufacturers so
+
+63
+00:03:58,360 --> 00:04:02,960
+G.SKILL can have programmed into their memory that when you load Expo, those timings
+
+64
+00:04:02,960 --> 00:04:07,440
+will load up on any memory that's well, it'll load up on any motherboard rather.
+
+65
+00:04:07,440 --> 00:04:11,240
+Uh and it should work, especially providing that that motherboard has been validated
+
+66
+00:04:11,240 --> 00:04:16,239
+to work with that memory. And so far they have four different memory kits with these
+
+67
+00:04:16,239 --> 00:04:19,160
+the new ultra low latency feature.
+
+68
+00:04:19,160 --> 00:04:25,000
+So, they're all DDR5 6000 kits, which obviously makes sense for the AM5 platform.
+
+69
+00:04:25,000 --> 00:04:29,960
+We've got a CL26 kit, CL28, 36, and 30.
+
+70
+00:04:29,960 --> 00:04:35,000
+But it's the secondary tertiary timings that have been improved with these kits and
+
+71
+00:04:35,000 --> 00:04:41,440
+we'll go over that now. Okay, so let's talk in more detail about what AMD's Expo ultra
+
+72
+00:04:41,440 --> 00:04:47,320
+low latency or Expo UL is. Simply put, it's a new memory profile standard that's being
+
+73
+00:04:47,320 --> 00:04:51,200
+introduced as part of the Expo 1.2 update.
+
+74
+00:04:51,200 --> 00:04:58,080
+It builds upon AMD's existing Expo technology to offer even tighter memory timings.
+
+75
+00:04:58,080 --> 00:05:02,840
+And we've heard for years now how you can typically push memory further with Intel CPUs,
+
+76
+00:05:02,840 --> 00:05:06,240
+and we're not just talking about the clock speeds here, but also the degree to which
+
+77
+00:05:06,240 --> 00:05:09,860
+you can manually adjust the memory timings.
+
+78
+00:05:09,960 --> 00:05:14,960
+This has been a problem for AMD overclocking as the Ryzen IMC generally finds its sweet
+
+79
+00:05:14,960 --> 00:05:19,480
+spot we've found at much lower frequencies when compared to what Intel can do, somewhere
+
+80
+00:05:19,480 --> 00:05:26,760
+in the range of 6000 to 6400 MT/s, while the Intel CPUs can enjoy performance improvements
+
+81
+00:05:26,760 --> 00:05:34,360
+beyond say 8000 MT/s. So, in an effort to address this Expo UL aims to drastically
+
+82
+00:05:34,360 --> 00:05:40,400
+reduce latency at sweet spot frequencies by around 5 to 7 nanoseconds.
+
+83
+00:05:40,400 --> 00:05:43,720
+And they've done this by allowing memory module makers like G.SKILL to tighten up the
+
+84
+00:05:43,720 --> 00:05:46,700
+sub timings such as tREFI,
+
+85
+00:05:46,960 --> 00:05:48,460
+tRRDS,
+
+86
+00:05:48,480 --> 00:05:50,380
+and tRW.
+
+87
+00:05:51,160 --> 00:05:56,800
+Now, tRFI is the refresh interval, and this has been drastically increased.
+
+88
+00:05:56,800 --> 00:06:01,560
+By extending the time between mandatory memory refreshes, the RAM spends less time locked
+
+89
+00:06:01,560 --> 00:06:07,080
+down doing maintenance and more time actively processing CPU requests, which is a massive
+
+90
+00:06:07,080 --> 00:06:09,800
+contributor to lower latencies.
+
+91
+00:06:09,800 --> 00:06:12,560
+tWR is the write recovery time.
+
+92
+00:06:12,560 --> 00:06:17,880
+This timing is tightened or lowered, improving how quickly the memory can transition
+
+93
+00:06:17,880 --> 00:06:21,600
+from a write operation to a precharge command.
+
+94
+00:06:21,600 --> 00:06:26,500
+Then the third new option that memory manufacturers can adjust is the tRRDS,
+
+95
+00:06:26,960 --> 00:06:29,680
+and this represents the ras to ras delay short.
+
+96
+00:06:29,680 --> 00:06:34,360
+This subtiming is reduced to allow faster consecutive row activations within the same
+
+97
+00:06:34,360 --> 00:06:36,140
+bank group.
+
+98
+00:06:36,160 --> 00:06:41,640
+And then there is a fourth SPD setting that can be adjusted, and that is the VDDP voltage.
+
+99
+00:06:41,640 --> 00:06:46,240
+By locking the VDDP voltage setting, companies like G.Skill can ensure stability for
+
+100
+00:06:46,240 --> 00:06:50,780
+the memory controller on Ryzen processors when running these more aggressive subtimings.
+
+101
+00:06:51,360 --> 00:06:57,280
+Now, AMD claims that EXPO ULL can boost gaming performance over previous EXPO configurations
+
+102
+00:06:57,280 --> 00:07:02,460
+by 4% for non-X3D CPUs like the Ryzen 7 7900X.
+
+103
+00:07:02,680 --> 00:07:06,400
+So, given that, we can assume there will be next to no improvement for those of you
+
+104
+00:07:06,400 --> 00:07:12,080
+with X3D CPUs, at least for most games, which isn't really shocking given that we know
+
+105
+00:07:12,080 --> 00:07:15,680
+X3D CPUs typically aren't very memory sensitive.
+
+106
+00:07:15,680 --> 00:07:19,080
+And I should just point out that you will see some claims, or you're likely to see some
+
+107
+00:07:19,080 --> 00:07:24,480
+claims, that are suggesting performance gains will be in the 10 to 15% region, but be
+
+108
+00:07:24,480 --> 00:07:30,680
+aware, these claims are comparing EXPO ULL with the base JEDEC speeds.
+
+109
+00:07:30,680 --> 00:07:33,220
+So, it's not a relevant comparison.
+
+110
+00:07:33,320 --> 00:07:37,480
+The actual gains across a wide range of games are going to be more like 4%, and that's
+
+111
+00:07:37,480 --> 00:07:39,640
+what G.Skill is showing here.
+
+112
+00:07:39,640 --> 00:07:43,640
+Now, of Of the performance gains will depend on the memory used as the memory module
+
+113
+00:07:43,640 --> 00:07:48,520
+makers are free to use whatever timings they see fit or at least validate.
+
+114
+00:07:48,520 --> 00:07:52,920
+So, you might see some very aggressively tuned modules that will only be validated to
+
+115
+00:07:52,920 --> 00:07:55,160
+work with a handful of motherboards.
+
+116
+00:07:55,160 --> 00:08:00,080
+I've been told the 4G skill kits on display here are tuned more for compatibility than
+
+117
+00:08:00,080 --> 00:08:04,680
+outright performance. Finally, please note you will require a motherboard BIOS update
+
+118
+00:08:04,680 --> 00:08:09,540
+to use Expo ULL. BIOS revisions based on a GSA 1.3.0.1
+
+119
+00:08:10,240 --> 00:08:14,220
+or later will add the ability to enable ULL.
+
+120
+00:08:14,480 --> 00:08:17,419
+They have a DDR5 10,933
+
+121
+00:08:18,360 --> 00:08:22,600
+kit working or at least the kit's working at that frequency and this is with a Core
+
+122
+00:08:22,600 --> 00:08:28,720
+Ultra 5 250K Plus. It's a 48 GB kit, so 2 24 GB sticks.
+
+123
+00:08:28,720 --> 00:08:30,760
+It's obviously CU DIMM memory.
+
+124
+00:08:30,760 --> 00:08:35,479
+Now, as impressive as the frequency is, it does show what can be achieved.
+
+125
+00:08:35,479 --> 00:08:37,719
+This isn't offering really any additional performance.
+
+126
+00:08:37,719 --> 00:08:40,039
+It's probably slower than some of the kits we've already tested.
+
+127
+00:08:40,039 --> 00:08:41,840
+They're going to run at lower ratios.
+
+128
+00:08:41,840 --> 00:08:46,440
+So, this would almost certainly be like a gear four ratio, uh which, you know, kills
+
+129
+00:08:46,440 --> 00:08:50,320
+your latency and therefore not great for gaming performance, but it is good for achieving
+
+130
+00:08:50,320 --> 00:08:57,160
+large bandwidths. In our Core Ultra 7 270K Plus review, we talked about the four R CU
+
+131
+00:08:57,160 --> 00:09:02,720
+DIMM support that was now being offered by these updated uh 200 series processors from
+
+132
+00:09:02,720 --> 00:09:04,220
+Intel.
+
+133
+00:09:04,240 --> 00:09:09,560
+Now, these modules here are 128 GB in capacity.
+
+134
+00:09:09,560 --> 00:09:16,240
+So, we've got just two sticks in this particular system, 256 GB of memory.
+
+135
+00:09:16,240 --> 00:09:17,839
+No idea how much that would cost.
+
+136
+00:09:17,839 --> 00:09:20,080
+G.Skill said they haven't even been able to work out the price yet.
+
+137
+00:09:20,080 --> 00:09:24,960
+They're probably still adding up the zeros, but yeah, pretty crazy DDR5 8000 kit there,
+
+138
+00:09:24,960 --> 00:09:28,360
+two sticks and 256 GB of RAM.
+
+139
+00:09:28,360 --> 00:09:32,440
+And wrapping up our coverage here at the G.Skill booth, we have stumbled across this
+
+140
+00:09:32,440 --> 00:09:39,520
+DDR5 8800 enabled system, Intel Xeon thing, but it has 768 GB of
+
+141
+00:09:39,520 --> 00:09:42,120
+memory, which is truly insane.
+
+142
+00:09:42,120 --> 00:09:44,240
+I don't even want to know how much this thing cost.
+
+143
+00:09:44,240 --> 00:09:48,240
+So, rather than find out, I think we're just going to end the video there.
+
+144
+00:09:48,240 --> 00:09:51,760
+So, hopefully you guys enjoyed the new memory modules that we should be seeing from
+
+145
+00:09:51,760 --> 00:09:56,000
+G.Skill soon, and I am actually pretty keen to test out that ultra low latency memory
+
+146
+00:09:56,000 --> 00:09:59,480
+and see what kind of performance we can get in our own testing.
+
+147
+00:09:59,480 --> 00:10:02,740
+So, thanks for watching, guys, and we'll see you in the next video.
+
+148
+00:10:11,777 --> 00:10:13,277
+>> [music]
+

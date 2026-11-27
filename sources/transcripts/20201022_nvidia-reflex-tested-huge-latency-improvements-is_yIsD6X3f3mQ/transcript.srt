@@ -1,0 +1,1132 @@
+1
+00:00:01,000 --> 00:00:02,500
+[Music]
+
+2
+00:00:06,000 --> 00:00:10,400
+welcome back to hardware unboxed today we're looking into everything surrounding nvidia's
+
+3
+00:00:10,400 --> 00:00:15,440
+new reflex ecosystem the latest feature that nvidia is heavily touting as part of their
+
+4
+00:00:15,440 --> 00:00:20,080
+overall geforce brand the company has spent quite a bit of effort lately expanding their
+
+5
+00:00:20,080 --> 00:00:24,480
+feature offerings so that raw performance isn't the only deciding factor when buying
+
+6
+00:00:24,480 --> 00:00:29,840
+a new gpu features like dlss and ray tracing have also been heavily pushed so today
+
+7
+00:00:29,840 --> 00:00:33,600
+we'll be checking out whether reflex is something that you should be caring about as
+
+8
+00:00:33,600 --> 00:00:39,280
+it stands right now reflex is confusingly split into two similar but separate sorts
+
+9
+00:00:39,280 --> 00:00:43,440
+of features one is just called nvidia reflex and it's the feature you'll find added
+
+10
+00:00:43,440 --> 00:00:48,079
+to games with the goal of improving latency if you fire up a game settings and see the
+
+11
+00:00:48,079 --> 00:00:53,039
+option to turn on or off in video reflex this is what i'm talking about the second feature
+
+12
+00:00:53,039 --> 00:00:57,280
+is nvidia's reflex latency analyzer which is a collection of hardware and software tools
+
+13
+00:00:57,280 --> 00:01:02,559
+you can use to analyze game and total system latency the goal here is to provide information
+
+14
+00:01:02,559 --> 00:01:07,119
+on latency to gamers so they can optimize their system for the best responsiveness the
+
+15
+00:01:07,119 --> 00:01:11,600
+idea here is that you enable the reflex software feature in your games to reduce latency
+
+16
+00:01:11,600 --> 00:01:15,680
+and then follow that up with the latency analyzer tool to see if there are any further
+
+17
+00:01:15,680 --> 00:01:19,920
+optimizations to be made in today's video i'll be covering both we're going to first
+
+18
+00:01:19,920 --> 00:01:25,119
+look at how well reflex works across some of the games it's supported in fortnite valorant
+
+19
+00:01:25,119 --> 00:01:29,759
+and call of duty modern warfare testing in a variety of conditions then we'll look at
+
+20
+00:01:29,759 --> 00:01:34,799
+some of nvidia's reflex latency analyzer tools including the geforce experience overlay
+
+21
+00:01:34,799 --> 00:01:40,720
+and the new monitors with built-in latency tools i have the asus rog swift pg-259 qnr
+
+22
+00:01:40,720 --> 00:01:45,119
+on hand so we'll take a brief look at what's on offer there so let's first look at the
+
+23
+00:01:45,119 --> 00:01:49,520
+reflex feature that's built into games how does it work is it different to nvidia's
+
+24
+00:01:49,520 --> 00:01:53,840
+existing ultra low latency mode what is going on here latency is complicated so i'm
+
+25
+00:01:53,840 --> 00:01:58,159
+going to break this down as simple as i can existing low latency modes are driver based
+
+26
+00:01:58,159 --> 00:02:03,119
+including nvidia's ultra low latency mode otherwise known as null as well as the irregular
+
+27
+00:02:03,119 --> 00:02:08,000
+low latency mode they work by adjusting the way the gpu buffers frames usually reducing
+
+28
+00:02:08,000 --> 00:02:12,319
+the number of frames in the buffer and by modifying the render queue however as they
+
+29
+00:02:12,319 --> 00:02:17,760
+are driver based features like null only work with older directx 11 titles directx 12
+
+30
+00:02:17,760 --> 00:02:22,080
+games which are becoming more popular have full control over most aspects to curing
+
+31
+00:02:22,080 --> 00:02:27,200
+and buffering so driver based modes are not compatible reflex is the next step for low
+
+32
+00:02:27,200 --> 00:02:31,040
+latency modes this is a feature that is built into the game with the goal of further
+
+33
+00:02:31,040 --> 00:02:36,239
+reducing latency beyond just modifying cues and buffers nvidia is being a bit cagey
+
+34
+00:02:36,239 --> 00:02:41,120
+over exactly how it works but it can be summarized as this through reflex your nvidia
+
+35
+00:02:41,120 --> 00:02:45,760
+gpu tells the game engine what it's doing and the game engine responds by looking at
+
+36
+00:02:45,760 --> 00:02:50,800
+this info and doing its work just before the gpu is ready for rendering this means the
+
+37
+00:02:50,800 --> 00:02:55,680
+game engine is doing just in time processing which allows it to grab the freshest inputs
+
+38
+00:02:55,680 --> 00:03:00,560
+from your system and deliver that to your display with the least latency it's only possible
+
+39
+00:03:00,560 --> 00:03:05,760
+to get this latency reduction when there is good communication between the gpu the cpu
+
+40
+00:03:05,760 --> 00:03:10,000
+and the game engine which is why something like reflex is required you can think of
+
+41
+00:03:10,000 --> 00:03:13,920
+this a bit like a kitchen at a restaurant you don't want to have your steak cooked well
+
+42
+00:03:13,920 --> 00:03:18,239
+before the chips are ready or it'll get cold good communication in the kitchen allows
+
+43
+00:03:18,239 --> 00:03:22,480
+both to be ready at the same time for the freshest hottest and tastiest meal and that's
+
+44
+00:03:22,480 --> 00:03:27,599
+what reflex is doing but with your game and without stakes due to this you might be
+
+45
+00:03:27,599 --> 00:03:32,080
+able to realize why reflex requires game integration and why it's exclusive to nvidia's
+
+46
+00:03:32,080 --> 00:03:37,280
+geforce 900 series gpus and newer it won't work as a driver's solution as it needs deep
+
+47
+00:03:37,280 --> 00:03:42,080
+integration with the game engine and it also requires knowledge of how the gpu is operating
+
+48
+00:03:42,080 --> 00:03:46,239
+the nvidia gpu driver provides that information and apparently it goes beyond just the
+
+49
+00:03:46,239 --> 00:03:51,360
+regular telemetry that performance overlays can access so this isn't an open solution
+
+50
+00:03:51,360 --> 00:03:55,760
+it doesn't work with amd gpus and that's due to its deep integration but as i said it
+
+51
+00:03:55,760 --> 00:04:00,720
+doesn't require new rtx 30 gpus either it works with everything 900 series and up so
+
+52
+00:04:00,720 --> 00:04:05,439
+you don't necessarily need to purchase a new gpu to access the reflex feature time to
+
+53
+00:04:05,439 --> 00:04:09,760
+look at how much of a benefit we actually get from reflex as we will be doing some cpu
+
+54
+00:04:09,760 --> 00:04:14,959
+limited testing today at 1080p i'm using my core i9 10900k test rig for all of today's
+
+55
+00:04:14,959 --> 00:04:21,120
+benchmarking it's equipped with 16 gigabytes of ddr4 3200 memory and an msi z490 unified
+
+56
+00:04:21,120 --> 00:04:25,440
+motherboard i'm also using a range of gpus for this testing which we'll go through in
+
+57
+00:04:25,440 --> 00:04:30,800
+some of the charts for reflex testing i'm using nvidia's ldap or latency display analysis
+
+58
+00:04:30,800 --> 00:04:34,800
+tool which is essentially a photo detector that you can place on the screen to measure
+
+59
+00:04:34,800 --> 00:04:38,560
+game latency this is a better version of the tools we were already using for latency
+
+60
+00:04:38,560 --> 00:04:42,639
+measurements which were also based on a photo detector and we've confirmed it to be
+
+61
+00:04:42,639 --> 00:04:47,199
+very accurate later i'll be exploring the reflex latency analyzer but for now we're
+
+62
+00:04:47,199 --> 00:04:52,639
+measuring total system latency from mouse click to action on screen using ldap i wanted
+
+63
+00:04:52,639 --> 00:04:57,199
+to start off by looking at how reflex improves latency when we are gaming with the maximum
+
+64
+00:04:57,199 --> 00:05:01,840
+in-game quality settings this is where nvidia says we should see the most benefit the
+
+65
+00:05:01,840 --> 00:05:06,639
+more gpu bound you are the more likely reflex will deliver a latency improvement so
+
+66
+00:05:06,639 --> 00:05:11,199
+here first up we are testing in fortnight's creative mode using directx 12 the epic
+
+67
+00:05:11,199 --> 00:05:16,560
+preset and maximum ray tracing i'm also using the dlss performance mode and an nvidia
+
+68
+00:05:16,560 --> 00:05:23,120
+geforce rtx 3090 founder's edition gpu with the display being a 4k 144hz panel with
+
+69
+00:05:23,120 --> 00:05:29,440
+sync enabled the lg 27 gm 950 in this instance at 4k we saw the most benefit from using
+
+70
+00:05:29,440 --> 00:05:33,759
+reflex and in fact the gains here are quite impressive total system latency was around
+
+71
+00:05:33,759 --> 00:05:38,639
+104 milliseconds with reflex disabled but when turning on the feature we saw latency
+
+72
+00:05:38,639 --> 00:05:44,000
+halved to under 50 milliseconds there wasn't much difference between reflex on and reflex
+
+73
+00:05:44,000 --> 00:05:49,280
+on plus boost which keeps the gpu clocked up high to further improve latency but with
+
+74
+00:05:49,280 --> 00:05:54,639
+either reflex mode we saw quite a significant latency improvement here in contrast nvidia's
+
+75
+00:05:54,639 --> 00:05:59,199
+ultra low latency mode doesn't improve the experience as null doesn't work with directx
+
+76
+00:05:59,199 --> 00:06:05,360
+11 titles at 1440p gains were still present but not as significant as at 4k while at
+
+77
+00:06:05,360 --> 00:06:11,759
+4k we were gaming around 45 fps reducing the resolution to 1440p saw us jump up to 85
+
+78
+00:06:11,759 --> 00:06:17,280
+fps we are no longer seeing half the latency with reflex enabled but a 12 millisecond
+
+79
+00:06:17,280 --> 00:06:20,960
+reduction is still decent and something that i could notice while gaming this is all
+
+80
+00:06:20,960 --> 00:06:26,319
+with g-sync enabled and v-sync disabled so we're getting the optimal vsync related latency
+
+81
+00:06:26,319 --> 00:06:30,319
+there are also gains to be had here at 1080p with about a 10 millisecond improvement
+
+82
+00:06:30,319 --> 00:06:35,600
+in my testing given the rtx 3090 is quite powerful still being able to achieve better
+
+83
+00:06:35,600 --> 00:06:40,319
+latency at 1080p with reflex enabled is decent but the largest gains and the most notable
+
+84
+00:06:40,319 --> 00:06:46,800
+improvement in responsiveness was observed when the gpu was bound at below 60 fps however
+
+85
+00:06:46,800 --> 00:06:51,599
+you aren't always going to be gpu bound the rtx 3090 makes easy work of valorent for
+
+86
+00:06:51,599 --> 00:06:56,240
+example running at over 600 fps in our test area at all resolutions with the core i9
+
+87
+00:06:56,240 --> 00:07:01,919
+10900k it's here that even when playing on the maximum quality settings the reflex delivers
+
+88
+00:07:01,919 --> 00:07:06,160
+next to no improvement with latency around the 16 millisecond mark in all situations
+
+89
+00:07:06,160 --> 00:07:11,759
+which is very very responsive there isn't much else reflex can do in terms of optimization
+
+90
+00:07:11,759 --> 00:07:16,800
+i also saw less of a gain when playing call of duty modern warfare's war zone mode even
+
+91
+00:07:16,800 --> 00:07:21,919
+when playing at 4k using the highest settings with ray tracing enabled reflex only provided
+
+92
+00:07:21,919 --> 00:07:26,800
+about a 3 millisecond reduction to input latency with all of the resolutions i tested
+
+93
+00:07:26,800 --> 00:07:31,199
+there was a consistent gain but with this sort of gpu power at hand the improvement
+
+94
+00:07:31,199 --> 00:07:35,680
+wasn't in the same league as with fortnite while you do clearly need to be gpu bound
+
+95
+00:07:35,680 --> 00:07:40,639
+to see large improvements with reflex and that isn't as possible with the rtx 3090 if
+
+96
+00:07:40,639 --> 00:07:46,080
+you have an entry-level gpu like the geforce gtx 1650 super you are much more likely
+
+97
+00:07:46,080 --> 00:07:50,400
+to get a latency improvement using the reflex mode in fortnite with the epic preset
+
+98
+00:07:50,400 --> 00:07:55,520
+used but without ray tracing as the 1650 super doesn't support it reflex provided a
+
+99
+00:07:55,520 --> 00:08:01,520
+similar benefit to what we saw with the 3090 at 4k but this time at 1440p and 1080p
+
+100
+00:08:01,520 --> 00:08:06,319
+in both of these modes the game is pretty gpu bound and runs below 100 fps on our test
+
+101
+00:08:06,319 --> 00:08:10,960
+island here we see reflex halving the input latency which makes quite a significant
+
+102
+00:08:10,960 --> 00:08:15,039
+difference to gameplay on these systems where you are still wanting all the visual effects
+
+103
+00:08:15,039 --> 00:08:19,599
+being cranked right up we also saw a latency improvement in valorent using reflex on
+
+104
+00:08:19,599 --> 00:08:25,199
+this class of gpu we're no longer seeing over 600 fps in fact at 4k the 1650 super is
+
+105
+00:08:25,199 --> 00:08:29,840
+more like an 80 fps gpu using the highest quality settings in this situation we saw
+
+106
+00:08:29,840 --> 00:08:34,479
+a healthy 19 millisecond latency improvement which isn't quite a halving of total system
+
+107
+00:08:34,479 --> 00:08:39,519
+latency but still a very significant jump in this sort of title gains were more modest
+
+108
+00:08:39,519 --> 00:08:45,040
+at 1440p with just a nine millisecond drop to latency and at 1080p with just a six millisecond
+
+109
+00:08:45,040 --> 00:08:49,600
+drop but still in these conditions it doesn't appear the game is fully gpu bound so
+
+110
+00:08:49,600 --> 00:08:54,339
+we don't see a situation like with the 3090 where reflex is useless
+
+111
+00:08:54,640 --> 00:08:59,279
+call of duty warzone consistently delivered us the least impressive latency improvements
+
+112
+00:08:59,279 --> 00:09:05,360
+even with the gtx 1650 super which runs it below 60 fps at 1080p with high quality settings
+
+113
+00:09:05,360 --> 00:09:09,839
+we only saw about a 10 to 12 millisecond improvement to system latency when enabling
+
+114
+00:09:09,839 --> 00:09:15,519
+the feature and this was at both 1440p and 1080p to me this was pretty hard to notice
+
+115
+00:09:15,519 --> 00:09:19,760
+especially with the frame rate around 50fps which isn't the most responsive but for
+
+116
+00:09:19,760 --> 00:09:24,000
+more highly tuned competitive gamers this might be a significant difference in general
+
+117
+00:09:24,000 --> 00:09:27,680
+though our testing shows that when you are playing on high to ultra quality settings
+
+118
+00:09:27,680 --> 00:09:32,240
+and you're mostly gpu bound reflex will provide a latency improvement especially in
+
+119
+00:09:32,240 --> 00:09:36,080
+titles like fortnite the gains are going to be more pronounced on lower end cards as
+
+120
+00:09:36,080 --> 00:09:40,480
+your system in general will be more gpu limited and that seems to be key for reflex
+
+121
+00:09:40,480 --> 00:09:45,040
+the more your cpu is sitting idle the more potential there is for a latency improvement
+
+122
+00:09:45,040 --> 00:09:50,160
+i would expect that on systems with a weaker cpu like say a ryzen 5 1600 you'd get the
+
+123
+00:09:50,160 --> 00:09:54,080
+reverse effect and there would be less of a gain in some situations with this in mind
+
+124
+00:09:54,080 --> 00:09:58,640
+i wanted to test reflex with competitive esport settings most of the time if you are
+
+125
+00:09:58,640 --> 00:10:03,200
+a serious competitive gamer you'll be playing using mostly low settings this allows
+
+126
+00:10:03,200 --> 00:10:07,519
+you to achieve a higher frame rate which inherently lowers total latency but it can
+
+127
+00:10:07,519 --> 00:10:11,519
+also often make spotting enemies easier without the distractions of shadows and other
+
+128
+00:10:11,519 --> 00:10:16,240
+effects so if you've already done a lot of things to optimize your system for latency
+
+129
+00:10:16,240 --> 00:10:20,800
+you're getting very high frame rates and you're playing at 1080p what can reflex do
+
+130
+00:10:20,800 --> 00:10:26,000
+for you well the answer to that is practically nothing i'm not even using a super high-end
+
+131
+00:10:26,000 --> 00:10:30,959
+gpu for this testing to emphasize the point this is a system with a core i9 10900k to
+
+132
+00:10:30,959 --> 00:10:36,160
+give us the least amount of cpu bottlenecking but just an rtx 2060 gpu i've hooked it
+
+133
+00:10:36,160 --> 00:10:44,079
+up to my asus rog swift pg259 qnr as well to get that sweet 360hz goodness with adaptivesync
+
+134
+00:10:44,079 --> 00:10:48,640
+in fortnite using the lower settings no array tracing the dlss performance mode and
+
+135
+00:10:48,640 --> 00:10:54,079
+epic draw distance i was able to achieve around 400 fps in my test area at this sort
+
+136
+00:10:54,079 --> 00:10:59,440
+of super high frame rate latency was already very low without reflex at just 14 milliseconds
+
+137
+00:10:59,440 --> 00:11:04,320
+of total system latency reflex did not improve this result whatsoever as we are fully
+
+138
+00:11:04,320 --> 00:11:10,240
+cpu bound same story in valorent i was achieving between 600 and 1000 fps using the
+
+139
+00:11:10,240 --> 00:11:15,040
+game's lower settings and latency was consistently around the 13 millisecond mark where
+
+140
+00:11:15,040 --> 00:11:19,920
+the reflex was enabled or disabled the boost mode hasn't done much so far even though
+
+141
+00:11:19,920 --> 00:11:24,240
+it's supposed to help a bit with latency in more cpu bound situations and then we also
+
+142
+00:11:24,240 --> 00:11:28,399
+have warzone here where there was a small latency improvement of around 4 milliseconds
+
+143
+00:11:28,399 --> 00:11:32,800
+when using reflex in combination with the lower settings however in this title with
+
+144
+00:11:32,800 --> 00:11:38,000
+the lower settings i did appear to be gpu bound rather than cpu bound so i'd expect
+
+145
+00:11:38,000 --> 00:11:42,160
+results to fall more in line with the other tiles if i tested with a higher end gpu
+
+146
+00:11:42,160 --> 00:11:47,120
+like an rtx 3090 using the lowest possible settings what's also important to note here
+
+147
+00:11:47,120 --> 00:11:51,040
+is that the gains you see from reflex are independent of your monitor's refresh rate
+
+148
+00:11:51,040 --> 00:11:55,839
+when gaming with vsync disabled as you should be for the lowest latency possible for
+
+149
+00:11:55,839 --> 00:12:01,440
+example in fortnight with a 1080p display reflex consistently gave us a 9 millisecond
+
+150
+00:12:01,440 --> 00:12:06,480
+improvement in our testing across the board with the rtx 2060 using epic settings at
+
+151
+00:12:06,480 --> 00:12:12,079
+the same frame rate regardless if the monitor was set to 360hz or 60hz the main difference
+
+152
+00:12:12,079 --> 00:12:16,399
+is that you'll see additional latency added at lower refresh rates so it's always better
+
+153
+00:12:16,399 --> 00:12:21,200
+to be gaming at the highest possible refresh rate so a lot of these latency results
+
+154
+00:12:21,200 --> 00:12:26,160
+fall in line with what we've seen previously from latency reduction modes when gpu bound
+
+155
+00:12:26,160 --> 00:12:30,639
+especially when heavily gpu bound there is often scope to reduce system latency the
+
+156
+00:12:30,639 --> 00:12:34,880
+extent of the reduction will depend on the game and how it works but when cpu bound
+
+157
+00:12:34,880 --> 00:12:39,760
+your system is basically flat out and you won't see much if any of a latency improvement
+
+158
+00:12:39,760 --> 00:12:43,920
+the closer to being cpu bound you are which generally correlates with higher frame rates
+
+159
+00:12:43,920 --> 00:12:48,959
+the less useful reflex is before giving our final thoughts on nvidia's reflex it's also
+
+160
+00:12:48,959 --> 00:12:53,120
+worth going through and looking at the tools nvidia are providing to their reflux latency
+
+161
+00:12:53,120 --> 00:12:57,760
+analyzer while the ldap tool we used for our reflex analysis isn't available to our
+
+162
+00:12:57,760 --> 00:13:03,200
+end users or buyers every aspect of the reflex latency analyzer will be available although
+
+163
+00:13:03,200 --> 00:13:06,720
+some elements do have a cost so let's first talk about the tools that are available
+
+164
+00:13:06,720 --> 00:13:11,519
+to you without any specific latency hardware in some reflex enabled games like fortnite
+
+165
+00:13:11,519 --> 00:13:16,560
+and valorent you can enable a latency overlay in the game which shows various metrics
+
+166
+00:13:16,560 --> 00:13:20,639
+in both cases we end up seeing what's known as game to render latency in other words
+
+167
+00:13:20,639 --> 00:13:24,240
+the time it takes from when the game receives an input to when the frame is output to
+
+168
+00:13:24,240 --> 00:13:28,480
+the display this is not total system latency which also includes the latencies from
+
+169
+00:13:28,480 --> 00:13:32,800
+your display and input peripherals but for a lot of people this game to render latency
+
+170
+00:13:32,800 --> 00:13:38,480
+will also be a good enough metric for optimizing latency you can also use geforce experience's
+
+171
+00:13:38,480 --> 00:13:43,360
+new latency performance overlay however this only shows gpu side latencies such as render
+
+172
+00:13:43,360 --> 00:13:47,839
+latency not the full game to render latency so it's usefulness without additional reflex
+
+173
+00:13:47,839 --> 00:13:52,560
+latency analyzer hardware is limited in games like fortnite though you can use the built-in
+
+174
+00:13:52,560 --> 00:13:56,000
+tool mess around with your settings and see how that impacts the total latency number
+
+175
+00:13:56,000 --> 00:14:00,639
+presented for more hardcore latency enthusiasts nvidia offering a hardware ecosystem
+
+176
+00:14:00,639 --> 00:14:05,760
+in conjunction with various partners that allows for further more in-depth latency analysis
+
+177
+00:14:05,760 --> 00:14:10,000
+this comes in the form of two components the reflex latency analyzer built into some
+
+178
+00:14:10,000 --> 00:14:15,760
+displays and reflex latency analyzer compatible mice i could spend a ton of time detailing
+
+179
+00:14:15,760 --> 00:14:20,160
+how all of this stuff works but to be honest that wouldn't be that interesting it would
+
+180
+00:14:20,160 --> 00:14:23,600
+probably take a while so if you're interested in the nitty gritty details you can read
+
+181
+00:14:23,600 --> 00:14:27,760
+nvidia's documentation on it but it basically boils down to this when you have both
+
+182
+00:14:27,760 --> 00:14:33,680
+the reflex latency analyzer equipped monitor like the asus rog swift pg259 qnr and a
+
+183
+00:14:33,680 --> 00:14:39,519
+reflex latency analyzer compatible mouse like the asus rog chakram core you can measure
+
+184
+00:14:39,519 --> 00:14:44,160
+total system latency so this includes not just the game to render latency that titles
+
+185
+00:14:44,160 --> 00:14:49,279
+like fortnite can report but mouse latency and display latency as well this gives us
+
+186
+00:14:49,279 --> 00:14:54,000
+the most valuable and accurate latency information possible it takes a bit of time to
+
+187
+00:14:54,000 --> 00:14:57,839
+set up and it's really only suitable for benchmark conditions it won't give you good
+
+188
+00:14:57,839 --> 00:15:02,079
+results in general game players you have to position the capture area for the latency
+
+189
+00:15:02,079 --> 00:15:06,800
+analyzer over a muzzle flash for example and that could change in dynamic gameplay but
+
+190
+00:15:06,800 --> 00:15:10,800
+with this hardware in conjunction with the geforce experience latency overlay you can
+
+191
+00:15:10,800 --> 00:15:15,519
+benchmark total system latency and optimize your configuration around that metric generally
+
+192
+00:15:15,519 --> 00:15:19,760
+speaking i found the reflex latency analyzer to be within one millisecond of ldap so
+
+193
+00:15:19,760 --> 00:15:23,920
+it's a pretty accurate tool although it pulls data from the g-sync modules frame buffer
+
+194
+00:15:23,920 --> 00:15:28,320
+as opposed to getting a readout directly from the display's pixels so in that sense
+
+195
+00:15:28,320 --> 00:15:32,880
+ldap is the more complete tool but for most people the reflex latency analyzer will
+
+196
+00:15:32,880 --> 00:15:37,040
+be plenty accurate enough and certainly much more accurate than any other tool currently
+
+197
+00:15:37,040 --> 00:15:43,120
+available that's this easy to use the pg259 qnr is also just a reflex latency analyzer
+
+198
+00:15:43,120 --> 00:15:48,639
+version of the pg259qn that we already reviewed so by itself it's an excellent 1080p
+
+199
+00:15:48,639 --> 00:15:53,279
+360hz display in the times that you won't be using this feature i believe there are
+
+200
+00:15:53,279 --> 00:15:56,959
+other monitors coming that support the tool from acer and alienware as well so of course
+
+201
+00:15:56,959 --> 00:16:02,320
+it's always worth shopping around overall nvidia's reflex ecosystem is kind of a tale
+
+202
+00:16:02,320 --> 00:16:07,199
+of two separate but related entities on the one hand you have the reflex mode integrated
+
+203
+00:16:07,199 --> 00:16:11,680
+into games and on the other hand you have the reflex latency analyzer despite being
+
+204
+00:16:11,680 --> 00:16:16,399
+related they're almost designed for two different groups of people with little crossover
+
+205
+00:16:16,399 --> 00:16:20,240
+so i'll explain what i mean the reflex mode you'll find in games as seen throughout
+
+206
+00:16:20,240 --> 00:16:26,160
+our testing is most useful in gpu limited situations in these competitive titles most
+
+207
+00:16:26,160 --> 00:16:30,480
+of the time you'll be gpu limited when you're either playing on say ultra quality settings
+
+208
+00:16:30,480 --> 00:16:36,480
+using a low end gpu or some combination of both the more cpu limited your system becomes
+
+209
+00:16:36,480 --> 00:16:41,440
+the higher the frame rate pushes the less useful reflex is for enhancing system latency
+
+210
+00:16:41,440 --> 00:16:46,560
+this makes reflex a useful feature primarily for casual multiplayer gamers the people
+
+211
+00:16:46,560 --> 00:16:50,560
+that want to play fortnite but don't want to sacrifice visual quality don't necessarily
+
+212
+00:16:50,560 --> 00:16:55,199
+want to play at 1080p or just don't have the most powerful hardware turn on reflex your
+
+213
+00:16:55,199 --> 00:16:59,680
+system latency will drop and that improvement to responsiveness might make you a bit
+
+214
+00:16:59,680 --> 00:17:04,559
+better at the game when facing your mates or randoms online on the flip side reflex
+
+215
+00:17:04,559 --> 00:17:08,720
+is next to useless for serious competitive gamers if you're the sort of person that
+
+216
+00:17:08,720 --> 00:17:12,559
+already has a latency optimized setup so you're already playing at 1080p on powerful
+
+217
+00:17:12,559 --> 00:17:16,559
+hardware with low settings to ensure you're getting the highest possible frame rate
+
+218
+00:17:16,559 --> 00:17:21,120
+then reflex will have no benefit whatsoever that's because you're almost certainly cpu
+
+219
+00:17:21,120 --> 00:17:26,480
+limited and reflex is ineffective in those situations this holds true even in situations
+
+220
+00:17:26,480 --> 00:17:32,000
+with mid-range gpus like an rtx 2060 in titles like fortnite and valorent when gaming
+
+221
+00:17:32,000 --> 00:17:36,799
+with low quality settings there's no downside to having reflex enabled in those situations
+
+222
+00:17:36,799 --> 00:17:41,200
+but don't expect to see even lower latencies than you're already getting in a fully
+
+223
+00:17:41,200 --> 00:17:45,760
+optimized environment this is really for the casual gamers that don't want to sacrifice
+
+224
+00:17:45,760 --> 00:17:50,880
+say ray tracing or 4k resolutions while gaming competitively but still want a nice and
+
+225
+00:17:50,880 --> 00:17:55,280
+responsive experience and that's fine the reflex latency analyzer though is really for
+
+226
+00:17:55,280 --> 00:17:59,600
+the serious competitive gamers that want to do everything possible to reduce system
+
+227
+00:17:59,600 --> 00:18:04,240
+latency so kind of the opposite to the reflex game mode having the tools available to
+
+228
+00:18:04,240 --> 00:18:08,640
+do that are neat and potentially useful for tweaking hardware setups and game configurations
+
+229
+00:18:08,640 --> 00:18:13,600
+but realistically this isn't something a casual gamer will be doing especially because
+
+230
+00:18:13,600 --> 00:18:18,960
+buying a monitor with this feature integrated isn't going to be cheap the pg259qn is
+
+231
+00:18:18,960 --> 00:18:24,320
+already a 700 monitor without the latency analyzer integrated and there are plenty of
+
+232
+00:18:24,320 --> 00:18:29,760
+gamers that would rather spend that cash on say a 1440p or 4k display not something
+
+233
+00:18:29,760 --> 00:18:35,440
+1080p i can see the reflex feature in games being widely used but the reflex latency
+
+234
+00:18:35,440 --> 00:18:40,720
+analyzer and compatible mice seems like a really niche feature that probably won't get
+
+235
+00:18:40,720 --> 00:18:45,600
+much traction outside a very small user base with that in mind i do have question marks
+
+236
+00:18:45,600 --> 00:18:49,919
+over how long a video will support something like this which may in turn throw out question
+
+237
+00:18:49,919 --> 00:18:54,799
+marks over whether it's worth investing in latency analyzer hardware it's certainly
+
+238
+00:18:54,799 --> 00:18:59,280
+neat and it works well but without that broad user base i can see it getting the chop
+
+239
+00:18:59,280 --> 00:19:02,880
+after just a few years but we'll have to wait and see on that one the other question
+
+240
+00:19:02,880 --> 00:19:08,240
+i'm sure some of you will be asking is is it worth buying an nvidia gpu over the competition
+
+241
+00:19:08,240 --> 00:19:13,120
+specifically for reflex after all this is being pushed heavily as the next best thing
+
+242
+00:19:13,120 --> 00:19:18,799
+similar to how nvidia was positioning dlss and ray tracing with chewing gpus well i
+
+243
+00:19:18,799 --> 00:19:22,960
+guess part of the good news is if you're already in the nvidia ecosystem reflex works
+
+244
+00:19:22,960 --> 00:19:27,360
+with 900 series gpus and newer so don't go out and feel that you have to upgrade to
+
+245
+00:19:27,360 --> 00:19:33,280
+ampere to get reflex you don't although this isn't made super clear on the reflex page
+
+246
+00:19:33,280 --> 00:19:38,559
+on the nvidia website which is a bit frustrating outside of that at this stage i don't
+
+247
+00:19:38,559 --> 00:19:43,520
+think it's worth considering reflex into your buying decisions all that much this isn't
+
+248
+00:19:43,520 --> 00:19:48,880
+a dlss 1.0 situation where the feature is total garbage not worth using it does work
+
+249
+00:19:48,880 --> 00:19:53,840
+properly and can give you a latency improvement but reflex is restricted to a very small
+
+250
+00:19:53,840 --> 00:19:58,160
+handful of settings right now you have to be playing one of the few supported titles
+
+251
+00:19:58,160 --> 00:20:03,120
+and then on top of that be playing in a gpu limited situation to see the benefit and
+
+252
+00:20:03,120 --> 00:20:07,760
+not all games benefit in the same way with some titles giving large gains and others
+
+253
+00:20:07,760 --> 00:20:13,679
+more negligible gains if the only thing you do is you play fortnite or valorent or apex
+
+254
+00:20:13,679 --> 00:20:18,320
+legends then yeah buying an nvidia gpu might be the way to go but if you're one of the
+
+255
+00:20:18,320 --> 00:20:22,880
+many gamers that plays a variety of titles or other competitive games for that matter
+
+256
+00:20:22,880 --> 00:20:27,440
+that aren't supported right now then like dlss or ray tracing i think it's better to
+
+257
+00:20:27,440 --> 00:20:32,240
+view this as a neat bonus feature for now if the reflex ecosystem continues to grow
+
+258
+00:20:32,240 --> 00:20:37,360
+and reflex becomes a key feature in most competitive titles then maybe that will change
+
+259
+00:20:37,360 --> 00:20:41,520
+but for now that ecosystem is just too small for it to be a must-have feature well i
+
+260
+00:20:41,520 --> 00:20:44,320
+don't think it's a must-have feature right now i don't want to take anything away from
+
+261
+00:20:44,320 --> 00:20:48,320
+what nvidia has achieved here because reflex is an impressive feature it's definitely
+
+262
+00:20:48,320 --> 00:20:52,880
+worth using in supported tiles and i would put this in the class of features like dlss
+
+263
+00:20:52,880 --> 00:20:57,919
+2.0 where if a game has it and it's supported and it works well then yeah turn it on
+
+264
+00:20:57,919 --> 00:21:02,240
+and use it i mean we recommend you use dlss 2.0 games that support it and i would certainly
+
+265
+00:21:02,240 --> 00:21:06,799
+recommend using reflex in games that support that feature as well it just is going to
+
+266
+00:21:06,799 --> 00:21:10,960
+have to expand in terms of the ecosystem before it becomes that feature that you might
+
+267
+00:21:10,960 --> 00:21:15,760
+swing one way or another in terms of your gpu purchasing for two otherwise very similar
+
+268
+00:21:15,760 --> 00:21:20,080
+gpus so yeah at least in those games where it's supported right now like your fortnites
+
+269
+00:21:20,080 --> 00:21:24,640
+and apex legends and valorance is definitely a feature that i recommend people use and
+
+270
+00:21:24,640 --> 00:21:28,640
+yeah it's a nice little bonus to have if you do have any of those 900 series nvidia
+
+271
+00:21:28,640 --> 00:21:32,480
+gpus or newer and it is going to be a thing that you know amd's going to have to come
+
+272
+00:21:32,480 --> 00:21:38,080
+in and compete with in the future to be as competitive as nvidia from a feature perspective
+
+273
+00:21:38,080 --> 00:21:43,120
+so anyway that's really it for this analysis of yeah nvidia's reflex ecosystem it's
+
+274
+00:21:43,120 --> 00:21:46,799
+always interesting to get back in and check out latencies and games and that sort of
+
+275
+00:21:46,799 --> 00:21:51,120
+thing it's not something we do super often and probably won't be doing it in the future
+
+276
+00:21:51,120 --> 00:21:54,799
+either until you know new features come out but if you are interested in our latency
+
+277
+00:21:54,799 --> 00:21:58,000
+testing and all that sort of thing let us know in the comments below because we always
+
+278
+00:21:58,000 --> 00:22:02,640
+appreciate hearing from you guys we also have our what do we have our patreon page yes
+
+279
+00:22:02,640 --> 00:22:06,159
+sign up to that if you appreciate our testing and want to support the channel directly
+
+280
+00:22:06,159 --> 00:22:10,320
+you get access to things like discord chat monthly live streams all that sort of thing
+
+281
+00:22:10,320 --> 00:22:14,140
+subscribe for more testing and i'll catch you in the next
+
+282
+00:22:24,840 --> 00:22:27,600
+one [Music]
+
+283
+00:22:33,840 --> 00:22:35,340
+you
+

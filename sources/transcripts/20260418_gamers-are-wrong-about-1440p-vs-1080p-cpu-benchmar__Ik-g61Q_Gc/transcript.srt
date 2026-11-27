@@ -1,0 +1,1620 @@
+1
+00:00:00,000 --> 00:00:04,400
+For years now, I have invested a good chunk of time and energy into trying to educate
+
+2
+00:00:04,400 --> 00:00:08,680
+gamers about why CPU testing is done the way that it is.
+
+3
+00:00:08,680 --> 00:00:13,320
+And I'm aware those of you who already understand are sick and tired of me talking about
+
+4
+00:00:13,320 --> 00:00:15,560
+it. And believe me, I do get it.
+
+5
+00:00:15,560 --> 00:00:19,800
+Uh we've already made countless videos explaining this topic, covering it from several
+
+6
+00:00:19,800 --> 00:00:24,235
+different angles. But despite that, a very little progress seems to be made.
+
+7
+00:00:24,235 --> 00:00:25,735
+>> [music]
+
+8
+00:00:29,600 --> 00:00:32,480
+>> Now, for those of you thinking, "I just need to get over this.
+
+9
+00:00:32,480 --> 00:00:37,680
+It's just a vocal minority that doesn't understand the very basics of CPU testing.
+
+10
+00:00:37,680 --> 00:00:43,280
+Most of you get it. So, Steve, just move on." Well, I'm here to disappoint you with
+
+11
+00:00:43,280 --> 00:00:48,520
+a pretty shocking reality. You see, whenever I post CPU benchmarking-related content,
+
+12
+00:00:48,520 --> 00:00:53,880
+which has been quite a bit lately, the comment section ends up flooded with people demanding
+
+13
+00:00:53,880 --> 00:01:00,080
+1440p and even 4K testing. Some are just curious as to why those resolutions don't get
+
+14
+00:01:00,080 --> 00:01:05,000
+included, while others claim the content's misleading or just dumb because it's not
+
+15
+00:01:05,000 --> 00:01:08,000
+real world. But it's just the comment section, right?
+
+16
+00:01:08,000 --> 00:01:12,520
+After all, less than a percent of all the people who watch our videos on YouTube leave
+
+17
+00:01:12,520 --> 00:01:16,760
+a comment, making them, by definition, a vocal minority.
+
+18
+00:01:16,760 --> 00:01:22,400
+And even then, we're talking about a vocal minority of a minority of viewers.
+
+19
+00:01:22,400 --> 00:01:27,400
+Sadly though, as much as I'd like to believe that's the case, evidently it isn't.
+
+20
+00:01:27,400 --> 00:01:32,540
+And my evidence for this is a poll that I recently ran on the Hardware Unboxed channel.
+
+21
+00:01:32,560 --> 00:01:37,360
+The poll was simple. Do you want to see 1080p testing with medium and ultra presets,
+
+22
+00:01:37,360 --> 00:01:43,280
+as I'm currently doing, or would you rather see two resolutions tested, 1080p and 1440p,
+
+23
+00:01:43,280 --> 00:01:50,080
+using a single preset? And shockingly, the majority of people, 56%, voted for the inclusion
+
+24
+00:01:50,080 --> 00:01:55,640
+of 1440p data, which I have to say is a bit disappointing, and for a few reasons.
+
+25
+00:01:55,640 --> 00:01:58,360
+Firstly, the 1440p data is useless.
+
+26
+00:01:58,360 --> 00:02:02,640
+It tells you nothing that you can't learn from the 1080p data.
+
+27
+00:02:02,640 --> 00:02:04,920
+There's really not much more to say about that.
+
+28
+00:02:04,920 --> 00:02:11,080
+It's just a fact. There's nothing useful about 1440p CPU testing or just higher resolution
+
+29
+00:02:11,080 --> 00:02:14,040
+testing for that matter. It's not real world.
+
+30
+00:02:14,040 --> 00:02:17,400
+It doesn't tell you how your system might perform.
+
+31
+00:02:17,400 --> 00:02:20,040
+It really provides you with no additional insight.
+
+32
+00:02:20,040 --> 00:02:23,560
+It only serves to potentially mislead you.
+
+33
+00:02:23,560 --> 00:02:27,680
+The poll results are also disappointing because the data we get from testing two presets
+
+34
+00:02:27,680 --> 00:02:32,320
+is often very insightful. Testing games like Cyberpunk and Spider-Man 2 with and without
+
+35
+00:02:32,320 --> 00:02:36,640
+ray tracing enabled has provided some really interesting results, especially as it pertains
+
+36
+00:02:36,640 --> 00:02:42,040
+to CPU performance. The push for higher resolution CPU testing is also a bit baffling
+
+37
+00:02:42,040 --> 00:02:47,600
+at a time when most gamers are now using some form of upscaling when gaming.
+
+38
+00:02:47,600 --> 00:02:50,560
+Love it or hate it, that's just the reality.
+
+39
+00:02:50,560 --> 00:02:54,760
+And to prove this, I again polled the same audience, asking them if they use upscaling
+
+40
+00:02:54,760 --> 00:02:59,760
+at 1440p and 64% of you said that you do.
+
+41
+00:02:59,760 --> 00:03:05,320
+And the reason for why this is relevant is because if you're gaming at 1440p with DLSS
+
+42
+00:03:05,320 --> 00:03:11,120
+or FSR enabled, and you're using the highest quality upscaling mode, which is quality,
+
+43
+00:03:11,120 --> 00:03:15,920
+the base render resolution is actually below that of 1080p.
+
+44
+00:03:15,920 --> 00:03:18,220
+You end up at 960p.
+
+45
+00:03:18,239 --> 00:03:25,400
+And the base resolution falls to 835p with balanced and then just 720p using performance.
+
+46
+00:03:25,400 --> 00:03:28,780
+Today's video is sponsored by the AOC Q27G40ZDF,
+
+47
+00:03:30,080 --> 00:03:33,640
+a highly affordable, high-quality QD-OLED gaming monitor.
+
+48
+00:03:33,640 --> 00:03:39,280
+It's got a 27-in panel, 1440p resolution, and 240Hz refresh rate, along with all the
+
+49
+00:03:39,280 --> 00:03:43,840
+latest features like full G-Sync compatible support, lightning-fast response times,
+
+50
+00:03:43,840 --> 00:03:45,519
+and a picture-in-picture mode.
+
+51
+00:03:45,519 --> 00:03:48,739
+With the beautiful QD-OLED panel in the Q27G40ZDF,
+
+52
+00:03:49,560 --> 00:03:54,640
+you're getting a brilliant, true HDR experience including deep blacks, per-pixel control,
+
+53
+00:03:54,640 --> 00:03:59,840
+and high peak brightness. AOC are offering all of this for a super low price of below
+
+54
+00:03:59,840 --> 00:04:04,720
+$600 Aussie, making this a great option for your first OLED gaming monitor.
+
+55
+00:04:04,720 --> 00:04:07,600
+To learn more, check the links in the description below.
+
+56
+00:04:07,600 --> 00:04:10,260
+So, if you're gaming at 1440p
+
+57
+00:04:10,360 --> 00:04:15,840
+and use any form of upscaling, and also believe CPU benchmarking should be done at 1440p
+
+58
+00:04:15,840 --> 00:04:21,079
+rather than 1080p because 1080p is not real-world or whatever, you're actually gaming
+
+59
+00:04:21,079 --> 00:04:24,380
+at a resolution that's below 1080p.
+
+60
+00:04:24,400 --> 00:04:28,680
+And it's also worth noting that upscaling techniques work so well now that performance
+
+61
+00:04:28,680 --> 00:04:35,640
+mode at 4K is acceptable to use, and that has a base render resolution of 1080p.
+
+62
+00:04:35,640 --> 00:04:41,120
+Anyway, I hear what many of you are probably saying, "Why not just test 1440p with quality
+
+63
+00:04:41,120 --> 00:04:46,280
+DLSS enabled?" So, that's what we're going to do, comparing that data to the native
+
+64
+00:04:46,280 --> 00:04:49,919
+1080p, and then some native 1440p results as well.
+
+65
+00:04:49,919 --> 00:04:54,800
+Of course, as usual for all of this testing, I'm using an RTX 5090, which is a separate
+
+66
+00:04:54,800 --> 00:04:58,240
+issue that I'll tackle towards the end of the video, but for now, I want to look at
+
+67
+00:04:58,240 --> 00:05:03,400
+this fixation gamers have on resolution when it comes to CPU testing.
+
+68
+00:05:03,400 --> 00:05:09,640
+And for this, we're going to compare the Ryzen 7 9800X 3D, 5800X 3D, and 3800X.
+
+69
+00:05:09,640 --> 00:05:12,180
+So, let's get into the data.
+
+70
+00:05:12,560 --> 00:05:17,280
+Battlefield 6 using the Overkill preset is a good place to start because at first glance,
+
+71
+00:05:17,280 --> 00:05:22,160
+this proves the point those requesting high resolution testing think they're making.
+
+72
+00:05:22,160 --> 00:05:29,160
+If we look at the 1080p data, which I normally provide, the 9800X 3D is still GPU limited.
+
+73
+00:05:29,160 --> 00:05:36,460
+It's just 8% faster than the 5800X 3D, but a massive 106% faster than the 3800X.
+
+74
+00:05:36,720 --> 00:05:42,960
+The 5800X 3D is also 90% faster than the 3800X, again, a massive increase.
+
+75
+00:05:42,960 --> 00:05:47,240
+But these margins alone only tell part of the story, and it's not even the story you
+
+76
+00:05:47,240 --> 00:05:51,520
+should be interested in, especially if you think resolution has any kind of relevance
+
+77
+00:05:51,520 --> 00:05:57,680
+here. As important as the margins are, the real sticking point is the frame rate.
+
+78
+00:05:57,680 --> 00:06:00,240
+Battlefield 6 is a competitive online shooter.
+
+79
+00:06:00,240 --> 00:06:04,720
+I'd personally consider it to be more of a casual shooter, trigger alert I guess, but
+
+80
+00:06:04,720 --> 00:06:07,600
+the goal is to eliminate enemy players and win the match.
+
+81
+00:06:07,600 --> 00:06:10,040
+So, by its very nature, it is competitive.
+
+82
+00:06:10,040 --> 00:06:15,360
+The more casual players probably do play Battlefield 6 for the immersion, and therefore
+
+83
+00:06:15,360 --> 00:06:21,440
+might prioritize visuals over frame rate, meaning the 102 FPS we see from the 3800X
+
+84
+00:06:21,440 --> 00:06:24,919
+at 1440p would be deemed acceptable.
+
+85
+00:06:24,919 --> 00:06:27,960
+But, not all gamers are the same, and I'm certainly not saying there's a right or a
+
+86
+00:06:27,960 --> 00:06:32,240
+wrong way to play a game like Battlefield 6, and there will be plenty of Battlefield
+
+87
+00:06:32,240 --> 00:06:36,760
+6 players who are playing to win the game, and a lot of those gamers will want every
+
+88
+00:06:36,760 --> 00:06:39,440
+competitive advantage on their side.
+
+89
+00:06:39,440 --> 00:06:44,360
+For this, those players will turn down the quality settings, which does two things,
+
+90
+00:06:44,360 --> 00:06:47,919
+both of which are highly desirable for this type of player.
+
+91
+00:06:47,919 --> 00:06:51,880
+Firstly, it increases the frame rate, reducing latency, which gives you a better shot
+
+92
+00:06:51,880 --> 00:06:54,320
+of getting your shot off first.
+
+93
+00:06:54,320 --> 00:06:59,800
+And secondly, it makes it easier to spot enemy players, as it's now easier to see in
+
+94
+00:06:59,800 --> 00:07:04,260
+or through foliage, explosions, and darker areas.
+
+95
+00:07:04,360 --> 00:07:09,160
+So, circling back, the margins are just part of the story, because ultimately, there's
+
+96
+00:07:09,160 --> 00:07:12,360
+a subset of gamers who desire a certain frame rate.
+
+97
+00:07:12,360 --> 00:07:18,000
+Personally, I'm not playing a game like Battlefield 6 at less than 140 FPS, and ideally,
+
+98
+00:07:18,000 --> 00:07:21,480
+I would want around 200 FPS in any competitive shooter.
+
+99
+00:07:21,480 --> 00:07:24,480
+This isn't some kind of elitist take, either.
+
+100
+00:07:24,480 --> 00:07:28,680
+You don't need an extreme high-end GPU for this level of performance, you just need
+
+101
+00:07:28,680 --> 00:07:30,960
+to turn down the quality settings.
+
+102
+00:07:30,960 --> 00:07:35,680
+But, you do need a CPU capable of throughputting those frame rates, and this ultimately
+
+103
+00:07:35,680 --> 00:07:40,100
+is where the bottleneck lies for a lot of competitive shooters.
+
+104
+00:07:40,200 --> 00:07:46,240
+The Ryzen 7 3800X is going to struggle to push much over 100 FPS regardless of the quality
+
+105
+00:07:46,240 --> 00:07:51,520
+settings you use. And while we can reduce the CPU load a little bit, you're not going
+
+106
+00:07:51,520 --> 00:07:56,080
+to maintain 140 FPS or better with this CPU.
+
+107
+00:07:56,080 --> 00:08:01,240
+But looking at the 1440p overkill results in a vacuum, you'd probably be misled into
+
+108
+00:08:01,240 --> 00:08:08,160
+believing that the 3800X is just as fast as the 5800X or even the 9800X 3D.
+
+109
+00:08:08,160 --> 00:08:13,919
+So, the point is the 1080p CPU limited results tell everybody, whether it be casual
+
+110
+00:08:13,919 --> 00:08:19,320
+gamers, competitive gamers, doesn't really matter, but it tells all gamers exactly what
+
+111
+00:08:19,320 --> 00:08:24,840
+they need to know. If you only require 60 FPS, then yeah, sure, the 3800X is fine.
+
+112
+00:08:24,840 --> 00:08:28,520
+And even at 100 FPS, the 3800X still gets the job done.
+
+113
+00:08:28,520 --> 00:08:34,560
+But what about 120 FPS? At that point, the 3800X is no longer sufficient, and you'll
+
+114
+00:08:34,560 --> 00:08:39,719
+have to start looking at faster processors like the 5800X 3D in this example.
+
+115
+00:08:39,719 --> 00:08:44,560
+Now, for those of you gaming at 1440p with any form of upscaling enabled, you quickly
+
+116
+00:08:44,560 --> 00:08:47,760
+jump back up towards 1080p levels of performance.
+
+117
+00:08:47,760 --> 00:08:54,680
+For example, the 5800X 3D is now 53% faster than the 3800X with DLSS quality enabled.
+
+118
+00:08:54,680 --> 00:08:58,839
+Still, we are seeing a GPU bottleneck of 158 FPS.
+
+119
+00:08:58,839 --> 00:09:03,240
+If this is the level of performance you require, then the 9800X 3D isn't going to offer
+
+120
+00:09:03,240 --> 00:09:06,440
+much or really anything over the 5800X 3D.
+
+121
+00:09:06,440 --> 00:09:10,960
+But then it didn't even at 1080p with the overkill preset, so nothing's really changed
+
+122
+00:09:10,960 --> 00:09:16,040
+there. And that means the addition of 1440p testing with upscaling didn't really tell
+
+123
+00:09:16,040 --> 00:09:21,160
+us anything new. And at native 1440p, we just learned that under this test configuration,
+
+124
+00:09:21,160 --> 00:09:26,480
+the RTX 5090 will limit you to 103 FPS, and therefore, it's a safe bet that all other
+
+125
+00:09:26,480 --> 00:09:28,800
+GPUs will be much slower than this.
+
+126
+00:09:28,800 --> 00:09:33,400
+The 1440p data is completely useless because if you already know you're happy gaming
+
+127
+00:09:33,400 --> 00:09:39,880
+at 60 FPS, then the fact that the 9800X 3D can push over 200 FPS, it's not of interest.
+
+128
+00:09:39,880 --> 00:09:45,080
+But, if you want more than 120 FPS, you have no idea which CPU can deliver this and
+
+129
+00:09:45,080 --> 00:09:48,520
+which one does so well offering the most value.
+
+130
+00:09:48,520 --> 00:09:53,280
+Then, if we switch to the medium preset, everything changes without changing.
+
+131
+00:09:53,280 --> 00:09:56,560
+By that, I mean resolution scaling when compared to what we just saw with the overkill
+
+132
+00:09:56,560 --> 00:10:02,040
+preset has changed, but the results, the margins, and learnings from the previous 1080p
+
+133
+00:10:02,040 --> 00:10:05,040
+testing hasn't changed at all.
+
+134
+00:10:05,040 --> 00:10:12,320
+Regardless of the resolution, whether that be 1080p, 1440p, or 1440p upscaled, the 9800X3D
+
+135
+00:10:12,320 --> 00:10:15,860
+is still about 32% faster than the 5800X3D,
+
+136
+00:10:16,120 --> 00:10:17,940
+while the 5800X3D
+
+137
+00:10:17,960 --> 00:10:21,380
+is about 47% faster than the 3800X.
+
+138
+00:10:22,000 --> 00:10:27,720
+So, in this example, 1440p is no more real world than 1080p.
+
+139
+00:10:27,720 --> 00:10:30,360
+Not only that, but again, it's about the frame rate.
+
+140
+00:10:30,360 --> 00:10:36,000
+If we limit performance to 110 FPS via an introduced GPU bottleneck, that doesn't mean
+
+141
+00:10:36,000 --> 00:10:41,680
+the 5800X3D and 9800X3D are pointless and don't offer any real-world gains over the
+
+142
+00:10:41,680 --> 00:10:43,180
+3800X.
+
+143
+00:10:43,360 --> 00:10:47,880
+It just means you've decided that 110 FPS is an appropriate level of performance to
+
+144
+00:10:47,880 --> 00:10:52,600
+introduce a hard performance cap, which would be pretty silly to do, but let's move
+
+145
+00:10:52,600 --> 00:10:54,100
+on.
+
+146
+00:10:54,360 --> 00:10:58,720
+Up next, we have Marvel Rivals, and here we see when looking at the original 1080p data
+
+147
+00:10:58,720 --> 00:11:04,780
+with the ultra preset that the 9800X3D is 23% faster than the 5800X3D
+
+148
+00:11:05,080 --> 00:11:07,880
+and 90% faster than the 3800X.
+
+149
+00:11:07,880 --> 00:11:12,620
+And this configuration does introduce some GPU bottlenecking for the 9800X3D.
+
+150
+00:11:13,200 --> 00:11:17,520
+Now, if we switch to 1440p, but enable upscaling, this actually increases the margin
+
+151
+00:11:17,520 --> 00:11:23,080
+out to 29%. It's important to note that DLSS isn't a completely free performance booster.
+
+152
+00:11:23,080 --> 00:11:26,520
+There is a small amount of overhead, and that's what we're seeing here.
+
+153
+00:11:26,520 --> 00:11:32,120
+Because the 5800X3D and 3800X are already maxed out, it's possible that enabling DLSS
+
+154
+00:11:32,120 --> 00:11:36,560
+can slightly reduce performance, though this won't always happen, allowing performance
+
+155
+00:11:36,560 --> 00:11:41,720
+to remain much the same. But if you have loads of available CPU power, like in the case
+
+156
+00:11:41,720 --> 00:11:43,420
+of the 9800X3D,
+
+157
+00:11:43,720 --> 00:11:47,880
+if the GPU can render more frames with DLSS enabled, it will.
+
+158
+00:11:47,880 --> 00:11:53,420
+And we're seeing that here with a small 2 and 1/2% performance boost over native 1080p.
+
+159
+00:11:53,560 --> 00:12:00,240
+Now, if we compare native 1080p to native 1440p, we see the 9800X3D runs into a strong
+
+160
+00:12:00,240 --> 00:12:06,200
+GPU bottleneck at the 1440p resolution, whereas this wasn't the case for the 5800X3D
+
+161
+00:12:06,200 --> 00:12:07,940
+or 3800X.
+
+162
+00:12:08,200 --> 00:12:15,520
+These 1440p results saw the 9800X3D lead the 5800X3D by a mere 6% margin, and it reduced
+
+163
+00:12:15,520 --> 00:12:22,980
+the margin over the 3800X from 90% at 1080p down to 58% at 1440p.
+
+164
+00:12:23,480 --> 00:12:30,040
+But now we're capped at 133 FPS, and this is as fast as the RTX 5090 can go at 1440p
+
+165
+00:12:30,040 --> 00:12:34,800
+with the ultra quality settings, regardless of what CPU you use.
+
+166
+00:12:34,800 --> 00:12:39,040
+So, if you want more than 133 FPS on average, you'll have to decrease the resolution
+
+167
+00:12:39,040 --> 00:12:44,200
+and or quality settings. And as you can see here, enabling DLSS quality upscaling will
+
+168
+00:12:44,200 --> 00:12:47,400
+get you up to 164 FPS on average.
+
+169
+00:12:47,400 --> 00:12:52,920
+Of course though, if you're happy with say just 60 FPS, then the CPU, in the context
+
+170
+00:12:52,920 --> 00:12:55,160
+of this testing, it doesn't matter.
+
+171
+00:12:55,160 --> 00:12:59,060
+And even the 3800X could be deemed as overkill.
+
+172
+00:12:59,080 --> 00:13:02,320
+But if you're willing to turn down the visual quality settings in order to boost frame
+
+173
+00:13:02,320 --> 00:13:07,360
+rates, like what many Marvel Rivals players end up doing, we see some very big changes
+
+174
+00:13:07,360 --> 00:13:14,440
+in our testing. Firstly, the RTX 5090 jumps up from an FPS cap of 133 FPS at native
+
+175
+00:13:14,440 --> 00:13:21,560
+1440p to 210 FPS, an almost 60% increase by downgrading from ultra to
+
+176
+00:13:21,560 --> 00:13:28,760
+medium. And even at native 1440p, the 9800X3D is still 27% faster than the 5800X
+
+177
+00:13:28,760 --> 00:13:32,380
+and 88% faster than the 3800X.
+
+178
+00:13:32,440 --> 00:13:35,600
+But again, these margins are only part of the story.
+
+179
+00:13:35,600 --> 00:13:40,320
+If you desire more than 140 FPS in Marvel Rivals, it doesn't really matter that the
+
+180
+00:13:40,320 --> 00:13:44,080
+9800X3D is 88% faster than the 3800X.
+
+181
+00:13:44,080 --> 00:13:49,280
+At that point, it might as well be 400% faster because the 3800X simply isn't achieving
+
+182
+00:13:49,280 --> 00:13:54,680
+your minimum desired target given it is limiting the average frame rate to just 112
+
+183
+00:13:54,680 --> 00:13:58,060
+FPS. As for the 9800X3D,
+
+184
+00:13:58,200 --> 00:14:03,600
+if you wish to talk about real-world differences, at 1080p, it was 40% faster than the
+
+185
+00:14:03,600 --> 00:14:05,100
+5800X3D.
+
+186
+00:14:05,320 --> 00:14:11,240
+But at 1440p with quality upscaling enabled, that margin actually increases to 52%.
+
+187
+00:14:11,240 --> 00:14:17,080
+And this is because the 9800X3D does a better job of dealing with the DLSS overhead.
+
+188
+00:14:17,080 --> 00:14:21,960
+Whether or not you need over 250 FPS on average in Marvel Rivals is really up to you
+
+189
+00:14:21,960 --> 00:14:26,560
+to determine, but at least you can now make that determination while knowing the true
+
+190
+00:14:26,560 --> 00:14:29,900
+performance of all of the CPUs tested.
+
+191
+00:14:30,160 --> 00:14:34,240
+Next up, we have Baldur's Gate 3, and this absolutely isn't a game that needs to be
+
+192
+00:14:34,240 --> 00:14:39,280
+played at high frame rates. Anything that keeps the 1% lows over 60 FPS is highly enjoyable
+
+193
+00:14:39,280 --> 00:14:43,240
+in my opinion. Though of course, as always, opinions will vary.
+
+194
+00:14:43,240 --> 00:14:46,680
+But at least in my opinion, this data is less about the performance in the here and
+
+195
+00:14:46,680 --> 00:14:52,040
+now and more about using Baldur's Gate 3 as a benchmark tool for gauging not just the
+
+196
+00:14:52,040 --> 00:14:57,860
+raw gaming performance of each CPU, but how they might compare in future games.
+
+197
+00:14:57,920 --> 00:15:02,120
+Using the ultra preset, we see pretty consistent scaling regardless of the resolution
+
+198
+00:15:02,120 --> 00:15:07,440
+used. The 3800X does become an extreme bottleneck, limiting the average frame rate to
+
+199
+00:15:07,440 --> 00:15:11,880
+79 FPS in our test with 1% lows of 55 FPS.
+
+200
+00:15:11,880 --> 00:15:16,360
+Though as I said, this should be sufficient performance for most of you playing Baldur's
+
+201
+00:15:16,360 --> 00:15:23,680
+Gate 3. Even so, at native 1440p, the 5800X3D was 71% faster
+
+202
+00:15:23,680 --> 00:15:27,420
+and the 9800X3D an insane 162%
+
+203
+00:15:27,800 --> 00:15:34,320
+faster. These figures are only slightly increased at 1080p and now the 5800X3D is 85%
+
+204
+00:15:34,320 --> 00:15:38,400
+faster and the 9800X3D 186% faster.
+
+205
+00:15:38,400 --> 00:15:43,080
+Though all three tested configurations maintained at the same margins between the 5800X3D
+
+206
+00:15:43,080 --> 00:15:44,780
+and 9800X3D,
+
+207
+00:15:45,040 --> 00:15:51,000
+so in reality it wouldn't matter if we tested at 1080p or 1440p in this particular example,
+
+208
+00:15:51,000 --> 00:15:54,220
+the margins would end up being about the same.
+
+209
+00:15:54,400 --> 00:15:56,720
+And we see much the same story with the medium settings.
+
+210
+00:15:56,720 --> 00:16:03,760
+The 9800X3D was 50% faster than the 5800X3D when testing at 1080p and then 43% faster
+
+211
+00:16:03,760 --> 00:16:09,040
+at native 1440p or 48% faster at 1440p with upscaling.
+
+212
+00:16:09,040 --> 00:16:16,880
+The gap to the 3800X did grow even larger and now 1440p the 9800X3D is 165% faster.
+
+213
+00:16:16,880 --> 00:16:21,920
+Though again, you probably don't need 228 frames per second in a game like Baldur's
+
+214
+00:16:21,920 --> 00:16:28,400
+Gate 3. Next up we have Cyberpunk 2077 Phantom Liberty and these results are quite interesting.
+
+215
+00:16:28,400 --> 00:16:34,400
+Firstly, the 9800X3D saw higher frame rates when using ray tracing at 1440p with upscaling
+
+216
+00:16:34,400 --> 00:16:39,120
+when compared to 1080p and this is due to the fact that these results are extremely
+
+217
+00:16:39,120 --> 00:16:46,420
+GPU limited and 1440p DLSS quality runs at a lower base resolution than 1080p.
+
+218
+00:16:46,720 --> 00:16:53,280
+However, at native 1440p we drop down to just 94 FPS and here the 9800X3D is a mere
+
+219
+00:16:53,280 --> 00:16:55,900
+3% faster than the 5800X3D.
+
+220
+00:16:56,120 --> 00:16:59,700
+Though it's still 24% faster than the 3800X.
+
+221
+00:16:59,960 --> 00:17:05,959
+That said, with upscaling enabled the margin increased to 88% and here the 9800X3D was
+
+222
+00:17:05,959 --> 00:17:09,020
+also 28% faster than the 5800X3D.
+
+223
+00:17:09,560 --> 00:17:14,360
+More notably though, that took the average frame rate from just 112 FPS up to a very
+
+224
+00:17:14,360 --> 00:17:18,360
+nice high refresh rate experience with 143 FPS.
+
+225
+00:17:18,360 --> 00:17:22,800
+It's also worth noting that while native 1440p does heavily restrict the performance
+
+226
+00:17:22,800 --> 00:17:29,360
+of the 9800X 3D at sub-100 FPS levels of performance, if you enable DLSS, which most
+
+227
+00:17:29,360 --> 00:17:35,160
+gamers apparently do, the margin ends up larger than the one shown in our original 1080p
+
+228
+00:17:35,160 --> 00:17:39,180
+testing, growing from just 13% up to 28%.
+
+229
+00:17:39,640 --> 00:17:44,360
+Now, if you don't care for ray tracing or would rather enjoy as many frames as possible,
+
+230
+00:17:44,360 --> 00:17:49,280
+the medium quality preset still looks really good and performance goes through the roof.
+
+231
+00:17:49,280 --> 00:17:54,520
+We also find a scenario where the 1080p and 1440p resolutions deliver the same results
+
+232
+00:17:54,520 --> 00:18:00,480
+with the RTX 5090 as all three configurations are CPU-limited, which is what you want
+
+233
+00:18:00,480 --> 00:18:03,640
+to see when testing CPU gaming performance.
+
+234
+00:18:03,640 --> 00:18:08,760
+So, the data here goes unchanged from our original testing, so let's move on.
+
+235
+00:18:08,760 --> 00:18:13,120
+Moving on to Space Marine 2, here we have a very CPU-demanding game, so I wasn't shocked
+
+236
+00:18:13,120 --> 00:18:17,560
+to find that including 1440p results provides very similar numbers to what we saw at
+
+237
+00:18:17,560 --> 00:18:21,320
+1080p, even with the ultra quality preset.
+
+238
+00:18:21,320 --> 00:18:26,960
+And this is a great example of a game that really is primarily limited by the CPU, even
+
+239
+00:18:26,960 --> 00:18:31,280
+at very high resolutions using maxed-out quality settings.
+
+240
+00:18:31,280 --> 00:18:35,000
+And that being the case, switching over to the less demanding medium preset shows more
+
+241
+00:18:35,000 --> 00:18:40,560
+of the same. Again, whether we test at 1080p or 1440p does not matter here, but even
+
+242
+00:18:40,560 --> 00:18:46,320
+so, why would you run the risk of unnecessarily introducing a GPU bottleneck into CPU
+
+243
+00:18:46,320 --> 00:18:48,200
+testing by increasing the resolution?
+
+244
+00:18:48,200 --> 00:18:51,100
+It just doesn't make sense to do so.
+
+245
+00:18:51,200 --> 00:18:55,440
+Now, although ACC is a racing simulator, it also represents the kind of performance
+
+246
+00:18:55,440 --> 00:19:00,480
+you'll see in unrelated games like Apex Legends and Fortnite, for example, being that
+
+247
+00:19:00,480 --> 00:19:04,440
+it is a lightly threaded game that plays well at high frame rates.
+
+248
+00:19:04,440 --> 00:19:08,680
+Even with the epic quality settings, we're comfortably looking at over 200 FPS with
+
+249
+00:19:08,680 --> 00:19:14,880
+the 9800X 3D, making it at least 50% faster than the 5800X 3D.
+
+250
+00:19:14,880 --> 00:19:18,600
+So, given that the epic presets already revealed identical performance metrics at both
+
+251
+00:19:18,600 --> 00:19:25,280
+1440p and 1080p, it's entirely unsurprising that the subsequent testing using the medium
+
+252
+00:19:25,280 --> 00:19:30,160
+quality preset yields the same universally CPU limited data.
+
+253
+00:19:30,160 --> 00:19:34,240
+This clearly indicates that across a range of graphical settings, the bottleneck preventing
+
+254
+00:19:34,240 --> 00:19:38,520
+higher frame rates is not the GPU, but rather the CPU.
+
+255
+00:19:38,520 --> 00:19:42,640
+The system simply hitting a wall where the CPU cannot process and feed the necessary
+
+256
+00:19:42,640 --> 00:19:45,620
+data to the GPU fast enough.
+
+257
+00:19:45,680 --> 00:19:49,440
+Moving on to Spider-Man 2 using the ultimate ray tracing preset.
+
+258
+00:19:49,440 --> 00:19:54,600
+Previously, we found when testing at 1080p that the 9800X 3D was an average 44% faster
+
+259
+00:19:54,600 --> 00:19:59,880
+than the 5800X 3D, which is obviously a significant performance uplift.
+
+260
+00:19:59,880 --> 00:20:05,800
+We also saw that the 5800X 3D was 29% faster than 3800X, which is another significant
+
+261
+00:20:05,800 --> 00:20:11,880
+performance uplift. Now, when we introduce the 1440p results, either at the native resolution
+
+262
+00:20:11,880 --> 00:20:17,600
+or with upscaling enabled, the margin between the 5800X 3D and 3800X goes completely
+
+263
+00:20:17,600 --> 00:20:23,080
+unchanged, as the data was already heavily CPU limited to begin with.
+
+264
+00:20:23,080 --> 00:20:28,640
+And we know the RTX 5090 can render at least 104 FPS on average because we can see that
+
+265
+00:20:28,640 --> 00:20:33,920
+with the 9800X 3D. And this is really important to note because viewers often claim
+
+266
+00:20:33,920 --> 00:20:40,440
+that testing lower-end or older CPUs with an RTX 5090 is unreasonable, unrealistic,
+
+267
+00:20:40,440 --> 00:20:42,360
+or something along those lines.
+
+268
+00:20:42,360 --> 00:20:46,280
+But this is a feelings-based argument that's devoid of logic.
+
+269
+00:20:46,280 --> 00:20:53,600
+It doesn't matter if you use an RTX 5090 or 5070 Ti, if the GPU can render over 70 FPS
+
+270
+00:20:53,600 --> 00:20:59,320
+in this particular test configuration, you are going to end up 100% CPU limited every
+
+271
+00:20:59,320 --> 00:21:06,480
+time, just as we see here. For the Ryzen 7 3800X configuration to be GPU limited, you
+
+272
+00:21:06,480 --> 00:21:11,920
+would need to drop down to an RTX 5060 Ti, which is still a very good GPU, don't get
+
+273
+00:21:11,920 --> 00:21:16,960
+me wrong, but going down this sort of path is missing the point anyway, because we're
+
+274
+00:21:16,960 --> 00:21:22,400
+now talking about sub-60 FPS PC gaming, which means I personally would always be looking
+
+275
+00:21:22,400 --> 00:21:27,600
+to downgrade the quality settings for a performance boost, because 60 FPS gaming kind
+
+276
+00:21:27,600 --> 00:21:31,620
+of sucks, and I would avoid it if I can.
+
+277
+00:21:31,720 --> 00:21:35,560
+But even if we significantly reduce the visual quality settings in an effort to try
+
+278
+00:21:35,560 --> 00:21:41,560
+and boost frame rates, the 3800X struggles to push over 90 FPS for the 1% lows, with
+
+279
+00:21:41,560 --> 00:21:46,240
+an average frame rate of around 120 FPS, which is still very good performance overall,
+
+280
+00:21:46,240 --> 00:21:50,960
+but again, if you want more performance, a part like the 5800X 3D is going to be over
+
+281
+00:21:50,960 --> 00:21:57,640
+50% faster, and that's while using settings that most would deem real world.
+
+282
+00:21:57,640 --> 00:22:02,040
+The second-last game we're going to look at is Horizon Zero Dawn Remastered, and this
+
+283
+00:22:02,040 --> 00:22:05,360
+title is heavy on both the GPU and CPU.
+
+284
+00:22:05,360 --> 00:22:10,600
+As a result, it doesn't matter if we test it at 1080p or 1440p, the results end up being
+
+285
+00:22:10,600 --> 00:22:14,560
+the same, and that's seen when testing with the very high quality preset, which is the
+
+286
+00:22:14,560 --> 00:22:16,560
+highest quality preset in the game.
+
+287
+00:22:16,560 --> 00:22:19,960
+So, given what we've seen with the very high quality preset, it comes as no surprise
+
+288
+00:22:19,960 --> 00:22:25,440
+to find the 1080p and 1440p results are virtually identical with the medium quality
+
+289
+00:22:25,440 --> 00:22:26,940
+preset.
+
+290
+00:22:27,160 --> 00:22:32,320
+Finally, we have Crimson Desert, and this is yet another example where 1440p testing
+
+291
+00:22:32,320 --> 00:22:35,120
+doesn't differ from 1080p testing.
+
+292
+00:22:35,120 --> 00:22:39,440
+We learned that the 3800X can't throughput more than 85 FPS on average using the cinematic
+
+293
+00:22:39,440 --> 00:22:45,240
+preset, and this limitation obviously doesn't go away if you increase the resolution.
+
+294
+00:22:45,240 --> 00:22:49,240
+Even when using the medium quality preset, the 3800X doesn't give you much in the way
+
+295
+00:22:49,240 --> 00:22:52,680
+of additional performance, up to a 5% increase.
+
+296
+00:22:52,680 --> 00:22:57,320
+Though, to be fair, we saw similar gains for the other two CPUs, strongly suggesting
+
+297
+00:22:57,320 --> 00:23:01,460
+that all of this data is 100% CPU limited.
+
+298
+00:23:01,760 --> 00:23:07,040
+Okay, so if we were to test at 1440p rather than 1080p, how would this have changed
+
+299
+00:23:07,040 --> 00:23:09,540
+our findings and recommendations?
+
+300
+00:23:09,760 --> 00:23:12,720
+Looking at these CPUs, not much would have changed.
+
+301
+00:23:12,720 --> 00:23:20,080
+At 1080p, the 9800X3D is 33% faster than the 5800X3D and at native 1440p, it's 27%
+
+302
+00:23:20,080 --> 00:23:22,880
+faster. So, that really doesn't change anything.
+
+303
+00:23:22,880 --> 00:23:27,640
+But, had we tested at 1440p with quality upscaling using the settings that the majority
+
+304
+00:23:27,640 --> 00:23:34,200
+of 1440p gamers apparently do, the 9800X3D ends up 36% faster.
+
+305
+00:23:34,200 --> 00:23:40,480
+The margin over the 3800X does change a bit, but even so, the 5800X3D is still 44% faster
+
+306
+00:23:40,480 --> 00:23:46,320
+at 1440p opposed to 62% faster at 1080p, which is a big difference, but as I've alluded
+
+307
+00:23:46,320 --> 00:23:51,480
+to many times now, if you want more than 80 FPS, it doesn't really matter if the 5800X3D
+
+308
+00:23:51,480 --> 00:23:56,440
+is 44 or 62% faster. It's much faster and it's possibly delivering the kind of performance
+
+309
+00:23:56,440 --> 00:24:01,000
+that you're interested in. However, that was the maxed-out quality preset data.
+
+310
+00:24:01,000 --> 00:24:05,560
+If we switch to the medium preset in search of higher frame rates, the CPU becomes more
+
+311
+00:24:05,560 --> 00:24:11,960
+of a key player and now it doesn't matter at all if we tested at 1080p or 1440p.
+
+312
+00:24:11,960 --> 00:24:17,620
+The data is still largely CPU limited and therefore, the margins don't change.
+
+313
+00:24:17,920 --> 00:24:22,880
+So, there you have it. Despite so many viewers requesting or even demanding 1440p CPU
+
+314
+00:24:22,880 --> 00:24:28,480
+testing, it adds very little to the conversation while risking poisoning the well.
+
+315
+00:24:28,480 --> 00:24:32,440
+I think the problem with a lot of these comments is that they're trying to slot all
+
+316
+00:24:32,440 --> 00:24:36,520
+gamers into the exact same category and that's just not how things are.
+
+317
+00:24:36,520 --> 00:24:41,480
+Not all gamers play the same games and not all gamers use the same settings or even
+
+318
+00:24:41,480 --> 00:24:43,360
+hardware to play those games.
+
+319
+00:24:43,360 --> 00:24:47,480
+And look, some will prioritize visuals over frame rate or vice versa.
+
+320
+00:24:47,480 --> 00:24:52,440
+This is why showing the true gaming performance of any CPU makes the most sense as that
+
+321
+00:24:52,440 --> 00:24:56,960
+data is not only relevant for those looking to maximize performance, but also those
+
+322
+00:24:56,960 --> 00:25:00,040
+who aren't. It's what you'd call the full picture.
+
+323
+00:25:00,040 --> 00:25:05,240
+At the risk of sounding like a broken record, testing CPUs under GPU limited scenarios
+
+324
+00:25:05,240 --> 00:25:09,880
+doesn't actually tell you anything useful, and I get the feeling that some people want
+
+325
+00:25:09,880 --> 00:25:16,120
+these GPU limited testing scenarios so they can maybe justify holding off on an upgrade.
+
+326
+00:25:16,120 --> 00:25:22,040
+They can say something like, "Oh, look, the 9800X3D is no faster than a 5800X at 4K
+
+327
+00:25:22,040 --> 00:25:27,120
+when limited to 50 FPS by the GPU." But, that's not the point of this testing.
+
+328
+00:25:27,120 --> 00:25:31,000
+It's not meant to make you feel insecure about your current hardware configuration,
+
+329
+00:25:31,000 --> 00:25:33,120
+or even pressure you into upgrading.
+
+330
+00:25:33,120 --> 00:25:36,360
+That is simply not the point of any of this content.
+
+331
+00:25:36,360 --> 00:25:41,640
+If, for example, the 5800X can throughput over 300 FPS in a game like Rainbow Six Siege,
+
+332
+00:25:41,640 --> 00:25:46,880
+and all you require is a frame rate north of 200 FPS, then it simply doesn't matter
+
+333
+00:25:46,880 --> 00:25:50,680
+that the 9800X3D can throughput over 500 FPS.
+
+334
+00:25:50,680 --> 00:25:55,080
+You don't require that, and your current hardware configuration is sufficient.
+
+335
+00:25:55,080 --> 00:26:00,520
+So, knee-capping both processors with a GPU limited test configuration, it doesn't help
+
+336
+00:26:00,520 --> 00:26:04,480
+anyone. Showing the actual uncapped performance, at least to the best of our ability,
+
+337
+00:26:04,480 --> 00:26:08,800
+it's not always possible to fully remove GPU limits, and some games just inherently
+
+338
+00:26:08,800 --> 00:26:13,920
+are more GPU limited than CPU limited, but having that goal doesn't make the content
+
+339
+00:26:13,920 --> 00:26:20,080
+misleading. It's not somehow elitist, and it's not meant to make you feel negative emotions
+
+340
+00:26:20,080 --> 00:26:23,320
+towards your hardware. It's not what it's about at all.
+
+341
+00:26:23,320 --> 00:26:28,240
+Look, I've been a PC gamer for well over 20 years now, and I do have a tendency, a bias
+
+342
+00:26:28,240 --> 00:26:33,440
+if you want to call it, towards maximizing FPS performance because I grew up playing
+
+343
+00:26:33,440 --> 00:26:38,040
+games like Unreal Tournament, loved Quake 3 Rocket Arena, played all of those games,
+
+344
+00:26:38,040 --> 00:26:41,560
+and I did so on quite low-end, budgety hardware.
+
+345
+00:26:41,560 --> 00:26:45,640
+Admittedly, it was possibly more affordable back then, but then I was working a part-time
+
+346
+00:26:45,640 --> 00:26:47,840
+job at the age of like 15 or something.
+
+347
+00:26:47,840 --> 00:26:52,320
+So, I wasn't making a whole lot of money, and yeah, I enjoyed those games on a 16-MB
+
+348
+00:26:52,320 --> 00:26:57,960
+Voodoo Banshee. Again, tuning the quality settings for maximum FPS and back then overclocking
+
+349
+00:26:57,960 --> 00:27:00,280
+was quite effective, so I did a fair bit of that.
+
+350
+00:27:00,280 --> 00:27:05,040
+But yeah, whether it's a a Voodoo Banshee or an RTX 5090, the goal here has always been
+
+351
+00:27:05,040 --> 00:27:10,720
+the same. And even if you are a single-player gamer aiming for around, say, 60 FPS,
+
+352
+00:27:10,720 --> 00:27:14,840
+again, not looking down on anyone who plays games at 60 FPS.
+
+353
+00:27:14,840 --> 00:27:18,760
+I think the PC experience should be better than that, but if you're perfectly fine with
+
+354
+00:27:18,760 --> 00:27:24,040
+it, that's fine. It's still important to know how products within a price range that
+
+355
+00:27:24,040 --> 00:27:29,000
+you're looking at really compare, because that allows you to make an informed purchase
+
+356
+00:27:29,000 --> 00:27:32,960
+and buy the best hardware you can for your given price range.
+
+357
+00:27:32,960 --> 00:27:37,520
+I mean, to me that just seems like common sense and should should just make sense to
+
+358
+00:27:37,520 --> 00:27:42,040
+everyone. Now, I'm sure we'll see some comments, some people saying, "Look, Steve, if
+
+359
+00:27:42,040 --> 00:27:47,360
+the results are the same at 1440p for most games, why not just test at 1440p and sort
+
+360
+00:27:47,360 --> 00:27:51,480
+of, in effort to keep everybody happy?" And the answer to that one's simple.
+
+361
+00:27:51,480 --> 00:27:57,920
+It's a flawed test method, and it can sometimes and it will introduce GPU limitations
+
+362
+00:27:57,920 --> 00:28:02,120
+that will mask the CPU's true performance, resulting in misleading data.
+
+363
+00:28:02,120 --> 00:28:07,360
+The only reason we no longer test at a resolution like 720p is because we got to a point
+
+364
+00:28:07,360 --> 00:28:10,840
+in time where games that we were testing with the hardware configurations that we were
+
+365
+00:28:10,840 --> 00:28:15,960
+using, they didn't really see any change in the margins between 720p and 1080p under
+
+366
+00:28:15,960 --> 00:28:19,080
+any test conditions or, yeah, any of the games we were using.
+
+367
+00:28:19,080 --> 00:28:23,960
+In fact, we saw some instances where the frame rate at 720p regressed, and I believe
+
+368
+00:28:23,960 --> 00:28:29,040
+this was because some of these really high-end modern GPUs, they just didn't have enough
+
+369
+00:28:29,040 --> 00:28:34,280
+pixel data to keep all their cores fed, and that caused inefficiencies within the GPU,
+
+370
+00:28:34,280 --> 00:28:36,400
+which, yeah, led to a bit of a performance regression.
+
+371
+00:28:36,400 --> 00:28:40,280
+We're not talking anything huge here, but we'd see frame rates go back by a few frames
+
+372
+00:28:40,280 --> 00:28:45,320
+on average. Look, it could just be a simple thing like a driver bug, not exactly sure,
+
+373
+00:28:45,320 --> 00:28:50,160
+but we put it down to just, yeah, the increasing complexity of the GPUs.
+
+374
+00:28:50,160 --> 00:28:53,880
+But, whatever the case, it was something that we were starting to see more and more
+
+375
+00:28:53,880 --> 00:28:56,720
+of, which prompted us just to focus on 1080p.
+
+376
+00:28:56,720 --> 00:29:00,880
+At the end of the day, one of the big issues with all of this is the fixation on resolution,
+
+377
+00:29:00,880 --> 00:29:03,080
+which is misguided to begin with.
+
+378
+00:29:03,080 --> 00:29:08,280
+The resolution really doesn't matter for CPU testing as in the CPU doesn't care about
+
+379
+00:29:08,280 --> 00:29:12,840
+the game resolution. The resolution only matters to the degree that it isn't hammering
+
+380
+00:29:12,840 --> 00:29:17,680
+the GPU so hard to the point where it becomes the primary performance limiting component.
+
+381
+00:29:17,680 --> 00:29:24,200
+Claiming that you game at 1440p or 4K and therefore 1080p testing is useless or whatever
+
+382
+00:29:24,200 --> 00:29:27,600
+it simply demonstrates a complete lack of understanding of what it is you're actually
+
+383
+00:29:27,600 --> 00:29:32,160
+researching. And we've done our best to educate gamers on this topic over the years
+
+384
+00:29:32,160 --> 00:29:37,280
+and with 56% of the audience still requesting higher resolution CPU testing, does seem
+
+385
+00:29:37,280 --> 00:29:41,480
+like we've got a bit of work ahead of us, but hopefully this video did help because
+
+386
+00:29:41,480 --> 00:29:48,160
+ultimately the goal of this video was to help um whether or not we succeed in that goal.
+
+387
+00:29:48,160 --> 00:29:52,760
+Yeah, based on um our history of making this content, I'm not hopeful, but if it helped
+
+388
+00:29:52,760 --> 00:29:57,560
+a few of you better understand why it is you're seeing reviews from us and others commonly
+
+389
+00:29:57,560 --> 00:30:01,240
+focusing on low resolution testing, then I'll be happy with that.
+
+390
+00:30:01,240 --> 00:30:05,180
+If we just get a few of you each time, then, you know,
+
+391
+00:30:05,280 --> 00:30:09,160
+time well spent, I guess. Anyway, that is really going to do it for this video.
+
+392
+00:30:09,160 --> 00:30:13,280
+Um there's a thousand different arguments you can make here and I can address all 1,000
+
+393
+00:30:13,280 --> 00:30:16,560
+of them and yeah, maybe in the future we will.
+
+394
+00:30:16,560 --> 00:30:21,280
+Uh maybe I'll do like a reply in the comments, so feel free to throw your best uh arguments
+
+395
+00:30:21,280 --> 00:30:27,040
+for why that 1440p or 4K testing for CPUs is somehow valid and I'll pick them apart
+
+396
+00:30:27,040 --> 00:30:30,360
+in a upcoming video. Maybe that'll be a bit of fun for everyone.
+
+397
+00:30:30,360 --> 00:30:33,320
+Anyway, that is going to do it for this one.
+
+398
+00:30:33,320 --> 00:30:37,000
+Um if you like the content we make at Hardware Box and you want more Hardware Box goodness,
+
+399
+00:30:37,000 --> 00:30:41,280
+we have the join button or Patreon and that will give you access to our exclusive Discord
+
+400
+00:30:41,280 --> 00:30:44,600
+server, monthly live streams, behind the scenes content, and Q&A stuff.
+
+401
+00:30:44,600 --> 00:30:46,040
+So, yeah, check that out if you're interested.
+
+402
+00:30:46,040 --> 00:30:47,440
+If not, that's perfectly fine.
+
+403
+00:30:47,440 --> 00:30:49,840
+And of course, I would like to thank you for watching this video.
+
+404
+00:30:49,840 --> 00:30:53,700
+I'm your host, Steve, and I'll see you again next time.
+
+405
+00:31:05,461 --> 00:31:06,961
+>> [music]
+

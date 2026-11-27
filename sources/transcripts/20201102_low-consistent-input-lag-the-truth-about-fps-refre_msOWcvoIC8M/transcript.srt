@@ -1,0 +1,500 @@
+1
+00:00:11,800 --> 00:00:13,300
+Input lag, button to pixel delay
+
+2
+00:00:13,800 --> 00:00:15,300
+and end-to-end system latency are some of terms used by gamers to describe how responsive
+
+3
+00:00:19,000 --> 00:00:20,500
+a game feels.
+
+4
+00:00:20,740 --> 00:00:22,240
+Testing system latency used to be a very expensive and extremely time-consuming process.
+
+5
+00:00:26,360 --> 00:00:27,860
+Even with a small sample size of just 20 tests The entire process could easily take more
+
+6
+00:00:31,369 --> 00:00:32,869
+than 2 hours.
+
+7
+00:00:33,079 --> 00:00:34,579
+This is why these tests usually focus on just 3 values.
+
+8
+00:00:36,330 --> 00:00:37,830
+The longest or maximum delay The average delay
+
+9
+00:00:40,030 --> 00:00:41,530
+And the shortest or minimum delay.
+
+10
+00:00:42,760 --> 00:00:44,260
+While that data is very useful, it does not tell us anything about how stable
+
+11
+00:00:46,780 --> 00:00:48,280
+or predictable the end to end latency of a system is.
+
+12
+00:00:50,100 --> 00:00:51,600
+To look into that I must increase the sample size
+
+13
+00:00:52,609 --> 00:00:54,109
+which is now finally possible thanks to NVidia’s new latency measuring tool called LDAT.
+
+14
+00:00:58,000 --> 00:00:59,500
+With LDAT I can now increase the sample size from 20 to 200
+
+15
+00:01:02,379 --> 00:01:03,879
+And instead of spending many hours counting frames to get the results
+
+16
+00:01:05,750 --> 00:01:07,250
+I can see them in real time on the monitor of a 2nd PC.
+
+17
+00:01:10,130 --> 00:01:11,630
+So in todays video which was kindly sponsored by Nvidia
+
+18
+00:01:13,770 --> 00:01:15,270
+I use Fortnite to show you how the frame rate and the refresh rate of your monitor
+
+19
+00:01:17,940 --> 00:01:19,440
+not only affect how responsive a game feels but also how stable and predictable that response
+
+20
+00:01:23,590 --> 00:01:25,090
+to your input is.
+
+21
+00:01:25,550 --> 00:01:27,050
+All tests were done at 1080p With the low graphics preset
+
+22
+00:01:28,880 --> 00:01:30,380
+v-sync and g-sync were disable the in-game frame rate limiter was used to
+
+23
+00:01:33,770 --> 00:01:35,270
+lock the frame rate at a specific value and the Reflex Low Latency mode was disabled
+
+24
+00:01:38,720 --> 00:01:40,220
+as the system was never GPU bound in any of the tests.
+
+25
+00:01:43,150 --> 00:01:44,650
+So with a sample size of 200 A refresh rate of 60Hz
+
+26
+00:01:47,420 --> 00:01:48,920
+and the frame rate locked at 60FPS I measured a maximum delay of 44.7ms
+
+27
+00:01:53,200 --> 00:01:54,700
+An average delay of 28.9ms And a minimum or shortest delay of 11.5ms
+
+28
+00:02:00,740 --> 00:02:02,240
+But when I show you the values of all 200 samples
+
+29
+00:02:04,000 --> 00:02:05,500
+then it gets clear that system latency is about more than just the
+
+30
+00:02:07,031 --> 00:02:08,531
+longest, average
+
+31
+00:02:08,590 --> 00:02:10,090
+and shortest delays.
+
+32
+00:02:10,959 --> 00:02:12,459
+The standard deviation helps us to quantify how stable
+
+33
+00:02:13,680 --> 00:02:15,180
+or consistent the end to end latency of a system is, as
+
+34
+00:02:17,330 --> 00:02:18,830
+it gives us a range around the average value inside which 68% of the measured latency values
+
+35
+00:02:22,360 --> 00:02:25,040
+fall. So when we add that info here then at 60Hz and 60FPS
+
+36
+00:02:27,660 --> 00:02:29,160
+68 percent of all measured values fall between 36.4 and 21.5ms
+
+37
+00:02:34,320 --> 00:02:35,820
+This then helps us to understand how stable or predictable the system latency is.
+
+38
+00:02:39,390 --> 00:02:40,890
+Now when I keep the refresh rate at 60Hz and only change the in-game frame rate limiter
+
+39
+00:02:44,080 --> 00:02:45,580
+from 60 to 144FPS Then this leads to less system latency
+
+40
+00:02:49,319 --> 00:02:50,819
+and less variation as the standard deviation is also lower now
+
+41
+00:02:53,780 --> 00:02:55,280
+The same is true when I increase the frame rate even further to 240
+
+42
+00:02:57,340 --> 00:02:58,840
+or 360 frames per second.
+
+43
+00:03:00,810 --> 00:03:02,310
+Again, the system is never GPU bound as it is powerful enough
+
+44
+00:03:04,260 --> 00:03:05,760
+to achieve and maintain these frame rate limits at less than 90% load on the GPU.
+
+45
+00:03:10,380 --> 00:03:11,880
+Now how is it possible to reduce system latency by having a game run at a frame rate that
+
+46
+00:03:15,100 --> 00:03:16,600
+exceeds the refresh rate of your monitor.
+
+47
+00:03:18,530 --> 00:03:20,030
+Games process input at the same rate as your frame rate,
+
+48
+00:03:21,650 --> 00:03:23,150
+which means that when you increase the frame rate, the game will process input more frequently
+
+49
+00:03:26,180 --> 00:03:27,680
+and so, there is less delay.
+
+50
+00:03:28,400 --> 00:03:29,900
+But there is another factor.
+
+51
+00:03:30,150 --> 00:03:31,650
+When a refresh occurs then the monitor does not instantly update
+
+52
+00:03:33,400 --> 00:03:34,900
+all its pixels to display a new image
+
+53
+00:03:36,290 --> 00:03:37,790
+During a refresh, the display gets updated line by line.
+
+54
+00:03:41,230 --> 00:03:42,730
+That image comes from the Front Buffer of your graphics card.
+
+55
+00:03:44,069 --> 00:03:45,569
+When the monitor starts a refresh then it scans the front buffer line by line
+
+56
+00:03:48,450 --> 00:03:49,950
+and updates the pixels on the display. Then the next image enters the front buffer
+
+57
+00:03:53,130 --> 00:03:54,630
+A new scan out happens And so on and so forth.
+
+58
+00:04:00,800 --> 00:04:02,300
+This high-speed recording shows what it looks like with v-sync or g-sync enabled.
+
+59
+00:04:05,290 --> 00:04:06,790
+Keep an eye on the vertical line on the left side of the monitor
+
+60
+00:04:07,640 --> 00:04:09,140
+which shows how the monitor updates the display line by line with every refresh.
+
+61
+00:04:14,069 --> 00:04:15,569
+But in my tests, I did not use v-sync nor g-sync
+
+62
+00:04:17,130 --> 00:04:18,630
+and so the frame rate exceeded the refresh rate of the display.
+
+63
+00:04:20,620 --> 00:04:22,120
+At 60Hz and a frame rate of 144FPS the following happens.
+
+64
+00:04:25,160 --> 00:04:26,660
+While the monitor scans the front buffer which contains image A
+
+65
+00:04:28,740 --> 00:04:30,240
+the graphics card pushes image B to the buffer.
+
+66
+00:04:32,029 --> 00:04:33,529
+As the monitor runs at a fixed refresh rate of 60Hz
+
+67
+00:04:35,050 --> 00:04:36,550
+it just continues with the scan and so you now have a slice of image A
+
+68
+00:04:39,259 --> 00:04:40,759
+and a slice of image B on the display
+
+69
+00:04:42,150 --> 00:04:43,650
+but while the monitor is still scanning the front buffer, the graphics card finishes rendering
+
+70
+00:04:46,430 --> 00:04:47,930
+image C and so you end up with another slice of a
+
+71
+00:04:49,759 --> 00:04:51,259
+different image on your display.
+
+72
+00:04:51,949 --> 00:04:53,449
+So besides the game processing input faster at higher frame rates,
+
+73
+00:04:55,599 --> 00:04:57,099
+this is the other reason why running a game at a frame rate that exceeds your monitors
+
+74
+00:04:59,349 --> 00:05:00,849
+refresh rate reduces system latency
+
+75
+00:05:02,279 --> 00:05:03,779
+and makes it more stable at the same time.
+
+76
+00:05:05,360 --> 00:05:06,860
+Of course there is an ugly side effect to this,
+
+77
+00:05:07,909 --> 00:05:09,409
+called tearing.
+
+78
+00:05:09,910 --> 00:05:11,410
+If you increase the frame rate further, like 240FPS at 60Hz
+
+79
+00:05:14,580 --> 00:05:16,080
+then this leads to even more slices of different images ending up on your display during one
+
+80
+00:05:18,870 --> 00:05:20,370
+refresh cycle.
+
+81
+00:05:20,419 --> 00:05:21,919
+That means more tear lines and an image that just does not feel clean
+
+82
+00:05:24,509 --> 00:05:27,479
+nor smooth. The obvious solution is a monitor which supports a higher refresh rate
+
+83
+00:05:29,499 --> 00:05:30,999
+Which updates more frequently and so reduces the number of slices of different images
+
+84
+00:05:34,020 --> 00:05:35,520
+that end up on your display during one refresh cycle.
+
+85
+00:05:37,830 --> 00:05:39,330
+Now how does a higher refresh rate affect system latency.
+
+86
+00:05:40,569 --> 00:05:42,069
+When we compare the results from the test with 144FPS at 60Hz
+
+87
+00:05:46,069 --> 00:05:47,569
+to the results from 144FPS at 144Hz then you can see that not only were the delays
+
+88
+00:05:52,969 --> 00:05:54,469
+reduced by increasing the refresh rate, more importantly the higher refresh rate also
+
+89
+00:05:57,919 --> 00:05:59,419
+causes less variation and so the system latency got more stable.
+
+90
+00:06:02,240 --> 00:06:03,740
+Furthermore, the results from 144FPS at 144Hz also beat 360FPS at 60Hz.
+
+91
+00:06:11,150 --> 00:06:12,650
+When you increase the frame rate past 144FPS while you keep the refresh rate at 144Hz
+
+92
+00:06:19,639 --> 00:06:21,139
+Then the system latency continues to get lower and more stable.
+
+93
+00:06:24,289 --> 00:06:25,789
+240FPS at 240HZ also has less delay and less variation than 240FPS at 144Hz
+
+94
+00:06:36,259 --> 00:06:37,759
+Increasing the frame rate to 360FPS at 240Hz also further reduces the delay and makes it
+
+95
+00:06:42,729 --> 00:06:44,229
+more stable But you see that the gain gets smaller as
+
+96
+00:06:45,639 --> 00:06:47,139
+we continue to increase the refresh rate.
+
+97
+00:06:49,159 --> 00:06:50,659
+And as expected 360FPS at 360Hz
+
+98
+00:06:53,789 --> 00:06:55,289
+which is the fastest refresh rate you can get right now
+
+99
+00:06:56,550 --> 00:06:58,050
+provides the lowest and the most stable system latency in these test.
+
+100
+00:07:00,270 --> 00:07:01,699
+That is if your PC is powerful enough to maintain that frame rate and does not get GPU bound.
+
+101
+00:07:01,699 --> 00:07:03,199
+So as these results show you can further reduce system latency by increasing
+
+102
+00:07:05,509 --> 00:07:07,009
+the frame rate past the refresh rate of your display.
+
+103
+00:07:08,129 --> 00:07:09,629
+Though you will get tearing then.
+
+104
+00:07:10,470 --> 00:07:11,970
+If you already play games at 144FPS on a 60Hz display,
+
+105
+00:07:15,210 --> 00:07:16,710
+then by upgrading to a 144Hz monitor you can instantly reduce system latency and get it
+
+106
+00:07:21,020 --> 00:07:22,520
+more stable and predictable at the same time, which is especially helpful in games that
+
+107
+00:07:26,029 --> 00:07:27,529
+depend on precise timing.
+
+108
+00:07:28,289 --> 00:07:29,789
+With a 144Hz monitor it then also makes sense to think about using G-Sync, which prevents
+
+109
+00:07:33,969 --> 00:07:35,469
+tearing.
+
+110
+00:07:35,830 --> 00:07:37,330
+If you want to reduce system latency further while at the same time making it more consistent
+
+111
+00:07:40,629 --> 00:07:42,129
+You have the option to go for a 240Hz or even a 360Hz monitor.
+
+112
+00:07:46,879 --> 00:07:48,379
+Just make sure that you also have a CPU and GPU which can provide
+
+113
+00:07:50,669 --> 00:07:52,169
+and maintain the require frame rates to get the most out of these monitors.
+
+114
+00:07:55,439 --> 00:07:56,939
+Finally, when we take a look at all the samples of the 60FPS at 60Hz
+
+115
+00:08:00,919 --> 00:08:02,419
+144FPS at 144Hz 240FPS at 240Hz
+
+116
+00:08:08,199 --> 00:08:09,699
+And 360FPS at 360Hz tests then you can see how the delays get lower
+
+117
+00:08:14,520 --> 00:08:16,020
+and are less spread out as I increased the frame rate and the refresh rate.
+
+118
+00:08:20,879 --> 00:08:23,749
+And that is all for today. Big shoutout to NVidia for sponsoring todays video
+
+119
+00:08:25,069 --> 00:08:26,569
+and their push for reducing system latency.
+
+120
+00:08:27,650 --> 00:08:29,150
+I also want to thank my fine patrons for their awesome support
+
+121
+00:08:31,319 --> 00:08:32,819
+and if you would like to join them then you can find a link to my patreon page in the
+
+122
+00:08:34,850 --> 00:08:37,529
+description. If you enjoyed this video then please give it a like
+
+123
+00:08:37,789 --> 00:08:39,289
+subscribe for more ring the bell to get notified when I upload
+
+124
+00:08:40,870 --> 00:08:42,370
+my next video and I hope to see you next time!
+
+125
+00:08:44,000 --> 00:08:47,700
+Until then, have a nice day and take care, my name is Chris and this was Battle(non)sense
+

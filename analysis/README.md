@@ -50,6 +50,7 @@ To find every note behind a part, read its citations; to find where a note is us
 
 ## Sources that feed no decision
 
+- Nvidia Reflex Latency Analyzer, a G-Sync-module monitor feature: averages 20 clicks and missed a 1,000 to 125 Hz polling change that LDAT caught (video 331). Not usable with a Radeon or FreeSync screen.
 - RTX Spark laptop: poor for gaming, US$3,499 with performance near a desktop RTX 5060 (video 06).
 - Used GTX 1080 Ti: about RTX 4060 / RX 6600 XT performance with no RT hardware, at about 280 W; US$150-200 used in the US in April 2024 (video 50). Not a pick: it is less efficient than the RDNA 4 cards in a 40°C room, and Brazilian used prices are unchecked.
 - The PC Builder channel publishes recommendations without benchmarks; its notes were removed at the user's request (AGENTS.md, Evidence rules).

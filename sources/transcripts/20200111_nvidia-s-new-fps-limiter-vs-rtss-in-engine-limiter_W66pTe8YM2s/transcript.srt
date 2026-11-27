@@ -1,0 +1,372 @@
+1
+00:00:12,040 --> 00:00:13,540
+Hi my name is Chris and this is Battle(non)sense
+
+2
+00:00:14,830 --> 00:00:16,330
+A Frame Rate Limiter is a very useful tool.
+
+3
+00:00:17,710 --> 00:00:19,210
+You can use it to cap your frame rate at a lower value to reduce the GPU load
+
+4
+00:00:21,680 --> 00:00:23,180
+and so the power consumption as well as the noise produced by your graphics
+
+5
+00:00:25,140 --> 00:00:27,640
+card. It allows you to keep the frame rate inside the variable refresh rate range of G-Sync
+
+6
+00:00:30,450 --> 00:00:32,950
+monitor. And by limiting your frame rate to a value that your PC can always maintain
+
+7
+00:00:35,070 --> 00:00:36,570
+you get to enjoy games at a stable frame rate and so consistent input delay.
+
+8
+00:00:40,460 --> 00:00:41,960
+Many games like Overwatch Fortnite
+
+9
+00:00:42,350 --> 00:00:43,850
+Battlefield or CS:Go
+
+10
+00:00:43,900 --> 00:00:45,400
+have a frame rate limiter built into their game engine.
+
+11
+00:00:47,000 --> 00:00:48,500
+Some allow you to dial in a specific value. While others are sadly not as flexible,
+
+12
+00:00:51,510 --> 00:00:53,010
+and only provide a few presets.
+
+13
+00:00:53,400 --> 00:00:54,900
+If a game does not have a frame rate limiter, or if the provided presets don’t work for
+
+14
+00:00:58,360 --> 00:00:59,860
+you, then you can use 3rd party software like the
+
+15
+00:01:00,990 --> 00:01:02,490
+Riva Tuner Statistics Server to limit your frame rate.
+
+16
+00:01:04,250 --> 00:01:05,750
+Sadly, you can run into issues with 3rd party frame rate limiters.
+
+17
+00:01:08,320 --> 00:01:09,820
+As these can interfere with recording software like OBS,
+
+18
+00:01:11,860 --> 00:01:13,360
+or other applications that provide an in-game overlay.
+
+19
+00:01:15,400 --> 00:01:16,900
+This is why some players used the frame rate limiter that was hidden inside the nvidia
+
+20
+00:01:19,111 --> 00:01:20,611
+driver and could only be enabled through the Nvidia
+
+21
+00:01:21,820 --> 00:01:23,320
+Inspector software. But while that allowed you to cap the frame
+
+22
+00:01:25,140 --> 00:01:26,640
+rate without any additional software It sadly did not perform as well as RTSS in
+
+23
+00:01:30,421 --> 00:01:31,921
+my input delay tests.
+
+24
+00:01:32,080 --> 00:01:33,580
+With the new 441.87 driver nvidia introduced a new Max Frame Rate setting
+
+25
+00:01:38,110 --> 00:01:39,610
+inside the nvidia control panel.
+
+26
+00:01:40,270 --> 00:01:41,770
+Here you can set a global frame rate limit that affects all applications
+
+27
+00:01:44,470 --> 00:01:45,970
+As well as separate values inside game specific profiles.
+
+28
+00:01:48,200 --> 00:01:49,700
+You can also just leave the global setting untouched and only enable the frame rate limit
+
+29
+00:01:52,110 --> 00:01:53,610
+inside the profile of specific games, like those which don’t have a frame rate limiter.
+
+30
+00:01:57,200 --> 00:01:58,700
+Now to find out if this new frame rate limiter is any good,
+
+31
+00:02:00,220 --> 00:02:01,720
+I measured the end-to-end delay that every player is affected by.
+
+32
+00:02:03,800 --> 00:02:05,300
+Which means the delay between the input, like pressing the left mouse button
+
+33
+00:02:07,260 --> 00:02:08,760
+And the gunfire showing up on the monitor.
+
+34
+00:02:09,840 --> 00:02:11,340
+To measure that button-to-pixel delay I use a high-speed camera
+
+35
+00:02:12,950 --> 00:02:14,450
+and a gaming mouse which has an LED connected directly to the switch of the left mouse button.
+
+36
+00:02:17,560 --> 00:02:19,060
+I then point the high-speed camera at the monitor
+
+37
+00:02:20,030 --> 00:02:21,530
+and record what happens when I press the left mouse button.
+
+38
+00:02:23,889 --> 00:02:25,389
+Inside the recorded high-speed footage, I then look for the frame where the LED turns
+
+39
+00:02:27,040 --> 00:02:28,540
+on And then I count the frames until I see the
+
+40
+00:02:29,260 --> 00:02:30,760
+action triggered by that input which gives me the delay between the button
+
+41
+00:02:33,180 --> 00:02:34,680
+and the pixel.
+
+42
+00:02:35,269 --> 00:02:36,769
+So to find out how NVidia’s new frame rate limiter feature stacks up against RTSS and
+
+43
+00:02:39,799 --> 00:02:41,299
+in-engine frame rate limiters I first used the built-in frame rate limiter
+
+44
+00:02:43,629 --> 00:02:45,129
+in Overwatch to test the input delay at 60 and 144 frames per second.
+
+45
+00:02:49,739 --> 00:02:51,239
+Then I used RTSS to cap the frame rate. which,
+
+46
+00:02:52,780 --> 00:02:54,280
+as expected, lead to an input lag increase
+
+47
+00:02:55,510 --> 00:02:57,010
+as the in-engine frame rate limiters usually provide the lowest delays.
+
+48
+00:02:59,989 --> 00:03:01,489
+Then I used the new frame rate limiter option inside the NVidia control panel to measure
+
+49
+00:03:03,689 --> 00:03:05,189
+the input delay at 60 and 144FPS.
+
+50
+00:03:08,099 --> 00:03:09,599
+And as you can see here, The input delays that you get with NVidia’s
+
+51
+00:03:10,999 --> 00:03:12,499
+new frame rate limiter pretty much match those of RTSS.
+
+52
+00:03:15,790 --> 00:03:17,290
+I then repeated the same tests at 60 and 144FPS in Fortnite.
+
+53
+00:03:19,329 --> 00:03:20,829
+Where the results from NVidia’s frame rate limiter and RTSS also show very similar input
+
+54
+00:03:26,609 --> 00:03:28,109
+delays.
+
+55
+00:03:28,260 --> 00:03:29,760
+But a good frame rate limiter isn’t just about the input delay.
+
+56
+00:03:31,620 --> 00:03:33,120
+The frame times Or Frame pacing
+
+57
+00:03:33,719 --> 00:03:35,219
+is another important factor for a frame rate limiter.
+
+58
+00:03:37,930 --> 00:03:39,430
+While a frame rate limiter which is part of the game engine provides the lowest input
+
+59
+00:03:41,659 --> 00:03:43,159
+delay, it does not produce perfectly stable frame
+
+60
+00:03:44,409 --> 00:03:46,909
+times. But to be fair, the small variation that you see here won’t
+
+61
+00:03:48,379 --> 00:03:49,879
+the reason why you miss shots or have a bad kill death ratio.
+
+62
+00:03:52,089 --> 00:03:53,589
+It just shows that there is a trade-off when you want to get the lowest possible input
+
+63
+00:03:56,109 --> 00:03:58,989
+delay. From my previous videos you know that one of the main reasons why gamers use RTSS
+
+64
+00:04:02,040 --> 00:04:03,540
+is that it provides perfectly stable frame times
+
+65
+00:04:05,040 --> 00:04:06,540
+which of course requires that your PC is powerful enough to maintain the frame rate that you
+
+66
+00:04:09,379 --> 00:04:10,879
+dialled in for the FPS limit.
+
+67
+00:04:11,829 --> 00:04:13,329
+So, I also tested how stable the frame times are with NVidia’s new frame rate limiter
+
+68
+00:04:16,680 --> 00:04:18,180
+and as you can see here, they are extremely stable.
+
+69
+00:04:20,820 --> 00:04:22,320
+So, if you want the lowest input delay then you still must use the frame rate limiter
+
+70
+00:04:25,880 --> 00:04:27,380
+that sits inside the game engine.
+
+71
+00:04:28,620 --> 00:04:30,120
+But if a game does not have a frame rate limiter or if you are not happy with the presets that
+
+72
+00:04:32,500 --> 00:04:34,000
+you get in games like fortnite, then you can simply use the new frame rate
+
+73
+00:04:36,570 --> 00:04:38,070
+limiter feature inside the NVidia control panel
+
+74
+00:04:38,900 --> 00:04:40,400
+to not only get the same input delay as you would get with RTSS
+
+75
+00:04:42,780 --> 00:04:44,280
+but also enjoy the same perfectly stable frame times and so consistent input delay.
+
+76
+00:04:49,410 --> 00:04:50,910
+That said, NVidia could still improve this new feature
+
+77
+00:04:51,840 --> 00:04:53,340
+by removing the current range restriction of 40
+
+78
+00:04:54,440 --> 00:04:55,940
+to 240FPS.
+
+79
+00:04:56,700 --> 00:04:58,200
+It would also be great to get an additional icon
+
+80
+00:04:58,750 --> 00:05:00,250
+or any other form of notification inside the overlay
+
+81
+00:05:01,470 --> 00:05:02,970
+which informs the player that the frame rate limiter is active.
+
+82
+00:05:05,100 --> 00:05:06,600
+And it would be great if I could change the frame rate limit inside the GeForce experience
+
+83
+00:05:08,780 --> 00:05:11,280
+overlay. Or at the very least immediately use the new frame rate value when I change it inside the
+
+84
+00:05:14,310 --> 00:05:15,810
+NVidia control panel while the game is running. Currently you must restart the game when you
+
+85
+00:05:19,010 --> 00:05:20,510
+do changes to the frame rate limiter inside the NVidia control panel which is not exactly
+
+86
+00:05:23,630 --> 00:05:26,540
+user friendly. But despite that it already is a great option when you want
+
+87
+00:05:28,040 --> 00:05:29,540
+to cap your frame rate without having to install an additional application.
+
+88
+00:05:32,950 --> 00:05:34,450
+And that’s all for today. Big shout out to my patrons as their support
+
+89
+00:05:36,040 --> 00:05:37,540
+allows me to create videos like this one.
+
+90
+00:05:38,500 --> 00:05:40,000
+If you enjoyed this video then please give it a like
+
+91
+00:05:40,450 --> 00:05:41,950
+subscribe for more ring the bell to get notified when I upload
+
+92
+00:05:43,710 --> 00:05:45,210
+my next video and I hope to see you next time!
+
+93
+00:05:46,470 --> 00:05:50,460
+Until then, have a nice day and take care, my name is Chris and this was Battle(non)sense
+

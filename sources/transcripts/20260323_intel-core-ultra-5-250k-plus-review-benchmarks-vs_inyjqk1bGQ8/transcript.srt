@@ -1,0 +1,1040 @@
+1
+00:00:00,000 --> 00:00:04,320
+In an effort to try and draw out some interest for their Core Ultra 200 series, Intel
+
+2
+00:00:04,320 --> 00:00:11,840
+has released two new models. The Core Ultra 7 270K Plus and the Core Ultra 5 250K
+
+3
+00:00:11,840 --> 00:00:16,960
+Plus. And in today's video, we'll be looking at the more affordable 250K Plus, which
+
+4
+00:00:16,960 --> 00:00:22,800
+is coming in at an MSRP of $200 US, meaning this CPU will be going head-to-head with
+
+5
+00:00:22,800 --> 00:00:25,780
+AMD's Ryzen 5 9600X.
+
+6
+00:00:31,560 --> 00:00:37,000
+Both technically six-core processors, but whereas the 9600X has six cores and 12 threads,
+
+7
+00:00:37,000 --> 00:00:44,400
+the 250K Plus packs six P-cores and a whopping 12 E-cores for a total of 18 threads.
+
+8
+00:00:44,400 --> 00:00:48,960
+And this should make it considerably more powerful for core-heavy productivity tasks
+
+9
+00:00:48,960 --> 00:00:54,040
+and possibly the best value CPU we've ever seen for those types of workloads.
+
+10
+00:00:54,040 --> 00:00:57,640
+So, pretty exciting stuff. And you know what else is exciting?
+
+11
+00:00:57,640 --> 00:01:02,880
+Today's video is brought to you by Insta360 and their Link 2 4K webcam, now available
+
+12
+00:01:02,880 --> 00:01:07,880
+in white. Building on the original Link, the Link 2 includes AI tracking for individuals
+
+13
+00:01:07,880 --> 00:01:11,720
+and groups, auto framing, and auto gesture controls.
+
+14
+00:01:11,720 --> 00:01:17,440
+For a webcam, it has fantastic auto focus with no focus pulsing, which is a major plus.
+
+15
+00:01:17,440 --> 00:01:21,720
+It also now offers modes such as customizable backgrounds, adding versatility to every
+
+16
+00:01:21,720 --> 00:01:25,800
+use case. The Link 2 is equipped with a gimbal, making it perfect for presentations,
+
+17
+00:01:25,800 --> 00:01:29,400
+meetings, group calls, and any situation where you might be moving around.
+
+18
+00:01:29,400 --> 00:01:35,040
+The 4K 30 FPS sensor offers excellent performance even in low-light situations, and
+
+19
+00:01:35,040 --> 00:01:39,680
+you can really only get better performance out of something like a digital SLR camera.
+
+20
+00:01:39,680 --> 00:01:44,040
+With various AI features and a user-friendly desktop app, achieving the perfect presentation
+
+21
+00:01:44,040 --> 00:01:47,720
+is a breeze. It also pairs perfectly with the new Wave speakerphone.
+
+22
+00:01:47,720 --> 00:01:52,000
+For more information on how you can score a discount plus an Insight Pro membership,
+
+23
+00:01:52,000 --> 00:01:54,640
+please click the link in the video description.
+
+24
+00:01:54,640 --> 00:02:01,120
+Okay, so what is the Core Ultra 5 250K Plus other than a CPU with an unnecessarily long
+
+25
+00:02:01,120 --> 00:02:06,760
+name? Well, this isn't merely a refreshed part as we had feared, but instead an entirely
+
+26
+00:02:06,760 --> 00:02:11,080
+new model based on the existing Arrow Lake CPU architecture.
+
+27
+00:02:11,080 --> 00:02:17,040
+It has the same six P-cores as the 245K, but with an upgraded E-core count to match
+
+28
+00:02:17,040 --> 00:02:18,660
+the 265K.
+
+29
+00:02:18,840 --> 00:02:24,959
+But more crucially, particularly for gaming, it gets the same 30 MB L3 cache as the
+
+30
+00:02:24,959 --> 00:02:26,459
+265K.
+
+31
+00:02:27,320 --> 00:02:30,880
+The core clocks have also seen a few minor clock frequency tweaks.
+
+32
+00:02:30,880 --> 00:02:34,360
+The P-cores, for example, are now clocked 2% higher.
+
+33
+00:02:34,360 --> 00:02:37,120
+There are, however, some big frequency changes here.
+
+34
+00:02:37,120 --> 00:02:40,600
+Intel has increased the die-to-die frequency to 3 GHz.
+
+35
+00:02:40,600 --> 00:02:45,640
+That's a whopping 900 MHz or 43% increase over the 245K.
+
+36
+00:02:45,640 --> 00:02:50,000
+The ring clock has also been increased by 200 MHz to 3.9 GHz.
+
+37
+00:02:50,000 --> 00:02:54,380
+So, these tweaks should help boost performance quite substantially.
+
+38
+00:02:54,880 --> 00:03:00,200
+In addition to that, the official DDR5 support has increased from the up to rating of
+
+39
+00:03:00,200 --> 00:03:08,120
+DDR5 6400 for the original models to DDR5 7200 for these updated plus versions.
+
+40
+00:03:08,120 --> 00:03:15,120
+Intel's also building upon their CU DIMM support by adding CQDIMM or 4 RCU DIMM to the
+
+41
+00:03:15,120 --> 00:03:17,739
+200S Plus series.
+
+42
+00:03:17,840 --> 00:03:22,239
+The four R stands for rank, and it means the memory modules have four distinct ranks
+
+43
+00:03:22,239 --> 00:03:25,160
+of memory chips packed onto a single stick.
+
+44
+00:03:25,160 --> 00:03:30,840
+This allows for incredibly dense memory, currently up to 128 GB per module.
+
+45
+00:03:30,840 --> 00:03:35,200
+And this means when using just two DIMM slots, a consumer grade motherboard can now
+
+46
+00:03:35,200 --> 00:03:38,640
+house up to 256 GB of memory.
+
+47
+00:03:38,640 --> 00:03:42,760
+Though, in the current economy, it might just be cheaper to buy another house.
+
+48
+00:03:42,760 --> 00:03:45,680
+Given that, I'm not going to bother going into detail about this technology.
+
+49
+00:03:45,680 --> 00:03:50,200
+It's something we'll probably cover in the future when the technology makes sense.
+
+50
+00:03:50,200 --> 00:03:54,480
+An important update worth mentioning that's been made for the 200S Plus processors is
+
+51
+00:03:54,480 --> 00:03:59,320
+Intel's platform performance package, which you can think of as an all-in-one platform
+
+52
+00:03:59,320 --> 00:04:04,000
+software package. And this software is essential for correct scheduling, core parking,
+
+53
+00:04:04,000 --> 00:04:09,720
+idle power, and performance. And given that this is much like AMD's Ryzen chipset driver,
+
+54
+00:04:09,720 --> 00:04:12,940
+we made sure to install it for all of our testing.
+
+55
+00:04:13,040 --> 00:04:17,880
+Speaking of which, for testing all Core Ultra series processors, I've stuck with DDR5
+
+56
+00:04:17,880 --> 00:04:22,880
+8200 CL DIMM memory, but I will include some memory scaling data as well with slower
+
+57
+00:04:22,880 --> 00:04:26,800
+memory, I guess more affordable memory you could say.
+
+58
+00:04:26,800 --> 00:04:31,140
+As always, there's a lot of data to go over, so we best get started.
+
+59
+00:04:31,160 --> 00:04:35,560
+Before we jump into the blue bar graphs, here's a quick look at how the 250K Plus behaves
+
+60
+00:04:35,560 --> 00:04:38,600
+under an all-core workload using Cinebench.
+
+61
+00:04:38,600 --> 00:04:44,760
+We saw an average P-core frequency of 5 GHz and an average E-core frequency of 4.4 GHz,
+
+62
+00:04:44,760 --> 00:04:50,960
+while the ring was clocked at 3.9 GHz, the data die frequency at 3 GHz, and the uncore
+
+63
+00:04:50,960 --> 00:04:57,760
+at 3.2 GHz. Then with a 360 mm AIO installed, we saw a peak operating temperature of
+
+64
+00:04:57,760 --> 00:05:03,240
+72°, and for those wondering, under the exact same test conditions, the 245K maxed out
+
+65
+00:05:03,240 --> 00:05:04,940
+at 70°.
+
+66
+00:05:05,360 --> 00:05:10,520
+Okay, so here we're getting our first look at what makes the 250K Plus a strong offering
+
+67
+00:05:10,520 --> 00:05:15,240
+for just $200 US, and that is its productivity performance.
+
+68
+00:05:15,240 --> 00:05:19,840
+Now, granted, Cinebench 2026 might be the best-case scenario for Intel's E-cores, but
+
+69
+00:05:19,840 --> 00:05:24,960
+even so, when you can utilize them well, the results are mighty impressive.
+
+70
+00:05:24,960 --> 00:05:32,180
+And in this example, the 250K Plus is 85% faster than AMD's Ryzen 5 9600X.
+
+71
+00:05:32,960 --> 00:05:39,580
+We're also looking at a 25% increase over the 245K and 27% over the 14600K.
+
+72
+00:05:40,000 --> 00:05:46,640
+In fact, it's just 10% slower than the 265K, so a very impressive result here.
+
+73
+00:05:46,640 --> 00:05:52,620
+Even the single-thread performance is very strong, beating the 14900K and 265K
+
+74
+00:05:52,720 --> 00:05:58,420
+while it was 6% faster than 9600X and 9% faster than the 245K.
+
+75
+00:05:59,320 --> 00:06:02,360
+Blender confirmed what we saw in the Cinebench multi-core test.
+
+76
+00:06:02,360 --> 00:06:08,980
+Here the 250K plus is 86% faster than 9600X as it was able to match the 265K,
+
+77
+00:06:09,080 --> 00:06:13,540
+also making it a massive 45% faster than the 245K.
+
+78
+00:06:14,680 --> 00:06:20,040
+Now more common productivity tests like compression and decompression, the 250K plus
+
+79
+00:06:20,040 --> 00:06:26,320
+performs really well. For compression it was 65% faster than the 9600X and 21% faster
+
+80
+00:06:26,320 --> 00:06:31,740
+than the 245K. So AMD is getting crushed in this workload.
+
+81
+00:06:32,040 --> 00:06:34,160
+The same is true for decompression performance.
+
+82
+00:06:34,160 --> 00:06:41,260
+Here the 250K plus is 50% faster than the 9600X and 28% faster than the 245K.
+
+83
+00:06:42,040 --> 00:06:46,160
+As impressive as this new Intel processor has been in the examples that we've seen so
+
+84
+00:06:46,160 --> 00:06:51,520
+far, it won't dominate the Ryzen competition for all productivity workloads.
+
+85
+00:06:51,520 --> 00:06:54,360
+And these Photoshop results are a good example of this.
+
+86
+00:06:54,360 --> 00:07:00,760
+Here the 9600X is able to beat the 250K plus and by a comfortable 21% margin.
+
+87
+00:07:00,760 --> 00:07:06,140
+The new Intel CPU on the other hand is just 5% faster than its predecessor, the 245K.
+
+88
+00:07:07,000 --> 00:07:10,080
+The 250K plus does fair better in Premiere Pro.
+
+89
+00:07:10,080 --> 00:07:15,040
+Though here it is just 7% faster than the 9600X while offering just a slight performance
+
+90
+00:07:15,040 --> 00:07:17,780
+increase over the 245K.
+
+91
+00:07:18,840 --> 00:07:22,600
+Okay, time for the gaming benchmarks and we'll start with Rainbow Six Siege.
+
+92
+00:07:22,600 --> 00:07:26,919
+The results here, they're not amazing relative to the Ryzen competition as the 9600X
+
+93
+00:07:26,919 --> 00:07:30,880
+was 19% faster, so that is certainly disappointing.
+
+94
+00:07:30,880 --> 00:07:36,660
+However, the 250K plus is a big step up from the very underwhelming 245K,
+
+95
+00:07:36,800 --> 00:07:42,120
+boosting performance with the maximum settings by 28% and as a result it was even 8%
+
+96
+00:07:42,120 --> 00:07:44,460
+faster than the 265K.
+
+97
+00:07:45,600 --> 00:07:49,040
+The Battlefield 6 results are out of the hand and they are very impressive as here the
+
+98
+00:07:49,040 --> 00:07:52,500
+250K Plus is able to match the 14900K,
+
+99
+00:07:52,840 --> 00:07:58,860
+which means it's only AMD's Zen 4 and Zen 5 X3D processors that are faster.
+
+100
+00:07:58,920 --> 00:08:04,040
+Using the medium settings, the 250K Plus was also 11% faster than the 9600X when comparing
+
+101
+00:08:04,040 --> 00:08:09,200
+the average frame rate, but more crucially an impressive 33% faster when looking at
+
+102
+00:08:09,200 --> 00:08:11,460
+the 1% lows.
+
+103
+00:08:11,520 --> 00:08:16,160
+The 250K Plus was also very impressive in Arc Raiders, particularly when using the medium
+
+104
+00:08:16,160 --> 00:08:22,080
+quality settings, as here it managed to edge out the 14900K offering a 16% boost over
+
+105
+00:08:22,080 --> 00:08:23,660
+the 9600X.
+
+106
+00:08:24,360 --> 00:08:28,400
+The results change with the epic settings and while not heavily GPU limited given what
+
+107
+00:08:28,400 --> 00:08:33,440
+we see from the X3D processors, the added CPU load of these higher quality settings
+
+108
+00:08:33,440 --> 00:08:41,380
+does bring the 250K Plus and 9600X closer together with the Intel CPU now just 4% faster.
+
+109
+00:08:41,760 --> 00:08:46,839
+Borderlands 4 is largely a GPU limited game when testing with these more modern processors,
+
+110
+00:08:46,839 --> 00:08:51,160
+so the 250K Plus and 9600X are very evenly matched.
+
+111
+00:08:51,160 --> 00:08:55,000
+The biggest margin is seen when using the medium settings though the Intel CPU was just
+
+112
+00:08:55,000 --> 00:08:57,060
+4% faster.
+
+113
+00:08:57,960 --> 00:09:00,960
+Intel has an advantage in Marvel Rivals with particular match-up.
+
+114
+00:09:00,960 --> 00:09:06,560
+Here the 250K Plus was 12% faster than 9600X when using the medium preset and then 15%
+
+115
+00:09:06,560 --> 00:09:12,600
+faster with ultra. It was also 18% faster than the 245K when using the medium settings,
+
+116
+00:09:12,600 --> 00:09:18,360
+so a big upgrade there. Moving on to Baldur's Gate 3 and here both the 250K Plus and
+
+117
+00:09:18,360 --> 00:09:22,960
+9600X are evenly matched, though with the medium settings we did see consistently stronger
+
+118
+00:09:22,960 --> 00:09:29,320
+1% lows from the Intel CPU. The 250K Plus was also up to 29% faster than the 245K in
+
+119
+00:09:29,320 --> 00:09:30,940
+this example.
+
+120
+00:09:31,400 --> 00:09:35,360
+The Cyberpunk 2077 Phantom Liberty results are quite interesting.
+
+121
+00:09:35,360 --> 00:09:37,240
+At first they look very competitive.
+
+122
+00:09:37,240 --> 00:09:42,280
+The 9600K and 250K plus are neck and neck using the medium settings, but if you pay
+
+123
+00:09:42,280 --> 00:09:47,040
+attention to the 1% lows you'll notice that the Intel CPU is 16% faster.
+
+124
+00:09:47,040 --> 00:09:51,760
+Then as we move to the ray tracing ultra data, we see that 16% margin for the 1% lows
+
+125
+00:09:51,760 --> 00:09:57,640
+is maintained, but now the 250K plus is also 13% faster when comparing the average frame
+
+126
+00:09:57,640 --> 00:09:59,140
+rate.
+
+127
+00:09:59,200 --> 00:10:04,360
+The Core Ultra 5 245K was pretty weak relative to the other modern CPUs in Counter-Strike
+
+128
+00:10:04,360 --> 00:10:09,560
+2, and the 250K plus does go a long way in addressing that by boosting performance with
+
+129
+00:10:09,560 --> 00:10:15,040
+the medium preset by 17% and then 12% with the very high settings.
+
+130
+00:10:15,040 --> 00:10:19,680
+This saw the 250K plus trading blows with the 9600K, so performance between the two
+
+131
+00:10:19,680 --> 00:10:22,180
+was very similar overall.
+
+132
+00:10:22,640 --> 00:10:27,800
+Next up we have the CPU heavy Space Marine 2, and in this example the 250K plus was
+
+133
+00:10:27,800 --> 00:10:33,040
+just 3% faster than the 9600K when using the medium settings, but 8% faster with the
+
+134
+00:10:33,040 --> 00:10:40,020
+ultra settings. It's also a big upgrade over the 245K offering 10% greater performance.
+
+135
+00:10:40,560 --> 00:10:47,120
+Moving on to Mafia: The Old Country, the 250K plus does very well here beating the 9600K
+
+136
+00:10:47,120 --> 00:10:51,760
+by an 8% margin using the medium settings or 13% when looking at the 1% lows.
+
+137
+00:10:51,760 --> 00:10:56,060
+We're also looking at a similar improvement over the older 245K.
+
+138
+00:10:56,839 --> 00:11:01,680
+Unfortunately, the 250K plus isn't as impressive in ACC and is only offering around
+
+139
+00:11:01,680 --> 00:11:05,060
+a 7 to 10% uplift over the 245K.
+
+140
+00:11:05,280 --> 00:11:11,120
+This made the 9600K around 17% faster with the medium settings or 22% faster using the
+
+141
+00:11:11,120 --> 00:11:15,380
+epic settings, so a strong advantage for Ryzen in this title.
+
+142
+00:11:15,760 --> 00:11:20,680
+The opposite, however, is true for Spider-Man 2, as here the 250K plus was found to
+
+143
+00:11:20,680 --> 00:11:25,680
+be 9% faster than the 9600K when using the medium settings and then an impressive 24%
+
+144
+00:11:25,680 --> 00:11:30,020
+faster when using the ultimate ray tracing preset.
+
+145
+00:11:30,320 --> 00:11:34,920
+The new Intel processor also performs well in Horizon Zero Dawn Remastered, beating
+
+146
+00:11:34,920 --> 00:11:40,560
+the 9600X by a 7% margin with the medium settings and then 9% with the very high preset.
+
+147
+00:11:40,560 --> 00:11:46,440
+It was also faster than the 265K in both examples, resulting in up to an 11% increase
+
+148
+00:11:46,440 --> 00:11:48,220
+over the 245K.
+
+149
+00:11:48,920 --> 00:11:54,400
+Finally, we have The Last of Us Part 2 Remastered and here the 250K Plus finishes off
+
+150
+00:11:54,400 --> 00:12:00,280
+the gaming benchmarks on a high note, besting the 9600X by a 14% margin when comparing
+
+151
+00:12:00,280 --> 00:12:05,360
+the average frame rate for the medium data, or an incredible 32% increase seen when
+
+152
+00:12:05,360 --> 00:12:10,740
+looking at the 1% lows, and we're seeing much the same using the very high quality preset.
+
+153
+00:12:10,880 --> 00:12:17,160
+Okay, so across the 14 games tested, the 250K Plus was on average just 2% faster than
+
+154
+00:12:17,160 --> 00:12:23,800
+the 9600X seen when looking at the medium quality data or 3% for the ultra quality data.
+
+155
+00:12:23,800 --> 00:12:29,580
+That made it just 4% slower than the 9700X and 9% slower than the 14900K,
+
+156
+00:12:29,640 --> 00:12:36,740
+but it was also 6% faster than the 265K and an impressive 12% faster than the 245K.
+
+157
+00:12:36,800 --> 00:12:42,560
+So, in terms of gaming performance, the new 250K Plus and 9600X look to be very much
+
+158
+00:12:42,560 --> 00:12:44,580
+neck and neck.
+
+159
+00:12:45,160 --> 00:12:49,600
+Now, here's a look at CPU power consumption and we'll start with the Cinebench results.
+
+160
+00:12:49,600 --> 00:12:56,560
+Under full load, the 250K Plus consumed 154 watts, just a 7% increase over the 245K
+
+161
+00:12:56,560 --> 00:12:59,520
+for a 25% increase in performance.
+
+162
+00:12:59,520 --> 00:13:06,720
+Then, when compared to the Ryzen 5 9600X, the 250K Plus consumed 57% more power,
+
+163
+00:13:06,720 --> 00:13:12,200
+but it was also 85% faster. So, for this particular workload, the Intel CPU is far more
+
+164
+00:13:12,200 --> 00:13:17,680
+power efficient. As for gaming, we're looking at similar power usage between the 250K
+
+165
+00:13:17,680 --> 00:13:21,580
+Plus and 9600X in Cyberpunk 2077.
+
+166
+00:13:21,760 --> 00:13:26,000
+We're seeing the same 91 watts consumed by both parts in Space Marine 2, which is an
+
+167
+00:13:26,000 --> 00:13:30,480
+impressive result for Intel given the 250K Plus was faster here.
+
+168
+00:13:30,480 --> 00:13:35,160
+It was also faster in Spider-Man 2, though it did consume 11% more power, but given
+
+169
+00:13:35,160 --> 00:13:40,340
+it was 24% faster using these quality settings, that is another impressive result.
+
+170
+00:13:40,560 --> 00:13:46,560
+Now, like previous Core Ultra 200 series models, these updated parts still support 200S
+
+171
+00:13:46,560 --> 00:13:52,040
+Boost, Intel's one-click overclocking option, similar to AMD's PBO.
+
+172
+00:13:52,040 --> 00:13:56,200
+Usually, these one-click overclocking features don't do that much, but I thought we'd
+
+173
+00:13:56,200 --> 00:13:58,140
+take a look anyway.
+
+174
+00:13:58,160 --> 00:14:02,880
+Starting with Horizon Zero Dawn Remastered, we see that enabling 200S Boost on the 250K
+
+175
+00:14:02,880 --> 00:14:08,700
+Plus does virtually nothing. And this is the same result for PBO on the 9600X.
+
+176
+00:14:09,120 --> 00:14:14,960
+The 245K did enjoy a very small 3 to 6% boost in our testing, but even so, with a 6%
+
+177
+00:14:14,960 --> 00:14:20,820
+boost, the 250K Plus was still 5% faster using the very high quality settings.
+
+178
+00:14:21,400 --> 00:14:26,360
+Marvel Rivals provided mixed results, though what did remain consistent was the 250K
+
+179
+00:14:26,360 --> 00:14:30,440
+Plus and its lack of gains with 200S Boost enabled.
+
+180
+00:14:30,440 --> 00:14:36,080
+Meanwhile, PBO boosted the 9600X by a mere 2% using the medium settings or 5% using
+
+181
+00:14:36,080 --> 00:14:42,160
+ultra. Then we have the 245K, which was up to 6% faster, but still much slower than
+
+182
+00:14:42,160 --> 00:14:47,960
+the stock 250K Plus. Finally, we have Rainbow Six Siege, and we're seeing more of the
+
+183
+00:14:47,960 --> 00:14:53,640
+same here. 200S Boost does very little to nothing for the 250K Plus, though having said
+
+184
+00:14:53,640 --> 00:14:59,440
+that, it does boost the 245K by a rather substantial 12%, but even so, those gains aren't
+
+185
+00:14:59,440 --> 00:15:03,920
+enough to fully close the gap between it and the new 250K Plus.
+
+186
+00:15:03,920 --> 00:15:08,560
+Now, the gaming performance we've seen from the 250K Plus has been very strong, particularly
+
+187
+00:15:08,560 --> 00:15:10,420
+for a $200
+
+188
+00:15:10,600 --> 00:15:15,080
+processor, and the good news is you don't require ultra premium CU DIMM memory to unlock
+
+189
+00:15:15,080 --> 00:15:16,760
+the results shown in the video.
+
+190
+00:15:16,760 --> 00:15:21,400
+In fact, we found that for the most part, at least for the games that we tested, you
+
+191
+00:15:21,400 --> 00:15:26,960
+can achieve a similar level of performance using DDR5 6000 CL30 memory.
+
+192
+00:15:26,960 --> 00:15:30,720
+For example, as you can see here, Horizon Zero Dawn Remastered, we're seeing no more
+
+193
+00:15:30,720 --> 00:15:37,340
+than a 3% performance decline, which still places the 250K Plus ahead of the 9600X.
+
+194
+00:15:37,680 --> 00:15:42,200
+We did see up to a 5% performance loss with DDR5 6000 in Marvel Rivals, but again, the
+
+195
+00:15:42,200 --> 00:15:48,880
+250K Plus was still faster than the 9600X when both CPUs were using the same spec memory.
+
+196
+00:15:48,880 --> 00:15:53,040
+Then in Rainbow Six Siege, we're looking at less than a 2% performance hit for DDR5
+
+197
+00:15:53,040 --> 00:15:58,600
+6000 when compared to 8200. Though in this example, the 250K Plus was already trailing
+
+198
+00:15:58,600 --> 00:16:00,220
+the 9600X.
+
+199
+00:16:00,680 --> 00:16:05,120
+So, there you have it. The Core Ultra 5 250K Plus is a highly efficient, blistering
+
+200
+00:16:05,120 --> 00:16:10,880
+fast productivity CPU with gaming performance that rivals AMD at the same price point.
+
+201
+00:16:10,880 --> 00:16:15,760
+When compared to the Ryzen 5 9600X, I think it's safe to say that without a question,
+
+202
+00:16:15,760 --> 00:16:19,960
+the 250K Plus is the better $200 US offering.
+
+203
+00:16:19,960 --> 00:16:25,520
+It's just better at basically everything, and this is also the frustrating thing about
+
+204
+00:16:25,520 --> 00:16:30,400
+it. It's frustrating because, technically speaking, there's nothing new here.
+
+205
+00:16:30,400 --> 00:16:35,280
+The 250K Plus is merely a reconfigured 200 series processor.
+
+206
+00:16:35,280 --> 00:16:38,520
+So, that is to say, it's based on the exact same Arrow Lake architecture.
+
+207
+00:16:38,520 --> 00:16:43,120
+There's no technological breakthrough that has made the 250K Plus being as impressive
+
+208
+00:16:43,120 --> 00:16:48,680
+as it is possible. Rather, Intel just did a much better job of getting the formula right
+
+209
+00:16:48,680 --> 00:16:53,839
+this time. For example, if you compare what Intel's offering now to what we got back
+
+210
+00:16:53,839 --> 00:17:01,880
+in late 2024, we first received the Core Ultra 5 245K for $310 US, while the 265K
+
+211
+00:17:01,880 --> 00:17:08,480
+was priced at $400 US. And sure, productivity performance was still very good, but gaming
+
+212
+00:17:08,480 --> 00:17:13,160
+was very weak. And at the time, we knew there would be no future CPU architectures featured
+
+213
+00:17:13,160 --> 00:17:19,800
+on the LGA 1851 socket. Today, using the same CPU architecture, Intel's offering a 6%
+
+214
+00:17:19,800 --> 00:17:22,699
+performance increase for gaming over the 265K,
+
+215
+00:17:22,760 --> 00:17:25,680
+and they're doing so for half the price.
+
+216
+00:17:25,680 --> 00:17:30,720
+You're also getting on average 12% better performance than the 245K, and that particular
+
+217
+00:17:30,720 --> 00:17:34,440
+part also cost 55% more when it was released.
+
+218
+00:17:34,440 --> 00:17:38,520
+And it's not just gaming, you're also getting 25% stronger productivity performance
+
+219
+00:17:38,520 --> 00:17:40,580
+when compared to the 245K,
+
+220
+00:17:40,600 --> 00:17:44,300
+while it's just 10% slower than the 265K,
+
+221
+00:17:44,320 --> 00:17:49,920
+again for half the price, making the 250K plus a considerably better offering.
+
+222
+00:17:49,920 --> 00:17:54,520
+That being the case, the 250K plus is what Intel should have led with about a year and
+
+223
+00:17:54,520 --> 00:17:58,120
+a half ago now. Had they done that, I think the Core Ultra 200 series might not have
+
+224
+00:17:58,120 --> 00:18:01,800
+been the disaster that it ultimately turned out to be.
+
+225
+00:18:01,800 --> 00:18:06,960
+And as a result, I fear that this thing is going to be a kind of a case of too little,
+
+226
+00:18:06,960 --> 00:18:11,800
+too late. And don't get me wrong, for those seeking a powerful productivity PC on a
+
+227
+00:18:11,800 --> 00:18:15,760
+budget, the 250K plus should be the go-to option.
+
+228
+00:18:15,760 --> 00:18:20,120
+For gaming, it's also a great budget choice, though for the same money the 9600X is
+
+229
+00:18:20,120 --> 00:18:24,760
+comparable, and of course you do get an actual upgrade path with that one, either to
+
+230
+00:18:24,760 --> 00:18:28,360
+one of the existing X3D chips, maybe they'll go on sale in the future and become a really
+
+231
+00:18:28,360 --> 00:18:32,240
+good deal, or to a future Zen 6 processor.
+
+232
+00:18:32,240 --> 00:18:36,440
+The 250K plus is really a CPU for those after a platform upgrade or an entirely new
+
+233
+00:18:36,440 --> 00:18:40,600
+system, and if you happen to be in a position where you're making that choice, doing
+
+234
+00:18:40,600 --> 00:18:43,960
+so with a dead platform is a tough one.
+
+235
+00:18:43,960 --> 00:18:47,760
+But like I said, for heavy productivity, it is worth making, as you'd need to spend
+
+236
+00:18:47,760 --> 00:18:51,120
+considerably more with AMD to get a similar level of performance.
+
+237
+00:18:51,120 --> 00:18:55,080
+Think the 9900X, which is almost twice the price.
+
+238
+00:18:55,080 --> 00:19:00,600
+Of course, there is the elephant in the room, DRAM and NAND flash pricing.
+
+239
+00:19:00,600 --> 00:19:04,840
+Assuming you don't already have DDR5 memory, which I have to imagine you don't if you're
+
+240
+00:19:04,840 --> 00:19:07,760
+considering an upgrade to the 250K plus.
+
+241
+00:19:07,760 --> 00:19:12,960
+And if you are looking at memory, well, you'd have to be spending around $450 US for
+
+242
+00:19:12,960 --> 00:19:17,320
+a 32 GB kit, and that's twice the price of the 250K plus.
+
+243
+00:19:17,320 --> 00:19:22,080
+So, at that point, spending a little bit more on your CPU to get a feature such as platform
+
+244
+00:19:22,080 --> 00:19:26,700
+support, for example, well, that becomes a lot less of a concern.
+
+245
+00:19:26,920 --> 00:19:31,480
+But, ignoring all of that external noise, if it simply came down to the choice of a
+
+246
+00:19:31,480 --> 00:19:37,720
+computer running either the 9600X or the 250K plus, I would pick the 250K plus every
+
+247
+00:19:37,720 --> 00:19:42,520
+single time. And that does give me some hope for Intel's next generation Novelake CPUs,
+
+248
+00:19:42,520 --> 00:19:45,360
+which are expected to be released later this year.
+
+249
+00:19:45,360 --> 00:19:51,320
+And I suppose that's yet another reason for why these updated models are poorly timed.
+
+250
+00:19:51,320 --> 00:19:54,080
+Anyway, that is going to do it for this video.
+
+251
+00:19:54,080 --> 00:19:55,320
+If you liked it, you know what to do.
+
+252
+00:19:55,320 --> 00:20:01,000
+Subscribe for more content. Of course, we will have the 270K plus review coming up very
+
+253
+00:20:01,000 --> 00:20:05,080
+shortly. So, yeah, make sure you're subscribed for that.
+
+254
+00:20:05,080 --> 00:20:06,560
+Also, we have the join button on Patreon.
+
+255
+00:20:06,560 --> 00:20:09,840
+If you want to become a Hardware Unboxed member, that will give you access to our exclusive
+
+256
+00:20:09,840 --> 00:20:15,440
+Discord server, monthly live streams, behind-the-scenes content, and Q&A related stuff.
+
+257
+00:20:15,440 --> 00:20:17,000
+So, check that out if you're interested.
+
+258
+00:20:17,000 --> 00:20:18,840
+If not, that's perfectly fine.
+
+259
+00:20:18,840 --> 00:20:20,680
+And I would like to thank you for watching this video.
+
+260
+00:20:20,680 --> 00:20:23,820
+I'm your host, Steve. See you again next time.
+

@@ -1,0 +1,328 @@
+1
+00:00:12,000 --> 00:00:16,160
+if you ever had the chance to play on a high refresh rate g-sync compatible monitor
+
+2
+00:00:16,160 --> 00:00:20,800
+then it's tough to go back to an ordinary monitor which works at a fixed refresh rate
+
+3
+00:00:20,800 --> 00:00:25,680
+that is if the pc this monitor was connected to was configured properly so in today's
+
+4
+00:00:25,680 --> 00:00:30,160
+video which was sponsored by asus i will provide you with a quick and easy to follow
+
+5
+00:00:30,160 --> 00:00:34,620
+guide to get the most out of your g-sync compatible monitor
+
+6
+00:00:34,880 --> 00:00:39,680
+first you must look at the manual of your monitor to find out which input supports g-sync
+
+7
+00:00:39,680 --> 00:00:46,719
+on the asus xg258q which i have here g-sync or adaptive sync is supported via hdmi
+
+8
+00:00:46,719 --> 00:00:53,280
+and displayport that said to take use of the full 48 to 240hz range of this monitor
+
+9
+00:00:53,280 --> 00:00:59,840
+over hdmi your graphics card and hdmi cable must support hdmi 2.0 otherwise you are
+
+10
+00:00:59,840 --> 00:01:06,640
+limited to a range of only 48 to 120 hertz i recommend that you simply use a displayport
+
+11
+00:01:06,640 --> 00:01:11,380
+cable with which you get the full range of 48 to 240hz
+
+12
+00:01:11,600 --> 00:01:17,580
+next use the on-screen display menu to make sure that adaptive sync is enabled
+
+13
+00:01:19,680 --> 00:01:24,080
+as nvidia keeps increasing the list of support that g-sync compatible displays it is
+
+14
+00:01:24,080 --> 00:01:29,759
+also a good idea to make sure that you use the latest driver then open the nvidia control
+
+15
+00:01:29,759 --> 00:01:36,000
+panel and make sure g-sync is enabled then go to change resolution select the highest
+
+16
+00:01:36,000 --> 00:01:40,340
+supported refresh rate and click on apply
+
+17
+00:01:41,040 --> 00:01:46,479
+should you own a 4k ultra wide or hdr monitor then it's possible that by selecting the
+
+18
+00:01:46,479 --> 00:01:52,000
+highest refresh rate you are no longer able to use the rgb color space or a 10 bit color
+
+19
+00:01:52,000 --> 00:01:57,520
+depth if either of these are important to you like when you do photo or video editing
+
+20
+00:01:57,520 --> 00:02:02,479
+then you can select a lower refresh rate here for desktop applications and only have
+
+21
+00:02:02,479 --> 00:02:08,879
+games run at higher refresh rates next go to manage 3d settings and make sure that preferred
+
+22
+00:02:08,879 --> 00:02:13,840
+refresh rate is set to highest available in the global settings tab that will help ensure
+
+23
+00:02:13,840 --> 00:02:18,000
+that games can run at the highest supported refresh rate of your monitor which is especially
+
+24
+00:02:18,000 --> 00:02:22,720
+useful when you have the windows desktop run at a lower refresh rate the following is
+
+25
+00:02:22,720 --> 00:02:27,120
+essential to get the most out of your g-sync compatible monitor for g-sync to work you
+
+26
+00:02:27,120 --> 00:02:31,920
+must make sure that the frame rate of a game stays inside the variable refresh rate
+
+27
+00:02:31,920 --> 00:02:39,519
+range of your monitor for the asus xg258q that's any frame rate between 48 to 240
+
+28
+00:02:39,519 --> 00:02:45,440
+fps and to keep the frame rate inside that range you simply use a frame rate limiter
+
+29
+00:02:45,440 --> 00:02:50,319
+some games like overwatch allow you to dial in a specific value for the frame rate limit
+
+30
+00:02:50,319 --> 00:02:55,440
+which is ideal when you own a g-sync compatible monitor others only provide fixed presets
+
+31
+00:02:55,440 --> 00:03:00,319
+which might not be very useful if possible you should always prefer the in-game frame
+
+32
+00:03:00,319 --> 00:03:05,040
+rate limiter as that usually offers the lowest input delay but you can also use third
+
+33
+00:03:05,040 --> 00:03:10,480
+party tools like rtss to cap your frame rate or you simply go with the max fps feature
+
+34
+00:03:10,480 --> 00:03:14,800
+provided by the nvidia driver where you can simply set the global frame rate limit that
+
+35
+00:03:14,800 --> 00:03:20,239
+will be applied to all games whatever you use to limit your frame rate make sure that
+
+36
+00:03:20,239 --> 00:03:25,040
+you use just one of these methods never have multiple frame rate limiters compete with
+
+37
+00:03:25,040 --> 00:03:30,640
+each other at the same time based on my experience and the results of my input delay
+
+38
+00:03:30,640 --> 00:03:36,159
+tests i recommend that you set the fps limiter at least 4 frames below the maximum refresh
+
+39
+00:03:36,159 --> 00:03:43,599
+rate of your monitor in my case that is 236 fps as the asus xg258q has a maximum
+
+40
+00:03:43,599 --> 00:03:51,120
+refresh rate of hertz if your monitor has a maximum refresh rate of 144 hertz
+
+41
+00:03:51,120 --> 00:03:55,099
+then set the limiter to 140 fps
+
+42
+00:03:55,200 --> 00:03:59,840
+then inside the game you must make sure that it runs in full screen or exclusive full
+
+43
+00:03:59,840 --> 00:04:05,200
+screen mode which also has a positive impact on the frame rate and input delay even
+
+44
+00:04:05,200 --> 00:04:08,560
+though we have selected highest available for the preferred refresh rate inside the
+
+45
+00:04:08,560 --> 00:04:12,799
+nvidia control panel you still want to make sure that you select the highest available
+
+46
+00:04:12,799 --> 00:04:18,239
+refresh rate inside the options menu of the game so now everything is configured properly
+
+47
+00:04:18,239 --> 00:04:22,960
+to ensure that g-sync is always active but you might still see some tearing near the
+
+48
+00:04:22,960 --> 00:04:25,259
+lower edge of the monitor
+
+49
+00:04:26,240 --> 00:04:31,520
+to fix this you must enable vsync but don't worry this will not increase the input delay
+
+50
+00:04:31,520 --> 00:04:36,240
+since we use an fps limiter to keep the frame rate below the maximum refresh rate and
+
+51
+00:04:36,240 --> 00:04:41,759
+so well inside the g-sync range of the monitor which is why vsync will not fully engage
+
+52
+00:04:41,759 --> 00:04:46,639
+and take you over if you want to enable vsync globally for all applications then you
+
+53
+00:04:46,639 --> 00:04:51,199
+can do that inside the nvidia control panel however i recommend that you leave this
+
+54
+00:04:51,199 --> 00:04:55,440
+setting in the nvidia control panel alone and instead use the v-sync option inside the
+
+55
+00:04:55,440 --> 00:05:01,520
+game as that might also enable additional optimizations inside the game engine and now
+
+56
+00:05:01,520 --> 00:05:06,240
+your g-sync compatible monitor successfully prevents tearing at any frame rate that
+
+57
+00:05:06,240 --> 00:05:11,840
+is inside its variable refresh rate range if you want to further optimize your setup
+
+58
+00:05:11,840 --> 00:05:16,000
+then you can do one of two things if you don't want to invest much more time then you
+
+59
+00:05:16,000 --> 00:05:21,120
+can slightly reduce the impact that the maxed out gpu has on the input delay by selecting
+
+60
+00:05:21,120 --> 00:05:27,120
+the ultra setting for the low latency mode inside the nvidia control panel or if you
+
+61
+00:05:27,120 --> 00:05:31,680
+want to take it one step further then for every game you find out which frame rate your
+
+62
+00:05:31,680 --> 00:05:36,800
+system can always maintain and then set the frame rate limiter to that value for that
+
+63
+00:05:36,800 --> 00:05:41,039
+game if you are willing to invest the time or required to play around with the graphic
+
+64
+00:05:41,039 --> 00:05:45,680
+options to maximize the frame rate and find the right setting for the frame rate limiter
+
+65
+00:05:45,680 --> 00:05:50,560
+then you are rewarded with a consistent as well as predictable input delay and an even
+
+66
+00:05:50,560 --> 00:05:56,000
+smoother gameplay experience as the frame rate isn't changing all the time then so now
+
+67
+00:05:56,000 --> 00:06:00,479
+you know how to properly set up your system to get the most out of your g-sync compatible
+
+68
+00:06:00,479 --> 00:06:05,120
+monitor if you want to make sure that g-sync is active and see how it's changing the
+
+69
+00:06:05,120 --> 00:06:09,600
+refresh rate of your monitor to match the frame rate of a game and so prevent tearing
+
+70
+00:06:09,600 --> 00:06:15,280
+and stutter then you just have to enable the fps counter on the xg258q monitor and keep
+
+71
+00:06:15,280 --> 00:06:18,539
+an eye on that overlay in the top right
+
+72
+00:06:18,840 --> 00:06:24,960
+corner and that's all for today big shout out to asus for sponsoring this video which
+
+73
+00:06:24,960 --> 00:06:30,639
+thanks to their support is also available in german i also want to thank my fine patrons
+
+74
+00:06:30,639 --> 00:06:34,319
+for their support and if you would like to join them then you can find a link to my
+
+75
+00:06:34,319 --> 00:06:39,440
+patreon page in the description where you can also find links to other g-sync related
+
+76
+00:06:39,440 --> 00:06:44,160
+videos if you enjoyed this video then please give it a like subscribe for more ring
+
+77
+00:06:44,160 --> 00:06:48,800
+the bell to get notified when i upload my next video and i hope to see you next time
+
+78
+00:06:48,800 --> 00:06:54,620
+until then have a nice day and take care my name is chris and this was battle
+
+79
+00:06:54,820 --> 00:06:56,320
+[Music]
+
+80
+00:07:00,840 --> 00:07:02,340
+nonsense
+
+81
+00:07:02,810 --> 00:07:04,310
+[Music]
+
+82
+00:07:14,240 --> 00:07:15,740
+you
+

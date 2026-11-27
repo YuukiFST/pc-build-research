@@ -1,0 +1,1788 @@
+1
+00:00:01,760 --> 00:00:06,879
+nvidia as it often does has selected one name to identify multiple types of products
+
+2
+00:00:06,879 --> 00:00:13,440
+in its stack and that name today is reflex so this new nvidia reflex suite is a collection
+
+3
+00:00:13,440 --> 00:00:18,480
+of features that nvidia has pushed out in some ways in multiple public driver releases
+
+4
+00:00:18,480 --> 00:00:22,480
+and in other ways through monitor releases that are coming up now so it gets a little
+
+5
+00:00:22,480 --> 00:00:26,640
+bit confusing we're going to break it all down today we have some testing of nvidia's
+
+6
+00:00:26,640 --> 00:00:32,559
+reflex in the form of its reflex latency analyzer in the form of reflex ultra low latency
+
+7
+00:00:32,559 --> 00:00:37,120
+mode we'll be testing the older nvidia control panel options that have long been an
+
+8
+00:00:37,120 --> 00:00:43,040
+arcane lore about how to improve your gaming responsiveness and a couple of other things
+
+9
+00:00:43,040 --> 00:00:47,680
+and we're comparing that with the help of the ldat as well which is an external tool
+
+10
+00:00:47,680 --> 00:00:51,600
+that's used for measuring the total system latency so that'll be what we're looking
+
+11
+00:00:51,600 --> 00:00:55,680
+at we have a 360 hertz display being used for this as well it's a new one it's a dell
+
+12
+00:00:55,680 --> 00:01:01,280
+display and it has the new integrated features for latency analysis so we'll be looking
+
+13
+00:01:01,280 --> 00:01:05,280
+at those briefly as well before that this video is brought to you by the corsair dark
+
+14
+00:01:05,280 --> 00:01:10,720
+core rgb pro wireless mouse which claims sub 1 millisecond wireless response low latency
+
+15
+00:01:10,720 --> 00:01:16,960
+bluetooth an 18 000 dpi sensor a 2 000 hertz pulling rate and interchangeable side grips
+
+16
+00:01:16,960 --> 00:01:22,320
+corsair's mouse can charge on the mm-1000 mouse pad with qi charging or can be used
+
+17
+00:01:22,320 --> 00:01:27,119
+wired learn more at the link in the description below so first of all nvidia basically
+
+18
+00:01:27,119 --> 00:01:32,400
+begged us to include geforce experience in this analysis we'll be doing so but probably
+
+19
+00:01:32,400 --> 00:01:38,159
+not not in a way that nvidia will ultimately be they'll probably not be happy with asking
+
+20
+00:01:38,159 --> 00:01:42,159
+for it to be included in the way that they did because our opinions of it are probably
+
+21
+00:01:42,159 --> 00:01:45,759
+quite different from what they want but we'll be talking about that separately first
+
+22
+00:01:45,759 --> 00:01:51,040
+of all reflex low latency mode is part of the nvidia reflex sdk this was all announced
+
+23
+00:01:51,040 --> 00:01:56,240
+alongside the rtx 3000 series cars and we've finally gotten time and tools to test them
+
+24
+00:01:56,240 --> 00:02:01,680
+so nvidia sent over the new 360 hertz display to be included in this testing it's some
+
+25
+00:02:01,680 --> 00:02:05,200
+kind of alienware display frankly it doesn't matter a whole lot all that really matters
+
+26
+00:02:05,200 --> 00:02:10,479
+is that the reflex features on the physical hardware side are included and that's part
+
+27
+00:02:10,479 --> 00:02:16,879
+of what we'll be looking at so game by game some of these reflex low latency mode features
+
+28
+00:02:16,879 --> 00:02:22,319
+can be included this is not a driver level feature that means it's not a universal feature
+
+29
+00:02:22,319 --> 00:02:27,520
+that is workable on all games it does have to be implemented by the developers game
+
+30
+00:02:27,520 --> 00:02:32,319
+by game and that's probably the the key takeaway to start with nvidia's control panel
+
+31
+00:02:32,319 --> 00:02:38,560
+on the other hand does have an existing mode called nvidia ultra low latency and this
+
+32
+00:02:38,560 --> 00:02:45,519
+mode or this setting will work on all nvidia cards at least 900 series and sooner so
+
+33
+00:02:45,519 --> 00:02:49,920
+this has nothing to do with rtx in this instance it does not require new hardware it
+
+34
+00:02:49,920 --> 00:02:54,560
+does not require a special monitor and it's been around for quite a while now in fact
+
+35
+00:02:54,560 --> 00:02:58,800
+it might be most beneficial to systems with older gpus as well that's something we'll
+
+36
+00:02:58,800 --> 00:03:03,120
+be talking about in our benchmarks so we'll discuss what that does more in detail later
+
+37
+00:03:03,120 --> 00:03:08,480
+on but uh it's intended to reduce the render latency in gpu bottleneck scenarios and
+
+38
+00:03:08,480 --> 00:03:12,640
+video reflex low latency mode gets some discussion first so this is a feature that can
+
+39
+00:03:12,640 --> 00:03:17,920
+be enabled in the settings menus of supported games so call of duty modern warfare or
+
+40
+00:03:17,920 --> 00:03:24,000
+war zone for example valorant and fortnite also are in the leading pack other games
+
+41
+00:03:24,000 --> 00:03:30,400
+include apex legends destiny 2 and mordow which have also announced that they will implement
+
+42
+00:03:30,400 --> 00:03:34,480
+reflex and some may have done so by the time this video goes up but most we're still
+
+43
+00:03:34,480 --> 00:03:39,360
+working on it and video reflex performance overlay is also included here this is a feature
+
+44
+00:03:39,360 --> 00:03:44,720
+included with geforce experience not the standalone nvidia driver it maintains a live
+
+45
+00:03:44,720 --> 00:03:51,120
+counter of fps render present latency and render latency with a compatible monitor which
+
+46
+00:03:51,120 --> 00:03:56,400
+we'll cover next it can also show pc and display latency per click and with a compatible
+
+47
+00:03:56,400 --> 00:04:02,640
+mouse it can show mouse latency and total system latency per click as well it also shows
+
+48
+00:04:02,640 --> 00:04:07,680
+a running average of the last 20 measurements for those last three items the overlay
+
+49
+00:04:07,680 --> 00:04:12,879
+is theoretically not exclusive to rtx gpus but neither the new performance panel and
+
+50
+00:04:12,879 --> 00:04:17,919
+gfe nor the performance overlay were visible on the system we used to write this script
+
+51
+00:04:17,919 --> 00:04:22,479
+which has a 1070 ti all this stuff is still in beta though so there's time for it to
+
+52
+00:04:22,479 --> 00:04:27,120
+come out for more things as of now the performance overlay can't output a log file and
+
+53
+00:04:27,120 --> 00:04:33,199
+the dell aw 2521h 360hz monitor that we were sent for testing is capable of displaying
+
+54
+00:04:33,199 --> 00:04:39,520
+pc plus display latency via its own osd or on-screen display so the main advantage of
+
+55
+00:04:39,520 --> 00:04:44,400
+nvidia's performance overlay is that it can show mouse latency and therefore total system
+
+56
+00:04:44,400 --> 00:04:50,080
+latency as long as the right monitor and the right mouse are used as for ldap which
+
+57
+00:04:50,080 --> 00:04:54,400
+is the latency analyzer tool that we validated previously against a high-speed camera
+
+58
+00:04:54,400 --> 00:04:58,960
+they produced basically the same result it's just l that's significantly easier technically
+
+59
+00:04:58,960 --> 00:05:04,400
+a bit more accurate as well but ldap is only capable of reporting what we call tsl or
+
+60
+00:05:04,400 --> 00:05:10,320
+total system latency and that's as a whole so the gfe overlay has an interesting benefit
+
+61
+00:05:10,320 --> 00:05:16,080
+potentially here in that it would allow a user to break down the latency into individual
+
+62
+00:05:16,080 --> 00:05:21,600
+time segments that are unaffected by variants from other links in the chain how actionable
+
+63
+00:05:21,600 --> 00:05:25,280
+this is maybe depends on what type of scenario you're looking at whether you're bound
+
+64
+00:05:25,280 --> 00:05:31,440
+by a component like a gpu or a cpu or some other issue is at play so it you get into
+
+65
+00:05:31,440 --> 00:05:38,240
+territory where this is probably something that like a lot of technologies that we cover
+
+66
+00:05:38,240 --> 00:05:42,000
+a lot of users will feel like they're getting value out of but not might not actually
+
+67
+00:05:42,000 --> 00:05:46,800
+be getting value out of and the people who really need it will get value out of it and
+
+68
+00:05:46,800 --> 00:05:51,440
+those might be the ultra competitive players who are trying to narrow down okay what
+
+69
+00:05:51,440 --> 00:05:56,240
+what is it something is screwing me over i can't figure it out what is it that might
+
+70
+00:05:56,240 --> 00:06:00,960
+be where the benefit arises in the future nvidia claims that part of the performance
+
+71
+00:06:00,960 --> 00:06:06,400
+panel will include the ability to do basic gpu overclocking this is of course all functional
+
+72
+00:06:06,400 --> 00:06:11,280
+through existing tools as well it will offer automatic or manual overclocking options
+
+73
+00:06:11,280 --> 00:06:15,680
+apparently we may test them at some point it's tangentially related to reflex in the
+
+74
+00:06:15,680 --> 00:06:22,240
+sense that higher gp performance should in a sense improve latency now nvidia really
+
+75
+00:06:22,240 --> 00:06:27,680
+really wanted us to talk about geforce experience in this piece in fact they uh kept
+
+76
+00:06:27,680 --> 00:06:32,400
+explicitly asking us to include discussion of geforce experience in the ps companies
+
+77
+00:06:32,400 --> 00:06:37,600
+typically stay away from editorial requests like that because normally if we're not
+
+78
+00:06:37,600 --> 00:06:42,720
+going to talk about something there's a good reason for it or we want to look into it
+
+79
+00:06:42,720 --> 00:06:47,919
+more one of the two we know it's there we'll get to it if we care about it and we might
+
+80
+00:06:47,919 --> 00:06:52,800
+not get to it if we have other things that are better to do but because nvidia was so
+
+81
+00:06:52,800 --> 00:06:57,259
+desperate for us to talk about gfe will happily
+
+82
+00:06:57,440 --> 00:07:03,919
+satisfy this request so nvidia ruins geforce experience a couple of years ago for a
+
+83
+00:07:03,919 --> 00:07:08,800
+few different reasons one of them was it added a mandated login and user account and
+
+84
+00:07:08,800 --> 00:07:14,319
+password to use the service when previously if i recall correctly it was gfe 2.0 or
+
+85
+00:07:14,319 --> 00:07:20,800
+maybe just before 2.0 previously you could just launch it and do stuff with it like
+
+86
+00:07:20,800 --> 00:07:25,440
+an actually good application for a product uh that you may have paid hundreds of dollars
+
+87
+00:07:25,440 --> 00:07:30,560
+for if you paid a thousand dollars for your gpu or 700 or whatever the case may be to
+
+88
+00:07:30,560 --> 00:07:35,680
+then go and ask the user to provide you with additional data or an account so that you
+
+89
+00:07:35,680 --> 00:07:41,680
+can attach data to that account or a means for you to collect telemetry information
+
+90
+00:07:41,680 --> 00:07:48,800
+to ask for all of that after they've already given you money is not cool to us that
+
+91
+00:07:48,800 --> 00:07:53,680
+it's a tremendous waste of time and it's a waste of actually some pretty good software
+
+92
+00:07:53,680 --> 00:07:58,960
+gfe has good stuff bundled into it but nvidia if you've already sold me the damn card
+
+93
+00:07:58,960 --> 00:08:03,599
+i've given you all that i need to give you i shouldn't need to then give you a username
+
+94
+00:08:03,599 --> 00:08:08,240
+and a password to use something like shadowplay which at this point is readily provided
+
+95
+00:08:08,240 --> 00:08:13,120
+by other services as well so it's just it's a shame that nvidia has bundled in this
+
+96
+00:08:13,120 --> 00:08:17,360
+requirement of username and password for gfe we hope that one day it will wake up and
+
+97
+00:08:17,360 --> 00:08:22,639
+realize that this should be provided as a free service without needing additional steps
+
+98
+00:08:22,639 --> 00:08:27,520
+i'm sure nvidia will look at this and go but it is a free service yes but this is a
+
+99
+00:08:27,520 --> 00:08:33,120
+difference where if you're talking about something like a physical product that was
+
+100
+00:08:33,120 --> 00:08:40,159
+sold for a lot of money by the way uh versus a free software solution online that
+
+101
+00:08:40,159 --> 00:08:46,000
+you can download like if if geforce experience were a third-party app made by someone
+
+102
+00:08:46,000 --> 00:08:51,040
+else some other company they technically didn't charge you for it we've all been conditioned
+
+103
+00:08:51,040 --> 00:08:55,519
+to expect that there's a trade of information here you're getting something for it because
+
+104
+00:08:55,519 --> 00:08:59,279
+it's clearly not money so what is it it's my account information and whatever else is
+
+105
+00:08:59,279 --> 00:09:03,200
+attached to it and we're not even that mad about the telemetry stuff it's the fact that
+
+106
+00:09:03,200 --> 00:09:08,560
+this used to be extremely accessible and easy to launch and easy to use everything in
+
+107
+00:09:08,560 --> 00:09:13,200
+it and now you need another damn username and password and another stupid program running
+
+108
+00:09:13,200 --> 00:09:18,240
+in the background pinning servers calling home and causing issues so that is our coverage
+
+109
+00:09:18,240 --> 00:09:22,080
+of geforce experience for this piece and now hopefully we can get back to covering the
+
+110
+00:09:22,080 --> 00:09:26,240
+things that are actually interesting like the physical hardware and uh some of the changes
+
+111
+00:09:26,240 --> 00:09:30,800
+that were made the next component of this piece is nvidia's reflex latency analyzer
+
+112
+00:09:30,800 --> 00:09:35,040
+this is a built-in feature of select g-sync monitors which performs exactly the same
+
+113
+00:09:35,040 --> 00:09:41,040
+function as the ldap one which we covered previously as a reminder ldap is a reviewer
+
+114
+00:09:41,040 --> 00:09:46,720
+tool that straps onto a monitor and helps to monitor response times one of our concerns
+
+115
+00:09:46,720 --> 00:09:51,760
+with ldap was that someone could easily incorrectly use it to create bad data the tool
+
+116
+00:09:51,760 --> 00:09:56,080
+is that good it's good enough that you can produce bad data which is what anyone who's
+
+117
+00:09:56,080 --> 00:10:00,720
+really into testing wants but that also means that it could be potentially dangerous
+
+118
+00:10:00,720 --> 00:10:06,399
+if released to the general public without a very detailed usage gut overall we found
+
+119
+00:10:06,399 --> 00:10:10,640
+it to be faster and within similar accuracy actually a bit better than a high speed
+
+120
+00:10:10,640 --> 00:10:14,959
+camera so these are all good things for ldap reflex latency analyzer doesn't really
+
+121
+00:10:14,959 --> 00:10:19,120
+have anything to do with nvidia reflex other than being a convenient tool for testing
+
+122
+00:10:19,120 --> 00:10:26,000
+it so we'll call it rla or latency analyzer to avoid confusion rla works with non-reflex
+
+123
+00:10:26,000 --> 00:10:30,880
+games or even things that aren't games exactly as ldat would the main difference from
+
+124
+00:10:30,880 --> 00:10:37,120
+the ldat is that with rla instead of using an external luminance sensor the g-sync processor
+
+125
+00:10:37,120 --> 00:10:42,160
+simply examines the brightness of a user-specified area of the screen and software according
+
+126
+00:10:42,160 --> 00:10:47,839
+to nvidia quote effectively the g-sync module knows the luminance values of each pixel
+
+127
+00:10:47,839 --> 00:10:52,560
+within the frame buffer as they are being scanned out end quote since the ldap attempts
+
+128
+00:10:52,560 --> 00:10:57,360
+to measure latency against the first possible instant that change is detected on the
+
+129
+00:10:57,360 --> 00:11:02,240
+screen against your previous coverage this should come out to almost exactly the same
+
+130
+00:11:02,240 --> 00:11:06,480
+thing despite the difference in testing method the main difference between this the
+
+131
+00:11:06,480 --> 00:11:10,800
+publicly available rla or latency analyzer tool that you will be able to get through
+
+132
+00:11:10,800 --> 00:11:17,279
+monitors and the reviewer only ldat solution is pretty easy to point out one ldat inherently
+
+133
+00:11:17,279 --> 00:11:24,079
+measures total system latency again tsl as we call it from mouse to the screen and rla
+
+134
+00:11:24,079 --> 00:11:29,040
+can only measure total system latency when certain mice are plugged into certain usb
+
+135
+00:11:29,040 --> 00:11:35,200
+ports on certain monitors so that's the driving difference between them otherwise rla
+
+136
+00:11:35,200 --> 00:11:42,000
+just measures pc and display latencies overall rla is a hardware feature it exists within
+
+137
+00:11:42,000 --> 00:11:47,440
+the g-sync modules on certain new displays like the dell 360 hertz display that we're
+
+138
+00:11:47,440 --> 00:11:52,320
+working with today and existing g-sync modules and existing displays will not have the
+
+139
+00:11:52,320 --> 00:11:55,839
+option of being updated to include this feature in them so if you already have a g-sync
+
+140
+00:11:55,839 --> 00:11:59,680
+display and it's not on the list then it will not be on the list as our current understanding
+
+141
+00:11:59,680 --> 00:12:04,000
+of this anyway so when we refer to g-sync going forward what we're really going to be
+
+142
+00:12:04,000 --> 00:12:08,880
+talking about is the physical nvidia hardware modules that are installed inside of g-sync
+
+143
+00:12:08,880 --> 00:12:15,200
+monitors as far as g-sync the feature the toggle in nvidia's control panel uh we are
+
+144
+00:12:15,200 --> 00:12:20,000
+not talking about the adaptive sync option and we're not talking about json compatible
+
+145
+00:12:20,000 --> 00:12:23,920
+adaptive sync options that you can toggle in control panel we test without adaptive
+
+146
+00:12:23,920 --> 00:12:30,160
+sync and you actually don't need adaptive sync to be enabled for rla to work we disable
+
+147
+00:12:30,160 --> 00:12:35,200
+it again for all testing for consistency g-sync compatible freesync monitors for example
+
+148
+00:12:35,200 --> 00:12:39,760
+will not have this feature either finally nvidia launched its nvidia rla compatible
+
+149
+00:12:39,760 --> 00:12:44,480
+mice as of this writing four mice are compatible with rla and only three of them with
+
+150
+00:12:44,480 --> 00:12:49,200
+publicly available firmware this list unfortunately does not include the logitech g203
+
+151
+00:12:49,200 --> 00:12:54,240
+that's currently wired up for our ldap testing when these mice are plugged into a specific
+
+152
+00:12:54,240 --> 00:12:59,760
+port on rla equipped monitors they report their own latency per click which can be added
+
+153
+00:12:59,760 --> 00:13:04,880
+in to calculate the total system latency the port on the monitor acts as a pass-through
+
+154
+00:13:04,880 --> 00:13:10,399
+and shouldn't add any latency to the total we're somewhat leery to trust mice to report
+
+155
+00:13:10,399 --> 00:13:15,519
+their own numbers but nvidia has informed us that it'll continue to individually validate
+
+156
+00:13:15,519 --> 00:13:20,639
+mice for compatibility for some unvalidated mice video maintains a database of average
+
+157
+00:13:20,639 --> 00:13:26,000
+latencies for example our logitech g203 should have an average per click latency of
+
+158
+00:13:26,000 --> 00:13:30,959
+3.2 milliseconds according to that database this is the least convenient part of using
+
+159
+00:13:30,959 --> 00:13:36,800
+rla but also the least useful element of rla for customers mouse latency is relatively
+
+160
+00:13:36,800 --> 00:13:42,079
+constant so getting click latencies on a per click basis isn't that much more useful
+
+161
+00:13:42,079 --> 00:13:46,880
+than looking up the average number in the database by nvidia or in a review if you can
+
+162
+00:13:46,880 --> 00:13:52,320
+find it the test resolution for mouse latency and all other latencies reported by rla
+
+163
+00:13:52,320 --> 00:13:57,199
+is 100 microseconds just like with ldap whether that's because of the polling interval
+
+164
+00:13:57,199 --> 00:14:02,320
+or simply because the overlay only displays numbers in milliseconds to one decimal place
+
+165
+00:14:02,320 --> 00:14:07,680
+that's what the the outcome is in our reviewer's guide the razer deathadder v2 pro is
+
+166
+00:14:07,680 --> 00:14:13,519
+the only mouse currently marked as wirelessly compatible with rla the ldap can theoretically
+
+167
+00:14:13,519 --> 00:14:19,199
+work with any wireless mouse but it can't isolate mouse latency this gets really interesting
+
+168
+00:14:19,199 --> 00:14:23,839
+too because now you're in territory where it almost feels a little bit dangerous for
+
+169
+00:14:23,839 --> 00:14:28,240
+nvidia to be playing this game where it's providing some information that's potentially
+
+170
+00:14:28,240 --> 00:14:32,880
+extremely interesting to the player if not potentially actionable and useful depending
+
+171
+00:14:32,880 --> 00:14:38,160
+on who you are but at the same time is providing data which could be used potentially
+
+172
+00:14:38,160 --> 00:14:45,279
+to uh maybe invalidate or call question to certain marketing numbers by
+
+173
+00:14:45,279 --> 00:14:51,440
+mouse manufacturers so how many mice vendors dive into this we're not really sure but
+
+174
+00:14:51,440 --> 00:14:56,000
+either way the end result is probably going to be some discussion online of people calling
+
+175
+00:14:56,000 --> 00:15:00,160
+to question some of the numbers associated with mice versus what they're seeing in testing
+
+176
+00:15:00,160 --> 00:15:05,680
+if any public testing can be done on certain mice outside of just media alone obviously
+
+177
+00:15:05,680 --> 00:15:10,220
+the internet will jump all over it because latency is this huge
+
+178
+00:15:10,480 --> 00:15:15,760
+really highly debated topic online and so anything in in the latency bucket will be
+
+179
+00:15:15,760 --> 00:15:20,800
+fiercely debated and challenged as soon as people have the tools to do so so first up
+
+180
+00:15:20,800 --> 00:15:25,839
+we're going to do testing versus ldap we first want to validate nvidia's reflex latency
+
+181
+00:15:25,839 --> 00:15:30,880
+analyzer versus the reviewer ldap solution the external tool and as a reminder again
+
+182
+00:15:30,880 --> 00:15:35,440
+we previously validated ldap versus a high speed camera it came out good everything's
+
+183
+00:15:35,440 --> 00:15:39,199
+accurate and we trust that its data is accurate as long as the technician knows what
+
+184
+00:15:39,199 --> 00:15:43,360
+they're doing we've figured it out at this point but if you happen to build something
+
+185
+00:15:43,360 --> 00:15:46,959
+similar you would need to take care to understand how the games behave when you're testing
+
+186
+00:15:46,959 --> 00:15:52,880
+them the logitech g203 that we've tested previously with ldap is not technically compatible
+
+187
+00:15:52,880 --> 00:15:57,680
+with nvidia rla we did end up modifying some mice to get cross compatibility but nvidia
+
+188
+00:15:57,680 --> 00:16:02,959
+sent us two mice that are out of box compatible with rla so we took apart the steel
+
+189
+00:16:02,959 --> 00:16:08,399
+series rival 3 we modified it and we made it work with ldap by soldering in a resistor
+
+190
+00:16:08,399 --> 00:16:13,040
+and some wires to make it cross compatible that way we can validate one against the
+
+191
+00:16:13,040 --> 00:16:17,360
+other pretty easy stuff to do but it allows us a more direct comparison to make sure
+
+192
+00:16:17,360 --> 00:16:22,320
+the numbers being produced by nvidia software are accurate to reality first though we
+
+193
+00:16:22,320 --> 00:16:27,519
+ran through some tests with the g203 comparing rla's pc and display numbers to the ldaps
+
+194
+00:16:27,519 --> 00:16:31,680
+pcn display and mouse numbers we knew that the g203 would have an average latency of
+
+195
+00:16:31,680 --> 00:16:36,880
+3.2 milliseconds according to nvidia so by adding that to the rla's reported numbers
+
+196
+00:16:36,880 --> 00:16:41,279
+we could get a rough picture of its accuracy compared to the ldap we won't dig too deep
+
+197
+00:16:41,279 --> 00:16:46,000
+into those numbers since it was a quick validation test but rla's numbers are extremely
+
+198
+00:16:46,000 --> 00:16:51,360
+close to the ldats and approximately 0.2 milliseconds lower on average note that hardware
+
+199
+00:16:51,360 --> 00:16:55,600
+accelerated gpu scheduling was disabled for all these tests in this piece just in case
+
+200
+00:16:55,600 --> 00:16:59,759
+you're curious about that modding the rival 3 allowed us to get more accurate numbers
+
+201
+00:16:59,759 --> 00:17:04,720
+per click without relying on nvidia's mouse latency database which is an nvidia first
+
+202
+00:17:04,720 --> 00:17:10,480
+party solution we used the simple flashing speed of light utility for testing ldap to
+
+203
+00:17:10,480 --> 00:17:15,919
+get these numbers but they were validated in games as well on average rla reported a
+
+204
+00:17:15,919 --> 00:17:22,319
+time of 373 microseconds less than the ldat we don't consider this a big deal because
+
+205
+00:17:22,319 --> 00:17:27,600
+the deviation is both small and consistent and predictable even when tested in games
+
+206
+00:17:27,600 --> 00:17:34,400
+with latencies greater than 100 milliseconds rla still just reported 300 to 400 microseconds
+
+207
+00:17:34,400 --> 00:17:39,039
+less than ldap and remember too that there are some changes methodologically here so
+
+208
+00:17:39,039 --> 00:17:45,840
+with ldap it only triggers once it has detected a real world physical change in pixels
+
+209
+00:17:45,840 --> 00:17:51,120
+to the tune of about six percent change in brightness rla triggers practically instantly
+
+210
+00:17:51,120 --> 00:17:54,720
+and that's based on what's in the frame buffer because it's got some additional insight
+
+211
+00:17:54,720 --> 00:17:58,960
+that an external tool doesn't have so there's advantages to each an external tool is
+
+212
+00:17:58,960 --> 00:18:02,640
+always the most trustworthy because you're not dealing with any kind of software for
+
+213
+00:18:02,640 --> 00:18:08,000
+the most part whereas an internal tool might have access to deeper information that
+
+214
+00:18:08,000 --> 00:18:12,400
+could prove potentially useful or more accurate depending on how it's executing there
+
+215
+00:18:12,400 --> 00:18:18,000
+are three luminance sensitivity settings for rla but we found that changing the setting
+
+216
+00:18:18,000 --> 00:18:25,200
+had no difference for reported latency the real world testing you see pixels take obviously
+
+217
+00:18:25,200 --> 00:18:30,320
+time to brighten whereas in a frame buffer it's basically instant it's it's either bright
+
+218
+00:18:30,320 --> 00:18:34,559
+or it's not bright additionally as far as the discrepancy between the data the steel
+
+219
+00:18:34,559 --> 00:18:39,840
+series rival 3 hasn't officially been tested by nvidia for ldap as far as we're aware
+
+220
+00:18:39,840 --> 00:18:43,679
+so there's a possibility that there's some unexpected behavior there that would definitely
+
+221
+00:18:43,679 --> 00:18:48,240
+be sub-optimal for other reasons because it would make it hard to leverage ldap for
+
+222
+00:18:48,240 --> 00:18:53,120
+testing mice head-to-head for example but this is the least of our concerns we think
+
+223
+00:18:53,120 --> 00:18:57,520
+it's the least likely it's just another factor that could be uh up for consideration
+
+224
+00:18:57,520 --> 00:19:02,000
+the main difference we think is seeing into the frame buffer versus scene physically
+
+225
+00:19:02,000 --> 00:19:06,640
+the change in brightness so either way our conclusion here so far regardless of the
+
+226
+00:19:06,640 --> 00:19:11,760
+delta is that rla is accurate within reason so that's all we have to say about the rla
+
+227
+00:19:11,760 --> 00:19:16,080
+part of this tool we need to look at reflex low latency mode as well that's probably
+
+228
+00:19:16,080 --> 00:19:20,480
+the most interesting aspect of all this the idea of latency analysis though through
+
+229
+00:19:20,480 --> 00:19:25,760
+rla is cool it is interesting but we also covered that heavily in our previous ldap
+
+230
+00:19:25,760 --> 00:19:30,480
+piece where we talked about latency testing methodology rla is less useful to people
+
+231
+00:19:30,480 --> 00:19:37,360
+like us who are doing this as a job to test one component versus another one game setting
+
+232
+00:19:37,360 --> 00:19:42,160
+versus another or whatever because we're almost universally using an external tool to
+
+233
+00:19:42,160 --> 00:19:45,600
+eliminate as many variables as possible and to fully control the environment and one
+
+234
+00:19:45,600 --> 00:19:49,280
+of the things that we want to control is what monitor we're using what resolution we're
+
+235
+00:19:49,280 --> 00:19:54,559
+using stuff like that whereas this currently rla it's built into the monitor it can't
+
+236
+00:19:54,559 --> 00:19:59,919
+be moved around at will it can't be applied to other types of tests but it's a cool
+
+237
+00:19:59,919 --> 00:20:05,360
+feature potentially for competitive gamers who want to tune graphic settings for the
+
+238
+00:20:05,360 --> 00:20:08,720
+best possible response times so that's maybe one of the more interesting aspects if
+
+239
+00:20:08,720 --> 00:20:13,840
+you think it's a fun idea to spend uh your saturday afternoon or something going through
+
+240
+00:20:13,840 --> 00:20:17,840
+a few game settings and getting an instant response without a whole lot of setup like
+
+241
+00:20:17,840 --> 00:20:22,559
+we have to do then you can do that with this tool so that's potentially very interesting
+
+242
+00:20:22,559 --> 00:20:28,960
+uh potentially very interesting for gaming focused as in video games content creators
+
+243
+00:20:28,960 --> 00:20:34,880
+who are into the competitive scene and might want to put out data on setting x versus
+
+244
+00:20:34,880 --> 00:20:40,720
+setting y producing a different response or behavior in latency that said if you're
+
+245
+00:20:40,720 --> 00:20:44,159
+one of those people be careful while doing it to do lots of validation testing because
+
+246
+00:20:44,159 --> 00:20:47,919
+you can always screw the data with this type of stuff so be careful that but that's
+
+247
+00:20:47,919 --> 00:20:51,760
+mostly where it's interesting the fact that this is only a feature on high-end 360 hertz
+
+248
+00:20:51,760 --> 00:20:58,240
+monitors does limit it to usefulness latency is also almost uh always going to be very
+
+249
+00:20:58,240 --> 00:21:02,960
+damn low at 360 hertz and uh especially if you're running the frame rates that high
+
+250
+00:21:02,960 --> 00:21:08,960
+the kind of person who buys a 360 hertz monitor obviously cares deeply about their latency
+
+251
+00:21:08,960 --> 00:21:13,440
+and will at least convince themselves that they're able to make good use of this feature
+
+252
+00:21:13,440 --> 00:21:19,679
+we'd recommend though mentally separating rla from the next talking point which is reflex
+
+253
+00:21:19,679 --> 00:21:25,200
+low latency mode because with these things rla doesn't conceptually map to uh reflex
+
+254
+00:21:25,200 --> 00:21:29,120
+low latency mode and you'll see why in a moment so reflex low latency mode is the most
+
+255
+00:21:29,120 --> 00:21:33,520
+relevant part of this whole reflex package for a general audience it should be usable
+
+256
+00:21:33,520 --> 00:21:38,640
+by anyone with a 900 series card or newer in supported games anyway and supported games
+
+257
+00:21:38,640 --> 00:21:44,400
+have a menu option labeled nvidia reflex or similar with the options of off on or on
+
+258
+00:21:44,400 --> 00:21:49,520
+with boost reflex low latency mode is analogous to the nvidia ultra low latency mode
+
+259
+00:21:49,520 --> 00:21:54,640
+the option that's in the nvidia control panel but with much finer control nvidia has
+
+260
+00:21:54,640 --> 00:21:59,280
+defined the low latency settings in the control panel to be as follows off the game's
+
+261
+00:21:59,280 --> 00:22:03,840
+engine will automatically cue one to three frames from maximum render throughput on
+
+262
+00:22:03,840 --> 00:22:08,320
+it limits the number of cued frames to one this is the same setting as max pre-rendered
+
+263
+00:22:08,320 --> 00:22:14,240
+frames equals one from prior drivers or ultra or null it submits the frame just in time
+
+264
+00:22:14,240 --> 00:22:19,039
+for the gpu to pick it up and start rendering meanwhile nvidia describes reflex low
+
+265
+00:22:19,039 --> 00:22:24,159
+latency mode like this quote when developers integrate the reflex sdk they are able
+
+266
+00:22:24,159 --> 00:22:29,520
+to effectively delay the sampling of input and game simulation by dynamically adjusting
+
+267
+00:22:29,520 --> 00:22:34,400
+the submission timing of rendering work to the gpu so that they are processed just in
+
+268
+00:22:34,400 --> 00:22:38,720
+time end quote there we highly recommend reading through nvidia's reflex blog post if
+
+269
+00:22:38,720 --> 00:22:43,200
+you're curious about more it goes into more details about the mechanics of latency than
+
+270
+00:22:43,200 --> 00:22:48,640
+we really have air time for here the key difference is that null leaves the cpu and
+
+271
+00:22:48,640 --> 00:22:53,280
+the game engine spinning their wheels even as the gpu's render queue is reduced while
+
+272
+00:22:53,280 --> 00:22:58,240
+reflex allows the game itself to somewhat intelligently choose when to submit the work
+
+273
+00:22:58,240 --> 00:23:02,400
+this also has the benefit of allowing the cpu to wait around for user inputs for as
+
+274
+00:23:02,400 --> 00:23:07,520
+long as possible and then submit everything to the gpu just in time to be rendered making
+
+275
+00:23:07,520 --> 00:23:12,480
+the gap between input and output as small as possible given the frame rate now an important
+
+276
+00:23:12,480 --> 00:23:17,200
+takeaway here is that these latency reduction methods are really only useful or are
+
+277
+00:23:17,200 --> 00:23:23,440
+mostly useful where you have a jammed pipeline for the gpu so if you're in a gpu bottleneck
+
+278
+00:23:23,440 --> 00:23:28,080
+scenario it'll be helpful and if not then you probably won't see very much change this
+
+279
+00:23:28,080 --> 00:23:33,440
+is what we meant earlier when we said that rla and reflex low latency mode don't gel
+
+280
+00:23:33,440 --> 00:23:39,840
+conceptually rla is for latency obsessed competitive gamers who are playing twitch shooters
+
+281
+00:23:39,840 --> 00:23:45,200
+with high-end equipment and who will tune their graphic settings way down to get any
+
+282
+00:23:45,200 --> 00:23:50,159
+kind of advantage whatsoever that's who that is for mostly and it's currently only available
+
+283
+00:23:50,159 --> 00:23:55,360
+again on 1080p 360hz monitors so it's very limiting meanwhile reflex low latency mode
+
+284
+00:23:55,360 --> 00:24:01,760
+is available mostly universally and uh it's also mostly useful at low frame rates it's
+
+285
+00:24:01,760 --> 00:24:06,640
+kind of the opposite end of things in a sense uh high graphic settings high resolutions
+
+286
+00:24:06,640 --> 00:24:10,720
+or older gpus would be scenarios where you get the most value out of this one that just
+
+287
+00:24:10,720 --> 00:24:15,679
+leaves boost low latency boost is an in-game feature that does basically the same thing
+
+288
+00:24:15,679 --> 00:24:20,240
+as setting power management mode to prefer maximum performance in the nvidia control
+
+289
+00:24:20,240 --> 00:24:25,760
+panel it forces the gpu to maintain boost clocks even when it's lightly loaded so cpu
+
+290
+00:24:25,760 --> 00:24:30,080
+bottleneck scenarios this isn't a new feature and it seems to be bundled with reflex
+
+291
+00:24:30,080 --> 00:24:35,520
+mostly so that reflexes menu option can still give some small latency improvement even
+
+292
+00:24:35,520 --> 00:24:40,080
+if there's no gpu bottleneck the only downside is increased power consumption so for
+
+293
+00:24:40,080 --> 00:24:45,919
+all of our reflex testing we used on and boost for hardware we used one of our existing
+
+294
+00:24:45,919 --> 00:24:52,320
+gpu test benches with an rtx 3080 and the same rla equipped 360hz monitor despite having
+
+295
+00:24:52,320 --> 00:24:58,480
+access to rla we used the external ldap with the original logitech g203 for all of the
+
+296
+00:24:58,480 --> 00:25:03,279
+game tests we did this for two reasons one we've done a huge amount of validation on
+
+297
+00:25:03,279 --> 00:25:08,960
+the ldap and trust it when compared to say a high speed camera and two rla hasn't yet
+
+298
+00:25:08,960 --> 00:25:14,720
+added logging to it instead it displays a rolling average of the last 20 clicks which
+
+299
+00:25:14,720 --> 00:25:19,360
+is not really that useful ultimately if you're trying to produce any kind of meaningful
+
+300
+00:25:19,360 --> 00:25:24,159
+amount of data we'll start off with call of duty modern warfare from 2019 a title where
+
+301
+00:25:24,159 --> 00:25:28,640
+nvidia has done a little bit of double dipping to try and fill out its roster of reflex
+
+302
+00:25:28,640 --> 00:25:33,440
+equipped games modern warfare and warzone are kind of sort of the same thing certainly
+
+303
+00:25:33,440 --> 00:25:38,640
+in terms of graphical features but we opted to test warzone using the small scale training
+
+304
+00:25:38,640 --> 00:25:43,679
+match with bots as our benchmark call of duty is an rtx enabled game so max settings
+
+305
+00:25:43,679 --> 00:25:48,720
+does include an rtx option right away it's obvious that reflex provided us no benefit
+
+306
+00:25:48,720 --> 00:25:54,559
+whatsoever with our original maxed out settings average latency without reflex was 34.25
+
+307
+00:25:54,559 --> 00:26:00,159
+milliseconds and average latency with reflex was 34.29 milliseconds well within variance
+
+308
+00:26:00,159 --> 00:26:05,039
+and error however maxing out the resolution scaling option did show some benefit that's
+
+309
+00:26:05,039 --> 00:26:10,559
+200 percent versus the monitor's native 1920x1080 resolution so it does increase the
+
+310
+00:26:10,559 --> 00:26:16,240
+gpu load with the increased load there was a measurable difference down from 54.1 milliseconds
+
+311
+00:26:16,240 --> 00:26:22,640
+without reflex 251.4 milliseconds with reflex and boost that's not a massive improvement
+
+312
+00:26:22,640 --> 00:26:27,520
+but a quick check of the fps in our test area shows that it's essentially free we only
+
+313
+00:26:27,520 --> 00:26:31,919
+did one pass to measure fps for this one because it's not really the goal of this content
+
+314
+00:26:31,919 --> 00:26:36,240
+and the only point of even checking at all was just to make sure there wasn't some hidden
+
+315
+00:26:36,240 --> 00:26:40,880
+cost to the latency changes still this is enough to show that there isn't some huge
+
+316
+00:26:40,880 --> 00:26:45,600
+performance drop off or massive change when using reflex the changes you see might level
+
+317
+00:26:45,600 --> 00:26:50,320
+out with more test passes but we just wanted to verify that quickly and it was verified
+
+318
+00:26:50,320 --> 00:26:55,840
+there's no major performance shift in terms of fps fortnite has recently added rtx support
+
+319
+00:26:55,840 --> 00:27:00,960
+which gives us a great way of overloading even the 3080 and creating a gpu bottleneck
+
+320
+00:27:00,960 --> 00:27:07,039
+at 1080p thanks epic to be fair they've also added dlss but we won't be using that for
+
+321
+00:27:07,039 --> 00:27:12,080
+these tests nvidia has apparently worked closely with epic for the reflex rollout since
+
+322
+00:27:12,080 --> 00:27:17,200
+they've also added an option to show a flashing square on the screen with each click
+
+323
+00:27:17,200 --> 00:27:21,600
+of the mouse this eliminates the need to use something like muzzle flash test latency
+
+324
+00:27:21,600 --> 00:27:26,480
+which has a huge amount of extra technician error added in if you as a tester are not
+
+325
+00:27:26,480 --> 00:27:31,039
+really aware of how to properly test it and at what point in the animation cycle that
+
+326
+00:27:31,039 --> 00:27:36,320
+flash shows up as nvidia is eager to point out this allows testing during actual gameplay
+
+327
+00:27:36,320 --> 00:27:40,799
+not just tightly controlled areas with easily visible muzzle flash in spite of this
+
+328
+00:27:40,799 --> 00:27:45,520
+we want to produce data which is comparable to anything so we stuck to our usual testing
+
+329
+00:27:45,520 --> 00:27:50,640
+location using the battle lab for consistency if you are just working with one system
+
+330
+00:27:50,640 --> 00:27:55,200
+with one set of components it's maybe worth playing around in a real match but if you're
+
+331
+00:27:55,200 --> 00:27:59,360
+trying to compare multiple things and settings like we are you do need to eliminate
+
+332
+00:27:59,360 --> 00:28:03,919
+that extra variable of an online match at max settings including rtx the average system
+
+333
+00:28:03,919 --> 00:28:10,000
+latency was a sluggish 103.7 milliseconds which again is basically sandbagged by rtx's
+
+334
+00:28:10,000 --> 00:28:14,799
+requirements we experimented with nvidia's ultra low latency mode first combining it
+
+335
+00:28:14,799 --> 00:28:18,559
+with the preferred maximum performance power setting which did give us a small reduction
+
+336
+00:28:18,559 --> 00:28:23,279
+in average latency down to 101 milliseconds but that's barely anything compared to the
+
+337
+00:28:23,279 --> 00:28:28,880
+reduction with reflex reflex brought average latency down to 52.7 milliseconds a massive
+
+338
+00:28:28,880 --> 00:28:33,679
+49 reduction over the original number that's not the whole story though we also tried
+
+339
+00:28:33,679 --> 00:28:38,559
+disabling rtx while leaving all the other settings maxed out which netted a much greater
+
+340
+00:28:38,559 --> 00:28:43,760
+improvement in latency down to 20.3 milliseconds average keep in mind that this is no
+
+341
+00:28:43,760 --> 00:28:48,799
+longer like for like as we've removed the gpu bottleneck there was no remaining advantage
+
+342
+00:28:48,799 --> 00:28:53,679
+to be found with reflex which averaged 20.5 milliseconds here this goes back to our
+
+343
+00:28:53,679 --> 00:28:58,399
+earlier point competitive gamers who really care about low latency will benefit far
+
+344
+00:28:58,399 --> 00:29:04,320
+more from sacrificing graphics fidelity to max out their frame rate still reflex really
+
+345
+00:29:04,320 --> 00:29:09,360
+does work in gpu bound scenarios now for some quick fps numbers again these are roughly
+
+346
+00:29:09,360 --> 00:29:16,279
+taken it's not tested in our usual uh strict ways we measured 244.6 fps average versus
+
+347
+00:29:16,279 --> 00:29:21,200
+240.7 which is well within test variance in this instance we're showing these numbers
+
+348
+00:29:21,200 --> 00:29:25,679
+again to illustrate the fact that when we saw that huge benefit from reflex the game
+
+349
+00:29:25,679 --> 00:29:31,600
+was running well below 60 fps and thus was gpu bound which all makes sense conceptually
+
+350
+00:29:31,600 --> 00:29:35,200
+valorante is a game that we haven't tested before and we hope to never have to test
+
+351
+00:29:35,200 --> 00:29:39,760
+again because we don't want their garbage anti-cheat invasive solution that's constantly
+
+352
+00:29:39,760 --> 00:29:45,039
+running to ever be on any of our systems we made sure to manually stop valerian's anti-cheat
+
+353
+00:29:45,039 --> 00:29:50,080
+feature which always runs and always has to exist before running any other game tests
+
+354
+00:29:50,080 --> 00:29:54,880
+this chart is good news for valorant in that nothing we did at 1080p could raise latency
+
+355
+00:29:54,880 --> 00:29:59,840
+beyond 16 milliseconds average it's clearly a game where reaction time is vital and
+
+356
+00:29:59,840 --> 00:30:04,960
+has been tuned or at least tuned for by the game's developers the game's stylized art
+
+357
+00:30:04,960 --> 00:30:09,120
+and limited graphics options are geared towards higher frame rates already rather than
+
+358
+00:30:09,120 --> 00:30:14,960
+photo realism enabling reflex and boost had no significant impact on latency while enabling
+
+359
+00:30:14,960 --> 00:30:19,520
+null and max performance very slightly raised to the average latency although less than
+
+360
+00:30:19,520 --> 00:30:25,760
+one millisecond of difference is both negligible and questionable in terms of how reliable
+
+361
+00:30:25,760 --> 00:30:30,799
+that really is as being a meaningful change despite the already extremely low total
+
+362
+00:30:30,799 --> 00:30:35,440
+system latency lowering graphic settings to the minimum possible values but still at
+
+363
+00:30:35,440 --> 00:30:40,399
+1080p had approximately the same effect in the opposite direction latency was improved
+
+364
+00:30:40,399 --> 00:30:46,640
+to 14.9 milliseconds or 15 with reflex enabled so the same as nvidia has said frame
+
+365
+00:30:46,640 --> 00:30:51,520
+rate and system latency don't technically have a one-to-one relationship but boosting
+
+366
+00:30:51,520 --> 00:30:56,559
+frame rate is still one of the easiest and most effective ways to lower latency in most
+
+367
+00:30:56,559 --> 00:31:01,679
+instances but not all taking a look at the rough fps averages confirms the source of
+
+368
+00:31:01,679 --> 00:31:06,240
+the latency improvement valorent is a game that will run at extremely high frame rate
+
+369
+00:31:06,240 --> 00:31:11,919
+without complaint and anyone who is seriously desiring to lower latency for competitive
+
+370
+00:31:11,919 --> 00:31:16,640
+reasons should look towards that solution of increasing frame rate first this product
+
+371
+00:31:16,640 --> 00:31:21,360
+is somewhat tricky to deliver a verdict on because it's got a lot of disparate elements
+
+372
+00:31:21,360 --> 00:31:26,559
+so let's break those down into the pieces one more time for what each aspect of reflex
+
+373
+00:31:26,559 --> 00:31:32,559
+is reflex low latency mode is cool it's interesting we'll come back to this in a moment
+
+374
+00:31:32,559 --> 00:31:35,179
+reflex performance overlay
+
+375
+00:31:35,600 --> 00:31:41,519
+whatever uh they were insistent that this was important and that it was half the story
+
+376
+00:31:41,519 --> 00:31:45,760
+but we strongly disagree with that it's much less than half the story nvidia reflex
+
+377
+00:31:45,760 --> 00:31:50,480
+latency analyzer makes sense to be rolled out with really expensive displays and we'll
+
+378
+00:31:50,480 --> 00:31:55,279
+come back to this point as well and then nvidia rla compatible mice would be the final
+
+379
+00:31:55,279 --> 00:31:59,519
+point of all of this and that's kind of the bottom of the reflex totem pole as far as
+
+380
+00:31:59,519 --> 00:32:03,679
+we're concerned so let's loop back nvidia reflex low latency mode this is the one that
+
+381
+00:32:03,679 --> 00:32:07,279
+we think is actually pretty cool uh despite the fact that it's only in a small number
+
+382
+00:32:07,279 --> 00:32:12,240
+of games and despite the fact that it's not especially useful to competitive gamers
+
+383
+00:32:12,240 --> 00:32:15,899
+in the same way that rla could potentially be
+
+384
+00:32:16,159 --> 00:32:21,600
+it is still interesting it's toggling an option that's essentially free in terms of
+
+385
+00:32:21,600 --> 00:32:27,279
+frame rate in order to reduce the response that you're seeing this is especially useful
+
+386
+00:32:27,279 --> 00:32:32,080
+when it's used without boost remember that enabling boost as well will increase power
+
+387
+00:32:32,080 --> 00:32:37,120
+consumption it'd be nice to see more games implement this even if it is a little ominous
+
+388
+00:32:37,120 --> 00:32:42,080
+to see graphics menus getting stacked full of nvidia exclusive features and that gets
+
+389
+00:32:42,080 --> 00:32:49,279
+into another discussion entirely of uh access to features between multiple vendors
+
+390
+00:32:49,279 --> 00:32:55,760
+where as more games implement things like reflex or rtx or whatever amd's going to be
+
+391
+00:32:55,760 --> 00:33:02,559
+forced to have a response amd has its own latency features that we hope to look into
+
+392
+00:33:02,559 --> 00:33:06,960
+soon we're probably going to wait for rd and a2 though just because uh well it's not
+
+393
+00:33:06,960 --> 00:33:11,200
+that far away and it'll be the most relevant to look at so we do plan to come back and
+
+394
+00:33:11,200 --> 00:33:17,840
+visit some of the anti-lag features when our dna 2 is in our hands nvidia reflex performance
+
+395
+00:33:17,840 --> 00:33:24,080
+overlay this is the one that's uh maybe it's kind of okay as we mentioned earlier most
+
+396
+00:33:24,080 --> 00:33:26,220
+of the numbers it reports
+
+397
+00:33:26,320 --> 00:33:31,440
+other than mouse latency and therefore total system latency are visible either via the
+
+398
+00:33:31,440 --> 00:33:37,919
+monitor's on-screen display or via the game interface and menu so nvidia says quote
+
+399
+00:33:37,919 --> 00:33:42,240
+any game that integrates the nvidia reflex sdk also has the ability to add both game
+
+400
+00:33:42,240 --> 00:33:47,120
+latency and render latency metrics to their game stats so depending on the monitor in
+
+401
+00:33:47,120 --> 00:33:51,279
+the game that's kind of what we're looking at given how few people will ever own a compatible
+
+402
+00:33:51,279 --> 00:33:56,320
+monitor and mouse we suspect this feature will remain buried and is the most likely
+
+403
+00:33:56,320 --> 00:34:00,799
+to get silently killed or stop being supported in the list of other old technologies
+
+404
+00:34:00,799 --> 00:34:05,679
+that nvidia has made that stop getting supported uh somewhat silently as for nvidia
+
+405
+00:34:05,679 --> 00:34:11,919
+reflex latency analyzer for the average person this tool is useful exactly once per
+
+406
+00:34:11,919 --> 00:34:16,540
+game uh you check the latency you think huh
+
+407
+00:34:17,359 --> 00:34:22,399
+neat and then you probably never use it again so the target users for this feature are
+
+408
+00:34:22,399 --> 00:34:28,240
+again people who will repeatedly check in and fine-tune things because they are obsessing
+
+409
+00:34:28,240 --> 00:34:32,240
+over this one metric which we're not saying that's a bad thing we certainly obsess over
+
+410
+00:34:32,240 --> 00:34:37,200
+metrics here at cameron's nexus that's sort of what we do so if you're in that camp
+
+411
+00:34:37,200 --> 00:34:44,320
+and you find it fun to tune for latency then cool this is useful to you but if
+
+412
+00:34:44,320 --> 00:34:46,859
+you're hearing this and you're going
+
+413
+00:34:47,040 --> 00:34:52,399
+i still suck at games and this won't help me then it's not gonna matter so it's an interesting
+
+414
+00:34:52,399 --> 00:34:56,639
+tool and it's useful in precisely the context that it's being sold which we think is
+
+415
+00:34:56,639 --> 00:35:01,599
+completely fair as long as it's being marketed accurately then it's all fine for internal
+
+416
+00:35:01,599 --> 00:35:05,839
+testing we'll continue to use the ldap just because of its versatility but if we didn't
+
+417
+00:35:05,839 --> 00:35:10,640
+have a choice this would be a good option as an alternative obviously the ldat is not
+
+418
+00:35:10,640 --> 00:35:14,880
+a competing product because you can't buy one at least not right now and so that makes
+
+419
+00:35:14,880 --> 00:35:20,480
+rla potentially interesting if you want to work with one fixed monitor and produce similar
+
+420
+00:35:20,480 --> 00:35:25,040
+data finally as for the nvidia rla compatible mice again we view this as the lowest
+
+421
+00:35:25,040 --> 00:35:29,839
+run in the poll we were able to directly measure mouse latency with the logitech g pro
+
+422
+00:35:29,839 --> 00:35:35,440
+and steel series rival 3 and infer latency for the logitech g203 and all three of them
+
+423
+00:35:35,440 --> 00:35:40,640
+had small consistent latencies around 3 milliseconds finding a compatible mouse plugging
+
+424
+00:35:40,640 --> 00:35:46,000
+it into the right usb port on the monitor and getting the software working isn't worth
+
+425
+00:35:46,000 --> 00:35:49,520
+the time it takes to set up especially because there's not really anything you can actually
+
+426
+00:35:49,520 --> 00:35:55,040
+do to change that number all it does is if you're unhappy with the number for some reason
+
+427
+00:35:55,040 --> 00:36:01,520
+all it does is tell you to buy different mouse and most of them won't work with it so
+
+428
+00:36:01,520 --> 00:36:05,680
+now you're looking at numbers that you're producing versus numbers that mouse manufacturers
+
+429
+00:36:05,680 --> 00:36:12,800
+produce and unless they're both supported for rla then it's
+
+430
+00:36:12,800 --> 00:36:16,720
+you're kind of comparing two different sets of data and it's not particularly actionable
+
+431
+00:36:16,720 --> 00:36:23,520
+so again this is another one where it's like uh okay neat but not super useful so to
+
+432
+00:36:23,520 --> 00:36:30,560
+quickly recap uh some of this is extremely interesting like low latency mode i keep
+
+433
+00:36:30,560 --> 00:36:34,400
+looking at the sheet because dammit nvidia all the names are they all have reflex in
+
+434
+00:36:34,400 --> 00:36:40,079
+it and it's it's hard to keep up sometimes but low latency mode is probably the most
+
+435
+00:36:40,079 --> 00:36:46,079
+interesting we did see a massive shift in latency in some of the scenarios that we tested
+
+436
+00:36:46,079 --> 00:36:51,599
+and a less massive shift in others but in instances where it produces a significant
+
+437
+00:36:51,599 --> 00:36:57,520
+improvement well it's not a bad idea to just toggle the setting on if you're competitive
+
+438
+00:36:57,520 --> 00:37:01,040
+maybe you'll actually feel a difference when you're talking about a 40 50 millisecond
+
+439
+00:37:01,040 --> 00:37:05,099
+change like we saw in one of those titles but for the rest
+
+440
+00:37:05,359 --> 00:37:10,320
+it's interesting and we think it's cool but that doesn't mean that it's a widely interesting
+
+441
+00:37:10,320 --> 00:37:13,520
+product for the rest of them so that's it for this one thanks for watching subscribe
+
+442
+00:37:13,520 --> 00:37:17,599
+for more as always you can go to store.camerasaccess.net to help us out directly we
+
+443
+00:37:17,599 --> 00:37:21,040
+have our tools available on back order there if you want one of the toolkits or the
+
+444
+00:37:21,040 --> 00:37:26,480
+mod mats and the mouse maps are arriving back in stock soon or you go to patreon.comgamersnexus
+
+445
+00:37:26,480 --> 00:37:28,540
+we'll see you all next
+
+446
+00:37:34,839 --> 00:37:36,339
+time
+
+447
+00:37:42,880 --> 00:37:44,380
+the
+

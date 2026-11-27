@@ -1,0 +1,552 @@
+1
+00:00:00,080 --> 00:00:04,240
+all right so let's say you have a 240 hertz monitor and you play competitive games what
+
+2
+00:00:04,240 --> 00:00:09,360
+is the best way to approach setting that up should you be using things like g-sync or
+
+3
+00:00:09,360 --> 00:00:14,000
+freesync and video reflex or their ultra low latency mode should you maybe consider
+
+4
+00:00:14,000 --> 00:00:19,680
+a frame cap even at 240 hertz or maybe even a little bit below that maybe 180 fps if
+
+5
+00:00:19,680 --> 00:00:23,600
+the game is a bit more demanding well these are questions that i get asked every single
+
+6
+00:00:23,600 --> 00:00:28,080
+day so i kind of want to make a single video explaining what you need to know so i want
+
+7
+00:00:28,080 --> 00:00:32,000
+to start off by talking about frame capping which is essentially where you cap your
+
+8
+00:00:32,000 --> 00:00:35,280
+frames from exceeding a certain limit and it's something that i've been seeing getting
+
+9
+00:00:35,280 --> 00:00:39,280
+a lot more popular as time goes on it's something that can be done within a program
+
+10
+00:00:39,280 --> 00:00:45,039
+called rtss or river tuna and that is included with msi afterburner simply plug in whatever
+
+11
+00:00:45,039 --> 00:00:49,280
+frame cap you would like this can also be done within a command line option for some
+
+12
+00:00:49,280 --> 00:00:53,199
+games and other games like overwatch for example have it implemented within the game
+
+13
+00:00:53,199 --> 00:00:57,920
+menu itself v-sync on the other hand is not something that you should be using for frame
+
+14
+00:00:57,920 --> 00:01:02,320
+capping though since it adds a ton of input lag and that has the potential to skip frames
+
+15
+00:01:02,320 --> 00:01:06,640
+altogether if your gpu can't keep up capping your frames the right way though there
+
+16
+00:01:06,640 --> 00:01:11,040
+are a few main benefits the first is actually lower input lag compared to letting your
+
+17
+00:01:11,040 --> 00:01:16,479
+frames run completely uncapped so here with an rtx 2060 in apex legends running at about
+
+18
+00:01:16,479 --> 00:01:22,799
+150 fps the average end to end latency is around 33 milliseconds by enter end latency
+
+19
+00:01:22,799 --> 00:01:26,240
+we're talking about from the moment that you click your mouse to the moment that your
+
+20
+00:01:26,240 --> 00:01:31,600
+gun displays a muzzle flash on screen however by capping frames to 120 you can reduce
+
+21
+00:01:31,600 --> 00:01:36,079
+that input lag by around 9 milliseconds the reason that this happens is that by frame
+
+22
+00:01:36,079 --> 00:01:40,799
+capping you're effectively eliminating the render queue being sent to the gpu as soon
+
+23
+00:01:40,799 --> 00:01:45,360
+as a frame is scheduled by the cpu there's no waiting in queue for it to be rendered
+
+24
+00:01:45,360 --> 00:01:49,520
+it's instead just rendered right away and your monitor will display it upon the next
+
+25
+00:01:49,520 --> 00:01:53,680
+refresh so this is pretty cool and all when it comes to lowering input lag but it's
+
+26
+00:01:53,680 --> 00:01:58,399
+also kind of a dated method as soon as nvidia implemented their low latency mode and
+
+27
+00:01:58,399 --> 00:02:02,640
+reflex low latency which can be enabled in their control panel and reflex which can
+
+28
+00:02:02,640 --> 00:02:07,040
+be enabled within most competitive games menus these basically achieve the same thing
+
+29
+00:02:07,040 --> 00:02:11,920
+which is eliminating the render queue but without the need to cap your frames so effectively
+
+30
+00:02:11,920 --> 00:02:16,640
+you're getting the input lag benefits of frame capping and the higher frame rate benefits
+
+31
+00:02:16,640 --> 00:02:21,200
+of running uncapped there is a slight hit to frame rate but i think we'd agree it's
+
+32
+00:02:21,200 --> 00:02:25,680
+not that much it's also important to note that the more powerful gpu you have and the
+
+33
+00:02:25,680 --> 00:02:30,560
+higher frame rate that you have in the first place the input lag improvements from enabling
+
+34
+00:02:30,560 --> 00:02:36,400
+something like reflex will be reduced with a 1060 and a 2060 there's about a nine millisecond
+
+35
+00:02:36,400 --> 00:02:41,599
+improvement by enabling reflex but with a 30 70 it's only about four milliseconds and
+
+36
+00:02:41,599 --> 00:02:46,400
+that's since the render queue is much smaller to begin with amd also has their anti-lag
+
+37
+00:02:46,400 --> 00:02:50,640
+option which can be enabled within their driver menu so for those using radeon gpus
+
+38
+00:02:50,640 --> 00:02:54,800
+definitely consider using that and the input lag savings seem to be pretty similar so
+
+39
+00:02:54,800 --> 00:02:58,000
+there's a bit of a summary here if you're capping your frames solely for the purpose
+
+40
+00:02:58,000 --> 00:03:02,560
+of lower input lag then you're much better off just enabling something like nvidia reflex
+
+41
+00:03:02,560 --> 00:03:07,200
+or amd anti-lag that way you get that same input lag benefit but you're still able to
+
+42
+00:03:07,200 --> 00:03:11,120
+maintain a much higher frame rate in return now the next thing that i want to talk about
+
+43
+00:03:11,120 --> 00:03:15,040
+is also related to frame capping and it's this idea that you should be capping your
+
+44
+00:03:15,040 --> 00:03:20,159
+frames before the fps gets too high and out of control and unpredictable and maybe you've
+
+45
+00:03:20,159 --> 00:03:24,239
+seen this happen in game yourself the higher and higher your frame rate climbs the more
+
+46
+00:03:24,239 --> 00:03:29,120
+sporadic and unpredictable it becomes it's pretty easy to assume how bad this is for
+
+47
+00:03:29,120 --> 00:03:34,000
+input lag and in-game smoothness if things are constantly spiking and dipping however
+
+48
+00:03:34,000 --> 00:03:38,000
+there is a really simple explanation for this that explains why this isn't actually
+
+49
+00:03:38,000 --> 00:03:42,080
+that bad so the first thing that we need to understand here are frame times essentially
+
+50
+00:03:42,080 --> 00:03:46,480
+they are the amount of time to render a single frame and it's what's used to calculate
+
+51
+00:03:46,480 --> 00:03:50,720
+frame rate essentially the smaller the frame times are the bigger influence they'll
+
+52
+00:03:50,720 --> 00:03:56,560
+have on the frame rate so if your fps drops from 300 fps down to 240 that's a pretty
+
+53
+00:03:56,560 --> 00:04:03,040
+hefty 60 fps drop but your frame times actually only slow down by 0.8 milliseconds it's
+
+54
+00:04:03,040 --> 00:04:08,159
+pretty easy to understand why that difference is really hard to feel in reality by comparison
+
+55
+00:04:08,159 --> 00:04:14,000
+if your frames dropped from 180 fps down to 120 again the same 60fps drop as before
+
+56
+00:04:14,000 --> 00:04:18,560
+but there you've experienced a slowdown of 2.8 milliseconds and that's a slowdown that
+
+57
+00:04:18,560 --> 00:04:22,960
+you're much more likely to feel so this is exactly why in pretty much all games out
+
+58
+00:04:22,960 --> 00:04:27,919
+there once your fps exceeds around 200 it starts to fluctuate and jump around a lot
+
+59
+00:04:27,919 --> 00:04:32,479
+more again it's not even a bad thing and the frame time fluctuations are probably the
+
+60
+00:04:32,479 --> 00:04:36,560
+same as they are usually it's just that now they have a much bigger impact on what the
+
+61
+00:04:36,560 --> 00:04:41,520
+resulting frame rate will be now there was a time in apex legends where you did need
+
+62
+00:04:41,520 --> 00:04:46,560
+to cap the frames at around 190 as beyond that there was a bit of game engine weirdness
+
+63
+00:04:46,560 --> 00:04:50,479
+and micro stuttering but it does seem that they have fixed that as far as i can see
+
+64
+00:04:50,479 --> 00:04:54,960
+for the last couple of seasons i've been running the game upwards of 300 fps recently
+
+65
+00:04:54,960 --> 00:04:59,440
+with none of that previous game engine bug occurring you do still see that increased
+
+66
+00:04:59,440 --> 00:05:04,160
+frame rate fuzziness occurring as we go beyond 200 fps here and you can see that and
+
+67
+00:05:04,160 --> 00:05:09,199
+at first glance that does look incredibly bad but when we convert this fps plot into
+
+68
+00:05:09,199 --> 00:05:13,280
+a frame time plot which is what we really care about when it comes to smoothness and
+
+69
+00:05:13,280 --> 00:05:17,919
+you know stuttering the frame time deviation and amplitude isn't actually any worse
+
+70
+00:05:17,919 --> 00:05:22,320
+at higher frame rates as you can see here there's about a one millisecond variation
+
+71
+00:05:22,320 --> 00:05:27,360
+from frame to frame no matter how fast you're rendering if there was an increased choppiness
+
+72
+00:05:27,360 --> 00:05:31,840
+and micro stuttering at higher frames you'd see something like this instead but that
+
+73
+00:05:31,840 --> 00:05:35,520
+of course is not what we get now one last thing when it comes to frame capping and it's
+
+74
+00:05:35,520 --> 00:05:40,880
+in regards to drops and dips in your fps let's say a smoke grenade or an ultimate ability
+
+75
+00:05:40,880 --> 00:05:45,280
+goes off in the game that you're playing and your fps starts tanking a little bit more
+
+76
+00:05:45,280 --> 00:05:49,199
+well it's this idea that since you're frame capping and you have a much more consistent
+
+77
+00:05:49,199 --> 00:05:54,080
+and less sporadic fps to begin with in theory when you do get those drops in fps they
+
+78
+00:05:54,080 --> 00:05:59,520
+won't be as bad but this is also not true so to test this i ran a little benchmark in
+
+79
+00:05:59,520 --> 00:06:04,000
+the apex firing range it's roughly an 80 second benchmark run featuring some bengal
+
+80
+00:06:04,000 --> 00:06:08,080
+smokes and explosions in the exact same positions every time trying to simulate what
+
+81
+00:06:08,080 --> 00:06:13,440
+would happen in an actual game and as you can see the fps drops are pretty much identical
+
+82
+00:06:13,440 --> 00:06:16,800
+on the left we are running completely uncapped and on the right we're running with a
+
+83
+00:06:16,800 --> 00:06:22,000
+frame cap of 143 fps one thing that is true though is that your frame drops probably
+
+84
+00:06:22,000 --> 00:06:26,880
+won't feel as bad when a frame cap is enabled since your fps will be dropping a shorter
+
+85
+00:06:26,880 --> 00:06:32,560
+distance on the left we're dropping from over 200 fps down to 100 fps here whereas with
+
+86
+00:06:32,560 --> 00:06:35,600
+the frame cap in place we're only dropping from around 140.
+
+87
+00:06:35,600 --> 00:06:39,840
+so you know that's definitely a valid argument if you find those big fps drops kind
+
+88
+00:06:39,840 --> 00:06:44,160
+of jarring when you're playing but you do have to be okay with maintaining a lower frame
+
+89
+00:06:44,160 --> 00:06:47,919
+rate to begin with and that's not something that i really recommend the reason being
+
+90
+00:06:47,919 --> 00:06:52,240
+is that you're just throwing away so much performance and fluidity in those times where
+
+91
+00:06:52,240 --> 00:06:57,039
+you won't have those fps drops think of times in game where there aren't a lot of abilities
+
+92
+00:06:57,039 --> 00:07:01,759
+and demanding stuff going on screen but you might be in a simple 1v1 situation and you
+
+93
+00:07:01,759 --> 00:07:06,319
+do want the game to feel as responsive as possible so this one's a bit of personal preference
+
+94
+00:07:06,319 --> 00:07:09,919
+but i'd recommend just rolling with the punches and just running uncapped to get the
+
+95
+00:07:09,919 --> 00:07:13,599
+best potential performance that you can get that way you know your system is always
+
+96
+00:07:13,599 --> 00:07:17,520
+giving you the best potential responsiveness and smoothness now there's actually one
+
+97
+00:07:17,520 --> 00:07:21,280
+instance where i would recommend using a frame cap and it's when you don't want to kind
+
+98
+00:07:21,280 --> 00:07:26,080
+of exceed your monitor's refresh rate so let's say you have a 240hz monitor for example
+
+99
+00:07:26,080 --> 00:07:28,860
+if you set a frame cap of 239fps
+
+100
+00:07:28,880 --> 00:07:33,440
+and you also use that in conjunction with g-sync or freesync depending on what gpu you
+
+101
+00:07:33,440 --> 00:07:37,360
+have i actually think that is a pretty good approach that way you kind of make sure
+
+102
+00:07:37,360 --> 00:07:41,599
+that you're always getting a fully rendered frame on your display and you also completely
+
+103
+00:07:41,599 --> 00:07:45,919
+avoid screen tearing this approach is really only useful though for those who find screen
+
+104
+00:07:45,919 --> 00:07:51,120
+tearing really noticeable which above 200 fps i personally don't think it is but again
+
+105
+00:07:51,120 --> 00:07:55,840
+this is still a really valid and thoughtful approach g-sync and freesync are technologies
+
+106
+00:07:55,840 --> 00:08:01,360
+that i can recommend using especially if you're gaming below say 144 fps or so that's
+
+107
+00:08:01,360 --> 00:08:06,319
+where screen tearing is noticeable and enabling it can deliver a clearer and less choppy
+
+108
+00:08:06,319 --> 00:08:11,039
+gaming experience i will also mention the added input lag for these technologies is
+
+109
+00:08:11,039 --> 00:08:15,039
+extremely small and definitely worth the trade-off for those who want to use it there
+
+110
+00:08:15,039 --> 00:08:19,280
+is one catch here too though and it's the reason that i personally run all competitive
+
+111
+00:08:19,280 --> 00:08:24,080
+games completely uncapped although it might seem counter-intuitive and borderline pointless
+
+112
+00:08:24,080 --> 00:08:29,039
+to let your gpu render more frames than your monitor can display this is actually beneficial
+
+113
+00:08:29,039 --> 00:08:34,080
+for input lag and general responsiveness if you're rendering more frames than your monitor
+
+114
+00:08:34,080 --> 00:08:39,919
+can display say 200 fps on a 144hz monitor for example you will be displaying more recent
+
+115
+00:08:39,919 --> 00:08:44,399
+information on your screen if on the other hand you have a frame cap where you could
+
+116
+00:08:44,399 --> 00:08:49,040
+be rendering a lot more fps then there will be some idle time where nothing is being
+
+117
+00:08:49,040 --> 00:08:53,680
+rendered in that time your gpu could be rendering at least part of the current scene
+
+118
+00:08:53,680 --> 00:08:58,080
+and information and give you some of the most recent frame essentially with a frame
+
+119
+00:08:58,080 --> 00:09:02,800
+cap in place what you're seeing on your monitor is slightly old information whereas
+
+120
+00:09:02,800 --> 00:09:07,120
+if you go beyond that you have the potential to see more recently rendered content to
+
+121
+00:09:07,120 --> 00:09:12,160
+really get this across picture this on the extreme side of things imagine like 200 fps
+
+122
+00:09:12,160 --> 00:09:17,440
+running on a 60 hertz monitor even though you can only display 60 frames per second
+
+123
+00:09:17,440 --> 00:09:22,880
+regardless of what you do rendering 200 fps as opposed to rendering 60fps means that
+
+124
+00:09:22,880 --> 00:09:27,120
+you get much more up-to-date information displayed and so the game will feel a lot more
+
+125
+00:09:27,120 --> 00:09:31,760
+responsive now of course this has much less of an effect the higher refresh rate monitor
+
+126
+00:09:31,760 --> 00:09:36,080
+and the higher fps that you play on but the same principle does still apply running
+
+127
+00:09:36,080 --> 00:09:40,560
+an uncapped fps and rendering as much information that you can means that you'll typically
+
+128
+00:09:40,560 --> 00:09:44,640
+always get the most up-to-date scene so those are kind of the two approaches that i'd
+
+129
+00:09:44,640 --> 00:09:49,200
+recommend using on one hand you can keep it simple run everything uncapped at a fixed
+
+130
+00:09:49,200 --> 00:09:53,519
+monitor refresh rate and typically get the most up-to-date game scenes displayed on
+
+131
+00:09:53,519 --> 00:09:58,560
+screen if however you are concerned with screen tearing and split up information then
+
+132
+00:09:58,560 --> 00:10:03,839
+option 2 would be to enable g-sync or freesync and then set a frame cap 1-2 fps below
+
+133
+00:10:03,839 --> 00:10:08,880
+your monitor's max refresh rate in both instances i'd recommend turning on nvidia reflex
+
+134
+00:10:08,880 --> 00:10:12,959
+if your game supports it or the ultra low latency mode in the control panel and then
+
+135
+00:10:12,959 --> 00:10:17,200
+for amd users you can enable anti-lag in their software settings so those are pretty
+
+136
+00:10:17,200 --> 00:10:21,760
+much the best input related and game and display settings that you have at the moment
+
+137
+00:10:21,760 --> 00:10:25,680
+really glad to put this video together and hopefully it helped you out as always a huge
+
+138
+00:10:25,680 --> 00:10:29,420
+thanks for watching and i will see you all in the next one
+

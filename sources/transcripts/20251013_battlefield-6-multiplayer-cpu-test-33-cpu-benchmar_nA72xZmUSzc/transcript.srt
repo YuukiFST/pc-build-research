@@ -1,0 +1,816 @@
+1
+00:00:00,360 --> 00:00:01,860
+[Music]
+
+2
+00:00:05,680 --> 00:00:08,880
+Last week, I took a look at GPU performance in Battlefield 6.
+
+3
+00:00:08,880 --> 00:00:13,360
+And after having tested 43 graphics cards, one of the most frequent requests I saw from
+
+4
+00:00:13,360 --> 00:00:17,920
+you guys was to do it all again, but this time a CPU benchmark was in order.
+
+5
+00:00:17,920 --> 00:00:21,840
+So, I canled the weekend, spent the last 4 days doing just that.
+
+6
+00:00:21,840 --> 00:00:26,800
+So, today we have 33 CPU results to go over, covering three quality presets.
+
+7
+00:00:26,800 --> 00:00:31,279
+But before we get to that, today's video is brought to you by Insta3 and their new Link
+
+8
+00:00:31,279 --> 00:00:34,800
+2 4K webcam, now available in white.
+
+9
+00:00:34,800 --> 00:00:39,200
+This unit features a high performance/2-in sensor, delivering crisp 4K video with an
+
+10
+00:00:39,200 --> 00:00:44,960
+AI powered audio algorithm, providing great audio quality via the built-in microphone.
+
+11
+00:00:44,960 --> 00:00:51,039
+Building on the original Link, the Link 2 also has, you guessed it, AI tracking for
+
+12
+00:00:51,039 --> 00:00:55,840
+individuals and groups, as well as gesture control and autoframing.
+
+13
+00:00:55,840 --> 00:00:59,520
+It now also offers modes such as customizable backgrounds and effects.
+
+14
+00:00:59,520 --> 00:01:03,840
+So, if you like me are sick of the Harbor and Box Studio, you can dip down to your local
+
+15
+00:01:03,840 --> 00:01:06,400
+coffee shop and just hang out and relax.
+
+16
+00:01:06,400 --> 00:01:12,640
+The 4K 30fps camera offers excellent video quality even in low light situations such
+
+17
+00:01:12,640 --> 00:01:16,159
+as this. Nice and dark now. I think I look pretty good on the screen.
+
+18
+00:01:16,159 --> 00:01:21,520
+Still nice and clear. So really for a cost effective solution, the image quality is
+
+19
+00:01:21,520 --> 00:01:25,439
+amazing and can probably really only be bested by something like a professional digital
+
+20
+00:01:25,439 --> 00:01:31,680
+SLR. The Link 2 is also equipped with a gimbal, making it perfect for demos and presentations.
+
+21
+00:01:31,680 --> 00:01:34,240
+Alen, get out of my presentation.
+
+22
+00:01:34,240 --> 00:01:37,200
+It also pairs perfectly with the new Wave speaker phone.
+
+23
+00:01:37,200 --> 00:01:41,280
+So for more information, please click the link in the video description.
+
+24
+00:01:41,280 --> 00:01:45,520
+Okay, so there is a lot of data to go over, but before we do, let me explain how we
+
+25
+00:01:45,520 --> 00:01:49,600
+went about getting it. Now, the single player portion of the game is suitable for measuring
+
+26
+00:01:49,600 --> 00:01:54,479
+GPU performance. The margins seen there between the various GPUs should translate roughly
+
+27
+00:01:54,479 --> 00:01:56,960
+to what you'll see in the various multiplayer modes.
+
+28
+00:01:56,960 --> 00:02:01,680
+But when it comes to CPU performance, the single player portion is almost like an entirely
+
+29
+00:02:01,680 --> 00:02:06,079
+different game. But we've also seen when testing the open beta just how difficult it
+
+30
+00:02:06,079 --> 00:02:12,000
+is to measure multiplayer CPU performance accurately, at least for comparison purposes.
+
+31
+00:02:12,000 --> 00:02:14,319
+This is because multiplayer matches are dynamic.
+
+32
+00:02:14,319 --> 00:02:19,040
+They're highly variable. And that means what might happen in one match won't necessarily
+
+33
+00:02:19,040 --> 00:02:22,480
+happen in another. Different things may end up getting destroyed.
+
+34
+00:02:22,480 --> 00:02:25,440
+Players will occupy different areas of the map.
+
+35
+00:02:25,440 --> 00:02:28,640
+And all of this can heavily influence performance.
+
+36
+00:02:28,640 --> 00:02:33,120
+Solving this issue for head-to-head comparisons, we resorted to testing two CPUs at
+
+37
+00:02:33,120 --> 00:02:38,160
+the exact same time. As in, they were tested in the same match doing the same thing.
+
+38
+00:02:38,160 --> 00:02:43,040
+And this required two people and a pair of RTX 5090 graphics cards.
+
+39
+00:02:43,040 --> 00:02:50,080
+But unfortunately, what I wasn't able to do was get 33 RTX 5090s, 33 people, and 33
+
+40
+00:02:50,080 --> 00:02:53,440
+test systems for a 33 CPU benchmark.
+
+41
+00:02:53,440 --> 00:02:58,640
+So, this makes testing the multiplayer portion of the game accurately a very difficult,
+
+42
+00:02:58,640 --> 00:03:03,440
+if not impossible task. But thankfully, there is a solution, and it's a pretty good
+
+43
+00:03:03,440 --> 00:03:09,120
+one. Using the portal builder, I was able to create a bot match, which was surprisingly
+
+44
+00:03:09,120 --> 00:03:12,560
+similar to the real deal when it comes to CPU performance.
+
+45
+00:03:12,560 --> 00:03:17,040
+And the good thing about bots is that they're highly predictable and as a result, we
+
+46
+00:03:17,040 --> 00:03:20,319
+ended up with the same outcome every single time.
+
+47
+00:03:20,319 --> 00:03:25,040
+Each team fighting in the same street for a highly repeatable benchmark.
+
+48
+00:03:25,040 --> 00:03:30,319
+I'm also able to create a scenario where the bots can eliminate each other but not me.
+
+49
+00:03:30,319 --> 00:03:35,280
+So, kind of like god mode. And this means unlike the normal game mode where countless
+
+50
+00:03:35,280 --> 00:03:40,159
+benchmark passes end up being invalidated because we were killed by other players, this
+
+51
+00:03:40,159 --> 00:03:42,480
+isn't possible in our custom benchmark.
+
+52
+00:03:42,480 --> 00:03:48,080
+So therefore, we waste a lot less time and it allows us to test many more CPUs for you.
+
+53
+00:03:48,080 --> 00:03:50,239
+It also allows me to make a more detailed test.
+
+54
+00:03:50,239 --> 00:03:53,760
+I'm allowed to walk from one end of the street to the other right through all of the
+
+55
+00:03:53,760 --> 00:03:58,080
+action for the benchmark pass because again, the bots aren't able to kill me.
+
+56
+00:03:58,080 --> 00:04:02,959
+I'm also then able to reset the match and do all the testing again two more times for
+
+57
+00:04:02,959 --> 00:04:07,680
+a three-run average. It's a highly reliable benchmark process that provides accurate
+
+58
+00:04:07,680 --> 00:04:12,560
+data. Finally, for the map, I went with Empire State as this was one of the most CPU
+
+59
+00:04:12,560 --> 00:04:14,879
+demanding maps we tested from the open beta.
+
+60
+00:04:14,879 --> 00:04:20,000
+And I found when testing less demanding maps such as Liberation Peak that the 9800 X3D
+
+61
+00:04:20,000 --> 00:04:23,120
+was over 40% faster than the 14900K.
+
+62
+00:04:23,120 --> 00:04:26,240
+But on Empire State that margin was halved.
+
+63
+00:04:26,240 --> 00:04:31,840
+Of course, all testing has been conducted at 1080p using an RTX5090 as we're interested
+
+64
+00:04:31,840 --> 00:04:34,160
+in CPU performance for this testing.
+
+65
+00:04:34,160 --> 00:04:37,680
+And I've tested using the low, medium, and overkill presets.
+
+66
+00:04:37,680 --> 00:04:42,240
+All CPUs have been tested with the memory profile loaded, while everything else has
+
+67
+00:04:42,240 --> 00:04:45,440
+been left stock. So, no overclocking.
+
+68
+00:04:45,440 --> 00:04:50,639
+PBO isn't enabled for the Ryzen CPUs, nor any Intel one-click overclocking options like
+
+69
+00:04:50,639 --> 00:04:54,560
+200S Boost. So, again, just stock performance.
+
+70
+00:04:54,560 --> 00:04:57,500
+Okay, let's get into the data.
+
+71
+00:04:57,680 --> 00:05:03,120
+Starting with the overkill preset, we see that the AM5 X3D CPUs are the king of the
+
+72
+00:05:03,120 --> 00:05:06,880
+hill, averaging almost 200 FPS in this test.
+
+73
+00:05:06,880 --> 00:05:11,680
+The 9800 X3D was the fastest of the lot with 192 FPS.
+
+74
+00:05:11,680 --> 00:05:16,160
+And please note, my 7800 X3D wasn't available as I've lent it out to another reviewer
+
+75
+00:05:16,160 --> 00:05:21,840
+to help them out. But generally that CPU is only around 10% slower than the 9800 X3D.
+
+76
+00:05:21,840 --> 00:05:27,600
+So it should be good for at least 170 FPS on average, which would make it 13% faster
+
+77
+00:05:27,600 --> 00:05:31,280
+than the 7600X 3D. And that makes sense.
+
+78
+00:05:31,280 --> 00:05:36,960
+Speaking of the 7600X 3D, it was good for 151 FPS, making it slightly faster than the
+
+79
+00:05:36,960 --> 00:05:38,460
+9950X.
+
+80
+00:05:38,720 --> 00:05:43,440
+Then we have the 9700 X and 285K at just over 140 FPS.
+
+81
+00:05:43,440 --> 00:05:47,759
+We actually end up having half a dozen CPUs in the 140 fps range.
+
+82
+00:05:47,759 --> 00:05:50,620
+And this also includes the 265K,
+
+83
+00:05:50,639 --> 00:05:53,979
+14-900K, and 7700X.
+
+84
+00:05:54,880 --> 00:06:02,080
+Then in the 130 fps range, we find the 245K, 7600X, 9600X, 14600 K,
+
+85
+00:06:02,080 --> 00:06:05,500
+12900K, and 14700K.
+
+86
+00:06:06,080 --> 00:06:10,960
+Also, everyone's favorite, the 5800X 3D is struggling just a little bit here relative
+
+87
+00:06:10,960 --> 00:06:16,319
+to the newer stuff, but still with 124 FPS on average, it did very well, roughly matching
+
+88
+00:06:16,319 --> 00:06:20,460
+the 7500F, though with weaker 1% lows.
+
+89
+00:06:20,560 --> 00:06:26,720
+The standard Zen 3 parts like the 5800X were only able to just crack the 100fps barrier,
+
+90
+00:06:26,720 --> 00:06:33,180
+matching CPUs such as the 12400F, 11900K, and the poorly named 8400F.
+
+91
+00:06:33,520 --> 00:06:40,720
+The 5800X was quite a bit faster than the 10900K, 17% in this example, while the 10600K
+
+92
+00:06:40,720 --> 00:06:46,080
+matched the Ryzen 5 3600. Then towards the bottom of our graph, we find the quad core
+
+93
+00:06:46,080 --> 00:06:49,900
+12100F and then the Zen Plus processors.
+
+94
+00:06:50,319 --> 00:06:53,759
+Moving down to the high preset slightly reduces CPU load.
+
+95
+00:06:53,759 --> 00:06:59,599
+For example, when using the overkill preset, the 9800 X3D was 34% faster than the 285K.
+
+96
+00:06:59,599 --> 00:07:03,840
+And while you might have expected that margin to increase as we reduce the quality preset,
+
+97
+00:07:03,840 --> 00:07:09,120
+the opposite happens. And now the 9800 X3D is 27% faster.
+
+98
+00:07:09,120 --> 00:07:12,400
+Still quite a big margin has to be said, but it has come down.
+
+99
+00:07:12,400 --> 00:07:18,080
+The majority of the CPUs tested delivered between 138 and 159 FPS, which is about a
+
+100
+00:07:18,080 --> 00:07:24,319
+15% range. And towards the top of this range, you'll find parts such as the 7600X 3D,
+
+101
+00:07:24,319 --> 00:07:30,860
+9950X, 285K, 9700X, 14900K, and 7700X.
+
+102
+00:07:30,960 --> 00:07:37,440
+The 265K, 9600X, 7600X, and 14600K were all tightly grouped.
+
+103
+00:07:37,440 --> 00:07:43,979
+While the first CPUs to fall away from this pack include the 12600 K and 12400F,
+
+104
+00:07:44,319 --> 00:07:50,160
+the Ryzen 58400F was the worst of the modern processors, only matching the 5800X and
+
+105
+00:07:50,160 --> 00:07:53,360
+11 900K. So, a poor result there.
+
+106
+00:07:53,360 --> 00:08:00,139
+The 10 900K was closer to the 5800 X this time, while the 10600K matched the 5600.
+
+107
+00:08:00,240 --> 00:08:07,099
+Then, once again, the slower CPUs tested included the 12100F, 2700X, and 2600.
+
+108
+00:08:07,840 --> 00:08:09,680
+Finally, we have the low preset.
+
+109
+00:08:09,680 --> 00:08:14,240
+And this didn't do much to improve the performance of the Zen 5 3D Vcash parts, but
+
+110
+00:08:14,240 --> 00:08:17,039
+it did help some of the slower CPUs close in.
+
+111
+00:08:17,039 --> 00:08:23,759
+The 9800X 3D was still 27% faster than the 25K, but now we find a wide range of CPUs
+
+112
+00:08:23,759 --> 00:08:27,039
+delivering between 158 and 163 FPS.
+
+113
+00:08:27,039 --> 00:08:32,159
+So, a pretty tight grouping for 10 processors, which saw no more than a 3% performance
+
+114
+00:08:32,159 --> 00:08:33,659
+deviation.
+
+115
+00:08:33,760 --> 00:08:39,599
+This means the Ryzen 5 7600X, for example, was comparable to the 285K, while interestingly,
+
+116
+00:08:39,599 --> 00:08:45,600
+the 7600X 3D was barely any faster, improving the 1% lows by just 10%.
+
+117
+00:08:45,600 --> 00:08:49,920
+Then, when compared to the overkill preset, we see with the low preset that boost performance
+
+118
+00:08:49,920 --> 00:08:55,600
+of parts like the 12600 K by 14%, not massive, but every bit does help with these older
+
+119
+00:08:55,600 --> 00:08:59,760
+parts. But where you'll really notice the performance uplift using the low preset is
+
+120
+00:08:59,760 --> 00:09:04,959
+with the older low-end processors like the Core i3 12100F for example.
+
+121
+00:09:04,959 --> 00:09:10,399
+This saw a massive 49% performance improvement for the 1% lows and a 36% boost to the
+
+122
+00:09:10,399 --> 00:09:15,680
+average frame rate. So if you do have an older or slower CPU, make sure you're using
+
+123
+00:09:15,680 --> 00:09:20,240
+the low preset as this can help boost performance dramatically and it's not necessarily
+
+124
+00:09:20,240 --> 00:09:23,920
+a result of your GPU's workload being reduced.
+
+125
+00:09:23,920 --> 00:09:28,000
+Now, just to head off topic for a moment to address some confusion with the previous
+
+126
+00:09:28,000 --> 00:09:34,080
+GPU testing where we found that 8 GB GPUs were significantly slower than their 16 GB
+
+127
+00:09:34,080 --> 00:09:39,040
+versions. Apparently, other benchmarks didn't report this, showing 8 and 16 GB versions
+
+128
+00:09:39,040 --> 00:09:43,760
+of a product such as the RTX 5060 Ti to deliver comparable performance.
+
+129
+00:09:43,760 --> 00:09:48,160
+And this really just highlights how difficult VRAM testing is and how problems that
+
+130
+00:09:48,160 --> 00:09:53,279
+arise through a lack of VRAM don't always present in a quick benchmark pass.
+
+131
+00:09:53,279 --> 00:09:57,839
+This is why, for example, I play the game quite extensively using the 16 GB version
+
+132
+00:09:57,839 --> 00:10:03,440
+of a product such as the RTX 560Ti and then I do so again using the 8 GB version.
+
+133
+00:10:03,440 --> 00:10:07,839
+I replayed mission three multiple times using each and this gives us a really good idea
+
+134
+00:10:07,839 --> 00:10:10,000
+of how they actually play the game.
+
+135
+00:10:10,000 --> 00:10:14,720
+For example, if we load up the start of the third mission using both the 8 and 16 GB
+
+136
+00:10:14,720 --> 00:10:21,120
+versions of the 5060 Ti with the overkill preset using quality upscaling at 1440p, we
+
+137
+00:10:21,120 --> 00:10:24,480
+see that for the first few minutes of gameplay, there is no real differences between
+
+138
+00:10:24,480 --> 00:10:27,279
+the two. The performance is very similar.
+
+139
+00:10:27,279 --> 00:10:30,640
+But if we fast forward just a little bit into the mission, you see a situation where
+
+140
+00:10:30,640 --> 00:10:33,279
+the 8 GB model is starting to fall behind.
+
+141
+00:10:33,279 --> 00:10:38,000
+It's really not by much at first, but if you continue to play, the situation only gets
+
+142
+00:10:38,000 --> 00:10:42,240
+worse. After about 15 minutes of gameplay, we ran into this.
+
+143
+00:10:42,240 --> 00:10:47,200
+The game's now using over 10 GB of VRAM, and as a result, the 8 GB model is in real
+
+144
+00:10:47,200 --> 00:10:49,760
+trouble. And two things are happening by this point.
+
+145
+00:10:49,760 --> 00:10:52,640
+We've been running the game for quite some time now, and that's allowed us to fully
+
+146
+00:10:52,640 --> 00:10:56,800
+load up the VRAM. But we've also hit one of the more demanding sections of the game,
+
+147
+00:10:56,800 --> 00:11:03,680
+which requires more VRAM. As a result, the 16 GB 5060Ti ends up delivering over 80%
+
+148
+00:11:03,680 --> 00:11:06,480
+greater performance, which is more than we actually saw in the previous video.
+
+149
+00:11:06,480 --> 00:11:10,959
+But when you run out of VRAM, the performance becomes rather inconsistent.
+
+150
+00:11:10,959 --> 00:11:15,360
+But the crucial takeaway here being that we're able to enjoy playable performance with
+
+151
+00:11:15,360 --> 00:11:20,640
+the 16 GB model, while the 8 GB card is a laggy mess.
+
+152
+00:11:20,640 --> 00:11:26,480
+But also, these VRAM issues really only apply for the singleplayer campaign, as it's
+
+153
+00:11:26,480 --> 00:11:30,160
+here that you're likely going to want to crank up the visuals for the best possible
+
+154
+00:11:30,160 --> 00:11:32,800
+experience. Make it more immersive, let's say.
+
+155
+00:11:32,800 --> 00:11:37,040
+But the opposite will be true for most gamers when it comes to the multiplayer portion
+
+156
+00:11:37,040 --> 00:11:41,839
+of the game, which is why I didn't make a big deal or really any deal out of the VRAM
+
+157
+00:11:41,839 --> 00:11:44,240
+issue for this particular title.
+
+158
+00:11:44,240 --> 00:11:47,680
+Not only that, but if we drop down to the high preset, the game still looks great.
+
+159
+00:11:47,680 --> 00:11:52,720
+And for the most part, the 8 GB GPUs do work well, at least when using upscaling.
+
+160
+00:11:52,720 --> 00:11:56,880
+Then once we drop down to the medium or even the low preset, you don't need upscaling
+
+161
+00:11:56,880 --> 00:12:00,079
+to avoid performance related issues with an 8 GB GPU.
+
+162
+00:12:00,079 --> 00:12:04,399
+And it's these lower quality settings that most multiplayer gamers will be looking to
+
+163
+00:12:04,399 --> 00:12:06,480
+use as it gives you a competitive edge.
+
+164
+00:12:06,480 --> 00:12:11,040
+It's easier to spot enemies and all that sort of stuff and it also boosts performance.
+
+165
+00:12:11,040 --> 00:12:15,040
+So there you have it. Despite being a very CPU demanding game, most modern CPUs will
+
+166
+00:12:15,040 --> 00:12:17,120
+allow you to play at high frame rates.
+
+167
+00:12:17,120 --> 00:12:22,959
+The Ryzen 57400F, for example, is a very modest CPU, and using the high preset, we saw
+
+168
+00:12:22,959 --> 00:12:26,160
+an average of 141 FPS in our test.
+
+169
+00:12:26,160 --> 00:12:30,880
+It's also worth noting that at times we saw frame rates considerably higher than what
+
+170
+00:12:30,880 --> 00:12:35,519
+we're reporting here. For example, if I ran away from the action, the frame rate could
+
+171
+00:12:35,519 --> 00:12:40,959
+increase by as much as 50%. Moreover, frame rates do vary quite significantly from one
+
+172
+00:12:40,959 --> 00:12:43,360
+map to another, so be aware of that.
+
+173
+00:12:43,360 --> 00:12:49,360
+The point is, all of this CPU testing was conducted under the exact same conditions.
+
+174
+00:12:49,360 --> 00:12:54,720
+So, if your 265K, for example, is typically more up around 200 FPS, that doesn't mean
+
+175
+00:12:54,720 --> 00:12:59,200
+our 265K was underperforming or that yours is particularly fast.
+
+176
+00:12:59,200 --> 00:13:03,279
+Rather, it just means you're not looking exclusively at performance in the most demanding
+
+177
+00:13:03,279 --> 00:13:07,839
+section of a given match, which is what our entire test does.
+
+178
+00:13:07,839 --> 00:13:11,920
+Lastly, I should also just note that I'm well aware of the user config file trick, which
+
+179
+00:13:11,920 --> 00:13:15,040
+has been something you could do with previous Battlefield titles.
+
+180
+00:13:15,040 --> 00:13:19,200
+Essentially, you can create a file that tells the game how many physical cores your
+
+181
+00:13:19,200 --> 00:13:23,760
+CPU has available and the maximum number of threads, and doing so can improve performance,
+
+182
+00:13:23,760 --> 00:13:28,800
+but I tried this on my 9800 X3D test system and saw no performance improvement.
+
+183
+00:13:28,800 --> 00:13:32,800
+But if you want to try this for yourself, there are countless guides online, so I won't
+
+184
+00:13:32,800 --> 00:13:34,240
+rehash all that information here.
+
+185
+00:13:34,240 --> 00:13:36,240
+Just go look it up. It's pretty simple to do.
+
+186
+00:13:36,240 --> 00:13:38,720
+So, yeah, check it out if you're interested.
+
+187
+00:13:38,720 --> 00:13:43,360
+Anyway, the good news is if you have a modern AMD or Intel CPU, performance in Battlefield
+
+188
+00:13:43,360 --> 00:13:48,800
+6 is going to be excellent. Obviously, the AMD AM53D Vcash CPUs are the best of the
+
+189
+00:13:48,800 --> 00:13:53,040
+best right now. And while they are a good bit faster than everything else, they're far
+
+190
+00:13:53,040 --> 00:13:59,839
+from a requirement. CPUs such as the 8500K, 14 900K, and 9700 X, for example, still
+
+191
+00:13:59,839 --> 00:14:02,160
+deliver a top tier experience.
+
+192
+00:14:02,160 --> 00:14:04,079
+And that is going to do it for this video.
+
+193
+00:14:04,079 --> 00:14:05,519
+If you liked it, you know what to do.
+
+194
+00:14:05,519 --> 00:14:09,760
+Subscribe. Uh we may have more Battlefield 6 content coming up in the near future.
+
+195
+00:14:09,760 --> 00:14:12,240
+Can't guarantee that, but of course there will be plenty of other content.
+
+196
+00:14:12,240 --> 00:14:14,399
+So again, make sure you subscribed for that.
+
+197
+00:14:14,399 --> 00:14:18,160
+Uh we also have the join button or Patreon if you want to become a Harbor Unbox member,
+
+198
+00:14:18,160 --> 00:14:22,399
+get access to some exclusive stuff such as our Discord server, behind the scenes content.
+
+199
+00:14:22,399 --> 00:14:24,079
+There's also Q&A stuff there.
+
+200
+00:14:24,079 --> 00:14:27,279
+So yeah, check it out if you're interested, but if not, that's perfectly fine.
+
+201
+00:14:27,279 --> 00:14:29,279
+And I would like to thank you for watching this video.
+
+202
+00:14:29,279 --> 00:14:32,540
+I'm your host, Steve. See you next time.
+
+203
+00:14:35,230 --> 00:14:36,730
+[Music]
+
+204
+00:14:45,590 --> 00:14:47,090
+[Music]
+
