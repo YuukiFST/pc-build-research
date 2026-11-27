@@ -254,3 +254,4 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 258 | 120 FPS with 120 FPS 1% lows, too good to be true? | Hardware Accent | 2026-03-06 | [note](258-ha-120-fps-with-120-1-lows.md) |
 | 259 | Benchmarking might be broken (1% low problem) | Hardware Accent | 2026-03-07 | [note](259-ha-benchmarking-1-low-problem.md) |
 | 260 | Perfect 120 FPS on Windows and Linux | Hardware Accent | 2026-03-01 | [note](260-ha-perfect-120-fps-windows-linux.md) |
+| 262 | Best 1440p gaming monitors of 2026 | Monitors Unboxed | 2026-10-04 | [note](262-mu-best-1440p-monitors-2026.md) |

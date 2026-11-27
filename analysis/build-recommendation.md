@@ -511,6 +511,13 @@ Videos 242, 244, 246, 247, 248 and 251 still have no transcript (HTTP 429 on 202
 
 **Monitor (still not picked):** FreeSync with LFC, so 30 FPS shows as 60 or 90 Hz (videos 243, 255, 257); 144 Hz or more so a 120 FPS cap sits inside the range (video 255); check reviews for VRR flicker, common even on high-end monitors (video 243). FreeSync Premium includes LFC (general knowledge). Video 45 still sets 240 Hz as the esports floor.
 
+**Monitor candidates (video 262, Monitors Unboxed buying guide, 2026-10-04; specs and US prices spoken, no measurements):**
+- G-Sync Pulsar (360 Hz IPS, clearest motion) is out: it needs an Nvidia GPU and the build uses an RX 9060 XT (video 262).
+- Budget QD-OLED: check the panel; the 240 Hz 400-nit panel is worth about 25% less than a 1,000-nit one (video 262). At KaBuM! on 2026-11-27 the limited Gigabyte GO27Q24 was R$ 3,999.99 PIX and the full-brightness 280 Hz MO27Q2A R$ 4,499.99, an 11% gap, so the MO27Q2A is the better buy by that rule (video 262 prices note).
+- Mid-range: Gigabyte MO27Q28GR/MO27Q28G 280 Hz tandem W-OLED, about US$450, with a dark gray banding lottery (video 262); the matte MO27Q28G-SA was R$ 4,999.99 PIX at KaBuM!.
+- Cheaper: AOC Q27G40XMN (180 Hz VA, 1,152-zone mini LED, US$200, not found at KaBuM!) and Gigabyte M27Q2 QD (210 Hz IPS, about US$160, R$ 1,999.99 PIX at KaBuM!); LCD also avoids OLED burn-in for static apps (video 262).
+- Still unmeasured for any candidate: VRR range, LFC and VRR flicker (videos 243, 255), and OLED behaviour in a 40°C room.
+
 ### Cooler: Phantom Spirit 120 SE, not the box cooler
 
 - No cooler from US$40 to over US$100 consistently beats the Phantom Spirit 120 SE (videos 04 and 07).
@@ -757,7 +764,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Windows 11 24H2 gain on Zen 4 (7500F/7600): video 60 tests only the 9700X and 14700K.
 - [ ] AMD GPU temperatures under load: RX 9070 XT partner cards now covered (video 75); RX 9070, 9070 GRE (the Gigabyte Gaming OC is the only one near R$ 5,000, sheet 02) and 9060 XT partner cards are still untested here, including the Asus Prime OC 9060 XT 16GB on promotion (two heat pipes, video 62; sheet 04); the PowerColor Reaper 9070 XT was missing from video 75.
 - [x] Moot since the B580 left the picks (2026-11-19). Arc B580 overhead on a Ryzen 5 7500F/7600 after driver 7028: video 56 tested only a 5600, 2600 and 9800X3D.
-- [ ] Monitor: no video tests monitors yet; video 45 gives the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns) and videos 243, 249, 255 the VRR needs (FreeSync with LFC, 144 Hz or more, no VRR flicker). A monitor review with measured VRR flicker and range is still missing.
+- [ ] Monitor: no video tests monitors yet; video 45 gives the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns) and videos 243, 249, 255 the VRR needs (FreeSync with LFC, 144 Hz or more, no VRR flicker). Video 262 lists 1440p candidates but measures nothing; a review with measured VRR flicker, VRR range and LFC for the candidates (Gigabyte MO27Q2A, MO27Q28G, M27Q2 QD, AOC Q27G40XMN) is still missing, as is evidence on OLED burn-in or brightness in a 40°C room.
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [x] Brazilian SSD prices for the sheet 01 picks: sheet 02 (2026-11-19).
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
