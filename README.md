@@ -10,13 +10,13 @@ PC only, no monitor or peripherals. `—` means nothing worth buying fits.
 ## Pick a build
 
 <!-- kb:matrix -->
-| Use | Up to ~5,000 | Up to ~10,000 | Up to ~15,000 | Up to ~20,000 |
+| Use | Up to ~5,000 | Up to ~12,000 | Up to ~15,000 | Up to ~20,000 |
 |---|---|---|---|---|
-| 1080p | — | — | B | B |
-| 1440p | — | — | B | B |
+| 1080p | — | D | B | B |
+| 1440p | — | D | B | B |
 | 1440p high refresh | — | — | B | A |
 | 4K | — | — | B | B |
-| Esports and CPU-bound games | — | — | C | A |
+| Esports and CPU-bound games | — | D | C | A |
 <!-- /kb:matrix -->
 
 Each cell is the fastest build for that use; a build may pass its column by a little.

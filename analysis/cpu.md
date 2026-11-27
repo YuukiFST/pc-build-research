@@ -182,7 +182,7 @@ CPU, board and memory on 2026-11-23 (sheet 15):
 | AM4, 5800X3D | Ryzen 7 5800X3D 1,899.99 + MSI B550M Pro-VDH WiFi 848.90 + 32GB DDR4-3200 2,203.15 | 4,952.04 |
 | AM4, build D | Ryzen 5 5500X3D 1,476.00 + MSI B550M Pro-VDH WiFi 848.90 + 32GB DDR4-3200 2,203.15 | 4,528.05 |
 
-- The memory decides it: 32GB of DDR4 costs R$ 1,675.72 less than 32GB of DDR5, so build D's platform costs R$ 1,779.70 less than build B's. With the 32GB floor (the user's rule, 2026-11-27) no build fits the R$ 10,000 column, AM4 included.
+- The memory decides it: 32GB of DDR4 costs R$ 1,675.72 less than 32GB of DDR5, so build D's platform costs R$ 1,779.70 less than build B's. With the 32GB floor (the user's rule, 2026-11-27) no build fits R$ 10,000, so the cheapest column is R$ 12,000.
 - With 32GB, AM4 saves R$ 1,355.71 against build B's platform for near-equal gaming speed (videos 31, 33, 79); the MSI B550M Pro-VDH WiFi was the best-value B550 in 2020 tests (video 25). The Ryzen 7 5700X3D costs R$ 2,471.00, more than the 5800X3D.
 - AM5 keeps the upgrade path (videos 12, 32, 33), and DDR5 bought now carries over to a later X3D; AM4 is "a valid stopgap until RAM prices fall" (video 36).
 - **Sources disagree on AM4 for a new build:** against it, videos 19, 22, 85, 153 and 160 (only for people who already own AM4 or DDR4); for it as a stopgap, video 36, and videos 31 and 33 treat the 5700X3D as valid after the DDR5 price rise. The dates and the DDR5 price explain most of it (inference).

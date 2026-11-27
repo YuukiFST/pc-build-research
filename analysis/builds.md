@@ -36,17 +36,17 @@ Prices change weekly: check them before buying.
 ## Pick by use and budget
 
 <!-- kb:matrix-totals -->
-| Use | Up to 5,000 | Up to 10,000 | Up to 15,000 | Up to 20,000 |
+| Use | Up to 5,000 | Up to 12,000 | Up to 15,000 | Up to 20,000 |
 |---|---|---|---|---|
-| 1080p | — | — | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
-| 1440p | — | — | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
+| 1080p | — | **D**, 11,378.95 | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
+| 1440p | — | **D**, 11,378.95 | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
 | 1440p high refresh | — | — | **B**, 15,328.65 (+2.2%) | **A**, 16,428.65 |
 | 4K | — | — | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
-| Esports and CPU-bound games | — | — | **C**, 14,458.65 | **A**, 16,428.65 |
+| Esports and CPU-bound games | — | **D**, 11,378.95 | **C**, 14,458.65 | **A**, 16,428.65 |
 <!-- /kb:matrix-totals -->
 
 - **Up to R$ 5,000:** build D without its GPU already costs R$ 6,578.96, and the cheapest card that passes the floor costs R$ 3,999.99.
-- **Up to R$ 10,000:** nothing fits with 32GB of RAM. Build D, the cheapest build that passes every floor, costs R$ 11,378.95, 13.8% over; an RX 9060 XT 16GB in place of the GRE brings it to R$ 10,578.95, 5.8% over and still past the 5% margin, for 24-26% less GPU (sheet 03).
+- **Up to R$ 12,000:** build D costs R$ 11,378.95. The column was R$ 10,000 until 2026-11-27, when the 32GB floor put every build past it; the user moved it to R$ 12,000. An RX 9060 XT 16GB in place of the GRE brings D to R$ 10,578.95 for 24-26% less GPU (sheet 03).
 - **Up to R$ 15,000, GPU-bound play:** build B costs R$ 15,328.65, 2.2% over, since it took the Gigabyte board. An RX 9070 16GB in place of the XT brings it to R$ 14,828.65; the XT is 7-9% faster (sheet 03).
 - **Above build A:** an RTX 5070 Ti costs R$ 3,000 more than the RX 9070 XT for 4-5% (video 80, sheet 03); an RTX 5080 costs R$ 14,999.99.
 - **Timing:** Hardware Unboxed advises waiting if you can: Nova Lake in Q1 2027 and Zen 6 later should lower prices (video 195).
@@ -113,7 +113,7 @@ The Ryzen 5 5500X3D is level with or above a Ryzen 5 7600 in F1 24 and FFXIV (vi
 The RX 9070 GRE averages 125.2 FPS at 1080p and 92.0 at 1440p over 25 games on a 9800X3D (sheet 03).
 It takes 32GB of DDR4-3200, the memory floor (the user's rule, 2026-11-27); DDR4-3200 to 3800 is worth 2% on a 5800X3D (video 168).
 It keeps the dual-tower cooler and the power supply of the dearer builds: no part with a problem on record and no weak cooler is traded for price (the user's rules, 2026-11-27).
-At R$ 11,378.95 it passes the R$ 10,000 column by 13.8%, past the 5% margin, so it fills no cell of the table.
+At R$ 11,378.95 it fits the R$ 12,000 column with R$ 621.05 to spare.
 
 **Limits.**
 - AM4 has no upgrade path, and most creators recommend it only to people who already own AM4 or DDR4 (videos 19, 22, 32, 85, 153, 160); video 36 accepts it as a stopgap while DDR5 is dear. Both sides are in [cpu.md](cpu.md).
@@ -122,9 +122,9 @@ At R$ 11,378.95 it passes the R$ 10,000 column by 13.8%, past the 5% margin, so 
 - At 1440p the GRE needs the high preset in the heaviest 2026 releases: 46-50 FPS at native max settings in Resident Evil Requiem, Forza Horizon 6 with RT and Clair Obscur (video 225).
 - 512GB of storage: the 1TB drive costs R$ 550 more.
 
-**Closer to R$ 10,000:** an RX 9060 XT 16GB in place of the GRE costs R$ 10,578.95, 5.8% over the column, with 16GB of VRAM and 24-26% less GPU (sheet 03).
+**For less:** an RX 9060 XT 16GB in place of the GRE costs R$ 10,578.95, with 16GB of VRAM and 24-26% less GPU (sheet 03).
 
-**The AM5 equivalent:** a Ryzen 5 7600X on the Gigabyte board with 32GB of DDR5-5200, the 512GB SSD and an RX 9060 XT 16GB costs R$ 12,358.65 with build D's cooler, case and power supply, 23.6% over the column with the slower card.
+**The AM5 equivalent:** a Ryzen 5 7600X on the Gigabyte board with 32GB of DDR5-5200, the 512GB SSD and an RX 9060 XT 16GB costs R$ 12,358.65 with build D's cooler, case and power supply, 3.0% over the column: it keeps the upgrade path but has the slower card, 24-26% less GPU than D's GRE (sheet 03) beside a CPU level with the 5500X3D within 5% (videos 270, 272), so D stays the pick for speed.
 
 ## Other combinations
 
