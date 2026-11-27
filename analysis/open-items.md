@@ -14,7 +14,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## CPU
 
-- Ryzen 5 5500X3D (build A): temperature on the Phantom Spirit 120 SE at high ambient (the only figure is 62°C on a 360 mm AIO, video 272); FPS beside an RX 9060 XT 16GB at 1080p against a Ryzen 5 7600 (videos 270 to 272 use top GPUs).
+- Ryzen 5 5500X3D (build A): temperature on the Phantom Spirit 120 SE at high ambient (the only figure is 62°C on a 360 mm AIO, video 272); FPS beside an RX 9070 GRE at 1080p against a Ryzen 5 7600 (videos 270 to 272 use top GPUs).
 - Ryzen 5 7600 or 7600X against a Ryzen 5 5600X and a 7800X3D in 2026 releases (Control Resonant, Halo: Campaign Evolved, Mortal Shell 2), FPS and GPU usage at 1080p: the 5600X caps them at 60-80 FPS (videos 204, 208, 218) and only Gears of War: E-Day has a 7600 result (video 01).
 - Fortnite Performance mode: 7600X against 7800X3D on a Radeon at 1080p; the Fortnite index rests on one 2024 GeForce test (video 172). CS2 is answered on an RX 7700 XT (video 274).
 - Rainbow Six Siege on DDR5-5200 CL40 against 6000 CL30, on a 7600X and a 7800X3D: the Siege index assumes CL30 ([cpu-or-gpu-bound.md](cpu-or-gpu-bound.md)).
@@ -60,7 +60,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 ## Power supply
 
 - Pichau Cluster 750W at high ambient: no hot-box test exists (TecLab 24°C, Cybenetics 28-32°C plus OPP at 41.9°C); a Tom's Hardware-style 45°C run would settle it.
-- Pichau Cluster 750W 5VSB ripple: 47.94 mV on Cybenetics against 13-14 mV at TecLab (sheet 06, video 97). The 850 W reads 15.7 mV at TecLab (video 311), on another unit.
+- Pichau Cluster 750W 5VSB ripple: 47.94 mV on Cybenetics against 13-14 mV at TecLab (sheet 06, video 97). The 850 W reads 15.7 mV at TecLab (video 311), on another unit. The decision follows Cybenetics ([psu.md](psu.md)); a third measurement would settle it.
 - Current warranty of the Pichau Cluster 750W, Gamemax GX700 and Rise Mode Zeus 650.
 - Cooler Master MWE Gold 750 V3: no test of its own at 45°C (sheets 06, 07); the one video on the series measures wall power only (video 313). Thermalright SG-750S: no data at all. be quiet! System Power 11 U 750W: only its 550 W sibling (sheet 07).
 - Montech Titan PLA 750W: the best hot-box result here (sheet 07), sold out in Brazil on 2026-11-19; recheck stock and price.
@@ -77,6 +77,16 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 - Monitor: measured VRR range and LFC for the Gigabyte MO27Q2A, M27Q2 QD and AOC Q27G40XMN (the MO27Q28G is 48-280 Hz with LFC, video 302), how strong the VRR flicker is on each, a review of the MO27Q2A itself (video 301 tests its panel in other monitors), and OLED wear or brightness at 40°C ambient (videos 305 and 306 state no room temperature).
 - RTSS Reflex limiter mode on Radeon: "one of the fastest" (video 256) against falls back to Async on AMD (video 241).
 
+## Method reviews
+
+Disagreements recorded with both sides but without a comparison of the test methods yet (AGENTS.md, Evidence rules):
+
+- Sapphire Pulse RX 9070 XT temperatures (videos 75, 156, 289; [gpu.md](gpu.md)).
+- The size of the gap between X3D generations (videos 02, 160; [cpu-or-gpu-bound.md](cpu-or-gpu-bound.md)).
+- Memory speed on a non-X3D Zen 4 CPU (videos 145, 147; [memory.md](memory.md)).
+- Marvel Rivals at native ultra on an RX 9070 (videos 225, 232; [games-2026.md](games-2026.md)).
+- RTSS Reflex limiter on Radeon (videos 241, 256; [display-and-settings.md](display-and-settings.md)).
+- Lian Li Lancool 207 at 27 dBA, two notes on one Gamers Nexus test (videos 92, 267; [case.md](case.md)).
 ## Prices
 
 - Still missing on meupc.net: ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Thermalright Peerless Assassin 140 Black (not found, sheet 12); check KaBuM!, Pichau, Terabyte or AliExpress directly.

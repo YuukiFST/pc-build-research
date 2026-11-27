@@ -11,6 +11,7 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 - **Sizing:** the RX 9070 XT averages about 310 W with spikes to 426 W (videos 41, 156), and partner cards ask for 750-900 W (video 191); with a 90-120 W CPU the build draws about 450 W, 60% of a 750 W unit (inference).
 - **What the Cluster lacks:** a hot-box test, a long warranty (1 year at review, video 97), and agreement on 5VSB ripple: 47.94 mV on Cybenetics, near the ATX 50 mV limit, against 13-14 mV at TecLab (sheet 06, video 97). TecLab advised its OEM. The 850 W model reads 15.7 mV on 5VSB at 110% load at TecLab (video 311), in line with TecLab's 750 W figure but on another unit.
+  **Which method to follow:** Cybenetics, for this rail. It has no stake in the unit, publishes its procedure and repeats the figure at 230 V (46.09 mV), while TecLab advised the OEM and its live does not state the load on the standby rail. So the 5VSB ripple is taken as 47.94 mV: inside the ATX 50 mV limit, above TecLab's own 35 mV pass line for minor rails (video 97). The 12 V rail, which feeds the CPU and the GPU, agrees in both labs at 21-30 mV. No unit with a store price has a cleaner record (table below), so the Cluster stays, and the Montech Titan PLA 750W is the unit to check first when it returns to stock (sheet 07).
 - **Use 220 V where the outlet allows:** efficiency rises (video 104; 90.4% at 230 V for the Cluster, sheet 06) and low mains voltage cuts the overload margin (video 121).
 
 **Alternatives.**

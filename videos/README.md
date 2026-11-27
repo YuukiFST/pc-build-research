@@ -7,7 +7,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | # | Topic | Channel | Date | Note | Cited in |
 |---|---|---|---|---|---|
 | 01 | Nvidia CPU overhead: RTX 5060 vs RX 9060 XT vs RTX 5070 | Hardware Unboxed | 2026-11-03 | [note](01-nvidia-cpu-overhead-rtx5060-vs-rx9060xt.md) | builds, cpu-or-gpu-bound, cpu, games-2026, gpu, open-items |
-| 02 | Every 6- and 8-core Ryzen X3D | Hardware Unboxed | 2026-04-11 | [note](02-every-ryzen-x3d-6-8-core.md) | cpu-or-gpu-bound, cpu |
+| 02 | Every 6- and 8-core Ryzen X3D | Hardware Unboxed | 2026-04-11 | [note](02-every-ryzen-x3d-6-8-core.md) | cpu-or-gpu-bound, cpu, open-items |
 | 03 | 5800X3D vs 9800X3D with GPU data | Hardware Unboxed | 2026-11-17 | [note](03-5800x3d-vs-9800x3d-real-world.md) | cpu, gpu, open-items |
 | 04 | New air coolers of 2026 | Hardware Canucks | 2026-10-25 | [note](04-best-new-air-coolers-2026.md) | cooler |
 | 05 | Best coolers of 2025 | Gamers Nexus | 2025-11-29 | [note](05-gn-best-cpu-coolers-2025.md) | cooler, memory, storage |
@@ -77,7 +77,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 72 | 6 vs 8 cores in Battlefield 6 | Hardware Unboxed | 2025-08-27 | [note](72-hub-6-cores-still-enough.md) | cpu |
 | 73 | PCIe 1.1 to 5.0 scaling, RX 9070 and RTX 5070 | Ancient Gameplays | 2026-05-24 | [note](73-ag-pcie-1-to-5-scaling.md) | gpu |
 | 74 | RAM capacity, 16GB vs 32GB vs 64GB | Hardware Unboxed | 2025-12-30 | [note](74-hub-ram-16gb-vs-32gb-vs-64gb.md) | builds, memory, open-items |
-| 75 | RX 9070 XT roundup, 14 cards | Hardware Unboxed | 2025-07-14 | [note](75-hub-rx-9070-xt-roundup-14-cards.md) | builds, gpu |
+| 75 | RX 9070 XT roundup, 14 cards | Hardware Unboxed | 2025-07-14 | [note](75-hub-rx-9070-xt-roundup-14-cards.md) | builds, gpu, open-items |
 | 76 | RX 7900 XT revisit vs RTX 4070 Ti | Gamers Nexus | 2023-10-31 | [note](76-gn-rx-7900-xt-revisit.md) | gpu |
 | 77 | RX 7900 GRE review | JayzTwoCents | 2024-03-01 | [note](77-jayz-rx-7900-gre-review.md) | gpu |
 | 78 | X870 motherboard roundup | Hardware Unboxed | 2026-07-02 | [note](78-hub-x870-motherboard-roundup.md) | builds, cpu-or-gpu-bound, cpu, motherboard, open-items |
@@ -94,7 +94,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 89 | Best cases of 2025 so far (Computex previews) | Gamers Nexus | 2025-06-01 | [note](89-gn-best-cases-2025-computex.md) | case |
 | 90 | Cheap CPU coolers, Deepcool AK400 review | Gamers Nexus | 2022-07-03 | [note](90-gn-deepcool-ak400-cheap-coolers.md) | builds, cooler |
 | 91 | Ryzen 9 5900XT review | Hardware Unboxed | 2024-08-04 | [note](91-hub-ryzen-9-5900xt-review.md) | cpu |
-| 92 | Best cases of 2024 | Gamers Nexus | 2024-11-21 | [note](92-gn-best-cases-2024.md) | case |
+| 92 | Best cases of 2024 | Gamers Nexus | 2024-11-21 | [note](92-gn-best-cases-2024.md) | case, open-items |
 | 93 | PSU: Galax TecLab Edition 900W | TecLab | 2024-09-12 | [note](93-teclab-galax-teclab-edition-900w.md) | psu |
 | 94 | PSU: Galax TecLab Edition 1050W | TecLab | 2024-10-28 | [note](94-teclab-galax-teclab-edition-1050w.md) | psu |
 | 95 | PSU: Gamdias Cyclops 750B 750W | TecLab | 2024-03-29 | [note](95-teclab-gamdias-cyclops-750w.md) | psu |
@@ -147,9 +147,9 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 142 | PSU: Husky 950W Platinum and Husky Sledger 850W | TecLab | 2025-09-12 | [note](142-teclab-husky-950w-850w.md) | psu |
 | 143 | PSU: KBM! Gaming FN650 650W | Wendell Temas Diversos | 2024-11-30 | [note](143-wendell-kbm-gaming-fn650-650w.md) | psu |
 | 144 | PSU: "Mac One" PSU line, 500W to 1250W | TecLab | 2026-03-02 | [note](144-teclab-mac-one-500w-1250w.md) | open-items, psu |
-| 145 | Memory speed, stock spec vs EXPO/XMP | Hardware Unboxed | 2024-07-23 | [note](145-hub-memory-speed-stock-vs-expo.md) | builds, cpu-or-gpu-bound, cpu, memory |
+| 145 | Memory speed, stock spec vs EXPO/XMP | Hardware Unboxed | 2024-07-23 | [note](145-hub-memory-speed-stock-vs-expo.md) | builds, cpu-or-gpu-bound, cpu, memory, open-items |
 | 146 | DDR5-4800 to 6000 on a Ryzen 7 7700X | Ancient Gameplays | 2023-06-20 | [note](146-ag-ddr5-4800-to-6000-ryzen-7700x.md) | cpu, memory |
-| 147 | Ryzen 7000 and Alder Lake, DDR5-5200 vs 6000 | eTeknix | 2022-10-04 | [note](147-eteknix-ryzen-7000-ddr5-5200-vs-6000.md) | builds, memory |
+| 147 | Ryzen 7000 and Alder Lake, DDR5-5200 vs 6000 | eTeknix | 2022-10-04 | [note](147-eteknix-ryzen-7000-ddr5-5200-vs-6000.md) | builds, memory, open-items |
 | 148 | Fast RAM not worth it in the 2026 memory crisis | Linus Tech Tips | 2026-02-26 | [note](148-ltt-stop-wasting-money-on-fancy-ram.md) | memory |
 | 149 | DDR5-7200 vs 6400 vs 4800 for gaming (Intel) | JayzTwoCents | 2024-02-21 | [note](149-jayz-ddr5-7200-vs-4800-gaming.md) | memory |
 | 150 | RX 7900 XTX vs RX 9070 XT vs RTX 5080 | Ancient Gameplays | 2025-04-12 | [note](150-ag-rx-7900-xtx-vs-rx-9070-xt-vs-rtx-5080.md) | gpu |
@@ -157,11 +157,11 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 152 | RX 6950 XT vs RX 7900 GRE vs RX 9070 | Ancient Gameplays | 2025-04-22 | [note](152-ag-rx-6950-xt-vs-rx-7900-gre-vs-rx-9070.md) | gpu |
 | 153 | Ryzen 7 5800X3D vs Ryzen 7 7700X | Ancient Gameplays | 2022-11-11 | [note](153-ag-5800x3d-vs-7700x.md) | builds, cpu |
 | 154 | 5800X3D on DDR4 vs 9600X/9700X/265K on DDR5 | Lock Gamer Hardware | 2026-07-03 | [note](154-lockgamer-5800x3d-ddr4-vs-ddr5.md) | cpu-or-gpu-bound, cpu |
-| 156 | RX 9070 and RX 9070 XT review | Linus Tech Tips | 2025-03-05 | [note](156-ltt-rx-9070-and-9070-xt-review.md) | builds, gpu, psu |
+| 156 | RX 9070 and RX 9070 XT review | Linus Tech Tips | 2025-03-05 | [note](156-ltt-rx-9070-and-9070-xt-review.md) | builds, gpu, open-items, psu |
 | 157 | RX 9070 XT review (Sapphire Pulse) | Gamers Nexus | 2025-03-05 | [note](157-gn-rx-9070-xt-review-sapphire-pulse.md) | gpu |
 | 158 | Ryzen 7 5800X3D vs 7800X3D vs 9800X3D | Ancient Gameplays | 2024-11-06 | [note](158-ag-5800x3d-vs-7800x3d-vs-9800x3d.md) | builds, cpu-or-gpu-bound |
 | 159 | Ryzen 7 9800X3D review | optimum | 2024-11-06 | [note](159-optimum-9800x3d-review.md) | cpu-or-gpu-bound |
-| 160 | Ryzen 7 7800X3D vs 5800X3D (Siege, Fortnite) | Hardware Unboxed | 2023-06-07 | [note](160-hub-7800x3d-vs-5800x3d.md) | builds, cpu-or-gpu-bound, cpu |
+| 160 | Ryzen 7 7800X3D vs 5800X3D (Siege, Fortnite) | Hardware Unboxed | 2023-06-07 | [note](160-hub-7800x3d-vs-5800x3d.md) | builds, cpu-or-gpu-bound, cpu, open-items |
 | 161 | Ryzen 5 5600X3D vs 5700X3D vs 5800X3D | Hardware Unboxed | 2024-02-20 | [note](161-hub-5600x3d-vs-5700x3d-vs-5800x3d.md) | cpu-or-gpu-bound |
 | 162 | Ryzen 5 5600X3D review | Gamers Nexus | 2023-07-06 | [note](162-gn-5600x3d-review.md) | cpu |
 | 163 | Ryzen 5 7500X3D vs 7600X, 7800X3D and 9600X | Hardware Unboxed | 2025-12-23 | [note](163-hub-7500x3d-review.md) | cpu-or-gpu-bound, cpu |
@@ -205,7 +205,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 202 | When a gaming PC becomes too old (July 2026 Q&A, part 2) | Hardware Unboxed | 2026-08-01 | [note](202-hub-when-is-a-gaming-pc-too-old.md) | games-2026 |
 | 203 | Gears of War: E-Day official PC system requirements | Daniel Owen | 2026-09-18 | [note](203-do-gears-e-day-requirements.md) | games-2026 |
 | 204 | Control Resonant on older PCs (Ryzen 5 5600X with RTX 3060, GTX 1070, RX 6700 XT) | Daniel Owen | 2026-09-23 | [note](204-do-control-resonant-older-pcs.md) | builds, cpu, games-2026, open-items |
-| 205 | Control Resonant PC performance (RTX 5090, 5070 Ti, 5060 Ti, RX 9060 XT) | Daniel Owen | 2026-09-22 | [note](205-do-control-resonant-performance.md) | builds, games-2026 |
+| 205 | Control Resonant PC performance (RTX 5090, 5070 Ti, 5060 Ti, RX 9060 XT) | Daniel Owen | 2026-09-22 | [note](205-do-control-resonant-performance.md) | games-2026 |
 | 206 | Fable PC system requirements | Daniel Owen | 2026-08-29 | [note](206-do-fable-requirements.md) | games-2026 |
 | 207 | Star Wars Zero Company PC performance | Daniel Owen | 2026-08-28 | [note](207-do-star-wars-zero-company-performance.md) | games-2026 |
 | 208 | Mortal Shell 2 PC performance | Daniel Owen | 2026-08-17 | [note](208-do-mortal-shell-2-performance.md) | builds, cpu, games-2026, open-items |
@@ -232,10 +232,10 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 229 | RTX 5060 Ti 16GB vs RTX 5070 in 2026 games (VRAM vs FPS) | Daniel Owen | 2026-05-30 | [note](229-do-5060ti-16gb-vs-5070-2026.md) | games-2026 |
 | 230 | 007 First Light PC performance | Daniel Owen | 2026-05-26 | [note](230-do-007-first-light-performance.md) | builds, cpu, games-2026 |
 | 231 | Is 8 GB of VRAM that bad in 2026? (RTX 5060 Ti 8 GB vs 16 GB) | Daniel Owen | 2026-05-23 | [note](231-do-8gb-vram-in-2026.md) | display-and-settings, games-2026 |
-| 232 | RTX 5070 vs RX 9070 in 2026 games | Daniel Owen | 2026-05-22 | [note](232-do-rtx-5070-vs-rx-9070-2026.md) | builds, games-2026 |
+| 232 | RTX 5070 vs RX 9070 in 2026 games | Daniel Owen | 2026-05-22 | [note](232-do-rtx-5070-vs-rx-9070-2026.md) | builds, games-2026, open-items |
 | 233 | Subnautica 2 PC performance | Daniel Owen | 2026-05-16 | [note](233-do-subnautica-2-performance.md) | games-2026 |
 | 234 | Best GPUs to buy in May 2026 | Daniel Owen | 2026-05-19 | [note](234-do-best-gpus-may-2026.md) | games-2026, gpu |
-| 235 | RX 9070 XT vs RTX 5070 Ti and RX 9060 XT vs RTX 5060 Ti in Forza Horizon 6 | Daniel Owen | 2026-05-15 | [note](235-do-forza-horizon-6-9070xt-vs-5070ti.md) | builds, games-2026 |
+| 235 | RX 9070 XT vs RTX 5070 Ti and RX 9060 XT vs RTX 5060 Ti in Forza Horizon 6 | Daniel Owen | 2026-05-15 | [note](235-do-forza-horizon-6-9070xt-vs-5070ti.md) | games-2026 |
 | 236 | Is buying an expensive PC stupid? | Daniel Owen | 2026-05-10 | [note](236-do-is-an-expensive-pc-stupid.md) | games-2026 |
 | 237 | Subnautica 2 system requirements analysis | Daniel Owen | 2026-05-03 | [note](237-do-subnautica-2-requirements.md) | games-2026 |
 | 238 | The Blood of Dawnwalker requirements (April 2026) | Daniel Owen | 2026-04-29 | [note](238-do-blood-of-dawnwalker-requirements-apr.md) | games-2026 |
@@ -282,15 +282,15 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 286 | ASRock AM5 boards and dead CPUs, BIOS 3.15-3.40 tested | Gamers Nexus | 2025-09-30 | [note](286-gn-asrock-am5-cpu-failures-investigation.md) | builds, motherboard, open-items |
 | 287 | More 9800X3D failures on ASRock boards (2026) | JayzTwoCents | 2026-02-03 | [note](287-jayz-9800x3d-failures-asrock-2026.md) | builds, motherboard |
 | 288 | RX 9070 GRE vs RTX 5070, Gigabyte Gaming OC vs Sapphire Pulse | Hardware Unboxed | 2026-06-02 | [note](288-hub-rx-9070-gre-vs-rtx-5070.md) | games-2026, gpu, open-items |
-| 289 | RX 9070 XT roundup update, 16 cards (Reaper, Mercury Nova OC, second Gigabyte Gaming OC) | Hardware Unboxed | 2025-09-11 | [note](289-hub-rx-9070-xt-roundup-16-cards.md) | builds, gpu |
+| 289 | RX 9070 XT roundup update, 16 cards (Reaper, Mercury Nova OC, second Gigabyte Gaming OC) | Hardware Unboxed | 2025-09-11 | [note](289-hub-rx-9070-xt-roundup-16-cards.md) | gpu, open-items |
 | 290 | RX 9060 XT 16GB review, Sapphire Pulse thermals and noise | Gamers Nexus | 2025-06-04 | [note](290-gn-rx-9060-xt-16gb-review.md) | gpu |
 | 291 | XFX RX 9060 XT Swift OC White review | eTeknix | 2025-08-02 | [note](291-eteknix-xfx-rx-9060-xt-swift-review.md) | gpu |
 | 292 | Sapphire RX 9060 XT Nitro+ review | eTeknix | 2025-08-19 | [note](292-eteknix-sapphire-rx-9060-xt-nitro-review.md) | gpu |
 | 293 | Gears of War: E-Day, 44 GPUs at 1080p, 1440p, 4K | Hardware Unboxed | 2026-10-03 | [note](293-hub-gears-e-day-44-gpus.md) | games-2026, open-items |
 | 294 | Forza Horizon 6, 47 GPUs at 1080p, 1440p, 4K, four presets | Hardware Unboxed | 2026-05-15 | [note](294-hub-forza-horizon-6-47-gpus.md) | games-2026, gpu, open-items |
 | 295 | RX 9060 XT 16GB review, four partner cards | Hardware Unboxed | 2025-06-04 | [note](295-hub-rx-9060-xt-16gb-review.md) | gpu, open-items |
-| 296 | Asus RX 9070 TUF unboxing (no temperature spoken) | Ancient Gameplays | 2025-03-26 | [note](296-ag-asus-rx-9070-tuf-unboxing.md) | builds, gpu, open-items |
-| 297 | XFX Swift RX 9070 GRE unboxing (no temperature spoken) | Ancient Gameplays | 2026-06-02 | [note](297-ag-xfx-rx-9070-gre-swift-unboxing.md) | builds, gpu, open-items |
+| 296 | Asus RX 9070 TUF unboxing (no temperature spoken) | Ancient Gameplays | 2025-03-26 | [note](296-ag-asus-rx-9070-tuf-unboxing.md) | gpu, open-items |
+| 297 | XFX Swift RX 9070 GRE unboxing (no temperature spoken) | Ancient Gameplays | 2026-06-02 | [note](297-ag-xfx-rx-9070-gre-swift-unboxing.md) | gpu, open-items |
 | 298 | Resident Evil Requiem PC performance (RTX 3060, 5060 Ti 8GB, 5070, RX 9070, 5090) | Daniel Owen | 2026-02-27 | [note](298-do-resident-evil-requiem-performance.md) | games-2026, open-items |
 | 299 | End-to-end system latency per CPU, 4 to 8 cores, Fortnite and CS:GO (2020) | Gamers Nexus | 2020-08-28 | [note](299-gn-system-latency-ryzen-vs-intel-2020.md) | cpu, open-items |
 | 300 | RX 9070 GRE CPU scaling, 5600X vs 9800X3D, 10 games | Hardware Canucks | 2026-07-12 | [note](300-rx-9070-gre-cpu-scaling.md) | cpu, gpu, open-items |

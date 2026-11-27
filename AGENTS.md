@@ -17,6 +17,8 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
   It goes on the part file's rejected list, citing the note that reports the problem.
 - Sizes the cooler above the CPU's need (decided 2026-11-27): the builds recommend the cooler, so CPU temperature decides picks, and a hot CPU never gets a weak cooler; between two coolers, take the stronger.
   GPU temperature is recorded but is less critical, and does not decide a pick on its own.
+- Accepts a build a little over its budget column (decided 2026-11-27): passing the column beats a part that breaks the two rules above, or an empty cell when something close exists.
+  The margin is `over_budget_pct` in `data/builds.json`.
 - Every file in this repo is written in English. Reply to the user in Portuguese.
 
 ## Workflow for each video
@@ -82,6 +84,6 @@ Record what you find as a sheet, as in the workflow above.
   List each requested topic in `analysis/open-items.md` until a video or sheet answers it.
 - Every claim in the analysis points to the video or sheet that supports it.
   Anything from the agent's own knowledge, not a video or sheet, is marked "inference" or "general knowledge".
-- When two videos disagree, record both sides in the analysis instead of silently picking one.
+- When two sources disagree, record both sides in the analysis, then compare their test methods (sample size, hardware and settings, ambient, instrument, who paid or advised) and state which one the decision follows and why (the user's rule, 2026-11-27).
 - Captions are auto-generated (`en-orig`). An illegible number or name becomes an explicit note ("the auto-captions cut the number"), never a guessed value.
 - Old data stays, with the video date visible, because prices and BIOS change over time.

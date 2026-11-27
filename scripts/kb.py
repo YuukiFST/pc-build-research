@@ -67,9 +67,10 @@ def build_total(build, prices):
 
 
 def matrix_pick(use, budget, config, prices):
-    """First build in the use's preference order that fits the budget."""
+    """First build in the use's preference order within the budget plus the allowed overshoot."""
+    limit = budget * (1 + config["over_budget_pct"] / 100)
     for build_id in use["prefer"]:
-        if build_total(config["builds"][build_id], prices) <= budget:
+        if build_total(config["builds"][build_id], prices) <= limit:
             return build_id
     return None
 
@@ -130,10 +131,13 @@ def render_blocks(config, prices):
                 pick = matrix_pick(use, budget, config, prices)
                 if pick is None:
                     cells.append("—")
-                elif with_totals:
-                    cells.append(f"**{pick}**, {money(totals[pick])}")
+                    continue
+                over = totals[pick] / budget - 1
+                overshoot = f" (+{over:.1%})" if over > 0 else ""
+                if with_totals:
+                    cells.append(f"**{pick}**, {money(totals[pick])}{overshoot}")
                 else:
-                    cells.append(pick)
+                    cells.append(f"{pick}{overshoot}")
             rows.append(f"| {use['label']} | " + " | ".join(cells) + " |")
         return "\n".join(rows)
 

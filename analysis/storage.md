@@ -7,7 +7,7 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D, E | Lexar NM790 1TB, LNM790X001T-RNNNG (1,349.99) | "Performance" tier of sheet 01 at almost half the WD SN850X; the ADATA Legend 900 1TB costs R$ 1,339.99 and is in the same tier, so buy the cheaper on the day |
+| Builds B, C, D | Lexar NM790 1TB, LNM790X001T-RNNNG (1,349.99) | "Performance" tier of sheet 01 at almost half the WD SN850X; the ADATA Legend 900 1TB costs R$ 1,339.99 and is in the same tier, so buy the cheaper on the day |
 | Build A | Lexar NM790 512GB (799.99) | Cost cut; a second drive can be added later |
 
 - **What the evidence cannot do:** sheet 01 is one affiliate author's colour-coded tiers with no measurements, and its performance row lists the NM790 in 2TB only. No note measures the NM790 itself; load times by interface and SSD throttling are measured on other drives (videos 307, 309).

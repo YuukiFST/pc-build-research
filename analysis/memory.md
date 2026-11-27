@@ -7,7 +7,7 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D, E | 32GB (2x16) DDR5-5200 CL40, Corsair CMK32GX5M2B5200Z40 (3,878.87) | R$ 1,820 under DDR5-6000 CL30. An X3D loses about 4% on it (videos 145, 168); a non-X3D loses 0.4% when the GPU is the limit (video 147) and 12-17% when the CPU is (videos 145, 167, 168, on a 7700X) |
+| Builds B, C, D | 32GB (2x16) DDR5-5200 CL40, Corsair CMK32GX5M2B5200Z40 (3,878.87) | R$ 1,820 under DDR5-6000 CL30. An X3D loses about 4% on it (videos 145, 168); a non-X3D loses 0.4% when the GPU is the limit (video 147) and 12-17% when the CPU is (videos 145, 167, 168, on a 7700X) |
 | Build A | 16GB (2x8) DDR4-3200, Kingston KF432C16BBK2/16 (1,099.99) | Cost cut: 16GB matched 32GB in 12 of 13 games (video 74) and at equal timings (video 70), both on DDR5; DDR4-3200 to 3800 is worth 2% on a 5800X3D (video 168), and 3200 CL14 to 4000 CL15 at most 1% on Ryzen 5000 (video 314, 2020) |
 
 - **For CPU-bound games buy the X3D, not the memory:** the 7800X3D step costs R$ 630.00 and makes the kit matter by 4%; DDR5-6000 CL30 costs R$ 1,820 and returns 12-17% at most on a non-X3D.
