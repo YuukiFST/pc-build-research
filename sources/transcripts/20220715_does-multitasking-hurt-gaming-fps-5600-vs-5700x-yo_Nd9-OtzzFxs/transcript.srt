@@ -1,0 +1,768 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,680 --> 00:00:09,519
+welcome back to hot run box today we've got a video that i'm sure many of you will be
+
+3
+00:00:09,519 --> 00:00:14,240
+very interested in we're looking at multitasking performance when gaming something we
+
+4
+00:00:14,240 --> 00:00:18,320
+discussed at length in a recent q a series but this time we're getting out the test
+
+5
+00:00:18,320 --> 00:00:23,119
+systems for some benchmarks but before we do today's sponsor spot is brought to you
+
+6
+00:00:23,119 --> 00:00:30,080
+by asus's latest range of rog anime peripherals the new rog strix flare 2 anime gaming
+
+7
+00:00:30,080 --> 00:00:36,000
+mechanical keyboard features an anime matrix led display 8 000 hertz polling rate rog
+
+8
+00:00:36,000 --> 00:00:41,760
+nx mechanical switches or cherry mx switches swappable switches metal media controls
+
+9
+00:00:41,760 --> 00:00:47,680
+and a wrist rest with light diffuser and there's also the new rog delta s anime lightweight
+
+10
+00:00:47,680 --> 00:00:55,039
+gaming headset with a customizable anime matrix display hi-fi ess 9281 quad dac
+
+11
+00:00:55,039 --> 00:01:00,239
+ai noise cancelling mic and is compatible with pc playstation 5 and nintendo switch
+
+12
+00:01:00,239 --> 00:01:04,159
+so for more information please check the link in the video description okay so this
+
+13
+00:01:04,159 --> 00:01:08,640
+is quite a complex subject and it's one that's often misunderstood by gamers especially
+
+14
+00:01:08,640 --> 00:01:14,080
+when discussing cp performance for example we recently compared the ryzen 5 5600 and
+
+15
+00:01:14,080 --> 00:01:19,200
+ryzen 7 5700x in a wide range of games and found that on average the eight core cpu
+
+16
+00:01:19,200 --> 00:01:24,479
+was just five percent faster which wasn't terribly surprising but there were a surprising
+
+17
+00:01:24,479 --> 00:01:28,799
+number of viewers who claim that data didn't come close to reflecting reward gaming
+
+18
+00:01:28,799 --> 00:01:32,799
+performance now this is because gamers often watch or listen to youtube videos while
+
+19
+00:01:32,799 --> 00:01:37,280
+gaming they have programs such as discord open allowing them to chat with teammates
+
+20
+00:01:37,280 --> 00:01:43,280
+and sometimes they even stream screen share using discord so the claim is these applications
+
+21
+00:01:43,280 --> 00:01:48,880
+require more cores and therefore the 5700x will end up being noticeably faster than
+
+22
+00:01:48,880 --> 00:01:54,320
+the 5600 now we've done our best to explain that these relatively light background tasks
+
+23
+00:01:54,320 --> 00:01:58,640
+don't weigh heavily on modern processors and providing you have enough system memory
+
+24
+00:01:58,640 --> 00:02:02,960
+they won't make a noticeable difference we've also explained that anyone can easily
+
+25
+00:02:02,960 --> 00:02:08,399
+verify this for themselves by running said programs and then monitoring the system resources
+
+26
+00:02:08,399 --> 00:02:12,400
+despite this though lots of gamers still claim that you need eight cores for gaming
+
+27
+00:02:12,400 --> 00:02:16,959
+if you want to watch a youtube video and chat with your friends on discord of course
+
+28
+00:02:16,959 --> 00:02:21,760
+claiming you need or don't need a certain core count for gaming is wrong in on itself
+
+29
+00:02:21,760 --> 00:02:26,720
+and as we've explained you're much better off talking about overall cpu performance
+
+30
+00:02:26,720 --> 00:02:33,840
+anyway for this test we're again taking the ryzen 5 5600 and ryzen 7 5700x and comparing
+
+31
+00:02:33,840 --> 00:02:38,080
+them with various active background tasks now based on feedback from viewers it does
+
+32
+00:02:38,080 --> 00:02:42,239
+sound like many of you do watch youtube videos or have them playing in the background
+
+33
+00:02:42,239 --> 00:02:47,840
+or on a second monitor while your game often just play music or a podcast for some background
+
+34
+00:02:47,840 --> 00:02:52,400
+noise then as you'd expect most of you have discord open with a few active servers and
+
+35
+00:02:52,400 --> 00:02:58,000
+a chat room so i thought the best place to start would be with the ryzen 5 5600 installed
+
+36
+00:02:58,000 --> 00:03:02,959
+and then with the system at idle monitor how many resources these individual workloads
+
+37
+00:03:02,959 --> 00:03:09,280
+require so let's start with discord open with a few active chat servers but mostly idle
+
+38
+00:03:09,280 --> 00:03:14,319
+here we see that discord is using between one to two percent of our ryzen 5 5600 processor
+
+39
+00:03:14,319 --> 00:03:18,800
+so negligible load that i don't expect will impact gaming performance but of course
+
+40
+00:03:18,800 --> 00:03:23,519
+we will look at that soon i have seen quite a few viewers claim that the voice processing
+
+41
+00:03:23,519 --> 00:03:30,000
+features of discord require a lot of cpu overhead stuff like noise reduction echo cancellation
+
+42
+00:03:30,000 --> 00:03:34,879
+and auto gain control so i enabled all of those features and then made a test call to
+
+43
+00:03:34,879 --> 00:03:39,280
+our video editor baylen this made very little difference to the cpu usage of discord
+
+44
+00:03:39,280 --> 00:03:43,440
+again generally sitting at around two percent with the occasional and very brief spikes
+
+45
+00:03:43,440 --> 00:03:48,480
+to three to four and even five percent but by and large cpu usage was now at like two
+
+46
+00:03:48,480 --> 00:03:53,280
+to three percent now for streaming we've always recommended you go for at least the
+
+47
+00:03:53,280 --> 00:03:58,480
+next tier in cpu performance as this is a bit more than just a background task and typically
+
+48
+00:03:58,480 --> 00:04:03,680
+does require quite a lot of processing power however with discord the cpu usage was
+
+49
+00:04:03,680 --> 00:04:09,280
+still fairly low and only a single core is used heavily typically hovering around 11
+
+50
+00:04:09,280 --> 00:04:14,560
+with brief spikes as high as 15 so you could probably get away with the ryzen 5 5600
+
+51
+00:04:14,560 --> 00:04:19,280
+here with minimal impact to your frame rate but again we will look at that shortly then
+
+52
+00:04:19,280 --> 00:04:25,360
+next i wanted to see how much cpu usage with the ryzen 5 5600 a 4k youtube video uses
+
+53
+00:04:25,360 --> 00:04:30,960
+in the chrome browser it's also important to note that opening 10 20 30 or even more
+
+54
+00:04:30,960 --> 00:04:36,479
+chrome tabs has little to no impact on cpu usage providing those tabs are idle it'll
+
+55
+00:04:36,479 --> 00:04:40,800
+just eat up system memory if available though that does allow for seamless switching
+
+56
+00:04:40,800 --> 00:04:48,000
+of tabs now with a 4k 60fps video playing the 5600 saw average cpu usage of just four
+
+57
+00:04:48,000 --> 00:04:52,800
+percent lower than even i was expecting there was the very brief and occasional spike
+
+58
+00:04:52,800 --> 00:04:58,720
+just seven to nine percent but typically utilization here was again very low also if
+
+59
+00:04:58,720 --> 00:05:03,120
+i understand your feedback correctly most of you aren't actually watching the video
+
+60
+00:05:03,120 --> 00:05:08,560
+while gaming or at least not very closely and therefore opt for 1080p playback or even
+
+61
+00:05:08,560 --> 00:05:12,960
+lower which would make sense for those of you with more limited internet connections
+
+62
+00:05:12,960 --> 00:05:18,240
+therefore i've measured utilization while playing a 1080p 60fps video and found that
+
+63
+00:05:18,240 --> 00:05:24,000
+average cpu usage halved just 2 percent but often sat at 1 with occasional and very
+
+64
+00:05:24,000 --> 00:05:29,520
+brief spikes as high as five percent so i think given all this information the most
+
+65
+00:05:29,520 --> 00:05:34,479
+realistic and likely configuration would be discord running with a few active servers
+
+66
+00:05:34,479 --> 00:05:39,440
+plus an active call using the voice processing features we spoke of along with chrome
+
+67
+00:05:39,440 --> 00:05:45,840
+open playing a 1080p video and for that i used my recent 1080p 60fps stream with both
+
+68
+00:05:45,840 --> 00:05:50,720
+of those applications active average cpu usage sat at just four percent this time with
+
+69
+00:05:50,720 --> 00:05:55,199
+occasional and very brief spikes as high as nine percent having learnt all of that the
+
+70
+00:05:55,199 --> 00:05:59,840
+bulk of our testing will be done using this configuration so an active discord call
+
+71
+00:05:59,840 --> 00:06:05,520
+with a 1080p 60fps youtube video playing in a chrome browser now i can of course do
+
+72
+00:06:05,520 --> 00:06:09,919
+a lot more testing like this in future with different configurations but i really felt
+
+73
+00:06:09,919 --> 00:06:15,440
+this was a good starting point i will also briefly look at 4k youtube plus discord chat
+
+74
+00:06:15,440 --> 00:06:20,319
+and then 4k youtube plus discord streaming as for the hardware configuration i'm using
+
+75
+00:06:20,319 --> 00:06:26,319
+32 gigabytes of dual rank dual channel ddr4 3200 memory on the msi x570s carbon max
+
+76
+00:06:26,319 --> 00:06:32,240
+wi-fi motherboard then the ryzen 5 5600 and ryzen 75700x will be tested with the radeon
+
+77
+00:06:32,240 --> 00:06:39,919
+rx 6950xt at 1080p and 1440p with sam enabled okay let's get into the data
+
+78
+00:06:39,919 --> 00:06:45,919
+starting with acc we see that the 1 low performance of the 5700x and 5600 is basically
+
+79
+00:06:45,919 --> 00:06:50,880
+identical however with a video playing while on a discord call we see that the one percent
+
+80
+00:06:50,880 --> 00:06:57,919
+lows of the 5600 dropped by 10 while the 5700x dropped by just 5 the margins for the
+
+81
+00:06:57,919 --> 00:07:03,039
+average frame rate so did remain much the same and a similar thing is seen even at 1440p
+
+82
+00:07:03,039 --> 00:07:08,160
+the 5700x dropped just four percent of its original performance while the 5600 dropped
+
+83
+00:07:08,160 --> 00:07:14,080
+by seven percent so the 5700x is clearly handling the added load better but overall
+
+84
+00:07:14,080 --> 00:07:18,960
+the difference is rather minuscule and the 5600 is still enabling a perfectly smooth
+
+85
+00:07:18,960 --> 00:07:23,280
+gaming experience it is also worth noting that we are using the medium quality settings
+
+86
+00:07:23,280 --> 00:07:28,720
+here with the 6950xt so cranking up the visuals will shift performance limits more towards
+
+87
+00:07:28,720 --> 00:07:33,840
+the gpu which will reduce the margins further we'd also see a smaller margin when using
+
+88
+00:07:33,840 --> 00:07:35,900
+a lesser gpu
+
+89
+00:07:36,000 --> 00:07:40,240
+now a game that often comes up in these multitasking discussions is counter-strike global
+
+90
+00:07:40,240 --> 00:07:45,680
+offensive as here competitive gamers are after every last frame possible thing is though
+
+91
+00:07:45,680 --> 00:07:52,000
+cs go is really limited by core ipc as it's a very lightly threaded game given it uses
+
+92
+00:07:52,000 --> 00:07:57,039
+the directx 9 api what's interesting here is that the margins actually close up between
+
+93
+00:07:57,039 --> 00:08:04,400
+the 5600 and 5700x with the background tasks active so whereas the 5700x was 5
+
+94
+00:08:04,400 --> 00:08:09,680
+faster with no background tasks it was repeatedly just a percent faster with youtube
+
+95
+00:08:09,680 --> 00:08:14,639
+and discord active either way though for older games that are thread dependent going
+
+96
+00:08:14,639 --> 00:08:19,680
+from six to eight cores with a modern processor is going to make no difference as much
+
+97
+00:08:19,680 --> 00:08:24,479
+of the cpu is still sitting around doing absolutely nothing even with a youtube video
+
+98
+00:08:24,479 --> 00:08:29,759
+playing and a discord call halo infinite was tested using dulled down quality settings
+
+99
+00:08:29,759 --> 00:08:33,839
+but even so we appear to be mostly gpu limited and although the background task did
+
+100
+00:08:33,839 --> 00:08:40,779
+reduce one percent lows at 1080p by 10 for the 5600 we saw a similar 9 hit for the 5700x
+
+101
+00:08:40,880 --> 00:08:45,839
+however increasing the resolution of 1440p which further increased the gpu bottleneck
+
+102
+00:08:45,839 --> 00:08:51,200
+we see the multitasking performance hit is now no more than five percent so most gamers
+
+103
+00:08:51,200 --> 00:08:56,399
+playing with higher visual quality settings or a slower gpu we'll see no perceivable
+
+104
+00:08:56,399 --> 00:09:00,800
+performance hit when watching a youtube video or chatting on discord while gaming at
+
+105
+00:09:00,800 --> 00:09:05,760
+least in halo infinite next up we have forza horizon 5 which is another modern game
+
+106
+00:09:05,760 --> 00:09:11,120
+that doesn't use the cpu all that heavily and as a result the 5600 and 5700x saw no
+
+107
+00:09:11,120 --> 00:09:15,519
+performance drop off when running our background tasks not much more to say here really
+
+108
+00:09:15,519 --> 00:09:21,760
+so let's move on far cry 6 is another game that really only hammers a few cpu threads
+
+109
+00:09:21,760 --> 00:09:27,680
+and as a result despite the results being heavily cpu limited the 5600 and 5700x deliver
+
+110
+00:09:27,680 --> 00:09:32,959
+similar results even with background tasks active at most we're looking at a three to
+
+111
+00:09:32,959 --> 00:09:38,060
+four percent hit to one percent lows and that reduction was seen for both cpus
+
+112
+00:09:38,320 --> 00:09:42,560
+moving on to watchdog's legion which is a cpu demanding title we see that without any
+
+113
+00:09:42,560 --> 00:09:48,000
+additional applications running the 5700x is six percent faster than the 5600 when comparing
+
+114
+00:09:48,000 --> 00:09:52,399
+the average frame rate and five percent faster for the one percent lows now with youtube
+
+115
+00:09:52,399 --> 00:09:57,680
+playing and discord active the average frame rate of the 5700x is seven percent greater
+
+116
+00:09:57,680 --> 00:10:01,600
+while the one percent lows are nine percent higher so an improvement of four percent
+
+117
+00:10:01,600 --> 00:10:07,279
+there for the 5700 x over the 5600 and this is evidence that the extra cause can help
+
+118
+00:10:07,279 --> 00:10:11,920
+as you'd naturally expect but even with a demanding title such as watchdogs legion the
+
+119
+00:10:11,920 --> 00:10:16,079
+improvement is minimal and won't be something gamers can perceive not only that but
+
+120
+00:10:16,079 --> 00:10:21,680
+by the time we get to 1440p the margin is entirely eliminated and now both cpu see a
+
+121
+00:10:21,680 --> 00:10:26,720
+two to three percent performance hit with the background tasks active rainbow six extraction
+
+122
+00:10:26,720 --> 00:10:31,519
+can play at hundreds of frames per second using modest hardware and here we're using
+
+123
+00:10:31,519 --> 00:10:36,480
+the medium quality preset with the background tasks active we saw no performance hit
+
+124
+00:10:36,480 --> 00:10:41,920
+as frame rates remained identical or virtually identical assassin's creed valhalla does
+
+125
+00:10:41,920 --> 00:10:45,839
+see a small performance hit with the background tasks active particularly to the one
+
+126
+00:10:45,839 --> 00:10:51,279
+percent lows other one percent lows of the 5700x dropped by six percent while the 5600
+
+127
+00:10:51,279 --> 00:10:55,839
+saw an eight percent drop so again the eight core processor did fare slightly better
+
+128
+00:10:55,839 --> 00:11:00,800
+but once again we're only talking about well a negligible performance difference last
+
+129
+00:11:00,800 --> 00:11:05,680
+up we have tom clancy's rainbow six siege which i have tested with a few different configurations
+
+130
+00:11:05,680 --> 00:11:10,480
+and we'll start with the 1080p youtube video plus discord voice chat data first now
+
+131
+00:11:10,480 --> 00:11:18,160
+1080p the 5700x and 5600 saw a mere 3 hit to 1 lows with the background tasks active
+
+132
+00:11:18,160 --> 00:11:23,440
+interestingly though the 5700x saw a bigger hit to the average frame rate suggesting
+
+133
+00:11:23,440 --> 00:11:27,920
+that it was able to drive higher maximum frame rates without the background tasks active
+
+134
+00:11:27,920 --> 00:11:32,000
+in either case the gaming experience was identical using either cpu with or without
+
+135
+00:11:32,000 --> 00:11:36,880
+our background applications running now i've decided to run the rainbow six siege benchmark
+
+136
+00:11:36,880 --> 00:11:41,360
+again but this time with a 4k video playing and again found that the performance it
+
+137
+00:11:41,360 --> 00:11:46,240
+was similar with the 5700x and 5600 actually ending up closer in terms of performance
+
+138
+00:11:46,240 --> 00:11:51,519
+with the background tasks active at least at 1080p then finally i once again ran the
+
+139
+00:11:51,519 --> 00:11:56,880
+rainbow six siege benchmark but this time with the 4k video playing in conjunction with
+
+140
+00:11:56,880 --> 00:12:02,000
+discord screen sharing and again this quite unexpectedly reduced the performance of
+
+141
+00:12:02,000 --> 00:12:08,880
+the 5700x and 5600 to basically the same level despite the 5700x being up to 9 faster
+
+142
+00:12:08,880 --> 00:12:13,839
+without the background tasks active so that's probably the opposite of what you'd expect
+
+143
+00:12:13,839 --> 00:12:19,040
+to see here i have to assume there is some kind of zen three architectural bottleneck
+
+144
+00:12:19,040 --> 00:12:23,440
+that's limiting performance with these additional tasks running and the extra cores
+
+145
+00:12:23,440 --> 00:12:29,180
+of the 5700x simply aren't required or can't be used to overcome this limitation
+
+146
+00:12:29,600 --> 00:12:34,399
+so there you have it what i believe is pretty conclusive evidence that playing youtube
+
+147
+00:12:34,399 --> 00:12:39,760
+videos and chatting on discord doesn't require oodles of cpu resources and in fact it
+
+148
+00:12:39,760 --> 00:12:44,720
+uses very little of a modern cpu and these applications they certainly don't require
+
+149
+00:12:44,720 --> 00:12:50,320
+dedicated cores now none of this is to say that gamers shouldn't buy a zen 3 cpu with
+
+150
+00:12:50,320 --> 00:12:55,839
+more causal any cpu for that matter such as the ryzen 7 5700x as there are multiple
+
+151
+00:12:55,839 --> 00:13:00,399
+reasons for why you might want to do this but you certainly don't need that level of
+
+152
+00:13:00,399 --> 00:13:05,040
+processing power to game so if you're on a tight budget a cheaper part like the ryzen
+
+153
+00:13:05,040 --> 00:13:10,560
+550 600 will serve you well and likely be sufficient for years to come and i know many
+
+154
+00:13:10,560 --> 00:13:15,760
+of you are gaming with active background tasks using this cpu or a similar cpu and have
+
+155
+00:13:15,760 --> 00:13:20,240
+reported no performance related issues on a side note i know there'll be some of you
+
+156
+00:13:20,240 --> 00:13:25,200
+in the comments section requesting i test actually cpu intensive games such as anno
+
+157
+00:13:25,200 --> 00:13:30,240
+factorio and city skylines for example but these games will provide similar results
+
+158
+00:13:30,240 --> 00:13:36,000
+to that of far cry 6 and cs go for example this is a common misconception that we regularly
+
+159
+00:13:36,000 --> 00:13:42,480
+see in the comments section these games while often cpu limited are not cpu intensive
+
+160
+00:13:42,480 --> 00:13:46,480
+sadly they suffer from a software bottleneck that sees them peg just one to two cores
+
+161
+00:13:46,480 --> 00:13:52,160
+of a modern processor 100 while leaving the other 4 plus cores doing virtually nothing
+
+162
+00:13:52,160 --> 00:13:57,519
+and you don't need 4 or more zen 3 calls to run a youtube video and discord now the
+
+163
+00:13:57,519 --> 00:14:02,399
+only reason these games see performance gains with modern cpus is because of the ipc
+
+164
+00:14:02,399 --> 00:14:07,760
+uplift not the increase in core count the more calls you add the more calls you have
+
+165
+00:14:07,760 --> 00:14:12,399
+sitting around doing nothing when playing these lightly threaded games then if you plan
+
+166
+00:14:12,399 --> 00:14:17,199
+on streaming a higher core count cpu of the same architecture will be of benefit though
+
+167
+00:14:17,199 --> 00:14:21,440
+having said that if you're streaming using a single pc you're almost always going to
+
+168
+00:14:21,440 --> 00:14:27,199
+be better off using your gpu and nvinc appears to be the best option here otherwise
+
+169
+00:14:27,199 --> 00:14:31,920
+do what i've done and build a second less expensive pc to handle all the encoding and
+
+170
+00:14:31,920 --> 00:14:36,560
+there are other benefits beyond the stream quality to such a solution such as stability
+
+171
+00:14:36,560 --> 00:14:41,519
+but i won't get too derailed by the streaming angle in short if you want to stream from
+
+172
+00:14:41,519 --> 00:14:48,079
+your gaming pc more cores will help though i recommend you don't use the cpu anyway
+
+173
+00:14:48,079 --> 00:14:53,279
+but i guess the point is if you're doing something else beyond light background tasks
+
+174
+00:14:53,279 --> 00:14:58,240
+which is exactly what discord and playing a youtube video is for a modern processor
+
+175
+00:14:58,240 --> 00:15:04,079
+then spending more money on a more capable cpu is obviously going to be of benefit still
+
+176
+00:15:04,079 --> 00:15:09,839
+i strongly believe for most gamers this is going to be a very niche use case and i doubt
+
+177
+00:15:09,839 --> 00:15:16,480
+encoding a 4k video and let's say premiere on a 5700x is going to lead to a desirable
+
+178
+00:15:16,480 --> 00:15:21,279
+gaming experience anyway on that note i can't really think of a realistic scenario where
+
+179
+00:15:21,279 --> 00:15:27,519
+the 5700x will still deliver an acceptable game experience but the 5600 would crumble
+
+180
+00:15:27,519 --> 00:15:31,839
+of course i am open to suggestions and more than happy to keep this multitasking benchmark
+
+181
+00:15:31,839 --> 00:15:36,639
+series going so as always provide your feedback and suggestions below as it might lead
+
+182
+00:15:36,639 --> 00:15:41,680
+to our next video for now though i am done with this one so if you enjoyed it please
+
+183
+00:15:41,680 --> 00:15:45,680
+do give it a like subscribe for more content and if you'd like to become a harbor and
+
+184
+00:15:45,680 --> 00:15:49,600
+box community member we do have float plane and patreon links for those in the video
+
+185
+00:15:49,600 --> 00:15:53,360
+description either one of them will give you access to our monthly live stream so we
+
+186
+00:15:53,360 --> 00:15:56,639
+do that for members we talk about interesting topics whatever you guys want to talk
+
+187
+00:15:56,639 --> 00:16:02,079
+about really and we have an exclusive discord server again for members uh behind the
+
+188
+00:16:02,079 --> 00:16:06,480
+scenes content and q and a's so a lot of cool stuff there if you're interested check
+
+189
+00:16:06,480 --> 00:16:09,680
+it out but if not that is perfectly fine i would like to thank you for watching this
+
+190
+00:16:09,680 --> 00:16:13,500
+video i'm your host steve and i'll see you again next time
+
+191
+00:16:16,410 --> 00:16:17,910
+[Music]
+
+192
+00:16:33,360 --> 00:16:34,860
+you
+

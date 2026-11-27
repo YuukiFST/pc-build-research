@@ -1,0 +1,688 @@
+1
+00:00:00,350 --> 00:00:01,850
+[Music]
+
+2
+00:00:05,600 --> 00:00:08,559
+Battlefield 6 open beta weekend tour has started.
+
+3
+00:00:08,559 --> 00:00:10,480
+So, time for some more benchmarking.
+
+4
+00:00:10,480 --> 00:00:12,800
+And this one is viewer requested.
+
+5
+00:00:12,800 --> 00:00:17,359
+A lot of you wanted to know how the GeForce GPU overhead issue affects performance in
+
+6
+00:00:17,359 --> 00:00:21,439
+Battlefield 6. And after all, this is a very CPU demanding game.
+
+7
+00:00:21,439 --> 00:00:23,119
+So, I think it's worth checking out.
+
+8
+00:00:23,119 --> 00:00:27,439
+But before we do, today's sponsor spot is brought to you by Be Quiet and their Pure
+
+9
+00:00:27,439 --> 00:00:34,559
+Power 13M power supply series available in either 550, 650, 750, 850, or 1,000 W
+
+10
+00:00:34,559 --> 00:00:41,280
+capacities. The Pure Power 13M is an ATX 3.1 compliant and PCIe 5.1 compliant power
+
+11
+00:00:41,280 --> 00:00:45,440
+supply with semipassive cooling and one massive 12vt rail.
+
+12
+00:00:45,440 --> 00:00:50,000
+All models include native integration of both the 12volt high power connector as well
+
+13
+00:00:50,000 --> 00:00:55,199
+as four PCIe 6 plus2 pin connectors for support for current and previous generation
+
+14
+00:00:55,199 --> 00:00:59,840
+GPUs. All models are fully modular, meaning you only need to install the cables you'll
+
+15
+00:00:59,840 --> 00:01:02,879
+be using, making installation quick and tidy.
+
+16
+00:01:02,879 --> 00:01:06,240
+Also, for that peace of mind, they're backed by a 10-year warranty.
+
+17
+00:01:06,240 --> 00:01:09,920
+So, for more information, please check the link in the video description.
+
+18
+00:01:09,920 --> 00:01:16,000
+Okay, so rather than compare the 9070 XT and RTX 5070Ti, which would be a more natural
+
+19
+00:01:16,000 --> 00:01:22,240
+pairing, I wanted to stack the deck in Nvidia's favor as providing more GeForce firepower
+
+20
+00:01:22,240 --> 00:01:27,920
+will better help identify the overhead issue as realistically the RTX 5080 should always
+
+21
+00:01:27,920 --> 00:01:34,000
+be faster than the 9070 XT. Now, for the AMD fans that are no doubt foaming at the mouth
+
+22
+00:01:34,000 --> 00:01:41,119
+because we're comparing a $1,000 US MSRP GeForce GPU with a $650 US MSRP
+
+23
+00:01:41,119 --> 00:01:45,280
+Radeon GPU, stop it. That is a bad fanboy.
+
+24
+00:01:45,280 --> 00:01:47,200
+It's not good for you. Get a grip.
+
+25
+00:01:47,200 --> 00:01:49,040
+Maybe just go play some video games.
+
+26
+00:01:49,040 --> 00:01:54,240
+Have some fun. Okay, now that we've got that sorted, let's see how the Ryzen 5 7600
+
+27
+00:01:54,240 --> 00:01:59,680
+performs using two GPUs with the low and ultra presets at a range of resolutions.
+
+28
+00:01:59,680 --> 00:02:04,960
+As with past Battlefield 6 testing, which we did just last week, we're using the absolute
+
+29
+00:02:04,960 --> 00:02:10,080
+most accurate method possible by testing both hardware configurations simultaneously.
+
+30
+00:02:10,080 --> 00:02:14,800
+So that means two identical test systems tested at the same time in the same match doing
+
+31
+00:02:14,800 --> 00:02:18,480
+the exact same pass. So one player following the other player.
+
+32
+00:02:18,480 --> 00:02:21,680
+That should give us very accurate results or at least we know it does now.
+
+33
+00:02:21,680 --> 00:02:24,620
+So let's go get to it.
+
+34
+00:02:24,959 --> 00:02:31,120
+Starting with the 1080p low settings, we find that the 9070 XT is around 5 to 10% faster
+
+35
+00:02:31,120 --> 00:02:35,440
+than the RTX 5080, whereas it should be at least 10% slower.
+
+36
+00:02:35,440 --> 00:02:41,120
+But because the Ryzen 57600 sees more overhead when using the GeForce GPU, the overall
+
+37
+00:02:41,120 --> 00:02:46,400
+performance is lowered. Now, it's often difficult to see this when looking at a statistic
+
+38
+00:02:46,400 --> 00:02:52,560
+such as CPU usage, as CPU usage often isn't reliable or an accurate metric, whereas
+
+39
+00:02:52,560 --> 00:02:58,319
+GPU usage almost always is. There can be a number of bottlenecks within a CPU or even
+
+40
+00:02:58,319 --> 00:03:02,080
+external from the CPU that sees it waiting to process data.
+
+41
+00:03:02,080 --> 00:03:07,760
+The CPU can also be the primary limitation despite overall usage at say 60%.
+
+42
+00:03:07,760 --> 00:03:12,560
+And this can be due to a memory bandwidth limitation as one example or a technology
+
+43
+00:03:12,560 --> 00:03:17,440
+such as SMT not being fully utilized or even the workload not utilizing all the physical
+
+44
+00:03:17,440 --> 00:03:20,239
+cores. So just keep that in mind.
+
+45
+00:03:20,239 --> 00:03:25,360
+Now what we're seeing here is a result of the GeForce GPU requiring more of your CPU
+
+46
+00:03:25,360 --> 00:03:30,959
+to work which can cause a performance regression when CPU limited like what we're seeing
+
+47
+00:03:30,959 --> 00:03:36,879
+here. So whereas you'd naturally expect the RTX 5080 configuration to deliver more frames
+
+48
+00:03:36,879 --> 00:03:39,440
+due to the CPU overhead, that's not the case.
+
+49
+00:03:39,440 --> 00:03:45,360
+And instead, the 970TXT actually ends up faster for all measurable metrics.
+
+50
+00:03:45,360 --> 00:03:49,519
+That said, the margins using the Ryzen 57600 aren't huge.
+
+51
+00:03:49,519 --> 00:03:54,319
+Typically around 5%, though, we did see numerous examples in this testing where the
+
+52
+00:03:54,319 --> 00:03:57,180
+margin grew as much as 10%.
+
+53
+00:03:57,519 --> 00:04:01,760
+Now, you might expect these margins to shrink when changing the graphical preset from
+
+54
+00:04:01,760 --> 00:04:04,159
+low to ultra, but that is not the case at all.
+
+55
+00:04:04,159 --> 00:04:10,239
+And in fact, Battlefield 6, like many games, is more CPU demanding using higher quality
+
+56
+00:04:10,239 --> 00:04:15,200
+presets. It's just that this isn't always obvious, as it becomes more difficult to avoid
+
+57
+00:04:15,200 --> 00:04:21,199
+GPU limitations. But be aware, a common misconception when it comes to CPU testing is
+
+58
+00:04:21,199 --> 00:04:24,400
+that low settings are better for measuring CPU performance.
+
+59
+00:04:24,400 --> 00:04:30,240
+When in fact, that often isn't the case at all, which is why a GPU such as the RTX 5090
+
+60
+00:04:30,240 --> 00:04:32,880
+at high settings is the best method.
+
+61
+00:04:32,880 --> 00:04:38,720
+In this example, we again find that the 9070 XT is around 10% faster than the RTX 5080,
+
+62
+00:04:38,720 --> 00:04:41,360
+though the 1% lows are very similar.
+
+63
+00:04:41,360 --> 00:04:46,080
+There are a number of examples seen in this testing where the Radeon GPU is up to 15%
+
+64
+00:04:46,080 --> 00:04:48,639
+faster when monitoring the current frame rate.
+
+65
+00:04:48,639 --> 00:04:52,800
+And you will also notice more examples where the frame rate sharply declines just for
+
+66
+00:04:52,800 --> 00:04:55,440
+a moment when using the RTX 5080.
+
+67
+00:04:55,440 --> 00:05:00,639
+And this is because the 7600 is struggling more with the GeForce GPU.
+
+68
+00:05:00,639 --> 00:05:02,720
+Switching the resolution to 1440p.
+
+69
+00:05:02,720 --> 00:05:05,199
+We're again testing with the low preset.
+
+70
+00:05:05,199 --> 00:05:08,720
+And even here, the CPU overhead issue is still there.
+
+71
+00:05:08,720 --> 00:05:12,720
+In this example, the Radeon GPU improved performance by almost 10%.
+
+72
+00:05:12,720 --> 00:05:16,880
+And we're seeing just over a 10% improvement to the 1% lows.
+
+73
+00:05:16,880 --> 00:05:22,000
+It is worth noting that the 1080p testing was conducted on the Siege of Cairo map, whereas
+
+74
+00:05:22,000 --> 00:05:24,800
+this test takes place on the new Empire State map.
+
+75
+00:05:24,800 --> 00:05:30,639
+So perhaps this map, or at the very least, this particular match is a bit more CPU demanding.
+
+76
+00:05:30,639 --> 00:05:36,479
+Now, changing to the ultra preset at 1440p does see the game become much more GPU limited,
+
+77
+00:05:36,479 --> 00:05:40,880
+but not 100% GPU limited, at least not for both configurations.
+
+78
+00:05:40,880 --> 00:05:46,560
+The 9070 XT is being maxed out here, but interestingly, the RTX 5080 isn't.
+
+79
+00:05:46,560 --> 00:05:51,600
+And as luck would have it, both configurations are now delivering almost identical performance.
+
+80
+00:05:51,600 --> 00:05:56,160
+That said, whereas the GeForce GPU was slower in all of the previous testing, it's now
+
+81
+00:05:56,160 --> 00:05:58,539
+around 2% faster.
+
+82
+00:05:58,880 --> 00:06:04,000
+But it's not until we reach the 4K resolution that the GeForce GPU's overhead issue
+
+83
+00:06:04,000 --> 00:06:10,400
+is no longer an issue and the game has become heavily GPU limited at just shy of 130
+
+84
+00:06:10,400 --> 00:06:16,800
+FPS. Even so, despite both GPUs seeing over 96% utilization for the vast majority of
+
+85
+00:06:16,800 --> 00:06:23,600
+this testing, the RTX 5080 is still just 5% faster than the 9070 XT.
+
+86
+00:06:23,600 --> 00:06:28,720
+Now, finally, at 4K with the ultra preset, we see that CPU utilization starts to fall
+
+87
+00:06:28,720 --> 00:06:32,000
+away as the game becomes heavily GPU limited.
+
+88
+00:06:32,000 --> 00:06:38,160
+It's here that the RTX 5080 ends up around 12% faster than the 9070 XT, which frankly
+
+89
+00:06:38,160 --> 00:06:41,759
+isn't a huge margin. That's certainly not as big as I was expecting.
+
+90
+00:06:41,759 --> 00:06:46,960
+Though, based on our review data, the RTX 5080 was only 16% faster on average.
+
+91
+00:06:46,960 --> 00:06:51,759
+And we have seen the Radeon GPU's overall performance at 4K improve slightly since then
+
+92
+00:06:51,759 --> 00:06:56,460
+by around 4%. So perhaps 12% should be expected.
+
+93
+00:06:56,639 --> 00:07:00,639
+Out of interest though, I got out the 9800 X3D processors.
+
+94
+00:07:00,639 --> 00:07:07,039
+So two 9800 X3D test systems, installed the 9070 XT in one and then the RTX5080 in the
+
+95
+00:07:07,039 --> 00:07:12,000
+other, and then fired Battlefield 6 back up for some 4K Ultra testing.
+
+96
+00:07:12,000 --> 00:07:18,000
+Now quite interestingly the RTX 5080 was on average just 8% faster than the 9070 XT
+
+97
+00:07:18,000 --> 00:07:21,360
+and this testing takes place on the Empire State map.
+
+98
+00:07:21,360 --> 00:07:26,240
+I have seen some benchmarks from other media claiming the 5080 is 20% faster than the
+
+99
+00:07:26,240 --> 00:07:31,440
+9070 XT in Battlefield 6 when testing at 4K with the ultra settings, but we're certainly
+
+100
+00:07:31,440 --> 00:07:36,960
+not seeing that here. So I decided to quit that match and load into a game on the Liberation
+
+101
+00:07:36,960 --> 00:07:43,039
+Peak map. And here the RTX 5080 did perform better relative to the 9070 XT, opening
+
+102
+00:07:43,039 --> 00:07:47,039
+the margin up to 16% on this less demanding map.
+
+103
+00:07:47,039 --> 00:07:51,440
+It was interesting to find that on the busier, more demanding city maps that the Radeon
+
+104
+00:07:51,440 --> 00:07:57,900
+GPUs performed much closer to the GeForce GPUs without any obvious CPU limitations.
+
+105
+00:07:58,080 --> 00:08:05,599
+Next, I decided to build two identical Ryzen 5 5600 systems, each using DDR5 3600 CL16
+
+106
+00:08:05,599 --> 00:08:08,960
+memory, and I've enabled PBO on both.
+
+107
+00:08:08,960 --> 00:08:13,440
+The only difference between these systems being the GPU, one was fitted with the 9070
+
+108
+00:08:13,440 --> 00:08:16,860
+XT, while the other had the RTX 5080.
+
+109
+00:08:16,960 --> 00:08:22,080
+Starting with the low preset at 1080p, we find that on average the 9070 XT system was
+
+110
+00:08:22,080 --> 00:08:28,240
+just 7% faster. So despite using a much weaker CPU, we're finding similar margins to
+
+111
+00:08:28,240 --> 00:08:31,039
+that of the Ryzen 5 7600 testing.
+
+112
+00:08:31,039 --> 00:08:34,399
+And this benchmark took place on the Empire State map.
+
+113
+00:08:34,399 --> 00:08:37,839
+So then we decided to switch to the Siege of Cairo map.
+
+114
+00:08:37,839 --> 00:08:40,399
+But even here, we found very similar results.
+
+115
+00:08:40,399 --> 00:08:45,920
+The Radeon GPU was around 7% faster on average for the majority of the testing.
+
+116
+00:08:45,920 --> 00:08:50,080
+After that, we jumped back over to the Liberation Peak map as frame rates tend to be
+
+117
+00:08:50,080 --> 00:08:55,360
+much higher here. But even so, the margins were much the same, creeping up to 9% in
+
+118
+00:08:55,360 --> 00:09:00,560
+this example. Then for one last test, we again loaded up the Liberation Peak Map using
+
+119
+00:09:00,560 --> 00:09:05,040
+the ultra settings. And we of course did this after resetting the game.
+
+120
+00:09:05,040 --> 00:09:10,320
+This again resulted in a 9% performance advantage for the 9070 XT system.
+
+121
+00:09:10,320 --> 00:09:16,140
+Though in this scenario, the 1% lows did favor the GeForce RTX 5080.
+
+122
+00:09:16,560 --> 00:09:20,560
+Now, before wrapping up the testing, I decided to see how this overhead issue affects
+
+123
+00:09:20,560 --> 00:09:26,800
+configurations using more mainstream GPUs, such as the 16 GB versions of the 9060 XT
+
+124
+00:09:26,800 --> 00:09:32,640
+and 5060 Ti. Again, we're sticking with the Ryzen 5600 processors.
+
+125
+00:09:32,640 --> 00:09:38,480
+And in this first example at 1080p with the low settings, the 9060 XT was 8% faster.
+
+126
+00:09:38,480 --> 00:09:43,519
+And we're seeing much better GPU utilization for the 960 XT as it doesn't have the overhead
+
+127
+00:09:43,519 --> 00:09:49,279
+issue. Then switching to the ultra preset while keeping the resolution at 1080p, we
+
+128
+00:09:49,279 --> 00:09:55,019
+see that the 960 XT remains ahead, delivering around 10% better performance.
+
+129
+00:09:55,120 --> 00:09:59,760
+Then out of interest, I increased the resolution to 1440p while still using the ultra
+
+130
+00:09:59,760 --> 00:10:04,560
+settings as this should make the test more GPU limited, and it certainly did just that
+
+131
+00:10:04,560 --> 00:10:09,600
+with both configurations seeing comfortably over 90% GPU utilization.
+
+132
+00:10:09,600 --> 00:10:14,480
+As a result, the 5060 Ti was now 6% faster than the 960 XT.
+
+133
+00:10:14,480 --> 00:10:17,360
+But we were well below 100 FPS now.
+
+134
+00:10:17,360 --> 00:10:22,560
+So if you're okay with frame rates closer to 60 fps than 100 FPS, the overhead issue
+
+135
+00:10:22,560 --> 00:10:25,120
+for most configurations won't be an issue.
+
+136
+00:10:25,120 --> 00:10:29,279
+But if you're going to tune your settings in the hopes of getting higher frame rates
+
+137
+00:10:29,279 --> 00:10:33,920
+for that high refresh rate experience, it does become an issue to the degree that you
+
+138
+00:10:33,920 --> 00:10:37,899
+would see higher frame rates with a Radeon GPU.
+
+139
+00:10:38,160 --> 00:10:42,720
+So there you have it. The GeForce overhead issue isn't a major problem in Battlefield
+
+140
+00:10:42,720 --> 00:10:46,880
+6. Certainly not like what we've seen in some other games where performance falls away
+
+141
+00:10:46,880 --> 00:10:52,560
+to the tune of 20 to 30%. Here the worst case scenario is more like 10%.
+
+142
+00:10:52,560 --> 00:10:57,760
+Still not ideal. And if you are primarily playing Battlefield 6, the newer Radeon GPU
+
+143
+00:10:57,760 --> 00:11:02,560
+such as the 970 XT and 960 XT, they certainly do look very attractive.
+
+144
+00:11:02,560 --> 00:11:07,519
+On that note, I have seen some benchmarks that favor the GeForce GPUs with other favoring
+
+145
+00:11:07,519 --> 00:11:10,959
+the Radeon GPUs. That's confusing a few people like Wise.
+
+146
+00:11:10,959 --> 00:11:15,519
+this benchmark saying say the 9070 TXT is fast and the 5070Ti and then this one the
+
+147
+00:11:15,519 --> 00:11:21,200
+other way around. Well, the reason for that is as we've seen here basically both things
+
+148
+00:11:21,200 --> 00:11:23,040
+both tests can actually be true.
+
+149
+00:11:23,040 --> 00:11:27,279
+It really does depend. I need my it depends hoodie on but it does depend on where you
+
+150
+00:11:27,279 --> 00:11:31,519
+test. We saw quite a big difference between Radon and GeForce GPUs and how they stack
+
+151
+00:11:31,519 --> 00:11:34,240
+up depending on the map that we were testing on.
+
+152
+00:11:34,240 --> 00:11:39,440
+For example, when testing on the Liberation Peak map, we generally saw the GeForce GPUs
+
+153
+00:11:39,440 --> 00:11:44,560
+come out on top, while what we think are the more demanding maps such as Siege of Cairo
+
+154
+00:11:44,560 --> 00:11:50,560
+and Empire State that saw performance much more even when not CPU limited.
+
+155
+00:11:50,560 --> 00:11:55,920
+I will say though, no matter the map, the 9070 XT really isn't a great deal slower than
+
+156
+00:11:55,920 --> 00:12:00,880
+the RTX 5080. And in terms of frame time performance, both GPUs were excellent with
+
+157
+00:12:00,880 --> 00:12:04,800
+no hitches to speak of, even after extended gameplay.
+
+158
+00:12:04,800 --> 00:12:06,480
+Anyway, that's going to do it for this video.
+
+159
+00:12:06,480 --> 00:12:08,880
+If you liked it, there's the like button.
+
+160
+00:12:08,880 --> 00:12:11,120
+You can hit that to show that you did like it.
+
+161
+00:12:11,120 --> 00:12:14,560
+We also have the subscribe button or the I think it's the is it subscribe?
+
+162
+00:12:14,560 --> 00:12:16,800
+Yeah, it's still subscribe. There's also the join button.
+
+163
+00:12:16,800 --> 00:12:19,440
+That's to sign up to get more Harbox goodness.
+
+164
+00:12:19,440 --> 00:12:21,680
+And we also have Patreon as an alternative.
+
+165
+00:12:21,680 --> 00:12:26,000
+If you do either of those things, you'll get access to our exclusive Discord server,
+
+166
+00:12:26,000 --> 00:12:29,279
+monthly live streams, Q&A stuff, and behind the scenes content.
+
+167
+00:12:29,279 --> 00:12:31,120
+All well worth signing up for.
+
+168
+00:12:31,120 --> 00:12:34,240
+But if you disagree, we won't hold it against you.
+
+169
+00:12:34,240 --> 00:12:37,680
+That's perfectly fine. And either way, I would like to thank you for watching this video.
+
+170
+00:12:37,680 --> 00:12:41,019
+I'm your host, Steve. See you again next time.
+
+171
+00:12:42,340 --> 00:12:43,840
+[Music]
+
+172
+00:12:54,080 --> 00:12:55,580
+[Music]
+

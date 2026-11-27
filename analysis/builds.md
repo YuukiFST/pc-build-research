@@ -67,7 +67,8 @@ The RX 9070 GRE averages 125.2 FPS at 1080p and 92.0 at 1440p over 25 games on a
 
 **Limits.**
 - AM4 has no upgrade path, and most creators recommend it only to people who already own AM4 or DDR4 (videos 19, 22, 32, 85, 153, 160); video 36 accepts it as a stopgap while DDR5 is dear. Both sides are in [cpu.md](cpu.md).
-- No note tests the 5500X3D in 2026 releases, beside a GRE, or measures its power and temperature (video 69).
+- Sources disagree on the 5500X3D against Zen 4: 5% over a Ryzen 5 7600 across 11 games (video 272), but 4% behind a 7500F across 14 (video 270), where Hardware Unboxed calls it "no sense for new builds" at prices where the 7500F costs less. Here the DDR5 price decides.
+- It reads 62°C in games on a 360 mm AIO at about 24°C ambient (video 272). No note tests it on a single tower, beside a GRE, or in the 2026 releases of [games-2026.md](games-2026.md).
 - The Hyper 212 3DHP is a single tower. Single towers run 58-60°C over ambient at 123 W (videos 84, 88, 90); whether it holds this CPU in a 40°C room is unmeasured.
 - 16GB fails in Mafia: The Old Country (video 74), both memory tests are DDR5, and a GPU under 16GB pushes more into system RAM (video 74).
 - At 1440p the GRE needs the high preset in the heaviest 2026 releases: 46-50 FPS at native max settings in Resident Evil Requiem, Forza Horizon 6 with RT and Clair Obscur (video 225).

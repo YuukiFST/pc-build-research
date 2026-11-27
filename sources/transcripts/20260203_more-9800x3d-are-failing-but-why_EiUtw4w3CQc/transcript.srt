@@ -1,0 +1,1276 @@
+1
+00:00:00,240 --> 00:00:04,080
+So, if there's one thing I've learned about doing tech content for the last 14 years
+
+2
+00:00:04,080 --> 00:00:06,960
+is it's cyclical. That means we have a lot of repeat, right?
+
+3
+00:00:06,960 --> 00:00:11,200
+New CPUs, new GPUs, new family architecture, and everything kind of repeats itself.
+
+4
+00:00:11,200 --> 00:00:13,679
+And you run through the motions over and over and over again.
+
+5
+00:00:13,679 --> 00:00:15,440
+You know what's also cyclical?
+
+6
+00:00:15,440 --> 00:00:19,680
+Apparently 9800 X3Ds deciding right around the first of the year is a good time to start
+
+7
+00:00:19,680 --> 00:00:21,500
+blowing up.
+
+8
+00:00:22,960 --> 00:00:26,320
+This will be an interesting one because if you guys remember some of the early early
+
+9
+00:00:26,320 --> 00:00:33,120
+early um 2025 videos were actually end of 24 was the initial like Reddit post where
+
+10
+00:00:33,120 --> 00:00:38,719
+somebody like misinstalled or poorly installed their CPU and and got some plastic that
+
+11
+00:00:38,719 --> 00:00:41,200
+broke and then it didn't make good contact and it burned up.
+
+12
+00:00:41,200 --> 00:00:42,879
+That was clearly a user error problem.
+
+13
+00:00:42,879 --> 00:00:44,640
+But then the real report started after that.
+
+14
+00:00:44,640 --> 00:00:48,000
+In fact, I think there's even four Gamers Nexus videos about this.
+
+15
+00:00:48,000 --> 00:00:50,480
+I think they really milked that one for content.
+
+16
+00:00:50,480 --> 00:00:57,360
+But they did a a big deep dive on on um getting the pie chart created of which stepping
+
+17
+00:00:57,360 --> 00:01:01,600
+or like which which actual batches of the CPUs were affected and they found like three
+
+18
+00:01:01,600 --> 00:01:05,199
+different batches were kind of like had the most representation of it.
+
+19
+00:01:05,199 --> 00:01:11,920
+But anyway, um I'm just saying that because it started in like January February of 2025
+
+20
+00:01:11,920 --> 00:01:15,280
+and then for the first few months of 25 there was a lot of content around it because
+
+21
+00:01:15,280 --> 00:01:17,920
+it seemed to be happening fairly frequently.
+
+22
+00:01:17,920 --> 00:01:20,080
+Um, and then it sort of disappeared for a while.
+
+23
+00:01:20,080 --> 00:01:23,439
+We kind of stopped hearing about it and now here we are again hearing about it.
+
+24
+00:01:23,439 --> 00:01:28,159
+In fact, the other day alone, uh, I saw a post that was like five were reported in one
+
+25
+00:01:28,159 --> 00:01:29,520
+day on Reddit. That's just Reddit.
+
+26
+00:01:29,520 --> 00:01:32,960
+Now remember, Reddit is just a drop in the bucket in terms of how many users actually
+
+27
+00:01:32,960 --> 00:01:37,200
+go in into Reddit and talk about this sort of stuff versus how many are in the wild.
+
+28
+00:01:37,200 --> 00:01:41,360
+Um, usually the number one indicator that something is wrong with your CPU is you get
+
+29
+00:01:41,360 --> 00:01:44,479
+double zeros. When you turn on power to the motherboard and it goes to go through its
+
+30
+00:01:44,479 --> 00:01:47,040
+process, the very first thing is like, "Hey CPU, wake up.
+
+31
+00:01:47,040 --> 00:01:50,960
+are you there? And then waiting for a response is basically what 00 is.
+
+32
+00:01:50,960 --> 00:01:56,320
+Um and then a lot of users had reported like you know they would lift up their CPU maybe
+
+33
+00:01:56,320 --> 00:01:59,439
+to receat it and then they would find some scorch marks on the bottom.
+
+34
+00:01:59,439 --> 00:02:03,280
+Now there's actually been a few findings regarding that over the past and I'm only bringing
+
+35
+00:02:03,280 --> 00:02:06,880
+this up because these are some things that maybe you should check now if you're not
+
+36
+00:02:06,880 --> 00:02:09,840
+having a problem because it could potentially save you from having a problem in the
+
+37
+00:02:09,840 --> 00:02:14,080
+future. But I digress. What was found is some of the motherboards maybe potentially
+
+38
+00:02:14,080 --> 00:02:19,280
+had a little bit of debris in them or maybe some nons smooth areas of the socket like
+
+39
+00:02:19,280 --> 00:02:24,080
+the plastic uh barrier of the or border of the socket that could keep the CPU from making
+
+40
+00:02:24,080 --> 00:02:28,239
+solid contact on the pins that carry the highest voltages through the CPU which is usually
+
+41
+00:02:28,239 --> 00:02:31,280
+the highest voltage is about 1.8 volts because of the SOC.
+
+42
+00:02:31,280 --> 00:02:34,400
+So the poor contact leads to high resistance which leads to scorching.
+
+43
+00:02:34,400 --> 00:02:39,599
+Allah power cable for your graphics card only in a much smaller you know spring pin
+
+44
+00:02:39,599 --> 00:02:41,599
+pad contact sort of scenario.
+
+45
+00:02:41,599 --> 00:02:44,879
+So it's really sort of the same thing but then you you kind of couple that with the
+
+46
+00:02:44,879 --> 00:02:48,560
+fact that one particular brand was really standing out more than others and that was
+
+47
+00:02:48,560 --> 00:02:55,360
+ASRock and ASRock uh boards seemed to be kind of not failing but the CPU was having
+
+48
+00:02:55,360 --> 00:02:59,519
+problems with the ASRock board at an alarming rate versus other manufacturers.
+
+49
+00:02:59,519 --> 00:03:02,159
+Now other manufacturers did represent the problem as well.
+
+50
+00:03:02,159 --> 00:03:06,959
+Well, there were Gigabyte, there there was ASUS, there was MSI, but ASRock just absolutely
+
+51
+00:03:06,959 --> 00:03:10,800
+seemed to have the biggest representation of boards that were failing.
+
+52
+00:03:10,800 --> 00:03:16,959
+But yeah, the the most common issue appeared to be contact uh when it comes to installing
+
+53
+00:03:16,959 --> 00:03:22,319
+the the CPU. Now, that one of those things was almost like ASRock saying, "It's not
+
+54
+00:03:22,319 --> 00:03:24,800
+us, it's you. I don't know what you're talking about." out.
+
+55
+00:03:24,800 --> 00:03:26,879
+But then it kind of came out as the problem progressed.
+
+56
+00:03:26,879 --> 00:03:28,879
+I'm sort of giving you a little bit of of a history lesson here.
+
+57
+00:03:28,879 --> 00:03:32,879
+But as as the problem started become more prevalent, boards started getting sent back
+
+58
+00:03:32,879 --> 00:03:38,879
+to ASRock laboratory analysis, which takes months sometimes to get any sort of re response
+
+59
+00:03:38,879 --> 00:03:45,760
+out of or report out of, was starting to show that it was potentially a PBO problem
+
+60
+00:03:45,760 --> 00:03:50,720
+regarding how much voltage and logic and and uh amps and all that were being allowed
+
+61
+00:03:50,720 --> 00:03:53,819
+to be applied to the CPU. Now remember
+
+62
+00:03:54,319 --> 00:04:01,200
+when you enable PBO it kind of lifts the limits to extraordinary limits that are not
+
+63
+00:04:01,200 --> 00:04:05,760
+realistic but essentially making the limits unlimited and then the motherboard kind
+
+64
+00:04:05,760 --> 00:04:10,239
+of handles how PBO is going to be applied like I showed you recently on our ASRock board
+
+65
+00:04:10,239 --> 00:04:13,360
+and it's so funny because we have the exact setup sitting over there and we've been
+
+66
+00:04:13,360 --> 00:04:15,280
+running that for more than a year without any problems.
+
+67
+00:04:15,280 --> 00:04:17,040
+That doesn't mean the problem doesn't exist.
+
+68
+00:04:17,040 --> 00:04:19,359
+It just means we're lucky, right?
+
+69
+00:04:19,359 --> 00:04:21,359
+Um but anyway, I digress again.
+
+70
+00:04:21,359 --> 00:04:25,360
+PBO allows the clocks to potentially go up.
+
+71
+00:04:25,360 --> 00:04:27,440
+It allows the power draw to go up.
+
+72
+00:04:27,440 --> 00:04:31,919
+It allows the amps to go up. But the board is responsible for determining what the the
+
+73
+00:04:31,919 --> 00:04:36,320
+frequency is going to be, the amp draw limits, and the power limits are going to be
+
+74
+00:04:36,320 --> 00:04:39,120
+regarding the the the CPU's new operation.
+
+75
+00:04:39,120 --> 00:04:45,280
+And it kind of came out that, you know, ASRock was allowing it to go just a bit too
+
+76
+00:04:45,280 --> 00:04:50,800
+far. kind of like the story we initially know the way it played out regarding ASUS being
+
+77
+00:04:50,800 --> 00:04:54,800
+a bit aggressive with the Intel boards with the Intel degradation problem.
+
+78
+00:04:54,800 --> 00:05:00,479
+As much as ASUS at the time was trying very much to say it's not our fault, it it really
+
+79
+00:05:00,479 --> 00:05:03,759
+was and that's kind of what we're dealing with ASRock now.
+
+80
+00:05:03,759 --> 00:05:08,320
+But anyway, uh if you watch Steve's video, when he talked to ASRock at Compyex last
+
+81
+00:05:08,320 --> 00:05:13,120
+year and they had kind of like a one-on-one meeting, um there was a lot of like blaming
+
+82
+00:05:13,120 --> 00:05:17,199
+of the consumer going on there where ASRock was kind of like I don't know, it was more
+
+83
+00:05:17,199 --> 00:05:22,720
+or less a consumer problem. And uh that's really unfair because we believe and I think
+
+84
+00:05:22,720 --> 00:05:28,220
+a lot of people believe if you create a scenario which a user can do something easily
+
+85
+00:05:28,240 --> 00:05:32,400
+that is a scenario which you control as well and if you allow that scenario to play
+
+86
+00:05:32,400 --> 00:05:38,000
+out that still falls on you right um it's not like if you go out into a car and you
+
+87
+00:05:38,000 --> 00:05:41,039
+push the throttle all the way down to the floor and you just say I'm Jesus take the
+
+88
+00:05:41,039 --> 00:05:42,880
+wheel I'm not lifting as I go through this red light.
+
+89
+00:05:42,880 --> 00:05:48,240
+Yeah, the user is obviously, you know, in responsible there, but this is this is a totally
+
+90
+00:05:48,240 --> 00:05:53,600
+different scenario where the user was simply putting the CPUs in their motherboard,
+
+91
+00:05:53,600 --> 00:05:58,880
+enabling an AMD feature called PBO, which let's be fair, the motherboard manufacturers
+
+92
+00:05:58,880 --> 00:06:01,520
+have definitely been pushing and promoting these things.
+
+93
+00:06:01,520 --> 00:06:05,680
+In fact, if you go into the ASRock BIOS now, you see enhanced gaming mode.
+
+94
+00:06:05,680 --> 00:06:07,440
+You see all these modes right at the top.
+
+95
+00:06:07,440 --> 00:06:10,479
+But if you're if you're promoting these modes and I think Gigabyte even promoted its
+
+96
+00:06:10,479 --> 00:06:15,360
+like turbo gaming mode and such which enables a lot of these features um and disable
+
+97
+00:06:15,360 --> 00:06:19,440
+some at the same time. But the bottom line is most of these users are just simply throwing
+
+98
+00:06:19,440 --> 00:06:24,240
+the CPU in a motherboard enabling a feature like PBO and then you know saying everything
+
+99
+00:06:24,240 --> 00:06:27,199
+should be good. And unfortunately for a lot of people it wasn't good.
+
+100
+00:06:27,199 --> 00:06:31,919
+In fact, ASRock went as much as to try and fix it through BIOS updates with 3.2 3.25
+
+101
+00:06:31,919 --> 00:06:34,240
+and 3.4 alone to adjust voltages.
+
+102
+00:06:34,240 --> 00:06:38,080
+Now I think we're like well up at like 3.8 8 or 3.9 or something like that.
+
+103
+00:06:38,080 --> 00:06:44,800
+Now, I know I forget. But anyway, it's it's weird that we've gone so long with the problem
+
+104
+00:06:44,800 --> 00:06:46,479
+always kind of being there a little bit.
+
+105
+00:06:46,479 --> 00:06:49,840
+Now, you got let's be fair. Let's be fair to the manufacturers here.
+
+106
+00:06:49,840 --> 00:06:53,520
+The amount of failures versus how many of these CPUs are in the wild, even if we talk
+
+107
+00:06:53,520 --> 00:06:56,639
+about just ASRock boards, it's very low.
+
+108
+00:06:56,639 --> 00:07:01,520
+But it's higher than the expected failure rate for the CPU.
+
+109
+00:07:01,520 --> 00:07:06,400
+I think the expected failure rate is something like in the low 1%s.
+
+110
+00:07:06,400 --> 00:07:08,720
+Okay? And think about how many are in the wild.
+
+111
+00:07:08,720 --> 00:07:13,759
+1% is still a big number, but every product has a failure rate.
+
+112
+00:07:13,759 --> 00:07:18,319
+And if that failure rate jumps out of its normal expected failure rate, now you have
+
+113
+00:07:18,319 --> 00:07:21,680
+a problem, right? So if it went from 1% to say 3%.
+
+114
+00:07:21,680 --> 00:07:24,639
+That would be double, right? It's 1.5% to 3%.
+
+115
+00:07:24,639 --> 00:07:27,919
+That's double the failure rate, which means okay, red alert.
+
+116
+00:07:27,919 --> 00:07:31,280
+Something's not right here. And if you don't address it, that number can continue to
+
+117
+00:07:31,280 --> 00:07:35,120
+grow. And that's kind of what's happening here is it sort of like simmered down a little
+
+118
+00:07:35,120 --> 00:07:37,759
+bit. Things started kind of seeming like they were getting under control.
+
+119
+00:07:37,759 --> 00:07:41,440
+We weren't seeing weekly Reddit posts of someone going, "Look at check out my scorch
+
+120
+00:07:41,440 --> 00:07:46,880
+marks on my 9800 X3D." And let's not forget, it's a $479 CPU.
+
+121
+00:07:46,880 --> 00:07:49,360
+Now with the 9850 XD, it's $500.
+
+122
+00:07:49,360 --> 00:07:53,340
+This is not a cheap CPU by any means whatsoever.
+
+123
+00:07:53,680 --> 00:07:57,919
+Now, we're seeing the problems kind of pop back up again, which is, in my opinion, kind
+
+124
+00:07:57,919 --> 00:08:01,919
+of like a red alert again. Now, here's the problem, though, regarding using things like
+
+125
+00:08:01,919 --> 00:08:07,039
+Reddit and other forums as a as a database, if you will, for failures.
+
+126
+00:08:07,039 --> 00:08:09,840
+One, it's anecdotal. It is hearsay.
+
+127
+00:08:09,840 --> 00:08:14,319
+It is people showing pictures and stuff, but it has no data or information along with
+
+128
+00:08:14,319 --> 00:08:17,680
+it. They might say, "I was using this board and this BIOS," which is about as useful
+
+129
+00:08:17,680 --> 00:08:20,160
+as those posts can possibly get.
+
+130
+00:08:20,160 --> 00:08:24,560
+maybe a little bit farther by saying here's the settings I was running or was PBO enabled
+
+131
+00:08:24,560 --> 00:08:27,840
+or was it not? Was it literally just you plpped it in the board, you turned it on and
+
+132
+00:08:27,840 --> 00:08:32,880
+you let you let the board do what it's supposed to do, which is basically run the CPU
+
+133
+00:08:32,880 --> 00:08:35,519
+at its manufacturer suggested defaults.
+
+134
+00:08:35,519 --> 00:08:40,000
+Remember, just like retail pricing, it's suggested and the motherboards oftent times
+
+135
+00:08:40,000 --> 00:08:45,360
+do things and we know that. Um, but it's anecdotal in the sense that there's no laboratory
+
+136
+00:08:45,360 --> 00:08:47,040
+testing, there's no validation.
+
+137
+00:08:47,040 --> 00:08:52,320
+So, I still think they're important and that those people that are posting those things
+
+138
+00:08:52,320 --> 00:08:57,760
+are having real valid issue. Um, but I also think as a consumer it's important for us
+
+139
+00:08:57,760 --> 00:09:02,000
+to uh really just like you take what we say with a grain of salt, take what people are
+
+140
+00:09:02,000 --> 00:09:04,560
+posting on Reddit as also a grain of salt.
+
+141
+00:09:04,560 --> 00:09:07,519
+And I know that might sound like a little bit of a damage control for ASRock.
+
+142
+00:09:07,519 --> 00:09:10,399
+It's really not. It's just this is the reality of it.
+
+143
+00:09:10,399 --> 00:09:16,720
+Um, a lot of times you it might seem like, oh man, there was like a a wave of failures,
+
+144
+00:09:16,720 --> 00:09:20,080
+but what happens is someone posts it and then that dawns on someone else like, oh yeah,
+
+145
+00:09:20,080 --> 00:09:24,560
+I had that happen, too. And then you'll get a lot of like metos that pop up and it might
+
+146
+00:09:24,560 --> 00:09:29,279
+be the same rate stretched out over time, but a bunch of them reported at the same time.
+
+147
+00:09:29,279 --> 00:09:32,800
+So, it can kind of skew the way things feel, but that doesn't change the fact that it's
+
+148
+00:09:32,800 --> 00:09:37,360
+happening. But there are links on Reddit right now where there's basically like a communitydriven
+
+149
+00:09:37,360 --> 00:09:39,040
+database. Now, I know Steve has his own.
+
+150
+00:09:39,040 --> 00:09:42,240
+I don't have access to that. In fact, I this isn't even referencing that one, I don't
+
+151
+00:09:42,240 --> 00:09:48,560
+believe. But apparently, there's 108 incidents linked to the 9800 X3D uh in a community
+
+152
+00:09:48,560 --> 00:09:52,880
+data set, and the majority of those were boot failures that were resolved with BIOS
+
+153
+00:09:52,880 --> 00:09:58,320
+updates and stuff. So, what you're getting now too in some of these posts is a plethora
+
+154
+00:09:58,320 --> 00:10:01,920
+of potential problems. Now, there's many reasons you might get double zeros and the
+
+155
+00:10:01,920 --> 00:10:07,360
+CPU doesn't boot. The 9800 X3D, especially in the early days, was very sensitive to
+
+156
+00:10:07,360 --> 00:10:12,560
+particular RAM. uh QVL's newer RAM at the time maybe not having been validated with
+
+157
+00:10:12,560 --> 00:10:16,079
+that motherboard on that CPU or potentially even people not having not updated their
+
+158
+00:10:16,079 --> 00:10:19,760
+BIOS because the motherboard was built prior to the CPU launching.
+
+159
+00:10:19,760 --> 00:10:23,200
+In fact, if you recall when I did the Thread Ripper video, uh we had double zeros on
+
+160
+00:10:23,200 --> 00:10:28,079
+that boot and because I just was I totally forgot that that motherboard chipset came
+
+161
+00:10:28,079 --> 00:10:31,040
+out way prior to the CPU that we had.
+
+162
+00:10:31,040 --> 00:10:36,560
+Um because the new Thread Rippers basically launched on TRX50 which was the previous
+
+163
+00:10:36,560 --> 00:10:40,399
+generation technically a 7000 series thread thread ripper generation board.
+
+164
+00:10:40,399 --> 00:10:43,519
+So I forgot all about that and did a BIOS flashback and everything was working.
+
+165
+00:10:43,519 --> 00:10:49,440
+But that to to a layman who picks these pieces up off remember we I already had the
+
+166
+00:10:49,440 --> 00:10:56,399
+CPU but the board we got now which was not updated to work with our CPU but the that
+
+167
+00:10:56,399 --> 00:11:00,240
+means the board was manufactured a long time ago and sat on shelves for who knows how
+
+168
+00:11:00,240 --> 00:11:04,640
+long right so you might go well enough times passed since I got this board and I got
+
+169
+00:11:04,640 --> 00:11:10,160
+this CPU so it should be fine but not always as you saw but let's talk about the actual
+
+170
+00:11:10,160 --> 00:11:14,320
+failure rates though um representation of motherboard manufacturers.
+
+171
+00:11:14,320 --> 00:11:20,000
+In fact, most recent reports and when we talk about most recent reports, we're talking
+
+172
+00:11:20,000 --> 00:11:21,680
+about a a few different areas.
+
+173
+00:11:21,680 --> 00:11:26,240
+We're talking about uh AMD Reddit posts, like AMD forums on Reddit, right?
+
+174
+00:11:26,240 --> 00:11:29,360
+AMD subreddit. We're talking about the PCMR subreddit.
+
+175
+00:11:29,360 --> 00:11:32,480
+We're talking about various subreddits.
+
+176
+00:11:32,480 --> 00:11:39,040
+Almost 80% of current failures that have popped back up are being represented by ASRock.
+
+177
+00:11:39,040 --> 00:11:44,720
+I'm wondering now if it has something to do with the launch of the 9850 X3D because
+
+178
+00:11:44,720 --> 00:11:51,200
+one of my theories here is that if the 9850 X3D require, you know, to get up to 5.6
+
+179
+00:11:51,200 --> 00:11:56,880
+GHz or up to might have a completely different logic regarding regarding the voltage
+
+180
+00:11:56,880 --> 00:12:03,279
+curve. And it's possible that some of that logic might have slipped in to the 9800 X3D's
+
+181
+00:12:03,279 --> 00:12:05,120
+logic as well when it comes to the motherboard.
+
+182
+00:12:05,120 --> 00:12:12,480
+It might just see both of these CPUs as the same CPU, which would to I'm totally totally
+
+183
+00:12:12,480 --> 00:12:17,920
+speculating here, but the only thing I could really think of as to why this CPU launched
+
+184
+00:12:17,920 --> 00:12:23,200
+within the last several weeks and now suddenly these reports are popping back up again
+
+185
+00:12:23,200 --> 00:12:29,760
+for people with 9800 X3Ds. So, I'm wondering now if potentially some sort of logic about
+
+186
+00:12:29,760 --> 00:12:31,920
+this C, this is actually 9800.
+
+187
+00:12:31,920 --> 00:12:37,519
+The 9850 is over there. if the 9850 is expecting different behavior and requires maybe
+
+188
+00:12:37,519 --> 00:12:43,040
+more voltage or a completely different voltage curve if that's potentially making things
+
+189
+00:12:43,040 --> 00:12:46,959
+bad for the 9800 X3D. Uh it's pure speculation.
+
+190
+00:12:46,959 --> 00:12:50,079
+It's something that we would have to do on our end to determine like we would have to
+
+191
+00:12:50,079 --> 00:12:54,480
+do full monitoring and logging on the 9800 X3D and then full monitoring and logging
+
+192
+00:12:54,480 --> 00:13:00,399
+of the 9850 X3D when it comes to voltage and amp draw and SOC voltage and and PPT and
+
+193
+00:13:00,399 --> 00:13:04,880
+all of that. um and then overlay them and see what's happening here.
+
+194
+00:13:04,880 --> 00:13:09,440
+And it makes me wonder if uh I would have to do a BIOS roll back actually to see if
+
+195
+00:13:09,440 --> 00:13:12,639
+if that's an issue because we're still technically on the on the press release driver
+
+196
+00:13:12,639 --> 00:13:16,320
+or BIOS over there. But that's about the only thing like usually if you're trying to
+
+197
+00:13:16,320 --> 00:13:20,240
+look at this and say why is something happening, you kind of want to look at what was
+
+198
+00:13:20,240 --> 00:13:23,440
+happening before and what's happening after and then sort of overlay and compare those
+
+199
+00:13:23,440 --> 00:13:26,720
+and then that's where you find where the heat map is, right?
+
+200
+00:13:26,720 --> 00:13:30,720
+But when it comes to chipset 2, that doesn't really seem to be the issue here.
+
+201
+00:13:30,720 --> 00:13:36,639
+Um because X870E chipsets are accounting for about 45% of the cases.
+
+202
+00:13:36,639 --> 00:13:41,200
+Um but I think that's because most people probably buying motherboards right now are
+
+203
+00:13:41,200 --> 00:13:46,320
+going to 800 series motherboards simply because it's it's the most featurerich motherboard.
+
+204
+00:13:46,320 --> 00:13:50,160
+And if you're already paying 500 up to $500 for the CPU, you're probably going to still
+
+205
+00:13:50,160 --> 00:13:56,560
+spend at least two 3000 maybe $400 on a motherboard um which would be the latest boards
+
+206
+00:13:56,560 --> 00:14:00,399
+which is 800 series boards. I mean, most boards now be manufactured are 800 series cuz
+
+207
+00:14:00,399 --> 00:14:03,120
+they're backwards compatible with 7000 series CPUs.
+
+208
+00:14:03,120 --> 00:14:05,120
+So, why would you manufacture those, right?
+
+209
+00:14:05,120 --> 00:14:07,519
+Why why would you keep both boards in in production?
+
+210
+00:14:07,519 --> 00:14:09,839
+Just move over to the 800 series boards.
+
+211
+00:14:09,839 --> 00:14:14,779
+Um, 33% of them uh are represented by B850.
+
+212
+00:14:14,880 --> 00:14:17,899
+So, now we're talking about 77%
+
+213
+00:14:18,000 --> 00:14:23,839
+being 800 series boards and then 15% of the cases are B650 and then 7% of the cases
+
+214
+00:14:23,839 --> 00:14:31,040
+are X670 X670E. So 800 series are uh are very pre prevalent obviously
+
+215
+00:14:31,040 --> 00:14:33,680
+in these these failure rates.
+
+216
+00:14:33,680 --> 00:14:36,160
+Now ASRock isn't the only one here.
+
+217
+00:14:36,160 --> 00:14:40,720
+In fact, if you guys might recall, ASUS within the last couple weeks actually put out
+
+218
+00:14:40,720 --> 00:14:45,199
+a report or not report but a press note saying, "Hey, we're aware that some users have
+
+219
+00:14:45,199 --> 00:14:49,839
+been experiencing 9800 X3D CPU failures and they're looking into that." And they gave
+
+220
+00:14:49,839 --> 00:14:52,720
+some steps like, "Hey, we recommend making sure you're on the latest Aasa, make sure
+
+221
+00:14:52,720 --> 00:14:55,199
+you're on the latest BIOS." But we are looking into it.
+
+222
+00:14:55,199 --> 00:14:59,120
+Now, here's the thing. Looking into it means they're trying to get the failed components
+
+223
+00:14:59,120 --> 00:15:05,279
+from the consumer or the customer, get those over to a analytic data lab that is going
+
+224
+00:15:05,279 --> 00:15:10,639
+to basically then do full diagnostics and full breakdown of what went wrong and then
+
+225
+00:15:10,639 --> 00:15:16,800
+spit out a report based on many assessments, not just one, but they've got to do many
+
+226
+00:15:16,800 --> 00:15:20,480
+assessments and then see what the common denominator is between all of them.
+
+227
+00:15:20,480 --> 00:15:23,760
+That takes time and that's where I think the consumers get really impatient is going,
+
+228
+00:15:23,760 --> 00:15:26,139
+"We want answers now."
+
+229
+00:15:26,320 --> 00:15:30,079
+Takes time, okay? And it's frustrating while you're waiting, but that's the reality
+
+230
+00:15:30,079 --> 00:15:33,199
+there. Um, but it's not just ASRock.
+
+231
+00:15:33,199 --> 00:15:37,680
+I mean, ASRock's still the highest representation here, and there's it's still not entirely
+
+232
+00:15:37,680 --> 00:15:42,959
+sure or entirely and it's still not entirely clear what is causing it.
+
+233
+00:15:42,959 --> 00:15:46,720
+But there are some some things that you could potentially do here to limit your risk.
+
+234
+00:15:46,720 --> 00:15:48,639
+So, if you're building a system, you already have one.
+
+235
+00:15:48,639 --> 00:15:52,639
+Like I already said, the number one thing to do is going to be install the latest BIOS
+
+236
+00:15:52,639 --> 00:15:55,759
+and install the latest AESA. Now, those kind of they come as a package, right?
+
+237
+00:15:55,759 --> 00:15:57,600
+So, it's not like you have to do them separately.
+
+238
+00:15:57,600 --> 00:16:00,639
+The AESA is always bundled with the BIOS.
+
+239
+00:16:00,639 --> 00:16:04,240
+Now, you can technically, I think, install the AESA separate, but always do it as a
+
+240
+00:16:04,240 --> 00:16:08,000
+bundle through your motherboard manufacturer, not through like the AMD website.
+
+241
+00:16:08,000 --> 00:16:12,240
+Now, it it's important like I already stated, if we talk about the scenario where my
+
+242
+00:16:12,240 --> 00:16:17,440
+Thread Thread Ripper board was much older than our CPU and our CPU came out last summer,
+
+243
+00:16:17,440 --> 00:16:21,360
+like I said, that means that board was sitting on shelves for at least a year.
+
+244
+00:16:21,360 --> 00:16:24,480
+The same thing can be said for current mainstream motherboards.
+
+245
+00:16:24,480 --> 00:16:31,100
+AMD is so popular right now that the mother if you go to MicroEnter you will see literally
+
+246
+00:16:31,120 --> 00:16:37,360
+downtown city skyscrapers of AMD boards just on the floor on the shelf on the wall in
+
+247
+00:16:37,360 --> 00:16:39,920
+the warehouse because they're moving that many of them.
+
+248
+00:16:39,920 --> 00:16:43,680
+Typically that would mean they're moving so many that it's probably unlikely that you
+
+249
+00:16:43,680 --> 00:16:47,360
+would get a board that's really old on the the BIOS that it ships with.
+
+250
+00:16:47,360 --> 00:16:50,720
+But that doesn't mean you won't get a motherboard that's shipped with an older BIOS.
+
+251
+00:16:50,720 --> 00:16:55,839
+that could be a potentially problematic BIOS that is maybe falling into these these
+
+252
+00:16:55,839 --> 00:16:59,040
+ranges of BIOS that could be potentially causing problems.
+
+253
+00:16:59,040 --> 00:17:02,720
+It's funny it it's such backwards philosophy from what I used to have even just 5 years
+
+254
+00:17:02,720 --> 00:17:04,959
+ago, which was I was like, if it ain't broke, don't fix it.
+
+255
+00:17:04,959 --> 00:17:08,240
+And for most users, updating the BIOS seems like a very scary thing.
+
+256
+00:17:08,240 --> 00:17:12,240
+But considering almost every motherboard on the on the market these days on the if you
+
+257
+00:17:12,240 --> 00:17:19,280
+go with a a higherend chipset like a you know B650, B850, X870 are going to have BIOS
+
+258
+00:17:19,280 --> 00:17:23,600
+flashback features which mean even if you get a full power loss and catastrophic power
+
+259
+00:17:23,600 --> 00:17:27,839
+shutdown in the middle of the BIOS flash, you can recover and get up and running again.
+
+260
+00:17:27,839 --> 00:17:32,480
+It's not like the old days where if the cat tripped the power strip while you were strip,
+
+261
+00:17:32,480 --> 00:17:34,880
+you were flashing your BIOS, it was bricked.
+
+262
+00:17:34,880 --> 00:17:37,280
+Those days are almost all behind us.
+
+263
+00:17:37,280 --> 00:17:40,880
+Not all motherboards have BIOS flashbacks, but most do these days.
+
+264
+00:17:40,880 --> 00:17:46,240
+So, update your BIOS and just that's the that's the safest thing you can do on step
+
+265
+00:17:46,240 --> 00:17:52,940
+one. Number two is make sure that your pads and your AM5 socket is clean of debris.
+
+266
+00:17:53,039 --> 00:17:58,480
+This is something that to me seems like a no-brainer, but I think as a lot of people
+
+267
+00:17:58,480 --> 00:18:03,360
+who've used Intel know, you always inspect the socket, look, make sure no thermal paste
+
+268
+00:18:03,360 --> 00:18:08,559
+got down in there, make sure no uh I don't know, plastic debris, anything could potentially
+
+269
+00:18:08,559 --> 00:18:13,120
+have fallen down in there because then once you put the CPU in and you squish the clamp
+
+270
+00:18:13,120 --> 00:18:17,120
+down, if you have something that's compressing those pins, you might get voltage and
+
+271
+00:18:17,120 --> 00:18:20,559
+ground pins that touch that aren't supposed to touch, which could then lead to a dead
+
+272
+00:18:20,559 --> 00:18:24,160
+short right in the middle of your CPU, which can lead to catastrophic failure.
+
+273
+00:18:24,160 --> 00:18:27,679
+Not saying that that's what's happened in these particular instances, but it is something
+
+274
+00:18:27,679 --> 00:18:33,280
+that absolutely can happen. And what I started to say is Intel users, ever since they
+
+275
+00:18:33,280 --> 00:18:35,419
+Intel went to LGA
+
+276
+00:18:35,679 --> 00:18:37,660
+decades ago,
+
+277
+00:18:37,679 --> 00:18:43,360
+AMD only over the last few years has switched to an LGA uh or a land grid array when
+
+278
+00:18:43,360 --> 00:18:47,200
+it comes to pins rather than PGA or pin grid array, which is where the pins are on the
+
+279
+00:18:47,200 --> 00:18:52,160
+CPU itself. with that the socket on the motherboard, it's much more difficult to get
+
+280
+00:18:52,160 --> 00:18:55,760
+something down in those tiny little holes and you feel very safe that nothing might
+
+281
+00:18:55,760 --> 00:19:01,179
+be in there. But I feel like a lot of AMD users maybe potentially had aren't as
+
+282
+00:19:01,280 --> 00:19:04,080
+seasoned, if you will, at the delicacy of the socket.
+
+283
+00:19:04,080 --> 00:19:08,000
+So, be very careful. Make sure your CPU is aligned properly.
+
+284
+00:19:08,000 --> 00:19:11,280
+That's kind of what happened in the first case when this first popped up was the CPU
+
+285
+00:19:11,280 --> 00:19:16,160
+was installed not oriented correctly and then just crushed the plastic socket bits and
+
+286
+00:19:16,160 --> 00:19:17,600
+then that caused a major issue.
+
+287
+00:19:17,600 --> 00:19:22,240
+And not only did it physically cause an issue, the CPU was means the pins were not aligned
+
+288
+00:19:22,240 --> 00:19:27,840
+on the proper pads. Um, which means that you were just sending and signals and voltage
+
+289
+00:19:27,840 --> 00:19:30,000
+where it was never meant to go in the first place.
+
+290
+00:19:30,000 --> 00:19:35,039
+But make sure that the not only is the socket itself clean when it comes to the pins,
+
+291
+00:19:35,039 --> 00:19:39,120
+make sure there's nothing that's gotten in its way into the little plastic surround
+
+292
+00:19:39,120 --> 00:19:42,480
+or border when it comes to the socket itself.
+
+293
+00:19:42,480 --> 00:19:49,440
+Um, also ex probably avoid PBO and any overclocking or any voltage changes that are
+
+294
+00:19:49,440 --> 00:19:55,120
+anything other than maybe a uh a curve optimizer where you're reducing voltage.
+
+295
+00:19:55,120 --> 00:19:58,940
+I right now overclocking AMD
+
+296
+00:19:59,039 --> 00:20:02,799
+and adding voltage is just a,000% not recommended.
+
+297
+00:20:02,799 --> 00:20:06,480
+Don't do it. I mean, I even showed you in our 9850 overclocking video, even adding more
+
+298
+00:20:06,480 --> 00:20:08,400
+voltage didn't do anything for us.
+
+299
+00:20:08,400 --> 00:20:11,840
+It it literally allowed us to look like we were stable, but the moment it goes under
+
+300
+00:20:11,840 --> 00:20:15,840
+load, it just crashes. And adding voltage right now in this whole scenario while it's
+
+301
+00:20:15,840 --> 00:20:22,240
+happening again is just a very quick way to potentially uh end up with a very expensive
+
+302
+00:20:22,240 --> 00:20:27,360
+uh paper weight. And the last thing you want to do either is try dealing with AMD uh
+
+303
+00:20:27,360 --> 00:20:31,020
+warranties when it comes to PBO and all that because
+
+304
+00:20:31,039 --> 00:20:34,460
+it's still kind of ongoing where
+
+305
+00:20:34,960 --> 00:20:40,000
+whether or not enabling PBO or overclocking your unlock CPU does or doesn't void the
+
+306
+00:20:40,000 --> 00:20:43,360
+warranty. You might be asking yourself, well, how would they even know?
+
+307
+00:20:43,360 --> 00:20:45,679
+And I've said that myself and a lot of users have chimed in.
+
+308
+00:20:45,679 --> 00:20:48,880
+Oh, they'll know. There's apparently there's a way in there that you'll know or that
+
+309
+00:20:48,880 --> 00:20:50,640
+they'll they'll know that it's been overclocked.
+
+310
+00:20:50,640 --> 00:20:55,520
+I I don't know how that's possible, but probably not worth risking it.
+
+311
+00:20:55,520 --> 00:20:58,880
+So, no overclocks. Make sure your CPU is clean.
+
+312
+00:20:58,880 --> 00:21:00,400
+And PBO is also an overclock.
+
+313
+00:21:00,400 --> 00:21:05,200
+So, no overclocks, no PBO. Make sure your socket is clean and free of any sort of debris.
+
+314
+00:21:05,200 --> 00:21:07,280
+And update your BIOS in your AESA.
+
+315
+00:21:07,280 --> 00:21:13,760
+It's about the only thing you can do right now other than pray to the CPU gods uh that
+
+316
+00:21:13,760 --> 00:21:17,280
+you are not on their rapture list.
+
+317
+00:21:17,280 --> 00:21:19,900
+All right, guys. Thanks for watching.
+
+318
+00:21:20,480 --> 00:21:22,400
+That's all I got for you on this one.
+
+319
+00:21:22,400 --> 00:21:25,179
+It's really deja vu.
+

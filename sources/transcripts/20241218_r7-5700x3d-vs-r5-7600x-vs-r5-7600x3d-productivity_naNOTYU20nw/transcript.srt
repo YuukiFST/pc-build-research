@@ -1,0 +1,792 @@
+1
+00:00:00,680 --> 00:00:02,180
+[Music]
+
+2
+00:00:03,000 --> 00:00:09,080
+hello guys and gameplays I'm Fabio Pisco and welcome to my channel and this is my cat
+
+3
+00:00:09,080 --> 00:00:16,279
+yeah my little small cat that oh that has been sick for quite a while uh
+
+4
+00:00:16,279 --> 00:00:22,760
+and is now quite fine as for this video I'll bring you a new CPU comparison this time
+
+5
+00:00:22,760 --> 00:00:30,000
+ryzen 7 5700 X 3D eight core 16 threads with 3D cash from the previous generation
+
+6
+00:00:30,000 --> 00:00:37,280
+still available to buy right now versus the ryzen 57600 X so no 3D cash versus the ryzen
+
+7
+00:00:37,280 --> 00:00:43,320
+57600 X 3D and I know this one is really tricky to get but if you're in Europe for example
+
+8
+00:00:43,320 --> 00:00:48,039
+you can get it on mind Factory Germany and if you are in USA you can also get it in
+
+9
+00:00:48,039 --> 00:00:55,359
+Micro Center so there's no issue there once again Zen 38 core 16 threads 3D Kash
+
+10
+00:00:55,359 --> 00:01:02,480
+versus zen4 six course 12 threads 3D Kash which one will perform better but well before
+
+11
+00:01:02,480 --> 00:01:06,840
+going into the benchmarks let's talk about pricing if we're talking about America you
+
+12
+00:01:06,840 --> 00:01:14,119
+can get right now the ryzon 7 5700 X 3D for roughly $210 the 7600
+
+13
+00:01:14,119 --> 00:01:21,500
+X for around $194 and the 7600 X 3D for roughly
+
+14
+00:01:21,600 --> 00:01:26,840
+$299 if we're talking about European prices at mind Factory Germany you have the ryzen
+
+15
+00:01:26,840 --> 00:01:34,399
+7 5700 X 3D at 24 4 the ryzen 57600 X at €
+
+16
+00:01:34,399 --> 00:01:41,520
+196 and the ryzen 57600 X 3D at € 289 so in terms
+
+17
+00:01:41,520 --> 00:01:46,200
+of pricing they're basically the same as of now as of this day they are basically the
+
+18
+00:01:46,200 --> 00:01:51,360
+same in between Europe and America so the question still stands is the ryzen 5 7600
+
+19
+00:01:51,360 --> 00:01:58,799
+X 3D really worth the upgrade over the 7600 X or especially the 5700x 3D
+
+20
+00:01:58,799 --> 00:02:05,079
+let's find out but before today's video sponsor is gvg Mo bringing you lots of software
+
+21
+00:02:05,079 --> 00:02:11,239
+deals like Windows 10 Windows 11 office 2019 or 2021 with a new windows 11 design and
+
+22
+00:02:11,239 --> 00:02:16,360
+for all of these you can use my skg discount code for 30% off getting a Windows 11 serial
+
+23
+00:02:16,360 --> 00:02:22,280
+key for $22 and the Windows 10 one for only 15 then use the key on your Windows settings
+
+24
+00:02:22,280 --> 00:02:25,780
+and you'll have an activated system
+
+25
+00:02:30,910 --> 00:02:32,410
+[Music]
+
+26
+00:02:37,770 --> 00:02:39,270
+[Applause]
+
+27
+00:02:50,320 --> 00:02:51,820
+[Music]
+
+28
+00:02:58,319 --> 00:03:02,440
+starting with a productivity benchmark Mar we have photoshop with a budget Benchmark
+
+29
+00:03:02,440 --> 00:03:09,319
+and we can immediately see the 7600 X 3D is around 14% faster than the 5700x 3D even
+
+30
+00:03:09,319 --> 00:03:15,920
+though it has less scores and threats and that the 7600 X is the fastest CPU being 8%
+
+31
+00:03:15,920 --> 00:03:23,040
+faster than the 7600 X 3D and 23% faster than the 5700 X 3D
+
+32
+00:03:23,040 --> 00:03:28,840
+even without overclocking and with less scores and so on so on so on premere though
+
+33
+00:03:28,840 --> 00:03:33,400
+is a bit different but the results are basically the same with the 7600 X being the
+
+34
+00:03:33,400 --> 00:03:38,080
+fastest CPU here as it has a higher boost frequency and since the software doesn't really
+
+35
+00:03:38,080 --> 00:03:45,400
+care much about cash well yeah the x3d CPUs have no edge here as for blender
+
+36
+00:03:45,400 --> 00:03:50,400
+the 7600 X is still the fastest CPU but since blender can make use of all cores and
+
+37
+00:03:50,400 --> 00:03:57,159
+threads here the 5700 X 3D is now virtually on par with a 7600 X 3D this because even
+
+38
+00:03:57,159 --> 00:04:00,920
+though it is from the previous generation and features lower fre frequencies it has
+
+39
+00:04:00,920 --> 00:04:05,799
+two cores and four threads more which makes it on par with some ryzen 5 CPUs from the
+
+40
+00:04:05,799 --> 00:04:07,299
+newer
+
+41
+00:04:07,400 --> 00:04:12,760
+generation and that is shown once more with cineen ch 24 where even though the 5700
+
+42
+00:04:12,760 --> 00:04:20,440
+X 3D is 23% slower than the 7600 X 3D in single core performance it is 1%
+
+43
+00:04:20,440 --> 00:04:26,040
+faster in multicore with the 7600 X performing quite well here in this regard being
+
+44
+00:04:26,040 --> 00:04:33,560
+8% faster than the 5700 X 3D even in terms of multi-core performance and 38%
+
+45
+00:04:33,560 --> 00:04:36,340
+faster in single core
+
+46
+00:04:36,520 --> 00:04:42,199
+performance and in AI with a UL Pro computer vision Benchmark one would have thought
+
+47
+00:04:42,199 --> 00:04:48,000
+that the AI course on the ryzen 7000 series would bring some benefit but not really
+
+48
+00:04:48,000 --> 00:04:52,360
+it seems that AI cares a lot about latencies and core count and that is why the SE the
+
+49
+00:04:52,360 --> 00:04:59,320
+5700 x3d sorry is the fastest CPU here and even the 7600 X 3D is faster than its non
+
+50
+00:04:59,320 --> 00:05:05,360
+3D variant because the more cash you have the less you have to use the ram that is much
+
+51
+00:05:05,360 --> 00:05:12,360
+slower than the L3 cach and seven zip well I must say this is one of the most messed
+
+52
+00:05:12,360 --> 00:05:18,039
+up result charts I've seen in quite a while we have the 5700 x3d being the fastest CPU
+
+53
+00:05:18,039 --> 00:05:23,199
+when it comes to De compression because it has more cores but when it comes to compression
+
+54
+00:05:23,199 --> 00:05:29,720
+since it uses ddr4 it is considerably slower than the 7600 X and that I can understand
+
+55
+00:05:29,720 --> 00:05:36,720
+what I can't understand is how we actually have the 7600 X 3D performing better in compression
+
+56
+00:05:36,720 --> 00:05:41,680
+than decompression when using the twick timings this is something that I've never seen
+
+57
+00:05:41,680 --> 00:05:48,319
+before so with 7zip the 7600 X 3D is not only the worst performer of the three but also
+
+58
+00:05:48,319 --> 00:05:51,380
+the strangest one when it comes to
+
+59
+00:05:53,670 --> 00:05:55,170
+[Music]
+
+60
+00:05:57,360 --> 00:06:02,560
+results and now we're in the gaming set sector and finally the x3d CPUs start showing
+
+61
+00:06:02,560 --> 00:06:08,599
+their power with the 5700 X 3D being slightly faster than the 7600 X in Aero Corsa and
+
+62
+00:06:08,599 --> 00:06:16,080
+the 7600 x3d absolutely destroying the other two CPUs being 28% faster than the 5700
+
+63
+00:06:16,080 --> 00:06:21,300
+X 3D and 37% faster than the 7600
+
+64
+00:06:21,720 --> 00:06:28,840
+X in The Witcher 3 things change a bit with the 7600 X now matching the 5700x 3D
+
+65
+00:06:28,840 --> 00:06:33,880
+with the lowest Ram configuration but outperforming it when we tweak the timings that
+
+66
+00:06:33,880 --> 00:06:38,080
+as explained in the intro are basically copy paste from the bill zoids video passing
+
+67
+00:06:38,080 --> 00:06:45,440
+right now on the screen here the 7600 X 3D is 30% faster than the 5700 X 3D and
+
+68
+00:06:45,440 --> 00:06:52,560
+23% faster than the 7600 X great results as well Counter Strike 2 is one
+
+69
+00:06:52,560 --> 00:06:56,879
+of those games that allow you to find your inner child and then fight with another inner
+
+70
+00:06:56,879 --> 00:07:02,680
+child of a grown man that somehow thousands of miles away slept with your mother as
+
+71
+00:07:02,680 --> 00:07:09,319
+for the results that are are closer now with the 7600 X being again faster than the
+
+72
+00:07:09,319 --> 00:07:15,039
+5700x 3D I believe that happens because counter- strike 2 loves frequency as well something
+
+73
+00:07:15,039 --> 00:07:21,680
+that the 5700 X 3D lacks with its 4 GHz boost and that's exactly the reason why even
+
+74
+00:07:21,680 --> 00:07:25,740
+the 7600 X 3D is only 9%
+
+75
+00:07:26,319 --> 00:07:32,319
+faster hogwart's Legacy on the other hand puts us back on track and again the 7600 X
+
+76
+00:07:32,319 --> 00:07:39,599
+outmatches the 5700x 3D Now by 133% as for the 7600 X 3D
+
+77
+00:07:39,599 --> 00:07:47,020
+it is 16% faster than the 7600 X and 31% faster than the 5700x
+
+78
+00:07:48,080 --> 00:07:53,840
+3D Microsoft flight simulator is also an annoying title to test has some updates reduce
+
+79
+00:07:53,840 --> 00:07:58,560
+the performance then the other ones put it back up and we go with a zigzag over and
+
+80
+00:07:58,560 --> 00:08:04,280
+over again as for performance though we can see the 5700x 3D now surpassing the stock
+
+81
+00:08:04,280 --> 00:08:11,560
+Expo 7600 X by 7% and being virtually on par with it when twick which is cool to see
+
+82
+00:08:11,560 --> 00:08:18,080
+with the 7600 X 3D being again the fastest CPU here around 19% faster than the other
+
+83
+00:08:18,080 --> 00:08:19,580
+two
+
+84
+00:08:19,720 --> 00:08:25,479
+CPUs bishers ghost of new ween is another awesome title that uses Unreal Engine 5 and
+
+85
+00:08:25,479 --> 00:08:30,759
+as a pure heart Unreal Engine 5 title it has a dumb CPU bottom lack in The Village areas
+
+86
+00:08:30,759 --> 00:08:36,800
+where there aren't even that many NPCs but anyway the 5700 x3d is now performing again
+
+87
+00:08:36,800 --> 00:08:43,200
+on par bar with a twied 7600 X gaining no performance whatsoever when using 3600 megat
+
+88
+00:08:43,200 --> 00:08:49,680
+transfers per second ram while even well the 7600 x3d shows an improvement when using
+
+89
+00:08:49,680 --> 00:08:55,060
+lower timings in this game which isn't something common with the x3d
+
+90
+00:08:55,399 --> 00:09:00,440
+CPUs Hitman 3 is one of those benchmarks that has a higher mark margin of error and
+
+91
+00:09:00,440 --> 00:09:06,160
+that's exactly why we see the 7600 X 3D having lower results with twick timings while
+
+92
+00:09:06,160 --> 00:09:12,240
+the other CPUs perform better with tweaked Ram even though this happens the 7600 X 3D
+
+93
+00:09:12,240 --> 00:09:18,320
+is still 21% faster than the 7600 X get that gets a really nice boost with overclocking
+
+94
+00:09:18,320 --> 00:09:25,839
+GE and 14% faster than the 5700x 3D that in this game is faster than the 7600
+
+95
+00:09:25,839 --> 00:09:31,040
+X in all case scenarios since this game can really make a good use of the extra cores
+
+96
+00:09:31,040 --> 00:09:38,120
+and threats cool results home World 3 brings us around the same with a 5700
+
+97
+00:09:38,120 --> 00:09:44,240
+x3d winning over the 7600 at full stock but losing slightly with weak timings and the
+
+98
+00:09:44,240 --> 00:09:51,839
+7600 x3d being again the fastest CPU Now by at least 19% which is nothing astonishing
+
+99
+00:09:51,839 --> 00:09:58,779
+but definitely worth it especially considering it performs very well even without tweaking
+
+100
+00:09:59,600 --> 00:10:04,240
+and as we go to the last of us we have some really interesting results this game kind
+
+101
+00:10:04,240 --> 00:10:10,160
+of makes very good use of cash and latency but you know what this game also loves everything
+
+102
+00:10:10,160 --> 00:10:15,200
+this game absolutely loves cash latency RAM and specially CA and threats and that's
+
+103
+00:10:15,200 --> 00:10:22,399
+why the 7600 X is faster than the 5700 X 3D but the 7600 X 3D is barely
+
+104
+00:10:22,399 --> 00:10:28,040
+faster than the 7600 X and you might think this is a GPU bottleneck but no the 7600
+
+105
+00:10:28,040 --> 00:10:33,320
+X 3D is just limited here because of the core amount and frequency and so on not being
+
+106
+00:10:33,320 --> 00:10:39,000
+able to make proper use of the extra cash because as soon as we go to the 7800 X 3D
+
+107
+00:10:39,000 --> 00:10:45,399
+that has more cores and threads we have it being 11% faster with the 9800 X 3D also
+
+108
+00:10:45,399 --> 00:10:52,720
+being 22% faster proving of course it was not a GPU bottom like scenario Far
+
+109
+00:10:52,720 --> 00:10:57,959
+Cry 6 is more of the same here when it comes to that feuding between the 5700x 3D and
+
+110
+00:10:57,959 --> 00:11:05,200
+the 7600 X with a 7600 X 3D delivering as expected the best results being around
+
+111
+00:11:05,200 --> 00:11:12,839
+21% faster than the other to CPUs yeah that's my cat in cyberp Punk 2077
+
+112
+00:11:12,839 --> 00:11:19,680
+the 5700x 3D takes the lead over the 7600 X in all scenarios delivering a very decent
+
+113
+00:11:19,680 --> 00:11:27,160
+107 FPS but with the 7600 X 3D even with less scores and threads delivering
+
+114
+00:11:27,160 --> 00:11:33,639
+127 being 18% faster which again is not that much but considering that when taking off
+
+115
+00:11:33,639 --> 00:11:41,200
+the platform cost the 5700 x3d costs quite less it is doing a very good job
+
+116
+00:11:41,200 --> 00:11:48,320
+another game where the 5700x 3D dominates over the 7600 X is in Marvel Spider-Man firstly
+
+117
+00:11:48,320 --> 00:11:53,040
+because it has more cor and threads and secondly because of Kash and we know the cor
+
+118
+00:11:53,040 --> 00:11:59,240
+and threads matter a lot here just by looking at the results where the 7600 x3d is only
+
+119
+00:11:59,240 --> 00:12:06,200
+8% faster than the 5700 X 3D which is quite low the difference does get a little smudged
+
+120
+00:12:06,200 --> 00:12:12,320
+when the when we Nable rate racing with the 7600 X gaining some margin and the 5700x
+
+121
+00:12:12,320 --> 00:12:19,240
+3D being even close to the 7600 X 3D rate racing this game is very Ram centered as well
+
+122
+00:12:19,240 --> 00:12:26,360
+so we need to consider that without a tweaking the 7600 X is 18% slower than the 5700x
+
+123
+00:12:26,360 --> 00:12:32,060
+3D and 26% slower than the 7600 X
+
+124
+00:12:32,079 --> 00:12:38,399
+3D plag till RM is one of those titles that is absolutely worth playing for the story
+
+125
+00:12:38,399 --> 00:12:43,959
+graphics and voice acting this is a game where Ram matters quite a lot and the 7600
+
+126
+00:12:43,959 --> 00:12:51,240
+X performs well quite well being even faster than the 5700 X 3D at stock versus stock
+
+127
+00:12:51,240 --> 00:12:57,240
+the 7600 X 3D is once again the fastest CPU here but with all CPUs delivering very good
+
+128
+00:12:57,240 --> 00:12:58,740
+results
+
+129
+00:12:59,680 --> 00:13:04,600
+good results that also show themselves in Need for Speed and bound where the 5700 X
+
+130
+00:13:04,600 --> 00:13:11,760
+3D is outperforming the 7600 X once again with the 7600 X 3D being the fastest CPU but
+
+131
+00:13:11,760 --> 00:13:17,720
+with all CPUs delivering an outstanding performance of at least 160 average FPS when
+
+132
+00:13:17,720 --> 00:13:24,839
+driving around the city which I assume to be more than enough for 99% of people as
+
+133
+00:13:24,839 --> 00:13:29,880
+for the averages we do have some good results with a 5700 X 3D being being faster than
+
+134
+00:13:29,880 --> 00:13:36,720
+the 7600 x stock versus stock but with the twick timings helping the non-3d CPU immensely
+
+135
+00:13:36,720 --> 00:13:42,399
+making it generally on par with the 5700 X 3D when it was losing by quite a lot before
+
+136
+00:13:42,399 --> 00:13:48,880
+and as for the 7600 X 3D it is obviously the best performer delivering up to 20% better
+
+137
+00:13:48,880 --> 00:13:55,959
+performance on average than the 5700 X 3D and also 24% faster stock versus stock
+
+138
+00:13:55,959 --> 00:14:01,480
+than the 7600 X as the 3D CPUs don't care so much about Ram tweaking since they use
+
+139
+00:14:01,480 --> 00:14:07,040
+Ram considerably less for repetitive tasks such as gaming because they have way more
+
+140
+00:14:07,040 --> 00:14:11,720
+cash and just to finalize we have some data on the power draw which is also one of the
+
+141
+00:14:11,720 --> 00:14:17,199
+7600 X 3D strongest points it does not only perform considerably better in terms of
+
+142
+00:14:17,199 --> 00:14:24,240
+gaming but also consumes less power in every possible scenario tested is it more expensive
+
+143
+00:14:24,240 --> 00:14:30,160
+a bit but it will deliver better performance lower power draw and lower temp compared
+
+144
+00:14:30,160 --> 00:14:35,480
+to the non-3d variant losing only in productivity but let's talk more about that in
+
+145
+00:14:35,480 --> 00:14:37,300
+the final
+
+146
+00:14:39,160 --> 00:14:45,720
+thoughts and well guys as you saw the results are self-explanatory the 7600 X in some
+
+147
+00:14:45,720 --> 00:14:51,800
+scenarios is actually very good and if we if we think about price performance I believe
+
+148
+00:14:51,800 --> 00:14:56,680
+that the 7600 X is the best price performance that you can get because as of now it
+
+149
+00:14:56,680 --> 00:15:03,040
+is cheaper than the 5700 X 3D and at the same time it is better than the 5700 x3d in
+
+150
+00:15:03,040 --> 00:15:08,399
+most case scenarios especially if you tweak the timings and again the timings are really
+
+151
+00:15:08,399 --> 00:15:11,920
+really easy to tweak all you have to do is go to this video passing right now on the
+
+152
+00:15:11,920 --> 00:15:17,880
+screen by build Zoid uh and it is basically just copy paste the timings believe me I
+
+153
+00:15:17,880 --> 00:15:24,680
+have like five or six different ddr5 kits and all of these kits can use these timings
+
+154
+00:15:24,680 --> 00:15:29,920
+the same exact thing that buildz said 99% of users will be able to use these timings
+
+155
+00:15:29,920 --> 00:15:34,680
+or to be fair sub timings not timings per se timings you leave them exactly the same
+
+156
+00:15:34,680 --> 00:15:39,680
+but you change the sub timings and those sub timings are the ones that make the the
+
+157
+00:15:39,680 --> 00:15:44,079
+performance increase the way it does and that's very very nice so just works even the
+
+158
+00:15:44,079 --> 00:15:48,120
+Samsung kit I have a Samsung kit there and it still works with his timings which is
+
+159
+00:15:48,120 --> 00:15:53,120
+really impressive so the 7600 X although is not the best performer it is currently the
+
+160
+00:15:53,120 --> 00:15:57,759
+best price performance CPU that you can get because it is below or really really close
+
+161
+00:15:57,759 --> 00:16:03,040
+to the $200 mark and it gets really really good performance in most titles and again
+
+162
+00:16:03,040 --> 00:16:08,519
+if you tweak the timings it is generally equal to the 5700x 3D in some scenarios even
+
+163
+00:16:08,519 --> 00:16:13,399
+better and if you really really want the performance you can go for the 7600 X 3D because
+
+164
+00:16:13,399 --> 00:16:19,759
+currently and sadly the 7800 x3d is almost out of stock in every single place and as
+
+165
+00:16:19,759 --> 00:16:25,360
+soon as you try to buy one they will ask you like 400 bucks still 400 bucks 400 and
+
+166
+00:16:25,360 --> 00:16:31,000
+something bucks and for that same price you can just get the 98 and X 3D again if it
+
+167
+00:16:31,000 --> 00:16:36,720
+is not out of stock because both the 7800 X 3D that just went out of production and
+
+168
+00:16:36,720 --> 00:16:42,600
+the 9800x 3D are kind of out of stock in several places and if you go right now to Micro
+
+169
+00:16:42,600 --> 00:16:49,519
+Center you can get the 7600 X 3D for roughly $300 so $299 let's imagine that you are
+
+170
+00:16:49,519 --> 00:16:55,920
+on a M5 but you are really just running let's say for now uh an 8,400 F which is roughly
+
+171
+00:16:55,920 --> 00:17:01,160
+faster than the 5600x or let's say that you have a 7 7500 F but he want just a bit more
+
+172
+00:17:01,160 --> 00:17:06,520
+well in that regard if you don't want to go for those higher tier CPUs you can go for
+
+173
+00:17:06,520 --> 00:17:11,760
+the 7600 X 3D and I'm saying this but at the same time if you want more cores and threads
+
+174
+00:17:11,760 --> 00:17:16,400
+you can also get the 9700x which will perform considerably better in some scenarios
+
+175
+00:17:16,400 --> 00:17:22,199
+in terms of productivity it will completely wipe the floor with the 7600 X and the 7600
+
+176
+00:17:22,199 --> 00:17:28,640
+X 3D both and in terms of gaming uh in some case scenarios the 90 the 9700x will actually
+
+177
+00:17:28,640 --> 00:17:35,679
+be faster than the 7600 X 3D so there's that as well and the 9700 X is cting
+
+178
+00:17:35,679 --> 00:17:41,720
+is costing cting is costing roughly like 350 bucks right now so it depends on what you
+
+179
+00:17:41,720 --> 00:17:47,799
+want in between these three CPUs best price performance 7600 X if you're still running
+
+180
+00:17:47,799 --> 00:17:53,600
+on the am4 socket so if you have a ryzen 5000 series like the 5600x and so on and you
+
+181
+00:17:53,600 --> 00:17:59,440
+want an upgrade inside the same platform am4 the 5700 X 3D is there definitely the way
+
+182
+00:17:59,440 --> 00:18:04,679
+to go if you want to go a bit further if you want to get let's say the 7800 X 3D or
+
+183
+00:18:04,679 --> 00:18:10,000
+in some scenarios the 9800 X 3D but you don't you you don't really find any stock and
+
+184
+00:18:10,000 --> 00:18:15,400
+you just want a better CPU for now you can get the 7600 x3d But that's about it because
+
+185
+00:18:15,400 --> 00:18:20,640
+you have other options as well like the 9,000 Series like the 9700 X and especially
+
+186
+00:18:20,640 --> 00:18:25,440
+for example the 9900x that in some scenarios is really really cheap and we're talking
+
+187
+00:18:25,440 --> 00:18:30,640
+about a 12 course 24 threat CPU that you can see the review right here and believe me
+
+188
+00:18:30,640 --> 00:18:35,480
+in some case scenarios it is a really really good one of the best price performance
+
+189
+00:18:35,480 --> 00:18:40,559
+chips that you can get right now but in between these three CPUs that's it thank you
+
+190
+00:18:40,559 --> 00:18:44,039
+very much for watching guys don't forget hit like subscribe and share this video and
+
+191
+00:18:44,039 --> 00:18:49,679
+by the way thank you AMD for sending me the 7600 X 3D really appreciate it I otherwise
+
+192
+00:18:49,679 --> 00:18:55,919
+I couldn't I couldn't buy it because mind Factory Germany doesn't send to Portugal and
+
+193
+00:18:55,919 --> 00:19:01,000
+the same goes for USA and so on so thank you very much MD for sending me one uh so I
+
+194
+00:19:01,000 --> 00:19:06,860
+could actually test it thank you again guys and see you in the next video cheers
+
+195
+00:19:09,700 --> 00:19:11,200
+[Music]
+
+196
+00:19:19,680 --> 00:19:21,180
+[Music]
+
+197
+00:19:29,120 --> 00:19:30,620
+oh
+
+198
+00:19:34,360 --> 00:19:35,860
+[Music]
+

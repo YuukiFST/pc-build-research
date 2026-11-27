@@ -1,0 +1,1728 @@
+1
+00:00:02,000 --> 00:00:05,320
+This is the new best performing case on our thermal charts and it's $80.
+
+2
+00:00:05,320 --> 00:00:08,180
+This is the Lian Li Lancool 207.
+
+3
+00:00:08,240 --> 00:00:11,680
+And the reason it performs so well is because they've moved the power supply to the
+
+4
+00:00:11,680 --> 00:00:18,880
+front bottom of the case. And what that does is it opens up the traditional shroud top
+
+5
+00:00:18,880 --> 00:00:23,120
+in the case for two intake fans directly into the GPU.
+
+6
+00:00:23,120 --> 00:00:28,360
+Additionally, Lian Li has made it so that the front of the case is shaved to fit these
+
+7
+00:00:28,360 --> 00:00:32,860
+two sunken 140 mm fans. And at the back
+
+8
+00:00:32,880 --> 00:00:39,520
+it is entirely ventilated with wide porosity and spacing of the holes to provide a lot
+
+9
+00:00:39,520 --> 00:00:43,480
+of exhaust here for the positive pressure and then a lot of intake here.
+
+10
+00:00:43,480 --> 00:00:47,640
+From a usability perspective, sometimes it struggles with some aspects like cable management
+
+11
+00:00:47,640 --> 00:00:51,320
+where there's not a lot of depth here, which really just means that you don't have a
+
+12
+00:00:51,320 --> 00:00:57,520
+lot of help or compensation. The threshold for bulging cables on this particular case
+
+13
+00:00:57,520 --> 00:01:03,680
+is pretty low. You can see that we've got this nice bend here where that middle snap
+
+14
+00:01:03,680 --> 00:01:09,020
+was not snup. Is that the uh Is that the past tense of snap?
+
+15
+00:01:09,680 --> 00:01:13,520
+Snup. So, closing the right side panel isn't always easy, especially if you have cables
+
+16
+00:01:13,520 --> 00:01:18,360
+with a thicker gauge wire and sleeving or accessories that add a ton of cable in.
+
+17
+00:01:18,360 --> 00:01:22,400
+The side panel is toolless, the back compartment is shallow, and the power supply's
+
+18
+00:01:22,400 --> 00:01:27,400
+orientation complicates power supply length requirements and cable bend angles.
+
+19
+00:01:27,400 --> 00:01:30,680
+So, the Lancool 207 is an exercise in compromise.
+
+20
+00:01:30,680 --> 00:01:33,360
+But, some of those compromises don't need to exist.
+
+21
+00:01:33,360 --> 00:01:38,040
+Today, we're reviewing the 207 with our new case testing methodology and the Lancool
+
+22
+00:01:38,040 --> 00:01:42,880
+series has actually been one of Lian Li's most aggressive and competitive over the years.
+
+23
+00:01:42,880 --> 00:01:47,080
+The 215 and the 216 that we looked at previously were among those.
+
+24
+00:01:47,080 --> 00:01:52,080
+And this case in 2024 at $80 shows a very aggressive Lian Li.
+
+25
+00:01:52,080 --> 00:01:55,280
+Let's get into it. Before that, this video is brought to you by Squarespace.
+
+26
+00:01:55,280 --> 00:01:57,340
+And visiting squarespace.com/gamersnexus
+
+27
+00:01:58,080 --> 00:02:00,680
+will give you 10% off your first purchase with them.
+
+28
+00:02:00,680 --> 00:02:04,440
+We've built a number of our own websites with Squarespace where we list catastrophic
+
+29
+00:02:04,440 --> 00:02:07,840
+PC hardware failures to inform subscribers of those failures.
+
+30
+00:02:07,840 --> 00:02:12,400
+We also built our store website with Squarespace using its built-in e-commerce tools
+
+31
+00:02:12,400 --> 00:02:16,480
+and of course we built a website for our CEO Snowflake because she demanded our audience
+
+32
+00:02:16,480 --> 00:02:18,160
+know who really runs the show.
+
+33
+00:02:18,160 --> 00:02:23,260
+Get to the core of your idea and spend less time on web design by signing up at squarespace.com/gamersnexus
+
+34
+00:02:23,880 --> 00:02:27,600
+or click the link below. The Lancool series was Lian Li's departure from the expensive
+
+35
+00:02:27,600 --> 00:02:29,160
+aluminum cases several years ago.
+
+36
+00:02:29,160 --> 00:02:33,560
+The Lancool 215 was about $70 when we reviewed it in 2020.
+
+37
+00:02:33,560 --> 00:02:36,040
+That case impressed us. This one's close to that.
+
+38
+00:02:36,040 --> 00:02:40,400
+We saw the 207 at Computex this year and we've spotted a few changes to the case since
+
+39
+00:02:40,400 --> 00:02:45,200
+that showing. The weird removable plate at the bottom of the front panel is simply gone.
+
+40
+00:02:45,200 --> 00:02:49,640
+The bottom intake fans are conventional rather than reverse blade and the side panel
+
+41
+00:02:49,640 --> 00:02:53,920
+vent is smaller. None of these changes are meaningful from a consumer perspective.
+
+42
+00:02:53,920 --> 00:02:57,560
+The removable plate never had an assigned function anyway other than to possibly be
+
+43
+00:02:57,560 --> 00:03:02,360
+DLC add-ons and the bottom intake fans look basically the same and the functional area
+
+44
+00:03:02,360 --> 00:03:03,959
+of the side vent hasn't changed.
+
+45
+00:03:03,959 --> 00:03:05,600
+Overall today we like this case.
+
+46
+00:03:05,600 --> 00:03:08,640
+We have a couple of negatives to talk about which are going to be the power supply and
+
+47
+00:03:08,640 --> 00:03:12,320
+cabling situation but since we're mostly positive we'll start with the basics and the
+
+48
+00:03:12,320 --> 00:03:16,720
+positives. The paneling pulls apart in three primary sections excluding the top and
+
+49
+00:03:16,720 --> 00:03:19,160
+the front. There's a typical glass panel here.
+
+50
+00:03:19,160 --> 00:03:25,120
+There's a lower quarter panel that's mesh and ventilated and this exposes that chamber
+
+51
+00:03:25,120 --> 00:03:27,959
+that's different where this is your traditional power supply shroud and power supply
+
+52
+00:03:27,959 --> 00:03:32,519
+location. Notice though this is covering the power supply and they've sunken the fans
+
+53
+00:03:32,519 --> 00:03:36,600
+here by a little bit to further expose them to access to air, give us some room for
+
+54
+00:03:36,600 --> 00:03:42,200
+the GPUs and then instead of pulling air in through the bottom and elevating the case
+
+55
+00:03:42,200 --> 00:03:47,080
+say on feet about an inch up like that they end up just flattening the bottom, filling
+
+56
+00:03:47,080 --> 00:03:49,320
+it in with steel and making it drive cages.
+
+57
+00:03:49,320 --> 00:03:53,360
+With a 3 and 1/2 inch drive there's still plenty of space here for air intake, and it
+
+58
+00:03:53,360 --> 00:03:59,320
+pulls all the air in through the heavily ventilated side, and then on this other side,
+
+59
+00:03:59,320 --> 00:04:05,200
+this is the the third of the three side panels, there's that lower mesh section here
+
+60
+00:04:05,200 --> 00:04:08,400
+without a filter for either of them, which we agreed we'd talk about that later, to
+
+61
+00:04:08,400 --> 00:04:10,280
+pull air in through the other side for the fans.
+
+62
+00:04:10,280 --> 00:04:15,500
+Now, the last location that air comes in is going to be the back of the case
+
+63
+00:04:16,320 --> 00:04:21,760
+where, because this is positive pressure, all of this will be exhaust, and then that
+
+64
+00:04:21,760 --> 00:04:24,440
+ends up as actually intake this time.
+
+65
+00:04:24,440 --> 00:04:29,080
+It's going to go straight in through there into this sunken fan, and then straight up
+
+66
+00:04:29,080 --> 00:04:34,320
+into the GPU. The panels are also exceptionally sturdy for a case of this price, where
+
+67
+00:04:34,320 --> 00:04:39,840
+they're using this folded over steel, these columns on either side and the front of
+
+68
+00:04:39,840 --> 00:04:44,560
+the top panel, which gives it some rigidity, so you don't get that cheap stamped steel
+
+69
+00:04:44,560 --> 00:04:51,000
+wobble we get in a lot of the sub $100 cases, and of course there's 200-plus $60 500D.
+
+70
+00:04:51,000 --> 00:04:55,480
+And then it just snaps in with sort of typical studs and snaps solution.
+
+71
+00:04:55,480 --> 00:04:59,400
+The sturdiness of this top panel also appears to be a direct response to the issues
+
+72
+00:04:59,400 --> 00:05:04,320
+we found with the Lancool 216 previously, where there was actually about a half a centimeter
+
+73
+00:05:04,320 --> 00:05:07,360
+depression in the center of the top panel, so they fixed that.
+
+74
+00:05:07,360 --> 00:05:10,080
+Now, the front panel also uses folded over steel.
+
+75
+00:05:10,080 --> 00:05:14,080
+If we look at the top of the front panel, you'll see two screws that are driven through
+
+76
+00:05:14,080 --> 00:05:19,480
+two magnets. So, those magnets just stick and catch to the folded over steel up top,
+
+77
+00:05:19,480 --> 00:05:23,600
+which also helps with rigidity, but also just provides that magnetized surface.
+
+78
+00:05:23,600 --> 00:05:28,120
+And then the front panel is a heavily ventilated mesh, or ultra-fine mesh as we've been
+
+79
+00:05:28,120 --> 00:05:33,440
+calling it, and this means that Lian Li doesn't need to use a separate dust filter.
+
+80
+00:05:33,440 --> 00:05:36,400
+This is actually how we prefer to see cases done.
+
+81
+00:05:36,400 --> 00:05:40,400
+If the mesh is fine enough, it will serve the vast majority of the purpose of a dust
+
+82
+00:05:40,400 --> 00:05:46,760
+filter anyway, and you lose that issue of the filter lining up in a way you don't want
+
+83
+00:05:46,760 --> 00:05:49,480
+with the holes of the front mesh causing airflow problems.
+
+84
+00:05:49,480 --> 00:05:52,280
+In this case is all about airflow and performance.
+
+85
+00:05:52,280 --> 00:05:55,520
+So, fortunately, they they noticed that would be an issue for that.
+
+86
+00:05:55,520 --> 00:05:59,680
+Uh and they just went with an ultra-fine, easily cleanable filter via the mesh panel
+
+87
+00:05:59,680 --> 00:06:02,160
+instead. The entire front panel can be removed.
+
+88
+00:06:02,160 --> 00:06:03,960
+There's really no reason to do it, though.
+
+89
+00:06:03,960 --> 00:06:08,920
+If you do so anyway, the IO cables have been screwed down to the corner of the panel
+
+90
+00:06:08,920 --> 00:06:13,840
+for strain relief. The porosity of the back of the case is also at insane levels for
+
+91
+00:06:13,840 --> 00:06:18,640
+mostly good reasons. We typically see much smaller holes with thicker steel, resulting
+
+92
+00:06:18,640 --> 00:06:23,280
+in a lot less breathability. But, because this case is fully positive pressure, we don't
+
+93
+00:06:23,280 --> 00:06:26,400
+really need to worry about dust ingress from the rear of the case.
+
+94
+00:06:26,400 --> 00:06:27,880
+It'll get pushed out naturally.
+
+95
+00:06:27,880 --> 00:06:31,960
+This shows an attention to detail that illustrates Lian Li actually seems to understand
+
+96
+00:06:31,960 --> 00:06:36,400
+why you'd make the decisions like denser holes for intake and wider for exhaust.
+
+97
+00:06:36,400 --> 00:06:41,400
+But, there is one missed point in that attention to detail category for the rear ventilation,
+
+98
+00:06:41,400 --> 00:06:45,120
+which is, as we talked about earlier, air comes in through here.
+
+99
+00:06:45,120 --> 00:06:49,240
+So, this is a situation where it actually should be either an ultra-fine mesh or they
+
+100
+00:06:49,240 --> 00:06:53,440
+should just put a separate dust filter in there uh because that's going to be the primary
+
+101
+00:06:53,440 --> 00:06:57,040
+place dust gets in. It's also the most likely I it's at the floor level.
+
+102
+00:06:57,040 --> 00:07:00,000
+It's probably pretty close to a wall in your house.
+
+103
+00:07:00,000 --> 00:07:02,800
+Uh and so, that's going to be where dust kind of accumulates anyway.
+
+104
+00:07:02,800 --> 00:07:06,880
+So, we do think that's an oversight for the dust management where we thought the front
+
+105
+00:07:06,880 --> 00:07:11,160
+panel did just fine. Overall, Lian Li has come a long way since we criticized some of
+
+106
+00:07:11,160 --> 00:07:16,240
+its older cases for airflow problems, and it's really starting to show of thermal design
+
+107
+00:07:16,240 --> 00:07:19,720
+with the small details. The only fit and finish issue we noticed out of the box were
+
+108
+00:07:19,720 --> 00:07:24,160
+some imperfections and scratches in the infinity mirror fan hubs, but these aren't visible
+
+109
+00:07:24,160 --> 00:07:26,000
+when the fans are spinning, at least on ours.
+
+110
+00:07:26,000 --> 00:07:27,640
+The motherboard tray is kind of interesting, too.
+
+111
+00:07:27,640 --> 00:07:31,360
+It's offset from the standard, creating an ATX sized indent.
+
+112
+00:07:31,360 --> 00:07:37,120
+This means that the case is absolutely not compatible with any so-called EATX boards,
+
+113
+00:07:37,120 --> 00:07:41,360
+and that there's only about 1 cm of clearance behind the motherboard tray.
+
+114
+00:07:41,360 --> 00:07:45,520
+But, it also means that compatibility with the motherboard edge connectors on boards
+
+115
+00:07:45,520 --> 00:07:50,200
+that have them is excellent. Lian Li also claims that the offset better aligns with
+
+116
+00:07:50,200 --> 00:07:55,640
+the GPU for bottom intake fans, but cable routing is the more tangible benefit.
+
+117
+00:07:55,640 --> 00:08:00,240
+With the exception that sinking it does reduce the cable management space back here.
+
+118
+00:08:00,240 --> 00:08:04,880
+So, it's a positive for the edge connectors and not really for the backside.
+
+119
+00:08:04,880 --> 00:08:10,200
+Front IO is extremely basic. It's two USB 3.0 type A, one USB 3.1 type C, one audio
+
+120
+00:08:10,200 --> 00:08:14,960
+jack, and the power button. The flat flexible type C cable in particular is the least
+
+121
+00:08:14,960 --> 00:08:17,720
+annoying one we've worked with, so that was nice to see.
+
+122
+00:08:17,720 --> 00:08:21,360
+The case also has a convenient all-in-one front panel connector.
+
+123
+00:08:21,360 --> 00:08:26,520
+However, we'd actually rather see the old-fashioned two-pin connector here because it's
+
+124
+00:08:26,520 --> 00:08:30,800
+just for the power button. There's no reset button and typically these would combine
+
+125
+00:08:30,800 --> 00:08:36,280
+power, reset, and power LED. The case has two vibration damped drive mounts in the floor
+
+126
+00:08:36,280 --> 00:08:39,719
+for a single 3 and 1/2 or 2 and 1/2 inch drive each.
+
+127
+00:08:39,719 --> 00:08:42,320
+The drive mounting holes are sub-optimal, though.
+
+128
+00:08:42,320 --> 00:08:47,320
+SATA cables have to be bent at an uncomfortable angle to fit, and the 2 and 1/2 inch
+
+129
+00:08:47,320 --> 00:08:50,320
+mounting holes could have easily been moved to alleviate this.
+
+130
+00:08:50,320 --> 00:08:55,080
+Each pair of fans has a four-pin fan connector and a three-pin ARGB connector, and the
+
+131
+00:08:55,080 --> 00:09:00,320
+two fans within each pair are linked by proprietary connectors.
+
+132
+00:09:00,320 --> 00:09:04,880
+We'll begrudgingly accept this as a compromise since it does cut the number of fan cables
+
+133
+00:09:04,880 --> 00:09:08,240
+in half in a case that already has cable management challenges.
+
+134
+00:09:08,240 --> 00:09:13,839
+The downside is that it's impractical to replace or reconfigure individual fans, contributing
+
+135
+00:09:13,839 --> 00:09:19,360
+to a much larger downside of having to go through Lian Li for replacements if one breaks.
+
+136
+00:09:19,360 --> 00:09:23,040
+The front and bottom fan mounts aren't compatible with any sizes other than the ones
+
+137
+00:09:23,040 --> 00:09:26,560
+that are pre-installed. So, that's 140 mil front, 120 mil bottom.
+
+138
+00:09:26,560 --> 00:09:31,839
+On top of that, the front mount is built around Lian Li's 30 mm thick fans, and all
+
+139
+00:09:31,839 --> 00:09:35,520
+four stock fans are attached with radiator screws.
+
+140
+00:09:35,520 --> 00:09:41,000
+If you still want to replace any, Lian Li includes 16 additional screws sized for 25
+
+141
+00:09:41,000 --> 00:09:46,080
+mm thick fans. All of this is non-standard and deviates from what an experienced builder
+
+142
+00:09:46,080 --> 00:09:51,120
+would expect. It's workable, but it'll impose atypical limitations on fan compatibility
+
+143
+00:09:51,120 --> 00:09:56,200
+if you want to change them. For instance, you typically have 120 mm options where 140
+
+144
+00:09:56,200 --> 00:09:59,440
+mm fans install. Here, that's not the case.
+
+145
+00:09:59,440 --> 00:10:03,160
+Now, the downside of this is the same as the upside, which is that there's one less
+
+146
+00:10:03,160 --> 00:10:07,080
+set of fan rails in here to accommodate different sizes.
+
+147
+00:10:07,080 --> 00:10:11,840
+So, you can see we've basically just got spots for the four corners to install for 140s,
+
+148
+00:10:11,840 --> 00:10:16,760
+where in a lot of cases you'll see those doubled-up rails to accommodate multiple sizes.
+
+149
+00:10:16,760 --> 00:10:19,560
+The downside of that is it's a lot more obstructions.
+
+150
+00:10:19,560 --> 00:10:21,520
+As small as they are, they add up.
+
+151
+00:10:21,520 --> 00:10:26,680
+And so, Lian Li's here seems to be going for a this is the way you build it to get the
+
+152
+00:10:26,680 --> 00:10:31,080
+best airflow, and that's it. And for performance, that's fine with us, as long as it
+
+153
+00:10:31,080 --> 00:10:32,360
+looks good in the thermal section.
+
+154
+00:10:32,360 --> 00:10:33,840
+It's at the cost of flexibility.
+
+155
+00:10:33,840 --> 00:10:35,840
+So, it's a very focused airflow approach.
+
+156
+00:10:35,840 --> 00:10:42,800
+Lian Li describes the 207 as a quote compact mATX sized case with ATX compatibility,
+
+157
+00:10:42,800 --> 00:10:45,440
+which is only true by Lian Li's standards.
+
+158
+00:10:45,440 --> 00:10:49,000
+The 207 is the same size of a normal mid-tower.
+
+159
+00:10:49,000 --> 00:10:52,320
+It has almost exactly the same dimensions as the Fractal North.
+
+160
+00:10:52,320 --> 00:10:56,800
+In fact, it's really not much different than most of the cases in this comparison shot.
+
+161
+00:10:56,800 --> 00:10:59,220
+The Silverstone 515XR
+
+162
+00:10:59,280 --> 00:11:05,839
+is an example of a truly compact ATX case, or the easy bake Cooler Master Q500L.
+
+163
+00:11:05,839 --> 00:11:06,960
+Now, onto some of the complaints.
+
+164
+00:11:06,960 --> 00:11:11,400
+The power supply, for starters, actually really the primary one, where the power supply
+
+165
+00:11:11,400 --> 00:11:17,720
+area on the spec sheet is compatible with up to 160 mm long power supplies.
+
+166
+00:11:17,720 --> 00:11:22,440
+It's rotated 90°, but even our 150 mm long power supply is cramped here.
+
+167
+00:11:22,440 --> 00:11:27,280
+And 150 is about the smallest you get without dropping out of the ATX spec.
+
+168
+00:11:27,280 --> 00:11:31,840
+Because of the rotation, cables are pointed at the toolless side panel and have to bend
+
+169
+00:11:31,840 --> 00:11:37,280
+sharply to route. Using flat cables helps, as we'll show in footage, but this is a situation
+
+170
+00:11:37,280 --> 00:11:41,160
+where you'll need to consider how the cables in your power supply are sleeved.
+
+171
+00:11:41,160 --> 00:11:46,720
+We'd also strongly recommend sticking to 150 mm rather than using the maximum 160 under
+
+172
+00:11:46,720 --> 00:11:50,520
+spec. Another strong recommendation would be using only modular power supplies for this
+
+173
+00:11:50,520 --> 00:11:52,680
+case, although those are pretty common these days.
+
+174
+00:11:52,680 --> 00:11:56,560
+The power supply shroud is effectively a fan mount, and even if you could find a way
+
+175
+00:11:56,560 --> 00:12:00,880
+to stick extra cables under it, it interfere with the intake fans and the entire point
+
+176
+00:12:00,880 --> 00:12:06,080
+of the design. All of this would only be an inconvenience, except that the steel side
+
+177
+00:12:06,080 --> 00:12:10,960
+panel is toolless. If you're using bulkier cables with individually braided sleeves,
+
+178
+00:12:10,960 --> 00:12:15,280
+like in our example, it could be possible that you use a power supply and cable combination
+
+179
+00:12:15,280 --> 00:12:19,080
+that make it extremely difficult to snugly close the side panel.
+
+180
+00:12:19,080 --> 00:12:23,560
+It's still possible to do, and we did it with these bulky sleeved cables to prove that,
+
+181
+00:12:23,560 --> 00:12:26,560
+but this took a good amount of time to manage and flatten.
+
+182
+00:12:26,560 --> 00:12:31,160
+We'd strongly recommend flat cables like the ones shown in the 207 at Computex.
+
+183
+00:12:31,160 --> 00:12:35,760
+The more accessories and PCIe power cables especially that you run, the more difficulty
+
+184
+00:12:35,760 --> 00:12:38,760
+you're going to face managing the cables in this particular case.
+
+185
+00:12:38,760 --> 00:12:43,240
+Screws for the side panel wouldn't help this by allowing more tolerance for cable bulge.
+
+186
+00:12:43,240 --> 00:12:47,320
+Now, the manual illustrates installing a Lian Li Edge power supply, which looks like
+
+187
+00:12:47,320 --> 00:12:48,880
+it could help with this problem.
+
+188
+00:12:48,880 --> 00:12:54,640
+However, the 207 is $80, and the cheapest Edge power supplies cost at least 130 to 140
+
+189
+00:12:54,640 --> 00:12:59,240
+dollars. This is a mismatch of the most likely buyer for the case and the Edge power
+
+190
+00:12:59,240 --> 00:13:03,560
+supplies. The illustration also shows the Edge power supply being installed fan side
+
+191
+00:13:03,560 --> 00:13:08,200
+up, which isn't an officially supported option for other power supplies.
+
+192
+00:13:08,200 --> 00:13:13,080
+The usual arrangement of mounting holes requires installing standard ATX power supplies
+
+193
+00:13:13,080 --> 00:13:17,880
+fan down in the 207 with only 1 cm of clearance above the table.
+
+194
+00:13:17,880 --> 00:13:20,400
+Now, other than the thermal benefit that we've already talked about from moving the
+
+195
+00:13:20,400 --> 00:13:25,480
+power supply, the other benefit for all these downsides is that the modular cables are
+
+196
+00:13:25,480 --> 00:13:29,920
+really easy to access. So, that is nice if you want to add one later or you forgot to
+
+197
+00:13:29,920 --> 00:13:31,640
+plug one in. It's a little more accessible.
+
+198
+00:13:31,640 --> 00:13:35,560
+It's just it comes with all those downsides depending on the cables you use and the
+
+199
+00:13:35,560 --> 00:13:39,760
+power supply length. So, there is one other downside though with the power supply setup,
+
+200
+00:13:39,760 --> 00:13:42,000
+which is the thermal situation.
+
+201
+00:13:42,000 --> 00:13:49,320
+This thing I'll try to get a shot of the bottom is really not that elevated from
+
+202
+00:13:49,320 --> 00:13:51,120
+the table or the floor surface.
+
+203
+00:13:51,120 --> 00:13:56,000
+There's not a lot of depth here to pull air in and the filter itself is actually consuming
+
+204
+00:13:56,000 --> 00:14:00,920
+like half of the actual available sort of gap in there for breathability.
+
+205
+00:14:00,920 --> 00:14:03,940
+So, this is going to put the power supply
+
+206
+00:14:05,520 --> 00:14:07,640
+I meant I meant to to do that.
+
+207
+00:14:07,640 --> 00:14:09,520
+Uh anyway, the bottom intake.
+
+208
+00:14:09,520 --> 00:14:11,960
+So, it's very restricted for the power supply.
+
+209
+00:14:11,960 --> 00:14:15,000
+Now, uh objectively it's going to make the power supply hotter.
+
+210
+00:14:15,000 --> 00:14:18,120
+Whether it's too hot is kind of a question we don't currently answer.
+
+211
+00:14:18,120 --> 00:14:22,320
+The answer in most situations is probably no, uh but it could be better.
+
+212
+00:14:22,320 --> 00:14:25,200
+And one of the things that's made us think about is, as you all know, we've recently
+
+213
+00:14:25,200 --> 00:14:30,120
+revised our testing methodology, but there's something that because of this case I might
+
+214
+00:14:30,120 --> 00:14:35,320
+go and add, which is I might attach a thermal couple on the power supply somewhere,
+
+215
+00:14:35,320 --> 00:14:41,040
+maybe a APFC fan or something, and start pulling the power supply internal temperatures
+
+216
+00:14:41,040 --> 00:14:43,640
+as well just to start testing that in case we use it.
+
+217
+00:14:43,640 --> 00:14:46,720
+It's not something we normally need to do because they're normally pretty exposed.
+
+218
+00:14:46,720 --> 00:14:48,440
+Power supplies are very resilient.
+
+219
+00:14:48,440 --> 00:14:51,880
+A lot of standards test them at 40 to 50° C ambient.
+
+220
+00:14:51,880 --> 00:14:54,960
+So, it's not normally needed, but something that's made us think we might do.
+
+221
+00:14:54,960 --> 00:14:59,440
+Either way, suboptimal spacing for the floor for the power supply.
+
+222
+00:14:59,440 --> 00:15:01,640
+The power supply filter is another small design fault.
+
+223
+00:15:01,640 --> 00:15:06,080
+It's easiest to lift the case to remove the filter, which isn't a deal breaker, but
+
+224
+00:15:06,080 --> 00:15:08,160
+could be fixed with a more accessible tab.
+
+225
+00:15:08,160 --> 00:15:11,000
+Back to the cable management side in the back of the case, the attachment points for
+
+226
+00:15:11,000 --> 00:15:15,160
+the built-in Velcro straps are angled so that straps curl over as they're inserted,
+
+227
+00:15:15,160 --> 00:15:18,280
+which is a much bigger quality of life improvement than it sounds like.
+
+228
+00:15:18,280 --> 00:15:22,160
+The manual describes intended cable paths, most of which are obvious, but there are
+
+229
+00:15:22,160 --> 00:15:26,920
+specific routes for 24-pin streamer cables and for CPU 8-pin cables.
+
+230
+00:15:26,920 --> 00:15:29,560
+The 8-pins are held in by plastic hooks.
+
+231
+00:15:29,560 --> 00:15:32,720
+The hooks would work better, we think, if they were flipped, though.
+
+232
+00:15:32,720 --> 00:15:37,320
+There isn't a suggested path for GPU power cables in the manual, but this is something
+
+233
+00:15:37,320 --> 00:15:39,000
+we would have liked to see for new builders.
+
+234
+00:15:39,000 --> 00:15:43,920
+As for vertical GPUs, the expansion slots are bridgeless, so other vertical GPU add-in
+
+235
+00:15:43,920 --> 00:15:49,360
+kits may work, but Lian Li specifically markets its universal four-slot bracket as demonstrated
+
+236
+00:15:49,360 --> 00:15:54,080
+at Computex. This bracket uses a solution that would block the bottom intake fans, and
+
+237
+00:15:54,080 --> 00:15:58,640
+we don't recommend using it. It's also basically the entire point of buying this case
+
+238
+00:15:58,640 --> 00:16:03,280
+is pure thermal performance. So, as soon as you turn that GPU into a vertical GPU, uh
+
+239
+00:16:03,280 --> 00:16:07,280
+pushes it closer to the glass, you potentially block off those bottom fans, it kind
+
+240
+00:16:07,280 --> 00:16:10,440
+of kills a lot of the point. So, we just don't recommend vertical for this one.
+
+241
+00:16:10,440 --> 00:16:14,320
+And finally, for radiators, it may technically be possible to get a 280 mm radiator
+
+242
+00:16:14,320 --> 00:16:18,000
+installed in the front of the case, but it need to have exactly the right hole placement.
+
+243
+00:16:18,000 --> 00:16:22,400
+Lian Li doesn't claim any formal radiator support anywhere except for the top of the
+
+244
+00:16:22,400 --> 00:16:28,120
+case, and we agree. 120 mm wide radiators fit more easily than 140 for the top, which
+
+245
+00:16:28,120 --> 00:16:32,360
+may make CPU power cutouts difficult to reach with the 140 wide ones.
+
+246
+00:16:32,360 --> 00:16:34,000
+And now, we're going to get into the thermal testing.
+
+247
+00:16:34,000 --> 00:16:37,839
+So, in addition to testing with all of our standard approaches, we did some optional
+
+248
+00:16:37,839 --> 00:16:43,080
+tests such as taping off uh with two layers of tape this side vent just to see if it
+
+249
+00:16:43,080 --> 00:16:46,680
+did anything. Now, in some cases, that will definitely matter.
+
+250
+00:16:46,680 --> 00:16:52,440
+In this case, it is so heavily ventilated in this this side and in the back of the case,
+
+251
+00:16:52,440 --> 00:16:54,240
+it might not. That's what the testing's for.
+
+252
+00:16:54,240 --> 00:16:55,880
+We have a couple others we'll look at, too.
+
+253
+00:16:55,880 --> 00:16:59,760
+Let's get into the charts. The 207 is one of the cheapest cases on our current charts,
+
+254
+00:16:59,760 --> 00:17:03,800
+the new charts we did this year, and out of recent reviews, it lands between the $100
+
+255
+00:17:03,800 --> 00:17:08,079
+Silverstone 514X and the $68 515XR.
+
+256
+00:17:08,079 --> 00:17:12,439
+We also retested the older Lancool 216, which is actually still available for around
+
+257
+00:17:12,439 --> 00:17:18,480
+100 bucks. In terms of fan layout, the 207 is most similar to the more expensive Antec
+
+258
+00:17:18,480 --> 00:17:23,240
+Flux Pro. Now, for the 216 retests, we only ran the basic tests in standard mode.
+
+259
+00:17:23,240 --> 00:17:26,480
+There's also an air cooling mode they call it, but in our original review, we found
+
+260
+00:17:26,480 --> 00:17:30,440
+that this helps the GPU thermals while simultaneously hurting CPU thermals with our
+
+261
+00:17:30,440 --> 00:17:35,480
+bench hardware. You can see our Lancool 216 review for more detail on alternate configurations,
+
+262
+00:17:35,480 --> 00:17:38,680
+including the external fan bracket attached to the back of the case.
+
+263
+00:17:38,680 --> 00:17:43,320
+The 207 is a loud case with all fans at full speed, but we'll start with noise normalized
+
+264
+00:17:43,320 --> 00:17:47,760
+results instead. For this testing, all case fans are lowered to reach a target noise
+
+265
+00:17:47,760 --> 00:17:54,440
+level of 27 dBA measured at 1 m in our hemi-anechoic chamber with CPU and GPU fan speeds
+
+266
+00:17:54,440 --> 00:17:58,960
+controlled and constant. We'll start with noise normalized GPU thermals since those
+
+267
+00:17:58,960 --> 00:18:00,720
+bottom fans should help there.
+
+268
+00:18:00,720 --> 00:18:06,120
+The GPU temperature averaged 42° above ambient, 47 on memory, and 55 hotspot.
+
+269
+00:18:06,120 --> 00:18:09,600
+That's 1° better than the 216 in each category, but still close.
+
+270
+00:18:09,600 --> 00:18:13,360
+Impressively, the Fractal Torrent remains the leader in this particular test.
+
+271
+00:18:13,360 --> 00:18:16,360
+It's not always true, it won't be in later tests, but it is here.
+
+272
+00:18:16,360 --> 00:18:20,000
+It has its own bottom intake fans that feed the GPU directly, which helps.
+
+273
+00:18:20,000 --> 00:18:24,360
+We haven't always seen a benefit from shroud top intake fans, but cases like the 207
+
+274
+00:18:24,360 --> 00:18:29,240
+and the Flux Pro that commit to building the case around the concept do show good results.
+
+275
+00:18:29,240 --> 00:18:34,320
+If anything, it's a testament to the 216's cooling that it comes close to the 207 without
+
+276
+00:18:34,320 --> 00:18:38,920
+any shroud fans. The Antec Flux Pro's average GPU temperature was about 1° cooler than
+
+277
+00:18:38,920 --> 00:18:45,120
+the 207's. There's no contest versus the 514X and 515X R, which fall on the complete
+
+278
+00:18:45,120 --> 00:18:50,280
+opposite end of the chart. The 207 is in a different class in many ways, but Lian Li
+
+279
+00:18:50,280 --> 00:18:54,080
+has priced it so aggressively that we have to make the comparison.
+
+280
+00:18:54,080 --> 00:18:59,760
+It undercuts the 514X, and it's only $12 over the 515X R, depending on which model.
+
+281
+00:18:59,760 --> 00:19:03,960
+Fractal's Pop Air is another price competitive case, but it lands at the bottom of this
+
+282
+00:19:03,960 --> 00:19:07,840
+chart. It's still a good case, and when it's on sale, it's impressively cheap for the
+
+283
+00:19:07,840 --> 00:19:11,120
+quality you get, but the 207 is just thermally superior.
+
+284
+00:19:11,120 --> 00:19:12,840
+Here's the CPU noise normalized chart.
+
+285
+00:19:12,840 --> 00:19:16,760
+Instantly, the Lancool 207 is tied for chart leader in CPU thermals.
+
+286
+00:19:16,760 --> 00:19:22,760
+The average all core CPU temperature was 41°C above ambient and 44°C on just the P cores.
+
+287
+00:19:22,760 --> 00:19:27,680
+The 216's numbers ran differently, but its results were near identical to the 207's
+
+288
+00:19:27,680 --> 00:19:32,320
+and within error. The 216 was one of our all-time best performers for noise normalized
+
+289
+00:19:32,320 --> 00:19:34,200
+CPU cooling when we originally reviewed it.
+
+290
+00:19:34,200 --> 00:19:36,320
+So, that's good news for the 207.
+
+291
+00:19:36,320 --> 00:19:42,040
+The 207 technically tops our updated chart within error of the 216, but the Antec Flux
+
+292
+00:19:42,040 --> 00:19:44,600
+Pro is also within a 1° margin.
+
+293
+00:19:44,600 --> 00:19:49,080
+The Flux Pro is at least $180 though, which puts it into a different price class, and
+
+294
+00:19:49,080 --> 00:19:50,800
+we haven't looked at the non-Pro yet.
+
+295
+00:19:50,800 --> 00:19:57,880
+In comparison to the more closely price matched 514X at 48°C and 515XR at 53°C
+
+296
+00:19:57,880 --> 00:20:00,520
+all core, the 207 has a massive lead.
+
+297
+00:20:00,520 --> 00:20:05,600
+So far, the 207 looks like another Lancool with an unbeatable price to performance ratio.
+
+298
+00:20:05,600 --> 00:20:08,440
+At full speed, the 207 sounds like a server rack.
+
+299
+00:20:08,440 --> 00:20:12,000
+The 41.6 dBA result ties the 216.
+
+300
+00:20:12,000 --> 00:20:16,680
+The 216 is the best performer when allowed to brute force its performance by fan speed,
+
+301
+00:20:16,680 --> 00:20:20,760
+roughly tying the 207 when we remove its front panel to test restrictions.
+
+302
+00:20:20,760 --> 00:20:26,280
+With the panel, the 207 ran at 41.6°C for P cores, or about 2°C warmer than without
+
+303
+00:20:26,280 --> 00:20:29,880
+a front panel. As far as restrictions go, it's pretty good actually.
+
+304
+00:20:29,880 --> 00:20:33,920
+The panel is not substantially hurting performance, unlike a lot of other cases that
+
+305
+00:20:33,920 --> 00:20:38,680
+we've tested. If you buy the optional filter, that would change, but 2°C in exchange
+
+306
+00:20:38,680 --> 00:20:42,640
+for something that'll uh first of all, cover the fans, but also filter some of the dust.
+
+307
+00:20:42,640 --> 00:20:43,680
+It's really not a bad trade-off.
+
+308
+00:20:43,680 --> 00:20:46,880
+Using two layers of gaffer tape over the small mesh section on the steel panel would
+
+309
+00:20:46,880 --> 00:20:50,520
+affect GPU thermals if anything, so it's not surprising that it had no impact on CPU
+
+310
+00:20:50,520 --> 00:20:54,960
+thermals. The 207 at 41.6°C ties the Flux Pro for performance.
+
+311
+00:20:54,960 --> 00:20:58,160
+Again though, the noise normalized results are a better case-to-case comparison.
+
+312
+00:20:58,160 --> 00:20:59,880
+Now for GPU temperature at full speed.
+
+313
+00:20:59,880 --> 00:21:02,920
+In the same test, the GPU is 38°C above ambient.
+
+314
+00:21:02,920 --> 00:21:05,240
+Taping the side panel vent actually did nothing here.
+
+315
+00:21:05,240 --> 00:21:09,920
+We think this is simply because the bottom intake fans have plenty of other ventilation
+
+316
+00:21:09,920 --> 00:21:14,800
+available through the mesh on the opposite side of the shroud and the wide open unfiltered
+
+317
+00:21:14,800 --> 00:21:16,600
+vent at the rear of the case.
+
+318
+00:21:16,600 --> 00:21:21,200
+If these inlets had been compromised in some way or minimized, it might have mattered
+
+319
+00:21:21,200 --> 00:21:23,920
+more to have that opposite side as intake.
+
+320
+00:21:23,920 --> 00:21:27,880
+Uh it still doesn't hurt to have it and some configurations it's possible it helps more,
+
+321
+00:21:27,880 --> 00:21:30,920
+but in ours it just didn't really do anything for GPU thermals.
+
+322
+00:21:30,920 --> 00:21:35,080
+GPU thermals effectively tied the Flux Pro, but with some back and forth over the memory
+
+323
+00:21:35,080 --> 00:21:38,840
+and hotspot temperatures. No matter what though, the 207 sits alongside the Torrent
+
+324
+00:21:38,840 --> 00:21:41,000
+and the Flux Pro at the top of this chart.
+
+325
+00:21:41,000 --> 00:21:45,320
+The 216 fell behind here with an average GPU temperature of 43° above ambient, which
+
+326
+00:21:45,320 --> 00:21:49,600
+is still excellent, but not as good as the brute force bottom intake of the 207.
+
+327
+00:21:49,600 --> 00:21:52,760
+Our standardized fan test uses three Noctua fans, always the same ones.
+
+328
+00:21:52,760 --> 00:21:57,040
+There's two 140s front and one 120 rear exhaust, all at 100% speed.
+
+329
+00:21:57,040 --> 00:22:01,400
+We regularly explain the limitations of this testing because it is imperfect like most
+
+330
+00:22:01,400 --> 00:22:05,560
+testing and you can learn about those and our methodology in the link in the description
+
+331
+00:22:05,560 --> 00:22:10,360
+below. This allows us to remove stock fans as a variable and compare just the enclosures.
+
+332
+00:22:10,360 --> 00:22:15,320
+With cases like the 207, the comparison is theoretical since it doesn't make any sense
+
+333
+00:22:15,320 --> 00:22:18,200
+to replace the stock fans, at least not like this.
+
+334
+00:22:18,200 --> 00:22:19,960
+But viewers requested, so here's the data.
+
+335
+00:22:19,960 --> 00:22:24,680
+Our standard fan configuration was obviously worse for GPU thermals than the stock configuration
+
+336
+00:22:24,680 --> 00:22:28,920
+with the standard fans average GPU temperature was 43° above ambient, 48 for the memory
+
+337
+00:22:28,920 --> 00:22:33,800
+and 56 for the hotspot. On the CPU with standardized fans, we measured CPU temperatures
+
+338
+00:22:33,800 --> 00:22:37,320
+at 38° above ambient all core and 42 for the P cores.
+
+339
+00:22:37,320 --> 00:22:39,800
+This is within error of the top scoring Torrent.
+
+340
+00:22:39,800 --> 00:22:43,680
+Mesh fronted cases with straightforward front to back airflow patterns do well in this
+
+341
+00:22:43,680 --> 00:22:47,760
+test and the 207 CPU thermals are particularly good because the front fan slots are
+
+342
+00:22:47,760 --> 00:22:51,360
+biased high, sending more air above the level of the GPU backplate.
+
+343
+00:22:51,360 --> 00:22:54,800
+We usually try to position the intake fans for a better balance with the GPU thermals,
+
+344
+00:22:54,800 --> 00:22:56,720
+but that's not an option in the 207.
+
+345
+00:22:56,720 --> 00:23:00,280
+The VRM and system memory are located close to the CPU in our test system.
+
+346
+00:23:00,280 --> 00:23:04,880
+So for this chart, it makes sense that a case of good CPU thermals would have good thermals
+
+347
+00:23:04,880 --> 00:23:06,560
+in those two categories as well.
+
+348
+00:23:06,560 --> 00:23:10,160
+The 207 slightly outperformed the Flux Pro for the lowest memory temperature for the
+
+349
+00:23:10,160 --> 00:23:13,520
+DDR5 at 21° above ambient, tied with the Torrent.
+
+350
+00:23:13,520 --> 00:23:19,000
+The VRM was tied with the Flux Pro at 27° for the FET that we measured, but that's tied
+
+351
+00:23:19,000 --> 00:23:24,560
+at the top of the chart. The 216 was warmer for both sensors, 23° for the system memory
+
+352
+00:23:24,560 --> 00:23:30,720
+and 28 for the VRM. All right, so like the Lancool 216 and the 215, the 217 is an extremely
+
+353
+00:23:30,720 --> 00:23:35,840
+competitive case primarily because of its price, but it's also one of the best performers
+
+354
+00:23:35,840 --> 00:23:39,920
+thermally. It tops a lot of these charts or basically ties with some of its close competition
+
+355
+00:23:39,920 --> 00:23:43,160
+including Lian Li's own 216 that we retested.
+
+356
+00:23:43,160 --> 00:23:48,120
+We haven't rerun the 215. But, the cases that perform equivalently are more expensive
+
+357
+00:23:48,120 --> 00:23:53,280
+like the Antec Flux Pro or they're just older like the Torrent and more expensive in
+
+358
+00:23:53,280 --> 00:23:57,080
+that case. And the cases that are in the same general price category that we've tested
+
+359
+00:23:57,080 --> 00:24:00,880
+recently perform worse like the Silverstone 514X.
+
+360
+00:24:00,880 --> 00:24:05,280
+Lian Li already has some strong self-competition in this area including again the 216,
+
+361
+00:24:05,280 --> 00:24:10,880
+but the 207 is even cheaper than the 216 which typically they have a $20 price difference.
+
+362
+00:24:10,880 --> 00:24:15,440
+Phanteks has its new cases from Computex coming out soon and those should give the 207
+
+363
+00:24:15,440 --> 00:24:19,320
+some competition, but they're not here yet and they might end up a little more expensive,
+
+364
+00:24:19,320 --> 00:24:22,080
+but we're not sure. We'll see when that finalizes.
+
+365
+00:24:22,080 --> 00:24:27,440
+The Fractal Pop Air remains a good quality case in terms of build quality and lately
+
+366
+00:24:27,440 --> 00:24:29,480
+it's been kind of stupidly cheap.
+
+367
+00:24:29,480 --> 00:24:35,120
+We've seen it as low as 60 bucks for the non-RGB variant when it's on sale which actually
+
+368
+00:24:35,120 --> 00:24:39,400
+has been frequent recently, but it is a completely different class of performance.
+
+369
+00:24:39,400 --> 00:24:43,960
+The 207 holds the new crown for the best performance for the price and nothing else
+
+370
+00:24:43,960 --> 00:24:48,480
+that we've tested anytime recently is even close when you factor in the price.
+
+371
+00:24:48,480 --> 00:24:52,840
+Again, the 206 is sort of the closest that we've tested recently, but even that is 20
+
+372
+00:24:52,840 --> 00:24:57,200
+bucks more. The biggest problem with the 207 is the cable management and the power supply
+
+373
+00:24:57,200 --> 00:25:01,920
+fit. The problem with getting the side panel on over the power supply and its cables
+
+374
+00:25:01,920 --> 00:25:07,320
+is potentially a huge obstacle for some cable heavy or thicker cable configurations
+
+375
+00:25:07,320 --> 00:25:10,040
+and it's not shared by any of the other cases we've mentioned.
+
+376
+00:25:10,040 --> 00:25:14,040
+This is something we really want to emphasize because it's normally it's safe to just
+
+377
+00:25:14,040 --> 00:25:16,360
+kind of buy whatever power supply and assume it fits.
+
+378
+00:25:16,360 --> 00:25:22,360
+In this case, we recommend choosing a 150 mm deep power supply rather than 160 and opting
+
+379
+00:25:22,360 --> 00:25:25,280
+for slimmer cables in terms of the thickness.
+
+380
+00:25:25,280 --> 00:25:28,960
+Depending on your power supply and the cables you use, there is a serious risk that
+
+381
+00:25:28,960 --> 00:25:33,600
+the side panel just won't easily fit and you'll get annoyed enough to reconsider some
+
+382
+00:25:33,600 --> 00:25:38,720
+of the part options. So, flat, slim cables have a better chance of working without issue.
+
+383
+00:25:38,720 --> 00:25:42,280
+This is something we think is more of a challenge for builders who are less experienced
+
+384
+00:25:42,280 --> 00:25:45,800
+or maybe just less patient. If you have the patience to sit there and really route the
+
+385
+00:25:45,800 --> 00:25:48,880
+cables, I mean you're only doing it once, so not too bad.
+
+386
+00:25:48,880 --> 00:25:54,480
+This would be a much larger component of a in a much more critical way in this review
+
+387
+00:25:54,480 --> 00:25:56,480
+if the case were more expensive.
+
+388
+00:25:56,480 --> 00:25:59,960
+At $80, it is definitely a factor.
+
+389
+00:25:59,960 --> 00:26:03,840
+It is something you absolutely need to be aware of, but it's something that we can get
+
+390
+00:26:03,840 --> 00:26:07,480
+over because of the price. So, that's sort of the only major issue we encountered.
+
+391
+00:26:07,480 --> 00:26:12,000
+We had some complaints about smaller things like just the tab for the power supply filter
+
+392
+00:26:12,000 --> 00:26:16,880
+being pulled out and the power supply breathability, but these are not anywhere near
+
+393
+00:26:16,880 --> 00:26:19,360
+as big of a complaint as the cable management.
+
+394
+00:26:19,360 --> 00:26:25,040
+Build quality on this case is excellent, so the top panel, as we showed earlier, really
+
+395
+00:26:25,040 --> 00:26:28,840
+solidly constructed and this kind of reflects across most of the case.
+
+396
+00:26:28,840 --> 00:26:33,160
+The way the front panel attaches for just the mesh part is pretty nice as well.
+
+397
+00:26:33,160 --> 00:26:38,660
+So, they've really done a good job with building this in a way that feels like
+
+398
+00:26:38,720 --> 00:26:41,680
+a case that is worth a little more than the current price.
+
+399
+00:26:41,680 --> 00:26:45,240
+It's it's more like the $80 cases of 6 years ago rather than today.
+
+400
+00:26:45,240 --> 00:26:50,160
+If you plan ahead, then and you have the patience to thoroughly route the cables, and
+
+401
+00:26:50,160 --> 00:26:54,000
+if you can stick to a shorter power supply, it'll be it'll be okay to work with if a
+
+402
+00:26:54,000 --> 00:26:57,960
+little bit more annoying than cases that have more space.
+
+403
+00:26:57,960 --> 00:27:01,640
+Uh and we think this is one of the most competitive cases on the market for its price.
+
+404
+00:27:01,640 --> 00:27:06,720
+So, definitely gets a recommendation there with that uh exception of planning ahead
+
+405
+00:27:06,720 --> 00:27:09,840
+for the cables. Uh there aren't a lot of well-built options in this price class.
+
+406
+00:27:09,840 --> 00:27:11,720
+We're starting to work through more of them.
+
+407
+00:27:11,720 --> 00:27:14,480
+Uh Phanteks has things coming out we're getting to review.
+
+408
+00:27:14,480 --> 00:27:17,040
+Montech has the King 65 that's supposed to come out soon.
+
+409
+00:27:17,040 --> 00:27:18,800
+We're planning to review that as well.
+
+410
+00:27:18,800 --> 00:27:23,000
+And if you have any other specific requests, so there's a lot of cases we've reviewed
+
+411
+00:27:23,000 --> 00:27:25,760
+in ages past. All those reviews are still up.
+
+412
+00:27:25,760 --> 00:27:27,720
+Uh some of the cases are still relevant today.
+
+413
+00:27:27,720 --> 00:27:30,560
+We're retesting a few of them but it's sparing.
+
+414
+00:27:30,560 --> 00:27:36,000
+Uh what we're interested in from the audience is if you see cases that are pretty new
+
+415
+00:27:36,000 --> 00:27:40,680
+like 2024 uh and you'd like us to test it or get it on the charts at least even if not
+
+416
+00:27:40,680 --> 00:27:43,280
+a full review, post the requests below.
+
+417
+00:27:43,280 --> 00:27:46,760
+We will check through them and what we're going to do is kind of like the 216 here.
+
+418
+00:27:46,760 --> 00:27:49,480
+Some of them might get re-added without a full revisit.
+
+419
+00:27:49,480 --> 00:27:52,240
+So, it's at least on the charts and represented thermally.
+
+420
+00:27:52,240 --> 00:27:55,760
+Uh but otherwise, the the thing that would help us the most is keeping an eye on cases
+
+421
+00:27:55,760 --> 00:27:59,400
+coming out soon or stuff you saw Computex you'd like us to test cuz that's going to
+
+422
+00:27:59,400 --> 00:28:01,000
+be all the new stuff that we haven't reviewed before.
+
+423
+00:28:01,000 --> 00:28:02,360
+So, All right, that's it for this one.
+
+424
+00:28:02,360 --> 00:28:04,000
+Thanks for watching. Subscribe for more as always.
+
+425
+00:28:04,000 --> 00:28:06,720
+Check out the channel. We have a ton of case reviews we posted in the last 2 months.
+
+426
+00:28:06,720 --> 00:28:08,960
+I think it's like six or seven something like that.
+
+427
+00:28:08,960 --> 00:28:13,040
+So, a lot to check out if you're building a system and you want to learn about cases.
+
+428
+00:28:13,040 --> 00:28:15,280
+Uh and we've been playing around with airflow animations on a lot of them.
+
+429
+00:28:15,280 --> 00:28:19,040
+So, check back for more and subscribe.
+
+430
+00:28:19,040 --> 00:28:22,280
+As always, you can go to store.gamersnexus.net to help us out directly like by grabbing
+
+431
+00:28:22,280 --> 00:28:26,240
+one of these shirts, one of our anti-static PC building mod mats, or our soldering project
+
+432
+00:28:26,240 --> 00:28:29,100
+mat and we'll see you all next time.
+

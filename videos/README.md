@@ -71,7 +71,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 66 | 9800X3D in real-world 4K gaming | Hardware Unboxed | 2024-11-11 | [note](66-hub-9800x3d-real-world-4k.md) | cpu-or-gpu-bound, cpu |
 | 67 | Ryzen 9 9950X review | Gamers Nexus | 2024-08-14 | [note](67-gn-9950x-review.md) | cpu |
 | 68 | Ryzen 9 9950X review | Hardware Unboxed | 2024-08-14 | [note](68-hub-ryzen-9-9950x-review.md) | cpu |
-| 69 | Ryzen 5 5500X3D review | Gamers Nexus | 2025-08-30 | [note](69-gn-5500x3d-review.md) | builds, cooler, cpu |
+| 69 | Ryzen 5 5500X3D review | Gamers Nexus | 2025-08-30 | [note](69-gn-5500x3d-review.md) | builds, cpu |
 | 70 | RAM capacity, 8GB to 64GB | Ancient Gameplays | 2026-04-17 | [note](70-ag-ram-8gb-to-64gb-2026.md) | builds, memory, open-items |
 | 71 | RX 9070 GRE in 55 games at 1440p (numbers on screen only) | Ancient Gameplays | 2026-06-02 | [note](71-ag-rx-9070-gre-55-games-1440p.md) | gpu, open-items |
 | 72 | 6 vs 8 cores in Battlefield 6 | Hardware Unboxed | 2025-08-27 | [note](72-hub-6-cores-still-enough.md) | cpu |
@@ -256,3 +256,28 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 259 | Benchmarking might be broken (1% low problem) | Hardware Accent | 2026-03-07 | [note](259-ha-benchmarking-1-low-problem.md) | display-and-settings |
 | 260 | Perfect 120 FPS on Windows and Linux | Hardware Accent | 2026-03-01 | [note](260-ha-perfect-120-fps-windows-linux.md) | display-and-settings |
 | 262 | Best 1440p gaming monitors of 2026 | Monitors Unboxed | 2026-10-04 | [note](262-mu-best-1440p-monitors-2026.md) | display-and-settings, open-items |
+| 263 | ARCTIC Freezer 36 review (AMD 200/123 W, Intel contact frame) | Gamers Nexus | 2024-03-05 | [note](263-gn-arctic-freezer-36-review.md) | cooler, open-items |
+| 264 | Thermalright Phantom Spirit 120 EVO vs 120 SE | Hardware Canucks | 2024-04-17 | [note](264-phantom-spirit-120-evo-review.md) | cooler |
+| 265 | Thermalright Phantom Spirit 120 SE vs Peerless Assassin 120 | Hardware Canucks | 2023-08-06 | [note](265-phantom-spirit-120-se-vs-peerless-assassin.md) | cooler, open-items |
+| 266 | Best cases of 2025 | Gamers Nexus | 2025-11-27 | [note](266-gn-best-cases-2025.md) | case, open-items |
+| 267 | Lian Li Lancool 207 review | Gamers Nexus | 2024-10-04 | [note](267-gn-lancool-207-review.md) | case, open-items |
+| 268 | Montech Air 903 Base vs Max | Hardware Canucks | 2023-08-03 | [note](268-montech-air-903-base-vs-max.md) | case |
+| 269 | Lancool 207 vs Corsair Frame 4000D vs Phanteks G400A | Hardware Canucks | 2025-03-23 | [note](269-lancool-207-vs-frame-4000d-vs-g400a.md) | case |
+| 270 | Ryzen 5 5500X3D in 14 games | Hardware Unboxed | 2026-04-03 | [note](270-hub-5500x3d-review.md) | builds, cpu, memory, open-items |
+| 271 | 5500X3D vs Ryzen 5 7600 | Lock Gamer Hardware | 2025-11-16 | [note](271-lockgamer-5500x3d-vs-7600.md) | cpu |
+| 272 | 5500X3D vs 5600, 7600 and 5700X3D | Lock Gamer Hardware | 2025-08-28 | [note](272-lockgamer-5500x3d-vs-5600-7600-5700x3d.md) | builds, cooler, cpu, motherboard, open-items |
+| 273 | 5600 vs 5700X with YouTube and Discord running | Hardware Unboxed | 2022-07-15 | [note](273-hub-multitasking-5600-vs-5700x.md) | cpu, open-items |
+| 274 | Are 6 cores enough? 3600 vs 7600 vs 7800X3D | Hardware Unboxed | 2024-05-11 | [note](274-hub-are-6-cores-enough-it-depends.md) | cpu-or-gpu-bound, cpu, open-items |
+| 275 | 4 vs 6 vs 8 cores, core and cache scaling (Intel 10th gen) | Hardware Unboxed | 2021-08-28 | [note](275-hub-4-vs-6-vs-8-cores-cache-scaling.md) | cpu, gpu |
+| 276 | Ryzen 7 5700X vs Ryzen 5 5600, 8 vs 6 cores | Hardware Unboxed | 2022-06-21 | [note](276-hub-5700x-vs-5600-8-vs-6-cores.md) | cpu |
+| 277 | i5-14600K vs 5500X3D, power and temperature | Lock Gamer Hardware | 2025-12-18 | [note](277-lockgamer-14600k-vs-5500x3d.md) | cpu, open-items |
+| 278 | 5800X3D (DDR4) vs i5-14600K (DDR5) | Lock Gamer Hardware | 2023-12-27 | [note](278-lockgamer-5800x3d-vs-14600k.md) | cpu, open-items |
+| 279 | Ryzen 5 7600 vs 7600X | Lock Gamer Hardware | 2023-05-31 | [note](279-lockgamer-7600-vs-7600x.md) | cpu, open-items |
+| 280 | RX 9070 XT vs RTX 5080 in Battlefield 6, Nvidia overhead | Hardware Unboxed | 2025-08-15 | [note](280-hub-9070-xt-vs-5080-bf6-overhead.md) | gpu, open-items |
+| 281 | DDR5-5600 vs 6000 vs 6200 vs 6400 on Ryzen 7 9700X and 7900X3D | Ancient Gameplays | 2025-09-29 | [note](281-ag-ddr5-5600-to-6400-9700x-7900x3d.md) | cpu-or-gpu-bound, memory |
+| 282 | 5700X3D vs 7600X vs 7600X3D | Ancient Gameplays | 2024-12-18 | [note](282-ag-5700x3d-vs-7600x-vs-7600x3d.md) | cpu |
+| 283 | CXMT-based DDR5-6000 CL36 vs 5200 CL40 vs 6000 CL26 on 9700X and 9800X3D | Hardware Unboxed | 2026-02-17 | [note](283-hub-ddr5-cxmt-kingbank-6000-cl36.md) | memory, open-items |
+| 284 | 8GB vs 16GB vs 32GB DDR4-3200 with background apps (2022) | Ancient Gameplays | 2022-03-11 | [note](284-ag-8gb-vs-16gb-vs-32gb-2022.md) | memory |
+| 285 | 16GB vs 32GB vs 64GB, RAM usage in 30+ games | Hardware Unboxed | 2024-06-18 | [note](285-hub-16gb-vs-32gb-vs-64gb-ram-usage.md) | memory |
+| 286 | ASRock AM5 boards and dead CPUs, BIOS 3.15-3.40 tested | Gamers Nexus | 2025-09-30 | [note](286-gn-asrock-am5-cpu-failures-investigation.md) | motherboard, open-items |
+| 287 | More 9800X3D failures on ASRock boards (2026) | JayzTwoCents | 2026-02-03 | [note](287-jayz-9800x3d-failures-asrock-2026.md) | motherboard |

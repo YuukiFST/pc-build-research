@@ -1,0 +1,976 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:06,200 --> 00:00:10,559
+okay so last week I talked about the misconception that CPU performance doesn't matter
+
+3
+00:00:10,559 --> 00:00:15,440
+for 4K gaming and I showed that while sometimes yeah look at it doesn't matter because
+
+4
+00:00:15,440 --> 00:00:21,199
+you will indeed end up GPU limited that is not always going to be the case so I guess
+
+5
+00:00:21,199 --> 00:00:27,119
+you could say it depends in short though the point was more that the resolution shouldn't
+
+6
+00:00:27,119 --> 00:00:32,399
+be the focus of CPU performance and rather the frame rate is more important can your
+
+7
+00:00:32,399 --> 00:00:38,640
+CPU achieve your desired frame rate in a given title this is exactly what we learn from
+
+8
+00:00:38,640 --> 00:00:44,800
+low resolution testing such as 1080p where the ultra quality settings at 4K they typically
+
+9
+00:00:44,800 --> 00:00:50,000
+just tell you how many frames the flagship GPU that we're using for testing can actually
+
+10
+00:00:50,000 --> 00:00:56,120
+render and not how many frames your CPU can throughput it's a pretty simple concept
+
+11
+00:00:56,120 --> 00:01:01,160
+really but it's one that unfortunately it seems many gamers don't understand anyway
+
+12
+00:01:01,160 --> 00:01:04,879
+for the most part that video seemed to be well received and I was really happy to hear
+
+13
+00:01:04,879 --> 00:01:10,080
+from so many of you that said you'd gained a better understanding of the topic that's
+
+14
+00:01:10,080 --> 00:01:17,320
+really the goal here so good stuff there there were however a surprising number of viewers
+
+15
+00:01:17,320 --> 00:01:24,119
+that had a different takeaway let's say an unintentional takeaway that leads us into
+
+16
+00:01:24,119 --> 00:01:28,680
+an entirely different topic but before we get to that today's sponsor spot is brought
+
+17
+00:01:28,680 --> 00:01:32,880
+to you by thermal Grizzly and their cry sheet graphine thermal pads which are an excellent
+
+18
+00:01:32,880 --> 00:01:38,200
+alternative to Thermal pastes they offer very high thermal conductivity with no liquid
+
+19
+00:01:38,200 --> 00:01:43,479
+components so they can't dry out and therefore don't degrade over time like pastes and
+
+20
+00:01:43,479 --> 00:01:49,280
+even liquid Metals Crow sheet is very easy to use it's extremely durable and is available
+
+21
+00:01:49,280 --> 00:01:54,200
+in a range of sizes to suit most applications I've personally done some high-end GPU
+
+22
+00:01:54,200 --> 00:01:58,399
+testing with Crow sheet and the results were impressive very similar in fact to that
+
+23
+00:01:58,399 --> 00:02:03,399
+of liquid metal but with without the mess and of course no risk of drying out so for
+
+24
+00:02:03,399 --> 00:02:09,440
+more information please check the link in the video description okay so to best illustrate
+
+25
+00:02:09,440 --> 00:02:14,200
+the point I was trying to make in that 4K content I did go and use an aging but extremely
+
+26
+00:02:14,200 --> 00:02:21,120
+popular six core CPU the ryzen 5 3600 and I compar that to the ryzen 77800 X 3D that's
+
+27
+00:02:21,120 --> 00:02:27,080
+an 8 core 3D vcash enabled part now I mentioned the core count as that is key to why
+
+28
+00:02:27,080 --> 00:02:32,680
+we're here today A few viewers seem to think that the previous video was evidence that
+
+29
+00:02:32,680 --> 00:02:37,879
+six core CPUs really aren't very good for gaming and that you do need a minimum of eight
+
+30
+00:02:37,879 --> 00:02:45,000
+cores or really more cores ideally but that is absolutely not true and although we've
+
+31
+00:02:45,000 --> 00:02:50,800
+discussed this multiple times in the past I suppose we're doing it again today in short
+
+32
+00:02:50,800 --> 00:02:56,480
+core count within reason doesn't matter for gaming what really matters is overall CPU
+
+33
+00:02:56,480 --> 00:03:01,120
+performance if for example a quad core processor exists Ed that could deliver the same
+
+34
+00:03:01,120 --> 00:03:06,319
+multi-core performance as the ryzen 97 950x there's a good chance it would actually
+
+35
+00:03:06,319 --> 00:03:12,400
+be the faster gaming CPU and this is because the individual CES would be significantly
+
+36
+00:03:12,400 --> 00:03:17,239
+faster and games for the most part are still primary thread dependent which sees CPUs
+
+37
+00:03:17,239 --> 00:03:22,720
+with strong single core performance generally delivering the best gaming performance
+
+38
+00:03:22,720 --> 00:03:28,319
+it's also a reason why the 7800x 3D is so much faster when it comes to gaming than the
+
+39
+00:03:28,319 --> 00:03:35,040
+7950 X so claiming that six core processors aren't fast enough for modern gaming is
+
+40
+00:03:35,040 --> 00:03:41,239
+wrong and probably more wrong than saying six cores is all you need for gaming but both
+
+41
+00:03:41,239 --> 00:03:47,799
+statements are technically wrong because really it depends there are plenty of really
+
+42
+00:03:47,799 --> 00:03:54,599
+fast six core gaming CPUs that are faster than relatively new 8 10 12 and even 16 core
+
+43
+00:03:54,599 --> 00:04:01,599
+processors the ryzen 5 5600 x3d for example is a better gaming GPU than the ryzen 9
+
+44
+00:04:01,599 --> 00:04:08,400
+5950 X and even in demanding games such as cyberpunk 2077 the six core part is around
+
+45
+00:04:08,400 --> 00:04:10,739
+15 to 20%
+
+46
+00:04:10,879 --> 00:04:17,320
+faster meanwhile the ryzen 57600 which is also a six core processor is typically faster
+
+47
+00:04:17,320 --> 00:04:24,040
+than the 5600 x 3D and much faster than the 5950 X it's also a lot faster than Intel's
+
+48
+00:04:24,040 --> 00:04:30,880
+core I9 10900 K which is a 10 core processor so picking a gaming CPU based on call counts
+
+49
+00:04:30,880 --> 00:04:36,160
+a very bad idea especially when comparing CPUs of different architectures but even with
+
+50
+00:04:36,160 --> 00:04:41,400
+CPUs of the same architecture whether you're comparing a 5600x and a 5800 X again we
+
+51
+00:04:41,400 --> 00:04:46,000
+have seen in the past there is very little difference between those two CPUs when gaming
+
+52
+00:04:46,000 --> 00:04:48,860
+even when factoring and stuff like
+
+53
+00:04:48,880 --> 00:04:53,680
+multitasking again what really matters is overall CPU performance though even that can
+
+54
+00:04:53,680 --> 00:04:58,400
+be tricky to measure when it comes to gaming because stuff like L3 cache capacity plays
+
+55
+00:04:58,400 --> 00:05:05,759
+a very significant role R so I've gone back and added the ryzen 57600 to the previous
+
+56
+00:05:05,759 --> 00:05:12,560
+set of results featuring The ryzen 53600 and ryzen 7 at 7800 x3d this will not only
+
+57
+00:05:12,560 --> 00:05:18,160
+show us how vastly different these two six core ryzen processors are but also how the
+
+58
+00:05:18,160 --> 00:05:24,479
+7800x 3D and 7600 compare using different gpus at different resolutions and quality
+
+59
+00:05:24,479 --> 00:05:31,720
+settings so let's get into it starting with Hogwarts Legacy using the radon RX
+
+60
+00:05:31,720 --> 00:05:39,720
+7700 XT at 1080p we find a massive difference between the ryzen 5 3600 and 7600
+
+61
+00:05:39,720 --> 00:05:44,759
+both are of course six core processors the lowquality preset with r tracing enabled
+
+62
+00:05:44,759 --> 00:05:50,440
+is largely GPU limited the 7700 XT is not a great rage racing product but if we look
+
+63
+00:05:50,440 --> 00:05:57,120
+at the ultra results the 7600 is 21% faster than the 3600 and then a staggering 58%
+
+64
+00:05:57,120 --> 00:06:03,960
+faster using medium before capping out at a 64% margin with the low settings the 7600
+
+65
+00:06:03,960 --> 00:06:11,599
+also isn't a great deal slower than the 7800 x3d when p with the 7700 XT at 1080p
+
+66
+00:06:11,599 --> 00:06:17,800
+increase in the resolution to 1440p closes the gap between the 7600 and 7800 x3d and
+
+67
+00:06:17,800 --> 00:06:22,440
+now there's next to nothing in it for the most part the 7600 is still much faster than
+
+68
+00:06:22,440 --> 00:06:27,380
+the 3600 though especially when using the medium and low quality
+
+69
+00:06:27,440 --> 00:06:33,080
+presets then at 4K most of the data here is heavily GPU limited especially the rate
+
+70
+00:06:33,080 --> 00:06:38,599
+racing result that said the 1% lows of the 7600 are much better than that of the 3600
+
+71
+00:06:38,599 --> 00:06:44,440
+once RT is disabled for example with the ultra preset both averaged 42 FPS but the 1%
+
+72
+00:06:44,440 --> 00:06:51,720
+lows of the 7600 were 25% stronger and we saw a similar thing using the low and medium
+
+73
+00:06:51,720 --> 00:06:59,639
+presets now increasing the GPU Firepower with the 7900 XT we see the 7600 is now 50%
+
+74
+00:06:59,639 --> 00:07:06,520
+faster than the 3600 when using R tracing or 58% faster when comparing 1% lows it was
+
+75
+00:07:06,520 --> 00:07:12,319
+also 52% fast when comparing performance using the ultra preset and up to 64% faster
+
+76
+00:07:12,319 --> 00:07:19,639
+with low so the 7600 is Miles faster than the 3600 here despite both being six core
+
+77
+00:07:19,639 --> 00:07:26,639
+12 threaded processors the 7600 is also very competitive with the 7800 X 3D though the
+
+78
+00:07:26,639 --> 00:07:33,240
+3D vcash does allow for around a 20% performance boost which is to be expected even
+
+79
+00:07:33,240 --> 00:07:39,120
+at 1440p the 7600 is a good bit faster than the 3600 actually miles faster is probably
+
+80
+00:07:39,120 --> 00:07:43,960
+more accurate with a 51% increase scene when using the ultra quality settings making
+
+81
+00:07:43,960 --> 00:07:50,720
+it just 7% slower than the 7800 x3d then even at 4K we're seeing some separation between
+
+82
+00:07:50,720 --> 00:07:57,479
+the 3600 and 7600 for example although the 7600 is only 3% slower when using the ultra
+
+83
+00:07:57,479 --> 00:08:01,759
+preset see when comparing the average frame rate it is 10% faster when looking at the
+
+84
+00:08:01,759 --> 00:08:08,479
+1% lows then as we lower the quality settings to medium for well North of 60 FPS the
+
+85
+00:08:08,479 --> 00:08:14,220
+7600 is now 20% faster than the 3600 as it's able to match the 7800
+
+86
+00:08:14,479 --> 00:08:19,400
+x3d okay so now it's time to check out the performance in Hogwarts Legacy with the RTX
+
+87
+00:08:19,400 --> 00:08:26,560
+4090 here the 7600 is 49% faster than the 3600 at 1080p when using the lowquality preset
+
+88
+00:08:26,560 --> 00:08:32,399
+with Raad tracing enabled but even with the preset enabled it's still 48% faster and
+
+89
+00:08:32,399 --> 00:08:38,800
+up to 62% faster when comparing the lowquality settings so within just two generations
+
+90
+00:08:38,800 --> 00:08:45,839
+the ryzen 5 Series has become significantly more powerful even at 1440p the ryzen 57600
+
+91
+00:08:45,839 --> 00:08:52,959
+was 51% faster than 3600 when using Raad tracing or 46% faster with the ultra preset
+
+92
+00:08:52,959 --> 00:08:58,680
+moreover it was up to 63% faster when comparing the low quality settings then finally
+
+93
+00:08:58,680 --> 00:09:05,839
+at 4K we see that the 3600 is still limited to at best around 80 FPS whereas the 7600
+
+94
+00:09:05,839 --> 00:09:12,760
+can push up over 120 FPS so exactly what we found at 1080p making the 4K data at best
+
+95
+00:09:12,760 --> 00:09:19,880
+redundant and at worst misleading when GPU limited okay moving on to Starfield
+
+96
+00:09:19,880 --> 00:09:25,680
+and this is a game where the ryzen 53600 was limited to around 60 FPS and no amount
+
+97
+00:09:25,680 --> 00:09:31,959
+of GPU Firepower or degraded quality settings cons solve that we see that at 1080p with
+
+98
+00:09:31,959 --> 00:09:37,360
+the ultra quality settings performance is heavily GPU limited to around 60 FPS but dropping
+
+99
+00:09:37,360 --> 00:09:43,860
+too high sees the 7600 pull ahead of the 3600 by an almost 20%
+
+100
+00:09:44,079 --> 00:09:49,920
+margin then if we opt for the medium quality settings the margin grows further to 44%
+
+101
+00:09:49,920 --> 00:09:55,360
+and then 54% with low using upscaling the 7700 XT would be able to achieve well over
+
+102
+00:09:55,360 --> 00:10:00,120
+60 FPS here using high and even Ultra quality settings though that won't be possible
+
+103
+00:10:00,120 --> 00:10:05,540
+with the ryzen 5 3600 as that CPU limits performance to around 60
+
+104
+00:10:06,399 --> 00:10:12,800
+FPS now at 1440p the 3600 is again limited to around 60 FPS and although the ultra and
+
+105
+00:10:12,800 --> 00:10:18,839
+high results are GPU limited dropping down to medium saw the 7600 pull ahead by a 12%
+
+106
+00:10:18,839 --> 00:10:26,200
+margin and then 29% with the low settings then at 4K we have those heavily GPU limited
+
+107
+00:10:26,200 --> 00:10:30,680
+results that some Gamers always expect to see at High resolu Solutions but really with
+
+108
+00:10:30,680 --> 00:10:36,600
+performance well below 60 FPS many gamers will find that level of performance unacceptable
+
+109
+00:10:36,600 --> 00:10:42,680
+resulting in a reduction of resolution or perhaps the use of upscaling now upgrading
+
+110
+00:10:42,680 --> 00:10:48,440
+to the much faster 7900 XT really changes the results The Horizon 57600 is now good
+
+111
+00:10:48,440 --> 00:10:53,320
+for 90 FPS at 1080p using the ultra settings and that's roughly in line with what we
+
+112
+00:10:53,320 --> 00:10:59,959
+see from the 7800 x3d though the 1% lows were almost 20% stronger with the x3d part
+
+113
+00:10:59,959 --> 00:11:04,519
+then when compared to the 3600 we're looking at a 50% increase in performance using
+
+114
+00:11:04,519 --> 00:11:11,440
+the ultra settings and up to a 73% increase with low as you'd expect the margins are
+
+115
+00:11:11,440 --> 00:11:18,200
+reduced at 1440p but even so the 7600 was still 30% faster than the 3600 using the ultra
+
+116
+00:11:18,200 --> 00:11:21,500
+settings and then 60% faster with
+
+117
+00:11:21,839 --> 00:11:27,920
+medium then at 4K the 7600 is able to match the 7800 x3d at least with that enabling
+
+118
+00:11:27,920 --> 00:11:33,800
+upscaling as performance is limited to just 50 FPS with the ultra settings and 72 FPS
+
+119
+00:11:33,800 --> 00:11:40,040
+with low that means the 7600 and 3600 were comparable using the ultra and high presets
+
+120
+00:11:40,040 --> 00:11:44,440
+while the newer 7600 did start to pull away with the medium settings it was much faster
+
+121
+00:11:44,440 --> 00:11:51,000
+using low now with the RTX 490 installed we can truly see the difference between these
+
+122
+00:11:51,000 --> 00:11:58,560
+processors the 7600 is a little over 60% faster than 3600 while the 7800 x30 is 27%
+
+123
+00:11:58,560 --> 00:12:05,240
+faster than the 7600 when using the ultra settings and up to 37% faster with low the
+
+124
+00:12:05,240 --> 00:12:10,399
+1440p results are really much the same particularly for the ryzen 5 processors as those
+
+125
+00:12:10,399 --> 00:12:18,160
+results are entirely GPU limited then at 4K the ryzen 5 7600 starts to become GPU limited
+
+126
+00:12:18,160 --> 00:12:22,639
+particularly when using the ultra high and medium settings still when compared to the
+
+127
+00:12:22,639 --> 00:12:28,279
+3600 is at least 29% faster but here we have another example where the 7600 is able
+
+128
+00:12:28,279 --> 00:12:32,100
+to drive enough frame to max out performance at
+
+129
+00:12:32,120 --> 00:12:38,920
+4K now let's take a look at counter- strike 2 again starting with the 7700 XT at 1080p
+
+130
+00:12:38,920 --> 00:12:45,000
+using the more GPU limited very high quality settings the 7600 was still a massive 64%
+
+131
+00:12:45,000 --> 00:12:51,560
+faster than the 3600 and was able to match the 7800 x3d then with the more commonly
+
+132
+00:12:51,560 --> 00:12:55,600
+used medium settings that provide a more competitive Advantage when compared to very
+
+133
+00:12:55,600 --> 00:13:01,220
+high higher frame rates and it makes it easier to spot enemy players the 7600
+
+134
+00:13:01,399 --> 00:13:09,279
+was 145% faster than the 3600 and was just 11% slower than the 7800 x3d
+
+135
+00:13:09,279 --> 00:13:16,399
+or around 20% slower in comparing the 1% lows now at 1440p the 7700 XT provides us with
+
+136
+00:13:16,399 --> 00:13:22,240
+very GPU limited results when paired with the newer zen4 processors however when using
+
+137
+00:13:22,240 --> 00:13:29,079
+the very high priet the 7600 was still 9% faster than the 3600 or 25% faster when compared
+
+138
+00:13:29,079 --> 00:13:36,320
+comping 1% lows but again if we use the medium settings the 7600 is up to 143% faster
+
+139
+00:13:36,320 --> 00:13:43,760
+than the 3600 then at 4K the 7600 and 7800 x3d deliver the same results
+
+140
+00:13:43,760 --> 00:13:49,600
+as performance here is heavily GPU limited and while the 7600 and 3600 are comparable
+
+141
+00:13:49,600 --> 00:13:56,279
+when using the very high and high presets the margin Grows by 56% when using medium
+
+142
+00:13:56,279 --> 00:14:02,600
+now upgrading to the 7900 XT boost performance dramatically when using these zen4 processors
+
+143
+00:14:02,600 --> 00:14:09,920
+incredibly the 7600 is now 135% faster than the 3600 when using the very high preset
+
+144
+00:14:09,920 --> 00:14:14,880
+and we see that margin maintained even with the low preset bumping the resolution up
+
+145
+00:14:14,880 --> 00:14:22,160
+to 1440p still sees the 7600 lead the 3600 by a massive margin using the very high settings
+
+146
+00:14:22,160 --> 00:14:29,019
+110% in this example the margin then blows back out to 135% with the low settings
+
+147
+00:14:30,399 --> 00:14:36,519
+finally at 4K the 7600 and 7800 x3d deliver comparable performance as the results here
+
+148
+00:14:36,519 --> 00:14:43,279
+are mostly GPU limited the 7600 and 3600 also delivered a similar average frame rate
+
+149
+00:14:43,279 --> 00:14:49,600
+with the very high settings though the 1% lows were 14% stronger for the zen4 processor
+
+150
+00:14:49,600 --> 00:14:55,800
+of course as we lessen the GPU load the margin between the 7600 and 3600 grows from
+
+151
+00:14:55,800 --> 00:15:02,880
+a 40% margin with the higher settings to 140% with low now we
+
+152
+00:15:02,880 --> 00:15:09,360
+have the RTX 490 data and here the 7800 x3d was up to 38% faster than the 7600 When
+
+153
+00:15:09,360 --> 00:15:16,440
+comparing 1% lows still that's nothing as the 7600 was 57% faster than
+
+154
+00:15:16,440 --> 00:15:22,560
+the 3600 When comparing 1% lows and 100% faster for the average frame rate seen when
+
+155
+00:15:22,560 --> 00:15:28,040
+using the very high settings upping the resolution to 1440p shows more of the same the
+
+156
+00:15:28,040 --> 00:15:33,120
+7600 is slightly slower than the 7800 x3d for the average frame rate and quite a bit
+
+157
+00:15:33,120 --> 00:15:39,139
+slower when comparing 1% lows while both are Miles faster than the Aging ryzen 5
+
+158
+00:15:39,440 --> 00:15:45,399
+3600 now at the 4K resolution we find more watered down results more GPU limited data
+
+159
+00:15:45,399 --> 00:15:53,040
+using the very high preset but even so the 7600 was still 25% faster than the 3600
+
+160
+00:15:53,040 --> 00:15:59,279
+and that margin grew to 114% with the low quality settings so there you have it cor
+
+161
+00:15:59,279 --> 00:16:04,720
+count tells you very little about a cpu's gaming performance and while I'm sure this
+
+162
+00:16:04,720 --> 00:16:10,639
+data won't come as a surprise to that many of you this does seem like a topic that we
+
+163
+00:16:10,639 --> 00:16:16,639
+regularly need to revisit it's quite remarkable just how much faster the 7600 is to
+
+164
+00:16:16,639 --> 00:16:22,920
+the 3600 with many examples found showing more than double the performance and this
+
+165
+00:16:22,920 --> 00:16:27,399
+is particularly interesting given that on paper they both pack six cores with 12 threads
+
+166
+00:16:27,399 --> 00:16:34,519
+in a single core complex die and a 32 MB L3 cache that said there are some key differences
+
+167
+00:16:34,519 --> 00:16:41,759
+the 7600 packs twice the L2 cache at 6 mbes the cores clock 21% higher at 5.1
+
+168
+00:16:41,759 --> 00:16:48,959
+GHz it utilizes faster ddr5 memory and while both parts do feature a single CCD
+
+169
+00:16:48,959 --> 00:16:54,199
+the configuration here is quite different and this is a key difference because the fact
+
+170
+00:16:54,199 --> 00:17:00,480
+is the 3600 splits its cores into two core complexes or c x's and this comes with a
+
+171
+00:17:00,480 --> 00:17:05,679
+latency penalty when talking between cores of different complexes which can have a negative
+
+172
+00:17:05,679 --> 00:17:12,439
+impact on gaming performance this design was used by zen zen plus and Zen 2 processors
+
+173
+00:17:12,439 --> 00:17:17,720
+meaning these architectures are all limited to four cores per CCX and it wasn't until
+
+174
+00:17:17,720 --> 00:17:23,760
+zen3 that AMD upgraded this to eight cores so I guess you could say cores ain't CES
+
+175
+00:17:23,760 --> 00:17:30,440
+and the 3600 and 7600 are a perfect example of this even at the same clock frequency
+
+176
+00:17:30,440 --> 00:17:37,200
+the zen4 based 7600 is going to be much faster so to say six cores is all you need for
+
+177
+00:17:37,200 --> 00:17:43,280
+gaming or inversely six cores aren't enough for gaming it grossly oversimplifies the
+
+178
+00:17:43,280 --> 00:17:48,679
+situation and really both of these statements are wrong because you guessed it you don't
+
+179
+00:17:48,679 --> 00:17:53,400
+want to be talking about core count when it comes to gaming performance I mean sure
+
+180
+00:17:53,400 --> 00:18:00,280
+look dual cores they might be out now and quad cores are on struggle Street but powerful
+
+181
+00:18:00,280 --> 00:18:06,320
+six core 12 thread processors such as the ryzen 57600 are still being produced and will
+
+182
+00:18:06,320 --> 00:18:12,080
+comfortably beat previous generation higher core count Parts when it comes to gaming
+
+183
+00:18:12,080 --> 00:18:16,960
+as a quick example the ryzen 57600 is currently a much better gaming CPU than the ryzen
+
+184
+00:18:16,960 --> 00:18:24,240
+959 50x offering around 15% greater gaming performance on average moreover the 7600
+
+185
+00:18:24,240 --> 00:18:31,120
+is also equal to the 5800 X in terms of multicore performance so the 6 core 7600 is
+
+186
+00:18:31,120 --> 00:18:38,520
+equal to the 8 core 5800 X for all core workloads now there are a number of other misconceptions
+
+187
+00:18:38,520 --> 00:18:42,679
+that we often run into when hearing from people that believe call count is a critical
+
+188
+00:18:42,679 --> 00:18:48,200
+component of gaming performance misconceptions such as multitasking cripples lower core
+
+189
+00:18:48,200 --> 00:18:54,600
+count parts and clean test systems aren't representative of real world performance the
+
+190
+00:18:54,600 --> 00:19:00,480
+claim that those who multitask Ro gaming will benefit from higher C account CPUs is
+
+191
+00:19:00,480 --> 00:19:05,720
+largely unfounded and I've not seen anyone making this claim provide any real world
+
+192
+00:19:05,720 --> 00:19:12,360
+testing or any evidence so a year ago I suppose I went and did it for them now I personally
+
+193
+00:19:12,360 --> 00:19:18,799
+have no dog in this fight if8 core CPUs are much better than six core CPUs when multitasking
+
+194
+00:19:18,799 --> 00:19:24,360
+we're talking about CPUs of the same architecture here then that's great uh that's good
+
+195
+00:19:24,360 --> 00:19:29,720
+to know and we can adjust our recommendations accordingly but when actually testing
+
+196
+00:19:29,720 --> 00:19:35,840
+this with a 4K YouTube video playing plus Discord screen sharing I found that if anything
+
+197
+00:19:35,840 --> 00:19:39,960
+it more often than not eliminates any performance Advantage the aircore processor might
+
+198
+00:19:39,960 --> 00:19:45,039
+have had by creating a system bottleneck overall the performance hit on Modern Hardware
+
+199
+00:19:45,039 --> 00:19:50,000
+was very small anyway and if you're doing something much more CPU intensive in the background
+
+200
+00:19:50,000 --> 00:19:53,799
+it's going to gaming performance to the point where it doesn't really matter if you
+
+201
+00:19:53,799 --> 00:20:00,559
+have six or 16 calls the experience is going to suck either way as for the misconception
+
+202
+00:20:00,559 --> 00:20:05,000
+that reviewers use clean test systems and therefore the data isn't representative of
+
+203
+00:20:05,000 --> 00:20:09,840
+real world usage I'm not really sure where that comes from but unless your system's
+
+204
+00:20:09,840 --> 00:20:14,159
+loaded up to the gills with malware this just isn't a thing I think you're going to
+
+205
+00:20:14,159 --> 00:20:19,000
+find that test systems run a fairly typical array of software and my personal gaming
+
+206
+00:20:19,000 --> 00:20:23,480
+system probably has less installed on it than our actual test systems so I think if
+
+207
+00:20:23,480 --> 00:20:28,200
+this is a real world problem for you I'd suggest cleaning up your system it's probably
+
+208
+00:20:28,200 --> 00:20:29,860
+a mess
+
+209
+00:20:29,960 --> 00:20:34,600
+finally circling back to the 4K discussion as I noted in the previous video covering
+
+210
+00:20:34,600 --> 00:20:40,640
+this subject there's going to be very little difference between the 7800 x3d and 7600
+
+211
+00:20:40,640 --> 00:20:47,600
+at 4K because the ryzen 5 7600 is already a very fast gaming processor and even at 1080p
+
+212
+00:20:47,600 --> 00:20:54,720
+the margins aren't that big for example in our day one review we found just a 16% margin
+
+213
+00:20:54,720 --> 00:21:01,280
+realistically though you're probably not tossing up between a 7600 and a 7800 X 3D they're
+
+214
+00:21:01,280 --> 00:21:06,240
+two very different products aimed at sort of different ends of the market the ryzen
+
+215
+00:21:06,240 --> 00:21:13,400
+57600 that is an entrylevel budget zen4 processor while the 7800 x3d it's
+
+216
+00:21:13,400 --> 00:21:17,520
+more of your King of the Hill type of processor when it comes to gaming and the price
+
+217
+00:21:17,520 --> 00:21:23,640
+certainly reflects that the 7600 costing me $190 us right now whereas the 7800 x3d it's
+
+218
+00:21:23,640 --> 00:21:30,799
+more like $370 us so that's a 95% increase in price for what amounts to about 16%
+
+219
+00:21:30,799 --> 00:21:35,159
+more performance on average at least based on our day one review data so you'd only
+
+220
+00:21:35,159 --> 00:21:41,039
+buy the 7800 x3d over something like the 7600 because you want the best of the best
+
+221
+00:21:41,039 --> 00:21:47,159
+still we did see examples even in this testing where the 7800x 3D was up to 37% faster
+
+222
+00:21:47,159 --> 00:21:53,559
+so it is a much faster gaming CPU largely thanks to that 3D vcash but again it also
+
+223
+00:21:53,559 --> 00:21:58,120
+costs significantly more I guess you could say if you're comparing two CPUs which are
+
+224
+00:21:58,120 --> 00:22:04,880
+already very close in terms of performance at 1080p then the difference at a more GPU
+
+225
+00:22:04,880 --> 00:22:10,559
+limited resolution such as 4K well it's going to be next to nothing and then how useful
+
+226
+00:22:10,559 --> 00:22:15,679
+that information is I suppose it depends on the CPUs that you're comparing and of course
+
+227
+00:22:15,679 --> 00:22:21,600
+their price but that is going to do it for this one hopefully those of you who are a
+
+228
+00:22:21,600 --> 00:22:26,400
+bit confused why the 3600 was so slow and thought that maybe it was an aging six core
+
+229
+00:22:26,400 --> 00:22:31,240
+processor or primarily it was because of it only had six cores and that the 7800 x3d
+
+230
+00:22:31,240 --> 00:22:35,200
+has eight cores and that's why it was so much faster yet not the situational the core
+
+231
+00:22:35,200 --> 00:22:40,080
+count was somewhat Irrelevant for that comparison as we just saw adding the 7600 to
+
+232
+00:22:40,080 --> 00:22:45,840
+the mix which maybe look I I probably should have used the 7600 to begin with and compared
+
+233
+00:22:45,840 --> 00:22:50,919
+that to the older 3600 for that video maybe that would have cleared a lot of this up
+
+234
+00:22:50,919 --> 00:22:55,400
+but yeah I went with the 7800 X 3D because that's the GPU on our test system um and
+
+235
+00:22:55,400 --> 00:23:00,240
+it's the fastest gaming CPU available right now what one of the fastest so and I also
+
+236
+00:23:00,240 --> 00:23:06,520
+said that content don't fixate too much on the the CPU used anyway I think we'll wrap
+
+237
+00:23:06,520 --> 00:23:10,840
+this one up uh if you want to support the channel more directly we have float plane
+
+238
+00:23:10,840 --> 00:23:14,880
+uh and what's the other one patreon one of those Works sign up to either you will get
+
+239
+00:23:14,880 --> 00:23:19,600
+access to our exclusive Discord server where you can talk more about this stuff monthly
+
+240
+00:23:19,600 --> 00:23:23,320
+live streams behind the scenes content and Q&A so pretty cool stuff there check it out
+
+241
+00:23:23,320 --> 00:23:26,600
+if you're interested but if not that's perfectly fine and I would like to thank you
+
+242
+00:23:26,600 --> 00:23:30,980
+for watching this video I'm your host Steve see again next time
+
+243
+00:23:33,460 --> 00:23:34,960
+[Music]
+
+244
+00:23:45,420 --> 00:23:46,920
+[Music]
+

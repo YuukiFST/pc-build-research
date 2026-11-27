@@ -1,0 +1,808 @@
+1
+00:00:00,240 --> 00:00:05,040
+Today's sponsor is B&H Software, bringing you all the hottest and latest software deals
+
+2
+00:00:05,040 --> 00:00:11,840
+at lightning speed, like Windows 10, Windows 11, Office 2021 with a new Windows 11 design,
+
+3
+00:00:11,840 --> 00:00:13,755
+and even the Windows Server 2022.
+
+4
+00:00:13,755 --> 00:00:18,720
+[music] For all of these, you can use my ancient code for 10% off, getting a Windows
+
+5
+00:00:18,720 --> 00:00:25,039
+11 retail key for only $19. Then just use the mailed key on your Windows settings, and
+
+6
+00:00:25,039 --> 00:00:28,220
+you'll have an activated system.
+
+7
+00:00:32,960 --> 00:00:35,340
+Hello guys gameplay.
+
+8
+00:00:35,680 --> 00:00:40,160
+Hello guys gameplays. I'm Fabio Piscoco and welcome to my channel.
+
+9
+00:00:40,160 --> 00:00:46,719
+So as for today's video, I have the remake of a video that I did in 2021 of 8 GB versus
+
+10
+00:00:46,719 --> 00:00:54,320
+16 GB versus 32 GB. As for the kits used in this video, I'm using 2 * 4 GB,
+
+11
+00:00:54,320 --> 00:01:01,520
+2 * 8 GB, and four * 8 GB. But all of them are running at 3200 MHz
+
+12
+00:01:01,520 --> 00:01:05,500
+CL16. So 16 1838.
+
+13
+00:01:06,240 --> 00:01:12,320
+Okay. And even some subtimings are fixed in order to uh for the results in order for
+
+14
+00:01:12,320 --> 00:01:14,799
+the results to be more realistic.
+
+15
+00:01:14,799 --> 00:01:20,320
+Okay. So before going into the video, just let me explain that all the kits used here
+
+16
+00:01:20,320 --> 00:01:24,640
+are using dual channel. So, some videos on the internet are actually showing how much
+
+17
+00:01:24,640 --> 00:01:30,400
+faster the 32 GB of RAM are, but they aren't actually showing the capacity, how faster
+
+18
+00:01:30,400 --> 00:01:33,759
+that capacity is because that's not how it works.
+
+19
+00:01:33,759 --> 00:01:38,880
+They are showing actually single channel or in this case dual channel versus quad channel.
+
+20
+00:01:38,880 --> 00:01:43,119
+So, two times two RAM sticks, sorry, versus four RAM sticks.
+
+21
+00:01:43,119 --> 00:01:47,280
+But take in consideration that not all CPUs support quad channel.
+
+22
+00:01:47,280 --> 00:01:53,040
+actually only the AGDT and CPUs for example on the AMD side only the thread reapers
+
+23
+00:01:53,040 --> 00:01:58,320
+the epic CPUs the thread reapers support quad channel and the epic CPU support octa
+
+24
+00:01:58,320 --> 00:02:04,240
+channel so even if you have four sticks of RAM you're still running dual channel and
+
+25
+00:02:04,240 --> 00:02:09,039
+the performance won't be difference from won't be different sorry from having two or
+
+26
+00:02:09,039 --> 00:02:14,400
+four sticks okay those videos that you're seeing are most are most likely for example
+
+27
+00:02:14,400 --> 00:02:20,560
+using some zeons or some some Intel CPUs, some AGDT Intel CPUs, like for example the
+
+28
+00:02:20,560 --> 00:02:22,060
+5820X,
+
+29
+00:02:22,160 --> 00:02:26,239
+something like that. So, different platforms that support quad channel.
+
+30
+00:02:26,239 --> 00:02:32,000
+And that's why when they're showing the 32 GB with four sticks versus the 16 GB, for
+
+31
+00:02:32,000 --> 00:02:38,319
+example, with two sticks, that's why they're presenting way way faster results on the
+
+32
+00:02:38,319 --> 00:02:42,239
+32 GB because they're using quad channel versus dual channel.
+
+33
+00:02:42,239 --> 00:02:45,920
+And that's the difference, not the capacity itself.
+
+34
+00:02:45,920 --> 00:02:50,480
+And of course we also have the difference in between single rank and dual rank chips.
+
+35
+00:02:50,480 --> 00:02:54,160
+Usually all 8 GB RAM sticks are single rank.
+
+36
+00:02:54,160 --> 00:02:58,640
+They only have uh the memory chips on one side of the memory stick.
+
+37
+00:02:58,640 --> 00:03:01,500
+While for example 16 GB
+
+38
+00:03:02,400 --> 00:03:08,800
+well for example almost all 16 GB sticks are dual rank because they have chips memory
+
+39
+00:03:08,800 --> 00:03:12,480
+chips on the both sides of the RAM of the RAM stick.
+
+40
+00:03:12,480 --> 00:03:18,319
+Okay. But having the chips on the both sides doesn't mean that it is automatically dual
+
+41
+00:03:18,319 --> 00:03:24,080
+rank because it can still have uh chips on both sides and still be dual rank because
+
+42
+00:03:24,080 --> 00:03:27,120
+it has only one buzz connection.
+
+43
+00:03:27,120 --> 00:03:33,280
+So it still has 64 bits of width while for example if you have a dual rank memory it
+
+44
+00:03:33,280 --> 00:03:38,480
+will have 128 bit bus okay instead of having the usual 64.
+
+45
+00:03:38,480 --> 00:03:43,519
+Okay. Now, in a normal system, on a mainstream system, having dual rank RAMs won't make
+
+46
+00:03:43,519 --> 00:03:49,280
+your computer perform faster due to having double the buzz width on the the RAM stick
+
+47
+00:03:49,280 --> 00:03:54,319
+itself. It will make it perform faster because it has two layers of buzz width.
+
+48
+00:03:54,319 --> 00:04:02,400
+So, it has one one on top and one on bottom and it is faster usually due to bank interl.
+
+49
+00:04:02,400 --> 00:04:07,200
+So, while one is busy, the computer can use the other bus width.
+
+50
+00:04:07,200 --> 00:04:11,680
+While for example if you have single rank and if that one is busy you don't have another
+
+51
+00:04:11,680 --> 00:04:17,440
+to use while for example if you have dual RAM while one is busy the computer can access
+
+52
+00:04:17,440 --> 00:04:23,199
+the other one. Okay that's why it is usually faster dual rank it is usually faster than
+
+53
+00:04:23,199 --> 00:04:29,120
+single rank and that's why okay and also usually having four sticks single rank is the
+
+54
+00:04:29,120 --> 00:04:31,840
+same as having two sticks dual rank.
+
+55
+00:04:31,840 --> 00:04:36,800
+Okay it functions more or less the same because you have two RAM sticks per channel.
+
+56
+00:04:36,800 --> 00:04:41,840
+So if one RAM stick is actually busy, it can use the other in the same channel and so
+
+57
+00:04:41,840 --> 00:04:48,080
+on. So basically, if you have four single rank sticks, they will work as two dual rank
+
+58
+00:04:48,080 --> 00:04:54,160
+sticks. Okay, that's it. And well, now the now finally after this exhaustive explanation
+
+59
+00:04:54,160 --> 00:04:58,639
+for some that already knew what this was, well, let's go to the results that you want
+
+60
+00:04:58,639 --> 00:05:01,020
+to see. Let's go.
+
+61
+00:05:14,720 --> 00:05:16,300
+Heat. Heat.
+
+62
+00:05:56,320 --> 00:06:01,520
+The first game tested is Assassin's Creed Valhalla using the X12 and ultra settings.
+
+63
+00:06:01,520 --> 00:06:05,440
+As you saw in the sideby-side comparisons, the difference in terms of RAM allocation
+
+64
+00:06:05,440 --> 00:06:10,960
+is almost none. And that's because there was no RAM left to allocate.
+
+65
+00:06:10,960 --> 00:06:15,600
+Interestingly enough, the results are quite messy, mostly at 1080p, where although we
+
+66
+00:06:15,600 --> 00:06:20,800
+can't notice any realworld difference, we have some confusing results with 8 GB of RAM
+
+67
+00:06:20,800 --> 00:06:26,160
+with apps being actually faster than 8 GB with a game only.
+
+68
+00:06:26,160 --> 00:06:30,639
+I suppose these variances are due to the benchmark instability in some scenarios and
+
+69
+00:06:30,639 --> 00:06:36,300
+that overall the difference won't be noticeable in realworld gaming.
+
+70
+00:06:39,680 --> 00:06:42,364
+Call me head. [music]
+
+71
+00:07:00,560 --> 00:07:05,360
+The second game is Cyberpunk 2077, also using ultra settings.
+
+72
+00:07:05,360 --> 00:07:11,680
+Now, in the sideby-side comparisons, we actually had the 16 GB kit with over 7 GB allocated
+
+73
+00:07:11,680 --> 00:07:18,000
+RAM with the game only and over 10 GB with the apps as well, which shows us that the
+
+74
+00:07:18,000 --> 00:07:23,680
+system didn't need to manage RAM as much as it did with 8 GB only.
+
+75
+00:07:23,680 --> 00:07:28,960
+In terms of results, this benchmark gave us way steadier ones with the only small differences
+
+76
+00:07:28,960 --> 00:07:36,940
+happening at 1080p and with only the 8 GB plus apps combo getting us lower 1% lows.
+
+77
+00:08:01,759 --> 00:08:07,440
+Now with Fors Horizon 5 benchmark using ultra settings in the sideby-side comparisons
+
+78
+00:08:07,440 --> 00:08:13,840
+here we have 32 GB and the more RAM you have the more the system tends to allocate and
+
+79
+00:08:13,840 --> 00:08:19,120
+this is why you see a difference of 5 GB RAM in between both setups because that is
+
+80
+00:08:19,120 --> 00:08:24,560
+how much the opera tabs will consume if not snoozed by Windows to liberate RAM like
+
+81
+00:08:24,560 --> 00:08:30,160
+it did with 8 GB only. In terms of actual results, we have once again the 8 GB with
+
+82
+00:08:30,160 --> 00:08:36,320
+apps performing better than the game only combo, which makes no sense, the 16 GB kit
+
+83
+00:08:36,320 --> 00:08:41,440
+performing a bit worse with the apps and the 32 GB kit having virtually no difference
+
+84
+00:08:41,440 --> 00:08:45,040
+from having the browser opened with 25 tabs.
+
+85
+00:08:45,040 --> 00:08:50,300
+Overall, great results even for the 8 GB kit.
+
+86
+00:09:14,240 --> 00:09:18,959
+Now we have Horizon Zero Dawn, a game known to be RAM and VRAM dependent.
+
+87
+00:09:18,959 --> 00:09:25,279
+I mean, it is even advisable to have a game on an SSD for a stutterless experience.
+
+88
+00:09:25,279 --> 00:09:29,920
+Now, in terms of results, this is the first game where we actually get a believable
+
+89
+00:09:29,920 --> 00:09:36,320
+FPS difference, mostly in the 1% lows, which indicates the smoothness of the game play.
+
+90
+00:09:36,320 --> 00:09:41,519
+At 1080p, we have around 5 FPS difference in between eight and 16 GB.
+
+91
+00:09:41,519 --> 00:09:47,279
+And we have once again two to three FPS difference in terms of 1% lows once again when
+
+92
+00:09:47,279 --> 00:09:54,560
+going to 32 GB. At 1440p, the differences, although not as big, are there as well.
+
+93
+00:09:54,560 --> 00:09:58,300
+And at 4K, the differences are non-existent.
+
+94
+00:10:22,720 --> 00:10:26,160
+PUBG is using ultra settings with replay feature.
+
+95
+00:10:26,160 --> 00:10:30,640
+In here, the 1440p and the 4K results have virtually no difference.
+
+96
+00:10:30,640 --> 00:10:33,279
+So, let's focus on the 1080p ones.
+
+97
+00:10:33,279 --> 00:10:39,200
+So, at 1080p, we have once again the 32 GB kit bringing the most stable results with
+
+98
+00:10:39,200 --> 00:10:45,040
+the 8 GB kit actually performing a bit better with the apps once again makes no sense
+
+99
+00:10:45,040 --> 00:10:50,399
+and the 16 GB kit suffering a bit from having all those tabs opened.
+
+100
+00:10:50,399 --> 00:10:56,240
+Overall, the performance difference is small and it wouldn't be noticeable in any realworld
+
+101
+00:10:56,240 --> 00:10:59,279
+gaming scenario. So, let's move on.
+
+102
+00:10:59,279 --> 00:11:00,779
+Yeah.
+
+103
+00:11:25,200 --> 00:11:29,279
+Now we have Fortnite using the X12 and epic settings.
+
+104
+00:11:29,279 --> 00:11:33,279
+Let me just tell you that Fortnite's replay feature is a bit buggy when it comes to
+
+105
+00:11:33,279 --> 00:11:37,600
+high FPS. So, I would take these results with a grain of salt.
+
+106
+00:11:37,600 --> 00:11:42,320
+Once again, we have no differences at 1440p ultrawide, apart from the ones inside the
+
+107
+00:11:42,320 --> 00:11:47,279
+margin of error. At 1440p, we have the same averages with slight differences in the
+
+108
+00:11:47,279 --> 00:11:53,120
+1% lows. And at 1080p, we have once again more or less the same results as they all
+
+109
+00:11:53,120 --> 00:11:55,200
+fit inside the margin of error.
+
+110
+00:11:55,200 --> 00:11:59,920
+And as I've told you before, the benchmark tends to be quite unstable in terms of 1%
+
+111
+00:11:59,920 --> 00:12:06,540
+low. So yeah, overall, even the 8 GB kit did its job.
+
+112
+00:12:08,240 --> 00:12:13,500
+Can be a little rough. Move around a bit to make sure you didn't break anything.
+
+113
+00:12:14,880 --> 00:12:19,519
+Reaching the final line, we have Call of Duty War Zone in the orientation mission.
+
+114
+00:12:19,519 --> 00:12:24,399
+This time I was using max settings with rate tracing enabled to see what kind of results
+
+115
+00:12:24,399 --> 00:12:29,279
+we would get. And this is actually the first game where we have interesting ones.
+
+116
+00:12:29,279 --> 00:12:34,399
+At 1080p and 1440p, the results are all within the margin of error since this was a
+
+117
+00:12:34,399 --> 00:12:40,560
+game play. But it is at 4K that when using the browser opened with 25 tabs, the performance
+
+118
+00:12:40,560 --> 00:12:46,480
+gets decreased considerably. And that doesn't even make sense because it's 4K, but it
+
+119
+00:12:46,480 --> 00:12:51,760
+happens. Overall, the same results were achieved even with 8 gigabytes while gaming
+
+120
+00:12:51,760 --> 00:12:57,440
+only. But with the browser opened, even the 32 GB kit suffered, even though we have
+
+121
+00:12:57,440 --> 00:13:01,920
+more RAM than we needed, leading me to believe that this is a game's problem, which
+
+122
+00:13:01,920 --> 00:13:05,260
+sincerely wouldn't be the first time.
+
+123
+00:13:07,974 --> 00:13:09,474
+[groaning]
+
+124
+00:13:12,480 --> 00:13:18,240
+The final game tested is Lost Ark with maximum settings with a little test outside the
+
+125
+00:13:18,240 --> 00:13:23,040
+city killing mobs. I must tell you that I felt absolutely no difference when playing
+
+126
+00:13:23,040 --> 00:13:26,079
+this game with a different amount of RAM.
+
+127
+00:13:26,079 --> 00:13:31,120
+It loaded as fast and played as well with all RAM capacities.
+
+128
+00:13:31,120 --> 00:13:36,079
+The variances in the results that you see here are due to it being a gameplay and some
+
+129
+00:13:36,079 --> 00:13:40,800
+parts are a bit heavier than others, hence shifting the results a bit.
+
+130
+00:13:40,800 --> 00:13:46,000
+Overall, if you play this game, I can tell you right away that you will benefit way
+
+131
+00:13:46,000 --> 00:13:49,279
+more from getting an SSD than more RAM.
+
+132
+00:13:49,279 --> 00:13:52,880
+And I can also tell you that this is a pretty interesting game if you haven't played
+
+133
+00:13:52,880 --> 00:13:58,220
+it yet. So, do it. Let's now move to the conclusion.
+
+134
+00:14:00,639 --> 00:14:02,480
+Well guys, what do you think about the results?
+
+135
+00:14:02,480 --> 00:14:07,600
+I know that some of you saw the results and thought to yourselves, okay, I had 8 GB
+
+136
+00:14:07,600 --> 00:14:12,000
+of RAM and I actually I actually used 16 GB.
+
+137
+00:14:12,000 --> 00:14:18,320
+I actually upgraded to 16 GB and my performance is [music] just so much better, is way
+
+138
+00:14:18,320 --> 00:14:22,959
+smoother and so on. So, it is impossible that this guy has the same performance with
+
+139
+00:14:22,959 --> 00:14:27,279
+8 GB as he has with 16 or even 32.
+
+140
+00:14:27,279 --> 00:14:32,079
+And I tell you it is possible and it is possible due to mostly three things.
+
+141
+00:14:32,079 --> 00:14:35,839
+The first one is that Windows manages the RAM.
+
+142
+00:14:35,839 --> 00:14:38,480
+So Windows has one thing called page file.
+
+143
+00:14:38,480 --> 00:14:44,800
+And there are two important things when your system has low RAM which is the SSD having
+
+144
+00:14:44,800 --> 00:14:49,360
+an SSD as your system drive and having a high amount of VRAM.
+
+145
+00:14:49,360 --> 00:14:55,120
+And when you have an SSD as your main drive, your page file is also on your SSD, which
+
+146
+00:14:55,120 --> 00:14:58,240
+is way faster than an HDD. Okay?
+
+147
+00:14:58,240 --> 00:15:02,240
+Way way faster in terms of access times, reads, and rights.
+
+148
+00:15:02,240 --> 00:15:07,040
+What is your page file? So, if your computer does not have enough RAM, it will write
+
+149
+00:15:07,040 --> 00:15:12,320
+the data on your hard drive and then it will collect the data when needed.
+
+150
+00:15:12,320 --> 00:15:14,959
+Okay, that's what page file does.
+
+151
+00:15:14,959 --> 00:15:18,399
+Now, if you have an SSD, the process will be way faster.
+
+152
+00:15:18,399 --> 00:15:24,399
+not causing stutters at all. So having an SSD as a page file disc is very important
+
+153
+00:15:24,399 --> 00:15:26,399
+if your system is low on RAM.
+
+154
+00:15:26,399 --> 00:15:29,040
+Okay. And the second thing is basically VRAM.
+
+155
+00:15:29,040 --> 00:15:34,720
+If you have a GPU with 4 GB of VRAM and if you upgrade from even if you have an SSD,
+
+156
+00:15:34,720 --> 00:15:40,880
+if you upgrade from 8 to 16 GB of RAM, well, it will be a massive difference because
+
+157
+00:15:40,880 --> 00:15:47,279
+also in those scenarios where you are low on GPU VRAM, so if the if the game needs way
+
+158
+00:15:47,279 --> 00:15:52,560
+more VRAM and you don't have VRAM, the system will use more RAM to compensate.
+
+159
+00:15:52,560 --> 00:15:55,279
+So, system handles RAM and VRAM pretty well.
+
+160
+00:15:55,279 --> 00:16:00,800
+And having a mix, having a balance in between both is what we actually need.
+
+161
+00:16:00,800 --> 00:16:04,160
+So if you have lots of VRAM, you don't need that much RAM.
+
+162
+00:16:04,160 --> 00:16:08,720
+But if you have low VRAM, you will need more RAM because the system will use RAM as
+
+163
+00:16:08,720 --> 00:16:11,759
+VRAM. Okay, it's not as hard as it looks.
+
+164
+00:16:11,759 --> 00:16:13,440
+And yeah, basically that's that's it.
+
+165
+00:16:13,440 --> 00:16:18,639
+That's why we have 8 GB performing as well as 16 or 32 GB in most scenarios.
+
+166
+00:16:18,639 --> 00:16:23,120
+I mean, the performance difference is just unnoticeable in realworld [clears throat]
+
+167
+00:16:23,120 --> 00:16:28,240
+scenarios. Okay. Now, what is noticeable though is the smoothness, the overall smoothness.
+
+168
+00:16:28,240 --> 00:16:31,600
+More RAM is never bad. Okay? And why?
+
+169
+00:16:31,600 --> 00:16:35,600
+Because for example, when you're gaming and you're loading, [music] you're loading new
+
+170
+00:16:35,600 --> 00:16:41,360
+assets. For example, you are playing a open world game, you have lots of data to load,
+
+171
+00:16:41,360 --> 00:16:47,440
+okay? And not only the and not only the SSD or the HDD, the discs make their work, but
+
+172
+00:16:47,440 --> 00:16:50,480
+RAM is also needed. RAM and VRAM.
+
+173
+00:16:50,480 --> 00:16:55,360
+And if you don't have RAM enough, while the system is actually clearing RAM to make
+
+174
+00:16:55,360 --> 00:16:59,120
+space for newer data, you will have stutters due to that.
+
+175
+00:16:59,120 --> 00:17:03,519
+So when loading a new part, for example, when loading a new part of the map, you'll
+
+176
+00:17:03,519 --> 00:17:08,160
+have a brief stutter of, let's say, one or two seconds or maybe a bit more.
+
+177
+00:17:08,160 --> 00:17:12,720
+So you can actually enjoy a smoother experience in that same scenario.
+
+178
+00:17:12,720 --> 00:17:17,039
+But if you have more RAM, that won't happen because the Windows won't need to clear
+
+179
+00:17:17,039 --> 00:17:23,039
+RAM. So you just go into a new area, you have free RAM and it goes into that free RAM
+
+180
+00:17:23,039 --> 00:17:27,280
+that you have. Okay, if you don't have free RAM, the Windows will need to clear data
+
+181
+00:17:27,280 --> 00:17:33,360
+to bring new one. Okay, to bring the newer data and that once again may cause stutters.
+
+182
+00:17:33,360 --> 00:17:36,000
+That's why more RAM is never worse.
+
+183
+00:17:36,000 --> 00:17:39,919
+It's actually always better because smoothness is a thing.
+
+184
+00:17:39,919 --> 00:17:45,760
+And if you want the best smoothness you can get, at least 16 GB is advisable, even more
+
+185
+00:17:45,760 --> 00:17:48,880
+for 2022. And well guys, thanks a lot for watching.
+
+186
+00:17:48,880 --> 00:17:52,080
+Sorry for the longass video. It is a really long video.
+
+187
+00:17:52,080 --> 00:17:56,960
+I wanted to explain more and I'm pretty sure that I left some things left to explain.
+
+188
+00:17:56,960 --> 00:18:00,480
+But well, I even with topics I do not remember everything.
+
+189
+00:18:00,480 --> 00:18:03,679
+I I'm certain that some some things are missing.
+
+190
+00:18:03,679 --> 00:18:08,000
+Uh but well, if you have any comments, if you have any doubts, go to the comment section,
+
+191
+00:18:08,000 --> 00:18:12,240
+leave your comment in the comment section, ask me your questions, and as always, I will
+
+192
+00:18:12,240 --> 00:18:15,360
+answer as fast as I can. Thanks once again.
+
+193
+00:18:15,360 --> 00:18:18,640
+Thanks for watching. And if you're watching this part, just let me know if you're watching
+
+194
+00:18:18,640 --> 00:18:22,960
+this part in the comment section because it is really important for me to know if people
+
+195
+00:18:22,960 --> 00:18:28,480
+watch till the end or not. Thanks a lot for watching and see you in the next video,
+
+196
+00:18:28,480 --> 00:18:29,980
+guys.
+
+197
+00:18:34,822 --> 00:18:36,322
+[music]
+
+198
+00:18:40,062 --> 00:18:41,562
+[music]
+
+199
+00:18:43,600 --> 00:18:45,580
+Hello. [singing] Hello.
+
+200
+00:18:49,232 --> 00:18:50,732
+[music]
+
+201
+00:18:55,127 --> 00:18:56,627
+[music]
+
+202
+00:19:08,228 --> 00:19:09,728
+[music]
+

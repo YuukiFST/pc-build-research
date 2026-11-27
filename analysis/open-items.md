@@ -14,15 +14,15 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## CPU
 
-- Ryzen 5 5500X3D (build A): gaming power and temperature, on a single-tower cooler at high ambient; FPS in 2026 releases; FPS beside an RX 9070 GRE at 1080p against a Ryzen 5 7600.
+- Ryzen 5 5500X3D (build A): temperature on a single-tower cooler at high ambient (the only figure is 62°C on a 360 mm AIO, video 272); FPS beside an RX 9070 GRE at 1080p against a Ryzen 5 7600 (videos 270 to 272 use top GPUs).
 - Ryzen 5 7600 or 7600X against a Ryzen 5 5600X and a 7800X3D in 2026 releases (Control Resonant, Halo: Campaign Evolved, Mortal Shell 2), FPS and GPU usage at 1080p: the 5600X caps them at 60-80 FPS (videos 204, 208, 218) and only Gears of War: E-Day has a 7600 result (video 01).
-- CS2 at low settings and Fortnite Performance mode: 7600X against 7800X3D on an RX 9070 GRE, RX 9070 or other Radeon at 1080p. The Fortnite index rests on one 2024 GeForce test (video 172).
+- Fortnite Performance mode: 7600X against 7800X3D on a Radeon at 1080p; the Fortnite index rests on one 2024 GeForce test (video 172). CS2 is answered on an RX 7700 XT (video 274).
 - Rainbow Six Siege on DDR5-5200 CL40 against 6000 CL30, on a 7600X and a 7800X3D: the Siege index assumes CL30 ([cpu-or-gpu-bound.md](cpu-or-gpu-bound.md)).
 - Valorant and Overwatch: FPS and 1% lows on a Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D at 1080p competitive settings, with an RX 9060 XT or RX 9070 class GPU (a web search on 2026-11-23 found no reliable source).
-- Six against eight cores of one generation at equal clock (7600X vs 7700X, 9600X vs 9700X, 7600X3D vs 7800X3D) in competitive games (CS2, Valorant, Fortnite, Siege, Marvel Rivals): PC latency in ms, 1% and 0.1% lows, with and without background load (Discord, browser, capture). The user holds that eight cores are the minimum for latency (2026-11-27); the notes show 2-10% in FPS and no latency figure ([cpu.md](cpu.md)).
-- Nvidia CPU overhead on Zen 4 (7500F, 7600) and on AM4 X3D: video 83 skipped both.
-- Ryzen 5 7600X temperature at high ambient against the 7600; the lab figures are in [cpu.md](cpu.md).
-- Core i5-14600K/KF on DDR4-3200 CL16 against a 5800X3D, 1080p/1440p FPS, 1% lows, gaming power and temperature; and VRM tests of cheap B760M DDR4 boards.
+- Six against eight cores of one generation at equal clock (7600X vs 7700X, 9600X vs 9700X, 7600X3D vs 7800X3D) in competitive games (CS2, Valorant, Fortnite, Siege, Marvel Rivals): PC latency in ms and 0.1% lows on Zen 4 or Zen 5. The user holds that eight cores are the minimum for latency (2026-11-27); the notes show 2-10% in FPS, 1-5 points in 1% lows under background load on Zen 3 (video 273) and no latency figure ([cpu.md](cpu.md)). No trusted channel has such a test (searched 2026-11-27).
+- Nvidia CPU overhead on AM4 X3D: video 83 skipped it. Zen 4 is measured in one game, Battlefield 6 (video 280).
+- Ryzen 5 7600X temperature at high ambient and on a tower cooler against the 7600; the AIO figures are in [cpu.md](cpu.md) (video 279).
+- Core i5-14600K/KF on DDR4-3200 CL16 against a 5800X3D, 1080p/1440p FPS and 1% lows; and VRM tests of cheap B760M DDR4 boards. Its power and temperature are measured on DDR5 only (videos 277, 278).
 - Brazilian prices: Ryzen 5 7500F, 7500X3D and 5600X3D; a B860 or Z890 board for the Core Ultra 5 250K Plus; i5-12400F, 7400F, 9500F (no page read in sheet 15).
 
 ## GPU
@@ -38,25 +38,25 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## Memory
 
-- DDR5-5200 CL40 against DDR5-6000 CL36 on a Ryzen 5 7600X with an RX 9070-class GPU at 1080p/1440p, and whether the Corsair 5200 CL40 kit runs 6000 by hand.
+- DDR5-5200 CL40 against DDR5-6000 CL36 on a Ryzen 5 7600X with an RX 9070-class GPU at 1080p/1440p (measured on a 9700X and a 9800X3D only, video 283), and whether the Corsair 5200 CL40 kit runs 6000 by hand.
 - DDR5-6000 CL38 against 5200 CL40 on a Ryzen 5 7600X and a 7800X3D, 1080p esports, FPS and 1% lows.
 - 16GB (2x8) against 32GB of DDR4-3200 on an AM4 X3D with an RX 9070 GRE, 1080p and 1440p FPS and 1% lows: both capacity tests here are DDR5 (videos 70, 74).
 
 ## Motherboard
 
 - ASRock B850M Pro-A: VRM temperature; only its sibling, the Pro RS, is measured (video 14).
-- ASRock AM5 boards: the newest BIOS and whether CPU failures continue (video 78).
+- ASRock AM5 boards: whether CPU failures continue after July 2026 (video 78) and on which BIOS; BIOS 3.40 changed nothing in GN's test (video 286).
 - MSI B550M Bazooka: Brazilian price. B550 VRM data is from 2020 (videos 25, 26).
 
 ## Cooler
 
-- Thermalright Phantom Spirit 120 SE: no Hardware Busters review or Cybenetics report (sheets 08, 11). A noise-normalized test against the ARCTIC Freezer 36 on an AM5 CPU near 90-120 W would settle whether the R$ 165 cheaper Freezer 36 is enough (videos 08, 84 and sheet 11 disagree).
+- Thermalright Phantom Spirit 120 SE: no Hardware Busters review or Cybenetics report (sheets 08, 11). One bench with both it and the ARCTIC Freezer 36 on an AM5 CPU near 90-120 W would settle whether the R$ 165 cheaper Freezer 36 is enough; the 3°C gap is chained from two benches (videos 263, 265), and videos 08, 84 and sheet 11 disagree.
 - Cooler Master Hyper 212 3DHP on meupc.net (MAY-T2HP-217PA-R1): confirm whether it is the "Black" (97.85% at 25 dBA) or the "Black ARGB" (94.24%) that Hardware Busters tested (sheets 11, 12).
 
 ## Case
 
 - Montech X5M, Phanteks G37A and Lancool 4: no thermal test (no TechPowerUp or Hardware Busters review found on 2026-11-19). The Lancool 207 had no store price on 2026-11-19 (sheet 02).
-- Cases at equal noise and with an air tower: TechPowerUp runs each case on its own fan curve with an AIO (sheet 10). A noise-normalized test of the Montech X5, Air 903 Max and MasterBox 600 would settle the order.
+- Cases at equal noise and with an air tower: TechPowerUp runs each case on its own fan curve with an AIO (sheet 10). A noise-normalized test of the Montech X5, Air 903 Max and MasterBox 600 would settle the order; GN's 27 dBA charts hold none of them (videos 266, 267), and no trusted channel tests two of the three together (searched 2026-11-27).
 
 ## Power supply
 

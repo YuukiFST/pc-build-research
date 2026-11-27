@@ -1,0 +1,632 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,600 --> 00:00:09,920
+how much RAM do Gamers need it's a question we get asked a lot and it's one that we
+
+3
+00:00:09,920 --> 00:00:14,559
+used to answer on a yearly basis with a good oldfashioned Benchmark video the problem
+
+4
+00:00:14,559 --> 00:00:19,039
+is the last time I bothered the year was 2018 and I've been told that was quite a long
+
+5
+00:00:19,039 --> 00:00:23,640
+time ago so we really should make an updated video so here we are but before we get
+
+6
+00:00:23,640 --> 00:00:29,480
+into it today's sponsor spot is brought to you by ug green and their new nexe x 160
+
+7
+00:00:29,480 --> 00:00:34,280
+W charger their most advanced solution yet featuring electronic stacking technology
+
+8
+00:00:34,280 --> 00:00:39,000
+enabling a more compact design that's both lighter and more powerful in fact it's 21%
+
+9
+00:00:39,000 --> 00:00:44,760
+smaller than their original 140 W USBC version with four ports it provides fast charging
+
+10
+00:00:44,760 --> 00:00:51,360
+via a trio of USB type- C ports and a single type a port for a combined output of 160
+
+11
+00:00:51,360 --> 00:00:56,600
+wats allowing you to fast charge your laptop mobile phone and tablet at the same time
+
+12
+00:00:56,600 --> 00:01:01,840
+it also includes fast charging for MacBooks with the pd3 .1 protocol allowing a single
+
+13
+00:01:01,840 --> 00:01:07,720
+USBC port to pump out 140 ws and with thermal guard protection system 2.0 it protects
+
+14
+00:01:07,720 --> 00:01:12,479
+your devices from short circuit over voltage over temperature and over current so for
+
+15
+00:01:12,479 --> 00:01:17,200
+more information please check the link in the video description okay so in the past
+
+16
+00:01:17,200 --> 00:01:22,400
+I spent quite a few weeks benchmarking to answer the age-old question how much RAM The
+
+17
+00:01:22,400 --> 00:01:28,439
+Gamers need but this time we're going about it in a different way and for a few reasons
+
+18
+00:01:28,439 --> 00:01:34,360
+first and foremost testing Ram capacities well It's Tricky like with vram testing a
+
+19
+00:01:34,360 --> 00:01:40,079
+lack of memory doesn't always manifest in the same way in the case of vram FPS performance
+
+20
+00:01:40,079 --> 00:01:44,320
+might tank and this is the most obvious sign of trouble that said it can be a bit more
+
+21
+00:01:44,320 --> 00:01:49,040
+subtle with occasional frame time spikes or it might not impact performance at all and
+
+22
+00:01:49,040 --> 00:01:55,240
+instead just remove textures for a lowquality presentation with system memory or Ram
+
+23
+00:01:55,240 --> 00:02:00,479
+testing to see if an increased memory capacity improves performance is equally tricky
+
+24
+00:02:00,479 --> 00:02:07,360
+as going from say 16 GB to 32 GB is often more than just a capacity increase stuff like
+
+25
+00:02:07,360 --> 00:02:11,879
+the operating frequency and timings they're relatively easy to account for but stuff
+
+26
+00:02:11,879 --> 00:02:16,879
+like memory ranks can be difficult and in some configurations impossible to account
+
+27
+00:02:16,879 --> 00:02:23,280
+for it's a little bit like when someone upgrades from a 6 core core i7 8700 K to an
+
+28
+00:02:23,280 --> 00:02:29,440
+8 core core I 999 and then claims that those extra two cores really boosted their gaming
+
+29
+00:02:29,440 --> 00:02:35,480
+performance when in reality the 33% increase in L3 cach is likely to have played a bigger
+
+30
+00:02:35,480 --> 00:02:41,400
+role and for a memory related example in the case of ddr4 we found when going from a
+
+31
+00:02:41,400 --> 00:02:46,640
+pair of 8 GB modules which would be a single rank configuration that there was quite
+
+32
+00:02:46,640 --> 00:02:51,680
+often a significant performance increase when adding an additional two identical modules
+
+33
+00:02:51,680 --> 00:02:57,239
+even for games that didn't require more than 16 GB of RAM and this is because with just
+
+34
+00:02:57,239 --> 00:03:03,440
+two 8 GB ddr4 modules you end up with a a single rank configuration but with four modules
+
+35
+00:03:03,440 --> 00:03:07,640
+it becomes dual Rank and if you'd like to learn more about this then we do have a dedicated
+
+36
+00:03:07,640 --> 00:03:11,840
+video on the subject and I'll link that in the video description now a different approach
+
+37
+00:03:11,840 --> 00:03:17,280
+would be to create a ram Drive partitioning off a fixed portion of the RAM and this
+
+38
+00:03:17,280 --> 00:03:21,920
+should create the ideal scenario for testing different memory capacities while keeping
+
+39
+00:03:21,920 --> 00:03:26,920
+everything else identical this is something I will look into In This Very video but
+
+40
+00:03:26,920 --> 00:03:31,400
+really the focus isn't going to be on benchmarks for this one I know it sounds crazy
+
+41
+00:03:31,400 --> 00:03:36,040
+but I don't think a boatload of blue bar graphs is the best way to tackle this subject
+
+42
+00:03:36,040 --> 00:03:40,560
+but I guess I'll wait for your feedback to uh know if I was right about that what we're
+
+43
+00:03:40,560 --> 00:03:47,360
+going to do instead is fire up our ryzen 7 7800x 3D test system with a gForce RTX 490
+
+44
+00:03:47,360 --> 00:03:54,319
+installed and 64 GB of ddr5 6000 memory so an optimal highend gaming configuration and
+
+45
+00:03:54,319 --> 00:03:59,799
+what I want to do is test a few dozen games to see how much RAM they actually eat up
+
+46
+00:03:59,799 --> 00:04:03,879
+as this will give us a really good idea of just how much memory you'll need for the
+
+47
+00:04:03,879 --> 00:04:10,239
+latest and greatest AAA titles and please note I'm using an RTX 490 as I don't want
+
+48
+00:04:10,239 --> 00:04:16,000
+any assets spilling over from the vram into the system memory as for background tasks
+
+49
+00:04:16,000 --> 00:04:21,000
+we have a few basic applications for monitoring system performance game launchers such
+
+50
+00:04:21,000 --> 00:04:27,320
+as Steam and at idle the system was using 4 and 1/2 GB of RAM so let's load up over
+
+51
+00:04:27,320 --> 00:04:33,440
+30 games and play each one for 20 minutes to see how much RAM they use there are clear
+
+52
+00:04:33,440 --> 00:04:38,800
+signs here that 16 GB of RAM is no longer optimal for playing many of the latest and
+
+53
+00:04:38,800 --> 00:04:45,280
+greatest AAA titles with over half a dozen pushing near or over that amount hogwart's
+
+54
+00:04:45,280 --> 00:04:49,199
+Legacy is the most demanding example that we came across but there were some other modern
+
+55
+00:04:49,199 --> 00:04:53,880
+games such as The Last of Us Part One and Star Wars Judo Survivor which were also very
+
+56
+00:04:53,880 --> 00:04:58,160
+memory hungry and I have to admit I was also quite surprised to find fortnite pushing
+
+57
+00:04:58,160 --> 00:05:05,080
+past 16 gbt all of that said the vast majority of games tested will still run just fine
+
+58
+00:05:05,080 --> 00:05:10,960
+with 16 GB of RAM though many of them do have very little Headroom so if you still have
+
+59
+00:05:10,960 --> 00:05:16,400
+just 16 GB of RAM and most of the games you're playing run just fine well that's not
+
+60
+00:05:16,400 --> 00:05:19,960
+terribly surprising based on this information but if you are trying to get into the
+
+61
+00:05:19,960 --> 00:05:25,919
+latest and most demanding games with just 16 GB you might be experiencing a few issues
+
+62
+00:05:25,919 --> 00:05:30,520
+again all of these games were tested using an RTX 490 with the highest quality preset
+
+63
+00:05:30,520 --> 00:05:32,580
+enabled at
+
+64
+00:05:32,600 --> 00:05:38,479
+1440p okay so let's do some quick testing with Hogwarts Legacy using the ram disc software
+
+65
+00:05:38,479 --> 00:05:43,280
+to partition off a fixed amount of system memory though for this first test we are running
+
+66
+00:05:43,280 --> 00:05:48,720
+with all 64 GB available as you can see the frame time graph is quite smooth about as
+
+67
+00:05:48,720 --> 00:05:53,960
+smooth as it gets in this game and we're looking at 110 FPS on average with 1% lows
+
+68
+00:05:53,960 --> 00:05:59,960
+of 51 FPS though that number would probably improve across a three-run average now with
+
+69
+00:05:59,960 --> 00:06:06,319
+half of the memory partitioned off the game and system have access to 32 GB and here
+
+70
+00:06:06,319 --> 00:06:11,280
+we see that performance is about the same with similar frame time results and this is
+
+71
+00:06:11,280 --> 00:06:17,240
+to be expected as previously we saw the system consumed 22 GB in this title so well
+
+72
+00:06:17,240 --> 00:06:23,319
+within the available memory for this test now retesting with just 16 GB of available
+
+73
+00:06:23,319 --> 00:06:28,000
+memory we start to see some spikes in the frame time graph it's not terrible by any
+
+74
+00:06:28,000 --> 00:06:32,840
+means but the game also isn't playing as smoothly and if we play for an extended period
+
+75
+00:06:32,840 --> 00:06:38,720
+of time you will start to notice some very jarring traversal stutter so for lower-end
+
+76
+00:06:38,720 --> 00:06:43,680
+systems I think you could get away with 16 GB but for higher end stuff you will without
+
+77
+00:06:43,680 --> 00:06:50,080
+question want 32 GB finally just for fun I reran this test with just 8 GB of system
+
+78
+00:06:50,080 --> 00:06:56,199
+memory available and boy was it a bad experience but really who's shocked even the average
+
+79
+00:06:56,199 --> 00:07:02,280
+frame rate dropped here but it was the 1% lows that t and as you can see the frame Time
+
+80
+00:07:02,280 --> 00:07:07,599
+Performance is just it's really bad so bad that you don't need a graph to tell you that
+
+81
+00:07:07,599 --> 00:07:12,720
+so there you have it for a gaming system 32 GB of memory is The Sweet Spot and should
+
+82
+00:07:12,720 --> 00:07:18,000
+be plenty for the foreseeable future there really isn't a need to go beyond 32 GB for
+
+83
+00:07:18,000 --> 00:07:22,319
+gaming you're really just wasting your money at that point of course if you're playing
+
+84
+00:07:22,319 --> 00:07:27,800
+a game that you know needs a specific amount of memory like Skyrim with a use all my
+
+85
+00:07:27,800 --> 00:07:32,039
+memory mod or Chrome with two tab open so if you're doing something crazy like that
+
+86
+00:07:32,039 --> 00:07:36,960
+then you might need more than the typical amount of system memory but for everyone else
+
+87
+00:07:36,960 --> 00:07:42,240
+32 gabes is going to be plenty and this is what we're recommending for gaming in 2024
+
+88
+00:07:42,240 --> 00:07:46,199
+for the most part it is the default answer anyway for new system Builders as you really
+
+89
+00:07:46,199 --> 00:07:52,080
+should be going with ddr5 and I suppose while you can get 16 GB kits of ddr5 they do
+
+90
+00:07:52,080 --> 00:07:57,879
+cost $60 us and that really doesn't make sense because you can get a cheap 32 GB kit
+
+91
+00:07:57,879 --> 00:08:04,639
+for around $75 us and that's going to be a 25% premium for a 100% increase in capacity
+
+92
+00:08:04,639 --> 00:08:11,840
+moreover high quality ddr5 6000 in a 32 GB kit that can be had for around $90 so
+
+93
+00:08:11,840 --> 00:08:15,680
+that's what we'd recommend now I should just quickly note that if you're using a lower
+
+94
+00:08:15,680 --> 00:08:20,840
+end GPU with say just 8 GB of vram for example depending on the quality settings you're
+
+95
+00:08:20,840 --> 00:08:26,080
+using there is a chance some game assets intended for local video memory or vram end
+
+96
+00:08:26,080 --> 00:08:31,800
+up overflowing into system memory eating up your Ram so if you're playing Ratchet and
+
+97
+00:08:31,800 --> 00:08:36,959
+Clank for example and seeing more than the 14.7 GB I reported for memory usage there
+
+98
+00:08:36,959 --> 00:08:41,360
+is a chance stuff like textures are spilling over into the system memory and if that
+
+99
+00:08:41,360 --> 00:08:45,839
+is the case you'll want to dial down those quality settings another topic worth touching
+
+100
+00:08:45,839 --> 00:08:52,200
+on is background tasks this can also increase memory usage on my office PC for example
+
+101
+00:08:52,200 --> 00:08:56,959
+I had two instances of Mozilla Thunderbird running several Chrome tabs across multiple
+
+102
+00:08:56,959 --> 00:09:02,200
+accounts Microsoft Excel Photoshop and then a few chat programs and all up that ate
+
+103
+00:09:02,200 --> 00:09:08,800
+a combined 17.8 GB of RAM that's before I even opened up a game so what happens if you're
+
+104
+00:09:08,800 --> 00:09:15,120
+already using 17.8 GB of your memory and you only have 32 GB in total but a game like
+
+105
+00:09:15,120 --> 00:09:20,560
+Hogwarts Legacy that wants over 20 GB this is where Windows memory management comes
+
+106
+00:09:20,560 --> 00:09:26,440
+into play programs that are deemed less critical or given a lower priority end up in
+
+107
+00:09:26,440 --> 00:09:31,200
+the Windows page file essentially this sees them stored on your much larger but also
+
+108
+00:09:31,200 --> 00:09:36,880
+much slower local Drive probably an SSD when this happens if you alt Tab out of the
+
+109
+00:09:36,880 --> 00:09:41,040
+game you might notice opening something like a Chrome tab which has been entered into
+
+110
+00:09:41,040 --> 00:09:47,000
+the page file is very slow to recall creating a noticeably laggy effect this can be
+
+111
+00:09:47,000 --> 00:09:50,200
+a problem for those of you that like to chat with friends on Discord as your game or
+
+112
+00:09:50,200 --> 00:09:54,399
+watch a 4K video on Chrome which is a thing I've been told that many of you like to
+
+113
+00:09:54,399 --> 00:09:59,920
+do W your game and we observed the Discord app consuming between 400 and 500 megabytes
+
+114
+00:09:59,920 --> 00:10:05,440
+when gaming but this can vary depending on how many servers you have active for example
+
+115
+00:10:05,440 --> 00:10:11,240
+then with chrome running just a single Tab playing a 4K YouTube video we found it used
+
+116
+00:10:11,240 --> 00:10:17,920
+around 1.2 to 1.5 GB so if you want this stuff active while gaming you can add around
+
+117
+00:10:17,920 --> 00:10:24,160
+2 GB of extra memory usage to the numbers that I quoted previously the good news is
+
+118
+00:10:24,160 --> 00:10:29,320
+as far as we can tell even when playing the latest and greatest AAA titles with a reason
+
+119
+00:10:29,320 --> 00:10:35,079
+reasonable degree of active background tasks 32 GB of RAM is still going to be plenty
+
+120
+00:10:35,079 --> 00:10:40,399
+so even for those users our recommendation Remains the Same all of that said I'm sure
+
+121
+00:10:40,399 --> 00:10:44,680
+there are those of you who are still interested in larger memory kits as you can purchase
+
+122
+00:10:44,680 --> 00:10:51,480
+64 gbt of DDR 56000 for $180 us and that's pretty good really though it's also somewhat
+
+123
+00:10:51,480 --> 00:10:57,399
+of an expected price tag at twice the price of comparable 32 GB kits anyway some of
+
+124
+00:10:57,399 --> 00:11:02,959
+you may still be questioning going with 64 GB for gaming after all for a mid-range to
+
+125
+00:11:02,959 --> 00:11:07,720
+highend build what's $90 us and I guess fair enough if that's how you're going to approach
+
+126
+00:11:07,720 --> 00:11:14,320
+it the advantage of going with 64 GB now is that you can do so with a pair of 32 GB
+
+127
+00:11:14,320 --> 00:11:20,800
+sticks which should make achieving speeds like ddr5 6000 a lot easier the disadvantage
+
+128
+00:11:20,800 --> 00:11:25,600
+though being that right now we cannot find a single gaming example that requires anywhere
+
+129
+00:11:25,600 --> 00:11:30,220
+near that amount of memory so you are essentially wasting
+
+130
+00:11:30,320 --> 00:11:35,240
+$90 now looking back to see what recent history can teach us about memory requirements
+
+131
+00:11:35,240 --> 00:11:42,279
+of games we did see some people recommending Gamers Buy 32 GB of ddr4 back at the dawn
+
+132
+00:11:42,279 --> 00:11:48,160
+of amd's am4 platform claiming this was a futureproof approach that would offer a better
+
+133
+00:11:48,160 --> 00:11:53,480
+experience the problem with this though is looking back it was rather poor advice that
+
+134
+00:11:53,480 --> 00:11:58,639
+is assuming that you're not into wasting money as we just saw even today most games
+
+135
+00:11:58,639 --> 00:12:04,880
+will play just fine with 16 GB of RAM and this has been true for a long time now now
+
+136
+00:12:04,880 --> 00:12:12,079
+if we look at the value aspect of this back in mid 2017 the cheapest ddr4 3216 GB
+
+137
+00:12:12,079 --> 00:12:20,000
+kits they cost around $150 US with the 32 GB kits costing at least $260 us
+
+138
+00:12:20,000 --> 00:12:26,639
+fast forward today though and you'll find adding an additional 16 GB of ddr4 3200 memory
+
+139
+00:12:26,639 --> 00:12:33,000
+is going to cost you a mere $35 us meaning you're far better off buying the additional
+
+140
+00:12:33,000 --> 00:12:39,120
+memory when you actually need it even if you happen to only have a dual dim motherboard
+
+141
+00:12:39,120 --> 00:12:46,079
+you can now purchase a 32 GB kit for as little as $50 us and even if we adjust for inflation
+
+142
+00:12:46,079 --> 00:12:52,279
+over the past 7 years that's still just $64 us less than what you'd pay for a 16 gab
+
+143
+00:12:52,279 --> 00:12:59,320
+kit in 2017 and memory prices only got worse in 2018 so
+
+144
+00:12:59,320 --> 00:13:04,920
+the point is work out what you need now and just buy that unless going to the next tier
+
+145
+00:13:04,920 --> 00:13:09,839
+makes sense as in you're getting like double the capacity for well under twice the price
+
+146
+00:13:09,839 --> 00:13:14,800
+really though the answer is 32 GB and for those of you on older ddr4 platforms with
+
+147
+00:13:14,800 --> 00:13:20,320
+16 GB there is a good chance adding an additional 16 GB will help smooth out frame Time
+
+148
+00:13:20,320 --> 00:13:25,839
+Performance in the more memory hungry titles and that is going to do it for this video
+
+149
+00:13:25,839 --> 00:13:29,480
+that don't all have to be Benchmark marathons and I don't really think boat loads of
+
+150
+00:13:29,480 --> 00:13:33,600
+Benchmark graphs is the best way to answer this question but of course do let me know
+
+151
+00:13:33,600 --> 00:13:37,600
+what you think about that in the comment section below and also let me know how much
+
+152
+00:13:37,600 --> 00:13:42,120
+RAM are you running in your system at the moment and do you feel like it's time to upgrade
+
+153
+00:13:42,120 --> 00:13:47,079
+also don't forget to like the video subscribe if you haven't done that already and we
+
+154
+00:13:47,079 --> 00:13:50,320
+have float plane patreon check out either one of those things if you want to get access
+
+155
+00:13:50,320 --> 00:13:56,000
+to our exclusive Discord server live streams uh Q&A stuff and behind the scenes content
+
+156
+00:13:56,000 --> 00:14:01,220
+other than that thank you very much for watching I'm your host Steve see you next time
+
+157
+00:14:02,770 --> 00:14:04,270
+[Music]
+
+158
+00:14:14,730 --> 00:14:16,230
+[Music]
+

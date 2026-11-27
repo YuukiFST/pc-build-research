@@ -1,0 +1,636 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,680 --> 00:00:10,480
+welcome back to harvard unbox today we're taking a look at how the ryzen 7 5700x compares
+
+3
+00:00:10,480 --> 00:00:15,679
+to the ryzen 5 5600 for gaming and as usual i'm doing this because many of you requested
+
+4
+00:00:15,679 --> 00:00:19,600
+the comparison makes sense though if you're looking at upgrading from an older ryzen
+
+5
+00:00:19,600 --> 00:00:24,560
+processor or even building a new pc the two most attractive amd options right now for
+
+6
+00:00:24,560 --> 00:00:31,119
+gamers would be the ryzen 5 5600 for around 200 us or the ryzen 7 5700x for around 300
+
+7
+00:00:31,119 --> 00:00:36,160
+us now a quick and simple cost per core calculation will tell you that the 5700x is
+
+8
+00:00:36,160 --> 00:00:43,120
+coming in at a 13 price premium resulting in a 50 price hike overall so is it worth
+
+9
+00:00:43,120 --> 00:00:49,039
+it and at what point should gamers consider the 5700x over the 5600 i'm going to do
+
+10
+00:00:49,039 --> 00:00:52,719
+my best to answer those questions and more so let's start with the test system specs
+
+11
+00:00:52,719 --> 00:00:56,559
+and then we'll jump into the results and break it all down for this one we've got a
+
+12
+00:00:56,559 --> 00:01:01,280
+24 game benchmark covering the 1080p and 1440p resolutions using both the radeon rx
+
+13
+00:01:01,280 --> 00:01:02,780
+6950xt
+
+14
+00:01:02,800 --> 00:01:08,320
+and 6600 xt with sam enabled the motherboard used for all of this testing is the old
+
+15
+00:01:08,320 --> 00:01:14,960
+msi b350 tomahawk using the latest bath revision based on the ajisa 1.2.0.7 micro code
+
+16
+00:01:14,960 --> 00:01:20,000
+which enables resizable bath support along with support for ryzen 5000 series processors
+
+17
+00:01:20,000 --> 00:01:23,920
+please note though as shown previously performance is within a few percentage of what
+
+18
+00:01:23,920 --> 00:01:29,200
+you would see using the latest and greatest x570 motherboards then finally we have 32
+
+19
+00:01:29,200 --> 00:01:34,079
+gigabytes of ddr4 3200 cl 14 dual rank dual channel memory and this same configuration
+
+20
+00:01:34,079 --> 00:01:38,240
+was used for testing all ryzen processors so with those details out of the way let's
+
+21
+00:01:38,240 --> 00:01:42,079
+go over about a dozen of the games tested and then we'll take a look at the 24 game
+
+22
+00:01:42,079 --> 00:01:46,640
+average but please note all 24 graphs will be made available to float plane and patron
+
+23
+00:01:46,640 --> 00:01:52,399
+members okay let's get into it starting with fortnite using competitive quality settings
+
+24
+00:01:52,399 --> 00:01:57,759
+we find the 5700x offers a slight performance advantage though i wouldn't be too quick
+
+25
+00:01:57,759 --> 00:02:01,840
+to chalk that one up to the fact that we're comparing six versus eight cores we're only
+
+26
+00:02:01,840 --> 00:02:06,240
+talking about a four to five percent performance difference and the 5700 x does typically
+
+27
+00:02:06,240 --> 00:02:11,120
+clock five percent higher than the 5600 so i'd say this is where the bulk of the performance
+
+28
+00:02:11,120 --> 00:02:16,480
+discrepancy comes from which makes sense given fortnite isn't a heavy core user and
+
+29
+00:02:16,480 --> 00:02:20,720
+it's a similar story when testing acc we're looking at a four to six percent difference
+
+30
+00:02:20,720 --> 00:02:25,120
+between these two cpus and with the minimum quality settings the game is heavily cpu
+
+31
+00:02:25,120 --> 00:02:30,879
+bound particularly at 1080p so again the clock speed advantage of the 5700x is key to
+
+32
+00:02:30,879 --> 00:02:35,360
+the performance discrepancy seen here but with both being unlocked cpus you should be
+
+33
+00:02:35,360 --> 00:02:39,180
+able to achieve the same level of performance by simply overclocking
+
+34
+00:02:39,280 --> 00:02:44,239
+now out of the 24 games benchmarked the only title to show more than about a 10 margin
+
+35
+00:02:44,239 --> 00:02:50,160
+between these two cpus was call of duty vanguard here the 5700x was up to 25 percent
+
+36
+00:02:50,160 --> 00:02:56,959
+faster when compared with the 6950 xt and still 22 faster at 1440p though the 1 lows
+
+37
+00:02:56,959 --> 00:03:02,800
+were similar leading to an indistinguishable experience overall now when using the 6950xt
+
+38
+00:03:02,800 --> 00:03:09,519
+at 1080p cpu usage with the ryzen 5 5600 never dipped below 80 in our testing generally
+
+39
+00:03:09,519 --> 00:03:14,879
+hovering around 90 to 95 despite that though frame time performance was excellent with
+
+40
+00:03:14,879 --> 00:03:20,560
+no stuttering but with more headroom the 5700x was able to push frame rates higher so
+
+41
+00:03:20,560 --> 00:03:25,599
+this is an example where the two extra cores did result in significantly more performance
+
+42
+00:03:25,599 --> 00:03:30,840
+though not to a degree anyone would notice given the level of performance the 5600 already
+
+43
+00:03:30,840 --> 00:03:36,879
+enables cyberpunk 2077 does lean on the cpu quite heavily though the same is also true
+
+44
+00:03:36,879 --> 00:03:40,959
+of the gpu and in fact it's typically the graphics side of things where performance
+
+45
+00:03:40,959 --> 00:03:46,959
+is most limited in this title still at 1080p using the 6950xt we did find that one percent
+
+46
+00:03:46,959 --> 00:03:52,799
+lows were 10 stronger with the 5700x and that margin does go beyond the 5 clock speed
+
+47
+00:03:52,799 --> 00:03:58,480
+advantage still the experience with the 5600 was virtually indistinguishable here moving
+
+48
+00:03:58,480 --> 00:04:02,720
+on we have counter-strike global offensive a game that i haven't included in our benchmarks
+
+49
+00:04:02,720 --> 00:04:07,280
+for about three to four videos now and that's led to a lot of requests to add it back
+
+50
+00:04:07,280 --> 00:04:12,319
+so here it is but as usual the data is very uninteresting or at least it is to me don't
+
+51
+00:04:12,319 --> 00:04:16,720
+get me wrong i love competitive shooters but with modern cpus and gpus able to push
+
+52
+00:04:16,720 --> 00:04:22,160
+past 300 fps it's hard to say how relevant this game is for testing modern hardware
+
+53
+00:04:22,160 --> 00:04:26,960
+whatever the case though the 5600 and 5700x are the primary system bottleneck in this
+
+54
+00:04:26,960 --> 00:04:32,960
+test with the 6600 xt and 6950xt delivering the same level of performance there's also
+
+55
+00:04:32,960 --> 00:04:37,520
+only a four percent margin between the two cpus so again this can be put down to the
+
+56
+00:04:37,520 --> 00:04:42,320
+difference in clock speed rainbow six extraction is another competitive shooter but
+
+57
+00:04:42,320 --> 00:04:49,020
+this one is entirely gpu bound using either the 5600 or 5700 x even with the 6950xt
+
+58
+00:04:49,120 --> 00:04:54,240
+we're using the second highest quality preset for testing but even so the 6950xt was
+
+59
+00:04:54,240 --> 00:04:59,680
+good for over 300 fps at 1080p so for most of you that's likely going to be more than
+
+60
+00:04:59,680 --> 00:05:01,419
+enough performance
+
+61
+00:05:01,600 --> 00:05:06,240
+next we have f1 2021 which is another game that plays at hundreds of frames per second
+
+62
+00:05:06,240 --> 00:05:11,360
+using the latest and greatest hardware though it's not nearly as cpu limited as cs go
+
+63
+00:05:11,360 --> 00:05:18,160
+the 5600 and 5700 x were neck and neck with the rx 6600 xt and then with this 6950xt
+
+64
+00:05:18,160 --> 00:05:22,479
+we see up to a six percent margin favoring the eight core processor but again that's
+
+65
+00:05:22,479 --> 00:05:28,720
+mostly down to the clock speed advantage forza horizon 5 is not a heavy cpu user so
+
+66
+00:05:28,720 --> 00:05:32,800
+these results are pretty well as expected basically the exact same level of performance
+
+67
+00:05:32,800 --> 00:05:39,680
+is seen using either the 5600 or 5700 x and with the radio rx 6600 xt the game is entirely
+
+68
+00:05:39,680 --> 00:05:45,680
+gpu limited hitman 3 is far more cpu demanding than forza horizon 5 but even so here
+
+69
+00:05:45,680 --> 00:05:51,199
+we're still entirely gpu limited with the 6600 xt the game does start to become ever
+
+70
+00:05:51,199 --> 00:05:57,120
+so slightly cpu limited with the 6950xt 1080p but we're still only talking about a five
+
+71
+00:05:57,120 --> 00:05:59,819
+percent advantage for the 5700x
+
+72
+00:06:00,639 --> 00:06:05,440
+moving on to the rift breaker which can be a very cpu demanding game here the 5700x
+
+73
+00:06:05,440 --> 00:06:09,919
+was up to 21 faster than the 5600 seeing when looking at the one percent lows with the
+
+74
+00:06:09,919 --> 00:06:16,400
+6950 xt at 1080p though we only saw a mild 10 uplift for the average frame rate those
+
+75
+00:06:16,400 --> 00:06:21,900
+margins were heavily reduced at 1440p and then we see no difference with the 6600xt
+
+76
+00:06:22,960 --> 00:06:26,720
+the last game that we're going to look at the individual data for is watchdog's legion
+
+77
+00:06:26,720 --> 00:06:32,560
+and this is a very demanding game on both the cpu and gpu here we're using slightly
+
+78
+00:06:32,560 --> 00:06:37,440
+dialed down quality settings but even so we're limited to just over 100 fps at 1080p
+
+79
+00:06:37,440 --> 00:06:44,800
+with the 6950xt using either cpu the 5700x was 10 to 11 faster when cpu
+
+80
+00:06:44,800 --> 00:06:48,960
+bound in our testing so those extra calls are helping to slightly improve performance
+
+81
+00:06:48,960 --> 00:06:52,699
+here beyond just the five percent increase in frequency
+
+82
+00:06:52,960 --> 00:06:58,080
+now across the 24 games tested this is how the average data looks for those of you running
+
+83
+00:06:58,080 --> 00:07:04,160
+extreme high in gpus such as the radio rx 6950 6950xt at low resolutions like 1080p
+
+84
+00:07:04,160 --> 00:07:08,560
+we're looking at no more than a five percent performance advantage for the ryzen 7 5700
+
+85
+00:07:08,560 --> 00:07:14,960
+x over the ryzen 5 5600 so overall it mostly came down to that difference in clock frequency
+
+86
+00:07:14,960 --> 00:07:19,680
+the margin was slightly reduced to four percent 1440p so overall very little difference
+
+87
+00:07:19,680 --> 00:07:24,160
+between the six and eight core zen three processors and then of course if you are using
+
+88
+00:07:24,160 --> 00:07:29,120
+a slower gpu something more mid-range like the radeon rx 6600 xt for the most part there's
+
+89
+00:07:29,120 --> 00:07:34,120
+going to be no performance difference to speak of now here's a look at the radeon rx
+
+90
+00:07:34,120 --> 00:07:41,039
+6950xt margins at 1080p the 5700x was up to 25 faster seen in call of duty vanguard
+
+91
+00:07:41,039 --> 00:07:45,520
+which can be considered an outlier in our testing as margins were typically more like
+
+92
+00:07:45,520 --> 00:07:50,240
+five percent in fact there were just five examples where the margin exceeded that of
+
+93
+00:07:50,240 --> 00:07:55,280
+the clock frequency discrepancy between these two cpus those titles being the rift breaker
+
+94
+00:07:55,280 --> 00:08:00,319
+watchdogs legion death stranding far cry 6 and again call of duty vanguard then with
+
+95
+00:08:00,319 --> 00:08:05,440
+the radiant rx 6600 xt the results get a bit mixed around as games like call of duty
+
+96
+00:08:05,440 --> 00:08:10,319
+vanguard become mostly gpu bound games where that wasn't the case though include far
+
+97
+00:08:10,319 --> 00:08:16,879
+cry 6 acc and fortnite with the rest of the margins within 5 so as expected for the
+
+98
+00:08:16,879 --> 00:08:21,759
+most part there is very little difference between the ryzen 5 5600 and ryzen 7 5700x
+
+99
+00:08:21,759 --> 00:08:26,080
+for gamers this probably won't be news to many of you as this has been well known for
+
+100
+00:08:26,080 --> 00:08:32,180
+quite some time now as similar comparisons have been made using the 5600x and 5800x
+
+101
+00:08:32,240 --> 00:08:37,839
+in fact back in february of last year i created a zen 3 gpu scaling video comparing
+
+102
+00:08:37,839 --> 00:08:45,120
+the 5600x 5800x 5900x and the 5950x using a range of games quality settings
+
+103
+00:08:45,120 --> 00:08:50,240
+and of course graphics cards the margin scene back then with the rtx 3090 were similar
+
+104
+00:08:50,240 --> 00:08:56,640
+to what's seen here today using the 6950xt with a wider range of games many of which
+
+105
+00:08:56,640 --> 00:09:04,260
+are quite new that being the case should you spend the extra 100 us on the ryzen 7 5700x
+
+106
+00:09:04,399 --> 00:09:09,839
+well of course that all depends and on quite a few things for that matter it depends
+
+107
+00:09:09,839 --> 00:09:14,800
+on the games you play how you play them and how likely you think it is that future games
+
+108
+00:09:14,800 --> 00:09:21,200
+will require the extra processing power the additional cores of the 5700x offer as it
+
+109
+00:09:21,200 --> 00:09:25,519
+stands right now there's really only a handful of games where you can justify purchasing
+
+110
+00:09:25,519 --> 00:09:30,720
+the 5700x beyond the fact that well you can just afford it and you want it which of
+
+111
+00:09:30,720 --> 00:09:35,440
+course is perfectly fine but if you're looking for examples of games that clearly justify
+
+112
+00:09:35,440 --> 00:09:40,160
+buying an 8-core zen 3 processor over a 6-core model you get a really struggle to come
+
+113
+00:09:40,160 --> 00:09:44,480
+up with many so in short if you're after current generation performance but want to
+
+114
+00:09:44,480 --> 00:09:49,680
+spend as little money as possible the ryzen 5 5600 is going to make the most sense save
+
+115
+00:09:49,680 --> 00:09:54,160
+the 100 us now put that towards an upgrade in the future when you can clearly tell the
+
+116
+00:09:54,160 --> 00:09:58,080
+difference have you said that if you have the cash to splash now and you don't want
+
+117
+00:09:58,080 --> 00:10:03,279
+to risk running into any performance related issues then the 5700 x for 300 us is certainly
+
+118
+00:10:03,279 --> 00:10:07,279
+a great option it's also not a bad idea for those of you playing demanding multiplayer
+
+119
+00:10:07,279 --> 00:10:11,279
+titles think call of duty war zone for example though i am aware there are many of you
+
+120
+00:10:11,279 --> 00:10:15,920
+who report playing warzone just fine with something like the 5600x but these multiplayer
+
+121
+00:10:15,920 --> 00:10:21,120
+games are where parts like the 5700x will start to make sense for gamers though keep
+
+122
+00:10:21,120 --> 00:10:26,399
+in mind you will need to be using lower quality settings or an extremely high-end gpu
+
+123
+00:10:26,399 --> 00:10:31,040
+in order to shift the performance limitations onto the cpu even in those demanding multiplayer
+
+124
+00:10:31,040 --> 00:10:36,160
+titles of course if you also use your pc for tackling core heavy productivity workloads
+
+125
+00:10:36,160 --> 00:10:40,320
+then the choice will likely become much easier i'd assume for that sort of user the
+
+126
+00:10:40,320 --> 00:10:45,839
+5700x or perhaps even the 5900x would be more what you'd be looking at for gamers on
+
+127
+00:10:45,839 --> 00:10:50,399
+a budget though the ryzen 5 5600 is a great option especially if you can get one for
+
+128
+00:10:50,399 --> 00:10:56,480
+down around 170 us which they have been selling for over the past few weeks it's also
+
+129
+00:10:56,480 --> 00:11:00,079
+worth noting that if you're not just upgrading from an older ryzen processor so you're
+
+130
+00:11:00,079 --> 00:11:03,760
+conducting an entire platform upgrade or perhaps even just building an entirely new
+
+131
+00:11:03,760 --> 00:11:08,459
+pc the value equation is more favorable for the 5700x
+
+132
+00:11:08,640 --> 00:11:12,880
+that said at some point you do need to draw a line in the sand and this is something
+
+133
+00:11:12,880 --> 00:11:17,519
+i see some tech reviewers struggling with i often see the argument made that although
+
+134
+00:11:17,519 --> 00:11:23,360
+a part like the 5700x is 50 more expensive if you're building an entire pc which might
+
+135
+00:11:23,360 --> 00:11:29,839
+cost 1200 us with the 5600 increasing that budget to 1300 us to accommodate the 5700x
+
+136
+00:11:29,839 --> 00:11:34,800
+is only an eight percent increase and well that's entirely true but if you apply that
+
+137
+00:11:34,800 --> 00:11:40,000
+logic every step of the way you end up with more memory storage a better power supply
+
+138
+00:11:40,000 --> 00:11:45,440
+the next tier in gpu performance and so on and before long that 1200 us budget blows
+
+139
+00:11:45,440 --> 00:11:50,800
+out to 2200 u.s of course if you can't afford to do that then great but you're not exactly
+
+140
+00:11:50,800 --> 00:11:54,480
+looking for sound tech advice you're just buying the best thing you can afford which
+
+141
+00:11:54,480 --> 00:11:59,040
+again is fine and many people do shop that way but if you're more interested in getting
+
+142
+00:11:59,040 --> 00:12:04,160
+the most bang for your buck now then the ryzen 5 5600 would be the smarter choice i
+
+143
+00:12:04,160 --> 00:12:09,600
+also doubt that the extra 33 processing power that the 5700x offers is going to make
+
+144
+00:12:09,600 --> 00:12:14,639
+a noticeable difference for gamers within the realistic lifespan of these two products
+
+145
+00:12:14,639 --> 00:12:19,200
+outside of a few outliers anyway that is going to do it for this one if you enjoyed
+
+146
+00:12:19,200 --> 00:12:22,720
+the video please do give it a like subscribe for more content i'll have a few more of
+
+147
+00:12:22,720 --> 00:12:29,519
+these comparisons coming up i think i might do the 5700 x versus 12 700 f next i think
+
+148
+00:12:29,519 --> 00:12:33,519
+that would be a pretty cool comparison so yeah make sure you subscribe for that one
+
+149
+00:12:33,519 --> 00:12:35,680
+because it will be coming up at some point in the near future and of course we have
+
+150
+00:12:35,680 --> 00:12:39,600
+lots of other content and i think it's q a week next week so there'll be q and a's on
+
+151
+00:12:39,600 --> 00:12:43,200
+the main channel and if you want to get more hardware and box goodness then we do have
+
+152
+00:12:43,200 --> 00:12:47,920
+float plain patreon either one of those will give you access to more q a stuff behind
+
+153
+00:12:47,920 --> 00:12:52,560
+the scenes content uh we have an exclusive discord server for hover and box members
+
+154
+00:12:52,560 --> 00:12:55,519
+and we do a monthly live stream each month tim and i get together and do that so it's
+
+155
+00:12:55,519 --> 00:12:59,680
+always a lot of fun anyway if you want to check that out feel free if not that is perfectly
+
+156
+00:12:59,680 --> 00:13:03,040
+fine and i would like to just thank you for watching this video i'm your host steve
+
+157
+00:13:03,040 --> 00:13:05,660
+i'll see you again next time
+
+158
+00:13:08,400 --> 00:13:09,900
+[Music]
+
+159
+00:13:25,360 --> 00:13:26,860
+you
+

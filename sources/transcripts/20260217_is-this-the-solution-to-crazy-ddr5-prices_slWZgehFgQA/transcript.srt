@@ -1,0 +1,668 @@
+1
+00:00:00,000 --> 00:00:04,440
+The DDR5 nightmare hasn't eased yet, but today we're checking out an option that might
+
+2
+00:00:04,440 --> 00:00:09,020
+be viable for anyone needing to get their hands on some.
+
+3
+00:00:13,640 --> 00:00:17,280
+As I'm sure you're all painfully aware at this point, [music] the cost to purchase DRAM
+
+4
+00:00:17,280 --> 00:00:23,360
+shot up rapidly late last year, and this really impacted consumer grade DDR5 memory,
+
+5
+00:00:23,360 --> 00:00:25,920
+tripling the price in just a few short months.
+
+6
+00:00:25,920 --> 00:00:31,360
+Now, triggering this rapid increase in price was OpenAI, who in all of their infinite
+
+7
+00:00:31,360 --> 00:00:37,200
+AI-powered wisdom struck deals with Samsung and SK Hynix to buy at a significant portion
+
+8
+00:00:37,200 --> 00:00:41,680
+of their capacity to produce HBM or high bandwidth memory.
+
+9
+00:00:41,680 --> 00:00:46,040
+And as a result, Samsung and SK Hynix converted all of their production lines away from
+
+10
+00:00:46,040 --> 00:00:48,620
+the sort of standard PC/smartphone
+
+11
+00:00:48,840 --> 00:00:53,320
+type memory to focus on HBM and server grade memory.
+
+12
+00:00:53,320 --> 00:00:57,760
+Having seen OpenAI make this move, the other big players, such as Google and Meta for
+
+13
+00:00:57,760 --> 00:01:02,440
+example, they didn't want to risk missing out, so they too struck deals with Samsung,
+
+14
+00:01:02,440 --> 00:01:08,360
+SK Hynix, and Micron to buy up the remaining capacity, and it really was the remaining
+
+15
+00:01:08,360 --> 00:01:13,160
+capacity. There are only a handful of companies in the world that make DRAM, and as
+
+16
+00:01:13,160 --> 00:01:18,280
+it stands, just three of them account for the vast majority of the world's supply.
+
+17
+00:01:18,280 --> 00:01:23,960
+And those three companies are of course SK Hynix at around 34%, Samsung at 33%, and
+
+18
+00:01:23,960 --> 00:01:29,440
+we have Micron with around 26%, meaning the rest of the market is made up by smaller
+
+19
+00:01:29,440 --> 00:01:32,940
+players fighting over the remaining 7%.
+
+20
+00:01:33,600 --> 00:01:38,680
+So, with the big three memory suppliers fully locked in on producing HBM memory to fuel
+
+21
+00:01:38,680 --> 00:01:44,920
+the AI race, with the incentive of much higher margins, supply of products like DDR5
+
+22
+00:01:44,920 --> 00:01:47,880
+memory basically stopped overnight.
+
+23
+00:01:47,880 --> 00:01:52,960
+As a result, the memory that we're using for example to test AMD's N5 processors, so
+
+24
+00:01:52,960 --> 00:02:00,560
+G.Skill's Trident Z Neo 5 DDR5 6000 CL30-32GB kit, while it cost $115
+
+25
+00:02:00,560 --> 00:02:05,320
+US back in October of last year, and because of its price to performance was widely
+
+26
+00:02:05,320 --> 00:02:12,100
+regarded as sweet spot memory, today that same kit now costs $490
+
+27
+00:02:12,160 --> 00:02:17,820
+US. That's a 4.3 times price increase in just 3 months.
+
+28
+00:02:18,040 --> 00:02:23,040
+This has left many of you looking at building a new gaming PC to consider DDR4 options,
+
+29
+00:02:23,040 --> 00:02:29,160
+either with AMD's older AM4 platform or Intel's LG 1700 platform, which can also use
+
+30
+00:02:29,160 --> 00:02:34,480
+DDR4 memory. But unfortunately, it didn't take too long to realize that DDR4 production
+
+31
+00:02:34,480 --> 00:02:39,920
+had also been phased out, which drove up prices for budget PCs and older systems, making
+
+32
+00:02:39,920 --> 00:02:43,400
+it no longer a viable option, which is really bad news.
+
+33
+00:02:43,400 --> 00:02:46,520
+But you know what's not bad news?
+
+34
+00:02:46,520 --> 00:02:51,640
+Today's sponsor spot is brought you by Gigabyte and their AORUS Radeon RX 6970 XT Elite,
+
+35
+00:02:51,640 --> 00:02:56,480
+one of the most feature-packed 6970 XTs on the market, and arguably the best looking,
+
+36
+00:02:56,480 --> 00:03:02,600
+thanks to the RGB Halo design, a triple ring lighting effect that provides unique visuals.
+
+37
+00:03:02,600 --> 00:03:05,480
+But the AORUS Elite isn't just a flashy looking graphics card.
+
+38
+00:03:05,480 --> 00:03:10,519
+It packs a massive vapor chamber cooler that allows it to sustain the highest core clocks
+
+39
+00:03:10,519 --> 00:03:14,959
+of any 6970 XT that we've tested, and we've tested pretty much all of them.
+
+40
+00:03:14,959 --> 00:03:18,680
+This resulted in some of the best out of the box performance, and combine that with
+
+41
+00:03:18,680 --> 00:03:22,840
+the strong feature set, which includes dual BIOS support, massive aluminum backplate
+
+42
+00:03:22,840 --> 00:03:28,360
+with pass-through area, dual HDMI outputs, ARGB lighting, and GPU support that includes
+
+43
+00:03:28,360 --> 00:03:32,519
+a wide range of adjustment, and you have a real winner, which is why we recommend checking
+
+44
+00:03:32,519 --> 00:03:38,700
+out Gigabyte's AORUS Radeon RX 6970 XT Elite by the link in the video description.
+
+45
+00:03:39,120 --> 00:03:44,239
+Okay, so PC gamers in need of a new PC or an upgrade are kind of screwed.
+
+46
+00:03:44,239 --> 00:03:49,120
+You either bite the bullet and pay over four times more than you were just a few months
+
+47
+00:03:49,120 --> 00:03:53,160
+ago for DDR5 memory, or you don't upgrade at all.
+
+48
+00:03:53,160 --> 00:03:56,360
+Those are basically the options, at least for now.
+
+49
+00:03:56,360 --> 00:04:01,240
+I say for now because there is another DRAM maker, which is currently part of the 7%
+
+50
+00:04:01,240 --> 00:04:08,320
+minority, called CXMT, a Chinese-based company fighting hard to become a relevant player.
+
+51
+00:04:08,320 --> 00:04:13,900
+Initially, we saw headlines claiming that CXMT was selling DRAM at $138
+
+52
+00:04:14,160 --> 00:04:20,400
+at a time when the average price of DRAM was more in the $300 to $400 range, prompting
+
+53
+00:04:20,400 --> 00:04:24,800
+me to source a memory kit using CXMT ICs.
+
+54
+00:04:24,800 --> 00:04:30,040
+This was a few weeks ago now, though, and at the time memory module maker Kingbank was
+
+55
+00:04:30,040 --> 00:04:35,960
+offering the cheapest 32 GB DDR5 kits here in Australia, and they just so happened to
+
+56
+00:04:35,960 --> 00:04:42,020
+use CXMT's ICs. The kit in question was the Kingbank KFRW
+
+57
+00:04:42,360 --> 00:04:49,960
+DDR5 6000 CL36 32 GB kit, and my primary reason for acquiring this Chinese based memory
+
+58
+00:04:49,960 --> 00:04:55,400
+was to see how it compares to our G.Skill kit using ICs from SK Hynix.
+
+59
+00:04:55,400 --> 00:05:01,080
+Now, admittedly, KFRW, it's not the most catchy name, and I've been told this kit is
+
+60
+00:05:01,080 --> 00:05:06,400
+exclusive to Australia, or at least this specific version of this kit.
+
+61
+00:05:06,400 --> 00:05:11,520
+It's based on the Sawblade series, which Kingbank sells more broadly, and the only real
+
+62
+00:05:11,520 --> 00:05:16,100
+difference here with the memory we have is the heat sink design.
+
+63
+00:05:16,200 --> 00:05:19,040
+So, I guess you could say I have the Aussie Sawblade.
+
+64
+00:05:19,040 --> 00:05:23,640
+Anyway, I was pretty excited to be getting this memory because it's not only my first
+
+65
+00:05:23,640 --> 00:05:30,040
+time testing memory using Chinese DRAM, but it's also DRAM from a maker that's not locked
+
+66
+00:05:30,040 --> 00:05:32,260
+into an AI contract.
+
+67
+00:05:32,280 --> 00:05:37,560
+Of course, CXMT was never going to solve all of our memory-related woes, given the company
+
+68
+00:05:37,560 --> 00:05:41,720
+accounts for just 5% of the global DRAM market share.
+
+69
+00:05:41,720 --> 00:05:46,400
+But, recent developments could open the door for China's CXMT to close the gap on the
+
+70
+00:05:46,400 --> 00:05:52,880
+big three, reducing consumer reliance on Samsung, SK Hynix, and Micron, companies who
+
+71
+00:05:52,880 --> 00:05:56,000
+currently don't want to sell us memory.
+
+72
+00:05:56,000 --> 00:06:02,240
+So, as CXMT looks to expand production, I want to know, is their memory actually any
+
+73
+00:06:02,240 --> 00:06:08,120
+good? And to find out if memory modules using CXMT memory are any good, I've paired
+
+74
+00:06:08,120 --> 00:06:12,060
+the Aussie Sawblade with the Ryzen 7 9700X3D
+
+75
+00:06:12,280 --> 00:06:17,840
+and Ryzen 7 9700X processors, and I'll be comparing the results with G.Skill's super
+
+76
+00:06:17,840 --> 00:06:25,720
+premium DDR5 6000 CL26 memory, along with some entry-level Kingston DDR5 5200 memory.
+
+77
+00:06:25,720 --> 00:06:28,900
+So, with that, let's go over the data.
+
+78
+00:06:29,160 --> 00:06:34,680
+Now, one of the benefits of AMD's 3D V-Cache technology is that it's not at all reliant
+
+79
+00:06:34,680 --> 00:06:40,120
+on memory performance. So, you can really pair any DDR5 memory with these CPUs and get
+
+80
+00:06:40,120 --> 00:06:42,320
+a similar level of performance.
+
+81
+00:06:42,320 --> 00:06:47,400
+And that being the case, these X3D CPUs are ideal for testing memory performance, which
+
+82
+00:06:47,400 --> 00:06:50,040
+is why I'm also including the 9700X.
+
+83
+00:06:50,040 --> 00:06:54,520
+But at least this proves beyond a shadow of a doubt that pairing KingBank's CXMT based
+
+84
+00:06:54,520 --> 00:06:58,880
+memory with an X3D processor will deliver optimal results.
+
+85
+00:06:58,880 --> 00:07:03,600
+And in this example, we are testing at extremely high frame rates in Rainbow Six Siege,
+
+86
+00:07:03,600 --> 00:07:07,800
+and the KingBank memory is able to deliver the same level of performance as G.Skill's
+
+87
+00:07:07,800 --> 00:07:10,680
+ultra premium low latency DDR5.
+
+88
+00:07:10,680 --> 00:07:14,560
+But then, the same is also true of Kingston's entry-level kit.
+
+89
+00:07:14,560 --> 00:07:19,200
+And even when using the 9700X, we're still seeing a very similar story in Rainbow Six
+
+90
+00:07:19,200 --> 00:07:23,360
+Siege. The Kingston memory drops a few frames, but outside of that, memory performance
+
+91
+00:07:23,360 --> 00:07:27,160
+isn't limiting the 9700X in this title.
+
+92
+00:07:27,160 --> 00:07:30,880
+Looking at frame rates in Marvel Rivals, we again find excellent performance from the
+
+93
+00:07:30,880 --> 00:07:34,360
+KingBank memory, matching the premium G.Skill kit.
+
+94
+00:07:34,360 --> 00:07:39,419
+Even the Kingston memory performed well, only reducing 1% lows at 1080p.
+
+95
+00:07:39,520 --> 00:07:45,680
+Again, we find even with the Ryzen 7 X, the Kingbank memory enables maximum performance
+
+96
+00:07:45,680 --> 00:07:51,120
+matching the G.Skill memory at all three tested resolutions, making it around 10% faster
+
+97
+00:07:51,120 --> 00:07:53,720
+than the entry-level Kingston kit.
+
+98
+00:07:53,720 --> 00:07:56,880
+We're also seeing much the same in Horizon Zero Dawn Remastered.
+
+99
+00:07:56,880 --> 00:08:02,080
+Here the 9800X3D drops a few frames when using the Kingbank memory, while the Kingston
+
+100
+00:08:02,080 --> 00:08:07,840
+kit is up to 7% slower. The Kingbank and G.Skill kits also deliver comparable performance
+
+101
+00:08:07,840 --> 00:08:12,840
+with the 9700X. We're looking at less than a 2% performance deviation here.
+
+102
+00:08:12,840 --> 00:08:17,240
+And again, the Kingston kit was around 8 to 10% slower, so not a massive drop-off given
+
+103
+00:08:17,240 --> 00:08:21,460
+that we are at DDR5 5200 CL40.
+
+104
+00:08:22,240 --> 00:08:26,720
+Finally, we have Cyberpunk 2077, and here the performance is again almost identical
+
+105
+00:08:26,720 --> 00:08:33,360
+when comparing DDR5 5200 to DDR5 6000, while the Kingbank memory basically matched the
+
+106
+00:08:33,360 --> 00:08:36,659
+G.Skill kit with identical performance.
+
+107
+00:08:36,880 --> 00:08:41,719
+Even with the 9700X, the Kingbank memory was also able to match G.Skill's best, making
+
+108
+00:08:41,719 --> 00:08:45,980
+it up to 17% faster than entry-level DDR5.
+
+109
+00:08:46,640 --> 00:08:49,839
+So there you have it. Kingbank's CXMT-based memory.
+
+110
+00:08:49,839 --> 00:08:53,760
+It might not have the best specs on the market, but when it comes to gaming performance,
+
+111
+00:08:53,760 --> 00:08:55,440
+it's certainly right up there.
+
+112
+00:08:55,440 --> 00:08:59,240
+And in this economy, that is more than good enough.
+
+113
+00:08:59,240 --> 00:09:03,960
+Now, unfortunately, although it did appear CXMT was initially being very aggressive
+
+114
+00:09:03,960 --> 00:09:07,160
+on pricing, that has all changed in the last few weeks.
+
+115
+00:09:07,160 --> 00:09:12,160
+So now they're operating more like a typical for-profit entity, but as I said, with
+
+116
+00:09:12,160 --> 00:09:15,120
+their limited capacity, this did seem inevitable.
+
+117
+00:09:15,120 --> 00:09:20,680
+The most affordable 32GB kit Kingbank offers in Australia is $600, but unfortunately,
+
+118
+00:09:20,680 --> 00:09:25,339
+it's out of stock, making the cheapest in-stock kit $650,
+
+119
+00:09:25,560 --> 00:09:30,000
+which is still cheaper than most other brands who are at or above $700.
+
+120
+00:09:30,000 --> 00:09:33,800
+So a $50 Australian saving, it's not that much cheaper.
+
+121
+00:09:33,800 --> 00:09:38,840
+And I should note that all of these more affordable kits do use CXMT memory.
+
+122
+00:09:38,840 --> 00:09:45,240
+Now, the question of whether or not you should buy DDR5 memory using CXMT chips is at
+
+123
+00:09:45,240 --> 00:09:49,400
+least something we can now answer, and the answer is yes.
+
+124
+00:09:49,400 --> 00:09:53,040
+The KingBank memory modules also appear to be reasonably well-made.
+
+125
+00:09:53,040 --> 00:09:58,000
+Under load for an hour using Prime95, the modules peaked at 60°, and this is when just
+
+126
+00:09:58,000 --> 00:10:00,440
+using the airflow within the case.
+
+127
+00:10:00,440 --> 00:10:06,520
+Installed in the same system, the G.Skill memory peaked at 55°, so certainly cooler,
+
+128
+00:10:06,520 --> 00:10:09,480
+but not a massive difference given the cost.
+
+129
+00:10:09,480 --> 00:10:13,440
+And I should note that I am relying on the onboard sensors for these temperatures, and
+
+130
+00:10:13,440 --> 00:10:18,840
+therefore it's impossible to say how accurate they are without installing K-type thermocouples,
+
+131
+00:10:18,840 --> 00:10:22,340
+which isn't really possible with this memory.
+
+132
+00:10:22,400 --> 00:10:27,200
+So, keeping all of that in mind, given the current pricing of DDR5 memory, I'd recommend
+
+133
+00:10:27,200 --> 00:10:30,680
+everyone installs an application like Hardware Info that allows you to monitor your
+
+134
+00:10:30,680 --> 00:10:33,040
+memory modules operating temperature.
+
+135
+00:10:33,040 --> 00:10:37,880
+And I'd also recommend keeping the temperature at or below 60° if possible, and this
+
+136
+00:10:37,880 --> 00:10:41,560
+might require direct airflow over the memory modules.
+
+137
+00:10:41,560 --> 00:10:46,280
+That said, I am aware that JEDEC specifications state operational stability at temperatures
+
+138
+00:10:46,280 --> 00:10:51,160
+ranging up to 95°, and of course 60° is well within that range.
+
+139
+00:10:51,160 --> 00:10:55,120
+But I've found through personal experience that you can run into stability issues with
+
+140
+00:10:55,120 --> 00:10:58,980
+high-speed DDR5 memory when exceeding 70°.
+
+141
+00:10:59,280 --> 00:11:03,480
+The good news being that there are lots of relatively inexpensive options for directing
+
+142
+00:11:03,480 --> 00:11:05,560
+airflow over your memory modules.
+
+143
+00:11:05,560 --> 00:11:09,600
+And I found with a cheap dual fan cooler from Amazon that I was able to reduce the peak
+
+144
+00:11:09,600 --> 00:11:15,339
+operating temperature of the KingBank memory from 60° down to just 41°,
+
+145
+00:11:15,360 --> 00:11:18,440
+and I really couldn't tell the difference in terms of operating volume.
+
+146
+00:11:18,440 --> 00:11:22,040
+So, that's a nice option for that added peace of mind.
+
+147
+00:11:22,040 --> 00:11:25,680
+All of that said, this isn't normally something that I would worry too much about, but
+
+148
+00:11:25,680 --> 00:11:30,680
+with DDR5 availability and pricing being what it is these days, a cheap cooler might
+
+149
+00:11:30,680 --> 00:11:32,540
+be a good investment.
+
+150
+00:11:32,839 --> 00:11:36,320
+Finally, it is a bit of a shame that memory modules using Chinese chips aren't more
+
+151
+00:11:36,320 --> 00:11:41,040
+competitive on pricing, but again, given the capacity constraints, it wouldn't really
+
+152
+00:11:41,040 --> 00:11:45,080
+make sense for them to be more aggressive on pricing because if they were, their entire
+
+153
+00:11:45,080 --> 00:11:49,080
+inventory would be depleted almost instantly.
+
+154
+00:11:49,080 --> 00:11:53,240
+And that would result in instant price hikes without any financial win for the companies
+
+155
+00:11:53,240 --> 00:11:58,400
+like SK Hynix MT who do need to expand their supply in order to help mitigate these
+
+156
+00:11:58,400 --> 00:12:00,320
+sort of issues in the future.
+
+157
+00:12:00,320 --> 00:12:02,920
+Anyway, that is going to do it for this video.
+
+158
+00:12:02,920 --> 00:12:08,000
+So, do the like thing, subscribe for more content, and we also have the join button
+
+159
+00:12:08,000 --> 00:12:10,880
+or Patreon if you want to get more Hardware Unboxed goodness.
+
+160
+00:12:10,880 --> 00:12:15,000
+You'll get access to our exclusive Discord server for members only, monthly live streams
+
+161
+00:12:15,000 --> 00:12:17,880
+for members, Q&A stuff, and behind the scenes content.
+
+162
+00:12:17,880 --> 00:12:19,360
+So, check that out if you're interested.
+
+163
+00:12:19,360 --> 00:12:20,840
+If not, that's perfectly fine.
+
+164
+00:12:20,840 --> 00:12:22,800
+And I would like to thank you for watching this video.
+
+165
+00:12:22,800 --> 00:12:26,020
+I'm your host, Steve. See you again next time.
+
+166
+00:12:28,018 --> 00:12:29,518
+>> [music]
+
+167
+00:12:34,568 --> 00:12:36,068
+[music]
+

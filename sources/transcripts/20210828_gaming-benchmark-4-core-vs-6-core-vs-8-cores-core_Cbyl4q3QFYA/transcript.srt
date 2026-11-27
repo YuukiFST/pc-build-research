@@ -1,0 +1,704 @@
+1
+00:00:00,980 --> 00:00:02,480
+[Music]
+
+2
+00:00:05,600 --> 00:00:10,880
+welcome back to harvard unboxed now recently i took three intel 10th gen core series
+
+3
+00:00:10,880 --> 00:00:16,240
+processors and compared their core scaling performance revealing that in today's games
+
+4
+00:00:16,240 --> 00:00:21,840
+most of the performance gains you see when going from a core i5 10 600k to a core i7
+
+5
+00:00:21,840 --> 00:00:28,640
+10 700k or even the core i9 10900k are largely due to the increased l3 cache capacity
+
+6
+00:00:28,640 --> 00:00:32,960
+this was an interesting investigation because most people who upgrade from an older
+
+7
+00:00:32,960 --> 00:00:38,719
+generation intel processor such as the core i7 8700k to a newer part such as the core
+
+8
+00:00:38,719 --> 00:00:43,520
+i9 100k and they see a strong performance uplifting games when doing this they almost
+
+9
+00:00:43,520 --> 00:00:48,879
+always believe it's a result of the 67 increase in cause but for the most part it's
+
+10
+00:00:48,879 --> 00:00:54,719
+actually due to the 67 increase in l3 cash capacity at least that is the case in today's
+
+11
+00:00:54,719 --> 00:00:58,640
+most demanding games coming away from that testing a good many of you wanted to know
+
+12
+00:00:58,640 --> 00:01:03,520
+how much difference the l3 cache capacity would make with just four cores active i guess
+
+13
+00:01:03,520 --> 00:01:08,000
+you're wondering if the margins would be even greater than what we saw with six cores
+
+14
+00:01:08,000 --> 00:01:13,439
+so i've gone back and retested a four core eight thread configuration while adding three
+
+15
+00:01:13,439 --> 00:01:20,000
+more games to the list and i've also added a fourth processor the four core eight thread
+
+16
+00:01:20,000 --> 00:01:27,200
+core i3 uh 1010 5f for the 10 105
+
+17
+00:01:27,200 --> 00:01:34,479
+f the 1 0 1 0 5 f not not sure what we're going to go with bit of a mouthful that one
+
+18
+00:01:34,479 --> 00:01:39,520
+but yeah that's the one we're using now because the core i3 processors are locked i'm
+
+19
+00:01:39,520 --> 00:01:46,479
+unable to adjust the frequency to 4.5 gigahertz and instead the 10 105 f ran at 4.2
+
+20
+00:01:46,479 --> 00:01:50,720
+gigahertz in all of our tests as this is the all-call frequency for this particular
+
+21
+00:01:50,720 --> 00:01:56,240
+part and that means it's clocked seven percent lower than that of the k-sku parts unfortunately
+
+22
+00:01:56,240 --> 00:01:59,600
+this was the only core i3 model that i was able to purchase in time for making this
+
+23
+00:01:59,600 --> 00:02:06,159
+video the core i3 10 325 would have been more suitable as i believe that part can sustain
+
+24
+00:02:06,159 --> 00:02:12,160
+a 4.5 gigahertz or core frequency but yeah sadly i wasn't able to find it anywhere so
+
+25
+00:02:12,160 --> 00:02:16,160
+be aware the core i3 part is running at a clock speed disadvantage but it's likely going
+
+26
+00:02:16,160 --> 00:02:20,640
+to be a really interesting addition all the same given that it has a much more limited
+
+27
+00:02:20,640 --> 00:02:25,760
+six megabyte l3 cache it's also worth noting that the fastest quad core cpu that intel
+
+28
+00:02:25,760 --> 00:02:31,680
+has produced to date is the core i7 7700k or one of the higher clocked comet lake core
+
+29
+00:02:31,680 --> 00:02:38,959
+i3 such as the core i3 10 325 both of which feature an 8 megabyte l3 cache so 2 megabytes
+
+30
+00:02:38,959 --> 00:02:44,800
+more than the 10 105 f so it's going to be interesting to see what kind of gains will
+
+31
+00:02:44,800 --> 00:02:49,599
+be possible using a quad core cpu with 20 megabytes of l3 cache something that we can
+
+32
+00:02:49,599 --> 00:02:55,040
+achieve with the 10900k by disabling half a dozen calls on that part again for this
+
+33
+00:02:55,040 --> 00:02:59,599
+testing i used the gigabyte z590 aorus extreme motherboard i then clocked the three
+
+34
+00:02:59,599 --> 00:03:05,280
+k skew cpus at 4.5 gigahertz with a 45 times multiplier for the ring bus and it used
+
+35
+00:03:05,280 --> 00:03:10,879
+ddr4 3200 cl 14 dual rank dual channel memory with all the primary secondary and tertiary
+
+36
+00:03:10,879 --> 00:03:17,519
+timings manually configured the core i3 10 105 f used the same spec memory but i was
+
+37
+00:03:17,519 --> 00:03:22,239
+unable to adjust the clock frequency finally the bulk of the testing was conducted using
+
+38
+00:03:22,239 --> 00:03:27,519
+the radio rx 6900 xt as it's currently the fastest 1080p gaming graphics card on the
+
+39
+00:03:27,519 --> 00:03:32,159
+market but i've also included a few results using the rtx 3090 for a look at nvidia's
+
+40
+00:03:32,159 --> 00:03:37,440
+added overhead which i suspect will affect the quad core configurations okay let's go
+
+41
+00:03:37,440 --> 00:03:42,400
+check out the results we'll start with rainbow six sieges previously this was the title
+
+42
+00:03:42,400 --> 00:03:45,760
+that saw the most significant performance differences when comparing the various cache
+
+43
+00:03:45,760 --> 00:03:51,519
+capacities for example with all cpus locked to 6 cores we saw a massive 18 increase
+
+44
+00:03:51,519 --> 00:03:56,879
+from 12 megabytes to 20 megabytes of l3 cache now with just four cores enabled the margin
+
+45
+00:03:56,879 --> 00:04:02,959
+from the 10600k to the 10900k actually reduced to 13 so quite a bit less than the margin
+
+46
+00:04:02,959 --> 00:04:07,760
+scene with six cores enabled so it would appear as though the larger l3 cache becomes
+
+47
+00:04:07,760 --> 00:04:13,040
+less effective at boosting performance with fewer cores to utilize it this is perhaps
+
+48
+00:04:13,040 --> 00:04:17,040
+best illustrated by the core i3 part which was just nine percent slower than the 10
+
+49
+00:04:17,040 --> 00:04:21,840
+600k and remember it is clocked seven percent lower so presumably at least half of that
+
+50
+00:04:21,840 --> 00:04:25,919
+margin is down to the difference in clock speed still it is interesting to note that
+
+51
+00:04:25,919 --> 00:04:31,199
+it was possible to improve performance from the four core core i3 by 24 when using the
+
+52
+00:04:31,199 --> 00:04:36,400
+core i9 10900 k with just four cores active that really is a massive increase given
+
+53
+00:04:36,400 --> 00:04:40,960
+that both cpus use the same comet like architecture with the only difference being a
+
+54
+00:04:40,960 --> 00:04:46,000
+seven percent clock frequency variation and of course the l3 cache capacity which is
+
+55
+00:04:46,000 --> 00:04:50,960
+over three times larger for the core i9 part so the takeaway here being that not all
+
+56
+00:04:50,960 --> 00:04:55,280
+calls are equal even if the cores themselves are physically the same a difference in
+
+57
+00:04:55,280 --> 00:04:59,919
+cash capacity can make all the difference in the world that and cramming more cash into
+
+58
+00:04:59,919 --> 00:05:04,560
+a cpu with just four cores active is still beneficial but it's less efficient than what
+
+59
+00:05:04,560 --> 00:05:09,840
+we saw with six cores in fact it seems like the sweet spot for comet lake might be around
+
+60
+00:05:09,840 --> 00:05:15,280
+20 megabytes for six cores meaning the 10900k would likely work quite a bit better with
+
+61
+00:05:15,280 --> 00:05:20,160
+around 32 megabytes of l3 cache but of course that would make for an absolutely massive
+
+62
+00:05:20,160 --> 00:05:25,840
+die next up we have assassin's creed valhalla which is a heavily gpu bound title especially
+
+63
+00:05:25,840 --> 00:05:32,560
+when using the ultra high quality preset even with a radeon rx1600 xt at 1080p as a
+
+64
+00:05:32,560 --> 00:05:36,639
+result the benchmark numbers are heavily gpu bound and it's really only the core i3
+
+65
+00:05:36,639 --> 00:05:40,639
+model that sees a very small dip in one percent low performance suggesting that the
+
+66
+00:05:40,639 --> 00:05:45,680
+frame time performance isn't quite as good with the six megabyte l3 cache but also not
+
+67
+00:05:45,680 --> 00:05:51,280
+significantly worse either a new addition to this testing is battlefield 5 and here
+
+68
+00:05:51,280 --> 00:05:56,800
+we see that the 20 megabyte l3 cache of the 10900k is very beneficial even when limited
+
+69
+00:05:56,800 --> 00:06:02,479
+to six cores that said dialing down to four cores creates a cpu bottleneck that we can't
+
+70
+00:06:02,479 --> 00:06:07,199
+simply solve with more cash one percent low performance was improved by nine percent
+
+71
+00:06:07,199 --> 00:06:12,800
+when going from 16 to 20 megabytes which isn't nothing but it's less than the 13 game
+
+72
+00:06:12,800 --> 00:06:17,840
+we saw with six cores enabled then with just four cores enabled the 100k was comparable
+
+73
+00:06:17,840 --> 00:06:22,800
+to the stock 10 600k in fact the frame time performance was actually slightly better
+
+74
+00:06:22,800 --> 00:06:27,600
+improving one percent lows by a 12 margin in fact when it came to one percent low performance
+
+75
+00:06:27,600 --> 00:06:34,639
+the 10 105 f did struggle quite a bit dipping down to 71 fps making it 19 slower than
+
+76
+00:06:34,639 --> 00:06:39,680
+the 10 600k and a massive 30 percent slower than the 10 900 k again that's quite an
+
+77
+00:06:39,680 --> 00:06:45,819
+incredible difference that's almost entirely down to the difference in l3 cache capacity
+
+78
+00:06:45,840 --> 00:06:49,520
+the f1 2020 results are interesting and quite similar to what we've seen previously
+
+79
+00:06:49,520 --> 00:06:54,240
+where the l3 cache capacity made more of a difference with six cores though we do see
+
+80
+00:06:54,240 --> 00:06:58,800
+some difference with just four cores active that said the 10700k was just three percent
+
+81
+00:06:58,800 --> 00:07:03,199
+slower than the 10900k while the 10600k was a further three percent slower than the
+
+82
+00:07:03,199 --> 00:07:08,639
+10 700k so pretty consistent scaling there the core i3 part though it was eight percent
+
+83
+00:07:08,639 --> 00:07:13,840
+slower than the 10600k or 11 slower if we look at the one percent low results again
+
+84
+00:07:13,840 --> 00:07:17,520
+i'd estimate that at most five percent of that margin could be due to the difference
+
+85
+00:07:17,520 --> 00:07:21,680
+in clock speed so if that is the case scaling is still roughly in line with what we
+
+86
+00:07:21,680 --> 00:07:27,599
+saw with the k-sku parts hitman's quite a cpu intensive title and we did see a 9 increase
+
+87
+00:07:27,599 --> 00:07:32,960
+in performance when going from 12 to 20 megabytes of l3 cache with six cores enabled
+
+88
+00:07:32,960 --> 00:07:37,440
+that margin was reduced with just four cores enabled this time to six percent then we
+
+89
+00:07:37,440 --> 00:07:43,039
+saw a nine percent drop in performance from the 10 600k to the core i3 part horizon
+
+90
+00:07:43,039 --> 00:07:47,039
+zero dawn is a lot like assassin's creed valhalla in the sense that it's primarily a
+
+91
+00:07:47,039 --> 00:07:52,800
+gpu-bound title even at 1080p with a 6900xt as a result the four-core configurations
+
+92
+00:07:52,800 --> 00:07:57,120
+weren't a great deal slower than what we saw with 6 8 and 10 cores enabled the core
+
+93
+00:07:57,120 --> 00:08:03,580
+i3 part also performed very well relative to the higher end core i5 i7 and i9 models
+
+94
+00:08:03,680 --> 00:08:08,960
+cyberpunk 2077 is a very cpu intensive game and you'll see a huge benefit when upgrading
+
+95
+00:08:08,960 --> 00:08:13,500
+to a modern six core processor such as the core i5 10600k
+
+96
+00:08:13,520 --> 00:08:18,879
+that said had the 10600k been armed with a 20 megabyte l3 cache it would be 13 faster
+
+97
+00:08:18,879 --> 00:08:23,919
+in this title when looking at the 1 low performance that margin remained fairly consistent
+
+98
+00:08:23,919 --> 00:08:29,819
+with just four coils enabled as the 10900k configuration was 12 faster than the 10600k
+
+99
+00:08:29,840 --> 00:08:33,839
+interestingly the four core 10600k configuration was just six percent faster than the
+
+100
+00:08:33,839 --> 00:08:38,959
+core i3 on average but 19 faster when comparing the one percent low performance and
+
+101
+00:08:38,959 --> 00:08:43,919
+this is where the core i3 really struggled with just 64 fps when looking closely at
+
+102
+00:08:43,919 --> 00:08:49,680
+the core i3 part we see a massive 56 performance disparity between the 1 low and average
+
+103
+00:08:49,680 --> 00:08:55,920
+frame rate whereas the 10 600 k sees a 39 margin and this suggests much more consistent
+
+104
+00:08:55,920 --> 00:09:00,560
+frame time performance it's worth noting that the 10900k with just four cores active
+
+105
+00:09:00,560 --> 00:09:05,120
+did play very well offering smooth and consistent performance despite being 25 percent
+
+106
+00:09:05,120 --> 00:09:08,860
+slower than its 6 8 and 10 core configurations
+
+107
+00:09:08,880 --> 00:09:13,040
+the core i3 though did suffer from noticeable stuttering and again this was reflected
+
+108
+00:09:13,040 --> 00:09:19,120
+in the much weaker 1 low performance so while a 10th gen quad core with a fat l3 cache
+
+109
+00:09:19,120 --> 00:09:23,760
+can play the game just fine it is still much slower than a six core equivalent while
+
+110
+00:09:23,760 --> 00:09:27,600
+going to eight calls offers you no improvement in average frame rate performance or
+
+111
+00:09:27,600 --> 00:09:29,660
+frame time performance
+
+112
+00:09:29,760 --> 00:09:33,600
+next up we have shut off the tomb raider which is another very cpu demanding game but
+
+113
+00:09:33,600 --> 00:09:37,760
+again with just four cores enabled the 10th gen cpus aren't able to take advantage of
+
+114
+00:09:37,760 --> 00:09:42,959
+the extra l3 cache like they are with six cores it's not until the l3 cache is reduced
+
+115
+00:09:42,959 --> 00:09:46,880
+to just six megabytes with the core i3 part that the performance does start to fall
+
+116
+00:09:46,880 --> 00:09:51,519
+away dropping the one percent low performance by 16 percent when compared to the 10
+
+117
+00:09:51,519 --> 00:09:53,019
+600k
+
+118
+00:09:53,279 --> 00:09:56,880
+now as i was wrapping up the quad-core testing i thought it might be interesting to
+
+119
+00:09:56,880 --> 00:10:02,399
+re-run a few of these tests using the g-force rtx 3090 so i did that and here are the
+
+120
+00:10:02,399 --> 00:10:06,560
+shadow of the tomb raider results quite interestingly with six cores enabled the 10600k
+
+121
+00:10:06,560 --> 00:10:12,160
+was 13 slower than the 100k when using the radeon gpu but now it's 15 slower so not
+
+122
+00:10:12,160 --> 00:10:17,440
+a huge change there however with four cores enabled the 10600k was just four percent
+
+123
+00:10:17,440 --> 00:10:22,720
+slow on the 10900k with the radeon gpu but now with the rtx 3090 we're looking at radically
+
+124
+00:10:22,720 --> 00:10:27,760
+different four core results here the 10600 k is now 14 slower than 100k when looking
+
+125
+00:10:27,760 --> 00:10:33,120
+at the average frame rate and 13 slower for the 1 low and this is a result of nvidia's
+
+126
+00:10:33,120 --> 00:10:37,920
+added overhead by using the cpu for much of its gpu scheduling however it's the core
+
+127
+00:10:37,920 --> 00:10:43,040
+i3 part that this software scheduling really cripples tanking the 1 low performance
+
+128
+00:10:43,040 --> 00:10:50,160
+just 54 fps making it 28 slower than the 10 600k whereas previously it was 16 slower
+
+129
+00:10:50,160 --> 00:10:54,800
+so had i used the rtx 3090 the four core results in titles such as hitman cyberpunk
+
+130
+00:10:54,800 --> 00:11:00,540
+2077 battlefield 5 and so on might have been much more significant
+
+131
+00:11:00,640 --> 00:11:05,920
+last up we have watchdogs legion and these results were reported using the 6100 xt but
+
+132
+00:11:05,920 --> 00:11:10,800
+i also retested the game using the rtx 3090 and we'll get to those results in a moment
+
+133
+00:11:10,800 --> 00:11:15,120
+previously we didn't see much of a difference with the k-sku parts with six cores enabled
+
+134
+00:11:15,120 --> 00:11:19,440
+the results were much the same and then eight cores only offered a very small performance
+
+135
+00:11:19,440 --> 00:11:24,880
+boost however four cores does drop performance quite considerably the 10600k for example
+
+136
+00:11:24,880 --> 00:11:31,200
+was 17 slower with just four cores enabled and we saw similar margins with the 10700k
+
+137
+00:11:31,200 --> 00:11:35,839
+and 10900k that said performance between the various four core configurations is fairly
+
+138
+00:11:35,839 --> 00:11:40,880
+similar and even the core i3 part manages to hang in there quite interestingly using
+
+139
+00:11:40,880 --> 00:11:47,120
+the rtx 3090 doesn't do too much to the four core results here the 10600k was 19 slower
+
+140
+00:11:47,120 --> 00:11:51,360
+with just four cores enabled when compared to its stock six core configuration quite
+
+141
+00:11:51,360 --> 00:11:56,399
+unexpectedly though the margins with six and eight cores enabled are quite different
+
+142
+00:11:56,399 --> 00:12:01,200
+and it seems that the cache plays a larger role with the rtx 3090 installed presumably
+
+143
+00:12:01,200 --> 00:12:05,839
+because the cpu is having to do more work it's also interesting how we don't see the
+
+144
+00:12:05,839 --> 00:12:10,240
+same scaling with just four cores enabled but it does appear as though this is too few
+
+145
+00:12:10,240 --> 00:12:14,540
+cores to take advantage of the increased l3 cache capacity
+
+146
+00:12:14,639 --> 00:12:18,720
+well that was certainly interesting but probably not what a lot of you who requested
+
+147
+00:12:18,720 --> 00:12:23,440
+this testing were expecting i think the expectation was that with fewer cores the larger
+
+148
+00:12:23,440 --> 00:12:28,720
+l3 cache of the 10900k would play an even greater role but for the most part that doesn't
+
+149
+00:12:28,720 --> 00:12:33,920
+appear to be the case it's clear for mid-range to high-end gaming that quad cores are
+
+150
+00:12:33,920 --> 00:12:38,160
+out but that won't be news to any of you we've known this for quite some time now which
+
+151
+00:12:38,160 --> 00:12:43,120
+is why amd and intel have stopped producing mid-range quad-core processors that said
+
+152
+00:12:43,120 --> 00:12:47,440
+following systems quad cores still work really well though i should clarify that by
+
+153
+00:12:47,440 --> 00:12:51,839
+saying four core eight thread processors so simultaneous multi-threading support really
+
+154
+00:12:51,839 --> 00:12:56,320
+is a must frame time performance can hurt in demanding titles such as battlefield v
+
+155
+00:12:56,320 --> 00:13:00,880
+shut off the tomb raider and cyberpunk 2077 for example but in most games if you're
+
+156
+00:13:00,880 --> 00:13:07,600
+using a lower tier graphics card such as a radeon rx 5500 xt geforce gtx 1650 super
+
+157
+00:13:07,600 --> 00:13:12,800
+or anything slower a decent quad core will enable an acceptable level of performance
+
+158
+00:13:12,800 --> 00:13:18,000
+also frame capping to let's say 60fps can really help smooth out frame rates in tiles
+
+159
+00:13:18,000 --> 00:13:23,279
+such as cyberpunk 2077 as it does reduce cpu load as well as frame to frame variants
+
+160
+00:13:23,279 --> 00:13:27,040
+so if you're running into stuttering issues try capping the frame rate to something
+
+161
+00:13:27,040 --> 00:13:31,760
+more sustainable as that can help of course if you want more frames that's not exactly
+
+162
+00:13:31,760 --> 00:13:37,040
+an ideal solution and in that case you really will be forced to upgrade anyway that
+
+163
+00:13:37,040 --> 00:13:41,519
+is going to do it for this video i'll be back shortly with a few more gpu revisits amongst
+
+164
+00:13:41,519 --> 00:13:46,639
+other things so stay tuned if you like this video you know what to do you can also subscribe
+
+165
+00:13:46,639 --> 00:13:50,480
+for more content and if you'd like to get more involved with the har run box channel
+
+166
+00:13:50,480 --> 00:13:54,480
+and get some pretty awesome perks in return then check us out on float plane or patreon
+
+167
+00:13:54,480 --> 00:13:58,480
+links those in the video description you'll get access to our exclusive discord server
+
+168
+00:13:58,480 --> 00:14:02,240
+where tim and myself chat with you guys we have a really cool community there great
+
+169
+00:14:02,240 --> 00:14:06,560
+place to talk about tech uh we also have a monthly live stream that tim and i do for
+
+170
+00:14:06,560 --> 00:14:11,440
+the float plan and patreon members q a's behind the scenes content a lot of cool stuff
+
+171
+00:14:11,440 --> 00:14:15,600
+there i'm also building a new studio at the moment and all that behind the scenes content
+
+172
+00:14:15,600 --> 00:14:19,600
+is going to the patreon and float plane members so yeah but if you're not interested
+
+173
+00:14:19,600 --> 00:14:22,639
+in any of that that is perfectly fine and i would like to just thank you for watching
+
+174
+00:14:22,639 --> 00:14:27,260
+this video i'm your host steve and i'll see you again next time
+
+175
+00:14:30,820 --> 00:14:32,320
+[Music]
+
+176
+00:14:47,760 --> 00:14:49,260
+you
+

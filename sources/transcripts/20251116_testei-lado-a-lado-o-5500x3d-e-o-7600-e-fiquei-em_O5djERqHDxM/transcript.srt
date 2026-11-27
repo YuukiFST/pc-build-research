@@ -1,0 +1,1228 @@
+1
+00:00:00,399 --> 00:00:02,480
+vai escolher um processador para empurrar o seu setup.
+
+2
+00:00:02,480 --> 00:00:06,399
+E aí você fica em dúvida, será que eu monto uma plataforma mais nova, como a M5, ou
+
+3
+00:00:06,399 --> 00:00:08,200
+será que a M4 ainda dá conta?
+
+4
+00:00:08,200 --> 00:00:13,960
+Vale a pena pegar, por exemplo, um Ryzen 5 5500 X3D ou já compensa abandonar a velha
+
+5
+00:00:13,960 --> 00:00:17,320
+M4 e ir pra M5 com Ryzen 5 7600?
+
+6
+00:00:17,320 --> 00:00:20,720
+>> Não sei. >> Os processadores costumam estar mais ou menos na mesma faixa de preço,
+
+7
+00:00:20,720 --> 00:00:24,400
+mas é claro que é bem diferente para montar uma plataforma M4 ou a M5.
+
+8
+00:00:24,400 --> 00:00:26,599
+Mas em relação à performance, qual que compensa?
+
+9
+00:00:26,599 --> 00:00:31,840
+Será que o empilhamento de cash 3D, o poderíssimo X3D do Ryzen 5 5500 compensa?
+
+10
+00:00:31,840 --> 00:00:35,440
+Ou é melhor ir num processador mais novo, que não tem empilhamento de cash 3D, só que
+
+11
+00:00:35,440 --> 00:00:38,200
+é de uma nova geração? Será que tudo isso de cash faz diferença?
+
+12
+00:00:38,200 --> 00:00:39,960
+Será que eu preciso comprar um cooler adicional?
+
+13
+00:00:39,960 --> 00:00:43,200
+Qual que vai ser a melhor escolha, o melhor custo benefício?
+
+14
+00:00:43,200 --> 00:00:48,719
+5500X 3D ou o Ryzen 5 7600? Pausa rápida no vídeo para falar sobre algo que você talvez
+
+15
+00:00:48,719 --> 00:00:52,760
+ainda não saiba. >> Se o seu PC ainda roda o Windows 10, atenção, o suporte para ele
+
+16
+00:00:52,760 --> 00:00:56,480
+já acabou. E essa pode ser uma boa hora para atualizar pro Windows 11, porque eu tenho
+
+17
+00:00:56,480 --> 00:01:00,800
+uma dica para você. Windows 11 Pro original com desconto especial ou você pode optar
+
+18
+00:01:00,800 --> 00:01:04,720
+pelo Windows 11 Home e o Office 2019 para completar o seu kit.
+
+19
+00:01:04,720 --> 00:01:10,000
+E é bem fácil, entre no site gvgmall.com, digite o código lock para ganhar 25% de desconto.
+
+20
+00:01:10,000 --> 00:01:14,880
+Na oferta da Black Friday, a chave para Windows 11 Pro sai por apenas R$ 136.
+
+21
+00:01:14,880 --> 00:01:17,320
+Finalize o pagamento e receba sua chave na hora.
+
+22
+00:01:17,320 --> 00:01:19,759
+Daí é só ativar e pronto, seu PC tá atualizado.
+
+23
+00:01:19,759 --> 00:01:23,759
+E com o mesmo código você também pode comprar moedas, itens [música] e cartões de jogo.
+
+24
+00:01:23,759 --> 00:01:28,240
+Com a GVG Mall, você ganha economia e tranquilidade com o suporte dedicado 24 horas
+
+25
+00:01:28,240 --> 00:01:32,240
+por dia, 7 dias por semana, devoluções e trocas sem dor de cabeça.
+
+26
+00:01:32,240 --> 00:01:36,720
+Os links estão na descrição desse vídeo e clica no link certo para não cair.
+
+27
+00:01:36,720 --> 00:01:40,820
+E na verdade essa é uma dúvida que começou com o lançamento do Ryzen 700X3D.
+
+28
+00:01:41,159 --> 00:01:45,960
+Será que compensa pegar uns 5 700X3D ou já ir pra plataforma AM5?
+
+29
+00:01:45,960 --> 00:01:50,520
+Isso porque a MD trouxe, né, mais modelos do processador com empilhamento de Cash 3D
+
+30
+00:01:50,520 --> 00:01:54,920
+pra plataforma M4. Para você que não conhece, a plataforma M4 é a plataforma dos Ryzen
+
+31
+00:01:54,920 --> 00:01:57,759
+5000, dos Ryzen 4000, 3000, [música] 2000 e 1000.
+
+32
+00:01:57,759 --> 00:01:59,920
+Enfim, é a primeira geração de processadores Ryzen.
+
+33
+00:01:59,920 --> 00:02:06,600
+A plataforma AM que comporta dos Ryzen 7000 em diante, 7.000, 8000, 9000 e por aí vai.
+
+34
+00:02:06,600 --> 00:02:12,840
+E a diferença principal entre elas é que o AM4 ele suporta DDR4 e o AM5 suporta DDR5,
+
+35
+00:02:12,840 --> 00:02:16,519
+>> entendeu, mano? E claro que elas não são compatíveis entre elas.
+
+36
+00:02:16,519 --> 00:02:20,640
+Então se você tiver, por exemplo, um Ryzen 5000, você não consegue colocar um Ryzen
+
+37
+00:02:20,640 --> 00:02:25,319
+7000. E se você tiver aí com uma placa mãe para Ryzen 7000, 9000, a M5, você não comporta
+
+38
+00:02:25,319 --> 00:02:28,720
+processadores mais antigos. Isso porque mudou inclusive o socket deles, né?
+
+39
+00:02:28,720 --> 00:02:30,120
+Como que é o encaixe dos processadores?
+
+40
+00:02:30,120 --> 00:02:35,640
+Esse aqui usa o LGA, que os pinos ficam na placa mãe, e esse aqui usa o PGA, que são
+
+41
+00:02:35,640 --> 00:02:36,879
+os pinos que vão no processador.
+
+42
+00:02:36,879 --> 00:02:39,599
+Aquele mesmo que você derruba, entorta e traumatiza um pouco.
+
+43
+00:02:39,599 --> 00:02:43,640
+Eu digo que a principal diferença é o suporte, a memória DDR4, DDR5, porque dependendo
+
+44
+00:02:43,640 --> 00:02:47,720
+de quando você tá no no espaço tempo, DDR4 pode estar mais barato que o DDR5.
+
+45
+00:02:47,720 --> 00:02:51,480
+Isso é uma coisa que com o tempo vai acabar invertendo, porque o DDR4 ele vai sair de
+
+46
+00:02:51,480 --> 00:02:55,599
+linha. Então, se você ainda tá montando uma plataforma M4, tá em dúvida entre uma plataforma
+
+47
+00:02:55,599 --> 00:03:00,920
+M4 ou uma M5, fique sabendo que a M5 com DDR5 tende a ficar mais barata com o tempo,
+
+48
+00:03:00,920 --> 00:03:05,000
+pela disponibilidade de modelo de placa mãe, pela longevidade do socket e, obviamente,
+
+49
+00:03:05,000 --> 00:03:09,799
+por conta da memória DDR5 que tende a ficar menos cara do que a DDR4.
+
+50
+00:03:09,799 --> 00:03:12,879
+Na verdade, dependendo do tempo, a memória pode estar mais caro, porque o preço sempre
+
+51
+00:03:12,879 --> 00:03:14,840
+fica inflado de tempos em tempos.
+
+52
+00:03:14,840 --> 00:03:19,040
+Tão lascado. >> Mas o curioso é que esses processadores eles estão mais ou menos na
+
+53
+00:03:19,040 --> 00:03:22,720
+mesma faixa de preço, mais por uma fatalidade do que por alegria, né?
+
+54
+00:03:22,720 --> 00:03:27,239
+Porque o 7600 ele já deveria est mais barato e o 5500 dele começou a ficar mais caro
+
+55
+00:03:27,239 --> 00:03:29,040
+porque ele já começa a desaparecer do mercado.
+
+56
+00:03:29,040 --> 00:03:31,799
+Aliás, comenta aí quando você tá assistindo esse vídeo se ainda tem esse processador
+
+57
+00:03:31,799 --> 00:03:35,720
+no mercado. Quando ele foi lançado, ele chegou em preços bem agressivos no Brasil, mas
+
+58
+00:03:35,720 --> 00:03:39,439
+com o tempo ele foi subindo, porque esse é um processador que ele é exclusivo pra América
+
+59
+00:03:39,439 --> 00:03:43,720
+Latina. Nice. >> Ele não tá disponível no restante do mundo oficialmente pela MD.
+
+60
+00:03:43,720 --> 00:03:46,360
+Então é um processador que realmente foi voltado pro nosso mercado.
+
+61
+00:03:46,360 --> 00:03:51,680
+Fora o 5500X3D, a gente tem o 5600X3D, que é basicamente um Ryzen 5 5600 com empinamento
+
+62
+00:03:51,680 --> 00:03:54,799
+de cash 3D. Aliás, o 5600X3D não teve aqui no Brasil, né?
+
+63
+00:03:54,799 --> 00:03:58,640
+Ele é exclusivo pra América do Norte e o 5700X3D que teve no mundo inteiro, mas ele
+
+64
+00:03:58,640 --> 00:04:01,400
+acabou, então acaba se tornando interessante essa escolha.
+
+65
+00:04:01,400 --> 00:04:04,159
+É claro que a alternativa pode ser diferente para quem tá montando o PC, porque quando
+
+66
+00:04:04,159 --> 00:04:08,120
+você tá montando o PC, às vezes é mais conveniente ser logo na plataforma que tem mais
+
+67
+00:04:08,120 --> 00:04:12,840
+longevidade, que já é com DDR5, memórias novas, placas mais novas.
+
+68
+00:04:12,840 --> 00:04:16,440
+Se você tá numa plataforma antiga, se você já tá no M4, aí você fica em dúvida, será
+
+69
+00:04:16,440 --> 00:04:21,519
+que compensa eu comprar um 5500 X3D para fazer upgrade, ainda que seja usado ou é melhor
+
+70
+00:04:21,519 --> 00:04:24,759
+abandonar tudo e já ir pra M5 porque não tem mais futuro?
+
+71
+00:04:24,759 --> 00:04:26,720
+>> Nossa, >> é o que eu resolvi responder nesse vídeo, né?
+
+72
+00:04:26,720 --> 00:04:29,600
+Eu tô compando aqui o 7600 e o 5500X13.
+
+73
+00:04:29,600 --> 00:04:34,360
+Aliás, você não percebeu ainda o Easter Egg, essa aqui é uma caixa de um Ryzen 5 5600G.
+
+74
+00:04:34,360 --> 00:04:37,068
+>> Muita piada, >> porque a gente não tem a caixa do 5500X3D.
+
+75
+00:04:37,068 --> 00:04:40,039
+[música] Obrigado, MDV, só o processador não vê a caixa.
+
+76
+00:04:40,039 --> 00:04:42,400
+Agora em especificações, o que que muda de um processador para outro?
+
+77
+00:04:42,400 --> 00:04:46,520
+Bom, obviamente já falei do suporte de memória, mas é claro que eles são gerações diferentes,
+
+78
+00:04:46,520 --> 00:04:49,360
+né? Esse aqui é o Zen 3, esse aqui é o Zen 4.
+
+79
+00:04:49,360 --> 00:04:53,440
+Então a gente tem uma micro arquitetura já bem mais moderna aí com o Zen4.
+
+80
+00:04:53,440 --> 00:04:54,759
+E é por isso que fica aquela dúvida, né?
+
+81
+00:04:54,759 --> 00:04:59,199
+Será que compensa? Esse aqui é 7 nanôm, esse aqui já é 5 nanômet, bem mais moderno e
+
+82
+00:04:59,199 --> 00:05:03,240
+tal. Em relação a cores e trads, são seis cores 12 trads nos dois processadores, então
+
+83
+00:05:03,240 --> 00:05:07,000
+não tem diferença em relação à quantidade de núcleos, mas a gente tem diferença, por
+
+84
+00:05:07,000 --> 00:05:11,880
+exemplo, no clock. Aqui a gente tem um clock máximo de 5.1 GHz no boost, enquanto que
+
+85
+00:05:11,880 --> 00:05:19,280
+o 5003 faz o máximo 4 GHz. O clock base é de 3.8 no 7600 contra 3 GHz no 5500X3D.
+
+86
+00:05:19,280 --> 00:05:21,000
+Em relação a cash muda bastante, né?
+
+87
+00:05:21,000 --> 00:05:25,720
+Porque o cash L3 total a gente tem 96 MB aqui e 32 M.
+
+88
+00:05:25,720 --> 00:05:27,039
+E será que faz tanta diferença assim?
+
+89
+00:05:27,039 --> 00:05:28,639
+O cash, quem que ganha? O cash ou o clock?
+
+90
+00:05:28,639 --> 00:05:30,000
+Porque a diferença de clock é grande, né?
+
+91
+00:05:30,000 --> 00:05:31,360
+O TDP dos dois também é diferente.
+
+92
+00:05:31,360 --> 00:05:35,759
+Aqui são 65 W contra 105 W do 5500 X3D.
+
+93
+00:05:35,759 --> 00:05:38,600
+Tanto é que o 5500 X3e não acompanha Coolerbox.
+
+94
+00:05:38,600 --> 00:05:40,280
+Já o 7600 acompanha Coolerbox.
+
+95
+00:05:40,280 --> 00:05:41,680
+Claramente não nessa caixa, né?
+
+96
+00:05:41,680 --> 00:05:43,560
+Mas na caixa dele mesmo ele acompanha.
+
+97
+00:05:43,560 --> 00:05:46,319
+>> Bom, a geração de PC Express suportada por eles também diferente.
+
+98
+00:05:46,319 --> 00:05:48,639
+Aqui o máximo que você suporta é o PC Express 4.0.
+
+99
+00:05:48,639 --> 00:05:53,479
+É claro que você consegue suportar versões anteriores, mas a plataforma M4 ela é limitada
+
+100
+00:05:53,479 --> 00:05:58,560
+ao PC Express 4.0. Enquanto que a plataforma M5 você chega ao PC Express 5.0.
+
+101
+00:05:58,560 --> 00:06:01,600
+Você também tem um pouco mais de linhas PC Express, o que é bom pra conectividade e
+
+102
+00:06:01,600 --> 00:06:06,000
+tal, mas no geral no uso os dois em relação à quantidade de lanes PC vai ser o suficiente.
+
+103
+00:06:06,000 --> 00:06:08,479
+E pros testes, eu comparei os dois aqui nas nossas bancadas de teste.
+
+104
+00:06:08,479 --> 00:06:12,639
+A bancada M5 ela tem o 7600 com uma X870E.
+
+105
+00:06:12,639 --> 00:06:18,800
+Ela tá ali com 32 GB de memória, 6000 megfers por segundo, com MP600 de 4 TB da Corsera
+
+106
+00:06:18,800 --> 00:06:21,080
+e a fonte é uma HX 1500i da Corsera.
+
+107
+00:06:21,080 --> 00:06:24,479
+O processador tá sendo refrigerado por um H150i também da Cor Sera.
+
+108
+00:06:24,479 --> 00:06:31,520
+Do lado da plataforma M4, a gente tem uma X570, 32 GB de memória, 3600 MTF/und DDR4
+
+109
+00:06:31,520 --> 00:06:36,960
+e o restante da plataforma é igual, é um MP600 de 4 TB, a gente tem um HX 1500i como
+
+110
+00:06:36,960 --> 00:06:40,720
+fonte de 1500 W e para refrigerar um H150i também da Corsera.
+
+111
+00:06:40,720 --> 00:06:43,960
+A placa de vídeo utilizada nos testes é uma RTX 5090.
+
+112
+00:06:43,960 --> 00:06:47,800
+E é claro, você provavelmente não vai usar uma 5090 com esses setups aqui e nem para
+
+113
+00:06:47,800 --> 00:06:51,440
+rodar em Full HD, mas esse daqui é o cenário pra gente mostrar justamente o máximo de
+
+114
+00:06:51,440 --> 00:06:53,240
+performance que o CPU pode entregar.
+
+115
+00:06:53,240 --> 00:06:56,520
+Obviamente dependendo da placa de vídeo que você vai combinar no final, isso pode ser
+
+116
+00:06:56,520 --> 00:07:00,479
+anulado. Se a sua placa de vídeo é sei lá, é uma RTX 3050 não faz diferença nenhuma,
+
+117
+00:07:00,479 --> 00:07:03,160
+né? Mas o pior que pode até fazer diferença dependendo do cenário.
+
+118
+00:07:03,160 --> 00:07:06,479
+Mas os testes foram feitos pra gente comparar a performance máxima dos CPUs.
+
+119
+00:07:06,479 --> 00:07:11,120
+E nós comparamos em jogos aqui em Full HD, é, com diferentes motores gráficos aí pra
+
+120
+00:07:11,120 --> 00:07:13,759
+gente ver qual que é a performance dos dois processadores.
+
+121
+00:07:13,759 --> 00:07:15,759
+E começando aqui por uma aplicação profissional.
+
+122
+00:07:15,759 --> 00:07:18,479
+Eu falei jogos, mas a gente também vai falar em aplicações profissionais, porque você
+
+123
+00:07:18,479 --> 00:07:20,000
+também pode querer o processador para trabalhar.
+
+124
+00:07:20,000 --> 00:07:26,360
+E aqui no Blender, o 7600 terminou a tarefa em 2 minutos 56 contra 3 minut 58 do 5500
+
+125
+00:07:26,360 --> 00:07:30,560
+x3d. Uma diferença de 35%, demorou 35% mais tempo para terminar.
+
+126
+00:07:30,560 --> 00:07:32,240
+Aqui quanto menos tempo melhor, né?
+
+127
+00:07:32,240 --> 00:07:36,520
+Então 7600 e sai bem melhor. Em relação a consumo, apesar de ter um TDP mais alto, o
+
+128
+00:07:36,520 --> 00:07:40,240
+sistema com 7600 consumiu mais, 215 contra 190 W.
+
+129
+00:07:40,240 --> 00:07:44,440
+Então uma diferença razoável aí em favor por 500 XD, mas também não adianta nada economizar
+
+130
+00:07:44,440 --> 00:07:49,759
+e demorar tudo isso, né? Testei também no CB R24, é um software aí que simula pra renderização.
+
+131
+00:07:49,759 --> 00:07:54,759
+E aqui o 5500X3D fez 631 pontos contra 790 do 5500 X3D.
+
+132
+00:07:54,759 --> 00:07:59,240
+Em relação ao consumo, foi basicamente o mesmo, a diferença só de 10 W entre eles enquanto
+
+133
+00:07:59,240 --> 00:08:01,720
+executava a tarefa. Lembrando que é o consumo do sistema como um todo.
+
+134
+00:08:01,720 --> 00:08:07,240
+No CBTEN R24 no single, o 5X3D fez 88 pontos contra 108 do 7600.
+
+135
+00:08:07,240 --> 00:08:11,440
+Então o 7600 é relativamente bem mais forte aí do que o 5500 X3D.
+
+136
+00:08:11,440 --> 00:08:13,759
+Lembrando que isso aqui é uma diferença de arquitetura, tá?
+
+137
+00:08:13,759 --> 00:08:18,120
+Então a gente tá falando de uma diferença do Zen 3 pro Zen 4 e o consumo no 5x3D aqui
+
+138
+00:08:18,120 --> 00:08:23,360
+foi 130 W, então consome um pouquinho mais o 7600 do que o 5500X3D.
+
+139
+00:08:23,360 --> 00:08:24,520
+Agora sim, partindo pros jogos.
+
+140
+00:08:24,520 --> 00:08:29,400
+Rodando Alan Wake no preset baixo, o 5500X3D fez média de 140 e mínima de 95, enquanto
+
+141
+00:08:29,400 --> 00:08:33,240
+o 7600 fez média de 121 e mínima de 91.
+
+142
+00:08:33,240 --> 00:08:39,599
+A mínima do 500X3D foi muito boa e a média foi acima dos 7600, então 16% acima na média
+
+143
+00:08:39,599 --> 00:08:43,200
+e 4% na mínima. Rodando o Black Ops 6 no modo multiplayer.
+
+144
+00:08:43,200 --> 00:08:45,760
+Lembrando que é mais para tentar chegar próximo do Battle Royale.
+
+145
+00:08:45,760 --> 00:08:49,880
+O 5X3D ficou na frente de novo, 227 de média, 167 de mínima.
+
+146
+00:08:49,880 --> 00:08:53,120
+O 7600 fez média de 204 e mínima de 152.
+
+147
+00:08:53,120 --> 00:08:55,720
+Uma diferença de 11% na média e 10% na mínima.
+
+148
+00:08:55,720 --> 00:09:01,519
+Counter Strike 2, o 5X3D continua na frente, média de 585 e mínima de 208.
+
+149
+00:09:01,519 --> 00:09:02,920
+Lembrando que esse aqui é o preset médio.
+
+150
+00:09:02,920 --> 00:09:08,120
+O 7600 fez média de 514 e mínima de 172, o que tá muito bom pro 5500X3D, mas as mínimas
+
+151
+00:09:08,120 --> 00:09:09,959
+são substancialmente inferiores, né?
+
+152
+00:09:09,959 --> 00:09:14,560
+Então, 21% a mais na mínima e 14% a mais na média pro 5500X3D.
+
+153
+00:09:14,560 --> 00:09:20,200
+Cyberpunk 2077, o 5500X3D fez média de 191 e mínima de 138, rodando no preset médio.
+
+154
+00:09:20,200 --> 00:09:23,800
+E o 7600 média de 155 e mínima de 101.
+
+155
+00:09:23,800 --> 00:09:26,440
+Então o 500 3D ficou à frente de novo.
+
+156
+00:09:26,440 --> 00:09:30,480
+E por uma boa margem, né? 23% na média, mas 37% na mínima.
+
+157
+00:09:30,480 --> 00:09:34,120
+Uma mínima bem melhor. Não é que esteja ruim no 7600, mas é bom lembrar que a gente
+
+158
+00:09:34,120 --> 00:09:35,480
+também tá no preset médio, né?
+
+159
+00:09:35,480 --> 00:09:38,399
+The Elders Cruise 4 Oblivion aqui rodando com preset médio.
+
+160
+00:09:38,399 --> 00:09:44,320
+O 553 fez 115 de média e 85 de mínima e o 7600 112 de média, 82 de mínima.
+
+161
+00:09:44,320 --> 00:09:47,360
+Esse é um jogo que ele é relativamente pesado mesmo rodando no preset médio, mas os
+
+162
+00:09:47,360 --> 00:09:49,800
+dois processadores entregaram basicamente a mesma performance.
+
+163
+00:09:49,800 --> 00:09:53,399
+3% na média, 4% na mínima, tá dentro da margem de erro.
+
+164
+00:09:53,399 --> 00:09:55,120
+Você não vai perceber a diferença entre os dois.
+
+165
+00:09:55,120 --> 00:09:57,120
+Fortnite rodando com preset médio.
+
+166
+00:09:57,120 --> 00:10:00,279
+Olha só que curioso. O 5003D foi pior do que o 7600.
+
+167
+00:10:00,279 --> 00:10:03,519
+7600 fez média de 363 e mínima de 290.
+
+168
+00:10:03,519 --> 00:10:07,600
+E o 500 x3d fez média de 325 e mínima de 264.
+
+169
+00:10:07,600 --> 00:10:11,720
+Então uma diferença aí em favor do 7600, o que tem sido raro nos tesses, mas assim é
+
+170
+00:10:11,720 --> 00:10:15,200
+uma performance realmente bem alta e a gente rodando no preset médio, mais próximo de
+
+171
+00:10:15,200 --> 00:10:18,440
+quem vai jogar no competitivo, que é o que faz sentido, né, para um teste de CPU.
+
+172
+00:10:18,440 --> 00:10:23,240
+Mas ainda assim, eu diria que esses 10%, 12% diferença, qualquer coisa que rode nessa
+
+173
+00:10:23,240 --> 00:10:26,120
+casa vai ser difícil você anotar quando você tá na casa dos 300 FPS.
+
+174
+00:10:26,120 --> 00:10:31,360
+O Ryzen Forbiden West aqui o 7600 chegou perto, 5500 X3D fez média de 144, mínimo de
+
+175
+00:10:31,360 --> 00:10:35,320
+98. E o 7600, média de 136 e mínima de 93.
+
+176
+00:10:35,320 --> 00:10:38,160
+A diferença aí foi de 6% na média e 5% na mínima.
+
+177
+00:10:38,160 --> 00:10:40,800
+Uma boa performance dos dois processadores também é bem difícil você conseguir notar
+
+178
+00:10:40,800 --> 00:10:44,279
+essa diferença. Em Jana Jones and the Great Circle, mesmo rodando no médio, os dois
+
+179
+00:10:44,279 --> 00:10:46,160
+processadores ali tiveram uma performance muito próxima.
+
+180
+00:10:46,160 --> 00:10:52,560
+O 5X3D fez média de 246 e mínima de 194 e o 7600 média de 257 e mínima de 209.
+
+181
+00:10:52,560 --> 00:10:55,360
+Os dois processadores conseguiram entregar muito bem e a diferença, de novo, vai ser
+
+182
+00:10:55,360 --> 00:10:56,959
+difícil você notar na prática.
+
+183
+00:10:56,959 --> 00:11:00,040
+É bem próximo. Mas claro que não podia faltar o Starfield.
+
+184
+00:11:00,040 --> 00:11:01,360
+Starfield é muito pedido aqui.
+
+185
+00:11:01,360 --> 00:11:06,720
+E o 5003D fez média de 102 e mínima de 82, enquanto que o 7600 fez média de 84 e mínima
+
+186
+00:11:06,720 --> 00:11:12,120
+de 69. Curiosamente, o processador mais moderno teve uma performance pior, 21% na média
+
+187
+00:11:12,120 --> 00:11:17,600
+pro 5500X3d e 19% na mínima. Star Wars Ls, eu vou adiantar para você dizer que a performance
+
+188
+00:11:17,600 --> 00:11:21,079
+foi basicamente a mesma, tá dentro da margem de erro, então foi um empate técnico.
+
+189
+00:11:21,079 --> 00:11:24,639
+Tá rodando no médio o jogo. É um jogo bem pesado, mas mesmo assim os dois processadores
+
+190
+00:11:24,639 --> 00:11:28,680
+entregaram ali 85, 84 na média, 56, 59 na mínima.
+
+191
+00:11:28,680 --> 00:11:32,519
+É, é bom. suficiente os dois processadores para empurrar um jogo moderno, mas vai precisar
+
+192
+00:11:32,519 --> 00:11:34,200
+de bastante GPU, tá? Tem isso em mente.
+
+193
+00:11:34,200 --> 00:11:40,560
+Dessus parte dois aqui o 500 X3D fez média de 126 e mínima de 98 e o 7600 média de 138
+
+194
+00:11:40,560 --> 00:11:44,639
+e mínima de 107, o que é uma excelente performance, mas é menos do que o 7600.
+
+195
+00:11:44,639 --> 00:11:46,760
+O 5500X3 acabou perdendo nesse jogo.
+
+196
+00:11:46,760 --> 00:11:48,560
+A diferença não é tão grande de novo.
+
+197
+00:11:48,560 --> 00:11:51,680
+Eu não diria que é tão perceptível, mas dá pra gente medir aqui.
+
+198
+00:11:51,680 --> 00:11:54,920
+Ela é mensurável, ela só não é sentível.
+
+199
+00:11:54,920 --> 00:11:58,200
+Pô, legal. Aí vocês viram que foi pegado o negócio, né?
+
+200
+00:11:58,200 --> 00:12:02,079
+Aparentemente o 5500 X3D deu um pau no 7600, né?
+
+201
+00:12:02,079 --> 00:12:07,880
+Né? Então, hum, sim. E não. Em alguns casos, o 5500X3D realmente consegue ir bem melhor
+
+202
+00:12:07,880 --> 00:12:11,120
+do que o 7600, mas em outros ele perde ou ele tá muito próximo.
+
+203
+00:12:11,120 --> 00:12:17,320
+E na média o 5500 dele fez média de 208, mínima de 135 e o 7600 média de 197 e mínima
+
+204
+00:12:17,320 --> 00:12:21,600
+de 130. Nossa, que quantidade absurda por causa do Sim, sim, mas é uma média do que
+
+205
+00:12:21,600 --> 00:12:25,000
+você vai ter de FPS. E o que importa no fim do dia é isso aqui, a diferença percentual
+
+206
+00:12:25,000 --> 00:12:27,720
+entre eles. E o 5500X3D é só 6%.
+
+207
+00:12:27,720 --> 00:12:29,519
+melhor na média e 4% na mínima.
+
+208
+00:12:29,519 --> 00:12:31,800
+Isso é a média da média e a mínima da mínima.
+
+209
+00:12:31,800 --> 00:12:35,320
+Então, entenda que no geral nos jogos vão ter casos onde um vai melhor que o outro,
+
+210
+00:12:35,320 --> 00:12:38,560
+como por exemplo no CS você vai ter uma performance melhor, mas em alguns jogos você
+
+211
+00:12:38,560 --> 00:12:40,680
+vai ter uma performance pior que o 5500X3D.
+
+212
+00:12:40,680 --> 00:12:44,440
+O lado positivo disso tudo é que os dois apresentam uma excelente performance.
+
+213
+00:12:44,440 --> 00:12:48,519
+É, talvez no Star Wars Outls ele eles deem uma falhadinha e você colocando ali mais
+
+214
+00:12:48,519 --> 00:12:51,199
+preset gráfico mais perigoso, talvez eles passem mal.
+
+215
+00:12:51,199 --> 00:12:55,120
+>> Eu não consigo. >> Mas no geral eles entregam uma boa performance para você empurrar
+
+216
+00:12:55,120 --> 00:12:57,120
+uma placa de vídeo que faça sentido com esse setup.
+
+217
+00:12:57,120 --> 00:13:01,160
+para complementar aqui, né, o consumo dos dois, é, do sistema como um todo, não é só
+
+218
+00:13:01,160 --> 00:13:03,639
+dos CPUs, mas do sistema, foi muito próximo, né?
+
+219
+00:13:03,639 --> 00:13:06,040
+Uma diferença ali só de 30 W entre eles.
+
+220
+00:13:06,040 --> 00:13:07,639
+E a temperatura também foi muito próxima.
+
+221
+00:13:07,639 --> 00:13:10,519
+É claro que a gente tá utilizando um watercooler meio overkill.
+
+222
+00:13:10,519 --> 00:13:14,880
+A gente quis igualar as coisas, né, para não utilizar o Cooler Box no 7600, mas daria
+
+223
+00:13:14,880 --> 00:13:17,959
+para você rodar no Cooler Box e a temperatura deles fica muito próxima, né?
+
+224
+00:13:17,959 --> 00:13:21,839
+Então isso aqui também não dá nem para comparar diretamente porque são arquiteturas
+
+225
+00:13:21,839 --> 00:13:25,600
+diferentes e tudo mais, mas você não vai precisar se preocupar muito em relação à temperatura.
+
+226
+00:13:25,600 --> 00:13:29,079
+Se você tiver um alter cooler de 360 mm, vou rir de ti.
+
+227
+00:13:29,079 --> 00:13:32,560
+>> Caso contrário, eu recomendo que você compre um cooler mesmo por 7600, pelo menos
+
+228
+00:13:32,560 --> 00:13:35,160
+um cooler aí de uns R 150, uns R$ 200, né?
+
+229
+00:13:35,160 --> 00:13:37,040
+Um air cooler. Então inclui isso no seu cálculo.
+
+230
+00:13:37,040 --> 00:13:40,839
+Dá para rodar com o Cooler Box do R 7600, mas no 5500X 3D não.
+
+231
+00:13:40,839 --> 00:13:42,519
+Então você vai ter que investir também.
+
+232
+00:13:42,519 --> 00:13:44,480
+Pô, legal, mas e no fim do dia, o que que eu compro?
+
+233
+00:13:44,480 --> 00:13:49,279
+Um 7600 ou um 5500 X3D? O interessante, na verdade, é que a performance dos dois processadores
+
+234
+00:13:49,279 --> 00:13:52,399
+é muito próxima. O preço é muito próximo e a performance é muito próxima.
+
+235
+00:13:52,399 --> 00:13:54,040
+E é interessante em vários sentidos, né?
+
+236
+00:13:54,040 --> 00:13:58,880
+A primeira que o 5500X3D, mesmo sendo um processor Ryzen 5000, Zen 3, arquitetura mais
+
+237
+00:13:58,880 --> 00:14:03,440
+velha, plataforma da DR4 ainda consegue ter mais performance do que o 7600 em vários
+
+238
+00:14:03,440 --> 00:14:07,600
+cenários. E é isso que é importante na hora de você escolher se você vai montar do zero,
+
+239
+00:14:07,600 --> 00:14:12,079
+né? Às vezes você quer economizar mais e comprar uns 5500X 3D ou uns 5700X3D que seja,
+
+240
+00:14:12,079 --> 00:14:15,199
+às vezes você vai pensando nisso e você fala assim: "Pô, mas essa plataforma velha não
+
+241
+00:14:15,199 --> 00:14:18,759
+vai dar conta". E na verdade ela consegue sim, consegue entregar uma excelente performance.
+
+242
+00:14:18,759 --> 00:14:23,560
+O caso é que o 7600 ele, na verdade, na minha opinião, o 7600 deveria ter mais performance
+
+243
+00:14:23,560 --> 00:14:24,880
+que isso, mas é só minha opinião.
+
+244
+00:14:24,880 --> 00:14:29,440
+O fato é que ele tem uma uma performance que consegue acompanhar o 5500X3.
+
+245
+00:14:29,440 --> 00:14:33,639
+Na maior parte dos casos, ele vai ficar um pouquinho atrás, em alguns casos, ele fica
+
+246
+00:14:33,639 --> 00:14:35,480
+muito atrás, em outros ele vai ficar na frente.
+
+247
+00:14:35,480 --> 00:14:38,800
+Mas a diferença de performance deles é, eu diria que imperceptível.
+
+248
+00:14:38,800 --> 00:14:42,399
+Mas de novo, lembra do conjunto de jogos, vê qual jogo é importante para você.
+
+249
+00:14:42,399 --> 00:14:44,040
+Ah, para mim é mais importante Fortnite.
+
+250
+00:14:44,040 --> 00:14:46,720
+Ah, a diferença é pequena. Mas é o CS é importante.
+
+251
+00:14:46,720 --> 00:14:50,160
+Então você vai ter que escolher dentro desse catado de jogos que a gente fez.
+
+252
+00:14:50,160 --> 00:14:52,759
+E claro, dependendo dos reviews que você tá vendo, tem outros jogos.
+
+253
+00:14:52,759 --> 00:14:55,920
+A performance vai ser diferente, a diferença percentual entre eles pode ser diferente.
+
+254
+00:14:55,920 --> 00:15:00,600
+Mas de novo, o 500 X3Z consegue acompanhar bem de perto um 7600 e na maioria dos casos
+
+255
+00:15:00,600 --> 00:15:02,399
+fica na frente, como é o caso da média geral.
+
+256
+00:15:02,399 --> 00:15:07,040
+O 7600 ele é um processador interessante porque é, ele tem algumas variações, inclusive
+
+257
+00:15:07,040 --> 00:15:11,560
+tem ali o 7500, tem algumas outras versões, tem o 7600X, ele acaba ficando no meio do
+
+258
+00:15:11,560 --> 00:15:14,759
+caminho e em preço ele pode ser encontrado em valores interessantes.
+
+259
+00:15:14,759 --> 00:15:18,399
+Os dois CPUs, curiosamente, quando eu gravo esse vídeo, eles estão meio que perto do
+
+260
+00:15:18,399 --> 00:15:23,360
+fim da vida. O 7600, um pouquinho mais distante, né, da luz, ainda não tá encontrando
+
+261
+00:15:23,360 --> 00:15:26,720
+a luz. Eu entendi a referência, >> mas ele eventualmente também vai ser tirado de produção,
+
+262
+00:15:26,720 --> 00:15:30,600
+porque tem outros modelos que vão acabar substituindo ele, como por exemplo um 9600
+
+263
+00:15:30,600 --> 00:15:35,319
+ou 9600X da vida. Mas se você tá montando uma plataforma do zero, a minha dica é, se
+
+264
+00:15:35,319 --> 00:15:37,880
+você tiver orçamento disponível, vá pra M5.
+
+265
+00:15:37,880 --> 00:15:42,000
+O S5003 tem uma excelente performance e tal, mas a plataforma M4 ela já tá no fim.
+
+266
+00:15:42,000 --> 00:15:45,199
+Inclusive, dependendo de quanto você for montar, a memória pode estar até em preços
+
+267
+00:15:45,199 --> 00:15:47,600
+muito próximos, que normalmente é o que custa mais caro.
+
+268
+00:15:47,600 --> 00:15:52,079
+Claro que se você já tem a plataforma, eu recomendo fazer upgrade pro 5500 X3D se ele
+
+269
+00:15:52,079 --> 00:15:56,040
+estiver dentro de um preço razoável, porque quando ele sai de linha ou quando ele tem
+
+270
+00:15:56,040 --> 00:15:58,079
+falta, ele pode ter preços exorbitantes.
+
+271
+00:15:58,079 --> 00:16:01,519
+Se tiver dentro de um preço aceitável, 5500X3D é um excelente upgrade.
+
+272
+00:16:01,519 --> 00:16:04,279
+você vai sair de processadores mais antigos, isso vai chegar praticamente no limite
+
+273
+00:16:04,279 --> 00:16:09,199
+do que a plataforma pode te oferecer, já que o 5800X3D e o 5700X3D basicamente desapareceram
+
+274
+00:16:09,199 --> 00:16:11,759
+do mercado ou estão superfaturados no mercado de usado.
+
+275
+00:16:11,759 --> 00:16:14,920
+7600 ele é uma excelente alternativa para quem tá montando, principalmente com setups
+
+276
+00:16:14,920 --> 00:16:16,600
+que fazem sentido para esses CPUs.
+
+277
+00:16:16,600 --> 00:16:21,040
+Por exemplo, você vai você vai montar um PC ali para Full HD com uma 5060 Ti, uma 9060
+
+278
+00:16:21,040 --> 00:16:24,600
+XT, uma coisa já para ter uma sobra, seria muito bom, porque daí você vai ter CPU para
+
+279
+00:16:24,600 --> 00:16:30,279
+empurrar mesmo. uma 5060 já começa a gargalar em alguns casos, por exemplo, com 5600,
+
+280
+00:16:30,279 --> 00:16:35,040
+com 12400F da Intel. Então, se você vai pegar um 5500X3D, um 7600, provavelmente vão
+
+281
+00:16:35,040 --> 00:16:36,639
+ser as placas de vídeo que você vão combinar.
+
+282
+00:16:36,639 --> 00:16:39,759
+E aí, nesses casos, eu diria que a diferença entre eles vai ser praticamente extinta,
+
+283
+00:16:39,759 --> 00:16:44,279
+tirando casos como, por exemplo, é um CS, onde você pode jogar com qualidade muito baixa,
+
+284
+00:16:44,279 --> 00:16:48,839
+aí o CPU vai acabar sobrando, aí os 5500 3D pode sobrar ou em alguns casos de jogos
+
+285
+00:16:48,839 --> 00:16:53,040
+competitivos, mas em jogos TripleA os dois processadores vão entregar basicamente igual,
+
+286
+00:16:53,040 --> 00:16:56,519
+tá? Então, se você tá numa plataforma mais antiga, tá com a M4, quer fazer upgrade,
+
+287
+00:16:56,519 --> 00:17:01,279
+pode fazer pro 5X 3D. E se você tá pensando em montar o PC do zero, pode ir no 7600,
+
+288
+00:17:01,279 --> 00:17:03,279
+porque também vai ser uma excelente alternativa.
+
+289
+00:17:03,279 --> 00:17:07,959
+Em relação à limitação da plataforma, PC Express 4.0, 3.0, não vai ser um grande problema,
+
+290
+00:17:07,959 --> 00:17:10,760
+pelo menos agora em relação às placas de vídeo que a gente tem no mercado.
+
+291
+00:17:10,760 --> 00:17:13,360
+O problema em si é a placa de vídeo e não a plataforma.
+
+292
+00:17:13,360 --> 00:17:18,120
+E lembrando que mesmo 55 X3D para ele suportar o PC Express 4.0, você precisa combinar
+
+293
+00:17:18,120 --> 00:17:21,120
+com uma placa mãe que tenha suporte a PC Express 4.0.
+
+294
+00:17:21,120 --> 00:17:25,319
+A sua B350 não tem nem a sua B450, muito menos as mais antigas.
+
+295
+00:17:25,319 --> 00:17:28,260
+É só uma B550 ou uma X570.
+
+296
+00:17:29,919 --> 00:17:31,360
+Mas você, qual dos dois você escolheu?
+
+297
+00:17:31,360 --> 00:17:32,559
+Qual dos dois você escolheria?
+
+298
+00:17:32,559 --> 00:17:35,520
+Seria no 5500 X3D ou no 7600?
+
+299
+00:17:35,520 --> 00:17:38,160
+Por você escolheu um ou outro ou porque você escolheria?
+
+300
+00:17:38,160 --> 00:17:41,320
+Deixa aí nos comentários, inclusive atualiza a gente como é que tá os preços aí desses
+
+301
+00:17:41,320 --> 00:17:43,120
+processadores, se tá compensando ou não.
+
+302
+00:17:43,120 --> 00:17:46,480
+Aproveita, deixa o like, se inscreve no canal, clica no sininho para receber as notificações
+
+303
+00:17:46,480 --> 00:17:49,280
+e deixe sugestões de quais comparativos você gostaria de ver por aqui.
+
+304
+00:17:49,280 --> 00:17:53,679
+Inclusive tem outros comparativos do 5500X3D e do 7600 que podem te ajudar na hora de
+
+305
+00:17:53,679 --> 00:17:54,720
+escolher. Eu vou ficando por aqui.
+
+306
+00:17:54,720 --> 00:17:57,640
+Valeu, falou e até a próxima.
+
+307
+00:17:57,640 --> 00:17:59,140
+Yeah.
+

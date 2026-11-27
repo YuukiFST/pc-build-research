@@ -1,0 +1,784 @@
+1
+00:00:00,000 --> 00:00:05,000
+Just when you thought we might have finally seen the last AM4 processor, AMD goes and
+
+2
+00:00:05,000 --> 00:00:07,280
+bins yet another new variant.
+
+3
+00:00:07,280 --> 00:00:12,000
+And this is kind of what people have been asking for, though not exactly.
+
+4
+00:00:12,000 --> 00:00:17,240
+What people really wanted was for AMD to go and start making the 5800X3D again, but
+
+5
+00:00:17,240 --> 00:00:18,840
+that doesn't look like it's going to happen.
+
+6
+00:00:18,840 --> 00:00:22,620
+And instead we have the new Ryzen 5 5500X3D.
+
+7
+00:00:29,120 --> 00:00:32,260
+Okay, so what is the Ryzen 5 5500X3D?
+
+8
+00:00:32,439 --> 00:00:35,260
+Well, it's a binned version of the 5600X3D.
+
+9
+00:00:35,280 --> 00:00:39,040
+That's a CPU that most of you probably didn't know existed, or if you did you might
+
+10
+00:00:39,040 --> 00:00:44,000
+have forgotten about it. Because the 5600X3D was a US exclusive.
+
+11
+00:00:44,000 --> 00:00:46,080
+In fact, it was a bit more exclusive than that.
+
+12
+00:00:46,080 --> 00:00:48,720
+It was a Micro Center exclusive.
+
+13
+00:00:48,720 --> 00:00:54,280
+Today's video is brought to you by Ugreen and their brand new Fine Cam Pro 4K webcam.
+
+14
+00:00:54,280 --> 00:00:59,480
+The Fine Cam Pro features a half-inch Sony sensor, which delivers crisp 4K video up
+
+15
+00:00:59,480 --> 00:01:04,000
+to 30 FPS, while also being capable of 60 FPS at 1080p.
+
+16
+00:01:04,000 --> 00:01:07,880
+It has exceptional low-light performance, while also supporting gesture controls, which
+
+17
+00:01:07,880 --> 00:01:10,480
+are becoming popular amongst modern webcams.
+
+18
+00:01:10,480 --> 00:01:15,440
+Face detection autofocus ensures snappy precise focusing, and auto face exposure works
+
+19
+00:01:15,440 --> 00:01:19,640
+as an intelligent fill light, keeping your face well lit in less than ideal lighting
+
+20
+00:01:19,640 --> 00:01:25,160
+situations. The Fine Cam Pro also houses a dual mic array, providing an all-in-one audio
+
+21
+00:01:25,160 --> 00:01:30,040
+visual solution for those who like a minimalistic setup, as well as a built-in privacy
+
+22
+00:01:30,040 --> 00:01:31,760
+cover for instant protection.
+
+23
+00:01:31,760 --> 00:01:35,680
+Among many other features, this camera also has seven built-in filter modes and supports
+
+24
+00:01:35,680 --> 00:01:39,440
+a vertical orientation, perfect for mobile content creation.
+
+25
+00:01:39,440 --> 00:01:43,760
+If you'd like to learn more about Ugreen's Fine Cam Pro 4K AI webcam, check out the
+
+26
+00:01:43,760 --> 00:01:46,840
+links and discounts in the video description.
+
+27
+00:01:46,840 --> 00:01:50,940
+So, I guess the next question is what was the 5600X3D?
+
+28
+00:01:51,760 --> 00:01:55,220
+Well, it was a cut-down version of the 5800X3D,
+
+29
+00:01:55,240 --> 00:01:57,720
+released way back in July of 2023.
+
+30
+00:01:57,720 --> 00:02:03,920
+It was essentially a 5800X3D, but with two of the cores resulting in the first six-core
+
+31
+00:02:03,920 --> 00:02:07,300
+12-thread 3D V-Cache processor.
+
+32
+00:02:07,440 --> 00:02:11,760
+And I did manage to get one of them from the US, and as expected it's not really a great
+
+33
+00:02:11,760 --> 00:02:13,760
+deal slower than the 5800X3D.
+
+34
+00:02:13,760 --> 00:02:18,920
+It's around 8% slower, which isn't bad given there are 25% fewer cores.
+
+35
+00:02:18,920 --> 00:02:23,740
+The 5500X3D on the other hand, well, it's a 5600X3D
+
+36
+00:02:23,760 --> 00:02:29,120
+with reduced clock speeds, cutting the maximum boost frequency from 4.4 GHz down to
+
+37
+00:02:29,120 --> 00:02:32,280
+just 4 GHz. That's a 9% reduction.
+
+38
+00:02:32,280 --> 00:02:34,480
+Otherwise, they're pretty much identical.
+
+39
+00:02:34,480 --> 00:02:41,660
+So, six core, 12 threads, 96 MB of L3 cache, and a 105 W TDP.
+
+40
+00:02:41,720 --> 00:02:45,420
+Unlike the 5600X3D though, the 5500X3D
+
+41
+00:02:45,480 --> 00:02:51,840
+is not a US exclusive. It was first released in Latin America exclusively, but it quickly
+
+42
+00:02:51,840 --> 00:02:55,760
+appeared in China. And now it's popping up in places like the UK.
+
+43
+00:02:55,760 --> 00:03:01,360
+At present, it can be delivered to Australia from AliExpress for 260 Australian dollars,
+
+44
+00:03:01,360 --> 00:03:05,960
+of course, which is about what we're paying locally for say a Ryzen 5 7600.
+
+45
+00:03:05,960 --> 00:03:10,020
+And it's roughly 20% more than the Ryzen 5 5600X.
+
+46
+00:03:10,240 --> 00:03:16,480
+So, given that, I'm interested to see how well a 4 GHz 3D V-Cache AM4 processor performs
+
+47
+00:03:16,480 --> 00:03:22,560
+in games, especially given a part like the 5600X is clocked 15% higher.
+
+48
+00:03:22,560 --> 00:03:27,600
+And for testing, we do have 14 games to go over, and we have quite a lot of comparative
+
+49
+00:03:27,600 --> 00:03:30,600
+data, so we should probably just get into it.
+
+50
+00:03:30,600 --> 00:03:34,640
+Actually, before we just get into it and check out all the blue bar graphs, here's a
+
+51
+00:03:34,640 --> 00:03:38,440
+quick look at how the 5500X3D behaves under load.
+
+52
+00:03:38,440 --> 00:03:44,400
+When faced with a heavy all-core workload, we saw an average clock frequency of 3.95
+
+53
+00:03:44,400 --> 00:03:51,400
+GHz. And with just a single core active, we saw a maximum clock frequency of 4.05 GHz.
+
+54
+00:03:51,400 --> 00:03:55,380
+So, everything here is operating within spec.
+
+55
+00:03:55,800 --> 00:03:58,480
+So, onto the gaming, and we'll start with Rainbow Six Siege.
+
+56
+00:03:58,480 --> 00:04:03,320
+The new 5500X3D looks pretty underwhelming here, it has to be said, only roughly matching
+
+57
+00:04:03,320 --> 00:04:04,940
+the 5600X,
+
+58
+00:04:05,160 --> 00:04:08,540
+making it around 7% slower than the 5600X3D.
+
+59
+00:04:09,000 --> 00:04:15,080
+Still, if you happen to be stuck with a Zen 2 processor, the 5500X3D was 42% faster
+
+60
+00:04:15,080 --> 00:04:21,280
+than the 3800X, and then 67% faster than the Zen Plus based 2700X.
+
+61
+00:04:21,280 --> 00:04:24,680
+So, some pretty big gains are on offer there.
+
+62
+00:04:24,680 --> 00:04:26,400
+Next up, we have Battlefield 6.
+
+63
+00:04:26,400 --> 00:04:32,140
+And in this title, the 5500X3D was 15% faster than the 5600X,
+
+64
+00:04:32,160 --> 00:04:36,100
+allowing to roughly match the Core Ultra 5 225F.
+
+65
+00:04:36,120 --> 00:04:40,420
+And interestingly, it was also able to basically match the 5600X3D,
+
+66
+00:04:40,720 --> 00:04:43,120
+coming in just a few frames slower.
+
+67
+00:04:43,120 --> 00:04:49,780
+Then when compared to the 3800X, it was 31% faster, and then 63% faster than the 2700X.
+
+68
+00:04:50,800 --> 00:04:55,280
+The Ark Raiders results look great, as this game really benefits from AMD's 3D V-Cache
+
+69
+00:04:55,280 --> 00:05:00,000
+technology. And we see that here with the 5500X3D, which managed to pull ahead of the
+
+70
+00:05:00,000 --> 00:05:06,160
+5600X by a massive 30% margin when using the medium settings, though it was just 18%
+
+71
+00:05:06,160 --> 00:05:08,400
+faster with the epic settings.
+
+72
+00:05:08,400 --> 00:05:13,040
+This also meant that it was 8% slower than the 5600X3D when using the medium settings,
+
+73
+00:05:13,040 --> 00:05:16,340
+and then 11% slower with the epic settings.
+
+74
+00:05:16,400 --> 00:05:21,040
+The Borderlands 4 performance was quite good, coming in just 6% slower than the 5600X3D
+
+75
+00:05:21,040 --> 00:05:26,540
+when using the medium preset, which made it 5% faster than the Core Ultra 5 225F,
+
+76
+00:05:26,560 --> 00:05:32,980
+16% faster than the 5600X, and a massive 40% faster than the 3800X.
+
+77
+00:05:33,280 --> 00:05:38,640
+Then when switching to the GPU limited badass preset, it matched the 225F to come in
+
+78
+00:05:38,640 --> 00:05:41,540
+7% faster than the 5600X.
+
+79
+00:05:42,320 --> 00:05:48,520
+Moving on to Marvel Rivals, here the 5500X3D was 8% slower than the 5600X3D when using
+
+80
+00:05:48,520 --> 00:05:52,360
+the medium settings, and then 12% slower with the ultra settings.
+
+81
+00:05:52,360 --> 00:05:56,520
+That's interesting because it also meant that when using the medium settings, it was
+
+82
+00:05:56,520 --> 00:05:59,580
+12% faster than the 5600X,
+
+83
+00:05:59,680 --> 00:06:02,880
+but with the ultra settings, just 8% faster.
+
+84
+00:06:02,880 --> 00:06:07,480
+So, the 5500X3D is struggling a little more with the ultra settings, but even so, it's
+
+85
+00:06:07,480 --> 00:06:10,160
+still 26% faster than the 3800X here.
+
+86
+00:06:10,160 --> 00:06:14,460
+So, a great potential upgrade option for those Zen 2 owners.
+
+87
+00:06:14,720 --> 00:06:19,640
+Baldur's Gate 3, like Ark Raiders, is a game that benefits from 3D V-Cache technology.
+
+88
+00:06:19,640 --> 00:06:24,360
+And as a result, the 5500X3D was 28% faster than the 5600X.
+
+89
+00:06:24,360 --> 00:06:27,120
+So, a huge increase in this example.
+
+90
+00:06:27,120 --> 00:06:31,300
+It was, however, around 10% slower than the 5600X3D,
+
+91
+00:06:31,520 --> 00:06:35,760
+suggesting that core clock frequency is very important for this game.
+
+92
+00:06:35,760 --> 00:06:40,080
+Memory bandwidth also appears to be quite important, especially for strong 1% lows.
+
+93
+00:06:40,080 --> 00:06:44,440
+And this is why the DDR4 chip struggled when looking at 1% lows compared to those using
+
+94
+00:06:44,440 --> 00:06:49,460
+DDR5 memory, like the Core i5 14600K, for example.
+
+95
+00:06:50,120 --> 00:06:54,200
+Now, an example where core clock speed appears to be less important is in Cyberpunk
+
+96
+00:06:54,200 --> 00:07:01,020
+2077 Phantom Liberty, because here the 5500X3D is able to almost match the 5600X3D.
+
+97
+00:07:01,640 --> 00:07:06,760
+Not only that, but the 5500X3D was just 8% faster than the 5600X when using the medium
+
+98
+00:07:06,760 --> 00:07:11,980
+preset, though enabling ray tracing does increase that margin out to 12%.
+
+99
+00:07:12,560 --> 00:07:14,440
+Next up, we have Counter-Strike 2.
+
+100
+00:07:14,440 --> 00:07:21,080
+And this is another example where the 5500X3D is able to mimic 5600X3D like performance,
+
+101
+00:07:21,080 --> 00:07:23,280
+coming in just a few frames slower.
+
+102
+00:07:23,280 --> 00:07:27,680
+And that made it 18% faster than the 5600X when using the medium settings, and then
+
+103
+00:07:27,680 --> 00:07:30,960
+14% faster with the very high settings.
+
+104
+00:07:30,960 --> 00:07:36,240
+It was also substantially faster than previous generation AM4 processors, beating the
+
+105
+00:07:36,240 --> 00:07:43,980
+3800X by a massive 77% margin, and the 2700X by an insane 126%
+
+106
+00:07:44,720 --> 00:07:46,220
+margin.
+
+107
+00:07:46,440 --> 00:07:50,720
+The Space Marine 2 performance is also very good, coming in just 6% slower than the
+
+108
+00:07:50,720 --> 00:07:52,220
+5600X3D
+
+109
+00:07:52,600 --> 00:07:56,200
+to beat the 5600X by an 11% margin.
+
+110
+00:07:56,200 --> 00:08:04,060
+The 5500X3D was also 31% faster than the 3800X, and almost 60% faster than the 2700X.
+
+111
+00:08:05,440 --> 00:08:12,560
+The 5500X3D trailed the 5600X3D by a 6 to 7% margin in Mafia: The Old Country, making
+
+112
+00:08:12,560 --> 00:08:17,320
+it 13% faster than the 5600X when using the medium settings, but then just 5% faster
+
+113
+00:08:17,320 --> 00:08:20,080
+with the maxed out epic preset.
+
+114
+00:08:20,080 --> 00:08:26,880
+Even so, with the game maxed out, it was still 20% faster than the 3800X, and 46% faster
+
+115
+00:08:26,880 --> 00:08:28,620
+than the 2700X.
+
+116
+00:08:30,040 --> 00:08:35,000
+Moving on to ACC, this is another title that performs exceptionally well with AMD's
+
+117
+00:08:35,000 --> 00:08:40,880
+3D V-Cache. And although the 5500X3D was 8% slower than the 5600X3D when using the medium
+
+118
+00:08:40,880 --> 00:08:47,680
+preset, that did make it 27% faster than the 5600X, and a whopping 43% faster than Intel's
+
+119
+00:08:47,680 --> 00:08:49,980
+Core Ultra 5 225F.
+
+120
+00:08:50,320 --> 00:08:57,400
+Then, if we look all the way back to the 3800X, the 5500X3D is seen to deliver 75% greater
+
+121
+00:08:57,400 --> 00:09:00,940
+performance, and an insane 109%
+
+122
+00:09:01,200 --> 00:09:03,820
+performance uplift from the 2700X.
+
+123
+00:09:04,760 --> 00:09:09,800
+Spider-Man 2 is a memory bandwidth heavy game, so the DDR4 parts do struggle a little
+
+124
+00:09:09,800 --> 00:09:12,680
+bit here relative to those that can utilize DDR5.
+
+125
+00:09:12,680 --> 00:09:18,680
+But even so, 156 FPS on average with the medium preset is great performance from the
+
+126
+00:09:18,680 --> 00:09:20,180
+5500X3D,
+
+127
+00:09:20,360 --> 00:09:23,620
+though that did make it 10% slower than the 5600X3D,
+
+128
+00:09:23,760 --> 00:09:28,500
+despite offering 16% better performance than the standard 5600X.
+
+129
+00:09:28,880 --> 00:09:33,920
+Enabling ray tracing didn't yield the best results, but still, over 60 FPS for the average
+
+130
+00:09:33,920 --> 00:09:36,100
+frame rate, it's decent.
+
+131
+00:09:36,360 --> 00:09:40,460
+Horizon Zero Dawn Remastered played very well on the 5500X3D,
+
+132
+00:09:40,520 --> 00:09:44,940
+with performance that was generally comparable to the Core Ultra 5 225F.
+
+133
+00:09:45,120 --> 00:09:50,680
+In short, it was 6 to 8% slower than the 5600X3D, depending on quality settings, and
+
+134
+00:09:50,680 --> 00:09:54,420
+16 to 17% faster than the 5600X.
+
+135
+00:09:54,640 --> 00:10:02,180
+You're also looking at a 35% increase over the 3800X and 64% over the 2700X.
+
+136
+00:10:03,280 --> 00:10:07,920
+Finally, we have The Last of Us Part II Remastered and in this example, the 5500X 3D
+
+137
+00:10:07,920 --> 00:10:15,220
+was 5 to 6% slower than the 5600X 3D and 9 to 11% faster than the standard 5600X.
+
+138
+00:10:15,600 --> 00:10:21,900
+It was also 37% faster than the 3800X and 70% faster than the 2700X.
+
+139
+00:10:22,640 --> 00:10:29,200
+Okay, here's the 14-game average data and as expected, the 5500X 3D was 7% slower than
+
+140
+00:10:29,200 --> 00:10:34,320
+the 5600X 3D, which was seen when using both the medium and ultra quality settings.
+
+141
+00:10:34,320 --> 00:10:39,960
+It was also just 13 to 15% faster than the 5600X, so not exactly a worthwhile upgrade
+
+142
+00:10:39,960 --> 00:10:43,660
+for those who already own a Zen 3 processor.
+
+143
+00:10:43,800 --> 00:10:47,480
+But, if you happen to be still hanging out with a Zen 2 processor or maybe something
+
+144
+00:10:47,480 --> 00:10:53,120
+even older and you do require better gaming performance, then the 5500X 3D is going
+
+145
+00:10:53,120 --> 00:10:59,120
+to be on average 40% faster or at least 40% faster, which is a huge upgrade and if we
+
+146
+00:10:59,120 --> 00:11:03,440
+go from something like Zen Plus, for example, we're looking at a massive 71% performance
+
+147
+00:11:03,440 --> 00:11:05,960
+increase in this particular matchup.
+
+148
+00:11:05,960 --> 00:11:09,960
+And for those of you interested, I've also added average data for a few more CPUs for
+
+149
+00:11:09,960 --> 00:11:14,120
+the data that we have, such as the 5800X 3D, for example.
+
+150
+00:11:14,120 --> 00:11:20,920
+The 5500X 3D was on average 14% slower than the 5800X 3D and 17% slower than Intel's
+
+151
+00:11:20,920 --> 00:11:24,380
+new Core Ultra 5 125K Plus.
+
+152
+00:11:24,440 --> 00:11:29,360
+For anyone looking at building a brand new gaming PC, the Ryzen 5 5500X 3D won't really
+
+153
+00:11:29,360 --> 00:11:33,640
+be of interest. Once you factor in the price of a motherboard and of course, the memory,
+
+154
+00:11:33,640 --> 00:11:37,960
+even if the memory was priced, let's say, a bit more normally, spending what amounts
+
+155
+00:11:37,960 --> 00:11:44,540
+to 260 Australian dollars on the 5500X 3D just does not seem like a great investment.
+
+156
+00:11:44,640 --> 00:11:50,920
+For example, the Core Ultra 5 125K Plus costs just 23% more locally and while it was
+
+157
+00:11:50,920 --> 00:11:56,000
+only 20% faster on average for gaming, it is a much more powerful processor.
+
+158
+00:11:56,000 --> 00:12:00,560
+So, if you plan on doing much outside of gaming, core-heavy work, for example, it is
+
+159
+00:12:00,560 --> 00:12:03,600
+going to be a night and day experience.
+
+160
+00:12:03,600 --> 00:12:08,660
+And that is to say, the Core Ultra processor is going to be miles faster.
+
+161
+00:12:08,960 --> 00:12:14,280
+Alternatively, for a more gaming-focused discussion, the Ryzen 5 7500F was on average
+
+162
+00:12:14,280 --> 00:12:19,560
+4% faster for gaming, but it can be purchased at a local retailer for 270 dollars and
+
+163
+00:12:19,560 --> 00:12:24,839
+that's just 4% more than the AliExpress price for the 5500X 3D.
+
+164
+00:12:24,839 --> 00:12:30,560
+But, worse still, you can purchase the 7500F for just 180 dollars delivered to your
+
+165
+00:12:30,560 --> 00:12:37,800
+door from AliExpress if you're an Australian, making the 5500X 3D 44% more expensive
+
+166
+00:12:37,800 --> 00:12:44,000
+from the same source. And that being the case, at present, the 5500X 3D makes no sense
+
+167
+00:12:44,000 --> 00:12:50,120
+for new system builders. But, if you happen to still be on AM4, using an older generation
+
+168
+00:12:50,120 --> 00:12:56,520
+Zen 2, Zen Plus or maybe an original Zen processor, the 5500X 3D, even at 260 Australian
+
+169
+00:12:56,520 --> 00:13:00,080
+dollars, it could be a very tempting deal.
+
+170
+00:13:00,080 --> 00:13:05,440
+And yeah, look, the 7500F, it's cheaper and therefore arguably the better investment,
+
+171
+00:13:05,440 --> 00:13:11,120
+but that investment does require an AM4 owner to purchase a new AM5 motherboard along
+
+172
+00:13:11,120 --> 00:13:16,860
+with DDR5 memory and right now, the memory component is a deal-breaker.
+
+173
+00:13:16,880 --> 00:13:21,440
+Spending 260 Australian dollars to get at least 40% more gaming performance still seems
+
+174
+00:13:21,440 --> 00:13:26,160
+like a good deal to me and I suspect there will be quite a few AM4 owners who missed
+
+175
+00:13:26,160 --> 00:13:31,800
+out on the 5800X 3D that'll be interested in getting themselves a 5500X 3D.
+
+176
+00:13:31,800 --> 00:13:36,400
+But, I still think for the 5500X 3D to end up being something special, it will need
+
+177
+00:13:36,400 --> 00:13:39,800
+to drop down to 200 Australian dollars.
+
+178
+00:13:39,800 --> 00:13:45,000
+As for those of you who already own a Zen 3-based processor, perhaps a Ryzen 5 5600
+
+179
+00:13:45,000 --> 00:13:49,800
+or the 5600X, the 5500X 3D won't be worth considering.
+
+180
+00:13:49,800 --> 00:13:54,280
+The performance uplift simply isn't great enough to justify the investment.
+
+181
+00:13:54,280 --> 00:13:56,400
+And with that, I'm going to end the video.
+
+182
+00:13:56,400 --> 00:13:58,120
+If you liked it, you know what to do.
+
+183
+00:13:58,120 --> 00:14:02,440
+Subscribe for more content because, you know, maybe there'll be another bend AM4 processor
+
+184
+00:14:02,440 --> 00:14:05,000
+that we'll be able to purchase and review in the near future.
+
+185
+00:14:05,000 --> 00:14:06,800
+But, we do have a lot of other content coming up anyway.
+
+186
+00:14:06,800 --> 00:14:10,320
+We're not going to sit around waiting for AMD to do that, though it probably won't take
+
+187
+00:14:10,320 --> 00:14:13,760
+that long uh based on all the bend variants we've seen to date.
+
+188
+00:14:13,760 --> 00:14:17,560
+But, yeah, if you want more Hardware Box goodness, we have the join button or Patreon.
+
+189
+00:14:17,560 --> 00:14:21,040
+Signing up to either one of those things will give you access to our exclusive Discord
+
+190
+00:14:21,040 --> 00:14:25,480
+server, monthly live streams, Q&A stuff and behind-the-scenes content, so check that
+
+191
+00:14:25,480 --> 00:14:27,920
+out if you're interested. If not, perfectly fine.
+
+192
+00:14:27,920 --> 00:14:29,640
+And I would like to thank you for watching this video.
+
+193
+00:14:29,640 --> 00:14:30,640
+I'm your [music] host, Steve.
+
+194
+00:14:30,640 --> 00:14:32,740
+See you again next time.
+
+195
+00:14:35,089 --> 00:14:36,589
+>> [music]
+
+196
+00:14:42,295 --> 00:14:43,795
+[music]
+

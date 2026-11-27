@@ -11,16 +11,19 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 | Build A | Cooler Master Hyper 212 3DHP (169.99) | Cost cut: 94.24-97.85% of the FSP MP7 at 25 dBA on a 7900X, by version, and it cannot reach 30 dBA (sheet 11). Untested on the 5500X3D |
 
 - **Why a dual tower on AM5:** the 7600X draws 116 W all-core (video 34) and over 100 W in some games (video 36), close to the 123 W where single towers sit 58-60°C over ambient (videos 84, 88, 90): about 98-100°C in a 40°C room (inference). A Ryzen 5 7600 on its box cooler reaches 98°C against 79°C on a Freezer 36 (video 173).
-- **What the pick lacks:** only video 04 names the SE; videos 07 and 08 say "Phantom Spirit 120", and the EVO did not beat the Peerless Assassin 120 (video 84). No lab bench covers it (sheet 11). In an X3D gaming test it "loses ground to GPU heat in the case" (video 07).
-- **Build A's cooler is the weakest link at 40°C:** a single tower at 68 W runs about 39°C over ambient (video 90), and the 5500X3D's power is unmeasured (video 69).
+- **The SE by name:** at equal noise it is level with the Phantom Spirit 120 EVO on a Ryzen 5 7600X and a 7700X (video 264), and level with or ahead of the Peerless Assassin 120 from 38 to 43 dB on an Intel bench (video 265). Video 04 names it too; videos 07 and 08 say "Phantom Spirit 120".
+- **What the pick lacks:** absolute temperatures on AM5 (videos 264 and 265 speak rankings only), a lab bench (sheet 11) and a test at high ambient. In an X3D gaming test it "loses ground to GPU heat in the case" (video 07), and so does the EVO at low noise (video 264). Hardware Canucks raises a longevity concern about Thermalright fans, without data (video 265).
+- **Build A's cooler is the weakest link at 40°C:** a single tower at 68 W runs about 39°C over ambient (video 90). The 5500X3D reads 62°C in games on a 360 mm AIO at about 24°C ambient, 8°C above a Ryzen 5 5600 on the same cooler, and its system draws about 20 W more (video 272); no note tests it on a single tower.
 
 **Alternatives.**
-- **ARCTIC Freezer 36 (239.99):** 99.00% of the FSP MP7 at 25 dBA on Hardware Busters (sheet 11), but weak on AMD in videos 08 and 84. Sources disagree.
+- **ARCTIC Freezer 36 (239.99):** 99.00% of the FSP MP7 at 25 dBA on Hardware Busters (sheet 11), but weak on AMD in videos 08 and 84. Sources disagree. At equal noise GN measures it at 56.5°C over ambient at 123 W and 59°C at 200 W on AMD, 3°C behind the Peerless Assassin (video 263); with video 265 that puts it about 3°C behind the SE (inference across two benches), and at about 96.5°C at 123 W in a 40°C room (inference).
 - **Thermalright Peerless Assassin 120 Black (539.81):** the equal alternative, only if it drops below the SE (video 84).
 
 - No cooler from US$40 to over US$100 consistently beats the Phantom Spirit 120 SE (videos 04 and 07).
 - Phantom Spirit 120 EVO: 85°C vs 95°C for the Noctua NH-U12S (US$100) on an i9-14900K at 253 W (video 09).
 - At 38 dB every cooler tested holds a Ryzen 5 7600X at 82°C or less (video 08), in a normal room.
+- ARCTIC Freezer 36 on GN's AMD bench (video 263): at equal noise 56.5°C over ambient at 123 W, level with the Noctua NH-U14S, and 59°C at 200 W against 56°C for the Peerless Assassin; at full speed (1,861 RPM, about 39 dBA) 57°C against 53°C. It has the worst VRM temperature of the air coolers at 200 W, since a single tower spills no air onto the board. US$27.71 at launch, US$52 list (March 2024).
+- Hardware Canucks on the Phantom Spirit line (videos 264, 265): the SE is 1-2°C ahead of the Peerless Assassin at 253 W on a 13900K and within 1-2°C of the NH-D15; the EVO equals the SE on Ryzen 7000 and is 3 dB quieter at 1,500 RPM. No air cooler holds a 7950X under 90°C.
 - Below 90°C AM5 CPUs hold maximum clocks; the cooler does not change FPS (video 07).
 - Arctic Liquid Freezer III 360: 46.7°C over ambient at 200 W, GN's best noise-normalized cooler in February 2024, US$130 (280: US$120) (video 28). The video tests no air coolers.
   A 7500F/7600 draws 88 W (video 34), far below 200 W, so the data does not justify an AIO for this build; the LF III is the AIO to look at if one is ever needed (inference).

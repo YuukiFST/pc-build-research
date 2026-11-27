@@ -74,6 +74,7 @@ The CPU limits of 2026 releases are in [games-2026.md](games-2026.md); latency a
   Keep 32GB as 2x16GB. No test here measures 6000 CL38 or any kit on a 7600 with a GRE.
 - **Latency between CPUs is small:** 5800X3D vs 7950X3D about 1 ms in Overwatch 2, and 0.5 ms vs a 7950X in Valorant, on an RTX 4090 (video 164).
 - **CS2:** 9800X3D 626 vs 7700X 505 FPS at competitive settings (video 66); 9800X3D +10% over the 7800X3D at medium (video 02). The 5800X3D stops scaling at about an RTX 4070 (video 45). The GPU also matters: +14% from the 9070 to the XT at 1440p medium (video 82).
+  On an RX 7700 XT at 1080p medium the 7800X3D leads a Ryzen 5 7600 by 11% on average and about 20% in 1% lows, and by up to 38% in 1% lows on an RTX 4090 (video 274). Memory speed barely moves CS2 or Fortnite on a 9700X or a 7900X3D (video 281).
 - **Fortnite:** Performance mode hits a CPU limit of about 700 FPS on a 9800X3D, where the 9070 XT edges an RTX 5090 by 3% at 1440p; Epic with Lumen runs at 76 FPS native 1440p, GPU-bound (video 59).
 - **Benchmark quality (user's note):** CS2 and Valorant vary a lot between runs, so their figures are indicative; Rainbow Six Siege in its benchmark is the better esports yardstick.
   Siege: 7800X3D +18% over the 5800X3D (649 vs 548 FPS, RTX 4090 1080p, video 160; the user names the game); 9850X3D about 60% over the 5800X3D (video 02); on an RX 9070 at 1080p medium the 5800X3D about matches a 7600X, and at 1440p medium all CPUs tie (video 79).

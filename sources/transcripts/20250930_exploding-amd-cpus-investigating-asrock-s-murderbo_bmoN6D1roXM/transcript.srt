@@ -1,0 +1,3224 @@
+1
+00:00:00,040 --> 00:00:01,540
+[Music]
+
+2
+00:00:01,839 --> 00:00:06,480
+We think ASRock lied to our faces about the cause of death for CPUs installed in its,
+
+3
+00:00:06,480 --> 00:00:09,360
+as internet comments call them, murder boards.
+
+4
+00:00:09,360 --> 00:00:13,360
+Previously, ASRock attempted to tell the internet that it might be PBO killing CPUs
+
+5
+00:00:13,360 --> 00:00:15,120
+rather than its motherboards directly.
+
+6
+00:00:15,120 --> 00:00:18,880
+There's also evidence that they aren't paying for some user shipping to cover defects
+
+7
+00:00:18,880 --> 00:00:21,279
+as they promised they would do when we asked them.
+
+8
+00:00:21,279 --> 00:00:26,080
+And based on panicked and scrambled BIOS updates, it appears that they may have misrepresented
+
+9
+00:00:26,080 --> 00:00:31,359
+the role of VSOC and the current limits in its relatively widespread failures of AMD
+
+10
+00:00:31,359 --> 00:00:34,239
+9000 series CPUs in ASRock motherboards.
+
+11
+00:00:34,239 --> 00:00:40,000
+Now, uh, this issue is not happening for the majority of users, but it's happening to
+
+12
+00:00:40,000 --> 00:00:44,160
+more people than is acceptable, and there's really been no answer for about 9 months
+
+13
+00:00:44,160 --> 00:00:49,440
+now for ASRock. Uh, so it's been nine months of failures for ASRock's self- emulating
+
+14
+00:00:49,440 --> 00:00:54,480
+motherboards that seemingly can't stop killing AMDX3D CPUs.
+
+15
+00:00:54,480 --> 00:00:57,680
+The board wired up to probes that you're seeing is from a viewer.
+
+16
+00:00:57,680 --> 00:01:01,199
+This motherboard has killed once, and we think it can kill again.
+
+17
+00:01:01,199 --> 00:01:05,360
+And we've spent the last 5 weeks testing this murder board from ASRock to see if it'll
+
+18
+00:01:05,360 --> 00:01:07,439
+return to the scene of the crime.
+
+19
+00:01:07,439 --> 00:01:09,360
+That make it a serial murder board.
+
+20
+00:01:09,360 --> 00:01:13,040
+The cause of failure is still unknown, but the result of it is consistent.
+
+21
+00:01:13,040 --> 00:01:17,360
+CPUs often end up looking like this or this or this.
+
+22
+00:01:17,360 --> 00:01:22,159
+Sometimes with damage that only amounts to some charring on the pads, other times with
+
+23
+00:01:22,159 --> 00:01:23,920
+full-on meltdowns and burnouts.
+
+24
+00:01:23,920 --> 00:01:28,320
+And for testing today, we're using a mix of software analysis, hardware info, and external
+
+25
+00:01:28,320 --> 00:01:31,759
+analyzers like this logic analyzer that hooks up to probes.
+
+26
+00:01:31,759 --> 00:01:36,560
+It's got 16 channels to the back of the motherboard where we can use it to read VSOC,
+
+27
+00:01:36,560 --> 00:01:42,079
+the current, the various voltages on different rails like VDDIO_MEM, for example, Vcore,
+
+28
+00:01:42,079 --> 00:01:45,920
+whatever else we might want, and try to see if any of that gets us to an answer.
+
+29
+00:01:45,920 --> 00:01:50,159
+Now, we have a ton of results from it to go through today and hardware info results
+
+30
+00:01:50,159 --> 00:01:54,799
+including testing entering sleep states, exiting sleep states, entering hibernate, going
+
+31
+00:01:54,799 --> 00:01:59,840
+from sleep to hibernate, rapid load cycling with singlethreaded workloads, and ultimately
+
+32
+00:01:59,840 --> 00:02:01,340
+we
+
+33
+00:02:02,000 --> 00:02:06,399
+were not able to replicate the problem, but we know it's there and we have a lot of
+
+34
+00:02:06,399 --> 00:02:08,959
+data to go through today. This is a real thing.
+
+35
+00:02:08,959 --> 00:02:12,000
+All right, it's this is one of those things they're going to be like, he's crazy.
+
+36
+00:02:12,000 --> 00:02:14,879
+He's lost his mind. He's chasing ghosts.
+
+37
+00:02:14,879 --> 00:02:19,840
+And first of all, yes, I am. The ghosts are in the motherboard because it killed the
+
+38
+00:02:19,840 --> 00:02:22,480
+CPU and it's trapped in there now.
+
+39
+00:02:22,480 --> 00:02:24,959
+And secondly, it's a real problem.
+
+40
+00:02:24,959 --> 00:02:27,920
+So, what we're going to do is we're going to publish everything we've found for the
+
+41
+00:02:27,920 --> 00:02:29,599
+most part. Put it all out there.
+
+42
+00:02:29,599 --> 00:02:33,920
+Hopefully, this helps kind of narrow community discussion or maybe maybe someone can
+
+43
+00:02:33,920 --> 00:02:36,319
+connect some dots that we weren't able to find.
+
+44
+00:02:36,319 --> 00:02:39,760
+Uh, if you've been really monitoring this, you've been affected by this multiple times
+
+45
+00:02:39,760 --> 00:02:41,760
+or something, we'll put it out there.
+
+46
+00:02:41,760 --> 00:02:46,400
+And you can thank our viewers who supported us in the black market documentary, the
+
+47
+00:02:46,400 --> 00:02:50,800
+GPU smuggling documentary we did through our crowdfunding campaign for making it possible
+
+48
+00:02:50,800 --> 00:02:54,000
+for us to take a loss on this piece because uh that's what we're going to do.
+
+49
+00:02:54,000 --> 00:02:57,360
+This was a huge amount of time and equipment expenses.
+
+50
+00:02:57,360 --> 00:03:01,200
+Uh and we do not have an answer, but we have a lot of really cool information that's
+
+51
+00:03:01,200 --> 00:03:04,720
+useful and hopefully educational and may again narrow the scope.
+
+52
+00:03:04,720 --> 00:03:08,959
+Azrock and AMD are both still troubleshooting this problem, so it's maybe not a surprise
+
+53
+00:03:08,959 --> 00:03:10,560
+that no one has an answer yet.
+
+54
+00:03:10,560 --> 00:03:13,760
+All right, let's get into the testing for the murder boards.
+
+55
+00:03:13,760 --> 00:03:18,480
+Before that, this video is brought to you by ID Cooling and the Frozen A720 cooler.
+
+56
+00:03:18,480 --> 00:03:21,920
+The A720 air cooler performed well in our testing last year.
+
+57
+00:03:21,920 --> 00:03:27,200
+The A720 is a relatively high-end dual 140mm air cooler with seven heat pipes.
+
+58
+00:03:27,200 --> 00:03:31,120
+We found the use of larger fans can be beneficial to acoustic performance given the
+
+59
+00:03:31,120 --> 00:03:35,360
+thermals, although you'll want to check your case for compatibility given the taller
+
+60
+00:03:35,360 --> 00:03:37,120
+nature of the cooler and its fans.
+
+61
+00:03:37,120 --> 00:03:42,159
+ID Cooling uses an all black look for its A720 and includes mounting hardware for all
+
+62
+00:03:42,159 --> 00:03:45,120
+modern sockets. Learn more at the link in the description below.
+
+63
+00:03:45,120 --> 00:03:49,200
+All right, so this is such a needle in a haststack that ASRock needs AMD's help investigating
+
+64
+00:03:49,200 --> 00:03:52,799
+it from what we understand and uh they don't have answers yet.
+
+65
+00:03:52,799 --> 00:03:56,799
+So, take this video for what it is, which is an investigation to the best of our abilities
+
+66
+00:03:56,799 --> 00:04:00,799
+over the last five or so weeks, uh, plus compiling a timeline over the last nine months,
+
+67
+00:04:00,799 --> 00:04:06,400
+plus the previous interview to throw darts in the dark and try and hit the dart board.
+
+68
+00:04:06,400 --> 00:04:08,560
+That is literally only the bullseye.
+
+69
+00:04:08,560 --> 00:04:10,319
+That is what we are trying to do today.
+
+70
+00:04:10,319 --> 00:04:13,200
+And hopefully there's something here that can advance the understanding of the issue.
+
+71
+00:04:13,200 --> 00:04:15,200
+Uh, we just don't want to set the wrong expectation.
+
+72
+00:04:15,200 --> 00:04:16,400
+We don't have an answer today.
+
+73
+00:04:16,400 --> 00:04:18,880
+Is a specific cause, but there's a lot to learn here.
+
+74
+00:04:18,880 --> 00:04:20,479
+And it is pretty fun to look into.
+
+75
+00:04:20,479 --> 00:04:23,759
+There's a lot of mystery behind this problem as well, which makes it pretty interesting.
+
+76
+00:04:23,759 --> 00:04:27,840
+Some background. Previously, we interviewed ASRock leadership on the issue and we were
+
+77
+00:04:27,840 --> 00:04:30,960
+told under no uncertain terms that >> but the CPU is just not working.
+
+78
+00:04:30,960 --> 00:04:33,280
+>> So, is that an AMD issue? AMD CPU issue?
+
+79
+00:04:33,280 --> 00:04:34,639
+>> No, we're not the same AMD issue.
+
+80
+00:04:34,639 --> 00:04:38,160
+We found that it's should related to our BIOS setting.
+
+81
+00:04:38,160 --> 00:04:41,759
+One of the one of our bio settings that's a PO settings.
+
+82
+00:04:41,759 --> 00:04:47,600
+>> Uh the precision wheels drive and uh more technically we adjust some settings, I
+
+83
+00:04:47,600 --> 00:04:49,840
+mean major two settings in that PBO.
+
+84
+00:04:49,840 --> 00:04:56,080
+Okay, >> one is a thermal design current stand, you know, EDC, the EDC stands for electric
+
+85
+00:04:56,080 --> 00:05:02,080
+design current. >> We found that our original value of these two bars maybe a bit higher.
+
+86
+00:05:02,080 --> 00:05:08,320
+>> So now with our new BIOS 3.25, we lower the PO settings with these two values and
+
+87
+00:05:08,320 --> 00:05:09,919
+we believe it can solve the problem.
+
+88
+00:05:09,919 --> 00:05:14,400
+But we we think that VSLC has nothing to do with uh this problem in in this BS.
+
+89
+00:05:14,400 --> 00:05:17,680
+We refine this PO settings and we believe it can solve the issues.
+
+90
+00:05:17,680 --> 00:05:20,320
+>> Okay. Is ASRock paying for the shipping both ways?
+
+91
+00:05:20,320 --> 00:05:23,919
+>> I guess >> in the time since viewers reported that ASRock made them pay for shipping.
+
+92
+00:05:23,919 --> 00:05:28,479
+ASRock updates suggest that it thinks actually VSOC may be problematic and they didn't
+
+93
+00:05:28,479 --> 00:05:32,479
+really change EDC and TDC, but they did change PBT and change VSOC.
+
+94
+00:05:32,479 --> 00:05:35,199
+Part of the challenge here today is it can take months to manifest an issue.
+
+95
+00:05:35,199 --> 00:05:37,600
+So, we have over 200 hours of testing this board.
+
+96
+00:05:37,600 --> 00:05:41,199
+It could be a sample size thing, but we know this board has killed the CPU before.
+
+97
+00:05:41,199 --> 00:05:45,120
+So, that's why we've invested so much time into this one, plus buying the logic analyzer.
+
+98
+00:05:45,120 --> 00:05:51,120
+Uh, and again, you can thank our black market AIGU smuggling supporters, the documentary
+
+99
+00:05:51,120 --> 00:05:54,880
+supporters on the site for making this possible because we are going to take a loss
+
+100
+00:05:54,880 --> 00:05:58,639
+on this. And if you would like to help out as well, you can go to store.gamesex.net
+
+101
+00:05:58,639 --> 00:06:03,440
+and grab one of these t-shirts, the blind eye t-shirts, which seems extremely suitable
+
+102
+00:06:03,440 --> 00:06:08,080
+for ASRock right about now. Anyway, here's the timeline over the last 9 months.
+
+103
+00:06:08,080 --> 00:06:13,039
+There's been a strain of ASRock and 9800 X3D issues that users have continued reporting
+
+104
+00:06:13,039 --> 00:06:15,360
+since January. They're still happening.
+
+105
+00:06:15,360 --> 00:06:19,919
+Six failed BIOS updates later, and unfortunately, ASRock doesn't seem to be any closer
+
+106
+00:06:19,919 --> 00:06:24,160
+to identifying a root cause. Early on, the company claimed it was a boot issue, making
+
+107
+00:06:24,160 --> 00:06:26,800
+processors appear dead when maybe they weren't.
+
+108
+00:06:26,800 --> 00:06:32,000
+Then, ASRock quote found debris, end quote, in a failed system socket, implying user
+
+109
+00:06:32,000 --> 00:06:37,360
+error, and even stating, quote, "The release of BIOS 3.20 is not related to the CPU
+
+110
+00:06:37,360 --> 00:06:42,080
+damage issue. All BIOS versions, including earlier iterations, will not cause CPU damage."
+
+111
+00:06:42,080 --> 00:06:45,759
+End quote. That is a very clear statement except for one problem.
+
+112
+00:06:45,759 --> 00:06:48,240
+The debris was coming from inside of the house.
+
+113
+00:06:48,240 --> 00:06:53,680
+The original owner later clarified that the debris was actually melted pin pads caused
+
+114
+00:06:53,680 --> 00:06:57,039
+by ASRock's motherboard failure which puts it back on Azrock.
+
+115
+00:06:57,039 --> 00:07:03,120
+In May at Computex, Azrock told us PBO causes the issues, pointing out TDC and EDC.
+
+116
+00:07:03,120 --> 00:07:07,280
+Now, Azro's decided that actually something is related to VSOC with its August 29th
+
+117
+00:07:07,280 --> 00:07:12,319
+3.40 4 zero BIOS update stating quote adjust VDDCR SOC voltage parameters enhance the
+
+118
+00:07:12,319 --> 00:07:16,479
+CPU operating stability and quote and its new BIOS offering a quote fixed voltage setting
+
+119
+00:07:16,479 --> 00:07:20,639
+and quote for SOC. It's encouraging that ASRock is in theory investigating this and
+
+120
+00:07:20,639 --> 00:07:22,160
+trying to fix it with BIOS updates.
+
+121
+00:07:22,160 --> 00:07:25,199
+But after a certain number of failed hot fixes, we feel like ASRock's just throwing
+
+122
+00:07:25,199 --> 00:07:26,560
+anything at the wall to see what stick.
+
+123
+00:07:26,560 --> 00:07:27,919
+So Azro hasn't solved it yet.
+
+124
+00:07:27,919 --> 00:07:31,280
+And when we were speaking with some of Azark's partners off record, including system
+
+125
+00:07:31,280 --> 00:07:34,800
+integrators and also some people at AMD familiar with the matter who couldn't go on
+
+126
+00:07:34,800 --> 00:07:38,639
+record, our understanding is that Azark has the highest failure rate when normalized
+
+127
+00:07:38,639 --> 00:07:40,960
+for market share for its motherboards.
+
+128
+00:07:40,960 --> 00:07:42,639
+So, this does appear to be a problem.
+
+129
+00:07:42,639 --> 00:07:46,479
+Uh, we're going to be discussing EDC, TDC, and PBT a lot during this video because that's
+
+130
+00:07:46,479 --> 00:07:51,919
+what ASRock told us it was going to address back at Compyex when we showed up unannounced
+
+131
+00:07:51,919 --> 00:07:54,639
+and interviewed them uh on the show floor.
+
+132
+00:07:54,639 --> 00:07:58,479
+And we wrote an article back in 2019 that defines these.
+
+133
+00:07:58,479 --> 00:08:02,639
+They haven't changed much definitionally and so we'll refer back to that.
+
+134
+00:08:02,639 --> 00:08:04,479
+At least the changes aren't relevant here.
+
+135
+00:08:04,479 --> 00:08:07,360
+So just to get you familiar, PPT is package power tracking.
+
+136
+00:08:07,360 --> 00:08:09,680
+This is the allowed socket power consumption.
+
+137
+00:08:09,680 --> 00:08:13,520
+Raising the PPT limit can help in heavily threaded scenarios where package power hits
+
+138
+00:08:13,520 --> 00:08:18,160
+the limit if one is hit. TDC is the thermal design current which defines the maximum
+
+139
+00:08:18,160 --> 00:08:21,759
+current in amps that can be delivered by a specific motherboard's voltage regulator
+
+140
+00:08:21,759 --> 00:08:23,919
+configuration in thermally constrained scenarios.
+
+141
+00:08:23,919 --> 00:08:28,319
+EDC is electrical design current, which is the maximum current in amps that can be delivered
+
+142
+00:08:28,319 --> 00:08:32,479
+by a board's voltage regulator configuration in the peak or spiky conditions for short
+
+143
+00:08:32,479 --> 00:08:34,800
+periods of time. Now, raising the limits does only that.
+
+144
+00:08:34,800 --> 00:08:37,039
+It raises limits, not what it runs at.
+
+145
+00:08:37,039 --> 00:08:40,640
+So, if you type in a,000 amps for the current limit, it's not going to run the CPU at
+
+146
+00:08:40,640 --> 00:08:44,320
+1,000 amps. It'll just limit it there because if it ran it there, you'd have a nuclear
+
+147
+00:08:44,320 --> 00:08:48,160
+reactor in your house, and we already have enough 12volt high power in the world.
+
+148
+00:08:48,160 --> 00:08:54,080
+But uh what this can do is in theory boost or extend the time at which the CPU runs
+
+149
+00:08:54,080 --> 00:08:59,440
+at a an elevated clock, a higher clock speed as a result of the limits being lifted.
+
+150
+00:08:59,440 --> 00:09:03,519
+What it won't do is push it beyond what it's already capable of running at based on
+
+151
+00:09:03,519 --> 00:09:04,880
+the configuration in the board.
+
+152
+00:09:04,880 --> 00:09:08,720
+Even with liquid nitrogen, when I've done liquid nitrogen overclocking streams in the
+
+153
+00:09:08,720 --> 00:09:14,399
+past with 16 core parts, uh we cannot get them to hit a thousand watts, for example.
+
+154
+00:09:14,399 --> 00:09:17,920
+So, a PBT limit that high won't make it suddenly dangerous.
+
+155
+00:09:17,920 --> 00:09:20,080
+Won't make it run at that. All right, getting into the testing.
+
+156
+00:09:20,080 --> 00:09:24,320
+The test setup. Our viewer had a failure that we agree was likely caused by the motherboard
+
+157
+00:09:24,320 --> 00:09:26,720
+or by the CPU. One of the two was the failure.
+
+158
+00:09:26,720 --> 00:09:28,720
+We think uh this is a good candidate.
+
+159
+00:09:28,720 --> 00:09:32,640
+We bought the board from him and the user said this quote, "It was powered on at least
+
+160
+00:09:32,640 --> 00:09:36,080
+8 to 14 hours a day, usually 5 to 6 days a week.
+
+161
+00:09:36,080 --> 00:09:40,160
+I did have hibernation and sleep enabled after 15 minutes of inactivity and it would
+
+162
+00:09:40,160 --> 00:09:44,480
+be in sleep mode overnight when away from the PC rarely powered down completely.
+
+163
+00:09:44,480 --> 00:09:48,480
+End quote. Today we're going to be going over these different hypotheses and tests from
+
+164
+00:09:48,480 --> 00:09:50,080
+uh the internet and also what we think.
+
+165
+00:09:50,080 --> 00:09:52,560
+One is why we think ASRock lied about PBO.
+
+166
+00:09:52,560 --> 00:09:57,440
+So we'll show you that. Another one is new leads and user updated reports on some testing
+
+167
+00:09:57,440 --> 00:10:02,240
+options including S3 and S4. We'll also be going over our results from ASRock's BIOS
+
+168
+00:10:02,240 --> 00:10:03,839
+3.40. That's later in the video.
+
+169
+00:10:03,839 --> 00:10:05,360
+We're starting with 3.15 versus 3.25.
+
+170
+00:10:05,360 --> 00:10:09,680
+25 that features a new SOC fixed voltage as they call it setting.
+
+171
+00:10:09,680 --> 00:10:14,079
+And then finally, we'll wrap up by examining sleep states and recapping anything else
+
+172
+00:10:14,079 --> 00:10:17,600
+that stood out to us as problematic or potentially abnormal in our testing to put it
+
+173
+00:10:17,600 --> 00:10:20,079
+all out there. Maybe someone can do something with it.
+
+174
+00:10:20,079 --> 00:10:23,920
+I can't promise we're going to look at this again, but we will certainly try.
+
+175
+00:10:23,920 --> 00:10:29,760
+This is incredibly expensive to do because again without a a clear target of what to
+
+176
+00:10:29,760 --> 00:10:33,760
+go for it's my instruction to the team or when I'm testing it.
+
+177
+00:10:33,760 --> 00:10:38,240
+It's basically I guess we'll just test everything and that takes a long time.
+
+178
+00:10:38,240 --> 00:10:42,640
+So we'll try. It's just we would need a really firm lead in direction to go down the
+
+179
+00:10:42,640 --> 00:10:44,560
+path uh of trying to test something.
+
+180
+00:10:44,560 --> 00:10:45,600
+All right. So bench components.
+
+181
+00:10:45,600 --> 00:10:48,240
+We used a 9800 X3D. That seems to be the most common for failures.
+
+182
+00:10:48,240 --> 00:10:51,680
+Our viewers ASRock B650 Steel Legend Wi-Fi that killed his CPU.
+
+183
+00:10:51,680 --> 00:10:55,600
+a DDR56000 Kingston RAM that's on the motherboard qualified vendor list, a Thermaltake
+
+184
+00:10:55,600 --> 00:10:59,440
+Tough Power GF3850 watt power supply, so not particularly good, but it's fine.
+
+185
+00:10:59,440 --> 00:11:02,000
+And then a mix of parts we had lying around for the rest.
+
+186
+00:11:02,000 --> 00:11:05,360
+We assembled all of this using an open frame vertical test bench.
+
+187
+00:11:05,360 --> 00:11:08,480
+And then that allows us to hook into both sides of the cap so we can get a ground and
+
+188
+00:11:08,480 --> 00:11:14,320
+the actual voltage. The primary advantage of the sale logic pro 16 logic analyzer we
+
+189
+00:11:14,320 --> 00:11:19,040
+bought is that this can monitor the system's activity in power off state sleep hibernate
+
+190
+00:11:19,040 --> 00:11:22,480
+when the system's turning on or turning off hardware info can't do that because the
+
+191
+00:11:22,480 --> 00:11:25,839
+system's not on so it can't do anything we sent this out for peer review from a couple
+
+192
+00:11:25,839 --> 00:11:29,360
+people in the industry as well most of them we can't name but we can name Bill Zoid
+
+193
+00:11:29,360 --> 00:11:32,880
+from actually hardcore overclocking who took a look at this provided some additional
+
+194
+00:11:32,880 --> 00:11:36,720
+theories for further testing and basically helped us run QC on it so thanks to build
+
+195
+00:11:36,720 --> 00:11:41,120
+zoid we'll link him below as well we'll start with testing Azro claimed so-called fix
+
+196
+00:11:41,120 --> 00:11:47,279
+of PBO. We'll test BIOS version 3.15 versus 3.25, which came out at the same time we
+
+197
+00:11:47,279 --> 00:11:48,560
+interviewed ASRock leadership.
+
+198
+00:11:48,560 --> 00:11:53,040
+When we began testing months ago, the last advice from ASRock was that failures were
+
+199
+00:11:53,040 --> 00:11:56,720
+caused by TDC and EDC boosting too high with PBO.
+
+200
+00:11:56,720 --> 00:12:01,440
+Although ASRock acknowledged PBO's ability to kill CPUs in our discussion, it failed
+
+201
+00:12:01,440 --> 00:12:05,279
+to share this information in any of its own ASRock press releases, at least at that
+
+202
+00:12:05,279 --> 00:12:09,839
+time, despite previous updates regarding the dead CPUs receiving announcements.
+
+203
+00:12:09,839 --> 00:12:12,959
+These charts will show hardware info 64 data to get us started.
+
+204
+00:12:12,959 --> 00:12:16,320
+We'll start with the TDC and EDC changes from BIOS 3.25.
+
+205
+00:12:16,320 --> 00:12:21,920
+We'll get to 3.40 later. This chart compares the average TDC and EDC under a fixed load
+
+206
+00:12:21,920 --> 00:12:27,279
+between BIOS 3.15 and BIOS 3.25 25 that was supposed to restrict those values.
+
+207
+00:12:27,279 --> 00:12:31,040
+Again, the reason for doing this particular one is because this is where we left off
+
+208
+00:12:31,040 --> 00:12:35,040
+in our discussion with ASRock and we want to validate what they said has any truth to
+
+209
+00:12:35,040 --> 00:12:37,279
+it. These averages were taken with PBO enabled.
+
+210
+00:12:37,279 --> 00:12:40,639
+That's because ASRock claimed the failures stemmed from PBO.
+
+211
+00:12:40,639 --> 00:12:44,720
+So, we ran a load and took the values after 5 minutes of study stage, which is when
+
+212
+00:12:44,720 --> 00:12:50,800
+TDC and EDC stabilized at their max values from BIOS 3.15 to 3.25, which is the one
+
+213
+00:12:50,800 --> 00:12:53,040
+that they shipped alongside our interview.
+
+214
+00:12:53,040 --> 00:12:59,360
+TDC technically increased from its prior 112 amp average to its newer average of 112.6,
+
+215
+00:12:59,360 --> 00:13:03,600
+but 0.6 amps of difference is definitely not only within the margin of error, but also
+
+216
+00:13:03,600 --> 00:13:07,839
+could be accounted for by expanding or shrinking the averaging window, making them functionally
+
+217
+00:13:07,839 --> 00:13:13,279
+equivalent results. EDC followed a similar trend, increasing its prior average of 114.6
+
+218
+00:13:13,279 --> 00:13:18,240
+by 0.64 amps or less than 1% in its BIOS update to 3.25.
+
+219
+00:13:18,240 --> 00:13:20,079
+This is not an actual change.
+
+220
+00:13:20,079 --> 00:13:24,000
+uh these numbers would normalize if we ran this a million more times.
+
+221
+00:13:24,000 --> 00:13:25,519
+So really no difference here.
+
+222
+00:13:25,519 --> 00:13:28,560
+These results contradict Azro's claims to us back in May.
+
+223
+00:13:28,560 --> 00:13:33,279
+Azrock stated with absolutely no uncertainty that it had configured the limits too high.
+
+224
+00:13:33,279 --> 00:13:37,519
+But at least in this testing, the BIOS that was supposed to fix them produced basically
+
+225
+00:13:37,519 --> 00:13:40,240
+the same values for both TDC and EDC.
+
+226
+00:13:40,240 --> 00:13:43,680
+And again, this is taken at face value that they thought it was PBO related.
+
+227
+00:13:43,680 --> 00:13:47,839
+Even though plenty of people had failures without PBO, these values aren't the limiting
+
+228
+00:13:47,839 --> 00:13:49,680
+factor for the CPU's behavior here.
+
+229
+00:13:49,680 --> 00:13:53,760
+And as for limits, limits only limit things if those things are operating at the limits.
+
+230
+00:13:53,760 --> 00:13:56,720
+And realistically, these CPUs aren't going to push that high.
+
+231
+00:13:56,720 --> 00:14:00,560
+ASRock, changing these values won't affect performance the way they claimed it would.
+
+232
+00:14:00,560 --> 00:14:07,760
+Again, as an off-record AMD engineer said to us, quote, PBO being the cause is TDC and
+
+233
+00:14:07,760 --> 00:14:09,519
+EDC can be anything. End quote.
+
+234
+00:14:09,519 --> 00:14:13,600
+Just to make sure ASRock maintained similar performance across all the BIOS revisions,
+
+235
+00:14:13,600 --> 00:14:17,040
+we also ran some quick benchmarks for CPU performance and frequency.
+
+236
+00:14:17,040 --> 00:14:21,839
+Because Expo and Expo with PBO saw the biggest deviation in limits, we ran the performance
+
+237
+00:14:21,839 --> 00:14:26,240
+test against those settings. CPU PBT and watts via software measured the same in all
+
+238
+00:14:26,240 --> 00:14:30,720
+tested BIOS versions or close enough to be considered the same because again this is
+
+239
+00:14:30,720 --> 00:14:33,839
+the actual PBT, not the PBT limit.
+
+240
+00:14:33,839 --> 00:14:37,760
+This test looked at average allcore CPU frequency across a Blender workload.
+
+241
+00:14:37,760 --> 00:14:42,880
+In this one, all of the Expo and Expo Plus PBO results produced the same average frequency.
+
+242
+00:14:42,880 --> 00:14:44,320
+There's no change to performance here.
+
+243
+00:14:44,320 --> 00:14:48,720
+We also ran Cinebench singlethreaded workloads to evaluate the maximum singlethreaded
+
+244
+00:14:48,720 --> 00:14:50,720
+frequency per interval on average.
+
+245
+00:14:50,720 --> 00:14:53,199
+Across all revisions, it was the same.
+
+246
+00:14:53,199 --> 00:14:57,519
+There was no loss or improvement in performance across the different BIOS revisions
+
+247
+00:14:57,519 --> 00:14:59,440
+we tested. So, we continued the search.
+
+248
+00:14:59,440 --> 00:15:02,880
+And as we continued searching for changes between the BIOS versions, we put together
+
+249
+00:15:02,880 --> 00:15:08,240
+this chart illustrating the ASRock's adjustments to PBO with its TDC, EDC, and PBT limits
+
+250
+00:15:08,240 --> 00:15:13,279
+from BIOS 3.15 to 3.25. While not explicitly given, we calculated these values using
+
+251
+00:15:13,279 --> 00:15:18,160
+TDC and EDC values in relation to their limits reported as percentages in hardware info,
+
+252
+00:15:18,160 --> 00:15:21,199
+and we found the PBT limit from a CPUZ generated report.
+
+253
+00:15:21,199 --> 00:15:25,600
+ASRock's TDC limit remained at 180 amps for both BIOS versions, despite the company
+
+254
+00:15:25,600 --> 00:15:28,000
+claiming that it would be reduced in 3.25.
+
+255
+00:15:28,000 --> 00:15:33,920
+In 3.25, 25. ASRock's EDC limit with PBO enabled was reduced by 10 amps to 240 from
+
+256
+00:15:33,920 --> 00:15:36,320
+its previous 250 amp limit in 3.15.
+
+257
+00:15:36,320 --> 00:15:40,800
+PVT is the third value affected by PBO, but it's the only setting that ASRock didn't
+
+258
+00:15:40,800 --> 00:15:45,839
+explicitly mention in its interview with us when it told us about the PBO changes.
+
+259
+00:15:45,839 --> 00:15:50,880
+Despite not mentioning PBT in our discussion, ASRock's PBT limit received the most significant
+
+260
+00:15:50,880 --> 00:15:53,680
+adjustments from the company in its 3.25 update.
+
+261
+00:15:53,680 --> 00:15:59,519
+ASRock's prior PBT limit with PBO enabled was 270% higher at 1000 watts and now is reduced
+
+262
+00:15:59,519 --> 00:16:05,199
+to 270 watts in 3.25. Because it's a limit, this won't matter.
+
+263
+00:16:05,199 --> 00:16:09,440
+Burning 9800 X3D CPUs weren't running at 1000 watts.
+
+264
+00:16:09,440 --> 00:16:15,440
+Obviously, other vendors also run at or have run at 1000 watt PBT limit without ASRock's
+
+265
+00:16:15,440 --> 00:16:20,079
+issues they're having. And also, just for the record, we've done liquid nitrogen overclocking
+
+266
+00:16:20,079 --> 00:16:25,040
+with the 9800 X3D. Even in that situation, we weren't anywhere close to 1,000 watts.
+
+267
+00:16:25,040 --> 00:16:26,639
+So, the change here shouldn't matter.
+
+268
+00:16:26,639 --> 00:16:31,279
+And we think it's strange that ASRock said its PBO issues were related to TDC and EDC,
+
+269
+00:16:31,279 --> 00:16:34,480
+seeing as those limits are unlikely to affect the behavior in question.
+
+270
+00:16:34,480 --> 00:16:38,320
+And they didn't really seem to change them, or at least not much in the one instance
+
+271
+00:16:38,320 --> 00:16:43,040
+they did. More importantly, it seems like most of the user reports of failures didn't
+
+272
+00:16:43,040 --> 00:16:46,639
+have PBO enabled at all, which would further reduce the relevance here.
+
+273
+00:16:46,639 --> 00:16:49,040
+We're not really sure why ASRock started here.
+
+274
+00:16:49,040 --> 00:16:52,800
+Maybe it was just a smoke screen to say that it changed literally anything.
+
+275
+00:16:52,800 --> 00:16:58,000
+And defaulting to blame PBO would allow them to misdirect users or move people to AMD
+
+276
+00:16:58,000 --> 00:17:02,240
+for assuming some fault. And it may make it sound less important in the mainstream for
+
+277
+00:17:02,240 --> 00:17:05,839
+anyone who's like, "Well, I didn't have PBO enabled, so I won't be affected." We're
+
+278
+00:17:05,839 --> 00:17:07,600
+not seeing what the reason is here.
+
+279
+00:17:07,600 --> 00:17:11,360
+It's also strange they didn't mention Pvt for the value change since that was the biggest
+
+280
+00:17:11,360 --> 00:17:14,720
+one. So to us, this whole thing seems like a smokeokc screen defense from ASRock during
+
+281
+00:17:14,720 --> 00:17:19,439
+Computex. Let's move on. Another change we noticed in 3.25 25 was related to SOC voltage.
+
+282
+00:17:19,439 --> 00:17:23,600
+Remember, this was the same BIOS that ASRock told us was supposed to fix PBO values,
+
+283
+00:17:23,600 --> 00:17:25,120
+which it didn't really change much.
+
+284
+00:17:25,120 --> 00:17:29,120
+And the company said that it had nothing to do with VSOC.
+
+285
+00:17:29,120 --> 00:17:33,840
+So, this chart illustrates that the update had something to do with VSOC because SOC
+
+286
+00:17:33,840 --> 00:17:38,160
+voltage is seen in four different configurations we tested for both BIOS versions.
+
+287
+00:17:38,160 --> 00:17:40,320
+And there is a change in BIOS 3.15.
+
+288
+00:17:40,320 --> 00:17:42,559
+ASRock's default and PBO profiles.
+
+289
+00:17:42,559 --> 00:17:45,679
+SOC voltage appeared around 1.02 volts.
+
+290
+00:17:45,679 --> 00:17:49,520
+When we applied Expo, SOC voltage increased to 1.19 volts.
+
+291
+00:17:49,520 --> 00:17:54,080
+This is in line with what AMD's recommended behavior is for Expo and VSOC.
+
+292
+00:17:54,080 --> 00:17:59,840
+In the newer 3.25 BIOS, SOC voltage maintained a steady 1.19 volts in all of its BIOS
+
+293
+00:17:59,840 --> 00:18:02,559
+profiles regardless of Expo's configuration.
+
+294
+00:18:02,559 --> 00:18:06,960
+At the time, we couldn't make sense of these results because ASRock said VSC had nothing
+
+295
+00:18:06,960 --> 00:18:10,720
+to do with any of this and yet they changed the behavior for some reason.
+
+296
+00:18:10,720 --> 00:18:13,679
+But after ASRock's latest 3.40 40 BIOS.
+
+297
+00:18:13,679 --> 00:18:17,919
+We think the company tried to mislead the public from its actual issues when it cited
+
+298
+00:18:17,919 --> 00:18:23,520
+TDC and EDC as causing the dead CPUs and denied the possibility of VSOC as a factor
+
+299
+00:18:23,520 --> 00:18:26,799
+when one of the most significant changes we saw was to VSOC.
+
+300
+00:18:26,799 --> 00:18:30,559
+Now, these numbers aren't dangerous, but the fact that they changed is noteworthy when
+
+301
+00:18:30,559 --> 00:18:33,440
+ASRock had denied any impact from SOC voltage.
+
+302
+00:18:33,440 --> 00:18:38,320
+Around this point in our research, ASRock released BIOS 3.40 40 with its release stating
+
+303
+00:18:38,320 --> 00:18:43,280
+this quote memory P state set to disabled by default improves memory compatibility and
+
+304
+00:18:43,280 --> 00:18:47,740
+stability end quote and they said quote adjust VDDCR_sc
+
+305
+00:18:48,240 --> 00:18:53,600
+voltage parameters enhances CPU operating stability end quote now operating stability
+
+306
+00:18:53,600 --> 00:18:58,799
+is an interesting way to say decreases chance of exploding but we're assuming that's
+
+307
+00:18:58,799 --> 00:19:04,240
+why they said it in ASRock's default BIOS configuration soc fixed voltage is disabled
+
+308
+00:19:04,240 --> 00:19:07,520
+and its LLC is set to level three Loadline calibration.
+
+309
+00:19:07,520 --> 00:19:13,280
+When Expo is enabled, SOC fixed voltage is enabled automatically and set to 1.2 volts.
+
+310
+00:19:13,280 --> 00:19:17,200
+Tests included four configurations with two combinations each.
+
+311
+00:19:17,200 --> 00:19:22,160
+Default with SOC fixed voltage manually enabled, default with it disabled, which is
+
+312
+00:19:22,160 --> 00:19:27,600
+just default out of the box. Expo, which enables SOC fixed voltage by default, and then
+
+313
+00:19:27,600 --> 00:19:30,000
+Expo with fixed voltage manually disabled.
+
+314
+00:19:30,000 --> 00:19:33,520
+Here's what we found. The first thing we noticed is that the fixed voltage behavior
+
+315
+00:19:33,520 --> 00:19:37,840
+does appear relatively fixed throughout the respective tests despite some changes to
+
+316
+00:19:37,840 --> 00:19:39,120
+the absolute voltage numbers.
+
+317
+00:19:39,120 --> 00:19:44,559
+In BIOS 3.40's default configuration, SOC typically sat at around 1.09 volts with occasional
+
+318
+00:19:44,559 --> 00:19:47,840
+increases to 1.095. That's not important here.
+
+319
+00:19:47,840 --> 00:19:53,280
+Enabling ASRock's new SoC fixed voltage setting in the BIOS decreased default SOC voltage
+
+320
+00:19:53,280 --> 00:19:58,799
+by about 70 molts, resulting in voltages between 1.015 and 1.02 volts while still remaining
+
+321
+00:19:58,799 --> 00:20:04,160
+relatively stable. If we enable expo, SOC voltage experiences an increased mostly steady
+
+322
+00:20:04,160 --> 00:20:09,200
+1.19 volts regardless of whether SOC fixed voltage is enabled in BIOS.
+
+323
+00:20:09,200 --> 00:20:14,380
+There are some excursions from a flat line, but we'd consider the 0.001
+
+324
+00:20:14,720 --> 00:20:18,559
+volt changes to be fixed. These are within measurement noise.
+
+325
+00:20:18,559 --> 00:20:23,760
+The larger bump seen before 400 seconds lines up with a load change, but still remains
+
+326
+00:20:23,760 --> 00:20:27,760
+fixed after readjusting for the new current and workload requirements.
+
+327
+00:20:27,760 --> 00:20:31,039
+This is just an experiment and may not be representative of all workloads.
+
+328
+00:20:31,039 --> 00:20:35,440
+However, based on our observations so far, default and default with fixed voltage produce
+
+329
+00:20:35,440 --> 00:20:39,120
+a change in the hard VSOC number, but not the behavior.
+
+330
+00:20:39,120 --> 00:20:44,159
+And the hard change didn't exit safety for Expo with and without fixed voltage.
+
+331
+00:20:44,159 --> 00:20:47,679
+We saw both about the same voltage and the same behavior.
+
+332
+00:20:47,679 --> 00:20:51,760
+In trying to understand why any of this seems relevant to ASRock, we remembered our
+
+333
+00:20:51,760 --> 00:20:56,799
+own interview with Azrock and the Tech Yes City VSOC video predating this update by
+
+334
+00:20:56,799 --> 00:20:58,400
+a few months for both of those.
+
+335
+00:20:58,400 --> 00:21:03,679
+It's possible that adding this fixed voltage option was a response to the discussion
+
+336
+00:21:03,679 --> 00:21:07,520
+these videos created in the community, even though it doesn't appear to modulate behavior
+
+337
+00:21:07,520 --> 00:21:11,200
+significantly or perhaps at all in at least this particular test.
+
+338
+00:21:11,200 --> 00:21:14,320
+Now, it might modulate behavior in other tests.
+
+339
+00:21:14,320 --> 00:21:16,080
+There's millions of combinations.
+
+340
+00:21:16,080 --> 00:21:20,400
+We chose one, but from what we're seeing, it doesn't really seem to do that much.
+
+341
+00:21:20,400 --> 00:21:24,880
+So, the search continues for something that changed that matters.
+
+342
+00:21:24,880 --> 00:21:30,640
+As for SOC current, in the default configuration, SOC current ran at 10.8 amps for this
+
+343
+00:21:30,640 --> 00:21:34,880
+workload and for 380 seconds before falling to 8.7 amps.
+
+344
+00:21:34,880 --> 00:21:38,880
+The decrease in current is related to the workload and not relevant to what we're testing
+
+345
+00:21:38,880 --> 00:21:43,840
+here. Default with fixed voltage followed a similar pattern, but with lower current,
+
+346
+00:21:43,840 --> 00:21:47,520
+hitting 9.8 8 amps during the heavier part of the workload.
+
+347
+00:21:47,520 --> 00:21:52,400
+Once again, both Expo and Expo with fixed voltage produced nearly identical results.
+
+348
+00:21:52,400 --> 00:21:57,120
+Both of these test runs started with SOC current at around 13.7 amps.
+
+349
+00:21:57,120 --> 00:22:01,520
+In this test, we don't think the fixed voltage adjustment would have any impact on CPU
+
+350
+00:22:01,520 --> 00:22:05,120
+longevity as it doesn't appear to change the behavioral patterns.
+
+351
+00:22:05,120 --> 00:22:09,360
+However, there are infinite combinations again of software and hardware, and it is possible
+
+352
+00:22:09,360 --> 00:22:13,360
+Azro was addressing some other spurious behavior that this test doesn't trigger.
+
+353
+00:22:13,360 --> 00:22:16,880
+So, it's not fully conclusive without more software and more testing.
+
+354
+00:22:16,880 --> 00:22:18,960
+There may be a different trigger for ASRock's change.
+
+355
+00:22:18,960 --> 00:22:21,760
+We're not seeing what is supposed to matter here.
+
+356
+00:22:21,760 --> 00:22:25,760
+We think if ASRock considered this to be a critical prevention mechanism for failures,
+
+357
+00:22:25,760 --> 00:22:31,039
+though, the company would automatically enable it as default in their BIOS settings,
+
+358
+00:22:31,039 --> 00:22:34,080
+but they don't. So, it doesn't seem that important.
+
+359
+00:22:34,080 --> 00:22:38,080
+During Computex, we spoke to an engineer from one of Azrock's competitors who told us
+
+360
+00:22:38,080 --> 00:22:43,120
+that he believed the VSSRC fluctuations Taika City observed, which that was a new video
+
+361
+00:22:43,120 --> 00:22:47,760
+at that time, were normal. He didn't think that would be the problem and said that pretty
+
+362
+00:22:47,760 --> 00:22:52,400
+much everyone sees those. So, if that's the case, it would further support that even
+
+363
+00:22:52,400 --> 00:22:57,600
+if ASRock's new fixed voltage setting keeps SOC voltage static, it wouldn't likely have
+
+364
+00:22:57,600 --> 00:22:59,520
+any real impact on CPU longevity.
+
+365
+00:22:59,520 --> 00:23:03,039
+At this point, our objective became trying to reproduce a failure specifically.
+
+366
+00:23:03,039 --> 00:23:05,280
+And so, we swapped the GPU to use more PCIe lanes.
+
+367
+00:23:05,280 --> 00:23:12,240
+We replaced the RAM with a 1.4 volt DDR5 6000 Expo kit to increase the VDDIO_ME voltage.
+
+368
+00:23:12,240 --> 00:23:15,120
+And in BIOS, our only change was enabling Expo.
+
+369
+00:23:15,120 --> 00:23:18,400
+Based on the reports, we wanted to start by examining the CPU's power consumption during
+
+370
+00:23:18,400 --> 00:23:21,919
+sleep states, but unfortunately, we weren't able to log those in hardware info.
+
+371
+00:23:21,919 --> 00:23:25,520
+So, we tried a few different locations for where we wanted to measure through the logic
+
+372
+00:23:25,520 --> 00:23:32,620
+analyzer. We ended up choosing Vcore, VSOC, uh, V miscellaneous, and VDDIO_me
+
+373
+00:23:32,960 --> 00:23:35,520
+with real-time visuals of what was happening on the board.
+
+374
+00:23:35,520 --> 00:23:39,840
+Inherently, due to CPU socket impedance and V droop, the measurements from the back
+
+375
+00:23:39,840 --> 00:23:44,240
+of the motherboard will be a little bit higher than SPI3 TFN from hardware info.
+
+376
+00:23:44,240 --> 00:23:48,080
+This is expected, and as we understand, SPI3 sensor readings in hardware info should
+
+377
+00:23:48,080 --> 00:23:51,440
+be the most accurate. They can be manipulated, which is why it's good to have external,
+
+378
+00:23:51,440 --> 00:23:52,960
+but they should be pretty accurate.
+
+379
+00:23:52,960 --> 00:23:56,080
+And our external equipment should be able to read similarly to what the motherboard
+
+380
+00:23:56,080 --> 00:23:58,400
+reports and hardware info for SVI3TFN.
+
+381
+00:23:58,400 --> 00:24:04,240
+And the external equipment is able to capture millions of samples per second uh depending
+
+382
+00:24:04,240 --> 00:24:06,960
+on the scenario. And we think that is well suited for this case.
+
+383
+00:24:06,960 --> 00:24:09,679
+Now we tried a few positions for these probes.
+
+384
+00:24:09,679 --> 00:24:14,400
+And whenever we mount probes like this to a motherboard, we sometimes get some colorful
+
+385
+00:24:14,400 --> 00:24:20,159
+and vibrant commentary on uh where people think precisely they should be located.
+
+386
+00:24:20,159 --> 00:24:25,360
+In the past, this has even stemmed from motherboard manufacturers who were unhappy with
+
+387
+00:24:25,360 --> 00:24:27,120
+our findings of their products.
+
+388
+00:24:27,120 --> 00:24:31,120
+Now, all we can say is this. For past content pieces like this, we've consulted with
+
+389
+00:24:31,120 --> 00:24:35,760
+people like Buildzoid of Actually Hardcore Overclocking, Elmore of Elmer's Lab, also
+
+390
+00:24:35,760 --> 00:24:40,960
+Kingpin uh of EVGA formerly. And what we do for these measurements is what they do or
+
+391
+00:24:40,960 --> 00:24:42,480
+what they have recommended to us.
+
+392
+00:24:42,480 --> 00:24:46,480
+So we take recommendations and trust them from our more knowledgeable peers in different
+
+393
+00:24:46,480 --> 00:24:50,960
+subject matter like probing motherboard sockets for example or near the sockets and
+
+394
+00:24:50,960 --> 00:24:54,559
+they all have varying levels of different engineering experience and backgrounds on
+
+395
+00:24:54,559 --> 00:24:59,360
+these types of subjects. So uh we go with what they say and that's really the best that
+
+396
+00:24:59,360 --> 00:25:01,840
+we're going to do here. The fact of the situation is this.
+
+397
+00:25:01,840 --> 00:25:06,720
+Short of attaching a wire to a pin in the socket, there's going to be some distance
+
+398
+00:25:06,720 --> 00:25:11,679
+between the actual voltage measured and the current we might be measuring.
+
+399
+00:25:11,679 --> 00:25:18,559
+And that is okay. Not having the most precise possible absolute number is okay in this
+
+400
+00:25:18,559 --> 00:25:22,480
+situation. Uh because going to the MLCC's on the back of the socket, that's kind of the
+
+401
+00:25:22,480 --> 00:25:25,520
+next best step. We are one step outside of that.
+
+402
+00:25:25,520 --> 00:25:29,279
+Uh we're on still on the back of the board, not quite the back of the socket.
+
+403
+00:25:29,279 --> 00:25:32,320
+That's because the closer you get to the back of the socket where it's the densest,
+
+404
+00:25:32,320 --> 00:25:34,320
+you introduce more risk of shorting components.
+
+405
+00:25:34,320 --> 00:25:39,919
+And so what we're doing is clamping these probes near the socket and uh that gets us
+
+406
+00:25:39,919 --> 00:25:42,480
+close enough that comes on recommendation from people in the industry.
+
+407
+00:25:42,480 --> 00:25:47,760
+And we can then compare the external capture from the Salier logic analyzer with SBI3
+
+408
+00:25:47,760 --> 00:25:50,159
+TFN sensing and hardware info.
+
+409
+00:25:50,159 --> 00:25:52,240
+And from there we can look at the deltas.
+
+410
+00:25:52,240 --> 00:25:57,120
+So what we're looking for today isn't the precise current or the precise voltage.
+
+411
+00:25:57,120 --> 00:25:59,919
+What we're looking for is the difference or the change.
+
+412
+00:25:59,919 --> 00:26:04,320
+For example, a large spike in the voltage during a sleep state change.
+
+413
+00:26:04,320 --> 00:26:06,880
+That would trigger us to inspect that.
+
+414
+00:26:06,880 --> 00:26:12,000
+And so at that point, if there's a large change or something or a large delta, uh that
+
+415
+00:26:12,000 --> 00:26:17,440
+would be a situation where we might decide to then go for the highest precision possible
+
+416
+00:26:17,440 --> 00:26:20,480
+and either wire up to a pin or go to the back of the socket.
+
+417
+00:26:20,480 --> 00:26:26,080
+But basically if we really need to get the precision um to get the exact voltage and
+
+418
+00:26:26,080 --> 00:26:27,919
+current then we can make that decision.
+
+419
+00:26:27,919 --> 00:26:33,279
+You kind of you start wide and then you narrow the scope and the and the search radius
+
+420
+00:26:33,279 --> 00:26:37,440
+uh from there once we see if it's even worth narrowing the scope in on a particular
+
+421
+00:26:37,440 --> 00:26:38,880
+subject. So that is our approach.
+
+422
+00:26:38,880 --> 00:26:41,760
+We have some data for just how close that gets us as well.
+
+423
+00:26:41,760 --> 00:26:45,120
+This chart compares the averages of our external and softer readings from a test we
+
+424
+00:26:45,120 --> 00:26:46,799
+used to record both simultaneously.
+
+425
+00:26:46,799 --> 00:26:53,179
+We have to downsample this particular external capture by an aspect ratio of 1 to 1,562,500
+
+426
+00:26:54,159 --> 00:26:58,240
+just to get the logic analyzer's values to correspond with hardware info 64.
+
+427
+00:26:58,240 --> 00:27:00,480
+So, we lost a lot of data in that process.
+
+428
+00:27:00,480 --> 00:27:01,440
+We're going to show it later though.
+
+429
+00:27:01,440 --> 00:27:06,240
+The logic analyzer typically reads between 30 and 50 molts greater than the CPU voltages
+
+430
+00:27:06,240 --> 00:27:11,440
+provided by the SVI3TFN sensor reported by hardware info 64 depending on the CPU power
+
+431
+00:27:11,440 --> 00:27:15,120
+rail. That's fine. And we're mostly looking for spikes in the millions of rows from
+
+432
+00:27:15,120 --> 00:27:19,360
+the logic analyzer. So again, that can be analyzed through the screenshots later.
+
+433
+00:27:19,360 --> 00:27:22,880
+On average, our external measurements were typically greater than our internal software
+
+434
+00:27:22,880 --> 00:27:28,799
+readings by 44 molts for SOC voltage, 36 for VDD miscellaneous, making it the closest
+
+435
+00:27:28,799 --> 00:27:33,360
+to its software reading, at least in terms of absolute value, and 47 molts for VCore,
+
+436
+00:27:33,360 --> 00:27:37,120
+which was the largest absolute difference we saw between software and external measurements.
+
+437
+00:27:37,120 --> 00:27:39,520
+None of these differences stood out to us as abnormal.
+
+438
+00:27:39,520 --> 00:27:44,080
+And knowing the variances between the external readings and what the SVI3TFN sensor
+
+439
+00:27:44,080 --> 00:27:48,240
+reported allows us to gauge the voltages better during the different power and sleep
+
+440
+00:27:48,240 --> 00:27:51,200
+transitions that hardware info 64 wasn't able to capture.
+
+441
+00:27:51,200 --> 00:27:54,960
+The first experimental testing we did with our new equipment was examining how the CPU
+
+442
+00:27:54,960 --> 00:27:57,760
+power rails reacted to different sleep and power events.
+
+443
+00:27:57,760 --> 00:28:00,640
+We can't see that with hardware info because the computer is asleep.
+
+444
+00:28:00,640 --> 00:28:04,320
+So this is a great use case. We'll start with sleep then since ASRock is the reason
+
+445
+00:28:04,320 --> 00:28:09,120
+I haven't gotten much of it. When our system enters sleep from the Windows menu, VDD
+
+446
+00:28:09,120 --> 00:28:14,539
+miscellaneous, VCore, and VSOC all drop to zero voltage, while VDDIO_ME's
+
+447
+00:28:14,559 --> 00:28:19,200
+voltage stays consistent around 1.4, where it remains throughout the duration of sleep.
+
+448
+00:28:19,200 --> 00:28:21,580
+It makes sense that VDDIO_ME
+
+449
+00:28:21,600 --> 00:28:24,559
+would remain active in order to preserve the state of the system.
+
+450
+00:28:24,559 --> 00:28:30,240
+By zooming in and narrowing VDDIO_MEMS's Y-axis, we found that this power rail experiences
+
+451
+00:28:30,240 --> 00:28:35,360
+a ramp up period with shorter distances in between the voltage peaks followed by increased
+
+452
+00:28:35,360 --> 00:28:40,320
+voltage fluctuations or larger differences between its high and low peaks once the system
+
+453
+00:28:40,320 --> 00:28:42,480
+enters sleep. That is prior to sleep.
+
+454
+00:28:42,480 --> 00:28:43,980
+VDDIO_ME's
+
+455
+00:28:44,000 --> 00:28:47,279
+high and low voltage peaks typically differed by 10 molts.
+
+456
+00:28:47,279 --> 00:28:52,320
+Once in sleep, this peakto peak difference grows to around 35 molts, while voltages
+
+457
+00:28:52,320 --> 00:28:56,159
+fluctuated between 1.394 and 1.429 volts.
+
+458
+00:28:56,159 --> 00:29:00,240
+We spoke off record with an engineer at AMD and learned that these are expected voltages
+
+459
+00:29:00,240 --> 00:29:02,640
+and unlikely to be related to ASRock's failure.
+
+460
+00:29:02,640 --> 00:29:04,559
+So, on to the next breadcrumb.
+
+461
+00:29:04,559 --> 00:29:07,679
+This is what we observed when waking the system from sleep.
+
+462
+00:29:07,679 --> 00:29:12,559
+In theory, wake from sleep should have the potential to be somewhat abusive on the CPU.
+
+463
+00:29:12,559 --> 00:29:17,679
+As seen here, all the previously inactive CPU power rails jumped to an initial 800 molts
+
+464
+00:29:17,679 --> 00:29:22,080
+for half a second or so before then beginning to stabilize at their typical voltages.
+
+465
+00:29:22,080 --> 00:29:27,919
+As far as abnormalities go, we consistently observed this 2 millisecond VDDIO_me voltage
+
+466
+00:29:27,919 --> 00:29:32,399
+drop to 1.12 volts before returning to its steady 1.4 volts.
+
+467
+00:29:32,399 --> 00:29:36,559
+This might be normal if nothing is happening, but it could be an issue.
+
+468
+00:29:36,559 --> 00:29:39,200
+Whatever that issue is, we don't think it's related.
+
+469
+00:29:39,200 --> 00:29:45,200
+It's more likely though that it would cause blue screens or instability on wake than
+
+470
+00:29:45,200 --> 00:29:48,240
+failures of the CPU. It's a drop, not a spike.
+
+471
+00:29:48,240 --> 00:29:52,240
+And the end result of that drop, if it's too low, might be that you just lose the system
+
+472
+00:29:52,240 --> 00:29:55,919
+state and you can't wake the system, but that wouldn't kill the processor.
+
+473
+00:29:55,919 --> 00:30:02,880
+We also noticed this temporary Vcore spike regularly peaking at 1.415 volts before stabilizing
+
+474
+00:30:02,880 --> 00:30:08,640
+around 1.2 volts. But 1.415 415 is really no problem, especially when it's short and
+
+475
+00:30:08,640 --> 00:30:12,159
+there's no meaningful amount of current going through the CPU.
+
+476
+00:30:12,159 --> 00:30:17,520
+Even 1.5 and speaking with some engineers should be fine if it's not really doing anything
+
+477
+00:30:17,520 --> 00:30:19,600
+and it's just a blip while waking.
+
+478
+00:30:19,600 --> 00:30:22,399
+So, the mystery continues. Hibernate is next.
+
+479
+00:30:22,399 --> 00:30:27,039
+Originally, it looked like all the CPU's power rails decreased in voltage simultaneously.
+
+480
+00:30:27,039 --> 00:30:31,919
+Zooming in closer allowed us to see that the voltages actually drop off in steps, which
+
+481
+00:30:31,919 --> 00:30:33,760
+would be how power sequencing works.
+
+482
+00:30:33,760 --> 00:30:39,659
+So that's expected. It starts with Vcore and VSOC and is followed by VDD_miscellaneous
+
+483
+00:30:39,760 --> 00:30:42,299
+and concludes with VDDIO_MEMS's
+
+484
+00:30:42,320 --> 00:30:46,799
+slow descent. Intel would have a mirrored version of these behaviors for its own power
+
+485
+00:30:46,799 --> 00:30:49,840
+rail. So none of these look like they'd cause a failure to us.
+
+486
+00:30:49,840 --> 00:30:51,820
+Narrowing VDDIO_ME's
+
+487
+00:30:51,919 --> 00:30:57,200
+Yaxis once again reveals increased voltage fluctuations as the system transitions into
+
+488
+00:30:57,200 --> 00:31:02,640
+hibernate or S4, meaning wider gaps between its high and low voltage peaks.
+
+489
+00:31:02,640 --> 00:31:07,919
+its previous 15 millolt peak-to peak difference grows to a now 30 molt gap.
+
+490
+00:31:07,919 --> 00:31:11,919
+And for the final system event sleep state behavior we'll be going over.
+
+491
+00:31:11,919 --> 00:31:14,640
+This is the transition from sleep to hibernate.
+
+492
+00:31:14,640 --> 00:31:17,419
+In sleep only VDDIO_me
+
+493
+00:31:17,600 --> 00:31:22,320
+is active. As the system transitions to hibernate, which is a setting you can configure
+
+494
+00:31:22,320 --> 00:31:26,640
+based on time. If it's asleep for so long, it goes to a lower power state.
+
+495
+00:31:26,640 --> 00:31:32,159
+The CPU ramps up on all power rails for 10 seconds as it writes a hibernate file.
+
+496
+00:31:32,159 --> 00:31:36,559
+This is necessary to preserve the system state and is why the hibernate file can sometimes
+
+497
+00:31:36,559 --> 00:31:41,519
+be many gigabytes large. Immediately preceding this ramp period, there's a half second
+
+498
+00:31:41,519 --> 00:31:47,279
+when all the previously inactive CPU power rails suddenly jump from zero to 800 molts.
+
+499
+00:31:47,279 --> 00:31:52,960
+As these power rails increase to more stable voltages, we observe the same sudden VDDIO
+
+500
+00:31:52,960 --> 00:31:55,840
+MEM voltage drop that we previously mentioned.
+
+501
+00:31:55,840 --> 00:32:01,440
+During the ramp, we noticed that VDD miscellaneous maintains a mostly steady 1.13 volts.
+
+502
+00:32:01,440 --> 00:32:07,919
+We also saw that Vcore begins at 1.255, which is fine, drops to 650 molts, and then
+
+503
+00:32:07,919 --> 00:32:13,760
+climbs up in steps until reaching a temporary 1.41 volts before steadying out between
+
+504
+00:32:13,760 --> 00:32:20,799
+1.14 and 1.22. Finally, VSOC holds a pretty consistent 1.232 volts, but
+
+505
+00:32:20,799 --> 00:32:26,000
+once the hibernate file is written, all CPU power outs, including VDDI_me, decrease
+
+506
+00:32:26,000 --> 00:32:29,600
+to 0 volts. So, for the next one, we needed CPU load cycling.
+
+507
+00:32:29,600 --> 00:32:33,840
+And for this, I wrote an automated script to do one of the more abusive workloads that
+
+508
+00:32:33,840 --> 00:32:38,880
+a CPU can perform on a system, which is to begin a lightly threaded workload and then
+
+509
+00:32:38,880 --> 00:32:41,279
+immediately kill it and then begin it again.
+
+510
+00:32:41,279 --> 00:32:45,519
+Normally, you would think that an allcore workload is the most intensive, but actually
+
+511
+00:32:45,519 --> 00:32:50,880
+from our understanding, a single core workload that starts and stops rapidly is more
+
+512
+00:32:50,880 --> 00:32:55,120
+abusive on the CPU itself. This is actually something AMD uses for its testing.
+
+513
+00:32:55,120 --> 00:32:59,279
+So, for what we're testing today, this puts more strain on the processor and tests stability
+
+514
+00:32:59,279 --> 00:33:00,559
+better than all core workloads.
+
+515
+00:33:00,559 --> 00:33:03,840
+The script I wrote for this launches Cinebench singlethreaded testing.
+
+516
+00:33:03,840 --> 00:33:06,799
+We're just using R23 here. Doesn't matter which version.
+
+517
+00:33:06,799 --> 00:33:09,440
+We need something easy to automate and reliable.
+
+518
+00:33:09,440 --> 00:33:14,799
+And we run it until just before or right around when the first tile finishes rendering
+
+519
+00:33:14,799 --> 00:33:20,080
+from one thread. We then kill the application immediately with just a task kill.
+
+520
+00:33:20,080 --> 00:33:24,799
+And then we loop that and run it through as many loops as we want defined in our batch
+
+521
+00:33:24,799 --> 00:33:30,559
+file. This shows almost three hours of capture at a high polling rate with the Salia
+
+522
+00:33:30,559 --> 00:33:33,440
+logic analyzer. Nothing immediately jumps out at us.
+
+523
+00:33:33,440 --> 00:33:35,600
+We ran tests like these overnight sometimes.
+
+524
+00:33:35,600 --> 00:33:37,519
+So we're just looking at one sample.
+
+525
+00:33:37,519 --> 00:33:42,000
+Zooming in to a 200 second window, you can see the pattern of load kill, load, kill,
+
+526
+00:33:42,000 --> 00:33:43,679
+load, kill in the Vcore line.
+
+527
+00:33:43,679 --> 00:33:46,080
+It's definitely fluctuating as a result of this.
+
+528
+00:33:46,080 --> 00:33:48,640
+Here's a 150 millisecond plot instead.
+
+529
+00:33:48,640 --> 00:33:49,919
+So, it's zoomed in even more.
+
+530
+00:33:49,919 --> 00:33:55,919
+Vcore spikes towards 1.2 volts, then drops below 1.0, then spikes again, and it repeats
+
+531
+00:33:55,919 --> 00:33:58,159
+basically until we stop the whole test.
+
+532
+00:33:58,159 --> 00:34:02,159
+Sometimes the drops are lower, and we didn't see any triggers at a dangerous Vcore.
+
+533
+00:34:02,159 --> 00:34:08,000
+VSOC would sometimes spike towards 1.24 volts, but this is not a deadly action.
+
+534
+00:34:08,000 --> 00:34:11,520
+So, we didn't come away with anything that looks like a CPU killer here.
+
+535
+00:34:11,520 --> 00:34:15,200
+Once we got to this point, we kind of burned through our best leads, and so we started
+
+536
+00:34:15,200 --> 00:34:19,679
+looking for new ones. And what we found was on the rack and data center side of things.
+
+537
+00:34:19,679 --> 00:34:24,399
+So we went through user emails and we started sorting through leads for ASRock rack
+
+538
+00:34:24,399 --> 00:34:27,760
+deployments. One viewer informed us of abnormal failure rates that affected certain
+
+539
+00:34:27,760 --> 00:34:31,740
+ASRock rack motherboards. Specifically noting the B650D4U
+
+540
+00:34:31,760 --> 00:34:34,480
+and its variants like the 9800 X3D issues.
+
+541
+00:34:34,480 --> 00:34:38,320
+These failures appeared as systems suddenly showing a d0ero code and no longer being
+
+542
+00:34:38,320 --> 00:34:40,639
+able to boot often after months of stable use.
+
+543
+00:34:40,639 --> 00:34:45,200
+Another user reported, quote, "Out of 22 units installed, over 25% have failed with
+
+544
+00:34:45,200 --> 00:34:48,399
+the dreaded postcode error." End quote.
+
+545
+00:34:48,399 --> 00:34:50,639
+Another had to replace 20 motherboards.
+
+546
+00:34:50,639 --> 00:34:54,320
+And this user stated through machine translation, quote, "We can confirm that we already
+
+547
+00:34:54,320 --> 00:34:58,160
+have 42 defective B650 D4U boards." End quote.
+
+548
+00:34:58,160 --> 00:35:01,359
+Most of these issues were reported around the end of 2024.
+
+549
+00:35:01,359 --> 00:35:05,119
+Around this time, German cloud and data center provider Hner was using motherboards
+
+550
+00:35:05,119 --> 00:35:07,839
+in its systems that were customuilt by ASRock.
+
+551
+00:35:07,839 --> 00:35:12,079
+In January, Hessner posted about ASRock motherboards, stating, quote, "Over the last
+
+552
+00:35:12,079 --> 00:35:16,160
+few weeks, there have unfortunately been an increasing number of unexplained incidents
+
+553
+00:35:16,160 --> 00:35:22,960
+with main boards on a number of servers from these models, AX42, AX-52, and AX 102.
+
+554
+00:35:22,960 --> 00:35:27,520
+After a detailed analysis of the incidents, which we did in cooperation with the manufacturer,
+
+555
+00:35:27,520 --> 00:35:31,359
+it became clear that there is a design error on the main board for these models." End
+
+556
+00:35:31,359 --> 00:35:35,599
+quote. This is pretty interesting because this is an enterprise solutions provider,
+
+557
+00:35:35,599 --> 00:35:39,760
+not a random end user. So there's going to be a lot more consistency in the components
+
+558
+00:35:39,760 --> 00:35:44,160
+that make up the systems and also in the method and use cases that they're deployed
+
+559
+00:35:44,160 --> 00:35:48,880
+in. In July, Hner announced the completion of its mass exchange for affected motherboards,
+
+560
+00:35:48,880 --> 00:35:51,119
+which spanned from February to July.
+
+561
+00:35:51,119 --> 00:35:55,520
+The company stated, quote, "Servers that were ordered after January 9th, 2025 were not
+
+562
+00:35:55,520 --> 00:35:59,200
+affected." End quote. Although it's unclear if ASRock provided the replacement boards
+
+563
+00:35:59,200 --> 00:36:04,000
+for Hetner. Regarding the root cause, one user suggested, quote, "From what we've learned
+
+564
+00:36:04,000 --> 00:36:09,119
+from Azrock Rack, it was something to do with a vendor that was used for BIOS chips.
+
+565
+00:36:09,119 --> 00:36:11,760
+They've since switched back to the original manufacturer.
+
+566
+00:36:11,760 --> 00:36:16,480
+Impacted boards seem to be manufactured from quarter 1 to quarter 3, 2024.
+
+567
+00:36:16,480 --> 00:36:20,800
+They've been responsive regarding RMAs, and new boards seem to be problem free." End
+
+568
+00:36:20,800 --> 00:36:23,440
+quote. Now, biochips are pretty easily swappable in the field.
+
+569
+00:36:23,440 --> 00:36:25,760
+We've swapped bio ships in the past and they failed.
+
+570
+00:36:25,760 --> 00:36:30,960
+But it's possible here that HNER's actions indicate that they were concerned about a
+
+571
+00:36:30,960 --> 00:36:35,440
+more detrimental issue than previously suggested and also they're a big enterprise business.
+
+572
+00:36:35,440 --> 00:36:39,359
+It's possible that they just didn't want to deal with a potential reputational hit if
+
+573
+00:36:39,359 --> 00:36:41,359
+the BIOS chip swap didn't fix it.
+
+574
+00:36:41,359 --> 00:36:44,320
+So maybe showing some lack of confidence there in the fix.
+
+575
+00:36:44,320 --> 00:36:48,400
+More recently, some ASRock rack users are claiming the issues have resurfaced.
+
+576
+00:36:48,400 --> 00:36:53,599
+As for the differences between ASRock's desktop and rack issues, most rack issues are
+
+577
+00:36:53,599 --> 00:36:58,400
+fixed with replaced motherboards, and they typically occur with the 7000 series CPUs,
+
+578
+00:36:58,400 --> 00:37:03,520
+so far at least. User reports seem to heavily align with 9000 series CPUs instead.
+
+579
+00:37:03,520 --> 00:37:07,760
+Currently, there's no strong evidence to connect these two issues beyond ASRock just
+
+580
+00:37:07,760 --> 00:37:09,839
+generally having a bad time right now.
+
+581
+00:37:09,839 --> 00:37:13,359
+We won't spend much time on the rest of the emails, but to quickly recap some that went
+
+582
+00:37:13,359 --> 00:37:19,200
+into our research, users reported failures occurring on BIOS 3.15, 3.20, 20, 3.25, and
+
+583
+00:37:19,200 --> 00:37:23,359
+3.30. And we've recently seen some posts of 3.4 on the Reddit.
+
+584
+00:37:23,359 --> 00:37:27,280
+This is relevant because it showed failure reports continued even after the supposed
+
+585
+00:37:27,280 --> 00:37:33,119
+fixes rolled out. One user reported BIOS 3.25 causing instability on his 7000 series
+
+586
+00:37:33,119 --> 00:37:38,320
+CPU. And probably more than anything, we saw mentions of sleep states being a recurring
+
+587
+00:37:38,320 --> 00:37:42,880
+factor in most of these failure cases, which is why we tested sleep states earlier in
+
+588
+00:37:42,880 --> 00:37:47,200
+this video. This match is what our current test board's original owner reported and
+
+589
+00:37:47,200 --> 00:37:50,560
+that's why we bought his board and used it for the sleepst state testing.
+
+590
+00:37:50,560 --> 00:37:54,960
+We also received this email from a viewer claiming that ASRock made the customer pay
+
+591
+00:37:54,960 --> 00:38:00,000
+for his RMA shipping, breaking the single commitment that ASRock made to us during our
+
+592
+00:38:00,000 --> 00:38:02,880
+meeting. Is ASRock paying for the shipping both ways?
+
+593
+00:38:02,880 --> 00:38:04,480
+>> Uh, yes. >> Okay, good. Okay.
+
+594
+00:38:04,480 --> 00:38:09,200
+Now, this is to us the most unacceptable part of all of this where ASRock stated that
+
+595
+00:38:09,200 --> 00:38:13,359
+if there were a motherboard fault, that's their fault and not yours.
+
+596
+00:38:13,359 --> 00:38:14,880
+They'd pay for shipping both ways.
+
+597
+00:38:14,880 --> 00:38:15,920
+That's what we think is fair.
+
+598
+00:38:15,920 --> 00:38:20,160
+If it's under warranty and it's the manufacturer's defect, not something you caused,
+
+599
+00:38:20,160 --> 00:38:23,839
+they should be paying for the shipping because you don't have a functioning product.
+
+600
+00:38:23,839 --> 00:38:28,560
+Like you, our view is you should only have to pay to receive the product one time if
+
+601
+00:38:28,560 --> 00:38:31,119
+there's a defect. And that one time is the first time you buy it.
+
+602
+00:38:31,119 --> 00:38:34,160
+And other than that, they should be paying to ship it around the world if the product
+
+603
+00:38:34,160 --> 00:38:39,280
+has a defect. So, the fact that Azro promised to us that it would cover shipping for
+
+604
+00:38:39,280 --> 00:38:41,119
+legitimate defects from its customers.
+
+605
+00:38:41,119 --> 00:38:44,160
+And then this user is reporting that they did not, that's a problem.
+
+606
+00:38:44,160 --> 00:38:48,000
+And if you run into this, we want to know about it because this if this is widespread,
+
+607
+00:38:48,000 --> 00:38:50,320
+it's something we need to be aware of so we can dig into it.
+
+608
+00:38:50,320 --> 00:38:54,240
+And you can email RMA rescue@gamers nexus.net.
+
+609
+00:38:54,240 --> 00:39:00,400
+Next, we'll revisit the 9800 X3D fails Google form shared by Reddit user OAD.
+
+610
+00:39:00,400 --> 00:39:05,920
+Since our coverage in March, the responses grew from 25 to over 280 reported failures
+
+611
+00:39:05,920 --> 00:39:10,320
+at the time of writing this. This data will be biased against ASRock as the forum was
+
+612
+00:39:10,320 --> 00:39:12,960
+primarily circulated on the ASRock subreddit.
+
+613
+00:39:12,960 --> 00:39:18,079
+Additionally, users are more likely to be on a forum if they have a failure or a defect
+
+614
+00:39:18,079 --> 00:39:19,839
+than if everything is working well.
+
+615
+00:39:19,839 --> 00:39:22,720
+So, this will also bias the data towards defects.
+
+616
+00:39:22,720 --> 00:39:27,599
+Of the data collected and focusing only on failures, we'll start with failures by motherboard
+
+617
+00:39:27,599 --> 00:39:30,640
+vendor. 81% of the reports were noted as ASRock.
+
+618
+00:39:30,640 --> 00:39:36,560
+37 failures or 13% occurred on ASUS sports, Gigabyte, and MSI each made up about 2 and
+
+619
+00:39:36,560 --> 00:39:41,520
+a half% of the failures. But again, this was popularized on the ASRock subreddit, so
+
+620
+00:39:41,520 --> 00:39:42,960
+it doesn't really mean anything.
+
+621
+00:39:42,960 --> 00:39:46,960
+An ASUS guy having a problem isn't posting about it on the Azrock forum.
+
+622
+00:39:46,960 --> 00:39:50,480
+We checked with an anonymous engineer at AMD to try and understand what the distribution
+
+623
+00:39:50,480 --> 00:39:54,880
+of failures was. Our understanding from that conversation is that Azro does appear to
+
+624
+00:39:54,880 --> 00:39:59,839
+have a higher rate of failure than its competition uh which is particularly noticeable
+
+625
+00:39:59,839 --> 00:40:03,119
+because it is a lower volume than say ASUS.
+
+626
+00:40:03,119 --> 00:40:10,480
+Sorting by chipset, there were 103 B850 boards, 61 X870 and 60 X870E
+
+627
+00:40:10,480 --> 00:40:17,119
+boards, 37 B650 motherboard users, and a combined 11 failures for X670E in terms of
+
+628
+00:40:17,119 --> 00:40:22,880
+reported failures. In this sample, the ASRock B850i Lightning Wi-Fi was the single most
+
+629
+00:40:22,880 --> 00:40:25,520
+common affected motherboard with 32 failures.
+
+630
+00:40:25,520 --> 00:40:28,400
+Now, that could be because they sold the most of them.
+
+631
+00:40:28,400 --> 00:40:33,680
+Several X870 motherboards had 14 or more boards affected by failures, and there were
+
+632
+00:40:33,680 --> 00:40:38,240
+very few B650E or X670E chipsets affected from the last generation.
+
+633
+00:40:38,240 --> 00:40:42,800
+It's also less likely that these older chipsets would be affected presently because
+
+634
+00:40:42,800 --> 00:40:47,040
+they're older boards. The sampling bias in terms of people reporting would be in favor
+
+635
+00:40:47,040 --> 00:40:48,800
+of their survival on this chart.
+
+636
+00:40:48,800 --> 00:40:53,920
+Users who bought them a year or two years ago for a previous generation would have probably
+
+637
+00:40:53,920 --> 00:40:58,079
+already gone through failures and replacements and are unlikely to still be monitoring
+
+638
+00:40:58,079 --> 00:41:03,359
+these threads today. Of course, the board can socket 9000 series CPUs, but users of
+
+639
+00:41:03,359 --> 00:41:07,440
+these boards are more likely already established with 7000 series.
+
+640
+00:41:07,440 --> 00:41:12,000
+So, there's some sample bias here that would bias towards the newer motherboards in
+
+641
+00:41:12,000 --> 00:41:15,760
+general, the chipsets. We can't draw any meaningful conclusions yet from this data beyond
+
+642
+00:41:15,760 --> 00:41:19,599
+the fact that it seems the chipset may not be relevant to the failures seems to affect
+
+643
+00:41:19,599 --> 00:41:21,119
+all of them in some capacity.
+
+644
+00:41:21,119 --> 00:41:26,240
+CPUs have batch numbers that can be useful for tracking bad batches or particularly
+
+645
+00:41:26,240 --> 00:41:31,680
+good silicon. Out of the 197 responses that included eligible numbers, we found 25 unique
+
+646
+00:41:31,680 --> 00:41:38,079
+batches. The production dates range from the 41st week of 2024 or early October to the
+
+647
+00:41:38,079 --> 00:41:40,880
+15th week of 2025 or early April.
+
+648
+00:41:40,880 --> 00:41:44,240
+So far, batch numbers are detailed on the CPU itself.
+
+649
+00:41:44,240 --> 00:41:46,300
+Batch CF2449
+
+650
+00:41:46,800 --> 00:41:50,160
+PGE had the highest total count of failures.
+
+651
+00:41:50,160 --> 00:41:51,660
+CF2442
+
+652
+00:41:52,160 --> 00:41:58,319
+PGY and 2443 PGY were also both high and reported failure count.
+
+653
+00:41:58,319 --> 00:42:02,079
+These are also sorted chronologically in our chart with the number construction using
+
+654
+00:42:02,079 --> 00:42:06,720
+the first two digits for the year and the second two digits for the week of that year.
+
+655
+00:42:06,720 --> 00:42:11,119
+There may be other variables at play such as the potential that some batches may have
+
+656
+00:42:11,119 --> 00:42:16,319
+contained fewer 9800 X3D units if chip supply had been diverted elsewhere in a given
+
+657
+00:42:16,319 --> 00:42:20,720
+run or something. Kind of comes down to how AMD precisely batches their orders.
+
+658
+00:42:20,720 --> 00:42:26,079
+Almost 60% of the reported failed processors from users originated from one of six batches.
+
+659
+00:42:26,079 --> 00:42:28,060
+Batch CF2449PGE
+
+660
+00:42:28,319 --> 00:42:33,760
+from the end of 2024 currently has the most failures with 28 of the reported or 14%
+
+661
+00:42:33,760 --> 00:42:38,160
+at the time of writing this. Just three other batches have upwards of 18 reported failures
+
+662
+00:42:38,160 --> 00:42:42,319
+each with the four making up a significant portion of the total failures.
+
+663
+00:42:42,319 --> 00:42:46,880
+Now the next place to check would be for commonalities between ASRock serial numbers.
+
+664
+00:42:46,880 --> 00:42:51,839
+Out of the 114 ARock users who included their motherboard serial number in the response,
+
+665
+00:42:51,839 --> 00:42:56,400
+84% of the motherboards stemmed from the same five serial number prefixes and nearly
+
+666
+00:42:56,400 --> 00:43:00,940
+half of the reports failed on motherboards starting with serial number HCM0XB1.
+
+667
+00:43:02,079 --> 00:43:06,560
+We aren't sure precisely how ASRock constructs their serial numbers, so this may not
+
+668
+00:43:06,560 --> 00:43:10,720
+mean anything. It's possible, for instance, that one serial number prefix spans multiple
+
+669
+00:43:10,720 --> 00:43:13,280
+batches. Companies normally aren't transparent about this.
+
+670
+00:43:13,280 --> 00:43:18,720
+We also noticed most users reported using either an AIO or high-end liquid cooler or
+
+671
+00:43:18,720 --> 00:43:23,200
+a high performance air cooler, observing no CPU or motherboard damage, although 10 to
+
+672
+00:43:23,200 --> 00:43:27,920
+20 users did report tarnished pads or small scratches, depending on how you define those
+
+673
+00:43:27,920 --> 00:43:32,720
+things. And we also noticed a lot of people mentioned using 1.4 4V Expo kits.
+
+674
+00:43:32,720 --> 00:43:36,240
+The use of high-end liquid coolers would correspond with running at higher boost states
+
+675
+00:43:36,240 --> 00:43:41,200
+for longer. It would enable precision boosting to propel the CPU at higher performance
+
+676
+00:43:41,200 --> 00:43:43,920
+levels. So, there's possibly a correlation here.
+
+677
+00:43:43,920 --> 00:43:47,760
+That seems likely. Now, the high-end cooler would not cause the failure.
+
+678
+00:43:47,760 --> 00:43:50,160
+It would just sort of enable it if that's the case.
+
+679
+00:43:50,160 --> 00:43:53,680
+So, this next section is just us putting out whatever useful information we have left.
+
+680
+00:43:53,680 --> 00:43:55,920
+Uh we're not sure that any of these go anywhere.
+
+681
+00:43:55,920 --> 00:43:59,119
+Some of them could be different issues entirely, but it's us kind of saying, "Okay,
+
+682
+00:43:59,119 --> 00:44:01,200
+here's the rest of some random finds.
+
+683
+00:44:01,200 --> 00:44:04,880
+See if it does anything for anyone out there." So, in multiple BIOS versions, we noticed
+
+684
+00:44:04,880 --> 00:44:07,440
+that sometimes the systems would have trouble waking from sleep.
+
+685
+00:44:07,440 --> 00:44:12,160
+We noticed that sometimes they would power off the monitor but would not enter sleep
+
+686
+00:44:12,160 --> 00:44:15,680
+despite it being set and uh appearing like it was in sleep.
+
+687
+00:44:15,680 --> 00:44:19,119
+It would sometimes wake from sleep but wouldn't power on the monitor.
+
+688
+00:44:19,119 --> 00:44:23,359
+Kind of the opposite issue. And we also saw that there were some reports of similar
+
+689
+00:44:23,359 --> 00:44:25,119
+observations online from users.
+
+690
+00:44:25,119 --> 00:44:30,319
+Now, sleep states have long been a problem in Windows and with the hardware that uses
+
+691
+00:44:30,319 --> 00:44:32,560
+it. So, this is not necessarily news.
+
+692
+00:44:32,560 --> 00:44:34,240
+It could be totally unrelated.
+
+693
+00:44:34,240 --> 00:44:36,880
+Uh, but just in case, we're putting it out there.
+
+694
+00:44:36,880 --> 00:44:42,640
+Now, finally, for our least conclusive findings, despite VDD miscellaneous S5 being
+
+695
+00:44:42,640 --> 00:44:48,400
+set to 75 in BIOS, we never saw voltage supplied to VDD MISK in any of the sleep states
+
+696
+00:44:48,400 --> 00:44:52,720
+throughout testing. Running a Windows assessment for Hibernate performance produced
+
+697
+00:44:52,720 --> 00:44:56,960
+these errors, stating, quote, BIOS initialization of the Hibernate assessment exceeded
+
+698
+00:44:56,960 --> 00:45:01,040
+its threshold of 4 seconds and quote, citing our time as 14.7.
+
+699
+00:45:01,040 --> 00:45:06,240
+In the advanced AMD PBS AMD firmware version tab in BIOS, we noticed our S3 image ID
+
+700
+00:45:06,240 --> 00:45:09,760
+was zero. This might be normal, but we wanted to include it anyway.
+
+701
+00:45:09,760 --> 00:45:14,400
+When comparing the hardware info system report from BIOS 3.15 to 3.40, the most significant
+
+702
+00:45:14,400 --> 00:45:16,800
+change we noticed was the adjusted memory timings.
+
+703
+00:45:16,800 --> 00:45:20,720
+And oddly 3.15 didn't provide a value for CLLDO VDDG.
+
+704
+00:45:20,720 --> 00:45:25,359
+This could just be because the system retrained during boot, which is normal and expected
+
+705
+00:45:25,359 --> 00:45:27,520
+and it might have retrained at different subtimings.
+
+706
+00:45:27,520 --> 00:45:32,560
+It can also be a result of ASRock loosening its timings intentionally to improve stability.
+
+707
+00:45:32,560 --> 00:45:36,720
+And finally, one time we clicked on hibernate in Windows and the mouse just stopped
+
+708
+00:45:36,720 --> 00:45:39,760
+working. It dropped out. So it might be a separate USB dropout issue.
+
+709
+00:45:39,760 --> 00:45:41,520
+Had to unplug it, replug it back in.
+
+710
+00:45:41,520 --> 00:45:43,680
+Uh could be unrelated, but we'll throw it out there, too.
+
+711
+00:45:43,680 --> 00:45:46,960
+Now, due to the commonality of 1.4 4 volt expo kits.
+
+712
+00:45:46,960 --> 00:45:53,520
+As we get into VDIME discussion and due to how VDI MEM is an active rail when the system's
+
+713
+00:45:53,520 --> 00:45:58,319
+in an idle state of some kind, we think our next testing plans might look into how ASRock's
+
+714
+00:45:58,319 --> 00:45:59,819
+VDDIO_ME
+
+715
+00:45:59,839 --> 00:46:02,640
+implementation differs from other motherboard manufacturers.
+
+716
+00:46:02,640 --> 00:46:06,560
+Now, we're not sure if we'll have the time budget to do that without firmer leads.
+
+717
+00:46:06,560 --> 00:46:11,440
+So, that would kind of just depend on what comes back after all this and if anyone really
+
+718
+00:46:11,440 --> 00:46:13,599
+knows something and points us in that direction.
+
+719
+00:46:13,599 --> 00:46:18,079
+Uh we would also be considering motherboards from different vendors for further comparison
+
+720
+00:46:18,079 --> 00:46:23,599
+and testing. Ideally, we'd be able to identify significant design or power changes uh
+
+721
+00:46:23,599 --> 00:46:29,200
+that the ASRock boards offer to then probe those versus their competition specifically
+
+722
+00:46:29,200 --> 00:46:33,040
+as it relates to sleep state and transitions to and from those states.
+
+723
+00:46:33,040 --> 00:46:38,160
+Um but again, that is getting into a lot of testing with no clear direction.
+
+724
+00:46:38,160 --> 00:46:41,200
+So, we're only going down that path if there's something to point us there.
+
+725
+00:46:41,200 --> 00:46:44,480
+Regardless, this wouldn't be ASRock's first issue with VDDIO.
+
+726
+00:46:44,480 --> 00:46:49,119
+In November of 2024, ASRock removed its DDR5 high voltage option from several of its
+
+727
+00:46:49,119 --> 00:46:52,640
+BIOSes, effectively capping its VDDIO_ME voltages.
+
+728
+00:46:52,640 --> 00:46:57,200
+In February this year, Azrock sent certain users unreleased BIOS versions to test in
+
+729
+00:46:57,200 --> 00:46:59,200
+an attempt to resolve issues.
+
+730
+00:46:59,200 --> 00:47:05,339
+One of these unreleased BIOSes that was privately sent to a user was called 3.1803,
+
+731
+00:47:07,040 --> 00:47:10,640
+indicating incorrect VDDIO memtages were causing issues.
+
+732
+00:47:10,640 --> 00:47:12,480
+Andy has had some official statements as well.
+
+733
+00:47:12,480 --> 00:47:17,040
+In its latest statement on the situation, it responded to Quazar Zone about burned CPUs,
+
+734
+00:47:17,040 --> 00:47:22,160
+announcing through machine translation, quote, "The issue is caused by some ODM BIOS
+
+735
+00:47:22,160 --> 00:47:24,720
+not following the values given by AMD." End quote.
+
+736
+00:47:24,720 --> 00:47:29,040
+Seemingly throwing ASRock under the bus despite not naming its partner directly.
+
+737
+00:47:29,040 --> 00:47:33,680
+AMD didn't mention any RMA related information, and until we hear otherwise, we'd assume
+
+738
+00:47:33,680 --> 00:47:37,520
+AMD will continue accepting RMAs for failed processors, even if they were caused by
+
+739
+00:47:37,520 --> 00:47:42,000
+ASRock settings. Now, unfortunately, without a replication to match the problems, we're
+
+740
+00:47:42,000 --> 00:47:46,960
+not exactly sure what advice is best to give to people who already have an Azrock board.
+
+741
+00:47:46,960 --> 00:47:50,319
+If you don't have one and you're worried about it, then don't buy ASRock.
+
+742
+00:47:50,319 --> 00:47:54,000
+And certainly, those words should reign true enough where ASRock maybe gets its ass
+
+743
+00:47:54,000 --> 00:47:57,040
+into gear and at least communicating properly with its customers.
+
+744
+00:47:57,040 --> 00:48:00,560
+Something that we pushed them on in our interview with them at Compyex and something
+
+745
+00:48:00,560 --> 00:48:04,480
+we think they have failed to properly do in the time since despite saying that they
+
+746
+00:48:04,480 --> 00:48:11,520
+uh heard the feedback. So, you know, without a replication, a only real suggestion maybe
+
+747
+00:48:11,520 --> 00:48:15,040
+is that we don't think you should leave your system idle for extended periods of time
+
+748
+00:48:15,040 --> 00:48:16,880
+or go into sleep or hibernate states.
+
+749
+00:48:16,880 --> 00:48:21,040
+We don't know. That might be totally unrelated, but it's like I mean, look, you got
+
+750
+00:48:21,040 --> 00:48:23,359
+to use your computer if you built it.
+
+751
+00:48:23,359 --> 00:48:27,359
+And uh there's not a ton of things you can avoid doing.
+
+752
+00:48:27,359 --> 00:48:31,520
+That's one of the few you can avoid doing if you're worried about this problem.
+
+753
+00:48:31,520 --> 00:48:34,480
+Um anything else, like if it's going to happen, it's going to happen.
+
+754
+00:48:34,480 --> 00:48:36,720
+And I guess you deal with it then unfortunately.
+
+755
+00:48:36,720 --> 00:48:41,280
+But we think the failures are stemming from something abnormal happening during extended
+
+756
+00:48:41,280 --> 00:48:42,800
+low power states on ASRock boards.
+
+757
+00:48:42,800 --> 00:48:46,640
+We're not certain. Uh VDDIO MEM deserves maybe more of a look.
+
+758
+00:48:46,640 --> 00:48:51,119
+And originally we would have advised disabling sleep, which you may still want to consider,
+
+759
+00:48:51,119 --> 00:48:54,400
+but we've also seen failures from systems with sleep disabled.
+
+760
+00:48:54,400 --> 00:48:59,280
+So in short, who the knows? We'll continue to monitor the situation as best we can.
+
+761
+00:48:59,280 --> 00:49:03,119
+We'll be sure to give an update of uh if a failure happens on this motherboard that
+
+762
+00:49:03,119 --> 00:49:04,960
+we've been testing and we'll continue to test.
+
+763
+00:49:04,960 --> 00:49:08,319
+We're also considering buying some other boards from different vendors for further testing
+
+764
+00:49:08,319 --> 00:49:12,720
+and comparison. Ideally, we'd want to be able to identify any significant design or
+
+765
+00:49:12,720 --> 00:49:16,319
+power differences that ASRock boards offer, but in the very least, for whatever it's
+
+766
+00:49:16,319 --> 00:49:19,040
+worth, we do think this is an ASRock problem.
+
+767
+00:49:19,040 --> 00:49:22,480
+The data does point towards ASRock for what we've collected.
+
+768
+00:49:22,480 --> 00:49:27,680
+Uh we've spoken to a lot of sources around the industry, SI's and people at AMD we can't
+
+769
+00:49:27,680 --> 00:49:33,520
+name. And from what we're hearing, it sounds like ASRock at least has a higher failure
+
+770
+00:49:33,520 --> 00:49:37,760
+rate than is typical when normalized for market share.
+
+771
+00:49:37,760 --> 00:49:41,440
+And so that alone should be enough to suggest that there's something here.
+
+772
+00:49:41,440 --> 00:49:45,200
+Uh it's just that we don't know what the it is.
+
+773
+00:49:45,200 --> 00:49:48,160
+And so it's like we tried the theories that are on Reddit.
+
+774
+00:49:48,160 --> 00:49:50,000
+Uh there's a lot of stuff we didn't publish as well.
+
+775
+00:49:50,000 --> 00:49:52,559
+We put pretty much everything we thought would be useful out there, but we tried a lot
+
+776
+00:49:52,559 --> 00:49:55,520
+of things that seemed like just total deadends and we omitted that.
+
+777
+00:49:55,520 --> 00:49:58,480
+Um, but anyway, you know, we'll try and look back into it.
+
+778
+00:49:58,480 --> 00:49:59,520
+So, that's pretty much going to be it.
+
+779
+00:49:59,520 --> 00:50:02,160
+The upside here is we got new equipment that we learned how to use.
+
+780
+00:50:02,160 --> 00:50:03,760
+That's really cool. We have uses for this.
+
+781
+00:50:03,760 --> 00:50:05,599
+Hopefully, the data is useful to someone.
+
+782
+00:50:05,599 --> 00:50:10,000
+And otherwise, uh, we're going to let this system kind of do stuff continuously and
+
+783
+00:50:10,000 --> 00:50:14,000
+see if it fails at some point because a lot of the failures seem to be related to longerterm
+
+784
+00:50:14,000 --> 00:50:16,160
+use. We're at 5 weeks now on this.
+
+785
+00:50:16,160 --> 00:50:20,720
+And in theory, another month or two should be about when a lot of people report failures.
+
+786
+00:50:20,720 --> 00:50:22,240
+So, we'll see if something happens.
+
+787
+00:50:22,240 --> 00:50:24,480
+If not, then we're leaving the options open.
+
+788
+00:50:24,480 --> 00:50:28,559
+We'll keep an eye on commentary online, see if anyone has a really strong lead as to
+
+789
+00:50:28,559 --> 00:50:32,800
+where to go next. Uh until that point, um we have a couple other content pieces we want
+
+790
+00:50:32,800 --> 00:50:36,480
+to work on. So, we're going to switch away from this and work on those, but we'll keep
+
+791
+00:50:36,480 --> 00:50:38,400
+monitoring to see if anything comes out of this.
+
+792
+00:50:38,400 --> 00:50:42,240
+Uh as far as we know though, right now, ASRock and AMD both have not figured this out
+
+793
+00:50:42,240 --> 00:50:48,880
+yet. And um I think it's possible we could, but normally uh at least one of them would
+
+794
+00:50:48,880 --> 00:50:53,839
+kind of would be closer to figuring it out before we do for very obvious reasons.
+
+795
+00:50:53,839 --> 00:50:56,240
+namely billions of dollars reasons.
+
+796
+00:50:56,240 --> 00:51:00,800
+Uh they have a couple billion reasons why they should be better at it than us, but um
+
+797
+00:51:00,800 --> 00:51:03,680
+we'll do our best and we'll keep an eye on it.
+
+798
+00:51:03,680 --> 00:51:06,000
+Thanks for watching. Hopefully that helps someone in the very least.
+
+799
+00:51:06,000 --> 00:51:07,599
+Hopefully you learned something interesting.
+
+800
+00:51:07,599 --> 00:51:11,760
+Subscribe for more. Go to store.camesac.net if you want to help support this type of
+
+801
+00:51:11,760 --> 00:51:15,359
+work directly. This is incredibly expensive because the time cost on it and the equipment
+
+802
+00:51:15,359 --> 00:51:17,440
+cost. So we can use your help on it as always.
+
+803
+00:51:17,440 --> 00:51:22,160
+And thank you to our black market documentary backers for basically allowing us through
+
+804
+00:51:22,160 --> 00:51:26,800
+your support to uh subsidize this with the fundraising from that because that is what
+
+805
+00:51:26,800 --> 00:51:31,119
+we did. So, otherwise, go to store, grab the uh blind eye t-shirt, and we'll see you
+
+806
+00:51:31,119 --> 00:51:32,780
+all next
+

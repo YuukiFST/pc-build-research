@@ -1,0 +1,1340 @@
+1
+00:00:00,440 --> 00:00:02,840
+Para montar o seu PC, você tem que começar escolhendo por alguma coisa.
+
+2
+00:00:02,840 --> 00:00:06,200
+E aí, quando você vai escolher primeiro o processador, isso ajuda na escolha da memória
+
+3
+00:00:06,200 --> 00:00:08,679
+RAM também. Você vai decidir qual memória RAM você vai usar.
+
+4
+00:00:08,679 --> 00:00:12,759
+E hoje existem algumas opções no mercado que te possibilitam a de DDR4 ou DDR5.
+
+5
+00:00:12,759 --> 00:00:16,440
+E no momento onde memória talvez não seja a coisa mais barata que você vai colocar no
+
+6
+00:00:16,440 --> 00:00:18,840
+seu setup, é sempre bom você ter algumas alternativas.
+
+7
+00:00:18,840 --> 00:00:21,760
+Eu escolhi dois processadores aqui que podem te dar essas alternativas.
+
+8
+00:00:21,760 --> 00:00:25,760
+Para você escolher entre uma memória mais barata ou mais cara ou uma memória mais antiga,
+
+9
+00:00:25,760 --> 00:00:30,679
+mais nova, uma plataforma diferente, eu tô aqui com o i5 14600K, um processador que
+
+10
+00:00:30,679 --> 00:00:34,320
+era bem esquecido pela galera e agora tá com excelente custo benefício, ou pelo menos
+
+11
+00:00:34,320 --> 00:00:36,200
+começou a aparecer com excelente custo benefício.
+
+12
+00:00:36,200 --> 00:00:41,239
+E o Ryzen 5 5500X3D, que é provavelmente um dos melhores custob benefícios que tem pra
+
+13
+00:00:41,239 --> 00:00:45,960
+plataforma M4. Eu tenho um processador que suporta DDR4 e DDR5 e um processador que
+
+14
+00:00:45,960 --> 00:00:49,320
+suporta só DDR4. Qual dos dois será que é a melhor escolha?
+
+15
+00:00:49,320 --> 00:00:53,079
+Eu resolvi testar os dois aqui, comparar para saber se vale a pena ainda você montar
+
+16
+00:00:53,079 --> 00:00:58,000
+uma plataforma Intel. Será que compensa aí numa LGA 1700 ou compensa você montar com
+
+17
+00:00:58,000 --> 00:01:03,535
+Ryzen 5 5500X3? Se você já tá na plataforma M4, compensa fazer o upgrade ou compensa
+
+18
+00:01:03,535 --> 00:01:09,020
+[música] já ir pra plataforma Intel DDR5 para quem sabe um upgrade futuro?
+
+19
+00:01:21,875 --> 00:01:23,375
+>> [música]
+
+20
+00:01:27,770 --> 00:01:29,270
+[música]
+
+21
+00:01:39,200 --> 00:01:44,159
+>> E é curioso porque no lançamento dos 514 600 K 5500X3D nem existia.
+
+22
+00:01:44,159 --> 00:01:48,600
+Pois é, a gente já tinha o 5800 X3D, mas o 5500X3D não existia.
+
+23
+00:01:48,600 --> 00:01:52,360
+E o 14600K provavelmente nem entrava aí dentro da sua pesquisa.
+
+24
+00:01:52,360 --> 00:01:54,159
+Isso porque ele custava muito mais caro.
+
+25
+00:01:54,159 --> 00:01:57,640
+Nos últimos tempos ele tem caído bastante de preço e tem aparecido mais na margem de
+
+26
+00:01:57,640 --> 00:02:03,240
+um Ryzen 5700X, de uns 5600 às vezes e também do 5500X 3D.
+
+27
+00:02:03,240 --> 00:02:06,479
+É claro que dependendo de quando você tá assistindo esse vídeo, o preço pode estar diferente,
+
+28
+00:02:06,479 --> 00:02:08,920
+mas eles ainda devem estar disputando ali.
+
+29
+00:02:08,920 --> 00:02:12,520
+É claro que o 5700 X3D também seria um processador bem interessante para comparar com
+
+30
+00:02:12,520 --> 00:02:16,160
+ele se ele ainda existisse no mercado e tivesse mais ou menos no mesmo preço, coisa
+
+31
+00:02:16,160 --> 00:02:19,680
+que mesmo que ele existisse ele também não estaria e mesmo 5800X3d.
+
+32
+00:02:19,680 --> 00:02:23,360
+Existem outras alternativas se você tá procurando, por exemplo, montar com a M5, mas
+
+33
+00:02:23,360 --> 00:02:24,680
+não é isso que eu quero abordar aqui.
+
+34
+00:02:24,680 --> 00:02:28,599
+Eu quero aproveitar justamente para explorar essas duas plataformas, porque esse aqui,
+
+35
+00:02:28,599 --> 00:02:32,680
+apesar de ser um teste de processadores, a gente vai explorar também a questão da memória,
+
+36
+00:02:32,680 --> 00:02:37,280
+porque é, a gente tem aqui um processador que só trabalha com DDR4, que é o 5500X3D,
+
+37
+00:02:37,280 --> 00:02:43,159
+na plataforma AM4, contra o 14600K ou KF, que são basicamente o mesmo processador, mas
+
+38
+00:02:43,159 --> 00:02:46,319
+o KF ele não tem gráfico integrado, já vou explicar para vocês.
+
+39
+00:02:46,319 --> 00:02:50,519
+Mas o 14600Kf, eles trabalham com memória DDR4 ou DDR5.
+
+40
+00:02:50,519 --> 00:02:54,159
+Ele não trabalha com ambas ao mesmo tempo, ou seja, você não consegue misturar as mesmas
+
+41
+00:02:54,159 --> 00:02:58,040
+memórias. Por mais que algumas fabricantes já tenham tentado fazer essas placas mã com
+
+42
+00:02:58,040 --> 00:03:01,440
+slotes DDR4 ou DDR5, você precisa escolher ou DDR4 ou DDR5.
+
+43
+00:03:01,440 --> 00:03:05,319
+E essa, na verdade, acaba sendo uma vantagem interessante pro 14600K, porque ele consegue
+
+44
+00:03:05,319 --> 00:03:10,360
+brigar tanto na questão de uma build com memórias DDR4, quanto para uma opção entre
+
+45
+00:03:10,360 --> 00:03:13,480
+o DDR4 e o DDR5. Como assim entre o DDR4 e o DDR5?
+
+46
+00:03:13,480 --> 00:03:18,120
+É porque o 14600K o KF ele tem um pouco de dificuldade de disputar com processadores
+
+47
+00:03:18,120 --> 00:03:21,280
+Ryzen 7000 justamente por conta da sua plataforma.
+
+48
+00:03:21,280 --> 00:03:26,560
+A plataforma LGA 1700, ela teve a sua vida útil encerrada na 14ª geração, enquanto que
+
+49
+00:03:26,560 --> 00:03:29,480
+o AM5 ele ainda deve receber suporte para outras gerações.
+
+50
+00:03:29,480 --> 00:03:33,599
+Pro M4 a mesma coisa, ele já teve o seu suporte encerrado.
+
+51
+00:03:33,599 --> 00:03:37,560
+É, tecnicamente a a MD não deveria lançar mais processadores para eles, mas felizmente
+
+52
+00:03:37,560 --> 00:03:40,280
+eles continuam lançando. Então, talvez enquanto você tá assistindo esse vídeo, tenha
+
+53
+00:03:40,280 --> 00:03:43,799
+saído mais algum outro modelo de processador para M4 que parece ser eterno.
+
+54
+00:03:43,799 --> 00:03:48,120
+Mas a MD continuou lançando processadores pra M4 porque ela era alternativa para quem
+
+55
+00:03:48,120 --> 00:03:52,200
+queria memórias mais baratas na época ou pr quem estava fazendo upgrade.
+
+56
+00:03:52,200 --> 00:03:55,560
+Então o 5 5003 ele acaba sendo uma opção para quem vai montar a setup.
+
+57
+00:03:55,560 --> 00:03:58,879
+Sim, ainda é uma opção para quem vai montar a setup e ele acaba sendo uma opção para
+
+58
+00:03:58,879 --> 00:04:02,920
+quem vai fazer upgrade. Então, se você tá num processador mais antigo, a M4, né, um
+
+59
+00:04:02,920 --> 00:04:06,799
+processador mais fraco, ele pode ser a última, o último upgrade que você vai fazer,
+
+60
+00:04:06,799 --> 00:04:08,079
+porque não vai ter muita alternativa.
+
+61
+00:04:08,079 --> 00:04:13,879
+O 5X3D já desapareceu do mercado, o 5700X3D já desapareceu do mercado e o 5500X3D seria
+
+62
+00:04:13,879 --> 00:04:15,439
+o melhor custobenefício para jogos.
+
+63
+00:04:15,439 --> 00:04:19,239
+pela performance que ele entrega, ele consegue entregar mais performance do que um 5700X,
+
+64
+00:04:19,239 --> 00:04:21,239
+por exemplo, que tem 8 cores e 16 trads.
+
+65
+00:04:21,239 --> 00:04:22,800
+Ele só tem seis cores, 12 trads.
+
+66
+00:04:22,800 --> 00:04:25,540
+Eu digo só porque o 14600Kf
+
+67
+00:04:25,680 --> 00:04:28,919
+tem uma configuração meio bizarra de 14 [música] cores e 20 trads.
+
+68
+00:04:28,919 --> 00:04:31,080
+É senhor, como assim 14 cores e 20 trads?
+
+69
+00:04:31,080 --> 00:04:34,479
+É porque eles têm os núcleos de eficiência e os núcleos de performance.
+
+70
+00:04:34,479 --> 00:04:36,039
+São seis núcleos de performance.
+
+71
+00:04:36,039 --> 00:04:39,880
+E aí nos núcleos de performance a gente tem o hyper trading, que é aquele seis cores,
+
+72
+00:04:39,880 --> 00:04:44,440
+12 trads. E adicionalmente a isso a gente também tem os núcleos de eficiência.
+
+73
+00:04:44,440 --> 00:04:47,800
+São oito núcleos de eficiência, o que vocês vão ver que é bem interessante.
+
+74
+00:04:47,800 --> 00:04:50,759
+Tem muita gente que acha que, ah, para ficar bom você tem que desativar os núcleos de
+
+75
+00:04:50,759 --> 00:04:53,720
+eficiência, mas não é assim. Na verdade, com o sistema operacional mais recente, com
+
+76
+00:04:53,720 --> 00:04:57,440
+o Windows 11, né, com as atualizações que vieram é, nos sistemas mais recentes da Microsoft,
+
+77
+00:04:57,440 --> 00:05:01,199
+esses núcleos são bem utilizados até mesmo para jogos, mas é claro que ele acabou se
+
+78
+00:05:01,199 --> 00:05:05,000
+tornando uma opção interessante por ter uma quantidade de cores e trads superior a um
+
+79
+00:05:05,000 --> 00:05:07,320
+5500 X3D ou um 5600, 5500, enfim.
+
+80
+00:05:07,320 --> 00:05:09,400
+E aí vem a tal da longevidade.
+
+81
+00:05:09,400 --> 00:05:11,199
+É, tem que pensar na longevidade.
+
+82
+00:05:11,199 --> 00:05:13,479
+Afinal, os consoles t mais lucros.
+
+83
+00:05:13,479 --> 00:05:15,560
+tem oito cores 163, como é que vai ficar no futuro?
+
+84
+00:05:15,560 --> 00:05:19,000
+Pois é, em relação a configurações, a gente tem algumas diferenças importantes aqui.
+
+85
+00:05:19,000 --> 00:05:24,199
+O ponto forte do 5500 x3d é o seu empilhamento de cash 3D, o 3D VC.
+
+86
+00:05:24,199 --> 00:05:29,039
+Esse X3D que tá aqui, na verdade, não tá aqui porque a gente até hoje não tem a caixa
+
+87
+00:05:29,039 --> 00:05:33,199
+do 5500X3D. Então, imagine que essa é a caixa do 5500X3D.
+
+88
+00:05:33,199 --> 00:05:35,639
+E o que ele tem de diferenciar é justamente o empilhamento de cash.
+
+89
+00:05:35,639 --> 00:05:39,840
+Então a quantidade absurda que ele tem de cash, 96 MB de cash é o que ajuda nos games
+
+90
+00:05:39,840 --> 00:05:43,000
+a performar mais do que as suas contrapartes que não tem empilhamento de cash.
+
+91
+00:05:43,000 --> 00:05:47,319
+Por outro lado, ele perde ali o clock mais alto, então ele só tem um clock boost aqui
+
+92
+00:05:47,319 --> 00:05:53,039
+de 4 GHz, o que pouco se você considerar que a gente tem processadores de 5.3 GHz, como
+
+93
+00:05:53,039 --> 00:05:57,400
+no caso da Intel, o clock base do processador da Intel não é tão alto assim, 3.5 GHz,
+
+94
+00:05:57,400 --> 00:06:00,039
+mas o da MD também não é tão alto porque é 3 GHz.
+
+95
+00:06:00,039 --> 00:06:01,720
+É, isso aqui é pros núcleos de performance.
+
+96
+00:06:01,720 --> 00:06:05,199
+Os núcleos de eficiência, na verdade, eles estão rodando com clock um pouco mais baixo.
+
+97
+00:06:05,199 --> 00:06:09,319
+O boost máximo dos núcleos de eficiência é 4 GHz, mas vocês vão ver que é suficiente
+
+98
+00:06:09,319 --> 00:06:11,479
+porque o processador ele trabalha num formato híbrido.
+
+99
+00:06:11,479 --> 00:06:15,120
+Então o ponto forte da da Intel tá justamente nos núcleos de performance, terem clocks
+
+100
+00:06:15,120 --> 00:06:19,080
+mais altos, tem um IPC mais elevado e tem uma contagem de cores e threads mais alta.
+
+101
+00:06:19,080 --> 00:06:23,400
+No caso da MD é o empilhamento de cash 3D, mas a dúvida é qual deles é melhor para você.
+
+102
+00:06:23,400 --> 00:06:26,680
+No fim das contas você quer descobrir qual que vai entregar melhor performance, o melhor
+
+103
+00:06:26,680 --> 00:06:30,720
+custo benefício para você. Eu testei esses dois processadores aqui em jogos com RTX
+
+104
+00:06:30,720 --> 00:06:36,360
+5090, ou seja, sem nenhuma limitação por parte de GPU para ver o que os CPUs conseguem
+
+105
+00:06:36,360 --> 00:06:40,240
+entregar. É claro que depois vou mostrar no futuro alguns cenários onde a GPU, a limitação
+
+106
+00:06:40,240 --> 00:06:43,160
+e vou falar um pouco sobre isso no final, porque afinal de contas você não vai estar
+
+107
+00:06:43,160 --> 00:06:45,160
+com uma RTX 5090 no seu sistema.
+
+108
+00:06:45,160 --> 00:06:48,759
+Mas a gente comparou aqui em jogos e em aplicações profissionais para mostrar para vocês
+
+109
+00:06:48,759 --> 00:06:52,599
+como é que é a performance geral do processador, mas focando mais em jogos e em games
+
+110
+00:06:52,599 --> 00:06:59,599
+também. Do lado da Intel, nós utilizamos a plataforma Z790, 32 GB DDR5, 6000 MTF/ segundo.
+
+111
+00:06:59,599 --> 00:07:07,120
+Do lado da MD, nós utilizamos uma X570 AM4 com 32 GB DDR4 3600 [música] MTfers.
+
+112
+00:07:07,120 --> 00:07:11,360
+É importante vocês notarem que nós estamos testando DDR4 contra DDR5, apesar de também
+
+113
+00:07:11,360 --> 00:07:14,440
+ser possível rodar DDR4 com 14600K, >> entendeu?
+
+114
+00:07:14,440 --> 00:07:17,960
+>> A ideia aqui é a gente dar o melhor cenário possível para ambas as plataformas, tá?
+
+115
+00:07:17,960 --> 00:07:22,879
+Tanto que nós estamos rodando aqui com DDR4 3600 e não 3200, que seria o recomendado
+
+116
+00:07:22,879 --> 00:07:25,919
+para esse processador. Para refrigerar os dois processadores, nós utilizamos o mesmo
+
+117
+00:07:25,919 --> 00:07:31,879
+alter cooler, um H150i [música] da Corser de 360 mm, para armazenamento MP600 de 4 TB
+
+118
+00:07:31,879 --> 00:07:36,319
+da Corset. E a fonte é uma fonte HX 1500 também da Corser.
+
+119
+00:07:36,319 --> 00:07:40,400
+A placa de vídeo utilizada é uma RTX 5090 Founders Edition, é a mesma configuração para
+
+120
+00:07:40,400 --> 00:07:43,680
+as duas bancadas, com exceção das diferenças inerentes às plataformas.
+
+121
+00:07:43,680 --> 00:07:45,960
+E eu quero começar aqui com um teste de produtividade.
+
+122
+00:07:45,960 --> 00:07:48,639
+A gente vai começar com Blender, que é um software para renderização.
+
+123
+00:07:48,639 --> 00:07:54,879
+Aqui o 14600K terminou em 1 minuto 46 contra 3 minutos 58 do 5500X3D.
+
+124
+00:07:54,879 --> 00:07:58,960
+Então já fica bem claro que a quantidade de cores e trads aqui ajuda e ajuda bastante,
+
+125
+00:07:58,960 --> 00:08:01,000
+mas não é só isso, é o clock e o IPC.
+
+126
+00:08:01,000 --> 00:08:06,319
+E para entregar essa performance, o 14600K, o sistema como um todo aqui consumiu 305
+
+127
+00:08:06,319 --> 00:08:10,919
+W contra 190 W do 5500X 3D, 60% mais.
+
+128
+00:08:10,919 --> 00:08:12,560
+Então o cavalo anda, cavalo bebe, né?
+
+129
+00:08:12,560 --> 00:08:16,639
+Tcando agora no Cinbent R24, que também é um software de renderização, mas aqui a gente
+
+130
+00:08:16,639 --> 00:08:19,280
+consegue eh testar a performance deles por pontuação.
+
+131
+00:08:19,280 --> 00:08:25,560
+E no multread aqui o 14600K fez 1368 pontos contra 631, o que de novo faz sentido pela
+
+132
+00:08:25,560 --> 00:08:26,759
+quantidade de cores e threads.
+
+133
+00:08:26,759 --> 00:08:31,520
+É uma diferença de 117%. O consumo como um todo aqui na plataforma da Intel foi de 305
+
+134
+00:08:31,520 --> 00:08:36,200
+W contra 195 W na plataforma da AMD, uma diferença de 56%.
+
+135
+00:08:36,200 --> 00:08:42,719
+Ainda no CB R24, mas agora no single, 14600K fez 121 pontos contra 88 do 5500X3D.
+
+136
+00:08:42,719 --> 00:08:47,800
+Aqui fica bem claro, né, a diferença do single thread e e o que tem de PC de um uma
+
+137
+00:08:47,800 --> 00:08:50,640
+14ª geração para um Ryzen 5000, né?
+
+138
+00:08:50,640 --> 00:08:53,120
+A diferença foi de 38% no single.
+
+139
+00:08:53,120 --> 00:08:58,959
+A diferença de consumo aqui no single foi 145 W no 14600K e 130 no 5 X3D.
+
+140
+00:08:58,959 --> 00:09:02,360
+Lembrando que é o plataforma como um todo, mas esse daqui é basicamente um teste que
+
+141
+00:09:02,360 --> 00:09:05,160
+vai usar mais o CPU. Diferença foi só de 12%.
+
+142
+00:09:05,160 --> 00:09:08,160
+Em relação a isso, dá para dizer que é mais eficiente o processador pelo que ele entrega
+
+143
+00:09:08,160 --> 00:09:10,320
+de single e pelo tanto que ele consome em single.
+
+144
+00:09:10,320 --> 00:09:11,600
+Agora começando nos jogos aqui.
+
+145
+00:09:11,600 --> 00:09:14,160
+Alan Wake 2 rodando com o preset baixo.
+
+146
+00:09:14,160 --> 00:09:21,360
+O 14600K fez 139 de média e 102 de mínimo, contra o 5500 X3D que fez 140 de média e
+
+147
+00:09:21,360 --> 00:09:25,279
+95 de mínima. Então os dois processadores entregaram basicamente a mesma performance,
+
+148
+00:09:25,279 --> 00:09:29,640
+mas tecnicamente o 14600K ele tem uma mínima melhor do que o 5500X3D.
+
+149
+00:09:29,640 --> 00:09:32,959
+Lembrando que a gente tá aqui com os dois rodando com uma 50 90 no preset baixo, ou
+
+150
+00:09:32,959 --> 00:09:35,519
+seja, é só para ver quanto que eles conseguem empurrar de FPS mesmo.
+
+151
+00:09:35,519 --> 00:09:39,079
+E claro, quando você sobe a qualidade gráfica, isso também pesa nos processadores, mas
+
+152
+00:09:39,079 --> 00:09:41,720
+eles têm poder de processamento de sobra para poder empurrar aqui.
+
+153
+00:09:41,720 --> 00:09:48,480
+CS2 rodando no preset médio, o 14600K fez 516 de média e 192 de mínima e o 5500X3D fez
+
+154
+00:09:48,480 --> 00:09:51,200
+média de 585 e mínima de 208.
+
+155
+00:09:51,200 --> 00:09:54,360
+Então 14600K ele saiu pior do que o 5500X3D.
+
+156
+00:09:54,360 --> 00:09:56,040
+Ambos tiveram uma boa performance no jogo.
+
+157
+00:09:56,040 --> 00:10:01,959
+Não dá para dizer que 500 FPS é ruim, mas o 5 X3 dele teve ali uns 12% a mais na média
+
+158
+00:10:01,959 --> 00:10:06,519
+e uns 8% a mais na mínima. Eu não sei dizer se você vai conseguir sentir essa diferença
+
+159
+00:10:06,519 --> 00:10:08,560
+de fato, mas o 5500X 3D é melhor.
+
+160
+00:10:08,560 --> 00:10:12,560
+É que aqui no caso nas mínimas, que é onde costuma se sentir mais, não é tão grande
+
+161
+00:10:12,560 --> 00:10:14,560
+assim a diferença, não chega nem a 10%.
+
+162
+00:10:14,560 --> 00:10:19,120
+Cyberpunk 2077 rodando no preset médio, sem ray tracing, sem nada, 14600K conseguiu
+
+163
+00:10:19,120 --> 00:10:23,959
+entregar uma média de 163 e mínima de 115 contra o 5500x3, que entregou uma média de
+
+164
+00:10:23,959 --> 00:10:26,040
+191 e mínima de 138. É curioso, né?
+
+165
+00:10:26,040 --> 00:10:29,920
+Um jogo triple A super pesado e o processador da Intel não vai tão bem assim.
+
+166
+00:10:29,920 --> 00:10:33,880
+Quer dizer, ele vai bem, né? Porque não dá para dizer que 163 de média, 115 de mínima,
+
+167
+00:10:33,880 --> 00:10:37,519
+é ruim. E de novo aqui, se você for aumentar a qualidade gráfica até o ponto de começar
+
+168
+00:10:37,519 --> 00:10:41,440
+a pesar bastante nos CPUs, né, alguns efeitos, a diferença ainda deve se manter, porque
+
+169
+00:10:41,440 --> 00:10:46,320
+o 5500X3D ele ainda tem um pouco mais de suco para entregar do que o 14600K, mas ambos
+
+170
+00:10:46,320 --> 00:10:48,079
+conseguem entregar uma boa performance no jogo.
+
+171
+00:10:48,079 --> 00:10:51,480
+É que [música] o 5500X3 dele era uns 15% melhor na média.
+
+172
+00:10:51,480 --> 00:10:55,079
+Elders Cruise Quattrole Belivan, é aqui o é o Remastered.
+
+173
+00:10:55,079 --> 00:10:56,560
+Esque, desculpa, esqueci do remastered.
+
+174
+00:10:56,560 --> 00:11:02,680
+14600K fez uma média de 132 e mínima de 99 e o 5500X3D média de 115 e mínima de 85.
+
+175
+00:11:02,680 --> 00:11:06,079
+Lembrando que tá rodando no preset médio e mesmo assim o 14600K conseguiu empurrar bem.
+
+176
+00:11:06,079 --> 00:11:10,399
+Esse é um jogo bem pesado e apesar dos dois processadores entregarem uma boa performance,
+
+177
+00:11:10,399 --> 00:11:13,360
+o 14600K quem fica ali 15% à frente.
+
+178
+00:11:13,360 --> 00:11:15,399
+Fortnite, acho que dá para dizer que é um jogo competitivo.
+
+179
+00:11:15,399 --> 00:11:17,920
+No Fortnite o 14600K entregou mais performances.
+
+180
+00:11:17,920 --> 00:11:23,680
+348 de média, 289 de mínima contra 325 de média e 264 de mínima.
+
+181
+00:11:23,680 --> 00:11:26,600
+É, a diferença foi só de 7% na média e 9% na mínima.
+
+182
+00:11:26,600 --> 00:11:30,360
+De novo, menos de 10%. Eu não sei quão pro player você é para perceber qual dos dois
+
+183
+00:11:30,360 --> 00:11:31,839
+processadores tá rodando o jogo.
+
+184
+00:11:31,839 --> 00:11:36,320
+Então, dá para dizer que foi bem bem próximo, mas tecnicamente 14600k sai melhor aqui.
+
+185
+00:11:36,320 --> 00:11:40,200
+O Ryzen forbidden West é um porte para console aí, aliás, um porte do console, né?
+
+186
+00:11:40,200 --> 00:11:45,760
+E o 14600K ficou na frente, média de 169, mínima de 113, contra uma média de 144 e mínima
+
+187
+00:11:45,760 --> 00:11:52,000
+de 98. A diferença aí foi de 17% em favor do 14600K na média e 15% na mínima.
+
+188
+00:11:52,000 --> 00:11:53,680
+Em Jon Jones and the Great Circle.
+
+189
+00:11:53,680 --> 00:11:56,800
+Aqui é um jogo bem pesado mesmo no preset médio, mas os dois processadores conseguiram
+
+190
+00:11:56,800 --> 00:11:58,440
+empurrar bem. sem rracing, sem nada.
+
+191
+00:11:58,440 --> 00:12:05,480
+14600 KF mede de 259, mínima de 205 e o 5500 X3 mede de 246 e mínima de 194.
+
+192
+00:12:05,480 --> 00:12:08,519
+Tá interessante porque esse jogo aqui ele é mais GPU bound, ele não pesa tanto assim
+
+193
+00:12:08,519 --> 00:12:11,839
+no CPU. Então a gente consegue ver aí que mesmo quando você tem um cenário que sobra
+
+194
+00:12:11,839 --> 00:12:14,240
+bastante CPU, ainda dá para encontrar diferença entre eles.
+
+195
+00:12:14,240 --> 00:12:19,199
+E a diferença foi de 5% em favor do 14600k na média e 6% na mínima, que de novo você
+
+196
+00:12:19,199 --> 00:12:22,480
+não vai perceber. Starfield. Starfield rodando médio.
+
+197
+00:12:22,480 --> 00:12:26,720
+E olha que curioso, o 14600k conseguiu empurrar a média de 114 e mínima de 94 contra
+
+198
+00:12:26,720 --> 00:12:30,279
+uma média de 102 e mínima de 82 do 5500 x3d.
+
+199
+00:12:30,279 --> 00:12:32,760
+E é um jogo que vou falar para você usa bem o processador.
+
+200
+00:12:32,760 --> 00:12:34,360
+Aqui acho que fez diferença ali, né?
+
+201
+00:12:34,360 --> 00:12:38,920
+Tanto o single quanto o multi do 14600K, ele conseguiu se sair melhor, o empilhamento
+
+202
+00:12:38,920 --> 00:12:44,959
+de cash 3D aqui não venceu. E aí 13% é em favor do 14600k na média e 15% na mínima.
+
+203
+00:12:44,959 --> 00:12:49,720
+Star Wars Otils. Esse é um jogo interessante porque mesmo 5500X3 ele não consegue segurar
+
+204
+00:12:49,720 --> 00:12:53,160
+uma mínima de 60 FPS. A gente já viu isso em vários casos aqui não foi diferente.
+
+205
+00:12:53,160 --> 00:12:58,120
+É, o 14600K conseguiu. Ele fez média de 110 e mínima de 79, enquanto que o 5500X3D fez
+
+206
+00:12:58,120 --> 00:13:03,079
+média de 85 e mínima de 56. E aqui vale uma pausa pra gente dar uma observada em eh
+
+207
+00:13:03,079 --> 00:13:06,079
+motores gráficos, né, que tenham similaridade com o Star Wars Outls.
+
+208
+00:13:06,079 --> 00:13:08,800
+Lembrando que ele é um jogo de nova geração, ele é um jogo bem pesado.
+
+209
+00:13:08,800 --> 00:13:13,079
+Esses jogos podem pesar mais nesses processadores, pode ser tanto por IPC, pode ser
+
+210
+00:13:13,079 --> 00:13:17,720
+por várias características, mas o 14600K se saiu melhor, então pode talvez ser um indicativo
+
+211
+00:13:17,720 --> 00:13:21,320
+de jogos mais. A gente viu algum porte de console se saindo melhor e tudo mais, né?
+
+212
+00:13:21,320 --> 00:13:25,199
+A diferença foi bem grande, 29% na média, 41% na mínima.
+
+213
+00:13:25,199 --> 00:13:28,639
+Delesso of parte 2. Aqui o 14600K dá uma massacrada.
+
+214
+00:13:28,639 --> 00:13:32,360
+180 na média, 133 na mínima, rodando no preset médio.
+
+215
+00:13:32,360 --> 00:13:35,120
+E o 5 an3 média de 126 mínimo de 98.
+
+216
+00:13:35,120 --> 00:13:37,240
+De novo, é uma boa performance pros dois processadores.
+
+217
+00:13:37,240 --> 00:13:39,880
+Claro que a gente tá rodando no médio, conforme você vai comendo mais performance, vai
+
+218
+00:13:39,880 --> 00:13:44,160
+chegando mais perto do 60 FPS, mas o 14600K tem mais fôlego para entregar performance,
+
+219
+00:13:44,160 --> 00:13:51,279
+43% na média, 36% na mínima. E aqui a gente tem o resumo, né, com a média dos 10 testes
+
+220
+00:13:51,279 --> 00:13:53,480
+que nós fizemos aqui nos dois processadores.
+
+221
+00:13:53,480 --> 00:13:56,880
+E olha que curioso, apesar da gente ter visto alguns momentos ali em que um processador
+
+222
+00:13:56,880 --> 00:14:00,639
+vai melhor do que o outro, né, às vezes uma diferença bem grande, essas diferenças grandes
+
+223
+00:14:00,639 --> 00:14:04,440
+para um lado e pro outro acabam equilibrando a disputa e os dois processadores entregam
+
+224
+00:14:04,440 --> 00:14:09,680
+quase a mesma performance. O 14600K fica ali na média de uns 203, mínima de 142 e o
+
+225
+00:14:09,680 --> 00:14:13,000
+5500X3D média de 206 e mínima de 132.
+
+226
+00:14:13,000 --> 00:14:20,360
+é a diferença de só 3% na média mais em favor do 14600K e 8% na mínima em favor do 14600K.
+
+227
+00:14:20,360 --> 00:14:24,880
+Se a gente falar de consumo, obviamente o sistema com 14600K, ele teve um consumo maior,
+
+228
+00:14:24,880 --> 00:14:32,000
+505 W o consumo do sistema como um todo contra 407 do 5X3D, uma diferença de 24% de
+
+229
+00:14:32,000 --> 00:14:37,240
+consumo. E em relação à temperatura com o mesmo cooler, né, o 14600K ele dissipou mais,
+
+230
+00:14:37,240 --> 00:14:43,120
+ele esquentou mais 78º, ele chegou a bater ali contra 62º ali, rodando o Cyberpunk 2077.
+
+231
+00:14:43,120 --> 00:14:45,000
+Então é um processador mais quente.
+
+232
+00:14:45,000 --> 00:14:47,839
+Mas em relação ao performance, né, voltando aqui à média, porque eu tenho certeza que
+
+233
+00:14:47,839 --> 00:14:50,600
+você ficou em dúvida falar assim: "E agora qual dos dois que eu vou escolher?" E aí
+
+234
+00:14:50,600 --> 00:14:54,079
+que a gente chega num ponto interessante, porque aqui os testes eles foram feitos com
+
+235
+00:14:54,079 --> 00:14:58,440
+DDR5 e a gente já viu vários cenários aí, por exemplo, Hardw já testou e a gente viu
+
+236
+00:14:58,440 --> 00:15:03,839
+que é existe ganho, né? Você saindo do DDR4 para DDR5, mas claro que depende, depende
+
+237
+00:15:03,839 --> 00:15:07,680
+de configurações, qual que é o clock que você tá saindo do DDR4 para DDR5, configuração
+
+238
+00:15:07,680 --> 00:15:09,399
+da memória, latência e tudo mais.
+
+239
+00:15:09,399 --> 00:15:15,639
+E considerando um cenário onde você pode pegar uma DDR5 barata contra uma DDR4 barata,
+
+240
+00:15:15,639 --> 00:15:19,800
+né, a gente vai ficar no mesmo cenário de pegar uma DDR4 cara e uma DDR5 cara, porque
+
+241
+00:15:19,800 --> 00:15:23,519
+a diferença entre elas vai acabar é sendo grande do mesmo jeito.
+
+242
+00:15:23,519 --> 00:15:27,920
+O ponto é que você consegue rodar com DDR4 aqui e mesmo que você vá perder um pouco
+
+243
+00:15:27,920 --> 00:15:32,920
+dessa performance, ah, vamos supor que na verdade ao invés de e ganhar aqui por 3%,
+
+244
+00:15:32,920 --> 00:15:38,240
+você vai perder por 10%, nossa, 10% menos performance do que o 5500X3D.
+
+245
+00:15:38,240 --> 00:15:41,120
+E nos cenários que ele ganhou por uma diferença muito grande, agora ele não vai ganhar
+
+246
+00:15:41,120 --> 00:15:42,160
+por uma diferença tão grande assim.
+
+247
+00:15:42,160 --> 00:15:45,519
+Nas diferenças que ele empatou, ele vai perder e por aí vai.
+
+248
+00:15:45,519 --> 00:15:50,800
+No pior cenário possível pro 14600K ou no KF, eles ainda são excelentes processadores,
+
+249
+00:15:50,800 --> 00:15:52,920
+justamente por você ter essa flexibilidade.
+
+250
+00:15:52,920 --> 00:15:56,560
+É, no momento de você comprar, né, qualquer uma das duas plataformas, você vai estar
+
+251
+00:15:56,560 --> 00:15:58,880
+na transição entre DDR4 e DDR5.
+
+252
+00:15:58,880 --> 00:16:03,720
+E isso é importante porque e em tese o DDR4 começa a ficar mais caro do que o DDR5.
+
+253
+00:16:03,720 --> 00:16:05,600
+em tese, eles devem se igualar em preços.
+
+254
+00:16:05,600 --> 00:16:10,079
+E aí não compensa mais você montar uma plataforma DDR4 sabendo que você tem uma plataforma
+
+255
+00:16:10,079 --> 00:16:13,040
+DDR5 pelo mesmo preço ou por um preço muito próximo.
+
+256
+00:16:13,040 --> 00:16:16,880
+Isso porque ainda que você não vá fazer nenhum upgrade, que você vá ficar com 14, 600k
+
+257
+00:16:16,880 --> 00:16:21,639
+e KF pro resto da vida útil da sua plataforma, você ainda vai manter as memórias da
+
+258
+00:16:21,639 --> 00:16:23,319
+DR5 quando você for fazer o upgrade.
+
+259
+00:16:23,319 --> 00:16:26,519
+E a gente tá descobrindo que cada vez mais manter as memórias da DR5 parece ser uma
+
+260
+00:16:26,519 --> 00:16:28,399
+coisa boa pelas oscilações de preço.
+
+261
+00:16:28,399 --> 00:16:32,480
+É claro que se você for colocar na ponta do lápis, a plataforma, a M4 pode ficar mais
+
+262
+00:16:32,480 --> 00:16:36,399
+barata. Bom lembrar que você pode simplesmente pegar uma placa mãe mais antiga e fazer
+
+263
+00:16:36,399 --> 00:16:40,079
+upgrade para um 5500 X3D, mas aqui do lado da Intel não é muito diferente.
+
+264
+00:16:40,079 --> 00:16:43,720
+Se você tiver, por exemplo, com 12400F, com uma boa placa mãe, não dá para você colocar
+
+265
+00:16:43,720 --> 00:16:49,360
+numa H610 da mais baratinha, mas se você tiver com uma boa H610 ou com uma B660 que
+
+266
+00:16:49,360 --> 00:16:53,480
+seja, você consegue fazer upgrade para um 14600K ou um 14600K.
+
+267
+00:16:53,480 --> 00:16:55,160
+O que você precisa prestar atenção é o seguinte.
+
+268
+00:16:55,160 --> 00:16:59,240
+Se você vai usar para produtividade, como eu mostrei aqui, uma situação onde o 14600
+
+269
+00:16:59,240 --> 00:17:04,640
+KFS imensamente superior ao 5500X3D, aí sim é indicado você colocar uma placa mãe com
+
+270
+00:17:04,640 --> 00:17:09,559
+uma boa construção. Aí uma H610, talvez não seja exatamente a que eu indicaria para
+
+271
+00:17:09,559 --> 00:17:13,839
+você, mas uma B660 com uma boa construção, com bons dissipadores, com uma boa alimentação,
+
+272
+00:17:13,839 --> 00:17:16,319
+já deve ser suficiente para você trabalhar com esse processador.
+
+273
+00:17:16,319 --> 00:17:18,640
+E esse eu acho que é um ponto importante.
+
+274
+00:17:18,640 --> 00:17:23,199
+O CNX3, ele continua sendo uma excelente opção para quem tá em AM4 ou para quem pretende
+
+275
+00:17:23,199 --> 00:17:24,760
+fazer um upgrade nessa plataforma.
+
+276
+00:17:24,760 --> 00:17:27,919
+Inclusive, ele pode ser um upgrade até para processadores com mais cores e mais trads,
+
+277
+00:17:27,919 --> 00:17:31,080
+porque eu já mostrei para vocês em vários testes que ele acaba se saindo melhor, pelo
+
+278
+00:17:31,080 --> 00:17:35,160
+menos em jogos. Agora, se você vai montar uma plataforma para trabalhar e jogar e trabalhar,
+
+279
+00:17:35,160 --> 00:17:38,080
+eu tô falando realmente com renderização 3D, não para ficar mandando e-mail, porque
+
+280
+00:17:38,080 --> 00:17:40,400
+mandando e-mail 5500X 3D também faz.
+
+281
+00:17:40,400 --> 00:17:44,080
+Se você precisa para uma renderização 3D ou para qualquer coisa que vá tirar proveito
+
+282
+00:17:44,080 --> 00:17:48,960
+dos cores e trads, o 14600K e o KF, eles são excelentes custo benefício.
+
+283
+00:17:48,960 --> 00:17:53,559
+Eu diria que no momento é imbatível, não dá para comparar um 5700X ou nada do tipo,
+
+284
+00:17:53,559 --> 00:17:56,480
+porque ele acaba sendo uma alternativa [música] muito melhor.
+
+285
+00:17:56,480 --> 00:18:00,240
+E claro, ele só apareceu como uma boa alternativa por conta do preço, então é importante
+
+286
+00:18:00,240 --> 00:18:02,400
+a gente frisar que isso vai depender do preço.
+
+287
+00:18:02,400 --> 00:18:06,559
+O 14600K, o KF, eles são excelentes processadores porque eles estão num bom preço.
+
+288
+00:18:06,559 --> 00:18:09,720
+Se eles subirem muito, desigualar, aí já não vale mais a pena.
+
+289
+00:18:09,720 --> 00:18:16,120
+E aí talvez vha a pena você considerar até, sei lá, um 7500F, um 7600, um 8400F, que
+
+290
+00:18:16,120 --> 00:18:20,240
+seja, para você já ir para DDR5 com a M5, que pelo menos você vai poder manter a plataforma
+
+291
+00:18:20,240 --> 00:18:24,880
+por várias gerações. Dentro da plataforma LGA 1700, você ainda consegue fazer upgrade.
+
+292
+00:18:24,880 --> 00:18:28,520
+Acima dele tem o 14700K e o 14900K, que são bons processadores.
+
+293
+00:18:28,520 --> 00:18:31,880
+Para jogos você não vai ter tanta vantagem assim, mas se você for usar para trabalho,
+
+294
+00:18:31,880 --> 00:18:33,480
+você ainda tem uma margem para subir.
+
+295
+00:18:33,480 --> 00:18:37,159
+Mas tem em mente que você vai ter um processador que vai esquentar mais, que vai consumir
+
+296
+00:18:37,159 --> 00:18:40,720
+mais, não é o fim do mundo. Com o mesmo cooler que você vai colocar, por exemplo, até
+
+297
+00:18:40,720 --> 00:18:45,520
+mesmo de 240 já vai dar conta dele ou um bom air cooler vai dar conta do 14600K.
+
+298
+00:18:45,520 --> 00:18:48,679
+O 100500 X3 ele também não é um processador super frio, né?
+
+299
+00:18:48,679 --> 00:18:52,320
+apesar de ter aparecido, porque ele tá num cooler de 360, mas se você colocar num de
+
+300
+00:18:52,320 --> 00:18:55,720
+240 ou num air cooler mais barato, você também já vai sentir que ele é um processador
+
+301
+00:18:55,720 --> 00:18:59,480
+mais quente. Não é tão quente quanto 14 600K, mas também não é um processador frio.
+
+302
+00:18:59,480 --> 00:19:03,440
+Nenhum dos dois tem Cooler Box, então nenhuma vantagem para nenhum deles nesse sentido.
+
+303
+00:19:03,440 --> 00:19:07,460
+Se fosse para escolha entre os dois processadores, a minha resposta seria sim.
+
+304
+00:19:07,679 --> 00:19:10,600
+Sim, para ambos os dois processadores seriam excelentes escolhas.
+
+305
+00:19:10,600 --> 00:19:13,799
+14600Kf, como eu disse agora apareceram como excelentes escolhas.
+
+306
+00:19:13,799 --> 00:19:16,960
+Inclusive eu acho importante, né, até da gente frisar que existe alternativa, porque
+
+307
+00:19:16,960 --> 00:19:21,760
+o 5x3 ele eventualmente vai sair do mercado, ele vai ser produzido uma quantidade aparentemente
+
+308
+00:19:21,760 --> 00:19:24,039
+limitada, assim como aconteceu com o 5700X3D.
+
+309
+00:19:24,039 --> 00:19:27,360
+Quando ele dormir do mercado, muita gente vai querer essa performance, não vai encontrar
+
+310
+00:19:27,360 --> 00:19:30,840
+e vai começar a se bater para pegar isso aqui usado e você não precisa, porque tem outro
+
+311
+00:19:30,840 --> 00:19:32,480
+processador com a mesma performance.
+
+312
+00:19:32,480 --> 00:19:34,919
+Ai, mas no CS não dá tanto FPS assim.
+
+313
+00:19:34,919 --> 00:19:37,000
+Não dá tanto FPS, mas você não vai sentir a diferença.
+
+314
+00:19:37,000 --> 00:19:41,159
+A diferença é muito pequena. Nos cenários onde o 5500X3 acabou saindo muito melhor,
+
+315
+00:19:41,159 --> 00:19:45,240
+eu diria que não é tão relevante assim, porque é em ambos os casos você vai estar limitada
+
+316
+00:19:45,240 --> 00:19:48,640
+por uma placa de vídeo. Você provavelmente não vai combinar com uma 5090 para rodar
+
+317
+00:19:48,640 --> 00:19:54,960
+em full HD. E aí quando você coloca uma RTX 5060, uma 5060 Ti, uma 960 XT, uma Arc B580,
+
+318
+00:19:54,960 --> 00:19:58,679
+qualquer placa dessas, dessa faixa de performance, esses dois processadores vão dar
+
+319
+00:19:58,679 --> 00:20:02,640
+conta e vão dar conta até em resoluções mais altas, como por exemplo, com uma 5070,
+
+320
+00:20:02,640 --> 00:20:05,340
+uma 5070 [música] Ti. São processo
+
+321
+00:20:07,320 --> 00:20:10,520
+ou outro pelo custo benefício, vale muito a pena.
+
+322
+00:20:10,520 --> 00:20:13,440
+Então a resposta é sim para ambos os processadores.
+
+323
+00:20:13,440 --> 00:20:16,559
+Muito bom, né, que finalmente a Intel conseguiu fazer alguma coisa, ainda que seja com
+
+324
+00:20:16,559 --> 00:20:19,840
+processador que já tinha sido lançado, e colocar essa como uma excelente alternativa
+
+325
+00:20:19,840 --> 00:20:23,799
+custob benefício para quem tá montando o PC ou fazendo upgrade da 12ª geração.
+
+326
+00:20:23,799 --> 00:20:27,039
+Tem em mente que se você for com DDR4, você pode ter menos performance, mas como eu
+
+327
+00:20:27,039 --> 00:20:30,480
+disse, já que você vai estar limitado pela sua placa de vídeo, ainda deve ser o suficiente
+
+328
+00:20:30,480 --> 00:20:35,600
+para conseguir empurrar qualquer placa de vídeo que faça sentido na plataforma LGA 1700.
+
+329
+00:20:35,600 --> 00:20:37,120
+E vocês, qual dos dois escolheriam?
+
+330
+00:20:37,120 --> 00:20:40,520
+seria de 14600K KF ou de 5500X3D?
+
+331
+00:20:40,520 --> 00:20:43,360
+Deixa aí nos comentários, aproveita, deixa o like, se inscreve no canal e clica no sininho
+
+332
+00:20:43,360 --> 00:20:45,200
+para receber as notificações de novos vídeos.
+
+333
+00:20:45,200 --> 00:20:48,280
+Sugere aí quais testes vocês querem ver, com quais placas de vídeo vocês querem ver
+
+334
+00:20:48,280 --> 00:20:52,400
+combinados esses CPUs e com qual placa de vídeo você combinaria esse setup.
+
+335
+00:20:52,400 --> 00:20:56,059
+Eu vou ficando por aqui, valeu, falou e até a próxima.
+
