@@ -39,7 +39,6 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 - DDR5-5200 CL40 against DDR5-6000 CL36 on a Ryzen 5 7600X with an RX 9070-class GPU at 1080p/1440p (measured on a 9700X and a 9800X3D only, video 283), and whether the Corsair 5200 CL40 kit runs 6000 by hand.
 - DDR5-6000 CL38 against 5200 CL40 on a Ryzen 5 7600X and a 7800X3D, 1080p esports, FPS and 1% lows.
-- 16GB (2x8) against 32GB of DDR4-3200 on an AM4 X3D with an RX 9070 GRE, 1080p and 1440p FPS and 1% lows: both capacity tests here are DDR5 (videos 70, 74).
 
 ## Motherboard
 

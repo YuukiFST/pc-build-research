@@ -12,7 +12,7 @@ Upscaled (DLSS, FSR, XeSS) and frame-generation figures below are context, label
 | Role | Pick (R$) | Why |
 |---|---|---|
 | 1080p, 1440p, 4K (builds A, B) | RX 9070 XT 16GB (6,299.99) | 156.5 FPS at 1080p and 118.6 at 1440p over 25 games (sheet 03); 60-81 FPS at native 1440p max settings in the heaviest 2026 releases (video 225); within 4% of the RTX 5070 Ti at native 4K (video 80) |
-| Beside an X3D up to R$ 15,000, and near R$ 10,000 (builds C, D) | RX 9070 GRE 12GB (4,799.99) | 125.2 and 92.0 FPS (sheet 03); the cheapest RDNA 4 card per 1440p frame, R$ 52.17 (sheets 02, 03) |
+| Beside an X3D up to R$ 15,000, and in the cheapest build (builds C, D) | RX 9070 GRE 12GB (4,799.99) | 125.2 and 92.0 FPS (sheet 03); the cheapest RDNA 4 card per 1440p frame, R$ 52.17 (sheets 02, 03) |
 | GPU-bound play for R$ 500 less | RX 9070 16GB (5,799.99) | 146.4 FPS at 1080p and 109.3 at 1440p (sheet 03), 56-75 in the heaviest 2026 releases (video 225), 224 W against the XT's 310 W (video 41), R$ 53.06 per frame |
 | Floor | RX 9060 XT 16GB (3,999.99) | 95.4 and 68.4 FPS (sheet 03); meets every recommended tier of the 2026 releases |
 

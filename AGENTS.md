@@ -15,6 +15,7 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 - Rejects the Ryzen 5 5600 class for a new build (decided 2026-11-27): from experience it is too weak for current CPU-bound games. The CPU floor and its evidence are in `analysis/cpu.md`.
 - Takes no part with a problem on record (decided 2026-11-27): a part with failure reports, a failed or marginal test, or a reviewer's warning enters no build and no list of alternatives, whatever it saves.
   It goes on the part file's rejected list, citing the note that reports the problem.
+- Takes 32GB of RAM as the floor in every build (decided 2026-11-27): 16GB is not enough for 2026 games, even as a stopgap.
 - Sizes the cooler above the CPU's need (decided 2026-11-27): the builds recommend the cooler, so CPU temperature decides picks, and a hot CPU never gets a weak cooler; between two coolers, take the stronger.
   GPU temperature is recorded but is less critical, and does not decide a pick on its own.
 - Accepts a build a little over its budget column (decided 2026-11-27): passing the column beats a part that breaks the two rules above, or an empty cell when something close exists.

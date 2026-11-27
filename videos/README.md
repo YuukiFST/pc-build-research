@@ -72,11 +72,11 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 67 | Ryzen 9 9950X review | Gamers Nexus | 2024-08-14 | [note](67-gn-9950x-review.md) | cpu |
 | 68 | Ryzen 9 9950X review | Hardware Unboxed | 2024-08-14 | [note](68-hub-ryzen-9-9950x-review.md) | cpu |
 | 69 | Ryzen 5 5500X3D review | Gamers Nexus | 2025-08-30 | [note](69-gn-5500x3d-review.md) | builds, cpu |
-| 70 | RAM capacity, 8GB to 64GB | Ancient Gameplays | 2026-04-17 | [note](70-ag-ram-8gb-to-64gb-2026.md) | builds, memory, open-items |
+| 70 | RAM capacity, 8GB to 64GB | Ancient Gameplays | 2026-04-17 | [note](70-ag-ram-8gb-to-64gb-2026.md) | builds, memory |
 | 71 | RX 9070 GRE in 55 games at 1440p (numbers on screen only) | Ancient Gameplays | 2026-06-02 | [note](71-ag-rx-9070-gre-55-games-1440p.md) | gpu, open-items |
 | 72 | 6 vs 8 cores in Battlefield 6 | Hardware Unboxed | 2025-08-27 | [note](72-hub-6-cores-still-enough.md) | cpu |
 | 73 | PCIe 1.1 to 5.0 scaling, RX 9070 and RTX 5070 | Ancient Gameplays | 2026-05-24 | [note](73-ag-pcie-1-to-5-scaling.md) | gpu |
-| 74 | RAM capacity, 16GB vs 32GB vs 64GB | Hardware Unboxed | 2025-12-30 | [note](74-hub-ram-16gb-vs-32gb-vs-64gb.md) | builds, memory, open-items |
+| 74 | RAM capacity, 16GB vs 32GB vs 64GB | Hardware Unboxed | 2025-12-30 | [note](74-hub-ram-16gb-vs-32gb-vs-64gb.md) | builds, memory |
 | 75 | RX 9070 XT roundup, 14 cards | Hardware Unboxed | 2025-07-14 | [note](75-hub-rx-9070-xt-roundup-14-cards.md) | builds, gpu, open-items |
 | 76 | RX 7900 XT revisit vs RTX 4070 Ti | Gamers Nexus | 2023-10-31 | [note](76-gn-rx-7900-xt-revisit.md) | gpu |
 | 77 | RX 7900 GRE review | JayzTwoCents | 2024-03-01 | [note](77-jayz-rx-7900-gre-review.md) | gpu |
@@ -287,7 +287,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 282 | 5700X3D vs 7600X vs 7600X3D | Ancient Gameplays | 2024-12-18 | [note](282-ag-5700x3d-vs-7600x-vs-7600x3d.md) | cpu |
 | 283 | CXMT-based DDR5-6000 CL36 vs 5200 CL40 vs 6000 CL26 on 9700X and 9800X3D | Hardware Unboxed | 2026-02-17 | [note](283-hub-ddr5-cxmt-kingbank-6000-cl36.md) | memory, open-items |
 | 284 | 8GB vs 16GB vs 32GB DDR4-3200 with background apps (2022) | Ancient Gameplays | 2022-03-11 | [note](284-ag-8gb-vs-16gb-vs-32gb-2022.md) | memory |
-| 285 | 16GB vs 32GB vs 64GB, RAM usage in 30+ games | Hardware Unboxed | 2024-06-18 | [note](285-hub-16gb-vs-32gb-vs-64gb-ram-usage.md) | memory |
+| 285 | 16GB vs 32GB vs 64GB, RAM usage in 30+ games | Hardware Unboxed | 2024-06-18 | [note](285-hub-16gb-vs-32gb-vs-64gb-ram-usage.md) | builds, memory |
 | 286 | ASRock AM5 boards and dead CPUs, BIOS 3.15-3.40 tested | Gamers Nexus | 2025-09-30 | [note](286-gn-asrock-am5-cpu-failures-investigation.md) | builds, motherboard, open-items |
 | 287 | More 9800X3D failures on ASRock boards (2026) | JayzTwoCents | 2026-02-03 | [note](287-jayz-9800x3d-failures-asrock-2026.md) | builds, motherboard |
 | 288 | RX 9070 GRE vs RTX 5070, Gigabyte Gaming OC vs Sapphire Pulse | Hardware Unboxed | 2026-06-02 | [note](288-hub-rx-9070-gre-vs-rtx-5070.md) | games-2026, gpu, open-items |
