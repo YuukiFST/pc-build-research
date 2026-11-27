@@ -1,0 +1,1116 @@
+1
+00:00:00,000 --> 00:00:01,040
+Hey guys, welcome to my channel.
+
+2
+00:00:01,040 --> 00:00:05,200
+I've done a few videos how to improve performance on Linux and Windows, how to improve
+
+3
+00:00:05,200 --> 00:00:08,880
+1% low and frame time graph, especially this one here.
+
+4
+00:00:08,880 --> 00:00:12,040
+As you can see, it's perfectly flat, beautiful.
+
+5
+00:00:12,040 --> 00:00:13,720
+Now, this technique is very simple.
+
+6
+00:00:13,720 --> 00:00:16,520
+It's pretty much just using RivaTuner Statistics Server.
+
+7
+00:00:16,520 --> 00:00:18,160
+This Well, this is one of the way.
+
+8
+00:00:18,160 --> 00:00:20,920
+And people ask me very important question, what about input lag?
+
+9
+00:00:20,920 --> 00:00:25,160
+What about latency? Because bruv, this is too good to be true, don't you think?
+
+10
+00:00:25,160 --> 00:00:29,760
+You just type FPS and you get an amazing 1% low.
+
+11
+00:00:29,760 --> 00:00:31,320
+The input lag must be insane.
+
+12
+00:00:31,320 --> 00:00:33,760
+And I've got curious, what's the input lag?
+
+13
+00:00:33,760 --> 00:00:38,560
+Is it really the case that it's like triple buffering, that the input lag is insane?
+
+14
+00:00:38,560 --> 00:00:43,520
+And how do you check it? So, ladies and gentlemen, I bought the tool to actually check
+
+15
+00:00:43,520 --> 00:00:45,920
+it. I need to do an introduction.
+
+16
+00:00:45,920 --> 00:00:48,240
+The real results are somewhere here.
+
+17
+00:00:48,240 --> 00:00:53,600
+This is the graphs. But I will do quite a long introduction to how I did it.
+
+18
+00:00:53,600 --> 00:00:56,880
+And if you want to jump to the results, you can go over there.
+
+19
+00:00:56,880 --> 00:01:02,200
+But a quick reminder, how you even achieve that numbers, that perfect graph.
+
+20
+00:01:02,200 --> 00:01:05,239
+This is the guide. This screenshot is the guide.
+
+21
+00:01:05,239 --> 00:01:09,680
+The most important in RivaTuner Statistics Server is frame limit.
+
+22
+00:01:09,680 --> 00:01:14,960
+You set that below your max refresh rate, but also below your average.
+
+23
+00:01:14,960 --> 00:01:16,400
+Unfortunately, it's a trade-off.
+
+24
+00:01:16,400 --> 00:01:18,320
+Nothing comes for free. It's not magic.
+
+25
+00:01:18,320 --> 00:01:21,000
+You need to cut below your average.
+
+26
+00:01:21,000 --> 00:01:27,600
+And this limiter, the default limiter in RivaTuner improves 1% low in that case.
+
+27
+00:01:27,600 --> 00:01:29,840
+Other limiters may not improve it.
+
+28
+00:01:29,840 --> 00:01:31,760
+Every limiter is a little bit different.
+
+29
+00:01:31,760 --> 00:01:38,400
+The default one is async, but in this case, I think the strongest one is front edge
+
+30
+00:01:38,400 --> 00:01:44,160
+sync. So, this is the guide. I put 74 frame limit here because every computer is different,
+
+31
+00:01:44,160 --> 00:01:47,880
+every game is different. You are not always able to achieve 120.
+
+32
+00:01:47,880 --> 00:01:50,280
+Depends of the game, depends of your computer.
+
+33
+00:01:50,280 --> 00:01:53,800
+My computer is not the strongest, but also not the weakest.
+
+34
+00:01:53,800 --> 00:02:01,280
+I have AMD Radeon 7900 XTX. And a lot of people ask me, how do you even reset that graph?
+
+35
+00:02:01,280 --> 00:02:07,280
+And this is very simple. In benchmark tab in MSI, uh begin recording, you put this hotkey
+
+36
+00:02:07,280 --> 00:02:12,760
+over here. I put shift F4 because it's the same on Linux and I like to have same on
+
+37
+00:02:12,760 --> 00:02:18,400
+Windows and Linux. And for this technique, you probably want to use it VRR any form.
+
+38
+00:02:18,400 --> 00:02:21,200
+So, it's either FreeSync or G-Sync.
+
+39
+00:02:21,200 --> 00:02:26,720
+So, what we going to test? RivaTuner Statistics Server has four limiters.
+
+40
+00:02:26,720 --> 00:02:32,520
+So, the default one, as I said, is async, but it also has front edge sync, back edge
+
+41
+00:02:32,520 --> 00:02:39,280
+sync, and Nvidia Reflex. And this Nvidia Reflex limiter from RivaTuner works with AMD
+
+42
+00:02:39,280 --> 00:02:41,160
+as well. So, I'm going to test as well.
+
+43
+00:02:41,160 --> 00:02:45,920
+Another very popular limiters are from Special K and Special K app.
+
+44
+00:02:45,920 --> 00:02:49,120
+Absolutely amazing, fantastic app, highly recommended.
+
+45
+00:02:49,120 --> 00:02:50,960
+It's got three very good limiters.
+
+46
+00:02:50,960 --> 00:02:54,640
+The default one is low latency, which is optimized for VRR.
+
+47
+00:02:54,640 --> 00:02:58,640
+It's got normal, which has got a little higher latency, as you can guess.
+
+48
+00:02:58,640 --> 00:03:01,840
+And very interesting latent sync.
+
+49
+00:03:01,840 --> 00:03:05,880
+This one is optimized for no V-Sync and no VRR.
+
+50
+00:03:05,880 --> 00:03:12,120
+Very unique. And additionally, I will be testing Radeon Chill, which is very unique
+
+51
+00:03:12,120 --> 00:03:17,880
+limiter, the only one I know that's got two values, one when you move a mouse and one
+
+52
+00:03:17,880 --> 00:03:20,720
+when you stop moving my mouse or camera.
+
+53
+00:03:20,720 --> 00:03:25,240
+Now, with this one, I couldn't achieve perfect numbers, but it's very easy to achieve
+
+54
+00:03:25,240 --> 00:03:27,280
+perfect graph, which is more important.
+
+55
+00:03:27,280 --> 00:03:31,200
+And ladies and gentlemen, don't worry about this too much.
+
+56
+00:03:31,200 --> 00:03:37,760
+Don't aim for perfection because these numbers are kind of BS, not really BS, but take
+
+57
+00:03:37,760 --> 00:03:39,680
+it with a huge grain of salt.
+
+58
+00:03:39,680 --> 00:03:43,440
+Focus on improvement and focus on frame time graph.
+
+59
+00:03:43,440 --> 00:03:48,760
+Because this number changes every time, like any loading screen, moving through the
+
+60
+00:03:48,760 --> 00:03:51,080
+door, new location, this will drop.
+
+61
+00:03:51,080 --> 00:03:53,120
+And different app will show you different numbers.
+
+62
+00:03:53,120 --> 00:03:58,920
+Or even Special K. Special K can calculate the graph and 1% low differently.
+
+63
+00:03:58,920 --> 00:04:01,520
+Like three different options how to calculate.
+
+64
+00:04:01,520 --> 00:04:03,960
+Now, going back to latency, what is latency?
+
+65
+00:04:03,960 --> 00:04:07,800
+This is from Gamers Nexus. Now, we want to test the whole thing.
+
+66
+00:04:07,800 --> 00:04:10,720
+And the whole thing, you need a tool, you need a hardware.
+
+67
+00:04:10,720 --> 00:04:14,520
+Like I will show you before, I will be using this tool over here.
+
+68
+00:04:14,520 --> 00:04:17,200
+Now, in the past, it was very complicated.
+
+69
+00:04:17,200 --> 00:04:21,440
+This is from legendary channel, ladies and gentlemen, Battle(non)sense.
+
+70
+00:04:21,440 --> 00:04:27,920
+Like in the past, you had to modify your mouse or or and having super fast camera.
+
+71
+00:04:27,920 --> 00:04:32,400
+You know, this kind of camera that record a flying bullet that going through objects.
+
+72
+00:04:32,400 --> 00:04:37,960
+And you press a button, you record that in a like super slow motion and calculate in
+
+73
+00:04:37,960 --> 00:04:40,400
+milliseconds when you get reaction on the screen.
+
+74
+00:04:40,400 --> 00:04:44,960
+But this technique, like is super slow and it's not perfect because when you press a
+
+75
+00:04:44,960 --> 00:04:48,520
+button, there is still animation, there is a still delay in the game.
+
+76
+00:04:48,520 --> 00:04:50,840
+When you like, for example, move a finger maybe.
+
+77
+00:04:50,840 --> 00:04:54,760
+So, this was very slow, time consuming, and it wasn't precise enough.
+
+78
+00:04:54,760 --> 00:04:58,880
+So, another thing was to move the mouse because that's what you want.
+
+79
+00:04:58,880 --> 00:05:03,800
+And additionally, this will work with every game because not every game even has a gun.
+
+80
+00:05:03,800 --> 00:05:07,600
+How you test a latency with a press of a button if there is no gun?
+
+81
+00:05:07,600 --> 00:05:11,880
+So, another technique was you built a robot arm and you move a mouse.
+
+82
+00:05:11,880 --> 00:05:15,680
+Like, bruv, are you serious? That's what I'm going to do?
+
+83
+00:05:15,680 --> 00:05:17,600
+Of course not. Look, look at this guy.
+
+84
+00:05:17,600 --> 00:05:23,340
+Look. Look. And you measure the latency from that.
+
+85
+00:05:23,400 --> 00:05:27,840
+Like, how many tests you going to do per game, per test, per settings?
+
+86
+00:05:27,840 --> 00:05:30,720
+Like, how many? Five? Five is already a lot.
+
+87
+00:05:30,720 --> 00:05:33,960
+Now, with this device, you do like 50 per minute.
+
+88
+00:05:33,960 --> 00:05:35,440
+So, that's that's the difference.
+
+89
+00:05:35,440 --> 00:05:38,640
+Now, originally, this kind of device comes from Nvidia.
+
+90
+00:05:38,640 --> 00:05:40,760
+You know, that's how it looks like.
+
+91
+00:05:40,760 --> 00:05:45,720
+And as they say [clears throat] themselves, measuring end-to-end system latency traditionally
+
+92
+00:05:45,720 --> 00:05:50,400
+requires recording the input and display using a high-speed camera.
+
+93
+00:05:50,400 --> 00:05:54,360
+Like, bruv. And then counting the individual frames.
+
+94
+00:05:54,360 --> 00:05:56,160
+And look at this device from Nvidia.
+
+95
+00:05:56,160 --> 00:06:00,120
+I think this is the cheapest 3D printing I ever seen.
+
+96
+00:06:00,120 --> 00:06:01,480
+And you cannot buy this device.
+
+97
+00:06:01,480 --> 00:06:07,040
+This device is priceless. I've heard like it's worth thousands of dollars.
+
+98
+00:06:07,040 --> 00:06:12,200
+And yeah, you put on a on a screen, you have an app, and you measure latency.
+
+99
+00:06:12,200 --> 00:06:14,920
+But this one supposed to do the same.
+
+100
+00:06:14,920 --> 00:06:18,940
+And I've bought from this place here, osrtt.com.
+
+101
+00:06:19,720 --> 00:06:22,320
+And look, even the printing is much better quality.
+
+102
+00:06:22,320 --> 00:06:24,680
+It's handmade. But look, it's pretty amazing.
+
+103
+00:06:24,680 --> 00:06:29,680
+Look, this design, this cross here, it's not just for look because on the other side,
+
+104
+00:06:29,680 --> 00:06:31,600
+it's exactly the spot of the sensor.
+
+105
+00:06:31,600 --> 00:06:34,320
+So, you have this red button here, very important button.
+
+106
+00:06:34,320 --> 00:06:38,040
+You have audio jack here to measure like the sound of the click.
+
+107
+00:06:38,040 --> 00:06:41,040
+But yeah, the most important is the button here.
+
+108
+00:06:41,040 --> 00:06:43,840
+I will show you how it works because it's pretty amazing.
+
+109
+00:06:43,840 --> 00:06:45,720
+Okay, so how I've done the test, guys?
+
+110
+00:06:45,720 --> 00:06:47,360
+I need to show because it's super cool.
+
+111
+00:06:47,360 --> 00:06:49,040
+This is the app for this tool.
+
+112
+00:06:49,040 --> 00:06:51,640
+Yes. And as you can see the trigger type.
+
+113
+00:06:51,640 --> 00:06:55,520
+You have this red button, audio jack, so sound of the click.
+
+114
+00:06:55,520 --> 00:06:57,000
+But we not going to use that.
+
+115
+00:06:57,000 --> 00:06:59,400
+We not going to use the two-pin input.
+
+116
+00:06:59,400 --> 00:07:01,240
+I'm not going to modify my mouse.
+
+117
+00:07:01,240 --> 00:07:06,000
+So, we will be using that. And this is very cool because it will simulate the press
+
+118
+00:07:06,000 --> 00:07:09,240
+of a button or a movement of a mouse.
+
+119
+00:07:09,240 --> 00:07:15,000
+Super cool. So, we'll be doing 50 test per like test every half a second.
+
+120
+00:07:15,000 --> 00:07:18,280
+And instead of click, I will be small move.
+
+121
+00:07:18,280 --> 00:07:23,280
+Right. Small move right. Bruv, this this tool is absolutely amazing.
+
+122
+00:07:23,280 --> 00:07:24,920
+And I will show you how it works.
+
+123
+00:07:24,920 --> 00:07:30,000
+I have my video here. And I was testing in Resident Evil 9 because the game has amazing
+
+124
+00:07:30,000 --> 00:07:37,280
+performance. At 1080p on my PC, bruv, I've got 300 FPS on average.
+
+125
+00:07:37,280 --> 00:07:40,480
+300 in such a beautiful game.
+
+126
+00:07:40,480 --> 00:07:43,160
+So, I was testing in that room.
+
+127
+00:07:43,160 --> 00:07:47,400
+I had this device installed over there on my screen.
+
+128
+00:07:47,400 --> 00:07:52,680
+I was using FreeSync. My display has 120 Hz.
+
+129
+00:07:52,680 --> 00:07:56,820
+So, how does it work? You find a spot with high contrast
+
+130
+00:07:56,880 --> 00:08:02,800
+and you press the button. And that Look, it does the movement by itself every half a
+
+131
+00:08:02,800 --> 00:08:05,480
+second and measure the latency.
+
+132
+00:08:05,480 --> 00:08:11,040
+It's like magic. And it does 50 tests per test, per graph.
+
+133
+00:08:11,040 --> 00:08:14,640
+Altogether, I've done 150 tests.
+
+134
+00:08:14,640 --> 00:08:18,880
+So, finally, we've got to some real graphs, real numbers, meat and potatoes.
+
+135
+00:08:18,880 --> 00:08:22,120
+And first, I wanted to make sure that the device even works.
+
+136
+00:08:22,120 --> 00:08:24,720
+And I wanted to test on something obvious.
+
+137
+00:08:24,720 --> 00:08:29,760
+So, I've tested 30 FPS at 30 Hz, which I knew will be the slowest.
+
+138
+00:08:29,760 --> 00:08:35,320
+And uncap, which was like 300 FPS on a 120 Hz screen.
+
+139
+00:08:35,320 --> 00:08:37,520
+And yeah, that's the results.
+
+140
+00:08:37,520 --> 00:08:40,360
+And obviously, the faster is faster.
+
+141
+00:08:40,360 --> 00:08:44,880
+And some of you may ask, why there are three different numbers from each test?
+
+142
+00:08:44,880 --> 00:08:46,240
+Well, it comes from a challenge.
+
+143
+00:08:46,240 --> 00:08:53,600
+It's a 120 Hz screen, which means the window to even display a frame is around 8 milliseconds.
+
+144
+00:08:53,600 --> 00:08:57,720
+And this is different from GPU giving you the frame.
+
+145
+00:08:57,720 --> 00:09:02,880
+And that frame won't hit that window perfectly without synchronization.
+
+146
+00:09:02,880 --> 00:09:09,280
+So, you get a frame and it most likely, like pretty much 100%, won't hit perfectly,
+
+147
+00:09:09,280 --> 00:09:14,480
+which also creates screen tearing because half a frame will be on one refresh rate cycle
+
+148
+00:09:14,480 --> 00:09:19,000
+and another half of the frame on another refresh cycle because they are not synchronized.
+
+149
+00:09:19,000 --> 00:09:24,440
+So, that's a challenge. And if all the planets align, that's the perfect scenario.
+
+150
+00:09:24,440 --> 00:09:27,680
+But you also have the worst case scenario, which is here.
+
+151
+00:09:27,680 --> 00:09:32,960
+Now, another test because I was curious what is more important, FPS or refresh rate?
+
+152
+00:09:32,960 --> 00:09:37,440
+Guys, it's both. 30 FPS at 30 Hz is horrendous.
+
+153
+00:09:37,440 --> 00:09:43,120
+And 30 FPS at 120 Hz is still pretty bad, but way better.
+
+154
+00:09:43,120 --> 00:09:47,720
+What about 60 Hz and 120 Hz? Now, the difference is smaller.
+
+155
+00:09:47,720 --> 00:09:53,080
+Now, this is 60 FPS at 60 Hz and 60 FPS at 120 Hz.
+
+156
+00:09:53,080 --> 00:09:57,920
+So, look at the average. It's much better, but the maximum is not that much better,
+
+157
+00:09:57,920 --> 00:10:00,880
+but minimum look pretty much 1 millisecond.
+
+158
+00:10:00,880 --> 00:10:05,400
+And this made me realize that 1 millisecond speed, you know, that a lot of monitors
+
+159
+00:10:05,400 --> 00:10:10,280
+advertise is you need to take it with a huge grain of salt because just the refresh
+
+160
+00:10:10,280 --> 00:10:12,760
+cycle is like 8 milliseconds.
+
+161
+00:10:12,760 --> 00:10:17,240
+And then you need to synchronize with the frame itself, which will be even longer.
+
+162
+00:10:17,240 --> 00:10:21,400
+So this number needs to be taken with a again huge grain of salt.
+
+163
+00:10:21,400 --> 00:10:23,960
+Now this graph is very interesting.
+
+164
+00:10:23,960 --> 00:10:30,560
+300 FPS at 120 Hz in my case on my screen, this is the best latency.
+
+165
+00:10:30,560 --> 00:10:36,240
+Yeah, that's the latency, but unplayable, horrible, ugly screen tearing.
+
+166
+00:10:36,240 --> 00:10:39,040
+So how do you remove screen tearing?
+
+167
+00:10:39,040 --> 00:10:45,040
+You add VRR, but you cannot add VRR and hit maximum refresh rate.
+
+168
+00:10:45,040 --> 00:10:47,400
+You will still get screen tearing.
+
+169
+00:10:47,400 --> 00:10:49,400
+You need to lower a little bit below.
+
+170
+00:10:49,400 --> 00:10:54,580
+How you do it? The game doesn't allow you to lower 216.
+
+171
+00:10:54,720 --> 00:10:59,880
+You use RivaTuner and lower to for example 116 or or lower.
+
+172
+00:10:59,880 --> 00:11:07,080
+Yeah? You using async. And that's all together at this latency, but you have no
+
+173
+00:11:07,080 --> 00:11:09,280
+screen tearing. Beautiful, playable.
+
+174
+00:11:09,280 --> 00:11:11,760
+And some of you may say, "Okay, I don't want RivaTuner.
+
+175
+00:11:11,760 --> 00:11:17,720
+I don't want async. What's my option?" So your other option is to have uncapped FPS
+
+176
+00:11:17,720 --> 00:11:21,920
+or cap 220 FPS within the game and add Vsync.
+
+177
+00:11:21,920 --> 00:11:28,040
+Now the Vsync triggers in that situation will be identical at 120 FPS and uncapped.
+
+178
+00:11:28,040 --> 00:11:34,960
+Doesn't matter. The Vsync will lock 220 FPS anyway and will trigger triple buffering
+
+179
+00:11:34,960 --> 00:11:40,480
+and very heavy input lag. You move the mouse in the menu and you you see the delay.
+
+180
+00:11:40,480 --> 00:11:43,400
+You see that it it's it's like underwater.
+
+181
+00:11:43,400 --> 00:11:45,400
+It's very heavy. Look at that.
+
+182
+00:11:45,400 --> 00:11:48,080
+It's pretty much triple. Exactly triple.
+
+183
+00:11:48,080 --> 00:11:54,640
+So in this case, if you don't want screen tearing, async actually reduce latency.
+
+184
+00:11:54,640 --> 00:11:56,360
+Ladies and gentlemen, check this out.
+
+185
+00:11:56,360 --> 00:11:58,960
+Yeah? Triple buffering never use it.
+
+186
+00:11:58,960 --> 00:12:01,880
+Everybody warns you. Vsync is so heavy.
+
+187
+00:12:01,880 --> 00:12:04,440
+Don't touch it. Guys, I need to show you.
+
+188
+00:12:04,440 --> 00:12:11,480
+This is uncapped or 120 FPS Vsync and bruh, how come it's so low at
+
+189
+00:12:11,480 --> 00:12:14,560
+60 FPS? It doesn't make sense.
+
+190
+00:12:14,560 --> 00:12:18,440
+The tool is broken or I'm an idiot or both or at least one is true.
+
+191
+00:12:18,440 --> 00:12:20,720
+One is true, I know, but the tool is not broken.
+
+192
+00:12:20,720 --> 00:12:22,960
+So what the hell is going on?
+
+193
+00:12:22,960 --> 00:12:25,160
+What is that? And guys, I need to mention that.
+
+194
+00:12:25,160 --> 00:12:29,240
+Okay? On Discord channel, we have a free hardware unconstrained Discord channel.
+
+195
+00:12:29,240 --> 00:12:32,200
+This guy here said about this.
+
+196
+00:12:32,200 --> 00:12:37,280
+He knew about this. And I said, "How do you know that?" It was the biggest what the
+
+197
+00:12:37,280 --> 00:12:39,200
+F moment for me. And he knew that.
+
+198
+00:12:39,200 --> 00:12:44,800
+And also this channel here, which is Techless, this channel here, Techless, he also
+
+199
+00:12:44,800 --> 00:12:52,120
+mentioned that Vsync is extremely heavy at max FPS and almost free below max FPS.
+
+200
+00:12:52,120 --> 00:12:59,160
+So let's me repeat, ladies and gentlemen, Vsync is extremely heavy at max refresh rate
+
+201
+00:12:59,160 --> 00:13:02,720
+and not heavy at all below max refresh rate.
+
+202
+00:13:02,720 --> 00:13:07,200
+My mind was blown. It took me like a day to digest that information.
+
+203
+00:13:07,200 --> 00:13:12,560
+I was shocked because the common knowledge online is that Vsync is extremely heavy.
+
+204
+00:13:12,560 --> 00:13:16,120
+It's a triple buffering synchronization technique.
+
+205
+00:13:16,120 --> 00:13:19,960
+Triple buffer, free frames, but that's not always the case.
+
+206
+00:13:19,960 --> 00:13:25,400
+I'm still mind-blown how popular that opinion is that everybody knows that, but it's
+
+207
+00:13:25,400 --> 00:13:30,880
+not true, it seems. And on this slide, this is plain 60 FPS in-game limit, nothing,
+
+208
+00:13:30,880 --> 00:13:36,920
+just plain. This is 60 FPS with VRR, which is FreeSync, and it adds some latency, but
+
+209
+00:13:36,920 --> 00:13:41,600
+also stabilize it. So as you see, the highest is a little bit lower actually for some
+
+210
+00:13:41,600 --> 00:13:46,160
+reason. Can be also an error in the test, but it's also more stable.
+
+211
+00:13:46,160 --> 00:13:48,440
+So the input lag is more consistent.
+
+212
+00:13:48,440 --> 00:13:51,040
+Every click is more or less the same.
+
+213
+00:13:51,040 --> 00:13:56,320
+When here every click is very different from 1 millisecond to 33 millisecond.
+
+214
+00:13:56,320 --> 00:14:03,920
+And if I use VRR and async to help with my 1% lows, that adds even more latency.
+
+215
+00:14:03,920 --> 00:14:11,000
+So that's at 60 FPS. And this graph compares all limiters at 116 FPS
+
+216
+00:14:11,000 --> 00:14:14,920
+to remove screen tearing. So I'm using VRR on all of them.
+
+217
+00:14:14,920 --> 00:14:17,959
+And just VRR, plain VRR, here you go.
+
+218
+00:14:17,959 --> 00:14:25,000
+Async, if you add async, it's add a little bit, as you can see, 25 comparing to 20.
+
+219
+00:14:25,000 --> 00:14:29,839
+Front edge, which is the strongest probably, it's got even more latency.
+
+220
+00:14:29,839 --> 00:14:31,959
+Back edge, I don't like this one.
+
+221
+00:14:31,959 --> 00:14:35,400
+Nvidia reflex, this is actually one of the fastest.
+
+222
+00:14:35,400 --> 00:14:43,480
+And this one here, chill with Vsync and chill without Vsync are pretty much identical.
+
+223
+00:14:43,480 --> 00:14:49,440
+Like Vsync when you combine with FreeSync or VRR doesn't add any latency.
+
+224
+00:14:49,440 --> 00:14:55,200
+It's pretty much identical. But also, do you need it when you already remove screen
+
+225
+00:14:55,200 --> 00:14:58,280
+tearing in most cases? Not all, but most cases.
+
+226
+00:14:58,280 --> 00:15:02,600
+So in one hand, you can safely combine, but in other hand, do you need it?
+
+227
+00:15:02,600 --> 00:15:08,440
+It's up to you. This is special K normal limiter, which is as heavy as front edge, and
+
+228
+00:15:08,440 --> 00:15:11,240
+I think they are the same or very similar to each other.
+
+229
+00:15:11,240 --> 00:15:15,720
+And VRR optimized is very similar to async.
+
+230
+00:15:15,720 --> 00:15:19,360
+And they probably, I don't know, my guess, they also work similar.
+
+231
+00:15:19,360 --> 00:15:23,720
+And this limiter from special K is very unique because it's optimized to be used without
+
+232
+00:15:23,720 --> 00:15:30,280
+VRR and without Vsync. And in some way, it seems to behave similar to the ones that
+
+233
+00:15:30,280 --> 00:15:33,800
+are used within the game, especially this minimum latency.
+
+234
+00:15:33,800 --> 00:15:35,720
+This is the only one who has so low.
+
+235
+00:15:35,720 --> 00:15:40,000
+And for comparison, this is Vsync at maximum FPS.
+
+236
+00:15:40,000 --> 00:15:47,400
+I just lock 220 FPS. So unlimited and 120 limit FPS behaves identical in this case.
+
+237
+00:15:47,400 --> 00:15:51,360
+And Vsync adds massive, insane latency.
+
+238
+00:15:51,360 --> 00:15:56,240
+When below, it adds nothing. It's only behaves like that at maximum.
+
+239
+00:15:56,240 --> 00:15:59,480
+So these are the most popular limiters on Windows.
+
+240
+00:15:59,480 --> 00:16:01,440
+I also wanted to compare Linux.
+
+241
+00:16:01,440 --> 00:16:05,400
+Unfortunately, I couldn't because this app doesn't work on Linux.
+
+242
+00:16:05,400 --> 00:16:10,280
+But as a bonus on the end of the video, I just quickly show you how it works on Linux.
+
+243
+00:16:10,280 --> 00:16:16,120
+And from my experience, they work at least as good as this one, if not better.
+
+244
+00:16:16,120 --> 00:16:20,240
+Maybe it is plausible, but for me, Linux feels even more smooth.
+
+245
+00:16:20,240 --> 00:16:24,320
+But maybe it is plausible. But I will quickly show you how it works, how you apply.
+
+246
+00:16:24,320 --> 00:16:27,400
+On Steam, you just click this gear icon.
+
+247
+00:16:27,400 --> 00:16:31,079
+And in launch option, you put MangoHud command.
+
+248
+00:16:31,079 --> 00:16:33,720
+And then use one of two apps.
+
+249
+00:16:33,720 --> 00:16:39,000
+If you use Cas OS, for example, you more likely use Goverlay, this app here.
+
+250
+00:16:39,000 --> 00:16:41,240
+And yeah, it's very simple. You just limit.
+
+251
+00:16:41,240 --> 00:16:45,120
+Then you put offset minus four, for example.
+
+252
+00:16:45,120 --> 00:16:50,560
+And you choose the method. And for me, the better one is the early one because it stabilize
+
+253
+00:16:50,560 --> 00:16:56,720
+1% low. Now it doesn't give you like 100% perfect all the time, but the graph is super
+
+254
+00:16:56,720 --> 00:16:59,200
+smooth. And for me, it feels excellent.
+
+255
+00:16:59,200 --> 00:17:03,040
+So that's my favorite method, early and offset.
+
+256
+00:17:03,040 --> 00:17:09,360
+And you make sure that adaptive sync, which is VRR, it's automatic here over or always,
+
+257
+00:17:09,360 --> 00:17:11,600
+but I choose automatic in KDE.
+
+258
+00:17:11,600 --> 00:17:14,480
+And then you get perfectly flat frame time graph.
+
+259
+00:17:14,480 --> 00:17:19,480
+Not perfect numbers, as you see, 1% low is a little bit lower, but it feels perfect.
+
+260
+00:17:19,480 --> 00:17:24,360
+If you use distribution that more based on flat packs like SteamOS or Bazzite, then
+
+261
+00:17:24,360 --> 00:17:26,720
+you more likely using MangoJuice.
+
+262
+00:17:26,720 --> 00:17:29,440
+I personally prefer MangoJuice because it's easier to use.
+
+263
+00:17:29,440 --> 00:17:33,480
+And yeah, put limiters early and for example 120.
+
+264
+00:17:33,480 --> 00:17:35,360
+Now on my screen, I shouldn't do it.
+
+265
+00:17:35,360 --> 00:17:40,360
+It's just for presentation. I put 120 and early and badabing badaboom.
+
+266
+00:17:40,360 --> 00:17:44,640
+You had perfect performance, perfect graph, absolutely smooth and beautiful.
+
+267
+00:17:44,640 --> 00:17:49,440
+And if you use SteamOS or Bazzite or any other gaming distribution that comes with game
+
+268
+00:17:49,440 --> 00:17:52,679
+mode, then you have this special tab that looks like on a console.
+
+269
+00:17:52,679 --> 00:17:58,920
+And yeah, over here, you put like 60 FPS or 100 FPS or whatever you need, just below
+
+270
+00:17:58,920 --> 00:18:02,760
+maximum. And you enable VRR. Not like it is on the screen.
+
+271
+00:18:02,760 --> 00:18:06,440
+That's not a good example. Why I have 30 FPS on that screenshot?
+
+272
+00:18:06,440 --> 00:18:11,840
+Because a lot of people ask me for an advice how to make 30 FPS feel better because
+
+273
+00:18:11,840 --> 00:18:14,679
+they're on a handheld or a old laptop.
+
+274
+00:18:14,679 --> 00:18:18,560
+And I'm doing some research because 30 FPS is a challenge.
+
+275
+00:18:18,560 --> 00:18:24,240
+So how do you improve that? Of course, it cannot feel like 60, but let make it feel
+
+276
+00:18:24,240 --> 00:18:27,440
+as good as it can feel. So I'm working on that at the moment.
+
+277
+00:18:27,440 --> 00:18:29,280
+And guys, thank you for watching.
+
+278
+00:18:29,280 --> 00:18:31,880
+If you stay to the end, I love you.
+
+279
+00:18:31,880 --> 00:18:34,620
+And yeah, see you in the next one.
+

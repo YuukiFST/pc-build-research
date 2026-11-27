@@ -1,0 +1,860 @@
+1
+00:00:00,100 --> 00:00:02,146
+Hello everyone, welcome to my channel.
+
+2
+00:00:02,146 --> 00:00:07,657
+In today's video, I want to show you the difference between Vsync and VRR, that is,
+
+3
+00:00:07,657 --> 00:00:11,468
+G-Sync, FreeSync, Adaptive-Sync—they are different names for the same thing, but in
+
+4
+00:00:11,468 --> 00:00:15,317
+general, it is VRR. Because I've already made a few videos about the problems with it.
+
+5
+00:00:15,317 --> 00:00:17,304
+There are many problems with VRR.
+
+6
+00:00:17,304 --> 00:00:22,478
+This includes VRR flickering, instability, and incorrect operation of low frame rate
+
+7
+00:00:22,478 --> 00:00:26,238
+compensation. There are a lot of problems that can spoil the gaming experience.
+
+8
+00:00:26,238 --> 00:00:29,128
+Therefore, many people ask me a completely valid question.
+
+9
+00:00:29,128 --> 00:00:34,155
+Why not just use Vsync? Vsync just works.
+
+10
+00:00:34,155 --> 00:00:38,279
+So, I'll show you the difference, as well as the problem with Vsync itself, and why
+
+11
+00:00:38,279 --> 00:00:41,269
+I still prefer VRR much more .
+
+12
+00:00:41,269 --> 00:00:45,368
+I love VRR when it works properly.
+
+13
+00:00:45,368 --> 00:00:51,015
+But first, let me show you a simply awesome video from Digital Foundry.
+
+14
+00:00:51,015 --> 00:00:53,551
+It is beautiful on many levels.
+
+15
+00:00:53,551 --> 00:00:58,508
+First of all, it shows that even consoles can have problems with VRR.
+
+16
+00:00:58,508 --> 00:01:01,768
+See, bro, you're just proving my point.
+
+17
+00:01:01,768 --> 00:01:05,041
+Just use Vsync. Even con-even consoles?
+
+18
+00:01:05,041 --> 00:01:08,049
+Even a console - even a PlayStation 5?
+
+19
+00:01:08,049 --> 00:01:10,825
+Honestly, this problem has already been fixed.
+
+20
+00:01:10,825 --> 00:01:16,935
+As far as I know, it's been fixed, but they demonstrate the problem by showing what
+
+21
+00:01:16,935 --> 00:01:19,501
+one of the many flaws of VRR can look like , and I've seen the same thing many times
+
+22
+00:01:19,501 --> 00:01:24,016
+on PC. So this doesn't just apply to consoles.
+
+23
+00:01:24,016 --> 00:01:29,050
+This video actually shows what to look for when experiencing VRR issues on PC.
+
+24
+00:01:29,050 --> 00:01:31,807
+So let me show you this video .
+
+25
+00:01:31,807 --> 00:01:36,513
+And these blue markers here indicate staters ( twitches ).
+
+26
+00:01:36,513 --> 00:01:41,599
+These are very small twitches, and since this is a video within a video, you may not
+
+27
+00:01:41,599 --> 00:01:44,203
+notice them. You may not see this problem.
+
+28
+00:01:44,203 --> 00:01:47,500
+So I'll leave a link to this video in the description.
+
+29
+00:01:47,500 --> 00:01:52,153
+You can check and let me know if you experience this problem, because many people don't
+
+30
+00:01:52,153 --> 00:01:55,618
+see these staters. Many people don't feel these twitches.
+
+31
+00:01:55,618 --> 00:01:59,349
+So , let me run through this video and the technique they use.
+
+32
+00:01:59,349 --> 00:02:02,217
+In addition to these graphs, look at this number here.
+
+33
+00:02:02,217 --> 00:02:07,400
+This is how VRR works, sometimes it jumps to 120.
+
+34
+00:02:07,400 --> 00:02:12,593
+There's a stater here, and sometimes this stater is displayed here when the frequency
+
+35
+00:02:12,593 --> 00:02:15,548
+reaches 120, see? It was only for a moment.
+
+36
+00:02:15,548 --> 00:02:20,206
+Maybe this one too. Not always, not all staters are displayed this way.
+
+37
+00:02:20,206 --> 00:02:27,383
+So, VRR is turned off. As far as I know, this happens when the frequency drops below
+
+38
+00:02:27,383 --> 00:02:31,559
+40 . Please, one more time. For all I know, I could be wrong.
+
+39
+00:02:31,559 --> 00:02:36,613
+I could be wrong, but there is no low frame rate compensation on the PlayStation 5.
+
+40
+00:02:36,613 --> 00:02:42,467
+And if the frequency drops below 48 FPS, it turns off VRR, which does not happen on
+
+41
+00:02:42,467 --> 00:02:48,185
+PC. On PC, if you have, for example, 30 FPS, VRR still works for you .
+
+42
+00:02:48,185 --> 00:02:50,541
+Just with a different coefficient.
+
+43
+00:02:50,541 --> 00:02:56,100
+So, at 30 FPS on PC it's either 60Hz or 90Hz.
+
+44
+00:02:56,100 --> 00:02:59,277
+But you're still within the VRR range.
+
+45
+00:02:59,277 --> 00:03:03,219
+However, as you can see, there are a lot of problems with VRR even on PlayStation.
+
+46
+00:03:03,219 --> 00:03:08,120
+And the technique they used , they rotated—it's my phone.
+
+47
+00:03:08,120 --> 00:03:13,268
+And the technique they used was they rotated the camera very smoothly using a controller
+
+48
+00:03:13,268 --> 00:03:17,368
+. I don't think this can be done with a mouse and keyboard.
+
+49
+00:03:17,368 --> 00:03:20,149
+Definitely not with a mouse. Prove me wrong.
+
+50
+00:03:20,149 --> 00:03:22,935
+Maybe someone could do it with a mouse, but I do n't think so.
+
+51
+00:03:22,935 --> 00:03:25,053
+I believe this is only possible with a controller.
+
+52
+00:03:25,053 --> 00:03:27,061
+So let's look at the difference.
+
+53
+00:03:27,061 --> 00:03:34,220
+By the way, one of the best programs for performance testing is Intel PresentMon.
+
+54
+00:03:34,220 --> 00:03:39,809
+However, many people advised me to make it even better and add this application to RivaTuner
+
+55
+00:03:39,809 --> 00:03:45,785
+Statistics Server. It took me a whole [ __ ] day because I'm not that smart.
+
+56
+00:03:45,785 --> 00:03:50,180
+It took my little brain all day to do this.
+
+57
+00:03:50,180 --> 00:03:52,689
+So I'll quickly show you what it looks like.
+
+58
+00:03:52,689 --> 00:03:56,862
+The easiest way to use this application is through MSI Afterburner.
+
+59
+00:03:56,862 --> 00:04:00,223
+It comes with pre- configured RivaTuner.
+
+60
+00:04:00,223 --> 00:04:05,046
+And all I did was just change the overlay, guys, all [ __ ] day.
+
+61
+00:04:05,046 --> 00:04:09,717
+And added Intel PresentMon. The numbers aren't showing right now , but they will when
+
+62
+00:04:09,717 --> 00:04:13,118
+I'm in the game. So, this is RivaTuner Statistics Server.
+
+63
+00:04:13,118 --> 00:04:16,562
+Ordinary things. And this part is Intel PresentMon.
+
+64
+00:04:16,562 --> 00:04:18,970
+And the way it works is just wonderful.
+
+65
+00:04:18,970 --> 00:04:21,265
+It works even better than the regular one.
+
+66
+00:04:21,265 --> 00:04:27,069
+So I will use that one . And guys, for this test I have turned off my VRR for now.
+
+67
+00:04:27,069 --> 00:04:30,268
+I'll turn it on later. So, it is not supported right now.
+
+68
+00:04:30,268 --> 00:04:33,356
+It is turned off. And I switched to 60 Hz.
+
+69
+00:04:33,356 --> 00:04:35,708
+At 60 Hz this will be more noticeable.
+
+70
+00:04:35,708 --> 00:04:41,128
+So, 60Hz with vertical sync turned off in 4K, although that doesn't matter.
+
+71
+00:04:41,128 --> 00:04:44,901
+And I'm getting a little over 60 FPS.
+
+72
+00:04:44,901 --> 00:04:47,845
+A little more, which is perfect for this test.
+
+73
+00:04:47,845 --> 00:04:55,543
+You may or may not see it, but since I have more than 60 FPS, it doesn't match the refresh
+
+74
+00:04:55,734 --> 00:04:57,234
+rate.
+
+75
+00:04:57,425 --> 00:05:02,719
+And when I do the Digital Foundry test with this camera, it feels terrible on my part
+
+76
+00:05:02,895 --> 00:05:10,665
+. You can't see my monitor right now, so you can't see the image tearing I'm getting.
+
+77
+00:05:10,809 --> 00:05:14,681
+And everything feels very uneven, very abrupt.
+
+78
+00:05:14,954 --> 00:05:18,221
+It's not smooth at all. Absolutely.
+
+79
+00:05:18,221 --> 00:05:20,755
+Although the graphics look normal .
+
+80
+00:05:20,755 --> 00:05:26,059
+The graphs look normal. They are quite even, not perfectly smooth, but without jerks.
+
+81
+00:05:26,059 --> 00:05:30,733
+And by the way, I'm standing in one place because that's how they test staff stability.
+
+82
+00:05:30,733 --> 00:05:34,176
+You are not testing performance, so you are not causing any other delays.
+
+83
+00:05:34,176 --> 00:05:37,146
+You are not causing shader compilation delays.
+
+84
+00:05:37,146 --> 00:05:41,316
+You don't move through the game, so there are no jerks when loading locations .
+
+85
+00:05:41,316 --> 00:05:44,922
+So, now let's enable Vsync. Let's go into the settings.
+
+86
+00:05:44,922 --> 00:05:50,051
+And with Vsync enabled, the program will also know how the monitor behaves.
+
+87
+00:05:50,051 --> 00:05:53,479
+Without this, applications don't know about it at all.
+
+88
+00:05:53,479 --> 00:05:58,625
+So, I have 60 FPS with a 1%low indicator, so-so , but 60 FPS is there.
+
+89
+00:05:58,625 --> 00:06:03,395
+And let's move the camera. And from my side it's twice as smooth.
+
+90
+00:06:03,395 --> 00:06:06,328
+Twice as smooth. So, okay, that's perfect.
+
+91
+00:06:06,328 --> 00:06:11,465
+Brother, this is incredible. So, again, I argue that Vsync is better .
+
+92
+00:06:11,465 --> 00:06:15,927
+Well, not yet. I haven't gotten to the problems yet.
+
+93
+00:06:15,927 --> 00:06:17,427
+First, let's check the delay.
+
+94
+00:06:17,427 --> 00:06:19,487
+And this is not a real delay.
+
+95
+00:06:19,487 --> 00:06:23,929
+This display delay is only a part of the total delay.
+
+96
+00:06:23,929 --> 00:06:29,488
+For true latency, you need a device that you attach to your monitor to test what's called
+
+97
+00:06:29,488 --> 00:06:32,132
+"click- to-photon" latency, the real latency.
+
+98
+00:06:32,132 --> 00:06:35,862
+That delay isn't even a real delay.
+
+99
+00:06:35,876 --> 00:06:40,509
+But it feels smooth. Now let me show you the problem with Vsync.
+
+100
+00:06:40,509 --> 00:06:46,994
+There are many problems, but one of them is that even a small drop in performance feels
+
+101
+00:06:46,994 --> 00:06:49,697
+significant at a fixed refresh rate.
+
+102
+00:06:49,697 --> 00:06:55,905
+What do you think will happen if I limit the FPS to 59?
+
+103
+00:06:55,905 --> 00:07:00,367
+I'll be missing one FPS per 60 refresh cycles .
+
+104
+00:07:00,367 --> 00:07:02,618
+This is a fixed update cycle.
+
+105
+00:07:02,618 --> 00:07:09,177
+And the way Vsync works, it limits FPS too much to synchronize FPS with the refresh
+
+106
+00:07:09,177 --> 00:07:13,222
+cycle. But this can only work correctly in one way.
+
+107
+00:07:13,222 --> 00:07:19,036
+What will happen? Everything will be different, and I will lose one frame.
+
+108
+00:07:19,036 --> 00:07:22,942
+59 FPS. Only one FPS less. 59.
+
+109
+00:07:22,942 --> 00:07:27,562
+Here, please. And look at the FPS
+
+110
+00:07:27,894 --> 00:07:29,394
+display.
+
+111
+00:07:29,726 --> 00:07:35,286
+So, every 59 FPS, one frame will be displayed twice, because that's the only way to
+
+112
+00:07:35,286 --> 00:07:38,990
+fill all 60 refresh cycles.
+
+113
+00:07:39,461 --> 00:07:43,809
+You need to use one of these frames.
+
+114
+00:07:43,809 --> 00:07:48,681
+And guys, I don't know if you can see it in yourself, but I feel it twitching every
+
+115
+00:07:48,681 --> 00:07:50,513
+second .
+
+116
+00:07:55,309 --> 00:07:57,949
+Terribly. And I only lose one frame.
+
+117
+00:07:57,949 --> 00:08:02,011
+And that's one of the big problems with VRR.
+
+118
+00:08:02,011 --> 00:08:08,378
+Huge delay. Now the latency, look, it's significantly less because I'm not using triple
+
+119
+00:08:08,378 --> 00:08:10,664
+buffering . But it's still Vsync.
+
+120
+00:08:10,664 --> 00:08:14,524
+It just works differently when I'm below the maximum refresh rate.
+
+121
+00:08:14,524 --> 00:08:22,014
+And many people do that. They lower the FPS by one frame to avoid this huge lag
+
+122
+00:08:22,014 --> 00:08:25,065
+penalty. Although the latency of this display is not quite correct, it is somewhere
+
+123
+00:08:25,065 --> 00:08:27,663
+along the lines of that . It's half true.
+
+124
+00:08:27,663 --> 00:08:31,334
+Because it only shows part of the delay.
+
+125
+00:08:31,334 --> 00:08:39,104
+But the feeling is bad. However, I think it's still better than having 65 FPS, normal
+
+126
+00:08:39,104 --> 00:08:43,739
+FPS. And what happens if I lower it even further, like to 50 FPS?
+
+127
+00:08:43,739 --> 00:08:46,272
+Let's try 50 FPS. This is a disaster.
+
+128
+00:08:46,272 --> 00:08:48,613
+This is terrible.
+
+129
+00:08:48,814 --> 00:08:53,577
+This... look at the graph. What is this, like a comb?
+
+130
+00:08:53,577 --> 00:08:58,235
+Like a hairbrush. What is this?
+
+131
+00:08:58,235 --> 00:09:04,023
+I know 50 FPS is less than 60 FPS, but it's like the difference between day and night.
+
+132
+00:09:04,023 --> 00:09:10,422
+By the way, did you know that the PlayStation 5 doesn't even allow you to enable 40
+
+133
+00:09:10,422 --> 00:09:14,946
+FPS mode if you have a 60 Hz screen.
+
+134
+00:09:14,946 --> 00:09:22,056
+This is only available if you have 120 Hz, because 120 Hz is divisible by
+
+135
+00:09:22,056 --> 00:09:25,068
+40. That's exactly one third.
+
+136
+00:09:25,068 --> 00:09:28,399
+So you have the perfect ratio between FPS and Hz.
+
+137
+00:09:28,399 --> 00:09:33,242
+It's as if each frame takes a perfect three refresh cycles.
+
+138
+00:09:33,242 --> 00:09:37,739
+But here you can't. You ca n't...at 50 FPS you can't .
+
+139
+00:09:37,739 --> 00:09:43,164
+Every few frames you get a double frame and you're down to 50 FPS.
+
+140
+00:09:43,164 --> 00:09:48,210
+This is a display. Most programs don't show this.
+
+141
+00:09:48,210 --> 00:09:53,814
+Only the Intel Present monitor, either by default or if you configure it in RivaTuner
+
+142
+00:09:53,814 --> 00:09:56,134
+Statistics Server, can show you this.
+
+143
+00:09:56,134 --> 00:09:59,579
+And it feels terrible . This feels terrible.
+
+144
+00:09:59,579 --> 00:10:05,612
+So, this is the main problem with Vsync — you need to have exactly as many FPS as your
+
+145
+00:10:05,612 --> 00:10:10,856
+refresh cycle. And you need to have realistically more FPS so that there is never any
+
+146
+00:10:10,856 --> 00:10:17,604
+lag. So, if you have it perfectly and always stable, then yes, it works well, with the
+
+147
+00:10:17,604 --> 00:10:24,978
+problem of high latency. However, you have to waste a lot of FPS as you need to
+
+148
+00:10:24,978 --> 00:10:32,476
+realistically have around 75 FPS to lock to 60 and have a stable 60 FPS at all
+
+149
+00:10:32,476 --> 00:10:38,118
+times. Because if you're too close to the refresh rate, that means there will be a lot
+
+150
+00:10:38,118 --> 00:10:41,965
+of scenes, a lot of places in the game where you'll drop even a little bit, to 55 FPS
+
+151
+00:10:41,965 --> 00:10:45,715
+or so , and it'll feel awful.
+
+152
+00:10:45,715 --> 00:10:52,249
+It's like losing half your FPS when you have a fixed refresh rate.
+
+153
+00:10:52,249 --> 00:10:56,376
+So, this is a big advantage of VRR when it's the other way around and the refresh cycles
+
+154
+00:10:56,376 --> 00:10:59,804
+are trying to adjust to your FPS.
+
+155
+00:10:59,804 --> 00:11:07,003
+And then you can set the FPS to any number you want and the monitor, if it's within
+
+156
+00:11:07,003 --> 00:11:09,918
+range, will adapt to your FPS.
+
+157
+00:11:09,918 --> 00:11:16,125
+So let me change that. Okay, so I have VRR turned on, 120Hz.
+
+158
+00:11:16,125 --> 00:11:20,259
+And now, ladies and gentlemen, it feels incredible.
+
+159
+00:11:22,145 --> 00:11:27,244
+Maybe it does n't look good on your end, because YouTube has a 60 FPS limit and the
+
+160
+00:11:27,244 --> 00:11:31,437
+recording is at 60 FPS, but everything works fine for me .
+
+161
+00:11:32,400 --> 00:11:35,716
+Everything is just incredibly smooth on my screen.
+
+162
+00:11:35,716 --> 00:11:39,116
+And, as I see, all the numbers on the monitor are just perfect.
+
+163
+00:11:39,116 --> 00:11:45,266
+And what else can I do, let me turn off the limiter.
+
+164
+00:11:45,266 --> 00:11:51,082
+Actually, I'll put 217. If you have VRR and you set an FPS limit, it's better to do
+
+165
+00:11:51,082 --> 00:11:53,011
+a little less than the maximum.
+
+166
+00:11:53,011 --> 00:12:00,879
+Then VRR is always enabled. You have some margin to compensate for minor
+
+167
+00:12:00,879 --> 00:12:03,700
+irregularities. So you don't need to enable Vsync.
+
+168
+00:12:03,700 --> 00:12:06,349
+So, let's put 116, which is much higher.
+
+169
+00:12:06,349 --> 00:12:12,706
+Let me reset the indicators. So I'm getting 65–69 FPS, something like that.
+
+170
+00:12:12,706 --> 00:12:16,734
+However, there is a delay if you load the GPU to the maximum.
+
+171
+00:12:16,734 --> 00:12:21,426
+And one of the benefits of limiting FPS is reducing latency.
+
+172
+00:12:21,426 --> 00:12:28,631
+When I lower the FPS to, let's say, I don't know, 64, you see, it's much lower.
+
+173
+00:12:28,631 --> 00:12:31,751
+Much, much less lag with FPS capping.
+
+174
+00:12:31,751 --> 00:12:36,416
+And this is one of the most powerful FPS limiters—front edge sync.
+
+175
+00:12:36,416 --> 00:12:42,838
+If you're interested in the settings I'm using, they're in the screenshot now.
+
+176
+00:12:42,838 --> 00:12:45,534
+Of course, you need to adjust the FPS.
+
+177
+00:12:45,534 --> 00:12:52,399
+So let me turn that off. This program is also very well suited for measuring whether
+
+178
+00:12:52,399 --> 00:12:54,059
+frame generation is working correctly.
+
+179
+00:12:54,059 --> 00:12:59,774
+I'm not the biggest fan of frame generation, but if I'm using it, I want to be sure
+
+180
+00:12:59,774 --> 00:13:04,658
+it's working properly, because if it's not, it could be even worse than without it.
+
+181
+00:13:04,658 --> 00:13:07,399
+Now I see that everything is quite stable.
+
+182
+00:13:07,399 --> 00:13:13,014
+Again, since it doesn't match the YouTube video, I can rotate the camera and say, "
+
+183
+00:13:13,014 --> 00:13:19,276
+Yeah, it feels good." But it still doesn't feel much better.
+
+184
+00:13:19,276 --> 00:13:26,310
+Because at the perfect frame rate—I mean really perfect—60 FPS feels great.
+
+185
+00:13:26,310 --> 00:13:32,846
+It doesn't feel much better. Yes, I have a lot more FPS, but the feeling isn't much
+
+186
+00:13:32,846 --> 00:13:37,223
+better. And I can limit it. So I have a little over 100.
+
+187
+00:13:37,223 --> 00:13:41,722
+Let me cap it at 200. It's just incredibly smooth for me.
+
+188
+00:13:41,722 --> 00:13:47,247
+And guys, I love VRR. For me, this is a must-have.
+
+189
+00:13:47,329 --> 00:13:52,386
+But unfortunately, many people cannot use it correctly because it does not work properly
+
+190
+00:13:52,386 --> 00:13:55,935
+on many monitors. It is not working correctly.
+
+191
+00:13:55,935 --> 00:14:00,044
+And one of the worst cases is probably VRR
+
+192
+00:14:00,204 --> 00:14:01,704
+flickering.
+
+193
+00:14:01,864 --> 00:14:08,347
+If it flickers and you can't fix it, which is very common on high-end monitors , it's
+
+194
+00:14:08,347 --> 00:14:12,655
+a real shame because for me, a monitor without VRR is practically useless.
+
+195
+00:14:12,978 --> 00:14:14,478
+I
+
+196
+00:14:14,801 --> 00:14:19,130
+wouldn't accept the lack of VRR because it's an incredible technology.
+
+197
+00:14:19,130 --> 00:14:23,600
+When it works properly, it's just amazing.
+
+198
+00:14:23,600 --> 00:14:30,111
+I'm at 100 FPS right now, like I said, so it might not look great on a 60 FPS YouTube
+
+199
+00:14:30,111 --> 00:14:35,687
+video, but for me, bro, it's incredibly smooth and it gives you so much freedom.
+
+200
+00:14:35,687 --> 00:14:43,257
+I can set it to 90, for example, if my PC can't handle 100 FPS, I can do 90.
+
+201
+00:14:43,257 --> 00:14:48,420
+So if you want to test frame rate stability for yourself, I recommend Digital Foundry's
+
+202
+00:14:48,420 --> 00:14:52,787
+technique with smooth camera movement to see if there are any irregularities.
+
+203
+00:14:52,787 --> 00:14:58,186
+I don't know. 90 FPS probably still looks bad on your end .
+
+204
+00:14:58,186 --> 00:15:00,338
+And I wonder if you see that or not.
+
+205
+00:15:00,338 --> 00:15:03,093
+But you can test it yourself, on your monitor.
+
+206
+00:15:03,093 --> 00:15:08,270
+This is the same technique that Digital Foundry uses, and that's how I test it too.
+
+207
+00:15:08,270 --> 00:15:14,822
+But now I also have a tool. And if you want to get this config, please message me on
+
+208
+00:15:14,822 --> 00:15:18,615
+our Discord channel and I will share the file.
+
+209
+00:15:18,615 --> 00:15:24,253
+This is for the regular RivaTuner Statistics Server, not MSI Afterburner.
+
+210
+00:15:24,253 --> 00:15:31,375
+They can work together, but you will need to configure, remove the top part
+
+211
+00:15:31,375 --> 00:15:34,809
+and use only the bottom part of the Intel Present Mon.
+
+212
+00:15:34,809 --> 00:15:39,934
+But this Intel Present Mon, especially the FPS display, it's just great.
+
+213
+00:15:39,934 --> 00:15:46,322
+I like this option because it is the most representative statistic, the most representative
+
+214
+00:15:46,322 --> 00:15:50,519
+graph, and the 1%low, which tells, in my opinion, the real story.
+
+215
+00:15:50,519 --> 00:15:55,651
+So guys, thanks for watching and see you in the next video.
+

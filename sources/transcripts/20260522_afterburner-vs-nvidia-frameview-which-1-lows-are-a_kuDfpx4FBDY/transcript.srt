@@ -1,0 +1,676 @@
+1
+00:00:00,000 --> 00:00:01,040
+Hey guys, welcome to my channel.
+
+2
+00:00:01,040 --> 00:00:05,520
+In my last video, I've got excellent question about RivaTuner Statistics Server and
+
+3
+00:00:05,520 --> 00:00:09,880
+this perfect numbers, perfect graph, and are these number are even real because the
+
+4
+00:00:09,880 --> 00:00:14,480
+guy asked me why this number, even though so perfect, why they are so different from
+
+5
+00:00:14,480 --> 00:00:19,520
+Nvidia app. I've got actually three apps now open and the green one in the corner is
+
+6
+00:00:19,520 --> 00:00:25,360
+Nvidia FrameView app and it shows very different 1% low, as you can see, comparing to
+
+7
+00:00:25,360 --> 00:00:29,160
+RivaTuner Statistics Server. So, which one is telling the truth?
+
+8
+00:00:29,160 --> 00:00:33,520
+Because if these perfect numbers are too good to be true, maybe they are not true.
+
+9
+00:00:33,520 --> 00:00:38,000
+So, as you can see, my 1% and frame time graph is perfect, but is it though?
+
+10
+00:00:38,000 --> 00:00:40,480
+Like, bro, is it really real?
+
+11
+00:00:40,480 --> 00:00:45,000
+Now, the question was asked under my last video about variable refresh rate and how
+
+12
+00:00:45,000 --> 00:00:49,640
+this technology adjust refresh rate to the FPS you've got.
+
+13
+00:00:49,640 --> 00:00:51,440
+So, very, very cool technology.
+
+14
+00:00:51,440 --> 00:00:54,840
+That's the question from BigBoss 3691.
+
+15
+00:00:54,840 --> 00:01:00,000
+He asked me, "Bro, can you check Nvidia FrameView app that works with AMD as well?"
+
+16
+00:01:00,000 --> 00:01:02,800
+Which I didn't know, very cool app, by the way, very cool.
+
+17
+00:01:02,800 --> 00:01:07,840
+I'm learning with you. I make a simple video and I've got so much knowledge under my
+
+18
+00:01:07,840 --> 00:01:12,960
+video, like people teach me stuff and then I share with you, like, bro, I love it.
+
+19
+00:01:12,960 --> 00:01:17,800
+So, he asked me about this Nvidia FrameView app that works with AMD and he said that
+
+20
+00:01:17,800 --> 00:01:23,680
+when he is using like special version of Vsync available only on Nvidia, then he gets
+
+21
+00:01:23,680 --> 00:01:28,680
+perfect number in that app and very bad in RivaTuner Statistics Server.
+
+22
+00:01:28,680 --> 00:01:32,280
+Bro, excellent question. Absolutely perfect, amazing question.
+
+23
+00:01:32,280 --> 00:01:37,280
+So, this is the app, which again, I didn't know it works with AMD, FrameView app from
+
+24
+00:01:37,280 --> 00:01:44,480
+Nvidia based on PresentMon for analytics and it works on any GPU and as you can see,
+
+25
+00:01:44,480 --> 00:01:46,560
+AMD GPU is mentioned by name.
+
+26
+00:01:46,560 --> 00:01:50,920
+Very, very cool. And what BigBoss was mentioned is Nvidia Inspector.
+
+27
+00:01:50,920 --> 00:01:58,120
+You have a very special option for half refresh rate, third or 1/4 refresh rate
+
+28
+00:01:58,120 --> 00:02:01,800
+Vsync, real Vsync. So, let me show you how the Vsync works.
+
+29
+00:02:01,800 --> 00:02:07,800
+Unfortunately, I don't have access to this special ones that is like half refresh rate.
+
+30
+00:02:07,800 --> 00:02:13,440
+I have only normal one. As you can see now, numbers are all over the place and let me
+
+31
+00:02:13,440 --> 00:02:16,440
+stand somewhere that I get possibly little FPS.
+
+32
+00:02:16,440 --> 00:02:20,080
+Now, let's go to the settings and let me show you by the way, let me show you something
+
+33
+00:02:20,080 --> 00:02:22,160
+because not many people knows that.
+
+34
+00:02:22,160 --> 00:02:25,080
+So, this is 1080p, everything unlock.
+
+35
+00:02:25,080 --> 00:02:26,840
+By the way, look at the latency.
+
+36
+00:02:26,840 --> 00:02:29,800
+This is also very unique feature of this app, very cool.
+
+37
+00:02:29,800 --> 00:02:32,560
+I I will make another video just on that.
+
+38
+00:02:32,560 --> 00:02:36,240
+So, PC latency, you see, 16 milliseconds.
+
+39
+00:02:36,240 --> 00:02:41,600
+And let me lock 220 FPS, which is obviously lower and look at the latency.
+
+40
+00:02:41,600 --> 00:02:48,880
+How come? Now, not many people know that reaching 100% or 99% maximum GPU utilization
+
+41
+00:02:48,880 --> 00:02:55,720
+costs you latency. So, by lowering your FPS, locking your FPS, you can improve latency.
+
+42
+00:02:55,720 --> 00:02:58,160
+A perfect example of less is more.
+
+43
+00:02:58,160 --> 00:03:01,000
+And let me unlock again. Look at the latency.
+
+44
+00:03:01,000 --> 00:03:06,959
+Higher latency. Now, let's check what happens when you apply Vsync at unlock FPS.
+
+45
+00:03:06,959 --> 00:03:10,959
+Now, Vsync will lock FPS, but at a heavy cost.
+
+46
+00:03:10,959 --> 00:03:12,920
+Okay, let's lock and check what's happening.
+
+47
+00:03:12,920 --> 00:03:17,400
+So, very heavy latency, but perfect numbers in Nvidia app.
+
+48
+00:03:17,400 --> 00:03:23,920
+See, perfect, but it's not perfect according to Steam and not perfect according to RivaTuner
+
+49
+00:03:23,920 --> 00:03:27,080
+Statistics Server. Actually, let me reset the numbers just to be sure.
+
+50
+00:03:27,080 --> 00:03:29,320
+It's not perfect. I cannot make it perfect.
+
+51
+00:03:29,320 --> 00:03:32,320
+And frame time graph is kind of flat, but it's not smooth.
+
+52
+00:03:32,320 --> 00:03:35,560
+It's like a sandpaper. All right, let's just let's run around.
+
+53
+00:03:35,560 --> 00:03:38,720
+And as you can see, Steam overlay shows me not perfect number.
+
+54
+00:03:38,720 --> 00:03:41,320
+The up and down arrows are not perfect.
+
+55
+00:03:41,320 --> 00:03:43,840
+Are just Yeah, very heavily apart, actually.
+
+56
+00:03:43,840 --> 00:03:47,040
+But Nvidia app shows me pretty much perfect number.
+
+57
+00:03:47,040 --> 00:03:49,200
+So, which one is telling you the truth?
+
+58
+00:03:49,200 --> 00:03:52,920
+Now, it's actually complicated subject and guys, I don't even know how to describe.
+
+59
+00:03:52,920 --> 00:03:56,440
+This is kind of a mess that everybody is dealing with.
+
+60
+00:03:56,440 --> 00:03:59,080
+Some people are aware of that, some people are not.
+
+61
+00:03:59,080 --> 00:04:01,160
+Which app is telling the truth?
+
+62
+00:04:01,160 --> 00:04:04,840
+And I was thinking what kind of example I can show you.
+
+63
+00:04:04,840 --> 00:04:08,600
+And I think I know one. So, let's unlock everything.
+
+64
+00:04:08,600 --> 00:04:10,360
+Everything is unlocked within the game.
+
+65
+00:04:10,360 --> 00:04:15,240
+Let's go back to the game and let's open RivaTuner Statistics Server, okay?
+
+66
+00:04:15,240 --> 00:04:19,320
+And let's lock at 100. Why I'm not locking at 120?
+
+67
+00:04:19,320 --> 00:04:26,560
+Because my screen is 120 Hz and for VRR to work properly, you cannot be at exact
+
+68
+00:04:26,560 --> 00:04:31,919
+point. You need to give a breathing room, but 100 is also a round number, so it looks
+
+69
+00:04:31,919 --> 00:04:34,560
+good, okay? And let's reset the numbers.
+
+70
+00:04:34,560 --> 00:04:39,440
+So, now I've got perfect numbers and Steam overlay agrees, loves it, yeah?
+
+71
+00:04:39,440 --> 00:04:41,960
+Now, Nvidia app is getting crazy when I have this open.
+
+72
+00:04:41,960 --> 00:04:44,280
+So, but ignore that one for a moment.
+
+73
+00:04:44,280 --> 00:04:46,200
+See, perfect numbers, perfect numbers.
+
+74
+00:04:46,200 --> 00:04:47,840
+Now, let me show you something.
+
+75
+00:04:47,840 --> 00:04:51,919
+The only thing I will change, nothing else, is calculation point.
+
+76
+00:04:51,919 --> 00:04:56,520
+This is only how you measure the frame time graph and FPS, nothing else.
+
+77
+00:04:56,520 --> 00:04:58,919
+Just the measurement, just the way it's measured.
+
+78
+00:04:58,919 --> 00:05:02,120
+This is at the start, this is at the end, frame presentation.
+
+79
+00:05:02,120 --> 00:05:04,400
+And let me reset the numbers.
+
+80
+00:05:04,400 --> 00:05:07,840
+Look, it's not perfect anymore because I'm measuring somewhere else.
+
+81
+00:05:07,840 --> 00:05:12,480
+Now, nothing else changed, just how you calculate in RivaTuner.
+
+82
+00:05:12,480 --> 00:05:17,240
+Steam didn't budge because nothing changed, but this number, look, they're not perfect
+
+83
+00:05:17,240 --> 00:05:23,080
+anymore. And now, let me use a different limiter, the one I like, front edge sync, okay?
+
+84
+00:05:23,080 --> 00:05:28,080
+Okay. And let's apply and I've got perfect number again because this one, even though
+
+85
+00:05:28,080 --> 00:05:32,240
+it's calculated at the end, the limiter is also applied at the end.
+
+86
+00:05:32,240 --> 00:05:37,560
+And look, now I've got perfect numbers, but not so perfect on Steam, but now Nvidia
+
+87
+00:05:37,560 --> 00:05:42,240
+app is more in agreement with me now than before, than with async.
+
+88
+00:05:42,240 --> 00:05:47,440
+And just to make me more confusing, let's go back to frame start with a limiter that
+
+89
+00:05:47,440 --> 00:05:50,720
+is more applied at the end, even though it says front.
+
+90
+00:05:50,720 --> 00:05:52,640
+And now the numbers are not perfect again.
+
+91
+00:05:52,640 --> 00:05:59,760
+I blow. So, I don't have access to this quarter half third Vsync option on AMD, but
+
+92
+00:05:59,760 --> 00:06:06,200
+I've got different option for a very heavy frame rate target control, which adds very
+
+93
+00:06:06,200 --> 00:06:09,560
+similar latency to Vsync, and I can add that.
+
+94
+00:06:09,560 --> 00:06:15,240
+And Nvidia app loves it. Almost 100% agrees with this app as well.
+
+95
+00:06:15,240 --> 00:06:19,160
+So, this is very heavy, but other apps hate that because it's applied different.
+
+96
+00:06:19,160 --> 00:06:22,440
+This is applied at the end as well on the GPU side.
+
+97
+00:06:22,440 --> 00:06:29,360
+Okay, so let's go back to the default setting with async, okay, 100 FPS, and let's reset
+
+98
+00:06:29,360 --> 00:06:34,200
+the data. And look, I got got perfect number in Steam overlay and RivaTuner Statistics
+
+99
+00:06:34,200 --> 00:06:37,040
+Server. So, guys, what's the implication of that?
+
+100
+00:06:37,040 --> 00:06:39,120
+And which app is telling the truth?
+
+101
+00:06:39,120 --> 00:06:42,360
+The thing is all of them are telling the truth.
+
+102
+00:06:42,360 --> 00:06:45,120
+Just different truth from a different perspective.
+
+103
+00:06:45,120 --> 00:06:47,640
+Okay, so which one then telling the most important truth?
+
+104
+00:06:47,640 --> 00:06:51,000
+The one that gives the best frames, the most smooth frames?
+
+105
+00:06:51,000 --> 00:06:53,680
+Good question. I would like to know that as well.
+
+106
+00:06:53,680 --> 00:06:59,440
+Maybe somebody can answer which one is most accurate, which one is telling the real
+
+107
+00:06:59,440 --> 00:07:03,080
+truth, or maybe it's the screen itself.
+
+108
+00:07:03,080 --> 00:07:06,720
+Actually, I was checked with the screen itself, and let me show you a few numbers.
+
+109
+00:07:06,720 --> 00:07:14,040
+So, first, I will show you 120 FPS limit on my different monitor uh that is 144 Hz.
+
+110
+00:07:14,040 --> 00:07:17,280
+So, it's got a brief room up and down with FreeSync on.
+
+111
+00:07:17,280 --> 00:07:21,320
+So, 120 in game, and look, very bad numbers.
+
+112
+00:07:21,320 --> 00:07:24,860
+And that's the VRR data.
+
+113
+00:07:25,240 --> 00:07:29,580
+Look, it's like 10 FPS up and down.
+
+114
+00:07:29,600 --> 00:07:34,560
+So, 20 FPS, pretty much gap, 10 each way.
+
+115
+00:07:34,560 --> 00:07:40,720
+So, it seems that in-game limiters gives the best latency, but the worst frame pacing.
+
+116
+00:07:40,720 --> 00:07:48,000
+Now, let's check Vsync. So, this is 120 Hz screen and this is with Vsync in the game.
+
+117
+00:07:48,000 --> 00:07:53,900
+Now, VRR is still applied, but the refresh rate is kind of locked because of Vsync.
+
+118
+00:07:54,240 --> 00:07:59,220
+And perfect number, according to Nvidia free view up, perfect.
+
+119
+00:08:00,080 --> 00:08:02,080
+But not so perfect in RivaTuner.
+
+120
+00:08:02,080 --> 00:08:04,480
+Doesn't matter how I calculate, it's not perfect.
+
+121
+00:08:04,480 --> 00:08:11,600
+They disagree. And this is the heaviest I've got, which is AMD frame rate control target,
+
+122
+00:08:11,600 --> 00:08:15,740
+as heavy as Vsync. And I've got 77 FPS.
+
+123
+00:08:15,919 --> 00:08:18,160
+And look, very small variation.
+
+124
+00:08:18,160 --> 00:08:20,840
+Like only one FPS. It's a different number.
+
+125
+00:08:20,840 --> 00:08:24,360
+I should use 100 FPS, but 100 FPS is about the same.
+
+126
+00:08:24,360 --> 00:08:28,120
+I've got just one FPS, two FPS up and down, so very stable.
+
+127
+00:08:28,120 --> 00:08:33,479
+Like my monitor loves that. And Nvidia apps loves that, but other apps don't love it.
+
+128
+00:08:33,479 --> 00:08:39,000
+So, which one is the best? Like Vsync, for example, gives the best numbers on one way
+
+129
+00:08:39,000 --> 00:08:40,520
+and very bad on the other way.
+
+130
+00:08:40,520 --> 00:08:46,440
+And also, I've just tried just to check what kind of latency I would get at 30 FPS because
+
+131
+00:08:46,440 --> 00:08:50,120
+one of my recent videos was about 30 FPS.
+
+132
+00:08:50,120 --> 00:08:54,440
+And at 30 Hz, I I've got 180 milliseconds.
+
+133
+00:08:54,440 --> 00:08:59,120
+That's absolutely insane. That's crazy numbers, if this is true.
+
+134
+00:08:59,120 --> 00:09:03,360
+Actually, I want to make another video to check if this latency numbers, because this
+
+135
+00:09:03,360 --> 00:09:08,960
+is probably the only app I know that just the software tells you latency in some games,
+
+136
+00:09:08,960 --> 00:09:13,000
+not in every game. And I want to check if it's actually accurate or not.
+
+137
+00:09:13,000 --> 00:09:15,560
+But I think this is kind of real number.
+
+138
+00:09:15,560 --> 00:09:21,320
+The latency Vsync latency at 30 Hz is absolutely insane and unplayable.
+
+139
+00:09:21,320 --> 00:09:26,440
+And according to Gamers Nexus and this guy here from Intel, you cannot really properly
+
+140
+00:09:26,440 --> 00:09:31,560
+measure that. There is a difference between every different app, depending where you
+
+141
+00:09:31,560 --> 00:09:36,640
+measured. And it's no better place to measure that beginning is better or end is better.
+
+142
+00:09:36,640 --> 00:09:38,760
+It just create a different problem.
+
+143
+00:09:38,760 --> 00:09:45,760
+And even if you measure kind of okay, you will still get animation error, kind of desynchronization
+
+144
+00:09:45,760 --> 00:09:50,200
+between beginning of frame creation to the very end.
+
+145
+00:09:50,200 --> 00:09:56,480
+So, I don't think according to these guys, there is the best way to measure them.
+
+146
+00:09:56,480 --> 00:10:01,800
+We do the best we can, but ladies and gentlemen, everybody is using MSI Afterburner.
+
+147
+00:10:01,800 --> 00:10:06,120
+The people who watch these videos expect me to use MSI Afterburner.
+
+148
+00:10:06,120 --> 00:10:10,440
+And it doesn't lie. This is the truth, just different perspective, different point of
+
+149
+00:10:10,440 --> 00:10:14,840
+view. Also, funny back with Steam overlay, look at the GPU utilization.
+
+150
+00:10:14,840 --> 00:10:20,680
+It's always showing me 100% recently, which is very different to RivaTuner statistics
+
+151
+00:10:20,680 --> 00:10:23,600
+server. And another problem is is with VRAM.
+
+152
+00:10:23,600 --> 00:10:26,720
+Every single app shows me different numbers.
+
+153
+00:10:26,720 --> 00:10:33,080
+Every single app. So, that's the reality of benchmarking, especially 1% low and fluidity,
+
+154
+00:10:33,080 --> 00:10:35,880
+you know, frame time graph. It is what it is, I guess.
+
+155
+00:10:35,880 --> 00:10:37,880
+But, I'm really interested in that Nvidia app.
+
+156
+00:10:37,880 --> 00:10:43,640
+I really want to find out if that PC latency, if this is accurate, because normally,
+
+157
+00:10:43,640 --> 00:10:46,600
+you need to use this kind of tools, which is very time-consuming.
+
+158
+00:10:46,600 --> 00:10:51,240
+You put on your screen and measure, and you still kind of need to believe if it's true
+
+159
+00:10:51,240 --> 00:10:53,900
+or not. You like faith-based.
+
+160
+00:10:53,920 --> 00:11:00,480
+Or extremely time-consuming old school, where you point camera on your screen and measure
+
+161
+00:11:00,480 --> 00:11:04,560
+the delay from pressing the button, or ideally, not pressing a button, but actually
+
+162
+00:11:04,560 --> 00:11:09,880
+moving a mouse, which is way more complicated, and reaction on the screen.
+
+163
+00:11:09,880 --> 00:11:12,720
+Crazy time-consuming, very slow.
+
+164
+00:11:12,720 --> 00:11:18,240
+And the problem with that method is you need to do a lot of tests to get an average.
+
+165
+00:11:18,240 --> 00:11:22,320
+So, I'm really curious about this app, if that latency numbers are real or not.
+
+166
+00:11:22,320 --> 00:11:24,720
+And I think I'll make another video just on that.
+
+167
+00:11:24,720 --> 00:11:29,839
+That's it for now. Perfect numbers, perfect 100 FPS, perfect frame time graph.
+
+168
+00:11:29,839 --> 00:11:33,200
+Steam agrees, so must be true, I guess.
+
+169
+00:11:33,200 --> 00:11:36,980
+So guys, thank you for watching and see you in the next one.
+

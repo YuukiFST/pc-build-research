@@ -1,0 +1,564 @@
+1
+00:00:00,060 --> 00:00:04,650
+it seems to be whenever I talk about high refresh rate monitors or GPU overclocking
+
+2
+00:00:04,650 --> 00:00:08,730
+that somewhere in the comments that we mentioned of frame pacing and how it's a lot
+
+3
+00:00:08,730 --> 00:00:13,110
+more important than frame rate that is to imply that having a higher frame rate actually
+
+4
+00:00:13,110 --> 00:00:17,609
+causes more stutter and more framerate deviation one typical comment that I'll see is
+
+5
+00:00:17,609 --> 00:00:24,779
+that you'd rather be playing at a solid 100 FPS then be dipping from 110 to 240 so today
+
+6
+00:00:24,779 --> 00:00:28,949
+I'm going to actually investigate this is there actually any merit to this claim do
+
+7
+00:00:28,949 --> 00:00:34,800
+we actually see that larger frame rate deviation when we're gaming at 240 FPS and is
+
+8
+00:00:34,800 --> 00:00:38,850
+it actually better to ramp up those quality settings lower your frame rate and have
+
+9
+00:00:38,850 --> 00:00:44,160
+a more overall stable gaming experience that's what we're going to be checking out today
+
+10
+00:00:47,690 --> 00:00:53,129
+before we dive right in a quick primer on two very important terms that we'll be mentioning
+
+11
+00:00:53,129 --> 00:00:57,480
+a lot in this video frame rate and frame time they're both related to each other and
+
+12
+00:00:57,480 --> 00:01:02,910
+they both Express how smooth a given gameplay experience is frame rate most of us probably
+
+13
+00:01:02,910 --> 00:01:07,799
+know it's the amount of frames that the GPU is rendering per second to the monitor we're
+
+14
+00:01:07,799 --> 00:01:11,040
+not going to be talking about monitor technologies today by the way I'm just going to
+
+15
+00:01:11,040 --> 00:01:14,400
+be assuming that every frame that your GPU is rendering is going to be pushed to your
+
+16
+00:01:14,400 --> 00:01:18,689
+monitor just to make things a lot more simple so frame rate it's the amount of frames
+
+17
+00:01:18,689 --> 00:01:22,740
+that you're getting per second and frame time is the interval between each of those
+
+18
+00:01:22,740 --> 00:01:27,869
+frames usually expressed in milliseconds so 60 frames per second for example means that
+
+19
+00:01:27,869 --> 00:01:33,030
+you're receiving one frame every 16.7 milliseconds and it's very important to note here
+
+20
+00:01:33,030 --> 00:01:38,579
+that as humans we don't compute how many frames we're getting per second we don't you
+
+21
+00:01:38,579 --> 00:01:42,960
+know check every second okay that was 60 frames and now it's 70 and maybe now it's 50
+
+22
+00:01:42,960 --> 00:01:48,329
+we can just evaluate overall smoothness based on the interval between each frame meaning
+
+23
+00:01:48,329 --> 00:01:53,009
+frame times the point that I'm getting at here is that to evaluate smoothness in an
+
+24
+00:01:53,009 --> 00:01:57,630
+image we really should be talking about frame times not frame rates one of the reasons
+
+25
+00:01:57,630 --> 00:02:01,979
+for that is that as frame times decrease approaching say three or four milliseconds
+
+26
+00:02:01,979 --> 00:02:06,960
+the corresponding frame rate can actually be quite misleading now before we visit stuttering
+
+27
+00:02:06,960 --> 00:02:11,459
+and all of that let's talk about frame rate deviations because that seems to be one
+
+28
+00:02:11,459 --> 00:02:16,320
+of the main claims that I see in these con and statement if you are gaming at a higher
+
+29
+00:02:16,320 --> 00:02:21,300
+framerate you're going to see a lot more fluctuation and swing even if there is no stuttering
+
+30
+00:02:21,300 --> 00:02:26,100
+at all and we need to understand that firstly this is very game engine dependent really
+
+31
+00:02:26,100 --> 00:02:30,630
+depends on what the game was built on and how that game engine responds to increases
+
+32
+00:02:30,630 --> 00:02:36,450
+in frame rates taking a look at project cars - for example the spread between the 1%
+
+33
+00:02:36,450 --> 00:02:40,650
+lowest frame rates that's the light blue bar and the average frame rate that's the dark
+
+34
+00:02:40,650 --> 00:02:45,630
+blue bar is very very tight that's a very small deviation between the two and hence
+
+35
+00:02:45,630 --> 00:02:49,950
+that's going to provide a very smooth gaming experience but when we move to something
+
+36
+00:02:49,950 --> 00:02:54,870
+like Rainbow six siege we can see that that spread is a lot higher so here's how frame
+
+37
+00:02:54,870 --> 00:02:58,710
+rate deviations can really depend on which game you're playing some games will have
+
+38
+00:02:58,710 --> 00:03:03,870
+a lot more swing and some games will not really dependent on the game engine here this
+
+39
+00:03:03,870 --> 00:03:07,680
+is why some games actually have a frame rate cap because if you go beyond that the game
+
+40
+00:03:07,680 --> 00:03:11,670
+engine really isn't designed to be pushed beyond those levels one classic example of
+
+41
+00:03:11,670 --> 00:03:17,730
+this is GTA 5 where if you surpass around 180 frames per second the game will actually
+
+42
+00:03:17,730 --> 00:03:21,540
+just start stuttering like an absolute mess another reason why you might be seeing those
+
+43
+00:03:21,540 --> 00:03:27,180
+big frame rate deviations is a game design and how the game has been built apex legends
+
+44
+00:03:27,180 --> 00:03:31,890
+for example and battle Royales are really notorious for this you might be looting in
+
+45
+00:03:31,890 --> 00:03:35,880
+a building and you might see 300 FPS but as soon as you open that door and you see the
+
+46
+00:03:35,880 --> 00:03:41,370
+rest of the map you're suddenly dropping to 120 140 FPS the reason for that here in
+
+47
+00:03:41,370 --> 00:03:45,810
+apex legends and other battle Royales is that we have very large render distances and
+
+48
+00:03:45,810 --> 00:03:50,790
+draw distances so it's not the fault of the GPU or just gaming at a higher framerate
+
+49
+00:03:50,790 --> 00:03:55,530
+some games are just actually built and designed this way when dropping from the plains
+
+50
+00:03:55,530 --> 00:04:01,020
+for example we can see as low as 100 FPS but as soon as we start looting on the map
+
+51
+00:04:01,020 --> 00:04:07,680
+in a closed area we can see as high as 260 at 1080p with a 20 ATT I my point being here
+
+52
+00:04:07,680 --> 00:04:10,770
+is that there's no real way around this this is the way the game is designed is the
+
+53
+00:04:10,770 --> 00:04:15,060
+way the game is built and so the only true way to get around this is by actually capping
+
+54
+00:04:15,060 --> 00:04:18,959
+your framerate we'll talk more about that towards the end the next question is does
+
+55
+00:04:18,959 --> 00:04:24,120
+framerate deviation actually increase as frame rate increases that is if you are playing
+
+56
+00:04:24,120 --> 00:04:29,520
+at a higher framerate does that actually mean more deviation and swing and more sort
+
+57
+00:04:29,520 --> 00:04:33,780
+of inconsistent experience compared to if you were gaming a lower frame rate the short
+
+58
+00:04:33,780 --> 00:04:38,639
+answer is yes framework deviation does actually expand here as we can see with these
+
+59
+00:04:38,639 --> 00:04:43,199
+graphs but to understand this a bit better we have to dive a little bit deeper so for
+
+60
+00:04:43,199 --> 00:04:48,600
+example let's take for ona and let's compare the twenty attr with the RX 580 so with
+
+61
+00:04:48,600 --> 00:04:55,740
+the 2080 ti we're averaging 217 point 4 FPS with a 100 60 fps 1% lower average and with
+
+62
+00:04:55,740 --> 00:05:02,070
+the RX 580 we're getting a much tighter 86 FPS average and 66.5 41% low I think we could
+
+63
+00:05:02,070 --> 00:05:06,690
+all agree that that's a massive deviation for the 2080 TI and a lot tighter spread for
+
+64
+00:05:06,690 --> 00:05:11,820
+the RX 580 even when we look at the frame rate deltas and then use that as a percentage
+
+65
+00:05:11,820 --> 00:05:17,250
+of the average frame rate the 2080 TR does have a much larger percentage Delta but when
+
+66
+00:05:17,250 --> 00:05:21,300
+we actually start looking at this in terms of frame times the story actually gets flipped
+
+67
+00:05:21,300 --> 00:05:26,699
+so converting this from frame rates to frame times the 2080 TI is increasing from four
+
+68
+00:05:26,699 --> 00:05:30,990
+point six milliseconds to six point two millisecond frame times that's a delta of one
+
+69
+00:05:30,990 --> 00:05:35,610
+point six milliseconds the RX 580 on the other hand is going from eleven point six milliseconds
+
+70
+00:05:35,610 --> 00:05:40,320
+to 15 milliseconds so that's an increase of three point four milliseconds so not only
+
+71
+00:05:40,320 --> 00:05:45,180
+is the frame time delta larger for the RX 580 making it more noticeable it's actually
+
+72
+00:05:45,180 --> 00:05:49,349
+more noticeable just due to human perception in other words what I'm trying to say here
+
+73
+00:05:49,349 --> 00:05:54,330
+is a three millisecond increase in frame times from just two more seconds to five milliseconds
+
+74
+00:05:54,330 --> 00:05:59,370
+is a barely noticeable because that's quite quick but from 17 milliseconds to 20 milliseconds
+
+75
+00:05:59,370 --> 00:06:04,650
+is noticeable that's the difference between about 60 fps and 50 fps which most of us
+
+76
+00:06:04,650 --> 00:06:09,930
+are easily able to judge so although frame rate seems to be more sporadic as it increases
+
+77
+00:06:09,930 --> 00:06:15,960
+the actual frame time deviations between 140 and 240 FPS are relatively minimal and
+
+78
+00:06:15,960 --> 00:06:20,849
+rarely perceivable by most people if you take that same frame time deviation between
+
+79
+00:06:20,849 --> 00:06:27,330
+140 and 240 FPS and apply it to the 60 FPS range it is a lot more perceivable and immersion
+
+80
+00:06:27,330 --> 00:06:32,250
+braking the next thing we'll look at now is the CPU and this is really the culprit when
+
+81
+00:06:32,250 --> 00:06:36,780
+it comes to stuttering and frame rate stability most of the time when we're approaching
+
+82
+00:06:36,780 --> 00:06:42,220
+those high frame rates you see in addition to handling networking the AI and just the
+
+83
+00:06:42,220 --> 00:06:47,830
+game logic your CPU also has to send draw calls to the GPU so every frame that needs
+
+84
+00:06:47,830 --> 00:06:52,750
+to be rendered by the GPU the CPU actually has to send that instruction to it so again
+
+85
+00:06:52,750 --> 00:06:56,860
+going back to our example of 60 frames per second that means that the CPU needs to send
+
+86
+00:06:56,860 --> 00:07:02,260
+a draw call to the GPU every sixteen point seven milliseconds as that frame rate increases
+
+87
+00:07:02,260 --> 00:07:06,700
+that means that the CPU needs to send a draw call to the GPU a lot more frequently meaning
+
+88
+00:07:06,700 --> 00:07:12,280
+that it has a lot more work to do this is why you'll see CPU utilization increase dramatically
+
+89
+00:07:12,280 --> 00:07:17,650
+as frame rate increases as well because the load is now also on the CPU the worst case
+
+90
+00:07:17,650 --> 00:07:21,850
+scenario here is where you'll see you'll see PU capped at 100% when you're playing at
+
+91
+00:07:21,850 --> 00:07:26,440
+those higher frame rates now not only does this mean that your GPU is going to be underutilized
+
+92
+00:07:26,440 --> 00:07:31,210
+usually around 90 percent or so but it actually means that your CPU is just going to
+
+93
+00:07:31,210 --> 00:07:35,860
+send a draw call whenever it's ready and that's usually what results in those stutters
+
+94
+00:07:35,860 --> 00:07:42,010
+so to show an example here I tested far cry 5 and I tested an i3 8100 against an i-5
+
+95
+00:07:42,010 --> 00:07:49,210
+8400 against an i7 8700 K all paired with a 20 atti to observe the frame time performance
+
+96
+00:07:49,210 --> 00:07:54,070
+that is I wanted to see how the frame times and the stuttering performance was impacted
+
+97
+00:07:54,070 --> 00:07:59,350
+by the choice of CPU now let's start off with looking at 4k and here all three CPUs
+
+98
+00:07:59,350 --> 00:08:03,880
+are pretty solid they can keep up with this frame rate seeing as it is lower there are
+
+99
+00:08:03,880 --> 00:08:08,890
+a couple spikes for the i3 but both the i5 and i7 are pretty solid when we dropped the
+
+100
+00:08:08,890 --> 00:08:13,210
+resolution down to 1080p and hence increase the frame rate here's where things get really
+
+101
+00:08:13,210 --> 00:08:19,330
+interesting so 1080p resolution causes a higher CPU utilization of for the i3 and the
+
+102
+00:08:19,330 --> 00:08:24,910
+I 5 and this causes frequent frame time spikes for both the i3 for example here is spiking
+
+103
+00:08:24,910 --> 00:08:30,010
+above 25 milliseconds consistently for the frame times that reflects a drop of around
+
+104
+00:08:30,010 --> 00:08:36,520
+85 FPS on average here to the low-40s PS and basically indicates a stutter so CPU choice
+
+105
+00:08:36,520 --> 00:08:40,660
+definitely matters and if you are seeing those stutters when you are playing a high
+
+106
+00:08:40,660 --> 00:08:45,730
+frame rate you will likely want to upgrade your CPU or at least overclock in the meantime
+
+107
+00:08:45,730 --> 00:08:50,890
+now if your gaming system already has a solid GPU he powerful enough CPU and you're
+
+108
+00:08:50,890 --> 00:08:55,460
+still getting those frame rate deviation and stutters it could just be due to the game
+
+109
+00:08:55,460 --> 00:08:59,270
+that you're playing and one thing that you could do there to avoid those if they are
+
+110
+00:08:59,270 --> 00:09:04,370
+really jarring is to simply cap your framerate now generally for competitive shooters
+
+111
+00:09:04,370 --> 00:09:08,750
+you don't want to be capping your framerate you want to be playing with the lowest input
+
+112
+00:09:08,750 --> 00:09:13,310
+lag possible at all times that is to say that every update that you get to your display
+
+113
+00:09:13,310 --> 00:09:18,200
+you want it to be as soon as possible in the most recent frame as possible capping your
+
+114
+00:09:18,200 --> 00:09:22,120
+framerate below that amount is not only going to put you at a competitive disadvantage
+
+115
+00:09:22,120 --> 00:09:26,570
+but it's also going to make the game feel slightly less responsive so there are some
+
+116
+00:09:26,570 --> 00:09:30,200
+good ways to do this and there are some bad ways but the good way to do it let's just
+
+117
+00:09:30,200 --> 00:09:36,110
+jump right into that is to do it through our TSS or rivatuner statistics server shout-out
+
+118
+00:09:36,110 --> 00:09:40,160
+to Chris from battle nonsense for his testing on this by enabling the framerate cap
+
+119
+00:09:40,160 --> 00:09:44,510
+here in rivatuner statistics server you're essentially getting a straight framerate
+
+120
+00:09:44,510 --> 00:09:50,600
+line with no dips no spikes nothing at all just a really consistent smooth frame rate
+
+121
+00:09:50,600 --> 00:09:56,630
+line capping the frame rate this way doesn't add any noticeable input lag whereas enabling
+
+122
+00:09:56,630 --> 00:10:02,060
+vsync and enabling a frame rate cap in game might so again typically for competitive
+
+123
+00:10:02,060 --> 00:10:06,650
+shooters or even just casual first-person shooters if you are playing to win the game
+
+124
+00:10:06,650 --> 00:10:12,140
+you don't want to be doing this it is going to relatively increase the input lag compared
+
+125
+00:10:12,140 --> 00:10:16,370
+to what you would be getting if you didn't cap the frame rate and again you want to
+
+126
+00:10:16,370 --> 00:10:21,230
+be playing with the highest frame rate with your last input lag as possible for role
+
+127
+00:10:21,230 --> 00:10:27,200
+playing games for single-player story based games which are three Far Cry 5 for example
+
+128
+00:10:27,200 --> 00:10:31,520
+those games really could benefit from captaining the frame rate because you definitely
+
+129
+00:10:31,520 --> 00:10:36,980
+don't want that fluctuation swing to be immersion breaking or jarring so to answer the
+
+130
+00:10:36,980 --> 00:10:42,560
+question of this video yes high frame rates can give a more stuttering experience in-game
+
+131
+00:10:42,560 --> 00:10:48,350
+if it's maxing out your CPU your RAM or the game engine otherwise in normal circumstances
+
+132
+00:10:48,350 --> 00:10:53,540
+know the game could just be unoptimized back Orioles like I said are notorious for this
+
+133
+00:10:53,540 --> 00:10:58,460
+due to large Maps and render distances but otherwise no high frame rates are not solely
+
+134
+00:10:58,460 --> 00:11:03,320
+responsible for the more starter that you're encountering in game and just to reiterate
+
+135
+00:11:03,320 --> 00:11:07,850
+the difference between frame rate and frame times with those high frame rates you're
+
+136
+00:11:07,850 --> 00:11:11,959
+going to see those big fluctuations but when you actually convert them to frame times
+
+137
+00:11:11,959 --> 00:11:17,029
+the deviations there might only be a couple milliseconds which you're not going to notice
+
+138
+00:11:17,029 --> 00:11:21,529
+the difference there at those high frame rates so hopefully we can put this one to rest
+
+139
+00:11:21,529 --> 00:11:25,459
+now hopefully you guys enjoyed this video if you did leave a like and a comment let
+
+140
+00:11:25,459 --> 00:11:29,389
+me know your thoughts down below as always a huge thanks for watching and I will see
+
+141
+00:11:29,389 --> 00:11:31,699
+you all in the next one
+

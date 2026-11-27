@@ -1,0 +1,1032 @@
+1
+00:00:00,000 --> 00:00:01,280
+Hey guys, welcome to my channel.
+
+2
+00:00:01,280 --> 00:00:04,640
+Today video is supposed to be a Linux video about Basite 44.
+
+3
+00:00:04,640 --> 00:00:06,560
+One of my favorite Linux distributions.
+
+4
+00:00:06,560 --> 00:00:12,000
+Not my main, but one of my favorite, very nice, very polish, and it does some things
+
+5
+00:00:12,000 --> 00:00:19,359
+so well. I wanted to show you, but the results blew my mind so much that I have to record
+
+6
+00:00:19,359 --> 00:00:23,519
+this video again and showing you different things, focus on the different things because
+
+7
+00:00:23,519 --> 00:00:28,640
+it blew my mind. And by the way, ladies and gentlemen, by the way, in this video, there
+
+8
+00:00:28,640 --> 00:00:31,840
+is a hidden song. It's like song, what you talking about?
+
+9
+00:00:31,840 --> 00:00:34,480
+This is hardware channel, FPS channel.
+
+10
+00:00:34,480 --> 00:00:41,520
+Yes. So, this song is about perfect FPS and frame time graph and capping FPS and
+
+11
+00:00:41,520 --> 00:00:43,920
+it's hidden somewhere in the video.
+
+12
+00:00:43,920 --> 00:00:50,239
+My plan was to show you how Bazite performs in Counter Strike, Witcher 3, and Dead Space,
+
+13
+00:00:50,239 --> 00:00:54,399
+and also what it does well. And there is quite a lot of things that it does well.
+
+14
+00:00:54,399 --> 00:00:58,719
+For example, this is very first distribution I find out that out of the box, well kind
+
+15
+00:00:58,719 --> 00:01:05,680
+of out of the box, I had to activate is enable HDMI 2.1, the true one on AMD graphics.
+
+16
+00:01:05,680 --> 00:01:11,280
+But some of you may say, yes, but Cashios or many other distributions do it already
+
+17
+00:01:11,280 --> 00:01:13,680
+kind of. So this screenshot is from Cashios.
+
+18
+00:01:13,680 --> 00:01:19,680
+As you can see, Cashios Linux on the bottom 4K 120 VRR.
+
+19
+00:01:19,680 --> 00:01:24,640
+It says RGB full and HDR is working.
+
+20
+00:01:24,640 --> 00:01:30,560
+And it does work except for color range according to my TV, which is the only way I
+
+21
+00:01:30,560 --> 00:01:35,759
+know to confirm if HDMI is actually full range or not.
+
+22
+00:01:35,759 --> 00:01:38,380
+I'm getting 420
+
+23
+00:01:38,560 --> 00:01:43,360
+color range, chroma subsampling, and the color is only 8 bit.
+
+24
+00:01:43,360 --> 00:01:48,720
+It's supposed to be 10 bit. So this is the real color range I'm getting on HDMI if I'm
+
+25
+00:01:48,720 --> 00:01:52,479
+using without a converter. I'm using a converter so it's not a big problem.
+
+26
+00:01:52,479 --> 00:02:00,000
+But Basite is the very first DRO that lets me use 4K actually at 144 hertz
+
+27
+00:02:00,000 --> 00:02:05,200
+with full RGB and HDRR and everything works as it should.
+
+28
+00:02:05,200 --> 00:02:09,920
+So that was my plan to make very positive video about Bazite because it does so many
+
+29
+00:02:09,920 --> 00:02:15,599
+things so well like those toggles here activating FSR4 whenever possible if it's not
+
+30
+00:02:15,599 --> 00:02:20,560
+activated by default. And for context, if you've never seen me before, some of my most
+
+31
+00:02:20,560 --> 00:02:26,080
+popular videos I've made was about Windows optimizations and how to achieve perfect
+
+32
+00:02:26,080 --> 00:02:29,120
+frame time graph, perfect FPS.
+
+33
+00:02:29,120 --> 00:02:32,000
+And as you can see, this is from Cyberpunk.
+
+34
+00:02:32,000 --> 00:02:36,879
+This is on Windows. And this graph here is from cap frame X.
+
+35
+00:02:36,879 --> 00:02:42,959
+This app is used by hardware unbox for example very respected app and under the hood
+
+36
+00:02:42,959 --> 00:02:48,800
+is using another very respected tool Intel present and I was showing people how to achieve
+
+37
+00:02:48,800 --> 00:02:53,519
+those numbers and also for context to achieve this results from the screenshot over
+
+38
+00:02:53,519 --> 00:03:00,560
+here. I was using Rivet tuner statistics server that comes with MSI After Burner and
+
+39
+00:03:00,560 --> 00:03:05,440
+I was using this settings from the screenshot right now.
+
+40
+00:03:05,440 --> 00:03:08,000
+The only thing you need to change is the FPS.
+
+41
+00:03:08,000 --> 00:03:12,400
+You adjust the FPS to your PC because your PC needs to handle those FPS.
+
+42
+00:03:12,400 --> 00:03:18,640
+You need to lower your FPS a little bit, the top one, but it improves 1% loss.
+
+43
+00:03:18,640 --> 00:03:25,519
+1% lows goes up and makes this frame time graph nice and flat and hopefully makes the
+
+44
+00:03:25,519 --> 00:03:31,760
+game feels smoother. And a very important question right now, does perfect numbers and
+
+45
+00:03:31,760 --> 00:03:36,319
+perfect frame time always give you perfect result?
+
+46
+00:03:36,319 --> 00:03:39,440
+Absolutely not. Absolutely not.
+
+47
+00:03:39,440 --> 00:03:41,920
+And now quickly, let me show you Counter Strike.
+
+48
+00:03:41,920 --> 00:03:46,000
+I don't play this kind of games, but I've check online competitive settings.
+
+49
+00:03:46,000 --> 00:03:50,140
+I'm using competitive settings and it's 4x3.
+
+50
+00:03:50,560 --> 00:03:55,920
+What stretches the image and makes the targets bigger, easier to aim at.
+
+51
+00:03:55,920 --> 00:04:02,159
+So 4x3 and very low resolution that helps with performance obviously.
+
+52
+00:04:02,159 --> 00:04:06,480
+So that's the main screen. And actually this is not a bad way to test performance because
+
+53
+00:04:06,480 --> 00:04:11,280
+it's very easy. You just check FPS on the main screen and compare with other settings.
+
+54
+00:04:11,280 --> 00:04:17,359
+And if on a main screen you've got better FPS, you most likely get better FPS in real
+
+55
+00:04:17,359 --> 00:04:21,040
+match as well. Not exactly the same obviously when you shooting and there is bots as
+
+56
+00:04:21,040 --> 00:04:24,400
+well. But if it's better here, it will be better in a match.
+
+57
+00:04:24,400 --> 00:04:29,360
+If it's lower here, obviously you will probably lower performance during the game as
+
+58
+00:04:29,360 --> 00:04:34,240
+well. But what was surprising about this one is that it's got Linux version.
+
+59
+00:04:34,240 --> 00:04:39,840
+It's from Valve and Valve makes Steam OS which is also a Linux distributions.
+
+60
+00:04:39,840 --> 00:04:46,320
+And even though this is Linux version of that game, it perform worse on Linux than on
+
+61
+00:04:46,320 --> 00:04:52,160
+Windows, which is surprising because a lot of games on AMD GPUs actually perform better
+
+62
+00:04:52,160 --> 00:04:55,360
+on Linux, but not in this case.
+
+63
+00:04:55,360 --> 00:05:00,960
+And I've tried performance on this screen, but also on a latency testing map.
+
+64
+00:05:00,960 --> 00:05:04,080
+This is very simple map, just black screen.
+
+65
+00:05:04,080 --> 00:05:06,720
+And as you can see, this is very empty room.
+
+66
+00:05:06,720 --> 00:05:11,120
+This is for testing latency. It's just black room with this white window.
+
+67
+00:05:11,120 --> 00:05:14,800
+This is to test latency with a tool click to photon.
+
+68
+00:05:14,800 --> 00:05:16,560
+My previous video was about that.
+
+69
+00:05:16,560 --> 00:05:21,520
+So, I know this room. And I've got more than 1,000 in that very simple map.
+
+70
+00:05:21,520 --> 00:05:25,500
+But on Windows, I've got more,500
+
+71
+00:05:25,840 --> 00:05:29,440
+on Windows. Again, very surprising results for me.
+
+72
+00:05:29,440 --> 00:05:35,680
+On the other hand, I'm using OBS and I'm recording this and I don't feel any heat to
+
+73
+00:05:35,680 --> 00:05:40,880
+performance. Maybe there is, but I don't feel any heat to performance, which is also
+
+74
+00:05:40,880 --> 00:05:44,320
+interesting. Another game I wanted to show you was Witcher 4.
+
+75
+00:05:44,320 --> 00:05:49,600
+I finished 100% this game on PlayStation 4, but I also got it on Steam.
+
+76
+00:05:49,600 --> 00:05:53,919
+And I wanted to show you how it performs on Bazite on Linux in general.
+
+77
+00:05:53,919 --> 00:06:00,240
+And also a fun fact, if you go to settings to properties, you can pick one of three
+
+78
+00:06:00,240 --> 00:06:05,440
+version. The classic one, the oldest one, which is maybe the easiest to run.
+
+79
+00:06:05,440 --> 00:06:09,520
+then the next gen or the newest one the remaster.
+
+80
+00:06:09,520 --> 00:06:15,199
+So in this case I will just show you the newest version as normal and I will apply 120
+
+81
+00:06:15,199 --> 00:06:18,960
+fps limiter or maybe you know what let's do 100.
+
+82
+00:06:18,960 --> 00:06:24,720
+Let's do 100. So this is free at 4K but with optimized settings.
+
+83
+00:06:24,720 --> 00:06:31,919
+I optimize settings for my liking and performance in this game on my PC on AMD GPU is
+
+84
+00:06:31,919 --> 00:06:36,319
+very slightly better on Linux for me than on Windows.
+
+85
+00:06:36,319 --> 00:06:42,400
+Not by much. It's like 1% 5% depends of settings, depends of resolution, but a little
+
+86
+00:06:42,400 --> 00:06:50,160
+bit better. However, what was surprising to me, it absolutely doesn't support rateracing.
+
+87
+00:06:50,160 --> 00:06:55,280
+Not at all. It looks amazing without rate tracing, but it doesn't support rate tracing
+
+88
+00:06:55,280 --> 00:07:02,000
+at all. You can pick it up like the preset for rate tracing, but it doesn't do anything.
+
+89
+00:07:02,000 --> 00:07:07,120
+It's the same performance. What is not a big deal for me personally because my GPU cannot
+
+90
+00:07:07,120 --> 00:07:08,880
+handle rate tracing very well.
+
+91
+00:07:08,880 --> 00:07:10,960
+The performance is so horrible.
+
+92
+00:07:10,960 --> 00:07:13,440
+It's never worth it on my GPU.
+
+93
+00:07:13,440 --> 00:07:16,000
+But if you had a stronger GPU, that would be a shame.
+
+94
+00:07:16,000 --> 00:07:21,919
+I'm not sure how it works for Nvidia, but on my AMD GPU, the rate tracing doesn't work
+
+95
+00:07:21,919 --> 00:07:28,160
+in this game. But for the settings I'm using, the performance is a little bit better,
+
+96
+00:07:28,160 --> 00:07:34,400
+what is good, I guess. And what was surprising for me, it fully supports Sony PlayStation
+
+97
+00:07:34,400 --> 00:07:40,319
+5 controller. And what I mean by that, it supports all the special features and especially
+
+98
+00:07:40,319 --> 00:07:44,080
+one what is very important for me, haptic feedback.
+
+99
+00:07:44,080 --> 00:07:49,280
+this very high resolution rumble which is very different from other controller.
+
+100
+00:07:49,280 --> 00:07:56,240
+This is unique for this one specific controller that is got haptic feedback motors inside
+
+101
+00:07:56,240 --> 00:08:00,879
+and it uses them correctly. It's not simple rumble.
+
+102
+00:08:00,879 --> 00:08:07,759
+It it feels really good. So when you ride in a horse it you can feel the hoofs touching
+
+103
+00:08:07,759 --> 00:08:10,800
+the sand. It's very cool. I love this feature.
+
+104
+00:08:10,800 --> 00:08:16,000
+So I'm very happy it works on Basite out of the box which is not always the case even
+
+105
+00:08:16,000 --> 00:08:22,860
+on Steam OS. So Basite absolutely well done and as you can see at the performance
+
+106
+00:08:23,120 --> 00:08:26,879
+let's just move not stay in one place.
+
+107
+00:08:26,879 --> 00:08:30,940
+So let's add some like traversal maybe statuters.
+
+108
+00:08:32,240 --> 00:08:39,099
+Okay. So, even if when I'm getting those screens and it looks gorgeous, by the way,
+
+109
+00:08:39,599 --> 00:08:43,760
+even without rate tracing, path tracing, look at this.
+
+110
+00:08:43,760 --> 00:08:46,060
+It's a little bit foggy.
+
+111
+00:08:47,440 --> 00:08:51,120
+Oh my god, such a cool game. Such a good game.
+
+112
+00:08:51,120 --> 00:08:53,920
+And by the way, you've got different numbers on the top.
+
+113
+00:08:53,920 --> 00:08:57,200
+This is from Steam. And different numbers from the app.
+
+114
+00:08:57,200 --> 00:09:02,399
+And the reason why different apps show different numbers is the same on Windows is because
+
+115
+00:09:02,399 --> 00:09:04,399
+they measure at different spot.
+
+116
+00:09:04,399 --> 00:09:11,040
+From what I understand, Steam measures FPS very very early before any other limiter.
+
+117
+00:09:11,040 --> 00:09:18,320
+So depends when your FPS is locked at what spot especially then then
+
+118
+00:09:18,320 --> 00:09:19,839
+it gives you different numbers.
+
+119
+00:09:19,839 --> 00:09:25,760
+And from what I understand, the early limiter, despite their name, it's actually lock
+
+120
+00:09:25,760 --> 00:09:29,519
+FPS a little bit later and it feels really good.
+
+121
+00:09:29,519 --> 00:09:33,440
+And a third game I wanted to show you is or was Dead Space.
+
+122
+00:09:33,440 --> 00:09:38,720
+And this is very interesting game because it has one of the best traversal starters
+
+123
+00:09:38,720 --> 00:09:44,320
+in recent history. And it's very difficult to fix those statutes.
+
+124
+00:09:44,320 --> 00:09:50,080
+And I wanted to show you the difference in performance on Linux because it performs
+
+125
+00:09:50,080 --> 00:09:54,320
+very differently. Not necessarily better, but very differently.
+
+126
+00:09:54,320 --> 00:09:56,160
+And let me show you what I mean by that.
+
+127
+00:09:56,160 --> 00:09:58,720
+Let me launch the game on Windows.
+
+128
+00:09:58,720 --> 00:10:03,839
+It's got very bad traversal statutes that you cannot get rid of them.
+
+129
+00:10:03,839 --> 00:10:08,480
+You can go through the same corridor 10 times and you get the same kind of stutters
+
+130
+00:10:08,480 --> 00:10:14,000
+10 times. And on Linux, when you first start the game, the performance is horrendous.
+
+131
+00:10:14,000 --> 00:10:20,480
+You've got like zero FPS and it feels like the game is compiling shaders like the CPU
+
+132
+00:10:20,480 --> 00:10:23,360
+is 100% and you cannot play for a moment.
+
+133
+00:10:23,360 --> 00:10:26,959
+But then after some time, everything is stabilized.
+
+134
+00:10:26,959 --> 00:10:32,800
+And even when you get some traversal status here and there, the longer you play, the
+
+135
+00:10:32,800 --> 00:10:36,480
+less of them you've got. And I wanted to show you that that difference.
+
+136
+00:10:36,480 --> 00:10:42,640
+So, I'm going through this corridor and on Windows I would get starters all the time.
+
+137
+00:10:42,640 --> 00:10:45,279
+I've got like constant stutters.
+
+138
+00:10:45,279 --> 00:10:49,120
+I still get them on Linux, but much much less.
+
+139
+00:10:49,120 --> 00:10:51,120
+I've got a tiny little bit over there.
+
+140
+00:10:51,120 --> 00:10:57,200
+And as you can see those numbers, I also dislike a little bit how the Mango had reads
+
+141
+00:10:57,200 --> 00:11:00,480
+those numbers. You need to reset the numbers quite often.
+
+142
+00:11:00,480 --> 00:11:02,620
+Let me reset again
+
+143
+00:11:03,920 --> 00:11:09,920
+because otherwise similar to MSI after burner default settings they get stuck if you
+
+144
+00:11:09,920 --> 00:11:11,760
+don't reset them often enough.
+
+145
+00:11:11,760 --> 00:11:18,640
+So, we've got a little bit tiny status over there, but much less much much much less
+
+146
+00:11:18,640 --> 00:11:25,120
+than on windows. And especially here, like I was passing this door on windows, this
+
+147
+00:11:25,120 --> 00:11:31,040
+broken lift. And every time I was passing on windows, I've was getting traversal stutter
+
+148
+00:11:31,040 --> 00:11:33,100
+all the time.
+
+149
+00:11:33,600 --> 00:11:38,320
+And now, let's play our secret song.
+
+150
+00:11:38,320 --> 00:11:42,720
+I've told you about about coping FPS, perfect FPS.
+
+151
+00:11:42,720 --> 00:11:49,200
+Why it's worth very often worth to cop your FPS in single player games specifically
+
+152
+00:11:49,200 --> 00:11:55,120
+because it can improve smoothness and it can improve 1% low.
+
+153
+00:11:55,120 --> 00:11:58,620
+Okay, let's play. >> Perfect FPS.
+
+154
+00:11:58,959 --> 00:12:00,860
+Perfect [music] FPS.
+
+155
+00:12:01,040 --> 00:12:04,640
+Perfect FPS. Uh uh uh uh. Perfect FPS.
+
+156
+00:12:04,640 --> 00:12:07,839
+Uh-huh. Uh-huh. Perfect FPS. Perfect FPS.
+
+157
+00:12:07,839 --> 00:12:09,678
+Perfect FPS. Slap on the limiter.
+
+158
+00:12:09,678 --> 00:12:11,760
+[music] Clean up that mess. Frame time flat.
+
+159
+00:12:11,760 --> 00:12:14,320
+No spikes, no stress. Look at that graph.
+
+160
+00:12:14,320 --> 00:12:17,680
+Perfect FPS. Perfect FPS. Perfect FPS.
+
+161
+00:12:17,680 --> 00:12:20,079
+Your GPU is chilling. [music] Your frame time's blessed.
+
+162
+00:12:20,079 --> 00:12:22,000
+Kept it right. Don't just guess.
+
+163
+00:12:22,000 --> 00:12:25,260
+Boom. Perfect freaking FPS.
+
+164
+00:12:25,920 --> 00:12:28,208
+Perfect FPS. [clears throat]
+
+165
+00:12:28,320 --> 00:12:30,540
+Perfect FPS.
+
+166
+00:12:30,880 --> 00:12:35,279
+So, that was the plan to show Basite and three different games how it performs.
+
+167
+00:12:35,279 --> 00:12:38,720
+And the performance in some games is worse than on Windows.
+
+168
+00:12:38,720 --> 00:12:45,200
+In some games is better than on Windows, but in general is very similar to any other
+
+169
+00:12:45,200 --> 00:12:50,800
+Linux distributions. And I've compared to like Cashios and other popular distributions
+
+170
+00:12:50,800 --> 00:12:53,680
+and it's within a margin of error.
+
+171
+00:12:53,680 --> 00:12:59,040
+Maybe Kashi is a little bit faster here and there, but the difference is so small, at least
+
+172
+00:12:59,040 --> 00:13:02,240
+on my PC, that it's really tiny.
+
+173
+00:13:02,240 --> 00:13:05,120
+It's like I'm we're talking about 2 FPS difference.
+
+174
+00:13:05,120 --> 00:13:10,480
+And also I wanted to show you how Bazite handles software software installation and
+
+175
+00:13:10,480 --> 00:13:13,600
+it's got very cool tool Bazar.
+
+176
+00:13:13,600 --> 00:13:19,120
+It's like app store and it's very nice, very easy, goodlooking.
+
+177
+00:13:19,120 --> 00:13:25,040
+You can install Google Chrome, other applications and in general, yeah, very cool distribution.
+
+178
+00:13:25,040 --> 00:13:31,920
+And I'm using KDE version for PC desktop without gaming mode, just normal desktop mode.
+
+179
+00:13:31,920 --> 00:13:37,440
+That's my favorite version of Basel because it lets you choose between KDE and Gnome
+
+180
+00:13:37,440 --> 00:13:40,160
+if you want gaming mode like on Steam OS.
+
+181
+00:13:40,160 --> 00:13:42,880
+I personally not a fan of of gaming mode.
+
+182
+00:13:42,880 --> 00:13:49,200
+I like just desktop and if I want to play it's on desktop but it gives you this nice
+
+183
+00:13:49,200 --> 00:13:54,480
+choice and comparing to Steam OS it gives you choice for a Nvidia version.
+
+184
+00:13:54,480 --> 00:13:56,639
+Steam OS doesn't offer you that.
+
+185
+00:13:56,639 --> 00:14:01,839
+I love Steam OS but having no Nvidia support is a big bummer.
+
+186
+00:14:01,839 --> 00:14:06,959
+So that was the plan to show you Basite what does it well and also highlight that there
+
+187
+00:14:06,959 --> 00:14:12,320
+is pretty much no difference in performance between different Linux distributions that
+
+188
+00:14:12,320 --> 00:14:17,600
+you can choose whatever you want doesn't need to be a gaming distributions all perform
+
+189
+00:14:17,600 --> 00:14:24,160
+about the same the numbers say that they are about the same I benchmarks games quite
+
+190
+00:14:24,160 --> 00:14:30,399
+a lot compared the numbers and yeah they're pretty much identical or very close to identical
+
+191
+00:14:30,399 --> 00:14:33,199
+some distributions can be a little bit faster.
+
+192
+00:14:33,199 --> 00:14:37,600
+Cashios can be a little bit a very tiny bit faster.
+
+193
+00:14:37,600 --> 00:14:41,120
+I'm talking like 1%. Okay, a margin of error.
+
+194
+00:14:41,120 --> 00:14:46,560
+But there is another part of the story that guys I don't understand.
+
+195
+00:14:46,560 --> 00:14:51,839
+I don't understand what is going on and why is going on.
+
+196
+00:14:51,839 --> 00:14:57,600
+On Linux, my favorite limiter and my favorite limiter in general or one of my favorite
+
+197
+00:14:57,600 --> 00:15:01,440
+limiters is early. On Linux you have very limited choice.
+
+198
+00:15:01,440 --> 00:15:06,240
+It's pretty much late, early or whatever games offer you.
+
+199
+00:15:06,240 --> 00:15:12,079
+There are more limiters available like Optiscaler offers you a limiter as well.
+
+200
+00:15:12,079 --> 00:15:19,600
+But the most popular is to use in Mango Hut and then either Mango Juice or Go Verle.
+
+201
+00:15:19,600 --> 00:15:22,240
+One of those two app. I prefer Mango Juice.
+
+202
+00:15:22,240 --> 00:15:28,959
+And I usually go for early. But I also recommend people guys, you need to test every
+
+203
+00:15:28,959 --> 00:15:32,160
+game, every PC, every PC is different.
+
+204
+00:15:32,160 --> 00:15:38,639
+You need to try and see. And I also would encourage people if you have VRR monitor,
+
+205
+00:15:38,639 --> 00:15:45,040
+G-Sync, free sync, VRR, adaptive sync, different names for the same thing basically
+
+206
+00:15:45,040 --> 00:15:50,720
+is how your VRR performs if it's stable.
+
+207
+00:15:50,720 --> 00:15:54,240
+And usually for me early is more stable.
+
+208
+00:15:54,240 --> 00:15:58,940
+But guys test yourself and I need to show you that because
+
+209
+00:15:58,959 --> 00:16:03,360
+bro it blew my mind. I don't understand what is going on.
+
+210
+00:16:03,360 --> 00:16:10,880
+So late late is usually less stable and let me show you late in basite in that space.
+
+211
+00:16:10,880 --> 00:16:18,079
+So this is slate limiter 60 fps and look at the FPS kind of stable like two FPS
+
+212
+00:16:18,079 --> 00:16:25,839
+or two hertz variation very stable VR I'm very happy with my VRR in general and now
+
+213
+00:16:25,839 --> 00:16:31,920
+it's early limiter that's supposed to be even more stable look at that what's going
+
+214
+00:16:31,920 --> 00:16:40,220
+on it's 91 hertz at 60 fps but but check it out completely broken I'm getting full range
+
+215
+00:16:40,560 --> 00:16:43,019
+I'm getting full range
+
+216
+00:16:43,040 --> 00:16:48,320
+from 48 to 120 Hz in 1 second, bro.
+
+217
+00:16:48,320 --> 00:16:51,120
+What is going on? And it doesn't feel that smooth.
+
+218
+00:16:51,120 --> 00:16:58,160
+It feels quite bad. And I've never never had that problem before on my PC.
+
+219
+00:16:58,160 --> 00:17:02,639
+I'm generally very happy with the VRR stability on my TV.
+
+220
+00:17:02,639 --> 00:17:09,280
+I'm using Samsung TV. I have dual TV setup and in general I'm very happy with VRR stability,
+
+221
+00:17:09,280 --> 00:17:16,400
+no flicker. I love it. I prefer it way more over VSYNC or fixed refresh rate
+
+222
+00:17:16,400 --> 00:17:19,360
+on my screen. But this is not right.
+
+223
+00:17:19,360 --> 00:17:25,199
+And you may say, okay, this game is broken or early limiter is broken or it's not as
+
+224
+00:17:25,199 --> 00:17:27,199
+stable as you may be thought.
+
+225
+00:17:27,199 --> 00:17:29,520
+But I've tried different distribution as well.
+
+226
+00:17:29,520 --> 00:17:36,160
+the same game, same settings, early limiter, 60fps, dead space.
+
+227
+00:17:36,160 --> 00:17:39,679
+And check it out. Way more stable.
+
+228
+00:17:39,679 --> 00:17:44,400
+Not perfectly stable. I'm not happy with those numbers, but this is like normal.
+
+229
+00:17:44,400 --> 00:17:48,480
+That's what's supposed to kind of be like few her hairs difference.
+
+230
+00:17:48,480 --> 00:17:50,220
+It's fine.
+
+231
+00:17:50,720 --> 00:17:52,460
+But why?
+
+232
+00:17:52,480 --> 00:17:58,160
+Why this is happening? And guys, if you have a VRR monitor, please let me know how is
+
+233
+00:17:58,160 --> 00:18:05,039
+your VRR stability. If you limit your FPS to let's say half of your monitor can handle
+
+234
+00:18:05,039 --> 00:18:10,880
+or 60 60 FPS is very good limiter because it's supposed to be extremely stable.
+
+235
+00:18:10,880 --> 00:18:15,039
+It's low enough FPS that's supposed to be extremely stable.
+
+236
+00:18:15,039 --> 00:18:21,039
+So please let me know how it is for you and especially if you've got Linux if for you
+
+237
+00:18:21,039 --> 00:18:28,080
+early or late limiter gives you better VR data not the numbers data
+
+238
+00:18:28,080 --> 00:18:32,860
+numbers early gives better but VRR
+
+239
+00:18:32,880 --> 00:18:38,940
+in some cases it seems to late limiter gives better VR
+
+240
+00:18:39,600 --> 00:18:45,120
+I'm still comprehending that trying to comprehend that I don't understand What's going
+
+241
+00:18:45,120 --> 00:18:51,919
+on? And I would like to understand what the hell is going on.
+
+242
+00:18:51,919 --> 00:18:54,780
+Same game, same limiter.
+
+243
+00:18:54,880 --> 00:18:57,280
+Everything seems to be kind of the same.
+
+244
+00:18:57,280 --> 00:18:59,120
+There's a different sync option.
+
+245
+00:18:59,120 --> 00:19:01,900
+This is NT sync.
+
+246
+00:19:02,080 --> 00:19:05,120
+Maybe that's the one. I don't know.
+
+247
+00:19:05,120 --> 00:19:11,740
+I I don't understand. So guys, thank you for watching and see you in the next one.
+
+248
+00:19:11,919 --> 00:19:14,320
+>> Perfect FPS. [music] Uh- uh.
+
+249
+00:19:14,320 --> 00:19:17,679
+Perfect FPS. Uh uh uh. Perfect FPS.
+
+250
+00:19:17,679 --> 00:19:20,960
+Uh uh uh uh. Perfect FPS. [music] Uh uh.
+
+251
+00:19:20,960 --> 00:19:24,000
+Perfect FPS. Perfect FPS. Perfect FPS.
+
+252
+00:19:24,000 --> 00:19:26,160
+Slap on a limiter. Clean up that mess.
+
+253
+00:19:26,160 --> 00:19:28,400
+Frame time flat. No spikes, [music] no stress.
+
+254
+00:19:28,400 --> 00:19:30,880
+Look at that graph. Perfect FPS.
+
+255
+00:19:30,880 --> 00:19:32,880
+Perfect FPS. [music] Perfect FPS.
+
+256
+00:19:32,880 --> 00:19:35,200
+Your GPU's chilling. Your frame time's blessed.
+
+257
+00:19:35,200 --> 00:19:37,120
+Cap it right. Don't just guess.
+
+258
+00:19:37,120 --> 00:19:40,299
+BOOM. PERFECT FREAKING FPS.
+

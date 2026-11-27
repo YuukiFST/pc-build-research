@@ -1,0 +1,1100 @@
+1
+00:00:00,320 --> 00:00:01,280
+Hey guys, welcome to my channel.
+
+2
+00:00:01,280 --> 00:00:05,120
+Guys, this is continuation of my previous video about perfect FPS.
+
+3
+00:00:05,120 --> 00:00:07,360
+Previous one was about 60 FPS.
+
+4
+00:00:07,360 --> 00:00:10,600
+This is 120 FPS in Cyberpunk.
+
+5
+00:00:10,600 --> 00:00:17,520
+It's low resolution, but getting 1% low and 0.1% low, so stable, the frame time graph
+
+6
+00:00:17,520 --> 00:00:19,120
+so stable, guys, it's not easy.
+
+7
+00:00:19,120 --> 00:00:22,560
+If you ever tried to do it before, you know how difficult is that.
+
+8
+00:00:22,560 --> 00:00:25,640
+And guys, I can flip like, you know, flip the mouse.
+
+9
+00:00:25,640 --> 00:00:29,360
+I can shout AMD up and guys, nothing happens.
+
+10
+00:00:29,360 --> 00:00:32,520
+And this is not any FPS limited.
+
+11
+00:00:32,520 --> 00:00:35,040
+It's not just oh, I just limit FPS.
+
+12
+00:00:35,040 --> 00:00:39,360
+Guys, I will show you I can unlock the FPS here.
+
+13
+00:00:39,360 --> 00:00:41,980
+And let me reset the FPS.
+
+14
+00:00:42,000 --> 00:00:45,840
+So, look, I've got a lot of FPS, but look at 1% low.
+
+15
+00:00:45,840 --> 00:00:49,960
+Horrible. Look at the delta between top and down.
+
+16
+00:00:49,960 --> 00:00:57,440
+Disaster. This is like it's worse than before, even though the FPS shows very high number,
+
+17
+00:00:57,440 --> 00:00:58,840
+that's not better experience.
+
+18
+00:00:58,840 --> 00:01:04,280
+It's worse experience. I said, "Oh, just just lock within the game." Guys, let me show
+
+19
+00:01:04,280 --> 00:01:07,940
+you. The game has two limiters.
+
+20
+00:01:08,080 --> 00:01:10,900
+Look, let me let me lock.
+
+21
+00:01:12,880 --> 00:01:16,520
+And reset the again. I have shift F4.
+
+22
+00:01:16,520 --> 00:01:23,320
+Look, 120. If you look just at FPS and average FPS, you said, "Oh, this is perfectly
+
+23
+00:01:23,320 --> 00:01:28,120
+stable." But when you check 1% low and 0.1% low, it's not as stable.
+
+24
+00:01:28,120 --> 00:01:30,600
+The graph is not completely flat.
+
+25
+00:01:30,600 --> 00:01:34,080
+And And some may say, "Oh, you're using the wrong limiter.
+
+26
+00:01:34,080 --> 00:01:37,720
+You're supposed to use the VSync." Okay, let's try that one.
+
+27
+00:01:37,720 --> 00:01:44,240
+The same 120 FPS limit. Even within the game, you have two of them.
+
+28
+00:01:44,240 --> 00:01:47,080
+That supposed to do the same thing.
+
+29
+00:01:47,080 --> 00:01:50,160
+Look at the FPS now, even worse.
+
+30
+00:01:50,160 --> 00:01:52,020
+Even worse.
+
+31
+00:01:52,560 --> 00:01:57,200
+They're Yeah, supposed to do the same, but they do completely different job.
+
+32
+00:01:57,200 --> 00:02:02,240
+Completely different job. Because guys, frame limiter is not just slowing down your
+
+33
+00:02:02,240 --> 00:02:04,600
+car on a motorway. It's not the same.
+
+34
+00:02:04,600 --> 00:02:10,640
+It's not slowing down from 200 miles an hour to like 120 miles an hour.
+
+35
+00:02:10,640 --> 00:02:14,480
+The way limiter works, they are actually way more complicated.
+
+36
+00:02:14,480 --> 00:02:21,160
+Imagine you have like 1 m of domino and from 200 you need to leave just 120.
+
+37
+00:02:21,160 --> 00:02:24,200
+Which domino you going to remove?
+
+38
+00:02:24,200 --> 00:02:26,080
+You cannot just remove from the middle.
+
+39
+00:02:26,080 --> 00:02:29,840
+You remove and you need to space them evenly.
+
+40
+00:02:29,840 --> 00:02:34,640
+That That's the challenge. The frame pacing algorithm behind them, that's what makes
+
+41
+00:02:34,640 --> 00:02:36,640
+a difference. Let Let me reset.
+
+42
+00:02:36,640 --> 00:02:40,880
+And guys, I'm making this super difficult for myself because I'm running OBS on the
+
+43
+00:02:40,880 --> 00:02:47,000
+same computer and I have Chrome open with multiple YouTube.
+
+44
+00:02:47,000 --> 00:02:52,360
+Guys, this is 1% low killer. Having this open kills 1% low.
+
+45
+00:02:52,360 --> 00:02:56,400
+And that limiter can you know, fix everything.
+
+46
+00:02:56,400 --> 00:02:59,640
+And quick reminder what I'm using.
+
+47
+00:02:59,640 --> 00:03:02,380
+So, this is MSI Afterburner.
+
+48
+00:03:02,519 --> 00:03:05,600
+MSI Afterburner comes with this app here.
+
+49
+00:03:05,600 --> 00:03:12,780
+And when you go to set up, just to be sure you pick one of four limiters.
+
+50
+00:03:13,000 --> 00:03:17,080
+And I'm picking A since that's my favorite for Windows.
+
+51
+00:03:17,080 --> 00:03:20,320
+Actually not one of my favorites for Windows.
+
+52
+00:03:20,320 --> 00:03:22,840
+And enable frame time limiter.
+
+53
+00:03:22,840 --> 00:03:27,480
+Make sure it's on. With a hot key you can switch it on and off in the game.
+
+54
+00:03:27,480 --> 00:03:33,280
+And some people recommended me in my previous video to untick enable passive waiting,
+
+55
+00:03:33,280 --> 00:03:36,360
+which actually enable active waiting.
+
+56
+00:03:36,360 --> 00:03:37,959
+And I think it's actually does work.
+
+57
+00:03:37,959 --> 00:03:41,440
+It actually improves even further the frame pacing.
+
+58
+00:03:41,440 --> 00:03:48,320
+So, that's the trick. And then you set whatever FPS you set here it actually improve
+
+59
+00:03:48,320 --> 00:03:53,600
+frame pacings as well. I said this is continuation from my previous video about perfect
+
+60
+00:03:53,600 --> 00:03:59,040
+60. The video was super popular after this partially thanks to Every Fin O Led.
+
+61
+00:03:59,040 --> 00:04:02,080
+The guy gave me the best shoutout I've ever seen, guys.
+
+62
+00:04:02,080 --> 00:04:04,080
+He was so excited about this video.
+
+63
+00:04:04,080 --> 00:04:09,400
+He liked this so much and he asked his audience to go to my channel to like and subscribe.
+
+64
+00:04:09,400 --> 00:04:11,520
+Beautiful. So, thank you so much.
+
+65
+00:04:11,520 --> 00:04:18,920
+So, answering the questions MSI Afterburner, you download for Yeah, from MSI download.
+
+66
+00:04:18,920 --> 00:04:22,640
+It's just very simple two apps and it comes two apps in one.
+
+67
+00:04:22,640 --> 00:04:27,600
+One is MSI as seen here and I'll show you my settings.
+
+68
+00:04:27,600 --> 00:04:34,760
+Now, it's a little bit complicated but the most important ones are 1% low
+
+69
+00:04:34,760 --> 00:04:38,040
+average frame rate. You tick over there.
+
+70
+00:04:38,040 --> 00:04:45,360
+Um try to not tick too many options like CPU every single core uh power draw because
+
+71
+00:04:45,360 --> 00:04:50,440
+the more you tick, the more likely you can actually create starters because every sensor
+
+72
+00:04:50,440 --> 00:04:55,400
+like polling data from each sensor can actually cause starters.
+
+73
+00:04:55,400 --> 00:04:59,880
+But just the basics like frame rate, uh RAM, I think that's safe.
+
+74
+00:04:59,880 --> 00:05:04,760
+And as you see it Yeah, I I can still manage to have stable FPS.
+
+75
+00:05:04,760 --> 00:05:08,200
+And this begin recording a lot of people ask me as well.
+
+76
+00:05:08,200 --> 00:05:11,240
+I've got shift F4 because it's the same on Linux.
+
+77
+00:05:11,240 --> 00:05:17,560
+So, on Windows I set to shift F4 and that begin recording also reset the counters.
+
+78
+00:05:17,560 --> 00:05:20,120
+Reset 1% low, reset the graph.
+
+79
+00:05:20,120 --> 00:05:23,240
+So, I've got shift F4 to reset that.
+
+80
+00:05:23,240 --> 00:05:29,160
+Shift F2, I can switch off the graph so I can keep the limiter but I don't need to keep
+
+81
+00:05:29,160 --> 00:05:33,320
+the graph on the screen and keep looking because I know it's 120.
+
+82
+00:05:33,320 --> 00:05:35,720
+It's locked so I know it's 120.
+
+83
+00:05:35,720 --> 00:05:42,280
+So, MSI Afterburner and it comes with RivaTuner which usually hides there when you click
+
+84
+00:05:42,280 --> 00:05:46,880
+there, this blue icon there. That's the RivaTuner.
+
+85
+00:05:46,880 --> 00:05:51,680
+And you go to setup and you've got all these extra options.
+
+86
+00:05:51,680 --> 00:05:54,620
+And as I mentioned before, it's async.
+
+87
+00:05:54,760 --> 00:05:57,600
+That's gives the best results for me.
+
+88
+00:05:57,600 --> 00:05:59,760
+And with this one ticked off.
+
+89
+00:05:59,760 --> 00:06:04,360
+But guys, this frame pacing is such a rabbit hole and it's much deeper than I thought.
+
+90
+00:06:04,360 --> 00:06:08,760
+There's so many limiters and every limiter give different result.
+
+91
+00:06:08,760 --> 00:06:13,080
+Like a lot of people for example recommended me Special K.
+
+92
+00:06:13,080 --> 00:06:18,040
+I I actually like this app, but I was using this app for different reasons.
+
+93
+00:06:18,040 --> 00:06:24,240
+But when you scroll down, the very first feature they mentioned is advanced FPS limiter,
+
+94
+00:06:24,240 --> 00:06:27,760
+especially for automatic VRR optimization.
+
+95
+00:06:27,760 --> 00:06:33,440
+And this is one of the thing I don't understand fully yet because when I activate that
+
+96
+00:06:33,440 --> 00:06:40,520
+frame time limiter, the the graph from Special K is perfectly flat, but the graph
+
+97
+00:06:40,520 --> 00:06:47,240
+from MSI Afterburner is not. So, I don't know which one is telling me like the better
+
+98
+00:06:47,240 --> 00:06:52,480
+truth or maybe they both telling me the truth, but which one is more relevant to me.
+
+99
+00:06:52,480 --> 00:06:56,080
+But this app is amazing and I highly recommend to try it out.
+
+100
+00:06:56,080 --> 00:07:00,560
+It's very advanced, you've got a lot of features, not just FPS limiter.
+
+101
+00:07:00,560 --> 00:07:02,560
+So guys, I've tested this in few games.
+
+102
+00:07:02,560 --> 00:07:05,280
+So as a reminder, this is Cyberpunk.
+
+103
+00:07:05,280 --> 00:07:08,600
+This is 1080p, but perfect FPS.
+
+104
+00:07:08,600 --> 00:07:14,000
+I've tried in Counter-Strike, I've got perfect 300 FPS.
+
+105
+00:07:14,000 --> 00:07:19,960
+And this is without lock. So I've got more FPS without the lock, but look at 1% low
+
+106
+00:07:19,960 --> 00:07:25,280
+and look at the graph. It's like serrated knife you know, for bread.
+
+107
+00:07:25,280 --> 00:07:27,919
+Look at this. And let's go back here.
+
+108
+00:07:27,919 --> 00:07:30,000
+Perfect line, perfectly flat.
+
+109
+00:07:30,000 --> 00:07:37,240
+So this limiter also spread out this FPS evenly, so I've got actually better
+
+110
+00:07:37,240 --> 00:07:42,080
+1% low than over here. It actually boosts 1% low.
+
+111
+00:07:42,080 --> 00:07:46,920
+But as you saw, not every FPS limiter does the same thing.
+
+112
+00:07:46,920 --> 00:07:51,360
+If I FPS lock within the game, it does nothing like that.
+
+113
+00:07:51,360 --> 00:07:57,200
+It's just lower this one down, but it keeps the 1% low as low as it was.
+
+114
+00:07:57,200 --> 00:08:01,260
+Um Resident Evil 9, perfect 120.
+
+115
+00:08:02,440 --> 00:08:05,200
+And guys, some of you say, "Yeah, but it adds latency.
+
+116
+00:08:05,200 --> 00:08:10,640
+It's not for actual real gamers." Guys, so like Frame Chaser, maybe you know this channel.
+
+117
+00:08:10,640 --> 00:08:17,560
+He's a good player as well, and he specializes in like optimizing PCs, optimizing games.
+
+118
+00:08:17,560 --> 00:08:20,080
+He's using FPS limiter as well.
+
+119
+00:08:20,080 --> 00:08:23,919
+He's using something from MSI Afterburner, in my belief.
+
+120
+00:08:23,919 --> 00:08:27,200
+I don't know which one, but he does lock FPS as well.
+
+121
+00:08:27,200 --> 00:08:29,760
+I just I'm just not sure which one.
+
+122
+00:08:29,760 --> 00:08:36,039
+So, yeah, even really good players, competitive players, well, some of them still lock
+
+123
+00:08:36,039 --> 00:08:41,760
+FPS. But, it is true that some of them add more latency than the others.
+
+124
+00:08:41,760 --> 00:08:46,680
+But, pretty much lowering FPS always adds latencies.
+
+125
+00:08:46,680 --> 00:08:54,560
+That's why some people never lock FPS, even if it goes way beyond what the monitor display,
+
+126
+00:08:54,560 --> 00:09:00,360
+because the more FPS the game can like generate, the lower the latency is.
+
+127
+00:09:00,360 --> 00:09:05,920
+But, then you have like screen tearing and like horrible image, horrible frame pacing,
+
+128
+00:09:05,920 --> 00:09:07,880
+but the latency then is lower.
+
+129
+00:09:07,880 --> 00:09:14,040
+But, I think I agree with Frame Chaser to lower the FPS to at least make the game look
+
+130
+00:09:14,040 --> 00:09:16,240
+smooth without screen tearing.
+
+131
+00:09:16,240 --> 00:09:22,200
+But, also he's got very fast monitor, so it's completely different than 120 FPS.
+
+132
+00:09:22,200 --> 00:09:25,520
+But, I'm more of a single player gamer.
+
+133
+00:09:25,520 --> 00:09:30,960
+So, this is from Nioh 3, a very difficult game to run on Windows and Linux.
+
+134
+00:09:30,960 --> 00:09:33,040
+On Linux, it's horrible, actually.
+
+135
+00:09:33,040 --> 00:09:35,640
+It It works better on Windows.
+
+136
+00:09:35,640 --> 00:09:41,440
+I could get about perfect 60 FPS, but in different places it goes down.
+
+137
+00:09:41,440 --> 00:09:47,220
+And on Steam OS, I've got Steam OS installed, 7900 XT X 7800
+
+138
+00:09:47,400 --> 00:09:54,440
+X 3D, so full AMD normal PC. I've got 300 FPS as well and perfect frame
+
+139
+00:09:54,440 --> 00:09:56,760
+time graph in Counter-Strike.
+
+140
+00:09:56,760 --> 00:09:58,160
+I'm not a Counter-Strike player.
+
+141
+00:09:58,160 --> 00:10:02,280
+I just wanted to test if it works in a competitive game.
+
+142
+00:10:02,280 --> 00:10:09,360
+120 FPS in Resident Evil. And the settings, if you use Steam OS on
+
+143
+00:10:09,360 --> 00:10:12,120
+Linux, I'm using Mango Juice.
+
+144
+00:10:12,120 --> 00:10:14,800
+A lot of people prefer go overlay.
+
+145
+00:10:14,800 --> 00:10:18,160
+I personally prefer Mango Juice because it's easier to use.
+
+146
+00:10:18,160 --> 00:10:23,400
+You just set up 120, for example, and I like because you can put 118 just manually.
+
+147
+00:10:23,400 --> 00:10:29,480
+You have three limiters. You can shift between three different limiters with shift F1.
+
+148
+00:10:29,480 --> 00:10:32,920
+And my setting is early. It's got only two settings.
+
+149
+00:10:32,920 --> 00:10:35,320
+It's very simple, early or late.
+
+150
+00:10:35,320 --> 00:10:37,920
+And early works better for me.
+
+151
+00:10:37,920 --> 00:10:44,120
+And I set Vsync to unset. Now you can change here, but that's my settings.
+
+152
+00:10:44,120 --> 00:10:46,160
+And I've got very good results.
+
+153
+00:10:46,160 --> 00:10:50,200
+And this is actually from my older video when I discovered that how it works that I
+
+154
+00:10:50,200 --> 00:10:57,320
+can actually improved 1% lows with very specific, again, with very specific limiters.
+
+155
+00:10:57,320 --> 00:11:02,240
+If I limit the game within the game, it doesn't improve 1% low.
+
+156
+00:11:02,240 --> 00:11:07,560
+It must be that specific limiter on Windows and Linux.
+
+157
+00:11:07,560 --> 00:11:12,160
+And look at the graph here and also this one here from Steam.
+
+158
+00:11:12,160 --> 00:11:18,640
+You have 120 FPS, but low and highs is very stable, as you can see, very close to each
+
+159
+00:11:18,640 --> 00:11:23,120
+other. And some people ask me if that limiter can actually fix games like badly optimized
+
+160
+00:11:23,120 --> 00:11:28,680
+with bad starters. And they ask And they ask specifically about Dead Space because it's
+
+161
+00:11:28,680 --> 00:11:34,400
+famous for starters. And guys, unfortunately, on Windows, it didn't work.
+
+162
+00:11:34,400 --> 00:11:41,640
+I still had stutters, actually quite bad, but on Linux, it pretty much
+
+163
+00:11:41,640 --> 00:11:47,600
+fixed the stutters. I've got perfectly flat most of the time, much better 1% low.
+
+164
+00:11:47,600 --> 00:11:53,120
+So, I was using Steam OS for that example, but most Linux pretty much are the same for
+
+165
+00:11:53,120 --> 00:11:59,800
+that. And guys, another thing, if you want like more smooth gameplay, I recommend to
+
+166
+00:11:59,800 --> 00:12:06,800
+use a gamepad because guys, when you think about FPS and smoothness of FPS, how smooth
+
+167
+00:12:06,800 --> 00:12:12,240
+is the game, you think about camera movement, not just the game.
+
+168
+00:12:12,240 --> 00:12:16,400
+When you're not moving, when you're not looking, that's you don't need much FPS.
+
+169
+00:12:16,400 --> 00:12:22,320
+It's about camera movement and the algorithm of turning the camera with the mouse and
+
+170
+00:12:22,320 --> 00:12:26,000
+turning your camera with a controller is very different.
+
+171
+00:12:26,000 --> 00:12:33,760
+So, with a controller, 60 FPS can often feel still smoother than 120
+
+172
+00:12:33,760 --> 00:12:39,400
+FPS with a mouse. But, I understand that if you got used to a mouse and keyboard, you're
+
+173
+00:12:39,400 --> 00:12:41,520
+not switching to a controller.
+
+174
+00:12:41,520 --> 00:12:47,480
+But, I'm just saying that controller can actually increase the feeling of smoothness,
+
+175
+00:12:47,480 --> 00:12:51,960
+the the camera panning. And think about movies.
+
+176
+00:12:51,960 --> 00:12:58,640
+Movies, like cinema movies, are recorded in 24 FPS, but because there is very little
+
+177
+00:12:58,640 --> 00:13:05,160
+camera panning, everything is like static camera, 24 FPS feels plenty.
+
+178
+00:13:05,160 --> 00:13:12,000
+In rare cases, when actually you have camera panning in a movie, like a cinematic movie,
+
+179
+00:13:12,000 --> 00:13:17,800
+it it looks horrible. It looks like it's something broken, but it's very rarely done
+
+180
+00:13:17,800 --> 00:13:23,600
+in movies. And guys, I wanted to show you this gold of a comment from yeah, 8-year-old
+
+181
+00:13:23,600 --> 00:13:31,360
+video from this guy here who says that he is AMD developer who wrote
+
+182
+00:13:31,360 --> 00:13:36,960
+the FPS limiter for Radeon and AMD Chill.
+
+183
+00:13:36,960 --> 00:13:41,680
+And I will show you. For AMD, you have two limiters, pretty much.
+
+184
+00:13:41,680 --> 00:13:44,080
+AMD Chill, which is very cool.
+
+185
+00:13:44,080 --> 00:13:51,120
+It's one of my favorite. It's got double limiter and frame rate target
+
+186
+00:13:51,120 --> 00:13:54,680
+control here, which seemingly does the same.
+
+187
+00:13:54,680 --> 00:14:00,040
+But this one is double. You set up different limits here.
+
+188
+00:14:00,040 --> 00:14:05,480
+One is for when you moving, when you moving camera, and one when you not moving camera.
+
+189
+00:14:05,480 --> 00:14:11,560
+It's optimized to save power, but it works very well as a FPS limiter.
+
+190
+00:14:11,560 --> 00:14:14,040
+It's actually my one of my favorite as well.
+
+191
+00:14:14,040 --> 00:14:18,340
+This one specifically. I usually set up both the same.
+
+192
+00:14:18,520 --> 00:14:23,320
+But for example, if you are on a laptop and you want to save power and you play like
+
+193
+00:14:23,320 --> 00:14:25,800
+slower game, this is amazing.
+
+194
+00:14:25,800 --> 00:14:28,920
+This is such a cool idea with Radeon Chill.
+
+195
+00:14:28,920 --> 00:14:32,120
+But what is interesting, what he says about this one.
+
+196
+00:14:32,120 --> 00:14:37,760
+Like for example, he said the normal frame rate limiter make sure that the frames are
+
+197
+00:14:37,760 --> 00:14:39,260
+displayed
+
+198
+00:14:39,360 --> 00:14:46,560
+at regular pace. When the other Chill make sure that the frames are submitted to the
+
+199
+00:14:46,560 --> 00:14:52,360
+GPU at a regular pace, which means that there are very big difference between all those
+
+200
+00:14:52,360 --> 00:14:55,360
+algorithms that limit the FPS.
+
+201
+00:14:55,360 --> 00:15:00,200
+Like they are limit FPS at different place in the pipeline.
+
+202
+00:15:00,200 --> 00:15:07,080
+Some are limiting the FPS like pacing the FPS just before the display, just before showing
+
+203
+00:15:07,080 --> 00:15:13,520
+you on your screen, when others pacing them very early, which gives different results.
+
+204
+00:15:13,520 --> 00:15:16,200
+And it affects latency differently as well.
+
+205
+00:15:16,200 --> 00:15:18,440
+And guys, it goes beyond that.
+
+206
+00:15:18,440 --> 00:15:24,800
+Even the monitor affects the perception of FPS or of smoothness.
+
+207
+00:15:24,800 --> 00:15:26,920
+And guys, there are so many of these limiters.
+
+208
+00:15:26,920 --> 00:15:28,560
+Actually, I made a quick list.
+
+209
+00:15:28,560 --> 00:15:35,400
+Look, like in game, like in Cyberpunk, in Resident Evil, in like most games, you have
+
+210
+00:15:35,400 --> 00:15:40,600
+in-game frame limiter. And at the same time, in-game VSync, which is supposed to do
+
+211
+00:15:40,600 --> 00:15:43,480
+pretty much the same thing, a limiter.
+
+212
+00:15:43,480 --> 00:15:50,280
+Adrenalin have Radeon Chill, have Adrenalin frame rate target control, VSync.
+
+213
+00:15:50,280 --> 00:15:54,680
+FreeSync you can on off and you you know, like mix and match with FreeSync with these
+
+214
+00:15:54,680 --> 00:15:57,400
+options. Windows have VRR as well.
+
+215
+00:15:57,400 --> 00:15:59,240
+You can switch it on and off.
+
+216
+00:15:59,240 --> 00:16:03,320
+MSI Afterburner, as I showed you before, have four.
+
+217
+00:16:03,320 --> 00:16:05,560
+This one app alone have four.
+
+218
+00:16:05,560 --> 00:16:09,520
+Special K has its own limiter with different settings.
+
+219
+00:16:09,520 --> 00:16:11,200
+All of them have different results.
+
+220
+00:16:11,200 --> 00:16:16,080
+And the monitor or TVs have their own algorithms how they space the frame, when they
+
+221
+00:16:16,080 --> 00:16:19,120
+actually receive the frame, and how they display.
+
+222
+00:16:19,120 --> 00:16:22,440
+It's actually quite a lot of topics when you go on Reddit.
+
+223
+00:16:22,440 --> 00:16:28,839
+People asking, "Oh, why my new monitor like makes the 60 FPS look so bad when my older
+
+224
+00:16:28,839 --> 00:16:33,520
+monitor makes the 60 FPS looks okay." Or what other way around.
+
+225
+00:16:33,520 --> 00:16:39,280
+Or why my TV display 60 FPS so well and my gaming monitor so bad.
+
+226
+00:16:39,280 --> 00:16:44,600
+Guys, monitor as well or TV as well affects frame pacing as well, which is crazy.
+
+227
+00:16:44,600 --> 00:16:47,280
+It's like the rabbit hole is so deep.
+
+228
+00:16:47,280 --> 00:16:51,080
+And guys, I wish I could speak like to some developers.
+
+229
+00:16:51,080 --> 00:16:56,360
+Like if I had a chance, the privilege to speak to some, I don't know, Nvidia or Radeon
+
+230
+00:16:56,360 --> 00:17:02,120
+developers or Intel developers for the drivers, because I think this is under appreciated
+
+231
+00:17:02,120 --> 00:17:08,959
+technology, this frame pacing, because it it can drastically change the perception of
+
+232
+00:17:08,959 --> 00:17:16,360
+the game, how smooth the game can be, how 60 FPS, if it's perfect 60 FPS, how amazing
+
+233
+00:17:16,360 --> 00:17:22,880
+it can feel, or how bad 200 FPS can feel if the frame pacing is all over the place.
+
+234
+00:17:22,880 --> 00:17:30,000
+It's all is wasted because I've got 250 almost 300 FPS in Cyberpunk, but like 30
+
+235
+00:17:30,000 --> 00:17:34,040
+40 1% low. Like the delta is insane.
+
+236
+00:17:34,040 --> 00:17:36,160
+It's like, you know, up and down.
+
+237
+00:17:36,160 --> 00:17:40,760
+Imagine on a motorway going, you know, speeding up and slowing down.
+
+238
+00:17:40,760 --> 00:17:46,400
+Or domino, you know, when the there's a big space in between and domino falls and doesn't
+
+239
+00:17:46,400 --> 00:17:50,840
+fall the next one because there's no proper spacing.
+
+240
+00:17:50,840 --> 00:17:53,240
+One of the reason is like pixel response time.
+
+241
+00:17:53,240 --> 00:17:59,440
+Like sometimes the faster your monitor is, it can make 60 FPS look worse.
+
+242
+00:17:59,440 --> 00:18:01,960
+So, it's kind of a trade-off, but it's not exactly that.
+
+243
+00:18:01,960 --> 00:18:09,360
+I've got 120 FPS, and it looks way better and way smoother than actually my cheap
+
+244
+00:18:09,360 --> 00:18:12,880
+PC monitor. So, yeah, guys, the rabbit hole is deep.
+
+245
+00:18:12,880 --> 00:18:19,280
+Is very deep. Um I hope I answered some questions, but at the same time, guys, I've
+
+246
+00:18:19,280 --> 00:18:21,560
+got way more questions myself.
+
+247
+00:18:21,560 --> 00:18:26,200
+I thought it's a much simpler subject, and this technology is much more interesting
+
+248
+00:18:26,200 --> 00:18:30,920
+than I thought. This frame pacing, how different it can be, the experience when it's
+
+249
+00:18:30,920 --> 00:18:36,400
+perfect, it's amazing, and yeah, it can absolutely destroy the experience if you have
+
+250
+00:18:36,400 --> 00:18:38,840
+stutters, if you have bad pacing.
+
+251
+00:18:38,840 --> 00:18:44,080
+And yeah, guys, I'm actually on a on a Discord on Hardware Unboxed channel, and I've
+
+252
+00:18:44,080 --> 00:18:47,240
+got yeah, discussion with other people about this.
+
+253
+00:18:47,240 --> 00:18:49,200
+I'm learning as well, guys, with you.
+
+254
+00:18:49,200 --> 00:18:54,560
+So, ladies and gentlemen, I hope I answered some questions, but I also probably generated
+
+255
+00:18:54,560 --> 00:18:57,960
+even more as well. What is the best?
+
+256
+00:18:57,960 --> 00:19:04,720
+Um guys, my favorite, I don't know why, but something is different on Linux for me.
+
+257
+00:19:04,720 --> 00:19:09,200
+Like the smoothness on Linux, even though the numbers look similar or sometimes are
+
+258
+00:19:09,200 --> 00:19:11,620
+maybe a little bit worse,
+
+259
+00:19:11,800 --> 00:19:14,480
+it feels super smooth at the same time.
+
+260
+00:19:14,480 --> 00:19:18,760
+Well, in many case actually it is better numbers as well, but even if the numbers are
+
+261
+00:19:18,760 --> 00:19:23,040
+the same, for me this option is my favorite.
+
+262
+00:19:23,040 --> 00:19:28,040
+Like in mango juice or go over lace the same early setting, I love it.
+
+263
+00:19:28,040 --> 00:19:34,440
+I don't know what is that, what is different, but the frame pacing for me feels better
+
+264
+00:19:34,440 --> 00:19:38,440
+on Linux or Steam OS, Casio OS, Bodhi Gentoo.
+
+265
+00:19:38,440 --> 00:19:43,480
+Yeah, Linux in general. Ironically, Windows right now, but I've been on Windows is more
+
+266
+00:19:43,480 --> 00:19:49,040
+complicated because there's so many options and so many really bad ones.
+
+267
+00:19:49,040 --> 00:19:54,360
+Uh, so it's more important when on Linux it's pretty much just early and late, just
+
+268
+00:19:54,360 --> 00:19:56,560
+two options here and that's it.
+
+269
+00:19:56,560 --> 00:20:02,680
+So, super simple on Linux and you've got that amazing results pretty much by default.
+
+270
+00:20:02,680 --> 00:20:07,280
+Um, on Windows I like asyncs or this one here.
+
+271
+00:20:07,280 --> 00:20:11,800
+I don't know what is the equivalent on Nvidia because I haven't used Nvidia for a while.
+
+272
+00:20:11,800 --> 00:20:17,760
+Maybe I'm going to buy for next generation to not be stuck on one uh, on one solution
+
+273
+00:20:17,760 --> 00:20:19,760
+all the time. We'll see how the prices will be.
+
+274
+00:20:19,760 --> 00:20:23,560
+At the moment the prices obviously are crazy, so maybe I'm going to stay on this PC
+
+275
+00:20:23,560 --> 00:20:29,100
+for another 10 years or so. Thank you for watching and see you in the next one.
+

@@ -1,0 +1,760 @@
+1
+00:00:00,000 --> 00:00:01,160
+Hi guys, welcome to my channel.
+
+2
+00:00:01,160 --> 00:00:07,160
+I've done few video about perfect FPS, perfect 60, 120, how to improve frame pacing
+
+3
+00:00:07,160 --> 00:00:11,920
+using RivaTuner statistics server I'm using right now, and how to get this beautiful
+
+4
+00:00:11,920 --> 00:00:18,520
+flat graph very satisfying. But people ask me how to fix stutters because whatever they
+
+5
+00:00:18,520 --> 00:00:21,600
+do, what I do, they don't get perfect performance.
+
+6
+00:00:21,600 --> 00:00:27,560
+And guys, how to fix stutters a little bit like asking how to fix a slow car.
+
+7
+00:00:27,560 --> 00:00:33,840
+It's not sometimes it's not as easy and some solutions, some problems are so extremely
+
+8
+00:00:33,840 --> 00:00:38,360
+bizarre. Guys, I need to show you because some examples are just amazing.
+
+9
+00:00:38,360 --> 00:00:40,800
+I'll just call stutters. Let's move this window.
+
+10
+00:00:40,800 --> 00:00:42,360
+So that's stutters you've got.
+
+11
+00:00:42,360 --> 00:00:44,640
+See on the bottom. So let me close this.
+
+12
+00:00:44,640 --> 00:00:51,440
+Like first of all, having all this open, having OBS open, having web browser open, all
+
+13
+00:00:51,440 --> 00:00:56,840
+the application in the background open, everything rise the risk of having stutters.
+
+14
+00:00:56,840 --> 00:00:59,240
+That kind of obvious, a lot of people know that.
+
+15
+00:00:59,240 --> 00:01:04,640
+Like web browser, even if you have a YouTube like post because you follow a guide like
+
+16
+00:01:04,640 --> 00:01:10,640
+a YouTube guide for all collectibles, just by having that post, it can greatly higher
+
+17
+00:01:10,640 --> 00:01:13,480
+the risk of stutters. So let's then from basic.
+
+18
+00:01:13,480 --> 00:01:17,360
+Like make sure your GPU is in the right slot.
+
+19
+00:01:17,360 --> 00:01:22,600
+Like I've seen quite a lot of these pictures when people put their GPU in a more convenient
+
+20
+00:01:22,600 --> 00:01:27,640
+slot because why would you squeeze your GPU so close to your CPU?
+
+21
+00:01:27,640 --> 00:01:31,960
+But that's the point. You losing performance if it's not on the top slot.
+
+22
+00:01:31,960 --> 00:01:38,560
+And the same goes to RAM. You want both of your RAM stick in a second and fourth.
+
+23
+00:01:38,560 --> 00:01:44,120
+Pretty much every motherboard I've seen that got four DIMM slots, you need to put in
+
+24
+00:01:44,120 --> 00:01:47,880
+a second and fourth, not first and third for example.
+
+25
+00:01:47,880 --> 00:01:50,160
+Well, depends how you count, from which side.
+
+26
+00:01:50,160 --> 00:01:52,720
+But this is incorrect on this picture.
+
+27
+00:01:52,720 --> 00:01:56,720
+And I've seen quite a lot of picture with RAM in wrong slot.
+
+28
+00:01:56,720 --> 00:02:01,240
+And if that's the case, you can lose a lot of performance and cause stutters.
+
+29
+00:02:01,240 --> 00:02:06,560
+Another very common reason for stutters is overheating or thermal throttling.
+
+30
+00:02:06,560 --> 00:02:08,240
+You can use, for example, this app.
+
+31
+00:02:08,240 --> 00:02:13,240
+Make sure your GPU PCI is * 16, not * 8.
+
+32
+00:02:13,240 --> 00:02:17,080
+So, you can check over here if your GPU is at full speed.
+
+33
+00:02:17,080 --> 00:02:22,400
+And in temperature, make sure the hotspot and memory temperature is okay, and also your
+
+34
+00:02:22,400 --> 00:02:27,760
+CPU temperature is okay. You want hotspot, not normal GPU temperature.
+
+35
+00:02:27,760 --> 00:02:32,680
+Because you can have, for example, 60 over here, and if something is wrong, you can
+
+36
+00:02:32,680 --> 00:02:37,080
+reach 100 in the hotspot. And you would like to know that.
+
+37
+00:02:37,080 --> 00:02:42,120
+But let's bring some of the most bizarre reason for stutters I've ever seen in my life.
+
+38
+00:02:42,120 --> 00:02:45,760
+For example, Ancient Gameplays, amazing channel, by the way.
+
+39
+00:02:45,760 --> 00:02:48,720
+One of his recent video is this one here.
+
+40
+00:02:48,720 --> 00:02:56,040
+And he said that he solved his problem on one of his PC when he replaced power supply.
+
+41
+00:02:56,040 --> 00:03:03,360
+One of the power supply was making his NVMe drive very slow and very problematic,
+
+42
+00:03:03,360 --> 00:03:09,040
+causing stutters and even crashes, especially in games with direct storage.
+
+43
+00:03:09,040 --> 00:03:13,519
+But this power supply, when he moved to another PC, it was working fine.
+
+44
+00:03:13,519 --> 00:03:17,360
+It was that combination of hardware was causing problem.
+
+45
+00:03:17,360 --> 00:03:22,280
+But he had a very cheap power supply inside, so he replaced with a good one, and everything
+
+46
+00:03:22,280 --> 00:03:28,560
+suddenly was working fine. How many people suspect power supply to be a reason of stutters?
+
+47
+00:03:28,560 --> 00:03:34,840
+Like, bro. Or, for example, many motherboards have a lot of space for NVMe drives.
+
+48
+00:03:34,840 --> 00:03:37,880
+JayzTwoCents actually had a whole video about that.
+
+49
+00:03:37,880 --> 00:03:43,880
+And when you put NVMe drive in a very specific slot on some motherboards, you cut your
+
+50
+00:03:43,880 --> 00:03:50,680
+GPU PCI lanes by half. And in some cases, it can greatly reduce performance and cause
+
+51
+00:03:50,680 --> 00:03:55,280
+stutters. But this is nothing comparing to this video, stuttering fix.
+
+52
+00:03:55,280 --> 00:04:01,160
+Ladies and gentlemen, Wi-Fi was causing stutters for Jay Two Cents.
+
+53
+00:04:01,160 --> 00:04:05,720
+Like, bro, if you would tell this to anybody, people would think that you're crazy,
+
+54
+00:04:05,720 --> 00:04:10,600
+like a kind of idiot. And actually, I had a conversation with a very rude guy.
+
+55
+00:04:10,600 --> 00:04:12,680
+Take a look. >> Hey, bro. >> What's up?
+
+56
+00:04:12,680 --> 00:04:14,280
+>> What's up, man? >> I fixed my computer.
+
+57
+00:04:14,280 --> 00:04:16,120
+>> Oh, that's good. >> It was Wi-Fi.
+
+58
+00:04:16,120 --> 00:04:20,859
+Wi-Fi was causing stutters, so I disabled that in BIOS.
+
+59
+00:04:21,519 --> 00:04:27,020
+Also, I found out that my NVMe was slow because of power supply.
+
+60
+00:04:27,760 --> 00:04:31,260
+Yeah, power supply was making my NVMe slow.
+
+61
+00:04:31,919 --> 00:04:38,460
+And many won't believe that, the extension lead was what causing my iPhone to malfunction.
+
+62
+00:04:39,880 --> 00:04:43,660
+Yeah, extension lead. >> Are you
+
+63
+00:04:43,800 --> 00:04:45,720
+>> And ladies and gentlemen, this is not over.
+
+64
+00:04:45,720 --> 00:04:51,680
+Like, this Reddit post is about somebody, it was 12 years ago, somebody moved into a
+
+65
+00:04:51,680 --> 00:04:56,520
+new apartment where every single device was going crazy.
+
+66
+00:04:56,520 --> 00:05:00,960
+And it's about like dirty power, like magnetic interference.
+
+67
+00:05:00,960 --> 00:05:05,840
+Wall socket wasn't good enough and was making devices going crazy.
+
+68
+00:05:05,840 --> 00:05:11,560
+Oh ladies and gentlemen, my phone, my normal iPhone, I've got this cover with a metal
+
+69
+00:05:11,560 --> 00:05:18,200
+thingy on the back. When I have this cover on on my iPhone and I record a video, the
+
+70
+00:05:18,200 --> 00:05:23,480
+video has like very loud hissing, like coil whine, but very loud.
+
+71
+00:05:23,480 --> 00:05:26,360
+When I take the cover off, everything is fine.
+
+72
+00:05:26,360 --> 00:05:30,400
+A cover makes my iPhone malfunction.
+
+73
+00:05:30,400 --> 00:05:36,480
+Or this Reddit post about not being able to charge phones on UK trains.
+
+74
+00:05:36,480 --> 00:05:41,480
+And a lot of people have this problem because the power is not clean enough and makes
+
+75
+00:05:41,480 --> 00:05:45,680
+the devices going crazy. And imagine somebody has this problem at home.
+
+76
+00:05:45,680 --> 00:05:49,200
+How do you fix that? How do you even check if that's the problem?
+
+77
+00:05:49,200 --> 00:05:54,840
+And another one was a big surprise for me because I thought VRR, like FreeSync and G-Sync,
+
+78
+00:05:54,840 --> 00:05:59,040
+or like normal HDMI VRR console use, that is just amazing.
+
+79
+00:05:59,040 --> 00:06:02,880
+Like it's always better. But that's not the case.
+
+80
+00:06:02,880 --> 00:06:08,520
+A lot of people find VRR making more problem than it helps.
+
+81
+00:06:08,520 --> 00:06:11,120
+And it's actually quite a lot of people.
+
+82
+00:06:11,120 --> 00:06:16,760
+Or this topic here, monitors literally started when VRR G-Sync is enabled.
+
+83
+00:06:16,760 --> 00:06:23,160
+Like bro, how? Such an amazing technology and makes things worse for a lot of people.
+
+84
+00:06:23,160 --> 00:06:27,400
+And especially in this topic when he has two monitors connected at once.
+
+85
+00:06:27,400 --> 00:06:33,600
+Like VRR is working fine when it's only one monitor, but two monitors with VRR and everything's
+
+86
+00:06:33,600 --> 00:06:38,520
+going crazy and stuttery. Or this one, removing the front panel.
+
+87
+00:06:38,520 --> 00:06:43,960
+Yeah, the front panel. You have a PC and in front you have like two or three USB ports.
+
+88
+00:06:43,960 --> 00:06:51,080
+So that person so disconnected that from the motherboards and that fixes his problems.
+
+89
+00:06:51,080 --> 00:06:54,600
+How do you even find out if that's the issue?
+
+90
+00:06:54,600 --> 00:07:00,280
+And you find the solution. Like bro, however, I have kind of similar problem with two
+
+91
+00:07:00,280 --> 00:07:06,560
+of my PCs. When I connect, for example, wireless mouse and put a USB stick, for example,
+
+92
+00:07:06,560 --> 00:07:11,240
+I want to install, I don't know, Linux, for example, when I have both of them connected
+
+93
+00:07:11,240 --> 00:07:13,320
+together, then I have stutters.
+
+94
+00:07:13,320 --> 00:07:16,280
+Like even my mouse like is stuttery.
+
+95
+00:07:16,280 --> 00:07:17,840
+Even my keyboard is stuttery.
+
+96
+00:07:17,840 --> 00:07:19,720
+Like everything is messed up.
+
+97
+00:07:19,720 --> 00:07:23,680
+And both of my computers have the same problem.
+
+98
+00:07:23,680 --> 00:07:31,400
+Like of have you heard that your controller, a gamepad, can cause stutters?
+
+99
+00:07:31,400 --> 00:07:34,000
+A lot of people have this problem as well.
+
+100
+00:07:34,000 --> 00:07:40,240
+So there is one Reddit post about that few months ago, but there is another one on Elden
+
+101
+00:07:40,240 --> 00:07:45,400
+Ring forum. Stuttering might be caused by controller and the guy is showing that.
+
+102
+00:07:45,400 --> 00:07:50,320
+Like playing with mouse and keyboard and everything is hunky-dory, everything is nice.
+
+103
+00:07:50,320 --> 00:07:56,200
+He connects a controller and straight away has big dips.
+
+104
+00:07:56,200 --> 00:07:59,920
+It's very low quality, but I will leave the link on the bottom.
+
+105
+00:07:59,920 --> 00:08:06,520
+But huge spikes, like massive spikes, like going almost to zero FPS by controller.
+
+106
+00:08:06,520 --> 00:08:12,919
+And you think mouse is safe? No, mouse is a problem and especially the good ones, the
+
+107
+00:08:12,919 --> 00:08:19,080
+high polling ones, the fast ones, you know, you flick the mouse and you cause stutters.
+
+108
+00:08:19,080 --> 00:08:24,919
+Even keyboards, even keyboards can cause stutters for some people.
+
+109
+00:08:24,919 --> 00:08:30,280
+Another one is a little bit more well-known is using slower hard drive can cause big
+
+110
+00:08:30,280 --> 00:08:35,760
+stutter, especially in modern games that don't have loading times, like loading sections,
+
+111
+00:08:35,760 --> 00:08:40,560
+but you have data streaming, that's a bigger problem, you know, and you have stutters
+
+112
+00:08:40,560 --> 00:08:44,200
+because the drive is not fast enough to stream the data.
+
+113
+00:08:44,200 --> 00:08:50,400
+Or people discovered that you also can have dips if you have too much data on the screen,
+
+114
+00:08:50,400 --> 00:08:58,320
+like using very popular MSI Afterburner that I'm using, I'm showing how to use MSI Afterburner
+
+115
+00:08:58,320 --> 00:09:04,400
+and RivaTuner Statistics Server to improve frame pacing, to reduce stutters and the
+
+116
+00:09:04,400 --> 00:09:10,240
+same app can cause you stutters if you have too much data on the screen.
+
+117
+00:09:10,240 --> 00:09:16,800
+Like we have GPU power, GPU temperature, like every single core you want information.
+
+118
+00:09:16,800 --> 00:09:21,800
+The more you put on your screen, you more likely get stutters.
+
+119
+00:09:21,800 --> 00:09:27,600
+And if you ever had a feeling that if you don't look at your FPS, it performs better
+
+120
+00:09:27,600 --> 00:09:32,220
+and as soon as you check FPS, you start to noticing stutters,
+
+121
+00:09:32,240 --> 00:09:37,880
+bro, that can be the case. That actually can cause stutters just by checking them.
+
+122
+00:09:37,880 --> 00:09:41,920
+So, how to fix stutters? It's like really how to fix a slow car.
+
+123
+00:09:41,920 --> 00:09:45,280
+It's like millions, like unlimited reason for stutters.
+
+124
+00:09:45,280 --> 00:09:51,240
+I make a short list, but look, like bad power supply can fix stutter, disabling Wi-Fi
+
+125
+00:09:51,240 --> 00:09:58,120
+in a BIOS, improving stutters, bad extension lead, or bad power in your house, like
+
+126
+00:09:58,120 --> 00:10:05,200
+dirty power, magnetic interference, putting NVMe drive in a wrong slot, so it
+
+127
+00:10:05,200 --> 00:10:09,640
+cuts your PCI lanes in half, make your GPU slower.
+
+128
+00:10:09,640 --> 00:10:14,080
+Or for example, I had a problem that Bluetooth didn't work on my PC, and I've checked
+
+129
+00:10:14,080 --> 00:10:19,760
+online, and everything suggested that my Bluetooth just burned because it was gone.
+
+130
+00:10:19,760 --> 00:10:23,280
+It was not visible by my computer.
+
+131
+00:10:23,280 --> 00:10:26,240
+And I've checked on Windows and Linux, and it wasn't there.
+
+132
+00:10:26,240 --> 00:10:30,000
+And the solution was to power drain or flash.
+
+133
+00:10:30,000 --> 00:10:35,800
+And if you've never heard about this, it's you disconnect everything from your PC, and
+
+134
+00:10:35,800 --> 00:10:39,400
+you press power and hold it, even though it's disconnected.
+
+135
+00:10:39,400 --> 00:10:46,480
+You hold power for like 30 seconds to drain all capacitors to clean your PC from
+
+136
+00:10:46,480 --> 00:10:49,120
+like dirty energy. And it worked.
+
+137
+00:10:49,120 --> 00:10:51,920
+And that's how I fixed Bluetooth on my PC.
+
+138
+00:10:51,920 --> 00:10:54,520
+This is legit fix for some problems.
+
+139
+00:10:54,520 --> 00:11:00,200
+GPU and RAM in wrong slots. If you don't know how it's supposed to be, very easy to
+
+140
+00:11:00,200 --> 00:11:05,520
+make a mistake. Or there can be a hidden temperature problem on your PC.
+
+141
+00:11:05,520 --> 00:11:12,600
+And I'm not talking GPU, CPU, but VRM, RAM, normal RAM, your hard drive, or
+
+142
+00:11:12,600 --> 00:11:15,120
+NVMe drive, like motherboard.
+
+143
+00:11:15,120 --> 00:11:19,120
+There's so many things that can go hot on your computer.
+
+144
+00:11:19,120 --> 00:11:26,120
+It's not just CPU and GPU. And even GPU have normal GPU temperature, hot spot, junction.
+
+145
+00:11:26,120 --> 00:11:30,040
+You know, it's like three or four different temperature on your GPU alone.
+
+146
+00:11:30,040 --> 00:11:32,120
+This was a surprise to me personally.
+
+147
+00:11:32,120 --> 00:11:36,040
+If you connect too many devices to your motherboards, even though your motherboards
+
+148
+00:11:36,040 --> 00:11:43,520
+has like 20 USB ports on the back, but if you use too many of them, it can cause stutters.
+
+149
+00:11:43,520 --> 00:11:48,240
+And especially, that's a surprise was for me, if you use the fast ones.
+
+150
+00:11:48,240 --> 00:11:51,440
+So, if you can, use the slower one.
+
+151
+00:11:51,440 --> 00:11:56,680
+Like for a mouse and keyboard, use the USB 2.0, not 3.1.
+
+152
+00:11:56,680 --> 00:11:58,560
+Or this one This was shocking for me.
+
+153
+00:11:58,560 --> 00:12:02,720
+Disconnecting front panel from your motherboard.
+
+154
+00:12:02,720 --> 00:12:06,560
+Another two weird one was from a Discord from this guy here.
+
+155
+00:12:06,560 --> 00:12:13,840
+I cannot pronounce his name. In his case, enabling Vsync reduces FPS.
+
+156
+00:12:13,840 --> 00:12:20,400
+Even though he has 300 Hz monitor, when he applies Vsync, for some reason, it tried
+
+157
+00:12:20,400 --> 00:12:23,340
+to lock his FPS at 150.
+
+158
+00:12:23,400 --> 00:12:26,040
+How does it even happen? Like how?
+
+159
+00:12:26,040 --> 00:12:32,080
+This is a little better known, but web browser and especially YouTube can cause stutters.
+
+160
+00:12:32,080 --> 00:12:35,880
+Video recording, obviously, can reduce performance.
+
+161
+00:12:35,880 --> 00:12:42,080
+Having apps like this one, amazing app, Hardware Info 64, but having all those sensor
+
+162
+00:12:42,080 --> 00:12:47,960
+running when you playing a game, it can greatly reduce performance and cause stutters,
+
+163
+00:12:47,960 --> 00:12:51,880
+especially in terms of 1% low, 0 1% low.
+
+164
+00:12:51,880 --> 00:12:57,120
+So, even though it's amazing app, don't use it while gaming just for the sake of having
+
+165
+00:12:57,120 --> 00:13:02,880
+that. You use it to find a problem, to check all the temperatures, because it's got
+
+166
+00:13:02,880 --> 00:13:05,760
+so many sensors. Like look how many temperatures.
+
+167
+00:13:05,760 --> 00:13:08,480
+Like every core, every chiplet.
+
+168
+00:13:08,480 --> 00:13:13,960
+Like amazing app. Just don't run it while gaming just for the sake.
+
+169
+00:13:13,960 --> 00:13:16,080
+Another problem, but this is for me personally.
+
+170
+00:13:16,080 --> 00:13:22,880
+For some reason, Windows hates me and once in a while it updates something and destroy
+
+171
+00:13:22,880 --> 00:13:28,520
+recording for me. And when it happens, whatever I record, the heat to performance it's
+
+172
+00:13:28,520 --> 00:13:33,200
+much greater. Like it's way worse than it's supposed to be.
+
+173
+00:13:33,200 --> 00:13:38,920
+As soon as I start recording, it destroys performance more than it should.
+
+174
+00:13:38,920 --> 00:13:45,200
+And in that case, I need to use AMD cleanup tool, even though it's not AMD drivers that
+
+175
+00:13:45,200 --> 00:13:50,800
+I updated. It's was a Windows update that did something to AMD drivers.
+
+176
+00:13:50,800 --> 00:13:58,580
+And then I need to you use AMD cleanup tool or DDU, like the drivers deinstaller,
+
+177
+00:13:58,720 --> 00:14:05,200
+and that's how I fix. And surprisingly, a mouse, a keyboard, a gamepad, like different
+
+178
+00:14:05,200 --> 00:14:07,400
+gamepads, can cause stutters.
+
+179
+00:14:07,400 --> 00:14:13,160
+And I'm not sure if it's like mouse itself or connected to the wrong port.
+
+180
+00:14:13,160 --> 00:14:18,840
+Or you connect to another port, and it's already too many ports connected, and it's
+
+181
+00:14:18,840 --> 00:14:22,320
+just one too many. And that's is causing stutters.
+
+182
+00:14:22,320 --> 00:14:25,600
+So, this is a very long list of possible reason for stutters.
+
+183
+00:14:25,600 --> 00:14:32,160
+Very odd, very unusual. And I'm sure there's plenty more reasons why you may have stutters
+
+184
+00:14:32,160 --> 00:14:35,040
+and different solutions to for that.
+
+185
+00:14:35,040 --> 00:14:39,560
+But I wanted to show that sometimes finding a reason for stutters is not obvious.
+
+186
+00:14:39,560 --> 00:14:42,400
+It's not just asking, "Oh, I have a stutter.
+
+187
+00:14:42,400 --> 00:14:44,880
+How to fix it?" Sometimes it's very easy.
+
+188
+00:14:44,880 --> 00:14:47,040
+Sometimes the the fix is like that.
+
+189
+00:14:47,040 --> 00:14:52,080
+Nice and easy. But sometimes finding the cause of stutters can can be a very complicated
+
+190
+00:14:52,080 --> 00:14:56,780
+process. So, yeah, guys. Thank you for watching, and see you in the next one.
+

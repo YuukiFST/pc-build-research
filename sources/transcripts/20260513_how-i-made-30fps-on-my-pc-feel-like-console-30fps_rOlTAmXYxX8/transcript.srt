@@ -1,0 +1,1012 @@
+1
+00:00:00,000 --> 00:00:01,200
+Hey guys, welcome to my channel.
+
+2
+00:00:01,200 --> 00:00:05,680
+A lot of people were asking me if I can make a guide how to make 30 FPS feel better
+
+3
+00:00:05,680 --> 00:00:10,240
+on PC. Like some people claim for example that 30 FPS on PC feels different than on
+
+4
+00:00:10,240 --> 00:00:12,920
+consoles. Yeah, so I've done a quick guide.
+
+5
+00:00:12,920 --> 00:00:18,680
+So, this is 30 FPS. As you can see, it's fixed 1% low and 0.1% low.
+
+6
+00:00:18,680 --> 00:00:22,320
+And you if you can see the graph, it's completely flat.
+
+7
+00:00:22,320 --> 00:00:24,440
+And I think that's the most important one.
+
+8
+00:00:24,440 --> 00:00:26,120
+But also, I'm using a controller.
+
+9
+00:00:26,120 --> 00:00:30,160
+I think these two are by far the most important.
+
+10
+00:00:30,160 --> 00:00:34,520
+And let's see what that guy is thinking about.
+
+11
+00:00:34,520 --> 00:00:41,680
+Oh, wow. His thoughts. Okay. So, let's go back to that room and I will show
+
+12
+00:00:41,680 --> 00:00:47,160
+you what I did. I've tried to make it as quick guide as simple as possible.
+
+13
+00:00:47,160 --> 00:00:52,560
+But also, I need to give you some explanation what's actually happening and why this
+
+14
+00:00:52,560 --> 00:00:56,480
+30 FPS may feel better. I don't know.
+
+15
+00:00:56,480 --> 00:01:01,560
+Does it feel better for you? Than 30 FPS on your PC?
+
+16
+00:01:01,560 --> 00:01:05,160
+Okay, so what I've did, I'm recording with OBS.
+
+17
+00:01:05,160 --> 00:01:09,680
+This is my guide. If you want just the guide straight to the point, you can just read
+
+18
+00:01:09,680 --> 00:01:12,760
+it here and that's straight to the point.
+
+19
+00:01:12,760 --> 00:01:16,120
+As I mentioned before, the most important was to fix frame pacing.
+
+20
+00:01:16,120 --> 00:01:21,360
+And for me, I'm using MSI Afterburner that comes with this app here.
+
+21
+00:01:21,360 --> 00:01:24,120
+And I put 30 FPS limit over here.
+
+22
+00:01:24,120 --> 00:01:31,200
+Now, this app has four different limiters and these are not just limiters, they're also
+
+23
+00:01:31,200 --> 00:01:36,920
+frame pacing algorithms. And I like this algorithm over here, front edge sync.
+
+24
+00:01:36,920 --> 00:01:39,880
+And as you can see, the graph is pretty perfect.
+
+25
+00:01:39,880 --> 00:01:42,760
+Now, I I done something so it created something.
+
+26
+00:01:42,760 --> 00:01:46,680
+And let me unlock it to to show you how it looks unlocked.
+
+27
+00:01:46,680 --> 00:01:52,800
+Now, I play at 4K to make it as bad as possible, but my GPU is stronger, so it's quite
+
+28
+00:01:52,800 --> 00:01:57,480
+above 30 FPS. And as you can see, the frame pacing is pretty horrible.
+
+29
+00:01:57,480 --> 00:02:00,160
+Partly because of OBS as well.
+
+30
+00:02:00,160 --> 00:02:03,320
+The most important was to fix frame pacing, what I did.
+
+31
+00:02:03,320 --> 00:02:05,680
+No background apps. Now I have no choice.
+
+32
+00:02:05,680 --> 00:02:11,680
+OBS is on, so that creates a lot of like small stutters and bad frame pacing.
+
+33
+00:02:11,680 --> 00:02:14,640
+And by the way, some people may ask, "What even is frame pacing?
+
+34
+00:02:14,640 --> 00:02:20,560
+If I've got like stable FPS, for example, stable 70 FPS, what even is frame pacing?"
+
+35
+00:02:20,560 --> 00:02:24,760
+Now, frame pacing, like my favorite explanation is like domino.
+
+36
+00:02:24,760 --> 00:02:30,680
+Imagine you have exactly 30 pieces of domino per meter, but the distance between those
+
+37
+00:02:30,680 --> 00:02:35,600
+dominoes are not perfect. Like sometimes it's a little bit, you know, closer together,
+
+38
+00:02:35,600 --> 00:02:38,440
+and sometimes a bit, you know, different distance.
+
+39
+00:02:38,440 --> 00:02:44,800
+But if you use like a machine that set exactly perfect distance between them, then the
+
+40
+00:02:44,800 --> 00:02:46,959
+whole domino will work better.
+
+41
+00:02:46,959 --> 00:02:51,880
+It won't have like this situation when one dropped and barely touched the other and
+
+42
+00:02:51,880 --> 00:02:56,280
+everything slows down. Like perfect distance make the whole experience better.
+
+43
+00:02:56,280 --> 00:02:58,240
+So, that's frame pacing over here.
+
+44
+00:02:58,240 --> 00:03:02,920
+Now, as you can see, it's quite horrible and the numbers are all over the place.
+
+45
+00:03:02,920 --> 00:03:04,840
+By the way, you can ignore this one person now.
+
+46
+00:03:04,840 --> 00:03:10,360
+Like let me reset again. So, that's when you reset, but they will drop.
+
+47
+00:03:10,360 --> 00:03:13,640
+They go out of sync, for example, yeah?
+
+48
+00:03:13,640 --> 00:03:18,120
+In this one here. Now, if I lock it to a different number, doesn't need to be 30 FPS,
+
+49
+00:03:18,120 --> 00:03:21,800
+by the way. It can be, for example, I don't know, 60 FPS.
+
+50
+00:03:21,800 --> 00:03:25,400
+Uh that's usually my goal. I'm happy with 60 FPS.
+
+51
+00:03:25,400 --> 00:03:29,820
+Uh you see See the graph? And I can reset the numbers.
+
+52
+00:03:29,840 --> 00:03:31,920
+And I've got perfect numbers, perfect graph.
+
+53
+00:03:31,920 --> 00:03:34,160
+So, this app is pretty magic.
+
+54
+00:03:34,160 --> 00:03:38,440
+I know some people know it for a long time, but a lot of people don't know this app.
+
+55
+00:03:38,440 --> 00:03:43,239
+And imagine you don't You play on a PC and you don't have access to that app because
+
+56
+00:03:43,239 --> 00:03:46,680
+you just don't know. Look Look what it does with frame pacing.
+
+57
+00:03:46,680 --> 00:03:52,560
+Pretty beautiful. But let's go back to 30 FPS because that's that's the subject of this
+
+58
+00:03:52,560 --> 00:03:57,760
+video. So, no background apps and guys, even YouTube, like for example, you play Resident
+
+59
+00:03:57,760 --> 00:04:03,000
+Evil or any other game and you have a YouTube guide for all collectibles and you pause
+
+60
+00:04:03,000 --> 00:04:06,160
+because yeah, you want to collect, you want to 100% the game.
+
+61
+00:04:06,160 --> 00:04:08,600
+Even that affects performance.
+
+62
+00:04:08,600 --> 00:04:14,120
+So, if you can, turn everything off, especially web browser, YouTube, even paused and
+
+63
+00:04:14,120 --> 00:04:19,840
+OBS recording. Now, if you have access to VRR, FreeSync, G-Sync, it makes everything
+
+64
+00:04:19,840 --> 00:04:25,400
+much easier. If you don't have access to that, to G-Sync, for example, then well, then
+
+65
+00:04:25,400 --> 00:04:30,200
+you have no choice, but you if you can, you can you have access, you know, to different
+
+66
+00:04:30,200 --> 00:04:37,320
+setting, you can easily set 35 FPS and it will work better because it will adjust
+
+67
+00:04:37,320 --> 00:04:43,120
+the refresh rate of your screen, of your monitor to the FPS.
+
+68
+00:04:43,120 --> 00:04:45,400
+So, it will be synchronized better.
+
+69
+00:04:45,400 --> 00:04:47,919
+So, yeah, this makes much easier.
+
+70
+00:04:47,919 --> 00:04:52,600
+It adds a little bit of latency, but in my opinion, it's still worth it.
+
+71
+00:04:52,600 --> 00:04:55,640
+Now, what about V-Sync? This is matter of preference.
+
+72
+00:04:55,640 --> 00:04:59,640
+I've tried on and off and I don't see much of a difference.
+
+73
+00:04:59,640 --> 00:05:06,440
+However, if you don't have this one, you more likely need V-Sync to avoid horrible screen
+
+74
+00:05:06,440 --> 00:05:11,840
+tearing. But also, because I've done the testing, it reminds me to stay open-minded.
+
+75
+00:05:11,840 --> 00:05:18,040
+Now, the monitor I'm using now, actually it's a TV, it's a TV screen, has horrible screen
+
+76
+00:05:18,040 --> 00:05:21,240
+tearing without VRR or V-Sync.
+
+77
+00:05:21,240 --> 00:05:25,560
+When other monitors and TVs have much less of a screen tearing.
+
+78
+00:05:25,560 --> 00:05:29,960
+I thought that's not the case, that it's the same on any screen, but a good reminder
+
+79
+00:05:29,960 --> 00:05:31,960
+to yeah, to stay open-minded.
+
+80
+00:05:31,960 --> 00:05:33,680
+I was really wrong about this.
+
+81
+00:05:33,680 --> 00:05:40,720
+And from what I've heard, like very fast screens, like OLED, can make 30 FPS feel a
+
+82
+00:05:40,720 --> 00:05:45,919
+little bit bad bad and like blinking, like strobing and very hard on eyes.
+
+83
+00:05:45,919 --> 00:05:52,360
+This I cannot test. from my screens, my three screens behave about the same and 30 FPS
+
+84
+00:05:52,360 --> 00:05:57,720
+feels about the same. Now, gamepad and mouse and keyboard, this makes huge difference
+
+85
+00:05:57,720 --> 00:05:59,920
+actually. Gamepad Actually, let me show you.
+
+86
+00:05:59,920 --> 00:06:02,600
+Now, the faster the mouse, it's worse.
+
+87
+00:06:02,600 --> 00:06:08,360
+Like it's more like I don't know if you can see on your side, but for me it's actually
+
+88
+00:06:08,360 --> 00:06:13,620
+this is mouse and now this is controller.
+
+89
+00:06:14,280 --> 00:06:17,720
+Very different. Very different experience.
+
+90
+00:06:17,720 --> 00:06:24,440
+Also, you can move slower. The slower you go, the better, but it's like constant movement.
+
+91
+00:06:24,440 --> 00:06:27,100
+It's like more cinematic experience.
+
+92
+00:06:27,520 --> 00:06:32,080
+So, controller, in my opinion, makes a massive difference.
+
+93
+00:06:32,080 --> 00:06:36,520
+And you can move like really slow and very evenly.
+
+94
+00:06:36,520 --> 00:06:40,200
+So, yeah, it does work. It actually makes a difference.
+
+95
+00:06:40,200 --> 00:06:44,680
+If you can, of course, because if you use mouse and keyboard because you prefer that
+
+96
+00:06:44,680 --> 00:06:48,740
+way of control and you really hate controllers,
+
+97
+00:06:49,000 --> 00:06:50,919
+well, then you use what you use.
+
+98
+00:06:50,919 --> 00:06:54,000
+I'm just sharing you the information.
+
+99
+00:06:54,000 --> 00:07:01,040
+Now, if you can, obviously, if you can squeeze more FPS, then please do because
+
+100
+00:07:01,040 --> 00:07:04,360
+40 FPS makes a massive difference.
+
+101
+00:07:04,360 --> 00:07:08,840
+Between 40 and 30, this feels way better.
+
+102
+00:07:08,840 --> 00:07:11,100
+Let's me reset the counter.
+
+103
+00:07:11,440 --> 00:07:14,240
+Way better. Like massive difference.
+
+104
+00:07:14,240 --> 00:07:20,720
+I couldn't believe how big of a difference it is between 30 and 40 FPS, but night and
+
+105
+00:07:20,720 --> 00:07:23,680
+day. Night and day difference.
+
+106
+00:07:23,680 --> 00:07:30,080
+Frame gen, I don't like it. Guys, I personally don't like it, but if you do like it,
+
+107
+00:07:30,080 --> 00:07:35,440
+so the way it works, if the frame gen is within the game, like in the game settings,
+
+108
+00:07:35,440 --> 00:07:42,320
+then here, for example, you want to double from 30 to 60, then put 60 FPS here.
+
+109
+00:07:42,320 --> 00:07:47,000
+But, if a game doesn't have a limiter or you or you don't want to use it within the
+
+110
+00:07:47,000 --> 00:07:54,080
+game, you want to use for example lossless scaling up, this one up here, then you put
+
+111
+00:07:54,080 --> 00:08:00,800
+30fps or whatever you want like the base FPS, then you put 30fps here and then multiply
+
+112
+00:08:00,800 --> 00:08:03,080
+your FPS with lossless scaling.
+
+113
+00:08:03,080 --> 00:08:08,920
+However, warning guys, this one cost some performance, some base performance.
+
+114
+00:08:08,920 --> 00:08:12,620
+So, if you barely struggle to get 30fps
+
+115
+00:08:12,720 --> 00:08:20,000
+and you turn frame generation on, you lose the base FPS and then you multiply.
+
+116
+00:08:20,000 --> 00:08:25,440
+And also, it adds input lag as well and cost VRAM.
+
+117
+00:08:25,440 --> 00:08:30,880
+So, if a game is VRAM heavy, like for example, this game is quite VRAM heavy, you may
+
+118
+00:08:30,880 --> 00:08:36,640
+go out of VRAM and you can absolutely destroy uh your performance instead of helping
+
+119
+00:08:36,640 --> 00:08:39,320
+with performance. Now, what about refresh rate?
+
+120
+00:08:39,320 --> 00:08:42,719
+Is like for example, 30 Hz better for 30fps?
+
+121
+00:08:42,719 --> 00:08:45,880
+And from my experience, absolutely not.
+
+122
+00:08:45,880 --> 00:08:48,400
+The higher refresh rate, the better.
+
+123
+00:08:48,400 --> 00:08:52,080
+The lower the input lag, it just feels better.
+
+124
+00:08:52,080 --> 00:08:54,640
+Many monitors cannot even do 30 Hz.
+
+125
+00:08:54,640 --> 00:09:01,360
+My both TVs can have absolutely huge range, uh beautiful choice of refresh rates, but
+
+126
+00:09:01,360 --> 00:09:06,240
+no, the higher the better. And what about 120 and 144 Hz?
+
+127
+00:09:06,240 --> 00:09:12,800
+From my experience, technically, it should make a difference if you have no VRR access,
+
+128
+00:09:12,800 --> 00:09:19,080
+120 Hz should feel better at 30fps, but for me it didn't feel any difference.
+
+129
+00:09:19,080 --> 00:09:22,420
+I could keep 144 and 120
+
+130
+00:09:22,560 --> 00:09:27,080
+and felt absolutely the same with just Vsync on, no VRR.
+
+131
+00:09:27,080 --> 00:09:33,200
+If you have VRR, then 100% no difference, always have just max refresh rate.
+
+132
+00:09:33,200 --> 00:09:35,800
+And it's actually very interestingly adjust.
+
+133
+00:09:35,800 --> 00:09:40,260
+Now, my VR R range is between 48
+
+134
+00:09:40,440 --> 00:09:48,280
+Hz 220 Hz on that screen, but the way it works, when I go 30 FPS,
+
+135
+00:09:48,280 --> 00:09:52,960
+the VR R makes my screen go 90 Hz.
+
+136
+00:09:52,960 --> 00:09:58,440
+So, 30 FPS makes VR R turn my screen to 90 Hz.
+
+137
+00:09:58,440 --> 00:09:59,680
+I didn't know it works that way.
+
+138
+00:09:59,680 --> 00:10:03,480
+It's actually fascinating. Again, I've learned because I was making this video.
+
+139
+00:10:03,480 --> 00:10:08,400
+So, that was new to me. What I also learned, I didn't know, actually let me show you
+
+140
+00:10:08,400 --> 00:10:15,800
+a screenshot. 30 FPS, that one of my screens, my Hisense TV, have 240
+
+141
+00:10:15,800 --> 00:10:18,840
+Hz mode, but it turns to 1080p.
+
+142
+00:10:18,840 --> 00:10:21,160
+It's like a dual mode, I believe.
+
+143
+00:10:21,160 --> 00:10:25,000
+So, I didn't know that my TV has 240 Hz.
+
+144
+00:10:25,000 --> 00:10:30,160
+Beautiful. I didn't know. Now, also I highly recommend, guys, to check your RAM speeds
+
+145
+00:10:30,160 --> 00:10:35,280
+and temperatures. The easiest way, not the best, the best way is actually using this
+
+146
+00:10:35,280 --> 00:10:37,820
+up here, HWINFO64,
+
+147
+00:10:38,800 --> 00:10:44,480
+but it can be complicated. The easiest one is GPU-Z.
+
+148
+00:10:44,480 --> 00:10:48,880
+Ladies and gentlemen, I'm back because Windows absolutely beautifully trolled me and
+
+149
+00:10:48,880 --> 00:10:50,320
+stopped recording the desktop.
+
+150
+00:10:50,320 --> 00:10:55,120
+So, here you go, back again. Now, a quick update, because this video is recorded at
+
+151
+00:10:55,120 --> 00:11:00,400
+60 FPS for YouTube. So, it's like a 60 FPS container.
+
+152
+00:11:00,400 --> 00:11:07,560
+30 FPS can look very similar to 40 FPS when recorded in a 60 FPS container
+
+153
+00:11:07,560 --> 00:11:13,760
+for a YouTube. So, it may look the same or very similar for you on your video, but for
+
+154
+00:11:13,760 --> 00:11:19,839
+me in real life, the difference between 30 FPS and 40 FPS is night and day, very different
+
+155
+00:11:19,839 --> 00:11:21,960
+than on video, because I've seen the recording.
+
+156
+00:11:21,960 --> 00:11:27,600
+So, that's very interesting and also made me realize, if you have, for example, 60 Hz
+
+157
+00:11:27,600 --> 00:11:34,360
+screen without VR R, then also you won't get the full benefit of 40 FPS.
+
+158
+00:11:34,360 --> 00:11:41,440
+Like 40 FPS feels best if you have 120 Hz and ideally with VRR.
+
+159
+00:11:41,440 --> 00:11:46,760
+Then it works best and you've got more benefit of going, yeah, with more FPS.
+
+160
+00:11:46,760 --> 00:11:52,040
+So, that's an update. Now, another update, ladies and gentlemen, I highly recommend
+
+161
+00:11:52,040 --> 00:11:55,760
+to check if your RAM speed and temperatures are okay.
+
+162
+00:11:55,760 --> 00:12:03,280
+Now, one easy way to check RAM speed is to go to Task Manager, Performance, and Memory
+
+163
+00:12:03,280 --> 00:12:07,640
+and just check the speed. Check if that speed is okay and it's full speed.
+
+164
+00:12:07,640 --> 00:12:11,280
+Not sure if it's the best way, but it's very easy, very accessible way.
+
+165
+00:12:11,280 --> 00:12:15,040
+And if that speed is not full what you're supposed to have, then you probably don't
+
+166
+00:12:15,040 --> 00:12:20,280
+have XMP or Expo profile on and that's what you activate in BIOS.
+
+167
+00:12:20,280 --> 00:12:24,560
+So, let me show you. You go to BIOS and you check like this one.
+
+168
+00:12:24,560 --> 00:12:27,320
+This is ASUS BIOS and you see it's disabled.
+
+169
+00:12:27,320 --> 00:12:33,080
+And I've got 4800, it says MHz, but actually mega transfer per second and it's disabled.
+
+170
+00:12:33,080 --> 00:12:37,839
+So, you need to click that, change it to on, and then save and accept.
+
+171
+00:12:37,839 --> 00:12:41,240
+However, this may not work stable on every single PC.
+
+172
+00:12:41,240 --> 00:12:43,520
+So, test it, see how it works.
+
+173
+00:12:43,520 --> 00:12:46,400
+On some CPUs, it makes massive difference.
+
+174
+00:12:46,400 --> 00:12:48,200
+And also check the temperatures.
+
+175
+00:12:48,200 --> 00:12:53,600
+Now, the easiest way, I think, maybe not the best, but one of the easiest is to use
+
+176
+00:12:53,600 --> 00:13:01,400
+TechPowerUp GPU-Z. And then you go to sensors and check all three GPUs temperature.
+
+177
+00:13:01,400 --> 00:13:07,240
+Now, interesting, most apps show GPU temperature, which is almost irrelevant because
+
+178
+00:13:07,240 --> 00:13:13,160
+what you want to check, you want to check the hotspot, the hottest spot on your GPU
+
+179
+00:13:13,160 --> 00:13:19,839
+and memory temperature. Now, AMD GPUs very often have very high memory temperature,
+
+180
+00:13:19,839 --> 00:13:23,839
+but I think it's fine because fan speed is very low.
+
+181
+00:13:23,839 --> 00:13:29,760
+So, the GPU considers this temperature quite low and safe, and guys, I cannot make my
+
+182
+00:13:29,760 --> 00:13:35,400
+GPU loud. Interesting, because of making this video, my temperatures were horrible.
+
+183
+00:13:35,400 --> 00:13:39,960
+Before making this video, I didn't know that, but I've noticed that the hotspot reaching
+
+184
+00:13:39,960 --> 00:13:42,920
+100. Ladies and gentlemen, 100.
+
+185
+00:13:42,920 --> 00:13:45,520
+So, I took the risk, was very scary for me.
+
+186
+00:13:45,520 --> 00:13:49,040
+I repasted the GPU, and it fixed my temperature.
+
+187
+00:13:49,040 --> 00:13:52,000
+Now, next step is VRAM problem, and how to check it.
+
+188
+00:13:52,000 --> 00:13:58,360
+Now, unfortunately, this is very tricky because, ladies and gentlemen, every single
+
+189
+00:13:58,360 --> 00:14:01,640
+app tells a different VRAM numbers.
+
+190
+00:14:01,640 --> 00:14:08,960
+Like, literally, you can use MSI Afterburner, you can use CapFrameX, you can use application
+
+191
+00:14:08,960 --> 00:14:14,440
+from the game, like the game can tell you how much VRAM it's using, and every single
+
+192
+00:14:14,440 --> 00:14:16,480
+source tell you a different number.
+
+193
+00:14:16,480 --> 00:14:20,760
+And which number to believe? Or maybe you should believe Windows itself.
+
+194
+00:14:20,760 --> 00:14:28,400
+Now, Windows itself and Steam overlay is the only two sources that
+
+195
+00:14:28,400 --> 00:14:33,480
+gives exactly the same data. I'm not telling they are the correct data that this game
+
+196
+00:14:33,480 --> 00:14:37,760
+needs over 17 GB of VRAM at 4K.
+
+197
+00:14:37,760 --> 00:14:44,320
+I'm not saying that, but I think they combine what Windows on all the apps I'm using
+
+198
+00:14:44,320 --> 00:14:47,600
+with the game together, like the worst-case scenario.
+
+199
+00:14:47,600 --> 00:14:52,360
+Now, with MSI Afterburner, I'm using only nine, like very, very little.
+
+200
+00:14:52,360 --> 00:14:58,200
+So, I cannot tell you which which number is more true or more relevant, and how much
+
+201
+00:14:58,200 --> 00:15:03,240
+actually the game needs, but just bear in mind, you know, just bear in mind that there
+
+202
+00:15:03,240 --> 00:15:08,200
+are different numbers, and it may this one be more important or this one be more important.
+
+203
+00:15:08,200 --> 00:15:13,520
+And be careful with frame generation, higher settings, all the apps in the background,
+
+204
+00:15:13,520 --> 00:15:17,839
+because, yeah, they use VRAM, and they can affect performance.
+
+205
+00:15:17,839 --> 00:15:24,440
+And the very last one, guys, secret trick suggested by a member named the tech guy is
+
+206
+00:15:24,440 --> 00:15:26,320
+the member on our Discord channel.
+
+207
+00:15:26,320 --> 00:15:30,880
+We've got a Discord channel. And he was just joking because we had a conversation before
+
+208
+00:15:30,880 --> 00:15:35,080
+making this video how bad it feels to go 30 FPS.
+
+209
+00:15:35,080 --> 00:15:40,360
+Now you normally playing like 120 or whatever FPS you playing and you going down, it
+
+210
+00:15:40,360 --> 00:15:45,680
+feels so bad. Your brain is like takes a very hard time to adjust.
+
+211
+00:15:45,680 --> 00:15:50,240
+And he just jokingly said, "Yeah, just do the shock therapy.
+
+212
+00:15:50,240 --> 00:15:57,760
+Go 15 FPS for you know 5 10 minutes and then go to 30 FPS.
+
+213
+00:15:57,760 --> 00:16:02,240
+And again, I tried to stay open-minded and I took it as a joke because it was a joke.
+
+214
+00:16:02,240 --> 00:16:04,840
+It was meant as a joke, but you know what?
+
+215
+00:16:04,840 --> 00:16:10,640
+Let's just test it. Let's just test it how it works and maybe it does work.
+
+216
+00:16:10,640 --> 00:16:15,140
+So guys, I I've tested that. Okay, let me reset the counter.
+
+217
+00:16:15,280 --> 00:16:18,980
+And look, 15 FPS. Beautiful.
+
+218
+00:16:19,000 --> 00:16:25,200
+Beautiful experience. And for my brain, ladies and gentlemen, for my brain, I need just
+
+219
+00:16:25,200 --> 00:16:29,480
+1 minute. I need just few seconds of of gameplay like that.
+
+220
+00:16:29,480 --> 00:16:32,460
+It I don't know. It feels like 5 FPS.
+
+221
+00:16:33,040 --> 00:16:36,200
+As And I'm using mouse and keyboard because it makes it worse.
+
+222
+00:16:36,200 --> 00:16:39,460
+So the shock therapy is stronger.
+
+223
+00:16:39,600 --> 00:16:41,400
+And literally just few minutes.
+
+224
+00:16:41,400 --> 00:16:44,880
+And ladies and gentlemen, I'm just changing to 30 FPS.
+
+225
+00:16:44,880 --> 00:16:47,800
+30 FPS, yeah, and now supposed to be better.
+
+226
+00:16:47,800 --> 00:16:50,000
+And ladies and gentlemen, now I'm using a controller.
+
+227
+00:16:50,000 --> 00:16:55,300
+So was mouse and keyboard, now controller 30 FPS after shock therapy.
+
+228
+00:16:56,120 --> 00:17:03,720
+And bro, like what the hell? How come my brain is so easy to manipulate?
+
+229
+00:17:03,720 --> 00:17:07,280
+Like I've told my brain, "Brain, you stupid idiot.
+
+230
+00:17:07,280 --> 00:17:13,520
+I'm going to manipulate you and you will be tricked and you will believe that 30 FPS
+
+231
+00:17:13,520 --> 00:17:16,600
+is smooth." Like what the hell?
+
+232
+00:17:16,600 --> 00:17:19,480
+That's not supposed to work so well.
+
+233
+00:17:19,480 --> 00:17:22,079
+Like, why I am so easy to manipulate?
+
+234
+00:17:22,079 --> 00:17:27,079
+Like, bro, or this is just another proof that we live in a simulation, you know, that
+
+235
+00:17:27,079 --> 00:17:31,180
+our world is not real. This is just mathematical.
+
+236
+00:17:31,280 --> 00:17:37,520
+Everything is just numbers, and because I make like bigger number from a smaller number,
+
+237
+00:17:37,520 --> 00:17:44,280
+yeah, bigger number better, and the unreal world, the simulation like glitches, and
+
+238
+00:17:44,280 --> 00:17:49,880
+makes the 30 FPS like look good, because that's the experience like I'm getting.
+
+239
+00:17:49,880 --> 00:17:53,520
+Like, bro, either way, it's kind of scary.
+
+240
+00:17:53,520 --> 00:17:55,960
+I don't know. It shouldn't feel as good.
+
+241
+00:17:55,960 --> 00:17:59,680
+How Why my brain is so easy to manipulate?
+
+242
+00:17:59,680 --> 00:18:02,160
+So, here you go. That's 30 FPS.
+
+243
+00:18:02,160 --> 00:18:04,240
+I hope it will help somebody.
+
+244
+00:18:04,240 --> 00:18:09,400
+I I had fun, actually. I had big fun making research for this video, because I've learned
+
+245
+00:18:09,400 --> 00:18:16,120
+a lot. I've learned about like bad temperatures on my uh PC, about my other TV having
+
+246
+00:18:16,120 --> 00:18:21,420
+kind of I think dual mode, 240 Hz on a TV.
+
+247
+00:18:21,480 --> 00:18:27,840
+Like, amazing. And all the changes on 30 FPS are very impactful.
+
+248
+00:18:27,840 --> 00:18:34,600
+I think maybe 30 FPS is the best way to test all those stuff, because every little change
+
+249
+00:18:34,600 --> 00:18:41,640
+and you can feel it. On the other hand, I'm so disappointed that my brain is so stupid
+
+250
+00:18:41,640 --> 00:18:43,840
+and it's so easy to trick it.
+
+251
+00:18:43,840 --> 00:18:46,920
+Just 1 minute, and I'm tricked.
+
+252
+00:18:46,920 --> 00:18:51,900
+And this 30 FPS feels fine. I Like, bro,
+
+253
+00:18:52,560 --> 00:18:56,380
+thank you for watching, guys, and see you in the next one.
+

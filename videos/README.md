@@ -239,3 +239,17 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 238 | The Blood of Dawnwalker requirements (April 2026) | Daniel Owen | 2026-04-29 | [note](238-do-blood-of-dawnwalker-requirements-apr.md) |
 | 239 | Assassin's Creed Black Flag Resynced requirements | Daniel Owen | 2026-04-23 | [note](239-do-ac-black-flag-resynced-requirements.md) |
 | 240 | FPS, frame time and PC latency ("it's only 10 extra FPS") | Daniel Owen | 2025-04-09 | [note](240-do-fps-frame-time-latency.md) |
+| 241 | How 1% highs cause 1% lows | Hardware Accent | 2026-11-17 | [note](241-ha-1-highs-cause-1-lows.md) |
+| 243 | V-Sync vs VRR, how to see and measure frame pacing | Hardware Accent | 2026-10-23 | [note](243-ha-vsync-vs-vrr-frame-pacing.md) |
+| 245 | VRR instability under an FPS limiter (Bazzite vs other Linux distros) | Hardware Accent | 2026-10-04 | [note](245-ha-vrr-ruins-performance-tests.md) |
+| 249 | Framepacer, a one-click FPS limiter for frame pacing | Hardware Accent | 2026-08-24 | [note](249-ha-framepacer-one-click.md) |
+| 250 | Does higher FPS mean more stutter? Frame rate vs frame time | optimum | 2019-06-15 | [note](250-optimum-higher-fps-more-stutter.md) |
+| 252 | The weirdest reasons a game stutters | Hardware Accent | 2026-06-14 | [note](252-ha-weird-reasons-for-stutter.md) |
+| 253 | Afterburner vs Nvidia FrameView, which 1% lows are real | Hardware Accent | 2026-05-22 | [note](253-ha-afterburner-vs-frameview-1-lows.md) |
+| 254 | Why every app shows different 1% lows | Hardware Accent | 2026-05-26 | [note](254-ha-why-apps-show-different-1-lows.md) |
+| 255 | Why 120 FPS looks great on 144 Hz (VRR basics) | Hardware Accent | 2026-05-14 | [note](255-ha-120-fps-on-144hz-vrr.md) |
+| 256 | Frame limiter latency (RTSS vs Special K vs Radeon Chill) | Hardware Accent | 2026-04-24 | [note](256-ha-frame-limiter-latency-rtss-specialk-chill.md) |
+| 257 | Making 30 FPS on PC feel like console 30 FPS | Hardware Accent | 2026-05-13 | [note](257-ha-console-like-30-fps-on-pc.md) |
+| 258 | 120 FPS with 120 FPS 1% lows, too good to be true? | Hardware Accent | 2026-03-06 | [note](258-ha-120-fps-with-120-1-lows.md) |
+| 259 | Benchmarking might be broken (1% low problem) | Hardware Accent | 2026-03-07 | [note](259-ha-benchmarking-1-low-problem.md) |
+| 260 | Perfect 120 FPS on Windows and Linux | Hardware Accent | 2026-03-01 | [note](260-ha-perfect-120-fps-windows-linux.md) |

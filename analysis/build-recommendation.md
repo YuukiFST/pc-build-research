@@ -1,6 +1,6 @@
 # Build recommendations by resolution
 
-Updated 2026-11-27, based on videos 01 to 240 (196 pending) and sheets 01-15 (`sheets/`).
+Updated 2026-11-27, based on videos 01 to 260 (196, 242, 244, 246-248 and 251 pending) and sheets 01-15 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
@@ -471,6 +471,46 @@ It speaks the ranking and claims; the latency and FPS charts are on screen only.
 - **RAM:** "grab a 32 gig 6000 MHz kit and call it a day" on AM5 (video 45), which matches the build.
 - Frame generation adds latency: never use it in competitive games (video 49).
 
+### Frame pacing, VRR and FPS limiters (settings, not parts; 2026-11-27)
+
+Videos 241-260 (Hardware Accent, March-November 2026, plus optimum's 2019 video 250) change no part pick; they set how to run the build and how to read 1% lows.
+Most of the creator's own measurements are on screen only; the spoken numbers are below. Several tests used an RX 7900 XTX and a 7800X3D (videos 256, 260), so they apply to Radeon.
+Videos 242, 244, 246, 247, 248 and 251 still have no transcript (HTTP 429 on 2026-11-27).
+
+**Reading 1% lows in this repo:**
+- Averages agree across tools; 1% lows do not. The Steam overlay measures at the CPU side, FrameView at the GPU side, RTSS at whatever point is set; CapFrameX takes its graph from RTSS and its numbers from PresentMon (video 254).
+  Gaps between tools: 6 FPS in a stable game, about 55 FPS in Cyberpunk 2077, "almost double" in Dead Space (video 259).
+- So compare 1% lows only inside one reviewer's chart, never across channels, tools or operating systems (videos 254, 259). The 1% lows quoted from different videos in this file are context, not a ranking.
+- Low 1% lows at the same average can come from frames that arrive too early (1% highs), not from slow hardware: CS2 uncapped averaged over 1000 FPS with a 1% low under 500, and an 800 cap raised the 1% low (video 241).
+  Uncapped and capped 1% lows are not comparable: Cyberpunk uncapped ran 250-300 FPS with 30-40 FPS 1% lows (video 260).
+- Read gaps in milliseconds: 217.4 to 160 FPS is 1.6 ms, 86 to 66.5 FPS is 3.4 ms (video 250); see also video 240.
+- RTSS's default frame-start point makes its own cap look perfect; set the calculation point to frame presentation for honest 1% lows (video 258). A flat frame-time graph can still hide VRR refresh swings: check the monitor's live refresh readout (video 245).
+- Background load lowers 1% lows: OBS and Chrome or YouTube tabs are the worst, then HWiNFO and many Afterburner sensors (videos 252, 258, 260). Run-to-run variance was about 10 FPS (video 258).
+- VRAM overlays disagree (about 9GB in Afterburner vs over 17GB in Windows/Steam at 4K) and do not show what a game needs; only an 8GB vs 16GB version of one card answers that (videos 257, 258), as video 231 does.
+
+**Settings for a Radeon + FreeSync build:**
+
+| Setting | Evidence | Source |
+|---|---|---|
+| FreeSync on, FPS capped a few frames under the maximum refresh (116 on 120 Hz, about 114 on 144 Hz) | VRR alone measured 20 ms end-to-end; an uncapped 120 on a 144 Hz screen went above 120 Hz | videos 255, 256 |
+| One limiter only | Stacking RTSS Async and V-Sync gives perfect numbers and "crazy latency" | video 254 |
+| Single-player: RTSS | Async with passive waiting off gave the most even 120 FPS (video 260); Front Edge Sync held ±1 Hz at a 58 cap where Async jumped (video 258), at about +4 ms (Battle Nonsense, quoted in video 258) | videos 258, 260, 241 |
+| Latency: RTSS Async 25 ms vs VRR alone 20 ms; Front Edge Sync and Special K Normal add more; Special K low-latency mode is near Async | OSRTT end-to-end tester, RX 7900 XTX | video 256 |
+| RTSS Reflex mode | "One of the fastest" in video 256; falls back to Async on AMD in video 241 | **disagree** |
+| In-game limiter | Best latency, worst pacing: ±10 Hz swings at a 120 cap on 144 Hz (video 253); uneven 1% lows (video 260) | videos 253, 260 |
+| AMD FRTC | Held 1-2 Hz but latency "as heavy as V-Sync" (video 253) | video 253 |
+| Radeon Chill | Same latency with V-Sync on or off | video 256 |
+| V-Sync | Almost free below the maximum refresh, about 3x the latency at it (video 256); 180 ms at 30 Hz (video 253). On a fixed 60 Hz screen V-Sync is "twice as smooth" as no sync, a locked 60 needs about 75 FPS of headroom, and 50 FPS is "a disaster" (video 243) | videos 243, 253, 256 |
+| Competitive games | No cap below the GPU limit; cap only in single-player (videos 245, 250); a faster GPU lowers latency (video 45) | videos 45, 245, 250 |
+| Framepacer (paid, early access on Steam) | Feels "almost identical" to RTSS Front Edge Sync and held VRR refresh within about 1 FPS where an in-game 60 cap was "quite unstable"; no ms spoken; Radeon support not stated | video 249 |
+| Without VRR | Cap at an integer fraction of refresh: 120/60/40/30 on 120 Hz, 72 or 36 on 144 Hz | video 249 |
+| 30 or 40 FPS games | RTSS Front Edge Sync, VRR on, highest refresh mode, controller; 40 FPS is "night and day" over 30 | video 257 |
+
+- Stutter checklist: watch the GPU hotspot, not the edge (60°C edge can be 100°C hotspot, and a repaste fixed a 100°C hotspot), confirm the GPU runs at x16, plug the mouse and keyboard into USB 2.0, and expect VRR stutter with two monitors connected (videos 252, 257). In a 40°C room the hotspot check matters more (inference).
+- Fixed refresh without VRR: latency per click at 60 FPS spread from 1 to 33 ms; VRR made it consistent (video 256).
+
+**Monitor (still not picked):** FreeSync with LFC, so 30 FPS shows as 60 or 90 Hz (videos 243, 255, 257); 144 Hz or more so a 120 FPS cap sits inside the range (video 255); check reviews for VRR flicker, common even on high-end monitors (video 243). FreeSync Premium includes LFC (general knowledge). Video 45 still sets 240 Hz as the esports floor.
+
 ### Cooler: Phantom Spirit 120 SE, not the box cooler
 
 - No cooler from US$40 to over US$100 consistently beats the Phantom Spirit 120 SE (videos 04 and 07).
@@ -715,7 +755,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Windows 11 24H2 gain on Zen 4 (7500F/7600): video 60 tests only the 9700X and 14700K.
 - [ ] AMD GPU temperatures under load: RX 9070 XT partner cards now covered (video 75); RX 9070, 9070 GRE (the Gigabyte Gaming OC is the only one near R$ 5,000, sheet 02) and 9060 XT partner cards are still untested here, including the Asus Prime OC 9060 XT 16GB on promotion (two heat pipes, video 62; sheet 04); the PowerColor Reaper 9070 XT was missing from video 75.
 - [x] Moot since the B580 left the picks (2026-11-19). Arc B580 overhead on a Ryzen 5 7500F/7600 after driver 7028: video 56 tested only a 5600, 2600 and 9800X3D.
-- [ ] Monitor: no video tests monitors yet; video 45 gives only the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns).
+- [ ] Monitor: no video tests monitors yet; video 45 gives the refresh-rate guidance (240 Hz floor, 360 Hz diminishing returns) and videos 243, 249, 255 the VRR needs (FreeSync with LFC, 144 Hz or more, no VRR flicker). A monitor review with measured VRR flicker and range is still missing.
 - [ ] Measured end-to-end latency (ms) per GPU/CPU: video 45 shows it on screen only.
 - [x] Brazilian SSD prices for the sheet 01 picks: sheet 02 (2026-11-19).
 - [ ] SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 vs Gen4 load times and SSD temperatures are untested here.
@@ -744,6 +784,8 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 - [ ] Ryzen 5 7600X temperature and power at high ambient against the 7600.
 - [ ] Read PC Build Wizard's GPU, CPU, board and PSU lists, once the browser connection works (sheet 13).
 - [ ] Video 03 has no official transcript: fetch it once captions appear (`PGd7VKud2h0`; `no-captions`, then HTTP 429 with `--lang en` on 2026-11-27).
+- [ ] Videos 242 (`LhjloQ-ORnE`), 244 (`kfCP0ANSkj8`), 246 (`yyvq7Oc6uhQ`), 247 (`GilGUPfVg8I`), 248 (`pKGG9L2apvM`) and 251 (`P61t2kQVkj4`), Hardware Accent on frame pacing, VRR and limiter latency: `no-captions`, then HTTP 429 with `--lang en` three times on 2026-11-27; numbers reserved.
+- [ ] RTSS Reflex limiter mode on Radeon: "one of the fastest" (video 256) vs falls back to Async on AMD (video 241).
 - [ ] Video 196 (`82bO2SCuvdk`, Hardware Unboxed, Top 5 Best GPUs, November 2026): `no-captions`, then HTTP 429 with `--lang en` on 2026-11-27; number reserved, write the note once the transcript downloads.
 - [ ] RX 9070 GRE at 1080p in 2026 releases (Resident Evil Requiem, Forza Horizon 6, Control Resonant, Gears of War: E-Day, Halo: Campaign Evolved), native ultra, FPS and 1% lows: videos 220-228 test 1440p only.
 - [ ] Ryzen 5 7600 (or 7600X) against the Ryzen 5 5600 in 2026 UE5 releases (Gears of War: E-Day, Control Resonant, Halo: Campaign Evolved) with an RX 9070-class GPU, 1440p with FSR 4: the 5600X caps them at 60-80 FPS (videos 204, 212, 218).

@@ -1,0 +1,560 @@
+1
+00:00:00,100 --> 00:00:02,188
+Hi bro, how are you? How are you doing?
+
+2
+00:00:02,188 --> 00:00:04,794
+What's new? I saw your last video.
+
+3
+00:00:04,794 --> 00:00:06,694
+Really? And what do you think?
+
+4
+00:00:06,694 --> 00:00:09,052
+This is garbage.
+
+5
+00:00:13,164 --> 00:00:14,664
+What?
+
+6
+00:00:18,714 --> 00:00:20,214
+Dump?
+
+7
+00:00:20,884 --> 00:00:24,268
+Or, uh, a trash can?
+
+8
+00:00:25,236 --> 00:00:27,824
+Same content.
+
+9
+00:00:28,431 --> 00:00:31,690
+By the way, why don't you use a normal video card?
+
+10
+00:00:31,690 --> 00:00:34,961
+What do you mean? I have a normal video card.
+
+11
+00:00:34,961 --> 00:00:40,098
+No, no, no, no, no, no. You have an AMD video card.
+
+12
+00:00:40,098 --> 00:00:47,753
+Yes. What's wrong with her? So why not buy a normal video card ?   A normal video card?
+
+13
+00:00:47,753 --> 00:00:52,287
+Yes, a normal video card, like a normal person, like everyone else.
+
+14
+00:00:52,287 --> 00:00:53,787
+Hmm.
+
+15
+00:00:53,957 --> 00:00:56,335
+You're an idiot, but you're right.
+
+16
+00:00:56,335 --> 00:00:59,053
+That's right. You should get Nvidia.
+
+17
+00:00:59,053 --> 00:01:05,510
+Hmm. You know what? In fact, it makes much more sense to use a popular video card from
+
+18
+00:01:05,510 --> 00:01:10,444
+a popular brand. Aha. Some
+
+19
+00:01:10,820 --> 00:01:12,546
+5090. Mm.
+
+20
+00:01:12,782 --> 00:01:15,407
+And hurry before they're taken apart.
+
+21
+00:01:15,407 --> 00:01:19,564
+So I was sitting in this black room with a small window, and if you're wondering where
+
+22
+00:01:19,564 --> 00:01:24,544
+it is, it's Counter-Strike 2, a special latency testing card.
+
+23
+00:01:24,544 --> 00:01:30,333
+You attach a physical device, such as a latency testing tool , to the screen and check
+
+24
+00:01:30,333 --> 00:01:32,513
+the actual latency.
+
+25
+00:01:32,622 --> 00:01:36,957
+I've spent the last 3 days here in this black room thinking about FPS because I'm a
+
+26
+00:01:36,957 --> 00:01:38,851
+little crazy.
+
+27
+00:01:39,562 --> 00:01:46,596
+But I've come to realize that we, as a PC community, probably misunderstood the 1%low
+
+28
+00:01:46,596 --> 00:01:50,108
+metric. Completely wrong.
+
+29
+00:01:50,354 --> 00:01:55,616
+This number, this statistic, is extremely misunderstood and means something different
+
+30
+00:01:55,616 --> 00:02:01,016
+than what I think most people think, because the obvious thing is when you look at a
+
+31
+00:02:01,016 --> 00:02:05,000
+graph and see 1%low—it's like a weak link.
+
+32
+00:02:05,915 --> 00:02:09,477
+The lower the 1%low, the worse the performance.
+
+33
+00:02:10,179 --> 00:02:15,883
+And this is partly true, because the lower the 1%low, the less smooth the game seems.
+
+34
+00:02:15,883 --> 00:02:19,611
+But it's not exactly productivity, as I said.
+
+35
+00:02:20,334 --> 00:02:24,648
+By the way, the Steam Overlay has an overlay at the top of the screen that explains
+
+36
+00:02:24,648 --> 00:02:28,214
+this a little better, because we have the same average.
+
+37
+00:02:28,214 --> 00:02:32,123
+The first number is the average value.
+
+38
+00:02:32,123 --> 00:02:35,421
+Then the down arrow—these are the minimum values.
+
+39
+00:02:35,421 --> 00:02:40,249
+And there is an up arrow. We almost never talk about the up arrow.
+
+40
+00:02:40,249 --> 00:02:46,941
+This is 1% high. And it's pretty much the same, most of the time it's pretty much the
+
+41
+00:02:46,941 --> 00:02:48,441
+same.
+
+42
+00:02:48,760 --> 00:02:52,968
+And you're like, "Bro, what are you even talking about?" How is this the same thing?
+
+43
+00:02:52,968 --> 00:02:55,525
+It's almost the complete opposite.
+
+44
+00:02:55,525 --> 00:03:00,925
+This is the opposite. And why even talk about "hai" if they don't bother anyone?
+
+45
+00:03:00,925 --> 00:03:05,780
+Who cares about the "hai"? We only care about the 1%low.
+
+46
+00:03:05,780 --> 00:03:09,410
+That's why we never talk about "hai", because who cares?
+
+47
+00:03:09,410 --> 00:03:12,634
+It's the same thing. And I will explain to you why .
+
+48
+00:03:12,634 --> 00:03:17,941
+So, I have this graph, and it was shared with me by this man, Way Solve, a true legend.
+
+49
+00:03:17,941 --> 00:03:23,174
+This guy is just incredible. He shared it on the Hardware Unboxed Discord channel, of
+
+50
+00:03:23,174 --> 00:03:26,800
+which I am a member. I really like this Discord channel.
+
+51
+00:03:26,800 --> 00:03:31,079
+And he sent me this chart. This graph is really fascinating.
+
+52
+00:03:31,079 --> 00:03:34,495
+This is from Counter-Strike 2.
+
+53
+00:03:34,495 --> 00:03:41,681
+In all cases the game runs at 360 FPS, capped at 360 FPS with NVIDIA Reflex Limiter
+
+54
+00:03:41,681 --> 00:03:45,227
+from Rivatuner Statistics Server .
+
+55
+00:03:46,231 --> 00:03:47,731
+Quick
+
+56
+00:03:47,982 --> 00:03:51,777
+reminder: There are four different limiters in Rivatuner Statistics Server .
+
+57
+00:03:51,805 --> 00:03:55,265
+And this is by default. And there are additional ones .
+
+58
+00:03:55,265 --> 00:03:57,509
+This one only works on NVIDIA.
+
+59
+00:03:57,509 --> 00:04:00,275
+If you have AMD, it will switch to async.
+
+60
+00:04:00,275 --> 00:04:05,770
+I usually use front edge sync, but that's for single player games.
+
+61
+00:04:05,971 --> 00:04:10,929
+And if we didn't have 1% of the maximums, if they were absent, and they are absent on
+
+62
+00:04:10,929 --> 00:04:15,324
+most of the test graphs, where there are only minimums without maximums, that would
+
+63
+00:04:15,324 --> 00:04:21,877
+be the worst limiter because it just has less FPS, obviously less FPS.
+
+64
+00:04:23,821 --> 00:04:28,896
+But they all have the same amount of FPS because you have a minimum that is almost completely
+
+65
+00:04:28,896 --> 00:04:32,233
+balanced by the maximums .
+
+66
+00:04:32,916 --> 00:04:36,372
+This is simply the flip side of the minimums.
+
+67
+00:04:36,372 --> 00:04:38,778
+So, it's all the same performance.
+
+68
+00:04:38,778 --> 00:04:46,045
+It's all 360 FPS. So why does this happen and why do I say that 1% minimum and
+
+69
+00:04:46,045 --> 00:04:50,721
+1% maximum are the same thing , even though they are mostly opposites?
+
+70
+00:04:50,721 --> 00:04:55,767
+Let me explain. Let me show you my incredible drawing skills.
+
+71
+00:04:55,767 --> 00:05:00,308
+Wow, pretty even. Let's imagine FPS as dominoes.
+
+72
+00:05:00,482 --> 00:05:03,762
+Let's imagine they are perfect.
+
+73
+00:05:04,295 --> 00:05:08,640
+Let's imagine that they are all exactly like that, for example, you have 100 FPS, so
+
+74
+00:05:08,640 --> 00:05:12,348
+the distance between them is 10 milliseconds.
+
+75
+00:05:13,245 --> 00:05:16,993
+1000 FPS, the distance between them is 1 millisecond.
+
+76
+00:05:18,471 --> 00:05:23,082
+But in reality, for the most part, the distance is not the same.
+
+77
+00:05:23,936 --> 00:05:29,886
+Now imagine you moved one of those frames a little faster because for some reason it
+
+78
+00:05:29,886 --> 00:05:34,811
+came earlier, 1 FPS from the middle, and it came quickly.
+
+79
+00:05:36,408 --> 00:05:39,136
+And here's what you have.
+
+80
+00:05:39,672 --> 00:05:42,327
+This is a shorter distance. This is the opposite.
+
+81
+00:05:42,327 --> 00:05:46,752
+This is actually 1% maximum. This translates
+
+82
+00:05:47,075 --> 00:05:49,221
+to 3000 FPS.
+
+83
+00:05:49,528 --> 00:05:53,395
+But this transforms into 400 FPS.
+
+84
+00:05:53,395 --> 00:05:55,914
+And how do I know it's not the other way around?
+
+85
+00:05:55,914 --> 00:05:59,302
+How do I know this isn't an option?
+
+86
+00:05:59,302 --> 00:06:01,782
+And this is a valid observation.
+
+87
+00:06:01,782 --> 00:06:06,739
+This is a very valid observation, and it also happens, but it happens less often than
+
+88
+00:06:06,739 --> 00:06:11,130
+the other way around. And again, how do I know?
+
+89
+00:06:11,130 --> 00:06:16,426
+I'm sure because it's very easy to prove, very easy to prove.
+
+90
+00:06:18,354 --> 00:06:23,918
+If there are frames that are output too fast, you just slow them down so they are output
+
+91
+00:06:23,918 --> 00:06:27,401
+on time, not faster, just on time.
+
+92
+00:06:29,247 --> 00:06:36,268
+If you reduce the fast frame rate, the 1% minimum FPS should increase.
+
+93
+00:06:36,268 --> 00:06:39,418
+Yes, this, this, this, this is the main idea.
+
+94
+00:06:39,418 --> 00:06:42,712
+If it were the other way around, you wouldn't be able to do anything because you can't
+
+95
+00:06:42,712 --> 00:06:46,100
+slow down a frame that's already too slow.
+
+96
+00:06:46,100 --> 00:06:49,871
+You can only slow down the frame that is being displayed too fast.
+
+97
+00:06:49,871 --> 00:06:56,746
+So let's check if it works. So, we have over 1000 FPS, but the minimum performance is
+
+98
+00:06:56,746 --> 00:06:59,780
+less than 500, right? So let's lower the maximums.
+
+99
+00:06:59,780 --> 00:07:05,142
+I could do it better if I wasn't recording video at the same time, but I'm recording
+
+100
+00:07:05,142 --> 00:07:09,452
+and losing a lot of FPS. So let's set it to 800 and reset the counter.
+
+101
+00:07:09,452 --> 00:07:15,253
+And look at this. I lowered the FPS, but it actually increased 1 % of the minimum FPS,
+
+102
+00:07:15,253 --> 00:07:19,874
+which means that most of the 1% minimum is dependent on the maximum.
+
+103
+00:07:19,874 --> 00:07:23,331
+This is the result of high performance.
+
+104
+00:07:23,331 --> 00:07:28,288
+So you don't need high numbers, they were the ones causing the problem, not low numbers.
+
+105
+00:07:28,288 --> 00:07:30,800
+The low performance was a consequence .
+
+106
+00:07:30,800 --> 00:07:33,917
+However, there is a price to pay.
+
+107
+00:07:33,917 --> 00:07:39,612
+If you slow down fast frames, unfortunately it adds some lag.
+
+108
+00:07:39,612 --> 00:07:46,989
+So this has its own value. Both options create a problem, but higher 1%max values ​​
+
+109
+00:07:46,989 --> 00:07:50,534
+usually give better latency.
+
+110
+00:07:50,663 --> 00:07:54,606
+Unfortunately, this also results in poorer frame rate.
+
+111
+00:07:54,606 --> 00:07:58,747
+This is a kind of compromise, choose for yourself .
+
+112
+00:07:59,035 --> 00:08:04,423
+For online gaming, this is still the most popular choice as it provides the lowest latency,
+
+113
+00:08:04,423 --> 00:08:09,747
+even if it results in the lowest 1% minimum.
+
+114
+00:08:09,747 --> 00:08:15,107
+But if, for example, you play single-player games, you might prefer a different option.
+
+115
+00:08:15,107 --> 00:08:20,298
+Many people really like vertical sync, it adds a lot of lag, but it also depends on
+
+116
+00:08:20,298 --> 00:08:24,219
+the game . Different games behave differently.
+
+117
+00:08:24,281 --> 00:08:29,060
+And in single-player games, it works very well and usually doesn't add as much latency
+
+118
+00:08:29,060 --> 00:08:33,778
+as in games optimized for low latency like this one.
+
+119
+00:08:34,531 --> 00:08:38,237
+And since we're here, I wanted to show you something .
+
+120
+00:08:38,823 --> 00:08:45,331
+If I wasn't recording, if I turned off OBS , I would get results like this.
+
+121
+00:08:45,536 --> 00:08:49,256
+And when I limited the FPS, I was able to achieve this.
+
+122
+00:08:49,256 --> 00:08:55,795
+Very satisfactory. Unfortunately, I can't do this while recording, but it proves: look,
+
+123
+00:08:55,795 --> 00:08:59,602
+I lowered the highs. I lowered the maximum performance.
+
+124
+00:08:59,602 --> 00:09:02,482
+And this increased the minimum FPS by 1%.
+
+125
+00:09:02,482 --> 00:09:08,601
+I wanted to share this with you because I personally find it fascinating, and maybe
+
+126
+00:09:08,601 --> 00:09:13,096
+it will change your perspective on how you evaluate the 1%low.
+
+127
+00:09:13,234 --> 00:09:19,496
+This 1%low indicator is not necessarily a statistic that evaluates "hardware".
+
+128
+00:09:19,496 --> 00:09:27,032
+If you look at processor or game reviews, it may not mean what I think most people think.
+
+129
+00:09:27,032 --> 00:09:31,366
+It just means we're getting too many fast frames.
+
+130
+00:09:31,366 --> 00:09:34,829
+And the 1% low figures are a side effect of this.
+
+131
+00:09:34,829 --> 00:09:40,399
+It can be the other way around, but usually it's the fast frame that causes the slow
+
+132
+00:09:40,399 --> 00:09:42,114
+one. So guys, thanks for watching.
+
+133
+00:09:42,114 --> 00:09:44,182
+The next video will be exciting.
+
+134
+00:09:44,182 --> 00:09:47,689
+Well, at least it's fascinating to me, so I hope you'll find it interesting too.
+
+135
+00:09:47,689 --> 00:09:49,723
+It will be much , much larger.
+
+136
+00:09:49,723 --> 00:09:55,626
+I spend a lot of time measuring, testing, spent the last few days in that dark room
+
+137
+00:09:55,626 --> 00:09:59,113
+to make sure all the results are correct.
+
+138
+00:09:59,113 --> 00:10:01,597
+And some of the results simply amazed me.
+
+139
+00:10:01,597 --> 00:10:05,083
+I wanted to share this with you, but it will be in my next video.
+
+140
+00:10:05,083 --> 00:10:10,204
+Like I said, thanks for watching guys, see you in the next video.
+

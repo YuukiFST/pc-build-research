@@ -1,0 +1,272 @@
+1
+00:00:00,000 --> 00:00:01,080
+Hey guys, welcome to my channel.
+
+2
+00:00:01,080 --> 00:00:07,520
+A very quick video showing what VRR does, which is FreeSync and G-Sync variable refresh
+
+3
+00:00:07,520 --> 00:00:12,200
+rate technology. How it's helped to make games feel smooth, what it does, how it works,
+
+4
+00:00:12,200 --> 00:00:14,800
+and how it can help you to optimize your games.
+
+5
+00:00:14,800 --> 00:00:21,480
+My monitor is 4K 120 Hz. Now, VRR, which is FreeSync in that case, variable refresh
+
+6
+00:00:21,480 --> 00:00:27,680
+rate, is off. So, when I set 120 Hz, it's fixed refresh rate.
+
+7
+00:00:27,680 --> 00:00:32,240
+So, I'm in Special K app. Uh this is Pragmata game, but Special K.
+
+8
+00:00:32,240 --> 00:00:36,860
+So, 30 FPS, and I change, for example, to 50 FPS.
+
+9
+00:00:37,120 --> 00:00:40,880
+So, I change the FPS, but refresh rate stays the same.
+
+10
+00:00:40,880 --> 00:00:46,880
+And if you don't have access to VRR, so in that case, you want like even number that
+
+11
+00:00:46,880 --> 00:00:49,120
+when you multiply, you get 120.
+
+12
+00:00:49,120 --> 00:00:54,040
+So, 30, 40, for example, 60, and 120.
+
+13
+00:00:54,040 --> 00:00:59,140
+That's what you want. But, what you don't want, for example, is 77.
+
+14
+00:00:59,640 --> 00:01:01,040
+Actually, it shouldn't go like that.
+
+15
+00:01:01,040 --> 00:01:03,080
+It shouldn't change, and I don't know why.
+
+16
+00:01:03,080 --> 00:01:06,840
+It's still 120 Hz. You don't want that.
+
+17
+00:01:06,840 --> 00:01:14,040
+Now, when I turn VRR on, now VRR is on, and variable refresh rate
+
+18
+00:01:14,040 --> 00:01:18,280
+adjusts the refresh rate of your screen to your FPS.
+
+19
+00:01:18,280 --> 00:01:24,000
+So, doesn't matter what FPS you put, like, for example, 100, you're supposed to have
+
+20
+00:01:24,000 --> 00:01:27,820
+100 Hz. If you've got 88,
+
+21
+00:01:28,720 --> 00:01:31,960
+you've got 88 Hz if your FPS can reach that.
+
+22
+00:01:31,960 --> 00:01:37,000
+Now, this monitor has a range between 48 to 120.
+
+23
+00:01:37,000 --> 00:01:39,520
+So, what's going to happen if you go below that?
+
+24
+00:01:39,520 --> 00:01:43,440
+If you go outside of range, below the the range.
+
+25
+00:01:43,440 --> 00:01:46,040
+Now, if you go below, actually, this is very interesting.
+
+26
+00:01:46,040 --> 00:01:52,120
+I didn't know that before, but if you go, for example, 30 FPS, then the refresh rate
+
+27
+00:01:52,120 --> 00:01:55,440
+is multiplied, because that is within in range.
+
+28
+00:01:55,440 --> 00:01:58,000
+It's not that VRR stops working.
+
+29
+00:01:58,000 --> 00:02:00,600
+It will still operate and within a range.
+
+30
+00:02:00,600 --> 00:02:06,680
+And it's actually very good that it go goes 90 Hz and not 30 Hz because with 90 Hz,
+
+31
+00:02:06,680 --> 00:02:08,560
+the input lag is much better.
+
+32
+00:02:08,560 --> 00:02:11,959
+Even though the FPS is lower, at least the Hz is better.
+
+33
+00:02:11,959 --> 00:02:15,880
+So, the input lag will be better if it's 90 Hz.
+
+34
+00:02:15,880 --> 00:02:23,000
+But also, it doesn't go 120 Hz, even though it would make sense because at maximum refresh
+
+35
+00:02:23,000 --> 00:02:29,080
+rate, it it's bouncing up and down and going like half of the time it's going out of
+
+36
+00:02:29,080 --> 00:02:33,840
+the range. And I will show you just one video to show that phenomenon.
+
+37
+00:02:33,840 --> 00:02:38,540
+So, this is recorded on my other TV that has 144
+
+38
+00:02:39,120 --> 00:02:45,959
+Hz range. And I set 120 FPS limit with VRR with FreeSync.
+
+39
+00:02:45,959 --> 00:02:48,040
+And let me show you how it works.
+
+40
+00:02:48,040 --> 00:02:50,640
+This is what the TV shows me.
+
+41
+00:02:50,640 --> 00:02:56,280
+It also beg a question how accurate these numbers are if the TV disagrees.
+
+42
+00:02:56,280 --> 00:03:00,020
+And look how often it goes above 120,
+
+43
+00:03:00,120 --> 00:03:05,400
+which means I would get screen tearing and bad frame pacing, you know, in that case.
+
+44
+00:03:05,400 --> 00:03:12,640
+So, that's why, ironically, if your TV range is 120 and you have VRR, you
+
+45
+00:03:12,640 --> 00:03:19,760
+lower your FPS few FPS below like 100, I don't know, 14 for example, which again, ironically,
+
+46
+00:03:19,760 --> 00:03:27,000
+if for the best 120 FPS gaming is a monitor who is at least 144
+
+47
+00:03:27,000 --> 00:03:30,920
+Hz above. So, you have that wiggle room room.
+
+48
+00:03:30,920 --> 00:03:32,880
+So, yeah, VRR is pretty amazing.
+
+49
+00:03:32,880 --> 00:03:36,360
+It should always be on for single player games in my opinion.
+
+50
+00:03:36,360 --> 00:03:42,000
+For multiplayer games like fast shooters when you have like absolutely lowest latency
+
+51
+00:03:42,000 --> 00:03:46,840
+and you often go above even max refresh rate, then yeah, VRR, maybe you don't want to
+
+52
+00:03:46,840 --> 00:03:52,820
+use it. But for single player games, you go with actually VRR FreeSync Premium.
+
+53
+00:03:53,320 --> 00:03:55,400
+The as Samsung TV shows the same.
+
+54
+00:03:55,400 --> 00:04:00,840
+This is Hisense. Both of my TVs say VRR FreeSync Premium.
+
+55
+00:04:00,840 --> 00:04:03,680
+But also people don't know this is the same thing.
+
+56
+00:04:03,680 --> 00:04:07,840
+VRR and FreeSync is like the same family of technology.
+
+57
+00:04:07,840 --> 00:04:14,600
+So to summarize, if you don't have VRR, then you want exactly the same FPS and refresh
+
+58
+00:04:14,600 --> 00:04:21,640
+rate. For example, it's 120 Hz screen without VRR, then you won't either 120
+
+59
+00:04:21,640 --> 00:04:25,880
+FPS, 60 FPS, 30, and also 40.
+
+60
+00:04:25,880 --> 00:04:29,680
+This will work because 40 * 3 is 120.
+
+61
+00:04:29,680 --> 00:04:36,800
+So even the number it works. With VRR, you can set you can set 77 and it
+
+62
+00:04:36,800 --> 00:04:40,160
+will work just fine. So that's the difference.
+
+63
+00:04:40,160 --> 00:04:45,840
+It's very cool technology. It also reacts better for any FPS drops because look, you've
+
+64
+00:04:45,840 --> 00:04:50,320
+got 60 FPS most of the time, but sometimes it drops to 55.
+
+65
+00:04:50,320 --> 00:04:55,360
+And then your screen will adjust and hide all these drops.
+
+66
+00:04:55,360 --> 00:04:59,640
+When without VRR, you will feel stutters much more.
+
+67
+00:04:59,640 --> 00:05:05,960
+So I hope this helps. I hope it helps to explain the basics, the most basics of VRR,
+
+68
+00:05:05,960 --> 00:05:11,060
+G-Sync, FreeSync. And yeah, thank you for watching guys and see you in the next one.
+
