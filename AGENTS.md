@@ -3,6 +3,8 @@
 Knowledge base for picking the best-value gaming PC, fed by hardware reviewers' videos.
 The user sends YouTube links (sometimes a pasted transcript), and each video becomes evidence recorded here.
 
+**Any question about a build or a part starts at `analysis/README.md`**: it maps the layers (sources, notes, one analysis file per part, prices, builds) and says how a build is derived.
+
 ## User profile
 
 - Plays at 1080p, 1440p at most.
@@ -10,6 +12,7 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 - Lives in Brazil. Video prices are in US$ (US market) and must be checked against the Brazilian market.
 - Judges GPUs on native rendering (decided 2026-11-27). GPU picks and comparisons in the analysis use native FPS only, never DLSS/FSR/XeSS upscaling or frame generation.
   Notes still record every upscaled number the creator presents, labelled as upscaled.
+- Rejects the Ryzen 5 5600 class for a new build (decided 2026-11-27): from experience it is too weak for current CPU-bound games. The CPU floor and its evidence are in `analysis/cpu.md`.
 - Every file in this repo is written in English. Reply to the user in Portuguese.
 
 ## Workflow for each video
@@ -22,7 +25,7 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 1. **Transcribe.** Run the `youtube-transcript` skill with `--out sources/transcripts`.
    - `no-captions`: rerun with `--lang en` first, since videos that declare no language report `no-captions` even when auto-captions exist (video 18).
      Still none: use the user's pasted text if any, and note in the video note that the official transcript is pending.
-   - **Any video left without an official transcript** (`no-captions`, HTTP 429, cookie errors, any other failure) is saved in `videos/pending-transcripts.md` in the same session: reserve the next note number, fill the row (ID, channel, date, title, status with the exact error), add the number to the pending-transcripts line in the analysis **Open items**, and commit.
+   - **Any video left without an official transcript** (`no-captions`, HTTP 429, cookie errors, any other failure) is saved in `videos/pending-transcripts.md` in the same session: reserve the next note number, fill the row (ID, channel, date, title, status with the exact error), add the number to the transcripts line in `analysis/open-items.md`, and commit.
      Get channel, title and date with `uvx yt-dlp --skip-download --print "%(channel)s | %(title)s | %(upload_date)s"`; this works even when captions fail.
      Never drop a link the user sent: once its transcript downloads, write the note under the reserved number and remove the row.
    - Pasted transcript without a link: find the URL with `yt-dlp --flat-playlist --print "%(id)s | %(channel)s | %(title)s" "ytsearch5:<channel> <topic>"`, fetch it, and confirm the text matches before using it.
@@ -30,8 +33,12 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 2. **Read the whole transcript**, past the intro and the conclusion. Long transcripts need several `Read` calls with `offset`.
 3. **Write the note** `videos/NN-slug.md`, NN sequential. Follow the existing notes' format (e.g. `videos/14-b850-roundup-sub-200.md`): metadata, test setup, benchmark tables, creator's conclusions, relevance to the build.
    - Done when **every number the creator presents** sits in a table: FPS, 1% low, %, °C, W, dB, MHz, score, price with currency and date.
-4. **Update the analysis.** Add the video to the index table in `videos/README.md` (the root `README.md` lists no individual videos). When the evidence confirms, changes or contradicts a decision, update `analysis/build-recommendation.md` citing `(video NN)`, and keep `analysis/builds.md` and the README's build tables in sync with it (the README stays minimal: hot places, BRL, no country).
-   Keep the **Open items** section current.
+4. **Update the analysis.** Add the video's row to the index table in `videos/README.md` (the root `README.md` lists no individual videos).
+   Cite the note as `(video NN)` in the `analysis/` file of every part it bears on: under the evidence, and in the **Decision** section when it confirms, changes or contradicts the pick. A note that bears on no part goes in `analysis/README.md` under "Sources that feed no decision".
+   A changed pick or build is edited in `data/builds.json`, a changed price in `data/prices.tsv` (with its date and sheet), and the reason in `analysis/builds.md`; totals and build tables are never typed.
+   Remove what the note answers from `analysis/open-items.md` and add what it leaves unmeasured.
+   Run `python scripts/kb.py render`, then `python scripts/kb.py check`.
+   - Done when `check` prints `ok`: every note cited by an analysis file, every citation resolving, every build part priced, every generated table current.
 5. **Commit** with Conventional Commits (e.g. `docs: add video 18 on PSU tier list`).
 6. **Reply to the user** with the video's new findings and their impact on the build.
 
@@ -41,7 +48,7 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
    Written reviews and store prices follow the same path; pick and read them as in **Written sources** below.
    Save the read values as TSV, never guessed ones.
 2. **Write the note** `sheets/NN-slug.md`, NN sequential: source, update date, author and affiliate disclosure, legend, every row in tables, relevance to the build.
-3. **Update** `sheets/README.md`, the analysis (cite `(sheet NN)`), `analysis/builds.md`, the root README builds and Open items, then commit, as for a video.
+3. **Update** `sheets/README.md` and the analysis as in step 4 for a video, citing `(sheet NN)`; a price sheet also updates `data/prices.tsv`. Then commit.
 
 ## Written sources
 
@@ -68,7 +75,7 @@ Record what you find as a sheet, as in the workflow above.
 - **Missing evidence: written sources first, then the user.** When a decision has no video behind it (an untested part, a comparison no video measures, a claim marked "inference" or "general knowledge"), search the **Written sources** for it and record what you find.
   Still nothing: name the topic to the user in one line, with the parts and what to measure (e.g. "DDR5-5200 CL40 vs DDR5-6000 CL30 on a Ryzen 5 7600, FPS and 1% lows").
   The user searches for videos from relevant channels and sends the links; do not pick the videos yourself.
-  List each requested topic in the analysis **Open items** until a video or sheet answers it.
+  List each requested topic in `analysis/open-items.md` until a video or sheet answers it.
 - Every claim in the analysis points to the video or sheet that supports it.
   Anything from the agent's own knowledge, not a video or sheet, is marked "inference" or "general knowledge".
 - When two videos disagree, record both sides in the analysis instead of silently picking one.
