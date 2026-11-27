@@ -6,7 +6,6 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## Transcripts
 
-- Transcript still missing for video 308: attempts and retry steps in [`../videos/pending-transcripts.md`](../videos/pending-transcripts.md).
 - TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93 to 144. Reading them needs the video frames (no ffmpeg on this machine).
 - Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen. Video 126 (PCYes Electro V2 500W) has no captions and its forum thread is gone; dropped at the user's request.
 - Video 144: the line name "Mac One" is as captioned and unconfirmed; check the real brand at KaBuM.

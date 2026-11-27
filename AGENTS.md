@@ -30,8 +30,11 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
    Done when every link is either new or reported as already recorded.
 1. **Transcribe.** Run the `youtube-transcript` skill with `--out sources/transcripts`.
    - `no-captions`: rerun with `--lang en` first, since videos that declare no language report `no-captions` even when auto-captions exist (video 18).
+   - HTTP 429, or still `no-captions`: run `python scripts/yt_panel_transcript.py <url>`, which reads the watch page's transcript panel in agent-browser's own Chrome and writes the same `transcript.md` and `transcript.srt`.
+     The caption download and the panel use different YouTube endpoints, so the panel still works while the download is rate-limited (video 308, 2026-11-27).
+     A transcript the user pastes from the panel goes through the same script with `--from-file <saved text>`.
      Still none: use the user's pasted text if any, and note in the video note that the official transcript is pending.
-   - **Any video left without an official transcript** (`no-captions`, HTTP 429, cookie errors, any other failure) is saved in `videos/pending-transcripts.md` in the same session: reserve the next note number, fill the row (ID, channel, date, title, status with the exact error), add the number to the transcripts line in `analysis/open-items.md`, and commit.
+   - **Any video left without a transcript after the panel script** (no transcript button, the panel does not load, any other failure) is saved in `videos/pending-transcripts.md` in the same session: reserve the next note number, fill the row (ID, channel, date, title, status with the exact error), add the number to the transcripts line in `analysis/open-items.md`, and commit.
      Get channel, title and date with `uvx yt-dlp --skip-download --print "%(channel)s | %(title)s | %(upload_date)s"`; this works even when captions fail.
      Never drop a link the user sent: once its transcript downloads, write the note under the reserved number and remove the row.
    - Pasted transcript without a link: find the URL with `yt-dlp --flat-playlist --print "%(id)s | %(channel)s | %(title)s" "ytsearch5:<channel> <topic>"`, fetch it, and confirm the text matches before using it.
