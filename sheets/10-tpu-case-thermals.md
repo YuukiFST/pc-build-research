@@ -67,7 +67,7 @@
   Case air passes to the parts 1:1 (video 87), so a 40°C room adds about 20°C to these numbers: about 82°C CPU and 98°C GPU probe readings in the XR vs about 71°C and 91°C in the Air 903 Max (inference).
 - The bench is not this build: an i5-12600K under an AIO and an RTX 4080/4070, not a Ryzen 5 7600 at 88 W (video 34) under an air tower and an RX 9070 GRE at about 245 W (sheet 03); the ranking transfers, the absolute values do not (inference).
 - **Montech X5:** the coolest finalist, but the loudest of all six at 51.7 dBA under its automatic fan curve; a quieter curve would give up part of that lead, and TechPowerUp does not test at equal noise (inference).
-- **Air 903 Max:** 1.5°C (CPU) and 0.6°C (GPU) behind the Lancool 207, 1.1 dBA louder, and 2.1°C / 1.2°C behind the MasterBox 600 while 0.7 dBA quieter.
+- **Air 903 Max:** 2.1°C (CPU) and 0.6°C (GPU) behind the Lancool 207, 1.1 dBA louder, and 3.1°C / 1.1°C behind the MasterBox 600 while 0.7 dBA quieter.
 - **Cooler height:** every finalist takes a 165 mm cooler or taller; the X5 is the tightest at 165 mm.
 - **GPU length:** 360 mm or more in every finalist; the MasterBox 600 drops to 360 mm only with a front radiator.
 - Brazilian prices: sheet 12.
