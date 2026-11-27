@@ -1,0 +1,58 @@
+# Memory
+
+The memory picks: capacity, speed and price.
+Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line says otherwise.
+
+## Decision
+
+| Role | Pick (R$) | Why |
+|---|---|---|
+| Builds B, C, D | 32GB (2x16) DDR5-5200 CL40, Corsair CMK32GX5M2B5200Z40 (3,878.87) | R$ 1,820 under DDR5-6000 CL30. An X3D loses about 4% on it (videos 145, 168); a non-X3D loses 0.4% when the GPU is the limit (video 147) and 12-17% when the CPU is (videos 145, 167, 168, on a 7700X) |
+| Build A | 16GB (2x8) DDR4-3200, Kingston KF432C16BBK2/16 (1,099.99) | Cost cut: 16GB matched 32GB in 12 of 13 games (video 74) and at equal timings (video 70), both on DDR5; DDR4-3200 to 3800 is worth 2% on a 5800X3D (video 168) |
+
+- **For CPU-bound games buy the X3D, not the memory:** the 7800X3D step costs R$ 1,038.90 and makes the kit matter by 4%; DDR5-6000 CL30 costs R$ 1,820 and returns 12-17% at most on a non-X3D.
+- **16GB only beside a 12GB or larger GPU:** an 8GB card leans on system RAM (video 74), and Daniel Owen advises against dropping to 16GB before cutting elsewhere (video 219). 8GB of RAM is not viable (videos 70, 74).
+- **Alternatives:** DDR5-6000 CL36 (4,589.00), untested against 5200 CL40 on its own; DDR5-6000 CL30 (5,699.00).
+- **40°C:** DDR5 runs hot; keep case airflow over it (video 167).
+
+- DDR5-6000 CL30 worked on every B850 tested. DDR5-8000 failed on 4 boards (video 14).
+
+**Capacity: 32GB, with 16GB as a stopgap:**
+- 16GB matched 32GB and 64GB in 12 of 13 games at 4K on a 9800X3D + RTX 5090 with Chrome and Discord open; Mafia: The Old Country needs about 20GB and ran "really terrible" on 16GB (video 74).
+- 16GB matched 32-64GB in every spoken result on an RTX 5070 at DDR5-6000 CL36, except Need for Speed at 4K with apps open (video 70).
+- An 8GB GPU changes the answer: in Spider-Man 2 with 16GB RAM the 16GB RX 9060 XT gave +35% average and +70% 1% lows over the 8GB card, which leaned on system RAM; in Marvel Rivals 16GB RAM spilled to the page file (video 74).
+- 8GB RAM is not viable: every game stuttered (video 74), and three games would not launch (video 70).
+- Both creators call 32GB the sweet spot and 16GB acceptable for a tight budget (videos 70, 74).
+- Rule for the build: keep 32GB; if DDR5 prices force 16GB (2x8), pair it only with a 12GB+ GPU and plan to replace the kit later, since four sticks run slower on AM5 (general knowledge). Four sticks also gave odd results in video 70.
+- GN reports RAM up to 500% pricier than a month earlier (video 05), and the memory crisis also lifted 16GB GPU prices (video 15). **This may tip the balance to AM4.**
+
+| Date | 32GB DDR5 | 32GB DDR4 | Source |
+|---|---|---|---|
+| Dec 2025 | about US$350 (16GB 2x8 about US$200) | — | video 74 |
+| Jul 2026 | from US$400 | from US$190 | video 22 |
+| 2026-11-19 (Brazil) | R$ 4,190.00 DDR5-5200 CL40 (Corsair Vengeance, pick); R$ 4,655.00 DDR5-6000 CL36; R$ 5,499.99 DDR5-6000 CL30; R$ 6,459.99 Kingston Fury Beast 6000 CL30 | R$ 2,203.15 (Corsair Vengeance LPX 3200 CL16) | sheet 02 |
+
+- In Brazil a 16GB (2x8) DDR5-6000 CL30 kit costs R$ 5,354.50, almost the price of 32GB (sheet 02), so the 16GB stopgap saved nothing at that date. On 2026-11-23 a 16GB (2x8) DDR5-5200 kit costs R$ 2,499.99, R$ 1,378.88 under the 32GB kit (sheet 15): the stopgap now saves money, and still loses to 16GB of DDR4 at R$ 1,099.99.
+- **Pick changed on 2026-11-19 to DDR5-5200 CL40** (Corsair Vengeance CMK32GX5M2B5200C40, R$ 4,190.00; the gray CMK32GX5M2B5200Z40 is R$ 4,033.53 at a single store), at the user's call on value: R$ 1,310 less than DDR5-6000 CL30 and R$ 465 less than 6000 CL36 (sheet 02).
+  Timings 40-40-40-77 at 1.25 V; meupc.net does not say whether either kit carries an EXPO profile.
+**DDR5 speed on Zen 4 (videos 145-149):**
+
+| Source | CPU, GPU | Comparison | Result |
+|---|---|---|---|
+| video 145 (HUB, 2024) | Ryzen 7 7700X, RTX 4090, 1080p | DDR5-5200 (spec) vs 6000 CL30 | **+12%** for 6000 over 13 games; +17-22% in Hogwarts, Spider-Man, Homeworld 3, Baldur's Gate 3; Hogwarts 1% lows +29% |
+| video 145 | Ryzen 7 7800X3D, same | same | +4% |
+| video 146 (AG, 2023) | Ryzen 7 7700X, RX 7900 XTX | 4800 CL38 to tuned 6000 CL30 | 17-27% in CPU-bound games; average about 20 FPS at 1080p, +13% at 1440p; 5200 CL40 figures on screen only |
+| video 147 (eTeknix, 2022) | Ryzen 5 7600X, RTX 3090 | DDR5-5200 vs 6000 | **+0.4%** game average; +8.3% in Cyberpunk; Shadow of the Tomb Raider lower on 6000 |
+| video 167 (HUB, 2023) | Ryzen 7 7700X, RTX 4090, 1080p | 5200 CL36 vs 6000 CL30 | +12% over 8 games; 6000 CL40 loses 6-12% to CL30; tuned 5200 close to tuned 6000 |
+| video 168 (HUB, 2023) | 7950X3D / 7700X, RTX 4090, 1080p | 5200 CL40 vs 6000 CL30 | **+4% / +17%** over 7 games |
+| video 166 (HUB, 2025) | Ryzen 7 9700X | 5600 CL38 to 8000 and 6000 CL26-CL40 | CS2: a few percent; CL26 typically 4-5% over CL30 |
+| video 148 (LTT, 2026) | 9800X3D, 9950X, 14900K, 285K | 4800 to 8400 | "almost no difference" at typical settings; no numbers spoken |
+| video 149 (Jayz, 2024) | i9-13900K, RTX 4080 Super | 4800 CL40 vs 7200 CL34 | Shadow of the Tomb Raider -7% at 1080p, -5% at 1440p, 0% at 4K; nothing once RT made it GPU-bound |
+
+- **Sources disagree on a non-X3D Zen 4 CPU:** about 12% in CPU-bound 1080p tests on an RTX 4090 (video 145) vs 0.4% on a 7600X with an RTX 3090 (video 147).
+  The gap tracks how CPU-bound the test is: the slower the GPU and the higher the resolution, the smaller the loss (videos 145, 146, 149).
+- The Ryzen 5 7600 is non-X3D Zen 4 like the 7700X and 7600X, so expect it inside that 0-12% range, near the low end with an RX 9060 XT 16GB or RX 9070 GRE at 1080p/1440p, and toward the high end at 1440p high refresh (inference).
+- **An X3D upgrade later cuts the gap to about 4%** (video 145; "maybe 5% at most", video 146; video 148), so the DDR5-5200 kit ages well with an X3D.
+- **Price decides at 2026 prices:** both 2022-2024 "buy 6000 CL30" verdicts rest on a small premium (videos 145, 146); at a US$200-300 premium LTT can no longer recommend fast RAM (video 148), and in Brazil the 6000 CL30 kit costs 31% more (sheet 02).
+- **Rule:** keep DDR5-5200 CL40 for the 1080p/1440p builds with the 9060 XT 16GB or 9070 GRE; at 1440p high refresh with the 9070 XT, where the CPU sets the frame rate (video 45), take an X3D, which loses about 4% on this kit, before DDR5-6000 CL36 (R$ 710 more on 2026-11-23, sheet 15) or CL30.
+- Untested here: the DDR5-5200 CL40 vs 6000 CL36 gap on its own (video 146 shows the configs on screen only), and whether this 5200 kit runs 6000 by hand.

@@ -1,0 +1,51 @@
+id	category	name	model	brl	date	source	url
+r5-5600	cpu	Ryzen 5 5600		829.99	2026-11-23	sheet 15	https://meupc.net/peca/DPW42M/processador-amd-ryzen-5-5600-100100000927box
+r5-5600x	cpu	Ryzen 5 5600X		999.39	2026-11-23	sheet 15	https://meupc.net/peca/EZZ329/processador-amd-ryzen-5-5600x-100100000065box
+r7-5700x	cpu	Ryzen 7 5700X		999.99	2026-11-23	sheet 15	https://meupc.net/peca/GF9m4K/processador-amd-ryzen-7-5700x-100100000926wof
+r5-5500x3d	cpu	Ryzen 5 5500X3D		1476.00	2026-11-23	sheet 15	https://meupc.net/peca/QkKesP/cpu-amd-ryzen-5-5500x3d-100-100001504wof
+r7-5700x3d	cpu	Ryzen 7 5700X3D		2471.00	2026-11-23	sheet 15	https://meupc.net/peca/HD68k9/processador-amd-ryzen-7-5700x3d-100100001503wof
+r7-5800x3d	cpu	Ryzen 7 5800X3D		1899.99	2026-11-23	sheet 15	https://meupc.net/peca/fjxJ83/processador-amd-ryzen-7-5800x3d-100100000651wof
+r5-8400f	cpu	Ryzen 5 8400F		759.99	2026-11-23	sheet 15	https://meupc.net/peca/ev254A/cpu-amd-ryzen-5-8400f-100-100001591box
+r5-7600	cpu	Ryzen 5 7600		1159.99	2026-11-23	sheet 15	https://meupc.net/peca/b2e5Sd/processador-amd-ryzen-5-7600-100100001015box
+r5-7600x	cpu	Ryzen 5 7600X		1049.99	2026-11-23	sheet 15	https://meupc.net/peca/yHSb86/processador-amd-ryzen-5-7600x-100100000593wof
+r5-9600x	cpu	Ryzen 5 9600X		1199.99	2026-11-23	sheet 15	https://meupc.net/peca/zY1gSF/cpu-amd-ryzen-5-9600x-100-100001405wof
+r5-7600x3d	cpu	Ryzen 5 7600X3D		1599.99	2026-11-23	sheet 15	https://meupc.net/peca/KgMLVs/cpu-amd-ryzen-5-7600x3d-100-100001721wof
+r7-7700x3d	cpu	Ryzen 7 7700X3D		1834.99	2026-11-23	sheet 15	https://meupc.net/peca/dmFTvO/cpu-amd-ryzen-7-7700x3d-100002235wof
+r7-7800x3d	cpu	Ryzen 7 7800X3D		1679.99	2026-11-23	sheet 15	https://meupc.net/peca/xRu5B7/processador-amd-ryzen-7-7800x3d-100100000910wof
+r7-9800x3d	cpu	Ryzen 7 9800X3D		2149.99	2026-11-23	sheet 15	https://meupc.net/peca/K7D58o/cpu-amd-ryzen-7-9800x3d-100-1000001084wof
+r7-9850x3d	cpu	Ryzen 7 9850X3D		2999.99	2026-11-23	sheet 15	https://meupc.net/peca/v1dnKP/cpu-amd-ryzen-7-9850x3d-100-100001973wof
+i5-14600kf	cpu	Core i5-14600KF		1299.99	2026-11-23	sheet 15	https://meupc.net/peca/hFV94D/processador-intel-core-i5-14600kf-bx8071514600kf
+u5-225f	cpu	Core Ultra 5 225F		499.99	2026-11-23	sheet 15	https://meupc.net/peca/7TdJJu/cpu-intel-core-ultra-5-225f-bx80768225f
+b550m-pro-vdh-wifi	board	MSI B550M Pro-VDH WiFi	mATX, AM4	848.90	2026-11-23	sheet 15	https://meupc.net/peca/dbZ3H5/placa-mae-msi-b550m-pro-vdh-wifi
+b850m-pro-a	board	ASRock B850M Pro-A	mATX, AM5	969.99	2026-11-23	sheet 15	https://meupc.net/peca/an0nbt/placa-mae-asrock-b850m-pro-a-micro
+b850m-gaming-x-wifi6e	board	Gigabyte B850M Gaming X WiFi6E	mATX, AM5	1378.89	2026-11-23	sheet 15	https://meupc.net/peca/gSYVWG/placa-mae-gigabyte-b850m-gaming-x-wifi6e
+ddr4-3200-16gb	ram	16GB DDR4-3200	Kingston Fury Beast KF432C16BBK2/16, 2x8	1099.99	2026-11-23	sheet 15	https://meupc.net/peca/64gcGS/memoria-kingston-fury-beast-kf432c16bbk216
+ddr4-3200-32gb	ram	32GB DDR4-3200	Corsair Vengeance LPX CMK32GX4M2E3200C16, 2x16	2203.15	2026-11-23	sheet 15	https://meupc.net/peca/jk55vW/memoria-corsair-vengeance-lpx-cmk32gx4m2e3200c16
+ddr5-5200-16gb	ram	16GB DDR5-5200	Corsair Vengeance CMK16GX5M2B5200Z40, 2x8, CL40	2499.99	2026-11-23	sheet 15	https://meupc.net/peca/OgjRdx/memoria-corsair-vengeance-cmk16gx5m2b5200z40
+ddr5-5200-32gb	ram	32GB DDR5-5200	Corsair Vengeance CMK32GX5M2B5200Z40, 2x16, CL40	3878.87	2026-11-23	sheet 15	https://meupc.net/peca/y67YXX/memoria-corsair-vengeance-cmk32gx5m2b5200z40
+ddr5-6000-cl36-32gb	ram	32GB DDR5-6000 CL36	Corsair Vengeance CMK32GX5M2E6000C36, 2x16	4589.00	2026-11-23	sheet 15	https://meupc.net/peca/bR79dI/memoria-corsair-vengeance-cmk32gx5m2e6000c36
+ddr5-6000-cl30-32gb	ram	32GB DDR5-6000 CL30	Corsair Vengeance CMK32GX5M2B6000C30, 2x16	5699.00	2026-11-23	sheet 15	https://meupc.net/peca/62tfHi/memoria-corsair-vengeance-cmk32gx5m2b6000c30
+nm790-512gb	ssd	Lexar NM790 512GB	LNM790X512G-RNNNG	799.99	2026-11-23	sheet 15	https://meupc.net/peca/1EbLAO/ssd-lexar-nm790-nm790-512gb
+nm790-1tb	ssd	Lexar NM790 1TB	LNM790X001T-RNNNG	1349.99	2026-11-23	sheet 15	https://meupc.net/peca/Q2f4aK/ssd-lexar-nm-nm7901tb
+hyper-212-3dhp	cooler	Cooler Master Hyper 212 3DHP	MAY-T2HP-217PA-R1	169.99	2026-11-23	sheet 15	https://meupc.net/peca/i7tB7B/cooler-processador-cooler-master-hyper-212-3dhp-may-t2hp-217pa-r1
+freezer-36	cooler	ARCTIC Freezer 36	ACFRE00123A	239.99	2026-11-23	sheet 15	https://meupc.net/peca/s9I4Eg/cooler-processador-arctic-freezer-36-acfre00123a
+phantom-spirit-120-se	cooler	Thermalright Phantom Spirit 120 SE	PS120SE	404.94	2026-11-23	sheet 15	https://meupc.net/peca/mDs95K/cooler-processador-thermalright-phantom-spirit-120-se
+peerless-assassin-120	cooler	Thermalright Peerless Assassin 120 Black	PA120	539.81	2026-11-23	sheet 15	https://meupc.net/peca/J5K583/cooler-processador-thermalright-peerless-assassin-120-black
+montech-xr	case	Montech XR	XRBK	359.99	2026-11-23	sheet 15	https://meupc.net/peca/bcsugc/gabinete-montech-xr-xrbk
+montech-x5	case	Montech X5	X5BK	399.99	2026-11-23	sheet 15	https://meupc.net/peca/1xC0Q0/gabinete-montech-x5-x5bk
+air-903-max	case	Montech Air 903 Max	AIR903MAXB	519.99	2026-11-23	sheet 15	https://meupc.net/peca/H9sH5T/gabinete-montech-air-903-max-air903maxb
+zeus-650	psu	Rise Mode Zeus 650	RM-PSU-01-BZ-650	354.90	2026-11-23	sheet 15	https://meupc.net/peca/4JiiWZ/fonte-rise-mode-zeus
+mwe-gold-750-v3	psu	Cooler Master MWE Gold 750 V3	MPE-7506-ACAG-BBR	369.99	2026-11-23	sheet 15	https://meupc.net/peca/mqAmL6/fonte-cooler-master-mwe-gold-750-v3-750
+gx700	psu	Gamemax GX700	GX700WBKPSS7710BR	379.99	2026-11-23	sheet 15	https://meupc.net/peca/JNNG28/fonte-gamemax-gx700
+cluster-750	psu	Pichau Cluster 750W	PG-CL750-BK01	445.99	2026-11-23	sheet 15	https://meupc.net/peca/2r2KVT/fonte-pichau-cluster-750
+arc-b580	gpu	Arc B580 12GB	ONIX Odyssey	2349.99	2026-11-23	sheet 15	https://meupc.net/peca/tGQKrW/placa-video-onix-arc-b580-arc-b580-oc-12gb
+rx-9060-xt-8gb	gpu	RX 9060 XT 8GB	Gigabyte Gaming OC	3499.99	2026-11-23	sheet 15	https://meupc.net/peca/UJU8Qp/placa-video-gigabyte-radeon-rx-9060-xt-radeon-rx-9060-xt-8gb
+rx-9060-xt-16gb	gpu	RX 9060 XT 16GB	PowerColor Reaper, Sapphire Pulse or Asus Dual	3999.99	2026-11-23	sheet 15	https://meupc.net/peca/D5BlCn/placa-video-powercolor-radeon-rx-9060-xt-radeon-rx-9060-xt-16gb
+rx-9070-gre	gpu	RX 9070 GRE 12GB	Gigabyte Gaming OC	4799.99	2026-11-23	sheet 15	https://meupc.net/peca/pDsXei/placa-video-gigabyte-radeon-rx-9070-gre-radeon-rx-9070-gre-12gb
+rx-9070	gpu	RX 9070 16GB	PowerColor Reaper or ASRock Challenger	5799.99	2026-11-23	sheet 15	https://meupc.net/peca/br8WV6/placa-video-powercolor-radeon-rx-9070-radeon-rx-9070-16gb
+rx-9070-xt	gpu	RX 9070 XT 16GB	XFX Swift	6299.99	2026-11-23	sheet 15	https://meupc.net/peca/N4M2m8/placa-video-xfx-radeon-rx-9070-xt-radeon-rx-9070-xt-16gb
+rtx-5070-ti	gpu	RTX 5070 Ti 16GB	Palit Gaming Pro	9299.99	2026-11-23	sheet 15	https://meupc.net/peca/OHzIJN/placa-video-palit-geforce-rtx-5070-ti-geforce-rtx-5070-ti-16gb
+rtx-5080	gpu	RTX 5080 16GB	Gigabyte Gaming OC	14999.99	2026-11-23	sheet 15	https://meupc.net/peca/3L3awD/placa-video-gigabyte-geforce-rtx-5080-geforce-rtx-5080-16gb-gaming-oc
+masterbox-600	case	Cooler Master MasterBox 600	MB600-WGNN-S00	639.99	2026-11-19	sheet 12	
+rx-9070-xt-mercury	gpu	RX 9070 XT 16GB	XFX Mercury OC	7099.99	2026-11-19	sheet 02	
+rtx-5070	gpu	RTX 5070 12GB	Gainward Python III	6099.99	2026-11-23	sheet 13	
