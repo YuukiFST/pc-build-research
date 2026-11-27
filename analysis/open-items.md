@@ -6,7 +6,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## Transcripts
 
-- Transcripts still missing for videos 03, 35, 155, 196, 242, 244, 246-248, 251 and 261: list, attempts and retry steps in [`../videos/pending-transcripts.md`](../videos/pending-transcripts.md).
+- Transcripts still missing for videos 03, 35, 155, 196, 242, 244, 246-248, 251, 261 and 308: list, attempts and retry steps in [`../videos/pending-transcripts.md`](../videos/pending-transcripts.md).
 - TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93 to 144. Reading them needs the video frames (no ffmpeg on this machine).
 - Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen. Video 126 (PCYes Electro V2 500W) has no captions and its forum thread is gone; dropped at the user's request.
 - Video 144: the line name "Mac One" is as captioned and unconfirmed; check the real brand at KaBuM.
@@ -63,10 +63,10 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 - Pichau Cluster 750W at high ambient: no hot-box test exists (TecLab 24°C, Cybenetics 28-32°C plus OPP at 41.9°C); a Tom's Hardware-style 45°C run would settle it.
 - Pichau Cluster 750W 5VSB ripple: 47.94 mV on Cybenetics against 13-14 mV at TecLab (sheet 06, video 97). The 850 W reads 15.7 mV at TecLab (video 311), on another unit.
 - Current warranty of the Pichau Cluster 750W, Gamemax GX700 and Rise Mode Zeus 650.
-- Cooler Master MWE Gold 750 V3: no test of its own at 45°C (sheets 06, 07). Thermalright SG-750S: no data at all. be quiet! System Power 11 U 750W: only its 550 W sibling (sheet 07).
+- Cooler Master MWE Gold 750 V3: no test of its own at 45°C (sheets 06, 07); the one video on the series measures wall power only (video 313). Thermalright SG-750S: no data at all. be quiet! System Power 11 U 750W: only its 550 W sibling (sheet 07).
 - Montech Titan PLA 750W: the best hot-box result here (sheet 07), sold out in Brazil on 2026-11-19; recheck stock and price.
-- Duex Pulse 800W and C3Tech Gaming 650: Brazilian prices; and whether the "Duex Pulse Pro 800W" on sale is the unit of video 137 (video 140).
-- XPG Kyber KYBER750G-BKCTW: confirm whether it is the first Kyber (85°C Teapo bulk cap) or the Kyber II (sheet 06).
+- Duex Pulse 800W, Duex Pulse 850W (video 312) and C3Tech Gaming 650: Brazilian prices; and whether the "Duex Pulse Pro 800W" on sale is the unit of video 137 (video 140).
+- XPG Kyber KYBER750G-BKCTW: confirm whether it is the first Kyber (85°C Teapo bulk cap) or the Kyber II (sheet 06). The 'Kyber SuperFrame' box is the first Kyber in TecLab's 2023 live (video 310), where the part number is not spoken.
 - Only one 50°C hot-box test exists (video 109, on a unit outside the shortlist); no shortlisted unit has a hot-box or 90 V test.
 
 ## SSD

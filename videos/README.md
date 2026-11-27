@@ -302,4 +302,8 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 306 | QD-OLED burn-in test, MSI 321URX, 30-month update | Monitors Unboxed | 2026-10-06 | [note](306-mu-qd-oled-burn-in-30-months.md) | display-and-settings, open-items |
 | 307 | SSDs for gaming: PCIe 5.0 vs 4.0 vs 3.0 vs SATA vs HDD load times | Hardware Unboxed | 2025-08-09 | [note](307-hub-ssd-pcie5-vs-4-vs-3-vs-sata-vs-hdd.md) | open-items, storage |
 | 309 | SSD coolers: no heatsink vs motherboard heatsink vs Thermalright HR-10 Pro | JayzTwoCents | 2025-08-10 | [note](309-jayz-ssd-coolers-thermalright-hr10.md) | open-items, storage |
+| 310 | XPG Kyber 750W "SuperFrame": OTP shutdowns at 100%, 85°C Teapo | TecLab | 2023-11-07 | [note](310-teclab-xpg-kyber-750.md) | open-items, psu |
 | 311 | Pichau Cluster 850W live test; Genesis and Stardust 650 shown only | TecLab | 2024-11-22 | [note](311-teclab-pichau-cluster-850.md) | open-items, psu |
+| 312 | Duex Pulse 850W Gold, ATX 3.1, 12VHPWR | TecLab | 2024-07-18 | [note](312-teclab-duex-pulse-850.md) | open-items, psu |
+| 313 | Cooler Master MWE Gold 850 V3, gaming use with RTX 5070 | Wendell Temas Diversos | 2025-12-01 | [note](313-wendell-cooler-master-mwe-gold-850-v3.md) | open-items, psu |
+| 314 | Ryzen 5000 memory scaling, DDR4-2133 vs 3200 vs 4000 CL15 | optimum | 2020-11-08 | [note](314-optimum-ryzen-5000-memory-4000-cl15.md) | memory |

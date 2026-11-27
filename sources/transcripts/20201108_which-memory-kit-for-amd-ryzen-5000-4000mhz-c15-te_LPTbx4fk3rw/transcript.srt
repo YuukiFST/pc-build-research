@@ -1,0 +1,272 @@
+1
+00:00:00,160 --> 00:00:05,520
+we all know how important memory speeds are for ryzen cpus especially the last three
+
+2
+00:00:05,520 --> 00:00:11,200
+generations but what about ryzen 5000 after all this is the latest release from amd
+
+3
+00:00:11,200 --> 00:00:16,000
+and despite still being seven nanometer these have been reworked from the ground up
+
+4
+00:00:16,000 --> 00:00:21,279
+and it clearly shows the performance gains over last gen are seriously impressive making
+
+5
+00:00:21,279 --> 00:00:25,920
+these an easy recommendation across the board something else that's really interesting
+
+6
+00:00:25,920 --> 00:00:30,160
+is the faster infinity fabric clock that can be pushed a little bit faster this time
+
+7
+00:00:30,160 --> 00:00:36,640
+around so can ryzen 5000 really benefit from faster ddr4 memory and what does that mean
+
+8
+00:00:36,640 --> 00:00:42,559
+for an ultra high speed kit like this four thousand megahertz cl 15 from g-skill well
+
+9
+00:00:42,559 --> 00:00:44,620
+let's take a look
+
+10
+00:00:44,730 --> 00:00:46,230
+[Music]
+
+11
+00:00:48,399 --> 00:00:53,120
+now the memory kit that i've used across all cpu reviews for quite a while now has been
+
+12
+00:00:53,120 --> 00:00:59,359
+this kit right here 32 gigabytes 3200 megahertz with pretty low latencies so if you
+
+13
+00:00:59,359 --> 00:01:04,000
+are new to pc building just note that the latencies of the kit are just as important
+
+14
+00:01:04,000 --> 00:01:09,439
+as the frequency itself and sure i could have used a 4 000 megahertz kit to compare
+
+15
+00:01:09,439 --> 00:01:14,960
+the 5900x and 10 900k to begin with but what happens when i need to test the ryzen 5
+
+16
+00:01:14,960 --> 00:01:21,759
+2600 or a 3300x good luck pairing those cpus with a really high speed kit like this
+
+17
+00:01:21,759 --> 00:01:26,479
+motherboard choice is equally as important and although high speed ram compatibility
+
+18
+00:01:26,479 --> 00:01:30,960
+has improved along with the generations of ryzen processors it's definitely something
+
+19
+00:01:30,960 --> 00:01:36,320
+that you'll still need to check with a super high speed kit i'm using the x570 creation
+
+20
+00:01:36,320 --> 00:01:41,040
+from msi which i found to be one of the more reliable and predictable am4 boards to
+
+21
+00:01:41,040 --> 00:01:46,000
+test with and this handled the 4000 megahertz kit without a struggle but to actually
+
+22
+00:01:46,000 --> 00:01:51,600
+get our ryzen cpu to run properly with a memory kit faster than 3600 megahertz we need
+
+23
+00:01:51,600 --> 00:01:57,680
+to overclock the infinity fabric as an oversimplified explanation this is the high speed
+
+24
+00:01:57,680 --> 00:02:03,200
+link between the major components of a ryzen cpu and by default it's synced directly
+
+25
+00:02:03,200 --> 00:02:08,479
+to your memory speed so for example if you have a dual channel megahertz memory kit
+
+26
+00:02:08,479 --> 00:02:14,319
+your infinity fabric speed also known as f clock will be 1600 megahertz what's new with
+
+27
+00:02:14,319 --> 00:02:19,760
+ryzen 5000 cpus is that they have an f clock that can be pushed up to 2 000 megahertz
+
+28
+00:02:19,760 --> 00:02:25,440
+which now allows us to run a super fast 4 000 megahertz memory kit but is that actually
+
+29
+00:02:25,440 --> 00:02:30,640
+worth it well let's take a look at a very broad comparison to start with extremely slow
+
+30
+00:02:30,640 --> 00:02:37,840
+ddr4 2133 megahertz versus reasonably fast 200 megahertz versus the ultra fast
+
+31
+00:02:37,840 --> 00:02:43,920
+4 000 megahertz cl15 kit firstly in cinebench r20 there's barely a difference at all
+
+32
+00:02:43,920 --> 00:02:49,040
+we're looking at a difference of just 15 or so points between the 2133 megahertz versus
+
+33
+00:02:49,040 --> 00:02:53,440
+four thousand megahertz kit that changes when we look at v-ray though we can improve
+
+34
+00:02:53,440 --> 00:02:59,040
+our score by a little under four percent by jumping from 2133 to 3200 but then only
+
+35
+00:02:59,040 --> 00:03:05,040
+0.5 percent from upgrading from 3200 to 4000 the speed up when it comes to gaming is
+
+36
+00:03:05,040 --> 00:03:09,920
+much of the same story there's a noticeable performance improvement between 2133 and
+
+37
+00:03:09,920 --> 00:03:16,720
+3200 but the 4 000 megahertz kit despite in theory giving us a huge boost doesn't between
+
+38
+00:03:16,720 --> 00:03:22,959
+the megahertz cl-14 kit that i use for testing and the 4 000 megahertz cl15 kit you're
+
+39
+00:03:22,959 --> 00:03:28,080
+looking at at most a 1 improvement in frame rate but there's a little more that's going
+
+40
+00:03:28,080 --> 00:03:33,040
+on behind the cnt because the profile loaded by this board whether it's correct or not
+
+41
+00:03:33,040 --> 00:03:38,000
+can be improved on specifically the memory timings and sub timings which can be tightened
+
+42
+00:03:38,000 --> 00:03:45,040
+up significantly for example lowering the trfc value from 700 down to 260 this alone
+
+43
+00:03:45,040 --> 00:03:51,120
+provided more benefit from the jump in frequency alone from 3200 to 4000 although we
+
+44
+00:03:51,120 --> 00:03:55,360
+are still talking about performance gains of barely one percent and by tightening up
+
+45
+00:03:55,360 --> 00:04:01,519
+a few more timings dropping t raz from 36 to 34 and trc from 90 to 50.
+
+46
+00:04:01,519 --> 00:04:06,640
+we get potentially another one percent depending on the game or application at this
+
+47
+00:04:06,640 --> 00:04:11,439
+point though there really is such minimal benefit for the amount of time invested and
+
+48
+00:04:11,439 --> 00:04:15,519
+don't forget that every time you tweak or change one of these settings you're introducing
+
+49
+00:04:15,519 --> 00:04:19,600
+potential instability to your system i think we'd all agree that it's just not worth
+
+50
+00:04:19,600 --> 00:04:26,080
+your games crashing for that extra 1 fps so ryzen 5000 cpus don't seem to be any more
+
+51
+00:04:26,080 --> 00:04:30,880
+memory speed sensitive than previous ryzen generations and you can probably get most
+
+52
+00:04:30,880 --> 00:04:36,000
+of your performance gains out of a 3200 or 3600 megahertz kit and the fact that you
+
+53
+00:04:36,000 --> 00:04:41,600
+can now push the fabric clock up to 2000 megahertz is pretty cool from a cpu testing
+
+54
+00:04:41,600 --> 00:04:46,639
+and benchmarking point of view but in no way shape or form does it provide a meaningful
+
+55
+00:04:46,639 --> 00:04:52,639
+benefit in terms of performance in games or mainstream applications so it's absolutely
+
+56
+00:04:52,639 --> 00:04:59,680
+not worth it the price of this kit is 220 dollars us whereas the price of a 3600 megahertz
+
+57
+00:04:59,680 --> 00:05:05,120
+cl 16 kit is less than half that and we'll get you 99 of the way there at the end of
+
+58
+00:05:05,120 --> 00:05:10,000
+the day it does all come down to price and the good news is that pricing is definitely
+
+59
+00:05:10,000 --> 00:05:15,360
+in your favor at the moment the price difference between a bottom of the barrel 2133
+
+60
+00:05:15,360 --> 00:05:22,720
+megahertz kit versus the aforementioned 3600 kit is only around 40 us and that is absolutely
+
+61
+00:05:22,720 --> 00:05:29,120
+money well spent so that's the recommendation stick to a decent value 3200 to 3600 megahertz
+
+62
+00:05:29,120 --> 00:05:34,400
+kit with decent timings just as you would with previous ryzen generations if you've
+
+63
+00:05:34,400 --> 00:05:39,039
+really got some time to kill feel free to jump in the bios and tighten up some of those
+
+64
+00:05:39,039 --> 00:05:43,680
+timings but keep in mind that that's mostly going to be beneficial on slower kits since
+
+65
+00:05:43,680 --> 00:05:48,320
+they have more headroom for improvement and you are potentially introducing instability
+
+66
+00:05:48,320 --> 00:05:52,320
+to your system so i'll leave some links down below to some memory kits that you might
+
+67
+00:05:52,320 --> 00:05:57,360
+be interested in as always a huge thanks for watching and i'll see you all in the next
+
+68
+00:05:57,360 --> 00:05:58,860
+one
+

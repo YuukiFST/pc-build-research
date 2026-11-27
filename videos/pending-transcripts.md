@@ -16,6 +16,7 @@ Each has a reserved note number; write the note once the transcript downloads, t
 | 248 | `pKGG9L2apvM` | Hardware Accent | 2026-08-25 | Framepacer vs RTSS vs AMD: Ultimate Frame Pacing & VRR Stability Test | No note |
 | 251 | `P61t2kQVkj4` | Hardware Accent | 2026-08-12 | The Problem With VRR Nobody Talks About | No note |
 | 261 | `WN00S1KErfA` | Ancient Gameplays | 2026-11-25 | Hardware Accelerated GPU Scheduling ON vs OFF - RX 7000 & 9000 Benchmarks | No note; `--lang en` hit HTTP 429 on 2026-11-27 |
+| 308 | `3uG1hGXh5xU` | Linus Tech Tips | 2026-04-08 | Please Stop Buying the Wrong SSD | No note; found on a trusted channel for the SSD open item (DRAM against HMB). `no-captions` without a language, and `--lang en` hit `HTTP Error 429: Too Many Requests` twice on 2026-11-27 |
 
 ## What was tried (2026-11-27)
 

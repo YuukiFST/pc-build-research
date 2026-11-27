@@ -18,10 +18,10 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 - **Gamemax GX700 (379.99):** 88.3-88.4%, 37.6 mV, shutdown at +55%, but 94-97°C at 100% and 102-104°C at 110% in a 25°C lab (video 112).
 - **Rise Mode Zeus 650 (354.90), GRE builds only:** 83% and a double-forward design with OPP at +25%, tight for a 300 W GPU (video 106).
 - **Montech Titan PLA 750W:** the best 45°C hot-box result on record (sheet 07); sold out in Brazil on 2026-11-19.
-- **Duex Pulse 800W:** as cool as the Cluster, 69-70.8°C at 100% and 71.8-74°C at 110% (video 137); no store price.
+- **Duex Pulse 800W:** as cool as the Cluster, 69-70.8°C at 100% and 71.8-74°C at 110% (video 137); no store price. The Duex Pulse 850W reads 71-73°C at 100% and 74-75°C at 110% with 22 mV on 12 V, a clean OPP at 1,150 W (+35%) and passed ATX 3.1 excursions, on a pre-retail sample (video 312); it has no store price either.
 
 **Rejected.**
-XPG Kyber 750 (over-temperature trip at rated load, 85°C bulk capacitor, 13.7 ms hold-up; videos 93, 99, sheet 06), be quiet! System Power 11 (old platform, weak in a 45°C hot box on its 550 W sibling; sheet 07), Thermalright SG-750S (no test data), and every unit in "Avoid" below.
+XPG Kyber 750 (over-temperature trip at rated load, 85°C bulk capacitor, 13.7 ms hold-up; videos 93, 99, 310, sheet 06), be quiet! System Power 11 (old platform, weak in a 45°C hot box on its 550 W sibling; sheet 07), Thermalright SG-750S (no test data), and every unit in "Avoid" below.
 
 Evidence: 52 videos (93-144), almost all TecLab live bench tests from Brazil (2016-2026), so models and R$ prices are Brazilian-market.
 GPU board power: RX 9070 224 W, RX 9070 XT 310 W, RTX 5070 231 W (video 41); Arc B580 141-170 W in games, 241 W transient, 600 W+ PSU recommended (videos 51, 52); Ryzen 5 7600 88 W all-core (video 34).
@@ -72,9 +72,11 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 
 - The Cluster's Cybenetics ripple and OPP agree with TecLab's 21-22 mV and 923 W (video 97); its weak points there are a 140 A inrush and a rifle-bearing fan without semi-passive mode (sheet 06).
 - The MWE Gold 750 V3 is quieter and more efficient, but its 12V ripple is over twice the Cluster's and above TecLab's 60 mV pass line (videos 97, 117; applying one lab's threshold to another lab's number is inference), and its OPP was not tested hot.
+- The MWE Gold 850 V3 in use (video 313, December 2025): 368-390 W at the wall while gaming with an RTX 5070, "extremely silent" by ear, R$ 311 at KaBuM! on Black Friday 2025. It is an owner's report with no bench measurement, and the 750 W model is not mentioned.
   It is the value alternative with the longest warranty, not a hot-room upgrade.
 - The Kyber 750 report confirms the 85°C Teapo bulk capacitor TecLab criticised (videos 93, 99) and a 13.7 ms PWR_OK hold-up, under the ATX 16 ms minimum (general knowledge): avoid it.
   The Kyber II fixes the capacitor but the store unit (KYBER750G-BKCTW, "KYBER SuperFrame") is probably the first Kyber (inference).
+  TecLab's first live on the unit, sold in the "Kyber SuperFrame" box (video 310, 2023-11-07, 115 V, 25.2°C): it shut down at least three times after 11-12 minutes at 750 W with the hotspot at 147-152°C, and also tripped near 700 W; 12 V ripple 60-68 mV, 5VSB "almost 50 mV", efficiency falling from 88.3% to 87.7% as it heated. The store listing claimed a 105°C primary where the unit has an 85°C Teapo. That name ties the store unit to the first Kyber, though the part number is never spoken.
 - Thermalright SG-750S and be quiet! System Power 11 have no Cybenetics entry.
 - **Tom's Hardware hot box, about 45°C (sheet 07):** the closest lab condition to a 40°C room in any source here; it reports heatsink temperatures, not TecLab's hotspot, so the °C do not compare across labs.
   - Montech Titan PLA 750W (Seasonic): 77 / 82.5°C heatsinks at 750 W, 26 mV max ripple, OPP 146% hot, 10-year warranty, Editor's Choice. Sold out at TerabyteShop on 2026-11-19; the 1000 W model costs R$ 1,299.98 at KaBuM!.
