@@ -7,7 +7,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | # | Topic | Channel | Date | Note | Cited in |
 |---|---|---|---|---|---|
 | 01 | Nvidia CPU overhead: RTX 5060 vs RX 9060 XT vs RTX 5070 | Hardware Unboxed | 2026-11-03 | [note](01-nvidia-cpu-overhead-rtx5060-vs-rx9060xt.md) | builds, cpu-or-gpu-bound, cpu, games-2026, gpu, open-items |
-| 02 | Every 6- and 8-core Ryzen X3D | Hardware Unboxed | 2026-04-11 | [note](02-every-ryzen-x3d-6-8-core.md) | cpu-or-gpu-bound, cpu, open-items |
+| 02 | Every 6- and 8-core Ryzen X3D | Hardware Unboxed | 2026-04-11 | [note](02-every-ryzen-x3d-6-8-core.md) | builds, cpu-or-gpu-bound, cpu, open-items |
 | 03 | 5800X3D vs 9800X3D with GPU data | Hardware Unboxed | 2026-11-17 | [note](03-5800x3d-vs-9800x3d-real-world.md) | cpu, gpu |
 | 04 | New air coolers of 2026 | Hardware Canucks | 2026-10-25 | [note](04-best-new-air-coolers-2026.md) | cooler |
 | 05 | Best coolers of 2025 | Gamers Nexus | 2025-11-29 | [note](05-gn-best-cpu-coolers-2025.md) | cooler, memory, storage |

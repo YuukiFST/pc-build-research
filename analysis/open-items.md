@@ -13,7 +13,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## CPU
 
-- Ryzen 5 5500X3D (build D): temperature on the Phantom Spirit 120 SE at high ambient (the only figure is 62°C on a 360 mm AIO, video 272); FPS beside an RX 9070 GRE at 1080p against a Ryzen 5 7600 and a 7800X3D (videos 270 to 272 use top GPUs; the 7800X3D gap is only derivable on an RTX 5090, about 40%, from videos 02 and 270). No trusted channel tests the 5500X3D against the 7800X3D directly (searched 2026-11-27).
+- Ryzen 5 5500X3D (build D): temperature on the Phantom Spirit 120 SE at high ambient (the only figure is 62°C on a 360 mm AIO, video 272); FPS beside an RX 9070 GRE at 1080p against a Ryzen 5 7600 and a 7800X3D (videos 02 and 270 to 272 use an RTX 5090, where the 7800X3D leads by 37-44%, video 02).
 - Ryzen 5 7600 or 7600X against a Ryzen 5 5600X and a 7800X3D in 2026 releases (Control Resonant, Halo: Campaign Evolved, Mortal Shell 2), FPS and GPU usage at 1080p: the 5600X caps them at 60-80 FPS (videos 204, 208, 218) and only Gears of War: E-Day has a 7600 result (video 01).
 - Fortnite Performance mode: 7600X against 7800X3D on a Radeon at 1080p; the Fortnite index rests on one 2024 GeForce test (video 172). CS2 is answered on an RX 7700 XT (video 274).
 - Rainbow Six Siege on DDR5-5200 CL40 against 6000 CL30, on a 7600X and a 7800X3D: the Siege index assumes CL30 ([cpu-or-gpu-bound.md](cpu-or-gpu-bound.md)).

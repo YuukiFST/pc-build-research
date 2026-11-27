@@ -109,7 +109,7 @@ It runs at full speed on the cheapest AM5 boards (video 192).
 **Building from scratch, prefer AM5.** Build D sits on AM4 only because the platform costs R$ 1,779.70 less than AM5 with the same 32GB while DDR5 is dear (video 36, table in [cpu.md](cpu.md)); the creators recommend AM5 for a new build for its upgrade path (videos 32, 33) and AM4 only to people who already own AM4 or DDR4 (videos 19, 22, 85, 153, 160). The evidence on both sides is in [cpu.md](cpu.md).
 
 **Evidence.**
-The Ryzen 5 5500X3D is level with or above a Ryzen 5 7600 in F1 24 and FFXIV (video 69) and 14-23% above a 5600X, with the 7600X up to 12% ahead at 1080p (video 36); it "hangs with" the 7500F (video 19).
+The Ryzen 5 5500X3D is level with or above a Ryzen 5 7600 in F1 24 and FFXIV (video 69) and 14-23% above a 5600X, with the 7600X up to 12% ahead at 1080p (video 36); it "hangs with" the 7500F (video 19). Build C's 7800X3D is 37-44% faster on an RTX 5090 at 1080p (video 02), but its CPU, board and DDR5 cost R$ 2,409.70 more than D's ([cpu.md](cpu.md)).
 The RX 9070 GRE averages 125.2 FPS at 1080p and 92.0 at 1440p over 25 games on a 9800X3D (sheet 03).
 It takes 32GB of DDR4-3200, the memory floor (the user's rule, 2026-11-27); DDR4-3200 to 3800 is worth 2% on a 5800X3D (video 168).
 It keeps the dual-tower cooler and the power supply of the dearer builds: no part with a problem on record and no weak cooler is traded for price (the user's rules, 2026-11-27).
