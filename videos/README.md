@@ -35,7 +35,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 30 | Ryzen 7 9800X3D review | Gamers Nexus | 2024-11-06 | [note](30-gn-9800x3d-review.md) | cpu-or-gpu-bound, cpu |
 | 31 | 5800X3D and 5700X3D revisit 2026 | Hardware Unboxed | 2026-01-13 | [note](31-hub-5800x3d-5700x3d-revisit-2026.md) | cpu-or-gpu-bound, cpu |
 | 32 | Ryzen 7 5700X3D review | Gamers Nexus | 2024-02-03 | [note](32-gn-5700x3d-review.md) | builds, cpu |
-| 33 | 5700X3D vs 7500F vs 7600X | Ancient Gameplays | 2024-05-12 | [note](33-ag-5700x3d-vs-7500f-vs-7600x.md) | cpu |
+| 33 | 5700X3D vs 7500F vs 7600X | Ancient Gameplays | 2024-05-12 | [note](33-ag-5700x3d-vs-7500f-vs-7600x.md) | builds, cpu |
 | 34 | Ryzen 5 7600 review (with PBO) | Gamers Nexus | 2023-01-09 | [note](34-gn-ryzen-5-7600-review.md) | builds, cooler, cpu-or-gpu-bound, cpu, motherboard, psu |
 | 35 | 5700X3D vs 7700X3D vs Core Ultra 5 250K Plus | Ancient Gameplays | 2026-07-16 | [note](35-ag-5700x3d-vs-7700x3d-vs-250k.md) | cpu |
 | 36 | 5500X3D vs 7600X vs Core Ultra 5 250K | Ancient Gameplays | 2026-06-13 | [note](36-ag-5500x3d-vs-7600x-vs-250k.md) | builds, cooler, cpu |

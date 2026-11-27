@@ -42,7 +42,12 @@ Builds are lettered from the strongest (A) to the weakest (D).
 | D | Lexar NM790 512GB | Thermalright Phantom Spirit 120 SE | Montech X5 | Pichau Cluster 750W |
 <!-- /kb:builds-rest -->
 
-Check prices before buying. Build D is a stopgap on a platform with no upgrade path, and it depends on one RX 9070 GRE model at 4,799.99.
+> **Building from scratch? Prefer AM5 (builds A, B, C).**
+> AM4 is a dead end: no CPU upgrade, and DDR4 does not carry over.
+> The creators recommend AM5 for a new build because of its upgrade path (videos 32, 33), and AM4 only to people who already own AM4 or DDR4 (videos 19, 22, 85, 153, 160); Hardware Unboxed says the 5500X3D makes "no sense for new builds" (video 270).
+> Build D is on AM4 only because AM5 does not fit near R$ 10,000 while DDR5 is dear, which makes it "a valid stopgap until RAM prices fall" (video 36). If the budget can stretch to build C or B, take AM5.
+
+Check prices before buying. Build D also depends on one RX 9070 GRE model at 4,799.99.
 
 ## More
 
