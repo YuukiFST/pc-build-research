@@ -77,7 +77,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 72 | 6 vs 8 cores in Battlefield 6 | Hardware Unboxed | 2025-08-27 | [note](72-hub-6-cores-still-enough.md) | cpu |
 | 73 | PCIe 1.1 to 5.0 scaling, RX 9070 and RTX 5070 | Ancient Gameplays | 2026-05-24 | [note](73-ag-pcie-1-to-5-scaling.md) | gpu |
 | 74 | RAM capacity, 16GB vs 32GB vs 64GB | Hardware Unboxed | 2025-12-30 | [note](74-hub-ram-16gb-vs-32gb-vs-64gb.md) | builds, memory, open-items |
-| 75 | RX 9070 XT roundup, 14 cards | Hardware Unboxed | 2025-07-14 | [note](75-hub-rx-9070-xt-roundup-14-cards.md) | builds, gpu, open-items |
+| 75 | RX 9070 XT roundup, 14 cards | Hardware Unboxed | 2025-07-14 | [note](75-hub-rx-9070-xt-roundup-14-cards.md) | builds, gpu |
 | 76 | RX 7900 XT revisit vs RTX 4070 Ti | Gamers Nexus | 2023-10-31 | [note](76-gn-rx-7900-xt-revisit.md) | gpu |
 | 77 | RX 7900 GRE review | JayzTwoCents | 2024-03-01 | [note](77-jayz-rx-7900-gre-review.md) | gpu |
 | 78 | X870 motherboard roundup | Hardware Unboxed | 2026-07-02 | [note](78-hub-x870-motherboard-roundup.md) | builds, cpu-or-gpu-bound, cpu, motherboard, open-items |
@@ -221,14 +221,14 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 218 | Halo: Campaign Evolved PC performance | Daniel Owen | 2026-07-23 | [note](218-do-halo-campaign-evolved-performance.md) | builds, cpu, games-2026, open-items |
 | 219 | RTX 5070 vs RTX 5070 Ti in 2026 games | Daniel Owen | 2026-07-20 | [note](219-do-rtx-5070-vs-5070-ti-2026.md) | games-2026, memory |
 | 220 | RX 9060 XT 16GB vs RTX 5060 Ti 16GB vs RX 9070 GRE 12GB in 2026 games | Daniel Owen | 2026-07-11 | [note](220-do-9060xt-vs-5060ti-vs-9070gre-2026.md) | builds, games-2026, gpu, open-items |
-| 221 | RX 9070 XT vs RTX 5070 Ti in Assassin's Creed Black Flag Resynced | Daniel Owen | 2026-07-09 | [note](221-do-ac-black-flag-resynced-9070xt-vs-5070ti.md) | games-2026, open-items |
-| 222 | Best GPUs to buy in July 2026 at all price points | Daniel Owen | 2026-07-03 | [note](222-do-best-gpus-july-2026.md) | builds, games-2026, gpu, open-items |
-| 223 | RX 7800 XT vs RTX 4070 in 2026, with FSR 4 | Daniel Owen | 2026-07-05 | [note](223-do-rx-7800xt-vs-rtx-4070-2026.md) | games-2026, open-items |
-| 224 | RX 9070 XT vs RTX 5070 Ti in 2026 | Daniel Owen | 2026-06-20 | [note](224-do-9070xt-vs-5070ti-2026.md) | games-2026, open-items |
+| 221 | RX 9070 XT vs RTX 5070 Ti in Assassin's Creed Black Flag Resynced | Daniel Owen | 2026-07-09 | [note](221-do-ac-black-flag-resynced-9070xt-vs-5070ti.md) | games-2026 |
+| 222 | Best GPUs to buy in July 2026 at all price points | Daniel Owen | 2026-07-03 | [note](222-do-best-gpus-july-2026.md) | builds, games-2026, gpu |
+| 223 | RX 7800 XT vs RTX 4070 in 2026, with FSR 4 | Daniel Owen | 2026-07-05 | [note](223-do-rx-7800xt-vs-rtx-4070-2026.md) | games-2026 |
+| 224 | RX 9070 XT vs RTX 5070 Ti in 2026 | Daniel Owen | 2026-06-20 | [note](224-do-9070xt-vs-5070ti-2026.md) | games-2026 |
 | 225 | RX 9070 GRE 12GB vs RX 9070 vs RX 9070 XT | Daniel Owen | 2026-06-13 | [note](225-do-9070gre-vs-9070-vs-9070xt.md) | builds, games-2026, gpu, open-items |
-| 226 | Halo: Campaign Evolved system requirements | Daniel Owen | 2026-06-08 | [note](226-do-halo-campaign-evolved-requirements.md) | games-2026, open-items |
-| 227 | Control Resonant system requirements (June 2026) | Daniel Owen | 2026-06-03 | [note](227-do-control-resonant-requirements-jun.md) | games-2026, open-items |
-| 228 | RX 9070 GRE 12GB vs RTX 5060 Ti 16GB and RTX 5070 (launch review) | Daniel Owen | 2026-06-02 | [note](228-do-9070gre-vs-5060ti-vs-5070.md) | games-2026, gpu, open-items |
+| 226 | Halo: Campaign Evolved system requirements | Daniel Owen | 2026-06-08 | [note](226-do-halo-campaign-evolved-requirements.md) | games-2026 |
+| 227 | Control Resonant system requirements (June 2026) | Daniel Owen | 2026-06-03 | [note](227-do-control-resonant-requirements-jun.md) | games-2026 |
+| 228 | RX 9070 GRE 12GB vs RTX 5060 Ti 16GB and RTX 5070 (launch review) | Daniel Owen | 2026-06-02 | [note](228-do-9070gre-vs-5060ti-vs-5070.md) | games-2026, gpu |
 | 229 | RTX 5060 Ti 16GB vs RTX 5070 in 2026 games (VRAM vs FPS) | Daniel Owen | 2026-05-30 | [note](229-do-5060ti-16gb-vs-5070-2026.md) | games-2026 |
 | 230 | 007 First Light PC performance | Daniel Owen | 2026-05-26 | [note](230-do-007-first-light-performance.md) | builds, cpu, games-2026 |
 | 231 | Is 8 GB of VRAM that bad in 2026? (RTX 5060 Ti 8 GB vs 16 GB) | Daniel Owen | 2026-05-23 | [note](231-do-8gb-vram-in-2026.md) | display-and-settings, games-2026 |
@@ -255,7 +255,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 258 | 120 FPS with 120 FPS 1% lows, too good to be true? | Hardware Accent | 2026-03-06 | [note](258-ha-120-fps-with-120-1-lows.md) | display-and-settings |
 | 259 | Benchmarking might be broken (1% low problem) | Hardware Accent | 2026-03-07 | [note](259-ha-benchmarking-1-low-problem.md) | display-and-settings |
 | 260 | Perfect 120 FPS on Windows and Linux | Hardware Accent | 2026-03-01 | [note](260-ha-perfect-120-fps-windows-linux.md) | display-and-settings |
-| 262 | Best 1440p gaming monitors of 2026 | Monitors Unboxed | 2026-10-04 | [note](262-mu-best-1440p-monitors-2026.md) | display-and-settings, open-items |
+| 262 | Best 1440p gaming monitors of 2026 | Monitors Unboxed | 2026-10-04 | [note](262-mu-best-1440p-monitors-2026.md) | display-and-settings |
 | 263 | ARCTIC Freezer 36 review (AMD 200/123 W, Intel contact frame) | Gamers Nexus | 2024-03-05 | [note](263-gn-arctic-freezer-36-review.md) | cooler, open-items |
 | 264 | Thermalright Phantom Spirit 120 EVO vs 120 SE | Hardware Canucks | 2024-04-17 | [note](264-phantom-spirit-120-evo-review.md) | cooler |
 | 265 | Thermalright Phantom Spirit 120 SE vs Peerless Assassin 120 | Hardware Canucks | 2023-08-06 | [note](265-phantom-spirit-120-se-vs-peerless-assassin.md) | cooler, open-items |
@@ -281,3 +281,25 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 285 | 16GB vs 32GB vs 64GB, RAM usage in 30+ games | Hardware Unboxed | 2024-06-18 | [note](285-hub-16gb-vs-32gb-vs-64gb-ram-usage.md) | memory |
 | 286 | ASRock AM5 boards and dead CPUs, BIOS 3.15-3.40 tested | Gamers Nexus | 2025-09-30 | [note](286-gn-asrock-am5-cpu-failures-investigation.md) | motherboard, open-items |
 | 287 | More 9800X3D failures on ASRock boards (2026) | JayzTwoCents | 2026-02-03 | [note](287-jayz-9800x3d-failures-asrock-2026.md) | motherboard |
+| 288 | RX 9070 GRE vs RTX 5070, Gigabyte Gaming OC vs Sapphire Pulse | Hardware Unboxed | 2026-06-02 | [note](288-hub-rx-9070-gre-vs-rtx-5070.md) | games-2026, gpu, open-items |
+| 289 | RX 9070 XT roundup update, 16 cards (Reaper, Mercury Nova OC, second Gigabyte Gaming OC) | Hardware Unboxed | 2025-09-11 | [note](289-hub-rx-9070-xt-roundup-16-cards.md) | gpu |
+| 290 | RX 9060 XT 16GB review, Sapphire Pulse thermals and noise | Gamers Nexus | 2025-06-04 | [note](290-gn-rx-9060-xt-16gb-review.md) | gpu |
+| 291 | XFX RX 9060 XT Swift OC White review | eTeknix | 2025-08-02 | [note](291-eteknix-xfx-rx-9060-xt-swift-review.md) | gpu |
+| 292 | Sapphire RX 9060 XT Nitro+ review | eTeknix | 2025-08-19 | [note](292-eteknix-sapphire-rx-9060-xt-nitro-review.md) | gpu |
+| 293 | Gears of War: E-Day, 44 GPUs at 1080p, 1440p, 4K | Hardware Unboxed | 2026-10-03 | [note](293-hub-gears-e-day-44-gpus.md) | games-2026, open-items |
+| 294 | Forza Horizon 6, 47 GPUs at 1080p, 1440p, 4K, four presets | Hardware Unboxed | 2026-05-15 | [note](294-hub-forza-horizon-6-47-gpus.md) | games-2026, gpu, open-items |
+| 295 | RX 9060 XT 16GB review, four partner cards | Hardware Unboxed | 2025-06-04 | [note](295-hub-rx-9060-xt-16gb-review.md) | gpu, open-items |
+| 296 | Asus RX 9070 TUF unboxing (no temperature spoken) | Ancient Gameplays | 2025-03-26 | [note](296-ag-asus-rx-9070-tuf-unboxing.md) | gpu, open-items |
+| 297 | XFX Swift RX 9070 GRE unboxing (no temperature spoken) | Ancient Gameplays | 2026-06-02 | [note](297-ag-xfx-rx-9070-gre-swift-unboxing.md) | gpu, open-items |
+| 298 | Resident Evil Requiem PC performance (RTX 3060, 5060 Ti 8GB, 5070, RX 9070, 5090) | Daniel Owen | 2026-02-27 | [note](298-do-resident-evil-requiem-performance.md) | games-2026, open-items |
+| 299 | End-to-end system latency per CPU, 4 to 8 cores, Fortnite and CS:GO (2020) | Gamers Nexus | 2020-08-28 | [note](299-gn-system-latency-ryzen-vs-intel-2020.md) | cpu, open-items |
+| 300 | RX 9070 GRE CPU scaling, 5600X vs 9800X3D, 10 games | Hardware Canucks | 2026-07-12 | [note](300-rx-9070-gre-cpu-scaling.md) | cpu, gpu, open-items |
+| 301 | Budget 1440p QD-OLED roundup, 11 models, three panel variants | Monitors Unboxed | 2026-10-02 | [note](301-mu-budget-1440p-qd-oled-roundup.md) | display-and-settings, open-items |
+| 302 | Gigabyte MO27Q28G review, matte 280 Hz tandem W-OLED | Monitors Unboxed | 2025-09-25 | [note](302-mu-gigabyte-mo27q28g-review.md) | display-and-settings, open-items |
+| 303 | Gigabyte M27Q2 QD review, 210 Hz quantum dot IPS | Monitors Unboxed | 2025-10-29 | [note](303-mu-gigabyte-m27q2-qd-review.md) | display-and-settings |
+| 304 | AOC Q27G40XMN review, 180 Hz VA 1,152-zone mini LED | Monitors Unboxed | 2025-06-23 | [note](304-mu-aoc-q27g40xmn-review.md) | display-and-settings |
+| 305 | Q&A: why OLED monitors are dimmer than TVs and laptops, VRR flicker | Monitors Unboxed | 2026-11-11 | [note](305-mu-qa-oled-brightness-vrr-flicker.md) | display-and-settings, open-items |
+| 306 | QD-OLED burn-in test, MSI 321URX, 30-month update | Monitors Unboxed | 2026-10-06 | [note](306-mu-qd-oled-burn-in-30-months.md) | display-and-settings, open-items |
+| 307 | SSDs for gaming: PCIe 5.0 vs 4.0 vs 3.0 vs SATA vs HDD load times | Hardware Unboxed | 2025-08-09 | [note](307-hub-ssd-pcie5-vs-4-vs-3-vs-sata-vs-hdd.md) | open-items, storage |
+| 309 | SSD coolers: no heatsink vs motherboard heatsink vs Thermalright HR-10 Pro | JayzTwoCents | 2025-08-10 | [note](309-jayz-ssd-coolers-thermalright-hr10.md) | open-items, storage |
+| 311 | Pichau Cluster 850W live test; Genesis and Stardust 650 shown only | TecLab | 2024-11-22 | [note](311-teclab-pichau-cluster-850.md) | open-items, psu |

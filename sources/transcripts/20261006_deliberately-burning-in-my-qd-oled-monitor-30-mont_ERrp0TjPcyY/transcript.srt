@@ -1,0 +1,844 @@
+1
+00:00:00,000 --> 00:00:04,280
+I've spent the last 2 and 1/2 years burning in my 4K QD-OLED monitor, and it's time
+
+2
+00:00:04,280 --> 00:00:06,840
+to take a look at how it's holding up once again.
+
+3
+00:00:06,840 --> 00:00:10,960
+It's been 6 months since the last update, and in that time, I've continued to burn in
+
+4
+00:00:10,960 --> 00:00:17,600
+my MSI MPG 321URX monitor on purpose by using it exclusively for productivity work.
+
+5
+00:00:17,600 --> 00:00:23,040
+That means pretty much 100% of its usage has been static desktop content like web browsers,
+
+6
+00:00:23,040 --> 00:00:28,080
+document editors, and spreadsheets, along with creative apps like Photoshop and Premiere.
+
+7
+00:00:28,080 --> 00:00:30,360
+I don't recommend you use an OLED monitor like this.
+
+8
+00:00:30,360 --> 00:00:34,200
+These screens are best suited to content consumption, but someone has to do it for science,
+
+9
+00:00:34,200 --> 00:00:38,880
+so I thought I may as well. This all stems from my decision 2 years ago to switch out
+
+10
+00:00:38,880 --> 00:00:44,400
+the 32-in 4K IPS LCD I was using for a brand new 32-in 4K QD-OLED.
+
+11
+00:00:44,400 --> 00:00:48,880
+I changed nothing else about my setup to test what it would be like to use an OLED in
+
+12
+00:00:48,880 --> 00:00:53,600
+the same way as an LCD. So, no dark mode, no minimizing the taskbar, no screen saver
+
+13
+00:00:53,600 --> 00:00:57,960
+after just a few minutes. This is a really intense use case for an OLED, but it's a
+
+14
+00:00:57,960 --> 00:01:02,080
+real-world realistic test at the same time because it's exactly how I've been using
+
+15
+00:01:02,080 --> 00:01:06,560
+my workstation for years. I'm 30 months into this testing now, and I've continued to
+
+16
+00:01:06,560 --> 00:01:11,240
+use this monitor for 8 to 10 hours of static content every single day at around 200
+
+17
+00:01:11,240 --> 00:01:16,000
+nits of brightness. In the last update, I was up to 6,500 hours of usage.
+
+18
+00:01:16,000 --> 00:01:18,920
+Today, that figure is around 8,000 hours.
+
+19
+00:01:18,920 --> 00:01:23,880
+The panel is reporting 865 compensation cycles have been run, which is completely in
+
+20
+00:01:23,880 --> 00:01:27,680
+line with previous updates in this series, though of course a larger than usual jump
+
+21
+00:01:27,680 --> 00:01:31,120
+as I've moved from three-monthly to six-monthly updates.
+
+22
+00:01:31,120 --> 00:01:35,520
+As a reminder, the recommended rate for compensation cycles is every 4 hours, but having
+
+23
+00:01:35,520 --> 00:01:40,240
+to stop using the display for 7 minutes every 4 hours is annoying, so I only let the
+
+24
+00:01:40,240 --> 00:01:43,560
+monitor run the cycle when it's asleep at the end of each day.
+
+25
+00:01:43,560 --> 00:01:47,720
+This means I've only run about half the recommended number of cycles, which further
+
+26
+00:01:47,720 --> 00:01:52,520
+adds to the stress test. In this update, I'm showing the results after 6 months, which
+
+27
+00:01:52,520 --> 00:01:56,720
+gives us a look at what the screen looked like early on in the process, and then three
+
+28
+00:01:56,720 --> 00:02:01,840
+further updates spaced six months apart at 18 months, 24 months, which was the last
+
+29
+00:02:01,840 --> 00:02:06,440
+update, and now 30 months. The main focus is the center of the screen, which is the
+
+30
+00:02:06,440 --> 00:02:08,440
+area with the most visible burn-in.
+
+31
+00:02:08,440 --> 00:02:12,360
+I've kept using the same system from the last few updates to make these burn-in results
+
+32
+00:02:12,360 --> 00:02:17,080
+viewable through YouTube compression, including adding some static noise into the image,
+
+33
+00:02:17,080 --> 00:02:21,360
+which seems to reduce compression artifacts and makes the burn-in more visible.
+
+34
+00:02:21,360 --> 00:02:25,440
+I still recommend watching this video at 4K for the highest image quality.
+
+35
+00:02:25,440 --> 00:02:30,000
+First up are original unenhanced examples as seen directly from the camera.
+
+36
+00:02:30,000 --> 00:02:33,800
+These examples roughly reflect what burn-in looks like in real life, though in some
+
+37
+00:02:33,800 --> 00:02:38,360
+situations the real life visibility of these artifacts is worse than you'll see here.
+
+38
+00:02:38,360 --> 00:02:42,560
+Initially, after just a few months of testing, burn-in was quite hard to spot in the
+
+39
+00:02:42,560 --> 00:02:47,200
+unenhanced examples, but over time it's become more noticeable, especially when viewing
+
+40
+00:02:47,200 --> 00:02:50,400
+dark to mid-dark uniform gray content.
+
+41
+00:02:50,400 --> 00:02:53,800
+The main artifact that I've focused on in this series is the line down the center of
+
+42
+00:02:53,800 --> 00:02:58,160
+the screen. This is the most noticeable artifact in real life, and it corresponds to
+
+43
+00:02:58,160 --> 00:03:01,400
+the border between applications in a side-by-side view.
+
+44
+00:03:01,400 --> 00:03:03,840
+It's also technically inverse burn-in.
+
+45
+00:03:03,840 --> 00:03:07,680
+It's actually the brighter application windows on either side of this line that are
+
+46
+00:03:07,680 --> 00:03:12,160
+degrading the display. The line itself is darker, it doesn't degrade the screen as much,
+
+47
+00:03:12,160 --> 00:03:17,060
+so it ends up lighter than other parts of the screen in these burn-in examples.
+
+48
+00:03:17,080 --> 00:03:19,280
+After 30 months, the line is visible.
+
+49
+00:03:19,280 --> 00:03:23,519
+In real life uniform dark gray content, like the background of some productivity apps,
+
+50
+00:03:23,519 --> 00:03:26,959
+I can clearly see the line and it is mildly annoying.
+
+51
+00:03:26,959 --> 00:03:29,800
+However, burn-in has not accelerated over time.
+
+52
+00:03:29,800 --> 00:03:34,040
+The line has steadily gotten worse comparing each result at six-month intervals, so
+
+53
+00:03:34,040 --> 00:03:38,320
+the results at 30 months are slightly worse than 24 months, which was slightly worse
+
+54
+00:03:38,320 --> 00:03:43,239
+than 18 months. All of these images have normalized brightness, so the areas that are
+
+55
+00:03:43,239 --> 00:03:47,959
+burning in are getting progressively darker over time relative to the inverse burned-in
+
+56
+00:03:47,959 --> 00:03:53,800
+line. The other major artifact is the taskbar, which has also been inverse burned in.
+
+57
+00:03:53,800 --> 00:03:58,960
+I use a dark task bar with light mode applications, so the brighter application windows
+
+58
+00:03:58,960 --> 00:04:02,600
+have degraded that area of the screen faster than the task bar.
+
+59
+00:04:02,600 --> 00:04:07,280
+After 30 months, the task bar burn-in is more noticeable than ever, though it's still
+
+60
+00:04:07,280 --> 00:04:11,400
+somewhat faint. It's not like this part of the screen has been completely destroyed,
+
+61
+00:04:11,400 --> 00:04:17,280
+despite the task bar being permanently visible for pretty much all 8,000 hours of use.
+
+62
+00:04:17,280 --> 00:04:21,799
+When we enable the burn-in enhancement filter, these artifacts become more obvious.
+
+63
+00:04:21,799 --> 00:04:25,760
+To be clear though, these are digitally enhanced images of the screen that deliberately
+
+64
+00:04:25,760 --> 00:04:29,400
+exaggerate the small differences in uniformity the camera is capturing.
+
+65
+00:04:29,400 --> 00:04:33,720
+This is not how the panel looks in real life, but it's designed to make burn-in observations
+
+66
+00:04:33,720 --> 00:04:38,320
+easier. With the enhancement filter enabled, what I noticed is that the line is still
+
+67
+00:04:38,320 --> 00:04:42,360
+clearly visible down the center of the screen, but the left and right sides have degraded
+
+68
+00:04:42,360 --> 00:04:45,560
+more after 30 months than in the other examples.
+
+69
+00:04:45,560 --> 00:04:50,720
+In particular, the level of burn-in is more even after 30 months than after 18 months
+
+70
+00:04:50,720 --> 00:04:55,200
+in particular, where it was quite noticeable that the right side was more degraded than
+
+71
+00:04:55,200 --> 00:05:00,320
+the left. The right side has continued to degrade, but the left side is now caught up
+
+72
+00:05:00,320 --> 00:05:04,040
+to some extent, which creates a more even burn-in appearance.
+
+73
+00:05:04,040 --> 00:05:08,520
+Unfortunately, the continued degradation of the main app window areas has made the task
+
+74
+00:05:08,520 --> 00:05:10,919
+bar inverse burn-in more prominent.
+
+75
+00:05:10,919 --> 00:05:14,320
+In some of these shots, there is quite a significant difference between the task bar
+
+76
+00:05:14,320 --> 00:05:19,040
+area and the main area of the screen, with the largest difference visible after 30 months
+
+77
+00:05:19,040 --> 00:05:24,560
+as expected. In the last update, I also started to notice clear burn-in of the app icons
+
+78
+00:05:24,560 --> 00:05:29,320
+within the task bar area. This has continued at 30 months, and this burn-in is now even
+
+79
+00:05:29,320 --> 00:05:34,400
+more obvious, as I haven't changed the icon layout at all in the last 6 months.
+
+80
+00:05:34,400 --> 00:05:38,840
+When zooming into the task bar, the areas where app icons are burning in are more obvious,
+
+81
+00:05:38,840 --> 00:05:41,400
+especially with the enhancement filter enabled.
+
+82
+00:05:41,400 --> 00:05:45,480
+What's interesting about task bar burn-in on a monitor that's largely used for productivity,
+
+83
+00:05:45,480 --> 00:05:50,040
+is that it actually isn't noticeable at all in regular usage because the taskbar is
+
+84
+00:05:50,040 --> 00:05:55,440
+just always visible. The burn-in is in an area that stays the same, hiding the burn-in,
+
+85
+00:05:55,440 --> 00:05:57,640
+but also causing more burn-in.
+
+86
+00:05:57,640 --> 00:06:02,160
+I can only see this taskbar burn-in when viewing full-screen content, and that content
+
+87
+00:06:02,160 --> 00:06:06,400
+has to be pretty uniform for the line across the bottom edge to show up, which is rare.
+
+88
+00:06:06,400 --> 00:06:10,720
+So, the vertical line from side-by-side apps is still the most annoying issue in real-world
+
+89
+00:06:10,720 --> 00:06:15,840
+usage for me. The taskbar, though, doesn't just have burn-in around the app icons, but
+
+90
+00:06:15,840 --> 00:06:20,400
+also in the bottom right corner, which is where Windows places the date, time, and status
+
+91
+00:06:20,400 --> 00:06:25,840
+icons. With a dark taskbar, the text is light and always in the same position, so burn-in
+
+92
+00:06:25,840 --> 00:06:28,240
+is creating a shadow in that zone.
+
+93
+00:06:28,240 --> 00:06:31,880
+Pixel shifting is helping to prevent distinct lines from forming, so it's more of a
+
+94
+00:06:31,880 --> 00:06:37,040
+general shadowy blur, but regardless, it's visible in these examples after 24 months
+
+95
+00:06:37,040 --> 00:06:39,520
+and has gotten worse at the 30-month mark.
+
+96
+00:06:39,520 --> 00:06:43,960
+Next up are color examples, which show how each of the subpixels are degrading individually.
+
+97
+00:06:43,960 --> 00:06:45,919
+The red subpixel is the least degraded.
+
+98
+00:06:45,919 --> 00:06:50,240
+I could spot some issues at 30 months compared to 6 months, and burn-in first appeared
+
+99
+00:06:50,240 --> 00:06:52,600
+around 15 months into this test.
+
+100
+00:06:52,600 --> 00:06:56,760
+The blue subpixel is the second most degraded, and you can quite clearly see darker
+
+101
+00:06:56,760 --> 00:06:59,600
+output now compared to early on in this testing.
+
+102
+00:06:59,600 --> 00:07:02,919
+And here we have the green subpixel, which has the most degradation, the most obvious
+
+103
+00:07:02,919 --> 00:07:07,080
+burn-in, and is also degrading less evenly than the other subpixels.
+
+104
+00:07:07,080 --> 00:07:11,040
+This specific subpixel seems to be contributing more to the overall burn-in results
+
+105
+00:07:11,040 --> 00:07:15,640
+than the others, so any composite color that includes green has more burn-in, and if
+
+106
+00:07:15,640 --> 00:07:19,800
+the green subpixel isn't activated, there is noticeably less burn-in.
+
+107
+00:07:19,800 --> 00:07:23,720
+Here's what the subpixels actually look like on this screen in terms of sizing.
+
+108
+00:07:23,720 --> 00:07:27,720
+It's not immediately clear to me why the green subpixel would be degrading faster than
+
+109
+00:07:27,720 --> 00:07:32,880
+the others. On QD-OLED, the emissive layer is the same for all three subpixels despite
+
+110
+00:07:32,880 --> 00:07:36,680
+sizing differences seen here, with a quantum dot conversion layer transforming blue
+
+111
+00:07:36,680 --> 00:07:39,940
+light to green and red for those respective subpixels.
+
+112
+00:07:40,000 --> 00:07:43,800
+Uneven aging of the subpixels can cause a color temperature shift over time, and that's
+
+113
+00:07:43,800 --> 00:07:48,080
+something I have noticed. At the 12-month mark, color temperature noticeably dipped
+
+114
+00:07:48,080 --> 00:07:52,140
+from around 6440K out of the box to 6350K.
+
+115
+00:07:52,320 --> 00:07:56,720
+The color temperature slightly increased after 24 months compared to prior months, but
+
+116
+00:07:56,720 --> 00:08:00,620
+is dipped again at the 30-month mark to now sit at 6292K.
+
+117
+00:08:01,320 --> 00:08:05,760
+That's about 150K lower than I was originally getting, which means the display is slightly
+
+118
+00:08:05,760 --> 00:08:09,600
+warmer now than it used to be, despite no settings changing.
+
+119
+00:08:09,600 --> 00:08:13,120
+It'll be interesting to see how color temperature progresses over the next few updates
+
+120
+00:08:13,120 --> 00:08:17,880
+because for a while there, no change after 3 months was common, but the 30-month result
+
+121
+00:08:17,880 --> 00:08:20,320
+is the lowest color temperature yet.
+
+122
+00:08:20,320 --> 00:08:24,120
+There is also a theory that the burning compensation cycles will reduce peak brightness
+
+123
+00:08:24,120 --> 00:08:28,200
+over time as they attempt to compensate for uneven wear and cause the entire panel to
+
+124
+00:08:28,200 --> 00:08:30,040
+run at a lower brightness level.
+
+125
+00:08:30,040 --> 00:08:33,919
+For the first 18 months, I spotted precisely zero brightness change.
+
+126
+00:08:33,919 --> 00:08:39,719
+It started at 243 nits peak and remained at 243 nits peak after all that time.
+
+127
+00:08:39,719 --> 00:08:44,320
+After 21 months, for the first time ever, I recorded a small brightness drop to 238
+
+128
+00:08:44,320 --> 00:08:48,640
+nits, and now my panel has dropped further to 231 nits.
+
+129
+00:08:48,640 --> 00:08:53,240
+That's a 5% reduction in peak brightness over the course of 8,000 hours of usage in
+
+130
+00:08:53,240 --> 00:08:58,160
+static content. On the surface, that's not too bad, but what is slightly concerning
+
+131
+00:08:58,160 --> 00:09:00,920
+is the rate of degradation more recently.
+
+132
+00:09:00,920 --> 00:09:04,320
+The entirety of that brightness drop has occurred in the last 12 months.
+
+133
+00:09:04,320 --> 00:09:07,720
+So, a couple more years and who knows where things will be at.
+
+134
+00:09:07,720 --> 00:09:11,160
+I think at this point it's safe to say that OLED panel brightness will drop slightly
+
+135
+00:09:11,160 --> 00:09:15,400
+over time as the compensation algorithm attempts to mitigate burn-in.
+
+136
+00:09:15,400 --> 00:09:17,880
+Here's an accelerated time-lapse of the burn-in so far.
+
+137
+00:09:17,880 --> 00:09:21,440
+Nothing too different from the last time we showed this time-lapse, but the usual view
+
+138
+00:09:21,440 --> 00:09:25,360
+of the gradual degradation and burn-in over 2 and 1/2 years of use.
+
+139
+00:09:25,360 --> 00:09:29,080
+A lot of the artifacts were first spotted as early as 3 or 6 months in, and then more
+
+140
+00:09:29,080 --> 00:09:32,600
+recently we're seeing artifacts like taskbar icon burn-in.
+
+141
+00:09:32,600 --> 00:09:35,920
+So, how has burn-in affected my usage of this monitor so far?
+
+142
+00:09:35,920 --> 00:09:39,000
+If you've been following this series for a while now, you've probably heard me say a
+
+143
+00:09:39,000 --> 00:09:43,200
+lot that there have been no substantial changes between each update.
+
+144
+00:09:43,200 --> 00:09:48,200
+That's because burn-in occurs too slowly for me to really notice substantial changes.
+
+145
+00:09:48,200 --> 00:09:52,640
+But of course, over time, the issues and artifacts burn-in causes just keep getting
+
+146
+00:09:52,640 --> 00:09:57,040
+worse. Every so often I notice things like the line down the center of the screen, and
+
+147
+00:09:57,040 --> 00:10:01,880
+I'm reminded that I am using an OLED, and yes, it has burned in to some degree.
+
+148
+00:10:01,880 --> 00:10:05,520
+The line down the center doesn't have a lot of impact in most day-to-day usage because
+
+149
+00:10:05,520 --> 00:10:10,800
+I'm using a side-by-side app configuration, and the line is aligned with the split between
+
+150
+00:10:10,800 --> 00:10:14,440
+those apps. So, it's basically hidden and doesn't hurt image quality.
+
+151
+00:10:14,440 --> 00:10:18,680
+But it's certainly noticeable when I switch over to full-screen apps with darker backgrounds
+
+152
+00:10:18,680 --> 00:10:23,360
+like Photoshop and Premiere. In fact, it's more noticeable than ever, and it's approaching
+
+153
+00:10:23,360 --> 00:10:27,320
+the territory of being genuinely annoying given that I've been seeing this artifact
+
+154
+00:10:27,320 --> 00:10:32,680
+for several years now. It would have been nice to have a pristine burn-in free screen,
+
+155
+00:10:32,680 --> 00:10:38,000
+but that's not the case. The taskbar burn-in and the visibility of some app icon burn-in
+
+156
+00:10:38,000 --> 00:10:42,160
+has had little to no impact so far because I pretty much always use the monitor with
+
+157
+00:10:42,160 --> 00:10:46,200
+the taskbar visible, and this hides the burn-in because the burned-in static elements
+
+158
+00:10:46,200 --> 00:10:50,520
+are always on screen. I'm sure at some point this will be a bigger issue in full-screen
+
+159
+00:10:50,520 --> 00:10:55,160
+content. So far, I'm not super concerned about it, and I'm not seeing any other noticeable
+
+160
+00:10:55,160 --> 00:10:58,640
+burn-in artifacts. No app taskbars have burned in yet.
+
+161
+00:10:58,640 --> 00:11:02,560
+It's just the line down the center and the taskbar burn-in.
+
+162
+00:11:02,560 --> 00:11:06,040
+What I have noticed this time for the first time is that the line down the center is
+
+163
+00:11:06,040 --> 00:11:10,040
+faintly visible looking at full-screen 100% white.
+
+164
+00:11:10,040 --> 00:11:14,920
+Previously, I've only noticed this looking at various medium to dark gray slides, but
+
+165
+00:11:14,920 --> 00:11:18,200
+it is faintly there in all circumstances now.
+
+166
+00:11:18,200 --> 00:11:21,280
+That's not ideal, but again, it doesn't make the screen unusable.
+
+167
+00:11:21,280 --> 00:11:25,240
+I think I'm still a way off from this screen being completely destroyed by burn-in.
+
+168
+00:11:25,240 --> 00:11:29,040
+The results as seen with the burn-in enhancement filter disabled are still quite faint.
+
+169
+00:11:29,040 --> 00:11:31,839
+They are visible, but not that visible.
+
+170
+00:11:31,839 --> 00:11:36,000
+As always, an important reminder that I'm burning the screen in on purpose.
+
+171
+00:11:36,000 --> 00:11:40,160
+I'm not taking any significant steps to prevent burning, and I'm using it worst-case
+
+172
+00:11:40,160 --> 00:11:42,720
+scenario with things like light mode.
+
+173
+00:11:42,720 --> 00:11:47,480
+Doing things the right way, {quote} {unquote}, is going to extend the lifespan of the
+
+174
+00:11:47,480 --> 00:11:51,840
+screen, and it's also possible that newer monitors with small enhancements to the emissive
+
+175
+00:11:51,840 --> 00:11:54,880
+layer will see improvements to burn-in.
+
+176
+00:11:54,880 --> 00:11:59,720
+With 8,000 hours of use, these results equate to about 4 years of usage if you use the
+
+177
+00:11:59,720 --> 00:12:04,040
+screen for productivity only during your standard 40-hour work week.
+
+178
+00:12:04,040 --> 00:12:07,800
+In a more part-time work environment, what I'm showing here could easily be what you'll
+
+179
+00:12:07,800 --> 00:12:13,360
+see after 5 or 6 years. This is all because burn-in is cumulative and directly related
+
+180
+00:12:13,360 --> 00:12:16,600
+to the number of hours viewing the same static content.
+
+181
+00:12:16,600 --> 00:12:21,440
+If you only use static apps 4 hours a day, you should expect to see double the lifespan
+
+182
+00:12:21,440 --> 00:12:24,200
+compared to using static apps 8 hours a day.
+
+183
+00:12:24,200 --> 00:12:28,280
+This testing has also revealed some practical things you could do to reduce burn-in.
+
+184
+00:12:28,280 --> 00:12:31,960
+One of the main reasons I'm seeing burn-in is because of uneven wear.
+
+185
+00:12:31,960 --> 00:12:37,080
+The taskbar on the screen is dark, while the applications I use daily are light.
+
+186
+00:12:37,080 --> 00:12:41,720
+I would recommend using a similar shade across the screen for all applications, taskbars,
+
+187
+00:12:41,720 --> 00:12:45,720
+and navigation bars. For example, a universal dark mode.
+
+188
+00:12:45,720 --> 00:12:50,440
+This will wear the screen more evenly, and if I had done that, I think these burn-in
+
+189
+00:12:50,440 --> 00:12:52,780
+results would be less noticeable.
+
+190
+00:12:52,920 --> 00:12:55,800
+The other is simply using the screen less.
+
+191
+00:12:55,800 --> 00:12:59,880
+I don't bother switching the screen off if I'm not using it, but doing so would extend
+
+192
+00:12:59,880 --> 00:13:04,880
+its lifespan. That could be implemented through a shorter screensaver or sleep timer,
+
+193
+00:13:04,880 --> 00:13:09,800
+say 5 minutes, or using the presence detection capabilities of some displays.
+
+194
+00:13:09,800 --> 00:13:15,120
+My 321URX doesn't have that sort of functionality, but some newer monitors do.
+
+195
+00:13:15,120 --> 00:13:18,760
+Lastly, if you're using your display mostly for content consumption, like gaming or
+
+196
+00:13:18,760 --> 00:13:24,800
+watching videos, or if you have a relatively mixed use case between light work and gaming,
+
+197
+00:13:24,800 --> 00:13:26,600
+I wouldn't worry about burn-in.
+
+198
+00:13:26,600 --> 00:13:30,880
+A couple of hours browsing the web here and there plus gaming will not cause a significant
+
+199
+00:13:30,880 --> 00:13:34,560
+level of burn-in after a reasonable amount of time based on what I'm seeing with this
+
+200
+00:13:34,560 --> 00:13:39,440
+testing. The only thing you really need to be cautious about is heavy static app usage
+
+201
+00:13:39,440 --> 00:13:42,520
+with a lot of productivity work every single day.
+
+202
+00:13:42,520 --> 00:13:46,400
+For most buyers, I don't think OLED burn-in should be a major concern.
+
+203
+00:13:46,400 --> 00:13:50,320
+Anyway, I'll be back in a few months from now for more updates and more burn-in testing.
+
+204
+00:13:50,320 --> 00:13:52,080
+For now, that's it for this one.
+
+205
+00:13:52,080 --> 00:13:55,440
+If you don't want to support Monitors Unboxed and the independent testing that we do,
+
+206
+00:13:55,440 --> 00:13:56,880
+the best way to do that is via Patreon.
+
+207
+00:13:56,880 --> 00:14:00,480
+If you sign up via the links below, you gain access to some pretty cool benefits like
+
+208
+00:14:00,480 --> 00:14:03,840
+a Discord community, lots of monthly live streams, and all sorts of other stuff.
+
+209
+00:14:03,840 --> 00:14:06,520
+Calibrated settings for the monitors that we've reviewed, that's one of the things we
+
+210
+00:14:06,520 --> 00:14:11,380
+offer. So anyway, thanks for watching and I'll catch you in the next one.
+
+211
+00:14:22,644 --> 00:14:24,144
+>> [music]
+

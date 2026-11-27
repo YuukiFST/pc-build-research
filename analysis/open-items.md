@@ -19,7 +19,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 - Fortnite Performance mode: 7600X against 7800X3D on a Radeon at 1080p; the Fortnite index rests on one 2024 GeForce test (video 172). CS2 is answered on an RX 7700 XT (video 274).
 - Rainbow Six Siege on DDR5-5200 CL40 against 6000 CL30, on a 7600X and a 7800X3D: the Siege index assumes CL30 ([cpu-or-gpu-bound.md](cpu-or-gpu-bound.md)).
 - Valorant and Overwatch: FPS and 1% lows on a Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D at 1080p competitive settings, with an RX 9060 XT or RX 9070 class GPU (a web search on 2026-11-23 found no reliable source).
-- Six against eight cores of one generation at equal clock (7600X vs 7700X, 9600X vs 9700X, 7600X3D vs 7800X3D) in competitive games (CS2, Valorant, Fortnite, Siege, Marvel Rivals): PC latency in ms and 0.1% lows on Zen 4 or Zen 5. The user holds that eight cores are the minimum for latency (2026-11-27); the notes show 2-10% in FPS, 1-5 points in 1% lows under background load on Zen 3 (video 273) and no latency figure ([cpu.md](cpu.md)). No trusted channel has such a test (searched 2026-11-27).
+- Six against eight cores of one generation at equal clock (7600X vs 7700X, 9600X vs 9700X, 7600X3D vs 7800X3D) in competitive games (CS2, Valorant, Fortnite, Siege, Marvel Rivals): PC latency in ms and 0.1% lows on Zen 4 or Zen 5. The user holds that eight cores are the minimum for latency (2026-11-27); the notes show 2-10% in FPS, 1-5 points in 1% lows under background load on Zen 3 (video 273) and one latency test, on 2020 parts, with no gap between six and eight cores (video 299; [cpu.md](cpu.md)). No trusted channel has such a test (searched 2026-11-27).
 - Nvidia CPU overhead on AM4 X3D: video 83 skipped it. Zen 4 is measured in one game, Battlefield 6 (video 280).
 - Ryzen 5 7600X temperature at high ambient and on a tower cooler against the 7600; the AIO figures are in [cpu.md](cpu.md) (video 279).
 - Core i5-14600K/KF on DDR4-3200 CL16 against a 5800X3D, 1080p/1440p FPS and 1% lows; and VRM tests of cheap B760M DDR4 boards. Its power and temperature are measured on DDR5 only (videos 277, 278).
@@ -27,14 +27,14 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## GPU
 
-- Gigabyte RX 9070 GRE Gaming OC (the only GRE near R$ 4,800): temperatures and noise. TechPowerUp tested the Sapphire Pulse, ASRock Steel Legend and Acer Nitro only (sheet 03).
-- RX 9070 and RX 9060 XT partner cards: temperatures under load, including the Asus Prime OC 9060 XT 16GB (two heat pipes, video 62); the PowerColor Reaper 9070 XT was missing from video 75.
-- RX 9070 GRE at 1080p in 2026 releases (Resident Evil Requiem, Forza Horizon 6, Control Resonant, Gears of War: E-Day, Halo: Campaign Evolved), native ultra, FPS and 1% lows: videos 220-228 test 1440p only.
-- RX 9070 GRE in Forza Horizon 6 and Resident Evil Requiem at 1440p high + RT medium: which setting clears the 12GB limit (videos 220, 225).
-- RX 9070 GRE against RX 9060 XT 16GB: TechPowerUp +31-35%, Tom's +23-29%, MaxMyBuild +18-24% (sheets 03, 09); a third full-suite review at 1080p would settle the gap.
+- Gigabyte RX 9070 GRE Gaming OC (the only GRE near R$ 4,800): noise in dBA and the test ambient; its hotspot and memory temperatures are in video 288.
+- RX 9070 (non-XT) partner cards: temperatures under load; videos 296 and 297 are unboxings that speak none. Whether the Asus Prime 9060 XT of video 295 is the two-heat-pipe Prime OC of video 62.
+- RX 9070 GRE at 1080p in 2026 releases other than Gears of War: E-Day (video 293): Resident Evil Requiem, Forza Horizon 6, Control Resonant, Halo: Campaign Evolved, native ultra, FPS and 1% lows.
+- RX 9070 GRE in Forza Horizon 6 at 1440p: which setting clears the 12GB limit (videos 220, 225, 288; video 294 sees no limit on a 12GB RTX 5070). Requiem clears at max with RT Normal on a 12GB RTX 5070 (video 298); the GRE itself is untested.
+- RX 9070 GRE against RX 9060 XT 16GB: TechPowerUp +31-35%, Tom's +23-29%, MaxMyBuild +18-24% (sheets 03, 09); a third full-suite review at 1080p would settle the gap. Hardware Canucks adds +33% over 10 games at an unspoken resolution (video 300).
 - Brazilian prices of the RTX 5060 Ti 16GB and RTX 5060: both are rejected on US prices only (video 23).
 - MaxMyBuild (sheet 09): the origin of its Ryzen 5 7600 and 7500F scores, and why its 1080p GPU scores sit 9-10 points above Tom's 1080p Ultra.
-- Measured end-to-end latency (ms) per GPU and CPU: video 45 shows it on screen only.
+- Measured end-to-end latency (ms) per GPU and CPU on current parts: video 45 shows it on screen only, and the one CPU test is from 2020 (video 299).
 
 ## Memory
 
@@ -61,7 +61,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 ## Power supply
 
 - Pichau Cluster 750W at high ambient: no hot-box test exists (TecLab 24°C, Cybenetics 28-32°C plus OPP at 41.9°C); a Tom's Hardware-style 45°C run would settle it.
-- Pichau Cluster 750W 5VSB ripple: 47.94 mV on Cybenetics against 13-14 mV at TecLab (sheet 06, video 97).
+- Pichau Cluster 750W 5VSB ripple: 47.94 mV on Cybenetics against 13-14 mV at TecLab (sheet 06, video 97). The 850 W reads 15.7 mV at TecLab (video 311), on another unit.
 - Current warranty of the Pichau Cluster 750W, Gamemax GX700 and Rise Mode Zeus 650.
 - Cooler Master MWE Gold 750 V3: no test of its own at 45°C (sheets 06, 07). Thermalright SG-750S: no data at all. be quiet! System Power 11 U 750W: only its 550 W sibling (sheet 07).
 - Montech Titan PLA 750W: the best hot-box result here (sheet 07), sold out in Brazil on 2026-11-19; recheck stock and price.
@@ -71,11 +71,11 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## SSD
 
-- SSD measurements: sheet 01 links TOCP reviews but gives no numbers; Gen5 against Gen4 load times and SSD temperatures are untested here.
+- Lexar NM790: speed, SLC cache size and temperature of the drive itself; sheet 01 links TOCP reviews but gives no numbers. Load times by interface and throttling on an unnamed drive are measured (videos 307, 309); no SSD test at high ambient.
 
 ## Monitor and settings
 
-- Monitor: a review with measured VRR flicker, VRR range and LFC for the candidates (Gigabyte MO27Q2A, MO27Q28G, M27Q2 QD, AOC Q27G40XMN), and evidence on OLED burn-in or brightness in a 40°C room. Video 262 lists the candidates but measures nothing.
+- Monitor: measured VRR range and LFC for the Gigabyte MO27Q2A, M27Q2 QD and AOC Q27G40XMN (the MO27Q28G is 48-280 Hz with LFC, video 302), how strong the VRR flicker is on each, a review of the MO27Q2A itself (video 301 tests its panel in other monitors), and OLED wear or brightness at 40°C ambient (videos 305 and 306 state no room temperature).
 - RTSS Reflex limiter mode on Radeon: "one of the fastest" (video 256) against falls back to Async on AMD (video 241).
 
 ## Prices

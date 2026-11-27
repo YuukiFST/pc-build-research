@@ -1,0 +1,1632 @@
+1
+00:00:00,000 --> 00:00:01,160
+Welcome back to Hardware Unboxed.
+
+2
+00:00:01,160 --> 00:00:03,800
+Today, we've got something new for you.
+
+3
+00:00:03,800 --> 00:00:08,400
+Well, AMD's pretending that it's new, but really it is just a product they released
+
+4
+00:00:08,400 --> 00:00:12,880
+a year ago now back in May of 2025 as a Chinese exclusive.
+
+5
+00:00:12,880 --> 00:00:17,240
+And I guess they weren't able to sell enough of them over in China, so they're now gifting
+
+6
+00:00:17,240 --> 00:00:22,480
+the entire world with their worst bend Navi 48 silicon.
+
+7
+00:00:22,480 --> 00:00:28,220
+So, yippee. PC gaming hardware is just so epic right now.
+
+8
+00:00:30,785 --> 00:00:32,285
+>> [music]
+
+9
+00:00:32,960 --> 00:00:34,200
+>> So, what am I talking about?
+
+10
+00:00:34,200 --> 00:00:41,680
+Well, AMD has just lifted the review embargo on again their new new new Radeon
+
+11
+00:00:41,680 --> 00:00:48,520
+RX 970 GRE. Because apparently the golden rabbit edition naming scheme seems to be here
+
+12
+00:00:48,520 --> 00:00:53,160
+to stay even though we're now a couple of years removed from the year of the rabbit,
+
+13
+00:00:53,160 --> 00:00:58,280
+and GRE has to be one of the least coolest arrangements of letters you could possibly
+
+14
+00:00:58,280 --> 00:01:02,960
+come up with for a graphics card designed for PC gaming.
+
+15
+00:01:02,960 --> 00:01:08,640
+Anyway, positioned right below the standard RX 970, it's supposed to be AMD's highly
+
+16
+00:01:08,640 --> 00:01:15,400
+competitive answer to Nvidia's RTX 570, as well as the now heavily overpriced RTX 5060
+
+17
+00:01:15,400 --> 00:01:22,520
+Ti 16 GB. AMD's picking it as the new mid-range value champion for 1440p
+
+18
+00:01:22,520 --> 00:01:26,920
+gamers. Of course, as I've alluded to a few times now, it's technically not a new product,
+
+19
+00:01:26,920 --> 00:01:29,440
+but it is new to the global retail channels.
+
+20
+00:01:29,440 --> 00:01:34,440
+And that means if you happen to live outside of China, it has now become an option for
+
+21
+00:01:34,440 --> 00:01:41,420
+you. So, if you're unaware what it is, let's go over the 970 GRE.
+
+22
+00:01:42,320 --> 00:01:47,080
+Our 2026 Computex coverage is brought to you by MSI and their GeForce RTX 50 series
+
+23
+00:01:47,080 --> 00:01:51,080
+graphics cards, including flagship models like the Supreme Liquid and Vanguard, both
+
+24
+00:01:51,080 --> 00:01:54,040
+of which delivered class-leading results in our testing.
+
+25
+00:01:54,040 --> 00:01:58,600
+Powered by Nvidia's Blackwell architecture, RTX 50 series GPUs are the ultimate way
+
+26
+00:01:58,600 --> 00:02:02,760
+to experience ray tracing, delivering more realistic lighting and visual fidelity than
+
+27
+00:02:02,760 --> 00:02:08,000
+ever before. You'll also benefit from AI-powered DLSS 4.5 frame generation and NVIDIA
+
+28
+00:02:08,000 --> 00:02:10,840
+Reflex for smoother, more responsive gameplay.
+
+29
+00:02:10,840 --> 00:02:15,320
+So, for more information on MSI's GeForce RTX 50-series of graphics cards, please check
+
+30
+00:02:15,320 --> 00:02:17,620
+the links in the video description.
+
+31
+00:02:18,880 --> 00:02:22,800
+Finally, a big thank you to G.Skill for helping make our Computex trip possible this
+
+32
+00:02:22,800 --> 00:02:28,240
+year. G.Skill offers an outstanding range of DDR5 memory with AMD Expo support designed
+
+33
+00:02:28,240 --> 00:02:30,480
+to maximize AMD Ryzen performance.
+
+34
+00:02:30,480 --> 00:02:34,020
+So, for more information, please check the links in the video description.
+
+35
+00:02:34,440 --> 00:02:41,320
+As I noted a moment ago, it's based on the same Navi 48 silicon as the RX 970 970 XT,
+
+36
+00:02:41,320 --> 00:02:45,520
+which is why AMD are classing it as a 970 product.
+
+37
+00:02:45,520 --> 00:02:51,640
+But really, truth be told, I feel it's more of a 960 and probably the current 960 models
+
+38
+00:02:51,640 --> 00:02:54,220
+should have really been 950s.
+
+39
+00:02:54,360 --> 00:02:57,280
+But AMD backed themselves into a corner on that one.
+
+40
+00:02:57,280 --> 00:03:03,280
+It's a bit of a mess. Anyway, it is Navi 48 silicon, but it is heavily cut down.
+
+41
+00:03:03,280 --> 00:03:10,120
+It's a binned version with 48 CUs enabled, which is 14% fewer than the standard RX 970
+
+42
+00:03:10,120 --> 00:03:13,800
+and 25% fewer than the XT model.
+
+43
+00:03:13,800 --> 00:03:21,000
+But to go along with that, whereas the 970 970 XT both feature 64 MB of Infinity
+
+44
+00:03:21,000 --> 00:03:25,760
+Cache, the GRE has been downgraded to just 48 MB.
+
+45
+00:03:25,760 --> 00:03:32,080
+That's a 25% reduction. And worse still, the 256-bit wide memory bus of the original
+
+46
+00:03:32,080 --> 00:03:36,959
+970 models has been cut down to a 192-bit wide.
+
+47
+00:03:36,959 --> 00:03:41,280
+And this means there's less VRAM and less memory bandwidth.
+
+48
+00:03:41,280 --> 00:03:46,800
+The GDDR6 capacity has been reduced from 16 GB to just 12.
+
+49
+00:03:46,800 --> 00:03:51,760
+And that's a 25% reduction in VRAM capacity, while the memory bandwidth has been axed
+
+50
+00:03:51,760 --> 00:03:54,020
+by a massive 33%
+
+51
+00:03:54,080 --> 00:04:00,120
+down to 432 GB per second. And this is a result of not only the memory bus width being
+
+52
+00:04:00,120 --> 00:04:06,080
+reduced, but so too has the memory speed down to 18 GB per second.
+
+53
+00:04:06,080 --> 00:04:11,160
+So, the 9070 GRE is a heavily cut down product.
+
+54
+00:04:11,160 --> 00:04:15,600
+And in my opinion, no longer worthy of the 9070 branding.
+
+55
+00:04:15,600 --> 00:04:20,600
+But despite that, AMD are looking at charging 9070-like money.
+
+56
+00:04:20,600 --> 00:04:27,460
+In fact, believe it or not, the GRE MSRP has been set at $550
+
+57
+00:04:28,040 --> 00:04:34,560
+US. And that's the same MSRP that the 9070 was released with about a year ago now.
+
+58
+00:04:34,560 --> 00:04:37,960
+Of course, today the RX 9070 does cost more than that.
+
+59
+00:04:37,960 --> 00:04:44,919
+It's more like $600. So, I guess AMD is saying that's the new MSRP for that part.
+
+60
+00:04:44,919 --> 00:04:48,960
+And then the XT model's probably moved up to more like $700, though at times it can
+
+61
+00:04:48,960 --> 00:04:54,080
+be found for less than that. So, I'm not sure what's going on there, but $550 is the
+
+62
+00:04:54,080 --> 00:04:58,480
+official MSRP for the RX 9070 GRE.
+
+63
+00:04:58,480 --> 00:05:05,520
+And on paper, at least, it should be 15% slower with 25% less VRAM when compared
+
+64
+00:05:05,520 --> 00:05:11,740
+to the RX 9070, which also came with a $550 US MSRP.
+
+65
+00:05:11,760 --> 00:05:18,800
+So, if we bump the 9070 up to $600, it's just a 10% saving that the
+
+66
+00:05:18,800 --> 00:05:24,520
+GRE is offering for, again, like I said, probably 15% slower, 25% less VRAM.
+
+67
+00:05:24,520 --> 00:05:26,580
+Not a huge saving.
+
+68
+00:05:26,760 --> 00:05:31,760
+So, that is, if I'm completely honest, a pretty garbage deal from AMD, and it makes
+
+69
+00:05:31,760 --> 00:05:34,400
+the 9070 GRE a complete waste of time.
+
+70
+00:05:34,400 --> 00:05:38,080
+But hey, maybe it's not as bad as what I'm expecting.
+
+71
+00:05:38,080 --> 00:05:43,040
+So, let's fire this thing up, get the GPU test system out, and we'll go over the results.
+
+72
+00:05:43,040 --> 00:05:46,960
+Finally, I should just mention that all of this data is fresh for this review.
+
+73
+00:05:46,960 --> 00:05:50,880
+We went back and retested everything we wanted to include a heap of new games.
+
+74
+00:05:50,880 --> 00:05:54,200
+So, everything's been updated in the last week for this video.
+
+75
+00:05:54,200 --> 00:05:58,520
+So, if the GRE doesn't end up being that exciting, at least you've got a whole heap
+
+76
+00:05:58,520 --> 00:06:01,940
+of fresh data comparing these various GPUs.
+
+77
+00:06:03,080 --> 00:06:06,480
+First up, we have Spider-Man 2 using the very high preset.
+
+78
+00:06:06,480 --> 00:06:13,160
+When compared to the previous generation 7900 GRE, the new 970 GRE is really not that
+
+79
+00:06:13,160 --> 00:06:14,480
+much of an upgrade, it seems.
+
+80
+00:06:14,480 --> 00:06:19,560
+In fact, it's basically the same thing in this example, delivering just 5% better performance
+
+81
+00:06:19,560 --> 00:06:24,260
+at 1440p, and then a mere 2% improvement at 4K.
+
+82
+00:06:24,440 --> 00:06:29,200
+When compared to the RTX 5070, we're also looking at very similar performance at both
+
+83
+00:06:29,200 --> 00:06:36,640
+tested resolutions, making the 970 GRE 24% faster than the 5060 Ti at 1440p,
+
+84
+00:06:36,640 --> 00:06:39,700
+and then 33% faster at 4K.
+
+85
+00:06:39,760 --> 00:06:46,320
+Then, when compared to the RX 970, we're looking at an 18% performance decline at 1440p,
+
+86
+00:06:46,320 --> 00:06:49,860
+and then a 17% decline at 4K.
+
+87
+00:06:49,919 --> 00:06:58,020
+As a result, the 970 GRE was also 12 to 16% slower than the old 7900 XT.
+
+88
+00:06:58,400 --> 00:07:02,720
+Moving on to Forza Horizon 6 using the extreme quality preset, when compared to the
+
+89
+00:07:02,720 --> 00:07:08,680
+previous generation 7900 GRE, this new model is once again not really much of an upgrade,
+
+90
+00:07:08,680 --> 00:07:14,540
+delivering just 8% greater performance at 1440p, and then a mere 3% at 4K.
+
+91
+00:07:15,000 --> 00:07:19,800
+When compared to Nvidia's RTX 5070, we're also looking at virtually identical performance
+
+92
+00:07:19,800 --> 00:07:25,720
+at both tested resolutions, and that made the GRE 29% faster than the 5060 Ti at 1440p,
+
+93
+00:07:25,720 --> 00:07:28,820
+and then 31% faster at 4K.
+
+94
+00:07:29,160 --> 00:07:34,280
+Then, if we compare it to the RX 970, we're looking at a very marginal 2% performance
+
+95
+00:07:34,280 --> 00:07:38,320
+decline at 1440p, and then 7% at 4K.
+
+96
+00:07:38,320 --> 00:07:45,540
+As a result, the 7900 GRE was also 11 to 13% slower than the 7900 XT.
+
+97
+00:07:45,640 --> 00:07:49,240
+Next up, we have Marvel Rivals using the medium quality preset.
+
+98
+00:07:49,240 --> 00:07:55,520
+Now, when compared to the previous generation 7900 JRE, the new 970 JRE actually takes
+
+99
+00:07:55,520 --> 00:08:01,640
+a surprising step backwards here, underperforming the older model by around 4% at 1440p
+
+100
+00:08:01,640 --> 00:08:04,540
+and then 11% at 4K.
+
+101
+00:08:05,000 --> 00:08:10,960
+We also see when compared to the RTX 5070 that the JRE falls behind in this title, trailing
+
+102
+00:08:10,960 --> 00:08:15,720
+by roughly 11% at 1440p and then 12% at 4K.
+
+103
+00:08:15,720 --> 00:08:21,360
+It does, however, manage to maintain a solid lead over the RTX 5060 Ti 16 GB, making
+
+104
+00:08:21,360 --> 00:08:25,760
+the JRE 19% faster at both 1440p and 4K.
+
+105
+00:08:25,760 --> 00:08:30,440
+Looking at the rest of the stack, the performance gap between the 970 JRE and then the
+
+106
+00:08:30,440 --> 00:08:36,200
+standard RX 970 is quite noticeable in this example, with the JRE coming in 16% slower
+
+107
+00:08:36,200 --> 00:08:40,900
+at 1440p and then 19% slower at 4K.
+
+108
+00:08:40,960 --> 00:08:47,200
+Moving into Resident Evil Requiem with the maximum quality preset, the 970 JRE actually
+
+109
+00:08:47,200 --> 00:08:53,720
+provides a respectable generational bump over the 7900 JRE, delivering 11% more frames
+
+110
+00:08:53,720 --> 00:08:59,260
+at 1440p and an 18% uplift at 4K, which is more substantial.
+
+111
+00:08:59,480 --> 00:09:05,280
+Then, when compared against Nvidia's own RTX 5070, it does slip behind, trailing by
+
+112
+00:09:05,280 --> 00:09:12,240
+6% at both resolutions, while remaining comfortably ahead of the 5060 Ti by 20% at 1440p
+
+113
+00:09:12,240 --> 00:09:15,220
+and then 23% at 4K.
+
+114
+00:09:15,280 --> 00:09:20,880
+And then when stacked against the RX 970, we're looking at a 17% performance deficit
+
+115
+00:09:20,880 --> 00:09:28,520
+at 1440p and then 18% at 4K. And this left the 970 JRE roughly 3 to 9% slower
+
+116
+00:09:28,520 --> 00:09:31,700
+than the older 7900 XT.
+
+117
+00:09:32,080 --> 00:09:35,640
+For testing Pragmata, we're using the maximum quality preset.
+
+118
+00:09:35,640 --> 00:09:40,960
+Now, when compared to the previous generation model, the new 9070 GRE once again only
+
+119
+00:09:40,960 --> 00:09:47,440
+offers a very marginal improvement, delivering just a 2% performance increase at 1440p,
+
+120
+00:09:47,440 --> 00:09:50,620
+and then roughly 4% at 4K.
+
+121
+00:09:50,840 --> 00:09:56,320
+If we compare with the RTX 5070, we see that the 9070 GRE provides virtually identical
+
+122
+00:09:56,320 --> 00:10:01,040
+performance at 1440p, edging out by just a single frame.
+
+123
+00:10:01,040 --> 00:10:07,760
+However, at the 4K resolution, the RTX 5070 manages to pull ahead, making the GRE about
+
+124
+00:10:07,760 --> 00:10:13,440
+7% slower. Then, when compared to the RTX 5060 Ti, it still maintained a comfortable
+
+125
+00:10:13,440 --> 00:10:20,740
+lead, making the 9070 GRE 33% faster at 1440p, and then 27% faster at 4K.
+
+126
+00:10:20,960 --> 00:10:26,880
+We're also seeing the performance gap between the 9070 GRE and the standard RX 9070
+
+127
+00:10:26,880 --> 00:10:28,680
+grow quite substantially here.
+
+128
+00:10:28,680 --> 00:10:36,540
+The GRE fell behind the standard model by 19% at 1440p, and then 22% at 4K.
+
+129
+00:10:36,680 --> 00:10:40,600
+In Crimson Desert, we're using the cinematic preset, but we've manually disabled ray
+
+130
+00:10:40,600 --> 00:10:44,600
+tracing, and things here take a bit of a bizarre turn.
+
+131
+00:10:44,600 --> 00:10:51,040
+The 9070 GRE actually performs worse than its predecessor, coming in 11% slower than
+
+132
+00:10:51,040 --> 00:10:56,120
+the 7900 GRE at 1440p, and then 10% slower at 4K.
+
+133
+00:10:56,120 --> 00:11:02,680
+It also struggles against the RTX 5070, trailing by 7 to 10%, but manages to stay 19
+
+134
+00:11:02,680 --> 00:11:06,460
+to 20% faster than the 5060 Ti.
+
+135
+00:11:06,520 --> 00:11:13,020
+Stepping up to the RX 9070 yields 14 to 16% more performance than the GRE variant.
+
+136
+00:11:13,120 --> 00:11:18,060
+And consequently, the 9070 GRE also ends up a substantial
+
+137
+00:11:19,400 --> 00:11:22,820
+slower than the 7900 XT.
+
+138
+00:11:23,240 --> 00:11:27,920
+Testing Cyberpunk 2077 Phantom Liberty on the ultra quality settings reveals another
+
+139
+00:11:27,920 --> 00:11:34,880
+underwhelming result. Here, the 9070 GRE is 3% slower than the previous generation 7900
+
+140
+00:11:34,880 --> 00:11:39,620
+Jari seen at 1440p and then they tied at 4K.
+
+141
+00:11:39,680 --> 00:11:45,440
+When compared to the RTX 5070, the Radeon GPU is 8 to 9% slower at both resolutions,
+
+142
+00:11:45,440 --> 00:11:51,740
+though it still easily outpaces the 5060 Ti by roughly 29 to 32%.
+
+143
+00:11:52,320 --> 00:11:58,480
+Then when compared to the RX 970, we see a clear 17% performance deficit at both 1440p
+
+144
+00:11:58,480 --> 00:12:06,900
+and 4K, which translates to the Jari being 15 to 16% slower than the 7900 XT.
+
+145
+00:12:07,040 --> 00:12:11,600
+Looking at Indiana Jones and the Great Circle on the Supreme preset, we see that the
+
+146
+00:12:11,600 --> 00:12:18,760
+970 Jari claws back some ground beating the 7900 Jari by a 7% margin at both
+
+147
+00:12:18,760 --> 00:12:24,440
+tested resolutions. However, it can't quite catch the RTX 5070 coming in 9% slower at
+
+148
+00:12:24,440 --> 00:12:31,560
+1440p and then 11% slower at 4K, while remaining 16 to 20% faster than the 5060
+
+149
+00:12:31,560 --> 00:12:39,100
+Ti. When compared to the RX 970, there's an 18% drop off in performance at both resolutions.
+
+150
+00:12:39,680 --> 00:12:42,920
+Next up we have Borderlands 4 using the very high preset.
+
+151
+00:12:42,920 --> 00:12:48,640
+Here the 970 Jari and RTX 5070 are essentially dead even across the board trading very
+
+152
+00:12:48,640 --> 00:12:55,680
+minor blows. Compared to the 7900 Jari, it's basically a wash 2% faster at 1440p and
+
+153
+00:12:55,680 --> 00:13:02,720
+then 3% slower at 4K. It does, however, boast a massive 33 to 36% lead
+
+154
+00:13:02,720 --> 00:13:09,800
+over the RTX 5060 Ti. Then lining it up against the RX 970 shows a 16% decline
+
+155
+00:13:09,800 --> 00:13:14,120
+at 1440p and a 20% drop off at 4K.
+
+156
+00:13:14,120 --> 00:13:20,660
+And then if you have a 7900 XT, the newer Jari is roughly 12 to 15% slower.
+
+157
+00:13:21,040 --> 00:13:26,920
+Cities: Skylines II using the high quality preset is a notoriously demanding title where
+
+158
+00:13:26,920 --> 00:13:31,340
+no GPU on the chart manages to hit even 60 FPS.
+
+159
+00:13:31,400 --> 00:13:38,760
+When compared to the previous generation 7900 GRE, the new 9070 GRE manages to take
+
+160
+00:13:38,760 --> 00:13:43,880
+another step backwards in average performance, trailing the older model by roughly 7%
+
+161
+00:13:43,880 --> 00:13:50,360
+at 1440p and 8% at 4K. Then if we want to compare with an Nvidia GPU such as the RTX
+
+162
+00:13:50,360 --> 00:13:56,640
+5070, we see that the 9070 GRE flips the script here and manages to take the lead, coming
+
+163
+00:13:56,640 --> 00:14:01,280
+in at roughly 12% faster at 1440p and then 4% faster at 4K.
+
+164
+00:14:01,280 --> 00:14:05,240
+So, decent result there relative to the Nvidia GPU.
+
+165
+00:14:05,240 --> 00:14:11,000
+And against the RTX 5060 Ti 16 GB, it maintains a very strong advantage, delivering
+
+166
+00:14:11,000 --> 00:14:16,560
+31% greater performance at 1440p, but only 14% at 4K.
+
+167
+00:14:16,560 --> 00:14:20,880
+And then if we look at the rest of the stack, the GRE trails the standard RX 9070 by
+
+168
+00:14:20,880 --> 00:14:25,340
+about 12% at 1440p and then 11% at 4K.
+
+169
+00:14:25,960 --> 00:14:32,560
+In Star Wars Outlaws, using the ultra quality settings with native TAA, the 9070 GRE
+
+170
+00:14:32,560 --> 00:14:38,480
+eeks out a very marginal win over the 7900 GRE, delivering 4% greater performance at
+
+171
+00:14:38,480 --> 00:14:45,560
+1440p and 8% at 4K. It did slightly trail the RTX 5070 by 4 to 6% and that
+
+172
+00:14:45,560 --> 00:14:51,880
+allowed it to deliver a very solid 30 to 35% boost over the 5060 Ti.
+
+173
+00:14:51,880 --> 00:14:57,360
+Finally, when compared to the standard RX 9070, we're looking at a 16 to 17% performance
+
+174
+00:14:57,360 --> 00:14:58,860
+decline.
+
+175
+00:14:59,120 --> 00:15:03,120
+Starfield, using the ultra quality settings, is a tough title for the new GRE.
+
+176
+00:15:03,120 --> 00:15:09,240
+It takes a notable step backwards when compared to the 7900 GRE, running 10% slower
+
+177
+00:15:09,240 --> 00:15:12,980
+at 1440p and then 7% slower at 4K.
+
+178
+00:15:13,080 --> 00:15:18,480
+>> [snorts] >> It also trailed the RTX 5070 by 7 to 9% though did outmuscle the 5060
+
+179
+00:15:18,480 --> 00:15:20,900
+Ti by 20 to 28%.
+
+180
+00:15:21,560 --> 00:15:25,520
+The gap widens significantly when looking at the higher tier GPUs.
+
+181
+00:15:25,520 --> 00:15:32,720
+For example, the 9070 GRE was 20 to 22% slower than the RX 9070 and
+
+182
+00:15:32,720 --> 00:15:38,420
+RX 7900 XT. And those two happen to perform identically.
+
+183
+00:15:38,920 --> 00:15:42,400
+Now, for Delta Force, we're using the ultimate quality preset.
+
+184
+00:15:42,400 --> 00:15:47,240
+Here, the 9070 GRE once again fails to match the previous generation model coming in
+
+185
+00:15:47,240 --> 00:15:51,400
+3 to 4% slower than the 7900 GRE.
+
+186
+00:15:51,400 --> 00:15:57,520
+It also took a heavy beating from the RTX 5070, falling behind by 15% at 1440p and a
+
+187
+00:15:57,520 --> 00:16:04,020
+whopping 20% at 4K. Though it still beat the 5060 Ti by 18 to 21%.
+
+188
+00:16:04,240 --> 00:16:09,840
+When compared to the RX 9070, we're looking at a steep 22 to 23% performance decline.
+
+189
+00:16:09,840 --> 00:16:17,240
+As a result, the 9070 GRE also ended up 12 to 14% slower than the 7900 XT.
+
+190
+00:16:17,240 --> 00:16:20,160
+For testing Space Marine 2, we're using the ultra quality settings.
+
+191
+00:16:20,160 --> 00:16:27,480
+And here, the 9070 GRE offers practically zero generational uplift over the 7900 GRE,
+
+192
+00:16:27,480 --> 00:16:33,560
+edging it out by just 1% at 1440p and tying it exactly at 4K.
+
+193
+00:16:33,560 --> 00:16:38,720
+It also takes a fairly significant hit when lined up against the RTX 5070, coming in
+
+194
+00:16:38,720 --> 00:16:43,920
+roughly 19% slower at 1440p and then 17% slower at 4K.
+
+195
+00:16:43,920 --> 00:16:51,700
+Though it did manage to stay 10 to 16% faster than the 5060 Ti at those respective resolutions.
+
+196
+00:16:51,920 --> 00:16:58,160
+And stepping up to the standard RX 9070 reveals a 15% performance decline at 1440p and
+
+197
+00:16:58,160 --> 00:17:01,220
+an 18% drop off at 4K.
+
+198
+00:17:01,560 --> 00:17:06,160
+And finally, we have Call of Duty: Black Ops 7 using the extreme quality preset.
+
+199
+00:17:06,160 --> 00:17:10,720
+As we've come to expect, this title does heavily favor the Radeon architecture.
+
+200
+00:17:10,720 --> 00:17:17,980
+Compared to the 7900 GRE though, the new 9070 GRE is just 1% faster at 1440p.
+
+201
+00:17:18,120 --> 00:17:22,360
+Though it does manage to stretch that lead out to 6% at 4K.
+
+202
+00:17:22,360 --> 00:17:27,400
+But, this does mean it commands a solid lead over its direct competitor, the RTX 5070,
+
+203
+00:17:27,400 --> 00:17:33,960
+outperforming it by 14% at 1440p and then 10% at 4K, while absolutely crushing the 5060
+
+204
+00:17:33,960 --> 00:17:39,440
+Ti with a massive 47% performance advantage at both tested resolutions.
+
+205
+00:17:39,440 --> 00:17:45,000
+When compared to the RX 970, we're looking at a 9% performance deficit at 1440p, which
+
+206
+00:17:45,000 --> 00:17:48,540
+widens to 14% at 4K.
+
+207
+00:17:49,280 --> 00:17:54,200
+Finally, looking at the 15-game average, the overall generational picture becomes crystal
+
+208
+00:17:54,200 --> 00:18:01,760
+clear. When compared to the previous generation, 7900 GRE, the new 9070 GRE offers absolutely
+
+209
+00:18:01,760 --> 00:18:08,280
+zero upgrade in terms of raw FPS performance, delivering identical results with 84 FPS
+
+210
+00:18:08,280 --> 00:18:15,480
+at 1440p and 48 FPS at 4K. When compared to Nvidia's RTX 5070, the Radeon
+
+211
+00:18:15,480 --> 00:18:22,240
+GPU falls slightly behind on average, coming in roughly 5% slower at 1440p and 6% slower
+
+212
+00:18:22,240 --> 00:18:29,400
+at 4K, though it does manage to outpace the 5060 Ti by a comfortable 25 to 26% across
+
+213
+00:18:29,400 --> 00:18:31,620
+both tested resolutions.
+
+214
+00:18:32,120 --> 00:18:37,200
+When compared to the standard RX 970, we're looking at a clear 16% performance deficit
+
+215
+00:18:37,200 --> 00:18:43,240
+at 1440p, which widens marginally to 17% at 4K.
+
+216
+00:18:43,240 --> 00:18:49,960
+And as a result, the 9070 GRE also family trails the older 7900 XT, ending up roughly
+
+217
+00:18:49,960 --> 00:18:55,640
+14% slower across the board. Okay, so now we'll focus on ray tracing, and this data
+
+218
+00:18:55,640 --> 00:18:58,760
+can get a bit alarming for the 9070 GRE.
+
+219
+00:18:58,760 --> 00:19:03,800
+Using the ultimate ray tracing settings in Spider-Man 2, we see that it ends up being
+
+220
+00:19:03,800 --> 00:19:12,160
+13% slower than the 7900 GRE at 1440p and then 19% slower at 4K.
+
+221
+00:19:12,160 --> 00:19:19,660
+Compared to the RTX 5070, it gets decimated, trailing by over 30% at both resolutions.
+
+222
+00:19:19,760 --> 00:19:26,000
+Most surprisingly, though, the 9070 GRE is actually beaten by the lower-tier RTX 5060
+
+223
+00:19:26,000 --> 00:19:33,600
+Ti 16 GB, coming in 13% slower at 1440p and 19% slower at 4K.
+
+224
+00:19:33,600 --> 00:19:38,600
+Spider-Man 2 is very heavy on VRAM, though, and AMD's VRAM management doesn't appear
+
+225
+00:19:38,600 --> 00:19:44,240
+to be quite as good as Nvidia's, which is likely the reason why the 12 GB 9070 GRE suffers
+
+226
+00:19:44,240 --> 00:19:48,140
+so much in this testing when compared to something like an RTX 5070.
+
+227
+00:19:48,520 --> 00:19:53,160
+Cyberpunk 2077 Phantom Liberty is a bright spot for the 9070 GRE.
+
+228
+00:19:53,160 --> 00:19:59,400
+Here, it delivers a massive 24% performance uplift over the 7900 GRE at 1440p and 18%
+
+229
+00:19:59,400 --> 00:20:01,060
+at 4K.
+
+230
+00:20:01,200 --> 00:20:07,080
+However, despite this strong gen-on-gen gain, it still can't quite catch the RTX 5070,
+
+231
+00:20:07,080 --> 00:20:12,220
+trailing by 10% at 1440p and 15% at 4K.
+
+232
+00:20:12,520 --> 00:20:20,360
+In Marvel Rivals, the 9070 GRE manages a slight 5% win over the 7900 GRE at 1440p,
+
+233
+00:20:20,360 --> 00:20:25,640
+but completely loses that ground at 4K, coming in 14% slower than the older GPU.
+
+234
+00:20:25,640 --> 00:20:29,460
+Again, this could be something to do with a VRAM issue.
+
+235
+00:20:29,480 --> 00:20:35,320
+It also fails to catch the RTX 5070 at either resolution, trailing by 4% at 1440p and
+
+236
+00:20:35,320 --> 00:20:41,980
+then 13% at 4K. Though, it remains comfortably ahead of the 5060 Ti 16 GB.
+
+237
+00:20:42,520 --> 00:20:47,760
+Testing Forza Horizon 6 with the extreme plus RT preset enabled, we see that when compared
+
+238
+00:20:47,760 --> 00:20:54,680
+to the previous generation 7900 GRE, the new 9070 GRE continues to struggle, actually
+
+239
+00:20:54,680 --> 00:20:57,600
+serving as a generational downgrade here.
+
+240
+00:20:57,600 --> 00:21:02,200
+It comes in roughly 9% slower at both 1440p and 4K.
+
+241
+00:21:02,200 --> 00:21:07,800
+And against its main competitor, the RTX 5070, the GRE also falls short, trailing by
+
+242
+00:21:07,800 --> 00:21:11,940
+10% at 1440p and 13% at 4K.
+
+243
+00:21:12,080 --> 00:21:16,440
+Then if we were to compare with the standard RX 970, the performance gap here is quite
+
+244
+00:21:16,440 --> 00:21:23,640
+noticeable with the GRE performing 11% slower at 1440p and 16% slower at 4K.
+
+245
+00:21:23,640 --> 00:21:26,240
+Next, we have Resident Evil Requiem.
+
+246
+00:21:26,240 --> 00:21:32,840
+Here the 970 GRE essentially ties the older 7900 GRE at 1440p, but falls behind by a
+
+247
+00:21:32,840 --> 00:21:41,120
+4% margin at 4K. Compared to Nvidia's RTX 5070, the 970 GRE trails by 6% at 1440p
+
+248
+00:21:41,120 --> 00:21:44,760
+and a more notable 13% at 4K.
+
+249
+00:21:44,760 --> 00:21:52,020
+It does, however, maintain a healthy 14 to 22% lead over the RTX 5060 Ti 16GB.
+
+250
+00:21:52,560 --> 00:21:55,560
+Next, we have Pragmata. Things normalize a bit here.
+
+251
+00:21:55,560 --> 00:22:02,680
+The 970 GRE essentially ties the 7900 GRE and the RTX 5070 at 1440p, though at
+
+252
+00:22:02,680 --> 00:22:07,100
+4K it did drop slightly behind both GPUs by about 5%.
+
+253
+00:22:07,200 --> 00:22:13,740
+It does maintain a strong 30% plus lead over the 5060 Ti 16GB across both resolutions.
+
+254
+00:22:13,960 --> 00:22:18,880
+Testing Crimson Desert with the cinematic preset enabled with RT still enabled, the
+
+255
+00:22:18,880 --> 00:22:24,280
+RX 970 GRE continues to face difficulties acting as another generational downgrade when
+
+256
+00:22:24,280 --> 00:22:28,320
+stacked against the older RX 7900 GRE.
+
+257
+00:22:28,320 --> 00:22:33,600
+It falls behind the previous generation GPU by roughly 11% at 1440p and then 12% at
+
+258
+00:22:33,600 --> 00:22:35,100
+4K.
+
+259
+00:22:35,280 --> 00:22:41,360
+Now, when compared to its direct competitor, the RTX 5070, the 970 GRE again trails
+
+260
+00:22:41,360 --> 00:22:46,040
+by 11% at 1440p and 12% at 4K.
+
+261
+00:22:46,040 --> 00:22:51,400
+And then when compared to the standard RX 970, the performance disparity widens significantly
+
+262
+00:22:51,400 --> 00:22:59,080
+with the 970 GRE coming in 17% slower at 1440p and a substantial 20%
+
+263
+00:22:59,080 --> 00:23:01,260
+slower at 4K.
+
+264
+00:23:01,920 --> 00:23:06,640
+Looking at the overall seven-game array tracing average data, we see that the RX 970
+
+265
+00:23:06,640 --> 00:23:13,480
+GRE manages to exactly match the performance of its predecessor, the RX 7900 GRE, at
+
+266
+00:23:13,480 --> 00:23:17,560
+1440p with an identical 82 FPS on average.
+
+267
+00:23:17,560 --> 00:23:21,440
+Though, it falls behind by roughly 7% at 4K.
+
+268
+00:23:21,440 --> 00:23:27,360
+Now, against its primary competitor, the RTX 5070, the 970 GRE falls short across both
+
+269
+00:23:27,360 --> 00:23:35,020
+resolutions, trailing the Nvidia GPU by 10% at 1440p and then 14% at 4K.
+
+270
+00:23:35,160 --> 00:23:40,040
+Now, when compared to the standard RX 970, the performance gap remains highly noticeable,
+
+271
+00:23:40,040 --> 00:23:46,760
+with the 970 GRE performing a tier below with performance that's 17% slower at 1440p
+
+272
+00:23:46,760 --> 00:23:49,780
+and 22% slower at 4K.
+
+273
+00:23:50,320 --> 00:23:52,240
+Okay, now for a quick look at power consumption.
+
+274
+00:23:52,240 --> 00:23:57,520
+And please note we're combining the GPU and CPU power usage here, as Nvidia GPUs tend
+
+275
+00:23:57,520 --> 00:24:00,800
+to ask a bit more of your CPU than Radeon GPUs do.
+
+276
+00:24:00,800 --> 00:24:06,000
+So, we feel combining CPU and GPU power is a bit more accurate for measuring power consumption
+
+277
+00:24:06,000 --> 00:24:11,280
+of the graphics card. Now, looking at the Starfield data, we see that the RX 970 GRE
+
+278
+00:24:11,280 --> 00:24:17,240
+combined with the 9800 X3D consumed 348 W, the same kind of power draw we saw from the
+
+279
+00:24:17,240 --> 00:24:20,680
+previous generation RX 7900 GRE.
+
+280
+00:24:20,680 --> 00:24:24,640
+The biggest issue though for AMD in this title is Nvidia's efficiency.
+
+281
+00:24:24,640 --> 00:24:32,240
+The RTX 5070, for example, with the 9800 X3D consumed 301 W, meaning the 970
+
+282
+00:24:32,240 --> 00:24:35,980
+GRE consumed roughly 16% more power.
+
+283
+00:24:36,280 --> 00:24:41,960
+Then, in Star Wars Outlaws, the RX 970 GRE configuration shows a modest generational
+
+284
+00:24:41,960 --> 00:24:46,600
+improvement power efficiency, pulling 332 W under load.
+
+285
+00:24:46,600 --> 00:24:51,880
+This allows it to run slightly leaner than its predecessor, the RX 7900 GRE, which draws
+
+286
+00:24:51,880 --> 00:24:58,440
+345 W. It It also goes toe-to-toe with its primary competitor, the RTX 5070, beating
+
+287
+00:24:58,440 --> 00:25:01,840
+in videos card by a negligible 5 watt margin.
+
+288
+00:25:01,840 --> 00:25:06,000
+When stacked against the rest of AMD's current lineup, it sips 11 watts less than the
+
+289
+00:25:06,000 --> 00:25:14,260
+standard RX 970 and a massive 111 watts less than the power hungry RX 970 XT.
+
+290
+00:25:14,600 --> 00:25:19,200
+Okay, so here's the all important cost per frame graph, the quickest and easiest way
+
+291
+00:25:19,200 --> 00:25:23,000
+to measure the value of the 970 GRE.
+
+292
+00:25:23,000 --> 00:25:29,300
+Based on the 1440p data, it doesn't look too bad, certainly better value than the $450
+
+293
+00:25:29,640 --> 00:25:35,720
+960 XT, but crucially worse value than the rest of the 970 models, which ultimately
+
+294
+00:25:35,720 --> 00:25:40,200
+means why does anyone care or why would anyone care about this product?
+
+295
+00:25:40,200 --> 00:25:43,120
+Come on AMD, it's a bit pointless at this price.
+
+296
+00:25:43,120 --> 00:25:47,040
+It has less VRAM than the 970 and 970 XT.
+
+297
+00:25:47,040 --> 00:25:50,640
+It's slower and it's not nearly cheap enough.
+
+298
+00:25:50,640 --> 00:25:55,520
+Based on this data, it really can't cost more than $500 US and realistically given the
+
+299
+00:25:55,520 --> 00:26:02,160
+missing VRAM, should probably be more like $450 US, but of course the 960 XT 16 GB,
+
+300
+00:26:02,160 --> 00:26:07,000
+well that certainly shouldn't be $450 US, but that is the market right now.
+
+301
+00:26:07,000 --> 00:26:14,760
+Even so, taking the current market for what it is, the GRE has to be $500 US at most.
+
+302
+00:26:14,760 --> 00:26:17,240
+Anything more than that and it simply makes no sense.
+
+303
+00:26:17,240 --> 00:26:20,060
+Just get the standard RX 970.
+
+304
+00:26:20,520 --> 00:26:25,240
+The 4K data is slightly less favorable as there were a few instances where the 970 GRE
+
+305
+00:26:25,240 --> 00:26:30,240
+was starting to run out of VRAM, hurting performance relative to the 16 GB models.
+
+306
+00:26:30,240 --> 00:26:34,240
+It also has less memory bandwidth, which is probably a more common performance limitation
+
+307
+00:26:34,240 --> 00:26:40,480
+at the 4K resolution. Again, at $550 US, this just isn't a product that anyone needs
+
+308
+00:26:40,480 --> 00:26:42,740
+to or should entertain.
+
+309
+00:26:42,920 --> 00:26:47,000
+Finally, when analyzing the cost per frame based on the seven game ray tracing average
+
+310
+00:26:47,000 --> 00:26:53,360
+at 1440p, we see that once again the RX 970 GRE fails to move the needle generationally.
+
+311
+00:26:53,360 --> 00:27:00,880
+At $550, it matches the older RX 7900 GRE exactly, offering the same level of value.
+
+312
+00:27:00,880 --> 00:27:07,280
+Then against its main competitor, the RTX 570, the 9070 GRE does provide a slight value
+
+313
+00:27:07,280 --> 00:27:11,380
+advantage, coming in roughly 8% cheaper per frame.
+
+314
+00:27:11,400 --> 00:27:16,880
+However, the biggest issue for the 9070 GRE once again comes from within AMD's own current
+
+315
+00:27:16,880 --> 00:27:23,640
+generation stack. The standard RX 9070 at $600 delivers vastly superior value, coming
+
+316
+00:27:23,640 --> 00:27:29,600
+in 10% cheaper per frame, making the step-up option a far more sensible purchase, despite
+
+317
+00:27:29,600 --> 00:27:32,140
+the higher upfront cost.
+
+318
+00:27:32,160 --> 00:27:35,840
+Actually, the last thing we'll look at very quickly are the operating characteristics
+
+319
+00:27:35,840 --> 00:27:41,160
+of the Gigabyte Gaming OC and Sapphire Pulse versions of the 9070 GRE.
+
+320
+00:27:41,160 --> 00:27:45,920
+The Gigabyte models saw a peak GPU hotspot temperature of 75° in our testing, while
+
+321
+00:27:45,920 --> 00:27:49,780
+the Sapphire card was much the same at 74°.
+
+322
+00:27:49,840 --> 00:27:55,480
+The memory on the Sapphire model hit 72°, whereas it never went above 66° for the Gigabyte
+
+323
+00:27:55,480 --> 00:28:00,840
+model. That said, the Gigabyte card was slightly louder with a fan speed of 1300 RPM,
+
+324
+00:28:00,840 --> 00:28:04,960
+while the Sapphire Pulse was almost silent at 950 RPM.
+
+325
+00:28:04,960 --> 00:28:11,040
+That said though, the Gaming OC did typically clock 7% higher than the Pulse at 3080
+
+326
+00:28:11,040 --> 00:28:13,700
+MHz versus 2890
+
+327
+00:28:13,840 --> 00:28:19,080
+MHz. Also supporting our Computex coverage is be quiet and their excellent new range
+
+328
+00:28:19,080 --> 00:28:23,280
+for 2026. Some of their latest offerings include power supplies like the Dark Power
+
+329
+00:28:23,280 --> 00:28:28,360
+6, AIOs such as the Pure Loop 3, additions to the Light Base lineup, and a great selection
+
+330
+00:28:28,360 --> 00:28:32,840
+of peripherals. be quiet's entire range is German designed, enjoying excellent build
+
+331
+00:28:32,840 --> 00:28:34,640
+quality and silent performance.
+
+332
+00:28:34,640 --> 00:28:38,080
+So, for more information, please check the links in the video description.
+
+333
+00:28:38,080 --> 00:28:42,520
+So, there you have it. In terms of performance, the 9070 GRE slots in between the 9060
+
+334
+00:28:42,520 --> 00:28:49,160
+XT and 9070 XT. So, like I said, it really should be called a 90 60 XT and therefore
+
+335
+00:28:49,160 --> 00:28:53,160
+the 90 60 XT should be probably the 90 50 XT or something like that.
+
+336
+00:28:53,160 --> 00:28:56,160
+Anyway, that's a problem for AMD to work out or at least it's a problem they should
+
+337
+00:28:56,160 --> 00:28:59,540
+have worked out, but they haven't, so
+
+338
+00:28:59,680 --> 00:29:01,800
+it's sort of a whatever situation.
+
+339
+00:29:01,800 --> 00:29:03,640
+The model names just end up being the model names.
+
+340
+00:29:03,640 --> 00:29:07,920
+What is really important is the price and performance.
+
+341
+00:29:07,920 --> 00:29:12,780
+That'll dictate whether the 90 70 GRE is any good or not.
+
+342
+00:29:13,120 --> 00:29:16,520
+And sadly, that's also a problem for the 90 70 GRE.
+
+343
+00:29:16,520 --> 00:29:21,480
+Coming in at the same MSRP as what the RX 90 70 is meant to be selling at doesn't make
+
+344
+00:29:21,480 --> 00:29:26,600
+a whole lot of sense given you can currently buy a 90 70 for $600 US, which is just
+
+345
+00:29:26,600 --> 00:29:33,240
+$50 US over the alleged MSRP and therefore just $50 more than the new GRE.
+
+346
+00:29:33,240 --> 00:29:35,560
+We're talking about a 9% premium here.
+
+347
+00:29:35,560 --> 00:29:41,280
+Again, just $50 for 20% better performance, that is you get 20% better performance with
+
+348
+00:29:41,280 --> 00:29:44,960
+the RX 90 70 and 33% more VRAM.
+
+349
+00:29:44,960 --> 00:29:50,140
+That makes the 90 70 the obvious choice at those current prices.
+
+350
+00:29:50,160 --> 00:29:53,280
+At $500, it's potentially worth entertaining.
+
+351
+00:29:53,280 --> 00:29:59,720
+It would potentially offer a slightly better cost per frame than the RX 90 70, but it
+
+352
+00:29:59,720 --> 00:30:06,000
+also has less VRAM. So, a strong argument could be made for spending the extra $100.
+
+353
+00:30:06,000 --> 00:30:11,040
+Still, for those that could only stretch the budget to $500, the GRE could represent
+
+354
+00:30:11,040 --> 00:30:16,060
+a reasonable option, but at $550, it's just a waste of time.
+
+355
+00:30:16,160 --> 00:30:19,360
+I don't really have that much more to say about the 90 70 GRE.
+
+356
+00:30:19,360 --> 00:30:23,840
+It's a year-old product now after all that's finally coming to the retail market and
+
+357
+00:30:23,840 --> 00:30:26,400
+it's doing so at an uninteresting price point.
+
+358
+00:30:26,400 --> 00:30:31,960
+So, like I said at the start of the video, "A yippee for PC gaming." As a side note,
+
+359
+00:30:31,960 --> 00:30:36,800
+I did run into what are possibly a few AMD Radeon Adrenalin driver issues when testing
+
+360
+00:30:36,800 --> 00:30:42,680
+the 90 70 GRE. I lost countless hours trying to get ReLive, the Radeon recording software,
+
+361
+00:30:42,680 --> 00:30:47,320
+to work on two different test systems, mind you, and I never got to the bottom of it.
+
+362
+00:30:47,320 --> 00:30:53,080
+It works on my main PC, which was using a 970 XT, but for whatever reason, both AM5
+
+363
+00:30:53,080 --> 00:30:56,200
+test systems wouldn't work. I got one of them working briefly, and then as soon as I
+
+364
+00:30:56,200 --> 00:30:58,800
+changed the GPU, it didn't work anymore.
+
+365
+00:30:58,800 --> 00:31:02,160
+And one of them even had a fresh Windows install, so I have no idea what the issue is
+
+366
+00:31:02,160 --> 00:31:05,400
+there. I also couldn't tinker with overclocking.
+
+367
+00:31:05,400 --> 00:31:10,800
+Both the Adrenalin software and MSI's Afterburner were unable to adjust the core clocks
+
+368
+00:31:10,800 --> 00:31:13,720
+of either of my Gigabyte or Sapphire samples.
+
+369
+00:31:13,720 --> 00:31:17,560
+I could increase the memory frequency, which boosted performance by a few percent, but
+
+370
+00:31:17,560 --> 00:31:19,800
+I was unable to increase the core clock.
+
+371
+00:31:19,800 --> 00:31:22,320
+So again, not really sure what the issue is there.
+
+372
+00:31:22,320 --> 00:31:26,720
+AMD has confirmed they've got overclocking working on their end, so there's some kind
+
+373
+00:31:26,720 --> 00:31:31,920
+of bug here with our test system or test systems that I'm yet to sort out.
+
+374
+00:31:31,920 --> 00:31:35,520
+But thankfully, these bugs haven't affected the actual FPS performance that we've reported
+
+375
+00:31:35,520 --> 00:31:39,000
+on in this video. That data is accurate.
+
+376
+00:31:39,000 --> 00:31:43,480
+Then finally, for the ray tracing focus portion of my testing, I had to drop Indiana
+
+377
+00:31:43,480 --> 00:31:48,160
+Jones and The Great Circle because the game refused to show the path tracing settings
+
+378
+00:31:48,160 --> 00:31:52,680
+with the 970 Jari installed. Now, AMD has confirmed this issue.
+
+379
+00:31:52,680 --> 00:31:57,120
+They're aware of it. It's not a driver issue, they say, but rather the game will need
+
+380
+00:31:57,120 --> 00:31:58,960
+to be updated to support the Jari.
+
+381
+00:31:58,960 --> 00:32:02,320
+So hopefully, that's something that should be fixed soon, and it may even be by the
+
+382
+00:32:02,320 --> 00:32:04,500
+time you watch this video.
+
+383
+00:32:04,560 --> 00:32:11,540
+Anyway, that is going to do it for this review of AMD's new 970 Jari.
+
+384
+00:32:11,560 --> 00:32:16,840
+Not exactly exciting stuff, I know, but fingers crossed we get some new exciting next-gen
+
+385
+00:32:16,840 --> 00:32:20,040
+GPUs in the next few years or something, I guess.
+
+386
+00:32:20,040 --> 00:32:21,920
+I don't know. We'll have to wait and see on that one.
+
+387
+00:32:21,920 --> 00:32:24,520
+Yeah, if you enjoyed the video, give it a like.
+
+388
+00:32:24,520 --> 00:32:26,760
+Uh subscribe for more content.
+
+389
+00:32:26,760 --> 00:32:31,320
+We're at Computex right now, hence the sponsor spots in this video cuz this is going
+
+390
+00:32:31,320 --> 00:32:32,880
+out during the Computex trade show.
+
+391
+00:32:32,880 --> 00:32:39,680
+AMD didn't try and hide the 970 Jari like we saw last year with Nvidia's RTX 5060.
+
+392
+00:32:39,680 --> 00:32:43,240
+They provided samples well ahead of time so we're able to do our testing and put our
+
+393
+00:32:43,240 --> 00:32:46,240
+review together before we hopped on the plane and flew out to Taiwan.
+
+394
+00:32:46,240 --> 00:32:50,320
+But yeah, it's going out during the Computex week, which is a bit weird.
+
+395
+00:32:50,320 --> 00:32:52,640
+But it's not getting buried or anything like that.
+
+396
+00:32:52,640 --> 00:32:56,320
+So let's just It's an interesting way of going about it.
+
+397
+00:32:56,320 --> 00:32:58,520
+You'd think they might have announced but then it's an old product.
+
+398
+00:32:58,520 --> 00:33:02,200
+I don't It's a weird one. It is what it is.
+
+399
+00:33:02,200 --> 00:33:04,920
+You've seen all the testing now.
+
+400
+00:33:04,920 --> 00:33:07,880
+Like and subscribe I think is probably what I should say.
+
+401
+00:33:07,880 --> 00:33:10,680
+And if you want to get more Hardware Box goodness we have the join button or Patreon.
+
+402
+00:33:10,680 --> 00:33:12,960
+So sign up to either one of those things you get some pretty cool perks.
+
+403
+00:33:12,960 --> 00:33:14,120
+But yeah, that's going to do it.
+
+404
+00:33:14,120 --> 00:33:17,480
+I've got to get back to doing some actual work.
+
+405
+00:33:17,480 --> 00:33:19,040
+So [music] I'm your host Steve.
+
+406
+00:33:19,040 --> 00:33:20,900
+See you next time.
+
+407
+00:33:23,013 --> 00:33:24,513
+>> [music]
+
+408
+00:33:27,598 --> 00:33:29,098
+[music]
+

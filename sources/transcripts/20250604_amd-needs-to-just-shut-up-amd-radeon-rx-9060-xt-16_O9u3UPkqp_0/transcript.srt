@@ -1,0 +1,2064 @@
+1
+00:00:00,080 --> 00:00:03,439
+Quick version up front for the people who just want the numbers against the RTX 5060.
+
+2
+00:00:03,439 --> 00:00:10,240
+The RX960 XT 16 gigabyte is anywhere from 2% to 17% better at 1080p, typically 10% it's
+
+3
+00:00:10,240 --> 00:00:16,880
+the same to 22% better at 1440p and it's sometimes worse to up to 21% better at 4K with
+
+4
+00:00:16,880 --> 00:00:23,039
+more variability there. In RT, the 9060 XT again ranges from significantly worse than
+
+5
+00:00:23,039 --> 00:00:28,560
+the RTX 5060 in Blackmouth Wukong to can't divide by zero better in some specific scenarios
+
+6
+00:00:28,560 --> 00:00:30,160
+where the 5060 runs out of VRAM.
+
+7
+00:00:30,160 --> 00:00:35,840
+And to be clear, that would also happen to the 960 XT 8 GB model, which exists against
+
+8
+00:00:35,840 --> 00:00:39,920
+itself. AMD's ray tracing performance has continued to show a significant improvement
+
+9
+00:00:39,920 --> 00:00:45,200
+over the last generation with it sometimes equating the 7700 XT in RT scenarios.
+
+10
+00:00:45,200 --> 00:00:49,600
+And now that we have the important stuff out of the way, a quick call back to a few
+
+11
+00:00:49,600 --> 00:00:53,440
+months ago. AMD, don't this up, okay?
+
+12
+00:00:53,440 --> 00:00:56,879
+And unfortunately, we're back to that because AMD can't just launch a product and shut
+
+13
+00:00:56,879 --> 00:01:01,199
+the up. It has to shove its own foot so deep into its mouth that it comes out the other
+
+14
+00:01:01,199 --> 00:01:03,600
+side. Today, reviewing the 960 XT.
+
+15
+00:01:03,600 --> 00:01:08,560
+And as usual, it comes with its side of executive marketing tweets, and we have a lot
+
+16
+00:01:08,560 --> 00:01:11,439
+of thoughts about that. There's also a review in here, too.
+
+17
+00:01:11,439 --> 00:01:16,400
+Before that, this video is brought to you by Lean Lee and the O1D Evo RGB case.
+
+18
+00:01:16,400 --> 00:01:22,320
+The 11D Evo RGB is an updated entry to the famed O11 lineup, retaining heavy support
+
+19
+00:01:22,320 --> 00:01:27,040
+for fan mounts, drive mount locations, and flexibility on component mounting, such as
+
+20
+00:01:27,040 --> 00:01:28,720
+two options for the power supply.
+
+21
+00:01:28,720 --> 00:01:33,920
+The 11D Evo RGB's dualchamber approach aims to maximize cable storage on the backside
+
+22
+00:01:33,920 --> 00:01:35,680
+to streamline cable management.
+
+23
+00:01:35,680 --> 00:01:40,479
+Coupling this with a unique vertical GPU mount to showcase the most expensive part in
+
+24
+00:01:40,479 --> 00:01:43,360
+most systems. Learn more at the link in the description below.
+
+25
+00:01:43,360 --> 00:01:46,159
+If you want to jump to just the numbers and the review and the benchmarks, that's fine.
+
+26
+00:01:46,159 --> 00:01:47,520
+We've got them. You can go to the timestamp.
+
+27
+00:01:47,520 --> 00:01:51,040
+But we need to talk about the that AMD is doing as well because we've done the same
+
+28
+00:01:51,040 --> 00:01:53,360
+thing for Nvidia. And that's the fair thing to do.
+
+29
+00:01:53,360 --> 00:01:58,479
+So AMD Frank Azor and guy who once bet Twitter $10 that he'd have better supply than
+
+30
+00:01:58,479 --> 00:02:02,240
+Nvidia during peak COVID supply shortages tweeted this recently.
+
+31
+00:02:02,240 --> 00:02:06,000
+quote, "Majority of gamers are still playing at 1080p and have no use for more than
+
+32
+00:02:06,000 --> 00:02:11,039
+8 gigabytes of memory. Most played games worldwide are mostly esports games.
+
+33
+00:02:11,039 --> 00:02:14,480
+We wouldn't build it if there weren't a market for it.
+
+34
+00:02:14,480 --> 00:02:18,560
+If 8 gigabytes isn't right for you, then there's 16 GB.
+
+35
+00:02:18,560 --> 00:02:22,400
+Same GPU, no compromise, just memory options.
+
+36
+00:02:22,400 --> 00:02:26,480
+And remember, we can trust AMD's opinion on video games.
+
+37
+00:02:26,480 --> 00:02:29,280
+And we raised the bar yet again with our latest generation.
+
+38
+00:02:29,280 --> 00:02:33,599
+Personally, I've been playing some of my favorite games on a new 900 X380 like Hardware's
+
+39
+00:02:33,599 --> 00:02:36,800
+Legacy, Far Cry 6, and Ashes of the Singularity.
+
+40
+00:02:36,800 --> 00:02:38,400
+And Ashes of the Singularity.
+
+41
+00:02:38,400 --> 00:02:44,319
+Back to Israel's tweet. First of all, AMD is the king of building things that have no
+
+42
+00:02:44,319 --> 00:02:50,160
+market for them. For example, the 2004 personal internet communicator that it abandoned
+
+43
+00:02:50,160 --> 00:02:55,040
+in under two years. Bulldozer anti-lag plus the first time because there's not a market
+
+44
+00:02:55,040 --> 00:03:02,879
+for getting vac banned. the FX9370, the Radeon Pro Duo, Athlon 64X23800 plus E SFFF,
+
+45
+00:03:02,879 --> 00:03:10,319
+Vega Frontier Edition, Radeon 7, Vega 64, the AMD RX6300 which exists,
+
+46
+00:03:10,319 --> 00:03:17,440
+the Radeon 6500 XT with PCIe Gen 4x4 somehow HD 2900 XT, AMD Fusion Render Cloud, AMD
+
+47
+00:03:17,440 --> 00:03:22,879
+Live exclamation point, and finally the AMD mountain bike.
+
+48
+00:03:22,879 --> 00:03:26,540
+Oh no. God, this is so
+
+49
+00:03:27,640 --> 00:03:31,180
+slow. How much travel did we
+
+50
+00:03:35,239 --> 00:03:39,180
+use? Shift. Shift. You
+
+51
+00:03:40,280 --> 00:03:46,640
+Shift. I wonder if it's going to snap something like on the cassette or the front rings.
+
+52
+00:03:46,640 --> 00:03:50,700
+It's kind of wild that the bash guard shattered like that.
+
+53
+00:03:50,879 --> 00:03:55,680
+And that is still the proudest I've ever been of a product that GN killed completely
+
+54
+00:03:55,680 --> 00:04:01,599
+on its own. That might be the only one that we were solely responsible for the death
+
+55
+00:04:01,599 --> 00:04:06,959
+of the product, which is better than AMD being responsible for the death of a person
+
+56
+00:04:06,959 --> 00:04:11,840
+riding it. Now, secondly, because I did say first of all before all that, quote, "Same
+
+57
+00:04:11,840 --> 00:04:14,159
+GPU, no compromise." End quote.
+
+58
+00:04:14,159 --> 00:04:18,560
+While having half the VRAM is literally a compromise.
+
+59
+00:04:18,560 --> 00:04:20,720
+That is the definition of a compromise.
+
+60
+00:04:20,720 --> 00:04:27,040
+In the same way that Corser's i500, which claimed no compromises, was a compromise in
+
+61
+00:04:27,040 --> 00:04:30,560
+its entirety to the extent that they later went through and removed all the no compromise
+
+62
+00:04:30,560 --> 00:04:32,479
+marketing language from the website after the review.
+
+63
+00:04:32,479 --> 00:04:38,080
+But rebranding compromise as options is the type of thing you'd put on your job application
+
+64
+00:04:38,080 --> 00:04:40,780
+to become the chief architect of
+
+65
+00:04:42,040 --> 00:04:45,840
+marketing. Okay, bad example, but this is what AMD's best at.
+
+66
+00:04:45,840 --> 00:04:51,040
+In June 2020, AMD posted a blog post saying that 4 GB of VRAM, quote, is evidently not
+
+67
+00:04:51,040 --> 00:04:53,120
+enough for today's games. End quote.
+
+68
+00:04:53,120 --> 00:04:59,680
+January 2022, AMD hides the blog post just ahead of the launch of 4 GB GPU and then
+
+69
+00:04:59,680 --> 00:05:03,199
+panicked when it was discovered and unhid the blog post.
+
+70
+00:05:03,199 --> 00:05:09,039
+In 2020, after Nvidia's paid 8K marketing campaign, Azer tweets, quote, I guess we'll
+
+71
+00:05:09,039 --> 00:05:11,199
+scratch our 16K gaming message.
+
+72
+00:05:11,199 --> 00:05:17,199
+End quote. November 2020, Andy partners with Sony to slap a gigantic 8K sticker on the
+
+73
+00:05:17,199 --> 00:05:20,639
+PlayStation 5 boxes that it later removed the label from.
+
+74
+00:05:20,639 --> 00:05:25,360
+Also, November 2020, Frank Gazer tweets about successfully buying his own product in
+
+75
+00:05:25,360 --> 00:05:29,600
+a market with a massive GPU shortage, presumably to save $10 from a bet.
+
+76
+00:05:29,600 --> 00:05:34,320
+2017, AMD posted a video that said, "Poor Volulta," before having its ass handed to
+
+77
+00:05:34,320 --> 00:05:36,800
+it by Nvidia for the next several generations.
+
+78
+00:05:36,800 --> 00:05:40,560
+Also, years past, the Fury is called the overclocker's dream.
+
+79
+00:05:40,560 --> 00:05:45,600
+2016, now former AMD corporate vice president Roy Taylor sat next to me at the RX 480
+
+80
+00:05:45,600 --> 00:05:49,600
+launch event, looked over my shoulder at the laptop where I was looking up the Fury
+
+81
+00:05:49,600 --> 00:05:52,160
+X specs and asked why I was looking them up.
+
+82
+00:05:52,160 --> 00:05:55,360
+I said I couldn't remember if I had 4 GB of memory.
+
+83
+00:05:55,360 --> 00:05:58,699
+He said, "We'll never make that mistake
+
+84
+00:05:59,080 --> 00:06:04,720
+again." Spoiler alert. That's the same event where AMD gave us the tech demo of the
+
+85
+00:06:04,720 --> 00:06:12,400
+RX 480 running in Crossfire because two of them beating a single GTX 1080 is good marketing.
+
+86
+00:06:12,400 --> 00:06:18,800
+And they had Ashes of the Singularity running on one system with the GPU benchmark and
+
+87
+00:06:18,800 --> 00:06:22,319
+the other system with the CPU benchmark.
+
+88
+00:06:22,319 --> 00:06:24,240
+It's like weaponized incompetent.
+
+89
+00:06:24,240 --> 00:06:28,560
+The point is AMD marketing continues to do AMD marketing things and can't get out of
+
+90
+00:06:28,560 --> 00:06:34,160
+its own way. AMD is single-handedly keeping podontists employed at this point with how
+
+91
+00:06:34,160 --> 00:06:37,759
+many emergency footmouth extraction surgeries they have to perform.
+
+92
+00:06:37,759 --> 00:06:42,160
+The point is that an 8 gigabyte card should not exist for $300 today.
+
+93
+00:06:42,160 --> 00:06:46,800
+Not for Nvidia, not for AMD. 8 GB cards do have a place.
+
+94
+00:06:46,800 --> 00:06:50,400
+He's right about that, but it's not in $300 solutions.
+
+95
+00:06:50,400 --> 00:06:57,440
+We had 8 gigabyte cards for $200 years ago when AMD was pushing the RX 480s and 580s
+
+96
+00:06:57,440 --> 00:07:03,680
+on fire sale. It's as if VRAM stopped advancing and it's actively hurting gaming today.
+
+97
+00:07:03,680 --> 00:07:08,400
+You'll definitely notice this within a few years, but you will also almost certainly
+
+98
+00:07:08,400 --> 00:07:13,280
+notice it even today. We've already shown examples of it being a problem with Nvidia,
+
+99
+00:07:13,280 --> 00:07:15,199
+and it's the same thing with AMD.
+
+100
+00:07:15,199 --> 00:07:20,240
+If AMD wants to sell an 8 gigabyte esports card or whatever they want to call it, it
+
+101
+00:07:20,240 --> 00:07:23,280
+can do that. But do it for the true low-end.
+
+102
+00:07:23,280 --> 00:07:26,479
+Andy is right back to Nvidia minus $50.
+
+103
+00:07:26,479 --> 00:07:30,240
+AMD hasn't realized that it has to invest in its brand.
+
+104
+00:07:30,240 --> 00:07:34,639
+Ways to do that would include actually investing in it, like what Intel's doing with
+
+105
+00:07:34,639 --> 00:07:39,039
+ARC, where they willingly take less money to establish market share to try and eventually
+
+106
+00:07:39,039 --> 00:07:43,440
+grow it. Uh, another way to do it would be to shut the up on Twitter.
+
+107
+00:07:43,440 --> 00:07:46,080
+Get the executives off of Twitter.
+
+108
+00:07:46,080 --> 00:07:50,240
+It's not helping. The investment is supposed to go into products and getting market
+
+109
+00:07:50,240 --> 00:07:54,720
+share, not into oneupping Nvidia's fuckups.
+
+110
+00:07:54,720 --> 00:07:59,360
+like this is we're competing on the wrong thing and giving out review samples doesn't
+
+111
+00:07:59,360 --> 00:08:02,240
+undo any of the incompetence at play here.
+
+112
+00:08:02,240 --> 00:08:08,160
+So anyway, that is the rant. We do still have a review and we're going to still go through
+
+113
+00:08:08,160 --> 00:08:15,680
+just the numbers like we always do and talk about the numbers, but this this they
+
+114
+00:08:15,680 --> 00:08:19,879
+I don't know why they both have to suck so much right now.
+
+115
+00:08:19,879 --> 00:08:24,560
+It's really frustrating. Anyway, we've got a review to get to, so let's do that.
+
+116
+00:08:24,560 --> 00:08:28,479
+We'll start with a quick thermal test to evaluate how the Sapphire Pulse model does.
+
+117
+00:08:28,479 --> 00:08:32,880
+These lower-end cards sometimes get shafted with poorly applied thermal solutions or
+
+118
+00:08:32,880 --> 00:08:38,240
+just mounting issues. In a 100% rendering workload, the 960 XT GPU temperature sensor
+
+119
+00:08:38,240 --> 00:08:41,039
+climbed to about 56° C steady state.
+
+120
+00:08:41,039 --> 00:08:42,560
+That's completely acceptable.
+
+121
+00:08:42,560 --> 00:08:47,279
+The hotspot temperature was 79°, meaning that there is about a 23°ree delta between
+
+122
+00:08:47,279 --> 00:08:52,399
+the two. The highest we've ever seen for GPUs without there being something enormously
+
+123
+00:08:52,399 --> 00:08:55,760
+wrong was in the 40s for a poorly installed GPU cooler.
+
+124
+00:08:55,760 --> 00:08:59,920
+And that was pretty wrong. And this is why we pay attention to the delta to begin with.
+
+125
+00:08:59,920 --> 00:09:03,839
+In this instance, 23 is higher than we'd like to see, but both numbers are well within
+
+126
+00:09:03,839 --> 00:09:09,200
+the tolerances, and we can thank the relatively low power limit of this particular GPU
+
+127
+00:09:09,200 --> 00:09:10,880
+for that more than the cooler.
+
+128
+00:09:10,880 --> 00:09:15,839
+Memory temperatures ran warm at 85° C and an ambient of 21° C.
+
+129
+00:09:15,839 --> 00:09:19,680
+We'd like to see this cooler, at least a couple degrees, because it leaves little room
+
+130
+00:09:19,680 --> 00:09:24,800
+for aging of the thermal interface material and ramping internal case temperatures for
+
+131
+00:09:24,800 --> 00:09:29,600
+internal ambient, but there's still enough room here that it's okay overall considering
+
+132
+00:09:29,600 --> 00:09:32,399
+the relatively lower heat flux of this memory.
+
+133
+00:09:32,399 --> 00:09:36,480
+We'll evaluate this closer in our tearown video that goes up later today hopefully.
+
+134
+00:09:36,480 --> 00:09:39,200
+One thing we noticed was the bump right at the start.
+
+135
+00:09:39,200 --> 00:09:43,360
+The fans took a little bit to kick in and they didn't hit until the GPU bounced off
+
+136
+00:09:43,360 --> 00:09:45,600
+of what we assume is the V BIOS temperature target.
+
+137
+00:09:45,600 --> 00:09:50,480
+You can see that in that bump at the start where it's a 56 degree GPU temperature and
+
+138
+00:09:50,480 --> 00:09:55,839
+then after this it aggressively gets cooled down and then the fans uh slowly allow that
+
+139
+00:09:55,839 --> 00:09:57,600
+to ramp back to the temperature target.
+
+140
+00:09:57,600 --> 00:10:01,600
+Next, we checked the frequency log to ensure the card was hitting the advertised clock
+
+141
+00:10:01,600 --> 00:10:06,480
+speed. In the same test where the GPU leveled out at 56 degrees C, the core frequency
+
+142
+00:10:06,480 --> 00:10:13,519
+held at about 3130 MHz or so, the advertised boost frequency is up to 3130 MHz according
+
+143
+00:10:13,519 --> 00:10:19,040
+to AMD directly. So, it's hitting that up two marker just just barely at the high end
+
+144
+00:10:19,040 --> 00:10:20,880
+of the up two, which is 3130.
+
+145
+00:10:20,880 --> 00:10:24,800
+We also ran a quick acoustic test and our Hemiooic chamber that we built.
+
+146
+00:10:24,800 --> 00:10:30,640
+The RX960 XT Pulse ended up being almost too quiet to get a good read on it as it's
+
+147
+00:10:30,640 --> 00:10:35,760
+near our noise floor. The device measured at about 16 dBA under full load and tested
+
+148
+00:10:35,760 --> 00:10:40,800
+at 1 m distance in the chamber shown by the green line in this plot with some 9070 models
+
+149
+00:10:40,800 --> 00:10:46,079
+and XTs for reference. The 9060 XT pulse ended up with a slight spike at around 500
+
+150
+00:10:46,079 --> 00:10:49,440
+hertz which we've seen in the other cards on this chart as well.
+
+151
+00:10:49,440 --> 00:10:54,000
+And then it had otherwise a relatively gradual frequency fall-off later on in the plot.
+
+152
+00:10:54,000 --> 00:10:55,440
+Nothing jumped out at us here.
+
+153
+00:10:55,440 --> 00:10:58,959
+There's no weird behavior, and that's a compliment for the Pulse.
+
+154
+00:10:58,959 --> 00:11:03,600
+It's pretty standard. The low power draw of the card allows the fans to spin relatively
+
+155
+00:11:03,600 --> 00:11:08,000
+slowly, so it's likely that the other fans in your system would be louder than this
+
+156
+00:11:08,000 --> 00:11:10,160
+GPU. Dragon Stoma 2 is up first.
+
+157
+00:11:10,160 --> 00:11:15,839
+Tested at 4K, the RX960 XT outperforms the RTX 560 GPU.
+
+158
+00:11:15,839 --> 00:11:20,240
+We are in unplayable territory for these, but this is still a useful tool to understand
+
+159
+00:11:20,240 --> 00:11:26,399
+scaling across resolutions. The RX960 XT 16 GB that we're testing today leads the 5060
+
+160
+00:11:26,399 --> 00:11:31,600
+by 7% here with both behind the former flagship 2080 Ti GPU.
+
+161
+00:11:31,600 --> 00:11:38,000
+The jump from the 9060 XD to the 9070 is huge at 79% improved to the next card up from
+
+162
+00:11:38,000 --> 00:11:41,680
+AMD. AMD has a large performance gap between these models.
+
+163
+00:11:41,680 --> 00:11:48,640
+In between we can find the 7900 XT, the 7800 XT also from AMD and the 6TN50 XT around
+
+164
+00:11:48,640 --> 00:11:51,200
+the levels of the 7900 GRE as well.
+
+165
+00:11:51,200 --> 00:11:56,880
+Nvidia competition additionally includes the 5060Ti which ran at 40 FPS average and
+
+166
+00:11:56,880 --> 00:11:59,760
+outperformed the 960 XT by 11%.
+
+167
+00:11:59,760 --> 00:12:06,399
+At 1440p, the 960 XT ran at a playable 65 FPS average with lows proportionately spaced.
+
+168
+00:12:06,399 --> 00:12:11,040
+The lows for all the latest Nvidia and AMD cards are indicative of consistent frame
+
+169
+00:12:11,040 --> 00:12:17,360
+time pacing for the game. The 65 FPS result positions the 960 XT near the level of the
+
+170
+00:12:17,360 --> 00:12:21,920
+7700 XT and the 3070 Ti, just below the 5060 Ti.
+
+171
+00:12:21,920 --> 00:12:29,120
+The 5060 Ti has a 7% lead with the 9060 XT leading the 5060 nonTi by
+
+172
+00:12:29,120 --> 00:12:32,320
+14%. The 9070 is of course significantly better.
+
+173
+00:12:32,320 --> 00:12:38,480
+It's also more expensive at 106 FPS average to the 960 XT's 65 FPS average.
+
+174
+00:12:38,480 --> 00:12:40,880
+So there remains a large gap between these.
+
+175
+00:12:40,880 --> 00:12:46,480
+Currently, that gap is filled again by the 7800 XT, the 7900 GRE, the 6950 XT of prior
+
+176
+00:12:46,480 --> 00:12:51,440
+generations from AMD or the 3080, 4070, and 5070 from Nvidia.
+
+177
+00:12:51,440 --> 00:12:54,399
+So, these might be some good starting places for used options.
+
+178
+00:12:54,399 --> 00:13:00,880
+At 1080p, the 9060 XT again sits around the 3070 Ti and the 7700 XT levels of performance.
+
+179
+00:13:00,880 --> 00:13:07,120
+That positions it ahead of the RTX 5060 by 13% with the 5060 Ti ahead of the 9060 XT
+
+180
+00:13:07,120 --> 00:13:14,320
+by 8%. The 9070 improves to 134 FPS average from the 86 FPS average of the 960 XT
+
+181
+00:13:14,320 --> 00:13:21,560
+or 54% with the 9070 XT improving by 68 1.5% to 145 FPS average just below the
+
+182
+00:13:21,560 --> 00:13:24,480
+5070Ti and prior XTX flagship.
+
+183
+00:13:24,480 --> 00:13:29,040
+Generationally and by name only, which again has shifted in meaning for both AMD and
+
+184
+00:13:29,040 --> 00:13:36,639
+Nvidia, the 960 XT improves on the 7600 by 42% and the 6600 XT by 48%.
+
+185
+00:13:36,639 --> 00:13:42,560
+The 6600 XT launched at around $380, but was available later in its life commonly for
+
+186
+00:13:42,560 --> 00:13:48,079
+$220 to $260. Final Fantasy 14 Dawn Trail is up now, first at 4K.
+
+187
+00:13:48,079 --> 00:13:54,160
+By frame rate alone, the 960 XT is basically the exact same product as the 6700 XT here.
+
+188
+00:13:54,160 --> 00:13:56,240
+The two are nearly identical in performance.
+
+189
+00:13:56,240 --> 00:14:00,720
+There's a VRAM difference, obviously a specs difference, but how they perform in reality
+
+190
+00:14:00,720 --> 00:14:06,079
+is basically the same. The original MSRP for the 6T700 XD was around $480 and later
+
+191
+00:14:06,079 --> 00:14:09,680
+in its life it was commonly available for $300 to $350.
+
+192
+00:14:09,680 --> 00:14:14,480
+In other words, against only the launch price, AMD has come down about $130 to equal
+
+193
+00:14:14,480 --> 00:14:16,399
+the performance of a card from 4 years ago.
+
+194
+00:14:16,399 --> 00:14:21,440
+Checking sold listings of the 6700 XT on eBay since a used one would be a viable alternative
+
+195
+00:14:21,440 --> 00:14:28,000
+to these 960 XTs. You can find them from $250 or so up to 400 with a lot of the listings
+
+196
+00:14:28,000 --> 00:14:31,519
+in the range of the upper 200s and lower 300s.
+
+197
+00:14:31,519 --> 00:14:37,120
+The 4060Ti is about tied with the 960 XT with the 7700 XT slightly ahead.
+
+198
+00:14:37,120 --> 00:14:40,959
+The 5060 leads the 960 XT in this game and benchmark.
+
+199
+00:14:40,959 --> 00:14:45,279
+Part of our established fact that AMD just generally struggles in this particular test
+
+200
+00:14:45,279 --> 00:14:47,440
+right now as compared to Nvidia.
+
+201
+00:14:47,440 --> 00:14:52,880
+In fact, even Intel's B580 is outperforming the 960 XT here, and it's cheaper.
+
+202
+00:14:52,880 --> 00:14:56,959
+In this test, the 960 XT just doesn't do that well overall.
+
+203
+00:14:56,959 --> 00:15:00,720
+The same was true of the 970 and the 970 XT in this testing.
+
+204
+00:15:00,720 --> 00:15:06,720
+At 1440p, the 960 XT ran at 85 FPS average, which has it equivalent to the 6T700 XT
+
+205
+00:15:06,720 --> 00:15:12,240
+from 2021, slightly below the B580, although with better 0.1% lows, and just barely
+
+206
+00:15:12,240 --> 00:15:18,079
+ahead of the RTX 4060 Ti. This game is one of Intel's more promising for performance
+
+207
+00:15:18,079 --> 00:15:22,880
+gains against the incumbents and remains one of AMD's weaker games.
+
+208
+00:15:22,880 --> 00:15:29,199
+The 5060 leads the 9060 XT by 2% for average FPS with lows functionally the same.
+
+209
+00:15:29,199 --> 00:15:34,639
+The RTX 560 Ti at 104 FPS average leads the 9060 XT by 22%.
+
+210
+00:15:34,639 --> 00:15:39,199
+As we've seen in the past, AMD's competitive performance in Final Fantasy 14, at least
+
+211
+00:15:39,199 --> 00:15:43,279
+for Dawn Trail, the way we benchmark it, just isn't as strong as in other titles.
+
+212
+00:15:43,279 --> 00:15:50,800
+Generationally, the 960 XT leads the 6600 XT 63 FPS average by 36%, the 6600
+
+213
+00:15:50,800 --> 00:15:58,160
+by 62%, and Nvidia's once most common GPU, the GTX 10606 GB for this model by
+
+214
+00:15:58,160 --> 00:16:03,279
+158%. Starfield is up next. Sometimes people ask why we still test this game.
+
+215
+00:16:03,279 --> 00:16:08,399
+Well, we figured it makes sense to benchmark a game nobody plays with cards nobody wants
+
+216
+00:16:08,399 --> 00:16:14,800
+to buy. AMD's RX960 XT ran at 39 FPS average with lows proportional to the average.
+
+217
+00:16:14,800 --> 00:16:20,480
+None of the Nvidia or AMD cards on this chart have particularly strong or weak 1% or.1%
+
+218
+00:16:20,480 --> 00:16:27,560
+lows. The 5060 Ti 16 GB at 41 FPS average outperforms the 960 XT 16 GB by
+
+219
+00:16:27,560 --> 00:16:35,519
+5%. Against the new 5060 that we bought for 330, the 9060 XT leads by 18.8%
+
+220
+00:16:35,519 --> 00:16:39,120
+in average frame rate. lows scale along with the average.
+
+221
+00:16:39,120 --> 00:16:42,079
+We need to drop the resolution though for more cards to compare.
+
+222
+00:16:42,079 --> 00:16:48,639
+Dropping to 1440p, the RX960 XT ran at 62 FPS average and ended up between the 5060Ti
+
+223
+00:16:48,639 --> 00:16:55,040
+and the 3070 Ti. The RTX 5060Ti 65 FPS average is indistinguishably different from the
+
+224
+00:16:55,040 --> 00:17:00,000
+9060 XT from an experiential standpoint, but technically ahead by 6%.
+
+225
+00:17:00,000 --> 00:17:04,319
+Buying a higherend card instead, like the 9070, would improve the performance in this
+
+226
+00:17:04,319 --> 00:17:09,520
+title in that instance by 56% from 62 FPS average to 96.
+
+227
+00:17:09,520 --> 00:17:15,439
+One of the cheapest 9070s in stock at the time of writing this was $650.
+
+228
+00:17:15,439 --> 00:17:21,520
+It's about $100 over MSRP, which means that a $350 960 XT16 gigabyte, if you could find
+
+229
+00:17:21,520 --> 00:17:26,799
+it at that price, would achieve 64% of the performance for 54% of the price.
+
+230
+00:17:26,799 --> 00:17:29,280
+We expect it'll be more than $350.
+
+231
+00:17:29,280 --> 00:17:34,160
+Though down the stack and against older generations, the 960 XT distances itself from
+
+232
+00:17:34,160 --> 00:17:39,360
+the 6700 XT this time. Despite similar performance in other games and improves upon
+
+233
+00:17:39,360 --> 00:17:46,080
+the 6600 XT by 63%, the 6600 by 94% and the 2060 by about the same.
+
+234
+00:17:46,080 --> 00:17:51,679
+Intel's B580 is similar to the RX 7600 in performance, but it suffers in frame time
+
+235
+00:17:51,679 --> 00:17:54,720
+consistency in this game. So, it's just the average is that similar.
+
+236
+00:17:54,720 --> 00:17:57,200
+its experience would be noticeably worse as a result.
+
+237
+00:17:57,200 --> 00:18:02,960
+Tested at 1080p, the 960 XT ran at 77 FPS average and maintained consistent lows just
+
+238
+00:18:02,960 --> 00:18:05,760
+like the other AMD and Nvidia cards at its flanks.
+
+239
+00:18:05,760 --> 00:18:11,600
+The 5060Ti runs just 4.7 FPS average higher frame rate or a 6% advantage.
+
+240
+00:18:11,600 --> 00:18:16,080
+Against the 5060 nonTi, the 960 XT leads by 17%.
+
+241
+00:18:16,080 --> 00:18:23,200
+AMD's prior 7900 GRE, the 6T950 XT, and Nvidia's new 5070 all end up ahead
+
+242
+00:18:23,200 --> 00:18:26,960
+of the 9060 XT in a similar clustered ranking.
+
+243
+00:18:26,960 --> 00:18:34,559
+Beyond that, there's the 9070, which has an average FPS at 118 or 52% ahead by MSRP,
+
+244
+00:18:34,559 --> 00:18:37,360
+which the 9070 still regularly is not.
+
+245
+00:18:37,360 --> 00:18:40,400
+It's typically around $650 what we're seeing right now.
+
+246
+00:18:40,400 --> 00:18:46,640
+That'd be a 52% performance gain for a 57% price increase again by MSRP, but we can't
+
+247
+00:18:46,640 --> 00:18:49,039
+be sure where the 960XT will land until launch.
+
+248
+00:18:49,039 --> 00:18:50,799
+Resident Evil 4 is up now at 4K.
+
+249
+00:18:50,799 --> 00:18:54,960
+The 960 XT's 56 FPS average has it about equal to the 5060 Ti.
+
+250
+00:18:54,960 --> 00:18:57,919
+Neither has a frame time consistency advantage over the other.
+
+251
+00:18:57,919 --> 00:19:00,080
+And all these metrics are within variance.
+
+252
+00:19:00,080 --> 00:19:05,840
+They're the same result. The 3070Ti is just behind the 960 XT with the 7700 XT just
+
+253
+00:19:05,840 --> 00:19:08,720
+ahead of the 5060 Ti and the 9060 XT.
+
+254
+00:19:08,720 --> 00:19:13,919
+and he improves upon the 5060's 46 FPS average by 20%, which is the same improvement
+
+255
+00:19:13,919 --> 00:19:19,600
+from the Intel A770. In this game, the ARC GPUs do better for frame time consistency
+
+256
+00:19:19,600 --> 00:19:24,799
+than they have elsewhere. The 960 XT is also 22% improved over the Intel B580, although
+
+257
+00:19:24,799 --> 00:19:26,960
+the B580 is commonly cheaper.
+
+258
+00:19:26,960 --> 00:19:32,400
+Generationally noteworthy markers in this chart include the 2060, the 6600, the 6600
+
+259
+00:19:32,400 --> 00:19:37,600
+XT, and the 7600. All of which would have a significant improvement moving to the 960
+
+260
+00:19:37,600 --> 00:19:40,559
+XT or to a 5060Ti type of GPU.
+
+261
+00:19:40,559 --> 00:19:46,880
+At 1440p, the 960 XT held a 106 FPS average, putting it between the 5060 Ti and the
+
+262
+00:19:46,880 --> 00:19:50,960
+3070 Ti. The 5060Ti is 6% ahead in average frame rate.
+
+263
+00:19:50,960 --> 00:19:56,640
+The 7700 XT and the 4070 outperform both of these with the 5070 notably ahead in both
+
+264
+00:19:56,640 --> 00:20:01,679
+price and performance. The 9070 again leaves a large gap between it and the 960 XT with
+
+265
+00:20:01,679 --> 00:20:04,080
+a 62% improvement over the new card.
+
+266
+00:20:04,080 --> 00:20:09,840
+Versus the 5060, the 960 XT runs 17% ahead, about the same as its uplift over the 3070,
+
+267
+00:20:09,840 --> 00:20:12,880
+the 4060Ti, and similar to the 6700 XT.
+
+268
+00:20:12,880 --> 00:20:18,400
+Intel's B580 does okay to hang on here, but isn't keeping up with the newer 560 and
+
+269
+00:20:18,400 --> 00:20:23,679
+960 XT. It's getting closer though, so we'll see what Intel achieves in the next generation.
+
+270
+00:20:23,679 --> 00:20:29,440
+Versus older cards, users of the 2060 would see an improvement of 127% to the 960 XT.
+
+271
+00:20:29,440 --> 00:20:35,600
+6600 owners would see the jump from 58 FPS to 106 FPS average, nearly doubling.
+
+272
+00:20:35,600 --> 00:20:38,799
+And 6600 XT users would also see a meaningful uplift.
+
+273
+00:20:38,799 --> 00:20:42,960
+Blacksmith, who call up now, tested first at 4K, just for scaling purposes.
+
+274
+00:20:42,960 --> 00:20:46,000
+The 960 XT ran at 25.6 FPS average here.
+
+275
+00:20:46,000 --> 00:20:47,280
+That's obviously not playable.
+
+276
+00:20:47,280 --> 00:20:49,760
+But let's look at the scaling against the 5060.
+
+277
+00:20:49,760 --> 00:20:50,880
+Performance is about the same.
+
+278
+00:20:50,880 --> 00:20:56,799
+The 5060 Ti is 22% ahead. So, similar to what we've seen even in higher frame rate scenarios,
+
+279
+00:20:56,799 --> 00:21:00,640
+the 9070 improves on the 9060 XT by 61% here.
+
+280
+00:21:00,640 --> 00:21:02,000
+Let's move to a lower resolution.
+
+281
+00:21:02,000 --> 00:21:06,080
+At 1440p, the 960 XT climbs to 49 FPS average.
+
+282
+00:21:06,080 --> 00:21:10,400
+That has it at about the same level as the 7700 XT and the 3070 Ti.
+
+283
+00:21:10,400 --> 00:21:16,960
+The 560Ti is about 17% ahead of the 960 XT in this test with the 7800 XT similarly ahead.
+
+284
+00:21:16,960 --> 00:21:20,720
+As for the new 5060 that provides functionally the same experience when not running
+
+285
+00:21:20,720 --> 00:21:24,960
+into VRAMm issues. The 3070 is around the same spot as the 5060.
+
+286
+00:21:24,960 --> 00:21:29,919
+The 9060 XT at least improves over prior generation parts in a meaningful way against
+
+287
+00:21:29,919 --> 00:21:32,799
+the RX6600 XT's 29 FPS average.
+
+288
+00:21:32,799 --> 00:21:38,080
+We saw a 66% improvement versus Nvidia's popular 2060 from years and years ago.
+
+289
+00:21:38,080 --> 00:21:41,039
+The uplift is 94% from 25 fps average.
+
+290
+00:21:41,039 --> 00:21:45,360
+1080p puts the 9060 XT into playable territory without any form of upscaling.
+
+291
+00:21:45,360 --> 00:21:50,000
+And with these quality settings, the 960 XT ran at 71 FPS average with lows where we'd
+
+292
+00:21:50,000 --> 00:21:56,159
+expect them. The 5060Ti's 81 FPS average has it 14% ahead of the 960 XT here with the
+
+293
+00:21:56,159 --> 00:22:00,960
+5060 66 FPS average giving up an 8% lead to the 960 XT.
+
+294
+00:22:00,960 --> 00:22:04,320
+This is a stronger title for Nvidia even when rasterized.
+
+295
+00:22:04,320 --> 00:22:08,720
+Intel's B580 actually does okay for frame time pacing this time, but ends up far down
+
+296
+00:22:08,720 --> 00:22:13,200
+the stack unfortunately with averages and adjacent to the old 3060 and prior generation
+
+297
+00:22:13,200 --> 00:22:15,200
+7600. It's just not competitive here.
+
+298
+00:22:15,200 --> 00:22:17,760
+The light 2 is up now. 4K isn't worth much time.
+
+299
+00:22:17,760 --> 00:22:21,520
+First of all, as we all know, the human eye can only see 30 fps without running two
+
+300
+00:22:21,520 --> 00:22:24,960
+of them in SLI, which enables 60 fps visibility.
+
+301
+00:22:24,960 --> 00:22:28,960
+One of our viewers with glasses in the last review pointed out that his spectacles actually
+
+302
+00:22:28,960 --> 00:22:34,240
+enable MFG4X, multiplying the visible frame rate by a further 2x on top of SLI eyeballs.
+
+303
+00:22:34,240 --> 00:22:39,360
+All of that is to say at 32 FPS average for the 960 XTE, we're past perfection anyway.
+
+304
+00:22:39,360 --> 00:22:44,159
+Does that make any sense and it's perfect.
+
+305
+00:22:44,159 --> 00:22:49,600
+It's completely perfect. The 5060 Ti outperforms the 960 XT by 20% here.
+
+306
+00:22:49,600 --> 00:22:52,400
+Similar to some of the other tests, even in spite of the heavy workload.
+
+307
+00:22:52,400 --> 00:22:54,080
+It's why we include these tests, though.
+
+308
+00:22:54,080 --> 00:22:56,960
+for the heavy workload. The 5060 is about the same.
+
+309
+00:22:56,960 --> 00:23:02,320
+So, let's move on. At 1440p, the 960 XT ran at 63 FPS average with good lows, but not
+
+310
+00:23:02,320 --> 00:23:04,159
+any better than any of its competitors.
+
+311
+00:23:04,159 --> 00:23:09,200
+The 3070 is slightly ahead. And critically, the B580 is actually about the same.
+
+312
+00:23:09,200 --> 00:23:14,720
+Intel does well in this one, outperforming the 5060 in average and in lows while being
+
+313
+00:23:14,720 --> 00:23:17,840
+functionally equal to the 960 XT's metrics.
+
+314
+00:23:17,840 --> 00:23:21,120
+That's more exciting than Nvidia or AMD here.
+
+315
+00:23:21,120 --> 00:23:26,960
+But as for Nvidia, the 5060 and 9060 XT would feel about the same in play in this game
+
+316
+00:23:26,960 --> 00:23:30,720
+with the 5060Ti improving on the 960 XT by 17%.
+
+317
+00:23:30,720 --> 00:23:35,919
+Again, users of the now venerable RTX3080 10 GB can feel pretty good about their purchase
+
+318
+00:23:35,919 --> 00:23:39,919
+because the card is still hanging in there and keeping pace with modern GPUs, not too
+
+319
+00:23:39,919 --> 00:23:45,840
+distant from the 9070. Speaking of, the 9070s uplift over the 960 XT is 68%, putting
+
+320
+00:23:45,840 --> 00:23:48,640
+them again in totally different price and performance classes.
+
+321
+00:23:48,640 --> 00:23:51,280
+Cyberpunk 2077 Phantom Liberty is up next.
+
+322
+00:23:51,280 --> 00:23:55,520
+Tested at 4K, the RX960 XT ran at about 30 FPS average.
+
+323
+00:23:55,520 --> 00:24:00,320
+So although there's only a 6% lead for the 5060Ti, we're too constrained in performance
+
+324
+00:24:00,320 --> 00:24:05,919
+to have a full picture yet. The 5060 fell notably below the 960 XT here with the AMD
+
+325
+00:24:05,919 --> 00:24:07,919
+device holding a 21% advantage.
+
+326
+00:24:07,919 --> 00:24:09,919
+Let's see if that sticks at 1440p.
+
+327
+00:24:09,919 --> 00:24:15,520
+At 1440p, the 9060 XT ran at 64 FPS average and landed between the 3070 Ti and the 5060
+
+328
+00:24:15,520 --> 00:24:22,400
+Ti. The lead over the 5060 non Ti drops to 16.7% here, down from about 21% at the less
+
+329
+00:24:22,400 --> 00:24:27,039
+playable 4K. As for the 5060Ti, its lead actually didn't change much.
+
+330
+00:24:27,039 --> 00:24:31,120
+It's at 7 12% ahead now from around 6% previously.
+
+331
+00:24:31,120 --> 00:24:33,919
+The 9060 XT is playable with these settings.
+
+332
+00:24:33,919 --> 00:24:38,640
+Moving to something like a 5070 or a 9070 would obviously be a huge jump up and would
+
+333
+00:24:38,640 --> 00:24:43,600
+give some more room for higher settings or just future games or even mods in this game.
+
+334
+00:24:43,600 --> 00:24:45,440
+But that's also a big price jump.
+
+335
+00:24:45,440 --> 00:24:50,320
+At 1080p, the 960 XT pushed up to a 100 FPS average.
+
+336
+00:24:50,320 --> 00:24:53,440
+The 5060Ti's lead is now 8.8%.
+
+337
+00:24:53,440 --> 00:24:59,039
+So, we've seen it slowly increase its advantage over the 9060 XT as resolution has decreased.
+
+338
+00:24:59,039 --> 00:25:03,360
+That's why we run the 4K test even when the performance is too limited to play because
+
+339
+00:25:03,360 --> 00:25:05,919
+it can give some interesting insights like this.
+
+340
+00:25:05,919 --> 00:25:09,840
+As for the 5060, the 9060 XT leads it by 12% now.
+
+341
+00:25:09,840 --> 00:25:13,360
+So, it has consistently dropped from the 4K lead of about 21%.
+
+342
+00:25:13,360 --> 00:25:14,799
+Rateracing benchmarks are next.
+
+343
+00:25:14,799 --> 00:25:19,120
+We'll start with the worst case scenario for everybody except for Nvidia, which is Blackmith
+
+344
+00:25:19,120 --> 00:25:24,080
+Wukong. First, at 4K upscaled, the 960 XT ends up at the bottom of the stack.
+
+345
+00:25:24,080 --> 00:25:28,000
+AMD has at least improved its rateracing performance over the 7000 series shown with
+
+346
+00:25:28,000 --> 00:25:30,640
+the 7800 XT equaling the 960 XD.
+
+347
+00:25:30,640 --> 00:25:35,279
+But, it's not good enough to contend with Nvidia, even if ignoring the low frame rate
+
+348
+00:25:35,279 --> 00:25:42,080
+at this resolution. The 5060 runs a 52% higher average frame rate than the 960 XT here.
+
+349
+00:25:42,080 --> 00:25:44,000
+Let's move to something that might actually run.
+
+350
+00:25:44,000 --> 00:25:49,039
+At 1440p upscaled and ray traced to the 960 XT ran at 31 FPS average and landed just
+
+351
+00:25:49,039 --> 00:25:55,279
+ahead of the 2080 Super. That gives the 5060 nonTi and its 45 FPS average a lead of
+
+352
+00:25:55,279 --> 00:25:58,320
+44%. Down from the 52% previously.
+
+353
+00:25:58,320 --> 00:26:02,320
+We'll see if that continues to the more playable next resolution at 1080 upscaled.
+
+354
+00:26:02,320 --> 00:26:08,000
+The 5060Ti ran at 54 FPS average, leading the 960 XT by 72%.
+
+355
+00:26:08,000 --> 00:26:13,279
+Even the 9070 XT was technically below the 5060Ti, showing just how this particular
+
+356
+00:26:13,279 --> 00:26:15,039
+game remains undefeated for Nvidia.
+
+357
+00:26:15,039 --> 00:26:18,960
+At 1080p upscaled, the 960 XT ran at 47 FPS average.
+
+358
+00:26:18,960 --> 00:26:23,840
+As always, for us, it's not about the absolute frame rate, but instead the relative
+
+359
+00:26:23,840 --> 00:26:29,919
+frame rate. In a relative sense, then the 5060 ends up 37% ahead of the 960 XD.
+
+360
+00:26:29,919 --> 00:26:34,000
+In an absolute sense, it's also just more playable at the frame rate it's at.
+
+361
+00:26:34,000 --> 00:26:38,159
+The interesting part, though, is the shrinking of the gap at lower resolutions here,
+
+362
+00:26:38,159 --> 00:26:40,240
+possibly because of how overrun it was.
+
+363
+00:26:40,240 --> 00:26:47,360
+Andy's GPU went from yielding a 52% advantage to the 5060 to 44% at 1440p to 37% at
+
+364
+00:26:47,360 --> 00:26:53,520
+1080p upscaled. At this rate, maybe they'll be at par at 144p or something.
+
+365
+00:26:53,520 --> 00:26:59,600
+The 5060 Ti ends up 60% ahead here with the 9070 XT around the same level as that.
+
+366
+00:26:59,600 --> 00:27:02,880
+and he gets left behind in this particular game with RT on.
+
+367
+00:27:02,880 --> 00:27:04,960
+Dragon Stoma 2 with Ray tracing is up next.
+
+368
+00:27:04,960 --> 00:27:10,159
+At 4K and not upscaled, just at normal 4K, the 960 XT ran at 32 FPS average, basically
+
+369
+00:27:10,159 --> 00:27:13,520
+tying the 2080 Ti and just behind the 3070 Ti.
+
+370
+00:27:13,520 --> 00:27:20,640
+The 5060Ti leads by 11% here with the 9060 XT leading the 5060 9 Ti by 6.4%.
+
+371
+00:27:20,640 --> 00:27:27,039
+Better performers include the 5070 at 49 FPS average or 53% improved and the 9070 at
+
+372
+00:27:27,039 --> 00:27:32,240
+76% improved. that breaks rank from what we saw in most rasterization tests.
+
+373
+00:27:32,240 --> 00:27:35,440
+Of course, you could keep scaling up, and we have results for that as well.
+
+374
+00:27:35,440 --> 00:27:41,520
+At 1440p with RT and no upscaling, the 960 XT's 56 FPS average puts it well into playable
+
+375
+00:27:41,520 --> 00:27:43,039
+territory with these settings.
+
+376
+00:27:43,039 --> 00:27:47,919
+That has the 7700 XT just barely ahead, but the same from an experiential standpoint,
+
+377
+00:27:47,919 --> 00:27:53,200
+and the 3070 is behind. The lead over the 5060's 50 FPS average is 12% for a somewhat
+
+378
+00:27:53,200 --> 00:27:58,880
+meaningful advantage. The 5060Ti has a similar lead of 10% over the 960 XT.
+
+379
+00:27:58,880 --> 00:28:03,120
+Compared to prior generations, AMD has improved on its architecture significantly and
+
+380
+00:28:03,120 --> 00:28:05,279
+boosted its RT performance meaningfully.
+
+381
+00:28:05,279 --> 00:28:09,360
+This is something we already saw in the 970 XT review, but it continues at the lower
+
+382
+00:28:09,360 --> 00:28:15,919
+end. The 960 XT is a big jump over cards like the 6600 XT and the 6600 when going back
+
+383
+00:28:15,919 --> 00:28:21,440
+a couple generations. At 1080p, the 960 XT 78 FPS average put it between the 7700 XT
+
+384
+00:28:21,440 --> 00:28:28,480
+and the 5060Ti. The 5060Ti's lead drops from 10% that we saw at 1440p to just 5 a.5%
+
+385
+00:28:28,480 --> 00:28:35,679
+at 1080p with the 960 XT increasing the gap against the 5060 now at 17% from 12%
+
+386
+00:28:35,679 --> 00:28:40,720
+before. AMD is scaling better in this test as resolution decreases even with RT enabled.
+
+387
+00:28:40,720 --> 00:28:44,240
+Moving on to Dying Light 2 with ray tracing at 1440p upscale.
+
+388
+00:28:44,240 --> 00:28:48,720
+The 9060 XT was at 51 FPS average here and didn't have any issues to speak of for frame
+
+389
+00:28:48,720 --> 00:28:53,120
+time consistency. that has it ahead of the 5060 by less than two FPS, which wouldn't
+
+390
+00:28:53,120 --> 00:28:58,559
+be noticeable in real play. The 5060Ti's lead is more meaningful at 17.8% over the 960
+
+391
+00:28:58,559 --> 00:29:02,960
+XT, and overall, AMD is mostly improving on its own past performances here.
+
+392
+00:29:02,960 --> 00:29:06,799
+It nearly hits the 7800 XT levels with the 960 XT.
+
+393
+00:29:06,799 --> 00:29:09,200
+So, at least that's an improvement in RT.
+
+394
+00:29:09,200 --> 00:29:14,480
+At 1080p, the 960 XT's 77 FPS average has it again at about the level of the 7800 XT,
+
+395
+00:29:14,480 --> 00:29:19,520
+just ahead of the 7700 XT. The 5060Ti is about 13% better in average frame rate with
+
+396
+00:29:19,520 --> 00:29:22,640
+the 9070 48% better than the 9060 XT.
+
+397
+00:29:22,640 --> 00:29:28,640
+And similar to the 5070, AMD's 9060 XT is 7.8% ahead of the 5060 NDI here.
+
+398
+00:29:28,640 --> 00:29:33,360
+The B580 is down below that, though not far below, and it has okay frame time pacing
+
+399
+00:29:33,360 --> 00:29:38,320
+this time around. The 3060Ti remains a weirdly relevant comparison to the 5060, which
+
+400
+00:29:38,320 --> 00:29:41,760
+sort of makes it feel like a 3060Ti super or something.
+
+401
+00:29:41,760 --> 00:29:45,120
+Resident Evil 4 ray traced is next, first at 4K upscaled.
+
+402
+00:29:45,120 --> 00:29:52,000
+The RX960 XT 16 GB ran at 63 FPS average here, putting it relatively close to the 5060Ti
+
+403
+00:29:52,000 --> 00:29:58,559
+67 FPS average. The 5060Ti has a lead of just 7% here, which is good for the 960 XT.
+
+404
+00:29:58,559 --> 00:30:04,640
+The 5060 gives the 960 XT a 14% advantage, so it's positioned better in this test than
+
+405
+00:30:04,640 --> 00:30:06,399
+in some of the other RT benchmarks.
+
+406
+00:30:06,399 --> 00:30:10,640
+Lows are also consistent and proportional to the average, similar to the flanking devices
+
+407
+00:30:10,640 --> 00:30:15,679
+from Nvidia and AMD. Intel actually also had an okay overall performance here with a
+
+408
+00:30:15,679 --> 00:30:21,679
+50 FPS average that begins to threaten the RTX 5060, though not the 960 XT.
+
+409
+00:30:21,679 --> 00:30:26,480
+Intel is mostly contending with the fact that it's not consistently competitive despite
+
+410
+00:30:26,480 --> 00:30:29,440
+having improved this significantly with Battle Mage.
+
+411
+00:30:29,440 --> 00:30:35,279
+At 1440p upscale than with RT, the 960 XT's 102 FPS average puts it just below the 7700
+
+412
+00:30:35,279 --> 00:30:39,919
+XT. The 5060 Ti is now 10% ahead, up from its 7% lead at 4K.
+
+413
+00:30:39,919 --> 00:30:46,960
+The 960 XT's 10 FPS lead over the 5060 nonTi also reduces its advantage to 11% from
+
+414
+00:30:46,960 --> 00:30:51,279
+14% previously. And finally, we'll show the VRAMm issues on the 8 GB 5060.
+
+415
+00:30:51,279 --> 00:30:55,840
+These also apply to the 9060 XT 8 GB model, which we'll test separately later.
+
+416
+00:30:55,840 --> 00:31:01,039
+In this ray tracing benchmark of Cyberpunk 2077 Phantom Liberty with 1080p RT medium
+
+417
+00:31:01,039 --> 00:31:06,720
+settings, the 5060 ran at 51 FPS average, which sounds okay, but had awful lows at 21
+
+418
+00:31:06,720 --> 00:31:10,640
+FPS for 0.1%. What's important is looking at its neighbors.
+
+419
+00:31:10,640 --> 00:31:16,159
+The 7800 XT had nearly the same average, but its lows indicated far more consistent
+
+420
+00:31:16,159 --> 00:31:20,480
+and less choppy frame time pacing with the 43 FPS 0.1% result.
+
+421
+00:31:20,480 --> 00:31:26,559
+The 960 XT held a 54 FPS average and had well-timed consistent frames, resulting in
+
+422
+00:31:26,559 --> 00:31:31,200
+an actually good 1%.1% lows that represents an overall consistent experience.
+
+423
+00:31:31,200 --> 00:31:36,480
+8 GB cards struggle here today already as shown on the 5060 and 3070 Ti.
+
+424
+00:31:36,480 --> 00:31:39,279
+So, this is a now thing in some of these games.
+
+425
+00:31:39,279 --> 00:31:41,840
+To illustrate the point, here's 4K with RT Medium.
+
+426
+00:31:41,840 --> 00:31:43,919
+It's ridiculous, but that is the point.
+
+427
+00:31:43,919 --> 00:31:48,880
+Despite struggling hard and overall being stuttery with its 15 FPS average, the 960
+
+428
+00:31:48,880 --> 00:31:53,360
+XT, to its credit, had excellently paced frame times for its average.
+
+429
+00:31:53,360 --> 00:31:58,480
+Now, they're still bad. To be clear, they are really bad, but at 13.7 and 13.6, they're
+
+430
+00:31:58,480 --> 00:32:00,320
+paced better than they should be.
+
+431
+00:32:00,320 --> 00:32:02,799
+There's not a ton of data to work with here for this frame rate.
+
+432
+00:32:02,799 --> 00:32:07,760
+The point though is that even this experience is infinitely less than what we observe
+
+433
+00:32:07,760 --> 00:32:11,440
+in cards like the 3070 Ti, 3070, and 5060.
+
+434
+00:32:11,440 --> 00:32:15,279
+All of which are so variable from exceeding VRAM that the numbers are meaningless.
+
+435
+00:32:15,279 --> 00:32:16,640
+We really can't tell them apart.
+
+436
+00:32:16,640 --> 00:32:20,559
+They are just unplayable in more ways than even the 9060 XT is here.
+
+437
+00:32:20,559 --> 00:32:23,360
+So, this is an illustration of VRAM limitations in real time.
+
+438
+00:32:23,360 --> 00:32:27,200
+Up next, we'll look at efficiency benchmarks when capturing GPU power consumption via
+
+439
+00:32:27,200 --> 00:32:30,080
+the PCIe cables and the PCIe slot combined.
+
+440
+00:32:30,080 --> 00:32:32,880
+This is isolated power draw to just the GPU.
+
+441
+00:32:32,880 --> 00:32:37,039
+We're representing efficiency in the form of FPS per watt or frames per jewel if you
+
+442
+00:32:37,039 --> 00:32:39,440
+prefer, with higher being more efficient.
+
+443
+00:32:39,440 --> 00:32:43,279
+The product name also contains the power drawn in this specific test.
+
+444
+00:32:43,279 --> 00:32:49,760
+In Starfield at 1440p, the RX960 XT ended up slightly more efficient than the 9070 XT,
+
+445
+00:32:49,760 --> 00:32:51,600
+though obviously with lower frame rate.
+
+446
+00:32:51,600 --> 00:32:58,640
+The 960 XT pulled 169 watts in this test, resulting in a 0.36 FPS per watt result.
+
+447
+00:32:58,640 --> 00:33:02,399
+The RTX 4060 has a much lower frame rate that push it into lower graphics settings if
+
+448
+00:33:02,399 --> 00:33:06,399
+you wanted to keep it relatively playable, but it's more efficient and has lower overall
+
+449
+00:33:06,399 --> 00:33:12,480
+power draw. The 5060 was also behind the 9060 XT in frame rate, but also ahead in efficiency
+
+450
+00:33:12,480 --> 00:33:17,120
+as a result of a reduced total power draw of 126 watts for its frame rate.
+
+451
+00:33:17,120 --> 00:33:22,559
+The 5060Ti pulled 145 watts and had a higher frame rate than the 960 XT, allowing it
+
+452
+00:33:22,559 --> 00:33:25,279
+to approach the top of the charts with the 4060Ti.
+
+453
+00:33:25,279 --> 00:33:29,360
+Both of these are the 16 GB models, as is the 960 XT.
+
+454
+00:33:29,360 --> 00:33:32,399
+F124 with RT is next and at 4K.
+
+455
+00:33:32,399 --> 00:33:37,440
+The RTX 5060 couldn't run this test without major stuttering, so it's not on the charts.
+
+456
+00:33:37,440 --> 00:33:44,880
+The 960 XT had a 0.17 FPS per watt result with the 5070 tying it also at 0.17
+
+457
+00:33:44,880 --> 00:33:48,480
+FPS per watt, but with a 246 watt power draw.
+
+458
+00:33:48,480 --> 00:33:51,360
+The 5060Ti pulled 176 watts here.
+
+459
+00:33:51,360 --> 00:33:56,480
+The 960 XT is about the same power consumption as the 5060Ti and only slightly behind
+
+460
+00:33:56,480 --> 00:34:00,799
+in frame rate as this is one of AMD's stronger RT titles.
+
+461
+00:34:00,799 --> 00:34:03,120
+As a result, the efficiency is almost the same.
+
+462
+00:34:03,120 --> 00:34:07,440
+At 1080p with RT, the 9060 XT continued to pull about 178 watts.
+
+463
+00:34:07,440 --> 00:34:12,240
+Its efficiency is better than that of the 9070 XT here, which is beyond the peak point
+
+464
+00:34:12,240 --> 00:34:16,159
+of the efficiency curve for the volt frequency curve for the 970 XT.
+
+465
+00:34:16,159 --> 00:34:20,240
+The 9060 XT is lower in frame rate, but its lower power draw allows this efficiency
+
+466
+00:34:20,240 --> 00:34:22,079
+lead over its larger alternative.
+
+467
+00:34:22,079 --> 00:34:27,040
+The 5060Ti ends up slightly more efficient than the 960 XT with both pulling around
+
+468
+00:34:27,040 --> 00:34:30,480
+the same power and pushing a frame rate within single digits of each other.
+
+469
+00:34:30,480 --> 00:34:32,560
+This is a good showing for AMD's new card.
+
+470
+00:34:32,560 --> 00:34:34,720
+We'll look at a worse one for AMD as well.
+
+471
+00:34:34,720 --> 00:34:39,760
+Final Fantasy 14 has poor overall gaming performance for the 960 XT, which means the
+
+472
+00:34:39,760 --> 00:34:42,560
+960 XT ends up lower down in the chart.
+
+473
+00:34:42,560 --> 00:34:48,560
+It's at 0.51 FPS per watt, which at least has it improved on the 970 XT and the 7800
+
+474
+00:34:48,560 --> 00:34:53,919
+XT. The card is also tied with Intel's B580, but related to Nvidia, it's behind the
+
+475
+00:34:53,919 --> 00:34:56,800
+4060 and significantly behind the 5060 Ti.
+
+476
+00:34:56,800 --> 00:35:01,200
+All right, so 8 GB cards can exist, but we don't think they should at $300.
+
+477
+00:35:01,200 --> 00:35:06,160
+And if AMD wants to sell an OEM POS edition, they're welcome to do that.
+
+478
+00:35:06,160 --> 00:35:10,079
+We just think that at this point, those should be relegated to the true low-end devices
+
+479
+00:35:10,079 --> 00:35:14,960
+and should be distinct. Selling the lower VRAMm alternative opens up the door to less
+
+480
+00:35:14,960 --> 00:35:19,280
+informed users, likely not in our audience, getting tricked into buying something worse
+
+481
+00:35:19,280 --> 00:35:24,240
+than they're led to believe. It also artificially deflates the MSRP when people talk
+
+482
+00:35:24,240 --> 00:35:29,599
+about pricing. As far as performance versus the RTX 5060, if we come back to that, it's
+
+483
+00:35:29,599 --> 00:35:32,240
+at least better in nearly all instances.
+
+484
+00:35:32,240 --> 00:35:37,520
+It's often around the levels of the 3070 Ti tends to be between the 3070 and 3070 Ti
+
+485
+00:35:37,520 --> 00:35:43,119
+in a lot of tests. The 16 GB 5060 Ti is currently $490 without a combo and without open
+
+486
+00:35:43,119 --> 00:35:47,760
+box on Newegg. The 5060 Ti is up to 14% better in our 1080p tests.
+
+487
+00:35:47,760 --> 00:35:50,160
+It's up to 17% better at 1440p.
+
+488
+00:35:50,160 --> 00:35:53,440
+It's up to 22% better in 4K. Really just depends on the test.
+
+489
+00:35:53,440 --> 00:35:56,160
+And all those numbers are for rasterized specifically.
+
+490
+00:35:56,160 --> 00:36:00,880
+RA tracing in games like Blackmth, it really pulls away, but uh it depends on the game.
+
+491
+00:36:00,880 --> 00:36:03,040
+As for price commentary, we don't really have any yet.
+
+492
+00:36:03,040 --> 00:36:06,960
+We need to see where the 960 XTs land, and we'll do a pricing update comparison once
+
+493
+00:36:06,960 --> 00:36:08,880
+things settle down as usual. So, I mean, that's it.
+
+494
+00:36:08,880 --> 00:36:12,160
+We already gave you the recap numbers in like the first three sentences of this video.
+
+495
+00:36:12,160 --> 00:36:15,119
+So, you can check that if you want the quick recap, but the charts are all throughout
+
+496
+00:36:15,119 --> 00:36:17,839
+the review. A lot of tests in here as usual.
+
+497
+00:36:17,839 --> 00:36:20,720
+It is a a fully featured review from us.
+
+498
+00:36:20,720 --> 00:36:27,119
+Uh, it's frustrating that AMD can't just shut up and launch a product, just like it's
+
+499
+00:36:27,119 --> 00:36:33,160
+frustrating that Nvidia has to play the games it plays to launch a product.
+
+500
+00:36:33,160 --> 00:36:38,960
+And I I don't know, man. I just want to test GPUs and put the numbers on charts.
+
+501
+00:36:38,960 --> 00:36:41,680
+Um, it's way easier to edit those videos, that's for sure.
+
+502
+00:36:41,680 --> 00:36:43,920
+But anyway, that's it for this one.
+
+503
+00:36:43,920 --> 00:36:48,560
+Um, you've got the numbers, you've got the commentary, the pricing is what really matters
+
+504
+00:36:48,560 --> 00:36:52,119
+here. And at this point, we're just we're I mean, I'm just kind of done talking about
+
+505
+00:36:52,119 --> 00:36:57,119
+MSRP pre-launch because we get to post these things normally along with launch or just
+
+506
+00:36:57,119 --> 00:37:00,560
+before launch for the GPUs. That means we don't really know what the price is going to
+
+507
+00:37:00,560 --> 00:37:05,200
+be. So, what we're going to do is uh you've got the numbers and we're going to look
+
+508
+00:37:05,200 --> 00:37:10,800
+at the prices as things solidify over the coming weeks and then months and do updates
+
+509
+00:37:10,800 --> 00:37:14,480
+periodically. Might be hardware news, might be standalone, just depends on the depth.
+
+510
+00:37:14,480 --> 00:37:17,200
+And that'll be where we talk about the price commentary at this point.
+
+511
+00:37:17,200 --> 00:37:21,440
+Uh because anything else I mean it's just like it's it's just potentially misleading
+
+512
+00:37:21,440 --> 00:37:26,400
+because the MSRPs aren't holding and they're playing games with VRAM to try and artificially
+
+513
+00:37:26,400 --> 00:37:27,839
+suppress the price that everyone's talking about.
+
+514
+00:37:27,839 --> 00:37:29,200
+Anyway, so that's it for this one.
+
+515
+00:37:29,200 --> 00:37:30,400
+Thanks for watching. Subscribe for more.
+
+516
+00:37:30,400 --> 00:37:35,579
+Go to store.gamesac.net or patreon.com/gamersac to help us out directly.
+

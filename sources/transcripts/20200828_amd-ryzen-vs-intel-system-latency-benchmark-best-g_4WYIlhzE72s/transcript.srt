@@ -1,0 +1,1096 @@
+1
+00:00:01,760 --> 00:00:06,160
+at the request of the community today we're looking at total system latency so what
+
+2
+00:00:06,160 --> 00:00:11,200
+some people call input latency for amd versus intel this is the end-to-end latency we're
+
+3
+00:00:11,200 --> 00:00:17,359
+looking at the response time in milliseconds from amd cpus to intel cpus at both the
+
+4
+00:00:17,359 --> 00:00:22,560
+sort of higher end gaming range and the lower end gaming range and in this testing what
+
+5
+00:00:22,560 --> 00:00:26,880
+we're going to do is compare competitive titles like cs go rocket league and things
+
+6
+00:00:26,880 --> 00:00:32,000
+like that rather than our usual suite which is more explicitly intensive for the cpus
+
+7
+00:00:32,000 --> 00:00:37,520
+to run this is the first time we've ever done content at this scope for latency testing
+
+8
+00:00:37,520 --> 00:00:43,840
+typically we do maybe five to ten test passes this time we purchased a much higher fps
+
+9
+00:00:43,840 --> 00:00:50,960
+camera and we ran 80 to 90 test passes per cpu per game sorry patrick he had to run
+
+10
+00:00:50,960 --> 00:00:54,719
+them all manually for the last week and a half or so before that this video is brought
+
+11
+00:00:54,719 --> 00:00:58,399
+to you by squarespace squarespace is what we've been using for years to manage our own
+
+12
+00:00:58,399 --> 00:01:02,480
+gamer's nexus store and we've been incredibly happy with the choice squarespace makes
+
+13
+00:01:02,480 --> 00:01:06,640
+e-commerce easy for those interested in starting stores but it also has powerful tools
+
+14
+00:01:06,640 --> 00:01:11,280
+to build all types of websites photo galleries for photographers resume and portfolio
+
+15
+00:01:11,280 --> 00:01:15,200
+sites and small business sites are all easily done through squarespace having built
+
+16
+00:01:15,200 --> 00:01:19,360
+a lot of client websites the old way before running gn full-time we can easily recommend
+
+17
+00:01:19,360 --> 00:01:25,360
+squarespace as a powerful fast solution go to squarespace.com gamersnexus to get 10
+
+18
+00:01:25,360 --> 00:01:30,720
+off your first purchase with squarespace and now because of the comments on the previous
+
+19
+00:01:30,720 --> 00:01:35,200
+video we're looking into another request of the community some of the comments are saying
+
+20
+00:01:35,200 --> 00:01:42,479
+well okay but what about total system latency or the input latency of one cpu versus
+
+21
+00:01:42,479 --> 00:01:47,520
+the other is there an advantage there is it placebo or am i actually feeling a real
+
+22
+00:01:47,520 --> 00:01:52,799
+difference in the response of clicking the mouse button and seeing an action on the
+
+23
+00:01:52,799 --> 00:01:57,439
+screen on one cpu versus another this is an interesting test anyway but specifically
+
+24
+00:01:57,439 --> 00:02:01,360
+there were some theories that we saw where some of our commenters suggested that maybe
+
+25
+00:02:01,360 --> 00:02:07,360
+because of the way the io die is configured in ryzen's architecture how there is an
+
+26
+00:02:07,360 --> 00:02:14,800
+i o die on 2000 3000 series cpus and so forth not the mobile ones there might be a difference
+
+27
+00:02:14,800 --> 00:02:19,040
+in how the input is processed and that's definitely really interesting so we're looking
+
+28
+00:02:19,040 --> 00:02:22,800
+into that frame rate or fps is the number most people can relate to in games but there's
+
+29
+00:02:22,800 --> 00:02:27,760
+also frame times one rate is derived from time rate is an abstraction from the base
+
+30
+00:02:27,760 --> 00:02:32,239
+metric of time measured in milliseconds then of course there's input in milliseconds
+
+31
+00:02:32,239 --> 00:02:36,319
+as well so frame rate doesn't tell the whole story frame time also doesn't tell the
+
+32
+00:02:36,319 --> 00:02:40,000
+whole story we need all three of these things to really put the picture together so
+
+33
+00:02:40,000 --> 00:02:44,879
+we're starting off with a head-to-head between the 10 600k at about 300 and the comparable
+
+34
+00:02:44,879 --> 00:02:50,640
+300 part from amd which is the r7 3700x we're using the same everything else in the
+
+35
+00:02:50,640 --> 00:02:57,200
+system from our cpu test benches and reviews the only difference is the i310 100 will
+
+36
+00:02:57,200 --> 00:03:00,640
+be running slower memory we'll talk about that more in a moment and why we did that
+
+37
+00:03:00,640 --> 00:03:05,680
+these tests are strictly cpu versus cpu comparisons so the test scenarios aren't intended
+
+38
+00:03:05,680 --> 00:03:11,040
+to directly simulate gameplay if we add latency testing to cpu review or game optimization
+
+39
+00:03:11,040 --> 00:03:16,000
+guides we'll develop a new methodology since latency testing requires timing response
+
+40
+00:03:16,000 --> 00:03:21,120
+to an input it's really difficult to use baked in benchmarks or replays for any of these
+
+41
+00:03:21,120 --> 00:03:26,640
+tests and there's also a lot of manual work involved in counting the frames one by one
+
+42
+00:03:26,640 --> 00:03:32,799
+from a high speed or high fps camera against as well a high refresh monitor before we
+
+43
+00:03:32,799 --> 00:03:37,360
+start we are aware that capping frame rate may reduce latency in some instances even
+
+44
+00:03:37,360 --> 00:03:41,440
+though that's not the way in which things should logically work we didn't cap frame
+
+45
+00:03:41,440 --> 00:03:45,840
+rate for any of these games except overwatch in overwatch that was mostly unavoidable
+
+46
+00:03:45,840 --> 00:03:50,239
+and we'll talk about that later in rocket league and cs go we uncapped the frame rate
+
+47
+00:03:50,239 --> 00:03:55,280
+and ran with the highest frame rate that came out of it vsync and g-sync were also disabled
+
+48
+00:03:55,280 --> 00:03:59,280
+and then we also have some buffering tests in here for overwatch just because we were
+
+49
+00:03:59,280 --> 00:04:05,280
+personally curious all tests were done at 1080p with 100 resolution scaling on a 1080p
+
+50
+00:04:05,280 --> 00:04:11,439
+240hz monitor with a 1000 fps camera pointed at the screen which patrick then ran 80
+
+51
+00:04:11,439 --> 00:04:18,400
+to 90 times per cpu per game it it cost a lot of time and then counted those frames
+
+52
+00:04:18,400 --> 00:04:22,639
+to get the results it's similar to what we do for stadia testing except even more accurate
+
+53
+00:04:22,639 --> 00:04:26,479
+than it was we got to refine things a bit for both systems the mouse the input device
+
+54
+00:04:26,479 --> 00:04:31,840
+being measured was plugged into the usb port designated for bios flashing in an effort
+
+55
+00:04:31,840 --> 00:04:36,960
+to minimize latency that means it's going through the cpu not the chipset on the gigabyte
+
+56
+00:04:36,960 --> 00:04:42,639
+x570 master this port is explicitly described as the integrated in the cpu port rather
+
+57
+00:04:42,639 --> 00:04:46,639
+than the chipset three of the cpus were tested with our standard kit of g skill trident
+
+58
+00:04:46,639 --> 00:04:51,680
+z 3200 megahertz cl 14 memory including the additional timing tuning we do while the
+
+59
+00:04:51,680 --> 00:04:57,919
+i3 10 100 was tested with a memory that's technically 3 000 megahertz cl 15 except it's
+
+60
+00:04:57,919 --> 00:05:02,400
+down clocked to 26 66 and then we set the timings to where they make sense based on
+
+61
+00:05:02,400 --> 00:05:06,160
+our previous reviews so that's because the i3 is almost always going to be paired with
+
+62
+00:05:06,160 --> 00:05:12,160
+a motherboard incapable of running memory faster than 2666 and hence we set it to that
+
+63
+00:05:12,160 --> 00:05:16,560
+speed measurements were taken using an led hooked into a mouse that we sought it in
+
+64
+00:05:16,560 --> 00:05:21,039
+previously and we showed this before in our stadium benchmarks but we've upgraded the
+
+65
+00:05:21,039 --> 00:05:26,800
+camera significantly to a 1000 fps camera so we can now see down to the millisecond
+
+66
+00:05:26,800 --> 00:05:31,680
+aside from the monitor's 240 hertz limitations that by the way was also an upgrade we
+
+67
+00:05:31,680 --> 00:05:36,320
+explicitly used competitive games here although we could use more intensive games like
+
+68
+00:05:36,320 --> 00:05:41,360
+total war or red dead two we thought most people who care about end to end system latency
+
+69
+00:05:41,360 --> 00:05:47,360
+would be more in the camp of cs go fortnite overwatch or rocket league and because we
+
+70
+00:05:47,360 --> 00:05:54,560
+did a minimum of 80 test passes for each cpu for each game we had to limit
+
+71
+00:05:54,560 --> 00:05:59,199
+somewhere how many games we were adding to the benchmarks we added sniper 4 just because
+
+72
+00:05:59,199 --> 00:06:04,080
+we thought it'd make an interesting study of technology since the game is so well optimized
+
+73
+00:06:04,080 --> 00:06:08,400
+and it's more of a gpu load cb load is going to be a challenge for some of these but
+
+74
+00:06:08,400 --> 00:06:13,039
+we'll talk about that as we go first we have counter-strike global offensive a competitive
+
+75
+00:06:13,039 --> 00:06:17,440
+shooter with a community that cares deeply about latency and things like tick rate for
+
+76
+00:06:17,440 --> 00:06:22,960
+this one we have 80 test passes per cpu per game configuration we did two single player
+
+77
+00:06:22,960 --> 00:06:28,720
+tests on de dust2 one without any bots at all and one with harmless bots enabled we
+
+78
+00:06:28,720 --> 00:06:34,720
+used the in-game console to set the frame rate cap to 999 for all cs go tests we stock
+
+79
+00:06:34,720 --> 00:06:39,919
+fairly close to the original default settings but set global shadow quality to very
+
+80
+00:06:39,919 --> 00:06:44,319
+low in an effort to remove one of the most obvious gpu dependent factors also because
+
+81
+00:06:44,319 --> 00:06:49,680
+the default settings change based on the hardware at play we obviously fixed those in
+
+82
+00:06:49,680 --> 00:06:54,720
+place for all devices our flag for measuring latency in this test was aiming down the
+
+83
+00:06:54,720 --> 00:07:00,240
+scope of the op firing and checking for the first frame where the mask around the scope
+
+84
+00:07:00,240 --> 00:07:04,960
+began to disappear we may pick a different flag in the future testing with the in-game
+
+85
+00:07:04,960 --> 00:07:09,360
+fps counter shows that the frame rate increases significantly when the scope is used
+
+86
+00:07:09,360 --> 00:07:13,599
+since only a small area of the screen is visible let's start with a histogram for the
+
+87
+00:07:13,599 --> 00:07:18,960
+cpus for the 10600k this is what the data looks like most of the results clustered around
+
+88
+00:07:18,960 --> 00:07:24,560
+the 22.5 to 25 millisecond range with 16 entries here the next highest clusters were
+
+89
+00:07:24,560 --> 00:07:29,840
+12 and a half to 15 milliseconds and 17.5 to 20 milliseconds we consider this range
+
+90
+00:07:29,840 --> 00:07:34,880
+to be fairly wide it's a more variable game than most even without bots and so we see
+
+91
+00:07:34,880 --> 00:07:40,720
+an 18 millisecond top to bottom data range which is again a pretty wide net to cast
+
+92
+00:07:40,720 --> 00:07:45,520
+this is the same for the 3700x which we'll look at in a moment overall the average worked
+
+93
+00:07:45,520 --> 00:07:53,120
+out to 19.9 to 20 milliseconds for the 10600k here's the 3700x histogram the 3700x
+
+94
+00:07:53,120 --> 00:07:57,919
+is overall about the same it has a few more tests in the 15 to 18 millisecond results
+
+95
+00:07:57,919 --> 00:08:02,560
+range but also more in the 18 to 23 range the end result is an average that's right
+
+96
+00:08:02,560 --> 00:08:07,199
+on top of the 10 600 k and is within error and variance let's look at the comparative
+
+97
+00:08:07,199 --> 00:08:12,560
+data for a fuller understanding without bots at all average latency on the 3700x system
+
+98
+00:08:12,560 --> 00:08:19,639
+was 19.16 milliseconds with a fairly high standard deviation of 4.6 while intel's was
+
+99
+00:08:19,639 --> 00:08:25,759
+19.99 average for the 10-600k with a slightly higher deviation at 4.97 keep in mind
+
+100
+00:08:25,759 --> 00:08:30,240
+when we say the word latency once again as a reminder it means total system latency
+
+101
+00:08:30,240 --> 00:08:35,919
+not any one aspect of the chain this is all well within error and is not a difference
+
+102
+00:08:35,919 --> 00:08:40,240
+we can call in either direction especially when considering the monitor has its own
+
+103
+00:08:40,240 --> 00:08:44,959
+limitations the lower end cpus were fairly close to their more expensive counterparts
+
+104
+00:08:44,959 --> 00:08:51,200
+and latency for this game the 3300x averaged 20.3 milliseconds and the 10-100 averaged
+
+105
+00:08:51,200 --> 00:08:56,240
+20.8 milliseconds there's actually almost no meaningful difference between any of these
+
+106
+00:08:56,240 --> 00:09:01,279
+even with the lower frequency ram on the 10 100 here's the max and the min charts against
+
+107
+00:09:01,279 --> 00:09:05,920
+the 80 to 90 test passes results were more variable in counter-strike than in some of
+
+108
+00:09:05,920 --> 00:09:10,720
+the other titles we tested with results for both cpus ranging between about 11 milliseconds
+
+109
+00:09:10,720 --> 00:09:15,839
+at the low end and 29 at the high end the minimum values ran 11.4 milliseconds on the
+
+110
+00:09:15,839 --> 00:09:22,880
+3700x 11.18 milliseconds on the 10600 k which is within error the max values were 27.6
+
+111
+00:09:22,880 --> 00:09:28,640
+and 28.8 which is again error or variance for the lower end cpus we saw a worst case
+
+112
+00:09:28,640 --> 00:09:34,640
+of 31.1 on the 10 100 and 29.3 on the 3300x knowing that we were going to do a test
+
+113
+00:09:34,640 --> 00:09:39,200
+with bots made consistent testing much more difficult as we had to choose a test location
+
+114
+00:09:39,200 --> 00:09:43,440
+where the bots couldn't walk directly in front of our scope a character model blocking
+
+115
+00:09:43,440 --> 00:09:47,600
+the whole screen or a large part of it raises the frame rate and therefore lowers the
+
+116
+00:09:47,600 --> 00:09:52,320
+latency in a considerable fashion practice servers are hosted locally including the
+
+117
+00:09:52,320 --> 00:09:57,519
+ai players that populate the server which explains why frame rate averages dipped dramatically
+
+118
+00:09:57,519 --> 00:10:04,399
+down to a range of 337 to 352 fps average for the 3700x and 10 600k the end result was
+
+119
+00:10:04,399 --> 00:10:10,959
+an average end-to-end system latency of 22.37 milliseconds on the 3700x and 22.45 on
+
+120
+00:10:10,959 --> 00:10:17,519
+the 10-6 which is within error and functionally identical the 10-100 ran 23.73 milliseconds
+
+121
+00:10:17,519 --> 00:10:24,320
+at 26.66 megahertz with the 3300x at 22.62 milliseconds these are all clustered tightly
+
+122
+00:10:24,320 --> 00:10:28,560
+together so for a competitive game that's less graphics intensive you do benefit from
+
+123
+00:10:28,560 --> 00:10:33,519
+the higher average frame rate that enables these response times there's no magical architecture
+
+124
+00:10:33,519 --> 00:10:38,160
+advantage yet that seems to be plotting one higher than the other just the anticipated
+
+125
+00:10:38,160 --> 00:10:44,800
+association of higher fps to lower latency or variance once they're equal in this chart
+
+126
+00:10:44,800 --> 00:10:50,079
+of maximums and minimums now we see the limitations of data collection on devices that
+
+127
+00:10:50,079 --> 00:10:55,760
+are so close together the 10 100 technically had the lowest maximum value but with a
+
+128
+00:10:55,760 --> 00:11:01,279
+standard deviation of about 4.7 to 5.3 on these cpus that's again going to fall within
+
+129
+00:11:01,279 --> 00:11:08,160
+run to run variation the 3700x had a 34 millisecond max and 13.7 millisecond minimum
+
+130
+00:11:08,160 --> 00:11:16,160
+the 10-6 plotted 32.7 and 14.7 and the 3300x plotted 33.7 and 13.2
+
+131
+00:11:16,160 --> 00:11:20,640
+overall we're really not able to write some big story about any of these numbers here's
+
+132
+00:11:20,640 --> 00:11:26,480
+a histogram of the results for the 10600k and 3700x they're almost identical in behaviors
+
+133
+00:11:26,480 --> 00:11:32,560
+with a few differences the bucket size is three milliseconds here at 13 to 16 the 3700x
+
+134
+00:11:32,560 --> 00:11:39,440
+had three of the 80 entries against the 10 600 k's eight entries so 10 or so of the
+
+135
+00:11:39,440 --> 00:11:45,000
+10 600 k's results were within this range at 16 to 19 milliseconds they were tied at
+
+136
+00:11:45,000 --> 00:11:52,240
+19-22 the 3700x had 23 entries to the 14 of the 10-600k and so on there were no major
+
+137
+00:11:52,240 --> 00:11:57,200
+deviations between the buckets if you're curious about the 3300x and the 10 100 it's
+
+138
+00:11:57,200 --> 00:12:03,200
+similar the 3300x had more entries in the 13 to 16 range at 10 to 3 but after that they
+
+139
+00:12:03,200 --> 00:12:08,480
+mostly leveled out fortnite is next we used the directx 12 version of fortnite at the
+
+140
+00:12:08,480 --> 00:12:14,800
+medium preset 1080p using 100 resolution scaling multi-threaded rendering was enabled
+
+141
+00:12:14,800 --> 00:12:19,839
+vsync was disabled and the in-game frame rate was set to unlimited we entered the battle
+
+142
+00:12:19,839 --> 00:12:24,560
+lab alone under controlled conditions to do our testing these results are for comparison
+
+143
+00:12:24,560 --> 00:12:30,320
+between cpus so adding in players muddies the data to the point that it's actually useless
+
+144
+00:12:30,320 --> 00:12:34,399
+we could have tested with players anyway and just not told anyone how absolutely useless
+
+145
+00:12:34,399 --> 00:12:39,680
+the resulting data is and avoided people complaining about realistic test cases but
+
+146
+00:12:39,680 --> 00:12:44,320
+at the end of the day if you want real data that's actually useful you come to us for
+
+147
+00:12:44,320 --> 00:12:49,279
+it so we did it properly we're assuming a baseline performance level which is equivalent
+
+148
+00:12:49,279 --> 00:12:53,440
+in other words under equivalent load conditions in a match the delta should be about
+
+149
+00:12:53,440 --> 00:12:58,959
+the same because we can't recreate 100 equal loads with a multiplayer game like this
+
+150
+00:12:58,959 --> 00:13:04,800
+one we have to test it this way to retain accuracy and recreate the conditions for each
+
+151
+00:13:04,800 --> 00:13:10,160
+test here's the average latency chart the i5 10 600k ran an average against 90 passes
+
+152
+00:13:10,160 --> 00:13:17,200
+of 15.3 milliseconds with standard deviation at 1.3 the r7 3700x plotted at 15.9 and
+
+153
+00:13:17,200 --> 00:13:24,560
+1.7 so these two are once again functionally the same the i3 10 100 at 26.66 megahertz
+
+154
+00:13:24,560 --> 00:13:29,600
+actually produces a somewhat wide difference this time at 18.2 milliseconds average
+
+155
+00:13:29,600 --> 00:13:34,560
+end-to-end latency this might matter to a literal professional who's making money on
+
+156
+00:13:34,560 --> 00:13:40,639
+the game where an extra few hundred bucks for a cpu is paid for one play that executes
+
+157
+00:13:40,639 --> 00:13:45,199
+five milliseconds faster but it's unlikely to be too noticeable to most players this
+
+158
+00:13:45,199 --> 00:13:49,920
+will compound with load in theory and increasing cpu load in the game could stand to
+
+159
+00:13:49,920 --> 00:13:55,199
+position the 10600k and potentially 3700x and more significantly advantaged positions
+
+160
+00:13:55,199 --> 00:14:00,880
+against the lower end parts on this max min chart the hierarchy remains the same the
+
+161
+00:14:00,880 --> 00:14:06,880
+10600k has the lowest maximum total system latency at 18.2 milliseconds followed by
+
+162
+00:14:06,880 --> 00:14:13,360
+the 3700x 3300x and 10 100. ultimately the higher fps part is producing the lower latency
+
+163
+00:14:13,360 --> 00:14:19,279
+number which should not be news to anybody here's a histogram of the 3700x and 10 600k
+
+164
+00:14:19,279 --> 00:14:25,040
+with a bucket size of two the 10600k had more entries between 12 milliseconds and 14
+
+165
+00:14:25,040 --> 00:14:32,399
+milliseconds more entries and 14 to 16 and the 3700x had more entries in 16 to 18 than
+
+166
+00:14:32,399 --> 00:14:38,639
+more in 18 to 20. overall the 10 600k objectively plotted lower in total system latency
+
+167
+00:14:38,639 --> 00:14:44,720
+but again the value of that is entering sort of subjective voodoo magic fps gamer territory
+
+168
+00:14:44,720 --> 00:14:50,959
+where the numbers at this degree of lowness really become questionable how much you
+
+169
+00:14:50,959 --> 00:14:55,760
+can actually notice the differences the 3300x versus 10 100 histogram shows what we'd
+
+170
+00:14:55,760 --> 00:15:01,199
+expect given the previous results the 3300x has more 12 to 14 millisecond results far
+
+171
+00:15:01,199 --> 00:15:07,760
+more 14 to 16 millisecond results at 25 versus 5 and more 16 to 18 millisecond results
+
+172
+00:15:07,760 --> 00:15:13,920
+at 49 to 36. the 10 100 brings up the slower end of the scale offering more entries
+
+173
+00:15:13,920 --> 00:15:18,800
+between 18 and 22 milliseconds this is repeatable and is a real difference in a test
+
+174
+00:15:18,800 --> 00:15:23,279
+lab as in hours not necessarily just the games and that's in the very least what we
+
+175
+00:15:23,279 --> 00:15:28,480
+can take away in an objective sense overwatch is next overwatch's in-game fps slider
+
+176
+00:15:28,480 --> 00:15:33,519
+maxes out at 300 and it seems like even modifying the config files can only increase
+
+177
+00:15:33,519 --> 00:15:38,560
+that limit to 400. we decided not to go that far so these tests are unique in that both
+
+178
+00:15:38,560 --> 00:15:43,279
+cpus were running right up against the fps limit and were engine limited that makes
+
+179
+00:15:43,279 --> 00:15:46,560
+it interesting for another reason which is that we can now observe performance when
+
+180
+00:15:46,560 --> 00:15:51,519
+constrained by external force we entered the training grounds as mccree for testing
+
+181
+00:15:51,519 --> 00:15:56,240
+rather than trying to wrangle a team of bots and then we used the high preset but disabled
+
+182
+00:15:56,240 --> 00:16:01,040
+both triple buffering and reduced buffering to start with we then much to the chagrin
+
+183
+00:16:01,040 --> 00:16:05,759
+of patrick who is manually running all these tests did an identical round of tests with
+
+184
+00:16:05,759 --> 00:16:10,639
+reduced buffering enabled because of the limit hardware info showed a low and constant
+
+185
+00:16:10,639 --> 00:16:16,320
+gpu core load during our pre-testing but a high usage across multiple cpu cores all
+
+186
+00:16:16,320 --> 00:16:21,519
+four cpus easily achieved 300 fps average with these settings although the 10600k scored
+
+187
+00:16:21,519 --> 00:16:26,959
+the highest and one percent and 0.1 lows the 10-100 scored the lowest this echoes the
+
+188
+00:16:26,959 --> 00:16:31,440
+performance deltas that we saw in other uncapped tests here's the latency chart the
+
+189
+00:16:31,440 --> 00:16:36,399
+10600k is the only cpu that really differentiated itself in latency with an average
+
+190
+00:16:36,399 --> 00:16:42,160
+of 19.33 milliseconds total system latency but it had a relatively high standard deviation
+
+191
+00:16:42,160 --> 00:16:46,959
+for this test as did they all which indicates that this may be within run to run variants
+
+192
+00:16:46,959 --> 00:16:52,320
+the 3700x ran an average total system latency of 20.7 milliseconds about tied with a
+
+193
+00:16:52,320 --> 00:16:59,040
+10 100 and 3300x ultimately once again these are all mostly the same although the 10600k
+
+194
+00:16:59,040 --> 00:17:04,000
+had a technical lead it's a 1.4 millisecond difference in averages against a standard
+
+195
+00:17:04,000 --> 00:17:09,039
+deviation of 5 milliseconds counted against 80 passes so we feel comfortable calling
+
+196
+00:17:09,039 --> 00:17:14,880
+these the same from the player's standpoint this histogram shows the 10600 ks plotting
+
+197
+00:17:14,880 --> 00:17:20,400
+more 10 to 14 millisecond results with the two cpus mostly even between 14 and 18.
+
+198
+00:17:20,400 --> 00:17:26,640
+the r7 3700x has more 24 to 26 millisecond spikes and 28 to 30 millisecond spikes which
+
+199
+00:17:26,640 --> 00:17:31,520
+caused it its lower rank let's move on this average latency chart is with reduced buffering
+
+200
+00:17:31,520 --> 00:17:36,080
+enabled which didn't significantly affect performance we'd expect this setting to have
+
+201
+00:17:36,080 --> 00:17:40,320
+more of an impact if the game were running at a lower frame rate rocket league is next
+
+202
+00:17:40,320 --> 00:17:46,160
+this one has an in-game fps cap of 250 but this can be circumvented by modifying config
+
+203
+00:17:46,160 --> 00:17:52,400
+files allowing us to log fps averages well in excess of 700 with correspondingly low
+
+204
+00:17:52,400 --> 00:17:57,679
+system latency we used the high quality setting for render quality and the quality setting
+
+205
+00:17:57,679 --> 00:18:02,320
+for render detail and then controlled them for each device logging with hardware info
+
+206
+00:18:02,320 --> 00:18:07,760
+prior to testing showed high usage on just one or two cpu cores with a high gpu core
+
+207
+00:18:07,760 --> 00:18:12,559
+load percentage that still never entered the 90s averages for the four cpus were close
+
+208
+00:18:12,559 --> 00:18:17,120
+together but the variation between results was low enough that the comparison is still
+
+209
+00:18:17,120 --> 00:18:23,280
+possible the 3700x performed best by a thin margin at 10.19 milliseconds average followed
+
+210
+00:18:23,280 --> 00:18:30,559
+closely by the 10600k at 10.59 milliseconds and then the 3300x at 10.63 with the i3
+
+211
+00:18:30,559 --> 00:18:36,559
+10 100 at the bottom at an average at latency of 11.09 the maximum and minimum latency
+
+212
+00:18:36,559 --> 00:18:42,400
+charts keep the results closely packed with the 10600k and 3300x tied for having the
+
+213
+00:18:42,400 --> 00:18:47,440
+best worst results so to speak although the differences at this point are again basically
+
+214
+00:18:47,440 --> 00:18:53,120
+irrelevant here's a histogram of the 10600k and 3700x for these with 90 results logged
+
+215
+00:18:53,120 --> 00:18:58,320
+for this one for each the 3700x had about two times as many entries at eight milliseconds
+
+216
+00:18:58,320 --> 00:19:04,160
+uh then the 10600k did and then it had a few more entries at nine while the 10600k took
+
+217
+00:19:04,160 --> 00:19:09,440
+over after that the slowest result of the two belongs to the 3700x finally we threw
+
+218
+00:19:09,440 --> 00:19:13,919
+sniper elite four into the mix as well this has long been one of the best developed
+
+219
+00:19:13,919 --> 00:19:18,799
+titles from a gpu optimization standpoint and that's as tested in our gpu review suite
+
+220
+00:19:18,799 --> 00:19:24,000
+so we wanted to test it here as well in this one we're actually gpu bound with dx12
+
+221
+00:19:24,000 --> 00:19:29,280
+asynchronous compute which is why we use this 100 resolution scaling at 1080p and the
+
+222
+00:19:29,280 --> 00:19:33,679
+high preset we're within variance here with differences primarily emerging contingent
+
+223
+00:19:33,679 --> 00:19:38,960
+upon the fps for each test pass because this is bound by the gpu there's a bit more
+
+224
+00:19:38,960 --> 00:19:45,360
+fluctuation in fps than in a cpu bind and so we end up with less reliable data for a
+
+225
+00:19:45,360 --> 00:19:50,640
+cpu total system latency benchmark but interesting data nonetheless it does show you
+
+226
+00:19:50,640 --> 00:19:54,640
+where it stops mattering quite as much though when you're choosing a cpu for this and
+
+227
+00:19:54,640 --> 00:20:00,160
+that's with 100 gpu load so these numbers again aren't different in a way which really
+
+228
+00:20:00,160 --> 00:20:05,919
+matters nor is it one that we can present as being a meaningful difference it's all
+
+229
+00:20:05,919 --> 00:20:10,559
+just within run to run variation especially with the 100 gpu load so that's it then
+
+230
+00:20:10,559 --> 00:20:14,640
+for the games we've tested so far we're not really seeing any meaningful difference
+
+231
+00:20:14,640 --> 00:20:20,340
+between two similarly priced parts the 10 100 was the most consistently
+
+232
+00:20:20,559 --> 00:20:26,400
+somewhat more distant from its competitor the 3300 x but the 10 6 and the 37 were basically
+
+233
+00:20:26,400 --> 00:20:31,840
+right next to each other and indistinguishable in nearly every test now there's a few
+
+234
+00:20:31,840 --> 00:20:36,400
+times where this might start to matter more that we need to consider and talk about
+
+235
+00:20:36,400 --> 00:20:40,960
+from a testing methodology standpoint first of all if we were testing say a game like
+
+236
+00:20:40,960 --> 00:20:45,600
+total war three kingdoms where there's significantly more load on the cpu and it's more
+
+237
+00:20:45,600 --> 00:20:51,039
+distributed across the cpu there might be a scenario where the input latency as we'll
+
+238
+00:20:51,039 --> 00:20:55,520
+call it it's not really the exactly the correct term but latency the end-to-end latency
+
+239
+00:20:55,520 --> 00:21:02,480
+could be more disparate between the tested devices but again hopefully the viewership
+
+240
+00:21:02,480 --> 00:21:07,039
+here respects the amount of time required to do even what we've done now and the most
+
+241
+00:21:07,039 --> 00:21:11,679
+interest we saw was in those higher competitive titles just because it makes sense those
+
+242
+00:21:11,679 --> 00:21:17,919
+are people who are often as someone who used to to play games like source and uh and
+
+243
+00:21:17,919 --> 00:21:23,200
+other fps games those are often the people who are the first to blame anything in the
+
+244
+00:21:23,200 --> 00:21:28,559
+system other than themselves for a death in the game and so it made sense to test those
+
+245
+00:21:28,559 --> 00:21:35,600
+for the response of the mouse versus the uh the outcome so we could
+
+246
+00:21:35,600 --> 00:21:39,280
+test more cpu intensive games and maybe see different results but we've got to cap it
+
+247
+00:21:39,280 --> 00:21:43,200
+somewhere and this was it for the starter another place you might see differences emerge
+
+248
+00:21:43,200 --> 00:21:47,020
+well not differences but you might see the differences that exist
+
+249
+00:21:47,280 --> 00:21:53,280
+become more exaggerated would be in something like a in fortnight with all the players
+
+250
+00:21:53,280 --> 00:21:58,880
+loaded in in a more intense scenario but because that's not reproducible and because
+
+251
+00:21:58,880 --> 00:22:03,760
+you start interfering what you get network interference in there where now you have
+
+252
+00:22:03,760 --> 00:22:08,320
+a whole different link in the chain to consider for your latency it's just not something
+
+253
+00:22:08,320 --> 00:22:13,440
+we could realistically test and produce data we're confident in as being actually different
+
+254
+00:22:13,440 --> 00:22:20,080
+we played around with it but it was too unpredictable and so we decided that in the
+
+255
+00:22:20,080 --> 00:22:26,080
+spirit of capturing data which is actually meaningful we'd drop it so um what we would
+
+256
+00:22:26,080 --> 00:22:30,400
+expect is that the difference is seen in fortnite in the battle lab would be able to
+
+257
+00:22:30,400 --> 00:22:34,080
+you'd be able to extrapolate those and maybe expand them a little bit in multiplayer
+
+258
+00:22:34,080 --> 00:22:39,380
+so you end up probably with about the same product hierarchy but maybe an extra
+
+259
+00:22:39,919 --> 00:22:43,919
+difference somewhere in in terms of milliseconds in the results but not something we
+
+260
+00:22:43,919 --> 00:22:47,520
+can realistically test today maybe we'll be able to do that at some point in the future
+
+261
+00:22:47,520 --> 00:22:52,799
+overall then not a big difference in the devices for the end-to-end system latency and
+
+262
+00:22:52,799 --> 00:22:57,440
+there may be absolutely maybe a difference a lot of the time what you're probably feeling
+
+263
+00:22:57,440 --> 00:23:02,799
+is if you upgraded from an older cpu or system to a newer one you're experiencing the
+
+264
+00:23:02,799 --> 00:23:08,480
+total system difference not just the cpu to cpu difference but if there is a game where
+
+265
+00:23:08,480 --> 00:23:15,520
+you think maybe this might be a more uh visible or tangible difference between one
+
+266
+00:23:15,520 --> 00:23:20,720
+cpu and the next feel free to let us know below what games you think those might be
+
+267
+00:23:20,720 --> 00:23:24,880
+and we'll look into it and see if we can add it it's again it's it was something like
+
+268
+00:23:24,880 --> 00:23:30,480
+10 to 14 days of work for patrick to do this one so you'll have to give us some time
+
+269
+00:23:30,480 --> 00:23:33,600
+if we do this again that's it for this one thanks for watching subscribe for more you
+
+270
+00:23:33,600 --> 00:23:38,240
+can go to patreon.comgamersnexus or store.gamersnexus.net if you want to help us out
+
+271
+00:23:38,240 --> 00:23:41,919
+directly those are the ways that we're able to afford the equipment purchases that we
+
+272
+00:23:41,919 --> 00:23:47,580
+make for our testing content and we'll see you all next
+
+273
+00:23:48,840 --> 00:23:50,340
+time
+
+274
+00:23:51,480 --> 00:23:52,980
+[Music]
+

@@ -1,0 +1,952 @@
+1
+00:00:00,240 --> 00:00:06,400
+AMD's Radeon RX960 XT continues to be a standout GPU right now, perfectly hitting that
+
+2
+00:00:06,400 --> 00:00:10,800
+sweet spot for price to performance and well, making it a top contender for anyone building
+
+3
+00:00:10,800 --> 00:00:13,519
+a new system or looking for a solid upgrade.
+
+4
+00:00:13,519 --> 00:00:17,760
+When it comes to picking an AIB or adding board model, the market is full of options,
+
+5
+00:00:17,760 --> 00:00:19,840
+each bringing its own unique style.
+
+6
+00:00:19,840 --> 00:00:25,119
+And today, we're taking a look at the XFX RX960 XT Swift OC white.
+
+7
+00:00:25,119 --> 00:00:29,359
+This isn't just another custom card for enthusiasts building an all-white setup.
+
+8
+00:00:29,359 --> 00:00:34,719
+This card immediately grabs your attention as XFX has gone for well a super clean look
+
+9
+00:00:34,719 --> 00:00:37,440
+stripping away unnecessary bells and whistles.
+
+10
+00:00:37,440 --> 00:00:41,520
+While it does come prefactory overclocked right out of the box, you won't find flashy
+
+11
+00:00:41,520 --> 00:00:46,399
+over-the-top RGB. Instead, the focus is on having a pristine, straightforward design,
+
+12
+00:00:46,399 --> 00:00:50,559
+which should appeal to lots of people, even if it means this particular model will cost
+
+13
+00:00:50,559 --> 00:00:52,879
+a little more than the base MSRP.
+
+14
+00:00:52,879 --> 00:00:56,480
+So, how does this clean white GPU perform in the real world?
+
+15
+00:00:56,480 --> 00:00:57,680
+Well, that's what we're going to find out.
+
+16
+00:00:57,680 --> 00:01:01,739
+But before we get into that, here's a quick word from this video sponsor.
+
+17
+00:01:05,119 --> 00:01:07,600
+I may be old, but I've got character.
+
+18
+00:01:07,600 --> 00:01:11,200
+4 gig of RAM, integrated graphics, Windows Vista.
+
+19
+00:01:11,200 --> 00:01:13,439
+Yeah, I'm a bit too young for you.
+
+20
+00:01:13,439 --> 00:01:17,119
+I may not be fast, but I glow in 16 million colors.
+
+21
+00:01:17,119 --> 00:01:20,240
+30 FPS on 1080p medium settings.
+
+22
+00:01:20,240 --> 00:01:22,880
+Nah, sorry. I go for more than just good looks.
+
+23
+00:01:22,880 --> 00:01:27,100
+Oh. Oh, hello there. Ryzen 7 9800X3D,
+
+24
+00:01:27,119 --> 00:01:33,280
+strong and intelligent. MSI MPG X870 carbon Wi-Fi built for speed and stability.
+
+25
+00:01:33,280 --> 00:01:34,799
+You'd never let me down, would you?
+
+26
+00:01:34,799 --> 00:01:38,960
+MSI RTX 5090 Supreme SOC. You're so playful.
+
+27
+00:01:38,960 --> 00:01:43,119
+Be quiet Shadowbase 800 FX. It's all dark and handsome.
+
+28
+00:01:43,119 --> 00:01:45,439
+And you come with four ARGB fans.
+
+29
+00:01:45,439 --> 00:01:47,520
+You really know how to set the mood.
+
+30
+00:01:47,520 --> 00:01:52,640
+5 years labor, 2 years parts, 12 month collect and return warranty.
+
+31
+00:01:52,640 --> 00:01:54,939
+I think I'm in love.
+
+32
+00:01:55,280 --> 00:01:58,240
+The Ultra 5090 system from Cyber Power PC.
+
+33
+00:01:58,240 --> 00:02:00,560
+The only gaming PC worth swiping right on.
+
+34
+00:02:00,560 --> 00:02:03,439
+Click the link in the description to find out more.
+
+35
+00:02:03,439 --> 00:02:07,040
+So, right out of the box, the Swift OC White makes a statement.
+
+36
+00:02:07,040 --> 00:02:11,039
+The most immediate thing that you'll notice is its pristine white finish, which is a
+
+37
+00:02:11,039 --> 00:02:14,239
+huge win for anyone aiming for a clean or white build.
+
+38
+00:02:14,239 --> 00:02:18,239
+This isn't just a white shroud slapped onto a standard card.
+
+39
+00:02:18,239 --> 00:02:22,080
+It's a thoughtout design that would look great in a build which tries to focus on looking
+
+40
+00:02:22,080 --> 00:02:25,360
+clean and minimalistic, but in a good way.
+
+41
+00:02:25,360 --> 00:02:30,400
+The card uses a matte white finish, giving it a kind of premium, almost ceramic-like
+
+42
+00:02:30,400 --> 00:02:34,160
+feel in your hand. While it's not designed to be as visually intricate as some of its
+
+43
+00:02:34,160 --> 00:02:39,040
+flashier arrivals, its simplicity and solid construction does give it a robust build
+
+44
+00:02:39,040 --> 00:02:42,879
+quality. And even for a GPU that's on the cheaper end of the market, generally speaking,
+
+45
+00:02:42,879 --> 00:02:45,840
+it still feels extremely solid.
+
+46
+00:02:45,840 --> 00:02:49,599
+Now, in terms of the cooler, it has a pretty standard triple fan setup, and the fans
+
+47
+00:02:49,599 --> 00:02:53,599
+themselves are, well, straightforward, featuring standard blades and focusing purely
+
+48
+00:02:53,599 --> 00:02:57,040
+on efficient airflow rather than over-the-top visuals.
+
+49
+00:02:57,040 --> 00:03:00,560
+They don't include intricate hubs or overly complex textured fan blades.
+
+50
+00:03:00,560 --> 00:03:05,840
+Instead, XFX has gone for a functional, no frrills approach that seems to prioritize
+
+51
+00:03:05,840 --> 00:03:07,440
+performance and a clean appearance.
+
+52
+00:03:07,440 --> 00:03:12,319
+And that's also why we only see well a simple little X on the middle of the hub of the
+
+53
+00:03:12,319 --> 00:03:15,519
+fans. That can be seen as the light bounces on it.
+
+54
+00:03:15,519 --> 00:03:19,519
+The fans all spin in the same direction too, which is something we've seen be pretty
+
+55
+00:03:19,519 --> 00:03:23,760
+consistent with XFX. While other brands sometimes have the middle fans spin in the opposite
+
+56
+00:03:23,760 --> 00:03:27,519
+direction, though we will see if that makes a difference in our testing.
+
+57
+00:03:27,519 --> 00:03:32,959
+Also, unlike other more expensive cards in the XFX range, these fans aren't easily removable,
+
+58
+00:03:32,959 --> 00:03:37,280
+which I guess would have been nice to see like we have on the higher tier magnetically
+
+59
+00:03:37,280 --> 00:03:41,599
+removable versions. But I also get that XFX are trying to be as aggressive as possible
+
+60
+00:03:41,599 --> 00:03:43,120
+with the price on this model.
+
+61
+00:03:43,120 --> 00:03:48,000
+So, I guess some things have to give to be able to hit the price point that they wanted
+
+62
+00:03:48,000 --> 00:03:54,159
+to go for. In terms of physical dimensions, for a 1960 XT, this card is on the larger
+
+63
+00:03:54,159 --> 00:04:01,519
+side. It measures in at roughly 290 mm long, 135 mm high, and about 55 mm thick,
+
+64
+00:04:01,519 --> 00:04:04,400
+meaning that it's a 2.7 slot thick card.
+
+65
+00:04:04,400 --> 00:04:08,480
+While somewhat chunky, I guess, for this class of card, it should still fit comfortably
+
+66
+00:04:08,480 --> 00:04:10,480
+into most standard ATX cases.
+
+67
+00:04:10,480 --> 00:04:14,000
+Though, those pushing for a small form factor build will want to double check their
+
+68
+00:04:14,000 --> 00:04:19,759
+clearances just in case. Now, despite size, the card still feels incredibly solid when
+
+69
+00:04:19,759 --> 00:04:23,520
+it's in your hand, weighing in at 1,165 g.
+
+70
+00:04:23,520 --> 00:04:28,000
+The weight again definitely helps in making the card feel robust and just speaks to
+
+71
+00:04:28,000 --> 00:04:32,960
+the quality of the heat sink and the internal components because that adds to that allimportant
+
+72
+00:04:32,960 --> 00:04:37,840
+build quality argument. Though there will definitely be lighter and heavier 1960XTs
+
+73
+00:04:37,840 --> 00:04:42,560
+on the market. So I guess this kind of sits somewhere in between.
+
+74
+00:04:42,560 --> 00:04:46,720
+Now, as it's not the largest or heaviest card on the market, XFX don't include a stand
+
+75
+00:04:46,720 --> 00:04:52,720
+or a mount to avoid GPU sagging, which I get as again it helps to cut cost down, but
+
+76
+00:04:52,720 --> 00:04:54,400
+other brands do include something.
+
+77
+00:04:54,400 --> 00:04:57,919
+But I guess it's not exactly a dealbreaker, at least not to me.
+
+78
+00:04:57,919 --> 00:05:01,840
+Now, arguably one of the areas you're more likely to see once installed, whether that's
+
+79
+00:05:01,840 --> 00:05:04,560
+vertically or horizontally, is the top of the card.
+
+80
+00:05:04,560 --> 00:05:08,160
+And well, this sticks with that clean, uncluttered theme.
+
+81
+00:05:08,160 --> 00:05:11,120
+There's no over-the-top branding or expansive RGB.
+
+82
+00:05:11,120 --> 00:05:14,800
+Instead, lighting is kept to a minimum with just a subtle amount of light on the XFX
+
+83
+00:05:14,800 --> 00:05:18,960
+logo along the top edge. And the only other branding really is the Radeon logo at the
+
+84
+00:05:18,960 --> 00:05:23,199
+opposite end. There's also a slightly beveled edge to tie the top into the main part
+
+85
+00:05:23,199 --> 00:05:28,479
+of the shroud, which just stops it looking like one big block and just kind of goes
+
+86
+00:05:28,479 --> 00:05:30,320
+along with that design philosophy.
+
+87
+00:05:30,320 --> 00:05:33,680
+Now, unlike other attempts at white cards we've seen in the past, this definitely ticks
+
+88
+00:05:33,680 --> 00:05:37,440
+all the right boxes and well, in theory should be perfect for those who want their card
+
+89
+00:05:37,440 --> 00:05:42,639
+to blend into an all-white or even a monochrome build rather than kind of directly stealing
+
+90
+00:05:42,639 --> 00:05:44,960
+the show with vibrant light shows.
+
+91
+00:05:44,960 --> 00:05:48,720
+You also find the single eightpin power connector here, which is recessed into the cooler
+
+92
+00:05:48,720 --> 00:05:51,520
+as the PCB sits quite a bit lower.
+
+93
+00:05:51,520 --> 00:05:55,360
+This kind of small detail means that your power cable won't be pressing against your
+
+94
+00:05:55,360 --> 00:06:00,560
+side panel, preventing potential cable strain and ensuring just overall a tidier look,
+
+95
+00:06:00,560 --> 00:06:04,960
+especially in tighter cases. Moving around to the rear, a full white metal back plate
+
+96
+00:06:04,960 --> 00:06:08,479
+covers the entire PCB, featuring well, no branding at all.
+
+97
+00:06:08,479 --> 00:06:12,319
+Instead, we just see some simple artwork that stems from the slits that assist in air
+
+98
+00:06:12,319 --> 00:06:16,880
+flow. And this just helps to tie into that large cutout behind the card's large heat
+
+99
+00:06:16,880 --> 00:06:19,360
+sink to help push heat away from the card.
+
+100
+00:06:19,360 --> 00:06:22,960
+The back plate features rolled edges that again add to its clean styling.
+
+101
+00:06:22,960 --> 00:06:25,600
+And this also wraps around to the end of the card.
+
+102
+00:06:25,600 --> 00:06:29,280
+Though in all honesty, I would have liked to have seen the back plate and then the front
+
+103
+00:06:29,280 --> 00:06:34,560
+shroud potentially join on the end just to enclose things a bit more as you do get a
+
+104
+00:06:34,560 --> 00:06:36,560
+I guess a glimpse of the heat pipes.
+
+105
+00:06:36,560 --> 00:06:38,880
+And for a card that looks super clean, I don't know.
+
+106
+00:06:38,880 --> 00:06:44,400
+I just feel it cheapens it slightly and makes it look a little industrious which I guess
+
+107
+00:06:44,400 --> 00:06:46,720
+is clearly not the look that it's aiming for.
+
+108
+00:06:46,720 --> 00:06:50,240
+The rear IO is straightforward, taking up two physical slots in your case and featuring
+
+109
+00:06:50,240 --> 00:06:52,639
+a typical XFX style ventilation.
+
+110
+00:06:52,639 --> 00:06:57,520
+It features two display port 2.1A connectors and a single HDMI port, which is a change
+
+111
+00:06:57,520 --> 00:07:01,280
+up from what we've seen on other brand cards where they've opted for two HDMI ports
+
+112
+00:07:01,280 --> 00:07:03,039
+and a single display port instead.
+
+113
+00:07:03,039 --> 00:07:07,919
+Though most modern monitors will, I guess, have both connectors, so it's not a big deal,
+
+114
+00:07:07,919 --> 00:07:12,639
+and it still allows for multimonitor setups and has support for high resolutions.
+
+115
+00:07:12,639 --> 00:07:17,440
+Taking the card apart is pretty easy as each part is essentially individual and doesn't
+
+116
+00:07:17,440 --> 00:07:20,639
+require intricate screws to remove one part before the other.
+
+117
+00:07:20,639 --> 00:07:24,240
+Instead, the back plate can be removed and the fan shroud along with heat sink come
+
+118
+00:07:24,240 --> 00:07:28,080
+off as one as well, though can be separated for cleaning and maintenance should you
+
+119
+00:07:28,080 --> 00:07:33,199
+ever need to. The heat sink is well one large single block that spans the full length
+
+120
+00:07:33,199 --> 00:07:38,000
+of the PCB and beyond with a cold plate that makes direct contact for both the GPU core
+
+121
+00:07:38,000 --> 00:07:42,479
+and those all important VRAMm modules while other slim smaller plates on the card make
+
+122
+00:07:42,479 --> 00:07:47,840
+direct contact with the VRM to give the best chance of bringing the best thermal dissipation.
+
+123
+00:07:47,840 --> 00:07:51,840
+The back plate also helps with cooling with two small heat pads which with this card
+
+124
+00:07:51,840 --> 00:07:56,400
+being a 16 gig version helps to transfer heat away from the memory IC's that sit on
+
+125
+00:07:56,400 --> 00:08:00,479
+the rear of the PCB. Much like we've seen with other models as well, the PCB is quite
+
+126
+00:08:00,479 --> 00:08:04,800
+small, at least in comparison to the cooler and comes in at 165 mm long.
+
+127
+00:08:04,800 --> 00:08:08,960
+And again, much like we've seen on other models, we find a 7-phase VRM design for the
+
+128
+00:08:08,960 --> 00:08:13,840
+GPU core along with a oneplus 1 phase VRM setup for the GDDR6 memory.
+
+129
+00:08:13,840 --> 00:08:17,759
+All phases are monolithic power systems MP87993 Dr.
+
+130
+00:08:17,759 --> 00:08:22,400
+Moss chips and are rated at 50 amps each, while both the GPU and the memory phases are
+
+131
+00:08:22,400 --> 00:08:25,340
+handled by two MPS MP2868A
+
+132
+00:08:25,919 --> 00:08:30,400
+controllers. In terms of the memory, there are four Samsung GDDR6 IC's on the front
+
+133
+00:08:30,400 --> 00:08:34,719
+of the PCB surrounding the top and right side of the GPU, while the rear includes another
+
+134
+00:08:34,719 --> 00:08:39,200
+four in the same locations in a kind of mirrored stacked layout.
+
+135
+00:08:39,200 --> 00:08:44,560
+Lastly, in terms of the GPU core, XFX have opted for Honeywell PTM 7950 TIM.
+
+136
+00:08:44,560 --> 00:08:49,040
+And this is something they're kind of using on all of their 9000 series as it not only
+
+137
+00:08:49,040 --> 00:08:53,440
+helps with heat dissipation but also is easier to apply in the factory and also has
+
+138
+00:08:53,440 --> 00:08:57,600
+much better longevity compared to other conventional thermal pastes.
+
+139
+00:08:57,600 --> 00:09:00,880
+Now, as this is a factory overclock card, it comes with boosted speeds right out of the
+
+140
+00:09:00,880 --> 00:09:06,480
+box with a gain clock of 2780 MHz, which is a healthy 10% increase over the reference
+
+141
+00:09:06,480 --> 00:09:13,839
+2530 MHz spec. The boost clock also sees an increase now at 3320 MHz, which is a 6%
+
+142
+00:09:13,839 --> 00:09:17,680
+bump from the reference 3,130 MHz speed.
+
+143
+00:09:17,680 --> 00:09:20,959
+Interestingly though, these factory overclock figures are exactly what we've seen on
+
+144
+00:09:20,959 --> 00:09:25,680
+other custom cards for this particular GPU, including the Nitro Plus model from Sapphire.
+
+145
+00:09:25,680 --> 00:09:28,959
+So, it's going to be interesting to see directly how they compare.
+
+146
+00:09:28,959 --> 00:09:32,640
+Obviously not being content on sticking with those overclocks, we wanted to see if there
+
+147
+00:09:32,640 --> 00:09:36,560
+was any more headroom available that we could utilize to push our clock speeds even
+
+148
+00:09:36,560 --> 00:09:40,880
+further on both the GPU core and the memory while also bringing down that allimportant
+
+149
+00:09:40,880 --> 00:09:44,080
+voltage in the hopes of well increasing performance.
+
+150
+00:09:44,080 --> 00:09:47,920
+It's here where we increased the power limit by its maximum 10% but weren't actually
+
+151
+00:09:47,920 --> 00:09:51,120
+able to get any huge numbers in terms of clock speed increases.
+
+152
+00:09:51,120 --> 00:09:55,600
+But well, we did still get something with a 70 MHz increase on the core clock and 100
+
+153
+00:09:55,600 --> 00:10:00,000
+MHz on the memory. Though with RDNA4, memory overclocking doesn't actually tend to give
+
+154
+00:10:00,000 --> 00:10:02,959
+any huge performance jumps anyway in the real world.
+
+155
+00:10:02,959 --> 00:10:07,519
+That aside, the most important number is the minus70 molt that we were able to achieve.
+
+156
+00:10:07,519 --> 00:10:11,200
+And we'll obviously see what that means for performance a little later on.
+
+157
+00:10:11,200 --> 00:10:14,560
+First, let's take a look at the cooling performance of the card at stock during an hourong
+
+158
+00:10:14,560 --> 00:10:18,640
+F1 run at 4K on max settings to simulate a real world gaming session.
+
+159
+00:10:18,640 --> 00:10:23,360
+It's here where we found our GPU temperature averaging around an impressive 58° while
+
+160
+00:10:23,360 --> 00:10:26,800
+the memory was equally impressive, peaking at just 70° throughout.
+
+161
+00:10:26,800 --> 00:10:31,519
+All while the fan stayed whisper quiet at just over,00 RPM, making it one of the quietest
+
+162
+00:10:31,519 --> 00:10:33,200
+cards that we've ever tested.
+
+163
+00:10:33,200 --> 00:10:37,680
+As a pre-overclock card, power remained consistent around the 180 W mark.
+
+164
+00:10:37,680 --> 00:10:42,000
+And in terms of the clock speeds, we saw it peak at just over 2900 MHz, while memory
+
+165
+00:10:42,000 --> 00:10:45,200
+clocked in at the expected 2500 MHz mark.
+
+166
+00:10:45,200 --> 00:10:48,640
+With our newfound overclock and undervolt, we saw temperatures remaining around the
+
+167
+00:10:48,640 --> 00:10:52,959
+same with just a small difference in both the GPU and memory temperatures with one decreasing
+
+168
+00:10:52,959 --> 00:10:57,440
+and the other increasing. All with just a small bump in fan speed that still kept the
+
+169
+00:10:57,440 --> 00:11:00,959
+card running quiet. The big differences we saw were in the clock speeds that had the
+
+170
+00:11:00,959 --> 00:11:06,079
+GPU clock running much higher at around 3,250 MHz and the memory clock now coming in
+
+171
+00:11:06,079 --> 00:11:10,640
+100 MHz faster. Though the trade-off was in power, which saw another 20 watts being
+
+172
+00:11:10,640 --> 00:11:14,959
+consumed, though, we'll see what that means for any extra gains in real world games.
+
+173
+00:11:14,959 --> 00:11:18,560
+It's here where in a play tail, the XFX does fall short with the rival Sapphire card
+
+174
+00:11:18,560 --> 00:11:23,440
+by just under a 6% margin, which considering the clock speed matches the Sapphire does
+
+175
+00:11:23,440 --> 00:11:28,160
+go to show that the Nitro Plus card is sustaining those same clock speeds for much longer.
+
+176
+00:11:28,160 --> 00:11:31,680
+The manual overclock does help to push performance up, but we're talking a margin of
+
+177
+00:11:31,680 --> 00:11:35,519
+error one frame per second. So really, there's nothing in it, and a more aggressive
+
+178
+00:11:35,519 --> 00:11:39,760
+fan curve could have saved face a little bit and given us better performance overall.
+
+179
+00:11:39,760 --> 00:11:43,920
+As we move over to Blackmth Wukong, we don't see much variance between the XFX and Sapphire
+
+180
+00:11:43,920 --> 00:11:47,519
+card with a single FPS difference in favor to the Nitro Plus card.
+
+181
+00:11:47,519 --> 00:11:51,440
+Though the same can be said in favor to the XFX card when it comes to the allimportant
+
+182
+00:11:51,440 --> 00:11:56,000
+1% lows. Though, as we're in margin of error territory, retesting could see the card
+
+183
+00:11:56,000 --> 00:12:00,800
+swap places. Anyway, when overclocked, we see XFX take the lead, but it's by no significant
+
+184
+00:12:00,800 --> 00:12:03,040
+margin and would make no real world difference.
+
+185
+00:12:03,040 --> 00:12:08,000
+Anyway, lastly, moving over to Cyberpunk again, XFX takes a small back seat to the Sapphire
+
+186
+00:12:08,000 --> 00:12:12,240
+card by a single frame per second in both the averages and the 1% lows, and the overclock
+
+187
+00:12:12,240 --> 00:12:16,240
+sees no real change with the only difference being in the 1% lows, which shows that
+
+188
+00:12:16,240 --> 00:12:20,880
+even with an overclock and an undervolt, the XFX cooler is at its limits, at least at
+
+189
+00:12:20,880 --> 00:12:25,040
+stock. Anyway, taking a look at how temperatures compare to the other 9060 XT that we
+
+190
+00:12:25,040 --> 00:12:29,120
+had on hand, the Nitro Plus is the cooler of the two cards when it comes to the GPU
+
+191
+00:12:29,120 --> 00:12:34,000
+core by a margin of 4°. The overclock, even with the undervolt, comes in nion identically,
+
+192
+00:12:34,000 --> 00:12:38,480
+too. While the memory temperature is where we see the XFX card excel, as it comes in
+
+193
+00:12:38,480 --> 00:12:42,720
+significantly cooler at both stock and with our manual overclock, which only saw temperatures
+
+194
+00:12:42,720 --> 00:12:47,760
+rise by a small margin of 2°, though even hotter, still found the card coming in 10°
+
+195
+00:12:47,760 --> 00:12:54,320
+cooler overall. So, summing things up, the XFX Swift OC is a card that, well, truly
+
+196
+00:12:54,320 --> 00:12:58,720
+stands out. Not by trying to be the loudest or the flashiest, but by embracing a simple
+
+197
+00:12:58,720 --> 00:13:02,560
+and understated stance when it comes to design and practical performance.
+
+198
+00:13:02,560 --> 00:13:07,519
+It's for the builder who values a pristine style and a clean, minimalistic look above,
+
+199
+00:13:07,519 --> 00:13:10,240
+well, all else. This isn't just a white card.
+
+200
+00:13:10,240 --> 00:13:15,279
+It's a well-designed card that seamlessly integrates into an allwhite or, as I mentioned,
+
+201
+00:13:15,279 --> 00:13:19,360
+monochrome setup, proving that you don't need excessive RGB to make a statement.
+
+202
+00:13:19,360 --> 00:13:24,560
+And it's clear to see that XFX have prioritized, I guess, a thoughtful design, robust
+
+203
+00:13:24,560 --> 00:13:29,839
+build quality, and efficient cooling, all while maintaining, well, a quiet operation.
+
+204
+00:13:29,839 --> 00:13:32,800
+When it comes to gaming performance, the card holds its own very well.
+
+205
+00:13:32,800 --> 00:13:37,360
+While our test showed it might be a whisker behind the Sapphire Nitro Plus in some titles,
+
+206
+00:13:37,360 --> 00:13:42,560
+the differences were often within margin of error, making them negligible in real world
+
+207
+00:13:42,560 --> 00:13:47,279
+gameplay. This card, yes, it comes pre-factory overclocked, and it delivers boosted
+
+208
+00:13:47,279 --> 00:13:50,880
+speeds right out of the box. And while our manual overclock didn't yield massive frame
+
+209
+00:13:50,880 --> 00:13:55,360
+rate gains, it did prove that there's still a bit of headroom for enthusiasts to tinker
+
+210
+00:13:55,360 --> 00:13:59,040
+with. And of course, GPU toGPU, results may vary.
+
+211
+00:13:59,040 --> 00:14:03,760
+Anyway, however, where this card truly shines is in its cooling performance.
+
+212
+00:14:03,760 --> 00:14:05,820
+Despite its relatively
+
+213
+00:14:06,160 --> 00:14:11,839
+chunky size for a 960 XT, the triple fan setup and large heat sink are incredibly effective.
+
+214
+00:14:11,839 --> 00:14:16,240
+We saw impressively low GPU temperatures and even more impressive memory temperatures
+
+215
+00:14:16,240 --> 00:14:19,600
+which well ended up significantly cooler than its rival.
+
+216
+00:14:19,600 --> 00:14:23,199
+What's more impressive is that well it did this while remaining whisper quiet with fan
+
+217
+00:14:23,199 --> 00:14:28,320
+speeds rarely exceeding 1100 RPM at stock and then even when overclocked the card remained
+
+218
+00:14:28,320 --> 00:14:33,120
+barely audible. This level of thermals and low noise output is a significant win for
+
+219
+00:14:33,120 --> 00:14:37,120
+XFX and especially for a card in this kind of price bracket.
+
+220
+00:14:37,120 --> 00:14:40,639
+Now talking about price that is of course always the trickiest part.
+
+221
+00:14:40,639 --> 00:14:45,199
+The Swift OC will always come in with a slight premium over a base MSRP card, but I
+
+222
+00:14:45,199 --> 00:14:49,680
+think it's clear to see why with its clean design and higher quality components that
+
+223
+00:14:49,680 --> 00:14:53,360
+leads to the exceptional thermals and that all important quiet operation.
+
+224
+00:14:53,360 --> 00:14:58,639
+The 9060 XT itself is already positioned as a sweet spot when it comes to price to performance.
+
+225
+00:14:58,639 --> 00:15:02,720
+And this version just takes that value proposition and just well layers on a premium
+
+226
+00:15:02,720 --> 00:15:07,360
+finish. Ultimately, if you're building an all-white PC and looking for a clean, minimalistic
+
+227
+00:15:07,360 --> 00:15:10,720
+look, this card is undoubtedly one of the best options on the market.
+
+228
+00:15:10,720 --> 00:15:14,480
+It delivers excellent performance, outstanding thermals, and noise that's hard to beat
+
+229
+00:15:14,480 --> 00:15:19,040
+at this tier. While the price premium may not be for some, for those who value a unique
+
+230
+00:15:19,040 --> 00:15:22,399
+design, this card makes a very strong case for itself.
+
+231
+00:15:22,399 --> 00:15:24,480
+So, there you have it. Hopefully, you enjoyed the video.
+
+232
+00:15:24,480 --> 00:15:26,720
+If you did, a like and a sub to the channel would be amazing.
+
+233
+00:15:26,720 --> 00:15:30,639
+And if you love what we do, we've got a Patreon where you can support what we do while
+
+234
+00:15:30,639 --> 00:15:34,160
+also getting access to some really cool extras, including behind the scenes content,
+
+235
+00:15:34,160 --> 00:15:37,120
+a super special area on our Discord, and much, much more.
+
+236
+00:15:37,120 --> 00:15:39,279
+The link is, as always, down below.
+
+237
+00:15:39,279 --> 00:15:41,519
+Thanks for tuning in. I'll see you in the next one.
+
+238
+00:15:41,519 --> 00:15:43,820
+See, guys. Bye-bye.
+

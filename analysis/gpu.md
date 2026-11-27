@@ -19,7 +19,7 @@ Upscaled (DLSS, FSR, XeSS) and frame-generation figures below are context, label
 - **Price per frame is flat across the three RX 9070 cards** (R$ 52.17, 53.06 and 53.12 per 1440p frame, sheets 02, 03), so the pick follows the frame rate the use needs, not the ratio.
 - **Sources disagree on the XT at 1440p.** ScatterVolt calls the RX 9070 "where you want to stop" for 1440p and the XT "a 4K GPU" (video 23); Daniel Owen names the RX 9070 the best 1440p value and skips the XT (video 222). Hardware Unboxed buys the XT when it costs up to 15% more (video 82); here it costs 8.6% more for 7-12% (videos 82, 225; 8.5% in sheet 03). The builds take the XT; the RX 9070 is the pick for less heat.
 - **Sources disagree on 12GB at 1440p.** TechPowerUp's 25-game suite hits no VRAM limit (sheet 03); the 2026 releases do, with RT ([games-2026.md](games-2026.md)).
-- **Sources disagree on the GRE's lead over the RX 9060 XT 16GB:** TechPowerUp +31% and +35% (sheet 03), Tom's Hardware +23% and +29%, MaxMyBuild +18% and +24% (sheet 09), Daniel Owen +28% over 29 tests of 2026 games (video 220).
+- **Sources disagree on the GRE's lead over the RX 9060 XT 16GB:** TechPowerUp +31% and +35% (sheet 03), Tom's Hardware +23% and +29%, MaxMyBuild +18% and +24% (sheet 09), Daniel Owen +28% over 29 tests of 2026 games (video 220), Hardware Canucks +33% over 10 games (video 300).
 
 **Models.**
 
@@ -27,17 +27,18 @@ Upscaled (DLSS, FSR, XeSS) and frame-generation figures below are context, label
 |---|---|---|
 | RX 9070 XT | XFX Swift (6,299.99) | Measured: 79°C hotspot and the coolest memory, 74°C, at 21°C ambient; it runs cool by clocking lower and is 4-6% slower (video 75) |
 | RX 9070 XT, hot room | XFX Mercury OC (7,099.99 on 2026-11-19, sheet 02) | Coolest hotspot, 76°C, and among the fastest, but memory at 82°C (video 75) |
-| RX 9070 GRE | Gigabyte Gaming OC (4,799.99) | The only GRE below an RX 9070 XT; the next costs R$ 6,494.10 (sheet 15). Unmeasured: the Gigabyte Gaming RX 9070 XT had the hottest hotspot in video 75, and the measured GRE cards span 75-83°C at the hotspot (sheet 03) |
-| RX 9060 XT 16GB, RX 9070 | Any at the listed price | No model of either has a measured temperature; the Asus Prime 9060 XT has two heat pipes (video 62) |
+| RX 9070 GRE | Gigabyte Gaming OC (4,799.99) | The only GRE below an RX 9070 XT; the next costs R$ 6,494.10 (sheet 15). Measured: 75°C peak hotspot and 66°C memory at 1,300 RPM, "slightly louder" than the Sapphire Pulse at 74°C, 72°C and 950 RPM (video 288; no dBA, ambient not spoken). Other GRE cards span 75-83°C at the hotspot (sheet 03) |
+| RX 9060 XT 16GB | The cheapest; at equal price the XFX Swift or the Asus Prime | Hotspot / memory / VRM at 21°C ambient: XFX Swift 69 / 80 / 71°C, Asus Prime 70 / 82 / 62°C, ASRock Steel Legend 79 / 85 / 75°C, Sapphire Nitro+ 79 / 84 / 75°C (video 295); Sapphire Pulse 79°C hotspot and 85°C memory at about 16 dBA (video 290). Memory is the tight limit, and the Swift runs it 10-12°C cooler than the Nitro+ (videos 291, 292). The Asus Prime of video 62 has two heat pipes |
+| RX 9070 | Any at the listed price | No model has a measured temperature; videos 296 and 297 are unboxings that speak none |
 
-- **Avoid:** ASRock Steel Legend and Gigabyte Gaming RX 9070 XT (hottest hotspots, among the loudest; video 75); the PowerColor Reaper XT for a hot room (41 mm two-slot cooler, never measured; videos 75, 191). The Sapphire Nitro+ and ASRock Taichi use 12V-2x6, which GN dislikes at this power (video 191).
-- **Sources disagree on the Sapphire Pulse XT:** hottest GPU average (62°C) and an 86°C VRM in video 75, "ample thermal headroom" in video 156.
+- **Avoid:** ASRock Steel Legend and Gigabyte Gaming RX 9070 XT (hottest hotspots, among the loudest; video 75); the PowerColor Reaper XT for a hot room (40 mm two-slot cooler; 81°C hotspot, 82°C memory and an 87°C VRM at 21°C, the hottest VRM of either roundup; videos 191, 289). A second retail Gigabyte Gaming OC XT read 86°C at the hotspot against 88°C for the first (video 289). The Sapphire Nitro+ and ASRock Taichi use 12V-2x6, which GN dislikes at this power (video 191).
+- **Sources disagree on the Sapphire Pulse XT:** hottest GPU average (62°C) and an 86°C VRM in video 75, "ample thermal headroom" in video 156. It is also the card with 90°C memory in that roundup (video 289).
 - The PowerColor Hellhound XT (R$ 6,399.99 on 2026-11-19, sheet 02) is the US best value in video 75 but weak in noise-normalized thermals.
 - A card model changes FPS by only 4-6% within one chip (video 75).
 
 **Power and the 40°C room.**
 The XT draws 310-311 W in every GN test (videos 41, 157) and averages 309 W with spikes to 426 W (video 156); partner cards ask for 750-900 W supplies (video 191).
-The RX 9070 draws 224 W (video 41) and the GRE Pulse 244 W in another lab (sheet 03).
+The RX 9070 draws 224 W (video 41) and the GRE Pulse 244 W in another lab (sheet 03). With the CPU, a GRE system draws 332 W in Star Wars Outlaws, 11 W below an RX 9070 and 111 W below the XT (video 288). An RX 9060 XT 16GB draws 169-180 W (videos 290, 291).
 XT hotspots of 76-85°C at 21°C become roughly 95-104°C at 40°C (inference); a -100 mV undervolt was stable on every card and worth 2-6% on the XT and 5-12% on the 9070 (video 82), and in a hot room it should be used without raising board power (inference).
 
 **Rejected.**
@@ -47,7 +48,7 @@ XT hotspots of 76-85°C at 21°C become roughly 95-104°C at 40°C (inference); 
 | RX 9060 XT 8GB (3,499.99) | R$ 500 below the 16GB; 13 of 19 games use over 8GB at 1080p ultra (video 57) |
 | Arc B580 (2,349.99) | 72.2 FPS at 1080p and 53.6 at 1440p (sheet 03); the RX 9060 XT 8GB is 27-34% faster on a 10-game average (video 56); weak in Unreal Engine games in an upscaled comparison (video 57). It is the cheapest card per frame (R$ 43.84 at 1440p, sheet 03) and still fits no budget cell. User's call, 2026-11-19 |
 | RTX 5070 Ti (9,299.99) | 4-5% over the RX 9070 XT (video 80, sheet 03) for 48% more |
-| RTX 5070 12GB (6,099.99 on KaBuM!, sheet 13) | 12GB, and about 5% over the GRE for 27% more (videos 220, 225, 228) |
+| RTX 5070 12GB (6,099.99 on KaBuM!, sheet 13) | 12GB, and about 5% over the GRE for 27% more (videos 220, 225, 228, 288) |
 | RTX 5060, RTX 5060 Ti 16GB, RTX 5050 | Rejected on US prices (video 23); no Brazilian price is recorded, so this is open |
 
 ## RX 9060 XT 16GB against its rivals
@@ -151,4 +152,8 @@ XT hotspots of 76-85°C at 21°C become roughly 95-104°C at 40°C (inference); 
 - **RX 9070 XT vs RTX 5080 (video 150, April 2025):** the 9070 XT reaches up to 93% of the 5080 at 1080p and 88% at 1440p; the 5080 is "up to 27% faster" for "up to 40% more" money. RDNA 4 RT nearly caught RDNA 3 raster gaps (Cyberpunk RT 1440p: 9070 XT +24% over the 7900 XTX), but path tracing still favours Nvidia (Alan Wake 2: 5080 +54% at 1440p). 16GB fell short only in Space Marine 2 with 4K textures. An undervolted 9070 XT "below 300 W, 250, 260" still performs "decently well". Early-driver issues then: CS2 at 1440p/4K and Black Ops 6 frame generation.
 - RX 9070 XT launch reviews: within 5-6% of the RTX 5070 Ti at 4K raster while the 5070 Ti is 22-62% more efficient (video 157); in The Last of Us at 4K the RX 9070's 1% lows are 23% above the RTX 5070's (video 156). Video 71 tests 55 games but shows its FPS on screen only.
 - **Nvidia driver overhead reaches Zen 4:** on a Ryzen 5 7600 in Battlefield 6 multiplayer the RX 9070 XT is 5-10% ahead of the RTX 5080 at 1080p low and about 10% at 1080p ultra; the 5080 leads only from 1440p ultra up, and the margin is about the same on a Ryzen 5 5600. The RX 9060 XT 16GB beats the RTX 5060 Ti 16GB by 8-10% at 1080p there and loses by 6% at 1440p ultra (video 280). With four cores the overhead costs more: a quad-core trails by 14% on an RTX 3090 against 4% on an RX 6900 XT (video 275).
+- **RX 9070 GRE review (video 288, 9800X3D, native):** 84 FPS at 1440p over 15 games, the same as the RX 7900 GRE; 5-6% behind the RTX 5070, 16-17% behind the RX 9070 and 25-26% over the RTX 5060 Ti 16GB. With RT over 7 games it is 10% behind the RTX 5070 at 1440p and 17% behind the RX 9070, and in Forza Horizon 6 at extreme with RT it falls 9% behind the 16GB RX 7900 GRE, which the creator puts down to VRAM. At US$550 he says it should cost US$500 at most.
+- **RX 9070 GRE CPU scaling (video 300, 10 games, resolution not spoken):** from a 9800X3D to a Ryzen 5 5600X the GRE loses about 5% on average and the RX 9070 and RTX 5070 7-10%; Baldur's Gate 3 plateaus on the 5600X; CS2 shows no CPU scaling on these cards. The RX 9070 is 23% over the GRE there, against 19-20% in video 288 and 17-19% in sheet 03.
+- **RX 9060 XT 16GB reviews (videos 290, 295):** 70 FPS at native 1440p over 18 games, 1% behind the RTX 5060 Ti 16GB, and 6% behind at 1080p (video 295); the RX 9070 is 52-79% above it in GN's suite, and the RTX 5060 8GB drops to a 21 FPS 0.1% low in Cyberpunk at 1080p with RT medium where the 16GB card holds (video 290).
+- **Forza Horizon 6 (video 294):** the RX 9070 XT trails the RTX 5070 Ti by 4% at 1440p Extreme with RT and by 12-20% without, which Hardware Unboxed suspects is a driver problem.
 - Avoid list in November 2026 (video 23): RTX 5050 (US$400), RTX 5060 (US$440), RTX 5060 Ti 16GB, RTX 5070 (US$900), RTX 5070 Ti (US$1,350), RTX 5080 (US$2,000).

@@ -1,0 +1,980 @@
+1
+00:00:00,000 --> 00:00:02,440
+Gears of War 8, you might have heard about it.
+
+2
+00:00:02,440 --> 00:00:06,320
+It's a new game, and it's a game you can play if you want to, but if your GPU is not
+
+3
+00:00:06,320 --> 00:00:09,960
+good enough and therefore you wish to learn what the best GPU upgrade for you might
+
+4
+00:00:09,960 --> 00:00:15,120
+be, you're in luck because I have tested 44 of them, so that might help you to work
+
+5
+00:00:15,120 --> 00:00:19,080
+it out. I'm not really sure. A good amount of you didn't even realize the new Witcher
+
+6
+00:00:19,080 --> 00:00:23,800
+3 remaster was free for those of you who already owned the game despite us explaining
+
+7
+00:00:23,800 --> 00:00:27,880
+it within the first few minutes of the video, so I have to assume a lot of you have
+
+8
+00:00:27,880 --> 00:00:32,040
+already skipped this part of the video and are now looking over the graphs, so makes
+
+9
+00:00:32,040 --> 00:00:35,760
+me question why even bother trying to explain things.
+
+10
+00:00:35,760 --> 00:00:39,520
+Anyway, not to get too bogged down by that, for those of you who haven't jumped right
+
+11
+00:00:39,520 --> 00:00:42,200
+to the graphs, I'll explain how we tested the game.
+
+12
+00:00:42,200 --> 00:00:46,320
+Gears of War 8 has a built-in benchmark, which we found pretty good.
+
+13
+00:00:46,320 --> 00:00:50,160
+So, for ease of testing and the ability for you to compare your results directly with
+
+14
+00:00:50,160 --> 00:00:52,840
+ours, we're using the benchmark tool.
+
+15
+00:00:52,840 --> 00:00:57,080
+Though we did have to use separate performance monitoring software to report the 1%
+
+16
+00:00:57,080 --> 00:01:01,280
+lows as the game doesn't do that, which is a bit annoying.
+
+17
+00:01:01,280 --> 00:01:04,360
+I've tested the game using the medium and ultra presets.
+
+18
+00:01:04,360 --> 00:01:08,800
+I skipped the ludicrous preset because the performance was horrible for a very minimal
+
+19
+00:01:08,800 --> 00:01:13,240
+visual improvement. Though I have included some preset scaling data, which we'll look
+
+20
+00:01:13,240 --> 00:01:19,000
+at first. I've also tested the ultra preset with two configurations, one with the native
+
+21
+00:01:19,000 --> 00:01:25,000
+resolution and then one with upscaling using DLSS for the GeForce GPUs and FSR for the
+
+22
+00:01:25,000 --> 00:01:30,640
+Radeon and Arc GPUs. And we've gone with the maximum amount of upscaling that we generally
+
+23
+00:01:30,640 --> 00:01:32,880
+recommend at each resolution.
+
+24
+00:01:32,880 --> 00:01:39,000
+So, quality upscaling for 1080p, balanced for 1440p, and then performance for 4K.
+
+25
+00:01:39,000 --> 00:01:44,560
+Our standard Ryzen 7 9800X3D test system was used for all of the testing along with
+
+26
+00:01:44,560 --> 00:01:47,000
+the latest available display drivers.
+
+27
+00:01:47,000 --> 00:01:52,600
+Okay, let's get into it. Starting with the preset scaling data comparing the Radeon
+
+28
+00:01:52,600 --> 00:02:00,040
+RX 9700 XT and GeForce RTX 5700 Ti at 1440p, we see that using the maximum
+
+29
+00:02:00,040 --> 00:02:05,160
+we see that using the maximum ludicrous preset, the GeForce GPU takes the lead coming
+
+30
+00:02:05,160 --> 00:02:09,479
+in 11% faster. preset, the results become virtually tied.
+
+31
+00:02:09,479 --> 00:02:13,959
+The 970 XT edged out a negligible 1% advantage here.
+
+32
+00:02:13,959 --> 00:02:17,959
+Dropping from the ludicrous to the ultra preset provided a massive performance jump,
+
+33
+00:02:17,959 --> 00:02:24,520
+resulting in a 97% increase in average frame rates for the 970 XT and a 74% increase
+
+34
+00:02:24,520 --> 00:02:30,959
+for the GeForce GPU. Both GPUs saw a substantial 22% increase when downgrading from
+
+35
+00:02:30,959 --> 00:02:35,520
+the ultra to high preset, and the average frame rates remained neck and neck.
+
+36
+00:02:35,520 --> 00:02:40,680
+Then going from high to medium yields an additional 11 to 13% performance boost, and
+
+37
+00:02:40,680 --> 00:02:45,000
+here the Radeon GPU begins to pull slightly ahead by 3%.
+
+38
+00:02:45,000 --> 00:02:50,480
+Finally, dropping down from medium to low provided another 21 to 22% increase in average
+
+39
+00:02:50,480 --> 00:02:57,100
+frame rates, with the 970 XT extending its lead over the 50/70 Ti to just under 5%.
+
+40
+00:02:57,480 --> 00:03:01,640
+Now, for this test, we're using the ultra preset at the native resolution, starting
+
+41
+00:03:01,640 --> 00:03:08,320
+at 1080p. Here the RTX 5090 was able to render 139 FPS, making it 29% faster than the
+
+42
+00:03:08,320 --> 00:03:12,600
+RTX 4090, which averaged 108 FPS.
+
+43
+00:03:12,600 --> 00:03:17,160
+And then the RTX 5080 follows along closely at 102 FPS.
+
+44
+00:03:17,160 --> 00:03:24,000
+In a very tight match up, the RX 970 XT edged out the RTX 50/70 Ti by delivering 98
+
+45
+00:03:24,000 --> 00:03:28,720
+FPS compared to the Nvidia GPU's 95 FPS.
+
+46
+00:03:28,720 --> 00:03:35,840
+We also see that the standard RX 970 and RX 7900 XT both averaged 88 FPS,
+
+47
+00:03:35,840 --> 00:03:42,959
+staying well ahead of the RTX 5070, which tied the RX 970 GRE at 76
+
+48
+00:03:42,959 --> 00:03:44,459
+FPS.
+
+49
+00:03:44,680 --> 00:03:50,080
+This means that the RTX 50/70 Ti maintained a substantial 25% performance advantage
+
+50
+00:03:50,080 --> 00:03:53,060
+over the standard RTX 5070.
+
+51
+00:03:53,360 --> 00:03:59,920
+Interestingly, at 1080p, VRAM capacity is not a limiting factor for most 8 GB cards.
+
+52
+00:03:59,920 --> 00:04:07,640
+The 6 and 8 GB and 8 GB versions of the 5060 Ti, 9060 XT, and a 4060 Ti performed identically,
+
+53
+00:04:07,640 --> 00:04:14,980
+delivering 59 FPS, 58 FPS, and 50 FPS respectively, regardless of the memory capacity.
+
+54
+00:04:15,280 --> 00:04:23,160
+However, the 4 GB RX 9050 only managed 21 FPS compared to the 8 GB version's 33 FPS,
+
+55
+00:04:23,160 --> 00:04:27,280
+demonstrating that 4 GB is heavily bottlenecked at 1080p.
+
+56
+00:04:27,280 --> 00:04:32,160
+Well, that and the fact that AMD halved the memory bandwidth of the 4 GB OEM model.
+
+57
+00:04:32,160 --> 00:04:38,600
+Then, below 30 FPS, cards like the RX 6650 XT and RTX 3050 begin to struggle, strongly
+
+58
+00:04:38,600 --> 00:04:41,780
+suggesting that the settings here should be lowered.
+
+59
+00:04:42,120 --> 00:04:47,120
+Stepping up to 1440p, the strain on the GPUs increases significantly.
+
+60
+00:04:47,120 --> 00:04:55,600
+Here, the RTX 5090 averaged 111 FPS to make it 37% faster than the RTX 4090 at 81 FPS.
+
+61
+00:04:55,600 --> 00:05:02,640
+The RTX 5080 hit 75 FPS, trailing the 4090 by a small margin, while the RX 9070
+
+62
+00:05:02,640 --> 00:05:10,300
+XT and RTX 5070 Ti are virtually tied, delivering 69 FPS and 68 FPS respectively.
+
+63
+00:05:10,600 --> 00:05:16,720
+Further down the stack, the standard RX 5070 managed 53 FPS, meaning the RTX 5070 Ti
+
+64
+00:05:16,720 --> 00:05:20,800
+extended its lead to 28% over its sibling.
+
+65
+00:05:20,800 --> 00:05:27,840
+The RX 9070 Ti sits right behind the 5070 at 52 FPS, while the RTX 3090 matched
+
+66
+00:05:27,840 --> 00:05:30,980
+up closely at 49 FPS.
+
+67
+00:05:31,080 --> 00:05:36,040
+Just like what we saw at 1080p, the 8 GB VRAM capacity does not heavily bottleneck the
+
+68
+00:05:36,040 --> 00:05:43,200
+mid-range cards at 1440p. The 16 and 8 GB models of the RTX 5060 Ti, RX
+
+69
+00:05:43,200 --> 00:05:49,260
+9060 XT, and RTX 4060 Ti continued to perform identically.
+
+70
+00:05:49,280 --> 00:05:55,320
+Budget options did drop down into the mid-20s and teens with the RX 9050 4GB falling
+
+71
+00:05:55,320 --> 00:05:58,580
+to an unplayable 14 FPS.
+
+72
+00:05:59,080 --> 00:06:03,880
+Moving up to the extreme 4K resolution, basically nothing can render the game at a high
+
+73
+00:06:03,880 --> 00:06:10,080
+refresh rate here. For example, the RTX 5090 stands alone as the only card capable of
+
+74
+00:06:10,080 --> 00:06:15,640
+breaking the 60 FPS barrier, rendering an average of 70 FPS to make it 40% faster than
+
+75
+00:06:15,640 --> 00:06:20,220
+the RTX 4090, which managed just 50 FPS.
+
+76
+00:06:20,280 --> 00:06:28,580
+The RTX 5080 trails further behind at 42 FPS, while the RX 7900 XTX sits at 39 FPS.
+
+77
+00:06:28,680 --> 00:06:36,440
+The RTX 5070 Ti and RX 9070 XT remain close, averaging 37 FPS and 36 FPS respectively,
+
+78
+00:06:36,440 --> 00:06:39,520
+tying closely with the RTX 4080.
+
+79
+00:06:39,520 --> 00:06:46,700
+The standard RTX 5070 and RX 3090 both finished deadlocked at a modest 28 FPS.
+
+80
+00:06:47,480 --> 00:06:51,200
+The VRAM situation changes dramatically at 4K as you might expect.
+
+81
+00:06:51,200 --> 00:06:55,240
+Here we're seeing 8GB becoming a bit of a problem, though it doesn't really matter as
+
+82
+00:06:55,240 --> 00:06:59,600
+frame rates are extremely low even for these 16GB models.
+
+83
+00:06:59,600 --> 00:07:06,080
+The 16GB version of the RTX 5060 Ti, for example, it managed a meager 21 FPS, while
+
+84
+00:07:06,080 --> 00:07:09,480
+the 8GB version collapsed to just 13 FPS.
+
+85
+00:07:09,480 --> 00:07:14,720
+And that gave the 16GB model a massive 61% lead, but again both of them were unusable
+
+86
+00:07:14,720 --> 00:07:22,120
+here. Similarly, the 16GB 9060 XT delivered 20 FPS compared to 16 FPS for the 8GB
+
+87
+00:07:22,120 --> 00:07:26,280
+variant. So, that's a 25% performance advantage.
+
+88
+00:07:26,280 --> 00:07:30,400
+Below this point, though, I think it's fair to say by anyone's standard we are running
+
+89
+00:07:30,400 --> 00:07:35,800
+into unplayable territory. And even the higher-end GPUs will require upscaling with
+
+90
+00:07:35,800 --> 00:07:38,640
+the ultra preset, especially at 4K.
+
+91
+00:07:38,640 --> 00:07:41,660
+So, let's go take a look at that now.
+
+92
+00:07:41,840 --> 00:07:46,440
+For the 1080p resolution testing, we utilized the quality upscaling mode paired with
+
+93
+00:07:46,440 --> 00:07:53,540
+the ultra preset using DLSS for the GeForce GPUs and FSR for the Radeon and Arc GPUs.
+
+94
+00:07:53,800 --> 00:08:00,600
+The GeForce RTX 5090 rendered an average of 162 FPS to just outpace the RTX 5080, which
+
+95
+00:08:00,600 --> 00:08:07,800
+delivered 151 FPS, while the previous generation RTX 4090 trailed behind both at 139
+
+96
+00:08:07,800 --> 00:08:13,360
+FPS. Moving down the product stack, we find a fiercely competitive grouping emerge between
+
+97
+00:08:13,360 --> 00:08:20,340
+the RTX 5070 Ti, Radeon RX 970 XT, and the standard RX 970.
+
+98
+00:08:20,360 --> 00:08:28,040
+The RTX 5070 Ti edged out the competition with 127 FPS, but the RX 970 XT and RX 970
+
+99
+00:08:28,040 --> 00:08:34,460
+were right on its heels, delivering 125 and 124 FPS respectively.
+
+100
+00:08:34,560 --> 00:08:39,760
+These newer high-end offerings all managed to outperform the last generation RTX 4080,
+
+101
+00:08:39,760 --> 00:08:42,940
+which topped out at 120 FPS.
+
+102
+00:08:43,039 --> 00:08:49,440
+Further down the graph, the RTX 5070 averaged 109 FPS, effectively tying the RTX 4070
+
+103
+00:08:49,440 --> 00:08:56,160
+Ti Super and establishing a notable 15 FPS gap behind the standard RX 970.
+
+104
+00:08:56,160 --> 00:09:01,120
+As expected, the data demonstrates that 8 GB of VRAM is entirely sufficient under these
+
+105
+00:09:01,120 --> 00:09:03,720
+specific upscaled conditions.
+
+106
+00:09:03,720 --> 00:09:09,960
+The 16 and 8 GB variants of the RTX 5060 Ti performed identically, both averaging 87
+
+107
+00:09:09,960 --> 00:09:15,240
+FPS. And we observed the exact same identical performance scaling with the Radeon RX
+
+108
+00:09:15,240 --> 00:09:22,640
+960 XT 16 and 8 GB models, both of which rendered 85 FPS, as well as the RTX
+
+109
+00:09:22,640 --> 00:09:27,660
+4060 Ti models, both of which rendered 75 FPS.
+
+110
+00:09:28,160 --> 00:09:34,640
+For around 60 FPS, the older RX 6800 or RTX 3060 Ti will do, though current generation
+
+111
+00:09:34,640 --> 00:09:41,880
+entry-level our like the RTX 5050 fell short with 57 FPS and the RX 9050 8 GB with just
+
+112
+00:09:41,880 --> 00:09:48,840
+44 FPS. Then near the very bottom of our graph, you'll find the 4 GB Radeon RX 9050,
+
+113
+00:09:48,840 --> 00:09:54,880
+which struggled significantly only managing an average of 38 FPS and dropping to 29
+
+114
+00:09:54,880 --> 00:09:57,700
+FPS for the 1% lows.
+
+115
+00:09:57,760 --> 00:10:02,600
+Stepping up to a 1440p output resolution, this testing utilized the balanced upscaling
+
+116
+00:10:02,600 --> 00:10:05,600
+mode while using the ultra preset.
+
+117
+00:10:05,600 --> 00:10:09,880
+As you'd expect, the RTX 5090 maintained its dominant position at the top of our graph
+
+118
+00:10:09,880 --> 00:10:14,120
+delivering an impressive 152 FPS average.
+
+119
+00:10:14,120 --> 00:10:19,160
+In a notable shift from the 1080p results, the older RTX 4090 managed to overtake the
+
+120
+00:10:19,160 --> 00:10:26,760
+RTX 5080 rendering 126 FPS compared to the 5080's 119 FPS.
+
+121
+00:10:26,760 --> 00:10:30,920
+Then in the highly contested mid-range or high-end, whatever you want to call it, the
+
+122
+00:10:30,920 --> 00:10:36,880
+RTX 5070 Ti widened its gap slightly over the AMD competition pulling ahead with 112
+
+123
+00:10:36,880 --> 00:10:44,200
+FPS. The RX 9070 XT followed with 109 FPS while the standard RX 9070 averaged
+
+124
+00:10:44,200 --> 00:10:49,180
+106 FPS placing it in a dead heat with the RTX 4080.
+
+125
+00:10:49,240 --> 00:10:54,480
+The standard RX 5070 experienced a significant performance drop relative to its Ti sibling
+
+126
+00:10:54,480 --> 00:11:01,800
+falling to 94 FPS, which placed it slightly behind the RTX 4070 Ti Super and RX 7900
+
+127
+00:11:01,800 --> 00:11:03,300
+XT.
+
+128
+00:11:03,320 --> 00:11:08,040
+This resulted in an 18 FPS performance deficit for the baseline 5070 compared to the
+
+129
+00:11:08,040 --> 00:11:14,560
+5070 Ti. Crucially, the 8 GB VRAM capacity limitation remained a non-issue despite the
+
+130
+00:11:14,560 --> 00:11:17,480
+higher 1440p output resolution.
+
+131
+00:11:17,480 --> 00:11:22,120
+And this is largely because Gears of War ED doesn't use that much VRAM and the internal
+
+132
+00:11:22,120 --> 00:11:27,160
+rendering resolution of the balanced upscaling mode kept memory usage in check.
+
+133
+00:11:27,160 --> 00:11:34,520
+The RTX 5060 Ti 16 and 8 GB models remained perfectly tied at 73 FPS, while the 960
+
+134
+00:11:34,520 --> 00:11:39,840
+XT 16 8 GB variants also delivered identical performance with 69 FPS.
+
+135
+00:11:39,840 --> 00:11:44,840
+And we also saw that both versions of the 4060 Ti managed 61 FPS.
+
+136
+00:11:44,840 --> 00:11:50,320
+Below the 60 FPS threshold, older hardware like the RTX 3060 and budget cards like the
+
+137
+00:11:50,320 --> 00:11:55,140
+Intel Arc A580, they both averaged 40 FPS.
+
+138
+00:11:55,760 --> 00:12:01,400
+Moving on to the 4K output resolution, this testing used the performance upscaling preset,
+
+139
+00:12:01,400 --> 00:12:06,880
+and even with upscaling heavily assisting the hardware, the RTX 5090 was the only GPU
+
+140
+00:12:06,880 --> 00:12:12,940
+to break into triple digits, averaging an impressive 125 FPS.
+
+141
+00:12:13,120 --> 00:12:18,440
+The RTX 4090 followed with 99 FPS, reestablishing a comfortable lead over the newer
+
+142
+00:12:18,440 --> 00:12:23,880
+RTX 5080, which only managed 86 FPS under these conditions.
+
+143
+00:12:23,880 --> 00:12:27,960
+A very interesting shift occurred in the mid-range tier with the Radeon architecture
+
+144
+00:12:27,960 --> 00:12:32,440
+seeming to handle the 4K scaling better than Nvidia's current generation.
+
+145
+00:12:32,440 --> 00:12:38,480
+For example, the 970 XT overtook the 5070 Ti, rendering 82 FPS compared to the GeForce
+
+146
+00:12:38,480 --> 00:12:45,680
+GPU's 78 FPS. The RX 970 also performed exceptionally well, matching the RTX 4080
+
+147
+00:12:45,680 --> 00:12:52,320
+at 76 FPS. Meanwhile, the baseline RTX 5070 struggled to keep pace with its immediate
+
+148
+00:12:52,320 --> 00:12:55,560
+competitors, dropping down to 62 FPS.
+
+149
+00:12:55,560 --> 00:13:02,680
+This placed it behind the older RX 7900 GRE, along with the RX 970 GRE, both of which
+
+150
+00:13:02,680 --> 00:13:08,960
+averaged 63 FPS. One of the more fascinating takeaways from this 4K upscale data was
+
+151
+00:13:08,960 --> 00:13:11,960
+the behavior of the 8 GB graphics cards.
+
+152
+00:13:11,960 --> 00:13:16,880
+Unlike native 4K rendering, which completely crippled the 8 GB hardware, the performance
+
+153
+00:13:16,880 --> 00:13:21,600
+upscaling mode's 1080p internal render resolution prevented VRAM bottlenecking.
+
+154
+00:13:21,600 --> 00:13:28,360
+As a result, the 16 and 8 GB models of the RX 960 XT performed identically at 47 FPS.
+
+155
+00:13:28,360 --> 00:13:34,880
+The RTX 5060 Ti models also tied at 46 FPS and the 4060 Ti models both delivered 40
+
+156
+00:13:34,880 --> 00:13:40,400
+FPS. Therefore, the use of heavy upscaling not only completely masked the VRAM deficits,
+
+157
+00:13:40,400 --> 00:13:46,780
+but it also made the game playable on hardware such as the 5060 Ti and 9060 XT.
+
+158
+00:13:46,960 --> 00:13:50,880
+Moving on to the medium preset testing, and again we'll start with the 1080p data.
+
+159
+00:13:50,880 --> 00:13:58,120
+Here the GeForce RTX 5090 averaged 173 FPS while maintaining 1% lows of 103 FPS.
+
+160
+00:13:58,120 --> 00:14:02,520
+But behind the flagship we once again see a tightly contested battle unfold for second
+
+161
+00:14:02,520 --> 00:14:08,240
+place. The RTX 5080 did manage to edge out the immediate competition with 136 FPS, but
+
+162
+00:14:08,240 --> 00:14:16,600
+the RTX 4090 and 9070 XT were right on its heels rendering 135 FPS and 134 FPS respectively.
+
+163
+00:14:16,600 --> 00:14:23,000
+Further down the stack, the RTX 5070 Ti produced 128 FPS narrowly beating both the standard
+
+164
+00:14:23,000 --> 00:14:30,500
+RX 9070 and the old RX 7900 XTX which tied at 126 FPS.
+
+165
+00:14:30,760 --> 00:14:34,760
+And then we see a significant performance gap emerge between Nvidia's 70 class siblings
+
+166
+00:14:34,760 --> 00:14:39,400
+as the baseline RTX 5070 only managed 107 FPS.
+
+167
+00:14:39,400 --> 00:14:45,760
+And this left it trailing the RTX 5070 Ti by 21 FPS placing it directly in line with
+
+168
+00:14:45,760 --> 00:14:50,860
+the RX 9070 Jerey which averaged 106 FPS.
+
+169
+00:14:51,080 --> 00:14:56,200
+And it's worth noting that the medium preset at 1080p was very gentle on memory usage
+
+170
+00:14:56,200 --> 00:15:00,040
+meaning the 8 GB graphics cards faced no VRAM bottlenecks.
+
+171
+00:15:00,040 --> 00:15:05,280
+And we see that the 8 and 16 GB models of the 9060 XT for example performed identically
+
+172
+00:15:05,280 --> 00:15:11,580
+at 84 FPS just as the 5060 Ti models both delivered 83 FPS.
+
+173
+00:15:11,800 --> 00:15:15,880
+In fact, the only memory related struggle occurred at the absolute bottom of our graph
+
+174
+00:15:15,880 --> 00:15:22,480
+where the 4 GB RX 9050 maxed out at 37 FPS falling behind 8 GB budget options like the
+
+175
+00:15:22,480 --> 00:15:26,260
+Radeon RX 7600 at 49 FPS.
+
+176
+00:15:26,360 --> 00:15:31,640
+Increasing the resolution to native 1440p on the medium preset increases the GPU strain,
+
+177
+00:15:31,640 --> 00:15:37,360
+but still the RTX 5090 managed to render an average of 143 FPS with a rock solid 1%
+
+178
+00:15:37,360 --> 00:15:43,880
+low of 100 FPS. In a notable shift though from the 1080p results, the older RTX 4090
+
+179
+00:15:43,880 --> 00:15:51,000
+overtook the RTX 5080 delivering 108 FPS compared to the newer cards 101 FPS.
+
+180
+00:15:51,000 --> 00:15:56,920
+The Radeon RX 970 XT maintained a strong position averaging 95 FPS and successfully
+
+181
+00:15:56,920 --> 00:16:00,380
+outpacing the RTX 5070 Ti.
+
+182
+00:16:00,400 --> 00:16:06,120
+Then we have the standard RX 570 which was left trading blows with the 970 GR at 73
+
+183
+00:16:06,120 --> 00:16:11,460
+FPS and the RTX 4070 Ti Super at 76 FPS.
+
+184
+00:16:11,520 --> 00:16:15,760
+Once again, VRAM capacity proved completely irrelevant for the 8GB cards under these
+
+185
+00:16:15,760 --> 00:16:20,880
+specific settings. The 16 and 8GB models of the RTX 5060 Ti for example were deadlocked
+
+186
+00:16:20,880 --> 00:16:27,240
+at 56 FPS. And we see the exact same performance for the 8 and 16GB 960 XT variants,
+
+187
+00:16:27,240 --> 00:16:30,420
+both of which delivered 56 FPS.
+
+188
+00:16:30,600 --> 00:16:35,440
+Then at the bottom of the stack, the budget highway began to crumble with the RTX 3050
+
+189
+00:16:35,440 --> 00:16:43,460
+8GB falling to 22 FPS and the 4GB RX 950 rendering just 24 FPS.
+
+190
+00:16:43,800 --> 00:16:48,680
+Pushing the game to a native 4K resolution using the medium preset severely limited
+
+191
+00:16:48,680 --> 00:16:51,160
+the overall frame rate across the board.
+
+192
+00:16:51,160 --> 00:16:57,520
+And as a result, the RTX 5090 remained the only GPU capable of providing a higher refresh
+
+193
+00:16:57,520 --> 00:17:04,760
+rate experience. Nvidia's flagship averaged 93 FPS beating the RTX 4090 by a 39%
+
+194
+00:17:04,760 --> 00:17:10,959
+margin. The RTX 5080 fell further behind the 4090 rendering 58 FPS.
+
+195
+00:17:10,959 --> 00:17:18,040
+Below that, the RX 970 XT and RTX 5070 Ti engaged in a near tie outputting 52
+
+196
+00:17:18,040 --> 00:17:25,880
+FPS and 51 FPS respectively, which effectively matched the older RTX 4080 and RX 7900
+
+197
+00:17:25,880 --> 00:17:28,860
+XTX at 50 FPS.
+
+198
+00:17:29,120 --> 00:17:34,880
+Further down the graph, the baseline RTX 5070 managed just 39 FPS, tying perfectly with
+
+199
+00:17:34,880 --> 00:17:39,860
+the RX 970 GRE and legacy RTX 3090.
+
+200
+00:17:40,520 --> 00:17:45,000
+And we again see that even at 4K with the medium preset, it's not a problem if you only
+
+201
+00:17:45,000 --> 00:17:51,200
+have 8 GB of VRAM. Still, despite avoiding a VRAM bottleneck, the mid to lower-end T
+
+202
+00:17:51,200 --> 00:17:57,080
+GPUs did lack the raw compute power for native 4K, falling well below 30 FPS.
+
+203
+00:17:57,080 --> 00:18:02,680
+And we see this from parts such as the RTX 3050 and RX 9050, both of which were dragged
+
+204
+00:18:02,680 --> 00:18:05,580
+down to a measly 11 FPS.
+
+205
+00:18:05,720 --> 00:18:07,440
+So, there you have it. Gears of War E-Day.
+
+206
+00:18:07,440 --> 00:18:10,200
+It's a great-looking game that's relatively easy to run.
+
+207
+00:18:10,200 --> 00:18:14,040
+Our only real criticism of the game is that there's quite a lot of ray tracing noise
+
+208
+00:18:14,040 --> 00:18:18,160
+when using the ultra preset, but we have a few tweaks for improving that, which Tim
+
+209
+00:18:18,160 --> 00:18:21,520
+outlined in his video. So, if you haven't already watched that, go check it out.
+
+210
+00:18:21,520 --> 00:18:23,880
+I'll put the link in the video description.
+
+211
+00:18:23,880 --> 00:18:28,160
+For those of you targeting the ultra settings at 1080p, for 60 FPS, you'll be able to
+
+212
+00:18:28,160 --> 00:18:34,360
+enjoy the game using a 9060 XT, 5060 Ti, or older generation hardware such as an RTX
+
+213
+00:18:34,360 --> 00:18:39,120
+3080, 4070, or 7800 XT, for example.
+
+214
+00:18:39,120 --> 00:18:45,400
+Native 1440p is a bit more difficult as you require a Radeon RX 9070, GeForce RTX 4080,
+
+215
+00:18:45,400 --> 00:18:50,880
+or anything faster. Having said that though, if you're okay with enabling balanced upscaling,
+
+216
+00:18:50,880 --> 00:18:53,120
+hitting 60 FPS is going to be pretty easy.
+
+217
+00:18:53,120 --> 00:18:57,440
+For example, it's possible with an RTX 4060 Ti 8 GB.
+
+218
+00:18:57,440 --> 00:19:01,680
+The really good news is the game looks great even with the medium preset, and achieving
+
+219
+00:19:01,680 --> 00:19:04,880
+60 FPS at native 1080p was very easy.
+
+220
+00:19:04,880 --> 00:19:11,080
+Older GPUs such as the RTX 3060 Ti or 6750 XT worked well here.
+
+221
+00:19:11,080 --> 00:19:15,760
+Even at 1440p, you'll get away with previous generation mid-range hardware, especially
+
+222
+00:19:15,760 --> 00:19:18,660
+if you're happy to enable a bit of upscaling.
+
+223
+00:19:18,680 --> 00:19:23,040
+As I noted several times in this video, VRAM isn't a concern for this title.
+
+224
+00:19:23,040 --> 00:19:29,560
+The 8 GB GPUs did well, and even the 4 GB 9050 didn't suffer from its measly VRAM buffer,
+
+225
+00:19:29,560 --> 00:19:34,040
+though the reduced memory bandwidth was certainly an issue with the 8 GB model delivering
+
+226
+00:19:34,040 --> 00:19:38,800
+35% greater performance using the lowest settings that we tested with.
+
+227
+00:19:38,800 --> 00:19:43,240
+Sadly, Intel's Arc GPUs performing very poorly in this title.
+
+228
+00:19:43,240 --> 00:19:49,160
+The B580, for example, was often slower than the Radeon RX 9050, which is very bad.
+
+229
+00:19:49,160 --> 00:19:53,600
+Hopefully, Intel can address that with a driver update soon, because those Arc GPUs
+
+230
+00:19:53,600 --> 00:19:57,880
+are very good value right now, and it'd be good for Intel to stay on top of the drivers
+
+231
+00:19:57,880 --> 00:19:59,760
+and get the full performance out of them.
+
+232
+00:19:59,760 --> 00:20:02,400
+Anyway, that is going to do it for this video.
+
+233
+00:20:02,400 --> 00:20:05,600
+Sorry about my voice, I know it's probably been a bit difficult to listen to it compared
+
+234
+00:20:05,600 --> 00:20:07,360
+to normal, or maybe not, I don't know.
+
+235
+00:20:07,360 --> 00:20:10,840
+Uh but anyway, I have had the flu for the last week and a half, but I'm starting to
+
+236
+00:20:10,840 --> 00:20:16,000
+feel okay now. Just my voice hasn't quite caught up yet, but I will give it a rest after
+
+237
+00:20:16,000 --> 00:20:20,200
+this, and the next video should be back to normal, hopefully.
+
+238
+00:20:20,200 --> 00:20:23,720
+Uh if you'd like to support the channel more directly, we have the join button or Patreon.
+
+239
+00:20:23,720 --> 00:20:27,520
+Signing up to either one of those will give you access to our exclusive Discord server,
+
+240
+00:20:27,520 --> 00:20:30,880
+monthly live streams, Q&A stuff, and behind-the-scenes content.
+
+241
+00:20:30,880 --> 00:20:32,200
+So, check that out if you're interested.
+
+242
+00:20:32,200 --> 00:20:35,720
+If not, it's perfectly fine. And of course, I would like to thank you for watching this
+
+243
+00:20:35,720 --> 00:20:39,700
+video. I'm your host, Steve. [music] See you again next time.
+
+244
+00:20:45,169 --> 00:20:46,669
+>> [music]
+
+245
+00:20:49,754 --> 00:20:51,254
+[music]
+

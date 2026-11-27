@@ -1,0 +1,2472 @@
+1
+00:00:00,000 --> 00:00:04,120
+I'm so ridiculously excited to play Resident Evil Requiem, but first let's benchmark
+
+2
+00:00:04,120 --> 00:00:08,000
+it a little bit for you guys and I am doing it at launch with the full release version
+
+3
+00:00:08,000 --> 00:00:10,360
+of the game, not pre-release builds or anything like that.
+
+4
+00:00:10,360 --> 00:00:12,720
+So, this is the full-on user experience.
+
+5
+00:00:12,720 --> 00:00:15,040
+And what are we going to be testing this out on?
+
+6
+00:00:15,040 --> 00:00:20,800
+Well, the recommended GPU for the game is an RTX 2060 Super 8 GB or a Radeon RX 6600.
+
+7
+00:00:20,800 --> 00:00:26,680
+I don't have a 2060 Super 8 GB, but I do have uh an RTX 3060 12 GB.
+
+8
+00:00:26,680 --> 00:00:29,480
+So, if we look at something like the TechPowerUp relative performance chart, that puts
+
+9
+00:00:29,480 --> 00:00:33,240
+me bit ahead of the recommended but we're in the same ballpark.
+
+10
+00:00:33,240 --> 00:00:38,020
+Now, if you want to upgrade to crush this game, you should check out Jawa.gg
+
+11
+00:00:38,240 --> 00:00:39,720
+rather than try to buy something new.
+
+12
+00:00:39,720 --> 00:00:41,800
+The new GPU market sucks right now.
+
+13
+00:00:41,800 --> 00:00:47,120
+Uh like even buying an RTX 5060, $340 for the lowest price and it goes way up from there.
+
+14
+00:00:47,120 --> 00:00:52,200
+Well, if you check out Jawa.gg, get something like a 3060 Ti, which is almost as powerful
+
+15
+00:00:52,200 --> 00:00:56,560
+as an RTX 5060 for 225. That is a much better deal.
+
+16
+00:00:56,560 --> 00:00:59,600
+They have tons of other GPUs available as well.
+
+17
+00:00:59,600 --> 00:01:03,080
+Uh and as if you don't want to just get into the GPU, you want to get a whole new system,
+
+18
+00:01:03,080 --> 00:01:04,720
+they have a tons of custom builds.
+
+19
+00:01:04,720 --> 00:01:06,120
+You can find exactly what you're looking for.
+
+20
+00:01:06,120 --> 00:01:11,000
+Looking for a specific performance, a specific games, certain parts, shop by theme,
+
+21
+00:01:11,000 --> 00:01:14,760
+and you can fund your upgrade by selling your parts on Jawa.
+
+22
+00:01:14,760 --> 00:01:17,680
+Uh Jawa will even go the maximum convenience option for you.
+
+23
+00:01:17,680 --> 00:01:20,040
+You can sell them your CPU or GPU directly.
+
+24
+00:01:20,040 --> 00:01:22,640
+You can click this button to get an instant offer.
+
+25
+00:01:22,640 --> 00:01:27,040
+Uh or you could become a Jawa seller, set your own price, create your own listing.
+
+26
+00:01:27,040 --> 00:01:34,420
+Uh tons of great reviews and I can save you $10 off your first purchase using code Owen10.
+
+27
+00:01:34,440 --> 00:01:38,080
+But, anyway, the rest of my system that I'm going to be testing out here is going to
+
+28
+00:01:38,080 --> 00:01:43,800
+be a Ryzen 5 5600, which is above their recommended Ryzen 5 5500.
+
+29
+00:01:43,800 --> 00:01:48,480
+And I do have 32 GB of RAM in the system cuz that didn't used to be a luxury.
+
+30
+00:01:48,480 --> 00:01:50,680
+It was reasonably affordable.
+
+31
+00:01:50,680 --> 00:01:52,960
+Oh my goodness, prices these days.
+
+32
+00:01:52,960 --> 00:01:57,600
+Uh anyway, so let's go ahead and take a look at the kinds of settings we have available
+
+33
+00:01:57,600 --> 00:02:01,020
+here. Uh so right now I'm on a 1440p
+
+34
+00:02:01,080 --> 00:02:06,720
+display uh and I'm capturing on a capture card on a second PC, so the uh the capture
+
+35
+00:02:06,720 --> 00:02:08,880
+has nothing to do with the performance that we're seeing here.
+
+36
+00:02:08,880 --> 00:02:10,800
+That's being captured separately.
+
+37
+00:02:10,800 --> 00:02:15,080
+Uh and the first thing I usually like to do is see what a game will auto configure to.
+
+38
+00:02:15,080 --> 00:02:19,040
+But notice this, if I try to auto configure, first of all, it asked me about prioritize
+
+39
+00:02:19,040 --> 00:02:23,560
+quality of performance. If I try to prioritize quality, and again we're on the RTX 3060
+
+40
+00:02:23,560 --> 00:02:28,720
+12 GB right now, uh it it measures your PC's performance, uh but when I tried this a
+
+41
+00:02:28,720 --> 00:02:32,959
+second ago, it gave up. It said I need [laughter] to lower my monitor resolution.
+
+42
+00:02:32,959 --> 00:02:37,360
+Uh yeah, so it failed. Um so I'm wondering if it just feels like the 3060 can't hand
+
+43
+00:02:37,360 --> 00:02:41,840
+for handle the 1440p display, so we might need to customize some things here, or maybe
+
+44
+00:02:41,840 --> 00:02:45,720
+we could start out at 1080p uh and kind of go from there.
+
+45
+00:02:45,720 --> 00:02:51,200
+Although I am curious if we auto configure uh for performance if we get a better option.
+
+46
+00:02:51,200 --> 00:02:54,640
+So we're measuring PC again. I haven't actually tried this yet off camera.
+
+47
+00:02:54,640 --> 00:02:57,120
+Let's see if it's able to do the trick.
+
+48
+00:02:57,120 --> 00:03:00,440
+And oh, I think we might be getting something.
+
+49
+00:03:00,440 --> 00:03:04,360
+Um are we getting something? By the way, if you're noticing this popping up in the bottom
+
+50
+00:03:04,360 --> 00:03:10,360
+left-hand corner, uh that is a uh overlay I've enabled through a registry edit to allow
+
+51
+00:03:10,360 --> 00:03:15,280
+us to see the internal rendering resolution and the output resolution and model that's
+
+52
+00:03:15,280 --> 00:03:20,239
+being used by DLSS. Anyway, so it looks like it just kicked on DLSS for us as it did
+
+53
+00:03:20,239 --> 00:03:23,880
+this. And it says that graphic settings have been reconfigured to optimal settings for
+
+54
+00:03:23,880 --> 00:03:30,400
+your PC. So basically, it gave up configuring quality settings for 1440p, but performance
+
+55
+00:03:30,400 --> 00:03:34,480
+uh it was able to do. Let's go ahead and see what it defaulted to.
+
+56
+00:03:34,480 --> 00:03:37,480
+Now they have Vsync on. I'm going to go ahead and turn that off.
+
+57
+00:03:37,480 --> 00:03:42,280
+Now keep that in mind uh if you see screen tearing, that's a capture issue because I'm
+
+58
+00:03:42,280 --> 00:03:47,320
+capturing 60 FPS footage rather than playing on a uh you know, in person you'd be playing
+
+59
+00:03:47,320 --> 00:03:49,640
+on a variable refresh rate display.
+
+60
+00:03:49,640 --> 00:03:53,080
+Uh but this way we'll be able to see the true performance limits and not be held to
+
+61
+00:03:53,080 --> 00:03:59,880
+60 FPS limit. Um okay, so uh looks like again we're on the 1440p output with variable
+
+62
+00:03:59,880 --> 00:04:02,840
+refresh rate. Motion blur defaults to on.
+
+63
+00:04:02,840 --> 00:04:05,320
+Uh I'll leave it on just to trigger you guys cuz you'll hate it.
+
+64
+00:04:05,320 --> 00:04:07,959
+Ray tracing defaulted to off, but hair strands are on.
+
+65
+00:04:07,959 --> 00:04:10,959
+This game has a very nice hair strand system.
+
+66
+00:04:10,959 --> 00:04:15,440
+Uh the game also has path tracing, which um probably not the way to go on the 3060,
+
+67
+00:04:15,440 --> 00:04:18,880
+although maybe we can kick it on at some point and see how it goes.
+
+68
+00:04:18,880 --> 00:04:22,960
+Uh graphics quality looks like we just defaulted to normal settings, although they do
+
+69
+00:04:22,960 --> 00:04:30,840
+uh go up to high or max. And upscaling quality has defaulted to low, which is prioritized
+
+70
+00:04:30,840 --> 00:04:34,800
+performance. So, I'm assuming that's like performance mode DLSS.
+
+71
+00:04:34,800 --> 00:04:38,200
+And again, I have the overlay, so we'll be able to tell what that internal rendering
+
+72
+00:04:38,200 --> 00:04:42,520
+resolution is. For 1440p at performance mode, usually that would be a 720p internal
+
+73
+00:04:42,520 --> 00:04:46,240
+resolution upscaled to the 1440p output.
+
+74
+00:04:46,240 --> 00:04:49,360
+Uh lighting and shadow quality uh went to normal as well.
+
+75
+00:04:49,360 --> 00:04:54,200
+There's also an advanced menu settings where you can uh look at a whole bunch of individual
+
+76
+00:04:54,200 --> 00:04:59,840
+settings and there there you do actually see the upscaling uh uh s- normal performance
+
+77
+00:04:59,840 --> 00:05:01,200
+mode settings and things like that.
+
+78
+00:05:01,200 --> 00:05:07,440
+Frame generation is off. Uh looks like uh our uh the reflex defaulted to on.
+
+79
+00:05:07,440 --> 00:05:08,560
+There's all of those settings.
+
+80
+00:05:08,560 --> 00:05:13,440
+So, this is what the game decided was the appropriate way for an RTX 3060 V2 trying
+
+81
+00:05:13,440 --> 00:05:15,540
+to play at 1440p.
+
+82
+00:05:15,600 --> 00:05:18,240
+Let's go ahead and launch the game.
+
+83
+00:05:18,240 --> 00:05:22,440
+I guess we'll play at uh standard modern, I guess.
+
+84
+00:05:22,440 --> 00:05:24,320
+Um and we'll see how it goes.
+
+85
+00:05:24,320 --> 00:05:29,080
+Honestly, when I actually play this, I usually play uh Resident Evil games on uh hard
+
+86
+00:05:29,080 --> 00:05:33,480
+modes, uh but for the purposes of benchmarking a bit, I'll probably do this and then
+
+87
+00:05:33,480 --> 00:05:35,800
+go back and restart the game.
+
+88
+00:05:35,800 --> 00:05:41,540
+Uh so, I am noticing the um overlay telling me we're at 720p
+
+89
+00:05:41,760 --> 00:05:49,000
+uh going to a 1440p output. And the uh we're currently nearly a 100 FPS, but we're on
+
+90
+00:05:49,000 --> 00:05:51,160
+cutscenes. I don't know how much this is pre-rendered.
+
+91
+00:05:51,160 --> 00:05:54,000
+There was a little bit of a frame time blip.
+
+92
+00:05:54,000 --> 00:05:59,040
+We do have a uh frame time graph going here uh as there was a camera cut, but this isn't
+
+93
+00:05:59,040 --> 00:06:01,600
+actually gameplay, so I'm not too worried about that.
+
+94
+00:06:01,600 --> 00:06:07,320
+Uh now to avoid spoilers and things, I think I'm going to skip into actual gameplay,
+
+95
+00:06:07,320 --> 00:06:11,120
+and then when I actually play this game, I'm going to take in all the cutscenes and
+
+96
+00:06:11,120 --> 00:06:16,960
+and all of that. Um So, it looks like we're still around at 90-something FPS here.
+
+97
+00:06:16,960 --> 00:06:19,240
+I'm going to go ahead and skip and hold that as well.
+
+98
+00:06:19,240 --> 00:06:22,400
+All right, this appears to be actual gameplay.
+
+99
+00:06:22,400 --> 00:06:26,840
+And I'm noticing that things are looking a little pixelated in the puddles here.
+
+100
+00:06:26,840 --> 00:06:30,840
+And uh the overlay in the bottom left, it might be a little hard to see on the video,
+
+101
+00:06:30,840 --> 00:06:35,600
+is showing 720p internal resolution going out to a 1440p output.
+
+102
+00:06:35,600 --> 00:06:41,040
+But, we're at 76 FPS. And honestly, other than the pixelation in the puddle, uh this
+
+103
+00:06:41,040 --> 00:06:44,280
+looks pretty good. Now, I'm standing still for now.
+
+104
+00:06:44,280 --> 00:06:46,160
+Let's go ahead and kick on the frame rate averages.
+
+105
+00:06:46,160 --> 00:06:50,040
+The middle is the average, the one on the right is the 1% lows, and the one on the FPS
+
+106
+00:06:50,040 --> 00:06:52,720
+number on the left is the current frame rate.
+
+107
+00:06:52,720 --> 00:06:57,360
+You can also see the CPU usage by core uh and the GPU usage.
+
+108
+00:06:57,360 --> 00:07:03,380
+Uh we appear to be mostly GPU limited here as it's close close to 100% utilization.
+
+109
+00:07:03,520 --> 00:07:06,100
+And um
+
+110
+00:07:06,200 --> 00:07:10,520
+man, I think the city scene looks quite good uh even at the graphic settings that we're
+
+111
+00:07:10,520 --> 00:07:14,520
+at here, and we are over 80 FPS.
+
+112
+00:07:14,520 --> 00:07:18,960
+Uh looks like we're on DLSS preset K, so it doesn't look like it's using one of the
+
+113
+00:07:18,960 --> 00:07:22,760
+newer model uh you know, DLSS 4.5 models.
+
+114
+00:07:22,760 --> 00:07:28,580
+Um otherwise, performance mode would probably be using uh preset M.
+
+115
+00:07:29,560 --> 00:07:35,000
+But, yeah, I I think that the city uh town area is looking pretty great here.
+
+116
+00:07:35,000 --> 00:07:36,500
+Um
+
+117
+00:07:36,720 --> 00:07:38,240
+even at these reduced settings.
+
+118
+00:07:38,240 --> 00:07:42,600
+Other than yeah, the the kind of the pixelation and breakup in the in the puddles and
+
+119
+00:07:42,600 --> 00:07:48,240
+rain. Uh so far like I said, looks like uh performance is pretty good.
+
+120
+00:07:48,240 --> 00:07:50,720
+Cut scene here dropped to near 60.
+
+121
+00:07:50,720 --> 00:07:54,760
+1% lows are still over 50. I'm going to go ahead and skip through the more cut scene
+
+122
+00:07:54,760 --> 00:08:01,940
+type bits uh just to kind of get uh a little bit more of an idea of overall performance.
+
+123
+00:08:02,280 --> 00:08:07,200
+And yeah, in these smaller areas, this is where Resident Evil uh or sorry, RE Engine,
+
+124
+00:08:07,200 --> 00:08:11,960
+which I guess is not Resident Evil Engine, but RE Engine shines in these more more enclosed
+
+125
+00:08:11,960 --> 00:08:13,460
+environments.
+
+126
+00:08:13,800 --> 00:08:17,480
+Um over 100 FPS in this area currently.
+
+127
+00:08:17,480 --> 00:08:19,360
+Yeah, the current settings the puddles don't look great.
+
+128
+00:08:19,360 --> 00:08:24,440
+That's probably something that the ray tracing would help clear up uh pretty considerably,
+
+129
+00:08:24,440 --> 00:08:29,680
+but the actual uh environment and everything I think is looking uh quite good and the
+
+130
+00:08:29,680 --> 00:08:34,320
+performance is extremely solid uh to the point where I you know, I'm sure there's more
+
+131
+00:08:34,320 --> 00:08:38,800
+demanding areas and all that, but we could probably uh actually turn up graphic settings
+
+132
+00:08:38,800 --> 00:08:43,560
+despite being at um 1440p output here.
+
+133
+00:08:43,560 --> 00:08:48,040
+Um looks like they have the black levels better than in previous Resident Evil games.
+
+134
+00:08:48,040 --> 00:08:53,000
+I play on an OLED monitor and I noticed in some of the previous Resident Evil games
+
+135
+00:08:53,000 --> 00:08:57,160
+uh the black levels even in the darkest areas were kind of gray and that was disappointing,
+
+136
+00:08:57,160 --> 00:09:02,160
+especially for a horror title that appears to be uh better from what I'm seeing so far
+
+137
+00:09:02,160 --> 00:09:08,280
+here. Uh so that is good, especially for the uh you know, atmosphere in this type of
+
+138
+00:09:08,280 --> 00:09:14,320
+a game. Um yeah, it looks like interior areas are performing extremely well.
+
+139
+00:09:14,320 --> 00:09:18,680
+So I'm actually wondering if a more interesting thing to do here would be to walk down
+
+140
+00:09:18,680 --> 00:09:23,920
+that city street, uh but it uh again, like like restart the game on that city street,
+
+141
+00:09:23,920 --> 00:09:29,000
+but do it with some other uh you know, graphic settings enabled.
+
+142
+00:09:29,000 --> 00:09:32,800
+So I'm actually going to restart the game as I apply different graphic settings, etc.
+
+143
+00:09:32,800 --> 00:09:36,760
+and let's run down that street a few times and then maybe switch up the hardware that
+
+144
+00:09:36,760 --> 00:09:41,520
+we're testing. Okay, I've restarted the game and this time I've decided to kick on ray
+
+145
+00:09:41,520 --> 00:09:45,560
+tracing but just at normal, which is the lowest ray tracing setting.
+
+146
+00:09:45,560 --> 00:09:50,000
+Uh, but everything else was the same settings and still with the DLSS performance, we're
+
+147
+00:09:50,000 --> 00:09:55,640
+still on the 3060. Uh, mainly because I was curious if these puddles and rain reflections
+
+148
+00:09:55,640 --> 00:09:57,760
+would look noticeably better.
+
+149
+00:09:57,760 --> 00:10:00,040
+Uh, still noticing some kind of breakup in that.
+
+150
+00:10:00,040 --> 00:10:04,120
+So, I'm also wondering how much of that is the rendering resolution and it's looking
+
+151
+00:10:04,120 --> 00:10:10,760
+like we're holding very close to 60 FPS uh, in this area with, you know, multiple NPCs
+
+152
+00:10:10,760 --> 00:10:14,040
+and moving vehicles, etc. Like, I'm sure there's some areas of the game that are going
+
+153
+00:10:14,040 --> 00:10:18,040
+to be more demanding than this, but um, like this seems like pretty representative.
+
+154
+00:10:18,040 --> 00:10:20,440
+There there's being a good amount happening on the screen.
+
+155
+00:10:20,440 --> 00:10:22,920
+So, that's why I think this is a good area to test.
+
+156
+00:10:22,920 --> 00:10:27,960
+Uh, now I'm going to go ahead and see about if we just pull up the rendering resolution,
+
+157
+00:10:27,960 --> 00:10:31,040
+if we'll notice those uh, puddles look significantly better.
+
+158
+00:10:31,040 --> 00:10:34,720
+So, I'm going to go all the way to DLAA, so that is native 1440p.
+
+159
+00:10:34,720 --> 00:10:39,240
+I'm not expecting good performance, uh, but I'm curious what it does to the image quality
+
+160
+00:10:39,240 --> 00:10:45,600
+in those puddles. Uh, so while it's still not perfect, I do think that a part of that
+
+161
+00:10:45,600 --> 00:10:50,160
+issue I think was um, kind of a low rendering resolution on that.
+
+162
+00:10:50,160 --> 00:10:54,080
+I think this is less distracting looking, but as you can see we're now closer to 30-ish
+
+163
+00:10:54,080 --> 00:11:01,040
+FPS. So, uh, let's go ahead and play with that a little bit more uh, before we change
+
+164
+00:11:01,040 --> 00:11:05,040
+some other settings uh, besides just looking at this ray tracing option.
+
+165
+00:11:05,040 --> 00:11:11,040
+So, uh, let's bring it down to usually for me at 1440p with um, modern versions of DLSS,
+
+166
+00:11:11,040 --> 00:11:16,200
+I find the balanced setting to be generally the well, pretty balanced trade-off between
+
+167
+00:11:16,200 --> 00:11:19,480
+image quality and uh, the frame rate that you get.
+
+168
+00:11:19,480 --> 00:11:22,460
+So, yeah, you can see here we're now kind of in the mid-50s.
+
+169
+00:11:22,640 --> 00:11:26,440
+Yeah, the puddle's not looking perfect, but uh, game's fairly responsive.
+
+170
+00:11:26,440 --> 00:11:29,839
+We do have the ray traced reflections now, but as you can see on the normal level of
+
+171
+00:11:29,839 --> 00:11:35,840
+reflections and with this much upscaling, um there's definitely some distracting breakup
+
+172
+00:11:35,840 --> 00:11:38,360
+to those um ray traced reflections.
+
+173
+00:11:38,360 --> 00:11:44,200
+So, I don't think that the RTX 3060 is going to be doing the super heavy ray tracing
+
+174
+00:11:44,200 --> 00:11:50,240
+kind of stuff. Um but maybe just for fun before uh I I I Should we try the path tracing
+
+175
+00:11:50,240 --> 00:11:52,880
+on the 3060 just to see what happens?
+
+176
+00:11:52,880 --> 00:11:54,720
+All right, we kicked on path tracing.
+
+177
+00:11:54,720 --> 00:11:58,800
+I left everything else the same, although I'm noticing that the game automatically when
+
+178
+00:11:58,800 --> 00:12:03,960
+you enable path tracing switches you into DLSS performance mode even if you were at
+
+179
+00:12:03,960 --> 00:12:07,240
+a different DLSS setting previously.
+
+180
+00:12:07,240 --> 00:12:11,480
+And as you can see here, even with performance mode upscaling, uh we're well short of
+
+181
+00:12:11,480 --> 00:12:17,520
+30 FPS, but uh yeah, the ray traced reflections do look a lot sharper.
+
+182
+00:12:17,520 --> 00:12:22,520
+But it's looking like this may be a bit out of reach of our RTX 3060.
+
+183
+00:12:22,520 --> 00:12:27,240
+Uh what if we went down to the uh down to 1080p?
+
+184
+00:12:27,240 --> 00:12:30,720
+Can I not change the display resolution while I'm in the game?
+
+185
+00:12:30,720 --> 00:12:33,600
+Do I have to actually be in the menu when I'm doing No, there it is.
+
+186
+00:12:33,600 --> 00:12:35,520
+Okay, I was just on the wrong screen.
+
+187
+00:12:35,520 --> 00:12:41,960
+Uh so, let's drop down to 1080p maybe uh just to see if that kind of solves our problems.
+
+188
+00:12:41,960 --> 00:12:43,760
+Well, it does get us to about 30 FPS.
+
+189
+00:12:43,760 --> 00:12:49,520
+So, it does look like if you're at the kind of normal graphic settings plus then path
+
+190
+00:12:49,520 --> 00:12:56,600
+tracing in DLSS performance mode, uh you can kind of play with the path tracing at
+
+191
+00:12:56,600 --> 00:13:01,760
+around a 30 FPS experience, which well, obviously that's not the ideal way to play the
+
+192
+00:13:01,760 --> 00:13:07,360
+game. If you are wanting to play around with the path tracing on a 1080p display, um
+
+193
+00:13:07,360 --> 00:13:10,360
+it looks like you at least have the ability to do that.
+
+194
+00:13:10,360 --> 00:13:14,560
+Um you know, maybe play on a controller and the 30 FPS feels a little smoother than
+
+195
+00:13:14,560 --> 00:13:17,960
+it does on a mouse. Anyway, not going to be the way I play the game.
+
+196
+00:13:17,960 --> 00:13:23,160
+Um but let's go ahead and try out the maximum settings that are not path traced or ray
+
+197
+00:13:23,160 --> 00:13:28,200
+traced and see how that performs on this GPU before we switch to a different PC.
+
+198
+00:13:28,200 --> 00:13:36,040
+Okay, this is the game's maximum graphics preset and it's got everything turned up except
+
+199
+00:13:36,040 --> 00:13:38,720
+for ray tracing though. So, ray tracing is off.
+
+200
+00:13:38,720 --> 00:13:41,880
+Not just not just path tracing off, but ray tracing is off.
+
+201
+00:13:41,880 --> 00:13:47,360
+But other than that, I slid all of the graphics quality settings to the max including
+
+202
+00:13:47,360 --> 00:13:53,000
+the upscaling quality. So, what that did is it just turned upscaling off.
+
+203
+00:13:53,000 --> 00:13:56,200
+So, I'm assuming we're using the game's native TAA.
+
+204
+00:13:56,200 --> 00:14:02,400
+And interestingly, at uh let's see, we are at 1080p resolution, but it looks that like
+
+205
+00:14:02,400 --> 00:14:07,640
+at 1080p resolution max settings in this area, which again, I'm sure if you play the
+
+206
+00:14:07,640 --> 00:14:10,080
+game long enough, you'll find more demanding areas.
+
+207
+00:14:10,080 --> 00:14:12,240
+But lots of NPCs on screen here.
+
+208
+00:14:12,240 --> 00:14:14,260
+There's moving vehicles,
+
+209
+00:14:14,320 --> 00:14:18,880
+all of that, and we are averaging over 60 FPS in this area.
+
+210
+00:14:18,880 --> 00:14:25,800
+And I think the game does still look quite nice without having to rely on the ray tracing
+
+211
+00:14:25,800 --> 00:14:30,040
+to get there. Although, of course, those path traced reflections and all that in the
+
+212
+00:14:30,040 --> 00:14:32,760
+cars and puddles certainly look nice.
+
+213
+00:14:32,760 --> 00:14:37,620
+But yeah, it absolutely looks like even on a GPU like the RTX 3060,
+
+214
+00:14:38,040 --> 00:14:44,280
+playing the game at maxed out conventional settings without the ray tracing involved
+
+215
+00:14:44,280 --> 00:14:48,839
+does pretty well. Looks like cutscene here does drop into the 50s and such.
+
+216
+00:14:48,839 --> 00:14:52,680
+And I'm sure, like I said, that you can find probably a more demanding area of the game.
+
+217
+00:14:52,680 --> 00:14:56,560
+But I think we should test out some other hardware before we're done with the video.
+
+218
+00:14:56,560 --> 00:15:00,240
+I switched over to my high-end PC, so the CPU is not going to be a limiting factor.
+
+219
+00:15:00,240 --> 00:15:05,520
+We can focus on the GPUs, and I decided to put in a 5060 Ti, but the 8 GB version since
+
+220
+00:15:05,520 --> 00:15:09,600
+the 16 GB version is incredibly expensive now with the RAM shortage.
+
+221
+00:15:09,600 --> 00:15:11,960
+And I'm curious how this game will do.
+
+222
+00:15:11,960 --> 00:15:15,400
+I'm noticing that if I keep it at the max settings that we're just playing on with the
+
+223
+00:15:15,400 --> 00:15:21,520
+3060, just fine. I'm getting this red warning from the game that we might have some
+
+224
+00:15:21,520 --> 00:15:28,640
+problems. Let's go ahead and try out the 1080p max settings that
+
+225
+00:15:28,640 --> 00:15:33,300
+we were getting with the RTX 3060.
+
+226
+00:15:33,400 --> 00:15:37,200
+And I believe everything went ahead and just kind of saved and carried over here.
+
+227
+00:15:37,200 --> 00:15:43,640
+It looks like it did. And this is with ray tracing off, but otherwise maximum settings.
+
+228
+00:15:43,640 --> 00:15:46,680
+And let's go ahead and just make sure that's all max.
+
+229
+00:15:46,680 --> 00:15:50,560
+So, that's what we were doing on the 3060, which is much less powerful, but has more
+
+230
+00:15:50,560 --> 00:15:55,640
+VRAM. And I'm just curious what is going to happen as we load in here.
+
+231
+00:15:55,640 --> 00:16:00,720
+Now, one thing with VRAM issues is sometimes you only see it after a longer period of
+
+232
+00:16:00,720 --> 00:16:03,800
+play than is reasonable to capture for this style of video.
+
+233
+00:16:03,800 --> 00:16:08,080
+So, we'll have to see what happens, whether there's any problems that are just immediately
+
+234
+00:16:08,080 --> 00:16:15,120
+apparent or whether it is something that we notice more um uh if you play the game for
+
+235
+00:16:15,120 --> 00:16:19,320
+a long time and eventually the game starts stuttering or something like that.
+
+236
+00:16:19,320 --> 00:16:22,640
+Uh it does feel like it's having a little more issues just loading into the scene, but
+
+237
+00:16:22,640 --> 00:16:27,400
+now we are into the scene. Let's see how we how we do.
+
+238
+00:16:27,400 --> 00:16:29,760
+I'm going to go ahead and skip into this.
+
+239
+00:16:29,760 --> 00:16:33,839
+Wait, did this default having a bunch of frame generation on?
+
+240
+00:16:33,839 --> 00:16:38,520
+Okay, yeah. The way my frame time graph is going crazy, I feel like it defaulted to
+
+241
+00:16:38,520 --> 00:16:42,240
+having a bunch of frame generation on, which is not what I'm looking for.
+
+242
+00:16:42,240 --> 00:16:46,080
+Not because I'm saying you can't play the game with frame generation.
+
+243
+00:16:46,080 --> 00:16:50,800
+Uh but more just that uh I don't think it's a good way to benchmark games and test how
+
+244
+00:16:50,800 --> 00:16:54,600
+they're working out. So, we're going to kick frame generation off.
+
+245
+00:16:54,600 --> 00:16:56,920
+And then uh get back in here.
+
+246
+00:16:56,920 --> 00:17:02,240
+And also just uh you can always just tell if your base frame rate is, you know, 50 to
+
+247
+00:17:02,240 --> 00:17:05,480
+60 FPS, it feels pretty good even after you kick on frame gen.
+
+248
+00:17:05,480 --> 00:17:10,199
+It's more about um whether you uh prefer that experience or not.
+
+249
+00:17:10,199 --> 00:17:13,959
+Um so, it just doesn't need to be part of the benchmarking in my opinion.
+
+250
+00:17:13,959 --> 00:17:19,120
+Uh so, we're in the in the mid 80s and I'm not seeing any immediate uh issues.
+
+251
+00:17:19,120 --> 00:17:23,439
+I'm you know, sometimes you spot like lower textures and things like that.
+
+252
+00:17:23,439 --> 00:17:25,680
+Okay, actually now, issues all over the place.
+
+253
+00:17:25,680 --> 00:17:28,079
+Did Okay, look at that stuttering.
+
+254
+00:17:28,079 --> 00:17:30,360
+Yeah, big stuttering happening.
+
+255
+00:17:30,360 --> 00:17:32,400
+So, okay, we definitely saw it.
+
+256
+00:17:32,400 --> 00:17:36,680
+So, if you're feeling like this game is stuttering, there's a chance that you are out
+
+257
+00:17:36,680 --> 00:17:42,120
+of VRAM cuz we saw the less powerful RTX 3060 handle that same exact scene.
+
+258
+00:17:42,120 --> 00:17:44,120
+I even looked at the car, right?
+
+259
+00:17:44,120 --> 00:17:51,320
+Uh completely fine, whereas the 8 GB but much more powerful 5060 Ti is having some
+
+260
+00:17:51,320 --> 00:17:53,960
+problems with that. Now, things have settled down, right?
+
+261
+00:17:53,960 --> 00:17:58,280
+But, a lot of times that's what I've noticed with um RE Engine games in previous Resident
+
+262
+00:17:58,280 --> 00:18:05,480
+Evil games uh on 8 GB cards is that the game can feel stuttery um uh
+
+263
+00:18:05,480 --> 00:18:09,360
+when a higher VRAM cards uh don't and and feel a lot smoother.
+
+264
+00:18:09,360 --> 00:18:13,880
+So, yeah, I think that's going to be kind of my conclusion on the 8 GB card.
+
+265
+00:18:13,880 --> 00:18:18,960
+So, uh let's turn down the settings a bit and see if that gets things under control.
+
+266
+00:18:18,960 --> 00:18:24,880
+I asked it to auto-configure for the uh 5060 Ti just to see what would happen and prioritize
+
+267
+00:18:24,880 --> 00:18:30,000
+the visual quality. It went with normal on everything except max for the resolution
+
+268
+00:18:30,000 --> 00:18:34,880
+scaling. I did notice that it did go ahead and kick frame gen back on automatically,
+
+269
+00:18:34,880 --> 00:18:37,600
+so I will go ahead and turn that back off.
+
+270
+00:18:37,600 --> 00:18:42,640
+Uh but, let's go ahead and load back in and uh you actually kind of have to start new
+
+271
+00:18:42,640 --> 00:18:44,480
+cuz the auto save's at a different spot.
+
+272
+00:18:44,480 --> 00:18:49,560
+Uh but, let's go ahead and see if we still see any kind of stutters in that same area.
+
+273
+00:18:49,560 --> 00:18:54,600
+Now, even if we don't, that's no guarantee that we won't see them anywhere, but um uh
+
+274
+00:18:54,600 --> 00:18:59,960
+let's see if this at least uh plays that same area a little bit smoother this time uh
+
+275
+00:18:59,960 --> 00:19:03,920
+without that. Also, it's overall frame rate is a lot higher.
+
+276
+00:19:03,920 --> 00:19:06,360
+Wow. And frame gen is not activated.
+
+277
+00:19:06,360 --> 00:19:11,240
+I do have that turned off. Um so, yeah, I'm looking over at at cars and things where
+
+278
+00:19:11,240 --> 00:19:13,660
+I was having those problems
+
+279
+00:19:13,680 --> 00:19:20,360
+um on the uh higher graphic settings and it's looking like uh those are smoothed out
+
+280
+00:19:20,360 --> 00:19:23,500
+here and overall frame rate's very high.
+
+281
+00:19:23,720 --> 00:19:27,920
+So, yeah, cool. It looks like a Overall, man, if you play it just the normal settings
+
+282
+00:19:27,920 --> 00:19:31,320
+without ray tracing and stuff, um this game is extremely performant.
+
+283
+00:19:31,320 --> 00:19:35,400
+I know this is only 1080p and it's not a 560 Ti, which is pretty powerful new card,
+
+284
+00:19:35,400 --> 00:19:38,520
+but um overall frame rates are looking pretty high.
+
+285
+00:19:38,520 --> 00:19:41,480
+Let's go ahead and see about turning up to 1440p.
+
+286
+00:19:41,480 --> 00:19:43,520
+Notice I was not using any upscaling.
+
+287
+00:19:43,520 --> 00:19:46,600
+That was native TAA at 1080p.
+
+288
+00:19:46,600 --> 00:19:51,220
+This is now native TAA at um 1440p.
+
+289
+00:19:51,360 --> 00:19:56,800
+So, yeah, it's looking like on a modern card at just normal graphic settings, the uh
+
+290
+00:19:56,800 --> 00:20:02,120
+1440p native, you don't need to rely on upscaling, a hundredish FPS here, so even if
+
+291
+00:20:02,120 --> 00:20:05,680
+there's more demanding areas, uh it'll be just fine.
+
+292
+00:20:05,680 --> 00:20:10,120
+The only problem I'm running into is the 8 GB card just does need to have the settings
+
+293
+00:20:10,120 --> 00:20:14,720
+reined in a little bit. Usually in RE Engine games, if you just bring the textures down,
+
+294
+00:20:14,720 --> 00:20:19,120
+it it can help out, but I haven't played through this one in particular enough to be
+
+295
+00:20:19,120 --> 00:20:21,720
+sure that would be enough to keep things under control.
+
+296
+00:20:21,720 --> 00:20:24,920
+Notice there wasn't the stutter on the camera cut this time, either.
+
+297
+00:20:24,920 --> 00:20:27,280
+So, this does seems to have got things under control.
+
+298
+00:20:27,280 --> 00:20:30,640
+Everything looks like a nice buttery smooth frame time graph.
+
+299
+00:20:30,640 --> 00:20:34,120
+Let's go ahead and try another GPU.
+
+300
+00:20:34,120 --> 00:20:38,520
+Okay, I've swapped in the 5070 now, still on the high-end benchmarking platform for
+
+301
+00:20:38,520 --> 00:20:42,880
+the rest of the system. This has 12 GB of VRAM and some additional performance.
+
+302
+00:20:42,880 --> 00:20:47,080
+So, we're going to start out with the same settings we just ended with on the 5060 Ti,
+
+303
+00:20:47,080 --> 00:20:51,800
+uh which is kind of the normal settings, uh and then 1440p native.
+
+304
+00:20:51,800 --> 00:20:55,360
+I've made sure that the DLSS uh frame generation is turned off.
+
+305
+00:20:55,360 --> 00:20:58,160
+There's no DLSS at all at these settings.
+
+306
+00:20:58,160 --> 00:21:03,280
+Let's go ahead and load in. It did do the shader compilation step at the start.
+
+307
+00:21:03,280 --> 00:21:08,480
+Um and I'm again, it'll also be good to confirm that it switching in a new GPU, we don't
+
+308
+00:21:08,480 --> 00:21:11,480
+see those stutters on a card with more VRAM.
+
+309
+00:21:11,480 --> 00:21:15,680
+Uh just to be sure that wasn't just like a shader compilation thing uh that just for
+
+310
+00:21:15,680 --> 00:21:18,360
+some reason showed up on the one card, but not the others.
+
+311
+00:21:18,360 --> 00:21:22,360
+But yeah, looking over in this area, this is the first time this GPU has been in the
+
+312
+00:21:22,360 --> 00:21:27,600
+system. I'm looking around, same kind of stuff I did on that 5060 Ti.
+
+313
+00:21:27,600 --> 00:21:30,280
+Although wait, we are on the uh lower uh settings.
+
+314
+00:21:30,280 --> 00:21:35,560
+These aren't the max settings at this point, but uh anyway, it's looking like we are
+
+315
+00:21:35,560 --> 00:21:41,440
+getting nice high frame rates, well over 100 frames per second, and this is native 1440p
+
+316
+00:21:41,440 --> 00:21:45,600
+resolution, no upscaling tricks needed or anything like that.
+
+317
+00:21:45,600 --> 00:21:50,080
+Uh but that means I think we can now test out uh turning these settings higher.
+
+318
+00:21:50,080 --> 00:21:55,440
+So, let's go ahead and kick things up to the maximum non-ray trace settings, and then
+
+319
+00:21:55,440 --> 00:22:00,760
+push it up from there um if we have the performance headroom to do so.
+
+320
+00:22:00,760 --> 00:22:05,480
+So, we're going to swap everything up to max here, um except that's going to kick on
+
+321
+00:22:05,480 --> 00:22:11,320
+the uh frame gen, kick that back off, and then I will restart the game for good measure
+
+322
+00:22:11,320 --> 00:22:12,680
+to be sure everything applied.
+
+323
+00:22:12,680 --> 00:22:17,880
+This is great. The 5070 is delivering over 100 frames per second in this area.
+
+324
+00:22:17,880 --> 00:22:21,240
+Again, I'm sure if you play the game, you can find something more demanding, but lots
+
+325
+00:22:21,240 --> 00:22:25,440
+of NPCs on screen, kind of an open area, there's cars driving by.
+
+326
+00:22:25,440 --> 00:22:29,920
+This is the max non-ray trace settings, and there's no upscaling happily happening here.
+
+327
+00:22:29,920 --> 00:22:32,900
+This is native 1440p,
+
+328
+00:22:32,960 --> 00:22:37,520
+native TAA, and I think that that is pretty awesome.
+
+329
+00:22:37,520 --> 00:22:42,240
+So, there's a lot of headroom here for if areas of the game do get um more demanding
+
+330
+00:22:42,240 --> 00:22:48,000
+than this. Now, I think it'll be fun to try out some ray tracing settings, and let's
+
+331
+00:22:48,000 --> 00:22:53,200
+work our way up, uh and as we kind of see how the performance and maybe even VRAM usage,
+
+332
+00:22:53,200 --> 00:22:58,040
+sometimes 12 is not enough for path tracing with everything maxed out in some games.
+
+333
+00:22:58,040 --> 00:23:04,080
+So, let's switch up to ray tracing normal, and load in, and see how that goes.
+
+334
+00:23:04,080 --> 00:23:10,840
+So, ray tracing normal in the same scene, everything else is still set to max.
+
+335
+00:23:10,840 --> 00:23:15,720
+Remember when we were on the 3060, I think I was at more like the medium normal settings
+
+336
+00:23:15,720 --> 00:23:19,200
+when I kicked on ray tracing rather than the max settings plus ray tracing if you're
+
+337
+00:23:19,200 --> 00:23:22,440
+thinking back to comparing to my 3060 testing.
+
+338
+00:23:22,440 --> 00:23:25,640
+Okay, let's go ahead and get to the actual gameplay bit.
+
+339
+00:23:25,640 --> 00:23:30,240
+So, definitely not as high but like 80-ish FPS.
+
+340
+00:23:30,240 --> 00:23:35,480
+This is very playable and this is still no DLSS unless it automatically kicked something
+
+341
+00:23:35,480 --> 00:23:37,200
+on which I don't think it did.
+
+342
+00:23:37,200 --> 00:23:41,960
+I mean, the ray trace reflections compared to like the path tracing, you can tell that
+
+343
+00:23:41,960 --> 00:23:46,080
+you know, there's a little bit of graininess and lower resolution to the reflections
+
+344
+00:23:46,080 --> 00:23:50,280
+but you're certainly getting a lot more detail in the reflections than you did without
+
+345
+00:23:50,280 --> 00:23:52,660
+the RT on and
+
+346
+00:23:53,240 --> 00:23:58,640
+overall mid-70s and again, this is native resolution.
+
+347
+00:23:58,640 --> 00:24:00,600
+I think that's pretty impressive.
+
+348
+00:24:00,600 --> 00:24:03,880
+Let's go ahead and double-check that it didn't actually kick on any upscaling cuz this
+
+349
+00:24:03,880 --> 00:24:07,160
+is with ray tracing enabled. No, that is no upscaling.
+
+350
+00:24:07,160 --> 00:24:13,920
+So, let's actually kick on DLSS quality and see what that does because oftentimes DLSS
+
+351
+00:24:13,920 --> 00:24:18,020
+can actually sometimes look better than a native TAA implementation.
+
+352
+00:24:18,520 --> 00:24:24,440
+Now again, like I said, the uh detail in the resolution of the reflections and everything
+
+353
+00:24:24,440 --> 00:24:28,080
+isn't isn't insane. Got a little bit of a stutter right there as I turned around.
+
+354
+00:24:28,080 --> 00:24:31,800
+Interesting. And actually VRAM usage is pretty high right now, guys.
+
+355
+00:24:31,800 --> 00:24:39,080
+We are at 10 and 1/2 GB showing on the utilization but sometimes some amount is reserved
+
+356
+00:24:39,080 --> 00:24:44,560
+so you can spill over. So, I'm curious if we're actually pushing near the limits of
+
+357
+00:24:44,560 --> 00:24:48,560
+the 12 GB card. Um interesting.
+
+358
+00:24:48,560 --> 00:24:52,560
+Of course, could just be that the game has some stutters here and there but overall
+
+359
+00:24:52,560 --> 00:24:57,240
+frame rate numbers, so the actual compute power required for this kind of stuff uh is
+
+360
+00:24:57,240 --> 00:25:03,440
+looking pretty bang good. So, let's go ahead and back out and kick things up a little
+
+361
+00:25:03,440 --> 00:25:10,080
+bit higher. Let's go ahead and change the ray tracing settings to high.
+
+362
+00:25:10,080 --> 00:25:13,760
+Ooh, and it is giving us a VRAM warning here, guys.
+
+363
+00:25:13,760 --> 00:25:18,840
+Interesting. So, yeah, we are getting the VRAM warning by going up to ray tracing high.
+
+364
+00:25:18,840 --> 00:25:23,680
+Normal, I wasn't getting the warning, but high, it is giving me the warning.
+
+365
+00:25:23,680 --> 00:25:28,000
+So, uh yeah, we were definitely right on that borderline and this might have pushed
+
+366
+00:25:28,000 --> 00:25:31,720
+us over. Let's see how this particular scene holds up.
+
+367
+00:25:31,720 --> 00:25:35,760
+Uh you do have to go back to the menu to change uh most of the graphic settings, by
+
+368
+00:25:35,760 --> 00:25:38,520
+the way, to make sure that they apply and all that.
+
+369
+00:25:38,520 --> 00:25:40,020
+Um
+
+370
+00:25:40,280 --> 00:25:43,200
+anyway, let's go ahead and load in here.
+
+371
+00:25:43,200 --> 00:25:46,800
+And okay, definitely taking a a heavier toll.
+
+372
+00:25:46,800 --> 00:25:50,280
+We're kind of in the 80s to 90s rather than well over 100.
+
+373
+00:25:50,280 --> 00:25:52,480
+And remember, I left DLSS quality on.
+
+374
+00:25:52,480 --> 00:25:57,200
+So, this is with DLSS quality kicked on, but 1440p output.
+
+375
+00:25:57,200 --> 00:25:59,960
+It's not super aggressive settings or anything.
+
+376
+00:25:59,960 --> 00:26:03,600
+Um looking into the reflections and all that.
+
+377
+00:26:03,600 --> 00:26:07,120
+Um overall, you can tell that it's not just ray traced reflections.
+
+378
+00:26:07,120 --> 00:26:11,160
+There's more ray tracing going on than that, I believe, cuz the lighting looks different
+
+379
+00:26:11,160 --> 00:26:15,760
+to me as well. And yeah, overall performance numbers look good.
+
+380
+00:26:15,760 --> 00:26:19,080
+So, uh again, they're giving that VRAM warning and I believe them.
+
+381
+00:26:19,080 --> 00:26:24,280
+So, if uh I imagine some stutters could be in store, maybe turn down uh textures a bit
+
+382
+00:26:24,280 --> 00:26:26,640
+or something if you were going to be trying to play at these settings.
+
+383
+00:26:26,640 --> 00:26:29,600
+The performance certainly seems to be there.
+
+384
+00:26:29,600 --> 00:26:36,520
+Uh but, let's go ahead and back out and try the path tracing mode on the 5070.
+
+385
+00:26:36,520 --> 00:26:41,520
+I'm assuming we're going to end up having to drop some VRAM somewhere.
+
+386
+00:26:41,520 --> 00:26:44,320
+But first, let's just see what happens if I try to max it out.
+
+387
+00:26:44,320 --> 00:26:47,240
+So, ray tracing all the way up to the path tracing mode.
+
+388
+00:26:47,240 --> 00:26:52,520
+Notice that this does automatically set some of the uh upscaling settings and it gives
+
+389
+00:26:52,520 --> 00:26:54,680
+you that warning when you do it.
+
+390
+00:26:54,680 --> 00:26:57,680
+And, um, let's go ahead and check what it did.
+
+391
+00:26:57,680 --> 00:27:01,640
+So, yeah, it it does automatically kick on frame generation, which I'm going to go ahead
+
+392
+00:27:01,640 --> 00:27:07,240
+and turn off. And it looks like it kicked upscaling uh, it actually left it at quality.
+
+393
+00:27:07,240 --> 00:27:10,080
+So, it didn't go super aggressive on that.
+
+394
+00:27:10,080 --> 00:27:13,960
+Um, and I'm going to go ahead and go actually all the way down to perform Well, let's
+
+395
+00:27:13,960 --> 00:27:17,360
+leave it on quality for now for more of a performance comparison to what we were doing
+
+396
+00:27:17,360 --> 00:27:23,200
+before. Um, but I think I will restart the game just to be sure path tracing kicked
+
+397
+00:27:23,200 --> 00:27:25,560
+in properly and we flushed the VRAM and all that.
+
+398
+00:27:25,560 --> 00:27:29,920
+I've spotted what's either a bug or if this is intended behavior, I don't like it.
+
+399
+00:27:29,920 --> 00:27:35,720
+So, after restarting, I noticed that the DLSS mode, cuz I double-checked all the settings
+
+400
+00:27:35,720 --> 00:27:40,360
+were had stayed applied, DLSS switched to performance when I had it on quality.
+
+401
+00:27:40,360 --> 00:27:43,640
+So, it's looking like when you're in the path tracing mode specifically, cuz it was
+
+402
+00:27:43,640 --> 00:27:48,560
+not doing it on our other graphic settings, but in the path tracing mode specifically,
+
+403
+00:27:48,560 --> 00:27:53,240
+the game uh, when you restart the game, it goes to DLSS performance mode.
+
+404
+00:27:53,240 --> 00:27:55,480
+I don't like that forcing that behavior.
+
+405
+00:27:55,480 --> 00:28:00,640
+Even if it wants to default to DLSS performance, if I manually change it, I would expect
+
+406
+00:28:00,640 --> 00:28:07,040
+my graphic settings not to be, uh, messed with in between, um, in between runs.
+
+407
+00:28:07,040 --> 00:28:10,960
+Anyway, I'm going to go with the performance mode upscale, uh, just to see what the
+
+408
+00:28:10,960 --> 00:28:15,880
+performance is, but then I do want to try moving it back up to quality, uh, just to
+
+409
+00:28:15,880 --> 00:28:20,520
+see what happens, uh, to get more of a direct comparison to the ray tracing mode, um,
+
+410
+00:28:20,520 --> 00:28:22,740
+we were testing earlier.
+
+411
+00:28:22,880 --> 00:28:26,240
+Uh, again, I do have the, uh, frame gen off, I believe.
+
+412
+00:28:26,240 --> 00:28:28,400
+Let's double-check it didn't sneak that in there.
+
+413
+00:28:28,400 --> 00:28:32,840
+I I I think it kept it off, but again, I it makes me nervous whenever games start changing
+
+414
+00:28:32,840 --> 00:28:35,920
+things without, uh, without my permission on the restart.
+
+415
+00:28:35,920 --> 00:28:37,880
+Okay, frame generation is still off.
+
+416
+00:28:37,880 --> 00:28:40,760
+It's still giving us the VRAM warning.
+
+417
+00:28:40,760 --> 00:28:44,480
+Uh, looks like we are around 60 to 70 FPS though.
+
+418
+00:28:44,480 --> 00:28:49,980
+This is with DLSS performance mode, so 720p internal rendering resolution.
+
+419
+00:28:50,080 --> 00:28:51,580
+Um
+
+420
+00:28:52,040 --> 00:28:56,880
+you can tell the ray traced reflections do look nicer and things like that.
+
+421
+00:28:56,880 --> 00:29:02,320
+But, we already lower internal rendering resolution, but it is close to 60 FPS here.
+
+422
+00:29:02,320 --> 00:29:04,920
+Again, some other scenes in the game might be more demanding.
+
+423
+00:29:04,920 --> 00:29:07,360
+We are dipping into the mid 50s here.
+
+424
+00:29:07,360 --> 00:29:10,440
+We kind of get some averages here and look at the 1% lows.
+
+425
+00:29:10,440 --> 00:29:16,200
+Uh but, honestly, the DLSS performance with ray reconstruction kicking in I could see
+
+426
+00:29:16,200 --> 00:29:22,080
+somebody who wanted to play with the path tracing to maybe um find this a acceptable
+
+427
+00:29:22,080 --> 00:29:25,880
+way to go. You could kick on 2x frame gen from here.
+
+428
+00:29:25,880 --> 00:29:30,160
+I think the latency will still feel okay cuz you're coming from a 50-ish baseline.
+
+429
+00:29:30,160 --> 00:29:33,920
+But, the internal resolution does seem a bit low.
+
+430
+00:29:33,920 --> 00:29:38,600
+So, let's go ahead and kick it up to balanced and see what happens.
+
+431
+00:29:38,600 --> 00:29:46,660
+So, balanced mode uh and yeah, performance drops to 50-ish, kind of into the 40s
+
+432
+00:29:46,720 --> 00:29:53,960
+and 50s. Um again, often times 50 FPS is an okay baseline
+
+433
+00:29:53,960 --> 00:29:57,960
+for frame gen. Everybody has their own kind of personal preferences on that.
+
+434
+00:29:57,960 --> 00:30:00,000
+So, it's it's pretty subjective.
+
+435
+00:30:00,000 --> 00:30:01,560
+Uh you can make your own decisions.
+
+436
+00:30:01,560 --> 00:30:04,000
+We're at the bit higher internal res.
+
+437
+00:30:04,000 --> 00:30:08,000
+So, I mean, I think this dude the rate of the reflections with the path tracing mode
+
+438
+00:30:08,000 --> 00:30:09,785
+do look pretty impressive. Got to be honest.
+
+439
+00:30:09,785 --> 00:30:13,920
+[laughter] Um so, things are looking pretty nice.
+
+440
+00:30:13,920 --> 00:30:17,080
+And let's go ahead and go to DLSS quality.
+
+441
+00:30:17,080 --> 00:30:20,680
+I feel like frame rates are going to just going to drop too far to really make sense
+
+442
+00:30:20,680 --> 00:30:23,880
+here. Uh but, let's go ahead and and check it out.
+
+443
+00:30:23,880 --> 00:30:26,100
+So, DLSS quality
+
+444
+00:30:26,600 --> 00:30:30,040
+Uh yeah, kind of into the lower 40s now.
+
+445
+00:30:30,040 --> 00:30:34,560
+Um again, I know some people who just kick on frame gen from here and they feel fine.
+
+446
+00:30:34,560 --> 00:30:38,520
+Um I know other people who uh can't stand it from this low of a baseline.
+
+447
+00:30:38,520 --> 00:30:41,000
+I'm not a huge fan from this low of a a myself.
+
+448
+00:30:41,000 --> 00:30:47,880
+So, uh yeah, I could see some people maybe um wanting to go that route, but others not.
+
+449
+00:30:47,880 --> 00:30:51,560
+Uh I think maybe uh at least being on the DLSS balanced was the better choice here.
+
+450
+00:30:51,560 --> 00:30:56,280
+You can see that path tracing is certainly a lot heavier than the non-path traced uh
+
+451
+00:30:56,280 --> 00:31:02,040
+ray tracing settings. Okay, let's test out um I think I can fit in two more graphics
+
+452
+00:31:02,040 --> 00:31:07,920
+cards because of Denuvo. They only let you test five systems in a 24-hour period, and
+
+453
+00:31:07,920 --> 00:31:10,080
+we've uh made three hardware swaps.
+
+454
+00:31:10,080 --> 00:31:12,520
+So, uh let's get an AMD card in here.
+
+455
+00:31:12,520 --> 00:31:17,760
+The 9070 is the closest price competitor to this 5070, so why don't we take a look at
+
+456
+00:31:17,760 --> 00:31:21,320
+that? All right, I put in the 9070, and I noticed something weird.
+
+457
+00:31:21,320 --> 00:31:24,920
+Although, after clicking auto configure graphic settings, it fixed it.
+
+458
+00:31:24,920 --> 00:31:29,200
+Ray tracing was just simply missing from the menu, probably because I had recently selected
+
+459
+00:31:29,200 --> 00:31:33,400
+path tracing and then swapped in this GPU, and maybe it was still trying to be on the
+
+460
+00:31:33,400 --> 00:31:36,360
+path tracing mode, which it doesn't look like the AMD card supports.
+
+461
+00:31:36,360 --> 00:31:41,120
+So, when I clicked auto configure, ray tracing popped back up as an option, although
+
+462
+00:31:41,120 --> 00:31:42,680
+not with the path tracing setting.
+
+463
+00:31:42,680 --> 00:31:45,600
+So, I I think that's what was going on there.
+
+464
+00:31:45,600 --> 00:31:51,440
+I'm also noticing that under upscaling technology, uh I can choose between FSR 1 and
+
+465
+00:31:51,440 --> 00:31:58,600
+FSR 4. So, I do have FSR 4 available in this game uh as a option here.
+
+466
+00:31:58,600 --> 00:32:03,640
+So, I think what we're going to do is first start with uh ray tracing turned off, uh
+
+467
+00:32:03,640 --> 00:32:10,680
+but with everything else set to uh to maximum, and then we'll uh restart the
+
+468
+00:32:10,680 --> 00:32:14,360
+game to be sure everything is applied properly and test that out.
+
+469
+00:32:14,360 --> 00:32:20,520
+All right, here we are at the maximum non-ray traced settings in the game, and uh performance
+
+470
+00:32:20,520 --> 00:32:24,400
+is looking nice and high. Seems a little bit higher than what we were getting on the
+
+471
+00:32:24,400 --> 00:32:27,800
+5070, which is the closest price competitor.
+
+472
+00:32:27,800 --> 00:32:31,600
+Uh last time I checked, uh they were actually pretty much exactly the same price uh
+
+473
+00:32:31,600 --> 00:32:35,880
+on the new market uh between the 9070 and 5070.
+
+474
+00:32:35,880 --> 00:32:39,240
+Let's go ahead and double-check everything is proper here.
+
+475
+00:32:39,240 --> 00:32:41,180
+We are at 1440p,
+
+476
+00:32:41,440 --> 00:32:48,360
+max everything except ray tracing off, and the upscaling is set to off, which means
+
+477
+00:32:48,360 --> 00:32:51,500
+I think we're using the game's native TAA.
+
+478
+00:32:51,560 --> 00:32:58,720
+Now, we do have FSR 4 available, so I could try out using FSR 4's native AA mode, which
+
+479
+00:32:58,720 --> 00:33:03,160
+should be heavier than TAA, but often times can look nicer.
+
+480
+00:33:03,160 --> 00:33:06,200
+And honestly, performance still pretty high here.
+
+481
+00:33:06,200 --> 00:33:10,720
+So, it's looking like if we want to play this game without ray tracing on the 9070,
+
+482
+00:33:10,720 --> 00:33:11,680
+there's going to be no issues.
+
+483
+00:33:11,680 --> 00:33:16,240
+Cuz again, even if this isn't the most demanding area of the entire game, there's a
+
+484
+00:33:16,240 --> 00:33:19,600
+lot of headroom here for a very good experience.
+
+485
+00:33:19,600 --> 00:33:22,840
+And again, I don't think any frame gen should be off.
+
+486
+00:33:22,840 --> 00:33:24,640
+I don't think any frame gen should be on, I mean.
+
+487
+00:33:24,640 --> 00:33:26,720
+Let's Let's double check that.
+
+488
+00:33:26,720 --> 00:33:28,480
+It's not giving us any problems.
+
+489
+00:33:28,480 --> 00:33:31,400
+Yeah, frame generation is set to off.
+
+490
+00:33:31,400 --> 00:33:37,800
+Okay, let's say what if we did actually want to use FSR 4, but like quality or something
+
+491
+00:33:37,800 --> 00:33:40,480
+like that. See what that does for performance.
+
+492
+00:33:40,480 --> 00:33:44,040
+And yeah, we're up here in the 160 plus.
+
+493
+00:33:44,040 --> 00:33:49,360
+So, yeah, if you're on a 165 Hz 1440p display, I think this is going to be right at
+
+494
+00:33:49,360 --> 00:33:54,320
+home there. So, I think the next question then is what if we did want to kick on some
+
+495
+00:33:54,320 --> 00:34:00,600
+of the ray tracing. Now, the path tracing's not going to be an option, but AMD's 9000
+
+496
+00:34:00,600 --> 00:34:04,920
+series cards are no slouches when it comes to ray tracing in general.
+
+497
+00:34:04,920 --> 00:34:07,520
+So, let's try the normal ray tracing.
+
+498
+00:34:07,520 --> 00:34:12,440
+Go ahead and kick that on. And then if that's working well, we'll try kicking on the
+
+499
+00:34:12,440 --> 00:34:18,320
+high ray tracing. Now, right now I still have FSR 4 quality enabled, but if our performance
+
+500
+00:34:18,320 --> 00:34:22,980
+is good enough, we'll try turning it off and just going back to native.
+
+501
+00:34:23,639 --> 00:34:27,520
+Let's see where we're at once we load in.
+
+502
+00:34:27,520 --> 00:34:29,760
+And it's looking pretty good.
+
+503
+00:34:29,760 --> 00:34:32,040
+Yeah, so we are over 100 FPS.
+
+504
+00:34:32,040 --> 00:34:36,360
+This is FSR 4 quality with the ray tracing set to normal.
+
+505
+00:34:36,360 --> 00:34:42,460
+Again though, at this level the RT reflections are kind of grainy.
+
+506
+00:34:42,560 --> 00:34:44,800
+Um which isn't my absolute favorite.
+
+507
+00:34:44,800 --> 00:34:48,240
+Let's see if going back up to native resolution helps with that.
+
+508
+00:34:48,240 --> 00:34:55,360
+So, uh let's try out using the uh let's just turn upscaling off
+
+509
+00:34:55,360 --> 00:34:58,920
+and see how that goes. So, upscaling off.
+
+510
+00:34:58,920 --> 00:35:03,960
+Uh we're still around 90 FPS here dropping into the 80s with motion.
+
+511
+00:35:03,960 --> 00:35:08,600
+Yeah, still again just the the lowest ray tracing setting is just not super high-quality
+
+512
+00:35:08,600 --> 00:35:14,160
+reflections. Uh you do get a lot more stuff reflected than the SSR does.
+
+513
+00:35:14,160 --> 00:35:16,280
+So, still might want to consider using it.
+
+514
+00:35:16,280 --> 00:35:18,040
+The performance headroom certainly there.
+
+515
+00:35:18,040 --> 00:35:24,160
+This is native 1440p with ray tracing enabled and we're um uh over 90 FPS with lots
+
+516
+00:35:24,160 --> 00:35:26,720
+of NPCs and everything on the screen.
+
+517
+00:35:26,720 --> 00:35:31,000
+Let's go and kick up to the higher ray tracing setting.
+
+518
+00:35:31,000 --> 00:35:33,800
+And uh see if we can handle that.
+
+519
+00:35:33,800 --> 00:35:39,760
+So, high ray tracing looks like it's letting me uh enable that uh here.
+
+520
+00:35:39,760 --> 00:35:42,780
+Let's go ahead and load in.
+
+521
+00:35:42,960 --> 00:35:48,840
+Uh but yeah, path tracing is unavailable on AMD cards at least at launch.
+
+522
+00:35:48,840 --> 00:35:51,800
+Who knows if that'll be something that they eventually enable.
+
+523
+00:35:51,800 --> 00:35:57,000
+Uh cuz some games that have path tracing have allowed AMD to use it, but there have
+
+524
+00:35:57,000 --> 00:36:00,120
+been some that kind of block them out.
+
+525
+00:36:00,120 --> 00:36:01,760
+All right, remember this is no upscaling.
+
+526
+00:36:01,760 --> 00:36:06,520
+Native 1440p on the high ray tracing but not path tracing.
+
+527
+00:36:06,520 --> 00:36:09,180
+We are over 60 FPS.
+
+528
+00:36:09,240 --> 00:36:12,000
+Um getting lots of stuff reflected.
+
+529
+00:36:12,000 --> 00:36:14,800
+And yeah, so perfectly usable here.
+
+530
+00:36:14,800 --> 00:36:19,400
+And of course, we could uh actually use some FSR 4.
+
+531
+00:36:19,400 --> 00:36:27,240
+So, let's try out FSR 4 uh quality maybe to get started and see what that gets us.
+
+532
+00:36:27,240 --> 00:36:33,140
+Yeah, it's uh about 100 FPS now using FSR for quality.
+
+533
+00:36:33,960 --> 00:36:39,160
+With max settings plus the highest ray tracing that is allowable on the AMD card.
+
+534
+00:36:39,160 --> 00:36:43,240
+So yeah, the 9070 certainly has a lot of headroom here.
+
+535
+00:36:43,240 --> 00:36:46,840
+And of course we could try out more aggressive upscaling, but to be honest, I need to
+
+536
+00:36:46,840 --> 00:36:50,880
+go to bed soon and I have one hardware change before Denuvo gets mad at me.
+
+537
+00:36:50,880 --> 00:36:56,120
+So let's just throw in the 5090 and try to max out 4K path tracing and see what happens.
+
+538
+00:36:56,120 --> 00:36:59,920
+Okay, so I put in the 5090, but I think before we max everything out at 4K, I think
+
+539
+00:36:59,920 --> 00:37:04,200
+it'll be fun just to see how it does at the same 1440p settings we were just trying
+
+540
+00:37:04,200 --> 00:37:11,000
+on the 9070. So 1440p, ray tracing high, so this is ray tracing on, just not path tracing.
+
+541
+00:37:11,000 --> 00:37:16,360
+Everything else maxed out and I switched actually I I just switched upscaling completely
+
+542
+00:37:16,360 --> 00:37:19,080
+off. We'll be able to try out some DLSS as well.
+
+543
+00:37:19,080 --> 00:37:25,720
+So we'll just see how we do at these settings before we kick on full on path tracing
+
+544
+00:37:25,720 --> 00:37:29,720
+mode and then of course try out 4K as well.
+
+545
+00:37:29,720 --> 00:37:35,240
+So what happens if you throw a man I was going to say $2,000 GPU in there, but checking
+
+546
+00:37:35,240 --> 00:37:39,360
+prices recently closer to $4,000 graphics [laughter] card.
+
+547
+00:37:39,360 --> 00:37:43,480
+Prices are insane, guys. Uh what happens?
+
+548
+00:37:43,480 --> 00:37:49,720
+Well, actually it looks like you know, 130-ish FPS, but remember this is the high ray
+
+549
+00:37:49,720 --> 00:37:54,120
+tracing, not just the normal and not ray tracing off.
+
+550
+00:37:54,120 --> 00:37:57,240
+And this is native with no upscaling.
+
+551
+00:37:57,240 --> 00:38:01,360
+Um and we're over 120 FPS at that native 1440p.
+
+552
+00:38:01,360 --> 00:38:07,320
+So remember cards like the 9070, I think it was what around 60 FPS or so uh when we
+
+553
+00:38:07,320 --> 00:38:09,120
+were trying out those settings.
+
+554
+00:38:09,120 --> 00:38:13,360
+Uh and then this is with uh no upscaling turned on.
+
+555
+00:38:13,360 --> 00:38:18,640
+So let's go ahead and kick DLSS to quality and see what that does for us.
+
+556
+00:38:18,640 --> 00:38:26,580
+So now we're up uh you know, 170-ish frames per second in this scene, again, 1440p.
+
+557
+00:38:26,960 --> 00:38:31,480
+Let's go ahead and switch up to 4K now.
+
+558
+00:38:31,480 --> 00:38:33,980
+So, if we go to 4K,
+
+559
+00:38:36,080 --> 00:38:41,720
+uh, looks like DLSS quality at 4K, we're a little over 100 frames per second.
+
+560
+00:38:41,720 --> 00:38:45,880
+Let's actually go ahead and see how we do at native rendering resolution.
+
+561
+00:38:45,880 --> 00:38:53,160
+So, native 4K, max everything except for path tracing, but including ray tracing
+
+562
+00:38:53,160 --> 00:38:59,440
+at the non-path tracing max. Um, so, the high ray tracing settings.
+
+563
+00:38:59,440 --> 00:39:04,600
+So, looks like you can completely max out everything besides path tracing and stay over
+
+564
+00:39:04,600 --> 00:39:11,800
+for over 60 FPS at 4K. Uh, now, it is a 5090, but trust me, there's a lot of games that
+
+565
+00:39:11,800 --> 00:39:16,040
+don't stay over 60 FPS maxed out even on a 5090.
+
+566
+00:39:16,040 --> 00:39:19,960
+Now, I think path tracing will drop us down, but to kick that on, we are going to have
+
+567
+00:39:19,960 --> 00:39:23,080
+to drop back into the game menu.
+
+568
+00:39:23,080 --> 00:39:26,360
+Let's go ahead and kick the path tracing on.
+
+569
+00:39:26,360 --> 00:39:31,140
+So, path tracing, yes. Uh, upscaling,
+
+570
+00:39:31,360 --> 00:39:34,100
+turn off frame generation,
+
+571
+00:39:34,240 --> 00:39:37,640
+and what did it do? It dropped us into performance mode.
+
+572
+00:39:37,640 --> 00:39:41,920
+So, let's go ahead and see how that does.
+
+573
+00:39:41,920 --> 00:39:45,660
+So, this is performance mode 4K upscaling,
+
+574
+00:39:45,720 --> 00:39:52,320
+um, with path tracing, but I did turn off the frame generation, but we can go ahead,
+
+575
+00:39:52,320 --> 00:39:55,680
+uh, and go back to native resolution if we need to.
+
+576
+00:39:55,680 --> 00:39:59,960
+Uh, or want to at I think we'll test it out, probably worth testing.
+
+577
+00:39:59,960 --> 00:40:05,140
+Okay, so, 4090, I'm sorry, not 4090, 5090,
+
+578
+00:40:05,640 --> 00:40:12,800
+4K path tracing, performance mode DLSS, no frame generation, and, well, I mean, we
+
+579
+00:40:12,800 --> 00:40:18,920
+are getting over 60 FPS. Now, it's also a 5090.
+
+580
+00:40:18,920 --> 00:40:21,840
+so. [laughter] There is that.
+
+581
+00:40:21,840 --> 00:40:27,400
+Um man, if we are not going to be uh using performance mode upscaling, I think that
+
+582
+00:40:27,400 --> 00:40:32,460
+4K path tracing is just going to be off the table even on a 5090.
+
+583
+00:40:32,520 --> 00:40:34,580
+Uh let's go to balanced.
+
+584
+00:40:35,240 --> 00:40:39,440
+What do we get? Yeah, we're going to be below 60 FPS, not by a lot.
+
+585
+00:40:39,440 --> 00:40:45,900
+Uh but yeah, balanced mode and we are dropping below 60 FPS even on the 5090.
+
+586
+00:40:46,040 --> 00:40:50,600
+Now, that being said, I I really think at 4K res I usually use performance mode DLSS.
+
+587
+00:40:50,600 --> 00:40:53,000
+I think it looks pretty good these days, so there's that.
+
+588
+00:40:53,000 --> 00:40:57,000
+But let's go to quality mode upscaling just to see what happens.
+
+589
+00:40:57,000 --> 00:40:59,740
+Yeah, we're now down into the 40s.
+
+590
+00:40:59,760 --> 00:41:02,760
+And then let's go ahead and try out native.
+
+591
+00:41:02,760 --> 00:41:06,560
+Now, when you're in the path tracing mode, you have to use DLSS.
+
+592
+00:41:06,560 --> 00:41:11,600
+There's no native TAA. Uh so we'll have to go to DLAA, which is obvious I mean going
+
+593
+00:41:11,600 --> 00:41:14,720
+to look better anyway, but I'm just mentioning why I'm going that route.
+
+594
+00:41:14,720 --> 00:41:17,400
+And we are under 30 frames per second.
+
+595
+00:41:17,400 --> 00:41:24,260
+So, 25 frames per second. So, path tracing is no joke performance-wise.
+
+596
+00:41:24,360 --> 00:41:28,520
+Let's go ahead and switch over to 1440p though.
+
+597
+00:41:28,520 --> 00:41:32,680
+So, 1440p path tracing, but we're using DLAA.
+
+598
+00:41:32,680 --> 00:41:36,840
+So, this is native 1440p path tracing.
+
+599
+00:41:36,840 --> 00:41:40,280
+And actually we're playable at at 50-ish FPS here.
+
+600
+00:41:40,280 --> 00:41:44,800
+So, yeah, just 4K path tracing is just insanely difficult.
+
+601
+00:41:44,800 --> 00:41:51,480
+1440p path tracing, I mean it's a 5090 and we're still under 60 FPS, but it was at least
+
+602
+00:41:51,480 --> 00:41:56,800
+native resolution. Uh let's drop to DLSS quality and see what that does for us.
+
+603
+00:41:56,800 --> 00:41:58,480
+Okay, now we're now we're talking.
+
+604
+00:41:58,480 --> 00:42:03,840
+We're in the mid 80s. And this is uh very responsive, so if you kick on like 2x frame
+
+605
+00:42:03,840 --> 00:42:07,040
+gen or something from here, I think it's going to be just fine.
+
+606
+00:42:07,040 --> 00:42:11,760
+So, yeah, 5090 can definitely do 1440p path tracing.
+
+607
+00:42:11,760 --> 00:42:14,240
+And I think that's all I've got for you guys today.
+
+608
+00:42:14,240 --> 00:42:16,800
+Uh I think overall the game looks really scalable.
+
+609
+00:42:16,800 --> 00:42:20,040
+I think it's really cool that there is a path tracing mode even if most people can't
+
+610
+00:42:20,040 --> 00:42:25,000
+use it. The normal modes look great even without ray tracing and perform great.
+
+611
+00:42:25,000 --> 00:42:29,480
+And even the normal non-path traced ray tracing modes aren't too crazy.
+
+612
+00:42:29,480 --> 00:42:32,280
+Does look like VRAM's a bit of a concern in this game.
+
+613
+00:42:32,280 --> 00:42:37,120
+So we're just going to want to make sure that you don't um uh overdo it on settings
+
+614
+00:42:37,120 --> 00:42:39,720
+that are VRAM heavy. Maybe look at textures, things like that.
+
+615
+00:42:39,720 --> 00:42:44,240
+If you're on an 8 GB card and even a 12 GB card if you're kicking on the heavier ray
+
+616
+00:42:44,240 --> 00:42:49,280
+tracing and path tracing modes, might also want to keep an eye on um some of those VRAM
+
+617
+00:42:49,280 --> 00:42:51,880
+heavy settings. I need to go to bed.
+
+618
+00:42:51,880 --> 00:42:54,740
+I hope all of you have an excellent day.
+

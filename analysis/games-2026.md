@@ -6,8 +6,8 @@ This file holds no pick of its own: it feeds the GPU picks ([gpu.md](gpu.md)), t
 ## Decision
 
 - **1440p at native max settings needs a 16GB RDNA 4 card.** In the heaviest releases the RX 9070 XT gets 60-81 FPS, the RX 9070 56-75 and the RX 9070 GRE 46-65 (video 225). Build B takes the XT.
-- **12GB falls short at 1440p max settings with RT** (Resident Evil Requiem, Forza Horizon 6, Black Ops 7); the GRE needs the high preset or lower textures there.
-- **1080p: the GRE is enough**, by inference: the RX 9060 XT 16GB already reaches about 60 FPS native at 1080p ultra (videos 205, 235) and the GRE is 28% above it. No note tests the GRE at 1080p in these games.
+- **12GB falls short at 1440p max settings with RT** (Resident Evil Requiem, Forza Horizon 6, Black Ops 7); the GRE needs the high preset or lower textures there. In Requiem a 12GB RTX 5070 holds max settings with RT Normal at 10.5GB and about 80 FPS native, and only RT High triggers the VRAM warning (video 298). Sources disagree on Forza: a 12GB RTX 5070 shows no limit in Hardware Unboxed's short built-in run (video 294), while the GRE falls behind in videos 220, 225 and 288.
+- **1080p: the GRE is enough.** Gears of War: E-Day runs at 76 FPS at native 1080p ultra and 106 at medium on it (video 293), and in Forza Horizon 6 at 1080p Extreme the cards on each side of it get 95 and 132 (video 294). For the other releases it is still inference: the RX 9060 XT 16GB reaches about 60 FPS at native 1080p ultra (videos 205, 235) and the GRE is 28% above it.
 - **The Ryzen 5 5600 class caps these games at about 60-80 FPS**, so it is below the CPU floor. A Ryzen 5 7600 matches a 9800X3D in the one release that tests it (Gears of War: E-Day on an RTX 5070, video 01).
 
 The user asked that the builds follow what current GPU-bound games demand.
@@ -55,6 +55,7 @@ Video 196 (Hardware Unboxed, Top 5 GPUs, November 2026) is still missing: its ca
 | Subnautica 2, high / Epic | — (RTX 5060 Ti 16GB: 40s-50 / about 30) | — | — | upper 80s-90s / mid-40s in live play, 63 in a fixed run | videos 224, 233 |
 | Control Resonant, ultra, RT off | mid-40s (low preset over 60) | — | — | 84 | videos 199, 205 |
 | Gears of War: E-Day beta, ultra / high / medium | — | — | — | 60 / 83 / 93 | video 211 |
+| Gears of War: E-Day release, ultra | — | — | over 60 | 69 | video 293 |
 | Halo: Campaign Evolved, ultra / high | upper 30s / 50-60 | — | — | 58 / 74 | videos 217, 218 |
 | AC Black Flag Resynced, ultra high + RT extended / ultra high + RT standard / high + RT standard | — | — | — | 64 / 72 / 89 | video 221 |
 | Mortal Shell 2, high | about 60 | — | — | — | video 208 |
@@ -105,3 +106,16 @@ Video 196 (Hardware Unboxed, Top 5 GPUs, November 2026) is still missing: its ca
 - How long the build lasts: a part falls out once it drops below the PS6 cross-generation level; Hardware Unboxed sees no 9070 XT at US$500 by the end of 2027 and next-generation GPUs 12-18 months away, so buying now is reasonable (videos 198, 202).
 
 **Disagreements between notes:** Marvel Rivals at native ultra reads 101 FPS on the RX 9070 in video 232 and 80 in video 225, and 89 on the RTX 5070 in video 232 against 71 in videos 219 and 228; Subnautica 2 Epic on the XT reads mid-40s in live play (video 233) and 63 in a fixed run (video 224); Forza Horizon 6 moved between launch and a month later (videos 220, 224, 235). Patches, scenes and drivers differ, so single figures carry about ±5 FPS at best (inference).
+**Native 1080p, the first direct figures (9800X3D):**
+
+| Game, preset | RX 9060 XT 16GB | RX 9070 GRE | RX 9070 | RX 9070 XT | Source |
+|---|---|---|---|---|---|
+| Gears of War: E-Day, ultra | 58 | 76 | 88 | 98 | video 293 |
+| Gears of War: E-Day, medium | 84 | 106 | 126 | 134 | video 293 |
+| Forza Horizon 6, Extreme + RT | 57 | — | — | 91 | video 294 |
+| Forza Horizon 6, Extreme | 95 | — | 132 | 136 | video 294 |
+| Forza Horizon 6, High + RT | 105 | — | 141 | 147 | video 294 |
+
+- Gears shows no VRAM limit at 1080p or 1440p, even on 8GB cards (video 293).
+- Forza at native 1440p Extreme reads 77 / 112 / 117 FPS (RX 9060 XT 16GB, RX 9070, XT) in video 294 against 80 / 119 / 127 in video 225; the scenes differ.
+- Resident Evil Requiem on an RX 9070 at native 1440p: about 90 FPS at max with RT Normal and over 60 with RT High (video 298), in line with video 225.

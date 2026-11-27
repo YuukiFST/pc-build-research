@@ -1,0 +1,1452 @@
+1
+00:00:00,080 --> 00:00:04,560
+So, in today's edition of Useless or Genius, we're going to talk about SSD coolers and
+
+2
+00:00:04,560 --> 00:00:08,859
+custom ones and whether or not they're actually necessary and work.
+
+3
+00:00:13,030 --> 00:00:14,530
+[Music]
+
+4
+00:00:14,960 --> 00:00:16,700
+Hey, D.
+
+5
+00:00:18,080 --> 00:00:19,580
+[Music]
+
+6
+00:00:22,560 --> 00:00:25,119
+>> What? >> We got work to do.
+
+7
+00:00:25,119 --> 00:00:27,900
+>> Yeah, I'm playing World of Warships.
+
+8
+00:00:29,679 --> 00:00:33,040
+World of Warships is the free-to-play naval strategy game where you command the most
+
+9
+00:00:33,040 --> 00:00:36,079
+iconic and famous warships from World War I and World War II.
+
+10
+00:00:36,079 --> 00:00:38,079
+Recreate it with stunning detail and accuracy.
+
+11
+00:00:38,079 --> 00:00:41,440
+Build your fleet while participating in various game types while upgrading your ship's
+
+12
+00:00:41,440 --> 00:00:45,360
+arsenal along the way. New players who sign up using my link below will receive an exclusive
+
+13
+00:00:45,360 --> 00:00:49,680
+starter pack to get you up and running quickly by receiving 7 days premium time, 1 million
+
+14
+00:00:49,680 --> 00:00:53,440
+credits, 300 tosses, and the tier 5 premium ship, the Extor.
+
+15
+00:00:53,440 --> 00:00:54,800
+So, what are you guys waiting for?
+
+16
+00:00:54,800 --> 00:00:58,320
+Start sinking ships of World of Warships by heading the description below and getting
+
+17
+00:00:58,320 --> 00:01:00,140
+your freebies.
+
+18
+00:01:03,039 --> 00:01:06,159
+So, this is kind of a new series I've started called Useless or Genius, where we're
+
+19
+00:01:06,159 --> 00:01:09,840
+kind of checking things to see whether or not they're useless or genius.
+
+20
+00:01:09,840 --> 00:01:13,200
+The most recent one we did was actually the back plate uh cooler that we put on the
+
+21
+00:01:13,200 --> 00:01:16,000
+GPU. We're going to be retesting that actually cuz a lot of you recommended that we
+
+22
+00:01:16,000 --> 00:01:20,000
+remove the back plate entirely and just thermal pad the whole thing right to the back
+
+23
+00:01:20,000 --> 00:01:21,840
+of the GPU. So, we'll try that next.
+
+24
+00:01:21,840 --> 00:01:24,720
+Um, but today we're talking specifically about SSD coolers.
+
+25
+00:01:24,720 --> 00:01:28,240
+This was an email I got when someone actually suggested, "Hey, can you tell us whether
+
+26
+00:01:28,240 --> 00:01:33,360
+or not SSD coolers uh are better than just using the built-in one that have that comes
+
+27
+00:01:33,360 --> 00:01:37,680
+on most motherboards or just leaving it open and bare uh with no heat sink on there
+
+28
+00:01:37,680 --> 00:01:40,159
+at all?" So, what we're going to do today is we're going to talk about this one.
+
+29
+00:01:40,159 --> 00:01:43,680
+This is the HR10 2280 Pro Black from Thermmorite.
+
+30
+00:01:43,680 --> 00:01:45,920
+Thermalite is a brand that most of you should recognize.
+
+31
+00:01:45,920 --> 00:01:50,560
+They make some of the most costefficient uh air coolers and AIO's now on the market.
+
+32
+00:01:50,560 --> 00:01:51,920
+This one comes in three versions.
+
+33
+00:01:51,920 --> 00:01:54,220
+Uh I paid $25.90
+
+34
+00:01:54,320 --> 00:01:57,680
+on Amazon for this one. Um this is the black version.
+
+35
+00:01:57,680 --> 00:01:59,840
+It has two heat pipes and a fan.
+
+36
+00:01:59,840 --> 00:02:02,880
+So it's an active cooled uh SSD cooler.
+
+37
+00:02:02,880 --> 00:02:05,500
+Uh the 2280 Pro,
+
+38
+00:02:06,399 --> 00:02:10,080
+the 2280 Pro Silver, which is basically non Cerakote.
+
+39
+00:02:10,080 --> 00:02:12,239
+I'm pretty sure this is a Cerakote, not it's not painted.
+
+40
+00:02:12,239 --> 00:02:13,440
+People get that wrong all the time.
+
+41
+00:02:13,440 --> 00:02:17,360
+It's just painted black. It's like, no, it's actually a Cerakote or a potentially a
+
+42
+00:02:17,360 --> 00:02:19,920
+ceramic coat because otherwise paint would just insulate.
+
+43
+00:02:19,920 --> 00:02:22,160
+But Cerakote allows the heat to transfer through it.
+
+44
+00:02:22,160 --> 00:02:24,560
+But the bare metal one is $16.90.
+
+45
+00:02:24,560 --> 00:02:28,959
+So it is $9 cheaper to not have it be black.
+
+46
+00:02:28,959 --> 00:02:30,400
+So if you're just like, I don't care.
+
+47
+00:02:30,400 --> 00:02:32,800
+I want the, you know, the cooling aspect of it.
+
+48
+00:02:32,800 --> 00:02:36,640
+I don't care if it's black or silver, you can get it for $16.90, which is actually a
+
+49
+00:02:36,640 --> 00:02:42,480
+pretty good deal. Or you can get the HR10 2280 non Pro, which is a uh two heat pipe
+
+50
+00:02:42,480 --> 00:02:45,519
+design as well, and it is a passive cooled.
+
+51
+00:02:45,519 --> 00:02:47,040
+There is no fan on it whatsoever.
+
+52
+00:02:47,040 --> 00:02:49,019
+And that is $1159.
+
+53
+00:02:49,440 --> 00:02:52,480
+So, not an expensive investment.
+
+54
+00:02:52,480 --> 00:02:59,200
+Um, but it could be 11, 16, or $25 thrown down the drain if it doesn't actually do anything.
+
+55
+00:02:59,200 --> 00:03:01,040
+So, let's talk about SSDs for a second here.
+
+56
+00:03:01,040 --> 00:03:05,920
+Depending on the capacity and the age of your drive, you may have chips or nan chips
+
+57
+00:03:05,920 --> 00:03:10,239
+and a controller on one side only, or you may have a controller nan chips on one side
+
+58
+00:03:10,239 --> 00:03:12,480
+and more nan chips on the other.
+
+59
+00:03:12,480 --> 00:03:16,159
+Older drives tend to be the ones that are double-sided because they have less dense
+
+60
+00:03:16,159 --> 00:03:18,800
+nans, which means they need more of them to get you the drive capacity.
+
+61
+00:03:18,800 --> 00:03:23,360
+But now that we're dealing with chips that are, you know, 500 gigabytes per NAND pretty
+
+62
+00:03:23,360 --> 00:03:27,280
+pretty easily. This is a one tabyte drive, which means we're only utilizing the NAND
+
+63
+00:03:27,280 --> 00:03:29,760
+right here. Uh this is the nan portion.
+
+64
+00:03:29,760 --> 00:03:33,440
+One here, one here. Then we got some uh substrate in between.
+
+65
+00:03:33,440 --> 00:03:35,440
+And then the controller is over here.
+
+66
+00:03:35,440 --> 00:03:38,159
+Now, the controller is typically the part that gets the hottest.
+
+67
+00:03:38,159 --> 00:03:42,159
+The controller is also the part that is the most sensitive to heat uh because of the
+
+68
+00:03:42,159 --> 00:03:46,560
+fact depending on the workload uh will determine how much work the controller is having
+
+69
+00:03:46,560 --> 00:03:50,640
+to do. So obviously you have sequential which is mean which means one big file moving
+
+70
+00:03:50,640 --> 00:03:53,360
+from one spot to another uh or reading and writing.
+
+71
+00:03:53,360 --> 00:03:57,120
+Now writing is the part that actually puts the controller under the most uh and the
+
+72
+00:03:57,120 --> 00:03:59,519
+NAND as well under the most heat conditions.
+
+73
+00:03:59,519 --> 00:04:01,519
+Reading it just is reading the data.
+
+74
+00:04:01,519 --> 00:04:07,200
+It's pretty simple but uh if you're doing random or you know basically means it's searching
+
+75
+00:04:07,200 --> 00:04:10,720
+for files all over the place and writing those files in a bunch of different places
+
+76
+00:04:10,720 --> 00:04:12,319
+that's a lot harder on the controller.
+
+77
+00:04:12,319 --> 00:04:15,760
+So for our test we're using IO meter uh which is a pretty neat utility.
+
+78
+00:04:15,760 --> 00:04:21,600
+It's kind of a pain to set up at times, but anyway, it is running 32 workers or threads,
+
+79
+00:04:21,600 --> 00:04:29,120
+if you will, of uh full random 100% right 1 megabyte blocks.
+
+80
+00:04:29,120 --> 00:04:32,639
+That is a lot of work for the controller to handle.
+
+81
+00:04:32,639 --> 00:04:38,000
+The point here is not necessarily to test the right read or the right speed of the drive
+
+82
+00:04:38,000 --> 00:04:40,080
+because this is not a real world scenario test.
+
+83
+00:04:40,080 --> 00:04:44,720
+This is not a uh a situation most people would find themselves in with putting their
+
+84
+00:04:44,720 --> 00:04:49,680
+controller and their drive under this much work uh workflow or work task if you will,
+
+85
+00:04:49,680 --> 00:04:52,880
+but we needed to generate heat to see how well the coolers work.
+
+86
+00:04:52,880 --> 00:04:57,520
+Um the three scenarios we'll be testing this is open on the motherboard with no air
+
+87
+00:04:57,520 --> 00:05:00,000
+flow over it whatsoever in front of the graphics card.
+
+88
+00:05:00,000 --> 00:05:04,080
+So, it's actually going to be on the lower slot uh on our Intel test bed behind me.
+
+89
+00:05:04,080 --> 00:05:07,520
+Then we'll be running the unified cover that actually touches three different drives
+
+90
+00:05:07,520 --> 00:05:09,919
+with this MSI board, but only one drive is installed.
+
+91
+00:05:09,919 --> 00:05:14,000
+So, it's just a big chunk of metal essentially that's going to spread the heat.
+
+92
+00:05:14,000 --> 00:05:18,960
+Then we are going to install this cooler on there to see what happens to the temperatures.
+
+93
+00:05:18,960 --> 00:05:23,280
+Now, when it comes to the drive speeds, uh, obviously the controller has an upper limit
+
+94
+00:05:23,280 --> 00:05:26,240
+or TJ Maxx like any other SMD would.
+
+95
+00:05:26,240 --> 00:05:31,440
+So, as far as we know, it's 79° is technically where the slowdown speed would be.
+
+96
+00:05:31,440 --> 00:05:35,440
+However, the way that we have our test set up, we are fully utilizing the cache.
+
+97
+00:05:35,440 --> 00:05:38,800
+Uh, so it is going to have a slowdown effect no matter what.
+
+98
+00:05:38,800 --> 00:05:41,759
+Let's go ahead and now open the package and take a look because I've already done the
+
+99
+00:05:41,759 --> 00:05:45,440
+baseline test. I've already done the motherboard heat sink test.
+
+100
+00:05:45,440 --> 00:05:51,120
+I need to now see how well this thing installs uh, and if it would even support a drive
+
+101
+00:05:51,120 --> 00:05:52,479
+that has chips on both sides.
+
+102
+00:05:52,479 --> 00:05:56,720
+And the reason why I say that is when you put the chips on the back side as well, you
+
+103
+00:05:56,720 --> 00:05:59,919
+add about another 3 mm of height to the drive.
+
+104
+00:05:59,919 --> 00:06:04,800
+So, there is actually some scenarios where the drive may not fit in certain slots depending
+
+105
+00:06:04,800 --> 00:06:06,800
+on the amount of clearance underneath it.
+
+106
+00:06:06,800 --> 00:06:10,479
+Okay. So, we get instructions for ants.
+
+107
+00:06:10,479 --> 00:06:12,960
+So, there's the two heat pipes right here.
+
+108
+00:06:12,960 --> 00:06:15,039
+Um, they are full length on both sides.
+
+109
+00:06:15,039 --> 00:06:18,080
+And then you can see we have a fan right here, which is a pusher fan.
+
+110
+00:06:18,080 --> 00:06:22,160
+Yes, it's a pusher fan that will be pushing air through the very center of the heat
+
+111
+00:06:22,160 --> 00:06:24,720
+sink. Now, there's a good chunk of the heat sink that is not going to have active air
+
+112
+00:06:24,720 --> 00:06:28,720
+flow through it simply because of the fact that the fan is recessed in there, as you
+
+113
+00:06:28,720 --> 00:06:31,600
+can see. and it is in the very center.
+
+114
+00:06:31,600 --> 00:06:36,639
+So only about 50 less than 50% technically of this cooler is getting air flow through
+
+115
+00:06:36,639 --> 00:06:39,520
+it. The problem with this though is if you're going to use this on your motherboard
+
+116
+00:06:39,520 --> 00:06:43,759
+and it's anything like our MSI where it has this big unified cover for all the SSDs
+
+117
+00:06:43,759 --> 00:06:47,840
+to you have to remove that to use this and then you have a board looking all plain.
+
+118
+00:06:47,840 --> 00:06:50,060
+So this would make sense
+
+119
+00:06:51,280 --> 00:06:56,319
+like up in the top slot like the PCIe Gen 5 direct to CPU lanes or whatever right above
+
+120
+00:06:56,319 --> 00:06:59,680
+your GPU. But then the other thing is like which way should you have the fan blowing?
+
+121
+00:06:59,680 --> 00:07:03,520
+Should you have it blowing from the CPU side down towards the GPU?
+
+122
+00:07:03,520 --> 00:07:07,759
+Because if you flip it and it's the GPU's right underneath it, the GPU is under gaming
+
+123
+00:07:07,759 --> 00:07:13,360
+load is putting off a ton of heat, then this would be picking up that heat and potentially
+
+124
+00:07:13,360 --> 00:07:16,319
+adding heat to your drive. If your drive isn't under load, you'd be warming up your
+
+125
+00:07:16,319 --> 00:07:17,680
+drive for no reason whatsoever.
+
+126
+00:07:17,680 --> 00:07:22,639
+So, I think personally it would make sense to have this fan pulling down from the CPU,
+
+127
+00:07:22,639 --> 00:07:26,319
+blowing towards the GPU. So, we're at least getting fresh air up here rather than any
+
+128
+00:07:26,319 --> 00:07:28,720
+radiant heat right above the back plate.
+
+129
+00:07:28,720 --> 00:07:31,500
+Got to make sure you leave enough of it overhanging
+
+130
+00:07:31,520 --> 00:07:33,759
+to be able to sock it into your M.2 slot.
+
+131
+00:07:33,759 --> 00:07:36,639
+Like, if you put it all the way back flush, that's not going to do you any good.
+
+132
+00:07:36,639 --> 00:07:39,919
+So, I would just center the drive on the cooler.
+
+133
+00:07:39,919 --> 00:07:41,120
+I need to see right now, though.
+
+134
+00:07:41,120 --> 00:07:43,819
+This Do I need to take the
+
+135
+00:07:43,840 --> 00:07:48,479
+Oh, cool. Okay. So, I just realized the holes are elongated.
+
+136
+00:07:48,479 --> 00:07:53,120
+So, I can take the thermal pad off the bottom cuz heat does transfer 360°.
+
+137
+00:07:53,120 --> 00:07:55,440
+So, heat will be going down to the PCB as well.
+
+138
+00:07:55,440 --> 00:08:00,160
+Now, granted, this is not going to do much in terms of cooling.
+
+139
+00:08:00,160 --> 00:08:05,280
+Uh, but it allows me to at least, I guess, get the drive sort of centered on here.
+
+140
+00:08:05,280 --> 00:08:09,599
+And then because the holes are oval, it means I can slide the cooler down.
+
+141
+00:08:09,599 --> 00:08:10,639
+So, obviously, it's touching.
+
+142
+00:08:10,639 --> 00:08:14,800
+So, it's not like the holes are perfectly round, which limits the motion of where the
+
+143
+00:08:14,800 --> 00:08:18,699
+cooler gets mounted. We can actually slide this down.
+
+144
+00:08:19,199 --> 00:08:22,000
+And now we've sandwiched the cooler in there.
+
+145
+00:08:22,000 --> 00:08:26,080
+So, really easy install. I'd say the difficulty is like a two of 10.
+
+146
+00:08:26,080 --> 00:08:30,319
+The hardest part would be for anyone maybe it's probably be harder to install the SSD
+
+147
+00:08:30,319 --> 00:08:32,479
+in your system than it would be to install this cooler.
+
+148
+00:08:32,479 --> 00:08:34,479
+All right. It's not the world's smallest graphics card.
+
+149
+00:08:34,479 --> 00:08:38,399
+It's actually a USB stick, but uh yeah, this is the world's smallest video card.
+
+150
+00:08:38,399 --> 00:08:39,919
+Nope, just kidding. Okay, so there it is.
+
+151
+00:08:39,919 --> 00:08:43,519
+Obviously, the Thermmoride HR-10 Pro uh installed.
+
+152
+00:08:43,519 --> 00:08:46,320
+So, let's talk about whether or not it made a difference, shall we?
+
+153
+00:08:46,320 --> 00:08:49,839
+The first chart we're taking a look at here is specifically the controller.
+
+154
+00:08:49,839 --> 00:08:53,760
+That's the part that's most important to keep cool because if you overheat it, it will
+
+155
+00:08:53,760 --> 00:08:58,480
+absolutely start to throttle the readr speeds of the drive to keep itself from cooking.
+
+156
+00:08:58,480 --> 00:09:02,720
+So, the light blue line right here is the test with no heat sink whatsoever.
+
+157
+00:09:02,720 --> 00:09:07,120
+Just the drive on the motherboard, no heat sink, no spreader, nothing.
+
+158
+00:09:07,120 --> 00:09:12,080
+And as you can see, it starts off at just above 50C and then it starts to climb and
+
+159
+00:09:12,080 --> 00:09:15,120
+continues to climb until it reaches a 90C.
+
+160
+00:09:15,120 --> 00:09:19,839
+Then it throttles itself slightly uh down to about 1,200 megabytes per second and then
+
+161
+00:09:19,839 --> 00:09:22,399
+starts to come back up and dips and comes up again.
+
+162
+00:09:22,399 --> 00:09:27,519
+This is not good. This drive being up into the mid90s to 95 C is bad.
+
+163
+00:09:27,519 --> 00:09:29,120
+That is absolutely bad for the controller.
+
+164
+00:09:29,120 --> 00:09:31,920
+It's doing the best it can to keep itself throttled.
+
+165
+00:09:31,920 --> 00:09:36,560
+Um but the workflow that we've set up in IO meter is absolutely forcing it to continue
+
+166
+00:09:36,560 --> 00:09:41,360
+to go. So this is like I said not a reallife scenario.
+
+167
+00:09:41,360 --> 00:09:46,080
+This is your system would never be having the drive utilized to this degree.
+
+168
+00:09:46,080 --> 00:09:49,760
+But we are doing a stress test in this nature to see if the cooler makes a difference.
+
+169
+00:09:49,760 --> 00:09:53,920
+As you can see by the pink line that is the motherboard heat sink installed which is
+
+170
+00:09:53,920 --> 00:09:55,760
+nothing more than a heat spreader.
+
+171
+00:09:55,760 --> 00:09:59,279
+Uh and interesting behavior you can see these spikes.
+
+172
+00:09:59,279 --> 00:10:01,040
+these spikes in the middle of the chart.
+
+173
+00:10:01,040 --> 00:10:05,920
+That is where the test uh actually kind of restarts itself and when it restarts itself,
+
+174
+00:10:05,920 --> 00:10:09,920
+it actually kind of clears that cache because it does a new data set.
+
+175
+00:10:09,920 --> 00:10:14,079
+The cache spikes up which makes the temp spike up and then as soon as the cache is depleted,
+
+176
+00:10:14,079 --> 00:10:18,880
+it drops down to about 1,400 megabytes per second and then does that a couple more times.
+
+177
+00:10:18,880 --> 00:10:23,120
+So that's why you see those temperature spikes because of the fact that the cache uh
+
+178
+00:10:23,120 --> 00:10:27,200
+now is able to speed the drive up and then as soon as the cache is utilized and the
+
+179
+00:10:27,200 --> 00:10:32,000
+data set is exceeded the cache size then we drop into the controller seeking specifically
+
+180
+00:10:32,000 --> 00:10:35,920
+on the NAND to find the data or to write the data I should say.
+
+181
+00:10:35,920 --> 00:10:41,200
+But you can see we started a little bit lower on the temperature uh just about 47 C
+
+182
+00:10:41,200 --> 00:10:46,480
+and then we our spikes the first one is just at 80 the second one is at about 85 and
+
+183
+00:10:46,480 --> 00:10:52,320
+then the third one exceeds 85 by about 1 degree and then uh the test ends after 15 minutes.
+
+184
+00:10:52,320 --> 00:10:57,500
+But as soon as we put the HR-10 on there and put the fan at 100%
+
+185
+00:10:57,600 --> 00:11:00,320
+I'm telling you right now it is probably the quietest fan ever.
+
+186
+00:11:00,320 --> 00:11:06,779
+It is a 6,000 RPM fan and it is very very very very quiet.
+
+187
+00:11:08,480 --> 00:11:11,920
+So it's not like one I had to get the mic over there.
+
+188
+00:11:11,920 --> 00:11:15,120
+But it's not like those VRM fans that you find on some motherboards that are on the
+
+189
+00:11:15,120 --> 00:11:19,760
+back by the IO that are just super whiny and loud and high pitched.
+
+190
+00:11:19,760 --> 00:11:23,360
+Because I couldn't hear it, I just said, you know what, max the damn fan out.
+
+191
+00:11:23,360 --> 00:11:27,660
+So as you can see by these temperatures here, we started at 29C
+
+192
+00:11:27,680 --> 00:11:29,760
+because it's being actively cooled when it's not under load.
+
+193
+00:11:29,760 --> 00:11:31,440
+So it can keep the temperature really low.
+
+194
+00:11:31,440 --> 00:11:37,360
+So it starts at 29C and the first bit of the cache being utilized uh was going to about
+
+195
+00:11:37,360 --> 00:11:43,360
+7,000 megabytes per second and it hits just under 40C and then we start to mellow out
+
+196
+00:11:43,360 --> 00:11:47,120
+and then the second time it restarts the test uh or the second time it starts to test
+
+197
+00:11:47,120 --> 00:11:52,399
+and utilizes the cache. We hit about 43C and then the second time it does it hit about
+
+198
+00:11:52,399 --> 00:11:59,519
+44 C and then 44 C again. So, it stayed very close to its idle speeds and it stayed
+
+199
+00:11:59,519 --> 00:12:01,339
+very flat.
+
+200
+00:12:01,360 --> 00:12:05,760
+>> Say that again. >> Yeah. And it stays pretty close to its idle temperatures and and
+
+201
+00:12:05,760 --> 00:12:09,279
+it's really really flat versus these other curves doing crazy things.
+
+202
+00:12:09,279 --> 00:12:12,720
+These other curves look weird because of the fact that the controller is doing things
+
+203
+00:12:12,720 --> 00:12:14,639
+to keep itself from getting too hot.
+
+204
+00:12:14,639 --> 00:12:18,399
+So, even though with no heat sink whatsoever, it definitely got into thermal throttle
+
+205
+00:12:18,399 --> 00:12:22,880
+range. Even with the motherboard heat sink on there or heat spreader on there, it still
+
+206
+00:12:22,880 --> 00:12:25,200
+gets in my opinion too hot for comfort.
+
+207
+00:12:25,200 --> 00:12:28,320
+86 C is is too warm in my opinion.
+
+208
+00:12:28,320 --> 00:12:33,519
+And if we now take a look at the NAND temperature, the NAND temperature is the same
+
+209
+00:12:33,519 --> 00:12:38,720
+story. It's just a lot less data points because it doesn't change temperature as dynamically
+
+210
+00:12:38,720 --> 00:12:41,920
+as the controller would. So it follows the same sort of curve.
+
+211
+00:12:41,920 --> 00:12:44,560
+Now the question is what does that mean for speed?
+
+212
+00:12:44,560 --> 00:12:47,680
+So, if we take a look at the controller temperatures right here and we fade it to the
+
+213
+00:12:47,680 --> 00:12:53,040
+background and we throw speed on top of that or in terms of right in megabytes per second,
+
+214
+00:12:53,040 --> 00:12:58,720
+you can see with the blue line, which is the zero heat sink installed on the drive whatsoever,
+
+215
+00:12:58,720 --> 00:13:00,959
+it started off much much slower.
+
+216
+00:13:00,959 --> 00:13:07,519
+I mean, just under uh 3,300 megabytes per second and then it kind of ramps up to about
+
+217
+00:13:07,519 --> 00:13:09,360
+4,500 and then it just gives up.
+
+218
+00:13:09,360 --> 00:13:13,040
+That is because the temperature, if we look at the temperature curve, it actually hit
+
+219
+00:13:13,040 --> 00:13:18,880
+85C and then already it's in thermal throttle throttle thermal throttle range, which
+
+220
+00:13:18,880 --> 00:13:23,040
+is why it now drops all the way down to the 1,200 or so megabytes per second.
+
+221
+00:13:23,040 --> 00:13:25,920
+And you can see it never recovers.
+
+222
+00:13:25,920 --> 00:13:29,920
+The blue line never recovers because of the fact that the temperature never came down.
+
+223
+00:13:29,920 --> 00:13:34,639
+So even when the test restarts, it was never able to even speed up to utilize the cache
+
+224
+00:13:34,639 --> 00:13:36,800
+because the controller is overheating.
+
+225
+00:13:36,800 --> 00:13:40,720
+So, by the controller overheating means that it was never able to speed back up.
+
+226
+00:13:40,720 --> 00:13:44,399
+If you look at the pink line, we got several spikes during the test and you can see
+
+227
+00:13:44,399 --> 00:13:48,639
+exactly when the test restarts and it even correlates with the additional temperature
+
+228
+00:13:48,639 --> 00:13:53,600
+uh that you see on the controller, but it comes up over 7,000 megabytes per second and
+
+229
+00:13:53,600 --> 00:13:57,040
+then utilizes the cache and then does it multiple times.
+
+230
+00:13:57,040 --> 00:13:59,199
+And then the yellow line is the exact same story.
+
+231
+00:13:59,199 --> 00:14:02,720
+We're getting the same speeds but at a cooler temperature.
+
+232
+00:14:02,720 --> 00:14:06,320
+Now, you might be able to look at this data and say, well, the motherboard heatsink
+
+233
+00:14:06,320 --> 00:14:13,920
+was able to uh give us basically the same speeds as the uh heatsink is able to, but
+
+234
+00:14:13,920 --> 00:14:17,279
+even if you look at the baseline, you can see they're hovering right around the same
+
+235
+00:14:17,279 --> 00:14:19,920
+1400 megabytes per second. But you know what?
+
+236
+00:14:19,920 --> 00:14:23,920
+I think you would agree with me if you say keeping the temps as low as possible is never
+
+237
+00:14:23,920 --> 00:14:26,959
+a bad thing. So, where would you use this?
+
+238
+00:14:26,959 --> 00:14:30,160
+Well, it would be pretty obvious if you're using any sort of motherboard like this right
+
+239
+00:14:30,160 --> 00:14:33,040
+here. This is a B650 board. It is a terrible value.
+
+240
+00:14:33,040 --> 00:14:37,600
+It's actually the one we bought to use on our uh our NAS and we decided it was pretty
+
+241
+00:14:37,600 --> 00:14:38,720
+bad and switched out the board.
+
+242
+00:14:38,720 --> 00:14:44,639
+But check this out. We've got a 2280 right here and we got a 2280 right here.
+
+243
+00:14:44,639 --> 00:14:48,079
+But we have no coolers on them whatsoever.
+
+244
+00:14:48,079 --> 00:14:54,160
+Now, you'd want to make sure uh if especially if you're using a system drive for NVME,
+
+245
+00:14:54,160 --> 00:14:58,240
+having some sort of heat spreader on there at bare minimum is necessary.
+
+246
+00:14:58,240 --> 00:15:01,440
+In fact, that's what we've kind of decided is most of the motherboards, if you look
+
+247
+00:15:01,440 --> 00:15:06,240
+at them, the first slot has a big thick chunker cooler on it, but then all the other
+
+248
+00:15:06,240 --> 00:15:10,000
+drives tend to have less. And the reason for that is an OS drive is doing a lot more
+
+249
+00:15:10,000 --> 00:15:15,199
+in the background. It's moving files around constantly, page files, um, programs running
+
+250
+00:15:15,199 --> 00:15:17,360
+in the background, seeking, needing files.
+
+251
+00:15:17,360 --> 00:15:23,199
+So, the OS drive is going to be usually under much more heat, uh, or constant use, which
+
+252
+00:15:23,199 --> 00:15:24,720
+means the heat is going to be higher on that.
+
+253
+00:15:24,720 --> 00:15:29,600
+In fact, if we look at hardware info right now, my smart or my drive right here, which
+
+254
+00:15:29,600 --> 00:15:33,839
+is my crucial drive, is actually idling at about 44 C.
+
+255
+00:15:33,839 --> 00:15:37,519
+But depending on what I'm doing, loading programs in the background, it can jump up
+
+256
+00:15:37,519 --> 00:15:39,680
+as high as 58C, as you can see right here.
+
+257
+00:15:39,680 --> 00:15:45,120
+Now, that wasn't any sort of throttle range, but keeping keeping that drive as cool
+
+258
+00:15:45,120 --> 00:15:50,560
+as possible would be nice. Now, would you would I recommend removing a big chunking
+
+259
+00:15:50,560 --> 00:15:54,000
+chunker of a of a heat spreader for this active drive?
+
+260
+00:15:54,000 --> 00:15:57,839
+Well, I think that depends on one, what kind of drive it is, how fast is is the drive
+
+261
+00:15:57,839 --> 00:16:02,160
+capable uh of going and you know, what are you doing with your system?
+
+262
+00:16:02,160 --> 00:16:06,000
+If you're using a drive that is constantly moving big files, let's say it's a scratch
+
+263
+00:16:06,000 --> 00:16:11,360
+drive for editing or video editing or you're moving big files for Photoshop or whatever,
+
+264
+00:16:11,360 --> 00:16:14,880
+it would probably be beneficial to have an actively cooled drive like this.
+
+265
+00:16:14,880 --> 00:16:18,560
+That way, you can keep the controller as cool as possible so that you can maintain those
+
+266
+00:16:18,560 --> 00:16:22,959
+speeds as long as possible. But it might be more uh you might be more limited by the
+
+267
+00:16:22,959 --> 00:16:26,240
+cache size of your drive. Now, not all cache sizes on drives are equal.
+
+268
+00:16:26,240 --> 00:16:27,839
+They're not a guaranteed percentage.
+
+269
+00:16:27,839 --> 00:16:31,279
+Like for instance, crucial drives tend to have an abnormally large cache.
+
+270
+00:16:31,279 --> 00:16:37,120
+In fact, our two TB crucial drive that's on here has a 750 GB cache.
+
+271
+00:16:37,120 --> 00:16:41,360
+That is a big percentage of our drive that is cash of our two TB drive.
+
+272
+00:16:41,360 --> 00:16:46,560
+But once you utilize the cache and it drops, it's much slower than these other drives
+
+273
+00:16:46,560 --> 00:16:48,079
+when they run out of cash and drop.
+
+274
+00:16:48,079 --> 00:16:50,959
+So where they bottom out at is not equal either.
+
+275
+00:16:50,959 --> 00:16:55,680
+So you need to do your research on the drive, what uh gen drive is it, what is the controller
+
+276
+00:16:55,680 --> 00:16:59,440
+type, what is the cache size, what is the behavior of the speed after the cache has
+
+277
+00:16:59,440 --> 00:17:03,839
+been uh saturated, and those are going to have a bigger effect on your overall performance
+
+278
+00:17:03,839 --> 00:17:08,000
+honestly than something like an active cooler versus a passive cooler found on your
+
+279
+00:17:08,000 --> 00:17:12,480
+motherboard. But if you're running a motherboard like this where it has a maybe a a
+
+280
+00:17:12,480 --> 00:17:16,959
+heat spreader on the top slot, which would be usually your uh system drive because it's
+
+281
+00:17:16,959 --> 00:17:21,760
+direct lanes to the CPU. If you have secondary drives on there that are not covered,
+
+282
+00:17:21,760 --> 00:17:24,079
+then it could be beneficial to have those covered.
+
+283
+00:17:24,079 --> 00:17:28,240
+Some sort of air flow is going to be important though cuz look at this right here.
+
+284
+00:17:28,240 --> 00:17:32,480
+One thing we didn't do is I made sure that the fans didn't run during the test because
+
+285
+00:17:32,480 --> 00:17:36,240
+I didn't want the fan pulling air through the drive cuz that could have also given us
+
+286
+00:17:36,240 --> 00:17:40,720
+a different result. If this drive is on the back side and it's pulling up picking up
+
+287
+00:17:40,720 --> 00:17:47,280
+warm air from the GPU, our nice cool idle temp right now of where is it?
+
+288
+00:17:47,280 --> 00:17:52,880
+32C temperature 3 is the controller of 32C might be a higher idle because of the fact
+
+289
+00:17:52,880 --> 00:17:57,520
+that if the the if you're gaming and you're putting warm air through it, it could be
+
+290
+00:17:57,520 --> 00:18:01,039
+having, you know, the warm air affect its idle temperatures which would affect the starting
+
+291
+00:18:01,039 --> 00:18:03,760
+temps which could affect your overall performance of the drive.
+
+292
+00:18:03,760 --> 00:18:07,840
+So, there's a lot more involved here than just throwing a heat sink on a drive and saying
+
+293
+00:18:07,840 --> 00:18:09,440
+yes, it does or doesn't work.
+
+294
+00:18:09,440 --> 00:18:12,640
+But, I think what we can take away from this, if your motherboard does not have any
+
+295
+00:18:12,640 --> 00:18:17,360
+sort of active heat sink or passive heat sink on it for your drive, get something on
+
+296
+00:18:17,360 --> 00:18:21,840
+there. But I think if we were to uh talk about, you know, the the big chunkering, I
+
+297
+00:18:21,840 --> 00:18:25,120
+say chunkers, they're really just chunks of metal that go on top of the drive.
+
+298
+00:18:25,120 --> 00:18:27,520
+Uh those always get the job done.
+
+299
+00:18:27,520 --> 00:18:32,640
+For instance, my crucial drive here when I did this test with its base the the Can I
+
+300
+00:18:32,640 --> 00:18:34,400
+even pop this off right now? Is it a toolless?
+
+301
+00:18:34,400 --> 00:18:36,559
+I think it is a toolless. Let's see.
+
+302
+00:18:36,559 --> 00:18:40,059
+Uh yeah. So, this guy right here,
+
+303
+00:18:41,600 --> 00:18:45,360
+this is what is on the the OS drive on this particular board.
+
+304
+00:18:45,360 --> 00:18:49,360
+It is not actively cooled. It has a little bit of a heat sinking value to it.
+
+305
+00:18:49,360 --> 00:18:52,880
+Um it's got a heat pad or a thermal pad on there and it's warm right now.
+
+306
+00:18:52,880 --> 00:18:54,960
+In fact, by taking that off, is my drive temp going up?
+
+307
+00:18:54,960 --> 00:18:59,120
+Yeah. 48 or 49. Now, would I replace this with that active cooler?
+
+308
+00:18:59,120 --> 00:19:02,559
+Um, probably, to be honest. One, it looks cool.
+
+309
+00:19:02,559 --> 00:19:04,799
+It's actually not a badl looking design.
+
+310
+00:19:04,799 --> 00:19:08,960
+Uh, it's 25 bucks. It's not a terrible spend.
+
+311
+00:19:08,960 --> 00:19:13,360
+I would absolutely put it on a drive I have on the board that is not cooled by any sort
+
+312
+00:19:13,360 --> 00:19:17,200
+of of passive cooler. Um, but as you can see, my temperatures continue to go up.
+
+313
+00:19:17,200 --> 00:19:20,320
+I am at 51, 52, and it's not doing anything right now.
+
+314
+00:19:20,320 --> 00:19:24,000
+I would probably throw it on there to be honest if I wanted the maximum performance
+
+315
+00:19:24,000 --> 00:19:26,000
+and the coolest temperatures possible.
+
+316
+00:19:26,000 --> 00:19:30,640
+But uh if you're concerned about cost, get the non the the non-black one.
+
+317
+00:19:30,640 --> 00:19:33,600
+You would then save 9 bucks and it' be $16.
+
+318
+00:19:33,600 --> 00:19:37,440
+Is $16 worth the peace of mind of knowing your drive is running as cool as it possibly
+
+319
+00:19:37,440 --> 00:19:41,440
+can. Now, because this is on the front side of the GPU, if the GPU fan was running,
+
+320
+00:19:41,440 --> 00:19:44,880
+it would help pull more air through it and probably would have even had better temperatures.
+
+321
+00:19:44,880 --> 00:19:48,640
+But if it's on the back side of the GPU, it could have the adverse effect.
+
+322
+00:19:48,640 --> 00:19:53,919
+Now, putting warm air over this would probably be better than letting this just passively
+
+323
+00:19:53,919 --> 00:19:58,400
+radiate because warm air with movement is going to have more thermal capacity to it
+
+324
+00:19:58,400 --> 00:20:02,480
+than convection dealing, you know, with being being in charge of cooling.
+
+325
+00:20:02,480 --> 00:20:08,080
+Having heat radiate away from this is going to be a very slow, very weak force versus
+
+326
+00:20:08,080 --> 00:20:09,360
+uh now that's radiation, right?
+
+327
+00:20:09,360 --> 00:20:13,120
+Convection would be the force of the heat moving and and and the speed at which it moves
+
+328
+00:20:13,120 --> 00:20:17,039
+away. Having any sort of air flow over this would be better than nothing.
+
+329
+00:20:17,039 --> 00:20:20,080
+So, there's a lot of butts when it comes to installing these.
+
+330
+00:20:20,080 --> 00:20:21,360
+It really comes down to the price.
+
+331
+00:20:21,360 --> 00:20:23,679
+I don't think $16 for the silver one's a bad spend.
+
+332
+00:20:23,679 --> 00:20:26,640
+I think charging $9 extra dollars for black's a little excessive.
+
+333
+00:20:26,640 --> 00:20:31,840
+Five, maybe 20 making it 20 21 bucks, but uh absolutely a good spend if you have a board
+
+334
+00:20:31,840 --> 00:20:34,400
+like this where you have no coolers on it whatsoever.
+
+335
+00:20:34,400 --> 00:20:38,000
+Especially for the OS drive. Your OS drive needs some sort of cooling.
+
+336
+00:20:38,000 --> 00:20:39,200
+There you go. Take that as you will.
+
+337
+00:20:39,200 --> 00:20:41,039
+I'll put the link to this down in the description below.
+
+338
+00:20:41,039 --> 00:20:43,280
+Thermalite's doing some awesome stuff in my opinion.
+
+339
+00:20:43,280 --> 00:20:47,919
+I mean, they have come out with air coolers that are disrupting the industry.
+
+340
+00:20:47,919 --> 00:20:52,559
+They have come out with AIO's at an insanely low price, disrupting the industry, and
+
+341
+00:20:52,559 --> 00:20:54,240
+now they're just moving on to these other things.
+
+342
+00:20:54,240 --> 00:20:57,440
+It It still boggles my mind that they could make something like this in mass production
+
+343
+00:20:57,440 --> 00:21:03,039
+and still only cost 26 or 25 bucks, 25.90, and still make money on it.
+
+344
+00:21:03,039 --> 00:21:04,640
+It's not bad. All right, guys.
+
+345
+00:21:04,640 --> 00:21:06,559
+Sound off down below if you think this is worth it.
+
+346
+00:21:06,559 --> 00:21:10,720
+and sound off with any other devices you think we should be doing tests on to decide
+
+347
+00:21:10,720 --> 00:21:13,360
+whether or not it's useless or genius.
+
+348
+00:21:13,360 --> 00:21:16,320
+All right, guys. Thanks for watching and we'll see you in the next one.
+
+349
+00:21:16,320 --> 00:21:20,400
+So, as you can see here, my system drive is is continuing to climb 50, but check this
+
+350
+00:21:20,400 --> 00:21:23,600
+out. If I put the heat sink back on there, it actually had climbed to about 54.
+
+351
+00:21:23,600 --> 00:21:24,559
+I know you can't see it there.
+
+352
+00:21:24,559 --> 00:21:26,400
+That was 58 when it was doing some other stuff.
+
+353
+00:21:26,400 --> 00:21:28,880
+Watch how fast it goes down when I put the heat sink back on.
+
+354
+00:21:28,880 --> 00:21:31,900
+So, here it is right there. 52 51.
+
+355
+00:21:33,039 --> 00:21:36,539
+There we go. 50 49
+
+356
+00:21:37,120 --> 00:21:38,620
+48
+
+357
+00:21:39,120 --> 00:21:43,580
+49 48 46 45
+
+358
+00:21:45,200 --> 00:21:48,080
+44 43 That's not an active cooler.
+
+359
+00:21:48,080 --> 00:21:50,159
+That's just a chunk of metal with a heat pad on it.
+
+360
+00:21:50,159 --> 00:21:52,240
+Look, the GPU fans aren't even turning.
+
+361
+00:21:52,240 --> 00:21:55,980
+There's no active air flow whatsoever over that.
+
+362
+00:21:56,000 --> 00:21:57,500
+So,
+
+363
+00:21:57,679 --> 00:22:00,620
+heat sinks are important for your drives.
+

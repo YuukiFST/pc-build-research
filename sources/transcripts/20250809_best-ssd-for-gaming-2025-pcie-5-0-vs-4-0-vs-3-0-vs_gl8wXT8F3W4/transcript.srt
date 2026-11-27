@@ -1,0 +1,1320 @@
+1
+00:00:00,000 --> 00:00:01,500
+[Music]
+
+2
+00:00:06,080 --> 00:00:09,280
+What sort of SSD do you need for gaming in 2025?
+
+3
+00:00:09,280 --> 00:00:12,480
+Today, I'll be answering that question through a series of benchmarks.
+
+4
+00:00:12,480 --> 00:00:16,320
+Do you need to go all out on the latest PCI 5.0 technology?
+
+5
+00:00:16,320 --> 00:00:22,560
+Is PCI 3.0 still fine, or can you even get away with just a 2.5 in Sarda drive?
+
+6
+00:00:22,560 --> 00:00:25,680
+I'm even going to see whether hard drives are still viable, though I think we all know
+
+7
+00:00:25,680 --> 00:00:29,679
+the answer to that already. The last time we looked at SSDs for gaming was way back
+
+8
+00:00:29,679 --> 00:00:34,559
+in 2020. And since then, we've moved firmly into a new generation of gaming.
+
+9
+00:00:34,559 --> 00:00:39,200
+Back in 2020, most games were designed to run on the consoles of that time, the PlayStation
+
+10
+00:00:39,200 --> 00:00:43,760
+4 and Xbox One, both of which used slow spinning hard disks.
+
+11
+00:00:43,760 --> 00:00:49,360
+But in 2025, we're very much in the PlayStation 5 and Xbox Series X era, powered by
+
+12
+00:00:49,360 --> 00:00:52,800
+solidstate drives that game developers are building their games around.
+
+13
+00:00:52,800 --> 00:00:54,879
+On PC, we have direct storage now.
+
+14
+00:00:54,879 --> 00:00:59,120
+And while that feature is not widespread, there are a handful of games that use it.
+
+15
+00:00:59,120 --> 00:01:02,559
+Whether or not this means we need faster storage remains to be seen.
+
+16
+00:01:02,559 --> 00:01:06,080
+But before we get to that, today's sponsor spot is brought to you by Thermal Grizzly
+
+17
+00:01:06,080 --> 00:01:08,960
+and the new Juronaut highperformance thermal paste.
+
+18
+00:01:08,960 --> 00:01:14,000
+Juronaut offers extreme long-term stability combined with outstanding thermal conductivity.
+
+19
+00:01:14,000 --> 00:01:18,000
+And this has been achieved through a specially engineered silicon oil combined with
+
+20
+00:01:18,000 --> 00:01:22,880
+aluminium microparticles and zinc oxide nano particles of various shapes.
+
+21
+00:01:22,880 --> 00:01:26,720
+Duronaut isn't electrically conductive and won't harden over time.
+
+22
+00:01:26,720 --> 00:01:29,360
+For best performance, you'll want to apply a very thin layer.
+
+23
+00:01:29,360 --> 00:01:32,640
+And to help with this, included is the TG Spatula Pro.
+
+24
+00:01:32,640 --> 00:01:36,640
+The spatula's revised design allows for increased pressure during application, making
+
+25
+00:01:36,640 --> 00:01:39,439
+it easy to spread a thin, even layer of Duronaut.
+
+26
+00:01:39,439 --> 00:01:43,119
+So, for more information, please check the link in the video description.
+
+27
+00:01:43,119 --> 00:01:47,439
+For this video, I asked Team Group to provide a bunch of SSDs for testing, mostly because
+
+28
+00:01:47,439 --> 00:01:50,560
+they have a wide range of products in useful configurations.
+
+29
+00:01:50,560 --> 00:01:54,880
+Though this video is not sponsored by Team Group, I've also added in a couple of Western
+
+30
+00:01:54,880 --> 00:02:00,320
+Digital hard drives and everything was tested on my PCI 5.0 capable system featuring
+
+31
+00:02:00,320 --> 00:02:07,840
+a Ryzen 7 9800X3D processor, 32 GB of DDR56000 memory, and a GeForce RTX
+
+32
+00:02:07,840 --> 00:02:13,200
+5090 graphics card. The idea here is to use the fastest components possible to avoid
+
+33
+00:02:13,200 --> 00:02:18,000
+bottlenecking the storage. All M.2 Two drives were installed in the primary slot connected
+
+34
+00:02:18,000 --> 00:02:21,440
+directly to the CPU at up to PCI 5.0 speeds.
+
+35
+00:02:21,440 --> 00:02:26,720
+The operating system was installed on a separate drive so we can isolate game performance.
+
+36
+00:02:26,720 --> 00:02:31,760
+The SSDs I've used for testing cover a range of different hardware configurations representing
+
+37
+00:02:31,760 --> 00:02:38,959
+PCI 5.0. We have the TF Force Carda Z540 2 TB and TF Force GE
+
+38
+00:02:38,959 --> 00:02:45,280
+Pro 2 TB. both of which use 232 layer TLC NAND with a DRAM cache.
+
+39
+00:02:45,280 --> 00:02:47,040
+The main difference here is the controller.
+
+40
+00:02:47,040 --> 00:02:50,780
+The GE Pro uses an INOG grit IG566
+
+41
+00:02:51,280 --> 00:02:55,500
+while the Z540 uses a Fisen E26.
+
+42
+00:02:55,599 --> 00:03:02,720
+Representing PCI 4.0, we have the TF Force Carda A4402 TB and TF Force A440 Light 2
+
+43
+00:03:02,720 --> 00:03:09,200
+TB. The A440 has a DRAM cache and uses 96 layer TLC, while the A440 Lite does not have
+
+44
+00:03:09,200 --> 00:03:15,360
+a DRAM cache and uses 162 layer TLC with a Fison E27T controller.
+
+45
+00:03:15,360 --> 00:03:21,760
+Then in the PCI 3.0 category, I've got the MP33 and MP33Q, both two TB models.
+
+46
+00:03:21,760 --> 00:03:26,800
+Both do not have a DRAM cache and use the Maxio map 122 controller.
+
+47
+00:03:26,800 --> 00:03:32,720
+The MP33 uses TLC NAND, while the MP33Q is a QLC NAND drive.
+
+48
+00:03:32,720 --> 00:03:38,959
+I've got a USB SSD in the mix, the TF Force M200 portable SSD 2 TB, which uses a USB
+
+49
+00:03:38,959 --> 00:03:43,040
+Gen 3.2 2x2 interface at 20 Gbits pers.
+
+50
+00:03:43,040 --> 00:03:49,440
+Inside is a PCI SSD, apparently quite similar to the Z44Q, which uses 96 layer TLC,
+
+51
+00:03:49,440 --> 00:03:52,799
+a DRAM cache, and a Fison E16 controller.
+
+52
+00:03:52,799 --> 00:03:57,920
+While the internals of this SSD are PCI 4.0, it's limited by the USB interface.
+
+53
+00:03:57,920 --> 00:04:01,760
+I've also got two 2.5 in Sarda 6 GBs per second drives to test.
+
+54
+00:04:01,760 --> 00:04:05,360
+The TF Force Vulcan Z and Vulcan ZQLC.
+
+55
+00:04:05,360 --> 00:04:11,200
+Both use the same SMI SM2256 XT controller and do not feature a DRM cache.
+
+56
+00:04:11,200 --> 00:04:14,000
+The QLC model obviously uses QLC NAND.
+
+57
+00:04:14,000 --> 00:04:18,959
+The nonQLC model uses TLC. To really stress these games and give a good comparison to
+
+58
+00:04:18,959 --> 00:04:22,960
+outdated systems, I've also loaded all the games onto a couple of hard drives.
+
+59
+00:04:22,960 --> 00:04:29,520
+I've got a relatively fast model, a Western Digital Ultraar DC H550 18 TB, which is
+
+60
+00:04:29,520 --> 00:04:35,360
+designed for data centers with the 7200 RPM platter speed and 512 MGB of cache.
+
+61
+00:04:35,360 --> 00:04:41,360
+I've also got a slower model, a Western Digital Blue 3 TB, which is 5400 RPM and has
+
+62
+00:04:41,360 --> 00:04:44,240
+64 meg of cache. So, let's get into the testing here.
+
+63
+00:04:44,240 --> 00:04:48,639
+We're starting with Assassin's Creed Shadows, a game which uses direct storage and requires
+
+64
+00:04:48,639 --> 00:04:51,840
+an SSD according to the minimum specification table.
+
+65
+00:04:51,840 --> 00:04:56,320
+Loading this game on a hard drive is possible, though Ubisoft threw up a warning and
+
+66
+00:04:56,320 --> 00:05:01,280
+load time performance is quite terrible on a hard drive, so it's not a good way to play.
+
+67
+00:05:01,280 --> 00:05:05,680
+Outside of this, there is only a small load time difference between the various PCIe
+
+68
+00:05:05,680 --> 00:05:10,800
+M.2 drives, and this doesn't seem overly related to the specifications of the drives.
+
+69
+00:05:10,800 --> 00:05:16,000
+Performance drops off slightly, moving to the M200 over USB, but it's with Sarda drives
+
+70
+00:05:16,000 --> 00:05:18,320
+that the game loads noticeably slower.
+
+71
+00:05:18,320 --> 00:05:23,600
+The Vulcan Zed was more than twice as slow as the relatively entry-level MP33 at loading
+
+72
+00:05:23,600 --> 00:05:27,840
+into the game. And while it's fine for gameplay and all of that, a PCIe drive gives
+
+73
+00:05:27,840 --> 00:05:30,240
+a noticeably faster loading experience.
+
+74
+00:05:30,240 --> 00:05:35,680
+In Blackm Wukong, load times are mildly tied to storage speed, but going from a PCIe
+
+75
+00:05:35,680 --> 00:05:42,400
+3.0 QLC drive to a PCIe 5.0 TLC drive only shortened the initial load time by 10%.
+
+76
+00:05:42,400 --> 00:05:44,639
+So, that's not very significant.
+
+77
+00:05:44,639 --> 00:05:50,240
+USB storage was 11% slower than the MP33Q, and again, we see SATA drives loading this
+
+78
+00:05:50,240 --> 00:05:56,479
+title noticeably slower. The Vulcan Z took 36% longer than a PCI 3.0 SSD.
+
+79
+00:05:56,479 --> 00:06:00,960
+The game does load using hard drives, but on the 5400 RPM model, there was quite a bit
+
+80
+00:06:00,960 --> 00:06:04,000
+of instability with this title slowing down as it loaded assets.
+
+81
+00:06:04,000 --> 00:06:06,400
+A very unpleasant way to play.
+
+82
+00:06:06,400 --> 00:06:10,720
+Now, if you're already in the game and you decide to reload a save from the menu, load
+
+83
+00:06:10,720 --> 00:06:14,800
+times are quite a bit faster and there's not as much of a difference between the various
+
+84
+00:06:14,800 --> 00:06:19,840
+models. Even hard drives perform well in this test, but would still recommend an SSD
+
+85
+00:06:19,840 --> 00:06:24,960
+for the best experience. City Skylines is a weird game because this is the only example
+
+86
+00:06:24,960 --> 00:06:31,280
+I found where loading into a large map took less time on a Sarta SSD than a PCIe SSD.
+
+87
+00:06:31,280 --> 00:06:32,720
+I don't know why that would be the case.
+
+88
+00:06:32,720 --> 00:06:37,280
+Maybe someone in the comments can let me know, but it seems that all the PCIe SSDs delivered
+
+89
+00:06:37,280 --> 00:06:41,840
+roughly the same experience. Hard drives are slower, but not severely crippled like
+
+90
+00:06:41,840 --> 00:06:44,240
+you see in some of the other titles.
+
+91
+00:06:44,240 --> 00:06:48,960
+If you're already in a Cyberpunk 2077 game and decide to load a previous save, there
+
+92
+00:06:48,960 --> 00:06:53,919
+is no difference in load times between any of the SSD options, including Sarta and USB
+
+93
+00:06:53,919 --> 00:06:57,840
+models. So long as you have an SSD in your system, you're getting the best experience.
+
+94
+00:06:57,840 --> 00:07:01,759
+And outside of that, load times are bottlenecked by other components.
+
+95
+00:07:01,759 --> 00:07:07,039
+Hard drives are up to 3.8 times slower though, so that isn't a recommended way to play.
+
+96
+00:07:07,039 --> 00:07:11,759
+F125 loaded in the exact same amount of time on all the PCI SSDs.
+
+97
+00:07:11,759 --> 00:07:17,759
+So, this is another title where it doesn't matter whether you have PCI 3.0 or PCI 5.0.
+
+98
+00:07:17,759 --> 00:07:22,880
+Colder drives were slightly slower, loading a race 8% slower, but this is a pretty negligible
+
+99
+00:07:22,880 --> 00:07:27,440
+difference in my opinion. Hard drives also seem viable in this title with relatively
+
+100
+00:07:27,440 --> 00:07:32,560
+fast load times all things considered, but obviously still the slowest option.
+
+101
+00:07:32,560 --> 00:07:35,199
+Fallout 4 is the oldest title we're looking at.
+
+102
+00:07:35,199 --> 00:07:37,440
+I wanted to chuck in a 2015 game here.
+
+103
+00:07:37,440 --> 00:07:40,800
+And again, we see very little difference between any of the SSDs.
+
+104
+00:07:40,800 --> 00:07:45,919
+The game loads into the save I used in approximately 17 seconds and runs just fine off
+
+105
+00:07:45,919 --> 00:07:51,120
+a SATA SSD. However, loading from a hard drive, especially on the very first load after
+
+106
+00:07:51,120 --> 00:07:53,120
+booting the game, is much slower.
+
+107
+00:07:53,120 --> 00:07:57,120
+So, the experience from an SSD at minimum is worth it.
+
+108
+00:07:57,120 --> 00:08:00,960
+Indiana Jones and the Great Circle is one of the more modern games in this test suite,
+
+109
+00:08:00,960 --> 00:08:05,280
+and it loads exceptionally quickly despite not using direct storage.
+
+110
+00:08:05,280 --> 00:08:10,160
+When fast traveling between different countries in the game, any of the PCIe SSDs load
+
+111
+00:08:10,160 --> 00:08:14,400
+the world in under 5 seconds with very little difference between the models.
+
+112
+00:08:14,400 --> 00:08:19,039
+This suggests the actual storage speed of the SSD is not the primary bottleneck, and
+
+113
+00:08:19,039 --> 00:08:24,160
+so even a USB drive is fine. Colder drives are quite a bit slower though, so the black
+
+114
+00:08:24,160 --> 00:08:26,240
+loading screen lingers for longer.
+
+115
+00:08:26,240 --> 00:08:32,719
+While the Vulcan Zed took 70% longer to load than the A440 using PCI 4.0, I didn't notice
+
+116
+00:08:32,719 --> 00:08:37,599
+any issues in the brief bit of gameplay I did, and you don't often load between worlds.
+
+117
+00:08:37,599 --> 00:08:40,640
+So, I'd say a Sarda drive is fine in this title.
+
+118
+00:08:40,640 --> 00:08:43,279
+What isn't fine is hard drive performance.
+
+119
+00:08:43,279 --> 00:08:48,080
+The game does load on a hard drive despite an SSD being the minimum spec, but it takes
+
+120
+00:08:48,080 --> 00:08:52,160
+considerably longer to load. And even after the game loads for the first time, there
+
+121
+00:08:52,160 --> 00:08:56,240
+is visible pop-in for multiple seconds, which can make the game look broken.
+
+122
+00:08:56,240 --> 00:08:59,279
+So playing directly off a hard drive is not recommended.
+
+123
+00:08:59,279 --> 00:09:03,360
+Kingdom Come Deliverance 2 is another title where initial load times into the game are
+
+124
+00:09:03,360 --> 00:09:10,160
+mildly tied to SSD speed. I found the fastest PCI 5.0 drive, the Z540, to load this
+
+125
+00:09:10,160 --> 00:09:17,200
+game in 15% less time than the slowest PCI 3.0 drive, the MP33Q, which does shave off
+
+126
+00:09:17,200 --> 00:09:19,360
+5 seconds if that matters to you.
+
+127
+00:09:19,360 --> 00:09:25,279
+SATA drives, especially the Vulcan Z QLC, are noticeably slower, taking 46% longer than
+
+128
+00:09:25,279 --> 00:09:32,160
+the QLCbased PCIe drive. Again, SATA is viable, just not a speedy experience.
+
+129
+00:09:32,160 --> 00:09:35,360
+What isn't viable is loading this game off a hard drive.
+
+130
+00:09:35,360 --> 00:09:39,360
+Kingdom Come throws up a warning if you try and load the title off a hard drive, recommending
+
+131
+00:09:39,360 --> 00:09:44,640
+an SSD instead. And that's probably because it can take over 4 minutes to load into
+
+132
+00:09:44,640 --> 00:09:48,160
+the world on a hard drive, which is a painful experience.
+
+133
+00:09:48,160 --> 00:09:52,959
+With that said, reloading a save file once in the game is quicker and closes the gap
+
+134
+00:09:52,959 --> 00:09:58,000
+between the various storage options in all circumstances except for the 5400 RPM hard
+
+135
+00:09:58,000 --> 00:10:04,880
+drive. Interestingly, the 7200 RPM model was the fastest by about half a second, probably
+
+136
+00:10:04,880 --> 00:10:09,760
+due to the way it caches. The Last of Us Part Two is another title that uses direct
+
+137
+00:10:09,760 --> 00:10:14,399
+storage, though there's no noticeable difference in load times between the six PCIe
+
+138
+00:10:14,399 --> 00:10:18,880
+NVME drives. Fast USB storage is also viable.
+
+139
+00:10:18,880 --> 00:10:24,079
+Solder drives were noticeably slower to load the game though, taking at least 60% longer,
+
+140
+00:10:24,079 --> 00:10:26,959
+and loading off a 5400 RPM drive was slower.
+
+141
+00:10:26,959 --> 00:10:32,560
+Again, not the worst showing for hard drives given the 18 TB beast is about as quick
+
+142
+00:10:32,560 --> 00:10:37,820
+as SATA SSDs, but the experience is better on a PCIe SSD.
+
+143
+00:10:38,000 --> 00:10:42,959
+Spider-Man 2 also uses direct storage and is known for exceptionally fast load times.
+
+144
+00:10:42,959 --> 00:10:48,160
+It doesn't seem to matter much what sort of PCIe drive you have so long as it's PCIe.
+
+145
+00:10:48,160 --> 00:10:51,839
+That's the essential part to guarantee the fastest experience.
+
+146
+00:10:51,839 --> 00:10:56,480
+Cider drives also work, but in the worst cases can be nearly four times slower, which
+
+147
+00:10:56,480 --> 00:11:00,160
+makes things like fast traveling less fast.
+
+148
+00:11:00,160 --> 00:11:02,560
+Here's the difference in a sideby-side comparison.
+
+149
+00:11:02,560 --> 00:11:08,480
+We've got the GE Pro on one side as a PCIe 5.0 drive and on the other side the Vulcan
+
+150
+00:11:08,480 --> 00:11:14,000
+Z QLC solder drive. The PCIe model is near instant at fast traveling, whereas the SATA
+
+151
+00:11:14,000 --> 00:11:17,600
+drive hangs for a few seconds before loading into the new area.
+
+152
+00:11:17,600 --> 00:11:21,040
+Again, I wouldn't describe this as a deal breakaker, but the experience is definitely
+
+153
+00:11:21,040 --> 00:11:25,519
+nicer on the PCIe drive. Ratchet and Clank: Rift Apart is another title that aims for
+
+154
+00:11:25,519 --> 00:11:30,079
+near instant load times. That's certainly the case on the PCIe drives, which load into
+
+155
+00:11:30,079 --> 00:11:35,680
+the save file in just 1.3 seconds, much faster than any other type of drive.
+
+156
+00:11:35,680 --> 00:11:40,240
+In this test, Sarda drives are nearly five times slower, while hard drives are much
+
+157
+00:11:40,240 --> 00:11:46,240
+slower. Again, all of these drives do load the game, and it's playable to some degree,
+
+158
+00:11:46,240 --> 00:11:51,040
+but anything involving loading is much more sluggish on the side of models.
+
+159
+00:11:51,040 --> 00:11:54,720
+Here is the Portal sequence footage side by side, so you can see the impact of this
+
+160
+00:11:54,720 --> 00:12:02,320
+in real world gaming. I've got the GE Pro PCI 5.0 SSD here alongside the MP33 PCI
+
+161
+00:12:02,320 --> 00:12:05,680
+3.0 mono drive and the Vulcan Z Sarda drive.
+
+162
+00:12:05,680 --> 00:12:11,440
+There is a negligible difference between the GE Pro and MP33 despite the MP33 being
+
+163
+00:12:11,440 --> 00:12:18,720
+rated for just 1.8 GB pers sequential reads and the GE Pro at 14 GB pers sequential
+
+164
+00:12:18,720 --> 00:12:24,399
+reads. This difference is just not relevant for today's games where PCIe 3.0 SSDs are
+
+165
+00:12:24,399 --> 00:12:29,360
+sufficient. But then compared to the SATA drive, you can see the PCIe models blasting
+
+166
+00:12:29,360 --> 00:12:31,200
+ahead when loading each portal.
+
+167
+00:12:31,200 --> 00:12:35,760
+The PCIe drive makes light work of this task and appears to load everything instantly,
+
+168
+00:12:35,760 --> 00:12:40,160
+whereas the Sarda drive lags when entering each portal, causing Ratchet to float midair
+
+169
+00:12:40,160 --> 00:12:44,639
+for a while. I also experienced some performance issues in a few of the segments, as
+
+170
+00:12:44,639 --> 00:12:49,200
+the SATA SSD is clearly struggling to keep up with the demands of loading this sequence
+
+171
+00:12:49,200 --> 00:12:54,480
+in real time. Next up, we're winding the clock back to Red Dead Redemption 2, a title
+
+172
+00:12:54,480 --> 00:12:58,000
+I also used to test SSD performance 5 years ago.
+
+173
+00:12:58,000 --> 00:13:01,440
+Once again, we see no difference between any of the SSDs.
+
+174
+00:13:01,440 --> 00:13:06,000
+This game doesn't care whether you have a PCIe or SATA drive so long as you have an
+
+175
+00:13:06,000 --> 00:13:09,279
+SSD, which does outperform the hard drives.
+
+176
+00:13:09,279 --> 00:13:13,920
+In Civilization 6, there is no major benefit to any specific SSD technology.
+
+177
+00:13:13,920 --> 00:13:16,480
+Again, so long as you are using an SSD.
+
+178
+00:13:16,480 --> 00:13:21,200
+The Solder models are up to 7% slower than the best PCIe drives, but this seems like
+
+179
+00:13:21,200 --> 00:13:26,000
+a negligible difference to me given we're only talking about a 1second difference.
+
+180
+00:13:26,000 --> 00:13:30,480
+Stalker 2 is another example of a game where it really doesn't matter what sort of SSD
+
+181
+00:13:30,480 --> 00:13:33,839
+you're using so long as you avoid a physical hard drive.
+
+182
+00:13:33,839 --> 00:13:38,720
+On the 5400 RPM model, I actually spotted the game loading incorrectly with missing
+
+183
+00:13:38,720 --> 00:13:43,360
+assets upon continuing into the game, which didn't happen on any of the SSDs.
+
+184
+00:13:43,360 --> 00:13:48,000
+The game requires an SSD according to the minimum spec, and based on this testing, that
+
+185
+00:13:48,000 --> 00:13:52,800
+seems to be true. The final title I'm looking at is Starfields, a game with a lot of
+
+186
+00:13:52,800 --> 00:13:57,760
+loading screens. This is another example where load times are very mildly tied to overall
+
+187
+00:13:57,760 --> 00:14:02,959
+storage speed. We're talking less than a 1second difference between PCI 5.0 and PCI
+
+188
+00:14:02,959 --> 00:14:05,440
+3.0, which is negligible in practice.
+
+189
+00:14:05,440 --> 00:14:08,480
+But the 5.0 models were consistently ahead.
+
+190
+00:14:08,480 --> 00:14:12,560
+Solder models can be over 50% slower at loading into the game for the first time, but
+
+191
+00:14:12,560 --> 00:14:18,079
+still a viable way to play. Hard drives, though, are extremely slow and not recommended.
+
+192
+00:14:18,079 --> 00:14:22,639
+The gaps between each SSD shrink when reloading a save rather than loading into the
+
+193
+00:14:22,639 --> 00:14:24,240
+game for the first time cold.
+
+194
+00:14:24,240 --> 00:14:28,639
+It doesn't matter too much what drive you have in this scenario as the game is bottlenecked
+
+195
+00:14:28,639 --> 00:14:33,199
+in other ways. The exception to this is again hard drive loading, though this is an
+
+196
+00:14:33,199 --> 00:14:37,920
+unsupported way to play as the game requires an SSD like most of the titles we've looked
+
+197
+00:14:37,920 --> 00:14:42,000
+at. Loading games isn't the only thing you might do with PC storage, though.
+
+198
+00:14:42,000 --> 00:14:45,680
+There's a couple of other tests I want to run that are related to gaming.
+
+199
+00:14:45,680 --> 00:14:49,680
+verifying the game's files and moving the game to and from the drive.
+
+200
+00:14:49,680 --> 00:14:53,600
+These are built-in features to Steam that I use all the time, and this is where faster
+
+201
+00:14:53,600 --> 00:14:56,399
+drives might deliver a good speed up.
+
+202
+00:14:56,399 --> 00:15:03,199
+The first test is verifying Stalker 2, a 150 GB game with around 1100 files to verify.
+
+203
+00:15:03,199 --> 00:15:07,440
+With the PCI drives, storage speed does not seem to be a major bottleneck with just
+
+204
+00:15:07,440 --> 00:15:11,519
+a 4% difference between PCI 5.0 and 3.0 models.
+
+205
+00:15:11,519 --> 00:15:16,480
+The 9800 X3D seems to be the limiting factor here with verifying mostly done on the
+
+206
+00:15:16,480 --> 00:15:22,240
+CPU, but when moving to Sarta SSD storage, the verification process took at least 38%
+
+207
+00:15:22,240 --> 00:15:26,560
+longer. So, there's a benefit from having PCIe storage for this workload.
+
+208
+00:15:26,560 --> 00:15:29,680
+Hard drives are much slower again, as expected.
+
+209
+00:15:29,680 --> 00:15:33,660
+I also tried verification on another game, F125.
+
+210
+00:15:33,760 --> 00:15:39,600
+This is a smaller game, clocking in at just 83 GB, but this is spread out over 36,000
+
+211
+00:15:39,600 --> 00:15:44,720
+files. This is the only example I found where the DRAM cache seemed to make a difference.
+
+212
+00:15:44,720 --> 00:15:48,639
+And I'm not really sure why it made a difference, but again, the three PCI models with
+
+213
+00:15:48,639 --> 00:15:52,560
+DRAM are around 8 to 11% faster than the three models without.
+
+214
+00:15:52,560 --> 00:15:56,160
+Most notably seen comparing the A440 and A440 Lite.
+
+215
+00:15:56,160 --> 00:16:00,320
+Could be a coincidence and unrelated to the DAM cache, but that's just what I observed.
+
+216
+00:16:00,320 --> 00:16:05,279
+Overall storage speed also plays a role, of course, the SATA drives being 24% slower
+
+217
+00:16:05,279 --> 00:16:08,000
+than the DRAMless PCI models.
+
+218
+00:16:08,000 --> 00:16:12,800
+Copying files to another drive, in this case from the drive we're looking at to a PCI
+
+219
+00:16:12,800 --> 00:16:16,480
+4.0 SSD, is relatively close across the PCI models.
+
+220
+00:16:16,480 --> 00:16:21,360
+I saw a 27% difference between best and worst due to better read speeds on the Z540,
+
+221
+00:16:21,360 --> 00:16:25,040
+but all perform quite well. Cider drives, though, are much slower.
+
+222
+00:16:25,040 --> 00:16:29,279
+So, if you're looking to move games off a cider drive onto a faster model, this could
+
+223
+00:16:29,279 --> 00:16:34,160
+take at least five times longer than doing a PCIe to PCIe drive transfer.
+
+224
+00:16:34,160 --> 00:16:38,160
+That's important to know if you like to have a secondary storage device as an archive
+
+225
+00:16:38,160 --> 00:16:40,560
+that you move games off to actually play.
+
+226
+00:16:40,560 --> 00:16:42,880
+Hard drives are an order of magnitude slower.
+
+227
+00:16:42,880 --> 00:16:47,600
+And while of course you can get much larger capacities for archival purposes, having
+
+228
+00:16:47,600 --> 00:16:54,000
+to wait 8 minutes to copy a 100 GB game to an SSD to actually play it is pretty slow.
+
+229
+00:16:54,000 --> 00:16:58,079
+On the other hand, we need to look at copying games onto the drive in question.
+
+230
+00:16:58,079 --> 00:17:02,079
+This is where we saw a noticeable speed boost in two situations.
+
+231
+00:17:02,079 --> 00:17:06,799
+having a faster interface with faster NAND and from having more cash.
+
+232
+00:17:06,799 --> 00:17:13,919
+Copying Assassin's Creed, a 123 GB game, to the A440 took 38% less time than to
+
+233
+00:17:13,919 --> 00:17:20,480
+the A440 Lite. Now, the A440 has a rated 6.9 GB pers sequential right speed compared
+
+234
+00:17:20,480 --> 00:17:24,000
+to 6.4 GB pers on the A440 Lite.
+
+235
+00:17:24,000 --> 00:17:26,559
+And the light model does not have a DAM cache.
+
+236
+00:17:26,559 --> 00:17:30,640
+But this performance largely refers to writing to the SLC cache, which is part of the
+
+237
+00:17:30,640 --> 00:17:34,480
+NAND that is configured differently for the best burst write performance.
+
+238
+00:17:34,480 --> 00:17:40,320
+The A440 Lite only has about 48 GB of cache, at least in the reviews I've seen, compared
+
+239
+00:17:40,320 --> 00:17:43,360
+to around 200 GB on the A440.
+
+240
+00:17:43,360 --> 00:17:48,720
+This means the A440 can write the entire game to cache, whereas the A440 Lite has to
+
+241
+00:17:48,720 --> 00:17:53,520
+copy the second half of the game directly to TLC NAND, resulting in a slower transfer
+
+242
+00:17:53,520 --> 00:18:00,799
+speed. The MP33, an older PCI 3.0 drive, actually has more SLC cache than the A440
+
+243
+00:18:00,799 --> 00:18:03,360
+Lite and so copies the game faster.
+
+244
+00:18:03,360 --> 00:18:08,160
+Basically, if you're at all concerned about the speed of copying large games to an SSD,
+
+245
+00:18:08,160 --> 00:18:13,679
+make sure to research the SLC cache size and sustained write performance.
+
+246
+00:18:13,679 --> 00:18:17,520
+SATA drives are much slower and not designed for large sustained rights.
+
+247
+00:18:17,520 --> 00:18:20,080
+So, copying games to SATA drives takes a lot longer.
+
+248
+00:18:20,080 --> 00:18:24,480
+As you can see from this chart, you get a double whammy when purchasing a SATA SSD that
+
+249
+00:18:24,480 --> 00:18:27,840
+uses QLC memory and does not have a DRAM cache.
+
+250
+00:18:27,840 --> 00:18:30,880
+QLC is slower to write to than TLC.
+
+251
+00:18:30,880 --> 00:18:34,480
+And over a SATA interface, this really cripples large rights.
+
+252
+00:18:34,480 --> 00:18:39,919
+The Vulcan ZLC was the slowest drive to copy Assassin's Creed to, slower than even the
+
+253
+00:18:39,919 --> 00:18:46,880
+5400 RPM hard drive, while the SATA drive using TLC memory only matched the WD Blue.
+
+254
+00:18:46,880 --> 00:18:52,400
+QLC memory can also be problematic when used on a PCIe drive, but as you can see from
+
+255
+00:18:52,400 --> 00:18:56,400
+this chart, it's again highly dependent on the size of the SLC cache.
+
+256
+00:18:56,400 --> 00:19:01,760
+The MP33Q has a reasonable SLC portion for burst rights that can deal with almost the
+
+257
+00:19:01,760 --> 00:19:07,200
+entirety of a 123 GB game, but if you were copying four or five games, you'd fall back
+
+258
+00:19:07,200 --> 00:19:09,360
+to much slower sustained right speeds.
+
+259
+00:19:09,360 --> 00:19:13,200
+Whether or not this will be a problem for you depends on how often you perform large
+
+260
+00:19:13,200 --> 00:19:18,400
+writes to a QLC drive. Overall, when it comes to PC gaming, the answer on what sort
+
+261
+00:19:18,400 --> 00:19:21,039
+of SSD you should buy is pretty clear.
+
+262
+00:19:21,039 --> 00:19:27,200
+Get a PCIe NVME model. Beyond that, if you're mostly focused on game loading and gameplay,
+
+263
+00:19:27,200 --> 00:19:32,080
+doesn't really matter what sort of PCIe SSD you get, so long as it's PCIe.
+
+264
+00:19:32,080 --> 00:19:38,400
+In a couple of titles, we saw small singledigit advantages to super fast PCI 5.0 drives
+
+265
+00:19:38,400 --> 00:19:41,919
+over much slower on paper PCI 3.0 models.
+
+266
+00:19:41,919 --> 00:19:47,360
+But even in the latest storage inensive direct storage games, PCI 3.0 is holding up
+
+267
+00:19:47,360 --> 00:19:52,880
+perfectly fine and is often just as fast as PCI 4.0 or 5.0 options.
+
+268
+00:19:52,880 --> 00:19:58,640
+2.5 in solder drives for the most part are still viable in actual gameplay, but modern
+
+269
+00:19:58,640 --> 00:20:03,280
+games do load noticeably slower from a Sarda drive compared to PCIe.
+
+270
+00:20:03,280 --> 00:20:07,919
+There are a couple of recent releases that load in just a few seconds on a PCIe drive,
+
+271
+00:20:07,919 --> 00:20:11,760
+but can take two to four times longer loading off a SATA drive, and this can make them
+
+272
+00:20:11,760 --> 00:20:16,720
+feel less instant. There are some edge cases where Sarda drives can't quite keep up
+
+273
+00:20:16,720 --> 00:20:21,200
+in gameplay either, like the intense portal scene in Ratchet and Clank, a direct storage
+
+274
+00:20:21,200 --> 00:20:26,559
+title. As more games move towards instant loading experiences, you'll probably want
+
+275
+00:20:26,559 --> 00:20:31,520
+a PCIe drive so you aren't left behind, as it feels like cider models are right on the
+
+276
+00:20:31,520 --> 00:20:34,240
+edge of being obsolete for cuttingedge titles.
+
+277
+00:20:34,240 --> 00:20:38,000
+Obviously, these days, we strongly recommend you don't run games directly off a hard
+
+278
+00:20:38,000 --> 00:20:42,880
+drive with any form of SSD providing a significantly faster and better experience.
+
+279
+00:20:42,880 --> 00:20:48,320
+The majority of new releases list SSDs as a requirement in their minimum specifications.
+
+280
+00:20:48,320 --> 00:20:52,880
+And while all the games I tested do technically run on a hard drive, the experience
+
+281
+00:20:52,880 --> 00:20:55,200
+in many is obviously degraded.
+
+282
+00:20:55,200 --> 00:20:59,280
+Very slow loading times and asset streaming issues are now common place gaming off a
+
+283
+00:20:59,280 --> 00:21:03,840
+hard drive, which is why the vast majority of PC gamers ditched them for SSDs years
+
+284
+00:21:03,840 --> 00:21:06,960
+ago. Hard drives are only getting worse and slower.
+
+285
+00:21:06,960 --> 00:21:10,400
+So, if you're still gaming on a hard drive, I guess kudos to you for putting up with
+
+286
+00:21:10,400 --> 00:21:13,039
+that, but probably switch over to an SSD.
+
+287
+00:21:13,039 --> 00:21:16,720
+Among the category of SSDs, we recommend PCIe SSDs.
+
+288
+00:21:16,720 --> 00:21:20,880
+Again, it doesn't make too much of a difference what model you get when playing and
+
+289
+00:21:20,880 --> 00:21:26,159
+loading games, but faster SSDs can be of benefit outside the in-game experience.
+
+290
+00:21:26,159 --> 00:21:32,640
+It's much faster to copy lots of games to an SSD using TLC NAND than one using QLC NAND.
+
+291
+00:21:32,640 --> 00:21:37,360
+So, if you're going to do that pretty often, you should preference TLC SSDs.
+
+292
+00:21:37,360 --> 00:21:42,480
+DRAM and large SLC caches can also improve performance, especially for small to medium
+
+293
+00:21:42,480 --> 00:21:47,039
+rights, and are generally recommended if you're buying a single SSD to run Windows and
+
+294
+00:21:47,039 --> 00:21:51,360
+games. Dedicated SSD reviews dive into all of that stuff.
+
+295
+00:21:51,360 --> 00:21:56,080
+To go along with our recommendation of a PCIe SSD, these days it just doesn't make sense
+
+296
+00:21:56,080 --> 00:21:59,360
+to purchase a Sarda drive anyway from a value standpoint.
+
+297
+00:21:59,360 --> 00:22:05,280
+In Team Group's lineup, the Vulcan Z2 TB we use for testing is just $92 compared to
+
+298
+00:22:05,280 --> 00:22:09,760
+$107 US. that is for the MP332 TB.
+
+299
+00:22:09,760 --> 00:22:15,039
+You should absolutely pay the extra $15 to go PCIe given how much better it performs.
+
+300
+00:22:15,039 --> 00:22:22,000
+But would we recommend spending $140 US to upgrade to the A440 PCI 4.0 model or $200
+
+301
+00:22:22,000 --> 00:22:26,080
+to get the GE Pro 2 TB PCI 5.0 model?
+
+302
+00:22:26,080 --> 00:22:31,840
+Probably not. Of course, if it's only 5% more to get a better PCI 4.0 drive than a PCI
+
+303
+00:22:31,840 --> 00:22:35,360
+3.0 model, that's something to consider depending on how you'll use it.
+
+304
+00:22:35,360 --> 00:22:38,960
+And PCI 4.0 0 drives are definitely very cheap these days.
+
+305
+00:22:38,960 --> 00:22:42,960
+PCI 5.0 though, it just doesn't make sense for gamers right now.
+
+306
+00:22:42,960 --> 00:22:49,760
+The cheapest 2 TB drives start at $170 US, which is at least a 40% premium over 4.0
+
+307
+00:22:49,760 --> 00:22:52,640
+models for no real benefit to gamers.
+
+308
+00:22:52,640 --> 00:22:55,520
+I'm not even suggesting you buy a Team Group SSD either.
+
+309
+00:22:55,520 --> 00:22:59,200
+We've just used their SSDs to show how various configurations perform.
+
+310
+00:22:59,200 --> 00:23:04,080
+I think in that battle between PCI and Sarda, I would definitely spend the extra $8
+
+311
+00:23:04,080 --> 00:23:10,240
+to go from a Crucial BX500 Sarda SSD to a P3 Plus PCI 4.0 SSD.
+
+312
+00:23:10,240 --> 00:23:15,760
+The Samsung 990 EVO 2 TB is basically their cheapest model, cheaper than the 870 EVO
+
+313
+00:23:15,760 --> 00:23:17,919
+SATA SSD at the same capacity.
+
+314
+00:23:17,919 --> 00:23:20,159
+And I could go on with more examples.
+
+315
+00:23:20,159 --> 00:23:23,600
+It also doesn't make much sense for super large capacity drives.
+
+316
+00:23:23,600 --> 00:23:29,919
+On Newegg, the cheapest 8 TB Sarda SSD is the Samsung 870 Cuvo at $730, but you could
+
+317
+00:23:29,919 --> 00:23:36,559
+purchase the WD Black SN850X8 terabyte for just $600 instead, which offers a PCI 4.0
+
+318
+00:23:36,559 --> 00:23:39,120
+interface, DRM cache, TLC NAD.
+
+319
+00:23:39,120 --> 00:23:42,799
+So, it really pays to do your research into all the options available, and I just wouldn't
+
+320
+00:23:42,799 --> 00:23:47,120
+consider Cider these days. The ultimate conclusion to this video is that so long as
+
+321
+00:23:47,120 --> 00:23:52,880
+you have a PCIe SSD for gaming, you're all set to get the best experience in 2025.
+
+322
+00:23:52,880 --> 00:23:54,240
+So anyway, that's it for this one.
+
+323
+00:23:54,240 --> 00:23:57,520
+If you appreciate the independent testing that we do right here at Hardware Unboxed,
+
+324
+00:23:57,520 --> 00:23:59,679
+please consider supporting us via our Patreon page.
+
+325
+00:23:59,679 --> 00:24:01,440
+Links to that is in the description below.
+
+326
+00:24:01,440 --> 00:24:04,880
+If you sign up, you get access to some pretty cool benefits, Discord chat, monthly live
+
+327
+00:24:04,880 --> 00:24:07,280
+streams, BTS content, and plenty of other good stuff.
+
+328
+00:24:07,280 --> 00:24:11,100
+So, thanks for watching, and I'll catch you in the next one.
+
+329
+00:24:12,040 --> 00:24:13,540
+[Music]
+
+330
+00:24:24,000 --> 00:24:25,500
+[Music]
+

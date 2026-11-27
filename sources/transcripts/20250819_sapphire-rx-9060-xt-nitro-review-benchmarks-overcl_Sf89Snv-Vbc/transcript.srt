@@ -1,0 +1,1000 @@
+1
+00:00:00,400 --> 00:00:04,319
+AMD's Radeon RX960 XT is still a big deal right now.
+
+2
+00:00:04,319 --> 00:00:08,400
+It's the latest GPU to hit the market that kind of really nails that sweet spot for
+
+3
+00:00:08,400 --> 00:00:13,040
+price to performance, making it a fantastic choice for anyone looking to upgrade without
+
+4
+00:00:13,040 --> 00:00:18,000
+breaking the bank. Of course, once you decide on the 1960 XT, you've got a whole bunch
+
+5
+00:00:18,000 --> 00:00:22,640
+of AIB or addin board models to choose from, each with its own flare.
+
+6
+00:00:22,640 --> 00:00:26,960
+And when it comes to these custom cards, the Sapphire Nitro Plus series is generally
+
+7
+00:00:26,960 --> 00:00:29,119
+towards the top of everyone's list.
+
+8
+00:00:29,119 --> 00:00:33,840
+They've earned a legendary reputation for their premium build quality and serious engineering,
+
+9
+00:00:33,840 --> 00:00:37,680
+even if they do usually come in with a slightly higher price tag.
+
+10
+00:00:37,680 --> 00:00:43,600
+We recently had our hands on the RX970 XT Nitro Plus model, and well, it left us impressed.
+
+11
+00:00:43,600 --> 00:00:48,000
+So, naturally, we're buzzing to see how things translate to its little brother, the
+
+12
+00:00:48,000 --> 00:00:53,920
+RX960 XT. because while it looks similar to other Nitro Plus models in the higher tiers,
+
+13
+00:00:53,920 --> 00:00:58,719
+it's a slightly miniature version of what we've already seen before, but may come with
+
+14
+00:00:58,719 --> 00:01:03,680
+some slight differences in the hope of being regarded as one of the best 1960 XT cards
+
+15
+00:01:03,680 --> 00:01:09,180
+on the market. But before we get into that, here's a quick word from this video sponsor.
+
+16
+00:01:11,520 --> 00:01:14,560
+All right, stay calm. You've got one job.
+
+17
+00:01:14,560 --> 00:01:16,960
+Do not let this thing overheat.
+
+18
+00:01:16,960 --> 00:01:19,200
+>> It's running hot. How do I know if it's safe?
+
+19
+00:01:19,200 --> 00:01:21,820
+Get the wire view pro.
+
+20
+00:01:22,310 --> 00:01:23,810
+[Music]
+
+21
+00:01:39,280 --> 00:01:42,880
+The Wire View Pro safeguards your graphics card with real-time power and temperature
+
+22
+00:01:42,880 --> 00:01:47,360
+monitoring. Acoustic alarms for custom thresholds and sensor pin detection to ensure
+
+23
+00:01:47,360 --> 00:01:52,159
+proper 12VHPWR connection. External sensors can monitor additional components like memory
+
+24
+00:01:52,159 --> 00:01:56,880
+or voltage regulators, while an OLED display provides instant insights, meaning that
+
+25
+00:01:56,880 --> 00:02:00,560
+this is the last time you'll blow a 12VHPWR connector, soldier.
+
+26
+00:02:00,560 --> 00:02:04,159
+To keep your system protected, click the link in the description below.
+
+27
+00:02:04,159 --> 00:02:09,200
+So, right out of the box, the Sapphire RX960XT Nitro Plus immediately gives you that
+
+28
+00:02:09,200 --> 00:02:10,879
+unmistakable premium feeling.
+
+29
+00:02:10,879 --> 00:02:15,360
+Even if it's aimed at the more budget conscious end of the market, it carries the signature
+
+30
+00:02:15,360 --> 00:02:20,160
+Nitro Plus look, which perfectly balances a sleek industrial look with a clear sense
+
+31
+00:02:20,160 --> 00:02:25,280
+of highquality construction. Sapphire has stuck with a sophisticated gunmetal gray color
+
+32
+00:02:25,280 --> 00:02:29,280
+scheme, cleverly using a mix of materials to create a distinct style.
+
+33
+00:02:29,280 --> 00:02:32,959
+And well, there's nothing else really on the market that comes close to its design where
+
+34
+00:02:32,959 --> 00:02:35,280
+black or white cards are typically the norm.
+
+35
+00:02:35,280 --> 00:02:40,300
+Now, I've said it time and time again, but I feel that if Apple were to make a GPU,
+
+36
+00:02:40,319 --> 00:02:41,760
+this is the direction they take.
+
+37
+00:02:41,760 --> 00:02:45,040
+And whether you're an Apple fanboy or not, that's a good thing.
+
+38
+00:02:45,040 --> 00:02:49,040
+The front shroud features a distinct perforated design, though this is more about styling
+
+39
+00:02:49,040 --> 00:02:54,080
+than adding any extra layers of cooling or heat dissipation, but it works and gives
+
+40
+00:02:54,080 --> 00:02:57,760
+that industrious mechanical look, which I get, yeah, I get it.
+
+41
+00:02:57,760 --> 00:03:02,640
+It won't be for everyone, but for me, it definitely works on kind of giving a unique
+
+42
+00:03:02,640 --> 00:03:04,959
+design to it, and it helps it to stand out.
+
+43
+00:03:04,959 --> 00:03:08,720
+And as I said, this is more about visual flare than raw function, but it absolutely
+
+44
+00:03:08,720 --> 00:03:12,480
+looks fantastic and kind of instantly sets it apart.
+
+45
+00:03:12,480 --> 00:03:18,319
+Now, for an RX960 XT, this card leans towards the larger side, though that's not a negative.
+
+46
+00:03:18,319 --> 00:03:22,720
+Sapphire is renowned for its cooling solutions and featurerich designs, and that leads
+
+47
+00:03:22,720 --> 00:03:27,280
+to a more substantial card. And well, because of its size, which measures in at 300
+
+48
+00:03:27,280 --> 00:03:35,519
+mm long, 131 mm tall, and 55 mm thick, making it a 2.7 slot card, it feels
+
+49
+00:03:35,519 --> 00:03:40,000
+incredibly solid and wellb built when it's in your hands, which for a GPU at this end
+
+50
+00:03:40,000 --> 00:03:44,640
+of the market, you don't always expect something to feel as big and as durable.
+
+51
+00:03:44,640 --> 00:03:48,799
+So, I think consumers who are maybe new to the market may actually be surprised, but
+
+52
+00:03:48,799 --> 00:03:53,760
+in a big and well, good way. Now, due to its size, even though it is on the larger scale,
+
+53
+00:03:53,760 --> 00:03:57,920
+it should still be suitable for most cases on the market, unless you're going full small
+
+54
+00:03:57,920 --> 00:04:01,840
+form factor, where I guess you should always double check that it will fit in the first
+
+55
+00:04:01,840 --> 00:04:06,720
+place. Now, due to the weight of the card, which comes in at 1,130 g, a supplied bracket
+
+56
+00:04:06,720 --> 00:04:10,560
+does come in the box, and it's actually better than most, as it's one of those types
+
+57
+00:04:10,560 --> 00:04:14,159
+of brackets that gets screwed into the expansion slots on your case.
+
+58
+00:04:14,159 --> 00:04:18,959
+And I kind of feel that well this is a bit more rigid compared to those flimsy stands
+
+59
+00:04:18,959 --> 00:04:22,880
+that just sit on top of your PSU shroud though the bracket isn't necessarily needed
+
+60
+00:04:22,880 --> 00:04:26,639
+as well it's not the heaviest card on the market but having that extra piece of mind
+
+61
+00:04:26,639 --> 00:04:28,960
+is always a nice thing to have.
+
+62
+00:04:28,960 --> 00:04:33,520
+Now the fans make up part of Sapphire's Trix cooling branding and feature a curve fan
+
+63
+00:04:33,520 --> 00:04:38,240
+blades specifically shaped to optimize air flow and provide static pressure to further
+
+64
+00:04:38,240 --> 00:04:41,440
+help with air flow. The middle fan does rotate in the opposite direction to the two
+
+65
+00:04:41,440 --> 00:04:47,040
+outer fans and this counterrotational design is said to help to reduce air turbulence
+
+66
+00:04:47,040 --> 00:04:49,440
+and improve overall heat dissipation.
+
+67
+00:04:49,440 --> 00:04:53,120
+Now, beyond their design, these fans also have an outer ring around them, providing
+
+68
+00:04:53,120 --> 00:04:59,199
+a more integrated and refined look compared to, I guess, traditional bare fan blades.
+
+69
+00:04:59,199 --> 00:05:03,360
+And in terms of styling, the center hub has a brush metal design with the middle fan
+
+70
+00:05:03,360 --> 00:05:07,520
+incorporating the Nitro Plus logo, giving it a clean and understated look that could
+
+71
+00:05:07,520 --> 00:05:11,120
+work well in a gaming rig or even a professionalbased system.
+
+72
+00:05:11,120 --> 00:05:14,720
+Now, the top of the card is one of the most unique design choices we've seen on a GPU
+
+73
+00:05:14,720 --> 00:05:19,759
+and something we've seen on higher tier Nitro Plus models with that distinct crisscross
+
+74
+00:05:19,759 --> 00:05:23,840
+latis style grill. Now, this isn't just for show, as while it does give a glimpse of
+
+75
+00:05:23,840 --> 00:05:27,919
+the heat sink beneath, it will play a major role in helping hot air escape.
+
+76
+00:05:27,919 --> 00:05:32,160
+Though to add to the style, there is a full RGB light bar that can be customized through
+
+77
+00:05:32,160 --> 00:05:35,199
+software to fit in with the rest of your systems design.
+
+78
+00:05:35,199 --> 00:05:39,360
+Branding is kept to a minimum here with a Nitro Plus logo at one end and a Radeon logo
+
+79
+00:05:39,360 --> 00:05:42,800
+at the other to keep up with the clean look that Sapphire have gone for.
+
+80
+00:05:42,800 --> 00:05:46,560
+There's also a cutout section along the top which is where we find the recess single
+
+81
+00:05:46,560 --> 00:05:50,479
+eight pin power connector. And due to its recessed nature, it does mean that the power
+
+82
+00:05:50,479 --> 00:05:54,960
+cable isn't pushing up against the side of your PC case, which is more common than you
+
+83
+00:05:54,960 --> 00:05:58,960
+may think, especially if you have a slimmer chassis where the cable can push up against
+
+84
+00:05:58,960 --> 00:06:03,840
+the glass. And this also helps the design to kind of just have that cleaner look and
+
+85
+00:06:03,840 --> 00:06:07,280
+to prevent any undue strain on the cable or connector.
+
+86
+00:06:07,280 --> 00:06:11,199
+Moving around to the rear, we have a full metal back plate with subtle Nitro Plus branding
+
+87
+00:06:11,199 --> 00:06:15,440
+and the same grayike gunmetal theme as the rest of the card.
+
+88
+00:06:15,440 --> 00:06:20,080
+Barring the small cutout for the power connector, it essentially covers the full PCB
+
+89
+00:06:20,080 --> 00:06:23,759
+and extends beyond that where we get a good look at the large heat sink through the
+
+90
+00:06:23,759 --> 00:06:27,520
+cutout in the back plate, which again should aid in pushing the hot air out of the rear
+
+91
+00:06:27,520 --> 00:06:32,000
+of the cooler. There's also an ARGB out connector of which Sapphire do include a cable
+
+92
+00:06:32,000 --> 00:06:36,720
+in the box for easy synchronization with the rest of your system if you want to use
+
+93
+00:06:36,720 --> 00:06:41,199
+that. On the end of the card, the front and then the back plate actually merge together
+
+94
+00:06:41,199 --> 00:06:43,680
+to kind of completely close off the design.
+
+95
+00:06:43,680 --> 00:06:48,720
+And this overall just gives a clean look without simply seeing the end of the heat sink
+
+96
+00:06:48,720 --> 00:06:53,600
+and the heat pipes. This may assist in forcing the hot air to expel out the rear instead
+
+97
+00:06:53,600 --> 00:06:58,400
+of just being pushed back towards the front of the case, but is more likely just kind
+
+98
+00:06:58,400 --> 00:07:03,039
+of a a design choice just to keep things clean looking and harmonious with the rest
+
+99
+00:07:03,039 --> 00:07:07,360
+of the card. The rear IO keeps things nice and clean and takes up two physical slots
+
+100
+00:07:07,360 --> 00:07:11,360
+inside your case, though the cooler does protrude further than that, but well, that's
+
+101
+00:07:11,360 --> 00:07:13,280
+pretty typical in this day and age.
+
+102
+00:07:13,280 --> 00:07:17,039
+There's also a small amount of ventilation here to further assist in pushing heat out
+
+103
+00:07:17,039 --> 00:07:21,440
+of your case, though in the real world, it likely doesn't actually do too much, but
+
+104
+00:07:21,440 --> 00:07:25,599
+I guess is better than simply just being banked off.
+
+105
+00:07:25,599 --> 00:07:30,240
+We also have two HDMI connectors and a single display port 2.1A connector.
+
+106
+00:07:30,240 --> 00:07:35,500
+So, triple monitor setups are supported and resolutions up to 7,680x
+
+107
+00:07:35,759 --> 00:07:37,259
+4320.
+
+108
+00:07:37,840 --> 00:07:42,560
+Now, before we tear this card down, there is a little PSA in there that it's well worth
+
+109
+00:07:42,560 --> 00:07:46,639
+noting that we did all of our testing prior to actually taking the cooler off.
+
+110
+00:07:46,639 --> 00:07:52,319
+So, well, essentially that it doesn't skew our results in any shape or form.
+
+111
+00:07:52,319 --> 00:07:55,039
+So, taking the card apart, it's relatively easy.
+
+112
+00:07:55,039 --> 00:07:58,720
+And the fan shroud portion can be removed from the heat sink without disturbing the
+
+113
+00:07:58,720 --> 00:08:03,440
+rest of the card. Though one feature I'm really keen on on this is the fan quick connect
+
+114
+00:08:03,440 --> 00:08:07,840
+on any GPU. This is well a major moving part and is one of the parts that is likely
+
+115
+00:08:07,840 --> 00:08:11,199
+to fail before anything else if at all.
+
+116
+00:08:11,199 --> 00:08:15,360
+And Sapphire have actually made it easy to remove the fans from the shroud with a single
+
+117
+00:08:15,360 --> 00:08:20,160
+screw. And for warranty purposes or repair, it means that they can send you a new fan
+
+118
+00:08:20,160 --> 00:08:25,039
+out and you can repair it yourself without being without your card.
+
+119
+00:08:25,039 --> 00:08:29,199
+The large heat sink is split into two sections featuring a simple four heat pipe design
+
+120
+00:08:29,199 --> 00:08:31,360
+that connects directly into the cold plate.
+
+121
+00:08:31,360 --> 00:08:34,560
+This cold plate also makes direct contact with the memory IC's.
+
+122
+00:08:34,560 --> 00:08:39,599
+And there's also a separate area designed to transfer heat away from the VRM circuitry.
+
+123
+00:08:39,599 --> 00:08:43,360
+That allimportant back plate isn't just for looks either, as it also includes thermal
+
+124
+00:08:43,360 --> 00:08:48,240
+pads to assist with helping to cool the memory IC's that are on the back of the PCB.
+
+125
+00:08:48,240 --> 00:08:52,080
+Now, speaking of the PCB, it is quite small in comparison to the cooler and measures
+
+126
+00:08:52,080 --> 00:08:57,839
+in at 172 mm, which is just over half of the length of the complete card.
+
+127
+00:08:57,839 --> 00:09:01,920
+And well, this is pretty standard with GPUs lately, where the cooler is much larger
+
+128
+00:09:01,920 --> 00:09:07,519
+than the PCB itself. There's a seven-phase design for the Na'vi 44-based GPU and a oneplus
+
+129
+00:09:07,519 --> 00:09:12,880
+1 phase VRM for the memory. Both the GPU phases and also the memory phases are controlled
+
+130
+00:09:12,880 --> 00:09:16,459
+by two monolithic power systems MP2868A
+
+131
+00:09:16,720 --> 00:09:20,540
+controllers and all phases are the MPS MP87993
+
+132
+00:09:20,800 --> 00:09:24,480
+Dr. Moss chips that have a rating of 50 amps each.
+
+133
+00:09:24,480 --> 00:09:30,480
+The board includes four 2 GB GDDR6 SKH IC's on the front of the PCB and then a further
+
+134
+00:09:30,480 --> 00:09:35,120
+four on the rear of the PCB. Hence the need for thermal pads on that side as well.
+
+135
+00:09:35,120 --> 00:09:39,360
+Obviously, if there was an 8 gig model of the Nitro Plus, you'd only find the four that
+
+136
+00:09:39,360 --> 00:09:41,440
+would be on the front of the PCB.
+
+137
+00:09:41,440 --> 00:09:46,640
+Then lastly, for the GPU core itself, Sapphire have opted for Honeywell PTM 7950 TIM
+
+138
+00:09:46,640 --> 00:09:50,560
+for long-term stability and excellent thermal conductivity.
+
+139
+00:09:50,560 --> 00:09:54,800
+Now, being a Nitro Plus card, naturally, as you'd expect, it comes in pre-factory overclocked,
+
+140
+00:09:54,800 --> 00:09:58,959
+and Sapphire have pushed the game clock to 2780 MHz.
+
+141
+00:09:58,959 --> 00:10:03,760
+So, a healthy 10% increase over the reference 2530 MHz.
+
+142
+00:10:03,760 --> 00:10:09,680
+And then the boost clock has been pushed to 3320 MHz, which is a 6% bump from the reference
+
+143
+00:10:09,680 --> 00:10:14,959
+3,130 MHz. Obviously, we wanted to see how much extra headroom there was on the table
+
+144
+00:10:14,959 --> 00:10:19,120
+and being an AMD based card. Overclocking works through a combination of pushing the
+
+145
+00:10:19,120 --> 00:10:24,160
+GPU frequency higher along with the same for the memory and then gradually lowering
+
+146
+00:10:24,160 --> 00:10:26,320
+the voltage to see performance gains.
+
+147
+00:10:26,320 --> 00:10:30,480
+It's here where we were able to increase the core clock by 100 MHz and the memory by
+
+148
+00:10:30,480 --> 00:10:35,360
+100 MHz as well. Though, it is worth noting that with RDNA4, pushing the memory doesn't
+
+149
+00:10:35,360 --> 00:10:38,720
+tend to lend itself to any extra performance.
+
+150
+00:10:38,720 --> 00:10:42,720
+The important one though, however, is the undervolt where we were able to set a voltage
+
+151
+00:10:42,720 --> 00:10:48,480
+offset of minus 100 molts. In terms of cooling performance during an F124 hourong run
+
+152
+00:10:48,480 --> 00:10:53,279
+at 4K on the max settings inside an enclosed case, we found our GPU temperature peaking
+
+153
+00:10:53,279 --> 00:10:58,480
+at around 53°. While the memory came in slightly higher at 82 degrees, though well within
+
+154
+00:10:58,480 --> 00:11:03,600
+reasonable levels, all while the fans averaged 1,500 RPM, though, we did see peaks closer
+
+155
+00:11:03,600 --> 00:11:10,480
+to kind of 1,740 RPM in places, making it still relatively quiet overall, all while
+
+156
+00:11:10,480 --> 00:11:14,959
+utilizing every last drop of power, peaking at a little over 180 W.
+
+157
+00:11:14,959 --> 00:11:19,680
+Due to that higher level of power, we did see a clock speed of around 2,960 MHz, though
+
+158
+00:11:19,680 --> 00:11:22,640
+on occasion, this did rise to a little over 3,000.
+
+159
+00:11:22,640 --> 00:11:26,000
+The overclock saw temperatures drop slightly with the GPU temperature now sitting 2
+
+160
+00:11:26,000 --> 00:11:30,800
+to 3° lower at 50° while the memory temperature also saw a decrease now to 80.
+
+161
+00:11:30,800 --> 00:11:36,240
+And this is all mainly down to the fans working harder, peaking at around 1,615 RPM
+
+162
+00:11:36,240 --> 00:11:39,040
+compared to 1500 RPM average at stock.
+
+163
+00:11:39,040 --> 00:11:43,440
+So, there's a slight sacrifice in noise levels, but nothing of concern as it's still
+
+164
+00:11:43,440 --> 00:11:45,200
+extremely quiet at that speed.
+
+165
+00:11:45,200 --> 00:11:47,760
+Though, it did peak a little higher throughout, too.
+
+166
+00:11:47,760 --> 00:11:52,000
+Power-wise, we did see a higher level due to the power limit being increased by 10%
+
+167
+00:11:52,000 --> 00:11:55,040
+even though the GPU has been undervolted by 100 millolts.
+
+168
+00:11:55,040 --> 00:11:57,519
+And this leads to a power draw around 200 W.
+
+169
+00:11:57,519 --> 00:12:02,480
+And our overclock now sees the clock speed increase to just under 3,250 MHz.
+
+170
+00:12:02,480 --> 00:12:06,079
+But let's see what that means in terms of real world performance in games.
+
+171
+00:12:06,079 --> 00:12:10,079
+When it comes to gaming performance, we tested at 1440p as even though this tier of
+
+172
+00:12:10,079 --> 00:12:12,000
+card is aimed at the 1080p market.
+
+173
+00:12:12,000 --> 00:12:16,720
+Arguably 1440p is definitely within reach in some titles with playable and smooth frame
+
+174
+00:12:16,720 --> 00:12:21,200
+rates. In a plague tail, the Nitro Plus is off to a good start, offering up 6% faster
+
+175
+00:12:21,200 --> 00:12:24,880
+performance at stock than the XFX Swift model that we tested as well.
+
+176
+00:12:24,880 --> 00:12:28,800
+And while its overclock did help to narrow that gap, pushing the Sapphire card sees
+
+177
+00:12:28,800 --> 00:12:31,200
+3% higher frame rates when pushed itself.
+
+178
+00:12:31,200 --> 00:12:35,279
+This then pushes the Nitro Plus card to present 9% more performance compared to the
+
+179
+00:12:35,279 --> 00:12:39,760
+stock performance of the XFX Swift, showing slightly better headroom with a small amount
+
+180
+00:12:39,760 --> 00:12:44,240
+of tweaking. Moving over to Blackmmith Wukong and the Nitro Plus comes in with a margin
+
+181
+00:12:44,240 --> 00:12:49,040
+of error performance jump of 3% over the XFX Swift at stock and again sees stronger
+
+182
+00:12:49,040 --> 00:12:53,680
+gains when overclocked with a boost of 6% over its own stock performance and this widens
+
+183
+00:12:53,680 --> 00:12:57,279
+the gap between the XFX card by an even larger margin.
+
+184
+00:12:57,279 --> 00:13:01,120
+Lastly, in Cyberpunk at stock, again, we're talking margin of error increases when comparing
+
+185
+00:13:01,120 --> 00:13:04,560
+the Nitro Plus to the XFX Swift of just under 2%.
+
+186
+00:13:04,560 --> 00:13:08,560
+And while the XFX showed no difference when overclocked, the Nitro Plus card from Sapphire
+
+187
+00:13:08,560 --> 00:13:11,680
+saw much healthier gains of a little under 8%.
+
+188
+00:13:11,680 --> 00:13:15,279
+Which is a testament to its cooling potential, allowing those higher boost clocks for
+
+189
+00:13:15,279 --> 00:13:19,519
+a sustained period of time. Going back to cooling and seeing how things stack up in
+
+190
+00:13:19,519 --> 00:13:23,200
+terms of peak temperatures and well, the Sapphire comes in strong with a degree lower
+
+191
+00:13:23,200 --> 00:13:26,079
+GPU temperature compared to the XX Swift OC.
+
+192
+00:13:26,079 --> 00:13:29,760
+Though, what's more interesting is how the overclock improves on that further by dropping
+
+193
+00:13:29,760 --> 00:13:33,040
+down another 2° due to the slightly higher fan speed.
+
+194
+00:13:33,040 --> 00:13:37,040
+The GPU memory temperature is where it does fall short in comparison as the card at
+
+195
+00:13:37,040 --> 00:13:40,880
+both stock and overclock runs 12 degrees hotter compared to the XFX card.
+
+196
+00:13:40,880 --> 00:13:44,720
+Though this still sits comfortably within safe and reasonable levels.
+
+197
+00:13:44,720 --> 00:13:48,800
+So, let me start by saying that the 960 XT is one of the most popular GPUs to come out
+
+198
+00:13:48,800 --> 00:13:51,040
+of the latest generation of cards on the market.
+
+199
+00:13:51,040 --> 00:13:56,000
+And there's plenty of options available from MSRP right up to the higher end in terms
+
+200
+00:13:56,000 --> 00:14:00,079
+of cooling and design. And this Nitro Plus card is definitely up there as one of the
+
+201
+00:14:00,079 --> 00:14:04,560
+best. While we've not tested huge amounts of 9060 XT models, it's clear to see that
+
+202
+00:14:04,560 --> 00:14:09,600
+the Nitro Plus takes the essence of the RDMA4-based GPU and pushes it onto a whole different
+
+203
+00:14:09,600 --> 00:14:13,760
+level. But if you've ever had a Nitro Plus model of any GPU in the past, this won't
+
+204
+00:14:13,760 --> 00:14:18,720
+necessarily be news to you. We all know what the Nitro Plus is about and what it's able
+
+205
+00:14:18,720 --> 00:14:24,320
+to offer to the table. And well, in this case, it executes it almost flawlessly.
+
+206
+00:14:24,320 --> 00:14:27,920
+Not only do we get a unique design and style that stands out from the crowd without
+
+207
+00:14:27,920 --> 00:14:33,760
+going over the top, we also get a card that is solidly built and ees out the very best
+
+208
+00:14:33,760 --> 00:14:38,240
+performance possible. Whether that be at stock clocks or with a mold overclock and undervolt
+
+209
+00:14:38,240 --> 00:14:43,279
+combination consistently, the Sapphire card was ahead of the XFX, albeit by a small
+
+210
+00:14:43,279 --> 00:14:45,519
+margin of 1 FPS in most cases.
+
+211
+00:14:45,519 --> 00:14:49,680
+But by pushing the limits and drawing the power in, it was able to create a very healthy
+
+212
+00:14:49,680 --> 00:14:54,160
+gap over its stock performance and the competition where they seemingly didn't offer
+
+213
+00:14:54,160 --> 00:14:58,720
+up much. And so much of that has to be attributed to the cooler.
+
+214
+00:14:58,720 --> 00:15:02,800
+Sapphire has always done a great job of balancing temperatures with fan speed.
+
+215
+00:15:02,800 --> 00:15:05,360
+And well, I kind of feel like they've done it again here.
+
+216
+00:15:05,360 --> 00:15:09,839
+Running at a low 50° and fan speeds that barely broke a sweat is what separates this
+
+217
+00:15:09,839 --> 00:15:11,920
+card from the rest of the models on the market.
+
+218
+00:15:11,920 --> 00:15:16,720
+Though I did mention that it did things almost flawlessly and I have to mention the
+
+219
+00:15:16,720 --> 00:15:22,560
+memory temperature. Low 80° temperatures aren't high at all in the grand scheme of things.
+
+220
+00:15:22,560 --> 00:15:27,760
+But compared to the competition, I feel that it could be better to really make this
+
+221
+00:15:27,760 --> 00:15:33,360
+the perfect RX960 XT. Though even with that to one side, without being technically classed
+
+222
+00:15:33,360 --> 00:15:39,120
+as perfect, I still think at this point that this is the best 9060 XT on the market.
+
+223
+00:15:39,120 --> 00:15:42,800
+And I get it because that is a very bold statement.
+
+224
+00:15:42,800 --> 00:15:46,720
+I get that the design won't be for everyone as it may not tie in with your particular
+
+225
+00:15:46,720 --> 00:15:48,320
+style choices in your system.
+
+226
+00:15:48,320 --> 00:15:52,160
+But if that could be overlooked, then I honestly feel that we have a real winner on
+
+227
+00:15:52,160 --> 00:15:56,399
+our hands. Though to definitively say that, I guess I'd have to look at other top tier
+
+228
+00:15:56,399 --> 00:16:02,240
+models on the market like the Asus Tough and the Gigabyte Gaming OC to really confirm
+
+229
+00:16:02,240 --> 00:16:06,800
+that. But based on what I'm seeing here today, I think it's a tough one to beat.
+
+230
+00:16:06,800 --> 00:16:10,320
+Now, of course, a lot of that does depend on the price that you can get it for and I
+
+231
+00:16:10,320 --> 00:16:14,240
+guess how that compares to the pricing level of an entry-level MSRP card and whether
+
+232
+00:16:14,240 --> 00:16:18,480
+you personally think that that extra price is worth it.
+
+233
+00:16:18,480 --> 00:16:20,560
+The crux of it is really, really simple.
+
+234
+00:16:20,560 --> 00:16:25,600
+The Sapphire RX960 XT Nitro Plus is one of the best cards that we've tested.
+
+235
+00:16:25,600 --> 00:16:30,240
+And if the price is right, I'm finding it kind of really hard to find reasons not to
+
+236
+00:16:30,240 --> 00:16:34,160
+snap one up. Now, ultimately, that decision comes down to what's right for you.
+
+237
+00:16:34,160 --> 00:16:38,399
+But hopefully you kind of have come away from this with all of the information you need
+
+238
+00:16:38,399 --> 00:16:41,440
+to make that decision when the time comes.
+
+239
+00:16:41,440 --> 00:16:46,720
+Either way, memory temperatures to one side, which still reasonable levels, yeah, I
+
+240
+00:16:46,720 --> 00:16:50,079
+think this could be the very best 960 XT on the market.
+
+241
+00:16:50,079 --> 00:16:52,079
+I mean, look at it. Beautiful.
+
+242
+00:16:52,079 --> 00:16:54,079
+So, there you have it. That's going to wrap this one up.
+
+243
+00:16:54,079 --> 00:16:55,120
+Hopefully, you enjoyed the video.
+
+244
+00:16:55,120 --> 00:16:57,360
+If you did, a like and a sub to the channel would be amazing.
+
+245
+00:16:57,360 --> 00:17:01,120
+And if you love what we do, we've got a Patreon where you can support what we do whilst
+
+246
+00:17:01,120 --> 00:17:04,640
+also getting access to some really cool extras, including behind the scenes content,
+
+247
+00:17:04,640 --> 00:17:07,600
+a super special area on our Discord, and much, much more.
+
+248
+00:17:07,600 --> 00:17:09,760
+The link is, as always, down below.
+
+249
+00:17:09,760 --> 00:17:12,000
+Thanks for tuning in. I'll see you in the next one.
+
+250
+00:17:12,000 --> 00:17:14,380
+See you later, guys. Bye-bye.
+
