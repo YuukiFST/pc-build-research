@@ -30,6 +30,7 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
    Done when every link is either new or reported as already recorded.
 1. **Transcribe.** Run the `youtube-transcript` skill with `--out sources/transcripts`.
    - `no-captions`: rerun with `--lang en` first, since videos that declare no language report `no-captions` even when auto-captions exist (video 18).
+   - **A link the agent cannot transcribe is fetched with agent-browser, never handed back to the user** (the user's rule, 2026-11-27): do not ask the user to open, copy or paste a transcript until the panel script below has failed on that video, and report its exact error when asking.
    - HTTP 429, or still `no-captions`: run `python scripts/yt_panel_transcript.py <url>`, which reads the watch page's transcript panel in agent-browser's own Chrome and writes the same `transcript.md` and `transcript.srt`.
      The caption download and the panel use different YouTube endpoints, so the panel still works while the download is rate-limited (video 308, 2026-11-27).
      A transcript the user pastes from the panel goes through the same script with `--from-file <saved text>`.
