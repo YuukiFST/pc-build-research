@@ -58,6 +58,30 @@ Hardware Unboxed still names the 5600 or 5600X the cheapest CPU worth buying on 
 It holds 60 FPS targets and GPU-limited 1440p ultra, where the spread from slowest to fastest CPU on an RX 9070 is 10% (videos 66, 79).
 Those verdicts are about price; the floor is about what the CPU cannot do, so the 5600 stays out and the cell it filled goes to the 5500X3D.
 
+## Six or eight cores
+
+The user holds that eight cores are the minimum for current games, mainly for latency in competitive, CPU-bound games (2026-11-27).
+What the notes measure, eight cores against six of the same generation:
+
+| Pair | Eight cores over six | Source |
+|---|---|---|
+| 9700X vs 9600X, both locked at 5.4 GHz, Battlefield 6 multiplayer, RTX 5090 | +4% at low settings (1% lows +2.5%), +9% at ultra (1% lows +10%); CPU use 60-65% against 80-85% | video 72 |
+| 5800X vs 5600X, both at 4.7 GHz, same test | +5-8%, 1% lows equal to +4% | video 72 |
+| 7700X vs 7600X, 1080p suite on an RTX 5090 | +1.8%, 1% lows +3.8%; CS2 -0.6%, 1% lows +0.5% | sheet 14 (computed) |
+| 9700X vs 9600X, same suite | +2.8%, 1% lows +5.6%; CS2 +1.2%, 1% lows +4.2% | sheet 14 (computed) |
+| 7800X3D vs 7600X3D (the 7800X3D also clocks about 6% higher) | 0% in Final Fantasy XIV and The Last of Us Part II, +7% in Mafia and F1 24, +9-10% in Baldur's Gate 3 and Cyberpunk, +15% in Space Marine 2, +19% in Starfield, +20% in Horizon Zero Dawn (1% lows +23%); under 8% in Siege | videos 02, 43, 186 |
+| 7800X3D vs 7500X3D (500 MHz higher clock) | the 7500X3D is 11% behind at medium and 7% at ultra over 12 games; 5% behind in Siege, 8-18% in Marvel Rivals | video 163 |
+| 5800X3D vs 5600X3D | +6% at 1080p over 26 configurations, +5% at 1440p, +1% at 4K | video 193 |
+| 7900X3D with one CCD off (a simulated 7600X3D) vs 7800X3D | six X3D cores cost about 10-15% in some games; Hitman 3 runs at about 230 FPS on six Zen 4 cores and 240 on eight | video 181 |
+
+- **Two more cores add 2-10% on average** at equal clock, a little more in 1% lows than in the average. The larger X3D gaps come with a clock difference, so the notes do not isolate the cores there.
+- **Cache and generation outweigh the cores.** The 7800X3D is 24% over the eight-core 7700X (video 181), and the six-core 7600X is almost 40% over the eight-core 5800X (video 72).
+- **Competitive games:** CS2 does not scale with the two cores (sheet 14); Siege gives under 8% between the X3D pair (videos 163, 186); Battlefield 6 multiplayer 4-10% (video 72); Marvel Rivals up to 18% between the 7500X3D and 7800X3D, clock included (video 163).
+- **Latency: no note measures it by core count.** Video 45 ranks the GPU first for latency and shows its CPU charts on screen only; video 240 defines PC latency and compares no CPUs. Hardware Unboxed recalls an older test of its own that found no gain from eight cores while multitasking (video 72, a recap without data).
+- **The six-core part runs closer to full:** 80-85% CPU use on the 9600X against 60-65% on the 9700X in Battlefield 6, with frame times "excellent" on both (video 72).
+- **Effect on the builds:** C and D, the builds for competitive and CPU-bound games, already use eight-core X3D chips. Six cores remain in B, where the GPU is the limit, and in A. A non-X3D eight-core is not worth buying: the 7700X costs R$ 1,659.89 and the 9700X R$ 1,829.99 against R$ 1,679.99 for the 7800X3D (sheet 15).
+- **The floor stays at six Zen 4 cores** until a note shows them falling short; the user's position and the missing latency test are in [open-items.md](open-items.md).
+
 ## Ryzen 5 7500F, 7600, 7600X and 9600X
 
 **7500F vs 7600 vs 9600X (video 19, US$ November 2026, 1080p averages):**
@@ -84,7 +108,7 @@ Those verdicts are about price; the floor is about what the CPU cannot do, so th
 - The 9600X is 3-6% faster than the 7600X across 12 games, at US$185 like the 7600 in September 2025; the 7600 includes a box cooler, the 9600X does not (video 44).
 - The 7600 draws 88 W all-core (PPT), ties the 7600X at 1080p, and PBO adds 2-4% in productivity and about nothing in games (video 34).
   GN calls the Wraith Stealth box cooler "just not that good" and recommends an aftermarket cooler for PBO or a cramped case (video 34).
-- Six cores are enough: in Battlefield 6 multiplayer on an RTX 5090 the 8-core 9700X is only 4-10% ahead of the 6-core 9600X at the same clock, and the 6-core 7600X is almost 40% faster than the 8-core 5800X (video 72). The two extra cores of a 7800X3D over a 7600X3D look worth up to about 10% (inference from video 72).
+- Six cores are enough: in Battlefield 6 multiplayer on an RTX 5090 the 8-core 9700X is only 4-10% ahead of the 6-core 9600X at the same clock, and the 6-core 7600X is almost 40% faster than the 8-core 5800X (video 72). Every pair is in "Six or eight cores".
 - Zen 5 adds little for gaming: the 9700X is 3% over the 7700X and the 9950X about 1% over the 7950X (videos 67, 68); HUB's September 2024 pick was the 7700X or 7800X3D over the 9700X (video 60). Windows 11 24H2 lifted the 9700X 7% on average (video 60); Hardware Unboxed cites about +10% for the 9700X and the 7700X alike (video 44).
 - PBO on a 9950X adds about 1% in games for 15% more power (video 68), matching the 7600's 2-4% in productivity and about nothing in games (video 34). Leaving PBO off loses nothing in a 40°C room (inference).
 - Moving from a single-CCD chip such as a 7600 to a dual-CCD Ryzen 9 can lose a lot of performance without a fresh Windows install; single-CCD and X3D upgrades need only the chipset driver (video 68). Core parking setup applies only to dual-CCD parts (video 67).

@@ -19,6 +19,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 - CS2 at low settings and Fortnite Performance mode: 7600X against 7800X3D on an RX 9070 GRE, RX 9070 or other Radeon at 1080p. The Fortnite index rests on one 2024 GeForce test (video 172).
 - Rainbow Six Siege on DDR5-5200 CL40 against 6000 CL30, on a 7600X and a 7800X3D: the Siege index assumes CL30 ([cpu-or-gpu-bound.md](cpu-or-gpu-bound.md)).
 - Valorant and Overwatch: FPS and 1% lows on a Ryzen 5 7600, 5800X3D, 7800X3D and 9800X3D at 1080p competitive settings, with an RX 9060 XT or RX 9070 class GPU (a web search on 2026-11-23 found no reliable source).
+- Six against eight cores of one generation at equal clock (7600X vs 7700X, 9600X vs 9700X, 7600X3D vs 7800X3D) in competitive games (CS2, Valorant, Fortnite, Siege, Marvel Rivals): PC latency in ms, 1% and 0.1% lows, with and without background load (Discord, browser, capture). The user holds that eight cores are the minimum for latency (2026-11-27); the notes show 2-10% in FPS and no latency figure ([cpu.md](cpu.md)).
 - Nvidia CPU overhead on Zen 4 (7500F, 7600) and on AM4 X3D: video 83 skipped both.
 - Ryzen 5 7600X temperature at high ambient against the 7600; the lab figures are in [cpu.md](cpu.md).
 - Core i5-14600K/KF on DDR4-3200 CL16 against a 5800X3D, 1080p/1440p FPS, 1% lows, gaming power and temperature; and VRM tests of cheap B760M DDR4 boards.

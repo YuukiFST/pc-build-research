@@ -47,7 +47,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 42 | RX 9070 XT review | Vex | 2025-03-21 | [note](42-vex-rx-9070-xt-review.md) | gpu |
 | 43 | Ryzen 5 7600X3D review | Gamers Nexus | 2024-11-08 | [note](43-gn-7600x3d-review.md) | cpu-or-gpu-bound, cpu |
 | 44 | Ryzen 5 9600X vs 7600X | Hardware Unboxed | 2025-09-08 | [note](44-hub-9600x-vs-7600x.md) | cpu-or-gpu-bound, cpu |
-| 45 | Best and worst setup upgrades for low latency | optimum | 2026-06-04 | [note](45-optimum-best-and-worst-setup-upgrades.md) | builds, cpu-or-gpu-bound, display-and-settings, memory, open-items |
+| 45 | Best and worst setup upgrades for low latency | optimum | 2026-06-04 | [note](45-optimum-best-and-worst-setup-upgrades.md) | builds, cpu-or-gpu-bound, cpu, display-and-settings, memory, open-items |
 | 46 | Z890 roundup, 50 boards | Hardware Unboxed | 2025-01-28 | [note](46-hub-z890-roundup-50-boards.md) | cpu |
 | 47 | RX 9070 XT review | optimum | 2025-03-05 | [note](47-optimum-rx-9070-xt-review.md) | gpu |
 | 48 | RTX 5070 Ti review | optimum | 2025-02-19 | [note](48-optimum-rtx-5070-ti-review.md) | gpu |
@@ -164,7 +164,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 160 | Ryzen 7 7800X3D vs 5800X3D (Siege, Fortnite) | Hardware Unboxed | 2023-06-07 | [note](160-hub-7800x3d-vs-5800x3d.md) | builds, cpu-or-gpu-bound, cpu |
 | 161 | Ryzen 5 5600X3D vs 5700X3D vs 5800X3D | Hardware Unboxed | 2024-02-20 | [note](161-hub-5600x3d-vs-5700x3d-vs-5800x3d.md) | cpu-or-gpu-bound |
 | 162 | Ryzen 5 5600X3D review | Gamers Nexus | 2023-07-06 | [note](162-gn-5600x3d-review.md) | cpu |
-| 163 | Ryzen 5 7500X3D vs 7600X, 7800X3D and 9600X | Hardware Unboxed | 2025-12-23 | [note](163-hub-7500x3d-review.md) | cpu-or-gpu-bound |
+| 163 | Ryzen 5 7500X3D vs 7600X, 7800X3D and 9600X | Hardware Unboxed | 2025-12-23 | [note](163-hub-7500x3d-review.md) | cpu-or-gpu-bound, cpu |
 | 164 | the lowest input lag PC specs | optimum | 2023-03-05 | [note](164-optimum-lowest-input-lag-specs.md) | cpu-or-gpu-bound |
 | 165 | Ryzen 7 7800X3D vs 9800X3D, which to buy | Hardware Unboxed | 2025-09-18 | [note](165-hub-7800x3d-vs-9800x3d.md) | builds, cpu-or-gpu-bound, cpu |
 | 166 | Zen 5 memory: DDR5-8000 vs 6000 CL26, CL30 and CL40 | Hardware Unboxed | 2025-04-06 | [note](166-hub-zen5-ddr5-8000-vs-6000-cl26.md) | cpu-or-gpu-bound, memory |
@@ -240,7 +240,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 237 | Subnautica 2 system requirements analysis | Daniel Owen | 2026-05-03 | [note](237-do-subnautica-2-requirements.md) | games-2026 |
 | 238 | The Blood of Dawnwalker requirements (April 2026) | Daniel Owen | 2026-04-29 | [note](238-do-blood-of-dawnwalker-requirements-apr.md) | games-2026 |
 | 239 | Assassin's Creed Black Flag Resynced requirements | Daniel Owen | 2026-04-23 | [note](239-do-ac-black-flag-resynced-requirements.md) | games-2026 |
-| 240 | FPS, frame time and PC latency ("it's only 10 extra FPS") | Daniel Owen | 2025-04-09 | [note](240-do-fps-frame-time-latency.md) | display-and-settings, gpu |
+| 240 | FPS, frame time and PC latency ("it's only 10 extra FPS") | Daniel Owen | 2025-04-09 | [note](240-do-fps-frame-time-latency.md) | cpu, display-and-settings, gpu |
 | 241 | How 1% highs cause 1% lows | Hardware Accent | 2026-11-17 | [note](241-ha-1-highs-cause-1-lows.md) | display-and-settings, open-items |
 | 243 | V-Sync vs VRR, how to see and measure frame pacing | Hardware Accent | 2026-10-23 | [note](243-ha-vsync-vs-vrr-frame-pacing.md) | display-and-settings |
 | 245 | VRR instability under an FPS limiter (Bazzite vs other Linux distros) | Hardware Accent | 2026-10-04 | [note](245-ha-vrr-ruins-performance-tests.md) | display-and-settings |
