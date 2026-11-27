@@ -1,0 +1,571 @@
+1
+00:00:00,000 --> 00:00:08,000
+Hello guys, Ancient Gameplays. I'm Fabio Piscoco and welcome to my channel. As for today's video, we have a new CPU review and this in this time or in this
+
+2
+00:00:08,000 --> 00:00:15,000
+case, I was saying in whatever this time we have the Ryzen 7 7700X 3D that has
+
+3
+00:00:15,000 --> 00:00:19,000
+just been released. By the way, thank you MD for sending uh the review sample.
+
+4
+00:00:19,000 --> 00:00:27,000
+And as in all my videos, it doesn't really matter who sends the samples. I will tell you guys what I think I need to tell you. If the product is good,
+
+5
+00:00:27,000 --> 00:00:35,000
+I'll say it's good. If the product sucks, I'll say it sucks. Period. And for today, we have the 7700 X3D, which
+
+6
+00:00:35,000 --> 00:00:42,000
+is not kind of a full CPU review with lots of CPUs, but we have some main CPUs that are one versus another. So, we're
+
+7
+00:00:42,000 --> 00:00:53,000
+focusing on the 5700 X3D versus the 7700 X3D in order to see how they evolved from one generation to another, but we're also including the 7800X3D.
+
+8
+00:00:53,000 --> 00:01:02,000
+And we also include the Intel Core Ultra 250K Plus, which is an excellent price performance CPU. And we have some others like the 9700X. But well, in the United
+
+9
+00:01:02,000 --> 00:01:09,000
+States of America, we have the 5700X 3D at $332, which is extremely overpriced, but if
+
+10
+00:01:09,000 --> 00:01:19,000
+you go to AliExpress, you can get a much cheaper one for for like $180 or $200 at most. Then we have the 7700 X3D that is
+
+11
+00:01:19,000 --> 00:01:29,000
+supposed to release at $330, but you can't really see it online yet. And then you have the 7800 X3D at $340,
+
+12
+00:01:29,000 --> 00:01:38,000
+meaning that you are getting a 7800 X3D, just $10 above the MSRP of the 7700 X3D,
+
+13
+00:01:38,000 --> 00:01:47,000
+kind of making the 7700 XT useless, at least for this price. And then we have the Intel Core Ultra 250K Plus at $219,
+
+14
+00:01:47,000 --> 00:01:55,000
+which is a very good price. And we also have the KF version that does not include integrated graphics for $199,
+
+15
+00:01:55,000 --> 00:02:03,000
+which is an excellent price. As for the European prices at Mind Factory Deutseland, we have the 5700 X3D, well,
+
+16
+00:02:03,000 --> 00:02:11,000
+not appearing at all. Then we have the 7700 X3D that is already available for €345.
+
+17
+00:02:11,000 --> 00:02:19,000
+And then we have the 7800 X3D that is available for €323.
+
+18
+00:02:19,000 --> 00:02:28,000
+So the 7700 X3D that just released is more expensive and slower than the 7800
+
+19
+00:02:28,000 --> 00:02:38,000
+X3D that we already have. So AMD should have never just thought about releasing the 7700 X3D at $330. It should be $299
+
+20
+00:02:38,000 --> 00:02:45,000
+to begin with. Again, AMD is doing a great job when it comes to CPU performance, but their pricing lately has been kind of shitty. We all know
+
+21
+00:02:45,000 --> 00:02:57,000
+that in a couple of months the price will be €299 or lower, so why just not start with $299? And to finalize, we have the Core Ultra 250K Plus at €218.
+
+22
+00:02:57,000 --> 00:03:05,000
+Again, a huge value for the CPU, especially if we're aiming at productivity. And well, now that you know the prices, what about performance?
+
+23
+00:03:05,000 --> 00:03:13,000
+Right after today's sponsor. Today's sponsor is GVG Moore, bringing lots of software deals like Windows 11 and its several versions like
+
+24
+00:03:13,000 --> 00:03:20,000
+Home Pro [music] and even the LTSC Enterprise. You also have Office 2024 with a Windows 11 design where you can
+
+25
+00:03:20,000 --> 00:03:27,000
+use my SKG discount code for 25% off getting your Windows 11 key for $26 and
+
+26
+00:03:27,000 --> 00:04:11,000
+Office 2024 for $17. After that, just go to your account, get your serial key, use it on your Windows settings, and you'll have an activated system.
+
+27
+00:04:11,000 --> 00:04:20,000
+Starting with Photoshop, we have all CPUs performing as expected with the 7700 X3D performing just a little below the 7800X3D
+
+28
+00:04:20,000 --> 00:04:31,000
+and 250K as expected. but 38% faster than the previous generation 5700X 3D.
+
+29
+00:04:31,000 --> 00:04:38,000
+As we move to Premiere, the work shifts a bit now being more of a mix of CPU and GPU workloads. And here we have the 250K
+
+30
+00:04:38,000 --> 00:04:50,000
+being the best performer now at matching the 9700X with the 7700X 3D being 18% faster than the 5700X 3D.
+
+31
+00:04:50,000 --> 00:04:58,000
+As for Blender, we have the 250K completely demolishing the other two CPUs as the more cores the CPU has, the faster the render will be. Of course,
+
+32
+00:04:58,000 --> 00:05:04,000
+with the same IPC, single core, and so on. But here, I didn't really think that the small difference in frequency in
+
+33
+00:05:04,000 --> 00:05:12,000
+between the 7800 X3D and 7700 X3D would change the results so much with the 7700
+
+34
+00:05:12,000 --> 00:05:21,000
+X3D taking 72 more seconds to render a single frame, which is quite a lot.
+
+35
+00:05:21,000 --> 00:05:30,000
+In Cinebench R26, the 9700X is still the fastest CPU with 8 core 16 threads with the 250K being slower in single thread
+
+36
+00:05:30,000 --> 00:05:38,000
+but considerably faster in multi-threading. The difference in between the 7800 X3D and 7700 X3D is
+
+37
+00:05:38,000 --> 00:05:45,000
+also small with the 7800 X3D being for example 5% faster in single core or
+
+38
+00:05:45,000 --> 00:05:51,000
+single thread and 7% faster in multi-threading although the 7700 X3D is
+
+39
+00:05:51,000 --> 00:05:58,000
+still demolishing the 5700 X3D being up to 25% faster.
+
+40
+00:05:58,000 --> 00:06:07,000
+And when it comes to AI workloads, not even the 250K is able to beat the 9700X as the 9000 series got a a very nice
+
+41
+00:06:07,000 --> 00:06:16,000
+uplift on that regard. The 9700 X here is 78% faster than the 7700X 3D that is
+
+42
+00:06:16,000 --> 00:06:23,000
+barely faster than its predecessor, the 5700X 3D.
+
+43
+00:06:23,000 --> 00:06:31,000
+And to finalize the productivity part, we have 7zip. Here we see the 250K leading the benchmarks followed by the
+
+44
+00:06:31,000 --> 00:06:38,000
+9700X that is still a very good performer. The 7700 X3D is still performing quite well though, delivering
+
+45
+00:06:38,000 --> 00:06:47,000
+considerably higher decompression performance than the 5700X 3D, but most importantly 40% faster compression. And
+
+46
+00:06:47,000 --> 00:06:53,000
+that's a big jump. But what about gaming performance?
+
+47
+00:06:53,000 --> 00:07:02,000
+Our first game is a set corsa and the
+
+48
+00:07:02,000 --> 00:07:10,000
+results are entirely different now as gaming takes advantage of the 3D cache inside the X3D processors. At 1080p, we
+
+49
+00:07:10,000 --> 00:07:24,000
+have the 7700X 3D now beating the newer 9700X by 15%, the older 5700X 3D by 33% and the 250K by a whopping 45%.
+
+50
+00:07:24,000 --> 00:07:31,000
+Moving to 1440p puts in a more CPUdriven scenario or a more GPUdriven scenario, sorry, but the differences are still
+
+51
+00:07:31,000 --> 00:07:40,000
+there with both the 7800 X3D and 7700 X3D dominating the charts.
+
+52
+00:07:40,000 --> 00:07:49,000
+And the same applies to The Witcher 3, where the 7700 X3D gets once again very close to the 7800 X3D, as it should, and
+
+53
+00:07:49,000 --> 00:07:56,000
+is the second fastest CPU, beating the 5700X 3D by 33%.
+
+54
+00:07:56,000 --> 00:08:03,000
+At 1440p, the amount of FPS that the GPU can push gets severely reduced. And now the results are way closer exactly
+
+55
+00:08:03,000 --> 00:08:12,000
+because of that, because the GPU is limiting the number of FPS that the stronger CPUs can push. Still, you can notice differences even in GPU
+
+56
+00:08:12,000 --> 00:08:21,000
+bottleneck scenarios, usually in the 1% lows. If you look at both the 9700 XD and the 250K, they can achieve average
+
+57
+00:08:21,000 --> 00:08:29,000
+FPS close to the 7700 X3D. But when it comes to the 1% lows, the 7700 X3D is
+
+58
+00:08:29,000 --> 00:08:38,000
+considerably faster. And in case you don't know, the closer the 1% lows are to the averages, the smoother the gameplay will be.
+
+59
+00:08:38,000 --> 00:08:45,000
+As for Counter Strike 2, this is simply a massacre. The 250K rolls quite bad here, most likely due to lower single
+
+60
+00:08:45,000 --> 00:08:52,000
+core performance, plus not having 3D Kosh with the 7700 X3D being 15% faster
+
+61
+00:08:52,000 --> 00:09:00,000
+than the 9700X and 35% faster than the 5700X 3D, which is quite a lot. At
+
+62
+00:09:00,000 --> 00:09:09,000
+1440p, we get more GPU limited, but the difference is small with the results not changing much to be honest.
+
+63
+00:09:09,000 --> 00:09:17,000
+And Battlefield 6 is back in our tests with the 250K now performing exceptionally well due to the higher number of cores being in theory the
+
+64
+00:09:17,000 --> 00:09:29,000
+third fastest CPU but beating all of them in terms of 1% lows effectively delivering the smoothest gameplay. Well, consuming 140 W but still the smoothest.
+
+65
+00:09:29,000 --> 00:09:37,000
+[laughter] Oh, and with the 7700 X3D being now 28% faster than the 5700 X3D
+
+66
+00:09:37,000 --> 00:09:48,000
+at 1440p, all CPUs here at GPU bottleneck being limited by the GPU, but 250K is still pushing the highest numbers.
+
+67
+00:09:48,000 --> 00:09:57,000
+In Hogwarts Legacy, we have some odd results usually as this game tends to have some mad variances from time to time. Nonetheless, all results seem in
+
+68
+00:09:57,000 --> 00:10:04,000
+line with what we saw before in other games. something that does not change at 1440p where the GPU bottleneck is there
+
+69
+00:10:04,000 --> 00:10:10,000
+and the 1% lows are what matters with the 7700 X3D delivering much better 1%
+
+70
+00:10:10,000 --> 00:10:19,000
+lows than the 5700X 3D but with a 250K being of course the clear winner here.
+
+71
+00:10:19,000 --> 00:10:26,000
+Microsoft Flight Simulator 2024 is an interesting case scenario as well. We can see the extra cash on the 3D chips
+
+72
+00:10:26,000 --> 00:10:35,000
+makes the difference here because even with less cores, the 7700 X3D is at least 15% faster than the 250K. And even
+
+73
+00:10:35,000 --> 00:10:43,000
+with the same number of cores and lower frequencies, lower IPC, and so on, it beats the 9700X by 11%.
+
+74
+00:10:43,000 --> 00:10:54,000
+As for 1440p, we hit a GPU bottleneck, and the only CPU that visibly needed tweaked timings to achieve it was the 250K.
+
+75
+00:10:54,000 --> 00:10:59,000
+Banishers Ghost of New Eden is a title that I enjoyed a lot story-wise.
+
+76
+00:10:59,000 --> 00:11:08,000
+Performance-wise, it ran very well, but when it came to some villages, the performance would just drop from like 200 FPS to half depending on the CPU.
+
+77
+00:11:08,000 --> 00:11:18,000
+Here we get the 7700 X3D doing a great job, I would say, beating once more than 9700X and being 25% faster than its
+
+78
+00:11:18,000 --> 00:11:28,000
+predecessor. And moving to 1440p doesn't really change much as these village parts are really CPUbound.
+
+79
+00:11:28,000 --> 00:11:35,000
+Hitman 3 is great to test CPUs, but to be honest, almost any CPU nowadays will play this game wonderfully well. Even
+
+80
+00:11:35,000 --> 00:11:43,000
+the old 70, the old 5700 X3D, sorry, can deliver 190 FPS. Nonetheless, if you
+
+81
+00:11:43,000 --> 00:11:50,000
+want to push FPS to crazy numbers, the 7700 X3D is 46% faster and bits the
+
+82
+00:11:50,000 --> 00:11:58,000
+9700X as well. At 1440p, the 7900 XTX is still powerful enough to push around 300
+
+83
+00:11:58,000 --> 00:12:05,000
+FPS, so the GPU bottleneck is minimal with the results not changing much.
+
+84
+00:12:05,000 --> 00:12:12,000
+As for Home World 3, it is a space MMO that can be really heavy on the CPU when there's lots of ships on the screen.
+
+85
+00:12:12,000 --> 00:12:20,000
+Here, the 7700 X3D is 27% faster than the 5700X 3D. And we must note though
+
+86
+00:12:20,000 --> 00:12:29,000
+that both the 9700X and 250K do fairly well here. And that just gets better at 1440p because the more limited the C the
+
+87
+00:12:29,000 --> 00:12:37,000
+faster CPUs are by the GPU, the closer the slower CPUs will get to the faster ones. It's like having a Ferrari versus
+
+88
+00:12:37,000 --> 00:12:45,000
+a Mini. If the Ferrari stays behind the Mini and can't pass, it will only go as fast as the Mini.
+
+89
+00:12:45,000 --> 00:12:52,000
+The Last of Us Part Two isn't really CPU heavy, but it does use some newer instructions that seems to favor newer
+
+90
+00:12:52,000 --> 00:13:00,000
+CPUs a bit more. I don't really know why, but here the fastest CPUs are the Core 250K and the 9700X.
+
+91
+00:13:00,000 --> 00:13:09,000
+And again, I retested this several times, and it just is what it is. Even at 1440p, we got a difference with two
+
+92
+00:13:09,000 --> 00:13:19,000
+CPUs performing considerably better, even though the GPU was virtually the bottleneck. Again, maybe some extra instruction set that is doing something.
+
+93
+00:13:19,000 --> 00:13:21,000
+I don't know.
+
+94
+00:13:21,000 --> 00:13:28,000
+As for ANO17, we have a very odd benchmark because even though I test in a lot of CPUs, even though I can see on
+
+95
+00:13:28,000 --> 00:13:38,000
+the benchmark that we have no GPU bottleneck most times, when the results come, they're basically the same besides some older CPUs like the 5700 X3D. And
+
+96
+00:13:38,000 --> 00:13:50,000
+that's exactly why I show the CPU score as well, where now the 250K is the fastest CPU with the 7800 X3D being considerably faster than the 7700 X3D.
+
+97
+00:13:50,000 --> 00:14:00,000
+That is slower than the 9700X and 21% faster than the 5700X 3D. At 1440p, the
+
+98
+00:14:00,000 --> 00:14:12,000
+FPS differences are basically the same as before, only mild deviations with the CPU score showing us the same story that we saw at 1080p before.
+
+99
+00:14:12,000 --> 00:14:20,000
+Cyberpunk 2077 is mostly GPUsided, but in the middle of the city, as soon as you push the crowd density to high, it
+
+100
+00:14:20,000 --> 00:14:28,000
+will punish your CPU a lot. At 1080p, we see the 7700 X3D being the second fastest CPU, as expected, beating the
+
+101
+00:14:28,000 --> 00:14:35,000
+9700X by 9% and the 5700X 3D by 14. At
+
+102
+00:14:35,000 --> 00:14:43,000
+1440p, we get more GPU bottlenecked as usual, but the CPU can still make the difference. less for sure, but can still
+
+103
+00:14:43,000 --> 00:14:49,000
+be relevant for some enthusiasts. I would say Spider-Man 2 is a game that loves score
+
+104
+00:14:49,000 --> 00:14:57,000
+count and memory bandwidth, and there the AMD CPUs can't even compete with the 250K. That smashed the competition in
+
+105
+00:14:57,000 --> 00:15:06,000
+this title, but like by a lot. And that does not change at 1440p where the 250K delivers 14% better performance than the
+
+106
+00:15:06,000 --> 00:15:15,000
+7700X 3D that also delivers 11% better performance than the older 5700X 3D.
+
+107
+00:15:15,000 --> 00:15:22,000
+When enabling rate tracing, things get even better for the Intel side with the 250K doing exceptionally well and with
+
+108
+00:15:22,000 --> 00:15:31,000
+all the newer AMD CPUs delivering around the same results. But even at 1440p, we can see that the 7700 X3D is being 25%
+
+109
+00:15:31,000 --> 00:15:40,000
+faster than the older 5700X 3D, but again, considerably slower than the 250K.
+
+110
+00:15:40,000 --> 00:15:49,000
+Blaketail Reququum was quite CPU intensive when I started testing it some years ago in the market areas, but as the time went by, the newer CPUs
+
+111
+00:15:49,000 --> 00:15:56,000
+performed quite well with the 7700 X3D delivering almost 180 FPS. One thing
+
+112
+00:15:56,000 --> 00:16:04,000
+that happened here is that as soon as we went to 1440p and got GPU bottleneck, the Intel 250K somehow delivered better
+
+113
+00:16:04,000 --> 00:16:15,000
+performance in both averages and the 1% lows, even though it was considerably slower before. Odd but interesting results, I would say.
+
+114
+00:16:15,000 --> 00:16:24,000
+And the last game tested is Need for Speed Unbound, using roughly the same game engine as Battlefield 6. And that's why we see the 250K being the fastest
+
+115
+00:16:24,000 --> 00:16:33,000
+CPU again. now consuming 150 watts, of course, while the 7700 X3D was consuming 80 watts, but well, it was still faster.
+
+116
+00:16:33,000 --> 00:16:45,000
+At 1440p, we have a small GPU bottleneck that reduces the differences, but they're still there, just kind of toned down. Great results for all CPUs here.
+
+117
+00:16:45,000 --> 00:16:54,000
+As for the averages, we have the 5700 X3D as the base performance with the 250K going up to 17% faster and the 7700
+
+118
+00:16:54,000 --> 00:17:01,000
+X3D to 30% faster, which is not bad for an upgrade. Well, at least if RAM prices
+
+119
+00:17:01,000 --> 00:17:08,000
+weren't completely messed up. And moving to 1440p can show us a more realworld case for most people that are playing at
+
+120
+00:17:08,000 --> 00:17:17,000
+higher resolutions and with slower GPUs, meaning that their GPU will output less FPS, which means that most likely any of
+
+121
+00:17:17,000 --> 00:17:27,000
+these CPUs will suffice as even the older 5700 X3D delivered an average of 150 FPS.
+
+122
+00:17:27,000 --> 00:17:36,000
+And to really finalize, we have the power draw. Just a simple measure to see the idle power consumption alongside the P single and multi-core as well. And
+
+123
+00:17:36,000 --> 00:17:43,000
+like I told you before, the 250K was consuming 150 watts in it for speed and bound the same way it was on Cinebench
+
+124
+00:17:43,000 --> 00:17:50,000
+R26 while the 7700 X3D was pulling around 80 W the same it was pulling now
+
+125
+00:17:50,000 --> 00:18:04,000
+as well. Overall, the AMD CPUs are pretty close to each other with the 250K pulling more in multi-core because it has more cores, but also consuming less power idling.
+
+126
+00:18:04,000 --> 00:18:11,000
+And well, here we are now in the final thoughts. As you saw, the 7700X 3D is still an amazing performance, especially
+
+127
+00:18:11,000 --> 00:18:16,000
+when it comes to gaming. Generally, let's say 30% faster than the 5700X 3D.
+
+128
+00:18:16,000 --> 00:18:25,000
+considerably faster as well in terms of of productivity workloads, but it is what it is. We already have the 7800 X3D
+
+129
+00:18:25,000 --> 00:18:29,000
+and we have many faster processors, especially when going to productivity.
+
+130
+00:18:29,000 --> 00:18:36,000
+We have the 9700X if you already have the AM5 motherboard. If you're buying new and you're just going to aim at
+
+131
+00:18:36,000 --> 00:18:45,000
+productivity mostly, you have the 250K Plus that is an outstanding price performance product when it comes to productivity and also very decent when
+
+132
+00:18:45,000 --> 00:18:51,000
+it comes to gaming. It isn't really nothing new. It is a CPU that just came out, great. It is a lower bin 7800 X3D.
+
+133
+00:18:51,000 --> 00:19:00,000
+But in order for it to be more attractive to people upgrading or to people that already have AM5 platforms but are running lower-end CPUs, let's
+
+134
+00:19:00,000 --> 00:19:07,000
+say like the 7600X. Well, 7600X is not a great example, but well, 7500F, maybe
+
+135
+00:19:07,000 --> 00:19:15,000
+the 8400F. For those people running those CPUs, lower-end CPUs, and want to upgrade to a better one, the 7700X 3D
+
+136
+00:19:15,000 --> 00:19:21,000
+would be a great option if it was at 299 or lower. What I can say about the 7700
+
+137
+00:19:21,000 --> 00:19:31,000
+X3D is that if AMD reduces price to $299 or lower, it might be a good buy because it is very close to the 7800 X3D. And if
+
+138
+00:19:31,000 --> 00:19:40,000
+we can, let's say, cheap out $40 or something like that, maybe $40, $50 and go with the 7700 X3D, then it is a good
+
+139
+00:19:40,000 --> 00:19:48,000
+buy because those extra $40 or $50 can go to a better GPU, can go to, let's say, more RAM, can go to a better NVME
+
+140
+00:19:48,000 --> 00:19:54,000
+disc. And since it is so close to the 7800 X3D in terms of performance, you won't really notice it gameplaywise,
+
+141
+00:19:54,000 --> 00:20:03,000
+which is great. If you want a really budget option on the AM5 side, you go for the 9700 or the 9700X. And that's a
+
+142
+00:20:03,000 --> 00:20:09,000
+really good budget option, especially if you tweak the DDR5 timings. And well guys, I guess that's all for this video.
+
+143
+00:20:09,000 --> 00:20:14,000
+Thank you very much for watching. Hope you enjoyed the video. Don't forget to like, subscribe, and share the video. And as always, see you in the next one.

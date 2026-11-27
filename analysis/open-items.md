@@ -6,7 +6,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## Transcripts
 
-- Transcripts still missing for videos 03, 35, 155, 196, 242, 244, 246-248, 251, 261 and 308: list, attempts and retry steps in [`../videos/pending-transcripts.md`](../videos/pending-transcripts.md).
+- Transcript still missing for video 308: attempts and retry steps in [`../videos/pending-transcripts.md`](../videos/pending-transcripts.md).
 - TecLab live streams show most bench readings on screen only; rail voltages and many minor-rail ripple values are missing from notes 93 to 144. Reading them needs the video frames (no ffmpeg on this machine).
 - Video 105 (`-VdiGNn8FEk`, Corsair CX600): music only, conclusion on screen. Video 126 (PCYes Electro V2 500W) has no captions and its forum thread is gone; dropped at the user's request.
 - Video 144: the line name "Mac One" is as captioned and unconfirmed; check the real brand at KaBuM.
@@ -74,8 +74,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## Monitor and settings
 
-- Monitor: measured VRR range and LFC for the Gigabyte MO27Q2A, M27Q2 QD and AOC Q27G40XMN (the MO27Q28G is 48-280 Hz with LFC, video 302), how strong the VRR flicker is on each, a review of the MO27Q2A itself (video 301 tests its panel in other monitors), and OLED wear or brightness at 40°C ambient (videos 305 and 306 state no room temperature).
-- RTSS Reflex limiter mode on Radeon: "one of the fastest" (video 256) against falls back to Async on AMD (video 241).
+- Monitor: measured VRR range and LFC for the Gigabyte MO27Q2A, M27Q2 QD and AOC Q27G40XMN (the MO27Q28G is 48-280 Hz with LFC, video 302), how strong the VRR flicker is on each, how each handles LFC near its floor (LFC doubled 50-55 FPS inside a 48-120 Hz range on a TV, videos 244, 251), a review of the MO27Q2A itself (video 301 tests its panel in other monitors), and OLED wear or brightness at 40°C ambient (videos 305 and 306 state no room temperature).
 
 ## Method reviews
 
@@ -85,7 +84,6 @@ Disagreements recorded with both sides but without a comparison of the test meth
 - The size of the gap between X3D generations (videos 02, 160; [cpu-or-gpu-bound.md](cpu-or-gpu-bound.md)).
 - Memory speed on a non-X3D Zen 4 CPU (videos 145, 147; [memory.md](memory.md)).
 - Marvel Rivals at native ultra on an RX 9070 (videos 225, 232; [games-2026.md](games-2026.md)).
-- RTSS Reflex limiter on Radeon (videos 241, 256; [display-and-settings.md](display-and-settings.md)).
 - Lian Li Lancool 207 at 27 dBA, two notes on one Gamers Nexus test (videos 92, 267; [case.md](case.md)).
 ## Prices
 

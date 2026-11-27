@@ -1,0 +1,1183 @@
+1
+00:00:00,000 --> 00:00:06,000
+Hey guys, welcome to my channel. I've got a lot of questions from people. What is the best way to achieve perfect FPS?
+
+2
+00:00:06,000 --> 00:00:17,000
+I've showed different ways, but the important question is what is the most perfect FPS, the perfectest FPS? There are different ways, different software.
+
+3
+00:00:17,000 --> 00:00:26,000
+And a lot of people also ask why would you use different software like Catuner statistics server or some other apps or special K when you already have Vinc
+
+4
+00:00:26,000 --> 00:00:34,000
+within the game or in-game limiters or yeah different ways of doing so. Why would you use for example this app? So
+
+5
+00:00:34,000 --> 00:00:42,000
+what we going to do in this video to answer as many questions as possible of that what is the difference between ving different limiters? Is there even a
+
+6
+00:00:42,000 --> 00:00:54,000
+difference? Or another question, very important question. Are those numbers even real? Because look guys, check it out. I'm just putting 120 fps.
+
+7
+00:00:54,000 --> 00:01:02,000
+Enter. And resetting the numbers. Bada bam. Bada boom. Perfect. Beautiful.
+
+8
+00:01:02,000 --> 00:01:04,000
+And maybe too beautiful to be true.
+
+9
+00:01:04,000 --> 00:01:12,000
+That's a very common question. It's a very good question. Is it too good to be true? Maybe. Because look at the top of the screen. This is Steam Overlay and
+
+10
+00:01:12,000 --> 00:01:17,000
+Steam Overlay disagrees. It says to me, "Yeah, these numbers are really good.
+
+11
+00:01:17,000 --> 00:01:24,000
+It's 120 fps, but the fluctuation is about 10 FPS. So, it's like 10 FPS down,
+
+12
+00:01:24,000 --> 00:01:31,000
+10 FPS up." What it means? I've got 120 FPS. Yes. Every imagine it's a domino
+
+13
+00:01:31,000 --> 00:01:40,000
+perfect 120 dominoes per meter. But the distance between those dominoes is not perfect. But what is interesting every
+
+14
+00:01:40,000 --> 00:01:49,000
+application has different opinion if it's perfect or not. Rivet tuner statistic server is telling me is perfect. Steam overlay
+
+15
+00:01:49,000 --> 00:01:57,000
+telling me it's not. So how we going to find out which application is best if these numbers are potentially fake? How
+
+16
+00:01:57,000 --> 00:02:05,000
+we going to do it? Very simple. We're going to use probably the best application for performance statistic
+
+17
+00:02:05,000 --> 00:02:14,000
+and measure measurement. And that application is Intel present and I'm using this settings. If you have
+
+18
+00:02:14,000 --> 00:02:24,000
+any advice how to make it better, if to use any different statistic, let me know. I would love to know but I will use that. And Cyberpunk, here you go.
+
+19
+00:02:24,000 --> 00:02:32,000
+Let's go back to the game and let's apply the overlay. Now ladies and gentlemen, very important. You're not supposed to combine different softwares
+
+20
+00:02:32,000 --> 00:02:40,000
+together. It's kind of stupid. Okay, many of those application even warn you please don't combine me with MSI after
+
+21
+00:02:40,000 --> 00:02:48,000
+burner or revun statistic survey is very bad idea. So what we going to do we'll do it anyway and we go actually full
+
+22
+00:02:48,000 --> 00:02:56,000
+cino mode and we combine pretty much all of them together. I had to start those application in very specific order. It's
+
+23
+00:02:56,000 --> 00:03:05,000
+very fragile but guys it kind of works and what you can do at home you can use exactly the same way but just two
+
+24
+00:03:05,000 --> 00:03:13,000
+applications together and fact check fact check all those application if they are telling you the truth. So let's
+
+25
+00:03:13,000 --> 00:03:22,000
+start from the most popular and this is Rivet tuner statistics survey. So let's go back to zero to answer some questions
+
+26
+00:03:22,000 --> 00:03:29,000
+and myths. One of the biggest questions and biggest myth probably is how much
+
+27
+00:03:29,000 --> 00:03:39,000
+latency it does. Some people said, "Oh, it's like three frames of latency." It's like 30, 40, 50 milliseconds of latency.
+
+28
+00:03:39,000 --> 00:03:42,000
+The good thing is about Intel present.
+
+29
+00:03:42,000 --> 00:03:47,000
+It shows me PC latency. It's quite good, but it doesn't show me the full latency.
+
+30
+00:03:47,000 --> 00:03:56,000
+It's not full. doesn't include my monitor and it doesn't include mouse and keyboard. But it doesn't matter in that case because we want to com compare only
+
+31
+00:03:56,000 --> 00:04:04,000
+the limiters which happens inside my computer. So that's good enough. Just bear in mind that in total it would be
+
+32
+00:04:04,000 --> 00:04:13,000
+probably closer to 30 35 milliseconds and the difference would be less dramatic percentage wise but the actual
+
+33
+00:04:13,000 --> 00:04:20,000
+numbers like four five milliseconds that will be true. So we've got about 13
+
+34
+00:04:20,000 --> 00:04:25,000
+milliseconds. And as you can see, this is already fluctuating.
+
+35
+00:04:25,000 --> 00:04:32,000
+It's already different from moment to moment. It's like briefing. Look, it's waves. So it depends how you measure, when you measure, you can get different
+
+36
+00:04:32,000 --> 00:04:40,000
+results. And I I'm not moving. And also people told me an advice to when I'm doing this test to make sure I'm always
+
+37
+00:04:40,000 --> 00:04:45,000
+looking at the same spot. So I will try my best to not move my mouse too much.
+
+38
+00:04:45,000 --> 00:04:52,000
+We're not testing performance. We just testing different limiters and frame pacing. So guys, you see there's about
+
+39
+00:04:52,000 --> 00:04:58,000
+14 milliseconds of latency. Now I've got 200 almost 240, just a little bit below.
+
+40
+00:04:58,000 --> 00:05:06,000
+So let's limit first to 220. And let's try to stabilize the 1% loss.
+
+41
+00:05:06,000 --> 00:05:16,000
+If my PC can do I think my PC can do because I've got a little bit of overhead barely, but let's try and let's check the numbers. PC latency. Okay.
+
+42
+00:05:16,000 --> 00:05:20,000
+Enter and resetting the numbers.
+
+43
+00:05:20,000 --> 00:05:29,000
+So numbers stabilizing not exactly once again. Okay, almost close enough. Close enough.
+
+44
+00:05:29,000 --> 00:05:39,000
+The latency actually dropped. Why is that? How it's even possible? So this limiters, all limiters cost a little bit of latency, not as much as some people
+
+45
+00:05:39,000 --> 00:05:47,000
+believe. But pushing your GPU to 100% also add latency. And that's how antilock for example works. It reduce
+
+46
+00:05:47,000 --> 00:05:56,000
+that 100% utilization just just a little bit lower. Give your GPU a little bit of briefing room and that reduce input lag
+
+47
+00:05:56,000 --> 00:06:03,000
+latency. So I saved very tiny bit but it didn't add anything. But what we going
+
+48
+00:06:03,000 --> 00:06:11,000
+to do today will compare all of those limiters at exactly 120 fps. I will use
+
+49
+00:06:11,000 --> 00:06:20,000
+my other monitor and I use my phone recording to show you how different limiters also affect your VRR if your
+
+50
+00:06:20,000 --> 00:06:27,000
+monitor has VR because different limiters can affect VRR stability
+
+51
+00:06:27,000 --> 00:06:34,000
+differently. In some cases they can even help you with VRR flicker. But let's compare all those different limiters at
+
+52
+00:06:34,000 --> 00:06:41,000
+exactly 120 fps. And the reason I will do 120 fps because it's more achievable,
+
+53
+00:06:41,000 --> 00:06:47,000
+more PC can handle stable 120 fps. This is 1080p only. So low resolution. So
+
+54
+00:06:47,000 --> 00:06:58,000
+let's start from 120 fps here. And we said the numbers. That's the probably most popular FPS limiter. And as you can see, perfect perfection flat graph here.
+
+55
+00:06:58,000 --> 00:07:07,000
+120 FPS on Intel present mode, but 1% low not so perfect. Actually, let's click to the game to not have anything
+
+56
+00:07:07,000 --> 00:07:15,000
+on the screen. And once again, reset the numbers. Yeah, pretty much the same. Stays the same.
+
+57
+00:07:15,000 --> 00:07:22,000
+113 more or less 1% low. 112 more or less. Frame time graph flat but not
+
+58
+00:07:22,000 --> 00:07:31,000
+super smooth. FPS display. What even is FPS display 1% low? Why and why this is
+
+59
+00:07:31,000 --> 00:07:40,000
+different from other 1%? And I have very simple answer to that. I don't know. But what I know that this number FPS display
+
+60
+00:07:40,000 --> 00:07:49,000
+1% low is representing VRR fluctuation very very well. And also that specific
+
+61
+00:07:49,000 --> 00:08:00,000
+1% low for some reason was chosen by Nvidia frame view app. I will show you that app only for a second. I don't want to run too many apps at the same time.
+
+62
+00:08:00,000 --> 00:08:09,000
+So this is Nvidia tool frame view. And now you can see on the right top corner.
+
+63
+00:08:09,000 --> 00:08:16,000
+Okay, let's stabilize. Okay, let's move the camera. Camera should be somewhere here. Yeah, I try to make the camera in the same spot. It shouldn't matter that
+
+64
+00:08:16,000 --> 00:08:22,000
+much. But when they stabilize this 1% low from Nvidia tool should be about the
+
+65
+00:08:22,000 --> 00:08:30,000
+same or very similar to FPS display from Intel present mode. And latency it's
+
+66
+00:08:30,000 --> 00:08:41,000
+fluctuating. It's bu like guy bro. How do we even measure latency if it's different from moment to moment? It is what it is. Actually, you know what?
+
+67
+00:08:41,000 --> 00:08:49,000
+Let's leave that Nvidia overlay. It shouldn't matter. Now, let's try to optimize settings that I personally really like. And a lot of people think
+
+68
+00:08:49,000 --> 00:08:54,000
+it's much better. It's optional. And and quickly, I will show you those settings.
+
+69
+00:08:54,000 --> 00:09:02,000
+This is the optimize settings. And I'm changing frame calculation point because different apps as I told you show
+
+70
+00:09:02,000 --> 00:09:11,000
+different 1% low. And not only that even within a single app like rivet tuner has two points where they can measure 1% low
+
+71
+00:09:11,000 --> 00:09:18,000
+and give different result. So we do that frame presentation it will align better with different apps like Intel
+
+72
+00:09:18,000 --> 00:09:27,000
+presentment for example. percentile buffer we change to ring and what it does I don't need to manually reset my
+
+73
+00:09:27,000 --> 00:09:34,000
+numbers it will behave like a normal overlay and it will keep resetting numbers once in a while to not get stuck
+
+74
+00:09:34,000 --> 00:09:41,000
+especially with 1% lows and probably the favorite limiter by many people is front
+
+75
+00:09:41,000 --> 00:09:48,000
+edge sync and also I will disable passive waiting passive waiting it means
+
+76
+00:09:48,000 --> 00:09:54,000
+I will activate active waiting. It puts a little bit extra load on CPU, so you
+
+77
+00:09:54,000 --> 00:10:03,000
+need to have spare CPU power, but that's supposed to improve frame pacing even further. So, ladies and gentlemen, what
+
+78
+00:10:03,000 --> 00:10:16,000
+we can see on the screen, still perfect number even though, look at Intel present mode. How much better numbers I've got. 1% low, just one FPS lower.
+
+79
+00:10:16,000 --> 00:10:24,000
+One FPS lower. Also be careful with the graph because what that app is doing is bringing a microscope and the better you
+
+80
+00:10:24,000 --> 00:10:31,000
+do the closer the microscope. So you will never you will never be satisfied because you will get so close that there
+
+81
+00:10:31,000 --> 00:10:38,000
+will be always imperfection. So just check the number at the top and also check at the frame time.
+
+82
+00:10:38,000 --> 00:10:46,000
+This time is completely perfect. FPS display is 11600 like amazing amazing
+
+83
+00:10:46,000 --> 00:10:56,000
+result almost the same as the top numbers animation error beautiful PC latency a little bit higher so it cost a
+
+84
+00:10:56,000 --> 00:11:04,000
+little bit of PC latency but not crazy amount it's not 20 30 milliseconds it's some this is single player games and
+
+85
+00:11:04,000 --> 00:11:11,000
+also a disclaimer what I'm showing you I'm focusing on single player games for
+
+86
+00:11:11,000 --> 00:11:18,000
+if you want optimization for online games, you can do pretty much the same just opposite because for online games,
+
+87
+00:11:18,000 --> 00:11:26,000
+you want to optimize for latency and not necessarily for smoothness. Unless you want smoothness, then you can pick any
+
+88
+00:11:26,000 --> 00:11:34,000
+tool you want. However, also be careful because for online games, any third-party app, including Intel
+
+89
+00:11:34,000 --> 00:11:43,000
+present, including MSI, After Barner, and Viva Tuner, all third party apps are technically not allowed by antiche. You
+
+90
+00:11:43,000 --> 00:11:51,000
+can have problem. The apps can be rejected. You can force, you can be lucky, they may work, but bear in mind, you're using a different app that you're
+
+91
+00:11:51,000 --> 00:12:00,000
+not supposed to use when you're playing an online game with antiche. What I'm focusing here is single player experience. And there's always a balance
+
+92
+00:12:00,000 --> 00:12:07,000
+between how much latency you can spare and how much smoothness you've got. For some people, optimization is latency and
+
+93
+00:12:07,000 --> 00:12:14,000
+latency, quicker response time because that's the only reason they are not at the top of leaderboards. That's the only
+
+94
+00:12:14,000 --> 00:12:23,000
+reason they didn't win. So this is single player experience, front edge sync, beautiful top tier. Nvidia app
+
+95
+00:12:23,000 --> 00:12:31,000
+also likes this 1% low, beautiful, very stable and FPS display. It means the VRR
+
+96
+00:12:31,000 --> 00:12:39,000
+stability is amazing. And also I forgot to tell you what is good VRR. I will show you bad VRR first. This demo is
+
+97
+00:12:39,000 --> 00:12:49,000
+running at 70 FPS. And what VR supposed to do if it's within the range, it's supposed to run it at 70 Hz because
+
+98
+00:12:49,000 --> 00:12:58,000
+that's what VR does. It adjusts the refresh rate to the FPS if it works correctly. He's supposed to have 70 Hz,
+
+99
+00:12:58,000 --> 00:13:04,000
+but check the huge swings. It goes double and even quadruple.
+
+100
+00:13:04,000 --> 00:13:13,000
+And the swings cause massive problem with smoothness and flicker. Check it out.
+
+101
+00:13:13,000 --> 00:13:21,000
+So 70 Hz, 140 Hz, 240 Hz. Bro, what's that?
+
+102
+00:13:21,000 --> 00:13:23,000
+What's that?
+
+103
+00:13:23,000 --> 00:13:32,000
+And the confirmation he I've seen the video before. Can you imagine? He will go to the corner and super stable 70fps.
+
+104
+00:13:32,000 --> 00:13:34,000
+Looks like rivet tuner statistic server.
+
+105
+00:13:34,000 --> 00:13:40,000
+And check my friend Vatlaf from our Discord channel. Check this VRR as well.
+
+106
+00:13:40,000 --> 00:13:47,000
+Check it out from 60 to 300. Now, this is on a desktop. is not the same. But
+
+107
+00:13:47,000 --> 00:13:59,000
+bro, and now I will show you how front edge sync affects my VRR. How stable or unstable it is. No doubling, no halvin.
+
+108
+00:13:59,000 --> 00:14:05,000
+Very, very close to the target FPS. Very close. That's VR data. It calls FPS.
+
+109
+00:14:05,000 --> 00:14:13,000
+Some monitors call called it FPS, but that's actually refresh rate. And now let's compare it to the least popular
+
+110
+00:14:13,000 --> 00:14:23,000
+back edge sync. And okay, so these numbers are a little bit worse. To my eye, they look very similar to async. I
+
+111
+00:14:23,000 --> 00:14:30,000
+don't notice much difference. What I don't like about this one is animation error. It's higher. And you may ask what
+
+112
+00:14:30,000 --> 00:14:38,000
+is animation error? In short is the synchronization between CPU and GPU that the pacing on the CPU side is a little
+
+113
+00:14:38,000 --> 00:14:46,000
+bit different on the GPU side. Even if the numbers will be perfect, the animation won't be perfect. And that's
+
+114
+00:14:46,000 --> 00:14:54,000
+the animation error. Again, I need to look straight. So, I personally not a big fan. I'm not sure what's the use
+
+115
+00:14:54,000 --> 00:15:01,000
+case for that limiter, but it's nice to have an option. And also, everybody is different. Every game is different. The
+
+116
+00:15:01,000 --> 00:15:08,000
+only way to know which FPS limiter is the best is to simply try. And you can
+
+117
+00:15:08,000 --> 00:15:16,000
+have some extra tools to maybe help you to guide you to give you some additional context like Intel present amazing
+
+118
+00:15:16,000 --> 00:15:23,000
+application or very very super simple Nvidia frame view app. This app is used
+
+119
+00:15:23,000 --> 00:15:31,000
+by gamers Nexus for example. Hardware unbox use cap frame X which is also amazing but Capframe X is using Intel
+
+120
+00:15:31,000 --> 00:15:39,000
+present anyway under the hood and a little bit of FAT tuner statistic server but the numbers the actual numbers are
+
+121
+00:15:39,000 --> 00:15:47,000
+from Intel present modemon. I cannot show you the last one because the last one is Nvidia reflex and it won't work
+
+122
+00:15:47,000 --> 00:15:56,000
+on my GPU because I have radion AMD GPU and what it does on my GPU it will just use the default one async which is
+
+123
+00:15:56,000 --> 00:16:04,000
+excellent but I personally for single player games prefer this one but again all of this what I'm showing is
+
+124
+00:16:04,000 --> 00:16:11,000
+generally focused for single player experience by the way sometimes this app doesn't close properly I to go to task
+
+125
+00:16:11,000 --> 00:16:17,000
+manager and find it. Well, look, it's back. It's back.
+
+126
+00:16:17,000 --> 00:16:25,000
+Actually, it happens again. Okay, so let's open task manager. Unfortunately, this application sometimes does it.
+
+127
+00:16:25,000 --> 00:16:34,000
+Uh, no, it's MSI first and task. And what we going to check now
+
+128
+00:16:34,000 --> 00:16:46,000
+is absolutely beautiful application special K. Actually, I've got it running all the time in the background. Kind of ugly, but kind of beautiful.
+
+129
+00:16:46,000 --> 00:16:57,000
+We've got FPS limiter. And this app, it gives you a very important context. So, I've apply frame limiter. And check it out. It's got three different limiters.
+
+130
+00:16:57,000 --> 00:17:05,000
+Low latency, optimized for VRR, which is less stable, normal, which I prefer, and
+
+131
+00:17:05,000 --> 00:17:14,000
+latent sync, which is also actually very good. and it's optimized if your monitor doesn't support VSYNC or you have such a
+
+132
+00:17:14,000 --> 00:17:21,000
+horrible VRR implementation that you prefer to switch it off. So this is option MSI Afterbanner can also help you
+
+133
+00:17:21,000 --> 00:17:31,000
+to avoid screen tearing without VRR and VSYNC but for me it was very difficult to do it and I didn't like the result.
+
+134
+00:17:31,000 --> 00:17:39,000
+In my opinion this app is better for that. So let's put zero first. Let's try if it even works.
+
+135
+00:17:39,000 --> 00:17:46,000
+Okay, works. Everything works. So, let's try the first one.
+
+136
+00:17:46,000 --> 00:17:54,000
+Frame limit the default. This is the default. And if you do auto VRR mode, it's supposed to give you the best
+
+137
+00:17:54,000 --> 00:17:59,000
+number. At the moment, we don't care. At the moment, I'm only caring to compare.
+
+138
+00:17:59,000 --> 00:18:08,000
+I don't care if if it exceed VRR on my screen. This is only my problem. But for the measurement, it doesn't matter. So,
+
+139
+00:18:08,000 --> 00:18:14,000
+let's do 120. And let's check the number on the left hand side. Really good.
+
+140
+00:18:14,000 --> 00:18:21,000
+Really good. Very similar from what I see to async. Maybe slightly better. I
+
+141
+00:18:21,000 --> 00:18:27,000
+like it. Very similar to Async. PC latency beautiful. Barely adds anything.
+
+142
+00:18:27,000 --> 00:18:33,000
+Animation error. Uh, it's okay, I guess. FPS display VR
+
+143
+00:18:33,000 --> 00:18:40,000
+fluctuation 10 FPS more or less. So worse than front edge sync. If we change
+
+144
+00:18:40,000 --> 00:18:50,000
+to optional normal look at the numbers now straight away I just applied
+
+145
+00:18:50,000 --> 00:19:00,000
+perfection. Pretty much perfection only one FPS lower 1% low. Again ignore the graph the don't chase perfection.
+
+146
+00:19:00,000 --> 00:19:03,000
+You will be always dissatisfied.
+
+147
+00:19:03,000 --> 00:19:10,000
+Chase improvement. Celebrate all improvement. And by the way, I need to This is Yeah, I I will try my best to
+
+148
+00:19:10,000 --> 00:19:19,000
+keep the camera at the same spot. Frame time graph completely smooth. Perfect numbers. PC latency a little bit higher.
+
+149
+00:19:19,000 --> 00:19:31,000
+So, but is it really that much? And remember, altogether is closer to 40. So you go from 36 to 40 in total in real full latency more or less. Here you go.
+
+150
+00:19:31,000 --> 00:19:40,000
+That's the result. And Nvidia app also loves it. Look, I'm going 1% low like 117 118. I think this
+
+151
+00:19:40,000 --> 00:19:45,000
+is better. This is better than front edge sync. Very very slightly better.
+
+152
+00:19:45,000 --> 00:19:53,000
+And it can be different on in different games. Maybe on Nvidia GPU will be different. The only way for you to know is to test it. So I'm showing how to do
+
+153
+00:19:53,000 --> 00:20:00,000
+it. how to test it and what I can share is my result. By the way, animation error.
+
+154
+00:20:00,000 --> 00:20:04,000
+Beautiful animation error. Excellent.
+
+155
+00:20:04,000 --> 00:20:13,000
+This is really good result. This is excellent result. And latency. This is optimized for Vync off. But I think
+
+156
+00:20:13,000 --> 00:20:21,000
+because it's optimized for the most difficult case, it was excellent with VRR as well. And I will show you for
+
+157
+00:20:21,000 --> 00:20:30,000
+example, right click on this one. Look, I've got more options like half, third, fourth. It's similar to like quarter
+
+158
+00:20:30,000 --> 00:20:38,000
+vync, fifth vyncing. Absolutely amazing app. It's a very steep learning curve,
+
+159
+00:20:38,000 --> 00:20:46,000
+but this app, bro, and graph measurement. It can check 1% loss and frame time graph at three different
+
+160
+00:20:46,000 --> 00:20:55,000
+places. frame start, frame submit, and frame pace. That also explain why different apps show you different
+
+161
+00:20:55,000 --> 00:21:00,000
+numbers. This app alone can show you three different numbers to choose from.
+
+162
+00:21:00,000 --> 00:21:08,000
+And which one is the most important, the most let's say real? Even though the reality have just different perspective,
+
+163
+00:21:08,000 --> 00:21:17,000
+which is the most representative, is it FPS display? Look at the number perfection. This this limiter is so
+
+164
+00:21:17,000 --> 00:21:27,000
+good. So good. It goes below 10 0 10 milliseconds animation error, brother.
+
+165
+00:21:27,000 --> 00:21:36,000
+Amazing. Amazing. And I'm just touching the surface of this app. This app is just something special. But let's reset
+
+166
+00:21:36,000 --> 00:21:45,000
+this one. Let's close it. I won't be closing special K altogether because I'm going to crash the game right now if I do it. I will open this little fella
+
+167
+00:21:45,000 --> 00:21:56,000
+here. This app is in early access and it's not perfect and it's not always work like it's not always even applying.
+
+168
+00:21:56,000 --> 00:22:04,000
+Okay. Okay. I'm lucky. I'm lucky. It doesn't always work because the way it works, it only gives you an option to
+
+169
+00:22:04,000 --> 00:22:12,000
+automatically detect the games. You cannot manually force. you can like kind of click and
+
+170
+00:22:12,000 --> 00:22:18,000
+you can and you can blacklist the game to ignore the game but you cannot force to pick the right game. So sometimes
+
+171
+00:22:18,000 --> 00:22:27,000
+it's a problem and similar to special K don't even try to use it on online games. So it's not applied yet. It's not
+
+172
+00:22:27,000 --> 00:22:35,000
+applied. Let's try 120 fps. And a lot of people were actually asking me about this app specifically if this graph is
+
+173
+00:22:35,000 --> 00:22:45,000
+real. And if you apply if it's actually apply doing something or it just makes the graph looks nice. Just pliible.
+
+174
+00:22:45,000 --> 00:22:51,000
+Okay. So, let's try 120 fps and let's apply.
+
+175
+00:22:51,000 --> 00:22:59,000
+Okay. Perfect. Here. Perfect. Super smooth. By the way, I'm having everything open. I've got video player
+
+176
+00:22:59,000 --> 00:23:06,000
+open. I've got different apps open. I've got OBS open. I've got web browser open.
+
+177
+00:23:06,000 --> 00:23:13,000
+I'm going full cino now. Yeah, don't do it at home. You just combine as little things as possible. Okay. And let's just
+
+178
+00:23:13,000 --> 00:23:22,000
+click on the game and looks pretty perfect to me. So, what
+
+179
+00:23:22,000 --> 00:23:31,000
+we see 120 fps and 191% low frame time completely smooth, completely flat.
+
+180
+00:23:31,000 --> 00:23:40,000
+Yeah, small fluctuation here and there, but this is also Windows different application on the background. Check yourself animation error. Beautiful.
+
+181
+00:23:40,000 --> 00:23:48,000
+Beautiful latency. I think it's slightly lower than special K, but other numbers
+
+182
+00:23:48,000 --> 00:23:55,000
+very very close. What do you think? Very close. So, it definitely does something.
+
+183
+00:23:55,000 --> 00:24:02,000
+It's not it's not just the graph. So it's not just placible doesn't look like
+
+184
+00:24:02,000 --> 00:24:10,000
+the numbers are perfect. This again single player games and what is good about this one app you cannot make it
+
+185
+00:24:10,000 --> 00:24:18,000
+wrong like you apply the limiter and it just works. Optimize settings straight away. No changing anything in options.
+
+186
+00:24:18,000 --> 00:24:21,000
+You cannot miss anything. It just works.
+
+187
+00:24:21,000 --> 00:24:32,000
+The biggest problem with this app, it cost money and it's quite expensive because it cost I think as much as a Starbucks coffee. But I paid for that app because I want to support the idea.
+
+188
+00:24:32,000 --> 00:24:40,000
+Not the deaf. I don't know the deaf. I exchanged few emails with the dev. after I paid for the app, I bought the app
+
+189
+00:24:40,000 --> 00:24:48,000
+because I want this app to succeed and hopefully inspired more people to do the same to have competition to have more
+
+190
+00:24:48,000 --> 00:24:55,000
+people focus on that subject on FPS limiters frame pacing. But at the same
+
+191
+00:24:55,000 --> 00:25:04,000
+time, it doesn't do much different job than front edge sync or special K normal and latent limiter. Okay, so let's close
+
+192
+00:25:04,000 --> 00:25:12,000
+that app completely. One app less to crash my PC and game. And now let's check AMD chill. And what is unique
+
+193
+00:25:12,000 --> 00:25:20,000
+about this one is got two different values. Now the way it works either one is when you're not moving the mouse or
+
+194
+00:25:20,000 --> 00:25:29,000
+controller and you have you can put for example less FPS and this is to save energy because you need less FPS if the
+
+195
+00:25:29,000 --> 00:25:38,000
+camera is not moving. If you're not panning the camera, you need high FPS just for the camera. That's when you need more. For everything else, you can
+
+196
+00:25:38,000 --> 00:25:46,000
+have lower FPS and then you can save battery on your laptop or handheld. But most people use it that way. And
+
+197
+00:25:46,000 --> 00:25:51,000
+unfortunately, that's one of the problem when you combine two different apps.
+
+198
+00:25:51,000 --> 00:26:03,000
+This is definitely not normal. Um, let me close this for a moment and let's just focus on Nvidia app for a moment again. Camera here. Camera here. Yeah.
+
+199
+00:26:03,000 --> 00:26:06,000
+Okay. And let's stabilized.
+
+200
+00:26:06,000 --> 00:26:14,000
+So, it works fine now. The numbers are Yeah. stabilized and it looks to me very similar to async which is very good
+
+201
+00:26:14,000 --> 00:26:23,000
+limiter and it's available from the drivers which makes it very convenient and you can use safely for online games
+
+202
+00:26:23,000 --> 00:26:30,000
+any games lot of people are using rivet tuner for online games but sometimes you have to force it you have to put special
+
+203
+00:26:30,000 --> 00:26:39,000
+command for a boot options and even then you you're not supposed to do it you can still have problems you and still have a
+
+204
+00:26:39,000 --> 00:26:48,000
+ban. And especially, for example, I've seen somebody on Reddit post that they were using a beta version. They applied
+
+205
+00:26:48,000 --> 00:26:54,000
+for beta version of MSI and they've got a ban from that. So bear that in mind.
+
+206
+00:26:54,000 --> 00:27:03,000
+The best way is to for online games is just using in-game limiter or driver level limiter like this one. So now the
+
+207
+00:27:03,000 --> 00:27:10,000
+numbers are stabilized. The latency is very low. And let's try to open Intel present modemon again. And let's see if
+
+208
+00:27:10,000 --> 00:27:19,000
+it's time. No. As soon as I open, I've got this problem. And let's try the other limiter. And this limiter is more
+
+209
+00:27:19,000 --> 00:27:24,000
+problematic because you cannot set it per game. It's only global setting.
+
+210
+00:27:24,000 --> 00:27:32,000
+Frame rate target control. Apply. And 120. Okay, it works. It works. Now, let
+
+211
+00:27:32,000 --> 00:27:41,000
+me show you what happens when I open Intel present mode. It never work together. I know that. But let's see what happens.
+
+212
+00:27:41,000 --> 00:27:49,000
+Look, 130. What I think it does, I don't know what it does, but it's completely broken. But only overlay. I just need to
+
+213
+00:27:49,000 --> 00:27:57,000
+close the overlay. The app is still running. And what is special about this one, it has huge [snorts] amount of
+
+214
+00:27:57,000 --> 00:28:03,000
+latency, which is not great obviously, but look at 1% low according to Nvidia.
+
+215
+00:28:03,000 --> 00:28:11,000
+If I wouldn't have other apps running at the same time, I would have perfect 1% low. Let me just perfect
+
+216
+00:28:11,000 --> 00:28:23,000
+199 like now if I'm not moving now. That what I would have if I wouldn't be crazy to run all those apps together at the same time. That would be the results.
+
+217
+00:28:23,000 --> 00:28:30,000
+Nvidia app loves AMD limiter. How crazy is that?
+
+218
+00:28:30,000 --> 00:28:40,000
+But what is also interesting because as I said before Nvidia 1% low correlates very strongly with VRR with VRR
+
+219
+00:28:40,000 --> 00:28:48,000
+stability and I need to show you what it does to VR because it's crazy. And guys check it out pretty much one or less
+
+220
+00:28:48,000 --> 00:28:56,000
+than one hertz fluctuation calls FPS but it hurts refresh rate like one. It's beautiful. And this is actually very
+
+221
+00:28:56,000 --> 00:29:01,000
+good overlay because I have got fractions. It's not just full numbers.
+
+222
+00:29:01,000 --> 00:29:10,000
+So you can see exactly what is happening. I don't think there's more stable one. The only one that is more stable is VYNC. But VSYNC is basically
+
+223
+00:29:10,000 --> 00:29:17,000
+change your VRR to fix refresh rate. The VRR stops working completely. But the
+
+224
+00:29:17,000 --> 00:29:26,000
+latency is very high. And when I was using less apps and I kind of could make it work, it's not perfect. the 1% low
+
+225
+00:29:26,000 --> 00:29:36,000
+within actually you know what I can do something okay actually I I've done it I've done cap frame X beta beta version
+
+226
+00:29:36,000 --> 00:29:44,000
+using Intel present fully 100% so I've got pretty much perfect numbers according to Nvidia Nvidia loves it and
+
+227
+00:29:44,000 --> 00:29:52,000
+it's even better again if I wouldn't run everything at the same time but Cap frame X doesn't actually I need to reset
+
+228
+00:29:52,000 --> 00:30:03,000
+those numbers okay it's so delayed No, it's look, it's not nice. It's like 10 fps lower. It's not that great.
+
+229
+00:30:03,000 --> 00:30:09,000
+However, if you have any problem with VRR stability, this might be the best option for you.
+
+230
+00:30:09,000 --> 00:30:18,000
+If you have problem with VR or your VRR doesn't work at all, maybe this is the best option. Let's close this one. I'm
+
+231
+00:30:18,000 --> 00:30:23,000
+risking crashing my whole PC with with so many apps. And we crash the game.
+
+232
+00:30:23,000 --> 00:30:32,000
+Special K in particular can make it very unstable. And ladies and gentlemen, we successfully crashed the game. Special K
+
+233
+00:30:32,000 --> 00:30:39,000
+unfortunately is not super stable for me. We also crashed Intel Present mode and Nvidia app at the same time.
+
+234
+00:30:39,000 --> 00:30:48,000
+Everything together. Beautiful. Now, let's reboot those apps. And unfortunately, even after rebooting, I I couldn't make
+
+235
+00:30:48,000 --> 00:30:54,000
+it work. I just couldn't. Uh yeah, that's the problem with going full cino.
+
+236
+00:30:54,000 --> 00:31:02,000
+You bear the consequences of that. The only option for me would be to reboot my PC and I don't think there's a point
+
+237
+00:31:02,000 --> 00:31:06,000
+because I already show you everything and this video is already super long.
+
+238
+00:31:06,000 --> 00:31:13,000
+What I can tell you it would give FPS display perfect number but FPS like
+
+239
+00:31:13,000 --> 00:31:22,000
+present also perfect but 1% low wouldn't be perfect and animation error if I remember correctly was also high and for
+
+240
+00:31:22,000 --> 00:31:32,000
+me personally it doesn't feel great I don't like using VSYNC but I know for a fact but that for some people vync is
+
+241
+00:31:32,000 --> 00:31:41,000
+the smoothest and the only way to know is to test on your PC. There's no other way. Nobody can test on your PC to come
+
+242
+00:31:41,000 --> 00:31:47,000
+to your house and test and tell that yeah you will like that. Only you can be
+
+243
+00:31:47,000 --> 00:31:54,000
+an expert about you. So yeah broken completely broken.
+
+244
+00:31:54,000 --> 00:32:06,000
+Rebooting the app doesn't help. Only rebooting the the PC would help. But what I can show you how it looks like on VRR. So this is VSync if it works.
+
+245
+00:32:06,000 --> 00:32:14,000
+Perfect number there and perfect number here. And thanks to this display, I wouldn't know this is exact number of
+
+246
+00:32:14,000 --> 00:32:24,000
+refresh rate. Windows tells me this is 120 Hz. I don't know if it's important or not, but this is perfectly stable. So
+
+247
+00:32:24,000 --> 00:32:31,000
+no VRR flicker whatsoever. Unless your VRR is so bad that even with VSync you will have fluctuation. And if you are
+
+248
+00:32:31,000 --> 00:32:44,000
+interested how it looks on Linux, um I will show you my favorite early limiter from Mango. You can apply using two different apps. Mango juice or go verle.
+
+249
+00:32:44,000 --> 00:32:51,000
+I think that's the name. You can also manually adjust the config file, but most people use an app to do that. So
+
+250
+00:32:51,000 --> 00:33:01,000
+Mango juice or go Verle to configure Mango Hut. And I'll show you the number.
+
+251
+00:33:01,000 --> 00:33:08,000
+Now this is different app with different and that's the fluctuation of yeah hertz
+
+252
+00:33:08,000 --> 00:33:15,000
+for me personally for some reason. Even if this one it's not perfect. It's my
+
+253
+00:33:15,000 --> 00:33:23,000
+personal favorite. I think it works even better. Can be placebo. Can be a bias but I really like how early limiter
+
+254
+00:33:23,000 --> 00:33:30,000
+feels on Linux. It also has late limiter that most people like less and I also
+
+255
+00:33:30,000 --> 00:33:39,000
+like less and it's got limiter within a gaming mode doesn't have name but from what I see it's either the same or
+
+256
+00:33:39,000 --> 00:33:46,000
+similar to early like the numbers feel similar but for me personally I I prefer
+
+257
+00:33:46,000 --> 00:33:53,000
+to play on desktop mode not in gaming mode. It just feels different. I don't know if it's different or if it's my
+
+258
+00:33:53,000 --> 00:34:00,000
+imagination, but my favorite is Linux early limiter in desktop mode. I usually
+
+259
+00:34:00,000 --> 00:34:08,000
+use KDE Plasma. So ladies and gentlemen, if you want to find out if an app is tricking you, just faking the numbers,
+
+260
+00:34:08,000 --> 00:34:16,000
+faking the graph, the easiest way is to try a different app and challenge challenge the first one to check if, for
+
+261
+00:34:16,000 --> 00:34:24,000
+example, this one is trying to sell you a snake oil or if it actually is doing something. And it seems according to
+
+262
+00:34:24,000 --> 00:34:32,000
+Intel present mode this for example this tiny little app quite expensive actually and weird that is the only paid one but
+
+263
+00:34:32,000 --> 00:34:41,000
+it works excellent it works if you like simplicity if you want to support the idea what I want to support is competition I don't support the deaf I
+
+264
+00:34:41,000 --> 00:34:48,000
+don't know the deaf personally just exchange few emails like you know hey bro try it out I said okay but I will
+
+265
+00:34:48,000 --> 00:34:57,000
+buy myself and if you have any codes I can give away what I it in like a second and I like the app. If it's the best, I
+
+266
+00:34:57,000 --> 00:35:04,000
+don't know. The thing is I don't have to choose. I can have all of them. So that's my idea. But I hope that this
+
+267
+00:35:04,000 --> 00:35:13,000
+subject in general will get more traction, more people start talking about this and people put more attention. And for example, with this
+
+268
+00:35:13,000 --> 00:35:19,000
+game in particular, Cyberpunk, I think quite recently the game got updated and
+
+269
+00:35:19,000 --> 00:35:26,000
+the ingame limiter is much better. Now, at the moment, I didn't show, but at the
+
+270
+00:35:26,000 --> 00:35:32,000
+moment, the limiter within the game is almost identical to async from Rivet
+
+271
+00:35:32,000 --> 00:35:40,000
+Tuner. Very good. Like top tier. If a game has a limiter like that, there is no need for third party option unless
+
+272
+00:35:40,000 --> 00:35:49,000
+you really want perfection or you have some VRR stability problem. Maybe VRR flicker. But also VRR so very little
+
+273
+00:35:49,000 --> 00:35:57,000
+people talk about this how big of a problem it is on some monitors even the most expensive. Even if you have G-Sync
+
+274
+00:35:57,000 --> 00:36:04,000
+Ultimate or however the premium one is called, there's no guarantee that it works properly and it's super stable. I
+
+275
+00:36:04,000 --> 00:36:12,000
+don't know what is with that because it's kind of odd, but the more stable I often find on the cheapest monitor,
+
+276
+00:36:12,000 --> 00:36:21,000
+slower monitor with more narrow range, not super high range, 300, 400, 500 FPS.
+
+277
+00:36:21,000 --> 00:36:28,000
+And that subject is even less popular online. So little people talk about this. Why that VRR can double and
+
+278
+00:36:28,000 --> 00:36:35,000
+quadruple and then half? What's going on with that? So if you have problem with that maybe the third party options is
+
+279
+00:36:35,000 --> 00:36:41,000
+the only option or VSYNC the old school VSYNC. I don't like using Vsync personally but I know for some people
+
+280
+00:36:41,000 --> 00:36:49,000
+it's by far the best option. Not on my screen but on some screen it is. So if
+
+281
+00:36:49,000 --> 00:36:58,000
+you want to find out which limiter is the best for you for your games you need to try out. And it's very very different
+
+282
+00:36:58,000 --> 00:37:07,000
+for online games and very different for multiplayer games for most people. If you focus on latency as low latency, you
+
+283
+00:37:07,000 --> 00:37:15,000
+usually trade the smoothness or the other way. You want smoothness, you need to trade the latency but not by much.
+
+284
+00:37:15,000 --> 00:37:22,000
+It's not as heavy. The latency like some people say, "Oh, it's free frame latency. The latency cost it's so so
+
+285
+00:37:22,000 --> 00:37:30,000
+high." It's not that high. It's really not that high and you can measure with Intel present mode. You can measure with
+
+286
+00:37:30,000 --> 00:37:38,000
+super fast camera if you can do that battle nonsense do this kind of very advanced testing or you can buy quite
+
+287
+00:37:38,000 --> 00:37:46,000
+expensive actually a tool that you put on screen. I actually done that. I've done one video doing that but it's so
+
+288
+00:37:46,000 --> 00:37:53,000
+extremely time consuming as well. It's crazy. So I don't like doing that as well because I also don't care that
+
+289
+00:37:53,000 --> 00:38:02,000
+much. But I wanted to confirm if those latency numbers are true, how much latency those different apps add. And I
+
+290
+00:38:02,000 --> 00:38:11,000
+was very happy to to notice that yeah, it's very very little a few milliseconds cost at the end very small difference.
+
+291
+00:38:11,000 --> 00:38:18,000
+So ladies and gentlemen, if you stay to the end, I absolutely love you. If you want to continue this discussion, you
+
+292
+00:38:18,000 --> 00:38:25,000
+can obviously do it in the comments below. There are a lot of people who are way smarter than me that comment under
+
+293
+00:38:25,000 --> 00:38:32,000
+my own videos and also we've got discord channel which is at the moment I believe
+
+294
+00:38:32,000 --> 00:38:42,000
+the best discord channel in the world to talk about this subject specifically 1% low this kind of optimization VRR
+
+295
+00:38:42,000 --> 00:38:51,000
+yeah the best discord channel is hardware accent channel you can find on my channel description I will put it in
+
+296
+00:38:51,000 --> 00:38:56,000
+the comments below as well if you want to see that.

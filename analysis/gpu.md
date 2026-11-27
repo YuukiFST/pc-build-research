@@ -18,9 +18,9 @@ Upscaled (DLSS, FSR, XeSS) and frame-generation figures below are context, label
 
 - **Price per frame is flat across the three RX 9070 cards** (R$ 52.17, 53.06 and 53.12 per 1440p frame, sheets 02, 03), so the pick follows the frame rate the use needs, not the ratio.
 - **GPU temperature does not decide a pick on its own (the user's rule, 2026-11-27):** it is recorded per model below, but CPU temperature is the critical one, because the builds also pick the cooler. A model is avoided for a reviewer's warning or a fault, not for a few degrees.
-- **Sources disagree on the XT at 1440p.** ScatterVolt calls the RX 9070 "where you want to stop" for 1440p and the XT "a 4K GPU" (video 23); Daniel Owen names the RX 9070 the best 1440p value and skips the XT (video 222). Hardware Unboxed buys the XT when it costs up to 15% more (video 82); here it costs 8.6% more for 7-12% (videos 82, 225; 8.5% in sheet 03). The builds take the XT; the RX 9070 is the pick for less heat.
+- **Sources disagree on the XT at 1440p.** ScatterVolt calls the RX 9070 "where you want to stop" for 1440p and the XT "a 4K GPU" (video 23); Daniel Owen names the RX 9070 the best 1440p value and skips the XT (video 222). Hardware Unboxed buys the XT when it costs up to 15% more (video 82), and in November 2026 wants at least a 10% saving before buying the non-XT, which is about 10% slower (video 196); here the RX 9070 saves about 8% (R$ 500), and the XT is 7-12% faster (videos 82, 225; 8.5% in sheet 03). The builds take the XT; the RX 9070 is the pick for less heat.
 - **Sources disagree on 12GB at 1440p.** TechPowerUp's 25-game suite hits no VRAM limit (sheet 03); the 2026 releases do, with RT ([games-2026.md](games-2026.md)).
-- **Sources disagree on the GRE's lead over the RX 9060 XT 16GB:** TechPowerUp +31% and +35% (sheet 03), Tom's Hardware +23% and +29%, MaxMyBuild +18% and +24% (sheet 09), Daniel Owen +28% over 29 tests of 2026 games (video 220), Hardware Canucks +33% over 10 games (video 300). **Which method to follow:** the three sources that ran their own tests agree at +28% to +35% (sheet 03, videos 220, 300), and Tom's sits a little lower. MaxMyBuild derives its scores from Tom's and they do not match Tom's own (sheet 09), so it is dropped. The builds use +28-35%.
+- **Sources disagree on the GRE's lead over the RX 9060 XT 16GB:** TechPowerUp +31% and +35% (sheet 03), Tom's Hardware +23% and +29%, MaxMyBuild +18% and +24% (sheet 09), Daniel Owen +28% over 29 tests of 2026 games (video 220), Hardware Canucks +33% over 10 games (video 300), Hardware Unboxed "a little over 30%" at an unspoken resolution (video 196). **Which method to follow:** the three sources that ran their own tests agree at +28% to +35% (sheet 03, videos 220, 300), and Tom's sits a little lower. MaxMyBuild derives its scores from Tom's and they do not match Tom's own (sheet 09), so it is dropped. The builds use +28-35%.
 
 **Models.**
 
@@ -46,10 +46,10 @@ XT hotspots of 76-85°C at 21°C become roughly 95-104°C at 40°C (inference); 
 
 | GPU | Why |
 |---|---|
-| RX 9060 XT 8GB (3,499.99) | R$ 500 below the 16GB; 13 of 19 games use over 8GB at 1080p ultra (video 57) |
+| RX 9060 XT 8GB (3,499.99) | R$ 500 below the 16GB; 13 of 19 games use over 8GB at 1080p ultra (video 57). Hardware Unboxed's November 2026 entry pick is an 8GB RTX 5060 Ti, on a US gap of US$500 vs US$750-810 for the 16GB cards (video 196); video 57 measures VRAM use and video 196 prices, and the Brazilian gap is R$ 500, so the rejection follows video 57 |
 | Arc B580 (2,349.99) | 72.2 FPS at 1080p and 53.6 at 1440p (sheet 03); the RX 9060 XT 8GB is 27-34% faster on a 10-game average (video 56); weak in Unreal Engine games in an upscaled comparison (video 57). It is the cheapest card per frame (R$ 43.84 at 1440p, sheet 03) and still fits no budget cell. User's call, 2026-11-19 |
-| RTX 5070 Ti (9,299.99) | 4-5% over the RX 9070 XT (video 80, sheet 03) for 48% more |
-| RTX 5070 12GB (6,099.99 on KaBuM!, sheet 13) | 12GB, and about 5% over the GRE for 27% more (videos 220, 225, 228, 288) |
+| RTX 5070 Ti (9,299.99) | 4-5% over the RX 9070 XT (video 80, sheet 03) for 48% more; "technically on par" for nearly 50% more in the US, one of HUB's strongest "do not buy" calls (video 196) |
+| RTX 5070 12GB (6,099.99 on KaBuM!, sheet 13) | 12GB, and about 5% over the GRE for 27% more (videos 220, 225, 228, 288; +5% for +23% in the US, video 196); the RX 9070 is 8-9% faster at native 1080p and 1440p over 17 games (video 155) |
 | RTX 5060, RTX 5060 Ti 16GB, RTX 5050 | Rejected on US prices (video 23); no Brazilian price is recorded, so this is open |
 
 ## RX 9060 XT 16GB against its rivals
@@ -86,6 +86,7 @@ XT hotspots of 76-85°C at 21°C become roughly 95-104°C at 40°C (inference); 
 | Jul 2026 | US$420-430, Daniel Owen's favourite over the US$550 GRE | videos 220, 222 |
 | Nov 2026 | about US$500-600, "just not worth it" | video 15 |
 | Nov 2026 | US$650, "US$300 above MSRP" | video 23 |
+| Nov 2026 (26th) | US$750, 114% over the US$350 MSRP; the GRE costs US$730 | video 196 |
 
 ## Brazilian price per frame and the GRE
 
@@ -110,6 +111,7 @@ XT hotspots of 76-85°C at 21°C become roughly 95-104°C at 40°C (inference); 
 ## RDNA 4 against GeForce and each other
 
 - RX 9070 vs RTX 5070 at launch MSRP (US$550 vs US$549): the 9070 is 0-18% ahead in 4K raster and 6-15% at 1440p/1080p in most games; the 5070 wins heavy RT by 46-57% (Black Myth: Wukong) and its 12GB runs out in Cyberpunk RT at 4K (video 41).
+  Ancient Gameplays, June 2025, 17 games native: the 9070 is +9% at 1080p and +8% at 1440p at stock (+6% and +5% overclocked), up to +33-35% in Black Ops 6, while the 5070 wins S.T.A.L.K.E.R. 2, Kingdom Come 2 (+7% at 1440p) and CS2 at 1440p and 4K (+14% at 4K). In RT the 9070 leads Cyberpunk at 1440p, Resident Evil 4 (+20%) and The Witcher 3 (+27% 1% lows); the 5070 leads Alan Wake 2 path tracing by 13%. The RX 9070 cost US$599 against US$549 (video 155).
 - RX 9070 XT vs RX 9070: about 9-12% faster for about 9% more money at MSRP; the XT draws about 86 W more (video 41).
 - RX 9070 XT vs RTX 5070 Ti: about equal in native raster; the 5070 Ti wins heavy RT by 41-110% (video 42, one tester; the creator wants to retest a 1% low result).
 - RTX 5060: performs like an RTX 3070 / 4060 Ti, 8GB on PCIe x8; the RX 9070 is 75-96% faster where quoted (video 29).
@@ -158,3 +160,4 @@ XT hotspots of 76-85°C at 21°C become roughly 95-104°C at 40°C (inference); 
 - **RX 9060 XT 16GB reviews (videos 290, 295):** 70 FPS at native 1440p over 18 games, 1% behind the RTX 5060 Ti 16GB, and 6% behind at 1080p (video 295); the RX 9070 is 52-79% above it in GN's suite, and the RTX 5060 8GB drops to a 21 FPS 0.1% low in Cyberpunk at 1080p with RT medium where the 16GB card holds (video 290).
 - **Forza Horizon 6 (video 294):** the RX 9070 XT trails the RTX 5070 Ti by 4% at 1440p Extreme with RT and by 12-20% without, which Hardware Unboxed suspects is a driver problem.
 - Avoid list in November 2026 (video 23): RTX 5050 (US$400), RTX 5060 (US$440), RTX 5060 Ti 16GB, RTX 5070 (US$900), RTX 5070 Ti (US$1,350), RTX 5080 (US$2,000).
+  Hardware Unboxed, 2026-11-26 (video 196): RX 9070 GRE US$730 is the value pick, +25% over the RTX 5060 Ti 16GB (US$810) for about 10% less; RX 9070 and 9070 XT both about US$980, so the XT; RTX 5070 Ti from US$1,440; RTX 5080 US$2,200, 125% over the 9070 XT for 16% more at 4K. He advises not buying a GPU now if it can wait.

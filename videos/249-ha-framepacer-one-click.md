@@ -8,7 +8,7 @@
 - **Captions:** auto-generated (the transcript header lists `en`). "productivity" is the captions' word for performance (frame-time spikes); "iron" is slang for hardware; "frame rates" in the closing reads as frame pacing (inference from context).
 - **Sponsor:** none spoken. He bought the app himself and gives away 20 free Steam keys supplied by the developer through his Discord.
 - A hands-on review with no measured latency or 1% low numbers spoken; the frame-time graphs and the refresh-rate readout are on screen only.
-- Related Hardware Accent limiter and frame-pacing notes: video 256 (limiter latency: RTSS, Special K, Radeon Chill), 257 (console-like 30 FPS with RTSS Front edge sync), 260 (perfect 120 FPS on Windows and Linux), 248 (Framepacer vs RTSS vs AMD, transcript still pending).
+- Related Hardware Accent limiter and frame-pacing notes: video 256 (limiter latency: RTSS, Special K, Radeon Chill), 257 (console-like 30 FPS with RTSS Front edge sync), 260 (perfect 120 FPS on Windows and Linux), 248 (Framepacer vs RTSS vs AMD, measured).
 
 ## Test setup
 
@@ -71,4 +71,4 @@
 - Radeon support is not stated. Framepacer would be an extra paid tool; the free path for a Radeon + FreeSync build stays RTSS (Async or Front edge sync) or Radeon Chill, per videos 256 and 260.
 - Rules that carry over to the build: one limiter at a time; with FreeSync, cap a few FPS under max refresh (116 on 120 Hz); without VRR, cap at an integer fraction of refresh; on a 144 Hz monitor, 72 FPS is the half-refresh target.
 - Monitor: he notes some monitors' VRR flickers or holds refresh poorly, so VRR quality (flicker, refresh stability) is worth checking when a monitor is picked.
-- Video 248 (pending transcript) may hold the measured Framepacer vs RTSS vs AMD comparison.
+- Video 248 measures it: at 100 FPS Framepacer and RTSS Front Edge Sync tie at 24 ms PC latency with a 1% low near 96-97, against 20 ms and 90-94 for the in-game limiter. It runs on a Radeon (videos 247, 248).

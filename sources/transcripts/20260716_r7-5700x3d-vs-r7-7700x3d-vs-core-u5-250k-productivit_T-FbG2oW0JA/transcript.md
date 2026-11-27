@@ -3,7 +3,7 @@
 - URL: https://www.youtube.com/watch?v=T-FbG2oW0JA
 - Channel: Ancient Gameplays
 - Date: 20260716
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-17. The download script hit HTTP 429 three times, so this is not a script fetch and has no `transcript.srt`. Timestamps were shortened from the panel format ("0:088 seconds") to "0:08"; the text is unchanged. The errors ("Kosh", "Blaketail Reququum", "9700 XD") point to automatic speech recognition.
+- Captions: pasted by the user from YouTube's transcript panel on 2026-11-17 and again on 2026-11-27. The download script hit HTTP 429 (three times, and again on 2026-11-27). `transcript.srt` was built on 2026-11-27 from the panel timestamps; cue ends are approximate. Timestamps were shortened from the panel format ("0:088 seconds") to "0:08"; the text is unchanged. The errors ("Kosh", "Blaketail Reququum", "9700 XD") point to automatic speech recognition.
 
 ---
 

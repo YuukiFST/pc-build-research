@@ -1,0 +1,531 @@
+1
+00:00:00,000 --> 00:00:08,000
+Hey guys, welcome to my channel. Let's talk about VRR. How to optimize your PC for free sync, G-Sync, variable refresh rate. This video is inspired by a
+
+2
+00:00:08,000 --> 00:00:16,000
+conversation I had with people smarter than me who show me results I thought are impossible. So, let's start from the
+
+3
+00:00:16,000 --> 00:00:25,000
+basic. I'm very lucky here because I'm at 100% GPU utilization, but I'm just barely above 100 FPS. Just barely. So,
+
+4
+00:00:25,000 --> 00:00:33,000
+let's trade those one or two FPS. Let's put 100 FPS. So slightly below that on rea tuner statistic server and I'm using
+
+5
+00:00:33,000 --> 00:00:42,000
+from MSI after button. It's a little bit easier this way. And I press enter and I'll just reset the number. And if you
+
+6
+00:00:42,000 --> 00:00:51,000
+wonder what settings I use this on the screen, you can copy those settings exactly. The only thing you need to adjust is the FPS itself.
+
+7
+00:00:51,000 --> 00:00:57,000
+So your PC can handle. Like I cannot handle 120 fps at 4K, but I barely can
+
+8
+00:00:57,000 --> 00:01:04,000
+do 100 FPS in that part of the game. And I can test I can flick the mouse and I
+
+9
+00:01:04,000 --> 00:01:11,000
+can even shout AM deep. Am deep. And look, no deep. No deep at all. And I've
+
+10
+00:01:11,000 --> 00:01:18,000
+got full AMD setup over here. Perfect 100 FPS. So I've got 100 FPS over here.
+
+11
+00:01:18,000 --> 00:01:26,000
+And what my monitor is supposed to do, it's supposed to adjust the refresh rate to FPS. So my monitor is supposed to run
+
+12
+00:01:26,000 --> 00:01:35,000
+at 100 hertz. And let's start from the basic about VRR optimization. First, make sure it's even active. You check
+
+13
+00:01:35,000 --> 00:01:43,000
+this screen here, display advanced display, and check variable refresh rate and make sure it's supported. It can be say like that. You can see your wrench
+
+14
+00:01:43,000 --> 00:01:52,000
+that's my wrench or it can say for example supported by GPU and what you don't want to see that it's not supported pretty obviously and another
+
+15
+00:01:52,000 --> 00:02:02,000
+very important part very well known actually is very common knowledge that human eye cannot see more than 60 fps if
+
+16
+00:02:02,000 --> 00:02:09,000
+your monitor runs at 60 Hz. So, make sure it's at max refresh rate because ladies [clears throat] and gentlemen,
+
+17
+00:02:09,000 --> 00:02:17,000
+Windows absolutely loves you and very often sets your monitor at 60 Hz. And first, let me show you results I thought
+
+18
+00:02:17,000 --> 00:02:24,000
+were good. That my results I thought these are good. So, this is front edge sync that I was using a moment ago. And
+
+19
+00:02:24,000 --> 00:02:33,000
+this here, this is VRR data. Some monitor call it Hertz and that's the correct name. But most monitor call it
+
+20
+00:02:33,000 --> 00:02:44,000
+incorrectly FPS. This is not FPS. This is Hertz. Very often is the same thing but very often is very different than your actual FPS. So let's look at this.
+
+21
+00:02:44,000 --> 00:02:52,000
+As you see perfect 120 FPS, but it's not super perfect here. But I thought this
+
+22
+00:02:52,000 --> 00:03:00,000
+is perfect enough. I thought this is perfection. And guys, I did achieve better results, better VRR numbers, but
+
+23
+00:03:00,000 --> 00:03:06,000
+this was with a very heavy AMD frame rate target control. And the latency of
+
+24
+00:03:06,000 --> 00:03:16,000
+that limiter is very close to VSync. So, yes, I've got better numbers, but at a very heavy latency cost. Look at this.
+
+25
+00:03:16,000 --> 00:03:25,000
+Yeah, pretty perfect. This is perfect, but I'm not sure if it's worth it. And these are results that people show me that I was sure will never be possible.
+
+26
+00:03:25,000 --> 00:03:33,000
+So look at this hertz over here. Very tiny. But look how stable it is. Occasionally like blink for a moment.
+
+27
+00:03:33,000 --> 00:03:41,000
+Like bro, how how it's even possible. And I thought for a moment maybe he's got a vync. Maybe it's
+
+28
+00:03:41,000 --> 00:03:49,000
+his maximum refresh rate because that's how supposed to be on a fixed refresh rate. And I asked him, "Can you do 100
+
+29
+00:03:49,000 --> 00:03:58,000
+fps as well to see how it behaves?" And say, "Yeah, sure. No problem. Look, bro, I've never seen anything like that." And
+
+30
+00:03:58,000 --> 00:04:05,000
+another guy shared this video. Perfect 60fps. Perfect 60 Hz. Yeah, it's lower.
+
+31
+00:04:05,000 --> 00:04:11,000
+It's only 60, but bro, it's not easy to have perfect 60 Hz. Just look at that.
+
+32
+00:04:11,000 --> 00:04:18,000
+Let me play that for a moment. And it's not fixed refresh rate. There will there will be a moment with one FPS. Oh, look
+
+33
+00:04:18,000 --> 00:04:25,000
+one FPS. So, it's not fixed. It's still variable just just beautiful
+
+34
+00:04:25,000 --> 00:04:34,000
+just perfection. The good news is if you are lucky, you can only apply front edge sync and everything just works. You put
+
+35
+00:04:34,000 --> 00:04:43,000
+100 FPS or 120 or 60 or whatever your target is and your monitor will hold perfect 60 Hz and everything will just
+
+36
+00:04:43,000 --> 00:04:51,000
+feel so good and so smooth. And the bad news is it's not always that easy. Very often it's not that easy. And let me
+
+37
+00:04:51,000 --> 00:04:59,000
+show you how it even works. Let me start Cyberpunk again and I will use special K because it's got very unique feature to
+
+38
+00:04:59,000 --> 00:05:07,000
+show refresh rate from the software side. By the way, don't use this app for online games. This is thirdparty app.
+
+39
+00:05:07,000 --> 00:05:15,000
+You can have problem with anti-che. This is for single player games only, but it's amazing application for that. And at this point, I will give you a
+
+40
+00:05:15,000 --> 00:05:24,000
+friendly reminder to not be a cino like me and don't run MSI or rivet tuner statistics server alongside special K.
+
+41
+00:05:24,000 --> 00:05:33,000
+Don't combine those apps. Only cinos like me do it. Okay, so we're back in the game. I barely do 106 fps at 4K. And
+
+42
+00:05:33,000 --> 00:05:41,000
+let's go to the settings. Okay, so we are in a menu, game menus, and I've got crazy 700 FPS. Yeah, it's nice to see
+
+43
+00:05:41,000 --> 00:05:49,000
+that, but it's just a menu. It's not a game. But my screen can only display 120 of those frames. Pretty obvious. That's
+
+44
+00:05:49,000 --> 00:05:54,000
+how it works. And let's make sure everything works correctly.
+
+45
+00:05:54,000 --> 00:06:00,000
+And let's do 100 FPS and see what's going to happen.
+
+46
+00:06:00,000 --> 00:06:09,000
+100 htz 100 htz Now let's check what's going to happen with 60 fps
+
+47
+00:06:09,000 --> 00:06:16,000
+and can you guess what's going to happen 60 hz pretty obvious okay now as you
+
+48
+00:06:16,000 --> 00:06:23,000
+remember my range is from 48 htz to 120 htz so what do you think going to happen
+
+49
+00:06:23,000 --> 00:06:33,000
+if I put 30 fps 30 fps 30 hz outside of VRR range. Is it or is it?
+
+50
+00:06:33,000 --> 00:06:35,000
+What do you think going to happen?
+
+51
+00:06:35,000 --> 00:06:43,000
+Obviously, I will get 90 Hz. 90 Hz because this is low frame rate compensation. And as far
+
+52
+00:06:43,000 --> 00:06:50,000
+as I know, you cannot switch it off. You cannot disable low frame rate
+
+53
+00:06:50,000 --> 00:07:02,000
+compensation. And this is very important. This is extremely important for VRR optimization. And let's double check what's going to happen at 10 FPS.
+
+54
+00:07:02,000 --> 00:07:05,000
+10 FPS.
+
+55
+00:07:05,000 --> 00:07:13,000
+I've got about 80 Hz. A little bit broken 80 Hz. And now another very important question. What's going to
+
+56
+00:07:13,000 --> 00:07:20,000
+happen at 50 Hz? On most monitors, it will happen the same. Different monitors
+
+57
+00:07:20,000 --> 00:07:28,000
+may behave differently. But what do you think happen at 50 FPS? Is it going to
+
+58
+00:07:28,000 --> 00:07:35,000
+be 50 Hz? That's inside the range, isn't it? So, let's find out.
+
+59
+00:07:35,000 --> 00:07:47,000
+100 Hz, huh? Interesting. Why? I'm inside the range already and I still got low frame rate compensation.
+
+60
+00:07:47,000 --> 00:07:54,000
+What about let's say 53? Interesting.
+
+61
+00:07:54,000 --> 00:08:00,000
+Let's go higher. Let's go 55. Huh?
+
+62
+00:08:00,000 --> 00:08:08,000
+What about 60? Oh, let's go back to 60 Hz.
+
+63
+00:08:08,000 --> 00:08:17,000
+Why? Why is that? Let's go back to 55 again. And it's not 110 htz.
+
+64
+00:08:17,000 --> 00:08:20,000
+Is it random? Well, it's kind of random.
+
+65
+00:08:20,000 --> 00:08:31,000
+There's some algorithm behind that. And you cannot switch it off and it can cause horrible things to your VRR.
+
+66
+00:08:31,000 --> 00:08:36,000
+Absolutely atrocious things. You cannot switch it off.
+
+67
+00:08:36,000 --> 00:08:44,000
+It's a little bit random. Not really random, but look how close we are to 60 Hz.
+
+68
+00:08:44,000 --> 00:08:49,000
+And ladies and gentlemen, the higher your refresh rate, the more crazy it is.
+
+69
+00:08:49,000 --> 00:08:58,000
+If you have like 480 Hz monitor, you can have that that behavior at much higher
+
+70
+00:08:58,000 --> 00:09:07,000
+FPS and very random. It can absolutely destroy your FPS. You've got, as I said before, you can have perfect FPS and
+
+71
+00:09:07,000 --> 00:09:14,000
+because of low frame rate compensation, it can randomly jump like you've got 60
+
+72
+00:09:14,000 --> 00:09:22,000
+Hz and randomly jump to 120 Hz or 180 Hz like multiply change the ratio between
+
+73
+00:09:22,000 --> 00:09:30,000
+FPS like this. We are inside the range and I've got this one. And if I've got
+
+74
+00:09:30,000 --> 00:09:39,000
+unstable FPS, just a little bit unstable FPS at 60 FPS, very common when you play on a controller, it's absolutely fine.
+
+75
+00:09:39,000 --> 00:09:46,000
+It's nice. On a mouse and keyboard, obviously you you want 120. That that that's what feels nice on a mouse and
+
+76
+00:09:46,000 --> 00:09:54,000
+keyboard. But on a controller, 60 is is fine. And we are very close to that. And it doesn't matter actually even 120 even
+
+77
+00:09:54,000 --> 00:10:02,000
+even more. Even if you have very high premium monitor, this problem is even more likely.
+
+78
+00:10:02,000 --> 00:10:15,000
+Ironically, ironically, the top tier monitors like super high-end OLEDs, 480 Hz OLEDs have this behavior even more pronounced.
+
+79
+00:10:15,000 --> 00:10:22,000
+So, how do we deal with that? First, you need to find out if you even have this problem. In general, I'm very lucky with
+
+80
+00:10:22,000 --> 00:10:29,000
+my VRR because three of my screens have very good VRRs and I've never had any
+
+81
+00:10:29,000 --> 00:10:36,000
+major problems. But finally, finally, I managed to break it. I managed to Yeah.
+
+82
+00:10:36,000 --> 00:10:44,000
+to break my VRR. So, this was done on Linux, but it doesn't matter. In this case, it's supposed to behave the same.
+
+83
+00:10:44,000 --> 00:10:52,000
+And I've managed to break it. I've got perfect 60fps, perfect frame time graph, and as you can see, this is my VRR data.
+
+84
+00:10:52,000 --> 00:10:56,000
+It's already wrong. It's already 98 FPS.
+
+85
+00:10:56,000 --> 00:11:07,000
+So, pretty different from 60. And let's take a look how this little number behaves. This is Witcher 3. Okay.
+
+86
+00:11:07,000 --> 00:11:14,000
+Buff. Who? What's that? What's that?
+
+87
+00:11:14,000 --> 00:11:18,000
+What?
+
+88
+00:11:18,000 --> 00:11:24,000
+Brav, what the hell was that?
+
+89
+00:11:24,000 --> 00:11:28,000
+Luckily, I managed to fix it and I know how to fix it. And let's take a look.
+
+90
+00:11:28,000 --> 00:11:35,000
+So, perfect 100 fps in Witcher 3 4K, but with upscaling. And yeah, that's pretty
+
+91
+00:11:35,000 --> 00:11:40,000
+much perfection. This this is this is really beautiful.
+
+92
+00:11:40,000 --> 00:11:46,000
+I know some people managed to have it better, but I'm super happy with that. Okay, so what's the solution?
+
+93
+00:11:46,000 --> 00:11:53,000
+Unfortunately, there is no one solution because every PC is different, every GPU is different, every monitor is
+
+94
+00:11:53,000 --> 00:12:02,000
+different. There's so many combination that can go wrong and cause that problem. But in many cases, it's fixable
+
+95
+00:12:02,000 --> 00:12:11,000
+or at least you can manage to do something. The only thing we cannot do it is to easily disable low frame rate compensation which is very unfortunate.
+
+96
+00:12:11,000 --> 00:12:21,000
+I hope it will change. I hope will at some point get that option because I personally hate it. I hate it. And for
+
+97
+00:12:21,000 --> 00:12:29,000
+example, PlayStation 5 doesn't have that. For some reason, Sony disabled low
+
+98
+00:12:29,000 --> 00:12:38,000
+frame rate compensation. If you want to play at 40 fps, you must have 120 Hz.
+
+99
+00:12:38,000 --> 00:12:45,000
+Only at 120 Hz, it will allow you to have 40 fps. There's no other way.
+
+100
+00:12:45,000 --> 00:12:52,000
+PlayStation 5 will not let you use 40 fps at 60 Hz monitor. And some people
+
+101
+00:12:52,000 --> 00:13:00,000
+may wonder why why they've done it, but I agree with them. I agree with them. I really dislike what low frame rate
+
+102
+00:13:00,000 --> 00:13:08,000
+compensation does. I like the idea in general that what's supposed to help, but I really dislike how buggy and messy
+
+103
+00:13:08,000 --> 00:13:17,000
+and problematic it is. And most of the time it does more bad than good. It does mostly bad and very little good. So, how
+
+104
+00:13:17,000 --> 00:13:24,000
+do we deal with that? First, check different limiters and especially this one front edge sync from Rivetuner
+
+105
+00:13:24,000 --> 00:13:31,000
+Statistics Server. And the easiest way to use this app, if you use from MSI, it behaves a little bit differently. It's
+
+106
+00:13:31,000 --> 00:13:39,000
+much easier to configure this app. If it's part of MSI, it applies some settings. It's very advanced if you want
+
+107
+00:13:39,000 --> 00:13:47,000
+to use it on its own. It looks the same here, but to have all the graphs, this nice looking graphs is quite complicated. So, you can try some of the
+
+108
+00:13:47,000 --> 00:13:55,000
+best limiters and see if it helps. It may help. If you're lucky, that's the only thing what you need. But if it
+
+109
+00:13:55,000 --> 00:14:01,000
+doesn't help, then try different limiters. One of the best limiters on the market are from Special K. Special
+
+110
+00:14:01,000 --> 00:14:10,000
+K's got three amazing limiters and you can try three of them. Another excellent limiter is Frame Pacer. This one here,
+
+111
+00:14:10,000 --> 00:14:19,000
+unfortunately, it doesn't work with any form of antiche. Even games that are mostly single player will reject this
+
+112
+00:14:19,000 --> 00:14:26,000
+app. Don't use those apps with any antiche. Don't even try. Another limiters you can try is from your GPU
+
+113
+00:14:26,000 --> 00:14:34,000
+app. For example, AMD has two very good limiters. One is Radon chill. This one here, you just apply both of those
+
+114
+00:14:34,000 --> 00:14:43,000
+numbers to the same value. And another limiter, a little bit hidden, is frame rate target control. And I say it's
+
+115
+00:14:43,000 --> 00:14:51,000
+hidden because it's only available in global settings. It's not per game. It's only in global settings. And this one's
+
+116
+00:14:51,000 --> 00:15:00,000
+got only one value. It's extremely strong, but also very heavy. It's almost as heavy as VSync. So, not everybody's
+
+117
+00:15:00,000 --> 00:15:09,000
+cup of tea. But this is the strongest limiter I know. This one here. And if you've tried everything, all the best limiters like front edge sync, special
+
+118
+00:15:09,000 --> 00:15:18,000
+K, and nothing works. Low frame rate compensation still screw you over. You still got VRR flicker. you cannot play
+
+119
+00:15:18,000 --> 00:15:26,000
+at 60 fps because your refresh rate is all over the place. Then we can try to go a little bit further and limit the
+
+120
+00:15:26,000 --> 00:15:35,000
+risk of low frame rate compensation to screw you over. And what we can do if you for example play at 60 fps and want
+
+121
+00:15:35,000 --> 00:15:42,000
+perfect 60 Hz, then you can limit to for example 100 htz or
+
+122
+00:15:42,000 --> 00:15:51,000
+75 htz. then you make that low frame rate compensation way way less likely to double your refresh rate randomly. So
+
+123
+00:15:51,000 --> 00:15:58,000
+you can change to that and if that doesn't work even then your VRR is still
+
+124
+00:15:58,000 --> 00:16:06,000
+unstable then unfortunately for a lot of people the better option is to disable
+
+125
+00:16:06,000 --> 00:16:13,000
+VRR. It's very unfortunate. It's very sad, but on some monitors, the best way
+
+126
+00:16:13,000 --> 00:16:19,000
+is to disable VRR. But if your monitor is very high refresh rate, because that's the higher risk, like for
+
+127
+00:16:19,000 --> 00:16:27,000
+example, 300 Hz or higher at such a high refresh rate, switching VRR off is not
+
+128
+00:16:27,000 --> 00:16:36,000
+really that painful. So guys, if you want to join the conversation about optimization, perfect frame pacing, frame time graph and now VRR
+
+129
+00:16:36,000 --> 00:16:44,000
+optimization, uh please join us on our Discord channel. Probably the best Discord channel in the world regarding
+
+130
+00:16:44,000 --> 00:16:55,000
+this topic and people smarter than me with better results than me can share their knowledge, their stuff, their tools, their optimizations.
+
+131
+00:16:55,000 --> 00:17:03,000
+Absolutely fascinating. Thank you for watching. Join us on our Discord channel. I will leave the link under the
+
+132
+00:17:03,000 --> 00:17:10,000
+video in the first comment below. Yeah, just come and you can just say hello.
+
+133
+00:17:10,000 --> 00:17:15,000
+That's already very cool. And guys, thank you for watching and see you in the next

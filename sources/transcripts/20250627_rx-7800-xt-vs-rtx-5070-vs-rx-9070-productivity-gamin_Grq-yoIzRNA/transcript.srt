@@ -1,0 +1,847 @@
+1
+00:00:00,000 --> 00:00:08,000
+Hello guys and [ __ ] gameplays. I'm Fabio Pisco and welcome to my channel. Okay, today I bring you another GPU comparison. This time focusing mostly on
+
+2
+00:00:08,000 --> 00:00:14,000
+the RTX 5070 and the RX970. And by the way, thanks Nvidia for sending the 5070.
+
+3
+00:00:14,000 --> 00:00:24,000
+And thanks AMD for sending the 9070, of course. And thank you to the sponsor for sponsoring this video. Today's video sponsor is GVG Mo bringing you lots of
+
+4
+00:00:24,000 --> 00:00:31,000
+software deals like Windows 10, Windows 11, Office 2019 or 2021 with a new Windows 11 design. And for all of these,
+
+5
+00:00:31,000 --> 00:00:40,000
+you can use my SKG discount code for 30% off, getting a Windows 11 serial key for $22 and the Windows 10 one for only 15.
+
+6
+00:00:40,000 --> 00:00:46,000
+Then use the key on your Windows settings and you'll have an activated system.
+
+7
+00:00:46,000 --> 00:00:54,000
+So RTX 5070 versus RX970. And even though this video is mostly focused on these on those two GPUs, sorry, we're
+
+8
+00:00:54,000 --> 00:01:03,000
+going to have some other GPUs like the RX 7800 XT, the RX970 XT, and the RTX 4070 Super for a bit more perspective.
+
+9
+00:01:03,000 --> 00:01:12,000
+And the most important thing when we're talking about some GPUs in the same performance bracket is the price. In America, we currently have the RTX 5070
+
+10
+00:01:12,000 --> 00:01:19,000
+being sold at MSRP costing around $549 with the RX970 having around the same
+
+11
+00:01:19,000 --> 00:01:26,000
+MSRP, but being most times at at least $50 above at $599. And if you want to
+
+12
+00:01:26,000 --> 00:01:35,000
+get an older GPU like the 4070 Super, in most cases, it isn't really worth it. Of course, unless you're getting it secondhand because it is around the same
+
+13
+00:01:35,000 --> 00:01:43,000
+price as the other two cards. And if you live in Europe, you most likely can get an RTX 5070 for around €560,
+
+14
+00:01:43,000 --> 00:01:49,000
+which is a decent deal considering the MSRP. The RX970 at around €630.
+
+15
+00:01:49,000 --> 00:01:58,000
+And uh the noise that you're hearing is from my dog. Yeah, just walking all just walking around. That's what I meant.
+
+16
+00:01:58,000 --> 00:02:05,000
+Again, the RX970 for around €630, which is €7 above the 5070. And now the
+
+17
+00:02:05,000 --> 00:02:12,000
+RTX 4070 Super hovers around the same value as the RTX 5070. With this being said, a lot of people prefer to buy
+
+18
+00:02:12,000 --> 00:02:20,000
+Nvidia cards due to their features like the LSS. And with this being said, again, the RX9000 series now have FSR4,
+
+19
+00:02:20,000 --> 00:02:33,000
+which is really close to the LSS4 Transformer model, or at least very, very close to the LSS4 CNN model. And the 9070 brings 16 GB instead of the 12 GB on the RTX 5070. So, one more time.
+
+20
+00:02:33,000 --> 00:02:39,000
+Which card should you get?
+
+21
+00:02:39,000 --> 00:03:07,000
+[Music]
+
+22
+00:03:07,000 --> 00:03:16,000
+Starting with Premiere 2024, we have a mixed CPU and GPU benchmark when it comes to rendering. And it seems that the MD cards have the lowest results
+
+23
+00:03:16,000 --> 00:03:26,000
+here with the RTX 5070 performing considerably well in this benchmark being even faster than the RX970 XT.
+
+24
+00:03:26,000 --> 00:03:38,000
+As for image generation with stable diffusion and the UL Proan benchmark, we have way more data. We have stock OC and OC plus AMD model or OC plus Tensor RT.
+
+25
+00:03:38,000 --> 00:03:45,000
+If we're talking about the ONX performance only, well, the Nvidia cards are both slower than the 9070 and 9070
+
+26
+00:03:45,000 --> 00:03:54,000
+XT. But as soon as we use the Tensor RT, they get faster. This means that while the 9070 takes 2.3 seconds to generate
+
+27
+00:03:54,000 --> 00:04:02,000
+one image, the RTX 1570 does it in less than two. Not a big difference though.
+
+28
+00:04:02,000 --> 00:04:09,000
+And now we have a new addition to our benchmarks. And this was added since people were requesting data of the performance for large language models.
+
+29
+00:04:09,000 --> 00:04:15,000
+Sorry. And this benchmark includes ones like Pi or Fi 3.5, Lama and some more.
+
+30
+00:04:15,000 --> 00:04:26,000
+As for the results, we can see that the Nvidia cards are quite superior here when it comes to points with the 5070 being 72% faster than the RX970.
+
+31
+00:04:26,000 --> 00:04:39,000
+Although that difference doesn't really translate when we analyze tokens per second, where the 5070 is now only 17% faster. Interesting results, I guess.
+
+32
+00:04:39,000 --> 00:04:47,000
+As for VR benchmarks, we have the orange room, which is kind of a CPU and GPU benchmark mixed together, where the Nvidia card has a slight advantage. But
+
+33
+00:04:47,000 --> 00:04:56,000
+as soon as we move to the blue room that stresses mostly the GPU, the 9070 is now 5% faster than the 5070. And in case you
+
+34
+00:04:56,000 --> 00:05:05,000
+haven't noticed, both the 9070 and 5070 get a much bigger advantage when overclocking than the other cards presented here.
+
+35
+00:05:05,000 --> 00:05:14,000
+And finalizing with Blender open data, which is not 100% accurate in the real world scenarios, I must say, we have the Nvidia cards completely destroying the
+
+36
+00:05:14,000 --> 00:05:22,000
+AMD1s with the 5070 being slightly slower than the 4070 Super at stock, but outmatching it when overclocked. Also
+
+37
+00:05:22,000 --> 00:05:50,000
+delivering 2.3 times the performance of the 9070.
+
+38
+00:05:50,000 --> 00:05:58,000
+As for gaming benchmarks, we start with a set of Corsa. And at 1080p, all recent cards delivered around the same FPS numbers due to a CPU limitation, but
+
+39
+00:05:58,000 --> 00:06:05,000
+with the overclocked 5070 pulling a bit ahead. At 1440p, though, things get more in line with what they should be with
+
+40
+00:06:05,000 --> 00:06:13,000
+the 5070 now being 15% faster than the 4070 Super and 6% faster than the 9070.
+
+41
+00:06:13,000 --> 00:06:20,000
+And at 4K, the results don't really change that much. In this game, the Nvidia cards fare ve very well or really
+
+42
+00:06:20,000 --> 00:06:49,000
+well with the 5070 beating the 4070 Super by 23%.
+
+43
+00:06:49,000 --> 00:06:56,000
+Counter Strike 2 is another DX11 title where a kid with a computer from 1993 will kill you 10 times in a row. As for
+
+44
+00:06:56,000 --> 00:07:02,000
+the results, the RX9000 series aren't that good with this game engine. Don't really ask me why. It is what it is. But
+
+45
+00:07:02,000 --> 00:07:07,000
+at 1080p, the 9070 still manages to beat the 5070.
+
+46
+00:07:07,000 --> 00:07:15,000
+Although, as we move to 1440p, the 9000 series start losing some ground being now slower than the 5070. and barely
+
+47
+00:07:15,000 --> 00:07:22,000
+faster than the 7800 XT, which shows that AMD still needs to optimize things for this title. Because as we move to
+
+48
+00:07:22,000 --> 00:07:30,000
+4K, things get even worse with the 5070 now being 14% faster than the 9070 that
+
+49
+00:07:30,000 --> 00:07:50,000
+somehow delivers the same results as the 1970 XT and 4070 Super.
+
+50
+00:07:50,000 --> 00:08:01,000
+Moving to Call of Duty Black Ops 6 finally puts
+
+51
+00:08:01,000 --> 00:08:09,000
+AMD on a better light, I would say, with the 4070 Super being faster than the 5070 that is only able to match the 7800
+
+52
+00:08:09,000 --> 00:08:19,000
+XT when overclocked. And things don't really change much at 1440p, where the 9070 is 33% faster than the 5070. And
+
+53
+00:08:19,000 --> 00:08:33,000
+the difference only gets bigger at 4K where the 5070 is now able to match the 4070 Super once overclocked and with the 9070 now being 35% faster.
+
+54
+00:08:33,000 --> 00:08:41,000
+As for Cyberpunk 2077, all the top tier cards are evenly matched at 1080p since we have a CPU bottleneck. But as soon as
+
+55
+00:08:41,000 --> 00:08:49,000
+we move to 1440p, the AMD cards start pulling ahead with the 9070 being 6% faster than the 5070. that is also
+
+56
+00:08:49,000 --> 00:08:58,000
+considerably faster than the 4070 Super here. And at 4K, the difference is even bigger with the 5070 somehow being 42%
+
+57
+00:08:58,000 --> 00:09:09,000
+faster than the 4070 Super, which is kind of insane, but still being a bit slower than the 9070 that delivers close to 60fps.
+
+58
+00:09:09,000 --> 00:09:16,000
+As for Hogwarts Legacy, a game where the MDGPUs used to strive, the 7800 XT is actually delivering pretty close
+
+59
+00:09:16,000 --> 00:09:24,000
+performance to the 4070 Super and with consistently higher 1% lows with the 5070 being a bit slower on average than
+
+60
+00:09:24,000 --> 00:09:31,000
+the 9070 that is also quite slower than the 9070 XT. Here at 1440p, the 5070
+
+61
+00:09:31,000 --> 00:09:41,000
+loses some ground with the 9070 now being 21% faster with much higher 1% lows as well. And at 4K, the 5070 just
+
+62
+00:09:41,000 --> 00:09:48,000
+catches up a bit with the 9070 being 17% faster.
+
+63
+00:09:48,000 --> 00:09:56,000
+When talking about Microsoft Flight Simulator 2020, the Nvidia cards are usually faster than their AMD counterparts. But when it comes to the
+
+64
+00:09:56,000 --> 00:10:02,000
+2024 version, the Ardin4 cards are considerably faster. At 1080p, the 9070
+
+65
+00:10:02,000 --> 00:10:10,000
+is 25% faster than the 5070. At 1440p, things change and 20% faster than the
+
+66
+00:10:10,000 --> 00:10:19,000
+5070 with the 7800 XT now matching the 4070 Super. And I thought that the difference would just get smaller at 4K,
+
+67
+00:10:19,000 --> 00:10:31,000
+but the 9070 is now 22% faster than the 5070. and going from 43 to 52 FPS makes a big difference in terms of smoothness.
+
+68
+00:10:31,000 --> 00:10:39,000
+Alen Wake 2 is kind of an Nvidia tech demo when it comes to technologies, but when it comes to raw performance, it works very well on AMD cards with the
+
+69
+00:10:39,000 --> 00:10:47,000
+9070 being 27% faster at 1080p. I mean, even the 7800 XT did an outstanding job
+
+70
+00:10:47,000 --> 00:10:55,000
+here. At 1440p, the scales get maintained well with the 9070 delivering a much better experience, of course. And
+
+71
+00:10:55,000 --> 00:11:05,000
+at 4K, things are more of the same, but this time with no card being able to achieve 60 average FPS without any kind of upscaling.
+
+72
+00:11:05,000 --> 00:11:16,000
+As for Black Myth Wukong, it is another title that works considerably well with the Nvidia, with the Nvidia cards of course, and always get backed with all the Nvidia's new technologies and so on.
+
+73
+00:11:16,000 --> 00:11:23,000
+Kind of attack them as well. I mean, they had the LSS4 almost on day one while they didn't even implement FSR
+
+74
+00:11:23,000 --> 00:11:29,000
+3.1. At 1080p and at 1440p, we get the RTX 5070 really, really close to the
+
+75
+00:11:29,000 --> 00:11:36,000
+9070 in terms of average FPS, but a bit behind in terms of 1% lows. And at 4K,
+
+76
+00:11:36,000 --> 00:11:46,000
+both the 5070 and 9070 are really close in terms of performance, but with the AMD card still delivering a smoother gameplay.
+
+77
+00:11:46,000 --> 00:11:54,000
+Avatar is one of those titles that has rate racing constantly enabled, but we still have some very odd results at 1080p where the 5070 is really close to
+
+78
+00:11:54,000 --> 00:12:04,000
+the 9070 in terms of performance, but the 4070 Super is slightly faster. At 1440p, the 5070 loses some ground, but
+
+79
+00:12:04,000 --> 00:12:15,000
+the 4070 Super is still faster, maybe showing us that the rate racing performance didn't increase as we thought it did. At 4K, the 5070 and the 4070 Super are virtually on par.
+
+80
+00:12:15,000 --> 00:12:21,000
+Finally, with the 9070 being faster now and the 9070 XT being the only card able
+
+81
+00:12:21,000 --> 00:12:29,000
+to achieve 60 average FPS, Starfield uses Bethesda's game engine that usually likes AMD GPUs, but it
+
+82
+00:12:29,000 --> 00:12:40,000
+simply likes RDNA4 better with the 1970 being at least 18% faster than the 5070 that is also slower than the 4070 Super.
+
+83
+00:12:40,000 --> 00:12:48,000
+At 1440p, things are more or less the same with the 5070 needing to be needing to be overclocked to be at around 70
+
+84
+00:12:48,000 --> 00:12:59,000
+fps. And at 4K, it barely reaches 4070 while the 9070 delivers 58 being now 24% faster.
+
+85
+00:12:59,000 --> 00:13:06,000
+As for Stalker 2, it is kind of the opposite since it now likes Nvidia cards more. And that's why we see the 5070
+
+86
+00:13:06,000 --> 00:13:13,000
+matching the 4070 Super with both beating the 9070 overclock versus overclock. And the same happens at
+
+87
+00:13:13,000 --> 00:13:21,000
+1440p. We need to mention though that the MD cards deliver much better 1% lows because in case you don't really know,
+
+88
+00:13:21,000 --> 00:13:28,000
+the closer the 1% lows are to the averages, the smoother the game play will be. At 4K, I was expecting the 9070
+
+89
+00:13:28,000 --> 00:13:39,000
+to pull ahead a bit, but it was actually the opposite with the 5070 now being the fastest card, but with none of them even reaching 50fps.
+
+90
+00:13:39,000 --> 00:13:46,000
+Kingdom Come Deliverance 2 uses Scryc engine, another game engine that loves Nvidia GPUs. Also, all cards were
+
+91
+00:13:46,000 --> 00:13:55,000
+retested in this game as the 7000 and 9000 series from AMD got a little FPS boost. At 1440p, we have the 5070 still
+
+92
+00:13:55,000 --> 00:14:02,000
+being 12% faster than the 4070 Super and 7% faster than the 9070. And there is
+
+93
+00:14:02,000 --> 00:14:14,000
+only at 4K that the 9070 is able to match the 5070 that is now 19% faster than the 4070 Super. Interesting.
+
+94
+00:14:14,000 --> 00:14:23,000
+And even though the altars, which is a new addition to our game benchmarks, is in fact Unreal Engine 5 like Stalker 2, it runs considerably better on on the
+
+95
+00:14:23,000 --> 00:14:31,000
+AMD card, sorry, especially the RDN for1s. Something that does not change at 1440p, but we now have the 5070
+
+96
+00:14:31,000 --> 00:14:40,000
+delivering a huge performance increase when overclocked, going from slower than the 4070 Super to 10% faster, with the
+
+97
+00:14:40,000 --> 00:14:49,000
+9070 being 14% faster than the 5070. And this time we have 1440p ultrawide instead of 4K. And here the 5070 drops
+
+98
+00:14:49,000 --> 00:14:57,000
+in terms of performance, losing its big lead versus the 4070 Super and being on par with the 7800 XT. In this case, the
+
+99
+00:14:57,000 --> 00:15:06,000
+9070 is 33% faster than the 5070. Nice results here.
+
+100
+00:15:06,000 --> 00:15:13,000
+God of War has a game engine that seems to like Ardin A4 and Blackwell. And this is the reason why most of the AMD 7000
+
+101
+00:15:13,000 --> 00:15:21,000
+series don't really perform as they should and also the reason why the 5070 is faster than the 4070 Super. At 1440p,
+
+102
+00:15:21,000 --> 00:15:28,000
+things are more or less the same, but now the 9070 is 10% faster than the 5070, which is a bit more than before.
+
+103
+00:15:28,000 --> 00:15:38,000
+And at 4K, the difference grows to 11% with even the 7800 XT being able to deliver close to 60 average FPS.
+
+104
+00:15:38,000 --> 00:15:47,000
+As for Silent Hill 2, well, in the earlier driver versions, the Ardin3 cards performed performed quite worse than they should, especially the 7800
+
+105
+00:15:47,000 --> 00:15:55,000
+XT. So, I retested the card and it went from 93 to 111 FPS like you're seeing
+
+106
+00:15:55,000 --> 00:16:03,000
+right now. That's a huge performance increase. And somehow even the 9070 is barely able to surpass the 5070 at
+
+107
+00:16:03,000 --> 00:16:11,000
+1080p. And I thought the difference would be bigger at 1440p, but it's actually the opposite with the 5070 now
+
+108
+00:16:11,000 --> 00:16:19,000
+catching up with a 9070, even surpassing it at 4K. I mean, none of these cards are getting even 60 fps, but the Nvidia
+
+109
+00:16:19,000 --> 00:16:24,000
+cards do generally deliver better performance in this title.
+
+110
+00:16:24,000 --> 00:16:32,000
+As for Space Marine 2, I also retested all the cards here because since launch, both the RX 9000 series and the 7800 XT
+
+111
+00:16:32,000 --> 00:16:39,000
+got a nice performance uplift. At 1080p, for example, the 9070 XT went from 119
+
+112
+00:16:39,000 --> 00:16:46,000
+to 135 FPS, which is a considerably boost with the 9070 going from 120 to
+
+113
+00:16:46,000 --> 00:16:55,000
+126 FPS and the 7800 XT getting a slight boost as well, going from 100 to 103.
+
+114
+00:16:55,000 --> 00:17:05,000
+When we move to 1440p though, the 9070 is now able to match the 5070 that is now faster than the 4070 Super by 10%.
+
+115
+00:17:05,000 --> 00:17:12,000
+And at 4K, it outmatches it being now 7% faster. But again, all these cards need
+
+116
+00:17:12,000 --> 00:17:18,000
+FSR or the LSS here in order to achieve 60 average FPS.
+
+117
+00:17:18,000 --> 00:17:25,000
+Hellblade 2 is another Unreal Engine 5 title that simply runs better on the AMD cards. As you can see, at 1080p, even
+
+118
+00:17:25,000 --> 00:17:34,000
+the 7800 XT does a decent job or a good job. At 1440p, the skills get maintained with the 1970 being 9% faster than the
+
+119
+00:17:34,000 --> 00:17:43,000
+5070, which is not that much to be honest, with the 9070 XD, of course, being considerably faster. And at 4K,
+
+120
+00:17:43,000 --> 00:17:51,000
+all GPUs are at around 50 FPS or above, I would say, which is not bad results considering we're using TSR at 75%
+
+121
+00:17:51,000 --> 00:17:59,000
+render scale with the 9070 XT being the only GPU delivering more than 60 average FPS.
+
+122
+00:17:59,000 --> 00:18:06,000
+As for the averages, we have the 4070 Super stock performance as the base. And as for the colors, we have anything
+
+123
+00:18:06,000 --> 00:18:15,000
+below the base performance in yellow and anything 10% above it in green. At 1080p, the 5070 is basically on par with
+
+124
+00:18:15,000 --> 00:18:23,000
+the 4070 Super at stock, being only slightly faster once overclocked. As for the 9070, it is around 9% faster than
+
+125
+00:18:23,000 --> 00:18:32,000
+the 5070 stock versus stock and 6% faster OC versus OC. At 1440p, the 5070
+
+126
+00:18:32,000 --> 00:18:40,000
+starts pulling ahead of the 4070 Super now being slightly faster even at even at stock. Sorry, with the 9070 now being
+
+127
+00:18:40,000 --> 00:18:47,000
+8% faster stock versus stock and 5% faster OC versus OC. And at 4K, the
+
+128
+00:18:47,000 --> 00:19:01,000
+differences get maintained with both the 5070 and the 9070 being able to deliver over 60 average FPS. And again, interesting results that we got here.
+
+129
+00:19:01,000 --> 00:19:09,000
+So now you saw that the RX970 is generally generally faster. I'm really stuttering kind of. My tongue is not pronouncing the words that I should
+
+130
+00:19:09,000 --> 00:19:17,000
+pronounce. But yeah, you saw that the RTX that the RX970 is generally faster than the RTX 5070. I would say by about
+
+131
+00:19:17,000 --> 00:19:27,000
+10% considering all resolutions and so on. But in some case scenarios, we do have the RX970 being up to 33% faster
+
+132
+00:19:27,000 --> 00:19:34,000
+than the RTX 570. And of course, on top of that, we have 4 GB more of VRAM. But now we have to talk about a field that
+
+133
+00:19:34,000 --> 00:19:42,000
+was brought by Nvidia to the gaming market, rate tracing. And with the 9000 series, AMD delivered a huge performance
+
+134
+00:19:42,000 --> 00:19:52,000
+increase in terms of rate tracing and path tracing performance. So, is Nvidia still the king in this performance bracket when it comes to rate racing?
+
+135
+00:19:52,000 --> 00:20:02,000
+Starting with Cyberpunk 2077, we have the colored bars as rasterization performance and the gray ones as the rate racing performance. Quite simple, I
+
+136
+00:20:02,000 --> 00:20:09,000
+guess. The thing you immediately see is that even though the 7800 XT performs almost on par with the 4070 Super in
+
+137
+00:20:09,000 --> 00:20:17,000
+terms of rasterization, it immediately falls behind when it comes to rate racing. with the 4070 Super being 59%
+
+138
+00:20:17,000 --> 00:20:25,000
+faster. But as soon as we go to 5070 versus 9070, we have both delivering around the same results at 1080p for
+
+139
+00:20:25,000 --> 00:20:32,000
+both rasterization and rate tracing. And at 1440p, the 9070 even beats the 5070
+
+140
+00:20:32,000 --> 00:20:40,000
+in its own game, being now faster when running rate tracing as well, showing how much AMD improved in rate tracing in
+
+141
+00:20:40,000 --> 00:20:50,000
+just one generation. something that gets maintained at 4K where the 9070 still outmatches the 5070 by a little.
+
+142
+00:20:50,000 --> 00:20:57,000
+As for Resident Evil 4, we have a lightweight racing scenario and at 1080p, even the 7800 XC does fairly
+
+143
+00:20:57,000 --> 00:21:04,000
+well, pushing over 150 FPS. At 1440p, all cards are doing a very good job with
+
+144
+00:21:04,000 --> 00:21:13,000
+the 1970 now being 20% faster than the 5070, even when using rate tracing. And the same applies to 1440p ultrawide
+
+145
+00:21:13,000 --> 00:21:24,000
+where the 5070 almost doesn't really lose performance with rate tracing enabled, but the 9070 is still delivering much higher results.
+
+146
+00:21:24,000 --> 00:21:32,000
+As for The Witcher 3, all cards were benchmarked again when using rate tracing as I now changed the rate tracing settings to the maximum to the
+
+147
+00:21:32,000 --> 00:21:39,000
+maximum available, sorry, in order to see more differences in performance. And at 1080p, the 9070 is still outmatching
+
+148
+00:21:39,000 --> 00:21:47,000
+the 5070 in all scenarios. And that still happens at 1440p, where the 9070 is not only faster in the averages, but
+
+149
+00:21:47,000 --> 00:21:57,000
+also brings 27% better 1% lows. MD cards just perform really smoothly on this game. It is what it is. And at 4K, the
+
+150
+00:21:57,000 --> 00:22:05,000
+5070 loses even more ground with the 9070 having almost the same FPS with rate tracing and FSR than the 5070 has
+
+151
+00:22:05,000 --> 00:22:14,000
+natively without rate tracing. This again just shows how much AMD improved rate tracing wise.
+
+152
+00:22:14,000 --> 00:22:21,000
+And to finalize the rate racing part, we have well Alen weight 2 in a really heavy scenario, path tracing. And let me
+
+153
+00:22:21,000 --> 00:22:30,000
+tell you that the reason why this game runs so much better on the Nvidia cards when it comes to path tracing is because Nvidia cards have ray reconstruction.
+
+154
+00:22:30,000 --> 00:22:38,000
+Because as soon as you use the game's native deninoiser, the Nvidia card's performance just completely tanks. And even here, the AMD cards manage to
+
+155
+00:22:38,000 --> 00:22:47,000
+deliver a very good performance with the 5070 being 13% faster. But for example, if we get FSR Redstone inside this game
+
+156
+00:22:47,000 --> 00:22:54,000
+with a new ray regeneration deninoiser, we will have much better performance here. Just just stating the facts. As
+
+157
+00:22:54,000 --> 00:23:06,000
+for 1440p, well, none of these cards are able to push more than 42 FPS even with FSR quality. So, I don't really think these results really matter.
+
+158
+00:23:06,000 --> 00:23:14,000
+And now that we had rasterization, we had rate tracing, we're also going to test frame generation. And you might ask, well, why test frame generation? In
+
+159
+00:23:14,000 --> 00:23:22,000
+terms of upscaling, things are slightly different or I would I I wouldn't say different, but they are they are different, of course, but more equal at
+
+160
+00:23:22,000 --> 00:23:29,000
+the same time in terms of of the render quality, the render scale, and so on, things are more or less the same. But in terms of frame generation, when it comes
+
+161
+00:23:29,000 --> 00:23:36,000
+to smoothness, the technologies still kind of differ a bit. Usually, the MD frame generation does increase the FPS
+
+162
+00:23:36,000 --> 00:23:44,000
+better and does have better 1% lows. And usually Nvidia DLSS frame generation tends to work considerably worse with
+
+163
+00:23:44,000 --> 00:23:52,000
+lower-end GPUs. Even though they improved it with the LSS 4 frame generation, they kind of improved it a bit. But still, in terms of smoothness
+
+164
+00:23:52,000 --> 00:24:01,000
+on an overall picture, it is still not on par with AMD's technology. Of course, if you put aside multiframe generation, but anyway, let's see.
+
+165
+00:24:01,000 --> 00:24:09,000
+Frame generation was also retested in Space Marine 2 as the performance changed a bit and I made Nvidia cards use the new version of the LSS frame
+
+166
+00:24:09,000 --> 00:24:17,000
+generation through the app. Even though we now have a new update that just enable that inside the game. At 1080p things are expected I would say with
+
+167
+00:24:17,000 --> 00:24:23,000
+both the 7800 XT and the 970 delivering less FPS without frame generation but a
+
+168
+00:24:23,000 --> 00:24:32,000
+much more stable and smoother experience with it enabled. And the same happens at 1440p with the 9070 delivering a much
+
+169
+00:24:32,000 --> 00:24:42,000
+smoother experience when using frame generation with higher averages and way higher 1% lows. At 4K, both the 5070 and
+
+170
+00:24:42,000 --> 00:24:50,000
+the 9070 have around the same base FPS numbers, but the 9070s frame generation just works much better, delivering a
+
+171
+00:24:50,000 --> 00:24:56,000
+smoother experience, which is what we expect from frame generation, I guess.
+
+172
+00:24:56,000 --> 00:25:03,000
+And Stalkers 2 frame generation also works quite poorly on all Nvidia cards I've tested so far. I mean, even when
+
+173
+00:25:03,000 --> 00:25:12,000
+not using frame generation, you can see that the 9070 delivers the same average FPS as the 5070, but delivers 22% higher
+
+174
+00:25:12,000 --> 00:25:21,000
+1% lows. And when enabling frame generation, the difference is just insane. And going to 1440p sadly didn't
+
+175
+00:25:21,000 --> 00:25:29,000
+change anything for the 5070 that still delivered piss poor smoothness with frame generation enabled. Worse than the
+
+176
+00:25:29,000 --> 00:25:37,000
+4070 Super actually. And I really hope things would change at 4K, but not really for this game. The AMD
+
+177
+00:25:37,000 --> 00:25:42,000
+counterparts are just definitely the best choice.
+
+178
+00:25:42,000 --> 00:25:49,000
+As for Call of Duty Black Ops 6, well, it is the opposite. Even though AMD cards work much better natively compared
+
+179
+00:25:49,000 --> 00:25:56,000
+to the Nvidia ones, AMD has some series some serious issues when it comes to frame generation. The 7800 XT is working
+
+180
+00:25:56,000 --> 00:26:06,000
+well, for example, but the 1% lows are broken. And the 9000 series aren't even working at all at 1080p. And as we move
+
+181
+00:26:06,000 --> 00:26:11,000
+to 1440p, they start working, but the smoothness increase is still too low.
+
+182
+00:26:11,000 --> 00:26:24,000
+And it seems that at 4K we finally have some improvements in that regard where all the MD cards seem to be working at least decently, but with a smoothness increase still being lower than usual.
+
+183
+00:26:24,000 --> 00:26:28,000
+Really odd results here.
+
+184
+00:26:28,000 --> 00:26:37,000
+And well guys, now you saw rasterization, rate tracing, path tracing, frame generation. You saw everything. You saw prices. You saw everything. What card should you pick?
+
+185
+00:26:37,000 --> 00:26:44,000
+And of course, I know you guys will say that I'm an AMD fanboy. That's why I'm recommending it, but I can and I will
+
+186
+00:26:44,000 --> 00:26:53,000
+always recommend the RX970 over the 5070. The first reason is that it has 16 GB VRAM instead of 12 GB. The second
+
+187
+00:26:53,000 --> 00:27:01,000
+reason is that at full load, at full load, the cards power draw are basically the same. 5070 versus 9070, if you
+
+188
+00:27:01,000 --> 00:27:09,000
+overclock both cards, the power consumption is basically the same at full load. There are some games where the 5070 does consume less power. Not in
+
+189
+00:27:09,000 --> 00:27:16,000
+all, but in some games it does consume less power. But the difference is so little that's I mean for 50 bucks more
+
+190
+00:27:16,000 --> 00:27:25,000
+you have 16 GB V RAM and you have 10% more performance up to 33% more performance depending on the title. And
+
+191
+00:27:25,000 --> 00:27:33,000
+of course now you have FSR4 you're going to have uh FSR with FSR Redstone you're going to get um ray regeneration and so
+
+192
+00:27:33,000 --> 00:27:40,000
+on. So, it's kind of up to you as well, but in my opinion, you should definitely pick the RX970. It's just a much better
+
+193
+00:27:40,000 --> 00:27:50,000
+choice. And just and you'll still get more and more features in the future from AMD. While on the Nvidia side, I don't really know if you're going to get the the RTX 6000.
+
+194
+00:27:50,000 --> 00:27:59,000
+Jesus Christ. I don't know if you're going to get the RTX 6000 series features on your RTX 5070. I don't really know if that's the case or that's
+
+195
+00:27:59,000 --> 00:28:07,000
+going to be the case. While with AMD, I'm pretty sure that the next generation features will also be on the 9000 series. That's why they are kind of
+
+196
+00:28:07,000 --> 00:28:16,000
+working the ground for it. As for the RTX 5070, well, you have other things like multiframe generation. If you want to use multiframe generation, AMD
+
+197
+00:28:16,000 --> 00:28:24,000
+doesn't really have it yet. They might have in the future, but not yet. So, that's a point to consider for you guys that want to use the multiframe
+
+198
+00:28:24,000 --> 00:28:31,000
+generation. I honestly didn't test it on the 5070 yet. I tested it on the 5080 and it worked great. But again, we have
+
+199
+00:28:31,000 --> 00:28:39,000
+256-bit buzz. And of course, uh we have 16 GB VRAM, not 192 and 12 GB VMA. And
+
+200
+00:28:39,000 --> 00:28:46,000
+in some scenarios, only having 192 bit buzz and 12 GB VRAM might actually well
+
+201
+00:28:46,000 --> 00:28:55,000
+not perform as you want it to. uh in situations where you're using multiframe generation in a game that consumes a lot of VRAM. It will actually decrease the
+
+202
+00:28:55,000 --> 00:29:01,000
+FPS because you'll get out of bandwidth and it will be a mess. Generally, it will be okay, but not in all scenarios.
+
+203
+00:29:01,000 --> 00:29:09,000
+So, yeah, 9070 50 bucks more, get the 9070, you still get FSR4, lots of features like image sharpening too, AMD
+
+204
+00:29:09,000 --> 00:29:14,000
+chat, whatever you want. And on top of that, of course, you have 4 GB VM more.
+
+205
+00:29:14,000 --> 00:29:24,000
+If you want to go more to the full feature side, of course, then you can get the 5070, but 12 GB of VRAM is the absolute minimum nowadays, I would say.
+
+206
+00:29:24,000 --> 00:29:30,000
+And going for a card that costs $549 and only getting 12 GB is a bit less to me.
+
+207
+00:29:30,000 --> 00:29:39,000
+So, yeah, either go to the 5070 Ti or just get the 9079 XT definitely. That's all for this video, guys. Thank you very
+
+208
+00:29:39,000 --> 00:29:47,000
+much for watching. Don't forget to like, subscribe, and share this video. Hope you really enjoyed it. And by the way, if you have any doubts, leave them in the comment section as always. I'll
+
+209
+00:29:47,000 --> 00:29:53,000
+answer as fast as I can. And also leave in the in the comment section and let me know if you would get the 9070 or the
+
+210
+00:29:53,000 --> 00:29:59,000
+5070 or if you didn't get Jesus Christ, I'm I'm messing around the words so much
+
+211
+00:29:59,000 --> 00:30:11,000
+today. If you did, if you indeed get or got the 5070 or the 9070, and if you were thinking about one or the other, and which one did you decide to buy?
+
+212
+00:30:11,000 --> 00:30:16,000
+just let me know in the comment section and see you in the next video guys. Cheers.

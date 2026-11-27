@@ -1,0 +1,423 @@
+1
+00:00:00,000 --> 00:00:07,000
+And the RX 970 XT had a 7% performance increase in the averages and 28%
+
+2
+00:00:07,000 --> 00:00:14,000
+increase in the 1% lows. Hardware accelerated GPU scheduling. It has been
+
+3
+00:00:14,000 --> 00:00:21,000
+released in 2020 for Windows 10 and the first AMD drivers with it were the 20.5.1
+
+4
+00:00:21,000 --> 00:00:27,000
+beta for the RX 5700 XT. Time passes by so fast. And by the way, no more drivers
+
+5
+00:00:27,000 --> 00:00:35,000
+after that, not even for the RX 6000 series, as AMD stated those cards didn't really seem to gain anything from this
+
+6
+00:00:35,000 --> 00:00:41,000
+technology. But of course, now we're in the end of 2026. And hardware accelerated GPU scheduling is kind of
+
+7
+00:00:41,000 --> 00:00:52,000
+mandatory um and very common to be honest, almost as common as a kid with a lunchbox from Minecraft or something like that. And what happens when we launch is that we get kind of sleepy.
+
+8
+00:00:52,000 --> 00:00:57,000
+But I'm going to tell you, you do not want to sleep on today's sponsor.
+
+9
+00:00:57,000 --> 00:01:06,000
+This sponsor is GBT Mo, bringing lots of software deals like 18 months of Google Gemini Pro for only $18
+
+10
+00:01:06,000 --> 00:01:13,000
+with my AG10 discount code. We also have the classic Windows 11 and its several versions like Home Pro, and even the
+
+11
+00:01:13,000 --> 00:01:21,000
+LDSC Enterprise. You also have Office 2024 with a Windows 11 design where you can use my SKG discount code for 25% off
+
+12
+00:01:21,000 --> 00:01:30,000
+getting your Windows 11 key for $26 and Office 2024 for 17. After that, just go to your account, get your serial key,
+
+13
+00:01:30,000 --> 00:01:36,000
+use it on your Windows settings, and you'll have an activated system.
+
+14
+00:01:36,000 --> 00:01:40,000
+And still regarding hardware accelerated GPU scheduling, let's call it hacks.
+
+15
+00:01:40,000 --> 00:01:44,000
+Well, it is even required for such things like the LSS frame generation.
+
+16
+00:01:44,000 --> 00:01:52,000
+So, I would say that most people will not turn it off because most people nowadays use frame generation. And this, of course, for single player games. For
+
+17
+00:01:52,000 --> 00:01:59,000
+single player games, most people will use it, especially since we're in the age of high refresh rate panels. So, 240
+
+18
+00:01:59,000 --> 00:02:09,000
+Hz is quite common right now. The minimum is like 144, 160, and then it's like above that. So, lots of people are
+
+19
+00:02:09,000 --> 00:02:17,000
+using frame generation. And again, to use the LSS frame generation, you need hardware accelerated GPU scheduling. And
+
+20
+00:02:17,000 --> 00:02:23,000
+by the way, what is hardware accelerated GPU scheduling? In theory, hacks is a feature designed to reduce the CPU load
+
+21
+00:02:23,000 --> 00:02:31,000
+during heavy tasks, bypassing most of the operative system scheduling to the hardware, making it more efficient.
+
+22
+00:02:31,000 --> 00:02:39,000
+Nvidia introduced it first for their cards, of course, as they benefited the most because after all these years, their drivers still have a higher CPU
+
+23
+00:02:39,000 --> 00:02:47,000
+overhead than the MD1s as they do most scheduling on the software side, putting more load on the CPU. But what about AMD
+
+24
+00:02:47,000 --> 00:02:56,000
+cards? Because AMD cards do not need hogs feature in order to work their frame generation. So, they don't really need the feature per se for anything
+
+25
+00:02:56,000 --> 00:03:04,000
+else. So, should we turn it on or off for AMD cards? Let's go. Starting with Cyberpunk 2077 with rate tracing
+
+26
+00:03:04,000 --> 00:03:12,000
+enabled. At 1440p, we have no differences in performance with the RX970 XT, but we do have hogs performing
+
+27
+00:03:12,000 --> 00:03:19,000
+better with the RX7900 XTX in both averages and 1% lows. At 4K though, the
+
+28
+00:03:19,000 --> 00:03:29,000
+FPS output is lower and while on enabled deliver slightly better results with both cards, those same results are within the margin of error.
+
+29
+00:03:29,000 --> 00:03:37,000
+Control resonance shows exactly the same with the RX970 XT delivering the same exact
+
+30
+00:03:37,000 --> 00:03:46,000
+performance with or without hags, but with the RX7900 XTX delivering better performance with it enabled. In this
+
+31
+00:03:46,000 --> 00:03:52,000
+case, slightly in the averages and 5% better in the 1% lows. This of course at
+
+32
+00:03:52,000 --> 00:03:59,000
+1440p because at 4K somehow disabling hacks now delivered better results with
+
+33
+00:03:59,000 --> 00:04:06,000
+the RX7900 XTX. Something quite unexpected to be honest.
+
+34
+00:04:06,000 --> 00:04:14,000
+Now we have arc rather and we have more of the same with the results delivered by the RX970 XT being equal with ax on
+
+35
+00:04:14,000 --> 00:04:23,000
+or off but with the RX7900 XTX performing slightly better with it enabled. At 4K though we had a small
+
+36
+00:04:23,000 --> 00:04:34,000
+performance drop in the 1% lows with hacks on. But since this is a gameplay well it could have been with a slight stutter that happened in the runs that we made.
+
+37
+00:04:34,000 --> 00:04:41,000
+Fors Horizon 6 at 1440p shows nothing different to be honest with all results being within the margin of error with
+
+38
+00:04:41,000 --> 00:04:49,000
+the RX7900 XTX pending to perform better with hacks on. And this obviously does
+
+39
+00:04:49,000 --> 00:04:56,000
+not change at 4K where the results are all the same with both cards.
+
+40
+00:04:56,000 --> 00:05:03,000
+Fortnite on the other hand showed different results at 1440p when using the replay feature. The RX 9070 XT
+
+41
+00:05:03,000 --> 00:05:11,000
+finally showed better performance in both averages and 1% lows with hacks enabled, which is a first in this video.
+
+42
+00:05:11,000 --> 00:05:18,000
+While the RX7900 XTX showed slightly better averages, but lower 1% lows. At
+
+43
+00:05:18,000 --> 00:05:25,000
+4K, the RX7900 XTX, well, results got leveled, but the RX970 XT still
+
+44
+00:05:25,000 --> 00:05:32,000
+delivered higher performance with hacks enabled, which shows that in some titles, the newer cards can still
+
+45
+00:05:32,000 --> 00:05:41,000
+benefit from hacks, hardware accelerated GPU scheduling. And that's way more noticeable in PUBG.
+
+46
+00:05:41,000 --> 00:05:47,000
+Actually, this is the first game where the difference is real and would be noticeable in real world gaming. At
+
+47
+00:05:47,000 --> 00:05:54,000
+1440p, the RX 7900 XTX had 6% better averages with hacks enabled, and the
+
+48
+00:05:54,000 --> 00:06:01,000
+RX970 XT had a 7% performance increase in the averages and 28%
+
+49
+00:06:01,000 --> 00:06:08,000
+increase in the 1% lows, putting it in the smoothness level of the RX7900 XTX,
+
+50
+00:06:08,000 --> 00:06:15,000
+even though it has lower averages. At 4K, things get more or less maintained with the averages increased being lower
+
+51
+00:06:15,000 --> 00:06:23,000
+because of course for both cards the resolution is higher so the FPS output is lower. But with the RX 9070 XT now
+
+52
+00:06:23,000 --> 00:06:35,000
+benefiting from a whooping 37% increase in the 1% lows, delivering a much smoother gameplay with hacks enabled.
+
+53
+00:06:35,000 --> 00:06:44,000
+And while Fortnite and PUBG delivered some fun results, Stalker 2 brings us back to the usual ones where both cards delivered around the same FPS numbers
+
+54
+00:06:44,000 --> 00:06:53,000
+with only a slight increase for the RX7900 XTX with hacks enabled. And being 1440p or 4K doesn't really affect the
+
+55
+00:06:53,000 --> 00:06:58,000
+results. So, I guess there's nothing really more to see here.
+
+56
+00:06:58,000 --> 00:07:06,000
+Mortal Shell 2, though at 1440p shows both cards not delivering slightly higher averages when enabling hacks. And
+
+57
+00:07:06,000 --> 00:07:15,000
+even though the difference is small, well, this is one of the few games where the RX970 XT delivers an average increase above the margin of error,
+
+58
+00:07:15,000 --> 00:07:23,000
+which I usually consider at max 2%. And it is exactly the same at 4K. And to be honest, these results are quite meh
+
+59
+00:07:23,000 --> 00:07:35,000
+compared to the previous ones, of course, but just come to show that in a big chunk of games, disabling hardware accelerated GPU scheduling won't boost your FPS in games.
+
+60
+00:07:35,000 --> 00:07:44,000
+In fact, it is the opposite for almost every single game like in Restance Play series where Hags delivered at 1440p
+
+61
+00:07:44,000 --> 00:07:51,000
+better results for both cards. In this case, 4% better with the RX970 XT and 3%
+
+62
+00:07:51,000 --> 00:07:58,000
+better with the RX7900 XTX. And even though at 4K the FPS output diminishes,
+
+63
+00:07:58,000 --> 00:08:08,000
+um, we can still see hugs delivering slightly better results overall. So, in my opinion, it makes no sense to disable it.
+
+64
+00:08:08,000 --> 00:08:14,000
+And to finalize, we have Resident Evil Reququum. And now we have mixed results.
+
+65
+00:08:14,000 --> 00:08:24,000
+At 1440p, the RX970 XT delivered virtually the same results with hacks enabled or disabled, but the RX7900 XTX
+
+66
+00:08:24,000 --> 00:08:32,000
+now delivered a smoother gameplay with it disabled, meaning that it got less stutters. And at 4K, we had the same
+
+67
+00:08:32,000 --> 00:08:41,000
+exact thing happening, of course, but now for the RX970 XT as well, that also had slightly higher 1% lows with hacks
+
+68
+00:08:41,000 --> 00:08:52,000
+disabled. Honest truth, you wouldn't really notice the difference in real gameplay, but the fact is in this game, hacks disabled is slightly better.
+
+69
+00:08:52,000 --> 00:08:54,000
+Interesting.
+
+70
+00:08:54,000 --> 00:09:00,000
+And as we move to the averages, we can see that in fact the best choice is to simply leave hardware accelerated GPU
+
+71
+00:09:00,000 --> 00:09:08,000
+scheduling enabled as performance-wise the difference is virtually null, a maximum of 3% and some games like
+
+72
+00:09:08,000 --> 00:09:17,000
+Fortnite, PUBG, and most likely some other competitive games benefit a lot from it. And even at 4K where the FPS
+
+73
+00:09:17,000 --> 00:09:24,000
+output was quite lower, well, hardware accelerated GPU scheduling being enabled just makes sense as the performance
+
+74
+00:09:24,000 --> 00:09:30,000
+differences are all within the margin of error.
+
+75
+00:09:30,000 --> 00:09:37,000
+And well, as you saw, the differences were mostly in games where we had a high FPS number and games that were very CPU
+
+76
+00:09:37,000 --> 00:09:44,000
+driven. And thinking about it, well, I had these tests done a couple of weeks ago, to be honest, more than a month ago. I believe this was my brother that
+
+77
+00:09:44,000 --> 00:09:53,000
+made the tests. And thinking about it, I believe that I should have tested more games reliable on the CPU since hacks actually decreases the CPU overhead and
+
+78
+00:09:53,000 --> 00:10:01,000
+it seems to decrease the CPU overhead quite more on the 9070 XT cards, meaning that the 9000 series actually work way
+
+79
+00:10:01,000 --> 00:10:10,000
+better with hardware accelerated GPU scheduling when it comes to CPU performance like we saw in PUBG. And I believe that would happen again,
+
+80
+00:10:10,000 --> 00:10:17,000
+especially on the 1% lows if we test other games like for example League of Legends, let's say other games that are
+
+81
+00:10:17,000 --> 00:10:26,000
+mostly not CPU heavy but CPU dependent games that are not CPU heavy but CPU dependent instead. And if we tested CPU
+
+82
+00:10:26,000 --> 00:10:32,000
+heavy games, I believe that we we would see around the same like for example games like Battlefield, Call of Duty.
+
+83
+00:10:32,000 --> 00:10:40,000
+And I believe that I should have told my brother to test those games as well. I believe that I actually told him to test Battlefield 6, but now the maps uh
+
+84
+00:10:40,000 --> 00:10:48,000
+aren't featuring bots once again. So, it's kind of messed up. I don't really know why. It is what it is. Uh but yeah, I believe that's the case. As of now,
+
+85
+00:10:48,000 --> 00:10:56,000
+disabling with both these cards, disabling hardware accelerated GPU scheduling made no difference. And to be honest, in most cases, it made those
+
+86
+00:10:56,000 --> 00:11:03,000
+cards perform worse. So, people saying that they need to disable hardware accelerated GPU scheduling in in order
+
+87
+00:11:03,000 --> 00:11:11,000
+to have better or higher average FPS and better smoothness. Well, I don't really know what to tell you guys. I tested this several times and I tested this
+
+88
+00:11:11,000 --> 00:11:20,000
+several times across the years and never have I ever saw a result where hardware accelerated GPU scheduling off delivered
+
+89
+00:11:20,000 --> 00:11:24,000
+better performance or at least any meaningful difference in between both.
+
+90
+00:11:24,000 --> 00:11:31,000
+But I also need to be honest and truthful here. And there are two cases where hags off can actually be
+
+91
+00:11:31,000 --> 00:11:39,000
+beneficial bene benefical beneficial. It can be a good thing for you guys. And the first case is in virtual reality. If
+
+92
+00:11:39,000 --> 00:11:46,000
+you are an avid VR player, Hags Off might actually help. But again, that's not for all cases. In most cases, hacks
+
+93
+00:11:46,000 --> 00:11:55,000
+on will still be better. But again, for older cards mixed up with VR, Hags Off might be the way to go. Or for some
+
+94
+00:11:55,000 --> 00:12:04,000
+specific issue that that you're having in a specific game, well, Hags Off might also help. But again, those are very specific issues. I would have to test
+
+95
+00:12:04,000 --> 00:12:12,000
+like 50 or 60 games with Hags on versus off in order to actually um bring some games where hags off would be better.
+
+96
+00:12:12,000 --> 00:12:20,000
+And again, I would have to test also older cards. If you have an RX 7000 series or 9000 series, so fairly recent
+
+97
+00:12:20,000 --> 00:12:27,000
+cards like from the previous two generations, uh I would say like 2022 and above, you're completely fine.
+
+98
+00:12:27,000 --> 00:12:34,000
+Absolutely no need. If you have older cards than that, well, maybe maybe you should consider disabling hacks just to
+
+99
+00:12:34,000 --> 00:12:43,000
+see if it works better for your games or not. But again, generally, in my opinion, it does not. Just keep it enabled and enjoy your game plays. If
+
+100
+00:12:43,000 --> 00:12:51,000
+you're having issues, the issues are most likely from other things other [music] than hacks. And well guys, thank you very much for watching. Hope you
+
+101
+00:12:51,000 --> 00:12:59,000
+enjoyed the video. Leave your comment in the comment section as always. Um, well, it is what it is. More of the same, just sideby-side comparisons. On the next
+
+102
+00:12:59,000 --> 00:13:08,000
+videos, we'll be testing way more interesting things. I'll be testing the newer implementations of the LSS5 on AMD side by side. basically comparing one
+
+103
+00:13:08,000 --> 00:13:16,000
+mod versus the other in terms of quality and performance since we have huge performance increases when it comes to the LSS5 on AMD. We have the new Daniel
+
+104
+00:13:16,000 --> 00:13:24,000
+Blank mode. We have AMD LSS5 2.5 that also increase the performance a lot and quality. So, we have lots of things to
+
+105
+00:13:24,000 --> 00:13:32,000
+test here. Ray reconstruction to RA regeneration mods. So, I'll be testing that ASAP. Thank you very much again.
+
+106
+00:13:32,000 --> 00:13:37,000
+Leave your comment in the comment section. Thank you very much for watching and see you in the next video. Cheers.

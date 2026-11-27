@@ -1,0 +1,579 @@
+1
+00:00:00,000 --> 00:00:07,000
+Hey guys, welcome to my channel. A lot of people ask me if I can test different limiters in competitive games, competitive shooters like Counter Strike
+
+2
+00:00:07,000 --> 00:00:15,000
+2 in front of us. I normally don't play those games, but here we are. It's Counter Strike 2. And I've checked online how professionals play this game.
+
+3
+00:00:15,000 --> 00:00:24,000
+And apparently the professional settings are 4x3. It stretches the screen, makes the target a little bit bigger, wider,
+
+4
+00:00:24,000 --> 00:00:32,000
+easier to shoot, and very low resolution below 1080p. And what we've got in front of us is Rivet tuner statistics server
+
+5
+00:00:32,000 --> 00:00:41,000
+from MSI Afterburner. So it's preconfigured pretty much. And on the right hand side, these green numbers is
+
+6
+00:00:41,000 --> 00:00:48,000
+Nvidia frame view. It's a very simple app. It looks simple, but it's based on Intel present mode, which is actually
+
+7
+00:00:48,000 --> 00:00:54,000
+very advanced app. And what we need from this app is PCL, which is PC latency.
+
+8
+00:00:54,000 --> 00:01:06,000
+It's not full latency, but give us some idea. And we've got remember this number above four and a half more or less four and a half but slightly more on average.
+
+9
+00:01:06,000 --> 00:01:14,000
+And let me apply one of the heaviest limiters which is rivet tuner statistic server and front edge sync which is not
+
+10
+00:01:14,000 --> 00:01:23,000
+the default one. It's optional one. So I will show you the settings. So what I've did, I've changed this one, this one
+
+11
+00:01:23,000 --> 00:01:30,000
+front edge sync from the default async and I disabled that. Okay. And because I
+
+12
+00:01:30,000 --> 00:01:38,000
+was getting slightly above 700 FPS, let's me do 700. So slightly below. And let me reset the numbers.
+
+13
+00:01:38,000 --> 00:01:41,000
+And as you can see, the latency dropped.
+
+14
+00:01:41,000 --> 00:01:49,000
+Now it's very often below four. It's slightly above, but less than it used to be. But as you can see, the 1% low is
+
+15
+00:01:49,000 --> 00:01:58,000
+actually higher and 01% also higher, more stable. So the idea is you use the limiter and it improves frame pacing. So
+
+16
+00:01:58,000 --> 00:02:06,000
+even though you have the same FPS, it's supposed to be smoother. However, it's such an absurdly high FPS, it shouldn't
+
+17
+00:02:06,000 --> 00:02:13,000
+matter. The more important is this one here. Why it's improved and how different limiters affect latency
+
+18
+00:02:13,000 --> 00:02:22,000
+differently. And some of you may ask, bro, why your FPS is so low? That's the challenge I'm facing. If I record
+
+19
+00:02:22,000 --> 00:02:31,000
+everything, all the desktop, every app that is on top of the game, I need to use this setting. And unfortunately, this settings add very heavy heat to
+
+20
+00:02:31,000 --> 00:02:39,000
+performance. So when I change to that and I record only the game and I will disable that and I will go back to the game. So if I'm recording like that, I'm
+
+21
+00:02:39,000 --> 00:02:47,000
+getting better performance, more stable, better 1% lows. Unfortunately, I cannot show you any other overlays.
+
+22
+00:02:47,000 --> 00:02:54,000
+It is what it is. So, I need to get that very big hit to performance to even show you what I'm doing. So, I'm applying
+
+23
+00:02:54,000 --> 00:03:01,000
+that and I'm disabling that. And the performance is much lower. The recommended way to test latency in this
+
+24
+00:03:01,000 --> 00:03:08,000
+game is to use very specific map to test latency. And let me disable that. So,
+
+25
+00:03:08,000 --> 00:03:17,000
+I've got the map. It's in workshops map and CS2 latency test. As you can see, this test is nothing but an empty map
+
+26
+00:03:17,000 --> 00:03:25,000
+for LDAT usage. And that device you put on a screen and measures the real
+
+27
+00:03:25,000 --> 00:03:33,000
+latency because the PCL from Nvidia Frame View app that you see on the screen now. It's not full latency. it
+
+28
+00:03:33,000 --> 00:03:42,000
+completely ignores your screen and your screen is usually the biggest bottleneck in terms of latency. Okay, so that's the
+
+29
+00:03:42,000 --> 00:03:50,000
+map and as you can see the map is extremely light. I've got very low usage on CPU and GPU but the game is limited
+
+30
+00:03:50,000 --> 00:03:59,000
+to only 1,000 FPS. So I cannot go above that. I think you can do you can remove the limit but I don't know how. And as
+
+31
+00:03:59,000 --> 00:04:06,000
+you can see, this room is extremely simple with only one white window. This window is is very important because it's
+
+32
+00:04:06,000 --> 00:04:13,000
+a testing. The laser like laser sensor on the device measure how quickly you
+
+33
+00:04:13,000 --> 00:04:23,000
+can move the mouse and how quickly how is the delay. And on this map, we're getting 900 FPS. And let me lock to 950.
+
+34
+00:04:23,000 --> 00:04:29,000
+Yeah, let me lock to 950 and see if it lowers the latency or not in this case.
+
+35
+00:04:29,000 --> 00:04:36,000
+Again, we're using one of the heaviest limiter, front edge sync. And in this case,
+
+36
+00:04:36,000 --> 00:04:46,000
+it really doesn't matter much. It really doesn't matter much. Okay, let me put lower like 800. Let's see 800. So now
+
+37
+00:04:46,000 --> 00:04:54,000
+I'm recording very heavy recording. So very heavy hit to performance. And if you wonder how I even apply Rivet tuner
+
+38
+00:04:54,000 --> 00:05:02,000
+on Counter Strike, I went there properties and I've done that. By the way, I don't recommend doing that any
+
+39
+00:05:02,000 --> 00:05:14,000
+thirdparty software on competitive games. It's very risky. Okay guys, and let's talk about results. PC latency, as I mentioned before, it's software only.
+
+40
+00:05:14,000 --> 00:05:23,000
+It ignores your monitor. It doesn't care if your monitor is 30 Hz, 60 Hz potato monitor, or 500, 700, 1,000 Hz. It will
+
+41
+00:05:23,000 --> 00:05:33,000
+completely ignore this data. It only cares about FPS itself. And what's happening inside your PC, PC latency,
+
+42
+00:05:33,000 --> 00:05:41,000
+and at very high FPS, it's like with real money. If you really rich, you've got a lot of money and you've got a lot
+
+43
+00:05:41,000 --> 00:05:49,000
+of FPS doesn't matter what you do. Any decision, any investment, any limiter pretty much doesn't matter. All limiters
+
+44
+00:05:49,000 --> 00:05:58,000
+barely do anything and they feel like a good decision. On the other hand, if you have very little FPS, every limiter
+
+45
+00:05:58,000 --> 00:06:08,000
+makes a massive difference. It adds a lot of latency, but also can improve smoothness. When you have 900 FPS,
+
+46
+00:06:08,000 --> 00:06:15,000
+there's nothing to improve. You brute force with 900 FPS. Of course, it's going to feel smooth. Doesn't matter how
+
+47
+00:06:15,000 --> 00:06:23,000
+bad the frame pacing will be. But here you go. This is 900 FPS and on my TV
+
+48
+00:06:23,000 --> 00:06:30,000
+only 144 hertz. I limited to 138 138
+
+49
+00:06:30,000 --> 00:06:37,000
+FPS. An in-game limiter is actually the best. Obviously, it's very common
+
+50
+00:06:37,000 --> 00:06:44,000
+knowledge. Only 6 millisecond. Every other limiter adds quite a lot. But again, it's very low FPS. And I didn't
+
+51
+00:06:44,000 --> 00:06:50,000
+mention that before, but my TV has dual mode. It's 4K and 144 hertz, but at
+
+52
+00:06:50,000 --> 00:06:58,000
+1080p, it supports 240 Hz, but without VRR. And actually, this one was very
+
+53
+00:06:58,000 --> 00:07:06,000
+interesting. I will mention that in a moment as well. But I could test VSYNC again internal only. It gave me 14 and a
+
+54
+00:07:06,000 --> 00:07:14,000
+half milliseconds. And now let me add the results from the tool from the latency testing tool. So the black bar
+
+55
+00:07:14,000 --> 00:07:24,000
+is showing real latency at least according to the device click to photon latency on that screen when you measure the total latency including your screen.
+
+56
+00:07:24,000 --> 00:07:33,000
+And as you can see this is less than 2 milliseconds theoretical just the PC latency. and click to photon 12 almost
+
+57
+00:07:33,000 --> 00:07:40,000
+12 milliseconds so huge difference and that's the best case scenario because I had to do each settings few times
+
+58
+00:07:40,000 --> 00:07:48,000
+because the results varies a little bit sometimes you get a little bit better sometimes a little bit worse so that was the best case scenario but it was going
+
+59
+00:07:48,000 --> 00:07:55,000
+even to 15 milliseconds real latency so very big difference and because your
+
+60
+00:07:55,000 --> 00:08:03,000
+monitor adds a lot of latency on top well depends what monitor But even if you've got amazing monitor, it still
+
+61
+00:08:03,000 --> 00:08:12,000
+adds quite a lot of latency. It kind of waters down the difference between different limiters, at least in total
+
+62
+00:08:12,000 --> 00:08:20,000
+latency. So that's the real numbers according to the device. Click to photon in-game limiter remains to be the
+
+63
+00:08:20,000 --> 00:08:28,000
+quickest, the lightest, the most responsive at 17.12. But again, it's very low FPS because I'm using a TV. I'm
+
+64
+00:08:28,000 --> 00:08:35,000
+not a competitive gamer. If you are a competitive gamer, then you play probably closer to 500 Hz or at least
+
+65
+00:08:35,000 --> 00:08:44,000
+240 Hz, I guess. And that would be lower, but also the difference would be smaller as well. And as you can see,
+
+66
+00:08:44,000 --> 00:08:51,000
+it's nowhere as dramatic as when you compare PC latency only. And Vync at 240
+
+67
+00:08:51,000 --> 00:08:59,000
+Hz, as you can see, yeah, obviously it's better than VC 144 Hz. But ladies and gentlemen, what I discovered when using
+
+68
+00:08:59,000 --> 00:09:09,000
+the latency testing tool, it blew my mind. It's better here because it's more FPS. It's 240 FPS comparing to this one.
+
+69
+00:09:09,000 --> 00:09:17,000
+But when I limit to the same FPS, like 120 or 138,
+
+70
+00:09:17,000 --> 00:09:26,000
+240 Hz on that specific Chinese TV was slower than 144 Hz. like how come this
+
+71
+00:09:26,000 --> 00:09:35,000
+is impossible? This this is literally impossible. But it's a Chinese TV. I've done some research and apparently the
+
+72
+00:09:35,000 --> 00:09:42,000
+screen itself is too slow to properly support 240 Hz. The response time of
+
+73
+00:09:42,000 --> 00:09:51,000
+every pixel. The pixels don't change fast enough to support 240 Hz. And maybe something else add to latency as well.
+
+74
+00:09:51,000 --> 00:10:00,000
+at 240 Hz except of Vync, it's slower than 144 Hz. And I wonder if there are
+
+75
+00:10:00,000 --> 00:10:07,000
+more monitors when at max settings it's actually slower than the lower settings.
+
+76
+00:10:07,000 --> 00:10:15,000
+It's still I can't believe it's even happened. I would never believe that if I wouldn't see with my own eyes, but
+
+77
+00:10:15,000 --> 00:10:23,000
+it's a Chinese TV. Everything is possible, I guess. And the results for single player game Cyberpunk, there are few interesting results. As I mentioned
+
+78
+00:10:23,000 --> 00:10:31,000
+before, 144 hertz were measuring click to photon latency was giving me better results
+
+79
+00:10:31,000 --> 00:10:38,000
+than at 140 Hz. And again, I wonder if there are more cheap Chinese monitors
+
+80
+00:10:38,000 --> 00:10:46,000
+that are slower at max refresh rate than like one step lower. I wonder. This took
+
+81
+00:10:46,000 --> 00:10:54,000
+me by surprise. And another big surprise for me was that in-game limiter at 120 fps measure with click to photon tool is
+
+82
+00:10:54,000 --> 00:11:01,000
+about the same as for example async or back end sync the same pretty much the
+
+83
+00:11:01,000 --> 00:11:09,000
+ame front end sync slightly higher just three milliseconds longer but basically irrelevant it's single player game it
+
+84
+00:11:09,000 --> 00:11:15,000
+really doesn't matter AMD chill from drivers level about identical frame rate
+
+85
+00:11:15,000 --> 00:11:24,000
+target control higher but it's very unique in this game and I will show you in a moment because all those limiters
+
+86
+00:11:24,000 --> 00:11:32,000
+also affect VRR data and I've tested frame pacer now I know frame pacers got a new version I've tested previous
+
+87
+00:11:32,000 --> 00:11:41,000
+version I think it was called 0.5 so it's still early access and that version of the app was giving me exactly the
+
+88
+00:11:41,000 --> 00:11:51,000
+same latency as front end sync pretty much identical ical. By the way, don't even try to use those apps with online games because it's a third party app.
+
+89
+00:11:51,000 --> 00:11:58,000
+Now, Special K, I'm a little bit surprised. I think it can be my error with measurement, but I've done like
+
+90
+00:11:58,000 --> 00:12:07,000
+three times each test. And the average I've got was 25 milliseconds, but usually when I'm testing the VRR, the
+
+91
+00:12:07,000 --> 00:12:16,000
+default limiter is usually the same async for me. So I'm surprised I was getting more and I normally getting more
+
+92
+00:12:16,000 --> 00:12:23,000
+like bigger difference between normal and latent comparing to VRR. So this two
+
+93
+00:12:23,000 --> 00:12:31,000
+I usually get the same result as front end sync anyway pretty much is the same pretty much the same results again
+
+94
+00:12:31,000 --> 00:12:39,000
+margin of error over here. So guys, this test was done obviously on my PC and the results can be very different on
+
+95
+00:12:39,000 --> 00:12:47,000
+different PCs, on different games at different FPS level. As you can see at the beginning of the video, when I use
+
+96
+00:12:47,000 --> 00:12:54,000
+one of the heaviest limiter, front end sync, I lowered the latency, but in this
+
+97
+00:12:54,000 --> 00:13:00,000
+case it adds a lot of latency. And you wonder why is that? Well, the reason is
+
+98
+00:13:00,000 --> 00:13:09,000
+when you at 100% GPU utilization, you get penalty in latency. When you lower
+
+99
+00:13:09,000 --> 00:13:18,000
+FPS and make your GPU give your GPU a room to breathe, it can lower the latency even when you using one of the
+
+100
+00:13:18,000 --> 00:13:25,000
+heaviest limiters. So, the results can be very different for you and for everybody else. But that's results are
+
+101
+00:13:25,000 --> 00:13:32,000
+for me when I lower the FPS quite substantially lower than my PC could
+
+102
+00:13:32,000 --> 00:13:41,000
+handle. But if I was closer to 100% it would be closer together or even reverted. Another aspect I didn't
+
+103
+00:13:41,000 --> 00:13:50,000
+mention before is how different limiters can affect VRR stability, but also some monitors have more stable VR and some
+
+104
+00:13:50,000 --> 00:13:58,000
+other monitors have that VR very unstable. And I will show you an example of probably a world record of most
+
+105
+00:13:58,000 --> 00:14:05,000
+unstable VRR I've ever seen. Guys, look at this.
+
+106
+00:14:05,000 --> 00:14:08,000
+Look at this number.
+
+107
+00:14:08,000 --> 00:14:18,000
+Between 60 Hz and 300 Hz, bro.
+
+108
+00:14:18,000 --> 00:14:26,000
+And now let me show you in game limiter in Counter Strike. Yeah, in-game limiter in Counter Strike. And I limit at 120
+
+109
+00:14:26,000 --> 00:14:34,000
+Hz, not 138 like it's normally advised for VRR, but much lower to give more
+
+110
+00:14:34,000 --> 00:14:42,000
+gap, more briefing room before max refresh rate. Let's take a look. So, this is VRR data from my TV. As you can
+
+111
+00:14:42,000 --> 00:14:50,000
+see, very good data because I've got fractions. So, very precise and very quick. And this is only 120 fps. Look
+
+112
+00:14:50,000 --> 00:14:57,000
+how unstable it is. And occasionally hitting maximum refresh rate over 140.
+
+113
+00:14:57,000 --> 00:15:05,000
+Insane. And for comparison, this is front end sync. Look, front end.
+
+114
+00:15:05,000 --> 00:15:10,000
+Less than one FPS. It's a fraction of FPS instability.
+
+115
+00:15:10,000 --> 00:15:21,000
+Massive difference. Very few people talk about the fact that different limiters can greatly greatly affect your VRR stability. And every game is different.
+
+116
+00:15:21,000 --> 00:15:30,000
+Like in Counter Strike, front end sync gives the most stability. But in Cyberpunk, the most stable for me
+
+117
+00:15:30,000 --> 00:15:40,000
+personally is AMD frame rate target control. So this is frame rate target control in Cyberpunk. Again, only one
+
+118
+00:15:40,000 --> 00:15:46,000
+FPS difference, less than one.
+
+119
+00:15:46,000 --> 00:15:53,000
+On the other hand, in-game limiter is not that bad in this game. It's very, very good, but not as good as you can
+
+120
+00:15:53,000 --> 00:15:57,000
+see. So, there are different levels of stability.
+
+121
+00:15:57,000 --> 00:16:06,000
+Stable, it's not bad. It's really good actually. It's it's quite good, but not amazing. And some of you may ask, and what about Linux? Well, there is good
+
+122
+00:16:06,000 --> 00:16:15,000
+and bad news. The bad news, you've got extremely limited options. Basically, at the moment, is only Mango and that's how
+
+123
+00:16:15,000 --> 00:16:24,000
+you apply. You just put Mango Hut in lunch options and then you use app like Mango Juice or Go Verle and you change
+
+124
+00:16:24,000 --> 00:16:31,000
+the limiter from late to early. And in this case, yeah, I've got perfect numbers and it's very good. It's very
+
+125
+00:16:31,000 --> 00:16:39,000
+good, very stable VRR, but I cannot test latency. I don't have tools to test latency on Linux, unfortunately. I like
+
+126
+00:16:39,000 --> 00:16:47,000
+how it feels, but that's the only thing I can tell you. And I also got this graph relationship between FPS and frame
+
+127
+00:16:47,000 --> 00:16:52,000
+time. And as you can see, this is 30 FPS. Massive difference between 60 fps.
+
+128
+00:16:52,000 --> 00:17:00,000
+But then you've got diminishing return very quickly. So look, 120 fps and 240
+
+129
+00:17:00,000 --> 00:17:06,000
+fps, you've got half, but it's only 4 milliseconds difference. And then you
+
+130
+00:17:06,000 --> 00:17:15,000
+need to pay a lot of money to be able to take advantage of let's say 500 htz monitor. And the difference is becoming
+
+131
+00:17:15,000 --> 00:17:22,000
+less and less dramatic. But the difference between 60 Hz and 120 or 144
+
+132
+00:17:22,000 --> 00:17:31,000
+hertz is huge. It's massive, enormous, gigantic. So my personal favorite limiter is front edge sync which is part
+
+133
+00:17:31,000 --> 00:17:42,000
+of rivet tuner statistics server which is also part of MSI. You can use it on its own but I think it's easier with MSI app and that's the setting I'm using.
+
+134
+00:17:42,000 --> 00:17:50,000
+Obviously you put different frame rate limit and a lot of people were asking me how I reset numbers in Rivet tuner and
+
+135
+00:17:50,000 --> 00:17:55,000
+you need to set up a hotkey for this one in benchmark app begin recording.
+
+136
+00:17:55,000 --> 00:18:01,000
+I set it up. It's not the default. I don't know what is the default, but it's the same for me on Linux and Windows.
+
+137
+00:18:01,000 --> 00:18:10,000
+So, I set to shift plus F4, but you set your own. And that's how you reset the numbers. And on Linux is very easy. My
+
+138
+00:18:10,000 --> 00:18:19,000
+favorite is early limiter, but I play only single player games. I have no idea how much latency it adds. And guys, if
+
+139
+00:18:19,000 --> 00:18:22,000
+you have any questions, I highly recommend our Discord channel.
+
+140
+00:18:22,000 --> 00:18:31,000
+Absolutely amazing place. plenty of people much smarter than me that can help you find the sweet spot for you, for your game, for your PC. The best
+
+141
+00:18:31,000 --> 00:18:38,000
+solution that fits your need for latency or whatever your priority is. If it's smoothness, then smoothness. If it's
+
+142
+00:18:38,000 --> 00:18:45,000
+VRR, then VR. If it's latency, then latency. But if you are competitive gamer, it seems to me that the best
+
+143
+00:18:45,000 --> 00:18:56,000
+solution is in-game limiter because it gives the lowest latency and you get so much FPS anyway. you brute force. So, the smoothness really doesn't matter.
+
+144
+00:18:56,000 --> 00:19:02,000
+With 500, 600, 900 FPS, it's smooth enough already. And hey guys, thank you
+
+145
+00:19:02,000 --> 00:19:07,000
+for watching and see you in the next

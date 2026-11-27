@@ -13,7 +13,7 @@ This file holds no pick of its own: it feeds the GPU picks ([gpu.md](gpu.md)), t
 The user asked that the builds follow what current GPU-bound games demand.
 Notes 199 to 239 (Daniel Owen, April-September 2026) test 2026 releases on this build's GPU classes; videos 197, 198 and 202 are Hardware Unboxed Q&As on GPU and PC aging.
 All FPS are on a Ryzen 7 9800X3D unless stated; most game tests read the on-screen counter, so treat single figures as about ±5 FPS (inference).
-Video 196 (Hardware Unboxed, Top 5 GPUs, November 2026) is still missing: its captions returned HTTP 429.
+Video 196 (Hardware Unboxed, Top 5 GPUs, November 2026) is a US price guide with no game tests; its picks are in [gpu.md](gpu.md).
 
 **Official requirements (the "high 1440p" tier is where this build sits):**
 

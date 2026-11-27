@@ -4,13 +4,15 @@
 - **Title:** 5800X3D vs. 9800X3D, The "Real-World" Gaming Difference Benchmarked
 - **URL:** https://www.youtube.com/watch?v=PGd7VKud2h0
 - **Date:** 2026-11-17
-- **Transcript:** none on YouTube when recorded (`no-captions`). The data below comes from the text the user pasted; the video's chapters match it.
+- **Transcript:** `sources/transcripts/20261117_5800x3d-vs-9800x3d-the-real-world-gaming-difference_PGd7VKud2h0/`, YouTube's automatic captions pasted by the user from the transcript panel on 2026-11-27 (the download script returned `no-captions`, then HTTP 429). The note was first written from an earlier paste; the panel text adds the numbers marked below.
+- **Sponsor:** Sapphire (Nitro+ Radeon 9000 and X870 boards; not recorded).
 
 ## Test setup
 
 - CPU: 1080p, RTX 5090, medium and ultra presets.
 - GPU: RTX 5090, RTX 5080, RX 9070 XT and RX 9060 XT on a 9800X3D at 1080p, 1440p and 4K.
 - The new chart overlays each GPU's **1% lows** on the CPU chart.
+- Why 1080p and not 720p: at 720p some games lost frame rate on the RTX 5090, which HUB puts down to too little pixel work to use all its cores.
 
 ## Historical evidence on the method
 
@@ -26,9 +28,10 @@ Takeaway: more cores (3950X, 16 cores) did not buy gaming longevity. The 1080p t
 
 | Game | Key result |
 |---|---|
-| Marvel Rivals | 9800X3D +47% (medium), 1% low +30%; +34% on ultra. The 5800X3D only limits the 5090 at 1080p ultra, and the 5090 and 5080 on medium. At 1440p it only limits the 5090. At 4K, no GPU. |
-| Space Marine 2 | 9800X3D +45% avg, +51% 1% low. The 5800X3D limits the 5090, 5080 and 9070 XT. At 1080p medium it even limits the 9060 XT. **On ultra, 5800X3D + 9060 XT is a balanced pairing.** At 1440p the 9060 XT becomes the bottleneck. |
-| AC Black Flag Resynced | Avg only +6% (medium) and +3% (ultra high), but **1% low +40% (medium) and +26% (ultra high)**. At native 1440p the 5800X3D only limits the 5090. 4K ultra high sits around 60 FPS. |
+| Starfield (launch review, 1080p ultra, RTX 4090) | 9800X3D 140 FPS vs 5800X3D 93 FPS; an RTX 4080 at 4K gives about 40 FPS, so the 4080 limits first, until settings are lowered for a 144 Hz target |
+| Marvel Rivals | 9800X3D +47% (medium), 1% low +30%; +34% on ultra. The 5800X3D only limits the 5090 at 1080p ultra, and the 5090 and 5080 on medium. At 1440p it only limits the 5090, not the 5080 or 9070 XT. At native 4K, no GPU; the 5090 is under 100 FPS at 4K ultra. |
+| Space Marine 2 | 9800X3D +45% avg, +51% 1% low. The 5800X3D limits the 5090, 5080 and 9070 XT. At 1080p medium it even limits the 9060 XT. **On ultra, 5800X3D + 9060 XT is a balanced pairing.** At 1440p it still limits the 9070 XT, 5080 and 5090 at any preset, while a 9060 XT becomes the bottleneck. At 4K it limits the 5090 on ultra and the 5080 and 5090 on medium; a 9070 XT or 9060 XT is fine. |
+| AC Black Flag Resynced | Avg only +6% (medium) and +3% (ultra high), but **1% low +40% (medium) and +26% (ultra high)**. At 1080p medium the 5800X3D limits the 5090, 5080 and 9070 XT; at ultra high only the 5090. At native 1440p it only limits the 5090 on medium, and the 5080 loses a few FPS. 4K ultra high sits around 60 FPS. |
 
 ## 14-game average
 
@@ -47,6 +50,9 @@ Takeaway: more cores (3950X, 16 cores) did not buy gaming longevity. The 1080p t
 - Upgrade the CPU only when it stops delivering the FPS you want.
 - The 5800X3D still delivers over 100 FPS, averaging about 140, when the GPU keeps up.
 - 1% lows reveal gaps the average hides.
+- At launch the 5800X3D averaged over 140 FPS, "rubbing shoulders" with the Ryzen 7 7700X (the captions say "77y700X").
+- Space Marine 2 hordes above 100 FPS need a 9800X3D; 90 FPS or less is fine on a 5800X3D.
+- A CPU review is not a system review; the games are tools to measure the CPU.
 
 ## Relevance to the build
 

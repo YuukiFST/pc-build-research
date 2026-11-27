@@ -8,7 +8,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 |---|---|---|---|---|---|
 | 01 | Nvidia CPU overhead: RTX 5060 vs RX 9060 XT vs RTX 5070 | Hardware Unboxed | 2026-11-03 | [note](01-nvidia-cpu-overhead-rtx5060-vs-rx9060xt.md) | builds, cpu-or-gpu-bound, cpu, games-2026, gpu, open-items |
 | 02 | Every 6- and 8-core Ryzen X3D | Hardware Unboxed | 2026-04-11 | [note](02-every-ryzen-x3d-6-8-core.md) | cpu-or-gpu-bound, cpu, open-items |
-| 03 | 5800X3D vs 9800X3D with GPU data | Hardware Unboxed | 2026-11-17 | [note](03-5800x3d-vs-9800x3d-real-world.md) | cpu, gpu, open-items |
+| 03 | 5800X3D vs 9800X3D with GPU data | Hardware Unboxed | 2026-11-17 | [note](03-5800x3d-vs-9800x3d-real-world.md) | cpu, gpu |
 | 04 | New air coolers of 2026 | Hardware Canucks | 2026-10-25 | [note](04-best-new-air-coolers-2026.md) | cooler |
 | 05 | Best coolers of 2025 | Gamers Nexus | 2025-11-29 | [note](05-gn-best-cpu-coolers-2025.md) | cooler, memory, storage |
 | 06 | RTX Spark N1X laptop | JayzTwoCents | 2026-10-28 | [note](06-rtx-spark-laptop.md) | README |
@@ -37,7 +37,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 32 | Ryzen 7 5700X3D review | Gamers Nexus | 2024-02-03 | [note](32-gn-5700x3d-review.md) | builds, cpu |
 | 33 | 5700X3D vs 7500F vs 7600X | Ancient Gameplays | 2024-05-12 | [note](33-ag-5700x3d-vs-7500f-vs-7600x.md) | cpu |
 | 34 | Ryzen 5 7600 review (with PBO) | Gamers Nexus | 2023-01-09 | [note](34-gn-ryzen-5-7600-review.md) | builds, cooler, cpu-or-gpu-bound, cpu, motherboard, psu |
-| 35 | 5700X3D vs 7700X3D vs Core Ultra 5 250K Plus | Ancient Gameplays | 2026-07-16 | [note](35-ag-5700x3d-vs-7700x3d-vs-250k.md) | cpu, open-items |
+| 35 | 5700X3D vs 7700X3D vs Core Ultra 5 250K Plus | Ancient Gameplays | 2026-07-16 | [note](35-ag-5700x3d-vs-7700x3d-vs-250k.md) | cpu |
 | 36 | 5500X3D vs 7600X vs Core Ultra 5 250K | Ancient Gameplays | 2026-06-13 | [note](36-ag-5500x3d-vs-7600x-vs-250k.md) | builds, cooler, cpu |
 | 37 | Core Ultra 7 265K review | Gamers Nexus | 2024-10-27 | [note](37-gn-ultra-7-265k-review.md) | cpu |
 | 38 | Core Ultra 7 265K review | Hardware Unboxed | 2024-10-25 | [note](38-hub-ultra-7-265k-review.md) | cpu |
@@ -157,6 +157,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 152 | RX 6950 XT vs RX 7900 GRE vs RX 9070 | Ancient Gameplays | 2025-04-22 | [note](152-ag-rx-6950-xt-vs-rx-7900-gre-vs-rx-9070.md) | gpu |
 | 153 | Ryzen 7 5800X3D vs Ryzen 7 7700X | Ancient Gameplays | 2022-11-11 | [note](153-ag-5800x3d-vs-7700x.md) | builds, cpu |
 | 154 | 5800X3D on DDR4 vs 9600X/9700X/265K on DDR5 | Lock Gamer Hardware | 2026-07-03 | [note](154-lockgamer-5800x3d-ddr4-vs-ddr5.md) | cpu-or-gpu-bound, cpu |
+| 155 | RX 9070 vs RTX 5070 (with RX 7800 XT, 9070 XT, 4070 Super) | Ancient Gameplays | 2025-06-27 | [note](155-ag-rx-9070-vs-rtx-5070.md) | gpu |
 | 156 | RX 9070 and RX 9070 XT review | Linus Tech Tips | 2025-03-05 | [note](156-ltt-rx-9070-and-9070-xt-review.md) | builds, gpu, open-items, psu |
 | 157 | RX 9070 XT review (Sapphire Pulse) | Gamers Nexus | 2025-03-05 | [note](157-gn-rx-9070-xt-review-sapphire-pulse.md) | gpu |
 | 158 | Ryzen 7 5800X3D vs 7800X3D vs 9800X3D | Ancient Gameplays | 2024-11-06 | [note](158-ag-5800x3d-vs-7800x3d-vs-9800x3d.md) | builds, cpu-or-gpu-bound |
@@ -197,6 +198,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 193 | Ryzen 5 5600X3D vs Ryzen 7 5800X3D | Hardware Unboxed | 2023-08-22 | [note](193-hub-5600x3d-vs-5800x3d.md) | cpu |
 | 194 | Ryzen 7 9800X3D at native 4K (April Fools satire, real data) | Hardware Unboxed | 2025-04-01 | [note](194-hub-9800x3d-4k-satire.md) | cpu-or-gpu-bound |
 | 195 | Best CPU deals, Black Friday 2026 | Hardware Unboxed | 2026-11-23 | [note](195-hub-best-cpu-deals-nov-2026.md) | builds, cpu, storage |
+| 196 | Top 5 best GPUs, November 2026 | Hardware Unboxed | 2026-11-26 | [note](196-hub-top-5-gpus-nov-2026.md) | games-2026, gpu |
 | 197 | AMD GPU mindshare and other Q&A topics | Hardware Unboxed | 2026-11-14 | [note](197-hub-amd-gpu-reputation.md) | games-2026 |
 | 198 | How RTX 30 and Radeon GPUs aged (October 2026 Q&A, part 3) | Hardware Unboxed | 2026-10-17 | [note](198-hub-rtx-30-vs-radeon-aging.md) | games-2026 |
 | 199 | Control Resonant, RX 9070 XT vs RTX 5070 Ti at every preset | Daniel Owen | 2026-09-24 | [note](199-do-control-resonant-9070xt-vs-5070ti.md) | games-2026 |
@@ -241,20 +243,27 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 238 | The Blood of Dawnwalker requirements (April 2026) | Daniel Owen | 2026-04-29 | [note](238-do-blood-of-dawnwalker-requirements-apr.md) | games-2026 |
 | 239 | Assassin's Creed Black Flag Resynced requirements | Daniel Owen | 2026-04-23 | [note](239-do-ac-black-flag-resynced-requirements.md) | games-2026 |
 | 240 | FPS, frame time and PC latency ("it's only 10 extra FPS") | Daniel Owen | 2025-04-09 | [note](240-do-fps-frame-time-latency.md) | cpu, display-and-settings, gpu |
-| 241 | How 1% highs cause 1% lows | Hardware Accent | 2026-11-17 | [note](241-ha-1-highs-cause-1-lows.md) | display-and-settings, open-items |
+| 241 | How 1% highs cause 1% lows | Hardware Accent | 2026-11-17 | [note](241-ha-1-highs-cause-1-lows.md) | display-and-settings |
+| 242 | Are we testing gaming performance wrong? (display-side frame times) | Hardware Accent | 2026-11-10 | [note](242-ha-testing-gaming-performance-wrong.md) | display-and-settings |
 | 243 | V-Sync vs VRR, how to see and measure frame pacing | Hardware Accent | 2026-10-23 | [note](243-ha-vsync-vs-vrr-frame-pacing.md) | display-and-settings |
+| 244 | G-Sync and FreeSync problems: LFC inside the range | Hardware Accent | 2026-10-11 | [note](244-ha-gsync-freesync-lfc-problems.md) | display-and-settings, open-items |
 | 245 | VRR instability under an FPS limiter (Bazzite vs other Linux distros) | Hardware Accent | 2026-10-04 | [note](245-ha-vrr-ruins-performance-tests.md) | display-and-settings |
+| 246 | FPS limiter latency, click to photon (CS2, Cyberpunk) | Hardware Accent | 2026-09-27 | [note](246-ha-limiter-latency-click-to-photon.md) | display-and-settings |
+| 247 | FPS limiters at 120 FPS measured with PresentMon | Hardware Accent | 2026-09-02 | [note](247-ha-fps-limiters-same-fps-smoothness.md) | display-and-settings |
+| 248 | Framepacer vs RTSS vs AMD FRTC at 100 FPS | Hardware Accent | 2026-08-25 | [note](248-ha-framepacer-vs-rtss-vs-amd.md) | display-and-settings |
 | 249 | Framepacer, a one-click FPS limiter for frame pacing | Hardware Accent | 2026-08-24 | [note](249-ha-framepacer-one-click.md) | display-and-settings |
 | 250 | Does higher FPS mean more stutter? Frame rate vs frame time | optimum | 2019-06-15 | [note](250-optimum-higher-fps-more-stutter.md) | display-and-settings |
+| 251 | VRR flicker and LFC behaviour | Hardware Accent | 2026-08-12 | [note](251-ha-vrr-flicker-lfc.md) | display-and-settings, open-items |
 | 252 | The weirdest reasons a game stutters | Hardware Accent | 2026-06-14 | [note](252-ha-weird-reasons-for-stutter.md) | display-and-settings |
 | 253 | Afterburner vs Nvidia FrameView, which 1% lows are real | Hardware Accent | 2026-05-22 | [note](253-ha-afterburner-vs-frameview-1-lows.md) | display-and-settings |
 | 254 | Why every app shows different 1% lows | Hardware Accent | 2026-05-26 | [note](254-ha-why-apps-show-different-1-lows.md) | display-and-settings |
 | 255 | Why 120 FPS looks great on 144 Hz (VRR basics) | Hardware Accent | 2026-05-14 | [note](255-ha-120-fps-on-144hz-vrr.md) | display-and-settings |
-| 256 | Frame limiter latency (RTSS vs Special K vs Radeon Chill) | Hardware Accent | 2026-04-24 | [note](256-ha-frame-limiter-latency-rtss-specialk-chill.md) | display-and-settings, open-items |
+| 256 | Frame limiter latency (RTSS vs Special K vs Radeon Chill) | Hardware Accent | 2026-04-24 | [note](256-ha-frame-limiter-latency-rtss-specialk-chill.md) | display-and-settings |
 | 257 | Making 30 FPS on PC feel like console 30 FPS | Hardware Accent | 2026-05-13 | [note](257-ha-console-like-30-fps-on-pc.md) | display-and-settings |
 | 258 | 120 FPS with 120 FPS 1% lows, too good to be true? | Hardware Accent | 2026-03-06 | [note](258-ha-120-fps-with-120-1-lows.md) | display-and-settings |
 | 259 | Benchmarking might be broken (1% low problem) | Hardware Accent | 2026-03-07 | [note](259-ha-benchmarking-1-low-problem.md) | display-and-settings |
 | 260 | Perfect 120 FPS on Windows and Linux | Hardware Accent | 2026-03-01 | [note](260-ha-perfect-120-fps-windows-linux.md) | display-and-settings |
+| 261 | HAGS on vs off, RX 9070 XT and RX 7900 XTX | Ancient Gameplays | 2026-11-25 | [note](261-ag-hags-on-vs-off.md) | display-and-settings |
 | 262 | Best 1440p gaming monitors of 2026 | Monitors Unboxed | 2026-10-04 | [note](262-mu-best-1440p-monitors-2026.md) | display-and-settings |
 | 263 | ARCTIC Freezer 36 review (AMD 200/123 W, Intel contact frame) | Gamers Nexus | 2024-03-05 | [note](263-gn-arctic-freezer-36-review.md) | cooler, open-items |
 | 264 | Thermalright Phantom Spirit 120 EVO vs 120 SE | Hardware Canucks | 2024-04-17 | [note](264-phantom-spirit-120-evo-review.md) | cooler |
