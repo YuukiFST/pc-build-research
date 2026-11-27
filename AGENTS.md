@@ -73,8 +73,8 @@ Record what you find as a sheet, as in the workflow above.
 - Skip every video from the **PC Builder** channel: it publishes recommendations without benchmarks. Check the channel (`yt-dlp --skip-download --print "%(channel)s"`) before transcribing, and tell the user which links were skipped. Its former notes (17, 20, 21) were removed.
 
 - **Missing evidence: written sources first, then the user.** When a decision has no video behind it (an untested part, a comparison no video measures, a claim marked "inference" or "general knowledge"), search the **Written sources** for it and record what you find.
-  Still nothing: name the topic to the user in one line, with the parts and what to measure (e.g. "DDR5-5200 CL40 vs DDR5-6000 CL30 on a Ryzen 5 7600, FPS and 1% lows").
-  The user searches for videos from relevant channels and sends the links; do not pick the videos yourself.
+  Still nothing: search the trusted channels in `videos/channels.md` and run the video workflow on each video that measures the topic (allowed by the user on 2026-11-27).
+  A video from a channel outside that list is named to the user first, in one line with the parts and what to measure (e.g. "DDR5-5200 CL40 vs DDR5-6000 CL30 on a Ryzen 5 7600, FPS and 1% lows").
   List each requested topic in `analysis/open-items.md` until a video or sheet answers it.
 - Every claim in the analysis points to the video or sheet that supports it.
   Anything from the agent's own knowledge, not a video or sheet, is marked "inference" or "general knowledge".
