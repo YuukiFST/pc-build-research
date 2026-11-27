@@ -7,7 +7,7 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D | Montech Air 903 Max (519.99) | 51.2°C CPU and 71.2°C GPU at 45.6 dBA in TechPowerUp's gaming test, within 2.1°C and 0.6°C of the Lancool 207; 180 mm cooler and 400 mm GPU clearance (sheets 10, 12) |
+| Builds B, C, D, E | Montech Air 903 Max (519.99) | 51.2°C CPU and 71.2°C GPU at 45.6 dBA in TechPowerUp's gaming test, within 2.1°C and 0.6°C of the Lancool 207; 180 mm cooler and 400 mm GPU clearance (sheets 10, 12) |
 | Build A | Montech X5 (399.99) | The coolest finalist, 47.6°C and 70.0°C, and the loudest, 51.7 dBA on its own fan curve; 165 mm cooler limit (sheets 10, 12) |
 
 - **For a 40°C room with R$ 120 more:** Cooler Master MasterBox 600 (639.99 on 2026-11-19, sheet 12), 3.1°C and 1.1°C cooler than the Air 903 Max at 0.7 dBA more (sheet 10).

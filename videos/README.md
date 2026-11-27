@@ -279,18 +279,18 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 283 | CXMT-based DDR5-6000 CL36 vs 5200 CL40 vs 6000 CL26 on 9700X and 9800X3D | Hardware Unboxed | 2026-02-17 | [note](283-hub-ddr5-cxmt-kingbank-6000-cl36.md) | memory, open-items |
 | 284 | 8GB vs 16GB vs 32GB DDR4-3200 with background apps (2022) | Ancient Gameplays | 2022-03-11 | [note](284-ag-8gb-vs-16gb-vs-32gb-2022.md) | memory |
 | 285 | 16GB vs 32GB vs 64GB, RAM usage in 30+ games | Hardware Unboxed | 2024-06-18 | [note](285-hub-16gb-vs-32gb-vs-64gb-ram-usage.md) | memory |
-| 286 | ASRock AM5 boards and dead CPUs, BIOS 3.15-3.40 tested | Gamers Nexus | 2025-09-30 | [note](286-gn-asrock-am5-cpu-failures-investigation.md) | motherboard, open-items |
-| 287 | More 9800X3D failures on ASRock boards (2026) | JayzTwoCents | 2026-02-03 | [note](287-jayz-9800x3d-failures-asrock-2026.md) | motherboard |
+| 286 | ASRock AM5 boards and dead CPUs, BIOS 3.15-3.40 tested | Gamers Nexus | 2025-09-30 | [note](286-gn-asrock-am5-cpu-failures-investigation.md) | builds, motherboard, open-items |
+| 287 | More 9800X3D failures on ASRock boards (2026) | JayzTwoCents | 2026-02-03 | [note](287-jayz-9800x3d-failures-asrock-2026.md) | builds, motherboard |
 | 288 | RX 9070 GRE vs RTX 5070, Gigabyte Gaming OC vs Sapphire Pulse | Hardware Unboxed | 2026-06-02 | [note](288-hub-rx-9070-gre-vs-rtx-5070.md) | games-2026, gpu, open-items |
-| 289 | RX 9070 XT roundup update, 16 cards (Reaper, Mercury Nova OC, second Gigabyte Gaming OC) | Hardware Unboxed | 2025-09-11 | [note](289-hub-rx-9070-xt-roundup-16-cards.md) | gpu |
+| 289 | RX 9070 XT roundup update, 16 cards (Reaper, Mercury Nova OC, second Gigabyte Gaming OC) | Hardware Unboxed | 2025-09-11 | [note](289-hub-rx-9070-xt-roundup-16-cards.md) | builds, gpu |
 | 290 | RX 9060 XT 16GB review, Sapphire Pulse thermals and noise | Gamers Nexus | 2025-06-04 | [note](290-gn-rx-9060-xt-16gb-review.md) | gpu |
 | 291 | XFX RX 9060 XT Swift OC White review | eTeknix | 2025-08-02 | [note](291-eteknix-xfx-rx-9060-xt-swift-review.md) | gpu |
 | 292 | Sapphire RX 9060 XT Nitro+ review | eTeknix | 2025-08-19 | [note](292-eteknix-sapphire-rx-9060-xt-nitro-review.md) | gpu |
 | 293 | Gears of War: E-Day, 44 GPUs at 1080p, 1440p, 4K | Hardware Unboxed | 2026-10-03 | [note](293-hub-gears-e-day-44-gpus.md) | games-2026, open-items |
 | 294 | Forza Horizon 6, 47 GPUs at 1080p, 1440p, 4K, four presets | Hardware Unboxed | 2026-05-15 | [note](294-hub-forza-horizon-6-47-gpus.md) | games-2026, gpu, open-items |
 | 295 | RX 9060 XT 16GB review, four partner cards | Hardware Unboxed | 2025-06-04 | [note](295-hub-rx-9060-xt-16gb-review.md) | gpu, open-items |
-| 296 | Asus RX 9070 TUF unboxing (no temperature spoken) | Ancient Gameplays | 2025-03-26 | [note](296-ag-asus-rx-9070-tuf-unboxing.md) | gpu, open-items |
-| 297 | XFX Swift RX 9070 GRE unboxing (no temperature spoken) | Ancient Gameplays | 2026-06-02 | [note](297-ag-xfx-rx-9070-gre-swift-unboxing.md) | gpu, open-items |
+| 296 | Asus RX 9070 TUF unboxing (no temperature spoken) | Ancient Gameplays | 2025-03-26 | [note](296-ag-asus-rx-9070-tuf-unboxing.md) | builds, gpu, open-items |
+| 297 | XFX Swift RX 9070 GRE unboxing (no temperature spoken) | Ancient Gameplays | 2026-06-02 | [note](297-ag-xfx-rx-9070-gre-swift-unboxing.md) | builds, gpu, open-items |
 | 298 | Resident Evil Requiem PC performance (RTX 3060, 5060 Ti 8GB, 5070, RX 9070, 5090) | Daniel Owen | 2026-02-27 | [note](298-do-resident-evil-requiem-performance.md) | games-2026, open-items |
 | 299 | End-to-end system latency per CPU, 4 to 8 cores, Fortnite and CS:GO (2020) | Gamers Nexus | 2020-08-28 | [note](299-gn-system-latency-ryzen-vs-intel-2020.md) | cpu, open-items |
 | 300 | RX 9070 GRE CPU scaling, 5600X vs 9800X3D, 10 games | Hardware Canucks | 2026-07-12 | [note](300-rx-9070-gre-cpu-scaling.md) | cpu, gpu, open-items |

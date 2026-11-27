@@ -7,13 +7,13 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D | 32GB (2x16) DDR5-5200 CL40, Corsair CMK32GX5M2B5200Z40 (3,878.87) | R$ 1,820 under DDR5-6000 CL30. An X3D loses about 4% on it (videos 145, 168); a non-X3D loses 0.4% when the GPU is the limit (video 147) and 12-17% when the CPU is (videos 145, 167, 168, on a 7700X) |
+| Builds B, C, D, E | 32GB (2x16) DDR5-5200 CL40, Corsair CMK32GX5M2B5200Z40 (3,878.87) | R$ 1,820 under DDR5-6000 CL30. An X3D loses about 4% on it (videos 145, 168); a non-X3D loses 0.4% when the GPU is the limit (video 147) and 12-17% when the CPU is (videos 145, 167, 168, on a 7700X) |
 | Build A | 16GB (2x8) DDR4-3200, Kingston KF432C16BBK2/16 (1,099.99) | Cost cut: 16GB matched 32GB in 12 of 13 games (video 74) and at equal timings (video 70), both on DDR5; DDR4-3200 to 3800 is worth 2% on a 5800X3D (video 168), and 3200 CL14 to 4000 CL15 at most 1% on Ryzen 5000 (video 314, 2020) |
 
 - **For CPU-bound games buy the X3D, not the memory:** the 7800X3D step costs R$ 1,038.90 and makes the kit matter by 4%; DDR5-6000 CL30 costs R$ 1,820 and returns 12-17% at most on a non-X3D.
 - **16GB only beside a 12GB or larger GPU:** an 8GB card leans on system RAM (video 74), and Daniel Owen advises against dropping to 16GB before cutting elsewhere (video 219). 8GB of RAM is not viable (videos 70, 74). Hogwarts Legacy uses 22GB and shows frame-time spikes on 16GB, and over half a dozen games sit near or over 16GB at 1440p max settings (video 285).
 - **Alternatives:** DDR5-6000 CL36 (4,589.00, R$ 710 more) matches DDR5-6000 CL26 in every game tested; DDR5-5200 CL40 trails it on a 9700X by a few frames in Siege, about 10% in Marvel Rivals, 8-10% in Horizon Zero Dawn and up to 17%, and on a 9800X3D by up to 7% in one game and nothing in Cyberpunk and Siege (video 283). It is the cheaper fix for a non-X3D build that plays CPU-bound games. DDR5-6000 CL30 (5,699.00) adds nothing over it in that test.
-- **An X3D on 5200 CL40 against a 7600X on 6000 CL36:** the X3D costs R$ 328.90 more and should stay about 8% ahead (inference from sheet 14 and videos 168, 283), so build C keeps the X3D.
+- **An X3D on 5200 CL40 against a 7600X on 6000 CL36:** on the same board the X3D costs R$ 80.13 less and should stay about 8% ahead (inference from sheet 14 and videos 168, 283), so build C keeps the X3D.
 - **40°C:** DDR5 runs hot; keep case airflow over it (video 167). A CL36 kit peaked at 60°C after an hour of Prime95 and 41°C with a fan over it, and Hardware Unboxed has seen instability above 70°C (video 283), a level a 40°C room reaches without airflow (inference).
 
 - DDR5-6000 CL30 worked on every B850 tested. DDR5-8000 failed on 4 boards (video 14).

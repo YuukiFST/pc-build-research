@@ -7,7 +7,7 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D | Pichau Cluster 750W, Gold, ATX 3.x (445.99) | Hotspot 69-71°C at 100% and 73-75°C at 110%, 21-23 mV of 12 V ripple, clean OPP at 923 W and a passed 200% excursion (video 97); 29.52 mV and OPP at 123% in a 41.9°C run on Cybenetics (sheet 06). The best-tested unit on sale in Brazil |
+| Builds B, C, D, E | Pichau Cluster 750W, Gold, ATX 3.x (445.99) | Hotspot 69-71°C at 100% and 73-75°C at 110%, 21-23 mV of 12 V ripple, clean OPP at 923 W and a passed 200% excursion (video 97); 29.52 mV and OPP at 123% in a 41.9°C run on Cybenetics (sheet 06). The best-tested unit on sale in Brazil |
 | Build A | Cooler Master MWE Gold 750 V3 (369.99) | Cost cut that keeps build A under R$ 10,000: 89.25% average efficiency, 24.27 dBA, 5-year warranty, but 65.5 mV of 12 V ripple at 115 V (58.91 at 230 V) and no hot overload test (sheets 05, 06). Its 850 W sibling holds 30 mV at half load and Tom's Hardware calls it "ideal for typical gaming" (sheet 07) |
 
 - **Sizing:** the RX 9070 XT averages about 310 W with spikes to 426 W (videos 41, 156), and partner cards ask for 750-900 W (video 191); with a 90-120 W CPU the build draws about 450 W, 60% of a 750 W unit (inference).

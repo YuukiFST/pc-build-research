@@ -44,7 +44,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## Motherboard
 
-- ASRock B850M Pro-A: VRM temperature; only its sibling, the Pro RS, is measured (video 14).
+- ASRock B850M Pro-A (the cheaper alternative, in no build since 2026-11-27): VRM temperature; only its sibling, the Pro RS, is measured (video 14).
 - ASRock AM5 boards: whether CPU failures continue after July 2026 (video 78) and on which BIOS; BIOS 3.40 changed nothing in GN's test (video 286).
 - MSI B550M Bazooka: Brazilian price. B550 VRM data is from 2020 (videos 25, 26).
 

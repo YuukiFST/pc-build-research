@@ -83,6 +83,6 @@ The CPU limits of 2026 releases are in [games-2026.md](games-2026.md); latency a
   HUB still rejects AM4 for a new build when the 7800X3D platform costs 35-40% more (video 160); here it costs 44% more than the 5800X3D's, and the 7600 platform 21% more (sheets 02, 13).
 - **Valorant:** over 500 FPS at 4K max on a 9070 XT (video 80); no CPU FPS scaling recorded, latency in video 164. Video 01 says the CPU matters more than the GPU.
 - **Overwatch:** GPU-sensitive at Epic (video 80); no CPU FPS scaling recorded, latency in video 164. CPU-bound at low settings is general knowledge.
-- **Platform:** the 5800X3D platform costs R$ 946.81 less than build B's (table in [cpu.md](cpu.md)); AM5 stays the default for its upgrade path.
+- **Platform:** the 5800X3D platform costs R$ 1,355.71 less than build B's (table in [cpu.md](cpu.md)); AM5 stays the default for its upgrade path.
 - **Memory:** DDR5-6000 CL38 is R$ 30 below 5200 CL40 at KaBuM! (sheet 13); a 7800X3D gains about 4% from 6000 CL30 over 5200 (video 145). The CL38 kit itself is untested here.
 - **Heat:** sheet 14 reads 60.3°C (9800X3D) and 67.2°C (7800X3D) in games, video 158 agrees the 9800X3D is easier to cool, video 159 finds them about equal with 15-25 W more from the 9800X3D; a 40°C room adds about the ambient difference (inference).

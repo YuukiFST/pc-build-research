@@ -7,7 +7,7 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D | Thermalright Phantom Spirit 120 SE (404.94) | The cheapest dual tower priced in Brazil. None of 8 coolers from US$40 to over US$100 consistently beats it (video 04); on X3D CPUs most coolers sit within 3°C with identical clocks and FPS (video 07). 154 mm, under every case finalist's limit (sheets 10, 12) |
+| Builds B, C, D, E | Thermalright Phantom Spirit 120 SE (404.94) | The cheapest dual tower priced in Brazil. None of 8 coolers from US$40 to over US$100 consistently beats it (video 04); on X3D CPUs most coolers sit within 3°C with identical clocks and FPS (video 07). 154 mm, under every case finalist's limit (sheets 10, 12) |
 | Build A | Cooler Master Hyper 212 3DHP (169.99) | Cost cut: 94.24-97.85% of the FSP MP7 at 25 dBA on a 7900X, by version, and it cannot reach 30 dBA (sheet 11). Untested on the 5500X3D |
 
 - **Why a dual tower on AM5:** the 7600X draws 116 W all-core (video 34) and over 100 W in some games (video 36), close to the 123 W where single towers sit 58-60°C over ambient (videos 84, 88, 90): about 98-100°C in a 40°C room (inference). A Ryzen 5 7600 on its box cooler reaches 98°C against 79°C on a Freezer 36 (video 173).
