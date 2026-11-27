@@ -7,17 +7,17 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D, E | Thermalright Phantom Spirit 120 SE (404.94) | The cheapest dual tower priced in Brazil. None of 8 coolers from US$40 to over US$100 consistently beats it (video 04); on X3D CPUs most coolers sit within 3°C with identical clocks and FPS (video 07). 154 mm, under every case finalist's limit (sheets 10, 12) |
-| Build A | Cooler Master Hyper 212 3DHP (169.99) | Cost cut: 94.24-97.85% of the FSP MP7 at 25 dBA on a 7900X, by version, and it cannot reach 30 dBA (sheet 11). Untested on the 5500X3D |
+| Every build | Thermalright Phantom Spirit 120 SE (404.94) | The cheapest dual tower priced in Brazil. None of 8 coolers from US$40 to over US$100 consistently beats it (video 04); on X3D CPUs most coolers sit within 3°C with identical clocks and FPS (video 07). 154 mm, under every case finalist's limit (sheets 10, 12) |
 
 - **Why a dual tower on AM5:** the 7600X draws 116 W all-core (video 34) and over 100 W in some games (video 36), close to the 123 W where single towers sit 58-60°C over ambient (videos 84, 88, 90): about 98-100°C in a 40°C room (inference). A Ryzen 5 7600 on its box cooler reaches 98°C against 79°C on a Freezer 36 (video 173).
 - **The SE by name:** at equal noise it is level with the Phantom Spirit 120 EVO on a Ryzen 5 7600X and a 7700X (video 264), and level with or ahead of the Peerless Assassin 120 from 38 to 43 dB on an Intel bench (video 265). Video 04 names it too; videos 07 and 08 say "Phantom Spirit 120".
 - **What the pick lacks:** absolute temperatures on AM5 (videos 264 and 265 speak rankings only), a lab bench (sheet 11) and a test at high ambient. In an X3D gaming test it "loses ground to GPU heat in the case" (video 07), and so does the EVO at low noise (video 264). Hardware Canucks raises a longevity concern about Thermalright fans, without data (video 265).
-- **Build A's cooler is the weakest link at 40°C:** a single tower at 68 W runs about 39°C over ambient (video 90). The 5500X3D reads 62°C in games on a 360 mm AIO at about 24°C ambient, 8°C above a Ryzen 5 5600 on the same cooler, and its system draws about 20 W more (video 272); no note tests it on a single tower.
+- **Build A takes the same dual tower (the user's rule, 2026-11-27):** a hot CPU never gets a weak cooler, and between two coolers the stronger wins. A single tower at 68 W runs about 39°C over ambient (video 90), and the 5500X3D reads 62°C in games on a 360 mm AIO at about 24°C ambient, 8°C above a Ryzen 5 5600 on the same cooler (video 272). No note tests the 5500X3D on the Phantom Spirit; the cooler mounts on AM4 (general knowledge) and is 154 mm against the Montech X5's 165 mm limit (sheet 12).
 
 **Alternatives.**
-- **ARCTIC Freezer 36 (239.99):** 99.00% of the FSP MP7 at 25 dBA on Hardware Busters (sheet 11), but weak on AMD in videos 08 and 84. Sources disagree. At equal noise GN measures it at 56.5°C over ambient at 123 W and 59°C at 200 W on AMD, 3°C behind the Peerless Assassin (video 263); with video 265 that puts it about 3°C behind the SE (inference across two benches), and at about 96.5°C at 123 W in a 40°C room (inference).
+- **Rejected, ARCTIC Freezer 36 (239.99):** a single tower, weak on AMD in two tests. 99.00% of the FSP MP7 at 25 dBA on Hardware Busters (sheet 11), but weak on AMD in videos 08 and 84. Sources disagree. At equal noise GN measures it at 56.5°C over ambient at 123 W and 59°C at 200 W on AMD, 3°C behind the Peerless Assassin (video 263); with video 265 that puts it about 3°C behind the SE (inference across two benches), and at about 96.5°C at 123 W in a 40°C room (inference).
 - **Thermalright Peerless Assassin 120 Black (539.81):** the equal alternative, only if it drops below the SE (video 84).
+- **Rejected, Cooler Master Hyper 212 3DHP (169.99):** a single tower, 94.24-97.85% of the FSP MP7 at 25 dBA on a 7900X by version, and unable to reach 30 dBA (sheet 11); untested on the 5500X3D. Build A used it until 2026-11-27.
 
 - No cooler from US$40 to over US$100 consistently beats the Phantom Spirit 120 SE (videos 04 and 07).
 - Phantom Spirit 120 EVO: 85°C vs 95°C for the Noctua NH-U12S (US$100) on an i9-14900K at 253 W (video 09).

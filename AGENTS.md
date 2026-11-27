@@ -13,6 +13,10 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 - Judges GPUs on native rendering (decided 2026-11-27). GPU picks and comparisons in the analysis use native FPS only, never DLSS/FSR/XeSS upscaling or frame generation.
   Notes still record every upscaled number the creator presents, labelled as upscaled.
 - Rejects the Ryzen 5 5600 class for a new build (decided 2026-11-27): from experience it is too weak for current CPU-bound games. The CPU floor and its evidence are in `analysis/cpu.md`.
+- Takes no part with a problem on record (decided 2026-11-27): a part with failure reports, a failed or marginal test, or a reviewer's warning enters no build and no list of alternatives, whatever it saves.
+  It goes on the part file's rejected list, citing the note that reports the problem.
+- Sizes the cooler above the CPU's need (decided 2026-11-27): the builds recommend the cooler, so CPU temperature decides picks, and a hot CPU never gets a weak cooler; between two coolers, take the stronger.
+  GPU temperature is recorded but is less critical, and does not decide a pick on its own.
 - Every file in this repo is written in English. Reply to the user in Portuguese.
 
 ## Workflow for each video

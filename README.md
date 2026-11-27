@@ -26,7 +26,7 @@ Each cell is the fastest build for that use that fits the budget.
 <!-- kb:builds -->
 | | CPU | GPU | RAM | Motherboard | Total (BRL) |
 |---|---|---|---|---|---|
-| A | Ryzen 5 5500X3D | RX 9070 GRE 12GB | 16GB DDR4-3200 | MSI B550M Pro-VDH WiFi | 9,964.84 |
+| A | Ryzen 5 5500X3D | RX 9060 XT 16GB | 16GB DDR4-3200 | MSI B550M Pro-VDH WiFi | 9,475.79 |
 | B | Ryzen 5 7600X | RX 9070 XT 16GB | 32GB DDR5-5200 | Gigabyte B850M Gaming X WiFi6E | 15,328.65 |
 | C | Ryzen 7 7800X3D | RX 9070 GRE 12GB | 32GB DDR5-5200 | Gigabyte B850M Gaming X WiFi6E | 14,458.65 |
 | D | Ryzen 7 9800X3D | RX 9070 XT 16GB | 32GB DDR5-5200 | Gigabyte B850M Gaming X WiFi6E | 16,428.65 |
@@ -36,7 +36,7 @@ Each cell is the fastest build for that use that fits the budget.
 <!-- kb:builds-rest -->
 | | SSD | Cooler | Case | Power supply |
 |---|---|---|---|---|
-| A | Lexar NM790 512GB | Cooler Master Hyper 212 3DHP | Montech X5 | Cooler Master MWE Gold 750 V3 |
+| A | Lexar NM790 512GB | Thermalright Phantom Spirit 120 SE | Montech X5 | Pichau Cluster 750W |
 | B | Lexar NM790 1TB | Thermalright Phantom Spirit 120 SE | Montech Air 903 Max | Pichau Cluster 750W |
 | C | Lexar NM790 1TB | Thermalright Phantom Spirit 120 SE | Montech Air 903 Max | Pichau Cluster 750W |
 | D | Lexar NM790 1TB | Thermalright Phantom Spirit 120 SE | Montech Air 903 Max | Pichau Cluster 750W |

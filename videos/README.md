@@ -205,7 +205,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 202 | When a gaming PC becomes too old (July 2026 Q&A, part 2) | Hardware Unboxed | 2026-08-01 | [note](202-hub-when-is-a-gaming-pc-too-old.md) | games-2026 |
 | 203 | Gears of War: E-Day official PC system requirements | Daniel Owen | 2026-09-18 | [note](203-do-gears-e-day-requirements.md) | games-2026 |
 | 204 | Control Resonant on older PCs (Ryzen 5 5600X with RTX 3060, GTX 1070, RX 6700 XT) | Daniel Owen | 2026-09-23 | [note](204-do-control-resonant-older-pcs.md) | builds, cpu, games-2026, open-items |
-| 205 | Control Resonant PC performance (RTX 5090, 5070 Ti, 5060 Ti, RX 9060 XT) | Daniel Owen | 2026-09-22 | [note](205-do-control-resonant-performance.md) | games-2026 |
+| 205 | Control Resonant PC performance (RTX 5090, 5070 Ti, 5060 Ti, RX 9060 XT) | Daniel Owen | 2026-09-22 | [note](205-do-control-resonant-performance.md) | builds, games-2026 |
 | 206 | Fable PC system requirements | Daniel Owen | 2026-08-29 | [note](206-do-fable-requirements.md) | games-2026 |
 | 207 | Star Wars Zero Company PC performance | Daniel Owen | 2026-08-28 | [note](207-do-star-wars-zero-company-performance.md) | games-2026 |
 | 208 | Mortal Shell 2 PC performance | Daniel Owen | 2026-08-17 | [note](208-do-mortal-shell-2-performance.md) | builds, cpu, games-2026, open-items |
@@ -235,7 +235,7 @@ Videos still waiting for a transcript, with their reserved numbers: [`pending-tr
 | 232 | RTX 5070 vs RX 9070 in 2026 games | Daniel Owen | 2026-05-22 | [note](232-do-rtx-5070-vs-rx-9070-2026.md) | builds, games-2026 |
 | 233 | Subnautica 2 PC performance | Daniel Owen | 2026-05-16 | [note](233-do-subnautica-2-performance.md) | games-2026 |
 | 234 | Best GPUs to buy in May 2026 | Daniel Owen | 2026-05-19 | [note](234-do-best-gpus-may-2026.md) | games-2026, gpu |
-| 235 | RX 9070 XT vs RTX 5070 Ti and RX 9060 XT vs RTX 5060 Ti in Forza Horizon 6 | Daniel Owen | 2026-05-15 | [note](235-do-forza-horizon-6-9070xt-vs-5070ti.md) | games-2026 |
+| 235 | RX 9070 XT vs RTX 5070 Ti and RX 9060 XT vs RTX 5060 Ti in Forza Horizon 6 | Daniel Owen | 2026-05-15 | [note](235-do-forza-horizon-6-9070xt-vs-5070ti.md) | builds, games-2026 |
 | 236 | Is buying an expensive PC stupid? | Daniel Owen | 2026-05-10 | [note](236-do-is-an-expensive-pc-stupid.md) | games-2026 |
 | 237 | Subnautica 2 system requirements analysis | Daniel Owen | 2026-05-03 | [note](237-do-subnautica-2-requirements.md) | games-2026 |
 | 238 | The Blood of Dawnwalker requirements (April 2026) | Daniel Owen | 2026-04-29 | [note](238-do-blood-of-dawnwalker-requirements-apr.md) | games-2026 |

@@ -14,7 +14,7 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 
 ## CPU
 
-- Ryzen 5 5500X3D (build A): temperature on a single-tower cooler at high ambient (the only figure is 62°C on a 360 mm AIO, video 272); FPS beside an RX 9070 GRE at 1080p against a Ryzen 5 7600 (videos 270 to 272 use top GPUs).
+- Ryzen 5 5500X3D (build A): temperature on the Phantom Spirit 120 SE at high ambient (the only figure is 62°C on a 360 mm AIO, video 272); FPS beside an RX 9060 XT 16GB at 1080p against a Ryzen 5 7600 (videos 270 to 272 use top GPUs).
 - Ryzen 5 7600 or 7600X against a Ryzen 5 5600X and a 7800X3D in 2026 releases (Control Resonant, Halo: Campaign Evolved, Mortal Shell 2), FPS and GPU usage at 1080p: the 5600X caps them at 60-80 FPS (videos 204, 208, 218) and only Gears of War: E-Day has a 7600 result (video 01).
 - Fortnite Performance mode: 7600X against 7800X3D on a Radeon at 1080p; the Fortnite index rests on one 2024 GeForce test (video 172). CS2 is answered on an RX 7700 XT (video 274).
 - Rainbow Six Siege on DDR5-5200 CL40 against 6000 CL30, on a 7600X and a 7800X3D: the Siege index assumes CL30 ([cpu-or-gpu-bound.md](cpu-or-gpu-bound.md)).
@@ -51,7 +51,6 @@ Remove a line when a video or sheet answers it; the answer goes in the part's fi
 ## Cooler
 
 - Thermalright Phantom Spirit 120 SE: no Hardware Busters review or Cybenetics report (sheets 08, 11). One bench with both it and the ARCTIC Freezer 36 on an AM5 CPU near 90-120 W would settle whether the R$ 165 cheaper Freezer 36 is enough; the 3°C gap is chained from two benches (videos 263, 265), and videos 08, 84 and sheet 11 disagree.
-- Cooler Master Hyper 212 3DHP on meupc.net (MAY-T2HP-217PA-R1): confirm whether it is the "Black" (97.85% at 25 dBA) or the "Black ARGB" (94.24%) that Hardware Busters tested (sheets 11, 12).
 
 ## Case
 

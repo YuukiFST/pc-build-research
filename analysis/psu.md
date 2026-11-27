@@ -7,20 +7,20 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D, E | Pichau Cluster 750W, Gold, ATX 3.x (445.99) | Hotspot 69-71°C at 100% and 73-75°C at 110%, 21-23 mV of 12 V ripple, clean OPP at 923 W and a passed 200% excursion (video 97); 29.52 mV and OPP at 123% in a 41.9°C run on Cybenetics (sheet 06). The best-tested unit on sale in Brazil |
-| Build A | Cooler Master MWE Gold 750 V3 (369.99) | Cost cut that keeps build A under R$ 10,000: 89.25% average efficiency, 24.27 dBA, 5-year warranty, but 65.5 mV of 12 V ripple at 115 V (58.91 at 230 V) and no hot overload test (sheets 05, 06). Its 850 W sibling holds 30 mV at half load and Tom's Hardware calls it "ideal for typical gaming" (sheet 07) |
+| Every build | Pichau Cluster 750W, Gold, ATX 3.x (445.99) | Hotspot 69-71°C at 100% and 73-75°C at 110%, 21-23 mV of 12 V ripple, clean OPP at 923 W and a passed 200% excursion (video 97); 29.52 mV and OPP at 123% in a 41.9°C run on Cybenetics (sheet 06). The best-tested unit on sale in Brazil |
 
 - **Sizing:** the RX 9070 XT averages about 310 W with spikes to 426 W (videos 41, 156), and partner cards ask for 750-900 W (video 191); with a 90-120 W CPU the build draws about 450 W, 60% of a 750 W unit (inference).
 - **What the Cluster lacks:** a hot-box test, a long warranty (1 year at review, video 97), and agreement on 5VSB ripple: 47.94 mV on Cybenetics, near the ATX 50 mV limit, against 13-14 mV at TecLab (sheet 06, video 97). TecLab advised its OEM. The 850 W model reads 15.7 mV on 5VSB at 110% load at TecLab (video 311), in line with TecLab's 750 W figure but on another unit.
 - **Use 220 V where the outlet allows:** efficiency rises (video 104; 90.4% at 230 V for the Cluster, sheet 06) and low mains voltage cuts the overload margin (video 121).
 
 **Alternatives.**
-- **Gamemax GX700 (379.99):** 88.3-88.4%, 37.6 mV, shutdown at +55%, but 94-97°C at 100% and 102-104°C at 110% in a 25°C lab (video 112).
-- **Rise Mode Zeus 650 (354.90), GRE builds only:** 83% and a double-forward design with OPP at +25%, tight for a 300 W GPU (video 106).
 - **Montech Titan PLA 750W:** the best 45°C hot-box result on record (sheet 07); sold out in Brazil on 2026-11-19.
 - **Duex Pulse 800W:** as cool as the Cluster, 69-70.8°C at 100% and 71.8-74°C at 110% (video 137); no store price. The Duex Pulse 850W reads 71-73°C at 100% and 74-75°C at 110% with 22 mV on 12 V, a clean OPP at 1,150 W (+35%) and passed ATX 3.1 excursions, on a pre-retail sample (video 312); it has no store price either.
 
 **Rejected.**
+Cooler Master MWE Gold 750 V3 (369.99; 65.5 mV of 12 V ripple at 115 V and 58.91 at 230 V, against TecLab's 60 mV pass line, with no hot overload test, and its 850 W sibling reaches 112.5°C on the heatsinks at full load in a 45°C box; sheets 05, 06, 07; build A used it until 2026-11-27),
+Gamemax GX700 (379.99; 94-97°C at 100% and 102-104°C at 110% in a 25°C lab; video 112),
+Rise Mode Zeus 650 (354.90; 83% efficiency and a double-forward design with OPP at +25%; video 106),
 XPG Kyber 750 (over-temperature trip at rated load, 85°C bulk capacitor, 13.7 ms hold-up; videos 93, 99, 310, sheet 06), be quiet! System Power 11 (old platform, weak in a 45°C hot box on its 550 W sibling; sheet 07), Thermalright SG-750S (no test data), and every unit in "Avoid" below.
 
 Evidence: 52 videos (93-144), almost all TecLab live bench tests from Brazil (2016-2026), so models and R$ prices are Brazilian-market.

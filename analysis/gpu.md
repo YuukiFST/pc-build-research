@@ -12,11 +12,12 @@ Upscaled (DLSS, FSR, XeSS) and frame-generation figures below are context, label
 | Role | Pick (R$) | Why |
 |---|---|---|
 | 1080p, 1440p, 4K (builds B, D) | RX 9070 XT 16GB (6,299.99) | 156.5 FPS at 1080p and 118.6 at 1440p over 25 games (sheet 03); 60-81 FPS at native 1440p max settings in the heaviest 2026 releases (video 225); within 4% of the RTX 5070 Ti at native 4K (video 80) |
-| Beside an X3D up to R$ 15,000, and under R$ 10,000 (builds A, C) | RX 9070 GRE 12GB (4,799.99) | 125.2 and 92.0 FPS (sheet 03); the cheapest RDNA 4 card per 1440p frame, R$ 52.17 (sheets 02, 03) |
+| Beside an X3D up to R$ 15,000 (build C) | RX 9070 GRE 12GB (4,799.99) | 125.2 and 92.0 FPS (sheet 03); the cheapest RDNA 4 card per 1440p frame, R$ 52.17 (sheets 02, 03) |
 | GPU-bound play up to R$ 15,000 (build E) | RX 9070 16GB (5,799.99) | 146.4 FPS at 1080p and 109.3 at 1440p (sheet 03), 56-75 in the heaviest 2026 releases (video 225), 224 W against the XT's 310 W (video 41), R$ 53.06 per frame |
-| Floor | RX 9060 XT 16GB (3,999.99) | 95.4 and 68.4 FPS (sheet 03); meets every recommended tier of the 2026 releases |
+| Under R$ 10,000 (build A), and the floor | RX 9060 XT 16GB (3,999.99) | 95.4 and 68.4 FPS (sheet 03); meets every recommended tier of the 2026 releases |
 
 - **Price per frame is flat across the three RX 9070 cards** (R$ 52.17, 53.06 and 53.12 per 1440p frame, sheets 02, 03), so the pick follows the frame rate the use needs, not the ratio.
+- **GPU temperature does not decide a pick on its own (the user's rule, 2026-11-27):** it is recorded per model below, but CPU temperature is the critical one, because the builds also pick the cooler. A model is avoided for a reviewer's warning or a fault, not for a few degrees.
 - **Sources disagree on the XT at 1440p.** ScatterVolt calls the RX 9070 "where you want to stop" for 1440p and the XT "a 4K GPU" (video 23); Daniel Owen names the RX 9070 the best 1440p value and skips the XT (video 222). Hardware Unboxed buys the XT when it costs up to 15% more (video 82); here it costs 8.6% more for 7-12% (videos 82, 225; 8.5% in sheet 03). The builds take the XT; the RX 9070 is the pick for less heat.
 - **Sources disagree on 12GB at 1440p.** TechPowerUp's 25-game suite hits no VRAM limit (sheet 03); the 2026 releases do, with RT ([games-2026.md](games-2026.md)).
 - **Sources disagree on the GRE's lead over the RX 9060 XT 16GB:** TechPowerUp +31% and +35% (sheet 03), Tom's Hardware +23% and +29%, MaxMyBuild +18% and +24% (sheet 09), Daniel Owen +28% over 29 tests of 2026 games (video 220), Hardware Canucks +33% over 10 games (video 300).

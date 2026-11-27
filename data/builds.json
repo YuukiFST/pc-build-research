@@ -8,7 +8,7 @@
     {"label": "Esports and CPU-bound games", "prefer": ["D", "C", "A"]}
   ],
   "builds": {
-    "A": {"cpu": "r5-5500x3d", "board": "b550m-pro-vdh-wifi", "ram": "ddr4-3200-16gb", "gpu": "rx-9070-gre", "ssd": "nm790-512gb", "cooler": "hyper-212-3dhp", "case": "montech-x5", "psu": "mwe-gold-750-v3"},
+    "A": {"cpu": "r5-5500x3d", "board": "b550m-pro-vdh-wifi", "ram": "ddr4-3200-16gb", "gpu": "rx-9060-xt-16gb", "ssd": "nm790-512gb", "cooler": "phantom-spirit-120-se", "case": "montech-x5", "psu": "cluster-750"},
     "B": {"cpu": "r5-7600x", "board": "b850m-gaming-x-wifi6e", "ram": "ddr5-5200-32gb", "gpu": "rx-9070-xt", "ssd": "nm790-1tb", "cooler": "phantom-spirit-120-se", "case": "air-903-max", "psu": "cluster-750"},
     "C": {"cpu": "r7-7800x3d", "board": "b850m-gaming-x-wifi6e", "ram": "ddr5-5200-32gb", "gpu": "rx-9070-gre", "ssd": "nm790-1tb", "cooler": "phantom-spirit-120-se", "case": "air-903-max", "psu": "cluster-750"},
     "D": {"cpu": "r7-9800x3d", "board": "b850m-gaming-x-wifi6e", "ram": "ddr5-5200-32gb", "gpu": "rx-9070-xt", "ssd": "nm790-1tb", "cooler": "phantom-spirit-120-se", "case": "air-903-max", "psu": "cluster-750"},
