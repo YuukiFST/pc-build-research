@@ -1,6 +1,6 @@
 # pc-build-research
 
-Best-value gaming PCs for hot places, around 40°C (104°F), backed by reviewers' benchmarks.
+A knowledge base for agents: every benchmark and finding from hardware reviewers' videos and sheets is recorded here, and an agent reads it all to put together the best gaming PC the evidence supports.
 
 <!-- kb:price-note -->
 Prices are in BRL, paid upfront (PIX), read on 2026-11-23.
@@ -10,16 +10,16 @@ PC only, no monitor or peripherals. `—` means nothing worth buying fits.
 ## Pick a build
 
 <!-- kb:matrix -->
-| Use | Up to 5,000 | Up to 10,000 | Up to 15,000 | Up to 20,000 |
+| Use | Up to ~5,000 | Up to ~10,000 | Up to ~15,000 | Up to ~20,000 |
 |---|---|---|---|---|
-| 1080p | — | A (+2.8%) | B (+2.2%) | B |
-| 1440p | — | A (+2.8%) | B (+2.2%) | B |
-| 1440p high refresh | — | — | B (+2.2%) | D |
-| 4K | — | — | B (+2.2%) | B |
-| Esports and CPU-bound games | — | A (+2.8%) | C | D |
+| 1080p | — | A | B | B |
+| 1440p | — | A | B | B |
+| 1440p high refresh | — | — | B | D |
+| 4K | — | — | B | B |
+| Esports and CPU-bound games | — | A | C | D |
 <!-- /kb:matrix -->
 
-Each cell is the fastest build for that use. A build may pass its column by up to 5%, shown beside it: that beats a part with a problem on record, or an empty cell.
+Each cell is the fastest build for that use; a build may pass its column by a little.
 
 ## Builds
 

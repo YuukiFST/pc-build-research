@@ -120,11 +120,11 @@ def render_blocks(config, prices):
     budgets = config["budgets"]
     totals = {bid: build_total(b, prices) for bid, b in builds.items()}
     dates = sorted({prices[b[s]]["date"] for b in builds.values() for s in SLOTS})
-    header = "| Use | " + " | ".join(f"Up to {b:,}" for b in budgets) + " |"
     rule = "|---|" + "---|" * len(budgets)
 
     def matrix(with_totals):
-        rows = [header, rule]
+        approx = "" if with_totals else "~"
+        rows = ["| Use | " + " | ".join(f"Up to {approx}{b:,}" for b in budgets) + " |", rule]
         for use in config["uses"]:
             cells = []
             for budget in budgets:
@@ -132,12 +132,12 @@ def render_blocks(config, prices):
                 if pick is None:
                     cells.append("—")
                     continue
+                if not with_totals:
+                    cells.append(pick)
+                    continue
                 over = totals[pick] / budget - 1
                 overshoot = f" (+{over:.1%})" if over > 0 else ""
-                if with_totals:
-                    cells.append(f"**{pick}**, {money(totals[pick])}{overshoot}")
-                else:
-                    cells.append(f"{pick}{overshoot}")
+                cells.append(f"**{pick}**, {money(totals[pick])}{overshoot}")
             rows.append(f"| {use['label']} | " + " | ".join(cells) + " |")
         return "\n".join(rows)
 
