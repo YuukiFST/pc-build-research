@@ -4,7 +4,7 @@
 - **Title:** Should You Limit Your FPS? Real Latency Testing
 - **URL:** https://www.youtube.com/watch?v=yyvq7Oc6uhQ
 - **Date:** 2026-09-27 (19 min)
-- **Transcript:** `sources/transcripts/20260927_should-you-limit-your-fps-real-latency-testing_yyvq7Oc6uhQ/`, pasted by the user from YouTube's transcript panel on 2026-11-27 (the download script hit HTTP 429).
+- **Transcript:** `sources/transcripts/20260927_should-you-limit-your-fps-real-latency-testing_yyvq7Oc6uhQ/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
 - **Captions:** automatic. "Intel present mode" is PresentMon; "PCL" is FrameView's PC latency; "front edge"/"front end sync" are RTSS Front Edge Sync; "back end sync" is Back Edge Sync.
 - The latency bars are on screen; only spoken values are recorded. The device is described as an LDAT-style click-to-photon sensor; its brand is not spoken. Related notes: videos 256 (OSRTT limiter latency), 247, 248.
 

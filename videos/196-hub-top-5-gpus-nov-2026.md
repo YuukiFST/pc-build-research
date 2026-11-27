@@ -4,7 +4,7 @@
 - **Title:** Top 5 Best GPUs, November 2026
 - **URL:** https://www.youtube.com/watch?v=82bO2SCuvdk
 - **Date:** 2026-11-26 (17 min)
-- **Transcript:** `sources/transcripts/20261126_top-5-best-gpus-november-2026_82bO2SCuvdk/`, pasted by the user from YouTube's transcript panel on 2026-11-27 (the download script hit HTTP 429).
+- **Transcript:** `sources/transcripts/20261126_top-5-best-gpus-november-2026_82bO2SCuvdk/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
 - **Captions:** automatic. "RX950" is the RX 9050, "RX960 XT" and "960 XT" the RX 9060 XT, "1970"/"RX970" the RX 9070, "97TXT"/"970TXT" the RX 9070 XT, "5062i" the RTX 5060 Ti, "JRE"/"Jarry" the GRE.
 - **Sponsor:** Gigabyte A16 laptop (not recorded).
 - A buying guide: prices spoken, performance gaps quoted from earlier HUB testing, no new benchmarks.
@@ -35,6 +35,8 @@
 | RTX 5070 Ti | from US$1,440 (one model), most US$1,500+ | 92% over MSRP | AU$2,100, 56% over the 9070 XT |
 | RTX 5080 | US$2,200 | US$1,000 at launch | — |
 | RTX 5090 | about US$6,500 | — | — |
+
+In the RTX 5090 aside (14:46-15:10) the creator also cites, as context for Nvidia moving GB202 silicon to workstation cards: an RTX 5090 at "$5,000 plus", the RTX Pro 6000 "upwards of $16,000 US", and "$2,000 US" as what buyers wanted to spend on a 5090.
 
 The captions also say "$1,40 US for a 5070Ti" once; the sentence before and after gives US$1,440.
 

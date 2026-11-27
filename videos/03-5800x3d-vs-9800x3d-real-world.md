@@ -4,7 +4,8 @@
 - **Title:** 5800X3D vs. 9800X3D, The "Real-World" Gaming Difference Benchmarked
 - **URL:** https://www.youtube.com/watch?v=PGd7VKud2h0
 - **Date:** 2026-11-17
-- **Transcript:** `sources/transcripts/20261117_5800x3d-vs-9800x3d-the-real-world-gaming-difference_PGd7VKud2h0/`, YouTube's automatic captions pasted by the user from the transcript panel on 2026-11-27 (the download script returned `no-captions`, then HTTP 429). The note was first written from an earlier paste; the panel text adds the numbers marked below.
+- **Transcript:** `sources/transcripts/20261117_5800x3d-vs-9800x3d-the-real-world-gaming-difference_PGd7VKud2h0/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
+  The note was first written from an earlier paste; the panel text adds the numbers marked below.
 - **Sponsor:** Sapphire (Nitro+ Radeon 9000 and X870 boards; not recorded).
 
 ## Test setup

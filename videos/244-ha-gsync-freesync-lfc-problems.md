@@ -4,8 +4,8 @@
 - **Title:** G-Sync & FreeSync: The Problems Nobody Talks About
 - **URL:** https://www.youtube.com/watch?v=kfCP0ANSkj8
 - **Date:** 2026-10-11 (17 min)
-- **Transcript:** `sources/transcripts/20261011_g-sync-freesync-the-problems-nobody-talks-about_kfCP0ANSkj8/`, pasted by the user from YouTube's transcript panel on 2026-11-27 (the download script hit HTTP 429).
-- **Note on the pasted text:** the panel's first chapter is titled "The VRR Problem Nobody Talks About", close to video 251's title. The length matches this video (17:16 on YouTube, the text ends at 17:10) and not video 251 (24:22), and the text names Framepacer, which the channel covered from August 2026 (video 249). The text is recorded under this ID.
+- **Transcript:** `sources/transcripts/20261011_g-sync-freesync-the-problems-nobody-talks-about_kfCP0ANSkj8/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
+- **Note on the pasted text:** the panel's first chapter is titled "The VRR Problem Nobody Talks About", close to video 251's title. The length matches this video (17:16 on YouTube, the text ends at 17:10) and not video 251 (24:22), and the text names Framepacer, which the channel covered from August 2026 (video 249). The text is recorded under this ID. The panel script, run on this video ID, returns the same text, which confirms the attribution.
 - **Captions:** automatic. "AM deep" is "AMD dip"; "Radon chill" is Radeon Chill; "cino" is the creator's slang for himself.
 - Related notes: video 251 (the same LFC test on the same screen, two months earlier), videos 245, 255.
 

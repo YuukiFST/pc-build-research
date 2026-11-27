@@ -8,7 +8,7 @@ Each has a reserved note number; write the note once the transcript downloads, t
 
 ## What was tried (2026-11-27)
 
-- 2026-11-27: the user pasted YouTube's transcript-panel text for videos 03, 35, 155, 196, 242, 244, 246-248, 251 and 261; their notes are written and their rows removed. A retry of `--lang en` for 03 and 35 the same day still hit HTTP 429.
+- 2026-11-27: the user pasted YouTube's transcript-panel text for videos 03, 35, 155, 196, 242, 244, 246-248, 251 and 261; their notes are written and their rows removed. A retry of `--lang en` for 03 and 35 the same day still hit HTTP 429. The same day the panel script (`scripts/yt_panel_transcript.py`) re-read all eleven; its text replaced the pasted files and matches them except for the end-screen cues.
 - 2026-11-27: `scripts/yt_panel_transcript.py` read video 308 from the transcript panel while the download still returned 429; no video is pending now.
 - Default language: `no-captions` (these videos declare no language).
 - `--lang en`: `HTTP Error 429: Too Many Requests`, three rounds with 20-180 s pauses; other videos in the same rounds downloaded, so the captions exist.

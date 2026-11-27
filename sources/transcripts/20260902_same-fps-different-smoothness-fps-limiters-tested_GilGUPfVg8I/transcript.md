@@ -4,11 +4,11 @@
 - Channel: Hardware Accent
 - Date: 20260902
 - Duration: 39 min
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-27, after the download script hit HTTP 429 (`--lang en`). The panel text is YouTube's automatic captions; timestamps were shortened from the panel format ("0:055 seconds") to "0:05" and the text is unchanged. `transcript.srt` is built from the panel timestamps: each cue ends where the next starts, so cue ends are approximate.
+- Captions: YouTube's automatic or uploaded captions, read from YouTube's transcript panel with agent-browser (scripts/yt_panel_transcript.py) on 2026-11-27. Timestamps are the panel's; `transcript.srt` cues end where the next starts, so cue ends are approximate.
 
 ---
 
-Chapter 1: The quest for perfect FPS
+Capítulo 1: The quest for perfect FPS
 0:00 Hey guys, welcome to my channel. I've got a lot of questions from people. What is the best way to achieve perfect FPS?
 0:06 I've showed different ways, but the important question is what is the most perfect FPS, the perfectest FPS? There are different ways, different software.
 0:17 And a lot of people also ask why would you use different software like Catuner statistics server or some other apps or special K when you already have Vinc
@@ -28,7 +28,7 @@ Chapter 1: The quest for perfect FPS
 2:05 and measure measurement. And that application is Intel present and I'm using this settings. If you have
 2:14 any advice how to make it better, if to use any different statistic, let me know. I would love to know but I will use that. And Cyberpunk, here you go.
 2:24 Let's go back to the game and let's apply the overlay. Now ladies and gentlemen, very important. You're not supposed to combine different softwares
-Chapter 2: Methodology and testing setup
+Capítulo 2: Methodology and testing setup
 2:32 together. It's kind of stupid. Okay, many of those application even warn you please don't combine me with MSI after
 2:40 burner or revun statistic survey is very bad idea. So what we going to do we'll do it anyway and we go actually full
 2:48 cino mode and we combine pretty much all of them together. I had to start those application in very specific order. It's
@@ -58,7 +58,7 @@ Chapter 2: Methodology and testing setup
 5:47 that 100% utilization just just a little bit lower. Give your GPU a little bit of briefing room and that reduce input lag
 5:56 latency. So I saved very tiny bit but it didn't add anything. But what we going
 6:03 to do today will compare all of those limiters at exactly 120 fps. I will use
-Chapter 3: Initial limiter comparisons
+Capítulo 3: Initial limiter comparisons
 6:11 my other monitor and I use my phone recording to show you how different limiters also affect your VRR if your
 6:20 monitor has VR because different limiters can affect VRR stability
 6:27 differently. In some cases they can even help you with VRR flicker. But let's compare all those different limiters at
@@ -78,7 +78,7 @@ Chapter 3: Initial limiter comparisons
 8:22 same or very similar to FPS display from Intel present mode. And latency it's
 8:30 fluctuating. It's bu like guy bro. How do we even measure latency if it's different from moment to moment? It is what it is. Actually, you know what?
 8:41 Let's leave that Nvidia overlay. It shouldn't matter. Now, let's try to optimize settings that I personally really like. And a lot of people think
-Chapter 4: Optimization and advanced settings
+Capítulo 4: Optimization and advanced settings
 8:49 it's much better. It's optional. And and quickly, I will show you those settings.
 8:54 This is the optimize settings. And I'm changing frame calculation point because different apps as I told you show
 9:02 different 1% low. And not only that even within a single app like rivet tuner has two points where they can measure 1% low
@@ -108,7 +108,7 @@ Chapter 4: Optimization and advanced settings
 12:14 reason they didn't win. So this is single player experience, front edge sync, beautiful top tier. Nvidia app
 12:23 also likes this 1% low, beautiful, very stable and FPS display. It means the VRR
 12:31 stability is amazing. And also I forgot to tell you what is good VRR. I will show you bad VRR first. This demo is
-Chapter 5: VRR flicker and display issues
+Capítulo 5: VRR flicker and display issues
 12:39 running at 70 FPS. And what VR supposed to do if it's within the range, it's supposed to run it at 70 Hz because
 12:49 that's what VR does. It adjusts the refresh rate to the FPS if it works correctly. He's supposed to have 70 Hz,
 12:58 but check the huge swings. It goes double and even quadruple.
@@ -141,7 +141,7 @@ Chapter 5: VRR flicker and display issues
 16:17 Actually, it happens again. Okay, so let's open task manager. Unfortunately, this application sometimes does it.
 16:25 Uh, no, it's MSI first and task. And what we going to check now
 16:34 is absolutely beautiful application special K. Actually, I've got it running all the time in the background. Kind of ugly, but kind of beautiful.
-Chapter 6: Testing special K and advanced tools
+Capítulo 6: Testing special K and advanced tools
 16:46 We've got FPS limiter. And this app, it gives you a very important context. So, I've apply frame limiter. And check it out. It's got three different limiters.
 16:57 Low latency, optimized for VRR, which is less stable, normal, which I prefer, and
 17:05 latent sync, which is also actually very good. and it's optimized if your monitor doesn't support VSYNC or you have such a
@@ -180,7 +180,7 @@ Chapter 6: Testing special K and advanced tools
 21:17 good. So good. It goes below 10 0 10 milliseconds animation error, brother.
 21:27 Amazing. Amazing. And I'm just touching the surface of this app. This app is just something special. But let's reset
 21:36 this one. Let's close it. I won't be closing special K altogether because I'm going to crash the game right now if I do it. I will open this little fella
-Chapter 7: Evaluating third-party limiters
+Capítulo 7: Evaluating third-party limiters
 21:45 here. This app is in early access and it's not perfect and it's not always work like it's not always even applying.
 21:56 Okay. Okay. I'm lucky. I'm lucky. It doesn't always work because the way it works, it only gives you an option to
 22:04 automatically detect the games. You cannot manually force. you can like kind of click and
@@ -207,7 +207,7 @@ Chapter 7: Evaluating third-party limiters
 24:48 people focus on that subject on FPS limiters frame pacing. But at the same
 24:55 time, it doesn't do much different job than front edge sync or special K normal and latent limiter. Okay, so let's close
 25:04 that app completely. One app less to crash my PC and game. And now let's check AMD chill. And what is unique
-Chapter 8: Driver-level and AMD limiters
+Capítulo 8: Driver-level and AMD limiters
 25:12 about this one is got two different values. Now the way it works either one is when you're not moving the mouse or
 25:20 controller and you have you can put for example less FPS and this is to save energy because you need less FPS if the
 25:29 camera is not moving. If you're not panning the camera, you need high FPS just for the camera. That's when you need more. For everything else, you can
@@ -246,7 +246,7 @@ Chapter 8: Driver-level and AMD limiters
 29:52 those numbers okay it's so delayed No, it's look, it's not nice. It's like 10 fps lower. It's not that great.
 30:03 However, if you have any problem with VRR stability, this might be the best option for you.
 30:09 If you have problem with VR or your VRR doesn't work at all, maybe this is the best option. Let's close this one. I'm
-Chapter 9: Conclusions on frame limiting
+Capítulo 9: Conclusions on frame limiting
 30:18 risking crashing my whole PC with with so many apps. And we crash the game.
 30:23 Special K in particular can make it very unstable. And ladies and gentlemen, we successfully crashed the game. Special K
 30:32 unfortunately is not super stable for me. We also crashed Intel Present mode and Nvidia app at the same time.

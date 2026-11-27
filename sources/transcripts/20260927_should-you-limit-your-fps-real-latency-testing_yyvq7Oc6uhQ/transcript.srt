@@ -328,7 +328,7 @@ about the same as for example async or back end sync the same pretty much the
 
 83
 00:11:01,000 --> 00:11:09,000
-ame front end sync slightly higher just three milliseconds longer but basically irrelevant it's single player game it
+same front end sync slightly higher just three milliseconds longer but basically irrelevant it's single player game it
 
 84
 00:11:09,000 --> 00:11:15,000
@@ -575,5 +575,5 @@ solution is in-game limiter because it gives the lowest latency and you get so m
 With 500, 600, 900 FPS, it's smooth enough already. And hey guys, thank you
 
 145
-00:19:02,000 --> 00:19:07,000
+00:19:02,000 --> 00:19:05,000
 for watching and see you in the next

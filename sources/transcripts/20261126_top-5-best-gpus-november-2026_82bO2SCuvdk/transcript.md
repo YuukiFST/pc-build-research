@@ -4,11 +4,11 @@
 - Channel: Hardware Unboxed
 - Date: 20261126
 - Duration: 17 min
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-27, after the download script hit HTTP 429 (`--lang en`). The panel text is YouTube's automatic captions; timestamps were shortened from the panel format ("0:055 seconds") to "0:05" and the text is unchanged. `transcript.srt` is built from the panel timestamps: each cue ends where the next starts, so cue ends are approximate.
+- Captions: YouTube's automatic or uploaded captions, read from YouTube's transcript panel with agent-browser (scripts/yt_panel_transcript.py) on 2026-11-27. Timestamps are the panel's; `transcript.srt` cues end where the next starts, so cue ends are approximate.
 
 ---
 
-Chapter 1: Welcome to Hardware Unboxed
+Capítulo 1: Welcome to Hardware Unboxed
 0:00 Right. Okay. Uh, so after my top five best CPU video,
 0:06 some of you requested a GPU version, and Tim was really quick to jump on my back and suggest that, yeah, I should very
 0:14 much do that. So, here I am. We're going to try and find five graphics cards worth buying right now. my life.
@@ -19,13 +19,13 @@ Chapter 1: Welcome to Hardware Unboxed
 0:57 said, if you can avoid buying anything with a GPU on it right now, you very much should. The industry is very much cooked at this point. But as Christmas
 1:05 approaches, I'm sure there's going to be some of you that have been trying to wait out this storm, but no longer can.
 1:11 So, what should you do? Well, let's take a look. But before we do, today's sponsor spot is brought to you by Gigabyte and their A16 gaming laptop
-Chapter 2: Ad Spot
+Capítulo 2: Ad Spot
 1:19 featuring Nvidia GeForce RTX 50 series graphics. The A16 can be configured with up to the RTX 5070 to 115 W. And of
 1:27 course, you get Nvidia DLSS5 support along with multiframe generation, DLSS upscaling, and ray tracing capabilities for supported games. Also included is
 1:35 the Intel Core Ultra 98 185H processor to maximize gaming and productivity performance. Both of which can be enjoyed on the 16in 16x10 165Hz display.
 1:45 And to ensure cool and quiet operation, Gigabyte has implemented their Windforce Infinity XE cooling, which includes dual highblade count frost fans and 3D Vortex
 1:54 air channeling to manage heat across the 19.45 mm chassis. So for more information, please check the link in the video description.
-Chapter 3: Best Entry-Level GPU
+Capítulo 3: Best Entry-Level GPU
 2:07 [music]
 2:13 Okay, so let's kick things off with the entry- level options. And sadly, things here become very mid-range in their pricing really bloody quick.
 2:21 [music]
@@ -50,7 +50,7 @@ Chapter 3: Best Entry-Level GPU
 4:34 and it's absolutely not worth paying a premium for. So, the best entry- level buys right now include the Intel Arc
 4:41 B570 or B580 depending on pricing and availability in your region or the RTX 5060Ti 8 GB which costs around 70% more
 4:50 but it is also around 40% faster and it does offer I'd say more advanced features [music] such as DLSS.
-Chapter 4: 700 - $800 Range
+Capítulo 4: 700 - $800 Range
 5:03 [music]
 5:06 So things were pretty bad for the entry- level options, or at least I thought they were. Then I started researching beyond that point, and I found myself
 5:15 very much not wanting to make this video, but again, Tim has insisted he's basically making me do it against my will at this point. Please send help.
@@ -75,7 +75,7 @@ Chapter 4: 700 - $800 Range
 7:45 offers 25% more performance than the 5062i 16 GB while costing about 10% less. It is also a little over 30%
 7:53 faster than the 960 XT 16 GB. So although it does have less VRAM, it's a bit of a no-brainer and you should be
 8:01 right to make do with 12 GB [music] of VRAM for a little while yet.
-Chapter 5: Best Mid-Range GPU
+Capítulo 5: Best Mid-Range GPU
 8:08 [music]
 8:14 Okay, so if you want something faster than a 9070 GRE, there is the RTX 5070, but based on our testing, the GeForce
 8:22 GPU, it's only about 5% faster. So, paying $900, that's a 23% premium hardly seems worth
@@ -88,7 +88,7 @@ Chapter 5: Best Mid-Range GPU
 9:15 the US. Therefore, as usual, it will come down to pricing and availability in your region. In the US, it looks like at
 9:22 present the 1970 XT is the way to go, whereas either version is viable here in Australia. What remains constant though
 9:30 is that the 9070 series offers gamers the best value right now, even if the pricing is still really bad. And of course, we recommend avoiding buying right now if [music] you can.
-Chapter 6: Best Over $1000
+Capítulo 6: Best Over $1000
 9:45 [music]
 9:50 Now, if you don't want to buy a Radeon GPU for whatever reason, personally, I think you probably should, but look, some people only have eyes for GeForce.
 9:59 And if that's the case, are you okay with getting bent the over by Nvidia?
@@ -109,7 +109,7 @@ Chapter 6: Best Over $1000
 11:55 Asus went on to keep producing RTX 570Ti graphics cards. But ever since then, they have been priced so far over the
 12:02 MSRP that very few gamers have actually bought them. But with the 970TXT now racing up in price, maybe that could
 12:11 change. Or perhaps more likely, neither of them will sell very well.
-Chapter 7: Best Over $2000
+Capítulo 7: Best Over $2000
 12:20 [music]
 12:25 Another GPU that Nvidia has unofficially officially cancelled for the better part of a year now is the RTX 5080. And in
 12:32 more ways than one, it was already pretty unappealing for the well initiated at $1,000 US. That [music] was
@@ -121,7 +121,7 @@ Chapter 7: Best Over $2000
 13:19 Though at $2,200 US, I'm not sure many gamers will count that as a win. So, the RTX 5080 continues to be one of Nvidia's
 13:28 most pointless GeForce series GPUs, though, and it currently costs 125% more than the 970TXT for 16% greater
 13:37 performance on average at [music] 4K. So pretty amazing stuff.
-Chapter 8: Buy this if you're rich
+Capítulo 8: Buy this if you're rich
 13:43 [music]
 13:49 [music]
 13:52 Look, I'm going to come clean with you guys. [music] This is really a top three best GPU list because there aren't enough viable price
@@ -137,10 +137,11 @@ Chapter 8: Buy this if you're rich
 15:03 Nvidia didn't spend the better part of a year manufacturing product scarcity only to brag about it in interviews. By George, they were going to take full
 15:10 advantage of it, and full advantage they took. So, screw you peasants wanting to spend $2,000 US on a GeForce RTX 5090.
 15:19 Get out of here with that chump change is probably what Jensen would tell you as he signed your chest with a Sharpie. Is that a good idea?
-Chapter 9: Outro
+Capítulo 9: Outro
 15:27 And that is going to do it for the final best of GPUs video of 2026.
 15:33 Please don't make me do this again. Tell Tim just leave me alone. And while you're at it, don't forget to like the
 15:40 video and subscribe, but only do that after you tell Tim to to leave me alone.
 15:46 Also, we have the join button or Patreon. Sign up to either one of those things will give you direct access to our Discord server where you can directly message Tim and say, "Please
 15:53 leave Steve alone there. Uh we do monthly live streams. You can also tell him live on the live stream." Uh behind the scenes content Q&A stuff. A lot of
 16:02 things there. Check it out if you're interested. If not, that's perfectly fine. And of course, I'd like to thank you for watching this video. I'm your host, Steve. See you again next time.
+16:23 [music]

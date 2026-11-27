@@ -4,8 +4,8 @@
 - **Title:** The Problem With VRR Nobody Talks About
 - **URL:** https://www.youtube.com/watch?v=P61t2kQVkj4
 - **Date:** 2026-08-12 (24 min)
-- **Transcript:** `sources/transcripts/20260812_the-problem-with-vrr-nobody-talks-about_P61t2kQVkj4/`, pasted by the user from YouTube's transcript panel on 2026-11-27 (the download script hit HTTP 429).
-- **Note on the pasted text:** the panel's first chapter is titled "Understanding VRR flicker"; the length matches this video (24:22 on YouTube, the text ends at 24:16), not video 244 (17:16).
+- **Transcript:** `sources/transcripts/20260812_the-problem-with-vrr-nobody-talks-about_P61t2kQVkj4/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
+- **Note on the pasted text:** the panel's first chapter is titled "Understanding VRR flicker"; the length matches this video (24:22 on YouTube, the text ends at 24:16), not video 244 (17:16). The panel script, run on this video ID, returns the same text, which confirms the attribution.
 - **Captions:** automatic. "VR" means VRR throughout; "VI panels" are VA panels; "art.com" is likely rtings.com (unconfirmed); "RTS Skyline" is RTSS Scanline Sync.
 - Related notes: video 244 (the same LFC test two months later), 245, 249.
 

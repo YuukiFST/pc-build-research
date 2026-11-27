@@ -4,7 +4,7 @@
 - **Title:** Are We Testing PC Gaming Performance Wrong?
 - **URL:** https://www.youtube.com/watch?v=LhjloQ-ORnE
 - **Date:** 2026-11-10 (16 min)
-- **Transcript:** `sources/transcripts/20261110_are-we-testing-pc-gaming-performance-wrong_LhjloQ-ORnE/`, pasted by the user from YouTube's transcript panel on 2026-11-27 (the download script hit HTTP 429).
+- **Transcript:** `sources/transcripts/20261110_are-we-testing-pc-gaming-performance-wrong_LhjloQ-ORnE/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
 - **Captions:** automatic. "Intel present", "interresentment" and "present mode" are Intel PresentMon; "Revat Tuner" is RivaTuner Statistics Server (RTSS); "front edge sync" is RTSS Front Edge Sync.
 - A method video: the graphs are on screen and few numbers are spoken. Related notes: videos 241, 254, 259 (1% lows across tools), 245 (VRR refresh swings under a limiter).
 

@@ -4,11 +4,11 @@
 - Channel: Hardware Accent
 - Date: 20261011
 - Duration: 17 min
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-27, after the download script hit HTTP 429 (`--lang en`). The panel text is YouTube's automatic captions; timestamps were shortened from the panel format ("0:055 seconds") to "0:05" and the text is unchanged. `transcript.srt` is built from the panel timestamps: each cue ends where the next starts, so cue ends are approximate.
+- Captions: YouTube's automatic or uploaded captions, read from YouTube's transcript panel with agent-browser (scripts/yt_panel_transcript.py) on 2026-11-27. Timestamps are the panel's; `transcript.srt` cues end where the next starts, so cue ends are approximate.
 
 ---
 
-Chapter 1: The VRR Problem Nobody Talks About
+Capítulo 1: The VRR Problem Nobody Talks About
 0:00 Hey guys, welcome to my channel. Let's talk about VRR. How to optimize your PC for free sync, G-Sync, variable refresh rate. This video is inspired by a
 0:08 conversation I had with people smarter than me who show me results I thought are impossible. So, let's start from the
 0:16 basic. I'm very lucky here because I'm at 100% GPU utilization, but I'm just barely above 100 FPS. Just barely. So,
@@ -19,7 +19,7 @@ Chapter 1: The VRR Problem Nobody Talks About
 0:57 do 100 FPS in that part of the game. And I can test I can flick the mouse and I
 1:04 can even shout AM deep. Am deep. And look, no deep. No deep at all. And I've
 1:11 got full AMD setup over here. Perfect 100 FPS. So I've got 100 FPS over here.
-Chapter 2: How G-Sync & FreeSync Actually Work
+Capítulo 2: How G-Sync & FreeSync Actually Work
 1:18 And what my monitor is supposed to do, it's supposed to adjust the refresh rate to FPS. So my monitor is supposed to run
 1:26 at 100 hertz. And let's start from the basic about VRR optimization. First, make sure it's even active. You check
 1:35 this screen here, display advanced display, and check variable refresh rate and make sure it's supported. It can be say like that. You can see your wrench
@@ -32,7 +32,7 @@ Chapter 2: How G-Sync & FreeSync Actually Work
 2:33 incorrectly FPS. This is not FPS. This is Hertz. Very often is the same thing but very often is very different than your actual FPS. So let's look at this.
 2:44 As you see perfect 120 FPS, but it's not super perfect here. But I thought this
 2:52 is perfect enough. I thought this is perfection. And guys, I did achieve better results, better VRR numbers, but
-Chapter 3: Fixing Refresh Rate & FPS Desync
+Capítulo 3: Fixing Refresh Rate & FPS Desync
 3:00 this was with a very heavy AMD frame rate target control. And the latency of
 3:06 that limiter is very close to VSync. So, yes, I've got better numbers, but at a very heavy latency cost. Look at this.
 3:16 Yeah, pretty perfect. This is perfect, but I'm not sure if it's worth it. And these are results that people show me that I was sure will never be possible.
@@ -51,7 +51,7 @@ Chapter 3: Fixing Refresh Rate & FPS Desync
 4:59 show refresh rate from the software side. By the way, don't use this app for online games. This is thirdparty app.
 5:07 You can have problem with anti-che. This is for single player games only, but it's amazing application for that. And at this point, I will give you a
 5:15 friendly reminder to not be a cino like me and don't run MSI or rivet tuner statistics server alongside special K.
-Chapter 4: Understanding LFC (Low Framerate Compensation)
+Capítulo 4: Understanding LFC (Low Framerate Compensation)
 5:24 Don't combine those apps. Only cinos like me do it. Okay, so we're back in the game. I barely do 106 fps at 4K. And
 5:33 let's go to the settings. Okay, so we are in a menu, game menus, and I've got crazy 700 FPS. Yeah, it's nice to see
 5:41 that, but it's just a menu. It's not a game. But my screen can only display 120 of those frames. Pretty obvious. That's
@@ -71,7 +71,7 @@ Chapter 4: Understanding LFC (Low Framerate Compensation)
 7:20 may behave differently. But what do you think happen at 50 FPS? Is it going to
 7:28 be 50 Hz? That's inside the range, isn't it? So, let's find out.
 7:35 100 Hz, huh? Interesting. Why? I'm inside the range already and I still got low frame rate compensation.
-Chapter 5: What Causes VRR Flicker & How to Fix It
+Capítulo 5: What Causes VRR Flicker & How to Fix It
 7:47 What about let's say 53? Interesting.
 7:54 Let's go higher. Let's go 55. Huh?
 8:00 What about 60? Oh, let's go back to 60 Hz.
@@ -91,7 +91,7 @@ Chapter 5: What Causes VRR Flicker & How to Fix It
 9:46 keyboard. But on a controller, 60 is is fine. And we are very close to that. And it doesn't matter actually even 120 even
 9:54 even more. Even if you have very high premium monitor, this problem is even more likely.
 10:02 Ironically, ironically, the top tier monitors like super high-end OLEDs, 480 Hz OLEDs have this behavior even more pronounced.
-Chapter 6: The Ultimate VRR Optimization Settings
+Capítulo 6: The Ultimate VRR Optimization Settings
 10:15 So, how do we deal with that? First, you need to find out if you even have this problem. In general, I'm very lucky with
 10:22 my VRR because three of my screens have very good VRRs and I've never had any
 10:29 major problems. But finally, finally, I managed to break it. I managed to Yeah.
@@ -112,7 +112,7 @@ Chapter 6: The Ultimate VRR Optimization Settings
 12:11 I hope it will change. I hope will at some point get that option because I personally hate it. I hate it. And for
 12:21 example, PlayStation 5 doesn't have that. For some reason, Sony disabled low
 12:29 frame rate compensation. If you want to play at 40 fps, you must have 120 Hz.
-Chapter 7: When You Should Turn VRR OFF Completely
+Capítulo 7: When You Should Turn VRR OFF Completely
 12:38 Only at 120 Hz, it will allow you to have 40 fps. There's no other way.
 12:45 PlayStation 5 will not let you use 40 fps at 60 Hz monitor. And some people
 12:52 may wonder why why they've done it, but I agree with them. I agree with them. I really dislike what low frame rate
@@ -147,4 +147,4 @@ Chapter 7: When You Should Turn VRR OFF Completely
 16:44 this topic and people smarter than me with better results than me can share their knowledge, their stuff, their tools, their optimizations.
 16:55 Absolutely fascinating. Thank you for watching. Join us on our Discord channel. I will leave the link under the
 17:03 video in the first comment below. Yeah, just come and you can just say hello.
-17:10 That's already very cool. And guys, thank you for watching and see you in the next
+17:10 That's already very cool. And guys, thank you for watching and see you in the next one.

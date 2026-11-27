@@ -4,11 +4,11 @@
 - Channel: Hardware Unboxed
 - Date: 20261117
 - Duration: 24 min
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-27, after the download script hit HTTP 429 (`--lang en`). The panel text is YouTube's automatic captions; timestamps were shortened from the panel format ("0:055 seconds") to "0:05" and the text is unchanged. `transcript.srt` is built from the panel timestamps: each cue ends where the next starts, so cue ends are approximate.
+- Captions: YouTube's automatic or uploaded captions, read from YouTube's transcript panel with agent-browser (scripts/yt_panel_transcript.py) on 2026-11-27. Timestamps are the panel's; `transcript.srt` cues end where the next starts, so cue ends are approximate.
 
 ---
 
-Chapter 1: Welcome to Hardware Unboxed
+Capítulo 1: Welcome to Hardware Unboxed
 0:05 Today we're taking an updated look at everyone's favorite CPU, the Ryzen 7 5800X 3D, because I need to get my quota in. And it's been a few weeks now since
 0:14 I last did a 5800 X3D video, which is quite bad. Actually, the truth is I have been trying to come up with a practical
 0:22 solution to a problem. a problem I have now dedicated over half a dozen videos to but I've made very little progress
@@ -20,14 +20,14 @@ Chapter 1: Welcome to Hardware Unboxed
 1:11 1080p. You could go down as low as 720p if you wanted to, but we've found a few examples where the frame rates actually decrease. And we believe the reason for
 1:19 this is because there isn't enough pixel data to efficiently utilize all the cores of the 5090. But whatever the case, we found that 1080p is the sweet
 1:27 spot. Today's video is brought to you by Sapphire and their premium Nitro Plus range of AMD Radeon 9000 series graphics
-Chapter 2: Ad Spot
+Capítulo 2: Ad Spot
 1:35 cards and X870 motherboards. For enthusiasts seeking a no compromised showpiece system, Sapphire's Nitro Plus Phantom Link graphics cards allow for
 1:43 cable-free power delivery when paired with Sapphire's Phantom Link X870 EA Nitro Plus motherboard. This is one of the cleanest high-end AM5 builds you can
 1:52 put together while also supporting PCI 5.0, Wi-Fi 7, and a stacked IO. The Nitro Plus Radeon RX970 XTOC Phantom
 2:01 Link GPU supports a large triple fan cooler and plenty of raw compute for 4K gaming while providing 16 GB of GDDR6
 2:08 memory and all the latest RDNA4 features. Sapphire's Phantom Link provides a serious step up in aesthetics without sacrificing performance. So, for
 2:16 more information, please check the links in the video description.
-Chapter 3: Why we test CPUs at 1080p
+Capítulo 3: Why we test CPUs at 1080p
 2:22 This is without question the right way to test CPU gaming performance. It's the best way. It shows you the true performance of the CPU right now. And it
 2:31 has proven in almost all cases to indicate future performance very accurately.
 2:36 And as a quick example of this, if we go back to the year 2022 and compare three Ryzen CPUs running games that were available at the time, such as Watchdog
@@ -51,7 +51,7 @@ Chapter 3: Why we test CPUs at 1080p
 5:05 putting it on me to decide just how GPU limited your CPU results should be and then claiming that would be somehow
 5:13 useful, more useful than 1080p CPU limited results, which isn't true and frankly just doesn't make sense. But
 5:21 here we are. The problem is soon we'll be reviewing next generation products like AMD Zen6 and Intel's Novle CPUs and
-Chapter 4: Zen 6 and Nova Lake are fast approaching
+Capítulo 4: Zen 6 and Nova Lake are fast approaching
 5:29 we're going to run into a wave of the same old comments about how useless 1080p testing is for the people that are making those comments. But the good news
 5:37 is I have come up with a solution or you know at least I think I have. Round those people up. No, no, I I joke of
 5:47 course. Instead I've come up with a blue bar graph solution. the best kind of solution. But before I show you the best
@@ -95,7 +95,7 @@ Chapter 4: Zen 6 and Nova Lake are fast approaching
 10:43 solution? Well, unfortunately, my solution is to quadruple my workload to provide you all of that information in a
 10:50 single video. Not because I think you necessarily need it, but because I've succumbed to the fact that some people think they need it. I'm joking sort of.
 10:59 But in all seriousness, I am interested to hear what you guys think about this approach. So, let's go check it out.
-Chapter 5: Marvel Rivals [Old Graph]
+Capítulo 5: Marvel Rivals [Old Graph]
 11:06 First, I'm going to use the Marvel Rivals data to explain what I'm attempting to do here. The first graph should look pretty normal. It's a simple
 11:14 head-to-head comparing the 5800 X 3D and 9800X 3D using the medium and ultra presets, both of which have of course been tested at 1080p using the RTX 5090.
 11:26 Using the medium preset, the 9800 X3D smokes the 5800 X3D, delivering 47% greater performance, though a less
@@ -108,7 +108,7 @@ Chapter 5: Marvel Rivals [Old Graph]
 12:24 the 5090. And now the data is heavily GPU limited, at least when testing with the 9800 X3D. But now you have CPU
 12:32 limited CPU testing along with some comparable GPU data. This is obviously a lot of testing to get to this point, but
 12:39 it's also messy combining all of this data, and it creates just a lot of graphs to go over. So the solution that we've come up with is this the original
-Chapter 6: Marvel Rivals
+Capítulo 6: Marvel Rivals
 12:47 CPU graph but with the GPU data points overlaid while maintaining the same graph scale. Now it's important to note that I am comparing the 1% lows for the
 12:56 GPU data as I think this makes the most sense for CPU related content. And just to be clear, this means the GPU data
 13:03 shown here, so the GPU data points are based on the 1% lows seen on the previous graphs or more specifically in
@@ -119,7 +119,7 @@ Chapter 6: Marvel Rivals
 13:40 science as the GPUs were tested on the 9800 X3D, but overall performance were not CPU limited should be about the same
 13:47 with the 5800X 3D. Then at native 4K, as you'd expect, neither of these CPUs will limit the performance of any gaming GPU
 13:55 currently on the market or in this case the RTX 5090, which is kind of off the market, but coming back. We'll have to
-Chapter 7: Space Marine 2
+Capítulo 7: Space Marine 2
 14:02 see how that plays out. Now, let's look at a more CPU intensive title such as Space Marine 2. Here, the 9800 X3
 14:10 delivered 45% greater performance, seen when looking at the average frame rate, or a massive 51% faster when comparing the 1% lows. If you're wondering how and
 14:19 why the medium and ultra results are the same, it's because we are heavily CPU limited, even with the 9800X 3D. What's
@@ -137,7 +137,7 @@ Chapter 7: Space Marine 2
 15:58 further with that discussion here. and I have dedicated videos covering that topic if you're interested. Even at 4K,
 16:05 the 5800 X3D will limit the performance of the 5090 when using the ultra settings and then the 5080 and 5090 when
 16:12 using the medium settings. However, if you have a 9070 XT or 9060 XT, then the 5800 X3D will work just fine. Here we
-Chapter 8: Assassin's Creed Black Flag Resynced
+Capítulo 8: Assassin's Creed Black Flag Resynced
 16:21 have another example with Assassin's Creed Black Flag Reync. And this one really highlights the importance of 1% lows, especially for CPU testing.
 16:30 Looking at the average frame rate, we see that the 9800 X3D is a mere 6% faster using the medium settings or just 3% faster with the ultra high settings.
 16:39 But if we focus on the 1% lows, we see that the AM5 processor is 40% faster using medium or 26% faster using ultra
@@ -147,12 +147,12 @@ Chapter 8: Assassin's Creed Black Flag Resynced
 17:18 So, at native 1440p, the 5800X 3D should do just fine with most graphics cards.
 17:24 Then we have the 4K data, and no surprises here. If you want to game at lower frame rates, the CPU matters far less, especially when getting down to
 17:33 just 60fps, like what we see with the ultra high preset. Now, before I wrap up the testing, I would like to just point out something that I found interesting
-Chapter 9: 14 Game Average [Old]
+Capítulo 9: 14 Game Average [Old]
 17:41 with this new data set, which this video only showed a small portion of, but this is more of a feeling out process to see
 17:48 what you all think of this new format and if it's worth going forward with.
 17:52 But if we go back to the 9800 X3D1 review, we see across the 14 games tested that the 5800 X3D averaged 148
 18:01 FPS, making the 9800 X3D 39% faster. In this updated data set, which is also
-Chapter 10: 14 Game Average [1080p, New]
+Capítulo 10: 14 Game Average [1080p, New]
 18:08 based on 14 games, and I plan to use it for upcoming CPU reviews, the 5800 X3D averaged 142 FPS, making the 9800 X3D
 18:17 33% faster. A small reduction in margin there to what was seen previously, but this newer data is using a lot more
 18:24 maxed out presets, which can lead to more GPU limited data, whereas the 9800 X3D day one review used slightly dialed
@@ -163,7 +163,7 @@ Chapter 10: 14 Game Average [1080p, New]
 19:01 FPS in your games, the 5800 X3 will deliver that level of performance, assuming your GPU is using the appropriate settings in order to achieve
 19:10 that level of performance. What I'm saying here is if nothing else limits the performance, the 5800 X 3D will
 19:17 typically be capable of delivering that level of performance regardless of the resolution. And this has remained true for testing that spans 2 years now.
-Chapter 11: Final Thoughts
+Capítulo 11: Final Thoughts
 19:27 So, was that useful? Are these GPU data points something you'd like to see more of going forward? I can't promise you
 19:35 that all CPU reviews and benchmark content will feature this data, as it does take multiple days to just gather the GPU side of things, but if it helps
 19:43 people, I'm happy to put in the work and do it. As long as I don't have to update the data constantly, I should be able to use it for some time. So, there is that.
@@ -187,7 +187,7 @@ Chapter 11: Final Thoughts
 21:59 been funny, but the the intention was for them to be jokes. So, please don't be offended by this. It's a joke. And
 22:06 while I disagree with people who call for GPU limited CPU testing, that's really as far as it goes. I have seen some people suggest that we despise our
 22:15 viewers when we get frustrated with this sort of thing. And look, that's not entirely true. We only despise some of you.
-Chapter 12: Outro
+Capítulo 12: Outro
 22:23 There you go. I did it again. Okay, I'm not going to try and smooth things over.
 22:27 Uh, at least not right now. Anyway, [laughter] that is going to do it for this video. Again, I am genuinely very
 22:35 interested to see what you guys think about the GPU data added to the CPU testing. What portion of you find it

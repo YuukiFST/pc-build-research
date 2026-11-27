@@ -4,11 +4,11 @@
 - Channel: Hardware Accent
 - Date: 20260812
 - Duration: 24 min
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-27, after the download script hit HTTP 429 (`--lang en`). The panel text is YouTube's automatic captions; timestamps were shortened from the panel format ("0:055 seconds") to "0:05" and the text is unchanged. `transcript.srt` is built from the panel timestamps: each cue ends where the next starts, so cue ends are approximate.
+- Captions: YouTube's automatic or uploaded captions, read from YouTube's transcript panel with agent-browser (scripts/yt_panel_transcript.py) on 2026-11-27. Timestamps are the panel's; `transcript.srt` cues end where the next starts, so cue ends are approximate.
 
 ---
 
-Chapter 1: Understanding VRR flicker
+Capítulo 1: Understanding VRR flicker
 0:00 Hey guys, let's talk about VR because a lot of people seems to have a big problem with that. Two in particular, VR
 0:07 flicker and that for some people VR makes it less smooth than fixed refresh
 0:13 rate with VR off. So I've made few videos how to get this satisfying number in Rivet tuner statistics server part of
@@ -21,7 +21,7 @@ Chapter 1: Understanding VRR flicker
 1:10 exactly perfect. As you can see, that overlay from the left top corner is part of special K. I shouldn't use both of
 1:19 this together. They're not stable. They shouldn't be used together. But I'm you using this for the video. So let's just
 1:26 close this for a moment. Now VRR flicker as I said is quite common. A lot of people talking about this. For some
-Chapter 2: Causes of refresh instability
+Capítulo 2: Causes of refresh instability
 1:34 people it's not a big problem and is very different from screen to screen.
 1:39 OLED screen usually have it worse. And one of the consensus why it's happening it's when you have very high contrast
 1:47 which is OLED and VI panels they have the highest contrast especially OLEDs but VI panels also suffer from that
@@ -40,7 +40,7 @@ Chapter 2: Causes of refresh instability
 3:34 flicker and I wonder is it because of different level of contrast and black level but VA panel don't have better
 3:42 contrast than OLED are the best but they're second best in terms of contrast
 3:49 and in this case this is the worst so maybe that's not everything it's just like maybe half of the story and also
-Chapter 3: Low frame rate compensation
+Capítulo 3: Low frame rate compensation
 3:56 there's another aspect you've got a range you've got like very common range is that starts at 48 hertz and what
 4:05 happens if you go below that it's not that VR will switch off in some cases yes like PlayStation 5 if you go below
 4:13 48 htz then VR doesn't work but on PC in pretty much every case if you go outside
@@ -60,7 +60,7 @@ Chapter 3: Low frame rate compensation
 6:11 a lot of amazing information with me on hardware unboxed discord channel. This guy here and he shared with me this
 6:20 video in particular very fascinating. So this is 100 fps with async limiter which is default on rea statistics server and
 6:29 absolutely perfect 100 fps but take a look again at the refresh rate how unstable it is.
-Chapter 4: Mitigation with FPS limiters
+Capítulo 4: Mitigation with FPS limiters
 6:41 So, as you see, crazy unstable. And these two videos made me think even more. So, this is async but with frame
 6:48 generation. And because he's got 120 Hz screen, so he limited to 58 fps first.
 6:56 So, when he doubles, it's supposed to be 116. So, he doesn't hit the maximum and doesn't trigger VSYNC. So let's take a
@@ -78,7 +78,7 @@ Chapter 4: Mitigation with FPS limiters
 8:38 resetting the number, you can change it to ring. And it means that I think every five or 10 seconds it will reset the
 8:45 numbers similar to steam overlay and then you just can keep playing and the 1% loss will reset instead of endlessly
 8:55 buffer. So let's switch it off and let's go back to the game. Now I've got a little bit unstable,
-Chapter 5: Real-world testing scenarios
+Capítulo 5: Real-world testing scenarios
 9:02 but it doesn't matter. Now limits to 100 hertz within the game.
 9:11 Okay, 100 hertz. Apply.
 9:15 You can ignore this one. This one doesn't matter. Now we are not interested how stable or unstable it is.
@@ -113,7 +113,7 @@ Chapter 5: Real-world testing scenarios
 12:52 So look just five. This is insane.
 12:55 Nobody's talking about this. Very few people know about this. I didn't know until today. This is this changes a lot.
 13:03 So what's the solution to that? Well, let's close close it.
-Chapter 6: Practical solutions and tips
+Capítulo 6: Practical solutions and tips
 13:09 There are few solutions. One solution so one solution is you can switch VR off.
 13:15 And a lot of people actually do that, but that's not necessarily the solution.
 13:20 When you use very stable FPS limiter like front edge sync for example or special K. Special K also have very good
@@ -145,7 +145,7 @@ Chapter 6: Practical solutions and tips
 16:56 simple video and way smarter people than me just share their tips and tricks and then I've learned from them and make
 17:04 another video which is amazing. I love that. That's the best part of making those videos for me personally. So
 17:10 that's another solution. Special K with normal limiter actually. Special K is fascinating app. Let me open this again.
-Chapter 7: Advanced software tools
+Capítulo 7: Advanced software tools
 17:20 Okay, I've closed Rivet Tuner Statistics 7 and let's open special K. Uh you open the menu with control shift and backspace and you've got this menu here.
 17:31 So that's the limiter here. And you've got different you've got three limiters
 17:37 actually here. Uh normal low latency for VRR optimized and latent. So with ving
@@ -173,7 +173,7 @@ Chapter 7: Advanced software tools
 20:29 Hz is just perfect multiplication, just five times. So, it's supposed to at least work best this way. And for a lot
 20:38 of people, it does. The faster monitor people have, the more likely they find it VR off as a better option from what
 20:47 I've heard. Um, I don't own such monitor, but that's what I've heard.
-Chapter 8: Final thoughts on optimization
+Capítulo 8: Final thoughts on optimization
 20:51 Another option is frame rate target control in Adrenaline. just for AMD but it's very heavy. Rad on chill is also
 21:00 for AMD and it's much lighter and still excellent option. This is for people who don't like to use any third party app
 21:08 and both of these limiters are excellent. They're very different. Rad on chill is over here and it's actually funny because it's got two options. It's

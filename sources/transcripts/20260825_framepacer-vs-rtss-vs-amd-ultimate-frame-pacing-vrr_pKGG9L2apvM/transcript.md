@@ -4,11 +4,11 @@
 - Channel: Hardware Accent
 - Date: 20260825
 - Duration: 17 min
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-27, after the download script hit HTTP 429 (`--lang en`). The panel text is YouTube's automatic captions; timestamps were shortened from the panel format ("0:055 seconds") to "0:05" and the text is unchanged. `transcript.srt` is built from the panel timestamps: each cue ends where the next starts, so cue ends are approximate.
+- Captions: YouTube's automatic or uploaded captions, read from YouTube's transcript panel with agent-browser (scripts/yt_panel_transcript.py) on 2026-11-27. Timestamps are the panel's; `transcript.srt` cues end where the next starts, so cue ends are approximate.
 
 ---
 
-Chapter 1: Introduction to frame pacing
+Capítulo 1: Introduction to frame pacing
 0:00 Hey bro, what's up? How you doing?
 0:02 Hey, what's up? Have you seen this idiot online? An idiot online? I believe there is more than one. No, bro. This guy is
 0:11 on another level. You know this bullshidto master, this iikido bullshidto. So he's 100% bullshidtoid master. Like what? Just for the PC.
@@ -24,7 +24,7 @@ Chapter 1: Introduction to frame pacing
 1:18 Stupid name. Here you go. It's this one, bro. Cino idiot. master. I'm telling you.
 1:26 Click.
 1:26 Hey guys, welcome to my channel. In my last video, I show you Frame Pacer app.
-Chapter 2: Common questions and concerns
+Capítulo 2: Common questions and concerns
 1:31 Very cool name. Tiny little app. I was expecting to make tiny little video that was way longer than expected. A way more
 1:39 popular than expected. And I've got tons and tons of questions. So, thank you very much for that. Some very good questions. So, let's go. I prepared
 1:48 myself some notes to not get lost. Frame pacer. Is it better than rivet tuner statistics server or is it worth using different form of that question? I
@@ -39,7 +39,7 @@ Chapter 2: Common questions and concerns
 3:05 my guess it's not wide listed by antiche in many games and it's very risky. And
 3:12 also the thing with frame pacing pretty much always come with a cost of extra latency. And for most people that's a
 3:20 deal breaker for online games. It's good for single player games, especially when you're using a controller, but extra latency for competitive shooters with mouse and keyboard. No, probably not.
-Chapter 3: Pros, cons, and trust
+Capítulo 3: Pros, cons, and trust
 3:32 Now, another con, I'm just listing all the cons because I haven't listed them in my last video. It's very limited, which is good and bad at the same time.
 3:42 It's good if you don't want extra clutter. Just one press of a button and it works. It does everything. But when
 3:49 you need those options, you don't have them. Clear con, isn't it? Now, another thing that I didn't know, it didn't
@@ -57,7 +57,7 @@ Chapter 3: Pros, cons, and trust
 5:25 them. But they are sponsored by big company MSI, Intel. And some people were asking or were kind of concerned if we can trust this app. It's closed source.
 5:36 It's like snake oil and paid and looks like AI made. I cannot answer these questions. I have no idea. Another
 5:44 question. Was it VIP coded? Now, funny enough, somebody actually checked that using AI to check if the guy was using
-Chapter 4: Software and AI skepticism
+Capítulo 4: Software and AI skepticism
 5:53 AI so you can look down at him and judge him. That's the world we live in now. So somebody done that apparently and the
 6:00 result he shared says that there were some AI used for the graphics on the store but there were no proof of using
 6:08 AI for the code for the application. But can you trust AI? Maybe one AI covered the other one like who knows and these days like everything is vipcoded.
@@ -68,7 +68,7 @@ Chapter 4: Software and AI skepticism
 6:53 for you and also you as a person you have own opinion as well. You may prefer more smoothness at the cost of latency
 7:01 when other players won't accept any cost to latency. Latency is the king. That's the optimization. Nothing else. So I've made a list of different FPS limiter.
 7:13 You can take a look. So there's quite few of them. And in-game frame limiter is a little bit interesting because
-Chapter 5: Testing FPS limiters
+Capítulo 5: Testing FPS limiters
 7:21 every game can have different one. And in case of Cyberpunk, I believe they have changed the in-game frame limiter
 7:28 because I was testing Cyberpunk and I was testing their limiter and it was behaving differently not long time ago
 7:36 or AMD has done something to their drivers. One or another, I'm not sure.
@@ -98,7 +98,7 @@ Chapter 5: Testing FPS limiters
 10:50 bit more stable than in-game limiter, a little bit, maybe the same or maybe a little bit better. And according to
 10:59 Nvidia app, the latency is about identical, which is interesting. A lot of people think that this limiter adds a
 11:06 lot of latency. And as you can see, it depends comparing to what to what game what other limiter. in-game limiters are different from game to game. And now let's compare the new frame pacer app.
-Chapter 6: Performance results
+Capítulo 6: Performance results
 11:17 So let's do 100 fps applied. So now looks good. This looks good over here. Let's reset the numbers.
 11:28 So not completely perfect, but the graph looks excellent.
 11:33 According to Nvidia, it is better. The 1% low is higher. Actually, very high.
@@ -115,7 +115,7 @@ Chapter 6: Performance results
 12:57 different to latency. for some people that 5 milliseconds is massive. And it also depends of the target FPS. The
 13:05 higher the FPS, the smaller the latency cost. This is only let's say 100 FPS.
 13:11 Depends if it's a single player game or online game. The latency difference will be different. And now let's try one of
-Chapter 7: Front edge sync analysis
+Capítulo 7: Front edge sync analysis
 13:18 my favorite limiters, front edge sync, which is alternative limiter from Rivetuner statistics
 13:25 server. A lot of people were asking me specifically about that one. By the way, I don't know why this app is so huge for
 13:32 me. This is 4K screen, but I changed to 1080p to have as good performance and give every app the best chance possible.
@@ -129,7 +129,7 @@ Chapter 7: Front edge sync analysis
 14:38 hertz difference, but really, really stable. And the thing is, the lower the
 14:44 FPS, the more stable it is. So at 60 Hz it would be way more stable. So to my
 14:51 eye the frame pacer looks very similar to front edge sync from rivet tuner. And now for comparison I will show you very
-Chapter 8: AMD limits and conclusion
+Capítulo 8: AMD limits and conclusion
 15:00 little no frame rate target control. And this limiter is the heaviest I know and
 15:07 maybe the smoothest I know that allows you to put any number. There is one even stronger but very limited. So 100fps
 15:16 frame rate target control. Not many people know about this one. And let's see how it works. And as you can see, Vivatuner statistic server doesn't

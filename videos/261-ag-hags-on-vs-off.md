@@ -4,7 +4,7 @@
 - **Title:** Hardware Accelerated GPU Scheduling ON vs OFF - RX 7000 & 9000 Benchmarks
 - **URL:** https://www.youtube.com/watch?v=WN00S1KErfA
 - **Date:** 2026-11-25 (14 min)
-- **Transcript:** `sources/transcripts/20261125_hardware-accelerated-gpu-scheduling-on-vs-off-rx-700_WN00S1KErfA/`, pasted by the user from YouTube's transcript panel on 2026-11-27 (the download script hit HTTP 429).
+- **Transcript:** `sources/transcripts/20261125_hardware-accelerated-gpu-scheduling-on-vs-off-rx-700_WN00S1KErfA/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
 - **Captions:** automatic. "hacks", "hags", "hogs" and "hugs" are HAGS; "RX970 XT" is the RX 9070 XT; "the LSS" is DLSS.
 - **Sponsor:** a software-key store (not recorded).
 - The runs were made "more than a month" before upload, by the creator's brother. Most values are on-screen charts.

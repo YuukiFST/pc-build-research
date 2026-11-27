@@ -4,7 +4,7 @@
 - **Title:** Same FPS, Different Smoothness- FPS Limiters Tested
 - **URL:** https://www.youtube.com/watch?v=GilGUPfVg8I
 - **Date:** 2026-09-02 (39 min)
-- **Transcript:** `sources/transcripts/20260902_same-fps-different-smoothness-fps-limiters-tested_GilGUPfVg8I/`, pasted by the user from YouTube's transcript panel on 2026-11-27 (the download script hit HTTP 429).
+- **Transcript:** `sources/transcripts/20260902_same-fps-different-smoothness-fps-limiters-tested_GilGUPfVg8I/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
 - **Captions:** automatic. "Intel present (mode/modemon)" is PresentMon; "Catuner"/"Viva tuner" RTSS; "front edge sync" RTSS Front Edge Sync; "back edge sync" Back Edge Sync; "antilock" reads as AMD Anti-Lag (inference); "11600" in "FPS display is 11600" reads as 116.00 FPS.
 - He runs RTSS, PresentMon, FrameView, Special K and Framepacer together, knowing they are not meant to be combined; Special K crashed the game, PresentMon and FrameView at the end. Related notes: videos 248, 249, 256, 258, 260.
 
@@ -17,7 +17,7 @@
 | GPU | Radeon (Nvidia Reflex does not run and falls back to Async); model not spoken |
 | Tools | PresentMon overlay (1% low, FPS display, animation error, PC latency), Nvidia FrameView (1% low), Steam overlay, RTSS, CapFrameX beta |
 | Background | OBS, a video player and a web browser open during the tests |
-| Latency | PC latency only; the creator adds about 20 ms for mouse and monitor to estimate the total |
+| Latency | PC latency only; the creator adds about 20 ms for mouse and monitor to estimate the total, "probably closer to 30 35 milliseconds" |
 
 ## Baseline
 

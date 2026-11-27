@@ -4,11 +4,11 @@
 - Channel: Hardware Accent
 - Date: 20261110
 - Duration: 16 min
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-27, after the download script hit HTTP 429 (`--lang en`). The panel text is YouTube's automatic captions; timestamps were shortened from the panel format ("0:055 seconds") to "0:05" and the text is unchanged. `transcript.srt` is built from the panel timestamps: each cue ends where the next starts, so cue ends are approximate.
+- Captions: YouTube's automatic or uploaded captions, read from YouTube's transcript panel with agent-browser (scripts/yt_panel_transcript.py) on 2026-11-27. Timestamps are the panel's; `transcript.srt` cues end where the next starts, so cue ends are approximate.
 
 ---
 
-Chapter 1: Are we testing PC gaming performance wrong?
+Capítulo 1: Are we testing PC gaming performance wrong?
 0:00 Hey guys, welcome to my channel. Today is a very happy video for me because it seems that more and more people starting to realize that maybe potentially we
 0:08 were testing games very wrong. And a word of warning at this moment, this video will be extremely nerdy. We're
 0:17 going to talk about FPS, but in an extremely nerdy way, and we will go down the rabbit hole, but I will talk about
@@ -23,7 +23,7 @@ Chapter 1: Are we testing PC gaming performance wrong?
 1:23 Are you slow? No. What I mean that some FPS are just slower and also it's easy
 1:30 to forget that we get also get 1% highs. What highs are you high? So I've
 1:38 got this from a friend. This is from Counter Strike to 360 FPS limiter. And
-Chapter 2: CS2 benchmark results and FPS limiters
+Capítulo 2: CS2 benchmark results and FPS limiters
 1:45 in all those cases is exactly the same performance. It's 360 fps locked.
 1:52 However, as you can see, 1% low is different. And if you wouldn't see this orange graph, just the yellow graph, you
 1:59 would see that, okay, this is worse because 1% is worse, but also you have
@@ -33,7 +33,7 @@ Chapter 2: CS2 benchmark results and FPS limiters
 2:32 And I warn you, we're going nerdy because we are going to open an Excel file. Yes, we're talking about FPS and
 2:39 we're going to open an Excel file. So this is from Intel present and either cap frame X and Nvidia frame view
 2:47 generate exactly the same files because all of them are based on Intel present mode. This is 30 fps limit very low FPS
-Chapter 3: A closer look at the benchmark data
+Capítulo 3: A closer look at the benchmark data
 2:55 33 milliseconds per frame. So the application measure each frame how long each frame is and as you can see they
 3:04 are not identical. They are very similar but not identical. And what those application do they measure the average
 3:11 time of those frames they take some of them they make average of them and said okay on average you've got 33
@@ -50,7 +50,7 @@ Chapter 3: A closer look at the benchmark data
 4:36 You can choose in settings which one you can see but it doesn't give you option for this and Intel present mode show you
 4:45 as this and this and they can show both at the same time which is fascinating and it can show you how different it can
 4:54 be. Okay, so that was the most nerdy part and now let's start the game and we will start from using the most popular benchmarking tool. We're using rivet
-Chapter 4: GTA IV test with MSI Afterburner and RTSS
+Capítulo 4: GTA IV test with MSI Afterburner and RTSS
 5:03 tuner statistics server but through MSI after burner. It's a little bit different when you use them separately
 5:10 and I will be using this settings but I will lock FPS to 60 fps. YouTube shows only 60 fps and doesn't support VRR. I
 5:19 will be using VRR but YouTube itself it's fixed 60fps. Okay. So we are in the
@@ -68,7 +68,7 @@ Chapter 4: GTA IV test with MSI Afterburner and RTSS
 6:49 algorithm of making the mouse movement really bad. Horrendous. But this is this
 6:56 is different story guys. Let me show you the data from Intel present mode because we missing FPS display. And look at
 7:05 that. And look at that. Look at the frame time presence in the middle. The raw perfect green completely flat. Not
-Chapter 5: PresentMon reveals what the FPS counter misses
+Capítulo 5: PresentMon reveals what the FPS counter misses
 7:13 as smooth because it's slightly different data, but very very similar to what I get in MSI After Burner or
 7:21 Rivetuner Statistic Server. Almost identical. Pretty perfect. But look at the orange. Look at the orange monster
 7:29 in the middle. Horrendous, guys. This is disaster. This is really bad. And by
@@ -91,13 +91,13 @@ Chapter 5: PresentMon reveals what the FPS counter misses
 9:42 different but it's way better but still not perfect as you can see just better but not perfect but perfection should be
 9:51 frame time present and frame time display should be flat and as I mentioned before you can add this data
 9:58 to revatuner statistic server when you close MSI after burner and open revuner statistic server by itself you can go to
-Chapter 6: Back on the desktop with the overlays
+Capítulo 6: Back on the desktop with the overlays
 10:06 setup plugins overlay and you can load put in overlays in the rivet tuner
 10:15 folder. You have some examples like for example sample one just to show you. So you have few different configs and you
 10:23 can edit you can copy this data that data and make your own and if you mix and match I've made my own hardware
 10:30 accent again I will share that file and you can have FPS present and FPS display
 10:37 from Intel present within rea tuner statistic server as well. And now let's go back to hardware unbox video I
-Chapter 7: FSR 4 frame generation and displayed frame times
+Capítulo 7: FSR 4 frame generation and displayed frame times
 10:45 mentioned before. Somebody shared this with me on our discord which I highly recommend. Uh everybody welcome. And what is interesting normally hardware
 10:53 unboxed is using cap frame X but cap frame X cannot show frame time present
 11:00 and frame time display time both at the same time. It can display both but not at the same time. Only Intel present
@@ -114,7 +114,7 @@ Chapter 7: FSR 4 frame generation and displayed frame times
 12:30 How is it smooth? This is a disaster.
 12:33 This is like 80 Hz like 40 Hz down 40 Hz up pretty much. Look how unstable it is.
 12:42 Now I prepared free video as well. Let me show you the worst case scenario from Grand Theft Auto. I've recorded with my
-Chapter 8: Checking VRR with the TV’s refresh rate readout
+Capítulo 8: Checking VRR with the TV’s refresh rate readout
 12:49 phone. So first this is 100fps limiter and this is 120 Hz screen which is
 12:56 important. And look how unstable it is because FPS display, if you remember my orange monster graph, you know, like
 13:03 very stuttery. Even though one graph was perfect, the other graph was monster like shark teeth. Look at this. Look how
@@ -134,9 +134,9 @@ Chapter 8: Checking VRR with the TV’s refresh rate readout
 15:02 But as I said, I'm happy because it seems that more and more people started to talking about that and I think this
 15:09 app alone without information from Intel present is not enough. I think it's not enough. We are at this point when we
 15:18 already learn that we need interpresent data as well. Ideally alongside all three graphs if possible and at the end
-Chapter 9: Final thoughts on how we benchmark games
+Capítulo 9: Final thoughts on how we benchmark games
 15:26 I wanted to give a big shout out to a friend of mine who promoted my channel when I was very small like 1,000 subscribers and he promoted me. So I
 15:35 give a shout out to everything Tom and thank you so much for promoting me. And what this guy does, ladies and
 15:42 gentlemen, he does pretty much for configurating OLED screen what I do to FPS and frame pacing. He's obsessed
 15:50 about OLEDs and configuration optimization of the visuals, especially OLEDs. So guys, thank you for watching
-15:58 and see you in th
+15:58 and see you in the next

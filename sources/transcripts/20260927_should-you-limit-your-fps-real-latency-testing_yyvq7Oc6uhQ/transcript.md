@@ -4,11 +4,11 @@
 - Channel: Hardware Accent
 - Date: 20260927
 - Duration: 19 min
-- Captions: pasted by the user from YouTube's transcript panel on 2026-11-27, after the download script hit HTTP 429 (`--lang en`). The panel text is YouTube's automatic captions; timestamps were shortened from the panel format ("0:055 seconds") to "0:05" and the text is unchanged. `transcript.srt` is built from the panel timestamps: each cue ends where the next starts, so cue ends are approximate.
+- Captions: YouTube's automatic or uploaded captions, read from YouTube's transcript panel with agent-browser (scripts/yt_panel_transcript.py) on 2026-11-27. Timestamps are the panel's; `transcript.srt` cues end where the next starts, so cue ends are approximate.
 
 ---
 
-Chapter 1: Introduction to frame limiters
+Capítulo 1: Introduction to frame limiters
 0:00 Hey guys, welcome to my channel. A lot of people ask me if I can test different limiters in competitive games, competitive shooters like Counter Strike
 0:07 2 in front of us. I normally don't play those games, but here we are. It's Counter Strike 2. And I've checked online how professionals play this game.
 0:15 And apparently the professional settings are 4x3. It stretches the screen, makes the target a little bit bigger, wider,
@@ -32,7 +32,7 @@ Chapter 1: Introduction to frame limiters
 2:39 getting better performance, more stable, better 1% lows. Unfortunately, I cannot show you any other overlays.
 2:47 It is what it is. So, I need to get that very big hit to performance to even show you what I'm doing. So, I'm applying
 2:54 that and I'm disabling that. And the performance is much lower. The recommended way to test latency in this
-Chapter 2: Methodology and testing setup
+Capítulo 2: Methodology and testing setup
 3:01 game is to use very specific map to test latency. And let me disable that. So,
 3:08 I've got the map. It's in workshops map and CS2 latency test. As you can see, this test is nothing but an empty map
 3:17 for LDAT usage. And that device you put on a screen and measures the real
@@ -49,7 +49,7 @@ Chapter 2: Methodology and testing setup
 4:46 I'm recording very heavy recording. So very heavy hit to performance. And if you wonder how I even apply Rivet tuner
 4:54 on Counter Strike, I went there properties and I've done that. By the way, I don't recommend doing that any
 5:02 thirdparty software on competitive games. It's very risky. Okay guys, and let's talk about results. PC latency, as I mentioned before, it's software only.
-Chapter 3: Latency results analysis
+Capítulo 3: Latency results analysis
 5:14 It ignores your monitor. It doesn't care if your monitor is 30 Hz, 60 Hz potato monitor, or 500, 700, 1,000 Hz. It will
 5:23 completely ignore this data. It only cares about FPS itself. And what's happening inside your PC, PC latency,
 5:33 and at very high FPS, it's like with real money. If you really rich, you've got a lot of money and you've got a lot
@@ -73,7 +73,7 @@ Chapter 3: Latency results analysis
 7:55 monitor adds a lot of latency on top well depends what monitor But even if you've got amazing monitor, it still
 8:03 adds quite a lot of latency. It kind of waters down the difference between different limiters, at least in total
 8:12 latency. So that's the real numbers according to the device. Click to photon in-game limiter remains to be the
-Chapter 4: Monitor refresh rate impact
+Capítulo 4: Monitor refresh rate impact
 8:20 quickest, the lightest, the most responsive at 17.12. But again, it's very low FPS because I'm using a TV. I'm
 8:28 not a competitive gamer. If you are a competitive gamer, then you play probably closer to 500 Hz or at least
 8:35 240 Hz, I guess. And that would be lower, but also the difference would be smaller as well. And as you can see,
@@ -89,13 +89,13 @@ Chapter 4: Monitor refresh rate impact
 10:00 more monitors when at max settings it's actually slower than the lower settings.
 10:07 It's still I can't believe it's even happened. I would never believe that if I wouldn't see with my own eyes, but
 10:15 it's a Chinese TV. Everything is possible, I guess. And the results for single player game Cyberpunk, there are few interesting results. As I mentioned
-Chapter 5: Single-player game benchmarks
+Capítulo 5: Single-player game benchmarks
 10:23 before, 144 hertz were measuring click to photon latency was giving me better results
 10:31 than at 140 Hz. And again, I wonder if there are more cheap Chinese monitors
 10:38 that are slower at max refresh rate than like one step lower. I wonder. This took
 10:46 me by surprise. And another big surprise for me was that in-game limiter at 120 fps measure with click to photon tool is
 10:54 about the same as for example async or back end sync the same pretty much the
-11:01 ame front end sync slightly higher just three milliseconds longer but basically irrelevant it's single player game it
+11:01 same front end sync slightly higher just three milliseconds longer but basically irrelevant it's single player game it
 11:09 really doesn't matter AMD chill from drivers level about identical frame rate
 11:15 target control higher but it's very unique in this game and I will show you in a moment because all those limiters
 11:24 also affect VRR data and I've tested frame pacer now I know frame pacers got a new version I've tested previous
@@ -115,7 +115,7 @@ Chapter 5: Single-player game benchmarks
 13:18 heaviest limiters. So, the results can be very different for you and for everybody else. But that's results are
 13:25 for me when I lower the FPS quite substantially lower than my PC could
 13:32 handle. But if I was closer to 100% it would be closer together or even reverted. Another aspect I didn't
-Chapter 6: VRR stability and analysis
+Capítulo 6: VRR stability and analysis
 13:41 mention before is how different limiters can affect VRR stability, but also some monitors have more stable VR and some
 13:50 other monitors have that VR very unstable. And I will show you an example of probably a world record of most
 13:58 unstable VRR I've ever seen. Guys, look at this.
@@ -135,7 +135,7 @@ Chapter 6: VRR stability and analysis
 15:46 On the other hand, in-game limiter is not that bad in this game. It's very, very good, but not as good as you can
 15:53 see. So, there are different levels of stability.
 15:57 Stable, it's not bad. It's really good actually. It's it's quite good, but not amazing. And some of you may ask, and what about Linux? Well, there is good
-Chapter 7: Linux and frame time metrics
+Capítulo 7: Linux and frame time metrics
 16:06 and bad news. The bad news, you've got extremely limited options. Basically, at the moment, is only Mango and that's how
 16:15 you apply. You just put Mango Hut in lunch options and then you use app like Mango Juice or Go Verle and you change
 16:24 the limiter from late to early. And in this case, yeah, I've got perfect numbers and it's very good. It's very
@@ -147,7 +147,7 @@ Chapter 7: Linux and frame time metrics
 17:06 need to pay a lot of money to be able to take advantage of let's say 500 htz monitor. And the difference is becoming
 17:15 less and less dramatic. But the difference between 60 Hz and 120 or 144
 17:22 hertz is huge. It's massive, enormous, gigantic. So my personal favorite limiter is front edge sync which is part
-Chapter 8: Final recommendations
+Capítulo 8: Final recommendations
 17:31 of rivet tuner statistics server which is also part of MSI. You can use it on its own but I think it's easier with MSI app and that's the setting I'm using.
 17:42 Obviously you put different frame rate limit and a lot of people were asking me how I reset numbers in Rivet tuner and
 17:50 you need to set up a hotkey for this one in benchmark app begin recording.

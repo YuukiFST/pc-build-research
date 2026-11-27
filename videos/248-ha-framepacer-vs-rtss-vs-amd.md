@@ -4,7 +4,7 @@
 - **Title:** Framepacer vs RTSS vs AMD: Ultimate Frame Pacing & VRR Stability Test
 - **URL:** https://www.youtube.com/watch?v=pKGG9L2apvM
 - **Date:** 2026-08-25 (17 min)
-- **Transcript:** `sources/transcripts/20260825_framepacer-vs-rtss-vs-amd-ultimate-frame-pacing-vrr_pKGG9L2apvM/`, pasted by the user from YouTube's transcript panel on 2026-11-27 (the download script hit HTTP 429).
+- **Transcript:** `sources/transcripts/20260825_framepacer-vs-rtss-vs-amd-ultimate-frame-pacing-vrr_pKGG9L2apvM/`, YouTube's automatic captions, first pasted by the user from the transcript panel on 2026-11-27 (the download script hit HTTP 429), then read with the panel script (`scripts/yt_panel_transcript.py`) on 2026-11-27; the script's text matches the paste and adds only the end-screen cues.
 - **Captions:** automatic. The first 1.5 minutes are a comedy skit. "Revat/Viva tuner" is RTSS; "in gay limiter" is the in-game limiter.
 - A follow-up to video 249 (Framepacer review), answering viewers' questions and measuring it against RTSS and AMD FRTC.
 
