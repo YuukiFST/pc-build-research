@@ -2,6 +2,10 @@
 
 A knowledge base for agents: every benchmark and finding from hardware reviewers' videos and sheets is recorded here, and an agent reads it all to put together the best gaming PC the evidence supports.
 
+<!-- kb:sources -->
+Built on 311 video notes and 15 sheet notes from hardware reviewers.
+<!-- /kb:sources -->
+
 <!-- kb:price-note -->
 Prices are in BRL, paid upfront (PIX), read on 2026-11-23.
 <!-- /kb:price-note -->

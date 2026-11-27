@@ -171,6 +171,7 @@ def render_blocks(config, prices):
     price_date = dates[0] if len(dates) == 1 else f"{dates[0]} to {dates[-1]}"
     return {
         "price-note": f"Prices are in BRL, paid upfront (PIX), read on {price_date}.",
+        "sources": sources_line(),
         "grid": "\n".join(grid_rows),
         "matrix": matrix(with_totals=False),
         "matrix-totals": matrix(with_totals=True),
@@ -178,6 +179,15 @@ def render_blocks(config, prices):
         "builds-rest": table(rest, plain),
         "builds-priced": table(every, priced),
     }
+
+
+def sources_line():
+    line = (f"Built on {len(note_files('video'))} video notes and {len(note_files('sheet'))} sheet notes"
+            " from hardware reviewers")
+    pending = len(pending_videos())
+    if pending:
+        line += f", with {pending} more {'video' if pending == 1 else 'videos'} waiting for a transcript"
+    return line + "."
 
 
 def render_generated(text, blocks, problems, path):
