@@ -238,3 +238,4 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 237 | Subnautica 2 system requirements analysis | Daniel Owen | 2026-05-03 | [note](237-do-subnautica-2-requirements.md) |
 | 238 | The Blood of Dawnwalker requirements (April 2026) | Daniel Owen | 2026-04-29 | [note](238-do-blood-of-dawnwalker-requirements-apr.md) |
 | 239 | Assassin's Creed Black Flag Resynced requirements | Daniel Owen | 2026-04-23 | [note](239-do-ac-black-flag-resynced-requirements.md) |
+| 240 | FPS, frame time and PC latency ("it's only 10 extra FPS") | Daniel Owen | 2025-04-09 | [note](240-do-fps-frame-time-latency.md) |

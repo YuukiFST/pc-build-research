@@ -1,0 +1,936 @@
+1
+00:00:00,320 --> 00:00:04,480
+Every single day I see comments saying, "This is only 10 more FPS than that," or, "Who
+
+2
+00:00:04,480 --> 00:00:09,440
+cares? It's only 10 more FPS." The thing is that 10 more FPS then what compared to what?
+
+3
+00:00:09,440 --> 00:00:13,200
+It's meaningless on its own. This is so frustrating and it shows that a lot of people
+
+4
+00:00:13,200 --> 00:00:18,000
+do not really understand what they're saying when they say one thing is 10 more FPS
+
+5
+00:00:18,000 --> 00:00:22,720
+than another. So, we're going to talk a little bit about the connection between frames
+
+6
+00:00:22,720 --> 00:00:28,000
+per second and what's honestly probably a better metric, which is frame time.
+
+7
+00:00:28,000 --> 00:00:32,399
+how long a frame is on the display before switching to the next one.
+
+8
+00:00:32,399 --> 00:00:38,000
+But whenever I bring that up, especially in the context of frame generation, I see people
+
+9
+00:00:38,000 --> 00:00:43,920
+getting confused about the difference between frame times and latency because these
+
+10
+00:00:43,920 --> 00:00:48,640
+are not the same thing, although there can be a connection between them.
+
+11
+00:00:48,640 --> 00:00:53,760
+So, we're also going to talk a bit about PC latency and then how frame generation fits
+
+12
+00:00:53,760 --> 00:00:57,920
+into that. Anyway, we got a lot to talk about, but let's start here because yes, there's
+
+13
+00:00:57,920 --> 00:01:01,760
+going to be some math. 60 frames per second.
+
+14
+00:01:01,760 --> 00:01:08,920
+60 fps. 60 fps really means that each frame is on average on the screen for
+
+15
+00:01:08,920 --> 00:01:15,200
+160th of a second. But if you convert that to just measuring in seconds, there's a lot
+
+16
+00:01:15,200 --> 00:01:17,600
+of kind of extra decimal points here.
+
+17
+00:01:17,600 --> 00:01:20,479
+Seconds are really kind of too big of a measurement.
+
+18
+00:01:20,479 --> 00:01:22,880
+Milliseconds would be more appropriate.
+
+19
+00:01:22,880 --> 00:01:25,920
+There's 1,000 milliseconds in 1 second.
+
+20
+00:01:25,920 --> 00:01:29,840
+So, we could multiply by 1,000 to convert into milliseconds.
+
+21
+00:01:29,840 --> 00:01:35,200
+So, what this is now telling us is that if you're running a game at 60 frames per second,
+
+22
+00:01:35,200 --> 00:01:42,159
+then what that means is each frame is on your screen for 16 and 2/3 seconds before it
+
+23
+00:01:42,159 --> 00:01:46,880
+flips to the next one. At least on average, if we're talking about averages, that's
+
+24
+00:01:46,880 --> 00:01:49,520
+a whole other issue. But anyway, let's keep going.
+
+25
+00:01:49,520 --> 00:01:53,040
+We could have done the same calculation for any input frame rate.
+
+26
+00:01:53,040 --> 00:01:58,960
+50 fps is about is 20 milliseconds between frames.
+
+27
+00:01:58,960 --> 00:02:02,640
+So frame time your frame is on your screen for 20 milliseconds.
+
+28
+00:02:02,640 --> 00:02:08,259
+40 fps uh would convert down to 25
+
+29
+00:02:08,280 --> 00:02:12,040
+milliseconds. So let's actually turn this into a function.
+
+30
+00:02:12,040 --> 00:02:18,080
+Essentially what you can do because 1,000 * 1 is just one is you can take a,000 and
+
+31
+00:02:18,080 --> 00:02:21,840
+divide it by the frames per second and you will get the frame time.
+
+32
+00:02:21,840 --> 00:02:26,560
+You could then make this a function really if you wanted uh this to just get calculated
+
+33
+00:02:26,560 --> 00:02:28,959
+in general. And what you'll notice is this makes a curve.
+
+34
+00:02:28,959 --> 00:02:36,000
+So in general what this is is the x-axis here is frames per second and the
+
+35
+00:02:36,000 --> 00:02:40,160
+output axis the y ais is frame times.
+
+36
+00:02:40,160 --> 00:02:42,400
+how long a frame is on your screen.
+
+37
+00:02:42,400 --> 00:02:48,280
+But again, this is curved. So what you'll see here is that um when you're near zero
+
+38
+00:02:48,280 --> 00:02:53,280
+fps, frames are on your screen for an extremely long time.
+
+39
+00:02:53,280 --> 00:02:59,360
+But as your frames per second increases, there is a curve.
+
+40
+00:02:59,360 --> 00:03:02,159
+There's a very strong curve and it has an asmtote here.
+
+41
+00:03:02,159 --> 00:03:05,920
+It flattens out a lot as your frames per second increase.
+
+42
+00:03:05,920 --> 00:03:07,840
+Let's look at some specific values.
+
+43
+00:03:07,840 --> 00:03:14,400
+If I have 10 frames per second, then that means that each frame is on my screen for
+
+44
+00:03:14,400 --> 00:03:18,159
+a 100 milliseconds on average before flipping to the next one.
+
+45
+00:03:18,159 --> 00:03:24,560
+If I have 20 frames per second, then each frame is on my screen for 50 milliseconds.
+
+46
+00:03:24,560 --> 00:03:31,440
+So, by going just 10 more FPS, I've actually made it so my frames, each frame is flipping
+
+47
+00:03:31,440 --> 00:03:34,879
+50 milliseconds quicker. That is way quicker.
+
+48
+00:03:34,879 --> 00:03:37,519
+That is extremely noticeable.
+
+49
+00:03:37,519 --> 00:03:39,920
+Let's keep going though because this is curved.
+
+50
+00:03:39,920 --> 00:03:45,400
+Notice that as I go to 30 frames per second, each frame is on the screen for 33 and
+
+51
+00:03:45,400 --> 00:03:52,640
+1/3 milliseconds. So now notice that while we've uh well by going 10 fps, we
+
+52
+00:03:52,640 --> 00:03:55,440
+dropped f 50 milliseconds of frame time.
+
+53
+00:03:55,440 --> 00:04:02,959
+By going another 10 fps, we've only dropped 16 and 23 milliseconds of frame time.
+
+54
+00:04:02,959 --> 00:04:05,599
+Whoa, that's diminishing returns.
+
+55
+00:04:05,599 --> 00:04:10,640
+If we go to 40 fps, that's 25 milliseconds of frame time.
+
+56
+00:04:10,640 --> 00:04:15,200
+Again, you can see these plotted on the curve here as they go down, right?
+
+57
+00:04:15,200 --> 00:04:18,799
+50 uh frames per second is 20 milliseconds of frame time.
+
+58
+00:04:18,799 --> 00:04:25,120
+So now going 10 more FPS has only improved our frame times by 5 milliseconds.
+
+59
+00:04:25,120 --> 00:04:29,120
+And now going to 60 fps, we get to 16 and 2/3, etc.
+
+60
+00:04:29,120 --> 00:04:33,759
+And you can see that if if we keep going here, you'll see that the diminishing returns
+
+61
+00:04:33,759 --> 00:04:36,639
+become ever more, you know, diminishing.
+
+62
+00:04:36,639 --> 00:04:43,199
+So, for example, if you're going from 90 fps to 100 fps, you're only improving your
+
+63
+00:04:43,199 --> 00:04:46,240
+frame times by 1.1 milliseconds.
+
+64
+00:04:46,240 --> 00:04:51,520
+That's almost nothing. It's very hard to tell the difference between 90 fps and 100
+
+65
+00:04:51,520 --> 00:04:56,960
+fps if you have them side by side and aren't running a frame time uh a frame rate counter.
+
+66
+00:04:56,960 --> 00:05:02,240
+whereas it's very easy to tell the difference between 10 FPS and 20 FPS.
+
+67
+00:05:02,240 --> 00:05:07,440
+It's extremely different. Now, in general, notice something.
+
+68
+00:05:07,440 --> 00:05:14,080
+For example, using FPS as a metric uh is kind of counterintuitive because that means
+
+69
+00:05:14,080 --> 00:05:21,280
+that the difference between 30 fps and 60 fps in frame times, the middle
+
+70
+00:05:21,280 --> 00:05:28,800
+is actually 40 fps because going from uh 30 fps to 40 fps
+
+71
+00:05:28,800 --> 00:05:35,840
+has um the same difference uh as going from uh 40 fps to 60
+
+72
+00:05:35,840 --> 00:05:38,320
+fps. again when measuring in frame time.
+
+73
+00:05:38,320 --> 00:05:42,080
+So it can seem a little bit counterintuitive that way.
+
+74
+00:05:42,080 --> 00:05:48,880
+Also just in general, let me complain a little bit about the metric of FPS because not
+
+75
+00:05:48,880 --> 00:05:53,840
+only for this kind of counterintuitive way of talking about it with this curve.
+
+76
+00:05:53,840 --> 00:05:58,080
+Um but also because people associate FPS with two things.
+
+77
+00:05:58,080 --> 00:06:03,280
+Increasing the motion fluidity, which it definitely does because you get more frames
+
+78
+00:06:03,280 --> 00:06:09,120
+on your screen every second. So, it makes the motion look more smooth, but also uh it
+
+79
+00:06:09,120 --> 00:06:15,600
+increases responsiveness because you the game can respond to user input quicker.
+
+80
+00:06:15,600 --> 00:06:18,319
+So, frames per second are measuring both of those things.
+
+81
+00:06:18,319 --> 00:06:24,560
+But I get some people who know just enough about frame times to then get confused and
+
+82
+00:06:24,560 --> 00:06:29,840
+think that frame times are the same thing as input latency times.
+
+83
+00:06:29,840 --> 00:06:33,199
+And they are very much not the same thing.
+
+84
+00:06:33,199 --> 00:06:37,680
+Uh, let me pull up a a shot from one of my YouTube videos uh that we could take a look
+
+85
+00:06:37,680 --> 00:06:42,639
+at here and um uh kind of illustrate this point.
+
+86
+00:06:42,639 --> 00:06:49,280
+So, notice that here I'm getting a little over 30 FPS on my RTX 3070 at these graphics
+
+87
+00:06:49,280 --> 00:06:52,560
+settings and it it doesn't support frame gen, so I'm not using it here.
+
+88
+00:06:52,560 --> 00:06:57,520
+So, notice that the PC latency that it's kicking out here, that's what this number is,
+
+89
+00:06:57,520 --> 00:07:04,240
+uh, is about 54.5 milliseconds of latency, but we're over 30 frames per second.
+
+90
+00:07:04,240 --> 00:07:11,440
+If we switch back to our, uh, our chart over here, 30 frames per second should be 33.3
+
+91
+00:07:11,440 --> 00:07:16,639
+milliseconds of frame time, but the latency was much higher than the frame time.
+
+92
+00:07:16,639 --> 00:07:22,960
+And that's correct because there's a lot more that goes into PC latency or input responsiveness
+
+93
+00:07:22,960 --> 00:07:25,520
+than just the time between frames.
+
+94
+00:07:25,520 --> 00:07:32,160
+But also when you introduce frame generation into the mix, things get really confusing
+
+95
+00:07:32,160 --> 00:07:38,639
+because that means you can increase your frame rates a lot while either not increasing
+
+96
+00:07:38,639 --> 00:07:42,720
+or barely increasing your uh your responsiveness.
+
+97
+00:07:42,720 --> 00:07:47,120
+So notice that here when I'm looking at the 4070 running uh frame generation x 2 and
+
+98
+00:07:47,120 --> 00:07:50,080
+the 5070 running frame generation x 4.
+
+99
+00:07:50,080 --> 00:07:55,680
+Notice that both of them are essentially at 50 milliseconds of latency.
+
+100
+00:07:55,680 --> 00:07:59,680
+But the frame rates are like 83 166 etc.
+
+101
+00:07:59,680 --> 00:08:05,360
+So this is one of the reasons why showing FPS numbers when you're talking about generated
+
+102
+00:08:05,360 --> 00:08:11,199
+frames is so misleading. We associate like even if you didn't actually know these frame
+
+103
+00:08:11,199 --> 00:08:17,919
+times at all, you associate a certain frame rate number with a certain feel.
+
+104
+00:08:17,919 --> 00:08:23,520
+It has a certain feel. And so you know what 60 fps feels like.
+
+105
+00:08:23,520 --> 00:08:26,639
+You know what 100 fps feels like.
+
+106
+00:08:26,639 --> 00:08:32,959
+The problem is if that 100 fps is achieved through frame generation, it doesn't feel
+
+107
+00:08:32,959 --> 00:08:37,019
+like that. Notice interestingly that 32FPS
+
+108
+00:08:37,440 --> 00:08:43,440
+uh generate without frame generation on the RTX 3070 isn't many milliseconds different
+
+109
+00:08:43,440 --> 00:08:49,920
+in frame sorry in latency compared to the 80 fps or so achieved through frame generation
+
+110
+00:08:49,920 --> 00:08:54,800
+or even the 166 fps achieved through multiframe generation.
+
+111
+00:08:54,800 --> 00:09:02,000
+All of these are just a few milliseconds off of 50 milliseconds of latency.
+
+112
+00:09:02,000 --> 00:09:08,560
+But again, I see some people misinterpret this and think that 50 milliseconds of latency
+
+113
+00:09:08,560 --> 00:09:13,440
+is going to feel like 20fps gaming.
+
+114
+00:09:13,440 --> 00:09:17,360
+And that's wrong because I see a lot of these comments from people who know just enough
+
+115
+00:09:17,360 --> 00:09:24,800
+about frame times uh to then misinterpret what these latency numbers are telling you
+
+116
+00:09:24,800 --> 00:09:28,720
+uh in my videos. I I I try to correct comments like that when I see them, but I can't
+
+117
+00:09:28,720 --> 00:09:34,880
+get to all of them. 50 milliseconds of latency is not the same thing as feeling like
+
+118
+00:09:34,880 --> 00:09:42,080
+20 fps. That is just very much not the case because again a lot more goes into lat
+
+119
+00:09:42,080 --> 00:09:49,279
+PC latency and input response than just the frame time the time between frames.
+
+120
+00:09:49,279 --> 00:09:51,200
+So this chart is made by Nvidia.
+
+121
+00:09:51,200 --> 00:09:54,480
+I found this on an Nvidia blog, but it's one of the better charts I've seen.
+
+122
+00:09:54,480 --> 00:09:59,760
+So I'm using it here uh to describe the endtoend system latency.
+
+123
+00:09:59,760 --> 00:10:04,080
+So the end toend system latency starts with an a user input.
+
+124
+00:10:04,080 --> 00:10:08,640
+You click your mouse or you click a button on your keyboard and it ends when you're
+
+125
+00:10:08,640 --> 00:10:15,360
+out when your display actually flips a pixel in response to your input.
+
+126
+00:10:15,360 --> 00:10:20,880
+Now there is a lot of stuff that happens in between and the time that it takes to do
+
+127
+00:10:20,880 --> 00:10:26,959
+all of those things is the input responsiveness, the input latency.
+
+128
+00:10:26,959 --> 00:10:33,680
+Now note that when I'm using software to monitor the latency here, it is not monitoring
+
+129
+00:10:33,680 --> 00:10:40,399
+the end to end latency from click to photon, from click to pixel response on your display.
+
+130
+00:10:40,399 --> 00:10:45,680
+It's not doing that. what it's monitoring is the PC latency.
+
+131
+00:10:45,680 --> 00:10:52,320
+The PC latency is starting once the PC receives the input from the mouse.
+
+132
+00:10:52,320 --> 00:10:57,279
+So, it doesn't have a uh take into account the time between clicking the mouse and the
+
+133
+00:10:57,279 --> 00:11:01,200
+the PC receiving that input and having it processed.
+
+134
+00:11:01,200 --> 00:11:08,279
+uh and then the PC latency ends once the uh once the frame is sent to the
+
+135
+00:11:08,279 --> 00:11:13,600
+display but does not take into account the time it takes the display to process that
+
+136
+00:11:13,600 --> 00:11:18,880
+and then present the actual change in the pixels on the screen in response to that.
+
+137
+00:11:18,880 --> 00:11:23,279
+Okay, so let's actually break this down a bit more to talk about what else is going
+
+138
+00:11:23,279 --> 00:11:29,360
+on in between and how these frame times do factor in, but frame times are not the same
+
+139
+00:11:29,360 --> 00:11:34,720
+thing as the system latency. Uh where the frame times are kind of helping things out
+
+140
+00:11:34,720 --> 00:11:39,839
+here is okay, so the uh PC receives the the input response.
+
+141
+00:11:39,839 --> 00:11:45,839
+uh it samples it, it runs its uh this the CPU game simulation and then it submits a
+
+142
+00:11:45,839 --> 00:11:53,040
+CPU frame to the GPU. Now the GPU has to finish doing whatever render it's already working
+
+143
+00:11:53,040 --> 00:11:59,120
+on uh before it processes the new one that the CPU has sent to it that has that input
+
+144
+00:11:59,120 --> 00:12:02,880
+response in it. Okay. Now, sometimes these can queue up.
+
+145
+00:12:02,880 --> 00:12:06,000
+Sometimes the CPU is spitting out uh too many frames.
+
+146
+00:12:06,000 --> 00:12:10,399
+The GPU can't handle it. This is what happens when you are GPU limited.
+
+147
+00:12:10,399 --> 00:12:16,480
+Uh the GPU is so so the CPU is kind of waiting on the GPU before the the the frame can
+
+148
+00:12:16,480 --> 00:12:22,320
+can get into the um being actually processed and then the GPU processes that spits it
+
+149
+00:12:22,320 --> 00:12:28,959
+out to the display. Now um by getting the CPU and the GPU spitting out frames quicker,
+
+150
+00:12:28,959 --> 00:12:33,279
+we can now get more of these mouse inputs sampled and all of that and it and it gets
+
+151
+00:12:33,279 --> 00:12:37,519
+out to your display quicker. So that's one of one place that things can get sped up.
+
+152
+00:12:37,519 --> 00:12:44,800
+Also, the render queue itself can be reduced using things like Nvidia Reflex or AMD's
+
+153
+00:12:44,800 --> 00:12:49,680
+anti-LG 2. Anti-LEG one's a little bit different, a little bit less effective.
+
+154
+00:12:49,680 --> 00:12:56,000
+The general idea with those technologies is they cut down on the uh render latency by
+
+155
+00:12:56,000 --> 00:13:03,200
+specifically reducing the render Q by actually kind of slightly frame rate
+
+156
+00:13:03,200 --> 00:13:08,880
+capping things to better sync up the GPU spitting out a frame and being ready for the
+
+157
+00:13:08,880 --> 00:13:12,160
+next one and when the CPU feeds it to the GPU.
+
+158
+00:13:12,160 --> 00:13:17,279
+So, if things aren't queuing up here, then as soon as the CPU grabs that mouse input,
+
+159
+00:13:17,279 --> 00:13:19,760
+uh, renders the frame and spits it out to the GPU.
+
+160
+00:13:19,760 --> 00:13:23,600
+If there's nothing sitting in this queue, the GPU can then immediately process that
+
+161
+00:13:23,600 --> 00:13:31,519
+and send it to the display. So, that's how uh how uh Nvidia Reflex and similar technologies
+
+162
+00:13:31,519 --> 00:13:34,480
+speed up the input responsiveness of the game.
+
+163
+00:13:34,480 --> 00:13:36,560
+It's by reducing that render queue.
+
+164
+00:13:36,560 --> 00:13:42,560
+Now, when you add in frame generation into the mix, things suddenly get more complicated
+
+165
+00:13:42,560 --> 00:13:47,120
+because first of all, at least when you're using Nvidia's frame generation, it requires
+
+166
+00:13:47,120 --> 00:13:52,160
+Nvidia Reflex as part of it to try to help reduce the latency.
+
+167
+00:13:52,160 --> 00:13:56,560
+So, um it's it's it's cutting down on the render Q, but you could have done that even
+
+168
+00:13:56,560 --> 00:13:58,240
+when you're not using frame generation.
+
+169
+00:13:58,240 --> 00:14:03,120
+So when I measure uh latency differences between not using frame generation and using
+
+170
+00:14:03,120 --> 00:14:07,600
+frame generation, I'm using Nvidia reflex on both because you can.
+
+171
+00:14:07,600 --> 00:14:11,279
+So there's no reason that would only be applied to when you're using frame generation.
+
+172
+00:14:11,279 --> 00:14:17,839
+But using frame generation creates a bit of a cue or a buffer in a different point in
+
+173
+00:14:17,839 --> 00:14:21,760
+this process. Now I think I'm kind of oversimplifying this, but this is going to be
+
+174
+00:14:21,760 --> 00:14:25,519
+effective enough enough to communicate the general idea.
+
+175
+00:14:25,519 --> 00:14:32,279
+essentially for frame generation before the uh the the frame is actually sent to the
+
+176
+00:14:32,279 --> 00:14:39,440
+display. It holds it back. It buffers it a bit so that a second frame coming in behind
+
+177
+00:14:39,440 --> 00:14:47,040
+it is also ready. It then takes both of those frames and runs the frame generation algorithm
+
+178
+00:14:47,040 --> 00:14:49,440
+to decide what happened in between.
+
+179
+00:14:49,440 --> 00:14:51,040
+It's guessing what happens in between.
+
+180
+00:14:51,040 --> 00:14:54,079
+And by guessing, I mean running a very advanced algorithm.
+
+181
+00:14:54,079 --> 00:14:58,480
+Different frame generation algorithms use different ones and have various qualities,
+
+182
+00:14:58,480 --> 00:15:02,320
+but that's the general idea. And when you're using multiframe generation, it's still
+
+183
+00:15:02,320 --> 00:15:05,040
+just taking those two rendered frames that were ready to go.
+
+184
+00:15:05,040 --> 00:15:08,959
+It's buffering them, holding on to them, and in this case, just deciding more frames
+
+185
+00:15:08,959 --> 00:15:14,880
+in between uh what happened. But essentially, what's happening there is it's creating
+
+186
+00:15:14,880 --> 00:15:20,160
+a an extra buffered frame. Now again, it uses uh uh Nvidia reflex to try to cut down
+
+187
+00:15:20,160 --> 00:15:24,720
+on the render queue to make up for some of that, but it adds another cue, another buffer
+
+188
+00:15:24,720 --> 00:15:29,120
+uh here before these are then sent out to the display and seen on your screen.
+
+189
+00:15:29,120 --> 00:15:32,399
+So then when they do get sent to your screen, because it took those two you had and
+
+190
+00:15:32,399 --> 00:15:37,680
+then inserted a bunch more, uh you're now getting uh frames showing up on your display
+
+191
+00:15:37,680 --> 00:15:42,160
+much quicker. So your frame times go way down.
+
+192
+00:15:42,160 --> 00:15:50,040
+there's way less time between frames, but that is not increasing the PC responsiveness
+
+193
+00:15:50,040 --> 00:15:57,040
+because it's not getting the CPU and game rendering to process mouse inputs quicker,
+
+194
+00:15:57,040 --> 00:16:02,240
+if that makes sense. And it's buffering a frame that would have otherwise been ready
+
+195
+00:16:02,240 --> 00:16:08,399
+to send and put out on the display in order to hold it in time to have two frames from
+
+196
+00:16:08,399 --> 00:16:10,720
+which to compute the generated frame.
+
+197
+00:16:10,720 --> 00:16:12,560
+So that's what's going on here.
+
+198
+00:16:12,560 --> 00:16:17,920
+Long story short, when frame rate goes up, frame time goes down.
+
+199
+00:16:17,920 --> 00:16:25,199
+And usually that also corresponds to increased responsiveness, but not when those
+
+200
+00:16:25,199 --> 00:16:28,160
+increase in frame rate is done through frame generation.
+
+201
+00:16:28,160 --> 00:16:31,839
+And that's why we can see such different frame rates here.
+
+202
+00:16:31,839 --> 00:16:34,160
+All with roughly the same latency.
+
+203
+00:16:34,160 --> 00:16:40,160
+Again, these are all around 50 milliseconds of latency, but extremely different frame
+
+204
+00:16:40,160 --> 00:16:46,720
+rates and frame times. The last thought I want to leave you guys with here is also again
+
+205
+00:16:46,720 --> 00:16:48,220
+that
+
+206
+00:16:48,440 --> 00:16:54,000
+because especially now with the introduction of frame generation and all of that, uh
+
+207
+00:16:54,000 --> 00:16:59,600
+there's such a a a difference between the things that FPS is measuring the responsiveness
+
+208
+00:16:59,600 --> 00:17:04,640
+and the motion fluidity. And frame generation very much helps motion fluidity, but does
+
+209
+00:17:04,640 --> 00:17:07,520
+not help and maybe even hurts responsiveness.
+
+210
+00:17:07,520 --> 00:17:13,839
+Uh frames per second is is starting to be maybe not the best way to measure uh game
+
+211
+00:17:13,839 --> 00:17:16,559
+performance, GPU performance, all sorts of things.
+
+212
+00:17:16,559 --> 00:17:19,679
+It measures something, but it doesn't measure everything.
+
+213
+00:17:19,679 --> 00:17:23,760
+And the two things that you really care about used to be tied together, the responsiveness
+
+214
+00:17:23,760 --> 00:17:26,559
+and the motion fluidity, but they're not anymore.
+
+215
+00:17:26,559 --> 00:17:33,679
+That's why I'm trying to find tools like uh this to uh display the latency as
+
+216
+00:17:33,679 --> 00:17:38,799
+well as the frame times, frame time graphs and frames per second because honestly frame
+
+217
+00:17:38,799 --> 00:17:44,960
+time graphs are better than frames per second anyway because average frame rates uh
+
+218
+00:17:44,960 --> 00:17:48,720
+don't show the frame time spikes, the stuttering, etc.
+
+219
+00:17:48,720 --> 00:17:52,880
+So it's really a combination of these things that are required to actually describe
+
+220
+00:17:52,880 --> 00:17:57,120
+the general uh the the general uh experience that you're having.
+
+221
+00:17:57,120 --> 00:18:03,280
+The frame time graph is the best way to identify uh stuttering and things like that.
+
+222
+00:18:03,280 --> 00:18:07,919
+The latency is the best measure of responsiveness.
+
+223
+00:18:07,919 --> 00:18:13,600
+And really frames per second is just a convenient way of boiling a lot of that stuff
+
+224
+00:18:13,600 --> 00:18:19,200
+down. That is now not that great of a metric once you introduce frame generation into
+
+225
+00:18:19,200 --> 00:18:21,919
+the mix because it doesn't separate all of that out.
+
+226
+00:18:21,919 --> 00:18:24,799
+So, this puts GPU reviewers in a bit of a tough spot.
+
+227
+00:18:24,799 --> 00:18:29,679
+So, I'm trying my best to include some useful metrics and to do things like this that
+
+228
+00:18:29,679 --> 00:18:33,760
+help communicate the difference between frames per second and frame times, but also
+
+229
+00:18:33,760 --> 00:18:38,720
+the difference between latency and frame times because again, they're not the same thing.
+
+230
+00:18:38,720 --> 00:18:41,440
+Maybe you found this video useful andor interesting.
+
+231
+00:18:41,440 --> 00:18:44,960
+If you did, you can always do the like and subscribe business, maybe even click the
+
+232
+00:18:44,960 --> 00:18:46,799
+join button to directly support financially.
+
+233
+00:18:46,799 --> 00:18:48,480
+And a huge thank you to those who have.
+
+234
+00:18:48,480 --> 00:18:51,740
+And I hope all of you have an excellent
+

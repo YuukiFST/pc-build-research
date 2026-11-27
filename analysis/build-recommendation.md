@@ -1,12 +1,14 @@
 # Build recommendations by resolution
 
-Updated 2026-11-27, based on videos 01 to 239 (196 pending) and sheets 01-15 (`sheets/`).
+Updated 2026-11-27, based on videos 01 to 240 (196 pending) and sheets 01-15 (`sheets/`).
 Videos 17, 20 and 21 (PC Builder, recommendations without benchmarks) were removed at the user's request.
 
 > **Prices:** US$ prices are the US prices quoted in a video on that video's date.
 > Build totals by budget use meupc.net on 2026-11-23 (sheet 15); see "Builds by budget" and the matrix in `builds.md`.
 > Other R$ prices are the PIX prices on meupc.net on 2026-11-19 (sheet 02), a one-day snapshot of the Brazilian market; the RX 9060 XT 16GB is the TerabyteShop promotion price the same day (sheet 04).
 > Hardware prices change over time and by region, so check current local prices before buying.
+
+> **Native rendering (user's rule, 2026-11-27):** GPU picks use native FPS. Upscaled (DLSS/FSR/XeSS) and frame-generation figures stay in the notes but do not decide a pick; frame-generation FPS does not improve responsiveness (video 240). Sections written before this date may still quote upscaled figures as context.
 
 ## Builds by resolution
 
@@ -16,7 +18,7 @@ Every part below is on meupc.net with a store price on 2026-11-19 (sheet 02); pa
 | Resolution | GPU (R$, sheet 02) | CPU | Evidence |
 |---|---|---|---|
 | **1080p** | RX 9070 GRE 12GB (Gigabyte Gaming OC, R$ 4,799.99); RX 9060 XT 16GB (Asus Prime OC, R$ 3,899.99 on promotion, sheet 04) if the budget stops below R$ 4,800 | Ryzen 5 7600 | Changed on 2026-11-19 (second time): the GRE averages 125.2 FPS at 1080p over 25 games vs 95.4 for the 9060 XT 16GB (+31%), and costs less per frame in Brazil, R$ 38.34 vs R$ 40.88 at the promotion price (R$ 41.93 at R$ 3,999.99) (sheets 02-04); TechPowerUp rates it good for high-refresh 1080p. The Arc B580 left the picks as too weak for current games (user's decision; 72.2 FPS at 1080p, sheet 03); see "Arc B580: dropped from the picks". The 9060 XT 8GB saves only R$ 500 over the 16GB on promotion (R$ 600 at the sheet 02 price; sheets 02, 04), and 13 of 19 games use over 8GB at 1080p ultra (video 57). |
-| **1440p** | RX 9070 XT 16GB (R$ 6,299.99, build C); RX 9070 GRE 12GB (Gigabyte Gaming OC, R$ 4,799.99) with FSR 4 or the high preset; RX 9060 XT 16GB to save R$ 900 (R$ 3,899.99 on promotion, sheet 04) | Ryzen 5 7600 | Changed on 2026-11-27 for 2026 releases: at native 1440p max settings the 9070 XT gets 58-84 FPS, the GRE 46-84 and the 9060 XT 16GB 36-61, and 12GB falls short in Resident Evil Requiem, Forza Horizon 6 and Black Ops 7 with RT (videos 220, 225, 232); the XT costs within 2.5% of the GRE per frame (sheet 15, videos 220, 225). See "What 2026 releases demand from the GPU". Before: the GRE at 92.0 FPS over TechPowerUp's 25 games at max settings, 34.5% over the 9060 XT 16GB, with no VRAM limit in that suite (sheet 03); the creator's top 1440p pick (videos 15, 23). Only the Gigabyte GRE sits near R$ 5,000 (sheet 02). |
+| **1440p** | RX 9070 XT 16GB (R$ 6,299.99, build C); RX 9070 GRE 12GB (Gigabyte Gaming OC, R$ 4,799.99) at the high preset; RX 9060 XT 16GB to save R$ 900 (R$ 3,899.99 on promotion, sheet 04) | Ryzen 5 7600 | Changed on 2026-11-27 for 2026 releases: at native 1440p max settings the 9070 XT gets 58-84 FPS, the GRE 46-84 and the 9060 XT 16GB 36-61, and 12GB falls short in Resident Evil Requiem, Forza Horizon 6 and Black Ops 7 with RT (videos 220, 225, 232); the XT costs within 2.5% of the GRE per frame (sheet 15, videos 220, 225). See "What 2026 releases demand from the GPU". Before: the GRE at 92.0 FPS over TechPowerUp's 25 games at max settings, 34.5% over the 9060 XT 16GB, with no VRAM limit in that suite (sheet 03); the creator's top 1440p pick (videos 15, 23). Only the Gigabyte GRE sits near R$ 5,000 (sheet 02). |
 | **1440p high refresh** | RX 9070 XT 16GB (R$ 6,299.99); RX 9070 16GB (R$ 5,799.99) if the XT premium passes 15% | Ryzen 5 7600; an X3D to chase high FPS | Changed on 2026-11-19: the XT is 12% faster over 52 games and worth it at a premium of 15% or less (video 82); in Brazil it costs 8.6% more than the 9070 (sheet 02), and TechPowerUp's 2026 suite puts it 8.5% ahead at 1440p (118.6 vs 109.3 FPS), the same price per frame (sheet 03). The 9070 does about 140 FPS at 1440p medium (video 15). X3D choice: 7800X3D top of SS tier at 171 FPS (video 19) vs the 7600X3D (R$ 1,489.99, sheet 02) getting "most of" the 7800X3D (video 43); see the CPU section. |
 | **4K** | RX 9070 XT 16GB: XFX Swift (R$ 6,299.99) or XFX Mercury OC (R$ 7,099.99) for a hot room | Ryzen 5 7600 | 9070 XT is the value pick (videos 16, 18), "the only high-end card worth buying" at about US$800 (video 23). Within 4% of the RTX 5070 Ti at native 4K over 52 games while the 5070 Ti costs about 40% more (video 80). For the heat: Mercury has the coolest hotspot (76°C) and is among the fastest; Swift runs at 79°C hotspot with cool memory but is 4-6% slower; PowerColor Hellhound (R$ 6,399.99) is the US best value but weak in noise-normalized thermals; avoid the ASRock Steel Legend and Gigabyte Gaming (video 75). The PowerColor Reaper (R$ 6,299.99) was not in video 75. At native 4K the CPU stops limiting the GPU (video 03), but with DLSS Balanced the 9800X3D is still 17-21% ahead of a 7700X (video 66). |
 
@@ -234,39 +236,43 @@ Video 196 (Hardware Unboxed, Top 5 GPUs, November 2026) is still missing: its ca
 - The RX 9060 XT 16GB meets every recommended tier; the RX 9070 (and so the 9070 XT) is named for the 12GB "high" tiers of Fable, Halo and Dawnwalker (videos 206, 209, 226). The 9070 GRE has the 12GB but about 17% less speed than the 9070 (video 225), so it sits at the edge of those tiers (inference).
 - Measured against a spec: the 9070 XT gets 89 FPS native at 1440p high in AC Black Flag, well above the RTX 3080 tier (videos 221, 239); the RTX 3060 beats Beast of Reincarnation's 1080p spec without Performance upscaling (video 213). The specs look conservative where tested.
 
-**Measured at 1440p, native max/ultra, then Balanced upscaling (FSR 4 / DLSS):**
+**Measured at 1440p, native rendering (user's rule: no upscaling or frame generation):**
 
 | Game, preset | RX 9060 XT 16GB | RX 9070 GRE | RX 9070 XT | Source |
 |---|---|---|---|---|
-| Resident Evil Requiem, max + RT | 39; 67 | 50; 87 | 71 | videos 220, 224 |
-| Forza Horizon 6, Extreme + RT | 39 | 48; 74 | 60-69; 96-110 | videos 220, 225, 224, 235 |
+| Resident Evil Requiem, max + RT | 39 | 50 | 71 | videos 220, 224 |
+| Forza Horizon 6, Extreme + RT | 39 | 48 | 60-69 | videos 220, 224, 235 |
+| Forza Horizon 6, Extreme, RT off | 71 | — | — | video 235 |
 | Crimson Desert, ultra | 50 | 65 | 81 | videos 220, 224 |
 | Battlefield 6, Overkill | 61 | 84 | — | video 220 |
 | Clair Obscur, Epic | 36 | 46 | 60 | videos 220, 224 |
-| Control Resonant, ultra (RT off) | mid-40s; well over 60 | — | 84; 124 | videos 205, 199 |
-| Gears of War: E-Day beta, ultra / high | — | — | 60 / 83; 101 / 121 | video 211 |
-| Halo: Campaign Evolved, ultra / high | upper 30s / 50-60; about 60 / 70-80 (FSR 4 Quality) | — | 58 / 74; 100 / 125 | videos 218, 217 |
-| AC Black Flag Resynced, ultra high + RT extended | — | — | 64; 99 | video 221 |
-| Mortal Shell 2, high | about 60; medium over 100 | — | — | video 208 |
-| 007 First Light, ultra | about 50 (no FSR 4) | — | — | video 230 |
-| Subnautica 2, high / Epic | — | — | upper 80s-90s / mid-40s (no FSR; TSR over 100) | video 233 |
+| Control Resonant, ultra, RT off | mid-40s (low preset over 60) | — | 84 | videos 205, 199 |
+| Gears of War: E-Day beta, ultra / high / medium | — | — | 60 / 83 / 93 | video 211 |
+| Halo: Campaign Evolved, ultra / high | upper 30s / 50-60 | — | 58 / 74 | videos 218, 217 |
+| AC Black Flag Resynced, ultra high + RT extended / high + RT standard | — | — | 64 / 89 | video 221 |
+| Mortal Shell 2, high | about 60 | — | — | video 208 |
+| 007 First Light, ultra / low | about 50 / about 70 | — | — | video 230 |
+| Subnautica 2, high / Epic | — (RTX 5060 Ti 16GB: 40s-50 / about 30) | — | upper 80s-90s / mid-40s | video 233 |
+
+**Measured at 1080p, native:** only the 9060 XT class is tested. RX 9060 XT 16GB: Control Resonant ultra mostly over 60 (video 205); Forza Horizon 6 max + RT 56, Extreme 93 (video 235). RTX 5060 Ti 16GB: Subnautica 2 high in the 70s, Epic about 40 (video 233).
 
 - Averages at 1440p over 29 tests: the GRE is +28% over the 9060 XT 16GB (video 220), the RX 9070 +20% over the GRE and the 9070 XT +28% (video 225), matching TechPowerUp's +18.8% / +28.9% (sheet 03).
-- **Reading:** at native 1440p max settings in 2026 games the 9060 XT 16GB gets 36-61 FPS, the GRE 46-84 and the 9070 XT 58-84. Only the 9070 XT holds about 60 native at ultra in nearly every 2026 title; the GRE needs FSR 4 or the high preset. High gains 25-35% over ultra at little visual cost and is Daniel Owen's sweet spot (videos 211, 217, 233).
-- At 1080p only the 9060 XT is measured: Control Resonant ultra native mostly over 60 (video 205), Forza Horizon 6 max + RT 56 native and Extreme 93 (video 235). The GRE is about 28% above the 9060 XT (video 220), so 1080p native ultra at 60+ is likely on the GRE (inference).
+- **Reading:** at native 1440p max settings in 2026 games the 9060 XT 16GB gets 36-61 FPS, the GRE 46-84 and the 9070 XT 58-84. Only the 9070 XT holds about 60 at native ultra in nearly every 2026 title; the GRE needs the high preset in the heaviest (Resident Evil Requiem, Forza Horizon 6 with RT, Clair Obscur). Native high gains 28-39% over ultra on the XT (Gears 60 to 83, Halo 58 to 74, AC Black Flag 64 to 89; videos 211, 217, 221) at little visual cost, and is Daniel Owen's sweet spot (videos 211, 217, 233).
+- At 1080p the GRE is about 28% above the 9060 XT (video 220, measured at 1440p), so 1080p native ultra at 60+ is likely on the GRE (inference).
+- Specs that assume upscaling understate native needs: native 1440p 60 needs roughly a tier above the listed card (inference).
 
 **12GB on the GRE: now a limit at 1440p max + RT.** This revises "12GB hits no VRAM limit at 1440p" (sheet 03, TechPowerUp's 25-game suite, which has none of these games).
 - Resident Evil Requiem max + RT native: GRE 50, RX 9070 65, XT 71 (video 225); the RTX 5070 (12GB) 49 vs the 9070's 65, with 13GB allocated on the 9070 (video 232).
-- Forza Horizon 6 Extreme + RT: GRE 74 vs 9070 102 even with FSR 4 Balanced (video 225), with frame-time spikes; the GRE's lead over the 9060 XT falls to 13-23% from the usual 26-39% (video 220). The 12GB RTX 4070 and 5070 also spike there (videos 219, 223).
+- Forza Horizon 6 Extreme + RT: GRE 74 vs 9070 102 with FSR 4 Balanced, the only GRE-vs-9070 figure for this game and upscaled, so the native gap is not measured (video 225); with frame-time spikes; the GRE's lead over the 9060 XT falls to 13-23% from the usual 26-39% (video 220). The 12GB RTX 4070 and 5070 also spike there (videos 219, 223).
 - Black Ops 7 max + ray reconstruction: RX 9070 84 vs RTX 5070 46, almost 14GB allocated on the 9070 (video 232).
-- Fixes: DLSS/FSR Balanced or a lower RT or texture setting clears Resident Evil Requiem (videos 219, 229); Forza Horizon 6 needs lower RT (inference from video 225). Crimson Desert, Clair Obscur and Battlefield 6 show no limit on the GRE (video 225).
+- Native fix: a lower RT or texture setting (inference; videos 219 and 229 cleared Resident Evil Requiem only with DLSS Balanced, which also cuts VRAM use). Forza Horizon 6 needs lower RT (inference from video 225). Crimson Desert, Clair Obscur and Battlefield 6 show no limit on the GRE (video 225).
 - 8GB fails in 3 of 5 2026 games at 1440p (Resident Evil Requiem 47 vs 75, Forza Horizon 6 38 vs 70, Pragmata broken lighting), agreeing with video 57 (video 231).
 
 **Radeon-specific risks in 2026 releases:**
-- No FSR 4: Beast of Reincarnation (FSR 3 only, driver override inactive, video 213), 007 First Light (old FSR, Nvidia-sponsored, video 230), Subnautica 2 (no FSR at all, TSR only, video 233). DLSS can be modded onto AMD cards (video 197).
-- Heavy RT and path tracing: Control Resonant RT high, RTX 5070 Ti +39% (video 199); Cyberpunk path tracing +46% (video 224); path tracing locked to Nvidia in Resident Evil Requiem, Pragmata and Control's top tier (videos 199, 224, 232).
+- No FSR 4 in Beast of Reincarnation (FSR 3 only, video 213), 007 First Light (old FSR, video 230) and Subnautica 2 (no FSR, video 233). Under the native rule this only removes a fallback.
+- Heavy RT and path tracing: Control Resonant RT high, RTX 5070 Ti +39%, measured only with Balanced upscaling (video 199); Cyberpunk path tracing +46% (video 224); path tracing locked to Nvidia in Resident Evil Requiem, Pragmata and Control's top tier (videos 199, 224, 232).
   With RT off or medium the 9070 XT ties or beats the 5070 Ti: 1440p overall 5070 Ti +1% (video 224), Gears +3-12% to the XT (video 211), Halo a tie (video 217), AC Black Flag XT ahead (video 221).
-  **Disagreement:** Forza Horizon 6 at launch has the 5070 Ti tied native and +6-13% upscaled (video 235), while video 224 a month later has the XT ahead (69 vs 68 native, 110 vs 104); a patch or driver change is the likely cause (inference).
+  **Disagreement:** Forza Horizon 6 at launch has the two tied native at 1440p (60 vs 60) and the 5070 Ti +4% at 4K without RT (79 vs 82) (video 235), while video 224 a month later has the XT ahead (69 vs 68 native); a patch or driver change is the likely cause (inference).
   The RTX 5070 Ti costs 48% more in Brazil (sheet 15); every creator here still calls the 9070 XT the better value (videos 198, 222, 224, 234).
 
 **CPU: the Ryzen 5 5600 class caps 2026 releases at about 60-80 FPS.**
@@ -283,8 +289,8 @@ Video 196 (Hardware Unboxed, Top 5 GPUs, November 2026) is still missing: its ca
 | Corsair Cove | 60-70 with DLSS, fine for a city builder | video 216 |
 | Subnautica 2 | not the limit with an RTX 3060 at 1080p | video 233 |
 
-- Build A (Ryzen 5 5600 + GRE) is therefore a 60-80 FPS machine in these games once FSR 4 is on; at native 1440p ultra the GRE (46-84) is the limit first.
-- Even a 9800X3D caps Gears with upscaling at about 120-130 FPS (video 212). No Ryzen 5 7600 was tested in these games.
+- Build A (Ryzen 5 5600 + GRE): at native 1440p ultra the GRE (46-84) is the limit first; the 5600 cap bites at 1080p or the high preset, where the GRE passes 60-80 (inference).
+- Even a 9800X3D caps Gears at about 120-130 FPS, a CPU limit measured with upscaling on (video 212). No Ryzen 5 7600 was tested in these games.
 
 **Value against these demands (US prices from the videos, Brazil from sheet 15):**
 - Daniel Owen's US verdicts: the GRE should cost US$500 or less, against US$550; at US$430 he prefers the 9060 XT 16GB, and the RX 9070 at US$580-600 is "strictly better value" (videos 220, 225); he would take the RTX 5070 over the GRE in the US (video 228). His July guide names the RX 9070 the best 1440p value and skips the 9070 XT at US$690 (video 222); in May he rated the 9070, 9070 XT and 5070 all defensible (video 234).
@@ -292,8 +298,8 @@ Video 196 (Hardware Unboxed, Top 5 GPUs, November 2026) is still missing: its ca
 - How long the build lasts: a part falls out once it drops below the PS6 cross-generation level; Hardware Unboxed sees no 9070 XT at US$500 by the end of 2027 and next-generation GPUs 12-18 months away, so buying now is reasonable (videos 198, 202).
 
 **Effect on the picks (2026-11-27):**
-- **1440p: the RX 9070 XT (build C) becomes the 1440p pick, not the GRE.** It is the only card here that holds about 60 FPS native at ultra in the 2026 games above, has 16GB for the RT presets that break 12GB, and costs within 2.5% of the GRE per frame in Brazil.
-  The GRE (build B) stays the 1440p option for FSR 4 or the high preset; the RX 9070 (R$ 5,799.99) is the middle step, the GRE's price per frame with 16GB.
+- **1440p: the RX 9070 XT (build C) becomes the 1440p pick, not the GRE.** Judged on native rendering (user's rule), it is the only card here that holds about 60 FPS at ultra in the 2026 games above, has 16GB for the RT presets that break 12GB, and costs within 2.5% of the GRE per frame in Brazil.
+  The GRE (build B) stays the 1440p option at the high preset; the RX 9070 (R$ 5,799.99) is the middle step, the GRE's price per frame with 16GB.
 - **1080p: the GRE stays.** The 9060 XT already reaches about 60 native at 1080p ultra in Control and Forza (videos 205, 235), and the GRE is 28% above it.
 - **Build A:** fine for 60 FPS targets; above 80 FPS in 2026 UE5 games the 5600 is the limit (table above).
 

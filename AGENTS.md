@@ -8,6 +8,8 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 - Plays at 1080p, 1440p at most.
 - Lives in a city where ambient temperature often reaches 40°C. Lab tests run at about 21-22°C, so weigh CPU, VRM and GPU temperatures with that margin.
 - Lives in Brazil. Video prices are in US$ (US market) and must be checked against the Brazilian market.
+- Judges GPUs on native rendering (decided 2026-11-27). GPU picks and comparisons in the analysis use native FPS only, never DLSS/FSR/XeSS upscaling or frame generation.
+  Notes still record every upscaled number the creator presents, labelled as upscaled.
 - Every file in this repo is written in English. Reply to the user in Portuguese.
 
 ## Workflow for each video
