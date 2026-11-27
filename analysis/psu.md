@@ -19,7 +19,7 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 - **Duex Pulse 800W:** as cool as the Cluster, 69-70.8°C at 100% and 71.8-74°C at 110% (video 137); no store price. The Duex Pulse 850W reads 71-73°C at 100% and 74-75°C at 110% with 22 mV on 12 V, a clean OPP at 1,150 W (+35%) and passed ATX 3.1 excursions, on a pre-retail sample (video 312); it has no store price either.
 
 **Rejected.**
-Cooler Master MWE Gold 750 V3 (369.99; 65.5 mV of 12 V ripple at 115 V and 58.91 at 230 V, against TecLab's 60 mV pass line, with no hot overload test, and its 850 W sibling reaches 112.5°C on the heatsinks at full load in a 45°C box; sheets 05, 06, 07; build A used it until 2026-11-27),
+Cooler Master MWE Gold 750 V3 (369.99; 65.5 mV of 12 V ripple at 115 V and 58.91 at 230 V, against TecLab's 60 mV pass line, with no hot overload test, and its 850 W sibling reaches 112.5°C on the heatsinks at full load in a 45°C box; sheets 05, 06, 07; build D used it until 2026-11-27),
 Gamemax GX700 (379.99; 94-97°C at 100% and 102-104°C at 110% in a 25°C lab; video 112),
 Rise Mode Zeus 650 (354.90; 83% efficiency and a double-forward design with OPP at +25%; video 106),
 XPG Kyber 750 (over-temperature trip at rated load, 85°C bulk capacitor, 13.7 ms hold-up; videos 93, 99, 310, sheet 06), be quiet! System Power 11 (old platform, weak in a 45°C hot box on its 550 W sibling; sheet 07), Thermalright SG-750S (no test data), and every unit in "Avoid" below.

@@ -55,5 +55,5 @@ Shared: 360 mm radiator at the top and at the front, large GPU support, vertical
   TechPowerUp agrees that the two are close (sheet 10: Max 51.2 / 71.2°C, Base 51.7 / 73.1°C), with the Max ahead on GPU by 1.9°C there.
 - **Open item "cases at equal noise and with an air tower": left open.** The test runs at full fan speed, with no noise normalization and no air-tower detail.
 - The 72°C CPU reading has no ambient or load, so it cannot be moved to a 40°C room.
-- If the Base costs clearly less in Brazil, it is a candidate swap for build B, C and D (inference; Brazilian prices not checked here).
+- If the Base costs clearly less in Brazil, it is a candidate swap for build A, B and C (inference; Brazilian prices not checked here).
 - Prices are US, August 2023.

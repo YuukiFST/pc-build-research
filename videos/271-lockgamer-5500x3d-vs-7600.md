@@ -91,7 +91,7 @@
 
 ## Relevance to the build
 
-- **Answers "FPS against a Ryzen 5 7600" only on an RTX 5090:** the 5500X3D averages 6% above the 7600 at 1080p (video 271, same data as video 272), which backs the build A row in `cpu.md`.
+- **Answers "FPS against a Ryzen 5 7600" only on an RTX 5090:** the 5500X3D averages 6% above the 7600 at 1080p (video 271, same data as video 272), which backs the build D row in `cpu.md`.
   The open item asks for the pairing beside an RX 9070 GRE; the creator expects the gap to vanish with a GPU of that class, which is not measured (inference).
-- **Cooler cost:** the creator's advice to budget a R$ 150-200 air cooler for the 5500X3D matches build A's Hyper 212 3DHP at R$ 169.99 (`cooler.md`).
+- **Cooler cost:** the creator's advice to budget a R$ 150-200 air cooler for the 5500X3D matches build D's Hyper 212 3DHP at R$ 169.99 (`cooler.md`).
 - **Left open:** no °C or gaming watts are spoken, so "gaming power and temperature on a single tower at high ambient" stays open; video 272 has the °C figures on a 360 mm AIO.

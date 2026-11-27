@@ -65,7 +65,7 @@
 - **Answers in part** the open item on the GRE against the RX 9060 XT 16GB: a third full suite gives about +33% over 10 games (+31% in one GPU-bound game), close to TechPowerUp's +31-35% (sheet 03) and above Tom's +23-29% and MaxMyBuild's +18-24% ([gpu.md](../analysis/gpu.md)).
   The resolution is not spoken, so it does not settle the 1080p gap the open item asks for.
 - **RX 9070 over the GRE: +23%** here. Video 288 has the GRE 16-17% behind, and [games-2026.md](../analysis/games-2026.md) "about 17% less speed" (video 225); both equal about +19-20% for the RX 9070 (computed), so this suite shows a slightly wider gap.
-- **Build A (Ryzen 5 5500X3D + GRE):** a Zen 3 six-core without V-Cache costs the GRE about 5% against a 9800X3D, with Baldur's Gate 3 the outlier; the 5500X3D is not tested, and the creator says an AM4 X3D removes the Baldur's Gate 3 limit (not measured here).
+- **Build D (Ryzen 5 5500X3D + GRE):** a Zen 3 six-core without V-Cache costs the GRE about 5% against a 9800X3D, with Baldur's Gate 3 the outlier; the 5500X3D is not tested, and the creator says an AM4 X3D removes the Baldur's Gate 3 limit (not measured here).
   The CPU open item on the 5500X3D beside a GRE at 1080p stays open.
 - CS2 shows no CPU scaling between the 5600X and 9800X3D on these GPUs, which fits "CS2 does not scale with the two cores" in [cpu.md](../analysis/cpu.md); the resolution is unknown.
 - Prices are US$ from July 2026; the Brazilian gap between the GRE and the RX 9070 (R$ 1,000 in gpu.md) is wider than the US$30-50 here.

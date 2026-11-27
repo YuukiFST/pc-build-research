@@ -2,20 +2,20 @@
   "budgets": [5000, 10000, 15000, 20000],
   "over_budget_pct": 5,
   "uses": [
-    {"label": "1080p", "prefer": ["B", "A"]},
-    {"label": "1440p", "prefer": ["B", "A"]},
-    {"label": "1440p high refresh", "prefer": ["D", "B"]},
+    {"label": "1080p", "prefer": ["B", "D"]},
+    {"label": "1440p", "prefer": ["B", "D"]},
+    {"label": "1440p high refresh", "prefer": ["A", "B"]},
     {"label": "4K", "prefer": ["B"]},
-    {"label": "Esports and CPU-bound games", "prefer": ["D", "C", "A"]}
+    {"label": "Esports and CPU-bound games", "prefer": ["A", "C", "D"]}
   ],
   "builds": {
-    "A": {"cpu": "r5-5500x3d", "board": "b550m-pro-vdh-wifi", "ram": "ddr4-3200-16gb", "gpu": "rx-9070-gre", "ssd": "nm790-512gb", "cooler": "phantom-spirit-120-se", "case": "montech-x5", "psu": "cluster-750"},
+    "A": {"cpu": "r7-9800x3d", "board": "b850m-gaming-x-wifi6e", "ram": "ddr5-5200-32gb", "gpu": "rx-9070-xt", "ssd": "nm790-1tb", "cooler": "phantom-spirit-120-se", "case": "air-903-max", "psu": "cluster-750"},
     "B": {"cpu": "r5-7600x", "board": "b850m-gaming-x-wifi6e", "ram": "ddr5-5200-32gb", "gpu": "rx-9070-xt", "ssd": "nm790-1tb", "cooler": "phantom-spirit-120-se", "case": "air-903-max", "psu": "cluster-750"},
     "C": {"cpu": "r7-7800x3d", "board": "b850m-gaming-x-wifi6e", "ram": "ddr5-5200-32gb", "gpu": "rx-9070-gre", "ssd": "nm790-1tb", "cooler": "phantom-spirit-120-se", "case": "air-903-max", "psu": "cluster-750"},
-    "D": {"cpu": "r7-9800x3d", "board": "b850m-gaming-x-wifi6e", "ram": "ddr5-5200-32gb", "gpu": "rx-9070-xt", "ssd": "nm790-1tb", "cooler": "phantom-spirit-120-se", "case": "air-903-max", "psu": "cluster-750"}
+    "D": {"cpu": "r5-5500x3d", "board": "b550m-pro-vdh-wifi", "ram": "ddr4-3200-16gb", "gpu": "rx-9070-gre", "ssd": "nm790-512gb", "cooler": "phantom-spirit-120-se", "case": "montech-x5", "psu": "cluster-750"}
   },
   "grid": {
-    "platforms": {"Ryzen 5 7600X, Gigabyte board": "B", "Ryzen 7 7800X3D, Gigabyte board": "C", "Ryzen 7 9800X3D, Gigabyte board": "D"},
+    "platforms": {"Ryzen 5 7600X, Gigabyte board": "B", "Ryzen 7 7800X3D, Gigabyte board": "C", "Ryzen 7 9800X3D, Gigabyte board": "A"},
     "gpus": ["rx-9060-xt-16gb", "rx-9070-gre", "rx-9070", "rx-9070-xt"]
   }
 }

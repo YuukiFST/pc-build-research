@@ -7,7 +7,7 @@ The CPU limits of 2026 releases are in [games-2026.md](games-2026.md); latency a
 
 - **Check which one limits you:** with no frame cap, GPU usage below about 90% means the CPU is the limit (video 45).
 - **GPU-bound games** (single-player at high or ultra, ray tracing, Fortnite Epic): a Ryzen 5 7600X is enough and the money goes to the GPU. On an RX 9070 a 9800X3D leads it by 3% at 1440p ultra (video 171); at 4K a 9800X3D is 3% over a 7600X or 5800X3D even on an RTX 5090 (video 194).
-- **CPU-bound games** (Fortnite Performance mode, CS2, Space Marine 2, real Siege matches, 2026 Unreal Engine releases above 100 FPS): an X3D, build C or D. The memory decides it as much as the cores: on DDR5-5200 CL40 a non-X3D Zen 4 CPU loses 12-17% when CPU-bound and an X3D about 4% (videos 145, 168), and the X3D step costs R$ 1,038.90 against R$ 1,820 for DDR5-6000 CL30.
+- **CPU-bound games** (Fortnite Performance mode, CS2, Space Marine 2, real Siege matches, 2026 Unreal Engine releases above 100 FPS): an X3D, build A or C. The memory decides it as much as the cores: on DDR5-5200 CL40 a non-X3D Zen 4 CPU loses 12-17% when CPU-bound and an X3D about 4% (videos 145, 168), and the X3D step costs R$ 1,038.90 against R$ 1,820 for DDR5-6000 CL30.
 - **Not worth it:** an X3D for GPU-bound play (single-digit gains), the 7700X3D and the 9850X3D ([cpu.md](cpu.md)).
 
 | Games | Limit on an RX 9060 XT 16GB, RX 9070 or RX 9070 XT | Source |

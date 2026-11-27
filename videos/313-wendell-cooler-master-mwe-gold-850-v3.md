@@ -83,7 +83,7 @@ He praises the exterior finish ("10 out of 10") and what he could see through th
 
 ## Relevance to the build
 
-- Bears on build A's Cooler Master MWE Gold 750 V3 only through the shared series; the 750 W model is not mentioned, and nothing measured here transfers to it directly (inference).
+- Bears on build D's Cooler Master MWE Gold 750 V3 only through the shared series; the 750 W model is not mentioned, and nothing measured here transfers to it directly (inference).
 - Leaves open the item "Cooler Master MWE Gold 750 V3: no test of its own at 45°C": the video measures no internal temperature, ripple or efficiency, and the 37°C is outdoor weather, not the room.
 - Gives a Brazilian price point for the 850 W sibling: R$ 311 on Black Friday 2025 and under R$ 400 at KaBuM! on 2025-12-01.
 - Some real-use support for the series' noise: a subjective "extremely silent" at 370-390 W wall draw, consistent with the 750 V3's 24.27 dBA on Cybenetics (sheet 06; linking the two is inference).

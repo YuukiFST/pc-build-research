@@ -75,8 +75,8 @@
 
 ## Relevance to the build
 
-- Bears on `analysis/memory.md` (capacity): supports 32GB for builds B, C and D; Hogwarts Legacy at 22GB is a second game beside Mafia (video 74) that 16GB does not hold.
-- Bears on build A's 16GB of DDR4-3200: HUB expects adding 16GB to smooth frame times on 16GB DDR4 systems, but measures no DDR4 here.
+- Bears on `analysis/memory.md` (capacity): supports 32GB for builds A, B and C; Hogwarts Legacy at 22GB is a second game beside Mafia (video 74) that 16GB does not hold.
+- Bears on build D's 16GB of DDR4-3200: HUB expects adding 16GB to smooth frame times on 16GB DDR4 systems, but measures no DDR4 here.
   The open item "16GB (2x8) against 32GB of DDR4-3200 on an AM4 X3D with an RX 9070 GRE" stays open.
 - The 2x8 single rank vs 4x8 dual rank DDR4 gain is cited from an earlier HUB video, not measured here.
 - The 2024 prices predate the 2025-2026 memory crisis (videos 05, 283) and do not apply now.

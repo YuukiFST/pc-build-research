@@ -7,8 +7,8 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 
 | Role | Pick (R$) | Why |
 |---|---|---|
-| Builds B, C, D (AM5) | Gigabyte B850M Gaming X WiFi6E, mATX (1,378.89) | 10x 60A with no power limit (video 14), "next best mATX" (video 27). A Ryzen 5 or a 7800X3D runs at full speed on the cheapest AM5 board (videos 170, 192), so the R$ 408.90 over the ASRock B850M Pro-A buys distance from the ASRock failures (videos 27, 78, 286), not VRM. Build B moved to it on 2026-11-27, the user's decision |
-| Build A, AM4 | MSI B550M Pro-VDH WiFi (848.90) | Best-value B550 in 2020 tests: 71°C with a 140 W Ryzen 9 in a 21°C room (video 25), about 90°C at 40°C under that load (inference); the 5500X3D draws less |
+| Builds A, B, C (AM5) | Gigabyte B850M Gaming X WiFi6E, mATX (1,378.89) | 10x 60A with no power limit (video 14), "next best mATX" (video 27). A Ryzen 5 or a 7800X3D runs at full speed on the cheapest AM5 board (videos 170, 192), so the R$ 408.90 over the ASRock B850M Pro-A buys distance from the ASRock failures (videos 27, 78, 286), not VRM. Build B moved to it on 2026-11-27, the user's decision |
+| Build D, AM4 | MSI B550M Pro-VDH WiFi (848.90) | Best-value B550 in 2020 tests: 71°C with a 140 W Ryzen 9 in a 21°C room (video 25), about 90°C at 40°C under that load (inference); the 5500X3D draws less |
 
 - **Rejected, ASRock B850M Pro-A (969.99):** ASRock AM5 boards carry the CPU-death reports, so none enters a build (the user's rule, 2026-11-27). 8x 50A, "the same board as the Pro RS without the larger heatsinks" (video 14); its own VRM temperature is unmeasured, and the Pro RS held a 9950X at 77°C in a 21°C room (video 14). It saves R$ 408.90, and no desktop Ryzen 7000 death is named in the reports (videos 286, 287). Against it, video 27 recommends ASRock AM5 boards only to buyers who will never fit an X3D, and Gamers Nexus advises against buying ASRock at all while the cause is unknown (video 286). The Gigabyte board also takes a Ryzen 5 9600X or an X3D later (video 78).
 - **The measured ASRock costs more:** the B850M Pro RS is R$ 1,480.98 (sheet 15), above the Gigabyte.

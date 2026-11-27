@@ -95,6 +95,6 @@ Only percentages were spoken, except where an FPS figure is shown.
 - **Answers in part "FPS in 2026 releases" for the 5500X3D:** it now has 14 games, including Battlefield 6, ARC Raiders, Borderlands 4 and Mafia: The Old Country, all at percentages against other CPUs (video 270).
 - **Against the floor:** the 7500F is 4% faster on average (video 270), which fits "level with or above a Ryzen 5 7600" in F1 24 and FFXIV (video 69) only game by game; on a 14-game average the 5500X3D sits just under the Zen 4 six-core class.
 - **Gap to the 5800X3D:** 14% here, inside GN's 14-24% (video 69).
-- **Memory:** the creator blames DDR4 bandwidth for weaker 1% lows in Baldur's Gate 3 and Spider-Man 2; build A's 16GB DDR4-3200 is slower than whatever HUB used (unstated), so build A may trail these figures further (inference).
+- **Memory:** the creator blames DDR4 bandwidth for weaker 1% lows in Baldur's Gate 3 and Spider-Man 2; build D's 16GB DDR4-3200 is slower than whatever HUB used (unstated), so build D may trail these figures further (inference).
 - **Left open:** gaming power and temperature on a single tower at high ambient, and FPS beside an RX 9070 GRE: no power, temperature or GPU-bound figure is spoken.
 - Prices are Australian and dated; Brazilian prices must be checked.

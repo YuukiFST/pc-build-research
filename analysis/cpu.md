@@ -11,8 +11,8 @@ Prices are the 2026-11-23 ones in `data/prices.tsv` (sheet 15) unless a line say
 | Floor | Zen 4 six-core class (Ryzen 5 7500F, 7600, 7600X), or an AM4 X3D that matches it | See "Why the Ryzen 5 5600 class is out" |
 | GPU-bound play (build B) | Ryzen 5 7600X (1,049.99) | R$ 110 under the 7600 and 2-3% faster over 12 games (video 187); over 70% of a 9800X3D for under half the price (video 03) |
 | CPU-bound games (build C) | Ryzen 7 7800X3D (1,679.99) | 12.7% over the 7600X at 1080p (sheet 14) and about 4% lost on slow memory where a non-X3D loses 12-17% (videos 145, 168); it costs less than the 5800X3D |
-| CPU-bound games, top (build D) | Ryzen 7 9800X3D (2,149.99) | 4-13% over the 7800X3D in Siege, Fortnite and CS2 (videos 165, 175) for R$ 470; 60.3°C in games against 67.2°C (sheet 14) |
-| Near R$ 10,000 (build A) | Ryzen 5 5500X3D on AM4 (1,476.00) | The only floor-level CPU whose platform fits. Against a Ryzen 5 7600 it is level or ahead in F1 24 and FFXIV (video 69) and 5% ahead over 11 games on an RTX 5090 (video 272), while Hardware Unboxed puts the 7500F 4% ahead of it over 14 games (video 270) and the 7600X up to 12% ahead at 1080p (video 36). It is 13-15% over the 5600X (video 270) |
+| CPU-bound games, top (build A) | Ryzen 7 9800X3D (2,149.99) | 4-13% over the 7800X3D in Siege, Fortnite and CS2 (videos 165, 175) for R$ 470; 60.3°C in games against 67.2°C (sheet 14) |
+| Near R$ 10,000 (build D) | Ryzen 5 5500X3D on AM4 (1,476.00) | The only floor-level CPU whose platform fits. Against a Ryzen 5 7600 it is level or ahead in F1 24 and FFXIV (video 69) and 5% ahead over 11 games on an RTX 5090 (video 272), while Hardware Unboxed puts the 7500F 4% ahead of it over 14 games (video 270) and the 7600X up to 12% ahead at 1080p (video 36). It is 13-15% over the 5600X (video 270) |
 
 **Alternatives.**
 - **Ryzen 5 7600 (1,159.99):** 88 W all-core against the 7600X's 116 W (video 34) and 2-3% slower (video 187; 4% in video 279); the cooler-running base for a hot room. On a 360 mm AIO both read about 60°C in Cyberpunk, and the gap opens under all-core load, 66°C against 84°C in Blender (video 279).
@@ -85,7 +85,7 @@ What the notes measure, eight cores against six of the same generation:
 - **Background load:** a Discord call plus a 1080p YouTube video costs 4% of a Ryzen 5 5600, with spikes to 9%. Under it the eight-core 5700X keeps 1-5 points more of its 1% lows in four games and gains nothing in CS:GO and Siege (video 273).
 - **Where eight cores did pay:** Call of Duty: Vanguard, up to 25%, with the 5600 at 90-95% CPU use and frame times still "excellent"; the creator expects demanding multiplayer games such as Warzone to be where an eight-core starts to make sense, at low settings or with a top GPU (video 276).
 - **The six-core part runs closer to full:** 80-85% CPU use on the 9600X against 60-65% on the 9700X in Battlefield 6, with frame times "excellent" on both (video 72).
-- **Effect on the builds:** C and D, the builds for competitive and CPU-bound games, already use eight-core X3D chips. Six cores remain in B, where the GPU is the limit, and in A. A non-X3D eight-core is not worth buying: the 7700X costs R$ 1,659.89 and the 9700X R$ 1,829.99 against R$ 1,679.99 for the 7800X3D (sheet 15).
+- **Effect on the builds:** A and C, the builds for competitive and CPU-bound games, already use eight-core X3D chips. Six cores remain in B, where the GPU is the limit, and in D. A non-X3D eight-core is not worth buying: the 7700X costs R$ 1,659.89 and the 9700X R$ 1,829.99 against R$ 1,679.99 for the 7800X3D (sheet 15).
 - **The floor stays at six Zen 4 cores** until a note shows them falling short; the user's position and the missing latency test are in [open-items.md](open-items.md).
 
 ## Ryzen 5 7500F, 7600, 7600X and 9600X
@@ -180,11 +180,11 @@ CPU, board and memory on 2026-11-23 (sheet 15):
 | AM5, build B | Ryzen 5 7600X 1,049.99 + Gigabyte B850M Gaming X WiFi6E 1,378.89 + 32GB DDR5-5200 CL40 3,878.87 | 6,307.75 |
 | AM5 with 16GB | same with 16GB DDR5-5200 2,499.99 | 4,928.87 |
 | AM4, 5800X3D | Ryzen 7 5800X3D 1,899.99 + MSI B550M Pro-VDH WiFi 848.90 + 32GB DDR4-3200 2,203.15 | 4,952.04 |
-| AM4, build A | Ryzen 5 5500X3D 1,476.00 + MSI B550M Pro-VDH WiFi 848.90 + 16GB DDR4-3200 1,099.99 | 3,424.89 |
+| AM4, build D | Ryzen 5 5500X3D 1,476.00 + MSI B550M Pro-VDH WiFi 848.90 + 16GB DDR4-3200 1,099.99 | 3,424.89 |
 
 - The memory decides it: 16GB of DDR4 costs R$ 1,400 less than 16GB of DDR5, which is why only AM4 fits under R$ 10,000.
 - With 32GB, AM4 saves R$ 1,355.71 against build B's platform for near-equal gaming speed (videos 31, 33, 79); the MSI B550M Pro-VDH WiFi was the best-value B550 in 2020 tests (video 25). The Ryzen 7 5700X3D costs R$ 2,471.00, more than the 5800X3D.
 - AM5 keeps the upgrade path (videos 12, 32, 33), and DDR5 bought now carries over to a later X3D; AM4 is "a valid stopgap until RAM prices fall" (video 36).
 - **Sources disagree on AM4 for a new build:** against it, videos 19, 22, 85, 153 and 160 (only for people who already own AM4 or DDR4); for it as a stopgap, video 36, and videos 31 and 33 treat the 5700X3D as valid after the DDR5 price rise. The dates and the DDR5 price explain most of it (inference).
-- The pick stays AM5 from R$ 15,000 up; AM4 is used only where AM5 cannot fit (build A).
+- The pick stays AM5 from R$ 15,000 up; AM4 is used only where AM5 cannot fit (build D).
 - An AM4 X3D on PCIe 4.0 with a 16GB GPU loses little (video 65); with the 12GB GRE, spill is less likely at 1080p/1440p (inference).

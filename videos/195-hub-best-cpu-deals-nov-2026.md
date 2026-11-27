@@ -60,7 +60,7 @@
 
 ## Relevance to the build
 
-- **Confirms the Ryzen 5 5600 as the cheapest CPU worth buying (build A)** and the 7600X and 7500F on AM5.
+- **Confirms the Ryzen 5 5600 as the cheapest CPU worth buying (build D)** and the 7600X and 7500F on AM5.
 - **New candidate for DDR4: Core i5-14600KF**, R$ 1,299.99 on meupc.net against R$ 1,899.99 for the 5800X3D (sheet 15).
   Video 31 supports the tie on DDR5 (5800X3D +2% medium, equal at the highest presets) and video 22 a tie between a 14700K and 5800X3D on DDR4-3600 CL14, where the 14600K is at most 10% slower; on DDR4-3200 CL16 it is untested.
 - The US discounts do not carry over: the 250KF Plus is R$ 1,299.99 (sheet 15), above the 7600X, and needs an LGA1851 board.

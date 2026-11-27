@@ -40,9 +40,9 @@
 
 ## Relevance to the build
 
-- **Build A's DDR4-3200 kit is in the range the creator recommends.**
+- **Build D's DDR4-3200 kit is in the range the creator recommends.**
   Going from 3200 to 4000 MHz is worth at most 1% in games on Ryzen 5000, in line with the 2% that video 168 measures from 3200 to 3800 on a 5800X3D.
-- **Not a test of build A's parts:** the video is from 2020, before any AM4 X3D chip, and its 3200 kit is CL14 where build A uses CL16.
+- **Not a test of build D's parts:** the video is from 2020, before any AM4 X3D chip, and its 3200 kit is CL14 where build D uses CL16.
   That the result carries to the Ryzen 5 5500X3D is inference, supported by video 168.
 - It leaves open 16GB against 32GB of DDR4 on an AM4 X3D (see `analysis/open-items.md`).
 - Related notes: video 168 (DDR4 speed on a 5800X3D), video 270 (the 5500X3D's weak 1% lows put down to DDR4 bandwidth).

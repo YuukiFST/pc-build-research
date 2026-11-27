@@ -38,17 +38,17 @@ Prices change weekly: check them before buying.
 <!-- kb:matrix-totals -->
 | Use | Up to 5,000 | Up to 10,000 | Up to 15,000 | Up to 20,000 |
 |---|---|---|---|---|
-| 1080p | — | **A**, 10,275.79 (+2.8%) | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
-| 1440p | — | **A**, 10,275.79 (+2.8%) | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
-| 1440p high refresh | — | — | **B**, 15,328.65 (+2.2%) | **D**, 16,428.65 |
+| 1080p | — | **D**, 10,275.79 (+2.8%) | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
+| 1440p | — | **D**, 10,275.79 (+2.8%) | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
+| 1440p high refresh | — | — | **B**, 15,328.65 (+2.2%) | **A**, 16,428.65 |
 | 4K | — | — | **B**, 15,328.65 (+2.2%) | **B**, 15,328.65 |
-| Esports and CPU-bound games | — | **A**, 10,275.79 (+2.8%) | **C**, 14,458.65 | **D**, 16,428.65 |
+| Esports and CPU-bound games | — | **D**, 10,275.79 (+2.8%) | **C**, 14,458.65 | **A**, 16,428.65 |
 <!-- /kb:matrix-totals -->
 
-- **Up to R$ 5,000:** build A without its GPU already costs R$ 5,475.80, and the cheapest card that passes the floor costs R$ 3,999.99.
-- **Up to R$ 10,000:** build A costs R$ 10,275.79, 2.8% over, because the dual-tower cooler and the tested power supply come first. An RX 9060 XT 16GB in place of the GRE brings it to R$ 9,475.79 for 24-26% less GPU (sheet 03).
+- **Up to R$ 5,000:** build D without its GPU already costs R$ 5,475.80, and the cheapest card that passes the floor costs R$ 3,999.99.
+- **Up to R$ 10,000:** build D costs R$ 10,275.79, 2.8% over, because the dual-tower cooler and the tested power supply come first. An RX 9060 XT 16GB in place of the GRE brings it to R$ 9,475.79 for 24-26% less GPU (sheet 03).
 - **Up to R$ 15,000, GPU-bound play:** build B costs R$ 15,328.65, 2.2% over, since it took the Gigabyte board. An RX 9070 16GB in place of the XT brings it to R$ 14,828.65; the XT is 7-9% faster (sheet 03).
-- **Above build D:** an RTX 5070 Ti costs R$ 3,000 more than the RX 9070 XT for 4-5% (video 80, sheet 03); an RTX 5080 costs R$ 14,999.99.
+- **Above build A:** an RTX 5070 Ti costs R$ 3,000 more than the RX 9070 XT for 4-5% (video 80, sheet 03); an RTX 5080 costs R$ 14,999.99.
 - **Timing:** Hardware Unboxed advises waiting if you can: Nova Lake in Q1 2027 and Zen 6 later should lower prices (video 195).
 
 ## Builds
@@ -56,31 +56,25 @@ Prices change weekly: check them before buying.
 <!-- kb:builds-priced -->
 | | CPU | Motherboard | RAM | GPU | SSD | Cooler | Case | Power supply | Total (R$) |
 |---|---|---|---|---|---|---|---|---|---|
-| A | Ryzen 5 5500X3D (1,476.00) | MSI B550M Pro-VDH WiFi (848.90) | 16GB DDR4-3200 (1,099.99) | RX 9070 GRE 12GB (4,799.99) | Lexar NM790 512GB (799.99) | Thermalright Phantom Spirit 120 SE (404.94) | Montech X5 (399.99) | Pichau Cluster 750W (445.99) | **10,275.79** |
+| A | Ryzen 7 9800X3D (2,149.99) | Gigabyte B850M Gaming X WiFi6E (1,378.89) | 32GB DDR5-5200 (3,878.87) | RX 9070 XT 16GB (6,299.99) | Lexar NM790 1TB (1,349.99) | Thermalright Phantom Spirit 120 SE (404.94) | Montech Air 903 Max (519.99) | Pichau Cluster 750W (445.99) | **16,428.65** |
 | B | Ryzen 5 7600X (1,049.99) | Gigabyte B850M Gaming X WiFi6E (1,378.89) | 32GB DDR5-5200 (3,878.87) | RX 9070 XT 16GB (6,299.99) | Lexar NM790 1TB (1,349.99) | Thermalright Phantom Spirit 120 SE (404.94) | Montech Air 903 Max (519.99) | Pichau Cluster 750W (445.99) | **15,328.65** |
 | C | Ryzen 7 7800X3D (1,679.99) | Gigabyte B850M Gaming X WiFi6E (1,378.89) | 32GB DDR5-5200 (3,878.87) | RX 9070 GRE 12GB (4,799.99) | Lexar NM790 1TB (1,349.99) | Thermalright Phantom Spirit 120 SE (404.94) | Montech Air 903 Max (519.99) | Pichau Cluster 750W (445.99) | **14,458.65** |
-| D | Ryzen 7 9800X3D (2,149.99) | Gigabyte B850M Gaming X WiFi6E (1,378.89) | 32GB DDR5-5200 (3,878.87) | RX 9070 XT 16GB (6,299.99) | Lexar NM790 1TB (1,349.99) | Thermalright Phantom Spirit 120 SE (404.94) | Montech Air 903 Max (519.99) | Pichau Cluster 750W (445.99) | **16,428.65** |
+| D | Ryzen 5 5500X3D (1,476.00) | MSI B550M Pro-VDH WiFi (848.90) | 16GB DDR4-3200 (1,099.99) | RX 9070 GRE 12GB (4,799.99) | Lexar NM790 512GB (799.99) | Thermalright Phantom Spirit 120 SE (404.94) | Montech X5 (399.99) | Pichau Cluster 750W (445.99) | **10,275.79** |
 <!-- /kb:builds-priced -->
 
-### A: the stopgap near R$ 10,000
+### A: high refresh, and CPU-bound games up to R$ 20,000
 
 **Evidence.**
-The Ryzen 5 5500X3D is level with or above a Ryzen 5 7600 in F1 24 and FFXIV (video 69) and 14-23% above a 5600X, with the 7600X up to 12% ahead at 1080p (video 36); it "hangs with" the 7500F (video 19).
-The RX 9070 GRE averages 125.2 FPS at 1080p and 92.0 at 1440p over 25 games on a 9800X3D (sheet 03).
-16GB matched 32GB in 12 of 13 games (video 74) and at equal timings (video 70).
-It keeps the dual-tower cooler and the power supply of the dearer builds, and passes the R$ 10,000 column by R$ 275.79 for them: no part with a problem on record and no weak cooler is traded for the margin (the user's rules, 2026-11-27).
+Over the 7800X3D, the Ryzen 7 9800X3D adds 4-5% in Siege, 8% in Fortnite and 5-13% in CS2 on an RTX 4090 or 5090 (videos 165, 175), for R$ 470.
+Over a 7600X on an RX 9070 it adds 8% at 1080p, 7% at 1440p medium and 3% at 1440p ultra (video 171).
+The RX 9070 XT is up to 25% faster than the GRE at 1080p and 29% at 1440p (sheet 03), 14% faster than the RX 9070 in CS2 at 1440p medium (video 82), and a faster GPU lowers latency even when the CPU caps the frame rate (video 45).
+The 9800X3D reads 60.3°C in games (sheet 14) and is the easier X3D to cool (videos 07, 158).
 
 **Limits.**
-- AM4 has no upgrade path, and most creators recommend it only to people who already own AM4 or DDR4 (videos 19, 22, 32, 85, 153, 160); video 36 accepts it as a stopgap while DDR5 is dear. Both sides are in [cpu.md](cpu.md).
-- The 5500X3D is level with a Zen 4 six-core within 5%, by the game list: 5% over a Ryzen 5 7600 across 11 games (video 272), 4% behind a 7500F across 14 (video 270). Hardware Unboxed's "no sense for new builds" is a price verdict where the 7500F costs less; here the DDR5 price decides. The method comparison is in [cpu.md](cpu.md).
-- It reads 62°C in games on a 360 mm AIO at about 24°C ambient (video 272). No note tests it on the Phantom Spirit 120 SE, beside a GRE, or in the 2026 releases of [games-2026.md](games-2026.md).
-- 16GB fails in Mafia: The Old Country (video 74), both memory tests are DDR5, and a GPU under 16GB pushes more into system RAM (video 74).
-- At 1440p the GRE needs the high preset in the heaviest 2026 releases: 46-50 FPS at native max settings in Resident Evil Requiem, Forza Horizon 6 with RT and Clair Obscur (video 225).
-- 512GB of storage: the 1TB drive costs R$ 550 more, 8.3% over the column.
+- Most of its lead over a 7600X on an RX 9070 comes from Space Marine 2 (video 171).
+- Even a 9800X3D caps Gears of War: E-Day at about 100-120 FPS (video 212).
+- A 7800X3D with the same card costs R$ 470 less (table below).
 
-**Inside R$ 10,000:** an RX 9060 XT 16GB in place of the GRE costs R$ 9,475.79, with 16GB of VRAM and 24-26% less GPU (sheet 03).
-
-**AM5 does not fit:** a Ryzen 5 7600X on the Gigabyte board with 16GB of DDR5-5200, the 512GB SSD and an RX 9060 XT 16GB costs R$ 10,979.77 with build A's cooler, case and power supply, 9.8% over the column with the slower card.
 ### B: GPU-bound play at 1080p, 1440p and 4K
 
 **Evidence.**
@@ -91,7 +85,7 @@ It is within 4% of an RTX 5070 Ti at native 4K (video 80), a card that costs 48%
 The Ryzen 5 7600X is enough when the GPU is the limit: on an RX 9070 a 9800X3D leads it by 3% at 1440p ultra (video 171), and in Gears of War: E-Day on an RTX 5070 a 7600 gets 96 FPS to the 9800X3D's 97 (video 01).
 
 **Limits.**
-- DDR5-5200 CL40 costs a non-X3D Zen 4 CPU 12-17% when the CPU is the limit (videos 145, 168, measured on a 7700X) and 0.4% when the GPU is (video 147). For CPU-bound games take C or D, not faster memory.
+- DDR5-5200 CL40 costs a non-X3D Zen 4 CPU 12-17% when the CPU is the limit (videos 145, 168, measured on a 7700X) and 0.4% when the GPU is (video 147). For CPU-bound games take A or C, not faster memory.
 - The 7600X draws 116 W all-core against 88 W for the 7600 (video 34) and runs at 69.8°C and 89 W in games, the hottest Ryzen 5 in TechPowerUp's chart (sheet 14).
 - It passes the R$ 15,000 column by R$ 328.65 because it uses the Gigabyte board: Gamers Nexus advises against ASRock AM5 boards while the cause of the CPU deaths is unknown (video 286), and video 27 recommends them only to buyers who will never fit an X3D. The ASRock B850M Pro-A would save R$ 408.90 and is rejected for those reports, though no desktop Ryzen 7000 death is named in them (videos 286, 287).
 - The XT draws 310 W (video 41) with spikes to 426 W (video 156), and its partner cards reach 76-85°C at the hotspot in a 21°C room (video 75). Models: [gpu.md](gpu.md).
@@ -110,22 +104,29 @@ It runs at full speed on the cheapest AM5 boards (video 192).
 - The GRE's 12GB falls short at 1440p max settings with RT (videos 220, 225, 232).
 - The 7800X3D reads 67.2°C in games (sheet 14), about 8°C above the 9800X3D (video 07).
 
-### D: high refresh, and CPU-bound games up to R$ 20,000
+### D: the stopgap near R$ 10,000
 
 **Evidence.**
-Over the 7800X3D, the Ryzen 7 9800X3D adds 4-5% in Siege, 8% in Fortnite and 5-13% in CS2 on an RTX 4090 or 5090 (videos 165, 175), for R$ 470.
-Over a 7600X on an RX 9070 it adds 8% at 1080p, 7% at 1440p medium and 3% at 1440p ultra (video 171).
-The RX 9070 XT is up to 25% faster than the GRE at 1080p and 29% at 1440p (sheet 03), 14% faster than the RX 9070 in CS2 at 1440p medium (video 82), and a faster GPU lowers latency even when the CPU caps the frame rate (video 45).
-The 9800X3D reads 60.3°C in games (sheet 14) and is the easier X3D to cool (videos 07, 158).
+The Ryzen 5 5500X3D is level with or above a Ryzen 5 7600 in F1 24 and FFXIV (video 69) and 14-23% above a 5600X, with the 7600X up to 12% ahead at 1080p (video 36); it "hangs with" the 7500F (video 19).
+The RX 9070 GRE averages 125.2 FPS at 1080p and 92.0 at 1440p over 25 games on a 9800X3D (sheet 03).
+16GB matched 32GB in 12 of 13 games (video 74) and at equal timings (video 70).
+It keeps the dual-tower cooler and the power supply of the dearer builds, and passes the R$ 10,000 column by R$ 275.79 for them: no part with a problem on record and no weak cooler is traded for the margin (the user's rules, 2026-11-27).
 
 **Limits.**
-- Most of its lead over a 7600X on an RX 9070 comes from Space Marine 2 (video 171).
-- Even a 9800X3D caps Gears of War: E-Day at about 100-120 FPS (video 212).
-- A 7800X3D with the same card costs R$ 470 less (table below).
+- AM4 has no upgrade path, and most creators recommend it only to people who already own AM4 or DDR4 (videos 19, 22, 32, 85, 153, 160); video 36 accepts it as a stopgap while DDR5 is dear. Both sides are in [cpu.md](cpu.md).
+- The 5500X3D is level with a Zen 4 six-core within 5%, by the game list: 5% over a Ryzen 5 7600 across 11 games (video 272), 4% behind a 7500F across 14 (video 270). Hardware Unboxed's "no sense for new builds" is a price verdict where the 7500F costs less; here the DDR5 price decides. The method comparison is in [cpu.md](cpu.md).
+- It reads 62°C in games on a 360 mm AIO at about 24°C ambient (video 272). No note tests it on the Phantom Spirit 120 SE, beside a GRE, or in the 2026 releases of [games-2026.md](games-2026.md).
+- 16GB fails in Mafia: The Old Country (video 74), both memory tests are DDR5, and a GPU under 16GB pushes more into system RAM (video 74).
+- At 1440p the GRE needs the high preset in the heaviest 2026 releases: 46-50 FPS at native max settings in Resident Evil Requiem, Forza Horizon 6 with RT and Clair Obscur (video 225).
+- 512GB of storage: the 1TB drive costs R$ 550 more, 8.3% over the column.
+
+**Inside R$ 10,000:** an RX 9060 XT 16GB in place of the GRE costs R$ 9,475.79, with 16GB of VRAM and 24-26% less GPU (sheet 03).
+
+**AM5 does not fit:** a Ryzen 5 7600X on the Gigabyte board with 16GB of DDR5-5200, the 512GB SSD and an RX 9060 XT 16GB costs R$ 10,979.77 with build D's cooler, case and power supply, 9.8% over the column with the slower card.
 
 ## Other combinations
 
-Same parts as builds B, C and D with another GPU, for a budget between two columns.
+Same parts as builds A, B and C with another GPU, for a budget between two columns.
 
 <!-- kb:grid -->
 | CPU platform | RX 9060 XT 16GB | RX 9070 GRE 12GB | RX 9070 16GB | RX 9070 XT 16GB |
