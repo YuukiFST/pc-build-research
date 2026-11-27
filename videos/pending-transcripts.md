@@ -15,6 +15,7 @@ Each has a reserved note number; write the note once the transcript downloads, t
 | 247 | `GilGUPfVg8I` | Hardware Accent | 2026-09-02 | Same FPS, Different Smoothness: FPS Limiters Tested | No note |
 | 248 | `pKGG9L2apvM` | Hardware Accent | 2026-08-25 | Framepacer vs RTSS vs AMD: Ultimate Frame Pacing & VRR Stability Test | No note |
 | 251 | `P61t2kQVkj4` | Hardware Accent | 2026-08-12 | The Problem With VRR Nobody Talks About | No note |
+| 261 | `WN00S1KErfA` | Ancient Gameplays | 2026-11-25 | Hardware Accelerated GPU Scheduling ON vs OFF - RX 7000 & 9000 Benchmarks | No note; `--lang en` hit HTTP 429 on 2026-11-27 |
 
 ## What was tried (2026-11-27)
 

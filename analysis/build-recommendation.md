@@ -736,7 +736,7 @@ Galax and Pichau results are TecLab's own measurements, but weigh their verdicts
 
 ## Open items
 
-- [ ] Transcripts still missing for videos 03, 35, 155, 196, 242, 244, 246-248 and 251: list, attempts and retry steps in [`../videos/pending-transcripts.md`](../videos/pending-transcripts.md).
+- [ ] Transcripts still missing for videos 03, 35, 155, 196, 242, 244, 246-248, 251 and 261: list, attempts and retry steps in [`../videos/pending-transcripts.md`](../videos/pending-transcripts.md).
 
 - [x] Brazilian prices: collected from meupc.net on 2026-11-19 (sheet 02); re-check before buying, since they change daily.
 - [ ] Brazilian prices still missing on meupc.net: Ryzen 5 7500F, 7500X3D, 5600X3D, ATX B850 Pro-A, B850M Riptide WiFi, Lancool 207 (no store price), Thermalright Peerless Assassin 140 Black (not found, sheet 12), i5-12400F, 7400F, 9500F (no page read in sheet 15); check KaBuM!, Pichau, Terabyte or AliExpress directly.
