@@ -1,0 +1,1664 @@
+1
+00:00:00,000 --> 00:00:02,240
+I just fired up Beast of Reincarnation.
+
+2
+00:00:02,240 --> 00:00:06,560
+Looks like there's some shaders loading, although it doesn't seem to tell me that anywhere,
+
+3
+00:00:06,560 --> 00:00:08,120
+so I might wait for that to finish.
+
+4
+00:00:08,120 --> 00:00:13,640
+All the CPU cores are pegged at 100%, but what kind of system am I going to start out
+
+5
+00:00:13,640 --> 00:00:18,040
+with? We'll test out a variety of PC hardware in this video.
+
+6
+00:00:18,040 --> 00:00:22,440
+So, the first thing that we're going to check is the system requirements said that you
+
+7
+00:00:22,440 --> 00:00:29,600
+would need a RTX 3060 12 GB or Radeon RX 6700 XT
+
+8
+00:00:29,600 --> 00:00:36,720
+in order to hit just a medium settings at 1080p 60 FPS with DLSS or FSR
+
+9
+00:00:36,720 --> 00:00:44,080
+3 performance mode. So, I thought I would throw in RTX 3060 into this system, and
+
+10
+00:00:44,080 --> 00:00:46,880
+I don't have the exactly listed recommended processor.
+
+11
+00:00:46,880 --> 00:00:49,880
+They recommend a 5800X. I do have a 5600X.
+
+12
+00:00:49,880 --> 00:00:54,400
+Generally in gaming performance, those are pretty close because other than when you're
+
+13
+00:00:54,400 --> 00:00:59,200
+compiling shaders and such, usually games aren't going to load more than the six-core
+
+14
+00:00:59,200 --> 00:01:03,640
+12-thread 5600X, and they're otherwise from the same CPU generation.
+
+15
+00:01:03,640 --> 00:01:08,400
+Anyway, so that's what we're going to be testing out, and I got my copy of the game
+
+16
+00:01:08,400 --> 00:01:13,000
+from Games Planet. If you would like to get a copy of the game, you can get 10% off
+
+17
+00:01:13,000 --> 00:01:17,280
+using my link, which I will include in a pinned comment or video description.
+
+18
+00:01:17,280 --> 00:01:22,920
+And I work with Games Planet unlike most CD key selling sites because most of them are
+
+19
+00:01:22,920 --> 00:01:28,040
+shady gray markets. Games Planet is not, and I thoroughly researched that before agreeing
+
+20
+00:01:28,040 --> 00:01:33,640
+to become an affiliate. So, anyway, with that being said, let's go ahead and get into
+
+21
+00:01:33,640 --> 00:01:39,480
+the testing. Now, I want to look at what would be the experience on this recommended
+
+22
+00:01:39,480 --> 00:01:42,440
+hardware. So, what does it default to?
+
+23
+00:01:42,440 --> 00:01:45,320
+It looks like it defaulted to ray tracing off.
+
+24
+00:01:45,320 --> 00:01:49,640
+It looks like it did default to medium graphical fidelity.
+
+25
+00:01:49,640 --> 00:01:52,720
+Uh frame rate seems to be defaulting to a 60 FPS cap.
+
+26
+00:01:52,720 --> 00:01:55,280
+I'm going to uncap it for benchmarking purposes.
+
+27
+00:01:55,280 --> 00:02:00,080
+That does mean you might see screen tearing or motion jitter that you wouldn't see in
+
+28
+00:02:00,080 --> 00:02:05,080
+person on a variable refresh rate display and because I do capture on a 60 FPS capture
+
+29
+00:02:05,080 --> 00:02:09,440
+card, so when the game frame rate and the capture are out of sync, you can see screen
+
+30
+00:02:09,440 --> 00:02:13,440
+tearing and motion jitter. So, look at the frame time graph if you want to judge the
+
+31
+00:02:13,440 --> 00:02:17,400
+smoothness and whether or not there's stutters and things like that.
+
+32
+00:02:17,400 --> 00:02:22,720
+Looks like the cutscenes themselves have a different frame rate option, 24 FPS option,
+
+33
+00:02:22,720 --> 00:02:29,640
+which is cinematic I suppose like that's what they call it or a performance where cutscenes
+
+34
+00:02:29,640 --> 00:02:32,520
+are set to the same FPS as your game settings.
+
+35
+00:02:32,520 --> 00:02:37,040
+I think I'm going to let them try to match the game settings because we could see how
+
+36
+00:02:37,040 --> 00:02:39,440
+performant the cutscenes are.
+
+37
+00:02:39,440 --> 00:02:43,840
+Now VRAM limit says looks like you can you know adjust that separately.
+
+38
+00:02:43,840 --> 00:02:49,680
+It looks like it defaulted to using FSR 1 at performance mode.
+
+39
+00:02:49,680 --> 00:02:53,140
+That is absolutely disgusting.
+
+40
+00:02:53,320 --> 00:02:57,600
+So, we're going to be turning that Oh my goodness.
+
+41
+00:02:57,600 --> 00:02:59,560
+It looks like there's no native option.
+
+42
+00:02:59,560 --> 00:03:01,440
+Can I just turn upscaling off?
+
+43
+00:03:01,440 --> 00:03:06,000
+Okay, yeah. So, we could just turn upscaling off and it looks like DLSS is available
+
+44
+00:03:06,000 --> 00:03:09,560
+here, but the default was FSR 1 at performance mode.
+
+45
+00:03:09,560 --> 00:03:15,239
+I do not think that's a good default choice for a game to have because there are gamers
+
+46
+00:03:15,239 --> 00:03:19,040
+out there who just start up the game and play it and hope to not have to mess too much
+
+47
+00:03:19,040 --> 00:03:24,800
+with the settings. Defaulting to FSR 1 seems like a frankly disastrous choice especially
+
+48
+00:03:24,800 --> 00:03:28,860
+on an RTX GPU that could use DLSS.
+
+49
+00:03:29,000 --> 00:03:35,480
+So, yeah, resolution scaling will start out with 100% and go from there.
+
+50
+00:03:35,480 --> 00:03:42,760
+Yeah, it looks like these settings are overall defaulting to um the medium preset.
+
+51
+00:03:42,760 --> 00:03:48,360
+Now, display it looks like it Oh, I looks like I can't go into full screen where I can
+
+52
+00:03:48,360 --> 00:03:50,760
+actually adjust my screen resolution in the menu.
+
+53
+00:03:50,760 --> 00:03:54,920
+So, I think what I'm going to have to do is quit out of the game and adjust my monitor
+
+54
+00:03:54,920 --> 00:03:58,000
+to 1080p rather than do it within the game.
+
+55
+00:03:58,000 --> 00:04:00,920
+So, I'll do that. All right, we've got an intro cutscene.
+
+56
+00:04:00,920 --> 00:04:03,280
+It does seem to be playing at 60 FPS.
+
+57
+00:04:03,280 --> 00:04:07,280
+I thought I turned off the frame rate cap, but perhaps only cutscenes have them.
+
+58
+00:04:07,280 --> 00:04:12,640
+Looks like we had a Looks like when the scene changes, so it's it's cutting the camera,
+
+59
+00:04:12,640 --> 00:04:16,079
+you can see the frame rate blips on the frame time graph.
+
+60
+00:04:16,079 --> 00:04:18,799
+So, it's slightly annoying in a cutscene.
+
+61
+00:04:18,799 --> 00:04:24,940
+It's not too bad, do wonder if that's uh missed shaders on shader pre-compilation.
+
+62
+00:04:24,960 --> 00:04:27,520
+Vsync is now actually turned off.
+
+63
+00:04:27,520 --> 00:04:30,480
+Looks like we're around 70 FPS.
+
+64
+00:04:30,480 --> 00:04:34,000
+That's good news cuz like I said, this is upscaling turned off.
+
+65
+00:04:34,000 --> 00:04:40,440
+Also, I like inverted controls on my camera when I'm using a controller cuz I played
+
+66
+00:04:40,440 --> 00:04:45,040
+old games where I think inverted was just the default and that's how things go.
+
+67
+00:04:45,040 --> 00:04:50,720
+Okay, these enemies so far are not uh difficult and I'm going to invert my camera.
+
+68
+00:04:50,720 --> 00:04:54,580
+Invert camera vertical. Okay, thank goodness.
+
+69
+00:04:54,600 --> 00:04:56,480
+I can now actually play the game.
+
+70
+00:04:56,480 --> 00:05:02,280
+Okay, we have dipped into the 40s now, but look look the look the CPU is at like 100%.
+
+71
+00:05:02,280 --> 00:05:09,520
+So, I think that was CPU limited as whatever effects just happened were probably
+
+72
+00:05:09,520 --> 00:05:13,560
+loading in, I'm guessing. So, now we're back over 60 FPS.
+
+73
+00:05:13,560 --> 00:05:17,200
+So, the CPU was limiting factor there, not the GPU.
+
+74
+00:05:17,200 --> 00:05:19,780
+So, upscaling wouldn't have helped.
+
+75
+00:05:22,400 --> 00:05:25,360
+Make sure the volume's not too loud for versus my voice.
+
+76
+00:05:25,360 --> 00:05:29,000
+It's always hard to tell when I first start up a game.
+
+77
+00:05:29,000 --> 00:05:31,720
+Okay, so I can open up Coo's moves.
+
+78
+00:05:31,720 --> 00:05:36,200
+So, what does Coo do? Five hits of flame damage.
+
+79
+00:05:36,200 --> 00:05:38,220
+Seems like a choice.
+
+80
+00:05:38,360 --> 00:05:40,960
+Okay, there's a little timing attack to it.
+
+81
+00:05:40,960 --> 00:05:42,460
+Neat.
+
+82
+00:05:44,120 --> 00:05:50,840
+Okay, yeah. So, GPU-wise, so far there seems to be no issues on the 3060 at native resolution,
+
+83
+00:05:50,840 --> 00:05:55,600
+which then makes me question why the system requirements would say that you needed performance
+
+84
+00:05:55,600 --> 00:05:57,840
+mode upscaling in order to get there.
+
+85
+00:05:57,840 --> 00:06:00,940
+Little blip on the frame time graph here.
+
+86
+00:06:03,080 --> 00:06:07,580
+Okay, I don't have control of the camera here, but I am controlling the character.
+
+87
+00:06:07,880 --> 00:06:12,000
+Okay. Another little blip on the flame time graph a frame time graph.
+
+88
+00:06:12,000 --> 00:06:18,000
+So, I'm thinking we might have um some shaders not get compiled initially.
+
+89
+00:06:18,000 --> 00:06:22,060
+Okay, so B seems to be a dodge of some kind.
+
+90
+00:06:26,600 --> 00:06:28,380
+Do I have a block?
+
+91
+00:06:28,720 --> 00:06:34,760
+Yes. Okay. So, left bumper to block, right bumper to attack.
+
+92
+00:06:34,760 --> 00:06:37,820
+Seems like parries are a big deal.
+
+93
+00:06:39,080 --> 00:06:43,620
+And right trigger tap to leap to a blue point.
+
+94
+00:06:44,440 --> 00:06:50,300
+Okay. So, a lot of verticality, it looks like, with that ability.
+
+95
+00:06:51,560 --> 00:06:55,460
+Hold LT for a ranged weapon, RT to shoot.
+
+96
+00:06:57,000 --> 00:06:58,500
+Okay.
+
+97
+00:07:03,320 --> 00:07:07,000
+So, when I saw the footage of the game, not that I looked a ton into it, it seemed like
+
+98
+00:07:07,000 --> 00:07:13,640
+it might have been a little bit more like Souls-borny kind of uh game.
+
+99
+00:07:13,640 --> 00:07:16,240
+Oh, CPU pegged at 100% again there.
+
+100
+00:07:16,240 --> 00:07:18,940
+Um dropping below 60 FPS.
+
+101
+00:07:19,200 --> 00:07:24,419
+Anyway, what I was going to say is does not feel like a Souls game combat-wise.
+
+102
+00:07:24,520 --> 00:07:29,160
+Um right right bumper plus X for blade arts finishers.
+
+103
+00:07:29,160 --> 00:07:30,660
+Okay.
+
+104
+00:07:32,560 --> 00:07:35,419
+Yeah, the combat seems much faster-paced.
+
+105
+00:07:35,520 --> 00:07:37,020
+Um
+
+106
+00:07:38,160 --> 00:07:41,160
+And I know this is more like a tutorial section, so I'm not going to complain too much
+
+107
+00:07:41,160 --> 00:07:46,320
+about difficulty, but yeah, it doesn't seem to be much challenge to the individual enemy
+
+108
+00:07:46,320 --> 00:07:48,620
+combat so far.
+
+109
+00:07:51,760 --> 00:07:54,460
+But again, this is more of a performance review.
+
+110
+00:07:58,880 --> 00:08:00,540
+All right.
+
+111
+00:08:04,520 --> 00:08:08,560
+Yeah, so so far it seems like this, you know, the GPU is 60-ish FPS.
+
+112
+00:08:08,560 --> 00:08:09,960
+I'm going to start running an average.
+
+113
+00:08:09,960 --> 00:08:13,600
+So the middle FPS number is now the average frame rate since I hit the button.
+
+114
+00:08:13,600 --> 00:08:18,440
+The one on the right is the 1% lows, and the one on the left is the current frame rate.
+
+115
+00:08:18,440 --> 00:08:21,680
+There was definitely a stutter as we went into the cutscene here, and then another stutter.
+
+116
+00:08:21,680 --> 00:08:23,040
+You can look at the frame time graph on that.
+
+117
+00:08:23,040 --> 00:08:28,880
+So yeah, certainly seems like there's a little bit of stutters to the opening scene.
+
+118
+00:08:28,880 --> 00:08:32,640
+Hopefully as more shaders get compiled, things kind of smooth out.
+
+119
+00:08:32,640 --> 00:08:39,840
+Like I said, it looks like the the CPU um kind of gets hit hard uh at moments as
+
+120
+00:08:39,840 --> 00:08:44,600
+well. Let's get into a more typical environment cuz that felt like a sort of a, you
+
+121
+00:08:44,600 --> 00:08:51,760
+know, opening intro area. Okay, so we now just had a cutscene and a time jump back 5
+
+122
+00:08:51,760 --> 00:08:56,400
+months. So maybe I'll be less super powered at this point in the game, and they'll be
+
+123
+00:08:56,400 --> 00:08:58,120
+more challenged to the enemies.
+
+124
+00:08:58,120 --> 00:09:03,080
+CPU is certainly uh hammered again here as things are loading in, but it's also during
+
+125
+00:09:03,080 --> 00:09:09,760
+a conversational cutscene, so uh perhaps uh you know, it looks like yeah, like the loading's
+
+126
+00:09:09,760 --> 00:09:11,600
+already done, the CPU cores have mellowed out.
+
+127
+00:09:11,600 --> 00:09:15,720
+So definitely looks like they're loading things in right as you need them, but in that
+
+128
+00:09:15,720 --> 00:09:20,720
+intro scene, it certainly happened during gameplay and did affect frame rates.
+
+129
+00:09:20,720 --> 00:09:25,200
+All right, and now I have control now in what seems to be the first actual uh normal
+
+130
+00:09:25,200 --> 00:09:30,120
+level as opposed to that intro dramatic fight scene at that start.
+
+131
+00:09:30,120 --> 00:09:35,440
+Um seems like we're averaging kind of in the 60s or so just running around.
+
+132
+00:09:35,440 --> 00:09:40,340
+Oh look, there's a bonfire. Uh so there's one of the Souls-inspired
+
+133
+00:09:40,520 --> 00:09:44,200
+elements, I suppose, right there.
+
+134
+00:09:44,200 --> 00:09:50,400
+Um so, I guess I'll just kind of run around this opening area, see if there's anything
+
+135
+00:09:50,400 --> 00:09:55,560
+notable about the performance or anything like that on the 3060.
+
+136
+00:09:55,560 --> 00:10:00,240
+We're still at native 1080p, medium settings.
+
+137
+00:10:00,240 --> 00:10:02,200
+Let's see how the combat feels now.
+
+138
+00:10:02,200 --> 00:10:06,420
+Okay, so I can uh parry an attack.
+
+139
+00:10:07,960 --> 00:10:09,460
+Um
+
+140
+00:10:10,680 --> 00:10:16,840
+Yeah, seems 60-ish FPS. Okay, the CPU is certainly uh spiked there again a bit, but
+
+141
+00:10:16,840 --> 00:10:21,040
+just just for a second. Little bit of a frame time spike here as well.
+
+142
+00:10:21,040 --> 00:10:24,540
+So, it's certainly not like completely smooth.
+
+143
+00:10:25,120 --> 00:10:30,840
+Um I am interested in just playing with the graphic settings here a little bit.
+
+144
+00:10:30,840 --> 00:10:36,440
+So, like I said, I I left it the medium settings, which were the default and what was
+
+145
+00:10:36,440 --> 00:10:42,360
+the recommended system requirement for the game, but yeah, I turned off upscaling entirely
+
+146
+00:10:42,360 --> 00:10:45,040
+and left it at 100% resolution scale.
+
+147
+00:10:45,040 --> 00:10:52,120
+If I actually turn DLSS on, um it looks like there's no DLAA option to use uh
+
+148
+00:10:52,120 --> 00:10:56,640
+you know, native resolution, but use DLSS as high quality anti-aliasing, but we can
+
+149
+00:10:56,640 --> 00:11:02,920
+go to ultra quality DLSS, uh which leaves a pretty high internal rendering resolution.
+
+150
+00:11:02,920 --> 00:11:08,520
+I'm actually wondering if that could um clean up some of the aliasing I've been seeing.
+
+151
+00:11:08,520 --> 00:11:11,280
+Yeah, uh cuz it was very shimmery.
+
+152
+00:11:11,280 --> 00:11:17,280
+Okay, so I have the DLSS overlay enabled here through a registry edit, so you can see
+
+153
+00:11:17,280 --> 00:11:21,800
+the internal rendering resolution and then it's output resolution.
+
+154
+00:11:21,800 --> 00:11:26,680
+So, we can confirm that it's trying to hit a 1080p output resolution and it's using
+
+155
+00:11:26,680 --> 00:11:31,440
+an 832p internal rendering resolution uh uh to try to get there.
+
+156
+00:11:31,440 --> 00:11:36,460
+It looks like it's using DLSS preset F by default.
+
+157
+00:11:37,560 --> 00:11:41,360
+Um I know I'm supposed to be talking to that guy, but I just want to run around.
+
+158
+00:11:41,360 --> 00:11:43,640
+Yeah, little frame time spikes here and there.
+
+159
+00:11:43,640 --> 00:11:49,080
+So, it certainly seems like they maybe could have done a more thorough shader pre-compilation
+
+160
+00:11:49,080 --> 00:11:51,280
+at the beginning of the game.
+
+161
+00:11:51,280 --> 00:11:55,400
+Something like that. Um yeah, some more little spikes there.
+
+162
+00:11:55,400 --> 00:12:00,160
+So, yeah, it would have been nice to have more pre-compiled shaders at the start.
+
+163
+00:12:00,160 --> 00:12:02,120
+I'm getting hit by this ranged.
+
+164
+00:12:02,120 --> 00:12:06,580
+Can I uh parry the ranged? I don't know.
+
+165
+00:12:08,760 --> 00:12:10,260
+Okay.
+
+166
+00:12:16,360 --> 00:12:21,360
+But, yeah, it seems like with this ultra quality DLSS frame rates are similar to native
+
+167
+00:12:21,360 --> 00:12:27,480
+with it off, but I do think it cleaned up a bit of the aliasing um when it was cuz it
+
+168
+00:12:27,480 --> 00:12:33,160
+looks like turning upscaling off also seemed to have turned off the uh anti-aliasing
+
+169
+00:12:33,160 --> 00:12:35,040
+it would have otherwise been using.
+
+170
+00:12:35,040 --> 00:12:39,700
+Now, if I do go ahead and go down to more like DLSS quality,
+
+171
+00:12:40,120 --> 00:12:42,940
+we could see how that goes.
+
+172
+00:12:45,200 --> 00:12:51,080
+So, at DLSS quality, it seems like we're closer to 70 or so FPS.
+
+173
+00:12:51,080 --> 00:12:55,200
+I'll run around a little bit and see if anything meaningful changes.
+
+174
+00:12:55,200 --> 00:12:59,600
+We could fly up here. Wait, wasn't it Ah, which button was it?
+
+175
+00:12:59,600 --> 00:13:05,839
+Right trigger. There we go. Okay, I see a decent amount of like view distance and all
+
+176
+00:13:05,839 --> 00:13:13,200
+that. So, honestly, it seems like based on that intros area with a bunch of enemies
+
+177
+00:13:13,200 --> 00:13:17,920
+and fire on the screen and things like that, and now this first level, which you know,
+
+178
+00:13:17,920 --> 00:13:24,000
+certainly might not be the most demanding areas in the game, that the uh system requirements
+
+179
+00:13:24,000 --> 00:13:26,520
+were very overstated for the 3060.
+
+180
+00:13:26,520 --> 00:13:29,740
+It does not seem to be the case
+
+181
+00:13:30,360 --> 00:13:35,240
+that you need to rely on performance mode upscaling to be averaging 60 FPS or higher
+
+182
+00:13:35,240 --> 00:13:40,160
+on the 3060. Even if areas of the game get significantly more demanding than this, it
+
+183
+00:13:40,160 --> 00:13:42,800
+still seems like performance mode is not going to be needed.
+
+184
+00:13:42,800 --> 00:13:47,560
+Here I'm at quality mode and I'm closer to a 70 FPS average.
+
+185
+00:13:47,560 --> 00:13:52,560
+Um yeah, so my main complaint so far is just that the default settings defaulting to
+
+186
+00:13:52,560 --> 00:13:58,120
+FSR 1 performance mode uh was a really bad choice and uh it seems like there's uh a
+
+187
+00:13:58,120 --> 00:14:00,360
+good amount of stuttering happening.
+
+188
+00:14:00,360 --> 00:14:04,480
+That's likely shader compilation that didn't get uh handled.
+
+189
+00:14:04,480 --> 00:14:08,640
+And then the CPU usage spikes uh a lot where it seems to load in a whole bunch of stuff
+
+190
+00:14:08,640 --> 00:14:14,800
+all at once. Now, I'm going to actually, just for fun, go to FSR 1 performance mode
+
+191
+00:14:14,800 --> 00:14:17,960
+uh >> [laughter] >> because that's what the game defaulted to.
+
+192
+00:14:17,960 --> 00:14:21,240
+So, we can admire what that looks like.
+
+193
+00:14:21,240 --> 00:14:27,800
+So, this is the default experience the game wanted us to have on this setup.
+
+194
+00:14:27,800 --> 00:14:29,300
+Um
+
+195
+00:14:30,000 --> 00:14:33,125
+which looks really, really bad to me.
+
+196
+00:14:33,125 --> 00:14:34,860
+>> [laughter] >> So,
+
+197
+00:14:35,000 --> 00:14:37,280
+there's there's that. All right.
+
+198
+00:14:37,280 --> 00:14:40,600
+So, good news, performance overall seems better than expected.
+
+199
+00:14:40,600 --> 00:14:45,839
+Bad news, the default settings were kind of ridiculous and the system requirements seem
+
+200
+00:14:45,839 --> 00:14:51,760
+to have been overstated. Let's go ahead and check out some other more modern hardware
+
+201
+00:14:51,760 --> 00:14:54,600
+and see how it does at higher settings and resolutions.
+
+202
+00:14:54,600 --> 00:14:59,920
+So, I've now switched to a 5060 Ti 16 GB version and a more modern CPU platform.
+
+203
+00:14:59,920 --> 00:15:03,920
+In fact, it's a 9800X 3D, so we're mostly focusing on GPU performance now.
+
+204
+00:15:03,920 --> 00:15:08,480
+Hopefully, the 9800X 3D isn't going to be causing CPU limits, but I do want to mention
+
+205
+00:15:08,480 --> 00:15:13,760
+that it stayed on the medium settings with FSR 1 performance from our last game, which
+
+206
+00:15:13,760 --> 00:15:18,440
+is normal. Sometimes games will carry that over, but if I do press T to revert to default
+
+207
+00:15:18,440 --> 00:15:23,960
+settings, which is one of the options here, it once again is at medium settings with
+
+208
+00:15:23,960 --> 00:15:30,200
+FSR 1 performance mode. So, I I it seems like that's just the default for the game,
+
+209
+00:15:30,200 --> 00:15:35,200
+which I I really dislike. I was hoping that was just on older hardware, but it seems
+
+210
+00:15:35,200 --> 00:15:40,200
+like this game does default to FSR 1 performance mode for some reason.
+
+211
+00:15:40,200 --> 00:15:44,760
+I've also decided to switch to the highest graphics preset, which is one of the options.
+
+212
+00:15:44,760 --> 00:15:50,280
+By doing that, it did also turn ray tracing on when I adjusted the graphical fidelity
+
+213
+00:15:50,280 --> 00:15:55,320
+to highest, although currently says custom because I turned off the frame rate limit.
+
+214
+00:15:55,320 --> 00:16:02,760
+I also went to upscaling at DLSS ultra quality to start with, and I'm on a 1440p output
+
+215
+00:16:02,760 --> 00:16:05,000
+now just to be clear on that.
+
+216
+00:16:05,000 --> 00:16:11,160
+Now, I do want to actually start the game up again from the beginning and see what the
+
+217
+00:16:11,160 --> 00:16:18,240
+like intro experience is like on this setup because I I do think that opening area with
+
+218
+00:16:18,240 --> 00:16:21,320
+a bunch of enemies on screen, there was fire dropping, things like that.
+
+219
+00:16:21,320 --> 00:16:27,280
+Seems like a interesting thing to be using as part of the performance testing for the
+
+220
+00:16:27,280 --> 00:16:31,760
+video as well as that more open earlier area.
+
+221
+00:16:31,760 --> 00:16:36,000
+Now, um let me get into the actual gameplay here.
+
+222
+00:16:36,000 --> 00:16:38,440
+It looks like can I can I skip cut scenes?
+
+223
+00:16:38,440 --> 00:16:40,360
+Oh, can I can I not skip cut scenes?
+
+224
+00:16:40,360 --> 00:16:44,560
+Interesting. So, I have not been able to find any button that skips cut scenes.
+
+225
+00:16:44,560 --> 00:16:47,160
+If I hit start, it just gets me to the continuum.
+
+226
+00:16:47,160 --> 00:16:49,620
+I'm trying to escape on keyboard,
+
+227
+00:16:49,640 --> 00:16:54,600
+space bar, all sorts of buttons, A skip every button on the controller.
+
+228
+00:16:54,600 --> 00:16:58,120
+So, it does not seem to be able to skip cut scenes.
+
+229
+00:16:58,120 --> 00:17:04,040
+Just FYI. Anyway, still seeing those same frame time blips as it cuts to a different
+
+230
+00:17:04,040 --> 00:17:08,079
+camera position on the intro cinematic.
+
+231
+00:17:08,079 --> 00:17:13,740
+So, like I said, I those feel like shader pre-compilation cuts to scenes
+
+232
+00:17:15,000 --> 00:17:19,400
+means shown before, I don't see that, but it's when it's the first time you see something
+
+233
+00:17:19,400 --> 00:17:22,280
+and you get that big frame time blip, that seems to be the problem.
+
+234
+00:17:22,280 --> 00:17:29,360
+Again, this is the highest settings on DLSS ultra quality on 1440p output
+
+235
+00:17:29,360 --> 00:17:36,680
+on a 5060 Ti 16 GB. The cutscene overall seems to be um doing just fine performance-wise.
+
+236
+00:17:36,680 --> 00:17:39,400
+Let's wait till we actually get out into the gameplay now.
+
+237
+00:17:39,400 --> 00:17:43,480
+Okay, cutscene finished. I now have control of the character and it's looking like we're
+
+238
+00:17:43,480 --> 00:17:45,960
+around here. I'll get the average is going.
+
+239
+00:17:45,960 --> 00:17:50,520
+Uh so middle FPS number is average, one on the right is the 1% lows.
+
+240
+00:17:50,520 --> 00:17:57,680
+Remember, the CPU now is a 9800X 3D, so we should be more able to handle those um spikes
+
+241
+00:17:57,680 --> 00:18:03,200
+in CPU load hopefully and hopefully the 1% lows stay a little bit higher than they did
+
+242
+00:18:03,200 --> 00:18:08,240
+before. Big frame time spike there again though, so definitely still some frame time
+
+243
+00:18:08,240 --> 00:18:13,160
+spikes happening beyond what the 9800X 3D is able to smooth out.
+
+244
+00:18:13,160 --> 00:18:18,360
+I'll say the max graphic settings are now up to 1440p, it certainly look a lot better
+
+245
+00:18:18,360 --> 00:18:20,880
+than what we're seeing on the medium settings.
+
+246
+00:18:20,880 --> 00:18:24,520
+Remember, this did also turn on the ray tracing.
+
+247
+00:18:24,520 --> 00:18:31,400
+So, uh the game certainly looks a lot nicer than it did on those um RTX 3060 settings,
+
+248
+00:18:31,400 --> 00:18:33,320
+so that that's good at least.
+
+249
+00:18:33,320 --> 00:18:38,480
+Um I just will use Q Oh, man, >> [laughter] >> I messed up the timing.
+
+250
+00:18:38,480 --> 00:18:43,040
+Um Yeah, still some frame time blips in combat here a little bit.
+
+251
+00:18:43,040 --> 00:18:47,280
+Now, most games where that's an issue, things smooth out a bit once you've played the
+
+252
+00:18:47,280 --> 00:18:51,880
+game for a few hours cuz you've encountered more of the shaders cuz the first time you
+
+253
+00:18:51,880 --> 00:18:54,820
+see every shader that you have a problem.
+
+254
+00:18:55,000 --> 00:19:00,368
+Okay, this is where we learn the like RT to jump business, right?
+
+255
+00:19:00,368 --> 00:19:01,868
+>> [laughter]
+
+256
+00:19:02,440 --> 00:19:04,480
+>> Oh, wait, first we have to fight this guy.
+
+257
+00:19:04,480 --> 00:19:08,600
+Um again, the average frame rate right now is 87, so I I I'm like I said, I know this
+
+258
+00:19:08,600 --> 00:19:11,600
+isn't probably going to be the most demanding area in the whole game or anything like
+
+259
+00:19:11,600 --> 00:19:16,400
+that. Uh but the game does seem fairly performant.
+
+260
+00:19:16,400 --> 00:19:20,840
+It's really just the stutters that are kind of annoying me.
+
+261
+00:19:20,840 --> 00:19:26,800
+And like I said, there was some flashes of CPU limitation on the 5600X when we were
+
+262
+00:19:26,800 --> 00:19:30,620
+on that older lower end system.
+
+263
+00:19:33,720 --> 00:19:38,240
+But yeah, it seems like on the GPU side besides the stutters, everything seems pretty
+
+264
+00:19:38,240 --> 00:19:42,880
+performant and the look of the game seems pretty decent.
+
+265
+00:19:42,880 --> 00:19:44,600
+Things seem a little bit blurry.
+
+266
+00:19:44,600 --> 00:19:50,160
+I'm I'm wondering if there's some post process effects that could be adjusted as is
+
+267
+00:19:50,160 --> 00:19:52,960
+often the case in games these days.
+
+268
+00:19:52,960 --> 00:19:57,800
+So, let's see. Motion blur, there is a slider for that, so we can certainly turn that
+
+269
+00:19:57,800 --> 00:20:01,800
+down. Depth of field can be turned on and off.
+
+270
+00:20:01,800 --> 00:20:05,500
+Uh there's also a post processing setting.
+
+271
+00:20:05,520 --> 00:20:12,120
+Let me first look at just turning off the depth of field and the motion blur.
+
+272
+00:20:12,120 --> 00:20:14,640
+Things still seem a bit soft.
+
+273
+00:20:14,640 --> 00:20:19,240
+I'm going to go ahead and also play around with the post processing setting.
+
+274
+00:20:19,240 --> 00:20:24,380
+So, let's try turning the post processing as low as it possibly goes to low.
+
+275
+00:20:27,720 --> 00:20:30,480
+Now, I don't know about to your guys' eyes, but I think that actually looks better to
+
+276
+00:20:30,480 --> 00:20:37,680
+me. I think um I think it has turned off or down things like
+
+277
+00:20:37,680 --> 00:20:40,480
+chromatic aberration and stuff that were kind of getting in the way.
+
+278
+00:20:40,480 --> 00:20:44,560
+So, for now I'm going to run around with the post processing off for a little bit and
+
+279
+00:20:44,560 --> 00:20:50,520
+see how that goes. So, um anyway, it could be a personal preference thing, but yeah,
+
+280
+00:20:50,520 --> 00:20:53,060
+all that stuff turned off now.
+
+281
+00:20:53,840 --> 00:20:56,460
+Okay, we got blade arts and finishers.
+
+282
+00:20:59,240 --> 00:21:04,080
+I mean, I'd have to spend more time with this combat system to see how fun it ends up
+
+283
+00:21:04,080 --> 00:21:08,440
+being. It seems like it might have potential to be cool once you kind of actually learn
+
+284
+00:21:08,440 --> 00:21:10,460
+how to play the game.
+
+285
+00:21:12,600 --> 00:21:17,060
+But yeah, would need would need more time to uh
+
+286
+00:21:17,080 --> 00:21:19,660
+I think assess that fully.
+
+287
+00:21:20,280 --> 00:21:27,400
+Yeah, performance seems honestly pretty solid though on the uh 5060 Ti on 1440p.
+
+288
+00:21:27,400 --> 00:21:30,080
+Again, that's the ultra quality upscaling.
+
+289
+00:21:30,080 --> 00:21:36,840
+So, I I could look at what if we went to quality level upscaling just to get a little
+
+290
+00:21:36,840 --> 00:21:41,160
+bit more performance out of it, but it honestly doesn't really even seem that needed.
+
+291
+00:21:41,160 --> 00:21:44,680
+Um remember this is definitely, at least in my opinion, the kind of game that you would
+
+292
+00:21:44,680 --> 00:21:51,440
+play on a controller rather than a uh mouse and keyboard where to me 80 to 90 FPS is
+
+293
+00:21:51,440 --> 00:21:56,920
+really solid enough. I'm pretty happy with that uh when controlling with a controller
+
+294
+00:21:56,920 --> 00:22:00,600
+where I'm not getting those fast uh mouse swings.
+
+295
+00:22:00,600 --> 00:22:02,440
+Well, the camera seems really weird right now.
+
+296
+00:22:02,440 --> 00:22:03,940
+Okay.
+
+297
+00:22:07,960 --> 00:22:12,080
+Does this seem longer than it did uh when I played this on the RTX 3060?
+
+298
+00:22:12,080 --> 00:22:14,440
+For some reason it seems longer.
+
+299
+00:22:14,440 --> 00:22:17,160
+Okay, am I just like miss Oh, I'm supposed to use a finisher here?
+
+300
+00:22:17,160 --> 00:22:20,580
+Is that Is that what's happening?
+
+301
+00:22:22,600 --> 00:22:26,920
+Or is the game bugged? I haven't been paying attention, so I'm not sure what I'm supposed
+
+302
+00:22:26,920 --> 00:22:31,700
+to be doing right now. But I'm I currently can't move.
+
+303
+00:22:32,600 --> 00:22:36,120
+Okay, there we go. So, I slid out from under that.
+
+304
+00:22:36,120 --> 00:22:39,100
+The enemy's just like standing here.
+
+305
+00:22:39,800 --> 00:22:42,340
+Is some Is this not an enemy?
+
+306
+00:22:43,440 --> 00:22:46,680
+Am I supposed to be using a finisher of some kind?
+
+307
+00:22:46,680 --> 00:22:49,160
+Am I meant to just run past it?
+
+308
+00:22:49,160 --> 00:22:51,800
+I'm confused. So, maybe that's some sort of bug.
+
+309
+00:22:51,800 --> 00:22:55,515
+I'm not sure. Maybe I'm just not paying attention cuz I'm looking at the frame rate.
+
+310
+00:22:55,515 --> 00:22:57,080
+>> [laughter] >> I don't know.
+
+311
+00:22:57,080 --> 00:23:00,000
+Um but yeah, we can run through this bit.
+
+312
+00:23:00,000 --> 00:23:04,000
+Again, frame time spike as it enters the cut scene, another frame time spike as this
+
+313
+00:23:04,000 --> 00:23:06,380
+character comes on screen.
+
+314
+00:23:06,640 --> 00:23:11,640
+And I think we're about to hit some more unskippable cut scenes that I've already seen.
+
+315
+00:23:11,640 --> 00:23:15,600
+Now, it's Like I'm the kind of player who will watch cut scenes the first time through
+
+316
+00:23:15,600 --> 00:23:18,880
+a game, but if this is the kind of game that you might play again, or you've already
+
+317
+00:23:18,880 --> 00:23:24,340
+seen the cut scene, or you die, or something like that, I just think that it's anti-user
+
+318
+00:23:24,480 --> 00:23:29,720
+game design to not allow somebody who wants to, for whatever reason, maybe it's their
+
+319
+00:23:29,720 --> 00:23:33,360
+10th time playing through your game, to skip through the cut scenes.
+
+320
+00:23:33,360 --> 00:23:38,240
+That's um So, maybe I'm missing it, but no button on the controller or keyboard seems
+
+321
+00:23:38,240 --> 00:23:42,400
+to be offering me the ability to skip these cut scenes, which is a little bit annoying.
+
+322
+00:23:42,400 --> 00:23:47,600
+All right, so into this more like more first open area, seems to be more like a standard
+
+323
+00:23:47,600 --> 00:23:53,960
+level kind of thing. [music] Still on the max settings with DLSS quality at 1440p output
+
+324
+00:23:53,960 --> 00:23:59,320
+on the 560 Ti. And yeah, I mean, performance does seem to be kind of hovering around
+
+325
+00:23:59,320 --> 00:24:04,320
+that 90 to 100 FPS uh kind of situation.
+
+326
+00:24:04,320 --> 00:24:11,720
+So, performance does seem overall fairly solid other than the frame time spikes
+
+327
+00:24:11,720 --> 00:24:17,440
+and such um when we had the shader compilation issues and whatnot.
+
+328
+00:24:17,440 --> 00:24:21,580
+Uh it looks like there's an enemy here we could run around and find a little bit.
+
+329
+00:24:23,840 --> 00:24:25,340
+Parry.
+
+330
+00:24:29,280 --> 00:24:34,440
+So, um yeah, it's kind of just seeming like, you know, if they had just had a more thorough
+
+331
+00:24:34,440 --> 00:24:36,340
+shader pre-compilation
+
+332
+00:24:36,720 --> 00:24:43,080
+that the uh overall performance, at least in these opening areas, which you know, like
+
+333
+00:24:43,080 --> 00:24:46,080
+I said, could be more demanding areas later in the game.
+
+334
+00:24:46,080 --> 00:24:47,580
+Um
+
+335
+00:24:47,760 --> 00:24:50,940
+overall just average performance seems
+
+336
+00:24:51,040 --> 00:24:54,920
+fine, except notice the spikes on the frame time graph here every time I see something
+
+337
+00:24:54,920 --> 00:24:56,420
+new.
+
+338
+00:24:56,560 --> 00:24:58,680
+So, seems to be where we're at.
+
+339
+00:24:58,680 --> 00:25:01,920
+Um not sure it's all that interesting at this point.
+
+340
+00:25:01,920 --> 00:25:05,740
+Maybe we'll try some higher-end GPUs, higher resolutions.
+
+341
+00:25:05,880 --> 00:25:10,320
+Uh maybe move to a 5070 Ti and then try out some Actually, maybe let's move to an AMD
+
+342
+00:25:10,320 --> 00:25:13,180
+GPU, try out a 970 XT.
+
+343
+00:25:13,280 --> 00:25:16,280
+All right, I've put in the 970 XT to get some AMD testing.
+
+344
+00:25:16,280 --> 00:25:21,840
+Also, it's a higher-end GPU, so I'm going to try out some 4K since even the more mid-range
+
+345
+00:25:21,840 --> 00:25:25,900
+5060 Ti was pretty fine at 1440p.
+
+346
+00:25:26,080 --> 00:25:30,480
+And graphics-wise, I'll just say that again, I did the revert to default, and it has
+
+347
+00:25:30,480 --> 00:25:37,880
+again defaulted to medium graphic settings with FSR 1 performance mode as the default
+
+348
+00:25:37,880 --> 00:25:43,120
+way this game boots up. And I just can't get past the fact that people's first experience
+
+349
+00:25:43,120 --> 00:25:49,920
+with this game, apparently on any hardware on PC, is going to be using FSR 1 performance
+
+350
+00:25:49,920 --> 00:25:55,000
+mode. At least on all of the systems I've been able to test here so far.
+
+351
+00:25:55,000 --> 00:26:00,520
+So, I'm going to turn the graphic settings up to maximum, and then I'm going to test
+
+352
+00:26:00,520 --> 00:26:06,080
+this out >> [laughter] >> probably not with FSR 1 perform- Oh look, if I go to the highest
+
+353
+00:26:06,080 --> 00:26:12,600
+graphic settings, it's now FSR 1 quality, but it's still FSR 1 for some reason.
+
+354
+00:26:12,600 --> 00:26:16,660
+Looks like we have FSR 3, not FSR 4.
+
+355
+00:26:16,760 --> 00:26:22,680
+Hopefully, I'll be able to um uh use the override in the AMD driver.
+
+356
+00:26:22,680 --> 00:26:27,960
+I do have the latest driver installed uh to uh upgrade FSR 4.
+
+357
+00:26:27,960 --> 00:26:30,400
+It's going to be kind of annoying if that's not available.
+
+358
+00:26:30,400 --> 00:26:35,300
+Let's Let's see if this game has the toggle available.
+
+359
+00:26:35,320 --> 00:26:37,280
+Taking a second to load in here.
+
+360
+00:26:37,280 --> 00:26:39,960
+Oh wait, I should click on gaming, not home.
+
+361
+00:26:39,960 --> 00:26:44,080
+Uh Okay, so upgrades inactive.
+
+362
+00:26:44,080 --> 00:26:49,440
+Um Okay, sometimes that happens just because you're not in actual gameplay.
+
+363
+00:26:49,440 --> 00:26:53,560
+So, Well, me actually get into gameplay cuz it's possible that just in the menus, it's
+
+364
+00:26:53,560 --> 00:26:57,920
+not showing as active. So, we will give that a minute to kick on.
+
+365
+00:26:57,920 --> 00:27:04,120
+Uh we'll start yeah, quality FSR on the highest graphic settings, RT on as part of the
+
+366
+00:27:04,120 --> 00:27:08,360
+highest graphic setting, turn off the frame rate limit, and all that.
+
+367
+00:27:08,360 --> 00:27:13,580
+And uh I'll restart the game just to be sure everything applied properly.
+
+368
+00:27:13,720 --> 00:27:17,120
+Okay, now I couldn't bring myself to sit through the unskippable cutscenes anymore,
+
+369
+00:27:17,120 --> 00:27:22,560
+and performance in this area did not seem very different than performance in that opening
+
+370
+00:27:22,560 --> 00:27:28,840
+uh scene. So, I'm just going to jump straight into this area uh rather than repeat all
+
+371
+00:27:28,840 --> 00:27:31,960
+of those cutscenes for myself.
+
+372
+00:27:31,960 --> 00:27:39,360
+Uh okay, so this is again 4K resolution output on the 970 XT, and
+
+373
+00:27:39,360 --> 00:27:43,840
+we have the uh highest graphics preset including ray tracing.
+
+374
+00:27:43,840 --> 00:27:46,560
+FSR 3 is currently set to quality.
+
+375
+00:27:46,560 --> 00:27:51,000
+It looks a little chunky, so it's kind of feeling like it's not FSR 4 to me, and yeah,
+
+376
+00:27:51,000 --> 00:27:55,080
+it's looking like the FSR 4 upgrade is inactive.
+
+377
+00:27:55,080 --> 00:28:00,560
+So, seems like perhaps this game didn't ship with FSR 3.1 or later.
+
+378
+00:28:00,560 --> 00:28:07,640
+If it's before 3.1, then the AMD driver won't do the FSR 4 upgrade, or sometimes
+
+379
+00:28:07,640 --> 00:28:15,080
+we've seen games like 007 First Light, where the um it has FSR 3.1, but they
+
+380
+00:28:15,080 --> 00:28:20,200
+install it in the game folders in a non-standard way, like without using the DLL, which
+
+381
+00:28:20,200 --> 00:28:23,880
+then um doesn't allow the AMD driver to do the override.
+
+382
+00:28:23,880 --> 00:28:30,000
+So, it's looking like at least as far as I can tell to my eye, as well as what this
+
+383
+00:28:30,000 --> 00:28:34,360
+uh driver override is showing me, this doesn't look to be FSR 4 to me.
+
+384
+00:28:34,360 --> 00:28:39,560
+So, that's pretty disappointing, I think, for AMD's uh not just 9,000 users now, but
+
+385
+00:28:39,560 --> 00:28:46,840
+even 7,000 users, where the driver override should uh uh, be working now on the 7,000
+
+386
+00:28:46,840 --> 00:28:53,760
+series cards, but yeah, so it's it's looking a little bit crunchy, uh, with FSR 3 here.
+
+387
+00:28:53,760 --> 00:28:59,720
+Now, the good news is performance is looking pretty solid for max settings at 4K output.
+
+388
+00:28:59,720 --> 00:29:06,920
+Um, with a, uh, just quality level upscale to be kind of in the mid 70s here.
+
+389
+00:29:06,920 --> 00:29:10,960
+Even if, like I said, there could be more demanding areas of the game and all that.
+
+390
+00:29:10,960 --> 00:29:16,620
+Um, this seems pretty solid so far.
+
+391
+00:29:16,920 --> 00:29:18,420
+Um,
+
+392
+00:29:19,400 --> 00:29:25,240
+so yeah, I I would say that just overall it feels like this is a game that is lacking
+
+393
+00:29:25,240 --> 00:29:27,240
+a little bit of technical polish here.
+
+394
+00:29:27,240 --> 00:29:32,080
+Like I said, the, um, shader compilation situation could certainly be better.
+
+395
+00:29:32,080 --> 00:29:35,520
+Getting stuttery beginning of the game on PC.
+
+396
+00:29:35,520 --> 00:29:40,480
+Defaulting to FSR 1 >> [laughter] >> rather than anything better than that.
+
+397
+00:29:40,480 --> 00:29:47,840
+Also kind of a weird choice. Um, and then yeah, this not having FSR,
+
+398
+00:29:47,840 --> 00:29:52,880
+uh, a new new enough version or correctly installed enough version, whichever it is,
+
+399
+00:29:52,880 --> 00:29:59,560
+without me checking the game folders a version of FSR to get the, um, FSR 4 upgrade
+
+400
+00:29:59,560 --> 00:30:03,600
+working. So all of that, okay, that that enemy seemed a lot harder.
+
+401
+00:30:03,600 --> 00:30:06,240
+I wonder if this is one of those games where there's just a few hard enemies kind of
+
+402
+00:30:06,240 --> 00:30:10,040
+mixed in with the, uh, um, easy ones.
+
+403
+00:30:10,040 --> 00:30:14,200
+So I wasn't exactly paying attention, but that one certainly seemed to be a bit tougher
+
+404
+00:30:14,200 --> 00:30:17,480
+there. Uh, so I wonder if this is a game where you're supposed to kind of backtrack
+
+405
+00:30:17,480 --> 00:30:20,080
+to harder enemies at some point when you're more powerful.
+
+406
+00:30:20,080 --> 00:30:24,000
+I don't know. So I can't really weigh in too much on the game itself at this point.
+
+407
+00:30:24,000 --> 00:30:29,560
+This was all about the performance, which like I said, overall doesn't seem to be incredibly
+
+408
+00:30:29,560 --> 00:30:33,920
+demanding, especially for an Unreal Engine 5 game, but does show some of those, uh,
+
+409
+00:30:33,920 --> 00:30:37,320
+signs of a lack of polish and all of that.
+
+410
+00:30:37,320 --> 00:30:39,880
+So I think that's enough for this video.
+
+411
+00:30:39,880 --> 00:30:46,040
+Um, and I'll probably just end it there and I might actually give this game a little
+
+412
+00:30:46,040 --> 00:30:52,920
+bit more of a play through to see if it holds my attention to actually beat it or not.
+
+413
+00:30:52,920 --> 00:30:58,000
+Seems like there's some promise potentially in this combat system depending on what
+
+414
+00:30:58,000 --> 00:31:03,040
+they do with it. So I'm intrigued enough to at least keep going past this point which
+
+415
+00:31:03,040 --> 00:31:06,560
+isn't always the case with every game that I benchmark on the channel.
+
+416
+00:31:06,560 --> 00:31:11,100
+Hopefully you guys found the video useful and or interesting and have an excellent day.
+

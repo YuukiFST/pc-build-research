@@ -1,0 +1,868 @@
+1
+00:00:00,000 --> 00:00:03,080
+This is my second video benchmarking Forza Horizon 6.
+
+2
+00:00:03,080 --> 00:00:06,320
+This one's going to focus on an AMD versus Nvidia head-to-head.
+
+3
+00:00:06,320 --> 00:00:11,320
+My last video had a lot more just variety of GPUs at variety of graphic settings.
+
+4
+00:00:11,320 --> 00:00:17,520
+And in this match-up, we're looking at the 570 Ti represented by the Asus Prime, and
+
+5
+00:00:17,520 --> 00:00:24,720
+we're looking at the RX 970 XT represented by actually the ASRock Monster Hunter Wilds
+
+6
+00:00:24,720 --> 00:00:31,760
+Edition. And we can see that both GPUs are capable of native 1440p absolute maximum
+
+7
+00:00:31,760 --> 00:00:37,320
+settings and averaging exactly 60 FPS in the built-in benchmark, which is pretty representative
+
+8
+00:00:37,320 --> 00:00:39,320
+of actual open-world gameplay.
+
+9
+00:00:39,320 --> 00:00:44,480
+This is the extreme settings plus the highest ray tracing settings, and this is also
+
+10
+00:00:44,480 --> 00:00:51,560
+using DLAA and FSR 4AA at the native resolution for the highest quality anti-aliasing
+
+11
+00:00:51,560 --> 00:00:56,440
+available. Speaking of which, both do look pretty good next to each other in the side-by-sides
+
+12
+00:00:56,440 --> 00:01:00,840
+here. I don't see any major advantages or differences either way.
+
+13
+00:01:00,840 --> 00:01:07,400
+And what if you instead wanted to play with some upscaling to reach higher than 60 FPS?
+
+14
+00:01:07,400 --> 00:01:09,600
+I find in racing games 60's pretty dang good.
+
+15
+00:01:09,600 --> 00:01:11,840
+Also make myself smaller and out of the way.
+
+16
+00:01:11,840 --> 00:01:14,280
+So, just taking up less of the screen.
+
+17
+00:01:14,280 --> 00:01:20,720
+Anyway, so if you do want to use FSR 4 or DLSS at the balanced setting on a 1440p output,
+
+18
+00:01:20,720 --> 00:01:22,480
+I do think it looks pretty good.
+
+19
+00:01:22,480 --> 00:01:28,840
+I notice that on fine details, especially power lines that stretch across the the light
+
+20
+00:01:28,840 --> 00:01:35,080
+colored sky backgrounds, but also some of the little like like thin railings and antennas
+
+21
+00:01:35,080 --> 00:01:39,400
+and things like that. Those get a little bit garbled, but overall I still think the
+
+22
+00:01:39,400 --> 00:01:44,120
+output looks pretty good with the balanced upscale here, very very usable.
+
+23
+00:01:44,120 --> 00:01:48,360
+And this is now getting frame rates up to 96 and 102 respectively.
+
+24
+00:01:48,360 --> 00:01:53,360
+That does give the 570 Ti a 6% lead, which isn't nothing.
+
+25
+00:01:53,360 --> 00:01:58,280
+It's also not incredibly noticeable, but it's interesting that it seemed to benefit
+
+26
+00:01:58,280 --> 00:02:04,560
+more from the upscale than the AMD card did, uh but it's not a massive difference either
+
+27
+00:02:04,560 --> 00:02:07,160
+way, but when they're for the 570 Ti.
+
+28
+00:02:07,160 --> 00:02:09,320
+Now we're looking at what if we turn ray tracing off?
+
+29
+00:02:09,320 --> 00:02:11,400
+Now I actually find this very interesting.
+
+30
+00:02:11,400 --> 00:02:17,760
+Even though the 970 XT and the 570 Ti were exactly matched at 60 FPS when using the
+
+31
+00:02:17,760 --> 00:02:23,520
+ray tracing settings, we're back to native resolution FSR 4 AA DLAA.
+
+32
+00:02:23,520 --> 00:02:27,760
+This is the extreme preset now though without any ray tracing.
+
+33
+00:02:27,760 --> 00:02:31,080
+And interestingly, the 570 Ti takes the lead.
+
+34
+00:02:31,080 --> 00:02:34,720
+So it's actually like the reverse of what we used to always see, which is, you know,
+
+35
+00:02:34,720 --> 00:02:39,959
+if they were tied with ray tracing off, then you know, Nvidia would take the lead with
+
+36
+00:02:39,959 --> 00:02:43,280
+ray tracing on. They were actually tied with ray tracing on and then Nvidia is taking
+
+37
+00:02:43,280 --> 00:02:45,520
+the lead slightly here with ray tracing turned off.
+
+38
+00:02:45,520 --> 00:02:49,000
+I just find that interesting compared to where we used to see with things.
+
+39
+00:02:49,000 --> 00:02:53,680
+Uh certainly still in like path tracing in the heaviest ray tracing workloads, the 570
+
+40
+00:02:53,680 --> 00:02:58,280
+Ti usually still has a bit of an advantage here, but it's just kind of interesting that
+
+41
+00:02:58,280 --> 00:03:04,280
+things went the other way around um uh in this game, but it's still a 570 Ti advantage
+
+42
+00:03:04,280 --> 00:03:07,800
+just with ray tracing off and only by a few percent.
+
+43
+00:03:07,800 --> 00:03:13,959
+Now, when I used the balanced level upscaling on the extreme no ray tracing preset,
+
+44
+00:03:13,959 --> 00:03:17,519
+I see the 570 Ti increase its lead.
+
+45
+00:03:17,519 --> 00:03:22,780
+Now we're seeing a 13% advantage here at 154 versus 136.
+
+46
+00:03:22,880 --> 00:03:27,720
+And uh so this is similar to how we saw it when with the ray tracing enabled, you know,
+
+47
+00:03:27,720 --> 00:03:34,040
+they had been tied and then the 570 Ti pulled a little bit ahead when we used upscaling.
+
+48
+00:03:34,040 --> 00:03:38,239
+Here it was already a little bit ahead without upscaling when we have ray tracing off.
+
+49
+00:03:38,239 --> 00:03:42,440
+And then when we turn on the upscaling, it also increases that lead a little bit compared
+
+50
+00:03:42,440 --> 00:03:44,760
+to where it was without upscaling.
+
+51
+00:03:44,760 --> 00:03:49,440
+So that seems consistent, but then does push the lead to 13% here.
+
+52
+00:03:49,440 --> 00:03:56,520
+Now I I bother chest- testing out any lower graphics settings than just extreme plus
+
+53
+00:03:56,520 --> 00:04:02,520
+RT and extreme without RT because the overall frame rates were very usable at all of
+
+54
+00:04:02,520 --> 00:04:06,520
+those settings. So certainly there's a lot more performance on the table.
+
+55
+00:04:06,520 --> 00:04:11,120
+In my last video I showed there was a lot of scalability in this game, but it performs
+
+56
+00:04:11,120 --> 00:04:14,360
+well at the maximum ray tracing and non-ray tracing settings.
+
+57
+00:04:14,360 --> 00:04:16,440
+So I don't think we need to worry about that.
+
+58
+00:04:16,440 --> 00:04:20,160
+However, now we are going to test out what if you're playing on a 4K screen?
+
+59
+00:04:20,160 --> 00:04:23,560
+Maybe you're playing this on a big 4K TV, something like that.
+
+60
+00:04:23,560 --> 00:04:31,000
+Well, at maximum settings 4K extreme plus the ray tracing and with the native 4K
+
+61
+00:04:31,000 --> 00:04:37,480
+resolution using DLAA and FSR for native AA for high quality anti-aliasing, well, the
+
+62
+00:04:37,480 --> 00:04:42,600
+game looks great, but we're only running in the mid-30s for the frame rate.
+
+63
+00:04:42,600 --> 00:04:50,280
+The 9070 XT hitting 35 FPS average and the 570 TI hitting 36, which is a 3% advantage.
+
+64
+00:04:50,280 --> 00:04:53,880
+Overall, it's a very similar performance on both.
+
+65
+00:04:53,880 --> 00:04:59,240
+And probably not the settings that you would want to play at considering we could just
+
+66
+00:04:59,240 --> 00:05:02,040
+use upscaling or turn down settings a little bit.
+
+67
+00:05:02,040 --> 00:05:06,520
+One or the other or both is likely going to be what most people do.
+
+68
+00:05:06,520 --> 00:05:10,400
+Also, mention if you hear all sorts of weird noises in the background, my kids are just
+
+69
+00:05:10,400 --> 00:05:14,760
+making all sorts of fun sounds as they're playing up above me.
+
+70
+00:05:14,760 --> 00:05:17,600
+So, whatever, they're having a good time.
+
+71
+00:05:17,600 --> 00:05:20,000
+Just how we roll on this channel sometimes.
+
+72
+00:05:20,000 --> 00:05:26,320
+Anyway, speaking of reducing the the internal rendering resolution here with upscaling,
+
+73
+00:05:26,320 --> 00:05:31,360
+I'm now using FSR 4 and DLSS at the performance preset.
+
+74
+00:05:31,360 --> 00:05:35,600
+So, this is internally rendering at 1080p, but then using these modern upscalers to
+
+75
+00:05:35,600 --> 00:05:41,280
+try to get a 4K like output. And honestly, they do a very respectable job at doing so
+
+76
+00:05:41,280 --> 00:05:44,160
+and we're getting a lot more performance now.
+
+77
+00:05:44,160 --> 00:05:48,980
+With the upscale, again, certain things like the powerlines
+
+78
+00:05:49,120 --> 00:05:54,520
+especially cross the lighter backgrounds of the sky and things like that.
+
+79
+00:05:54,520 --> 00:05:58,520
+Some of the fine details in the fence railing and things like that.
+
+80
+00:05:58,520 --> 00:06:03,480
+You can tell that we're not quite at a native 4K but they really hold together very
+
+81
+00:06:03,480 --> 00:06:09,840
+well. Honestly the latest versions of FSR and DLSS look really good when doing a 1080p
+
+82
+00:06:09,840 --> 00:06:13,480
+to 4K upscale and like I said performance boost quite a bit.
+
+83
+00:06:13,480 --> 00:06:20,800
+Well over 70 FPS on both. So now let's stay at 4K resolution but what if you're not
+
+84
+00:06:20,800 --> 00:06:22,800
+trying to use the ray tracing.
+
+85
+00:06:22,800 --> 00:06:29,320
+So this is the extreme preset but without the ray tracing so the highest non ray traced
+
+86
+00:06:29,320 --> 00:06:31,480
+preset the game has to offer.
+
+87
+00:06:31,480 --> 00:06:38,800
+And we are at the native 4K again using DLAA and FSR 4AA for that crisp
+
+88
+00:06:38,800 --> 00:06:44,600
+native anti-aliasing that looks better than what you get out of TAA with a little bit
+
+89
+00:06:44,600 --> 00:06:47,480
+more of performance cost but we have plenty of performance to do it.
+
+90
+00:06:47,480 --> 00:06:51,320
+You can see here we're hitting 79 FPS versus 82.
+
+91
+00:06:51,320 --> 00:06:57,480
+So it is a lead for the 5070 Ti but once again small single digit percentages 4% and
+
+92
+00:06:57,480 --> 00:07:01,040
+three total FPS. So not a lot in the difference.
+
+93
+00:07:01,040 --> 00:07:05,400
+Basically if you want to play the game at the extreme preset with no ray tracing both
+
+94
+00:07:05,400 --> 00:07:11,800
+of these GPUs can do it absolutely fine at native 4K resolution no upscaling required
+
+95
+00:07:11,800 --> 00:07:17,419
+and you can even get away with the performance headroom for the high quality anti-aliasing.
+
+96
+00:07:17,640 --> 00:07:24,760
+Now if you wanted even more performance you can use FSR 4 and DLSS performance.
+
+97
+00:07:24,760 --> 00:07:29,760
+Again this is on the extreme without ray tracing preset and targeting a 4K output.
+
+98
+00:07:29,760 --> 00:07:34,880
+The performance mode upscaling is the 1080p internal rendering resolution targeting
+
+99
+00:07:34,880 --> 00:07:38,560
+that 4K output and again looks pretty good.
+
+100
+00:07:38,560 --> 00:07:43,560
+Already kind of said my thoughts on that and performance has increased to 109 FPS on
+
+101
+00:07:43,560 --> 00:07:47,320
+the 970 XT and 111 for the 570 TI.
+
+102
+00:07:47,320 --> 00:07:52,920
+So, a 2 FPS and about 2% performance lead for the 570 TI.
+
+103
+00:07:52,920 --> 00:08:00,120
+So, overall, 570 TI versus 970 XT, I would say the 570 TI has a slight
+
+104
+00:08:00,120 --> 00:08:05,280
+advantage here in performance, but it's mostly tied.
+
+105
+00:08:05,280 --> 00:08:08,320
+Small single-digit percentage leads most of the time.
+
+106
+00:08:08,320 --> 00:08:10,520
+Both of them do well in ray tracing.
+
+107
+00:08:10,520 --> 00:08:13,480
+The game supports high-quality upscaling for both.
+
+108
+00:08:13,480 --> 00:08:17,480
+So, little bit of a lead for the 570 TI, but they're not worlds apart.
+
+109
+00:08:17,480 --> 00:08:21,919
+And on the current market, the 970 XT does cost a lot less.
+
+110
+00:08:21,919 --> 00:08:26,000
+So, there is that. But, I'd say a good showing if you own either of these GPUs, you're
+
+111
+00:08:26,000 --> 00:08:31,120
+going to be happy on a 1440p or 4K display with the kind of settings that you can use.
+
+112
+00:08:31,120 --> 00:08:36,320
+But, what if we kick things down a notch and look at one more head-to-head?
+
+113
+00:08:36,320 --> 00:08:39,440
+This is the 960 XT against the 560 TI.
+
+114
+00:08:39,440 --> 00:08:42,280
+I'm using the 16 GB version for both.
+
+115
+00:08:42,280 --> 00:08:47,480
+If you check out the Hardware Unboxed VRAM testing for this game, you can see 8 GB cards
+
+116
+00:08:47,480 --> 00:08:52,720
+do have some trouble here. Now, my 560 TI is represented by the I always want to say
+
+117
+00:08:52,720 --> 00:08:59,000
+PNY, but it's PNY. Anyway, the PNY doesn't even have a model name.
+
+118
+00:08:59,000 --> 00:09:00,900
+I don't even know.
+
+119
+00:09:01,640 --> 00:09:08,560
+PNY OC 16 GB GDDR7. Doesn't seem to have a model name as far as I can tell.
+
+120
+00:09:08,560 --> 00:09:15,280
+And then for the 960 XT 16 GB, we have the ASUS Prime model.
+
+121
+00:09:15,280 --> 00:09:22,000
+Now, you can see here that at 1440p max settings extreme plus ray tracing at native
+
+122
+00:09:22,000 --> 00:09:24,600
+1440p, it's not an amazing experience.
+
+123
+00:09:24,600 --> 00:09:28,300
+39 FPS on the Oh, no, guys.
+
+124
+00:09:28,320 --> 00:09:34,220
+That's a typo. That's 960 XT and that's the 560 TI.
+
+125
+00:09:34,800 --> 00:09:38,360
+I'm just going to like leave my head here, and we're just not going to worry about that,
+
+126
+00:09:38,360 --> 00:09:41,840
+okay? So, it's the AMD one on top, the Nvidia one on the bottom.
+
+127
+00:09:41,840 --> 00:09:46,880
+I apologize for the typo. I'm not re-recording this whole video cuz speaking of my kids,
+
+128
+00:09:46,880 --> 00:09:49,600
+I'm going to need to go get them dinner in just a second here.
+
+129
+00:09:49,600 --> 00:09:55,120
+All right. So, anyway, the point was native max settings with the maxed out ray tracing
+
+130
+00:09:55,120 --> 00:09:58,240
+was playable, but probably not the frame rates you're looking for.
+
+131
+00:09:58,240 --> 00:10:01,440
+So, now we're looking at kicking on a balanced level upscaling.
+
+132
+00:10:01,440 --> 00:10:08,320
+This is extreme plus ray tracing, but DLSS and FSR for balanced 1440p output.
+
+133
+00:10:08,320 --> 00:10:12,000
+And now we're over 60 FPS on both GPUs.
+
+134
+00:10:12,000 --> 00:10:19,040
+We've now switched to a 50 60 Ti lead by 3% and 2 frames per second.
+
+135
+00:10:19,040 --> 00:10:25,920
+So, similar to what we saw with the um uh 90 70 XT versus 50 70 Ti matchup, it seems
+
+136
+00:10:25,920 --> 00:10:33,040
+like the uh Nvidia GPU gets a little bit more of a performance boost out of the upscale
+
+137
+00:10:33,040 --> 00:10:39,000
+uh than what the AMD GPU is getting, but the overall performance is still small single
+
+138
+00:10:39,000 --> 00:10:40,520
+digit performance differences.
+
+139
+00:10:40,520 --> 00:10:45,360
+So, really you'd have about the same experience on both, and I thought the upscale looked
+
+140
+00:10:45,360 --> 00:10:51,080
+good on both. Uh so, now we're looking at what if you're playing at 1440p native resolution,
+
+141
+00:10:51,080 --> 00:10:52,880
+but don't want to use the ray tracing.
+
+142
+00:10:52,880 --> 00:10:57,480
+If you turn off ray tracing and just use the extreme preset without ray tracing, both
+
+143
+00:10:57,480 --> 00:11:04,520
+GPUs are doing over 70 FPS, but interestingly once again, the Nvidia GPU
+
+144
+00:11:04,520 --> 00:11:08,960
+has a slightly bigger lead when we turn off ray tracing.
+
+145
+00:11:08,960 --> 00:11:13,400
+So, like [laughter] again, kind of the opposite of what you usually expect when looking
+
+146
+00:11:13,400 --> 00:11:16,640
+at AMD versus Nvidia. Just kind of strange.
+
+147
+00:11:16,640 --> 00:11:23,880
+Uh but anyway, it's 71 FPS versus 76, uh and it's the 50 60 Ti that has the lead by
+
+148
+00:11:23,880 --> 00:11:31,160
+7% and 5 frames per second. Now, both of them are getting a very good uh experience
+
+149
+00:11:31,160 --> 00:11:33,880
+here. So, I think you'd be happy with either one.
+
+150
+00:11:33,880 --> 00:11:39,840
+They have the headroom for the nice high-quality anti-aliasing with FSR 4 AA and DLAA.
+
+151
+00:11:39,840 --> 00:11:42,760
+So, um pretty good experience on both of those.
+
+152
+00:11:42,760 --> 00:11:47,400
+Now, what if you wanted even more performance and stayed at the extreme preset?
+
+153
+00:11:47,400 --> 00:11:51,520
+Well, you could kick on a balanced level upscaling, which is what we're looking at next.
+
+154
+00:11:51,520 --> 00:11:58,640
+So, this is FSR 4 and DLSS balanced upscale targeting the 1440p output and
+
+155
+00:11:58,640 --> 00:12:02,920
+it is with the extreme non-ray-traced preset.
+
+156
+00:12:02,920 --> 00:12:08,960
+And similar to what we saw with the 5060 Ti and the 9070 XT, we're once again seeing
+
+157
+00:12:08,960 --> 00:12:14,560
+the uh Nvidia GPU benefit a little bit more from the upscaling from a performance standpoint
+
+158
+00:12:14,560 --> 00:12:21,680
+than the AMD one did. And since the uh Nvidia GPU already had a 7% lead,
+
+159
+00:12:21,680 --> 00:12:27,840
+it's now grown to a 12% lead due to that additional difference when they're upscaling.
+
+160
+00:12:27,840 --> 00:12:34,920
+So, 12% advantage here. Um so, it's noticeable, but both GPUs are
+
+161
+00:12:34,920 --> 00:12:38,880
+having a very good experience at 92 versus 103 FPS.
+
+162
+00:12:38,880 --> 00:12:43,400
+So, I think you're going to be happy on both, uh but definitely a win for the 5060 Ti
+
+163
+00:12:43,400 --> 00:12:47,240
+here. Uh now, let's drop down to 1080p resolution.
+
+164
+00:12:47,240 --> 00:12:53,480
+Now, if you're on a 1080p display, actually pretty good experience at the absolute maximum
+
+165
+00:12:53,480 --> 00:12:59,160
+settings, extreme plus the ray tracing, including the high-quality anti-aliasing from
+
+166
+00:12:59,160 --> 00:13:04,800
+FSR 4 AA and DLAA at a full native 1080p output.
+
+167
+00:13:04,800 --> 00:13:10,280
+And no, we're not locked to 60 FPS, but on a variable refresh rate display, there's
+
+168
+00:13:10,280 --> 00:13:14,880
+not a huge difference between the mid-50s and locking to 60.
+
+169
+00:13:14,880 --> 00:13:21,960
+So, uh we're hitting 56 FPS on the 9060 XT here and we're hitting 54
+
+170
+00:13:21,960 --> 00:13:29,080
+FPS on the 5060 Ti. That gives a 2 FPS and roughly 4% advantage
+
+171
+00:13:29,080 --> 00:13:35,040
+for the AMD GPU. Again, interestingly, with the max ray tracing, I'm getting a slight
+
+172
+00:13:35,040 --> 00:13:41,120
+performance advantage for the AMD GPU, and we'll have to look at how things go when
+
+173
+00:13:41,120 --> 00:13:46,640
+we scale and when we turn off RT, but we'll want to see if those same interesting and
+
+174
+00:13:46,640 --> 00:13:50,320
+uncommon performance profile kind of happens here.
+
+175
+00:13:50,320 --> 00:13:54,040
+Now, sure enough, when we kick on quality level upscaling, I don't like to use more
+
+176
+00:13:54,040 --> 00:13:57,540
+aggressive than quality when I'm on a 1080p output.
+
+177
+00:13:57,560 --> 00:14:04,400
+So, FSR4 DLSS quality going for a 1080p output, so it's a 720p internal rendering resolution,
+
+178
+00:14:04,400 --> 00:14:09,760
+but does look a lot like a native 1080p output with these more you know, more advanced
+
+179
+00:14:09,760 --> 00:14:13,640
+versions of FSR and DLSS that we've gotten lately.
+
+180
+00:14:13,640 --> 00:14:20,160
+And again, extreme settings plus the ray tracing, now the 570 Ti pulls ahead by 4% and
+
+181
+00:14:20,160 --> 00:14:24,040
+three frames per second. Also, frame rates are noticeably faster than they were at native
+
+182
+00:14:24,040 --> 00:14:26,740
+at 75 and 78,
+
+183
+00:14:26,800 --> 00:14:32,800
+respectively. So, once again, we're seeing that the upscale boosts the performance for
+
+184
+00:14:32,800 --> 00:14:40,120
+the 560 Ti a little bit more than it does for the 960 XT, but it swung from a 4%
+
+185
+00:14:40,120 --> 00:14:46,520
+advantage for AMD at the native resolution to a 4% advantage for Nvidia when using the
+
+186
+00:14:46,520 --> 00:14:52,080
+upscale. So, either way, it's small single digit percentage difference, pretty similar
+
+187
+00:14:52,080 --> 00:14:57,080
+experience on both GPUs. What if we turn the ray tracing off?
+
+188
+00:14:57,080 --> 00:15:03,320
+Now, once again, it seems kind of strange, not what you generally expect, but I am seeing
+
+189
+00:15:03,320 --> 00:15:10,040
+it yet again. Turn ray tracing off and we switch from having an AMD lead at native resolution
+
+190
+00:15:10,040 --> 00:15:13,000
+to having an Nvidia lead at native resolution.
+
+191
+00:15:13,000 --> 00:15:20,360
+This time by 9%. It's 101 frames per second for the 560 Ti up against 93
+
+192
+00:15:20,360 --> 00:15:27,880
+frames per second on the 9060 XT, 9% advantage for Nvidia when we turn off the ray tracing,
+
+193
+00:15:27,880 --> 00:15:32,860
+even though AMD had the 4% advantage when we had the ray tracing turned
+
+194
+00:15:33,320 --> 00:15:37,800
+Seems backwards, but I'm kind of sounding like a broken record saying that over and
+
+195
+00:15:37,800 --> 00:15:43,160
+over and over again. It just does seem unusual that that does seem to be the case in
+
+196
+00:15:43,160 --> 00:15:47,840
+this game. At least >> [laughter] >> right now as of the time of filming.
+
+197
+00:15:47,840 --> 00:15:50,320
+Now, overall performance here is great.
+
+198
+00:15:50,320 --> 00:15:55,400
+I don't think you need to upscale or anything like that or turn down the graphic settings
+
+199
+00:15:55,400 --> 00:15:59,760
+at 1080p. So, there's that. What are my overall thoughts?
+
+200
+00:15:59,760 --> 00:16:04,640
+I think that the differences between the AMD and Nvidia GPUs that are generally pretty
+
+201
+00:16:04,640 --> 00:16:07,440
+evenly matched, they were pretty evenly matched.
+
+202
+00:16:07,440 --> 00:16:13,200
+The differences between them were small, but in all cases tested, it was interesting
+
+203
+00:16:13,200 --> 00:16:17,680
+to see that AMD had the advantage in ray tracing and Nvidia had the advantage with RT
+
+204
+00:16:17,680 --> 00:16:19,520
+turned off. Little bit weird.
+
+205
+00:16:19,520 --> 00:16:24,440
+We also saw on both head-to-heads that the Nvidia GPU benefits a little bit more from
+
+206
+00:16:24,440 --> 00:16:29,440
+upscaling from a performance standpoint than the AMD one did, but overall none of the
+
+207
+00:16:29,440 --> 00:16:31,400
+frame rate differences were massive.
+
+208
+00:16:31,400 --> 00:16:35,200
+So, you do get a good and fairly equivalent experience on all of them.
+
+209
+00:16:35,200 --> 00:16:42,160
+And these this game performs well on this class of hardware, both both classes tested.
+
+210
+00:16:42,160 --> 00:16:46,160
+Overall, I find this game to be very scalable cuz again here you were seeing the maximum
+
+211
+00:16:46,160 --> 00:16:49,760
+RT settings and then the maximum non-RT settings.
+
+212
+00:16:49,760 --> 00:16:53,960
+And there's a lot more scalability on the table if you turn down the settings from here.
+
+213
+00:16:53,960 --> 00:16:55,760
+If you're chasing super high frame rates and stuff.
+
+214
+00:16:55,760 --> 00:16:57,240
+So, this game is very scalable.
+
+215
+00:16:57,240 --> 00:16:59,320
+I think it is pretty well optimized.
+
+216
+00:16:59,320 --> 00:17:01,600
+And let me know what you guys are thinking in the comment section.
+
+217
+00:17:01,600 --> 00:17:04,620
+I hope all of you have an excellent day.
+

@@ -1,0 +1,1896 @@
+1
+00:00:00,000 --> 00:00:02,399
+I got review access to Control Resonant.
+
+2
+00:00:02,399 --> 00:00:04,160
+So, let's do some benchmarking.
+
+3
+00:00:04,160 --> 00:00:08,720
+First, I do want to address the elephant in the room, which is whenever a game launches
+
+4
+00:00:08,720 --> 00:00:14,719
+that if you crank it to its maximum settings at native 4K and it's at like 30 something
+
+5
+00:00:14,719 --> 00:00:20,240
+FPS on an RTX 5090, there's always a bunch of discussion just instantly dismissing it
+
+6
+00:00:20,240 --> 00:00:24,720
+as unoptimized. And so I want to be clear that while yes, it's true that if you max
+
+7
+00:00:24,720 --> 00:00:29,920
+this game out, there are areas that are running only at around like 30 FPS right here,
+
+8
+00:00:29,920 --> 00:00:36,160
+31 or so uh inside here, a little bit higher outside in these streets, and I can find
+
+9
+00:00:36,160 --> 00:00:38,960
+areas that perform uh higher than these ones.
+
+10
+00:00:38,960 --> 00:00:42,719
+There is a lot of variance depending on what exactly is happening.
+
+11
+00:00:42,719 --> 00:00:49,840
+Um, yeah, it's that demanding if you're trying to do fullon path tracing at a 4K
+
+12
+00:00:49,840 --> 00:00:53,120
+native rendering resolution with everything else cranked up.
+
+13
+00:00:53,120 --> 00:00:57,360
+So, we'll look at that. I'll also look at using upscaling, which I think if you're using
+
+14
+00:00:57,360 --> 00:00:59,680
+path tracing, even on a 5090 makes sense.
+
+15
+00:00:59,680 --> 00:01:04,479
+You can see the ray tracing preset here is set to ultra as well as the normal uh ones.
+
+16
+00:01:04,479 --> 00:01:08,720
+And this also uses RTX mega geometry and ray reconstruction.
+
+17
+00:01:08,720 --> 00:01:14,380
+So, it's using all the, you know, latest Nvidia tech here besides, I guess, DLSS5.
+
+18
+00:01:14,560 --> 00:01:19,200
+Uh, but yeah, just because if you crank everything up to the absolute maximum at native
+
+19
+00:01:19,200 --> 00:01:24,400
+rendering resolution and it runs slow on a well, jeez, I was going to say $2,000 GPU,
+
+20
+00:01:24,400 --> 00:01:29,119
+but if you look at the market lately, more like $5,000 GPU, that's not the same thing
+
+21
+00:01:29,119 --> 00:01:31,040
+as the game just being unoptimized.
+
+22
+00:01:31,040 --> 00:01:36,479
+Cuz if you can scale the settings back and they run well on reasonable hardware, uh,
+
+23
+00:01:36,479 --> 00:01:37,920
+then I think everything's fine.
+
+24
+00:01:37,920 --> 00:01:43,680
+So, we're absolutely going to test out some uh less ridiculously expensive stuff in
+
+25
+00:01:43,680 --> 00:01:48,320
+this video as well, but I thought let's start with the max settings that even challenge
+
+26
+00:01:48,320 --> 00:01:51,520
+a 5090 and then we'll reduce things from there.
+
+27
+00:01:51,520 --> 00:01:55,360
+Uh so, uh check for those sections of the video if you're more interested in that.
+
+28
+00:01:55,360 --> 00:02:00,159
+You can see that up here on this roof, I'm actually uh you know, closer to 50 fps in
+
+29
+00:02:00,159 --> 00:02:03,360
+the upper 40s. Kind of depends on where exactly I'm looking.
+
+30
+00:02:03,360 --> 00:02:10,319
+So, it really can depend on what exactly you're doing, where exactly you're at for um
+
+31
+00:02:10,319 --> 00:02:16,720
+the performance. Now, when I'm benchmarking stuff, I prefer to be uh in an area that
+
+32
+00:02:16,720 --> 00:02:22,640
+is more demanding than maybe uh you know, typical, but not necessarily the most demanding
+
+33
+00:02:22,640 --> 00:02:26,800
+area of the game. So, I found that down here on this street uh where we're kind of here
+
+34
+00:02:26,800 --> 00:02:31,120
+in the upper 30s seems to be kind of like that.
+
+35
+00:02:31,120 --> 00:02:34,400
+So, I think it's a reasonable place to kind of get some benchmark numbers, but we can
+
+36
+00:02:34,400 --> 00:02:39,519
+run around from there. And okay, so we can see that you wouldn't even play this uh,
+
+37
+00:02:39,519 --> 00:02:43,360
+you know, completely maxed out at native resolution on a 5090.
+
+38
+00:02:43,360 --> 00:02:45,440
+But what if we used some upscaling?
+
+39
+00:02:45,440 --> 00:02:51,200
+So, for path tracing on a 4K output, I would usually actually try out performance mode
+
+40
+00:02:51,200 --> 00:02:57,120
+upscaling even on a 5090. And if I do that, we can actually see that frame rate averages
+
+41
+00:02:57,120 --> 00:02:59,840
+uh here are um, you know, in the ' 90s.
+
+42
+00:02:59,840 --> 00:03:04,000
+You can dip into the 80s as as you're running around depending on what you're doing.
+
+43
+00:03:04,000 --> 00:03:05,760
+And by the way, you can move fast in this game.
+
+44
+00:03:05,760 --> 00:03:09,760
+The movement does feel really good and you get these moves right from the start.
+
+45
+00:03:09,760 --> 00:03:11,760
+You can sprint super fast. You can double jump.
+
+46
+00:03:11,760 --> 00:03:14,319
+You can do like a hover even faster into the air.
+
+47
+00:03:14,319 --> 00:03:18,879
+Uh you can do not only a double jump, but a double uh you know dodge while airborne.
+
+48
+00:03:18,879 --> 00:03:21,599
+So there's a lot of movement going on here.
+
+49
+00:03:21,599 --> 00:03:24,319
+You got light attacks, heavy attacks.
+
+50
+00:03:24,319 --> 00:03:31,040
+uh you can um uh do some like throwing moves with with paranormal abilities and all
+
+51
+00:03:31,040 --> 00:03:33,200
+of that. So, there's a lot going on here.
+
+52
+00:03:33,200 --> 00:03:36,720
+Now, another thing I'll mention though is I have noticed a few little graphical areas
+
+53
+00:03:36,720 --> 00:03:41,360
+that don't look quite as good, especially foggy stuff like um I don't know if you guys
+
+54
+00:03:41,360 --> 00:03:46,080
+can see uh up in kind of the corner of the screen here, the fog in the kind of the top
+
+55
+00:03:46,080 --> 00:03:47,440
+left corner. It looks a little bit chunky.
+
+56
+00:03:47,440 --> 00:03:52,959
+Also in this window in front of me, uh the fog interacting with that glass uh doesn't
+
+57
+00:03:52,959 --> 00:03:57,200
+look quite right. Also, that doesn't get fixed by turning off upscaling.
+
+58
+00:03:57,200 --> 00:03:59,840
+The same thing happens at native resolution.
+
+59
+00:03:59,840 --> 00:04:03,120
+And the same thing happens when I turn off ray tracing.
+
+60
+00:04:03,120 --> 00:04:08,799
+So, um that just happens like if I go all the way up to a full native 4K, uh notice
+
+61
+00:04:08,799 --> 00:04:12,959
+that you still see that chunkiness where it says Atlantis on the on the window uh with
+
+62
+00:04:12,959 --> 00:04:15,760
+the fog there. Uh if you're looking where I'm looking.
+
+63
+00:04:15,760 --> 00:04:18,320
+So, there's a few little graphical anomalies.
+
+64
+00:04:18,320 --> 00:04:22,720
+Uh, but overall, I do think the game looks solid.
+
+65
+00:04:22,720 --> 00:04:28,560
+Now, I'm not quite as blown away as I was uh seeing the same engine, same developers
+
+66
+00:04:28,560 --> 00:04:34,560
+in like Alan Wake 2, where I think the larger open world here doesn't quite play to
+
+67
+00:04:34,560 --> 00:04:40,639
+the strengths of the engine quite as well as the um, you know, tighter, more focused
+
+68
+00:04:40,639 --> 00:04:45,440
+Allen Wake 2. But I still think everything looks pretty nice, especially here on the
+
+69
+00:04:45,440 --> 00:04:49,680
+maximum settings. But this is where uh yeah, we might want to talk about a little bit
+
+70
+00:04:49,680 --> 00:04:51,419
+more scalability.
+
+71
+00:04:51,440 --> 00:04:56,720
+Um now on the 5090, I will try RT off as well, but then we'll try out some other GPUs
+
+72
+00:04:56,720 --> 00:05:02,800
+that well aren't a 5090. So let's go ahead and turn the ray tracing off, but leave things
+
+73
+00:05:02,800 --> 00:05:04,560
+at otherwise maxed out settings.
+
+74
+00:05:04,560 --> 00:05:09,520
+So if I turn all the RT off, now we are at DLSS performance.
+
+75
+00:05:09,520 --> 00:05:12,240
+So, actually, let's go back to native resolution.
+
+76
+00:05:12,240 --> 00:05:19,360
+So, if I'm at the ultra preset native 4K uh uh but without the ray tracing, you
+
+77
+00:05:19,360 --> 00:05:24,880
+can see that our frame rates actually are well over 60 here around 70 fps or so.
+
+78
+00:05:24,880 --> 00:05:30,080
+And the ultra preset without path tracing, I would still say still looks uh you know
+
+79
+00:05:30,080 --> 00:05:34,720
+quite good. You can certainly see some differences uh with the path tracing enabled,
+
+80
+00:05:34,720 --> 00:05:40,080
+but it's not like the game suddenly looks terrible with uh you know, path tracing turned
+
+81
+00:05:40,080 --> 00:05:44,400
+off or anything like that. Now, you do notice a little bit of popin in the distance
+
+82
+00:05:44,400 --> 00:05:48,240
+as you run long um uh long distances.
+
+83
+00:05:48,240 --> 00:05:51,680
+That's one difference here I think with this game compared to something like Alen Wake
+
+84
+00:05:51,680 --> 00:05:54,720
+2 is you tend to get a bit longer draw distances.
+
+85
+00:05:54,720 --> 00:05:59,680
+So, if you look in the far distance at like that tree and sign back there, you can see
+
+86
+00:05:59,680 --> 00:06:03,600
+right here where the um there's a little bit of graffiti right where my like targeting
+
+87
+00:06:03,600 --> 00:06:06,960
+reticle is that like pops into view right at this distance.
+
+88
+00:06:06,960 --> 00:06:13,199
+So, you see a little bit more of that kind of popin happen at um uh you know in this
+
+89
+00:06:13,199 --> 00:06:16,560
+game compared to like like I said with Alen Wake 2.
+
+90
+00:06:16,560 --> 00:06:24,000
+Now, if you go to the lower graphic settings besides the uh you know ultra graphic settings,
+
+91
+00:06:24,000 --> 00:06:28,479
+you'll also notice that that draw distance and pop in and stuff does look worse.
+
+92
+00:06:28,479 --> 00:06:32,960
+So, like if I scale this down to low, it does go all the way down to handheld.
+
+93
+00:06:32,960 --> 00:06:37,039
+Uh but if I scale it down to low here, you can see we are getting more performance.
+
+94
+00:06:37,039 --> 00:06:40,400
+Uh now I'm averaging kind of in the the '9s or so.
+
+95
+00:06:40,400 --> 00:06:45,199
+Now, again, this is native 4K at low, but overall the game still looks quite good.
+
+96
+00:06:45,199 --> 00:06:47,600
+But you can see there's more popping as we run here.
+
+97
+00:06:47,600 --> 00:06:50,479
+Uh that you can see the trees are popping in a little more.
+
+98
+00:06:50,479 --> 00:06:53,600
+Obviously things are popping in at closer range.
+
+99
+00:06:53,600 --> 00:06:58,080
+Uh the shadow quality on distant objects and things like that also looks a little bit
+
+100
+00:06:58,080 --> 00:07:05,759
+noticeably worse. So you can see when you turn things down that things do look um
+
+101
+00:07:05,759 --> 00:07:08,160
+you know turned down. But this is the low settings guys.
+
+102
+00:07:08,160 --> 00:07:12,240
+And honestly, if you compare the low settings to the ultra settings and even to the
+
+103
+00:07:12,240 --> 00:07:15,919
+path tracing settings, like the game still looks pretty good at the low settings.
+
+104
+00:07:15,919 --> 00:07:20,880
+And that's another thing I thought about the out like Allen Wake 2 for example, uh was
+
+105
+00:07:20,880 --> 00:07:24,880
+that even at its low settings, it still looked quite good.
+
+106
+00:07:24,880 --> 00:07:30,639
+Um, so if I go all the way back up to completely maxed out with path tracing, uh, although
+
+107
+00:07:30,639 --> 00:07:35,680
+we'll kick on some upscaling to get a reasonable frame rate even on the the 5090 here,
+
+108
+00:07:35,680 --> 00:07:40,000
+maybe we'll try out quality mode just if for those of you curious about you don't want
+
+109
+00:07:40,000 --> 00:07:42,080
+to go all the way down to performance mode.
+
+110
+00:07:42,080 --> 00:07:44,400
+Okay, so here we got 69. Nice.
+
+111
+00:07:44,400 --> 00:07:49,520
+Um, and as I walk forward, you can see that, you know, the lighting is more realistic.
+
+112
+00:07:49,520 --> 00:07:52,880
+The reflections uh have more detail.
+
+113
+00:07:52,880 --> 00:07:58,479
+Uh, there's less popping. Um, the shadow detail I I think at a distance uh looks better
+
+114
+00:07:58,479 --> 00:08:01,680
+with the path tracing on and everything maxed out.
+
+115
+00:08:01,680 --> 00:08:06,639
+But yeah, I think the game still looks fine at at even the low settings.
+
+116
+00:08:06,639 --> 00:08:10,400
+So anyway, that's the performance on the 5090.
+
+117
+00:08:10,400 --> 00:08:12,240
+All right, so we're on the 5070 Ti.
+
+118
+00:08:12,240 --> 00:08:16,560
+Still quite an expensive and high-end graphics card, especially these days with GPU
+
+119
+00:08:16,560 --> 00:08:22,160
+prices. And if you want to max the game out at 4K, well, even with DLSS performance
+
+120
+00:08:22,160 --> 00:08:25,759
+mode, it's not great. It's not unplayable.
+
+121
+00:08:25,759 --> 00:08:28,400
+You can see I'm kind of in the upper 40s to around 50 here.
+
+122
+00:08:28,400 --> 00:08:31,120
+And there are areas of the game that perform better.
+
+123
+00:08:31,120 --> 00:08:36,719
+There's also areas like this uh interior here which uh perform worse, kind of around
+
+124
+00:08:36,719 --> 00:08:43,279
+lower 40s in in this area. And you can see that uh the graphic settings here are maxed
+
+125
+00:08:43,279 --> 00:08:46,800
+out 4K, albeit with DLSS performance.
+
+126
+00:08:46,800 --> 00:08:52,399
+But yeah, ultra preset and with the ultra ray tracing.
+
+127
+00:08:52,399 --> 00:08:56,399
+So, a lot going on there. Uh, it is fairly demanding.
+
+128
+00:08:56,399 --> 00:09:02,560
+Now, if you're in that kind of 50ish FPS range, you might be okay using frame generation.
+
+129
+00:09:02,560 --> 00:09:04,640
+So, you could always kick that on from there.
+
+130
+00:09:04,640 --> 00:09:07,839
+And if that smooths things out enough for your liking, especially if you're playing
+
+131
+00:09:07,839 --> 00:09:12,000
+the game on like a controller or something where the latency is not quite as noticeable
+
+132
+00:09:12,000 --> 00:09:15,680
+on mouse movement, things like that, uh, that's definitely a way you could go.
+
+133
+00:09:15,680 --> 00:09:17,760
+So, you could try kicking on that from here.
+
+134
+00:09:17,760 --> 00:09:24,959
+Now, the thing is I think a lot of people are using um uh the uh 5070 Ti
+
+135
+00:09:24,959 --> 00:09:30,160
+as more of a 1440p GPU rather than a 4K GPU.
+
+136
+00:09:30,160 --> 00:09:32,940
+So, let's switch over to 1440p
+
+137
+00:09:32,959 --> 00:09:35,760
+and we'll go with like uh DLSS balanced.
+
+138
+00:09:35,760 --> 00:09:40,720
+So, if I was on a 1440p monitor using DLSS balanced, how would I do?
+
+139
+00:09:40,720 --> 00:09:42,480
+And again, no frame generation here.
+
+140
+00:09:42,480 --> 00:09:46,800
+Uh this is with uh the ultra settings and ultra ray tracing still.
+
+141
+00:09:46,800 --> 00:09:51,680
+Okay. Now even in this interior area which as we've seen is one of the more demanding
+
+142
+00:09:51,680 --> 00:09:57,360
+areas of the game. Uh we can see around 60 fps off and above it.
+
+143
+00:09:57,360 --> 00:10:03,519
+Uh in this area as we run outside you can see that frame rates do go up a bit further
+
+144
+00:10:03,519 --> 00:10:06,240
+more into the mid to upper 60s.
+
+145
+00:10:06,240 --> 00:10:10,399
+And as I run around, I've already shown when we were testing the 5090 that there were
+
+146
+00:10:10,399 --> 00:10:15,040
+areas up on the rooftops and stuff that performed uh even higher than what we're seeing
+
+147
+00:10:15,040 --> 00:10:22,160
+here. So, it is playable with path tracing maxed out on a 5070 Ti if you're willing
+
+148
+00:10:22,160 --> 00:10:25,279
+to go down to about DLSS balanced.
+
+149
+00:10:25,279 --> 00:10:28,800
+And then you could kick on, like I said, frame gen or whatever if you wanted to smooth
+
+150
+00:10:28,800 --> 00:10:33,600
+out the motion fluidity. Now, we've got got kind of that 60-ish fps baseline.
+
+151
+00:10:33,600 --> 00:10:35,680
+So, yes, you could max it out.
+
+152
+00:10:35,680 --> 00:10:39,839
+Now, if you're somebody who's looking a little more for the responsiveness side of things
+
+153
+00:10:39,839 --> 00:10:44,800
+rather than the um maxed out visual side of things, of course, you don't have to be
+
+154
+00:10:44,800 --> 00:10:50,560
+on the ultra ray tracing. If you went down to like the medium ray tracing, uh performance
+
+155
+00:10:50,560 --> 00:10:52,720
+is significantly higher here.
+
+156
+00:10:52,720 --> 00:10:57,920
+You can see that I'm up um uh you know, over 90 fps or so.
+
+157
+00:10:57,920 --> 00:11:02,720
+Now, this is still with the DLSS balanced, so maybe at this point you'd feel like, well,
+
+158
+00:11:02,720 --> 00:11:06,800
+maybe I don't actually need to be that uh aggressive on the upscaling.
+
+159
+00:11:06,800 --> 00:11:09,420
+Could we even do native 1440p?
+
+160
+00:11:09,600 --> 00:11:14,560
+Well, even at the medium RT settings, native 1440p is a bit much.
+
+161
+00:11:14,560 --> 00:11:18,880
+You can see we're we're closer to that uh kind of 50 fps or so.
+
+162
+00:11:18,880 --> 00:11:23,600
+So, again, not unplayable, but um I think it would make sense to use at least some level
+
+163
+00:11:23,600 --> 00:11:27,680
+of upscaling if you're going to be using the ray tracing features at all.
+
+164
+00:11:27,680 --> 00:11:31,200
+uh at 1440p on the uh 5070 Ti.
+
+165
+00:11:31,200 --> 00:11:36,240
+We could go all the way down to low ray tracing and see if we're able to get 60-ish
+
+166
+00:11:36,240 --> 00:11:41,200
+fps, but yeah, still a little bit under it, kind of in the mid50s or so.
+
+167
+00:11:41,200 --> 00:11:46,720
+So, if you're using any ray tracing in this game at 1440p on a 5070Ti, I do think some
+
+168
+00:11:46,720 --> 00:11:51,040
+level of upscaling. If you wanted to get by with just quality level upscaling, uh you
+
+169
+00:11:51,040 --> 00:11:55,680
+might be okay there, though. Um so, this is the low RT with uh otherwise ultra graphic
+
+170
+00:11:55,680 --> 00:12:00,000
+settings. You see, we're kind of in the uh 80ish range.
+
+171
+00:12:00,000 --> 00:12:05,120
+And you can see that if we uh do kick the ray tracing up a bit higher from here.
+
+172
+00:12:05,120 --> 00:12:08,800
+So, if we went back to medium or maybe even high, let's see if we can get by with high
+
+173
+00:12:08,800 --> 00:12:11,360
+ray tracing with quality upscaling.
+
+174
+00:12:11,360 --> 00:12:16,079
+So, high ray tracing with quality upscaling does seem pretty doable here.
+
+175
+00:12:16,079 --> 00:12:20,959
+Uh around 70ish FPS in this area of the game.
+
+176
+00:12:20,959 --> 00:12:27,040
+So definitely doable with ray tracing on the 5070Ti on a 1440p display.
+
+177
+00:12:27,040 --> 00:12:30,880
+And what if we just wanted to turn off the ray tracing?
+
+178
+00:12:30,880 --> 00:12:34,300
+So if we turn RT off
+
+179
+00:12:34,560 --> 00:12:36,959
+and right now we're still at DLSS quality.
+
+180
+00:12:36,959 --> 00:12:42,000
+So RT off with DLSS quality. Uh actually looks like we're maybe crashing the game here.
+
+181
+00:12:42,000 --> 00:12:43,920
+No, there we go. Just took a minute to apply.
+
+182
+00:12:43,920 --> 00:12:46,399
+So turning off the rate tracing took a minute here.
+
+183
+00:12:46,399 --> 00:12:53,440
+Uh, so we are DLSS quality ultra settings and yeah, it can be in the upper 90s to
+
+184
+00:12:53,440 --> 00:12:58,800
+100. Um, as you're running between zones quickly and things like that, there can be
+
+185
+00:12:58,800 --> 00:13:02,639
+little dips here and there. I could run onto this interior area.
+
+186
+00:13:02,639 --> 00:13:04,079
+Performance still pretty good here.
+
+187
+00:13:04,079 --> 00:13:07,440
+I think this area is especially demanding with the path tracing kicked on.
+
+188
+00:13:07,440 --> 00:13:11,760
+Uh, with that turned off, it's not um not quite so intense here.
+
+189
+00:13:11,760 --> 00:13:15,839
+Uh, little bit of a stutter or freeze here, though, so that's not great.
+
+190
+00:13:15,839 --> 00:13:19,360
+Now, I wonder if that has to do with me changing graphics settings without a restart.
+
+191
+00:13:19,360 --> 00:13:23,200
+So, maybe I'll give it a give it a restart and come back.
+
+192
+00:13:23,200 --> 00:13:24,720
+All right, I've restarted it.
+
+193
+00:13:24,720 --> 00:13:31,040
+We're still at the quality DLSS at the ultra graphics preset, but with the ray tracing
+
+194
+00:13:31,040 --> 00:13:34,720
+turned off. I don't like that we had those kind of stuttery freezes.
+
+195
+00:13:34,720 --> 00:13:40,160
+Um, I will say that this is uh the review code version of the game uh without a day
+
+196
+00:13:40,160 --> 00:13:44,079
+one patch. So, it's possible that if we're having some stability issues, maybe those
+
+197
+00:13:44,079 --> 00:13:46,320
+would get cleaned up. Uh, we'll see.
+
+198
+00:13:46,320 --> 00:13:49,600
+But anyway, uh, you can see performance is about the same as we're doing here where
+
+199
+00:13:49,600 --> 00:13:54,800
+I'm running around quickly. We're a little under 100 FPS, but you can get, uh, 100 FPS
+
+200
+00:13:54,800 --> 00:13:59,440
+or more at times. Um, so yeah, that's with DLSS quality, though.
+
+201
+00:13:59,440 --> 00:14:02,240
+So, let's just max the game out without ray tracing.
+
+202
+00:14:02,240 --> 00:14:09,760
+So ultra settings but no RT 1440p DLA and see how are we doing on a 5070
+
+203
+00:14:09,760 --> 00:14:16,720
+Ti. So ultra settings are pretty heavy at native resolution even without ray tracing.
+
+204
+00:14:16,720 --> 00:14:20,480
+Uh we are over 60 fps but it is a 570 Ti.
+
+205
+00:14:20,480 --> 00:14:23,519
+That's a pretty big expensive GPU these days.
+
+206
+00:14:23,519 --> 00:14:29,120
+Um so yeah the ultra preset even without ray tracing if you want to play at native resolution
+
+207
+00:14:29,120 --> 00:14:33,440
+is pretty demanding here. Uh let's go ahead and look at scaling though.
+
+208
+00:14:33,440 --> 00:14:36,399
+What if we go down to the low settings?
+
+209
+00:14:36,399 --> 00:14:39,040
+Uh what's our performance like and how do things look?
+
+210
+00:14:39,040 --> 00:14:44,800
+So if I go down to low settings but native resolution, the game still looks pretty solid,
+
+211
+00:14:44,800 --> 00:14:48,240
+I think. And you can see that performance is a lot higher here.
+
+212
+00:14:48,240 --> 00:14:51,440
+Uh over 90 fps as I'm running around here.
+
+213
+00:14:51,440 --> 00:14:55,920
+Some quick dips into the 80s as we kind of load into a new zone, that kind of thing.
+
+214
+00:14:55,920 --> 00:14:58,399
+And like I said, I think the low preset still looks pretty good.
+
+215
+00:14:58,399 --> 00:15:03,040
+And the biggest thing I notice is the increased pop in when we have those long view
+
+216
+00:15:03,040 --> 00:15:06,959
+distances and run uh close into things.
+
+217
+00:15:06,959 --> 00:15:13,440
+So, you know, I think it's pretty uh reasonable scalability there, but this is still
+
+218
+00:15:13,440 --> 00:15:17,440
+a pretty high-end GPU. Uh so, I think we might want to check things out.
+
+219
+00:15:17,440 --> 00:15:21,600
+But again, when you're talking about the the uh you know, optimization or unoptimization
+
+220
+00:15:21,600 --> 00:15:26,000
+of a game, uh remember, you don't have to just max out all of the sliders.
+
+221
+00:15:26,000 --> 00:15:30,240
+uh you can uh check things out a little bit uh lower as well.
+
+222
+00:15:30,240 --> 00:15:32,720
+So low settings here I think still look pretty reasonable.
+
+223
+00:15:32,720 --> 00:15:36,800
+Let's check out something that's not quite as powerful as a 5070 Ti.
+
+224
+00:15:36,800 --> 00:15:38,880
+All right, I put in the 5060 Ti.
+
+225
+00:15:38,880 --> 00:15:44,720
+This is the 16 GB version, which has the same performance as the 8 GB version, but uh
+
+226
+00:15:44,720 --> 00:15:49,440
+we won't run into any VRAM related issues if I'm swapping graphics settings and whatnot.
+
+227
+00:15:49,440 --> 00:15:54,160
+As long as your 8 GB version would stay within your your 8 GB VRAM buffer.
+
+228
+00:15:54,160 --> 00:16:00,639
+Right now, I'm at 1440p output, but with DLSS balanced on the ultra graphics preset,
+
+229
+00:16:00,639 --> 00:16:03,360
+although not with any ray tracing turned on.
+
+230
+00:16:03,360 --> 00:16:10,000
+So, can you play it ultra with some upscaling on the 5060 Ti on a 1440p display?
+
+231
+00:16:10,000 --> 00:16:15,199
+Uh, and the answer seems to be yes, although again, I did have to get uh DLSS balanced
+
+232
+00:16:15,199 --> 00:16:20,000
+uh to be able to do that. You can dip into the 60s in this area.
+
+233
+00:16:20,000 --> 00:16:23,360
+Uh, running in here also dipping a little bit.
+
+234
+00:16:23,360 --> 00:16:27,279
+You can see when it transitions between scenes, there's a little bit of a performance
+
+235
+00:16:27,279 --> 00:16:31,440
+dip before it kind of climbs back up a few more FPS.
+
+236
+00:16:31,440 --> 00:16:36,160
+Uh so just uh something to notice, but a lot of games are like that as you transition
+
+237
+00:16:36,160 --> 00:16:41,680
+zones. Now, if I was trying to play at the ultra settings on DLSS quality, uh I think
+
+238
+00:16:41,680 --> 00:16:47,199
+we can still hold to mostly over 60 fps, although not always.
+
+239
+00:16:47,199 --> 00:16:51,120
+As you can see, the zone transitions can dip a little under 60, but then it does come
+
+240
+00:16:51,120 --> 00:16:57,920
+back up to around 60 there. And then if I wanted to play at ultra settings at native
+
+241
+00:16:57,920 --> 00:17:00,959
+1440p, I don't think we're going to be having such a good time.
+
+242
+00:17:00,959 --> 00:17:04,799
+So, uh, native 1440p now at the ultra settings.
+
+243
+00:17:04,799 --> 00:17:08,959
+And it's also showing some signs that this would have issues on the 8 gigabyte card
+
+244
+00:17:08,959 --> 00:17:16,160
+because we can see that the um memory uh per process usage is at uh almost 9
+
+245
+00:17:16,160 --> 00:17:20,720
+GB and the allocation is about at 10 gig uh 10 GB.
+
+246
+00:17:20,720 --> 00:17:26,799
+So um native ultra 1440p probably not happening on 8 GB cards, but you can see the performance
+
+247
+00:17:26,799 --> 00:17:29,360
+isn't necessarily quite there either.
+
+248
+00:17:29,360 --> 00:17:34,559
+Uh, so we could also just look at, okay, if I was willing to go all the way down to
+
+249
+00:17:34,559 --> 00:17:37,580
+like performance mode DLSS,
+
+250
+00:17:37,679 --> 00:17:40,400
+can we fit any ray tracing in here?
+
+251
+00:17:40,400 --> 00:17:43,840
+So, I'm going to just crank up the RT Ultra.
+
+252
+00:17:43,840 --> 00:17:50,559
+Uh, so we're going to the uh full-blown RT stuff, but relying on performance mode upscaling
+
+253
+00:17:50,559 --> 00:17:54,720
+to get there, which on a 1440p output I don't really like to do.
+
+254
+00:17:54,720 --> 00:17:56,220
+Um,
+
+255
+00:17:56,559 --> 00:17:58,400
+a little more aggressive than I would like.
+
+256
+00:17:58,400 --> 00:18:02,720
+Uh, and you can see here that, yeah, we're definitely well below 60 FPS even with performance
+
+257
+00:18:02,720 --> 00:18:08,240
+mode upscaling if we're trying to do the full-blown uh, RT stuff.
+
+258
+00:18:08,240 --> 00:18:11,039
+So, it's a little bit too much for this card.
+
+259
+00:18:11,039 --> 00:18:15,360
+Although, you are over 40, you know, those of you who want to play around with frame
+
+260
+00:18:15,360 --> 00:18:19,840
+gen and see if that works for you, you could of course do that.
+
+261
+00:18:19,840 --> 00:18:24,059
+Uh, could we maybe go RT medium
+
+262
+00:18:24,320 --> 00:18:28,240
+uh with performance mode upscaling and otherwise ultra settings?
+
+263
+00:18:28,240 --> 00:18:32,480
+Well, that does seem to be at around 60ish FPS.
+
+264
+00:18:32,480 --> 00:18:37,039
+Although, you can see as I'm running around, it can certainly dip into the 50s.
+
+265
+00:18:37,039 --> 00:18:43,360
+Uh, if I went down to RT low, uh, we can see if we're able to hold, um, you know, over
+
+266
+00:18:43,360 --> 00:18:47,520
+60 fps. Not that 60 is a magic number if you're on a variable refresh rate display or
+
+267
+00:18:47,520 --> 00:18:51,840
+anything. So, everybody's going to have their own borderline for what feels okay, whether
+
+268
+00:18:51,840 --> 00:18:56,240
+or not they're okay using Frame Gen to smooth anything out, uh, if they're at least
+
+269
+00:18:56,240 --> 00:19:02,240
+close to a decent baseline. So, it looks like, uh, yeah, so ultra settings with RT low
+
+270
+00:19:02,240 --> 00:19:05,440
+does seem to hold around 60 fps.
+
+271
+00:19:05,440 --> 00:19:10,240
+Uh, whether or not getting that RT low in there is worth the more aggressive upscaling,
+
+272
+00:19:10,240 --> 00:19:13,600
+uh, not entirely sure it is, uh, from my perspective.
+
+273
+00:19:13,600 --> 00:19:19,039
+Now, if we kick off the ray tracing again, uh, and instead try just reducing graphics
+
+274
+00:19:19,039 --> 00:19:23,520
+settings. If I go all the way down to low graphics settings, uh, how are we doing at
+
+275
+00:19:23,520 --> 00:19:25,900
+native 1440p?
+
+276
+00:19:26,400 --> 00:19:33,360
+So, native 1440p on the low graphics preset is not locking to 60fps.
+
+277
+00:19:33,360 --> 00:19:38,720
+We're closer to 50ish. Again, some areas of the game will be more performant than this.
+
+278
+00:19:38,720 --> 00:19:43,200
+Uh so that is one thing is this game does have some scalability there but it doesn't
+
+279
+00:19:43,200 --> 00:19:47,280
+go super low. The low settings still look quite good.
+
+280
+00:19:47,280 --> 00:19:50,400
+Uh but they're not like super performant.
+
+281
+00:19:50,400 --> 00:19:57,120
+But you know 5060 Ti on a 1440p monitor will often be relying on at least some level
+
+282
+00:19:57,120 --> 00:20:01,280
+of upscaling uh to hit um you know higher frame rates.
+
+283
+00:20:01,280 --> 00:20:08,160
+So, if I kick on DLSS quality on the low settings on the 1440p output, uh, now we're,
+
+284
+00:20:08,160 --> 00:20:14,160
+you know, well over 80 fps, pushing 90 in some areas, can go over that in even easier
+
+285
+00:20:14,160 --> 00:20:20,880
+areas. Um, so there is that. Now, the game does have a handheld preset that can go even
+
+286
+00:20:20,880 --> 00:20:23,280
+lower. So, maybe we'll check that out.
+
+287
+00:20:23,280 --> 00:20:27,919
+So, we'll go back to native 1440p, but what if I go to the handheld preset?
+
+288
+00:20:27,919 --> 00:20:35,039
+So native 1440p on the handheld preset uh does seem to uh stick uh over
+
+289
+00:20:35,039 --> 00:20:39,900
+60 fps most of the time other than those kind of zonetozone transitions
+
+290
+00:20:40,400 --> 00:20:44,080
+um that we can see where the frame rate kind of briefly dips.
+
+291
+00:20:44,080 --> 00:20:49,600
+So you can get uh you know 60 fps native if you really go all the way down to that handheld
+
+292
+00:20:49,600 --> 00:20:55,760
+mode. Now, if I'm at like uh if I'm back to the low preset, though, I'm wondering how
+
+293
+00:20:55,760 --> 00:21:00,000
+we'll do on a 1080p display. So, a lot of people might have this kind of card uh for
+
+294
+00:21:00,000 --> 00:21:04,960
+a 1080p monitor. So, let's drop to 1080p before we're done testing out this GPU.
+
+295
+00:21:04,960 --> 00:21:09,919
+So, switching to a 1080p output, and we're internal resolution at 1080p.
+
+296
+00:21:09,919 --> 00:21:14,960
+So, we're now at the low graphics preset on a native 1080p output.
+
+297
+00:21:14,960 --> 00:21:19,679
+And we can see that uh at 1080p the 5060Ti is doing absolutely fine here at least at
+
+298
+00:21:19,679 --> 00:21:26,400
+the low settings. Um you know upper 70s in this area can uh be in the 80s in this area.
+
+299
+00:21:26,400 --> 00:21:29,440
+So uh looking pretty reasonable there.
+
+300
+00:21:29,440 --> 00:21:32,000
+So we have some room to turn things up.
+
+301
+00:21:32,000 --> 00:21:37,179
+If I go up to the ultra preset, how are we doing at 1080p resolution?
+
+302
+00:21:37,200 --> 00:21:44,240
+So looking like we have a shot at being around 60 at 1080p ultra on the 5060 Ti.
+
+303
+00:21:44,240 --> 00:21:48,799
+uh can certainly dip below 60, but if you want a variable refresh rate display, I think
+
+304
+00:21:48,799 --> 00:21:53,440
+you're close to 60. Although, when I'm sprinting around this area getting some zone
+
+305
+00:21:53,440 --> 00:21:57,120
+transitions and stuff, it can certainly be in the 50s uh instead.
+
+306
+00:21:57,120 --> 00:22:01,039
+So, uh it kind of depends on exactly what you're doing, but we're at least close to
+
+307
+00:22:01,039 --> 00:22:02,720
+that. And that's at the ultra settings.
+
+308
+00:22:02,720 --> 00:22:09,120
+If I went down to the medium settings, uh on native 1080p, uh you can see that yeah,
+
+309
+00:22:09,120 --> 00:22:15,600
+we're we're doing all right. um mid70s or so as we're running around this area.
+
+310
+00:22:15,600 --> 00:22:18,480
+Now, let's play around with on the 1080p display.
+
+311
+00:22:18,480 --> 00:22:21,120
+What if we did want to max everything out?
+
+312
+00:22:21,120 --> 00:22:24,240
+Um but we're willing to use some upscaling.
+
+313
+00:22:24,240 --> 00:22:30,640
+So, let's try the RT Ultra with the ultra uh base settings.
+
+314
+00:22:30,640 --> 00:22:34,559
+Of course, at native 1080p, that's not going to be an amazing experience.
+
+315
+00:22:34,559 --> 00:22:40,240
+So you can see we're around 30 fps, but uh you know ray tracing does scale quite a bit
+
+316
+00:22:40,240 --> 00:22:41,679
+with the rendering resolution.
+
+317
+00:22:41,679 --> 00:22:45,039
+So let's try kicking down to quality upscaling.
+
+318
+00:22:45,039 --> 00:22:50,640
+So 10 uh so uh 720p internal rendering resolution with a 1080p output.
+
+319
+00:22:50,640 --> 00:22:57,679
+Uh the newer versions of DLSS uh DLSS look pretty good at 1080p at quality internal
+
+320
+00:22:57,679 --> 00:23:00,559
+rendering resolution. I don't like to go much lower than that.
+
+321
+00:23:00,559 --> 00:23:03,200
+You can see, yeah, it's playable.
+
+322
+00:23:03,200 --> 00:23:08,220
+50ish or so. So, if you really wanted the, you know, path tracing experience,
+
+323
+00:23:08,240 --> 00:23:10,640
+um, you could do it. It's playable.
+
+324
+00:23:10,640 --> 00:23:12,640
+You're not super high frame rates.
+
+325
+00:23:12,640 --> 00:23:15,039
+Um, but it's not unreasonable.
+
+326
+00:23:15,039 --> 00:23:18,159
+You can see the memory usage is well over 8 GB here, though.
+
+327
+00:23:18,159 --> 00:23:22,400
+So, if you had the 8 GB version of the card, I think, uh, we would not be having such
+
+328
+00:23:22,400 --> 00:23:27,760
+a nice experience at these uh, you know, maxed out settings other than the rendering
+
+329
+00:23:27,760 --> 00:23:33,200
+resolution. Now, if we wanted to be at the ultra preset, but maybe not the fully maxed
+
+330
+00:23:33,200 --> 00:23:37,500
+out ray tracing, maybe we go down to the RT medium,
+
+331
+00:23:37,600 --> 00:23:40,240
+I think we're going to be a lot happier with the frame rates.
+
+332
+00:23:40,240 --> 00:23:44,720
+Uh, looks like we'll be kind of mid60s running around here.
+
+333
+00:23:44,720 --> 00:23:47,280
+Let's sprint down this area, see how we're doing.
+
+334
+00:23:47,280 --> 00:23:51,200
+Yeah, the zone transitions have that little dip, but yeah, we're pretty much over 60
+
+335
+00:23:51,200 --> 00:23:58,320
+fps at the RT medium. Uh, and then just ultra on the normal settings, DLSS
+
+336
+00:23:58,320 --> 00:24:05,520
+quality, 1080p output. So, uh, 5060 Ti can get by with, um, some of the ray tracing
+
+337
+00:24:05,520 --> 00:24:08,559
+settings, uh, especially if you're on a 1080p display.
+
+338
+00:24:08,559 --> 00:24:13,360
+If I go ahead and turn rateracing off, so we're just at ultra settings, but using quality
+
+339
+00:24:13,360 --> 00:24:15,179
+level DLSS,
+
+340
+00:24:15,360 --> 00:24:20,940
+um, you can see, yeah, kind of upper 70s or so in this area.
+
+341
+00:24:20,960 --> 00:24:25,440
+Uh, you can be in the 80s at times for sure, depending on what's happening and all of
+
+342
+00:24:25,440 --> 00:24:29,120
+that. So, um, I think that's good for the 5060 Ti.
+
+343
+00:24:29,120 --> 00:24:35,679
+Why don't we try an AMD GPU uh with similar levels of overall performance, the 960 XT
+
+344
+00:24:35,679 --> 00:24:42,799
+16 GB. Okay, so we're now on the 960 XT 16 GB and I set it back to 1440p.
+
+345
+00:24:42,799 --> 00:24:48,320
+This does have FSR4. It tells you in the menu that it will switch to FSR4 on supported
+
+346
+00:24:48,320 --> 00:24:54,400
+GPUs. Uh, which is good. Now, the one thing I'm noticing from like a is AMD fully supported
+
+347
+00:24:54,400 --> 00:24:59,120
+standpoint is if you look at the ray tracing features, we have low, medium, and high
+
+348
+00:24:59,120 --> 00:25:03,520
+available, but not ultra. So, well, I'm testing out a 960 XD here.
+
+349
+00:25:03,520 --> 00:25:07,919
+So, maybe the ultra ray tracing might not have been the best choice anyway for this
+
+350
+00:25:07,919 --> 00:25:13,840
+uh performance tier. This is a bit disappointing because the path tracing uh mode in
+
+351
+00:25:13,840 --> 00:25:19,200
+uh Allen Wake 2, for example, could be enabled on AMD hardware.
+
+352
+00:25:19,200 --> 00:25:20,799
+Looking like we're locked out here.
+
+353
+00:25:20,799 --> 00:25:27,840
+This is yet another game that is not allowing AMD GPUs to even turn on that feature.
+
+354
+00:25:27,840 --> 00:25:29,840
+Uh which I find to be pretty disappointing.
+
+355
+00:25:29,840 --> 00:25:35,279
+Now, the menu does say that ultra preset requires DLSS ray reconstruction and RTX mega
+
+356
+00:25:35,279 --> 00:25:39,840
+geometry. So, that's probably their excuse is that the denoising that they're using
+
+357
+00:25:39,840 --> 00:25:45,360
+here, plus the RTX Mega Geometry stuff is just Nvidia proprietary things or whatever.
+
+358
+00:25:45,360 --> 00:25:50,400
+I mean, we know that AMD has array regeneration technology, but we haven't seen it implemented
+
+359
+00:25:50,400 --> 00:25:54,880
+in a lot of games. Uh, not sure what they could do about the RTX Mega Geometry.
+
+360
+00:25:54,880 --> 00:25:58,240
+Maybe just don't use that. So, maybe things look slightly different.
+
+361
+00:25:58,240 --> 00:26:01,520
+I don't know. The point is we don't have that available.
+
+362
+00:26:01,520 --> 00:26:05,279
+Anyway, uh, let's go ahead and keep going with the testing, though.
+
+363
+00:26:05,279 --> 00:26:10,940
+So, ultra preset at 1440p native using FSR4.
+
+364
+00:26:11,120 --> 00:26:15,600
+And while things look good, I mean, similar to the uh what we were seeing on the 5060
+
+365
+00:26:15,600 --> 00:26:19,919
+Ti, uh things are not super performant here.
+
+366
+00:26:19,919 --> 00:26:25,279
+Now, I see that the GPU utilization isn't reporting um correctly on my AMD hardware
+
+367
+00:26:25,279 --> 00:26:30,240
+with MSI Afterburner. Right now, if I check with AMD's own um overlay, is it control
+
+368
+00:26:30,240 --> 00:26:32,880
+shift O? Um Oh, yeah. Yeah, I No, that did do it.
+
+369
+00:26:32,880 --> 00:26:37,360
+It It popped up right here. GPU utilization is actually at 99% here.
+
+370
+00:26:37,360 --> 00:26:42,000
+So, not quite sure uh why Afterburner is having issues with the GPU utilization on the
+
+371
+00:26:42,000 --> 00:26:44,799
+AMD GPUs, but we are fully utilized here.
+
+372
+00:26:44,799 --> 00:26:46,880
+Uh anyway, kind of in the mid-40s or so.
+
+373
+00:26:46,880 --> 00:26:49,039
+So, again, not that you couldn't play there.
+
+374
+00:26:49,039 --> 00:26:50,559
+Uh you just probably wouldn't want to.
+
+375
+00:26:50,559 --> 00:26:56,880
+Now, if I go down to balanced level FSR on a 1440p output generally on this class of
+
+376
+00:26:56,880 --> 00:26:59,440
+hardware, I'm pretty comfortable doing that with FSR4.
+
+377
+00:26:59,440 --> 00:27:00,880
+It usually looks pretty good.
+
+378
+00:27:00,880 --> 00:27:03,760
+And I would say here, yeah, yeah, looks pretty good.
+
+379
+00:27:03,760 --> 00:27:07,919
+And that does get performance up um well over 60 fps.
+
+380
+00:27:07,919 --> 00:27:14,480
+So ultra settings at 14 on a 1440p monitor on a 960 XT should be pretty doable as long
+
+381
+00:27:14,480 --> 00:27:18,380
+as you're willing to kick on some levels of FSR4.
+
+382
+00:27:18,640 --> 00:27:20,640
+Um you know, things don't look absolutely perfect.
+
+383
+00:27:20,640 --> 00:27:24,720
+If you look at like the uh the railings up there when I'm in motion, uh you know, you
+
+384
+00:27:24,720 --> 00:27:26,799
+can see a little bit of artifacting and stuff on there.
+
+385
+00:27:26,799 --> 00:27:31,520
+It's not absolute perfect, but um I think looks probably good enough for most people's
+
+386
+00:27:31,520 --> 00:27:37,760
+use. Uh now we don't have the uh you know maxed out ray tracing available here.
+
+387
+00:27:37,760 --> 00:27:40,880
+Could we get by with some like ray tracing medium?
+
+388
+00:27:40,880 --> 00:27:46,240
+Curious if that'll be at all performant on AMD hardware and this is a 960 XD so it might
+
+389
+00:27:46,240 --> 00:27:51,100
+be asking a lot here. U performance does drop into the mid-40s.
+
+390
+00:27:51,200 --> 00:27:54,240
+Um so again could be playable.
+
+391
+00:27:54,240 --> 00:27:58,000
+Well, I mean, I could try going into performance mode upscaling, but on this class of
+
+392
+00:27:58,000 --> 00:28:03,440
+hardware, I think the RT settings might be better suited for a 1080p output.
+
+393
+00:28:03,440 --> 00:28:09,440
+And um that was similar to what we saw on the the 5060 Ti, for example, as well.
+
+394
+00:28:09,440 --> 00:28:15,520
+So, yeah, there's that. Now, if I wasn't trying to use the ray tracing, but did want
+
+395
+00:28:15,520 --> 00:28:21,520
+a little higher performance, we could turn the ray tracing off and then check out uh
+
+396
+00:28:21,520 --> 00:28:24,240
+what if we turned off of the ultra preset as well.
+
+397
+00:28:24,240 --> 00:28:31,120
+So, what if we went down to the low preset uh but tried out native 1440p just to see
+
+398
+00:28:31,120 --> 00:28:37,120
+where we're at. And yeah, looks like I'm uh definitely playable here.
+
+399
+00:28:37,120 --> 00:28:40,059
+So, if I want native 1440p,
+
+400
+00:28:40,240 --> 00:28:45,919
+uh the low preset seems to be getting us um over 60 fps most of the time.
+
+401
+00:28:45,919 --> 00:28:49,120
+Let's see if we're still 60 fps over here.
+
+402
+00:28:49,120 --> 00:28:54,640
+Um definitely dips in the scene transition, but seems to pull back up for the most part.
+
+403
+00:28:54,640 --> 00:28:58,799
+And if I'm remembering right now, this isn't exactly like for like a benchmark run,
+
+404
+00:28:58,799 --> 00:29:00,880
+but I'm doing pretty similar things.
+
+405
+00:29:00,880 --> 00:29:06,640
+I feel like this is a little higher FPS than what we saw on the 560 Ti, for example.
+
+406
+00:29:06,640 --> 00:29:12,799
+Uh, so I do think maybe this 9060 XT is um getting a little bit more performance at
+
+407
+00:29:12,799 --> 00:29:16,960
+the low preset because I think uh on the 5060 Ti we went all the way down to the handheld
+
+408
+00:29:16,960 --> 00:29:21,440
+preset to try to stay over 60 fps um at native resolution.
+
+409
+00:29:21,440 --> 00:29:25,919
+Now there's also differences in the overhead of using FSR and DLSS and this is a game
+
+410
+00:29:25,919 --> 00:29:27,360
+that doesn't offer any other option.
+
+411
+00:29:27,360 --> 00:29:32,240
+There's no just TAA which would be you know u you know vendor agnostic here.
+
+412
+00:29:32,240 --> 00:29:35,279
+So um it's just the FSR or the DLSS choice.
+
+413
+00:29:35,279 --> 00:29:36,799
+there's there's no other option here.
+
+414
+00:29:36,799 --> 00:29:40,720
+So, you can't really get a native applesto apples comparison here exactly between the
+
+415
+00:29:40,720 --> 00:29:46,240
+GPUs. Now, if I did go ahead and switch down to the 1080p output for this GPU, uh we
+
+416
+00:29:46,240 --> 00:29:50,460
+can see how we'd be doing at maybe native 1080p.
+
+417
+00:29:50,480 --> 00:29:52,000
+And we're already on the low settings.
+
+418
+00:29:52,000 --> 00:29:55,600
+So, maybe run around here. It seems like, yeah, this gives us a higher refresh rate
+
+419
+00:29:55,600 --> 00:30:02,399
+experience. Um, easily in the 90s to uh even 100 or so, depending on exactly where we're
+
+420
+00:30:02,399 --> 00:30:07,440
+at. And like I said, low settings still look pretty solid, but definitely more noticeable
+
+421
+00:30:07,440 --> 00:30:11,039
+pop in. The shadows are a little bit less detailed, things like that.
+
+422
+00:30:11,039 --> 00:30:15,840
+Let's see if we get all get by with the ultra settings, but no ray tracing on 1080p
+
+423
+00:30:15,840 --> 00:30:22,080
+on this GPU. And yeah, seems like we are um for the most part over 60 fps.
+
+424
+00:30:22,080 --> 00:30:24,720
+Certainly can get it to dip below.
+
+425
+00:30:24,720 --> 00:30:29,600
+Uh but yeah, seems like for the most part you'd be over 60 fps at the ultra settings
+
+426
+00:30:29,600 --> 00:30:34,799
+at native 1080p on the 960 XD 16 GB.
+
+427
+00:30:34,799 --> 00:30:40,000
+Um so I think we'll also check out if I was at the ultra settings but wanted to use
+
+428
+00:30:40,000 --> 00:30:42,380
+quality level upscaling
+
+429
+00:30:42,399 --> 00:30:43,899
+on
+
+430
+00:30:44,000 --> 00:30:48,159
+uh this card. It looks like we're doing pretty well with that as well.
+
+431
+00:30:48,159 --> 00:30:53,200
+So, if you do want to stick to the u max out the graphics but rely on a bit of upscaling
+
+432
+00:30:53,200 --> 00:30:58,480
+uh while max out other than the ray tracing, we're um kind of in the 80s or so here.
+
+433
+00:30:58,480 --> 00:31:04,559
+Uh which tells me that actually if I'm out on a 1080p output with quality level upscaling,
+
+434
+00:31:04,559 --> 00:31:09,360
+similar to what we saw with the 5060 Ti, I think we probably could get by with some
+
+435
+00:31:09,360 --> 00:31:14,059
+amount of ray tracing here. Maybe we'll try the medium ray tracing settings.
+
+436
+00:31:14,080 --> 00:31:16,720
+And yeah, definitely take a performance hit.
+
+437
+00:31:16,720 --> 00:31:20,480
+uh kind of into the uh mid50s or so here.
+
+438
+00:31:20,480 --> 00:31:24,320
+It looks like scene transitions and swinging the camera around.
+
+439
+00:31:24,320 --> 00:31:31,200
+We can uh dip a little below 50 as well, but certainly seems to be playable frame rates.
+
+440
+00:31:31,200 --> 00:31:36,559
+Um if I do want to use some amount of ray tracing here, that's the medium ray tracing.
+
+441
+00:31:36,559 --> 00:31:39,760
+What if we bring it down to low?
+
+442
+00:31:39,760 --> 00:31:44,539
+Again, using quality level upscaling to try to make it work out.
+
+443
+00:31:44,720 --> 00:31:46,220
+And
+
+444
+00:31:46,799 --> 00:31:50,460
+okay, I think that might keep us over 60 fps.
+
+445
+00:31:50,640 --> 00:31:53,039
+See how we do in this area. Run around.
+
+446
+00:31:53,039 --> 00:31:59,120
+Yeah, scene transition definitely dips slightly, but yeah, pretty close to 60 here uh
+
+447
+00:31:59,120 --> 00:32:03,840
+for the most part um with the RT low on the otherwise ultra settings.
+
+448
+00:32:03,840 --> 00:32:08,000
+1080p output FSR quality. All right, guys.
+
+449
+00:32:08,000 --> 00:32:12,960
+I think that's what I have time to test out today in uh control resonant.
+
+450
+00:32:12,960 --> 00:32:16,320
+I think the the video is probably getting a little bit long here as well.
+
+451
+00:32:16,320 --> 00:32:19,440
+Overall thoughts on the game so far as well, I'm not very far in it.
+
+452
+00:32:19,440 --> 00:32:22,000
+The movement and combat feels pretty good.
+
+453
+00:32:22,000 --> 00:32:24,799
+I like all the movement abilities and all of that.
+
+454
+00:32:24,799 --> 00:32:28,880
+So, uh, still have to make it a lot farther before I have a feel for like, you know,
+
+455
+00:32:28,880 --> 00:32:30,240
+how good are the boss fights?
+
+456
+00:32:30,240 --> 00:32:36,960
+Is the more openworldy sort of design um, actually work well in this style of game and
+
+457
+00:32:36,960 --> 00:32:40,880
+all that. So, I can't give too many thoughts on the overall game so far.
+
+458
+00:32:40,880 --> 00:32:47,919
+As far as the optimization goes, like I said, it it doesn't scale super low, but there
+
+459
+00:32:47,919 --> 00:32:52,320
+is some scalability here, and the low settings still look pretty good.
+
+460
+00:32:52,320 --> 00:32:57,519
+So, while this can absolutely crush GPUs if you turn everything up, especially if you're
+
+461
+00:32:57,519 --> 00:33:02,480
+trying to run at native resolution, um on more modern hardware, you can still get by
+
+462
+00:33:02,480 --> 00:33:07,679
+at native resolution at the lower settings, which still look pretty good.
+
+463
+00:33:07,679 --> 00:33:11,919
+Um, but yeah, if you want to run the higher graphics settings, most people will be relying
+
+464
+00:33:11,919 --> 00:33:14,720
+on some upscaling to make that happen.
+
+465
+00:33:14,720 --> 00:33:18,000
+Um, and overall, I think the game ends up looking pretty good.
+
+466
+00:33:18,000 --> 00:33:21,279
+I'm not super impressed by like the faces and characters.
+
+467
+00:33:21,279 --> 00:33:25,200
+I've always felt like that was a bit of a weakness in the recent Remedy titles.
+
+468
+00:33:25,200 --> 00:33:26,720
+Uh, definitely still seeing that here.
+
+469
+00:33:26,720 --> 00:33:28,720
+And with the, yeah, the more openw worldy stuff.
+
+470
+00:33:28,720 --> 00:33:34,240
+It's really just the distant popping uh that's uh a little bit noticeable.
+
+471
+00:33:34,240 --> 00:33:38,080
+But um other than that, I think things look pretty solid.
+
+472
+00:33:38,080 --> 00:33:41,919
+And that's my overall thoughts so far from what I've been able to test.
+
+473
+00:33:41,919 --> 00:33:44,159
+Hope you guys found the video useful andor interesting.
+
+474
+00:33:44,159 --> 00:33:46,299
+And you all have an excellent
+

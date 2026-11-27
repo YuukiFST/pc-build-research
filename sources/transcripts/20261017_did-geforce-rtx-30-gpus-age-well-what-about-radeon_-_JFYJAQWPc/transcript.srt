@@ -1,0 +1,2900 @@
+1
+00:00:05,760 --> 00:00:10,660
+Welcome back to the Hardware Unboxed question and answer series for October.
+
+2
+00:00:11,600 --> 00:00:12,960
+>> That is exactly what it is.
+
+3
+00:00:12,960 --> 00:00:14,520
+>> It is the question and answer series.
+
+4
+00:00:14,520 --> 00:00:18,680
+>> indeed, yes. >> Um part three, because we've already done two parts.
+
+5
+00:00:18,680 --> 00:00:20,160
+We like to keep them about half an hour long.
+
+6
+00:00:20,160 --> 00:00:22,280
+You can Well, should I say go check them out?
+
+7
+00:00:22,280 --> 00:00:25,160
+Probably just watch the rest of this video, if I'm honest, and then go check the other
+
+8
+00:00:25,160 --> 00:00:28,760
+parts out. We're going to be talking about some cool stuff, more of your questions that
+
+9
+00:00:28,760 --> 00:00:31,840
+you've asked us via Discord and our YouTube community tab.
+
+10
+00:00:31,840 --> 00:00:35,160
+>> Just wanted to address that I'm still alive, to make it off the menu yet, Steve.
+
+11
+00:00:35,160 --> 00:00:37,640
+>> Well, there was never me going to murder you.
+
+12
+00:00:37,640 --> 00:00:40,880
+It was more that your ill recent illnesses and you just dropped dead.
+
+13
+00:00:40,880 --> 00:00:42,680
+Anyway, >> Seemed like that was insinuated.
+
+14
+00:00:42,680 --> 00:00:45,040
+I'll leave it up to the viewers >> Okay.
+
+15
+00:00:45,040 --> 00:00:49,640
+Okay. >> whether or not you insinuated that that was on the table for me at the end
+
+16
+00:00:49,640 --> 00:00:54,840
+of part two. >> Anyway, let's get into part three after this.
+
+17
+00:00:54,840 --> 00:00:58,520
+>> Today's sponsor spot is brought to you by Thermal Grizzly and their WireView Pro
+
+18
+00:00:58,520 --> 00:01:02,680
+Two, the best way to safeguard your 12-V high-power connector from melting.
+
+19
+00:01:02,680 --> 00:01:06,080
+This little device plugs in between your graphics card's power connector and the power
+
+20
+00:01:06,080 --> 00:01:10,400
+supply's cable to measure current, voltage, temperatures, and the power of each individual
+
+21
+00:01:10,400 --> 00:01:15,640
+pin. It has a built-in display with configurable views for per-pin current, total power,
+
+22
+00:01:15,640 --> 00:01:20,200
+and temperature, plus audible and visual alarms if thresholds are exceeded.
+
+23
+00:01:20,200 --> 00:01:25,040
+The CNC-machined aluminum body includes a semi-passive fan for cooling, automatic data
+
+24
+00:01:25,040 --> 00:01:29,520
+logging, and optional automatic system shutdown via the included splitter cable for
+
+25
+00:01:29,520 --> 00:01:34,360
+extra safety. Thermal Grizzly are so confident that the WireView Pro Two will keep your
+
+26
+00:01:34,360 --> 00:01:38,640
+graphics card safe that they're backing the product with an extended warranty covering
+
+27
+00:01:38,640 --> 00:01:40,680
+the GPU connector for two years.
+
+28
+00:01:40,680 --> 00:01:42,560
+That is a crazy level of support.
+
+29
+00:01:42,560 --> 00:01:46,360
+So, for more information, please check the link in the video description.
+
+30
+00:01:46,360 --> 00:01:51,880
+>> All right, Tim. >> Mhm. >> Unlike GTA 6, I'm still very much here.
+
+31
+00:01:51,880 --> 00:01:53,316
+>> It is coming though, finally.
+
+32
+00:01:53,316 --> 00:01:56,440
+>> [laughter] >> Which? My execution or the game?
+
+33
+00:01:56,440 --> 00:02:00,080
+>> Uh both. Yeah, both. >> Okay, he's still feeling threatened, everyone.
+
+34
+00:02:00,080 --> 00:02:05,400
+Um, do you think GTA 6 will be the best optimized game of this generation?
+
+35
+00:02:05,400 --> 00:02:08,800
+And do you think gamers will call it unoptimized anyway?
+
+36
+00:02:08,800 --> 00:02:12,179
+I think my simple answer to that is yes and yes.
+
+37
+00:02:12,280 --> 00:02:18,000
+>> Everything's unoptimized. Um, I mean, I've seen the footage of what they're attempting
+
+38
+00:02:18,000 --> 00:02:20,840
+to do on like a a base PS5. >> Mhm.
+
+39
+00:02:20,840 --> 00:02:23,680
+>> It looks very impressive. I don't know what frame rate it's going to run at at the
+
+40
+00:02:23,680 --> 00:02:27,360
+end of the day. I think the footage they've shown looks to be 30 FPS, but >> Definitely
+
+41
+00:02:27,360 --> 00:02:33,560
+30 at most. >> yeah, which but even the visuals that they're targeting on what is ultimately
+
+42
+00:02:33,560 --> 00:02:39,440
+like What is a PS5? Like a RX 6700 type performance or something like that?
+
+43
+00:02:39,440 --> 00:02:45,800
+It's pretty outdated. >> Yeah, I mean, I'm by no means a console expert, as you know,
+
+44
+00:02:45,800 --> 00:02:50,040
+I haven't used one in a very long time, but I have used that particular GPU.
+
+45
+00:02:50,040 --> 00:02:55,080
+And the visuals I saw in that trailer, if it was running at 15 FPS, I would probably
+
+46
+00:02:55,080 --> 00:03:02,200
+still be impressed. >> Yeah, it looks pretty incredible on what is yeah, 5-year-old,
+
+47
+00:03:02,200 --> 00:03:06,360
+6-year-old hardware. Um, yeah, the the visuals that I saw that I would have thought
+
+48
+00:03:06,360 --> 00:03:11,800
+would be more like PS5 Pro type of stuff, which is a more powerful GPU equivalent of
+
+49
+00:03:11,800 --> 00:03:17,000
+today. Of course, what it looks like on the PS5 is not necessarily what it's going to
+
+50
+00:03:17,000 --> 00:03:21,480
+look like when it comes to PC or how it will run on PC because whenever Rockstar Games
+
+51
+00:03:21,480 --> 00:03:26,600
+has ported their games from console to PC, they tend to add a lot of visual effects
+
+52
+00:03:26,600 --> 00:03:29,480
+and visual features because it's not just released at the same time.
+
+53
+00:03:29,480 --> 00:03:34,120
+So, historically, what we've seen with like GTA 5 and Red Dead Redemption 2, the sort
+
+54
+00:03:34,120 --> 00:03:38,680
+of two most recent games, um, they've added in a whole bunch of like beyond console
+
+55
+00:03:38,680 --> 00:03:43,640
+stuff. So, if you did crank up to the highest levels, it's probably it probably will
+
+56
+00:03:43,640 --> 00:03:47,000
+have people saying that it's unoptimized just for that reason of people just going,
+
+57
+00:03:47,000 --> 00:03:52,360
+"Let's Let's get this on max settings." or whatever, and it'll run in a sort of different
+
+58
+00:03:52,360 --> 00:03:57,080
+way. Um, but if they can get it running how like if they can get it looking how it looks
+
+59
+00:03:57,080 --> 00:04:04,120
+on that PS5 footage on PC hardware, it'll look amazing and it will run
+
+60
+00:04:04,120 --> 00:04:08,480
+super well for the visuals on a lot of hardware, mainstream hardware that people have.
+
+61
+00:04:08,480 --> 00:04:12,120
+I think the big issue will be if they're locking it to third and we don't know the performance
+
+62
+00:04:12,120 --> 00:04:17,120
+just yet, but if they are locking it to 30 FPS on consoles, that to me suggests a CPU
+
+63
+00:04:17,120 --> 00:04:20,120
+limitation as opposed to a GPU limitation.
+
+64
+00:04:20,120 --> 00:04:26,960
+And so there will be problems uh with people's CPUs basically, cuz most console games
+
+65
+00:04:26,960 --> 00:04:32,720
+that we see today are 60 FPS and the ones that aren't usually run very bad in terms
+
+66
+00:04:32,720 --> 00:04:37,200
+of CPU performance on PC. So again, I think in the previous podcast I brought up the
+
+67
+00:04:37,200 --> 00:04:41,919
+Blood of Dawn Walker. That was a game that was supposed to launch only it with 30 and
+
+68
+00:04:41,919 --> 00:04:46,280
+40 FPS modes on consoles. They did eventually release a 60 FPS mode at launch because
+
+69
+00:04:46,280 --> 00:04:51,400
+the feedback was so negative to having the 30 and 40 FPS modes, but that game does not
+
+70
+00:04:51,400 --> 00:04:54,160
+run particularly well on CPUs on PCs.
+
+71
+00:04:54,160 --> 00:05:00,480
+So if GTA 6 is 30 FPS because of CPU performance, then it's unlikely you'll get it running
+
+72
+00:05:00,480 --> 00:05:02,440
+at like very high frame rates.
+
+73
+00:05:02,440 --> 00:05:04,360
+>> Mhm. >> Um, which will be disappointing.
+
+74
+00:05:04,360 --> 00:05:08,480
+I think that has been the case the previous couple of Rockstar games have been quite
+
+75
+00:05:08,480 --> 00:05:13,000
+CPU intensive. Like GTA 5 when it launched on PC was pretty hard on the CPU.
+
+76
+00:05:13,000 --> 00:05:18,000
+>> Mhm. >> Um, Red Dead Redemption 2 from memory was in some areas was quite taxing.
+
+77
+00:05:18,000 --> 00:05:22,520
+Um, but then again, like the visuals that they're going for look truly next generation,
+
+78
+00:05:22,520 --> 00:05:25,240
+I would say. >> Yep. >> Um, they look very, very impressive.
+
+79
+00:05:25,240 --> 00:05:28,640
+So we'll just wait for the PC version, I guess.
+
+80
+00:05:28,640 --> 00:05:33,440
+You're not a Would you even play if if it came to PC on November 19th or whenever it
+
+81
+00:05:33,440 --> 00:05:36,640
+launches, would you play it or is it not >> On PC?
+
+82
+00:05:36,640 --> 00:05:38,360
+>> Yeah. >> Yeah, I'll definitely give it a go, for sure.
+
+83
+00:05:38,360 --> 00:05:41,360
+I don't know if I'll play the whole thing, but a lot of those games I do play a bit
+
+84
+00:05:41,360 --> 00:05:45,600
+of. >> Okay. Yeah, I just wasn't sure as you're you know, a big Fortnite fan whether
+
+85
+00:05:45,600 --> 00:05:49,200
+you could pry you away from the old Fortnite or not, but >> Yeah, well, it depends on
+
+86
+00:05:49,200 --> 00:05:54,200
+how busy I am, to be honest, how much gaming time I have available, but yep.
+
+87
+00:05:54,200 --> 00:05:57,760
+Um, I'm sure it's one I'll look at quite closely.
+
+88
+00:05:57,760 --> 00:06:00,520
+>> Well, when it comes to PC, well, I'm sure you'll see more content from us.
+
+89
+00:06:00,520 --> 00:06:02,880
+>> Mhm. >> Um, but for now, let's get to the next question.
+
+90
+00:06:02,880 --> 00:06:07,720
+>> One here from our Discord community, how do you decide what to make a video on?
+
+91
+00:06:07,720 --> 00:06:11,560
+I was actually hoping you would have some ideas for us.
+
+92
+00:06:11,560 --> 00:06:15,160
+>> Mhm. That'd be nice, and it's >> Well, to be fair, the Discord community comes up
+
+93
+00:06:15,160 --> 00:06:18,480
+with a good amount of our videos, so >> Yeah, they do.
+
+94
+00:06:18,480 --> 00:06:22,900
+>> Um, does that answer the question, and do you do you have any ideas?
+
+95
+00:06:23,240 --> 00:06:26,919
+>> Well, a lot of the content that we make is related to things that are currently happening.
+
+96
+00:06:26,919 --> 00:06:31,320
+>> Mhm. >> So, if there's like, obviously, new hardware, very straightforward, we don't
+
+97
+00:06:31,320 --> 00:06:32,919
+have to really come up with too much there.
+
+98
+00:06:32,919 --> 00:06:34,680
+We just test the new hardware, right?
+
+99
+00:06:34,680 --> 00:06:36,560
+New features, same sort of thing.
+
+100
+00:06:36,560 --> 00:06:39,360
+The new features are released, we make the content.
+
+101
+00:06:39,360 --> 00:06:43,360
+But then there's obviously a lot of things that come out that are sort of hot topic
+
+102
+00:06:43,360 --> 00:06:49,560
+type stuff, like I don't you recently did that whole uh 5090 versus 970 XT thing, which
+
+103
+00:06:49,560 --> 00:06:54,000
+was predicated on a a different video that was sort of looking at that, and so you gave
+
+104
+00:06:54,000 --> 00:06:58,880
+your take on it, and well, a lot of the content ends up being that sort of stuff, like
+
+105
+00:06:58,880 --> 00:07:03,480
+yeah, I'm working on a video looking at like frame generation on older Nvidia GPUs because
+
+106
+00:07:03,480 --> 00:07:07,560
+of the recent mods have allowed that, and so that's why that video is getting made.
+
+107
+00:07:07,560 --> 00:07:11,520
+It's because it's sort of the the thing that's happening right now.
+
+108
+00:07:11,520 --> 00:07:15,760
+Um, and your random, do you just do like the head-to-heads just because like it's time
+
+109
+00:07:15,760 --> 00:07:19,720
+to update them, or >> Yeah, um, yeah, it depends.
+
+110
+00:07:19,720 --> 00:07:25,240
+Sometimes it's based on, you know, I've just finished doing the 7800 XTX versus 970
+
+111
+00:07:25,240 --> 00:07:29,480
+XT because a lot of people wanted to see that update, so that'll be available on the
+
+112
+00:07:29,480 --> 00:07:34,120
+channel next week or so. Um, so yeah, just just finished working on that, or pretty
+
+113
+00:07:34,120 --> 00:07:39,760
+much finished, anyway. Um, so yeah, that really again, it it can be requests.
+
+114
+00:07:39,760 --> 00:07:41,880
+I think guess to do it cuz I haven't done it in a long time.
+
+115
+00:07:41,880 --> 00:07:43,980
+I'm personally interested.
+
+116
+00:07:44,320 --> 00:07:49,760
+You know, there's no real you know, individual reason for why we do any of the things
+
+117
+00:07:49,760 --> 00:07:55,200
+we do, really. It's just yeah, whether it's product releases, request, interest, all
+
+118
+00:07:55,200 --> 00:07:59,800
+that sort of stuff. So, >> Yeah, I think we tend to stay clear of stuff that we're not
+
+119
+00:07:59,800 --> 00:08:04,280
+super interested in. >> Mhm. >> Um you know, for example, you haven't done a lot of
+
+120
+00:08:04,280 --> 00:08:07,040
+like frame generation benchmarking, for example.
+
+121
+00:08:07,040 --> 00:08:09,400
+>> frame gen, though. It's a passion of mine.
+
+122
+00:08:09,400 --> 00:08:12,680
+>> Um but yeah, like other There's other channels that obviously are more equipped to
+
+123
+00:08:12,680 --> 00:08:16,080
+cover things that they're passionate about in those areas that we just don't really
+
+124
+00:08:16,080 --> 00:08:20,680
+cover. So, for example, like I wasn't super interested in the DLSS 5 mod, so I didn't
+
+125
+00:08:20,680 --> 00:08:24,480
+really look into it all that much because if you've just got someone that's not passionate
+
+126
+00:08:24,480 --> 00:08:28,520
+about a technology making a video, the video tends to be pretty bad.
+
+127
+00:08:28,520 --> 00:08:32,599
+Um you know, it's just like low energy, low effort, you know, >> And that is the annoying
+
+128
+00:08:32,599 --> 00:08:36,360
+thing about the tech channel cuz people think like we absolutely have to cover these
+
+129
+00:08:36,360 --> 00:08:42,479
+technologies or you know, we're doing Nvidia a disservice or whatever, but I I feel
+
+130
+00:08:42,479 --> 00:08:45,480
+like you're doing your audience a disservice if you're covering a technology that you're
+
+131
+00:08:45,480 --> 00:08:48,000
+not interested in or just don't feel like doing it.
+
+132
+00:08:48,000 --> 00:08:54,360
+Um so, >> Yeah, it just makes bad bad content, especially because if the idea was like
+
+133
+00:08:54,360 --> 00:08:59,339
+we have to be fair to Nvidia by covering, let's say, DLSS frame generation,
+
+134
+00:08:59,480 --> 00:09:02,360
+but then you don't end up, you know, you're not that enthused about it.
+
+135
+00:09:02,360 --> 00:09:04,000
+It's just kind of meh. You're like, whatever.
+
+136
+00:09:04,000 --> 00:09:07,520
+And you sort of that comes across in the video, but then other people that are more
+
+137
+00:09:07,520 --> 00:09:12,120
+passionate have genuinely good reasons to why it's like worth using or whatever.
+
+138
+00:09:12,120 --> 00:09:17,040
+And then it's sort of are you are you genuinely being sort of fair or should people
+
+139
+00:09:17,040 --> 00:09:21,400
+just who you know, if you are mildly interested in the feature, go look at someone who
+
+140
+00:09:21,400 --> 00:09:24,160
+is interested in it to get your opinions about it from?
+
+141
+00:09:24,160 --> 00:09:27,880
+>> Mhm. >> I feel like that's sort of a better way to approach those sorts of things.
+
+142
+00:09:27,880 --> 00:09:32,440
+Uh you know, like people always ask you like, "Oh, I should be looking at like Nvidia
+
+143
+00:09:32,440 --> 00:09:37,080
+Reflex more or like how that goes in in games?" I'm like, "Well, it's mainly a multiplayer
+
+144
+00:09:37,080 --> 00:09:40,240
+feature. Obviously, it does have some benefits for single-player games, but it's not
+
+145
+00:09:40,240 --> 00:09:45,160
+something I'm hugely passionate about, and I actually I think it was at CES a couple
+
+146
+00:09:45,160 --> 00:09:47,680
+of years ago. They had like a reflex demo.
+
+147
+00:09:47,680 --> 00:09:50,640
+Um, I blind tested it on and off, and I couldn't tell the difference.
+
+148
+00:09:50,640 --> 00:09:56,520
+And so, you know, am I the best person to test that feature if I can't actually tell
+
+149
+00:09:56,520 --> 00:10:01,280
+when it changes like a game from 15 to 8 milliseconds or whatever it was of latency?
+
+150
+00:10:01,280 --> 00:10:03,240
+Probably not the best person to test that feature.
+
+151
+00:10:03,240 --> 00:10:06,200
+Leave that to people where that they're more sensitive to that sort of thing.
+
+152
+00:10:06,200 --> 00:10:08,120
+Um, >> Yeah, I mean, you just can't be everything.
+
+153
+00:10:08,120 --> 00:10:11,960
+You're human. So, some people want you to be everything and think that you're biased
+
+154
+00:10:11,960 --> 00:10:15,180
+or whatever because you can't be everything, but
+
+155
+00:10:15,320 --> 00:10:20,360
+>> Yeah. >> It's why I found game reviews unattractive because, you know, you could
+
+156
+00:10:20,360 --> 00:10:26,400
+review a genre of games, but that makes you sort of a selective you know, you review,
+
+157
+00:10:26,400 --> 00:10:29,440
+you know, a narrow selection of games, which I think is probably the way to go about
+
+158
+00:10:29,440 --> 00:10:35,160
+it really because, you know, how many people are play a huge range of games very competently?
+
+159
+00:10:35,160 --> 00:10:38,320
+I'm not sure. Maybe serious gamers, I don't know.
+
+160
+00:10:38,320 --> 00:10:40,880
+But, >> Even then, there's so many games that are being released that there's still
+
+161
+00:10:40,880 --> 00:10:45,120
+people that would have like sections of things that they like more than others.
+
+162
+00:10:45,120 --> 00:10:50,520
+Yeah. But, then obviously, there are a lot of people who just play like FIFA or FC Sports,
+
+163
+00:10:50,520 --> 00:10:52,320
+whatever it's called now, or like NBA.
+
+164
+00:10:52,320 --> 00:10:55,480
+And those sort of games I couldn't imagine testing it.
+
+165
+00:10:55,480 --> 00:10:58,880
+I did test NBA for DLCs, but I can't imagine reviewing that sort of game.
+
+166
+00:10:58,880 --> 00:11:00,280
+>> Yeah. I mean, we're just regular people.
+
+167
+00:11:00,280 --> 00:11:03,120
+We have preferences for things, but we make those preferences known.
+
+168
+00:11:03,120 --> 00:11:04,839
+If they align with yours, so be it.
+
+169
+00:11:04,839 --> 00:11:08,720
+If they don't, >> Mhm. >> you know, like neither of us are that enthused about frame
+
+170
+00:11:08,720 --> 00:11:11,400
+generation. Haven't been since day one.
+
+171
+00:11:11,400 --> 00:11:15,440
+Pretty much just think it's a frame smoothing technology that can be useful, but, you
+
+172
+00:11:15,440 --> 00:11:20,120
+know, we're not super excited about it and must have and use it in everything.
+
+173
+00:11:20,120 --> 00:11:24,920
+And probably, um, what took the sting out of it for us is that we knew it was going
+
+174
+00:11:24,920 --> 00:11:29,520
+to be weaponized and used as something to take advantage of gamers and mislead them.
+
+175
+00:11:29,520 --> 00:11:33,200
+So, >> Yeah, that does uh bring the excitement out of things when you have to talk about
+
+176
+00:11:33,200 --> 00:11:37,080
+that stuff in the video as opposed to just making it look at this cool thing and people
+
+177
+00:11:37,080 --> 00:11:42,320
+can use it. So, that always um >> But, I think I think um our opinions and takes on
+
+178
+00:11:42,320 --> 00:11:47,280
+these sort of things align with the audience at large for the most part.
+
+179
+00:11:47,280 --> 00:11:50,600
+Like, I think I don't think there's been I can't think of anything where we've had an
+
+180
+00:11:50,600 --> 00:11:55,040
+opinion and most people disagree with it.
+
+181
+00:11:55,040 --> 00:11:58,600
+>> Yeah, that's right. I mean, there's obviously things that are divisive in some ways.
+
+182
+00:11:58,600 --> 00:12:02,440
+Like, there are people that absolutely love ray tracing or a bit cooler on that feature
+
+183
+00:12:02,440 --> 00:12:09,040
+and but then if you're talking about like something where we are definitely in the minority.
+
+184
+00:12:09,040 --> 00:12:15,440
+Um I'm not sure that I feel like between the two of us it's probably somewhere in the
+
+185
+00:12:15,440 --> 00:12:17,520
+middle most of the time. >> Yeah.
+
+186
+00:12:17,520 --> 00:12:19,520
+>> of like where gamers are at on a lot of things.
+
+187
+00:12:19,520 --> 00:12:23,720
+>> Yeah. Cuz like, you know, the VRAM thing, we want to see you know, graphics cards
+
+188
+00:12:23,720 --> 00:12:26,240
+come with more VRAM because it allows game developers to do more.
+
+189
+00:12:26,240 --> 00:12:31,320
+It improves games overall. It's better, but we we're certainly not saying you can't
+
+190
+00:12:31,320 --> 00:12:33,040
+game on an 8 GB VRAM graphics card.
+
+191
+00:12:33,040 --> 00:12:35,920
+Like, we've never said that. We've made it very clear that the vast majority of games
+
+192
+00:12:35,920 --> 00:12:40,640
+work on 8 GB cards. Yeah, we've met It's like when we have an opinion on a thing, it
+
+193
+00:12:40,640 --> 00:12:43,160
+doesn't just mean one certain thing.
+
+194
+00:12:43,160 --> 00:12:44,720
+It's like, again, very nuanced.
+
+195
+00:12:44,720 --> 00:12:46,960
+Same thing with the platform support, you know.
+
+196
+00:12:46,960 --> 00:12:48,480
+It's a feature we want to see have.
+
+197
+00:12:48,480 --> 00:12:51,600
+We think it should be a feature that all platforms should have.
+
+198
+00:12:51,600 --> 00:12:54,720
+But, if you don't have it, it's not instantly a deal breaker because there are other
+
+199
+00:12:54,720 --> 00:12:55,880
+things that can make up for that.
+
+200
+00:12:55,880 --> 00:13:03,000
+So, anyway. All right. How well have the Nvidia 3000, so like the GeForce 30 series,
+
+201
+00:13:03,000 --> 00:13:07,660
+and the AMD 7000 series GPUs aged?
+
+202
+00:13:07,920 --> 00:13:13,880
+How have they aged? I'd say they've aged better than possibly expected because of the
+
+203
+00:13:13,880 --> 00:13:18,720
+stagnation, especially like the affordable GPU stagnation.
+
+204
+00:13:18,720 --> 00:13:21,800
+>> Mhm. >> I think it's been pretty pretty serious.
+
+205
+00:13:21,800 --> 00:13:27,000
+>> Yeah, like there was there was a risk maybe 1 or 2 years ago that 8 GB cards would
+
+206
+00:13:27,000 --> 00:13:31,280
+very quickly just die almost immediately or like within a very short period of time
+
+207
+00:13:31,280 --> 00:13:36,680
+you'd see the vast majority of newer titles being completely unusable on those cards.
+
+208
+00:13:36,680 --> 00:13:38,320
+>> And they should have been.
+
+209
+00:13:38,320 --> 00:13:41,280
+>> Yes, I mean now you just get the sort of like low quality settings.
+
+210
+00:13:41,280 --> 00:13:45,720
+Let's nerf everything so it gets runs on 8 gigabyte GPU sort of thing because developers
+
+211
+00:13:45,720 --> 00:13:49,520
+have to do that otherwise the game doesn't run on most people's GPUs.
+
+212
+00:13:49,520 --> 00:13:56,440
+Um you know things like the three the the 3000 series RTX 3000 I'd say that has I think
+
+213
+00:13:56,440 --> 00:14:00,560
+Nvidia's done a better than expected job of supporting features on those cards.
+
+214
+00:14:00,560 --> 00:14:04,080
+I you know there are obviously question marks at the moment about things like >> [snorts]
+
+215
+00:14:04,080 --> 00:14:08,280
+>> frame generation not being supported on that card when it can run.
+
+216
+00:14:08,280 --> 00:14:11,480
+So you know a few questions you have to throw to Nvidia on that one.
+
+217
+00:14:11,480 --> 00:14:16,440
+But in terms of things like the latest DLSS features, you know, would I have expected
+
+218
+00:14:16,440 --> 00:14:21,240
+much more significant and advanced DLSS models to run on a 30 series card?
+
+219
+00:14:21,240 --> 00:14:25,640
+Probably not. So the fact that they've continued to support what I think is the most
+
+220
+00:14:25,640 --> 00:14:30,320
+crucial DLSS feature on cards as far back as the 20 series has made those cards last
+
+221
+00:14:30,320 --> 00:14:35,440
+pretty pretty well as opposed to just restricting like DLSS 4.5 upscaling to the 50
+
+222
+00:14:35,440 --> 00:14:38,120
+series. You can actually get that running on the old cards.
+
+223
+00:14:38,120 --> 00:14:42,640
+It doesn't run as fast as you might see on the newer model on the newer GPUs.
+
+224
+00:14:42,640 --> 00:14:46,080
+But the fact that it they support that I think is pretty good.
+
+225
+00:14:46,080 --> 00:14:49,240
+Um and that's also the case with things like ray reconstruction also works on those
+
+226
+00:14:49,240 --> 00:14:53,040
+cards. So that level of support I think's been good.
+
+227
+00:14:53,040 --> 00:14:55,920
+Um AMD probably not so much on the feature side.
+
+228
+00:14:55,920 --> 00:15:01,200
+They were kind of dragged kicking and screaming to support FSR 4 on those models.
+
+229
+00:15:01,200 --> 00:15:03,920
+Um you know they claimed that they were always going to support it or whatever or you
+
+230
+00:15:03,920 --> 00:15:06,400
+know we were working hard to make that feature work.
+
+231
+00:15:06,400 --> 00:15:11,320
+I think exposing them and making it clear that it could be done might have dragged them
+
+232
+00:15:11,320 --> 00:15:15,960
+into line a bit on that one. Um but the fact that it does work I guess has made those
+
+233
+00:15:15,960 --> 00:15:20,720
+cards more attractive. But were they talking about the 6000 series which currently doesn't
+
+234
+00:15:20,720 --> 00:15:23,100
+support FSR 4.1.
+
+235
+00:15:23,200 --> 00:15:28,760
+>> Yeah. >> Yeah, I think the um I think if you think about a GPU like the RTX 3080,
+
+236
+00:15:28,760 --> 00:15:31,160
+I think people would look back on that much more fondly.
+
+237
+00:15:31,160 --> 00:15:36,360
+I'm not just about 3080 Ti or a 3080, if it had 12 GB of VRAM, I think it would have
+
+238
+00:15:36,360 --> 00:15:40,240
+been much more useful for a lot of, you know, the newer technologies and and utilizing
+
+239
+00:15:40,240 --> 00:15:43,120
+them. So, I think that card would have aged a bit better.
+
+240
+00:15:43,120 --> 00:15:47,720
+Of course, they did launch it in an awkward time as well, so I guess that's what killed
+
+241
+00:15:47,720 --> 00:15:52,800
+that series largely because they would launch I think they launched and then shortly
+
+242
+00:15:52,800 --> 00:15:55,400
+after that everything went to hell with the cryptocurrency stuff.
+
+243
+00:15:55,400 --> 00:15:57,080
+It was like a month or two after.
+
+244
+00:15:57,080 --> 00:16:02,800
+>> I think if people could have gotten a 3080 10 GB for actually for $700, it would
+
+245
+00:16:02,800 --> 00:16:06,080
+people would have been maybe yeah, a bit more positive about it today.
+
+246
+00:16:06,080 --> 00:16:10,520
+>> Yeah, but I think if it had 12 GB of VRAM, people would be cuz I've I've heard from
+
+247
+00:16:10,520 --> 00:16:15,080
+heaps of you guys who had 3080s that have upgraded or want to upgrade because the VRAM
+
+248
+00:16:15,080 --> 00:16:19,160
+is a bit of a problem cuz it's like it doesn't fall into the same category as like the
+
+249
+00:16:19,160 --> 00:16:23,840
+more modern well, as much as the more modern 8 GB cards cuz it was a flagship card you're
+
+250
+00:16:23,840 --> 00:16:27,480
+expecting to use like higher quality textures and things like that.
+
+251
+00:16:27,480 --> 00:16:31,960
+And doing that with some of the more uh more modern rendering technologies, I don't
+
+252
+00:16:31,960 --> 00:16:36,160
+know, I'm hearing from you guys 10 GB is problematic, which probably makes sense.
+
+253
+00:16:36,160 --> 00:16:40,080
+But um >> Yeah, I just look at the question is they are saying the 7000 series which
+
+254
+00:16:40,080 --> 00:16:43,680
+actually wasn't released at the same time as the because the 7000 series was released
+
+255
+00:16:43,680 --> 00:16:48,480
+2 years after the 3. So, I think the 6000 series is the more >> definitely the more
+
+256
+00:16:48,480 --> 00:16:51,280
+relevant well, the 6000 series launched at the same time.
+
+257
+00:16:51,280 --> 00:16:55,640
+Yeah. And that again, they both came like the 6000 series that launch was a disaster
+
+258
+00:16:55,640 --> 00:17:02,280
+because the 6600 I think came in at $330 US, which at the time was horrifically poor
+
+259
+00:17:02,280 --> 00:17:06,480
+value, but it was pumped up from the cryptocurrency boom and then later they sold for
+
+260
+00:17:06,480 --> 00:17:08,640
+like $200 US or just under that.
+
+261
+00:17:08,640 --> 00:17:12,160
+>> Yeah, and those cards like those AMD GPUs, they obviously had a big strength where
+
+262
+00:17:12,160 --> 00:17:17,160
+there was enough VRAM on most of the models especially once you got to the 67 The 60
+
+263
+00:17:17,160 --> 00:17:21,600
+The 6700 was a good price. >> Next to yeah.
+
+264
+00:17:21,600 --> 00:17:24,280
+>> You know, it wasn't like it was a mid-range card.
+
+265
+00:17:24,280 --> 00:17:27,480
+They had higher-tier models that also had 16 GB of VRAM, which were good.
+
+266
+00:17:27,480 --> 00:17:29,960
+I mean, the 6700 had 12, didn't it?
+
+267
+00:17:29,960 --> 00:17:34,400
+Um but those cards, you know, there were times, especially post cryptocurrency, where
+
+268
+00:17:34,400 --> 00:17:36,560
+they were available for pretty good prices.
+
+269
+00:17:36,560 --> 00:17:41,040
+But the main thing that holds those cards back is their lack of feature support from
+
+270
+00:17:41,040 --> 00:17:45,240
+uh AMD. Nvidia's continued to support their cards for a lot longer with all the latest
+
+271
+00:17:45,240 --> 00:17:49,040
+features. And the upscaling side of things on those cards is very weak.
+
+272
+00:17:49,040 --> 00:17:54,080
+Of course, you can use like the modded versions of FSR 4 right now, but the official
+
+273
+00:17:54,080 --> 00:17:58,160
+support for uh something like FSR 4.1 can't come soon enough on a card like that.
+
+274
+00:17:58,160 --> 00:18:03,520
+>> Yeah, I wonder I wonder what a modern update between uh like an RX 6800 versus an
+
+275
+00:18:03,520 --> 00:18:08,640
+RTX 3070 looks like. >> Yeah, in terms of performance, it would certainly be interesting.
+
+276
+00:18:08,640 --> 00:18:11,360
+>> You got twice the VRAM on the Radeon card there, haven't you?
+
+277
+00:18:11,360 --> 00:18:17,440
+>> Yeah. But >> Mhm. >> especially when those once you actually get proper modern upscaling
+
+278
+00:18:17,440 --> 00:18:19,280
+support on that card. >> Mhm.
+
+279
+00:18:19,280 --> 00:18:22,080
+>> Cuz I think there there's kind of two angles with that content that make it interesting.
+
+280
+00:18:22,080 --> 00:18:25,320
+There's the performance side of things, like what could it just do at the same settings?
+
+281
+00:18:25,320 --> 00:18:29,760
+And then there's also like if you were using Nvidia's features on the 3070.
+
+282
+00:18:29,760 --> 00:18:31,560
+>> Mhm. >> First of all, does that work?
+
+283
+00:18:31,560 --> 00:18:35,240
+Like from the memory side of things if you start using frame generation.
+
+284
+00:18:35,240 --> 00:18:40,480
+But then how does that compare to AMD's cards with their sort of inadequate features?
+
+285
+00:18:40,480 --> 00:18:44,440
+Like where do you actually end up if you try and like maybe normalize quality or >> not
+
+286
+00:18:44,440 --> 00:18:49,000
+sure. >> Yeah, it'd be There's a few interesting things there, but who knows if we're
+
+287
+00:18:49,000 --> 00:18:51,160
+stuck on content. Maybe there's some content there for us.
+
+288
+00:18:51,160 --> 00:18:53,680
+>> Yep. >> Uh we'll answer the question in depth at some point.
+
+289
+00:18:53,680 --> 00:18:58,020
+>> Yeah, we'll see. Um as for how well they work in general,
+
+290
+00:18:58,040 --> 00:18:59,540
+fine.
+
+291
+00:18:59,800 --> 00:19:03,160
+I don't know. It's sort of like there's some good stuff and bad stuff, but >> Yep.
+
+292
+00:19:03,160 --> 00:19:07,360
+>> it I don't think there's anything that's out of typical either way on those cards.
+
+293
+00:19:07,360 --> 00:19:09,520
+>> Mhm. >> Um they're sort of they are what they are.
+
+294
+00:19:09,520 --> 00:19:12,920
+They're 5 years old No, 6 years old now.
+
+295
+00:19:12,920 --> 00:19:15,800
+Because they launched at the end of 2020, so we're is at 2026 now.
+
+296
+00:19:15,800 --> 00:19:19,240
+>> Yeah. >> 6 years old, you'd expect some aging and they have aged.
+
+297
+00:19:19,240 --> 00:19:22,840
+So, yeah. >> Sweet. >> So, yes.
+
+298
+00:19:22,840 --> 00:19:27,320
+Uh it's the fourth anniversary of your 4090 review in which you concluded >> We need
+
+299
+00:19:27,320 --> 00:19:32,480
+like a party popper. >> Until more GPUs arrive, it's hard to say just how good, dumb,
+
+300
+00:19:32,480 --> 00:19:35,360
+or bad value the RTX 4090 is.
+
+301
+00:19:35,360 --> 00:19:39,680
+What would your answer to that question be knowing everything that we do now?
+
+302
+00:19:39,680 --> 00:19:44,280
+So, it's some person who's dredged up your 4090 review to see what you said 4 years
+
+303
+00:19:44,280 --> 00:19:49,160
+ago and is now like, "Uh time to answer that question." >> Well, to be fair, I think
+
+304
+00:19:49,160 --> 00:19:51,680
+the question was answered 4 years ago.
+
+305
+00:19:51,680 --> 00:19:53,180
+So,
+
+306
+00:19:53,960 --> 00:19:58,200
+a bit of context, right? Nvidia led with their flagship card as they often do.
+
+307
+00:19:58,200 --> 00:20:01,000
+So, we got the RTX 4090 first.
+
+308
+00:20:01,000 --> 00:20:06,080
+Super duper expensive, high-end, very basically what I was saying was, this thing is
+
+309
+00:20:06,080 --> 00:20:08,440
+very impressive in terms of its performance.
+
+310
+00:20:08,440 --> 00:20:14,680
+Mighty fast, blows everything else that came before it out of the water, but it's stupidly
+
+311
+00:20:14,680 --> 00:20:17,880
+expensive. So, is it worth buying?
+
+312
+00:20:17,880 --> 00:20:22,240
+Is it good? We don't know because we haven't got the Radeon competition and we haven't
+
+313
+00:20:22,240 --> 00:20:24,800
+seen what the rest of the GeForce lineup has to offer.
+
+314
+00:20:24,800 --> 00:20:31,360
+So, if the RX uh sorry, if the RTX 4080 came in and it was slightly or it was significantly
+
+315
+00:20:31,360 --> 00:20:36,080
+cheaper, but only slightly slower as what we saw with like the previous generation,
+
+316
+00:20:36,080 --> 00:20:40,720
+whereas, you know, your 3090 was considered a dumb card because it wasn't that much
+
+317
+00:20:40,720 --> 00:20:44,040
+faster than the 3080, but it cost substantially more.
+
+318
+00:20:44,040 --> 00:20:48,480
+So, were we going to see that kind of situation repeat itself or not?
+
+319
+00:20:48,480 --> 00:20:50,960
+So, that that that's really all that comment was about.
+
+320
+00:20:50,960 --> 00:20:53,960
+The following month, we got the RTX 4080.
+
+321
+00:20:53,960 --> 00:21:01,160
+It was $400 US cheaper at $1,200 US and it offered about the same cost
+
+322
+00:21:01,160 --> 00:21:03,080
+per frame with like less VRAM and stuff.
+
+323
+00:21:03,080 --> 00:21:06,640
+So, it's like, "Well, if you're going to spend $1,200 US, do you just go all the way
+
+324
+00:21:06,640 --> 00:21:09,640
+to $1,600 US? A lot of people did.
+
+325
+00:21:09,640 --> 00:21:14,320
+So, it meant the 4080 kind of was better than what we thought it might have been because
+
+326
+00:21:14,320 --> 00:21:17,000
+the the 4090 was better. I don't know if I said that.
+
+327
+00:21:17,000 --> 00:21:18,400
+Cuz the 4080 was underwhelming.
+
+328
+00:21:18,400 --> 00:21:19,760
+That's what I'm trying to say.
+
+329
+00:21:19,760 --> 00:21:26,480
+So, and then the XT the 7900 XTX came along and in my words that was massively underwhelming.
+
+330
+00:21:26,480 --> 00:21:28,600
+Got a few notes here, but I I do recall this.
+
+331
+00:21:28,600 --> 00:21:33,840
+AMD claimed ahead of release that it would be 50 to 70% faster than the 6950 XT.
+
+332
+00:21:33,840 --> 00:21:37,560
+>> that. >> Uh and that was a real point of contention.
+
+333
+00:21:37,560 --> 00:21:41,560
+Based on that we polled with our audience what they thought it would be and they said
+
+334
+00:21:41,560 --> 00:21:45,280
+they thought it would be at least 50% faster based on AMD's claims and that was over
+
+335
+00:21:45,280 --> 00:21:47,720
+50,000 of you who voted on that.
+
+336
+00:21:47,720 --> 00:21:51,800
+In reality, we found it was on average 35% faster.
+
+337
+00:21:51,800 --> 00:21:54,960
+Um which again created this point of contention.
+
+338
+00:21:54,960 --> 00:21:58,880
+There was all these arguments, but what was quite humorous about all of that was AMD's
+
+339
+00:21:58,880 --> 00:22:05,440
+own review guide showed 43% which was less than 50 to 70%.
+
+340
+00:22:05,440 --> 00:22:09,920
+So, I don't know why AMD themselves were saying it was in the range of 50 to 70% when
+
+341
+00:22:09,920 --> 00:22:12,880
+their own review guide showed 43%.
+
+342
+00:22:12,880 --> 00:22:17,000
+Like that's kind of a selective way of going about that, but I guess that's marketing.
+
+343
+00:22:17,000 --> 00:22:19,160
+AMD used to do a lot of that.
+
+344
+00:22:19,160 --> 00:22:22,280
+It's blow up blown up in their face time and time again, but again they did the same
+
+345
+00:22:22,280 --> 00:22:24,600
+thing with Zen 5. So, have they learned their lesson?
+
+346
+00:22:24,600 --> 00:22:32,280
+I don't know. Um So, with the with the 7000 series at their MSRP
+
+347
+00:22:32,280 --> 00:22:38,640
+launch prices being very underwhelming and the 4080 being like similar value to the
+
+348
+00:22:38,640 --> 00:22:44,560
+4090, we got our answer like a month or two after release and that was that the 4090
+
+349
+00:22:44,560 --> 00:22:51,640
+was like just fine in an in an underwhelming world of GPUs.
+
+350
+00:22:51,640 --> 00:22:55,640
+And obviously since then it's aged quite well because everything since then has been
+
+351
+00:22:55,640 --> 00:23:01,000
+somewhat underwhelming. So, when all your predecessors end up being very underwhelming,
+
+352
+00:23:01,000 --> 00:23:04,440
+it's like you know, if I replace Tim with some guy that does a worse job, I'm like,
+
+353
+00:23:04,440 --> 00:23:09,280
+"Damn, Tim wasn't that I cuz I think Tim's quite bad." And if I replace him with someone
+
+354
+00:23:09,280 --> 00:23:11,240
+who proves to be worse, I'm joking.
+
+355
+00:23:11,240 --> 00:23:13,760
+Go People don't People do >> People do not take that as a joke.
+
+356
+00:23:13,760 --> 00:23:17,040
+>> They do not get that Oh, just to get derailed here.
+
+357
+00:23:17,040 --> 00:23:20,800
+Funniest thing ever on the Gears of War E-Day content.
+
+358
+00:23:20,800 --> 00:23:25,520
+>> Yeah. >> You know, I I I took a jab at the audience like as a joke.
+
+359
+00:23:25,520 --> 00:23:29,840
+>> Oh, yeah, yeah. >> About the cuz people genuinely jumped in the comments and were
+
+360
+00:23:29,840 --> 00:23:34,640
+like, "This is a cash grab. The developer sucks." But and we're like, "It's It's if
+
+361
+00:23:34,640 --> 00:23:37,880
+you own the game, it's free." >> Yeah, that was related to the Witcher 3 remastered,
+
+362
+00:23:37,880 --> 00:23:40,080
+yeah. >> Witcher 3 remastered, it was free.
+
+363
+00:23:40,080 --> 00:23:44,400
+And people were abusing the developer for doing a a remastered cash grab.
+
+364
+00:23:44,400 --> 00:23:46,160
+But if you own the game, it was free.
+
+365
+00:23:46,160 --> 00:23:47,920
+And so I made a joke about that.
+
+366
+00:23:47,920 --> 00:23:51,640
+And I had a couple of people like saying, "You know, you're showing your true colors
+
+367
+00:23:51,640 --> 00:23:55,600
+here by attacking your audience and belittling them." And I'm like, "It was meant as
+
+368
+00:23:55,600 --> 00:23:57,880
+a a bit of a fun light heart hearted jab.
+
+369
+00:23:57,880 --> 00:24:01,160
+It was a It was a joke." >> Those comments were very silly on the Witcher 3.
+
+370
+00:24:01,160 --> 00:24:02,660
+>> I
+
+371
+00:24:03,640 --> 00:24:06,720
+said to one guy, I said to him I said, "But I was being sarcastic.
+
+372
+00:24:06,720 --> 00:24:10,920
+Like I was joking." And he's like, "It didn't come across as sarcasm to me." And I said
+
+373
+00:24:10,920 --> 00:24:12,820
+to him it literally said sarcasm on the screen.
+
+374
+00:24:12,820 --> 00:24:15,000
+[laughter] And he's like, "Oh, >> people just yeah.
+
+375
+00:24:15,000 --> 00:24:17,840
+>> So yeah, I'm joking. I think Tim does a wonderful job.
+
+376
+00:24:17,840 --> 00:24:23,120
+I very much appreciate him. But if I didn't appreciate him and thought he was crap and
+
+377
+00:24:23,120 --> 00:24:27,600
+replaced him with someone else who did a worse job, I'd be like, "Yeah, damn.
+
+378
+00:24:27,600 --> 00:24:33,040
+The the 4090 that was Tim wasn't that bad." >> Yeah, I think a lot of people would have
+
+379
+00:24:33,040 --> 00:24:37,240
+thought that the 4090 like in the 50 series you would have gotten 4090 pricing for a
+
+380
+00:24:37,240 --> 00:24:39,120
+lot lower than you've ended up getting.
+
+381
+00:24:39,120 --> 00:24:41,200
+>> Well, no, you did 5070. >> Oh, of course.
+
+382
+00:24:41,200 --> 00:24:46,880
+Sorry. Yeah, I I forgot to enable multi-frame generation with uh 6X mode in my my analysis
+
+383
+00:24:46,880 --> 00:24:49,320
+there. >> Correct your editorial direction, Tim.
+
+384
+00:24:49,320 --> 00:24:54,160
+>> With the 4090 with the 40 series as well, a lot of the series ended up and AMD series,
+
+385
+00:24:54,160 --> 00:24:56,200
+the whole lineup ended up very underwhelming.
+
+386
+00:24:56,200 --> 00:25:02,200
+I think when we made a podcast around that time ranking all of the GPUs from that series
+
+387
+00:25:02,200 --> 00:25:04,200
+>> Hang on. Hang on. Sorry to interrupt you.
+
+388
+00:25:04,200 --> 00:25:12,000
+Come I'm I distinctly recall you making a post on X that had a lot of poop emojis.
+
+389
+00:25:12,000 --> 00:25:15,000
+>> Yes, we did do that. >> Yeah, you know you did do that.
+
+390
+00:25:15,000 --> 00:25:18,080
+>> Yeah, yeah. A lot of the lineup got got some poop emojis.
+
+391
+00:25:18,080 --> 00:25:20,272
+>> It was like a ranking thing.
+
+392
+00:25:20,272 --> 00:25:23,920
+>> [laughter] >> That was >> Some of them got a lot of poop emojis like three or four.
+
+393
+00:25:23,920 --> 00:25:25,560
+Yeah, maybe we can find that bring that up.
+
+394
+00:25:25,560 --> 00:25:26,520
+>> Oh, we're going to put that on the screen.
+
+395
+00:25:26,520 --> 00:25:29,960
+It's so good. >> In the podcast where we were rank we went through and we ranked all
+
+396
+00:25:29,960 --> 00:25:35,280
+the GPUs in that series. We put the 4090 in first place because it was fast.
+
+397
+00:25:35,280 --> 00:25:38,840
+It wasn't you know, in terms of cost per frame and stuff it made sense.
+
+398
+00:25:38,840 --> 00:25:43,240
+And so much of the lineup was underwhelming that it just almost by default became the
+
+399
+00:25:43,240 --> 00:25:44,840
+best option. >> Well, we thought so.
+
+400
+00:25:44,840 --> 00:25:50,340
+We copped a lot of flack for that because we're out of touch entitled YouTubers.
+
+401
+00:25:50,360 --> 00:25:54,040
+I we gave our reasons which I thought were valid, reasonable, and whatnot.
+
+402
+00:25:54,040 --> 00:25:55,760
+But yeah, we did upset quite a lot of people.
+
+403
+00:25:55,760 --> 00:25:59,400
+>> We did upset people, but I think I stand by that considering everything that we know
+
+404
+00:25:59,400 --> 00:26:01,880
+now >> Mhm. >> And cuz this is what the question was about.
+
+405
+00:26:01,880 --> 00:26:04,560
+Considering what we know now >> I think we got that one right.
+
+406
+00:26:04,560 --> 00:26:08,240
+>> Yeah, so >> So >> very forgettable generation that generation.
+
+407
+00:26:08,240 --> 00:26:12,160
+>> So to further answer your question, not only did I answer this like seriously this
+
+408
+00:26:12,160 --> 00:26:14,440
+guy we think he I'm I'm joking.
+
+409
+00:26:14,440 --> 00:26:16,600
+>> We answered >> Sarcasm sarcasm on the screen.
+
+410
+00:26:16,600 --> 00:26:21,920
+But But we did answer this question like a month or two after the release with the following
+
+411
+00:26:21,920 --> 00:26:22,920
+reviews. >> the following reviews.
+
+412
+00:26:22,920 --> 00:26:26,640
+>> And then we further answered it again in the podcast where we ranked the GPUs and
+
+413
+00:26:26,640 --> 00:26:29,080
+we ended up putting the 4090 as the best of the generation.
+
+414
+00:26:29,080 --> 00:26:33,000
+So I think that one's like We've shut the book on that one.
+
+415
+00:26:33,000 --> 00:26:35,560
+>> Yep. Yeah, it's done. >> All right, let's move on.
+
+416
+00:26:35,560 --> 00:26:41,020
+Uh how can I meaningfully upgrade my performance during this apocalypse?
+
+417
+00:26:41,120 --> 00:26:45,880
+Well, >> you can't. >> Yeah, I mean >> No, I mean the only component that makes sense
+
+418
+00:26:45,880 --> 00:26:50,200
+is a CPU, right? >> Yeah, so if you've got a reasonable GPU already like even like Like
+
+419
+00:26:50,200 --> 00:26:54,680
+if it's an RTX 5060 and you're playing a game like Fortnite or Valorant or whatever,
+
+420
+00:26:54,680 --> 00:27:00,120
+and you want to hit those high FPS numbers, and you're CPU-limited, then if you have
+
+421
+00:27:00,120 --> 00:27:03,960
+a CPU that can be slotted into your platform, you are in luck, because you will get
+
+422
+00:27:03,960 --> 00:27:09,600
+um You know, I had a friend who had uh he's And this is the classic we see.
+
+423
+00:27:09,600 --> 00:27:13,920
+So, I've got a friend who's a mad He's actually like almost pro-level Fortnite player,
+
+424
+00:27:13,920 --> 00:27:18,720
+so very into it, plays in all the competitive cups and whatever, and he was getting
+
+425
+00:27:18,720 --> 00:27:24,480
+like 100 FPS. >> Mhm. >> And he had uh he recently upgraded his GPU, cuz he thought
+
+426
+00:27:24,480 --> 00:27:27,840
+that would be the problem, cuz he's not like tech-savvy hardware guy.
+
+427
+00:27:27,840 --> 00:27:32,680
+He's a mad gamer. He had a GeForce RTX 5060.
+
+428
+00:27:32,680 --> 00:27:36,200
+>> Mhm. >> And he's in the performance mode at 1080p.
+
+429
+00:27:36,200 --> 00:27:37,440
+And he's getting like 100 FPS.
+
+430
+00:27:37,440 --> 00:27:41,880
+Now, that GPU could probably render 5-600 FPS under those conditions.
+
+431
+00:27:41,880 --> 00:27:46,220
+He had a Ryzen 5 8400.
+
+432
+00:27:46,280 --> 00:27:48,900
+What was it? The >> Ooh.
+
+433
+00:27:50,480 --> 00:27:57,040
+Ooh. >> we put a we bought a 7800 X3D, slotted that in there, and now it's doing like
+
+434
+00:27:57,040 --> 00:27:59,220
+5-600 FPS.
+
+435
+00:27:59,960 --> 00:28:04,240
+>> Yeah, so for for those configurations, I mean, I would say at this point probably
+
+436
+00:28:04,240 --> 00:28:08,200
+hold off a little bit on the CPU upgrades just because next-gen CPUs at the start of
+
+437
+00:28:08,200 --> 00:28:10,800
+next year most likely. >> They haven't dropped them massively in price.
+
+438
+00:28:10,800 --> 00:28:12,360
+Like, they're not dirt cheap.
+
+439
+00:28:12,360 --> 00:28:16,120
+>> Then yeah, unless you see crazy Black Friday deals or whatever, then >> And we're
+
+440
+00:28:16,120 --> 00:28:19,880
+not at the end of Like, if we were at the end of AM5 socket or nearing the end, and
+
+441
+00:28:19,880 --> 00:28:24,680
+there was cheap 7800 X3Ds, and they were like the second-last, I'd say get one of those,
+
+442
+00:28:24,680 --> 00:28:27,200
+cuz the new ones are going to launch and be expensive, and it's going to take a while
+
+443
+00:28:27,200 --> 00:28:30,520
+for them to filter down. Those CPUs will then become unavailable, and you won't have
+
+444
+00:28:30,520 --> 00:28:33,840
+a choice. Kind of like what we saw with the 5800 X3D.
+
+445
+00:28:33,840 --> 00:28:38,960
+And that will be a lesson to you guys on AM5 when we get to the final generation, and
+
+446
+00:28:38,960 --> 00:28:43,520
+you see a repeat of the 5800 X3D, whatever that ends up being, and they if they do slash
+
+447
+00:28:43,520 --> 00:28:49,120
+the price on that, I'd say that'll quite clearly um signal buy that CPU, maybe buy a
+
+448
+00:28:49,120 --> 00:28:53,240
+couple of them cuz you'll probably make out like a bandit because they'll end up stopping
+
+449
+00:28:53,240 --> 00:28:58,440
+production. It'll be a new socket platform you probably have to upgrade to um DDR6 memory
+
+450
+00:28:58,440 --> 00:29:01,000
+and all that and that'll be really expensive and yeah.
+
+451
+00:29:01,000 --> 00:29:04,000
+>> Yeah, do the Lego thing. Buy a second set of whatever you want, keep it new in the
+
+452
+00:29:04,000 --> 00:29:06,920
+box and it like doubles in value once it's discontinued.
+
+453
+00:29:06,920 --> 00:29:10,440
+>> If you hadn't done that with a 5800X3D, you would have done really well, right?
+
+454
+00:29:10,440 --> 00:29:14,720
+>> So, I think you know, for GPUs you can rule out pretty much everything as being reasonable.
+
+455
+00:29:14,720 --> 00:29:18,800
+The 9070 XT and 9070 probably the most reasonable cards.
+
+456
+00:29:18,800 --> 00:29:23,960
+They're not that much over the MSRP, but they're still over and they're old products.
+
+457
+00:29:23,960 --> 00:29:26,280
+They they were released over a year ago.
+
+458
+00:29:26,280 --> 00:29:31,080
+So, whether that you have to make a value judgment with those type of GPUs, but then
+
+459
+00:29:31,080 --> 00:29:33,760
+most of the other the rest of the lineup is like very expensive.
+
+460
+00:29:33,760 --> 00:29:37,600
+And even those cards are still they're over $700 US.
+
+461
+00:29:37,600 --> 00:29:44,080
+Maybe the the seven RX 9070 is maybe 650, but you're still talking like fairly high
+
+462
+00:29:44,080 --> 00:29:48,320
+prices for a GPU. I would say and I think I said this in another part of the Q&A of
+
+463
+00:29:48,320 --> 00:29:50,980
+this this series in October,
+
+464
+00:29:51,040 --> 00:29:58,400
+buy a display. If you're if you're using an old LCD panel like a 1440p 144 Hz IPS
+
+465
+00:29:58,400 --> 00:30:02,800
+from several years ago, maybe 5 years ago, grab yourself a new OLED panel.
+
+466
+00:30:02,800 --> 00:30:06,680
+They have benefits for all types of gamer, whether you're playing single player or multiplayer
+
+467
+00:30:06,680 --> 00:30:12,440
+games. >> Yep. >> You can get a 240 Hz plus OLED for like if you don't want HDR, you
+
+468
+00:30:12,440 --> 00:30:16,120
+can get them for like $300, with HDR for like $400.
+
+469
+00:30:16,120 --> 00:30:19,880
+Um we've got some recent roundups on Monitors Unboxed that cover all of that, but essentially
+
+470
+00:30:19,880 --> 00:30:24,520
+for a fairly modest price, if you're looking at like a GPU comparison, $400 gets you
+
+471
+00:30:24,520 --> 00:30:29,600
+like nothing these days. Whereas it can get you like a 280 Hz 1440p OLED.
+
+472
+00:30:29,600 --> 00:30:33,200
+You're going to get much better image quality for single player games, HDR if you haven't
+
+473
+00:30:33,200 --> 00:30:36,480
+experienced that before. And then for multiplayer games, you'll be getting a higher
+
+474
+00:30:36,480 --> 00:30:39,440
+refresh rate with faster response times, so it'll be much clearer for you.
+
+475
+00:30:39,440 --> 00:30:42,280
+>> Well, yeah, to speak to that cuz there is a quite a lot of truth in that.
+
+476
+00:30:42,280 --> 00:30:48,040
+I have a friend who has a 165 hertz like I think it's an IPS panel or something and
+
+477
+00:30:48,040 --> 00:30:52,440
+he came over here recently to get something he brought his PC cuz I was going to help
+
+478
+00:30:52,440 --> 00:30:55,880
+him like get secure boot working so he could play in some competitions.
+
+479
+00:30:55,880 --> 00:31:01,600
+That side quest unimportant. I set him up on that the >> Oh, the big OLED yeah, the
+
+480
+00:31:01,600 --> 00:31:06,200
+48 inch or 42 inch one. >> that's only is that >> That's 144 hertz I think.
+
+481
+00:31:06,200 --> 00:31:08,040
+>> Yeah, so the lower refresh rate.
+
+482
+00:31:08,040 --> 00:31:12,240
+He was blown away by how smooth that was compared to his panel at home.
+
+483
+00:31:12,240 --> 00:31:18,400
+It'll be a cheaper like a cheaper >> Yeah, cuz basically with OLED refresh rates the
+
+484
+00:31:18,400 --> 00:31:21,000
+equivalent to an LCD is about 1.5 times higher.
+
+485
+00:31:21,000 --> 00:31:26,440
+So if you've got a 240 hertz OLED, you'll get the same clarity as a 360 hertz LCD.
+
+486
+00:31:26,440 --> 00:31:28,400
+That's because of the response time difference.
+
+487
+00:31:28,400 --> 00:31:30,160
+That's generally what you'll experience.
+
+488
+00:31:30,160 --> 00:31:33,760
+>> Yeah. >> So if if if what he means by smoothness is he moves the mouse and he sees
+
+489
+00:31:33,760 --> 00:31:35,080
+the sort of clarity on screen.
+
+490
+00:31:35,080 --> 00:31:36,720
+>> Yeah, that's what he was blown away by.
+
+491
+00:31:36,720 --> 00:31:37,720
+>> it will look a lot clearer.
+
+492
+00:31:37,720 --> 00:31:42,240
+So that 144 hertz monitor is probably the equivalent of around just over 200 hertz.
+
+493
+00:31:42,240 --> 00:31:45,360
+>> Yeah. >> Almost 240 hertz LCD which will be higher than what he had which is why
+
+494
+00:31:45,360 --> 00:31:49,840
+he thinks it's so good. >> again not like a super hardware savvy guy but very into his
+
+495
+00:31:49,840 --> 00:31:55,360
+competitive fast-paced gaming and he couldn't get over how good that screen was like
+
+496
+00:31:55,360 --> 00:31:58,120
+blown away by it. Like obviously it's a bit too big.
+
+497
+00:31:58,120 --> 00:32:01,680
+>> It's big yeah and it's not not optimized for competitive gaming that specific.
+
+498
+00:32:01,680 --> 00:32:04,880
+>> just he felt like his PC was much faster.
+
+499
+00:32:04,880 --> 00:32:06,880
+>> Yeah. >> Which I I was quite surprised by.
+
+500
+00:32:06,880 --> 00:32:08,997
+>> Just wait till he gets a 500 hertz OLED.
+
+501
+00:32:08,997 --> 00:32:11,840
+>> [laughter] >> He'll be completely blown away by how different that is.
+
+502
+00:32:11,840 --> 00:32:17,240
+>> Well, it's it's funny because I remember when I got the 144 hertz IPS panels world
+
+503
+00:32:17,240 --> 00:32:20,560
+of difference obviously. Cuz remember I wait yeah going back the years remember how
+
+504
+00:32:20,560 --> 00:32:23,440
+I had to hold out until I got the 32 inch 4K.
+
+505
+00:32:23,440 --> 00:32:24,840
+So that was like a big milestone.
+
+506
+00:32:24,840 --> 00:32:29,480
+I finally got that really fast I use it daily but I now have a 240 hertz OLED.
+
+507
+00:32:29,480 --> 00:32:34,440
+>> Mhm. >> And I don't know when I went from that to that I was like yeah, it's definitely
+
+508
+00:32:34,440 --> 00:32:37,880
+smoother and faster but it didn't seem that noticeable.
+
+509
+00:32:37,880 --> 00:32:41,560
+I'll be honest. I was a little bit underwhelmed.
+
+510
+00:32:41,560 --> 00:32:45,240
+But now that I've got used to that, I gamed on those playing the same games the other
+
+511
+00:32:45,240 --> 00:32:47,960
+day, and it felt so slow. >> Yeah.
+
+512
+00:32:47,960 --> 00:32:49,520
+>> So unbelievably slow. >> Yeah.
+
+513
+00:32:49,520 --> 00:32:52,600
+But what how weird is that though when I went from that to that, I didn't really notice
+
+514
+00:32:52,600 --> 00:32:57,800
+the upgrade, but then after a year of gaming on that, then going back, it now feels
+
+515
+00:32:57,800 --> 00:32:59,360
+radically It's a bit weird. >> Yeah.
+
+516
+00:32:59,360 --> 00:33:06,040
+I I always find with with a low a move from a lower refresh rate like 60 up to 120 or
+
+517
+00:33:06,040 --> 00:33:11,520
+whatever, I find that it's much pretty obvious immediately going up, but once you start
+
+518
+00:33:11,520 --> 00:33:15,040
+getting to the higher refresh rates, even if you're doing the same doubling of refresh
+
+519
+00:33:15,040 --> 00:33:20,080
+rates. Let's say you go from you know, 120 to 240, which is the same doubling as 60
+
+520
+00:33:20,080 --> 00:33:24,600
+to 120. >> Yeah. >> Um so again, like latency is halved, refresh rate is halved, all
+
+521
+00:33:24,600 --> 00:33:29,400
+that sort of thing. I find it much easier to notice the difference going backwards at
+
+522
+00:33:29,400 --> 00:33:35,040
+those and I find that again once using like a 480 Hz panel going back to 240, the immediate
+
+523
+00:33:35,040 --> 00:33:37,960
+jump up, I'm like I don't I'm not really seeing too much of a difference.
+
+524
+00:33:37,960 --> 00:33:42,160
+Once I start getting used to it, I'm sort of it's almost like my muscle memory is like
+
+525
+00:33:42,160 --> 00:33:47,920
+adjusting to the new experiences of like how quickly things open and how much mouse
+
+526
+00:33:47,920 --> 00:33:52,800
+lag I'm getting, then once I go that step back, it's kind of like I've got brain fog.
+
+527
+00:33:52,800 --> 00:33:55,400
+>> Yeah. >> It's like I'm sick or something's not quite right.
+
+528
+00:33:55,400 --> 00:33:59,280
+>> Because I kept I kept checking that I was actually at 144 Hz.
+
+529
+00:33:59,280 --> 00:34:03,600
+Like, "Oh, I must have got the refresh rate wrong." Like it didn't feel like 60 Hz,
+
+530
+00:34:03,600 --> 00:34:08,440
+but like it's is it gone to like I don't know, some other Anyway, yeah, I absolutely
+
+531
+00:34:08,440 --> 00:34:13,520
+that was my experience. I couldn't believe how slow the 144 Hz IPS panels felt, which
+
+532
+00:34:13,520 --> 00:34:16,560
+I I can't believe I'm saying that, but yeah, going from >> Yeah.
+
+533
+00:34:16,560 --> 00:34:19,720
+>> the 240 Hz OLED is just wild.
+
+534
+00:34:19,720 --> 00:34:23,080
+>> I mean, there's there are some weird brain biology reasons.
+
+535
+00:34:23,080 --> 00:34:26,720
+There's a bunch of different thresholds for like human vision that get triggered at
+
+536
+00:34:26,720 --> 00:34:29,800
+certain points. So like you'll see certain like flickering effects.
+
+537
+00:34:29,800 --> 00:34:33,399
+There's a a next level that you get to that once you get over that, you'll no longer
+
+538
+00:34:33,399 --> 00:34:36,080
+notice flickering effects and things like that.
+
+539
+00:34:36,080 --> 00:34:41,600
+But once you hit certain you know, once the obvious visual stuff is eliminated like
+
+540
+00:34:41,600 --> 00:34:45,840
+you know, as you step up 60 to 120 so obvious it's so much smoother, you start getting
+
+541
+00:34:45,840 --> 00:34:50,000
+into the more subconscious triggers and stuff that can make a difference once you go
+
+542
+00:34:50,000 --> 00:34:53,919
+backwards because you previously were above a threshold and then you move back to being
+
+543
+00:34:53,919 --> 00:34:58,760
+below. So subconsciously you're you start to notice things you weren't noticing previously.
+
+544
+00:34:58,760 --> 00:35:00,360
+So that's the reason why those sorts of things happen.
+
+545
+00:35:00,360 --> 00:35:03,160
+But anyway, >> To Yeah, I was just going to say quickly circle back, right?
+
+546
+00:35:03,160 --> 00:35:05,160
+Let's say the person wants a GPU upgrade.
+
+547
+00:35:05,160 --> 00:35:08,480
+>> Yeah. >> Are we recommending cuz we've often said, you know, hold out wait at this
+
+548
+00:35:08,480 --> 00:35:09,720
+point things have got so stupid.
+
+549
+00:35:09,720 --> 00:35:13,600
+I think we would certainly say that for GeForce GPUs because there is the better more
+
+550
+00:35:13,600 --> 00:35:15,880
+attractive Radeon alternative.
+
+551
+00:35:15,880 --> 00:35:20,360
+Like I absolutely wouldn't say get a 16 GB 5060 Ti in favor of a 970 XT.
+
+552
+00:35:20,360 --> 00:35:21,800
+That's madness in my opinion.
+
+553
+00:35:21,800 --> 00:35:23,200
+>> Not at current pricing, no.
+
+554
+00:35:23,200 --> 00:35:28,240
+>> So if if they if someone was interested in 970 XT levels of performance, they were
+
+555
+00:35:28,240 --> 00:35:33,560
+coming from something quite slow so that would really redefine their gaming experience.
+
+556
+00:35:33,560 --> 00:35:38,400
+And we know that next gen GPUs are likely well, at least a year away.
+
+557
+00:35:38,400 --> 00:35:44,120
+And pricing is at the at the moment only getting worse every few months.
+
+558
+00:35:44,120 --> 00:35:48,280
+Would you say just take the plunge now, enjoy the next 12 months not having to worry
+
+559
+00:35:48,280 --> 00:35:51,320
+about it in game on your 970 XT?
+
+560
+00:35:51,320 --> 00:35:56,000
+Or cuz obviously it's a highly it depends the person's financial situation, what they're
+
+561
+00:35:56,000 --> 00:36:00,000
+gaming with, whatever. It it really does depend.
+
+562
+00:36:00,000 --> 00:36:05,760
+>> So I think Yeah, I I it's difficult because as you mentioned historically we've always
+
+563
+00:36:05,760 --> 00:36:08,160
+said once GPU prices are bad, just wait.
+
+564
+00:36:08,160 --> 00:36:12,600
+Because eventually things will be different or maybe go down in price.
+
+565
+00:36:12,600 --> 00:36:16,840
+I think the only reason you should be waiting now is if you are willing to spend the
+
+566
+00:36:16,840 --> 00:36:20,840
+same price and you're taking a gamble that what you'll get will be faster.
+
+567
+00:36:20,840 --> 00:36:24,800
+That's the only reason I'd be waiting because I don't think that what you'll see is
+
+568
+00:36:24,800 --> 00:36:27,720
+let's say a 970 XT will get cheaper.
+
+569
+00:36:27,720 --> 00:36:32,600
+I don't think we'll be sitting here at the end of 2027 and being like, "Wow, 9070XTs
+
+570
+00:36:32,600 --> 00:36:37,760
+are now $500. Isn't that great?" I think the only hope will be at the same price they'll
+
+571
+00:36:37,760 --> 00:36:41,760
+be replaced with a new model that has a faster GPU core.
+
+572
+00:36:41,760 --> 00:36:46,000
+So, essentially, what the hardware you're paying for, the memory still maybe expensive
+
+573
+00:36:46,000 --> 00:36:49,000
+or whatever, so maybe there's not too many gains there, but they're just giving you
+
+574
+00:36:49,000 --> 00:36:53,040
+a different GPU core, which is really what they can upgrade at the same sort of price.
+
+575
+00:36:53,040 --> 00:36:56,320
+So, I would say and especially because it's far enough away, like we're talking about
+
+576
+00:36:56,320 --> 00:36:57,820
+probably
+
+577
+00:36:58,000 --> 00:37:01,640
+18 months. >> Probably I was going to say at least 12.
+
+578
+00:37:01,640 --> 00:37:04,480
+>> I think we're halfway through the this GPU generation.
+
+579
+00:37:04,480 --> 00:37:08,160
+So, there's nothing on the immediate horizon you could sort of go, "Well, just wait
+
+580
+00:37:08,160 --> 00:37:13,240
+and maybe your dollar will be like the risk if if GPUs were coming let's say the start
+
+581
+00:37:13,240 --> 00:37:19,520
+of next year, the risk would be maybe a 9070XT performance will be slightly more expensive,
+
+582
+00:37:19,520 --> 00:37:23,560
+but you're sort of gambling that against the GPU you're getting will be faster for the
+
+583
+00:37:23,560 --> 00:37:29,520
+same price. And so, you just you might wait it out maybe take that $50 to $100 risk,
+
+584
+00:37:29,520 --> 00:37:32,880
+but we're talking about waiting a long time.
+
+585
+00:37:32,880 --> 00:37:34,200
+And so, who knows what could happen then?
+
+586
+00:37:34,200 --> 00:37:39,200
+So, it's almost at that point where you sort of just go, "Yeah, GP prices are bad, but
+
+587
+00:37:39,200 --> 00:37:44,040
+there's nothing we could definitively say is obviously going to trigger GP prices to
+
+588
+00:37:44,040 --> 00:37:49,800
+get better soon." Cuz when it when we're in the cryptocurrency era, there was that time
+
+589
+00:37:49,800 --> 00:37:55,480
+when you could look you know, you could see the cryptocurrency was sort of flailing
+
+590
+00:37:55,480 --> 00:38:01,640
+a bit. Like the the writing was on the wall and we also knew at the time that production
+
+591
+00:38:01,640 --> 00:38:06,920
+was at a very very high level for consumer GPUs because they were making consumer GPUs
+
+592
+00:38:06,920 --> 00:38:08,960
+to sell to cryptocurrency miners.
+
+593
+00:38:08,960 --> 00:38:10,840
+But in the AI boom, they're not doing that.
+
+594
+00:38:10,840 --> 00:38:15,400
+It's not like they're making tons of 5070s that are then just being sold for AI data
+
+595
+00:38:15,400 --> 00:38:18,520
+centers. They're actually just making a completely different product that they're selling
+
+596
+00:38:18,520 --> 00:38:24,760
+to data centers. So, we know that even if the GPU market suddenly you know, the AI boom
+
+597
+00:38:24,760 --> 00:38:29,360
+ended immediately, it's not like they'll suddenly be this glut of 5070s they've been
+
+598
+00:38:29,360 --> 00:38:33,120
+making selling to AI people who are now just available.
+
+599
+00:38:33,120 --> 00:38:35,040
+They they're actually reducing supply.
+
+600
+00:38:35,040 --> 00:38:37,000
+So, it's kind of a different scenario.
+
+601
+00:38:37,000 --> 00:38:40,320
+So, even if that sort of thing happened, I don't think suddenly like a 5070's going
+
+602
+00:38:40,320 --> 00:38:43,840
+to be flooded onto the market, you know, there's tons of them to buy.
+
+603
+00:38:43,840 --> 00:38:47,120
+So, I think that changes things a bit there as well.
+
+604
+00:38:47,120 --> 00:38:48,620
+So,
+
+605
+00:38:49,080 --> 00:38:53,520
+I don't what it's funny cuz I don't want to recommend buying like a $700 GPU right now,
+
+606
+00:38:53,520 --> 00:38:58,600
+but also like >> You want to give the best advice to the person, so >> Yeah, if we said
+
+607
+00:38:58,600 --> 00:39:02,200
+wait though and then someone gets burnt being like, "You said to wait, but like but
+
+608
+00:39:02,200 --> 00:39:07,480
+like a 9070 XT's a $1,000 now." and you're like Yeah, you know, we get those comments
+
+609
+00:39:07,480 --> 00:39:13,100
+a lot, so anyway. Is it better to upgrade from 1080p to 1440p
+
+610
+00:39:13,200 --> 00:39:18,360
+or upgrade my CPU and get high frame rates at 1080p even if the GPU is overkill for
+
+611
+00:39:18,360 --> 00:39:21,640
+1080p? So, for example, let's say the 5070.
+
+612
+00:39:21,640 --> 00:39:24,800
+So, if you're using a 5070 >> it depends question, right?
+
+613
+00:39:24,800 --> 00:39:28,080
+>> Yeah, I mean this depends on like multi the usual multiplayer versus single player
+
+614
+00:39:28,080 --> 00:39:34,080
+stuff. 5070 can throughput a lot of a lot of frames for multiplayer games.
+
+615
+00:39:34,080 --> 00:39:35,960
+So, you may as well just remain at 1080p, right?
+
+616
+00:39:35,960 --> 00:39:37,320
+If you're a multiplayer gamer.
+
+617
+00:39:37,320 --> 00:39:43,960
+>> Well, if you if you again, if you're playing Fortnite, Apex Legends, Counter-Strike,
+
+618
+00:39:43,960 --> 00:39:48,560
+Valorant, the list goes on. With a 5070 you can play at 4K and still get hundreds and
+
+619
+00:39:48,560 --> 00:39:52,720
+hundreds of FPS. You probably I mean, I would want to play at 1440p personally, but
+
+620
+00:39:52,720 --> 00:39:54,840
+then I'm not a >> Well, same, but I'm not a pro.
+
+621
+00:39:54,840 --> 00:39:58,720
+>> Yeah, um I don't even know what the pro gamer is playing at the moment, whether they're
+
+622
+00:39:58,720 --> 00:40:02,760
+playing at 1080p just for a frame rate thing or there's other advantages there.
+
+623
+00:40:02,760 --> 00:40:08,440
+I would think 1440p would be better, but again, I'm I'm not 100% sure on that, but working
+
+624
+00:40:08,440 --> 00:40:11,080
+under the assumption that you're not a pro gamer and most of the people in the audience
+
+625
+00:40:11,080 --> 00:40:17,120
+aren't pro gamers, uh in that scenario, I would get 1440p regardless of the situation.
+
+626
+00:40:17,120 --> 00:40:22,680
+Um >> Yeah, I I for most of the time, for most people, if I heard this scenario, I would
+
+627
+00:40:22,680 --> 00:40:27,720
+say the 1080p is quite outdated and you would get a pretty substantial improvement going
+
+628
+00:40:27,720 --> 00:40:32,400
+to 1440p. Not just from the res- like the resolution difference is substantial in my
+
+629
+00:40:32,400 --> 00:40:36,080
+opinion at a normal like 27-in monitor size.
+
+630
+00:40:36,080 --> 00:40:40,520
+>> difference to visuals. >> Even if you had like a 24-in 1080p screen, even just going
+
+631
+00:40:40,520 --> 00:40:46,480
+to like a 27-in it's bigger, it will be bigger and then resolution Um um and again,
+
+632
+00:40:46,480 --> 00:40:50,760
+like these days with the price of OLEDs in that range and even you know, there's affordable
+
+633
+00:40:50,760 --> 00:40:53,580
+1440p monitors for like $150
+
+634
+00:40:53,680 --> 00:40:56,880
+um that are like your baseline LCDs and stuff like that.
+
+635
+00:40:56,880 --> 00:41:02,640
+So, the upgrade's pretty affordable, pretty significant and it's interesting cuz I as
+
+636
+00:41:02,640 --> 00:41:06,040
+someone that's not a competitive gamer doesn't play a lot of multiplayer games, I have
+
+637
+00:41:06,040 --> 00:41:11,280
+read and looked at a lot of like videos, opinions of people who do play games on what
+
+638
+00:41:11,280 --> 00:41:16,880
+they use and there are there is a significant group of people who find the benefit from
+
+639
+00:41:16,880 --> 00:41:22,440
+1440p even for multiplayer. Um you know, like the resolution benefits give you advantages
+
+640
+00:41:22,440 --> 00:41:24,640
+for finding enemies and things like that.
+
+641
+00:41:24,640 --> 00:41:28,520
+>> think so at a distance. >> Um you know, it can separate detail a little bit better
+
+642
+00:41:28,520 --> 00:41:30,160
+cuz there's more detail on screen.
+
+643
+00:41:30,160 --> 00:41:34,640
+So, if an enemy's like peeking out behind a wall and you have a higher resolution, that
+
+644
+00:41:34,640 --> 00:41:38,880
+can potentially make you spot the enemy slightly earlier than on a 1080p monitor where
+
+645
+00:41:38,880 --> 00:41:41,920
+it's a bit blurry, a bit harder to identify things.
+
+646
+00:41:41,920 --> 00:41:46,840
+Um but I think the main reason why pro gamers were held back and were held to 1080p
+
+647
+00:41:46,840 --> 00:41:50,840
+is the 1080p monitors had historically had all the pro features.
+
+648
+00:41:50,840 --> 00:41:55,840
+So, like your really high refresh rates, your backlight strobing to improve clarity.
+
+649
+00:41:55,840 --> 00:42:00,760
+But what we're seeing in 2026 is a lot of a lot of that tech is moving up to 1440p.
+
+650
+00:42:00,760 --> 00:42:03,120
+>> Yeah, and also there's the hardware in general is more powerful as well.
+
+651
+00:42:03,120 --> 00:42:07,200
+So, you can hit 700 FPS for example at 1440p, don't have to go to 1080p.
+
+652
+00:42:07,200 --> 00:42:09,360
+>> Yeah, so you're not you're not struggling as much with that.
+
+653
+00:42:09,360 --> 00:42:11,080
+You've got upscaling this option as well.
+
+654
+00:42:11,080 --> 00:42:15,440
+So, you can run at the lower render resolutions while still outputting a quality that
+
+655
+00:42:15,440 --> 00:42:19,100
+sort of looks you know, it's giving you the detail of 1440p.
+
+656
+00:42:19,160 --> 00:42:23,280
+You know, you've got G-Sync Pulsar which is really great for strobing at 1440p, works
+
+657
+00:42:23,280 --> 00:42:28,600
+with all your adaptive sync. You've got OLEDs of course up to 500 Hz plus.
+
+658
+00:42:28,600 --> 00:42:34,520
+And you've also got I believe BenQ this year has released their like high quality pro
+
+659
+00:42:34,520 --> 00:42:38,320
+level backlight strobing on a 1440p panel for the first time.
+
+660
+00:42:38,320 --> 00:42:43,680
+So, all those things that used to be only available for 1080p are now becoming available
+
+661
+00:42:43,680 --> 00:42:47,480
+for 1440p because 1080p is you know, it's quickly dying.
+
+662
+00:42:47,480 --> 00:42:51,800
+That said, the other thing I've heard from 1080p gamers is they like the 24-in panel
+
+663
+00:42:51,800 --> 00:42:54,080
+size for field of view reasons.
+
+664
+00:42:54,080 --> 00:42:57,520
+So, they like the smaller panel because they can see more of it within >> It's easier
+
+665
+00:42:57,520 --> 00:42:59,520
+to get their face right up against it or like that.
+
+666
+00:42:59,520 --> 00:43:04,800
+That's a pro gamer strat. >> Yeah, so we we we are seeing or we are about to see 1080p
+
+667
+00:43:04,800 --> 00:43:09,440
+OLEDs released at 24.5 in in size like over 500 Hz.
+
+668
+00:43:09,440 --> 00:43:12,600
+But that's more of a size thing as opposed to the resolution.
+
+669
+00:43:12,600 --> 00:43:15,120
+It's more of the pro gamers demanding the smaller size.
+
+670
+00:43:15,120 --> 00:43:22,240
+So, uh um yeah, I would say for most people go to 1440p, see what it's
+
+671
+00:43:22,240 --> 00:43:25,640
+like, then go to the CPU upgrade at a later date.
+
+672
+00:43:25,640 --> 00:43:29,480
+And that does us for the October Q&A series or as I said at the start the question and
+
+673
+00:43:29,480 --> 00:43:31,960
+answer series. For some reason we just never say that.
+
+674
+00:43:31,960 --> 00:43:34,600
+We always just say Q&A as if people know what that means.
+
+675
+00:43:34,600 --> 00:43:37,320
+It's fairly obvious once you start watching the video.
+
+676
+00:43:37,320 --> 00:43:39,720
+Um but yeah, question and answer series.
+
+677
+00:43:39,720 --> 00:43:42,800
+>> Well, we used to say BTS but then there was that band so then we had to say behind
+
+678
+00:43:42,800 --> 00:43:45,080
+the scenes. >> Oh, that's right.
+
+679
+00:43:45,080 --> 00:43:46,520
+Yeah, cuz I was like, what do you mean by BTS?
+
+680
+00:43:46,520 --> 00:43:48,400
+But there's the Are they K-pop band?
+
+681
+00:43:48,400 --> 00:43:49,680
+I don't know too much about them.
+
+682
+00:43:49,680 --> 00:43:50,480
+>> Look, I didn't look into it.
+
+683
+00:43:50,480 --> 00:43:53,320
+It was just a comment that used to come up a lot so I was like, well fine, we'll we'll
+
+684
+00:43:53,320 --> 00:43:54,400
+change it if that makes sense.
+
+685
+00:43:54,400 --> 00:43:56,500
+>> Behind the scenes content.
+
+686
+00:43:56,760 --> 00:44:00,440
+Maybe people wanted to see us make content about the band BTS.
+
+687
+00:44:00,440 --> 00:44:02,760
+>> Could have been, yeah. Maybe that would have done better.
+
+688
+00:44:02,760 --> 00:44:04,120
+We probably should have pivoted.
+
+689
+00:44:04,120 --> 00:44:07,760
+If we hadn't pivoted back then, we wouldn't have to worry about this bloody DRAM crisis.
+
+690
+00:44:07,760 --> 00:44:09,360
+>> Yeah, it's a no DRAM crisis.
+
+691
+00:44:09,360 --> 00:44:12,840
+>> Opportunity missed. >> But didn't we would have had a problem there?
+
+692
+00:44:12,840 --> 00:44:15,880
+And this is the only BTS knowledge I know is that because they're Korean, they would
+
+693
+00:44:15,880 --> 00:44:17,960
+have had to do Korean military service.
+
+694
+00:44:17,960 --> 00:44:21,640
+And so there would have been a gap where we wouldn't be able to make any BTS content
+
+695
+00:44:21,640 --> 00:44:24,120
+because they're all doing military service.
+
+696
+00:44:24,120 --> 00:44:27,920
+So that would have been bad for us, sort of like a DRAM crisis, but a BTS crisis.
+
+697
+00:44:27,920 --> 00:44:30,680
+>> Yeah, maybe perhaps you're overthinking it too much.
+
+698
+00:44:30,680 --> 00:44:36,600
+I'm not sure. >> But anyway, we sliding doors moment, we did not become a BTS fan channel,
+
+699
+00:44:36,600 --> 00:44:38,520
+and instead we covered PC hardware.
+
+700
+00:44:38,520 --> 00:44:40,800
+And look look how well that's gone for us.
+
+701
+00:44:40,800 --> 00:44:43,120
+>> What could have been. >> What could have been.
+
+702
+00:44:43,120 --> 00:44:45,680
+Anyway, that's the end of the series.
+
+703
+00:44:45,680 --> 00:44:50,160
+Thanks for watching. We have our usual Patreon stuff, the YouTube join button.
+
+704
+00:44:50,160 --> 00:44:53,960
+If you sign up you can access to our Discord community, which has got all the all the
+
+705
+00:44:53,960 --> 00:44:55,800
+cool stuff. We've got good members in there.
+
+706
+00:44:55,800 --> 00:44:58,000
+Some bad members, but we won't name them right now.
+
+707
+00:44:58,000 --> 00:44:59,520
+>> cool, but it's still cool.
+
+708
+00:44:59,520 --> 00:45:02,440
+>> Well, maybe they're cooler than BTS.
+
+709
+00:45:02,440 --> 00:45:04,360
+>> Could be. >> Could be. Depends what you like.
+
+710
+00:45:04,360 --> 00:45:06,600
+>> Depends what you like. >> Do you like K-pop at all?
+
+711
+00:45:06,600 --> 00:45:08,760
+Cuz then our Discord members would be cooler, wouldn't they?
+
+712
+00:45:08,760 --> 00:45:12,200
+>> Could be. >> Yeah. Steve's not revealing his love of secret love of K-pop.
+
+713
+00:45:12,200 --> 00:45:14,760
+But we'll get that out of him in a future future Q&A.
+
+714
+00:45:14,760 --> 00:45:15,520
+>> Something to look forward to.
+
+715
+00:45:15,520 --> 00:45:17,200
+Make sure you're subscribed. >> Yeah.
+
+716
+00:45:17,200 --> 00:45:20,120
+Maybe you'll surprise me you're actually a fluent in Korean because you've watched so
+
+717
+00:45:20,120 --> 00:45:24,480
+many of those. >> Mhm. >> Um anyway, if you want some more silly antics like that, our
+
+718
+00:45:24,480 --> 00:45:26,040
+Discord community is the place to be.
+
+719
+00:45:26,040 --> 00:45:30,840
+And we get other cool benefits, some BTS behind the scenes content.
+
+720
+00:45:30,840 --> 00:45:33,120
+Um what else? Got the Q&A channel.
+
+721
+00:45:33,120 --> 00:45:34,920
+Get priority access for these sort of things.
+
+722
+00:45:34,920 --> 00:45:36,520
+And that'll just about do it.
+
+723
+00:45:36,520 --> 00:45:38,680
+Thanks for Thanks for listening.
+
+724
+00:45:38,680 --> 00:45:40,551
+Um I'm your host Tim. >> I'm your host Steve.
+
+725
+00:45:40,551 --> 00:45:42,940
+[music] >> See you in the next one.
+

@@ -1,0 +1,1184 @@
+1
+00:00:00,240 --> 00:00:07,200
+I just updated my benchmarks on the 9060 XT, 16 GB, 5060Ti, 16 GB, and 9070 GRE, and
+
+2
+00:00:07,200 --> 00:00:12,880
+you can compare them all in this video in the latest games of 2025 and 2026 at multiple
+
+3
+00:00:12,880 --> 00:00:19,920
+graphics settings, not just max settings, as well as native resolution and with upscaling.
+
+4
+00:00:19,920 --> 00:00:26,320
+And uh the GPU models I'm looking at here are the 9070 GRE Sapphire Pulse version and
+
+5
+00:00:26,320 --> 00:00:31,359
+the uh Asus Prime uh 9060 XT.
+
+6
+00:00:31,359 --> 00:00:36,399
+Uh and then the uh PNY 5060Ti 16 GB.
+
+7
+00:00:36,399 --> 00:00:41,040
+All of these were received as review samples and all of them are running at their out
+
+8
+00:00:41,040 --> 00:00:47,440
+of the box settings on a high-end 9800X 3D based uh system for benchmarking.
+
+9
+00:00:47,440 --> 00:00:51,520
+Now, some of you are just going to want the uh too long, didn't watch version of the
+
+10
+00:00:51,520 --> 00:00:56,079
+video. So, here's some uh overall results, and then we'll get back to the sideby-side
+
+11
+00:00:56,079 --> 00:00:57,600
+footage and some final thoughts.
+
+12
+00:00:57,600 --> 00:01:03,280
+So, if you look at the 5060 Ti and the 960 XT 16 GB head-to-head, this is their average
+
+13
+00:01:03,280 --> 00:01:05,600
+FPS in all of the tests that I ran here.
+
+14
+00:01:05,600 --> 00:01:12,000
+Again, it focuses on the latest games, 2025 and 2026, and native resolution and balance
+
+15
+00:01:12,000 --> 00:01:15,200
+level upscaling, FSR versus DLSS.
+
+16
+00:01:15,200 --> 00:01:21,360
+Uh, and then also looking at um some reduced graphics settings in addition to maximum
+
+17
+00:01:21,360 --> 00:01:24,000
+graphics settings in most games.
+
+18
+00:01:24,000 --> 00:01:29,759
+But that's a lot to process. So, another way you could look at this is the percentage
+
+19
+00:01:29,759 --> 00:01:33,680
+difference uh uh between the GPUs in each of those tests.
+
+20
+00:01:33,680 --> 00:01:38,880
+If you look at it that way, I've assigned the positive values to the advantage 5060Ti
+
+21
+00:01:38,880 --> 00:01:45,840
+and the negative values to a uh percentage deficit for the 5060 Ti against the 960 XT16
+
+22
+00:01:45,840 --> 00:01:51,680
+GB. You can see that the 5060 Ti is usually ahead, although it's typically in like a,
+
+23
+00:01:51,680 --> 00:01:58,320
+you know, 3 to 7% range, although does have some games with double-digit leads, especially
+
+24
+00:01:58,320 --> 00:02:02,560
+when path tracing, which is what the Cyberpunk test was used for.
+
+25
+00:02:02,560 --> 00:02:08,080
+However, on average, using the geomine for the average FPS in all the games uh puts
+
+26
+00:02:08,080 --> 00:02:15,360
+the 5060Ti 16 GB 7% faster than the 9060 XT 16 GB in this
+
+27
+00:02:15,360 --> 00:02:21,599
+suite of games. Now, [snorts] if you instead were more interested in how the 9070 GRE
+
+28
+00:02:21,599 --> 00:02:24,060
+stacks up against the 5060Ti,
+
+29
+00:02:24,239 --> 00:02:27,520
+uh that's uh also available here as well.
+
+30
+00:02:27,520 --> 00:02:32,239
+And honestly, that's the more fair comparison from a price perspective.
+
+31
+00:02:32,239 --> 00:02:37,599
+The 9070 GRE costs $550 and then up from there.
+
+32
+00:02:37,599 --> 00:02:44,720
+And the 5060Ti 16 GB also costs about well actually $565 and then goes up
+
+33
+00:02:44,720 --> 00:02:51,280
+from there. It seems like it's uh production is kind of reduced uh given the RAM prices
+
+34
+00:02:51,280 --> 00:02:53,360
+and everything like that being kind of out of control.
+
+35
+00:02:53,360 --> 00:02:59,840
+So, the 5060 Ti 16 GB uh costs actually more than the 9070 GRE in the current market.
+
+36
+00:02:59,840 --> 00:03:07,260
+And the 9060 XT 16 GB version is certainly the value leader here at $430
+
+37
+00:03:07,599 --> 00:03:12,080
+out of this lineup. So, certainly keep these prices in mind when we're looking at these
+
+38
+00:03:12,080 --> 00:03:17,680
+comparisons. So anyway, 9070 GRE, which is actually more the price match for the 5060
+
+39
+00:03:17,680 --> 00:03:24,879
+Ti 16 GB. Uh we can see those red bars generally well ahead of those green bars.
+
+40
+00:03:24,879 --> 00:03:29,440
+Uh and if we look at it as the percentage difference in each test, what we're seeing
+
+41
+00:03:29,440 --> 00:03:36,480
+here is that the 9070 GRE is on average 19% faster than the 5060Ti 16
+
+42
+00:03:36,480 --> 00:03:40,560
+GB, although not in path tracing.
+
+43
+00:03:40,560 --> 00:03:44,720
+uh where uh it the 5060 Ti uh is taking the lead.
+
+44
+00:03:44,720 --> 00:03:49,340
+The 9070 GRE uh trails by 11%.
+
+45
+00:03:49,360 --> 00:03:55,040
+However, the 5060 Ti is not really a path tracing powerhouse or anything like that.
+
+46
+00:03:55,040 --> 00:03:59,680
+Uh so, if this was the head-to-head, you'd probably think, "Wow, the 970 GRE is the
+
+47
+00:03:59,680 --> 00:04:05,280
+way to go." Uh but do remember that the real problem with the 9070 GRE isn't its matchup
+
+48
+00:04:05,280 --> 00:04:12,319
+with the 5060 Ti 16 GB. is that the 9070 nonGRE version starts to have
+
+49
+00:04:12,319 --> 00:04:15,200
+some models right here at $580.
+
+50
+00:04:15,200 --> 00:04:21,919
+So for only $30 more, you get a significantly more powerful GPU that has 16 GB of VRAM
+
+51
+00:04:21,919 --> 00:04:28,860
+instead of 12 on the GRE. Um, and then you could also compare against the 5070
+
+52
+00:04:28,880 --> 00:04:35,360
+uh from Nvidia at $600. Yes, it is $50 more uh but it's also more powerful.
+
+53
+00:04:35,360 --> 00:04:36,960
+You get the Nvidia feature set.
+
+54
+00:04:36,960 --> 00:04:41,440
+So, uh, there's some tough matchups there, and I've already done detailed head-to-head
+
+55
+00:04:41,440 --> 00:04:45,759
+videos that cover those matchups, but I do think it's important to bring it up here
+
+56
+00:04:45,759 --> 00:04:48,479
+when we're talking about the 9070 GRE.
+
+57
+00:04:48,479 --> 00:04:54,400
+But in today's video, we're f focusing on the uh, you know, 5060 Ti, 16 GB, 9060 XT
+
+58
+00:04:54,400 --> 00:04:59,759
+16 GB, and then throwing in that 9070 GRE here as well.
+
+59
+00:04:59,759 --> 00:05:03,840
+Now, if we want to look at the AMD products up against each other, we're seeing the
+
+60
+00:05:03,840 --> 00:05:07,919
+9070 GRE and the 9060 XT 16 GB.
+
+61
+00:05:07,919 --> 00:05:14,400
+Uh, I kind of used the lighter orange color for the GRE and the red for the 960 XT 16
+
+62
+00:05:14,400 --> 00:05:21,680
+GB. You can see that the GRE, despite having 12 GB of VRAM instead of 16, uh, is generally
+
+63
+00:05:21,680 --> 00:05:28,160
+noticeably faster. And if we look at it as a percentage difference, uh you can see that
+
+64
+00:05:28,160 --> 00:05:31,440
+on average it's about 28% faster.
+
+65
+00:05:31,440 --> 00:05:39,039
+Now, if we think of that as price scaling goes, it's 550 for the GRE uh versus 430
+
+66
+00:05:39,039 --> 00:05:46,400
+for the 960 XT6 GB. So, 28% more money for 28% more performance, although
+
+67
+00:05:46,400 --> 00:05:51,600
+losing 4 GB of VRAM. So, there's a little bit of uh trouble right there.
+
+68
+00:05:51,600 --> 00:05:58,000
+So basically, these GPUs are offering from AMD about the same performance per dollar,
+
+69
+00:05:58,000 --> 00:06:03,360
+but the issue is that the more expensive one is also offering you less VRAM.
+
+70
+00:06:03,360 --> 00:06:07,680
+So to make up for having less VRAM, I think it would make sense for it to come in at
+
+71
+00:06:07,680 --> 00:06:14,080
+a lower price. I think overall the 9070 GRE uh would be uh a much more attractive offering
+
+72
+00:06:14,080 --> 00:06:21,280
+at $500 or less um to make up for having less VRAM versus the 960 XD16
+
+73
+00:06:21,280 --> 00:06:28,560
+GB or to give it a little more uh price separation between the baseline 9070 nonGRE
+
+74
+00:06:28,560 --> 00:06:34,800
+version. Now my pessimistic outlook is that really the 9070 nonGRE version is probably
+
+75
+00:06:34,800 --> 00:06:36,800
+just going to go up in price.
+
+76
+00:06:36,800 --> 00:06:40,639
+uh and maybe that's why they came in at this price with the Chi.
+
+77
+00:06:40,639 --> 00:06:44,880
+Uh but it is what it is right now as we're seeing on the current market.
+
+78
+00:06:44,880 --> 00:06:49,120
+Now, let's go ahead and actually look at the detailed side by sides cuz some things
+
+79
+00:06:49,120 --> 00:06:50,639
+don't fit into the bar graphs.
+
+80
+00:06:50,639 --> 00:06:55,840
+Like for example, you know, the fact that certain games only allow path tracing to be
+
+81
+00:06:55,840 --> 00:06:59,759
+enabled on Nvidia GPUs. Well, should you care in this price bracket?
+
+82
+00:06:59,759 --> 00:07:03,840
+Well, the 5060 Ti 16 GB is not really a path tracing powerhouse.
+
+83
+00:07:03,840 --> 00:07:09,440
+where in Resident Evil Reququiam at 1440p max plus path tracing, even using DLSS balanced,
+
+84
+00:07:09,440 --> 00:07:15,520
+uh, only comes in at around 42 FPS in more demanding scenes, probably not the frame
+
+85
+00:07:15,520 --> 00:07:16,960
+rate most people are looking at.
+
+86
+00:07:16,960 --> 00:07:20,720
+You could use frame generation to try to kick it on.
+
+87
+00:07:20,720 --> 00:07:24,319
+Uh, you know, from there in a single player title, maybe that's fine.
+
+88
+00:07:24,319 --> 00:07:29,360
+Uh, but now if we look at the max settings that all GPU vendors are allowed to use,
+
+89
+00:07:29,360 --> 00:07:33,759
+and I hate that the uh only Nvidia is allowed to use path tracing here, but it is what
+
+90
+00:07:33,759 --> 00:07:39,520
+it is. But we're looking at max settings with the RT set to high native resolution.
+
+91
+00:07:39,520 --> 00:07:46,800
+Here we're seeing 39 FPS on the 9060 uh XT, 44 FPS on the 5060Ti, and 50
+
+92
+00:07:46,800 --> 00:07:53,919
+FPS on the 9070 GRE. So, the 5060Ti is 13% faster than the 9060 XT and the GRE
+
+93
+00:07:53,919 --> 00:07:56,240
+had an even larger lead from there.
+
+94
+00:07:56,240 --> 00:08:00,000
+Uh, none of them were getting super high frame rates, so you might want to kick on DLSS
+
+95
+00:08:00,000 --> 00:08:02,400
+and FSR4 at the balance settings.
+
+96
+00:08:02,400 --> 00:08:08,160
+And if we do that here, we're now getting 67, oh my goodness, FPS on the 960 XT.
+
+97
+00:08:08,160 --> 00:08:13,120
+Uh, 12% faster on the 5060 Ti at 75 FPS.
+
+98
+00:08:13,120 --> 00:08:20,080
+And the 9070 GRE takes a 30% lead over the 960 XT at 87 frames per second.
+
+99
+00:08:20,080 --> 00:08:24,800
+So now it's very playable on all of these GPUs and just kind of scaling up uh as you
+
+100
+00:08:24,800 --> 00:08:30,400
+go. Uh if instead you turn rate tracing off and go down to the normal preset, now we're
+
+101
+00:08:30,400 --> 00:08:38,320
+getting 81 FPS even at native 1440p on the 960 XT and the 5060Ti's lead drops to 4%
+
+102
+00:08:38,320 --> 00:08:45,440
+at 84 FPS versus 81. The 9070 GRE is the furthest ahead at 107 FPS, giving it a
+
+103
+00:08:45,440 --> 00:08:50,880
+32% lead over the 9060 XT 16 GB version.
+
+104
+00:08:50,880 --> 00:08:55,360
+So, we can see turning off the ray tracing certainly dropped the 5060Ti's advantage.
+
+105
+00:08:55,360 --> 00:09:01,040
+Now, another big game released this year is Pragmata, which is also another game from
+
+106
+00:09:01,040 --> 00:09:06,720
+Capcom like Resident Evil Reququum, uh, which has a path tracing mode, but it does not
+
+107
+00:09:06,720 --> 00:09:10,959
+allow you to enable it on any GPU vendor besides Nvidia.
+
+108
+00:09:10,959 --> 00:09:15,680
+That being said, even with DLSS balanced on a 1440p output, we're only hitting about
+
+109
+00:09:15,680 --> 00:09:21,360
+45 FPS here. So, I probably wouldn't factor that much into my decision unless I was
+
+110
+00:09:21,360 --> 00:09:27,440
+buying a more powerful GPU. Now, if we go to the otherwise Mac settings, which is called
+
+111
+00:09:27,440 --> 00:09:32,480
+the quality preset, which does include ray tracing by default, and this is native resolution,
+
+112
+00:09:32,480 --> 00:09:35,600
+not quality upscaling. It's just the presets called quality.
+
+113
+00:09:35,600 --> 00:09:42,560
+Uh, it's 74 fps on the 960 XT, 77, so 4% lead on the 5060 Ti.
+
+114
+00:09:42,560 --> 00:09:49,519
+And the 9070 GRE is hitting 100 FPS, giving a 35% advantage over the 9060 XT in this
+
+115
+00:09:49,519 --> 00:09:53,920
+game. And despite ray tracing happening, Nvidia only taking a 4% lead.
+
+116
+00:09:53,920 --> 00:10:00,720
+Now, if we kick on DLSS and FSR4 balanced on that same maximum preset, still including
+
+117
+00:10:00,720 --> 00:10:06,160
+ray tracing on a 1440p output, uh it's 98 FPS on the 960 XT.
+
+118
+00:10:06,160 --> 00:10:13,519
+The 5060 Ti's lead gain uh grows to 7% at 105 FPS and the 9070 GRE
+
+119
+00:10:13,519 --> 00:10:20,880
+has 129 FPS giving it a 32% advantage over the 9060 XT16
+
+120
+00:10:20,880 --> 00:10:25,680
+GB version. Now I also tested this game out at reduced settings.
+
+121
+00:10:25,680 --> 00:10:28,959
+This is the balanced preset. This is native resolution.
+
+122
+00:10:28,959 --> 00:10:31,040
+I am not using balanced upscaling here.
+
+123
+00:10:31,040 --> 00:10:32,720
+It's just the preset name is balanced.
+
+124
+00:10:32,720 --> 00:10:35,839
+And this preset does not include ray tracing by default.
+
+125
+00:10:35,839 --> 00:10:38,480
+So, I did leave ray tracing off.
+
+126
+00:10:38,480 --> 00:10:45,760
+The 9060 XT hits 86 FPS. The 5060Ti hits 91 FPS, giving it a 6%
+
+127
+00:10:45,760 --> 00:10:53,519
+advantage over the 9060 XT. And the 9070 GRE hits 114 FPS, making it 33%
+
+128
+00:10:53,519 --> 00:11:00,480
+faster than the 960 XT. If we kick on balanced upscaling on the balanced preset using
+
+129
+00:11:00,480 --> 00:11:06,320
+DLSS and FSR4, we now see 112 FPS on the 9060 XT.
+
+130
+00:11:06,320 --> 00:11:12,640
+Uh, and the 5060Ti is 5% faster at 118 FPS.
+
+131
+00:11:12,640 --> 00:11:20,000
+The 9070 GRE hits 148 FPS, making it 32% faster than the 16
+
+132
+00:11:20,000 --> 00:11:22,940
+GB 960 XT.
+
+133
+00:11:23,040 --> 00:11:26,079
+Now, I also tested out Cyberpunk.
+
+134
+00:11:26,079 --> 00:11:31,120
+This is the oldest test in my uh in my testing suite for this video.
+
+135
+00:11:31,120 --> 00:11:36,320
+Uh but it is a game that allows path tracing to be enabled on all GPU vendors.
+
+136
+00:11:36,320 --> 00:11:41,040
+So, I did that just to get one path tracing benchmark onto the charts to capture that
+
+137
+00:11:41,040 --> 00:11:43,279
+aspect of the GPU's performance.
+
+138
+00:11:43,279 --> 00:11:48,880
+Now, the 5060Ti is only hitting 47 FPS, but that does put it 52% faster than the 9060
+
+139
+00:11:48,880 --> 00:11:53,839
+XT at 31 FPS. and the 970 GRE is hitting 42.
+
+140
+00:11:53,839 --> 00:11:57,600
+So, it's slower than the 5060 Ti here, but none of them were getting that great of an
+
+141
+00:11:57,600 --> 00:12:04,079
+experience. Another one of the biggest releases of 2026 is Fortza Horizon 6 at 1440p
+
+142
+00:12:04,079 --> 00:12:08,079
+max settings. That's extreme plus the highest levels of ray tracing.
+
+143
+00:12:08,079 --> 00:12:15,120
+Uh we're at 39 FPS on the 960 XT, 44 FPS on the 5060 Ti, making it 13%
+
+144
+00:12:15,120 --> 00:12:17,600
+faster than the 9060 XD here.
+
+145
+00:12:17,600 --> 00:12:24,639
+And the 9070 GRE is at 48 FPS, making it 23% faster than the 960 XT, which is a smaller
+
+146
+00:12:24,639 --> 00:12:29,120
+lead than usual, probably running out of 12 GB of VRAM there.
+
+147
+00:12:29,120 --> 00:12:34,480
+Now, if we kick on DLSS and FSR4 balanced, we're suddenly reaching good frame rates
+
+148
+00:12:34,480 --> 00:12:39,040
+on the otherwise maxed out settings with the Extreme Plus RTA 1440p output.
+
+149
+00:12:39,040 --> 00:12:45,440
+The 9060 XT hit 63 FPS. The 5060Ti has an 8% lead now at 68 FPS.
+
+150
+00:12:45,440 --> 00:12:49,360
+And the 9070 GRE hits 74 FPS, so it is the fastest here.
+
+151
+00:12:49,360 --> 00:12:51,920
+But it also gets some frame time spikes the other ones don't.
+
+152
+00:12:51,920 --> 00:12:58,320
+And it's only 17% faster than the 960 XD here, showing its 12 GB of VRAM is causing
+
+153
+00:12:58,320 --> 00:13:01,200
+it some trouble in this game at those settings.
+
+154
+00:13:01,200 --> 00:13:06,320
+At 1440p extreme settings, no rate tracing, but also no upscaling.
+
+155
+00:13:06,320 --> 00:13:13,920
+It's 80 fps on the 960 XT. 5060 Ti is actually slower now by 1% at 79 FPS.
+
+156
+00:13:13,920 --> 00:13:20,720
+The 970GRE is 16% faster at 93, but again, that kind of suppressed lead is indicating
+
+157
+00:13:20,720 --> 00:13:24,720
+there's probably uh some uh VRAMm issues.
+
+158
+00:13:24,720 --> 00:13:28,399
+Uh so it's not getting as big of a lead as it usually does.
+
+159
+00:13:28,399 --> 00:13:35,440
+Kicking on DLSS and FSR4 balanced, we're now seeing 97 FPS on the 9060 XT.
+
+160
+00:13:35,440 --> 00:13:42,480
+The 5060 Ti is 2% faster at 99 FPS and the 970 GRE is hitting 110 FPS,
+
+161
+00:13:42,480 --> 00:13:46,000
+but only puts it 13% faster than the 960 XD.
+
+162
+00:13:46,000 --> 00:13:52,800
+Uh so again, this could be an indication that uh VRAM could be playing into the uh lead
+
+163
+00:13:52,800 --> 00:13:57,360
+not being as high as it usually is compared to the 960 XT.
+
+164
+00:13:57,360 --> 00:14:01,920
+Moving on to another one of the biggest releases of 2026, we have Crimson Desert at
+
+165
+00:14:01,920 --> 00:14:05,120
+its maximum settings. That's 1440p cinematic.
+
+166
+00:14:05,120 --> 00:14:09,760
+Plus, if you enable the ray reconstruction or ray regeneration, uh that does also kick
+
+167
+00:14:09,760 --> 00:14:11,839
+on a higher level of ray tracing.
+
+168
+00:14:11,839 --> 00:14:16,320
+I'm using DLSS and FSR4 balanced here rather than native, but we're still only reaching
+
+169
+00:14:16,320 --> 00:14:20,959
+29 FPS on the 9060 XD and 34 FPS on the 5060 Ti.
+
+170
+00:14:20,959 --> 00:14:23,440
+It is 17% faster than AMD here.
+
+171
+00:14:23,440 --> 00:14:25,279
+Uh but neither one is very playable.
+
+172
+00:14:25,279 --> 00:14:32,000
+The 9070 GRE is hitting 39 FPS, but still not a great result at 1440p and dropping to
+
+173
+00:14:32,000 --> 00:14:36,240
+the ultra preset and turning off the ray reconstruction and ray regeneration.
+
+174
+00:14:36,240 --> 00:14:41,519
+Uh, this still is using ray tracing, but a reduced ray tracing setting on the ultra
+
+175
+00:14:41,519 --> 00:14:44,639
+preset. It's 50 fps on the 960 XT.
+
+176
+00:14:44,639 --> 00:14:48,320
+The 5060Ti is 12% faster at 56 FPS.
+
+177
+00:14:48,320 --> 00:14:51,440
+And the 9070 GRE is the fastest at 65.
+
+178
+00:14:51,440 --> 00:14:58,639
+It's 30% faster than the 960 XT 16 GB and no signs of 12 GB of VRAM being an issue
+
+179
+00:14:58,639 --> 00:15:03,680
+here at 1440p ultra. Again, that does include ray tracing.
+
+180
+00:15:03,680 --> 00:15:09,600
+Uh but with DLSS and FSR4 at the balanced preset, we jump to uh sorry, 68 FPS on the
+
+181
+00:15:09,600 --> 00:15:12,720
+960 XD. It's uh almost a tie.
+
+182
+00:15:12,720 --> 00:15:17,360
+The 5060Ti is 3% faster and 2 FPS faster at 70.
+
+183
+00:15:17,360 --> 00:15:23,600
+And then the 970 GRE takes a 26% lead over the 960 XT at 86 FPS.
+
+184
+00:15:23,600 --> 00:15:27,120
+Although I don't really like the look of any of the upscalers in this game.
+
+185
+00:15:27,120 --> 00:15:30,000
+As the foliage moves, it kind of looks smeared.
+
+186
+00:15:30,000 --> 00:15:36,639
+Um, in Call of Duty Black Ops 7 at 1440p balanced preset, but native resolution, we're
+
+187
+00:15:36,639 --> 00:15:40,000
+getting 163 FPS on the 960 XT.
+
+188
+00:15:40,000 --> 00:15:44,880
+uh which does make it significantly faster than the 5060Ti which is only reaching 88%
+
+189
+00:15:44,880 --> 00:15:47,920
+of the 960 XT's performance at 143 FPS.
+
+190
+00:15:47,920 --> 00:15:54,959
+The 9070 GRE is hitting 198 FPS putting it 21% faster than the 9060 XT
+
+191
+00:15:54,959 --> 00:15:57,040
+at these settings in this game.
+
+192
+00:15:57,040 --> 00:16:02,160
+Now, we could also kick on balanced level upscaling on the balanced preset and that
+
+193
+00:16:02,160 --> 00:16:08,720
+boosts the 960 XT to 172 FPS and the 5060Ti closes some of the gap but doesn't catch
+
+194
+00:16:08,720 --> 00:16:14,800
+up. uh with 161 FPS reaching 94% of the performance of the 960 XT.
+
+195
+00:16:14,800 --> 00:16:22,399
+The 970 GRE is 26% faster than the 960 XT at these settings reaching 217 FPS.
+
+196
+00:16:22,399 --> 00:16:25,759
+But honestly, all of these GPUs are fast enough that if you're not getting the kill,
+
+197
+00:16:25,759 --> 00:16:28,720
+it's a skill issue, not a frame rate issue.
+
+198
+00:16:28,720 --> 00:16:33,199
+Now, another big multiplier uh multiplayer title from the end of last year was Battlefield
+
+199
+00:16:33,199 --> 00:16:36,880
+6. here at 1440p max settings native resolution.
+
+200
+00:16:36,880 --> 00:16:44,079
+It's 61 FPS on the 960 XT and 69 nice on the 5060 Ti, which is 13%
+
+201
+00:16:44,079 --> 00:16:49,839
+faster here. And this game does seem to show a bit of a um uh more t more more than
+
+202
+00:16:49,839 --> 00:16:53,440
+typical Nvidia advantage when playing at the maximum overkill preset.
+
+203
+00:16:53,440 --> 00:16:59,440
+The 970 GRE is 38% faster than the 960 XD here at 84 FPS.
+
+204
+00:16:59,440 --> 00:17:06,240
+Now, if we kick on DLSS and FSR balanced, uh, but keep the overkill preset and the 1440p
+
+205
+00:17:06,240 --> 00:17:13,120
+output, the 5060Ti's lead grows, the 9060 XT is hitting 83 FPS, which is certainly very
+
+206
+00:17:13,120 --> 00:17:16,160
+playable, but the 5060Ti is hitting 98 FPS.
+
+207
+00:17:16,160 --> 00:17:22,799
+That's an 18% advantage, whereas the 9070 GRE is hitting 115 FPS, which is 39% faster
+
+208
+00:17:22,799 --> 00:17:28,400
+than the 960 XD. Um, but again, all the GPUs are doing well here.
+
+209
+00:17:28,400 --> 00:17:32,960
+Now, interestingly, when I drop to the medium preset, which might be more how you'd
+
+210
+00:17:32,960 --> 00:17:38,320
+play a multiplayer competitive game, uh the 5060 Ti's lead drops, and I've noticed this
+
+211
+00:17:38,320 --> 00:17:43,360
+on other AMD versus Nvidia videos, where at the medium preset, there's less of an Nvidia
+
+212
+00:17:43,360 --> 00:17:46,880
+advantage uh than compared with the overkill settings.
+
+213
+00:17:46,880 --> 00:17:51,280
+The 9060 XT has 106 FPS versus the 5060Ti's 110.
+
+214
+00:17:51,280 --> 00:17:53,039
+So, 4% lead for Nvidia there.
+
+215
+00:17:53,039 --> 00:18:00,000
+And the 9070 GRE is hitting 140 FPS, putting it 32% faster than the 9060 XT.
+
+216
+00:18:00,000 --> 00:18:04,080
+If we use balanced level upscaling, and I guess I forgot to type in FSR4, but yeah,
+
+217
+00:18:04,080 --> 00:18:07,039
+DLSS and FSR4 at the balance preset.
+
+218
+00:18:07,039 --> 00:18:10,559
+The 9060 XT is hitting 136 FPS.
+
+219
+00:18:10,559 --> 00:18:15,520
+The 5060 Ti reaches 144, making it 6% faster.
+
+220
+00:18:15,520 --> 00:18:22,799
+And then the 970 GRE is hitting 177 FPS, which is 30% faster than the 960
+
+221
+00:18:22,799 --> 00:18:28,559
+XT here. Uh, by the way, I'm using the campaign in the first mission as the benchmark
+
+222
+00:18:28,559 --> 00:18:33,039
+here since getting uh multiplayer footage to line up is difficult, but it's same engine
+
+223
+00:18:33,039 --> 00:18:39,760
+and all that. Now, Marvel Rivals, another popular multiplayer title, uh, is 1440p ultra
+
+224
+00:18:39,760 --> 00:18:43,440
+settings, native resolution, 53 fps on the 960 XT.
+
+225
+00:18:43,440 --> 00:18:50,480
+The 5060Ti is 4% faster at 55 FPS and the 9070 GRE is hitting 68 FPS,
+
+226
+00:18:50,480 --> 00:18:57,520
+putting it 28% faster than the 9060 XT at these ultra settings at native 1440p,
+
+227
+00:18:57,520 --> 00:19:02,000
+which might not be the settings you would realistically use on a competitive multiplayer
+
+228
+00:19:02,000 --> 00:19:07,760
+game. So, turning down to the medium preset at native 1440p, we're hitting 80 fps on
+
+229
+00:19:07,760 --> 00:19:14,640
+the 960 XT. And the 5060 Ti is taking a 9% lead now at 87 FPS.
+
+230
+00:19:14,640 --> 00:19:20,080
+The 9070 GRE is hitting 105, putting it 31% faster than the 9060 XD.
+
+231
+00:19:20,080 --> 00:19:25,120
+And I didn't test upscaling in this video on these GPUs because on the GRE for some
+
+232
+00:19:25,120 --> 00:19:29,679
+reason u visually it looked like I had FSR3 enabled rather than FSR4.
+
+233
+00:19:29,679 --> 00:19:32,000
+Uh so I didn't feel like that was a fair matchup.
+
+234
+00:19:32,000 --> 00:19:36,559
+Now, taking a look at last year's game of the year with Clare Obscure Expedition 33.
+
+235
+00:19:36,559 --> 00:19:40,720
+1440p epic settings are hard to run in Unreal Engine 5.
+
+236
+00:19:40,720 --> 00:19:46,160
+So, we're looking at 36 FPS on the 9060 XT versus 37 on the 5060 Ti.
+
+237
+00:19:46,160 --> 00:19:48,880
+So, 3% and 1 FPS lead for Nvidia there.
+
+238
+00:19:48,880 --> 00:19:55,840
+The 970GRE is hitting 46, which is 28% faster than the 9060 XD, but still not an amazing
+
+239
+00:19:55,840 --> 00:20:01,919
+way to play this game. However, with DLSS and FSR4 on the balanced settings and a 1440p
+
+240
+00:20:01,919 --> 00:20:07,440
+output in epic settings, we're now over 60 fps on all the GPUs with the 960 XT hitting
+
+241
+00:20:07,440 --> 00:20:14,720
+62 FPS. The 5060Ti is still 3% ahead at 64 FPS and the 9070 GRE is
+
+242
+00:20:14,720 --> 00:20:20,400
+23% ahead of the 9060 XT at 76 frames per second here.
+
+243
+00:20:20,400 --> 00:20:24,720
+So, you can use the maximum settings in this game as long as you're willing to use balance
+
+244
+00:20:24,720 --> 00:20:29,919
+level upscaling to break 60 fps, but you could turn down to medium settings at native
+
+245
+00:20:29,919 --> 00:20:33,280
+1440p and have roughly the same uh performance.
+
+246
+00:20:33,280 --> 00:20:40,720
+You're at 61 FPS now on the 960 XT versus 65 FPS on the 5060 Ti.
+
+247
+00:20:40,720 --> 00:20:44,159
+That does give it a 7% lead now for Nvidia.
+
+248
+00:20:44,159 --> 00:20:47,840
+And the 9070 GRE is hitting 77 FPS.
+
+249
+00:20:47,840 --> 00:20:53,919
+That puts it 26% faster than the 16 gigabyte 960 XT here.
+
+250
+00:20:53,919 --> 00:20:59,760
+Now, you could also use balance level upscaling on the medium settings with a 1440p
+
+251
+00:20:59,760 --> 00:21:03,520
+output to get a nice high refresh rate experience on these GPUs.
+
+252
+00:21:03,520 --> 00:21:11,200
+The 9060 XT is now reaching 95 FPS, putting the 5060 Ti 6% ahead at 101 FPS.
+
+253
+00:21:11,200 --> 00:21:17,760
+The 9070 GRE is 19% ahead of the 960 XT here at 113 frames per second.
+
+254
+00:21:17,760 --> 00:21:22,720
+And I think that is all of the uh benchmarks that I ran for this video.
+
+255
+00:21:22,720 --> 00:21:29,919
+Uh so overall once again uh the uh real factor here is the prices [snorts] I think
+
+256
+00:21:29,919 --> 00:21:36,240
+because at least in the US market I know um the 9070 GRE is close in price to cards
+
+257
+00:21:36,240 --> 00:21:44,240
+like the 5070 or the 9070 uh you know nonGRE version coming in at $580.
+
+258
+00:21:44,240 --> 00:21:48,640
+So, while the GRE looked pretty good up against the video, the GPUs it was compared
+
+259
+00:21:48,640 --> 00:21:53,520
+against here, um, you know, remember to check out my comparison videos against those
+
+260
+00:21:53,520 --> 00:21:57,840
+other GPUs from AMD and Nvidia that are closer to its price point.
+
+261
+00:21:57,840 --> 00:22:05,900
+The 5060 Ti 16 GB at its current United States pricing looks pretty bad at $565.
+
+262
+00:22:06,320 --> 00:22:12,799
+Um, you could get uh, you know, a 5070 for not much more money or a 9070 from AMD for
+
+263
+00:22:12,799 --> 00:22:17,360
+not much more money. that would be 16 GB of VRAM or for slightly less money you could
+
+264
+00:22:17,360 --> 00:22:22,080
+get that 9070 GRE. It's just tough to recommend up against the other products.
+
+265
+00:22:22,080 --> 00:22:29,120
+Uh but like I said, um in AMD's own uh product stack here, the 9070 GRE at 550 uh versus
+
+266
+00:22:29,120 --> 00:22:37,179
+the 960 XT 16 GB version um if I could type things in correctly at $430.
+
+267
+00:22:37,280 --> 00:22:41,760
+Well, like I said, you're getting about 28% more performance for 28% more money, but
+
+268
+00:22:41,760 --> 00:22:45,520
+you also lose out on VRAM on the more expensive card, which kind of feels bad.
+
+269
+00:22:45,520 --> 00:22:48,720
+And then there's that 9070 nonGRE version.
+
+270
+00:22:48,720 --> 00:22:51,760
+Uh, that's a pretty close price competitor there.
+
+271
+00:22:51,760 --> 00:22:56,320
+So, hopefully you guys found all of these benchmarks uh useful andor interesting.
+
+272
+00:22:56,320 --> 00:23:01,760
+I would say that all of these cards are very usable 1440p cards.
+
+273
+00:23:01,760 --> 00:23:07,840
+uh occasionally having to turn down uh settings and or uh resolution, but using DLSS
+
+274
+00:23:07,840 --> 00:23:10,960
+or FSR4 is looking pretty good these days.
+
+275
+00:23:10,960 --> 00:23:17,440
+Uh and really the 12 GB of VRAM on the GRE was only really showing problems noticeably
+
+276
+00:23:17,440 --> 00:23:23,360
+in the benchmarks on games like Fortza Horizon uh 6, but um you know it can pop up in
+
+277
+00:23:23,360 --> 00:23:28,240
+some other games as well. So anyway, that's what I've got for you guys today.
+
+278
+00:23:28,240 --> 00:23:34,000
+If you're curious about these, I would say that my favorite of these three GPUs at current
+
+279
+00:23:34,000 --> 00:23:41,039
+prices in the United States market is the 960 XT6 GB because it's getting you a 16 GB
+
+280
+00:23:41,039 --> 00:23:48,320
+card with good 1440p performance in the latest games uh for closer to $400
+
+281
+00:23:48,320 --> 00:23:52,640
+rather than closer to like $550 to $600.
+
+282
+00:23:52,640 --> 00:23:59,120
+So, um I uh and certainly the value comparison for the 960 XT up against the 5060 Ti
+
+283
+00:23:59,120 --> 00:24:06,080
+16 GB um goes in AMD's favor here because the 5060 Ti 16 GB's pricing is just out of
+
+284
+00:24:06,080 --> 00:24:08,780
+control at $565
+
+285
+00:24:09,679 --> 00:24:14,240
+uh versus the uh $430 on the AMD competitor.
+
+286
+00:24:14,240 --> 00:24:20,080
+You're spending 31% more money uh for the Nvidia GPU has the same amount of VRAM.
+
+287
+00:24:20,080 --> 00:24:27,520
+I do prefer the Nvidia feature set, but it's 31% more money and I only found it 7% faster
+
+288
+00:24:27,520 --> 00:24:32,720
+in this benchmark suite, which does include a lot of ray tracing, including a path tracing
+
+289
+00:24:32,720 --> 00:24:37,679
+title. I would say a more typical result is about 5% faster or so.
+
+290
+00:24:37,679 --> 00:24:40,559
+For 31% more money, it's hard to recommend that.
+
+291
+00:24:40,559 --> 00:24:44,640
+And even if you were going to go the Nvidia route at that price point, I'd probably
+
+292
+00:24:44,640 --> 00:24:50,159
+go with the 5070 despite its lower VRAM capacity against the 5060Ti 16 GB.
+
+293
+00:24:50,159 --> 00:24:55,360
+And I have a head-to-head updated uh video on that matchup as well.
+
+294
+00:24:55,360 --> 00:24:57,039
+Anyway, I think I've said enough.
+
+295
+00:24:57,039 --> 00:25:02,320
+Uh hope you guys found the video useful andor interesting and uh I hope all of you have
+
+296
+00:25:02,320 --> 00:25:04,140
+an excellent
+

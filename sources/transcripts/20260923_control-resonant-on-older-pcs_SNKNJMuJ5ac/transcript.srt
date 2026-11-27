@@ -1,0 +1,1516 @@
+1
+00:00:00,000 --> 00:00:05,280
+Yesterday I put out my first PC performance video on Control Resonant and in that video
+
+2
+00:00:05,280 --> 00:00:08,880
+I focused on a variety of GPUs but they're all current generation stuff from AMD and
+
+3
+00:00:08,880 --> 00:00:13,920
+Nvidia. And we saw that it could challenge the latest most powerful GPUs if you're trying
+
+4
+00:00:13,920 --> 00:00:19,000
+to max things out at path tracing but there is some scalability down although not like
+
+5
+00:00:19,000 --> 00:00:22,880
+the ability to really go down to potato mode settings to gain performance.
+
+6
+00:00:22,880 --> 00:00:26,440
+So a lot of people were wondering how does it perform on older systems and also older
+
+7
+00:00:26,440 --> 00:00:29,240
+CPUs? So we'll look at that in this video.
+
+8
+00:00:29,240 --> 00:00:33,180
+So we're starting out here with the Ryzen 5 5600X
+
+9
+00:00:33,240 --> 00:00:38,680
+based CPU and a RTX 3060 12 GB GPU.
+
+10
+00:00:38,680 --> 00:00:44,280
+This is a very common class of system that people may have built if they were building
+
+11
+00:00:44,280 --> 00:00:51,440
+a PC five or so years ago on a you know mid to lower end kind of kind of budget but
+
+12
+00:00:51,440 --> 00:00:55,760
+not like super cutting corners and a lot of people are still using this kind of hardware.
+
+13
+00:00:55,760 --> 00:01:01,320
+Now I like to start out testing games at what graphic settings they defaulted to on
+
+14
+00:01:01,320 --> 00:01:05,280
+this hardware cuz that's going to be your first experience with the game and I decided
+
+15
+00:01:05,280 --> 00:01:11,320
+to be at least a little ambitious and shoot for 1440p although we'll also test out 1080p.
+
+16
+00:01:11,320 --> 00:01:17,400
+Now on a 1440p display with this hardware the game defaulted to DLSS balanced and it
+
+17
+00:01:17,400 --> 00:01:22,640
+chose to use the legacy version of DLSS which is the older CNN based model rather than
+
+18
+00:01:22,640 --> 00:01:27,160
+the newer DLSS 4.5 you know second generation transformer model.
+
+19
+00:01:27,160 --> 00:01:32,280
+Now I actually like this choice for 30 series hardware because the newer versions of
+
+20
+00:01:32,280 --> 00:01:35,120
+DLSS have a significantly higher performance cost.
+
+21
+00:01:35,120 --> 00:01:40,360
+For example right now I'm getting 66 FPS if I switch it to the newer version of DLSS
+
+22
+00:01:40,360 --> 00:01:43,320
+it drops all the way to 48 FPS.
+
+23
+00:01:43,320 --> 00:01:47,240
+So that's going to be pretty important if you're on a pre 40 series GPU.
+
+24
+00:01:47,240 --> 00:01:52,360
+I think that DLSS legacy yes it doesn't look quite as nice but there's a lot more performance
+
+25
+00:01:52,360 --> 00:01:56,120
+here for you and I like that the game gives you that choice and defaulted to what I
+
+26
+00:01:56,120 --> 00:01:58,800
+think is the correct choice for this hardware.
+
+27
+00:01:58,800 --> 00:02:01,800
+Also, the game defaulted to the high graphics preset.
+
+28
+00:02:01,800 --> 00:02:07,200
+I expected it to maybe go lower, uh but it did default to high, defaulted to ray tracing
+
+29
+00:02:07,200 --> 00:02:12,280
+turned off, and then I have manually turned off the post-processing effects like motion
+
+30
+00:02:12,280 --> 00:02:16,040
+blur, etc. All right. So, let's see how we do.
+
+31
+00:02:16,040 --> 00:02:19,680
+Now, another thing people were asking about is what about combat?
+
+32
+00:02:19,680 --> 00:02:22,800
+Cuz I didn't show any combat in my previous video, so we'll look at that here today
+
+33
+00:02:22,800 --> 00:02:26,160
+as well. Now, I'm going to go ahead and start up the frame rate averages.
+
+34
+00:02:26,160 --> 00:02:27,040
+That's the one in the middle.
+
+35
+00:02:27,040 --> 00:02:29,440
+The 1% lows are the ones on the right.
+
+36
+00:02:29,440 --> 00:02:32,200
+I'm also showing all of my CPU cores.
+
+37
+00:02:32,200 --> 00:02:36,720
+Now, one thing I'm noticing is that there's a couple of CPU threads that will frequently
+
+38
+00:02:36,720 --> 00:02:42,959
+be in the upper 80% range, which sometimes indicates that the CPU is actually uh at
+
+39
+00:02:42,959 --> 00:02:46,520
+least in some ways can become a bit of a limiting factor.
+
+40
+00:02:46,520 --> 00:02:51,640
+Cuz if any thread is maxing out, uh it it can be a limiting factor.
+
+41
+00:02:51,640 --> 00:02:55,920
+Although, the GPU is still reporting 99% utilization most of the time.
+
+42
+00:02:55,920 --> 00:02:58,640
+So, I think we are mostly GPU limited here.
+
+43
+00:02:58,640 --> 00:03:03,160
+Now, one thing about the older CNN model for the upscale is that things like this uh
+
+44
+00:03:03,160 --> 00:03:07,440
+chain-link fence aren't looking super amazing in motion.
+
+45
+00:03:07,440 --> 00:03:12,239
+So, uh that is one trade-off that we're getting here with that upscaling.
+
+46
+00:03:12,239 --> 00:03:17,519
+And another area I noticed a little bit of visual artifacting that was kind of distracting
+
+47
+00:03:17,519 --> 00:03:22,360
+for me at these settings uh was looking at the fence through this green fog.
+
+48
+00:03:22,360 --> 00:03:27,720
+You can see behind it uh that the fence looks very kind of weird and artifacty.
+
+49
+00:03:27,720 --> 00:03:33,000
+Now, other than that, the general image quality is okay.
+
+50
+00:03:33,000 --> 00:03:38,160
+Uh usually with the older versions of DLSS, I didn't really like going uh below quality
+
+51
+00:03:38,160 --> 00:03:40,600
+for a 1440p output if I could avoid it.
+
+52
+00:03:40,600 --> 00:03:44,600
+But, if you're on older hardware, kind of stretch trying to stretch the performance,
+
+53
+00:03:44,600 --> 00:03:46,519
+you know, you got to do what you got to do.
+
+54
+00:03:46,519 --> 00:03:50,880
+Overall, at the high graphic settings, I think things overall look pretty nice.
+
+55
+00:03:50,880 --> 00:03:56,560
+This game does look good, although I don't feel like it's you know, mind-blowing visuals.
+
+56
+00:03:56,560 --> 00:03:58,400
+Um but it looks pretty solid.
+
+57
+00:03:58,400 --> 00:04:02,720
+Uh there can be a little bit of popping in the distance on the long view ranges as you
+
+58
+00:04:02,720 --> 00:04:04,040
+move forward and things like that.
+
+59
+00:04:04,040 --> 00:04:07,680
+But I think overall things look pretty solid and the game does have pretty good art
+
+60
+00:04:07,680 --> 00:04:11,200
+direction, which I do think helps carry it quite a bit.
+
+61
+00:04:11,200 --> 00:04:16,760
+Now, let's actually try to find some combat out in the open world uh so that we can
+
+62
+00:04:16,760 --> 00:04:20,440
+uh see how that holds up. Uh cuz I didn't show that in my previous video.
+
+63
+00:04:20,440 --> 00:04:23,919
+Okay, so it's telling me about, you know, these are level two enemies and I guess enemies
+
+64
+00:04:23,919 --> 00:04:26,960
+marked with skulls will be extra difficult.
+
+65
+00:04:26,960 --> 00:04:31,880
+Uh and I guess I should at least try to dodge the big uh laser beam things, uh so I
+
+66
+00:04:31,880 --> 00:04:35,320
+don't just instantly die. Although I guess if I died, it would be easy to repeat the
+
+67
+00:04:35,320 --> 00:04:37,560
+same combat section for benchmark purposes.
+
+68
+00:04:37,560 --> 00:04:42,280
+So, if I do die, uh we'll claim that that is the uh reason why.
+
+69
+00:04:42,280 --> 00:04:48,040
+Uh but note that like the overall performance here can have little dips, um but during
+
+70
+00:04:48,040 --> 00:04:55,320
+combat I wouldn't I wouldn't classify the the averages or 1% lows as significantly
+
+71
+00:04:55,320 --> 00:05:00,240
+different uh than what I was getting kind of running out around the world map, uh which
+
+72
+00:05:00,240 --> 00:05:03,600
+is what I had tested off camera uh before my previous video.
+
+73
+00:05:03,600 --> 00:05:05,080
+I really should dodge the laser beams.
+
+74
+00:05:05,080 --> 00:05:06,960
+I am about to die here, aren't I?
+
+75
+00:05:06,960 --> 00:05:09,960
+Um uh I get distracted by talking.
+
+76
+00:05:09,960 --> 00:05:13,400
+Anyway, which is why in my last video I kind of didn't focus too much on combat, but
+
+77
+00:05:13,400 --> 00:05:17,480
+hey uh it can dip at once there's a lot of things on screen if there if there's a lot
+
+78
+00:05:17,480 --> 00:05:22,640
+of fog and stuff. So, overall the performance in this game is just very um variable.
+
+79
+00:05:22,640 --> 00:05:26,280
+Uh so, even whether you're in or out of combat, just depending on where you happen to
+
+80
+00:05:26,280 --> 00:05:32,919
+be, what's happening on screen at that exact moment in time, uh you can see uh a lot
+
+81
+00:05:32,919 --> 00:05:34,840
+of variance in the performance.
+
+82
+00:05:34,840 --> 00:05:36,340
+So,
+
+83
+00:05:36,520 --> 00:05:40,960
+uh kind of just keep that in mind when we're testing things out and looking at averages.
+
+84
+00:05:40,960 --> 00:05:42,640
+But I'm trying to run around here a bit.
+
+85
+00:05:42,640 --> 00:05:46,320
+So, you can see that even despite doing the combat and everything, I'm I'm averaging
+
+86
+00:05:46,320 --> 00:05:51,280
+62 FPS here, but the 1% lows have kind of stayed in the upper 30s and the frame time
+
+87
+00:05:51,280 --> 00:05:54,880
+graph doesn't look like amazingly smooth.
+
+88
+00:05:54,880 --> 00:05:58,960
+Uh so, there is that. Now, before I get into this next little bit of combat, how about
+
+89
+00:05:58,960 --> 00:06:00,520
+we try out some other graphic settings?
+
+90
+00:06:00,520 --> 00:06:05,040
+But I would you know, I'm fairly happy with the fact that at the just out of the box
+
+91
+00:06:05,040 --> 00:06:11,560
+settings the game defaulted to on this PC on a 1440p display, I was averaging around
+
+92
+00:06:11,560 --> 00:06:18,120
+60 FPS, albeit not perfectly locked there and with uh not not amazing 1% lows.
+
+93
+00:06:18,120 --> 00:06:23,200
+Okay, so I think the next thing I want to look at is what if we were on a 1080p display?
+
+94
+00:06:23,200 --> 00:06:30,440
+So, if I was on a 1080p display, um it we'll try out native resolution and then upscale
+
+95
+00:06:30,440 --> 00:06:35,400
+if we need to and we'll stick to these high settings for now, but we will probably try
+
+96
+00:06:35,400 --> 00:06:38,600
+out some other settings uh before we're done with this.
+
+97
+00:06:38,600 --> 00:06:41,000
+So, I'm going to reset the average frame rate.
+
+98
+00:06:41,000 --> 00:06:45,580
+Uh looks like uh yeah, so looks like native resolution
+
+99
+00:06:45,640 --> 00:06:47,940
+is going to be
+
+100
+00:06:48,160 --> 00:06:50,480
+uh kind of around 50 FPS right now.
+
+101
+00:06:50,480 --> 00:06:56,360
+So, that's not amazing. So, it is looking like the high settings for native 1080p are
+
+102
+00:06:56,360 --> 00:06:59,640
+going to be a little bit too much for this GPU.
+
+103
+00:06:59,640 --> 00:07:02,200
+And uh we'll probably want to turn things down.
+
+104
+00:07:02,200 --> 00:07:05,919
+So, I will do that right now.
+
+105
+00:07:05,919 --> 00:07:09,760
+So, one option is resolution scaling, the other option is reducing graphic settings.
+
+106
+00:07:09,760 --> 00:07:13,320
+I think we'll try both, but it's just easy to start with the resolution scaling.
+
+107
+00:07:13,320 --> 00:07:18,160
+So, if we go down to DLSS quality, uh let's see if we can stick to the high preset with
+
+108
+00:07:18,160 --> 00:07:22,960
+uh reasonable performance. Of course, I get hit while I'm pressing my uh start the averages
+
+109
+00:07:22,960 --> 00:07:28,580
+again button. So, it looks like we've boosted up to kind of mid-70s or so here.
+
+110
+00:07:29,040 --> 00:07:34,080
+Uh which seems reasonable. So, like I said, it can depend a lot on exactly what you're
+
+111
+00:07:34,080 --> 00:07:37,080
+doing. I'll I'll I'll try to run around here a bit more.
+
+112
+00:07:37,080 --> 00:07:41,720
+Uh kind of see what happens. But yeah, kind of looks like we're in the uh 70s or so
+
+113
+00:07:41,720 --> 00:07:47,840
+if we use DLSS quality on the 1080p output, which unfortunately with the older versions
+
+114
+00:07:47,840 --> 00:07:53,560
+of DLSS and I prefer not upscaling at 1080p if I could avoid it, but um, if we switch
+
+115
+00:07:53,560 --> 00:07:57,760
+to the newer version of DLSS, I think we're going to drop pretty significantly.
+
+116
+00:07:57,760 --> 00:08:02,800
+Although it does look like we do hang out close to 60, a bit under though.
+
+117
+00:08:02,800 --> 00:08:07,960
+So, uh, you could consider the heavier version of DLSS, I guess, um, as a potential
+
+118
+00:08:07,960 --> 00:08:12,120
+option uh, if you want to keep the image quality a little bit higher.
+
+119
+00:08:12,120 --> 00:08:17,120
+Now, if I'm going to go back to the legacy DLSS, but let's try switching out down the
+
+120
+00:08:17,120 --> 00:08:20,560
+graphic settings. So, I'm going to go down to the low graphic settings.
+
+121
+00:08:20,560 --> 00:08:24,600
+Now, in a lot of games low makes you feel like things are going to look like a potato,
+
+122
+00:08:24,600 --> 00:08:26,240
+uh, but that's not the case in this game.
+
+123
+00:08:26,240 --> 00:08:27,520
+There's pros and cons to that.
+
+124
+00:08:27,520 --> 00:08:30,360
+By going to the low preset, you're still getting a pretty good visual experience.
+
+125
+00:08:30,360 --> 00:08:33,360
+I think it's pretty close to like what you're seeing on the, you know, PS5 and things
+
+126
+00:08:33,360 --> 00:08:36,680
+like that, although I'm not sure what are their exact settings that they're using.
+
+127
+00:08:36,680 --> 00:08:40,080
+Um, but yeah, the the visuals still capture the overall look of the game.
+
+128
+00:08:40,080 --> 00:08:44,400
+You do get more pop-in and I notice the shadow resolution can certainly look a lot more
+
+129
+00:08:44,400 --> 00:08:47,080
+choppy. Uh, but let's drop to the low settings.
+
+130
+00:08:47,080 --> 00:08:50,440
+We'll stay at DLSS quality for a minute just to be like, okay, if you were more interested
+
+131
+00:08:50,440 --> 00:08:57,480
+in higher frame rates uh, rather than in what the GP, sorry, in
+
+132
+00:08:57,480 --> 00:08:59,480
+chasing image quality, what can we do here?
+
+133
+00:08:59,480 --> 00:09:02,520
+But I'm noticing something, are you guys spotting it?
+
+134
+00:09:02,520 --> 00:09:05,200
+The GPU usage percentage dropped.
+
+135
+00:09:05,200 --> 00:09:10,880
+Now, now that I paused, it went back up to 99%, but when I unpause, watch the GPU percentage,
+
+136
+00:09:10,880 --> 00:09:14,320
+it's going to drop, which is indicating that we're CPU limited.
+
+137
+00:09:14,320 --> 00:09:18,560
+So, the GPU could handle more cuz by going down to the low settings and using upscaling,
+
+138
+00:09:18,560 --> 00:09:23,560
+we're leaving the burden on the GPU, but we're finding some limits on this Ryzen 5 5600X
+
+139
+00:09:23,560 --> 00:09:29,280
+base system. Uh, so, um, yeah, so I'm going to reset the averages here again.
+
+140
+00:09:29,280 --> 00:09:33,160
+Do you see the GPU usage percentage was bouncing as low as 60%.
+
+141
+00:09:33,160 --> 00:09:37,240
+Right now we're at like 78%. Now, it can run back up into the 90s depending on what's
+
+142
+00:09:37,240 --> 00:09:41,120
+happening. But, we are definitely uh, uh CPU limited.
+
+143
+00:09:41,120 --> 00:09:46,000
+So, this GPU could do more uh if we had it paired with a higher-end CPU.
+
+144
+00:09:46,000 --> 00:09:49,280
+But, I think a lot of people with this class of GPU would be paired with something like
+
+145
+00:09:49,280 --> 00:09:53,280
+this on the CPU side. Uh you know, I can't speak for everybody.
+
+146
+00:09:53,280 --> 00:09:59,200
+So, it with that being the case, I'm going to go back to native 1080p uh because um
+
+147
+00:09:59,200 --> 00:10:02,160
+that'll, you know, push additional work to the GPU.
+
+148
+00:10:02,160 --> 00:10:04,680
+We couldn't chase higher frame rates anyway.
+
+149
+00:10:04,680 --> 00:10:08,240
+So, let's see if we actually stay around the same sorts of frame rates.
+
+150
+00:10:08,240 --> 00:10:09,840
+Uh but, now we're we're GPU limited.
+
+151
+00:10:09,840 --> 00:10:14,060
+So, at the low settings in combat at native 1080p
+
+152
+00:10:14,080 --> 00:10:18,520
+uh looks like we're kind of in the mid-50s or so, but we're definitely GPU limited.
+
+153
+00:10:18,520 --> 00:10:24,040
+Um now, for the most part. Um I'm staring at the GPU percentage rather than the combat.
+
+154
+00:10:24,040 --> 00:10:26,187
+So, please don't judge me if I die right here.
+
+155
+00:10:26,187 --> 00:10:28,760
+[laughter] Okay? I'm staring at the GPU percentage.
+
+156
+00:10:28,760 --> 00:10:31,240
+That's my excuse, and I'm sticking to it.
+
+157
+00:10:31,240 --> 00:10:36,880
+Okay. Uh so, we'll reload. But, yeah, so we're definitely finding that that uh a we
+
+158
+00:10:36,880 --> 00:10:44,280
+a a an older CPU uh could be having some trouble staying much above uh you know, 60
+
+159
+00:10:44,280 --> 00:10:48,320
+in this game, depending on what's happening, what sort of combat we're running into.
+
+160
+00:10:48,320 --> 00:10:52,320
+Uh that kind of thing. So, I think this is this is definitely good testing.
+
+161
+00:10:52,320 --> 00:10:59,160
+So, this kind of hardware seems good for uh 60-ish FPS or higher, but the CPU can be
+
+162
+00:10:59,160 --> 00:11:03,440
+the problem if you're trying to uh maintain high frame rates most of the time.
+
+163
+00:11:03,440 --> 00:11:05,320
+Seems like that could be the case.
+
+164
+00:11:05,320 --> 00:11:09,920
+All right, if I switch back to 1440p native resolution, let's see how we do at the low
+
+165
+00:11:09,920 --> 00:11:12,400
+presets. We're back to 1440p.
+
+166
+00:11:12,400 --> 00:11:14,400
+Low preset looks like we're in the 40s.
+
+167
+00:11:14,400 --> 00:11:19,520
+So, yeah, it's really just looking like um you're going to If you're on a 1440p display,
+
+168
+00:11:19,520 --> 00:11:23,480
+you're going to be using upscaling if you're on a 3060, but I think that's pretty common
+
+169
+00:11:23,480 --> 00:11:26,200
+these days for a GPU of this class.
+
+170
+00:11:26,200 --> 00:11:30,320
+Uh let's go to the quality upscaling, and see what that gets us.
+
+171
+00:11:30,320 --> 00:11:34,440
+So, quality upscaling seems to be getting us into the 60s.
+
+172
+00:11:34,440 --> 00:11:37,500
+Let's see if there's still enemies over here
+
+173
+00:11:37,640 --> 00:11:40,260
+to get into for combat.
+
+174
+00:11:42,160 --> 00:11:45,520
+So, yeah, seems like we're holding in the 60s for combat.
+
+175
+00:11:45,520 --> 00:11:52,560
+So, low settings DLSS balanced does still seem to be yeah, getting us a reasonable
+
+176
+00:11:52,560 --> 00:11:54,580
+experience here.
+
+177
+00:11:54,760 --> 00:11:58,600
+And like I said, the low settings you certainly see a little more pop in, a little more
+
+178
+00:11:58,600 --> 00:12:03,800
+aliasing on the shadows and things like that, but the overall look of the game, I think,
+
+179
+00:12:03,800 --> 00:12:06,360
+is pretty much still captured.
+
+180
+00:12:06,360 --> 00:12:12,520
+And let's go ahead and try out balanced DLSS to maybe get us a little more headroom.
+
+181
+00:12:12,520 --> 00:12:14,880
+Keep the frame rates as high as we can.
+
+182
+00:12:14,880 --> 00:12:17,720
+Let's I'm also curious if we'll start seeing the CPU limitation.
+
+183
+00:12:17,720 --> 00:12:23,920
+Yeah, it looks like we are. So, it's the the GPU percentage can be the limiting factor,
+
+184
+00:12:23,920 --> 00:12:27,360
+but you can see as I turn the corner here, it kind of drops into the 80s or so.
+
+185
+00:12:27,360 --> 00:12:33,360
+So, definitely showing kind of a mix here between whether we're CPU or GPU limited at
+
+186
+00:12:33,360 --> 00:12:36,360
+this kind of 70-ish FPS at these settings.
+
+187
+00:12:36,360 --> 00:12:40,160
+Okay, so I think that's pretty good testing for this GPU.
+
+188
+00:12:40,160 --> 00:12:43,600
+I'm interested in testing out some other hardware.
+
+189
+00:12:43,600 --> 00:12:49,680
+Now, I believe the minimum GPU on the system requirements for this game is like a 1070
+
+190
+00:12:49,680 --> 00:12:51,160
+or so. I'm going to double check that.
+
+191
+00:12:51,160 --> 00:12:55,360
+We're going to try out the minimum GPU for the game and see what it looks like.
+
+192
+00:12:55,360 --> 00:13:02,000
+All right, GTX 1070. We're talking decade-old hardware here.
+
+193
+00:13:02,000 --> 00:13:07,400
+And let's see how we do. So, what are the settings?
+
+194
+00:13:07,400 --> 00:13:10,360
+Well, we're on a 1080p output.
+
+195
+00:13:10,360 --> 00:13:13,400
+I didn't want to even try for 1440p here.
+
+196
+00:13:13,400 --> 00:13:18,280
+Now, we have to use FSR, but we can use it at native resolution.
+
+197
+00:13:18,280 --> 00:13:22,560
+This game just doesn't have any kind of like TAA or anything like that.
+
+198
+00:13:22,560 --> 00:13:25,960
+So, you're either on DLSS or you're on FSR at all times.
+
+199
+00:13:25,960 --> 00:13:28,560
+Albeit, you can run at native resolution.
+
+200
+00:13:28,560 --> 00:13:33,520
+I know this would of course not be FSR 4, this would be an older FSR 3 variant, uh probably
+
+201
+00:13:33,520 --> 00:13:36,040
+3.1-ish, somewhere around there.
+
+202
+00:13:36,040 --> 00:13:40,880
+Uh and so the image quality isn't amazing when you have to rely on it for upscaling.
+
+203
+00:13:40,880 --> 00:13:47,000
+Um now here we're at native 1080p and we're at the low graphics preset with ray tracing
+
+204
+00:13:47,000 --> 00:13:51,680
+off and it's grayed out cuz we're on a 10 series GPU, so no RT acceleration, still have
+
+205
+00:13:51,680 --> 00:13:55,160
+the uh uh post-processing effects turned off.
+
+206
+00:13:55,160 --> 00:14:00,500
+Uh average frame rate here at 1080p low at native 1080p
+
+207
+00:14:00,520 --> 00:14:04,600
+is seeming to be around 30 frames per second.
+
+208
+00:14:04,600 --> 00:14:08,320
+And we do get some enemies here, let's see what happens.
+
+209
+00:14:08,320 --> 00:14:13,840
+But yeah, we still seem to stay around 30 frames per second even as we enter into combat.
+
+210
+00:14:13,840 --> 00:14:20,440
+So like I said, the combat isn't necessarily more demanding on the GPU than um just
+
+211
+00:14:20,440 --> 00:14:23,760
+running around the city. Kind of really depends on where you're at in the city and what
+
+212
+00:14:23,760 --> 00:14:27,120
+sort of combat you're doing. There's just some variance.
+
+213
+00:14:27,120 --> 00:14:28,600
+Now, we're already on the low preset.
+
+214
+00:14:28,600 --> 00:14:33,360
+Now there is a handheld preset, but maybe before we try that, let's try some upscaling
+
+215
+00:14:33,360 --> 00:14:39,560
+here. So we could go to quality level FSR, uh which with the 1080p output certainly
+
+216
+00:14:39,560 --> 00:14:45,000
+looks a little bit crunchy. The chain-link fence up there on the left is not looking
+
+217
+00:14:45,000 --> 00:14:50,720
+fantastic. Uh but this does boost us kind of into the mid-40s, so um certainly feels
+
+218
+00:14:50,720 --> 00:14:55,960
+a lot better to play. The responsiveness of the combat feels much better now than it
+
+219
+00:14:55,960 --> 00:15:00,839
+did when I was at 30, so I would probably, if I was trying to play on this kind of hardware,
+
+220
+00:15:00,839 --> 00:15:05,920
+playing the latest games, I would probably just be accepting that I might get a crunchy
+
+221
+00:15:05,920 --> 00:15:07,840
+looking mess like this chain-link fence.
+
+222
+00:15:07,840 --> 00:15:12,960
+[laughter] Um uh if I want to get uh more playable frame rates.
+
+223
+00:15:12,960 --> 00:15:14,720
+You know, it's decade-old hardware.
+
+224
+00:15:14,720 --> 00:15:16,560
+The game does seem to be playable though here.
+
+225
+00:15:16,560 --> 00:15:21,260
+I can get in the mid-40s, the combat feels doable.
+
+226
+00:15:21,520 --> 00:15:26,280
+Now, like I said, there is a handheld preset that is one notch below low.
+
+227
+00:15:26,280 --> 00:15:30,840
+So, let's go to the handheld preset and let's keep it at DLSS quality and let's Sorry,
+
+228
+00:15:30,840 --> 00:15:35,200
+not DLSS, FSR quality. And let's see what we can do.
+
+229
+00:15:35,200 --> 00:15:37,960
+Of course, I'm getting attacked while I change my graphic settings.
+
+230
+00:15:37,960 --> 00:15:41,000
+So, let me run away for a second while I restart the averages.
+
+231
+00:15:41,000 --> 00:15:45,120
+And uh I'm probably going to end up dying here, but um that's fine.
+
+232
+00:15:45,120 --> 00:15:47,240
+We can restart the benchmark.
+
+233
+00:15:47,240 --> 00:15:54,440
+Uh so, yeah, it's certainly looking like 60 FPS is probably off the table here
+
+234
+00:15:54,440 --> 00:15:57,320
+even if you were on a CPU that could keep up.
+
+235
+00:15:57,320 --> 00:15:59,840
+Um cuz yeah, we're on the handheld preset.
+
+236
+00:15:59,840 --> 00:16:04,160
+Even the handheld preset itself, I I don't think is necessarily awful.
+
+237
+00:16:04,160 --> 00:16:07,720
+Uh what I'm having more issues with is just the upscale where I'm seeing, yeah, these
+
+238
+00:16:07,720 --> 00:16:12,440
+these uh you know, uh fencing and and things like that.
+
+239
+00:16:12,440 --> 00:16:19,080
+Uh just lots of stuff uh looking pretty crunchy and flickery um on that output.
+
+240
+00:16:19,080 --> 00:16:21,760
+Now, we could just push it even further.
+
+241
+00:16:21,760 --> 00:16:26,640
+Let's go performance mode. Why not be at a 540p internal resolution and try to use FSR
+
+242
+00:16:26,640 --> 00:16:31,800
+3 to uh boost things. Wow, we're looking crunchy on the fences.
+
+243
+00:16:31,800 --> 00:16:38,360
+Um but uh I was hoping we'd hit hit 60 FPS, but looking like we're a little short.
+
+244
+00:16:38,360 --> 00:16:40,480
+Uh although kind of in the mid-50s or so.
+
+245
+00:16:40,480 --> 00:16:46,839
+So, okay. I mean, I would deem this as playable, although it's it's the upscaling really
+
+246
+00:16:46,839 --> 00:16:51,760
+that's making the image quality terrible rather than the um the graphic settings what
+
+247
+00:16:51,760 --> 00:16:56,160
+we're at. So, let's try the handheld preset to go back up to native resolution.
+
+248
+00:16:56,160 --> 00:17:00,220
+So, native 1080p on the handheld preset,
+
+249
+00:17:00,360 --> 00:17:03,640
+uh looking like we're kind of in the mid-30s or so.
+
+250
+00:17:03,640 --> 00:17:08,439
+So, it gets us a bit compared to the high settings, but not like a ton.
+
+251
+00:17:08,439 --> 00:17:15,640
+So, um it is what it is. Uh it's looking like basically at 1080p native, even
+
+252
+00:17:15,640 --> 00:17:20,199
+down on the handheld preset, the GTX 1070 is around 30 FPS.
+
+253
+00:17:20,199 --> 00:17:27,720
+But, although FSR looks a bit crunchy and flickery uh on a 1080p output here,
+
+254
+00:17:27,720 --> 00:17:32,880
+uh could use it. I probably personally wouldn't go below the quality setting uh to kind
+
+255
+00:17:32,880 --> 00:17:39,200
+of get in the mid-40s, and that does make the combat feel significantly more responsive.
+
+256
+00:17:39,200 --> 00:17:43,720
+And I would say on a controller, I could live with it if I really wanted to play the
+
+257
+00:17:43,720 --> 00:17:50,920
+game. Uh okay. So, uh I think we should test out maybe one more GPU on this type
+
+258
+00:17:50,920 --> 00:17:55,160
+of system, uh maybe throw in an AMD GPU.
+
+259
+00:17:55,160 --> 00:18:00,360
+Uh let's do that. All right, I decided to go with an RX 6700 XT.
+
+260
+00:18:00,360 --> 00:18:05,280
+That's a little more powerful than like the RTX 3060 that we started the video with,
+
+261
+00:18:05,280 --> 00:18:11,600
+and a lot more powerful than the 1070, but it's also listed as the recommended AMD GPU
+
+262
+00:18:11,600 --> 00:18:14,280
+for the game. So, I thought that would be interesting.
+
+263
+00:18:14,280 --> 00:18:17,800
+And it still kind of fits in the theme of the video going with older hardware, this
+
+264
+00:18:17,800 --> 00:18:20,960
+being the 6000 series card from AMD.
+
+265
+00:18:20,960 --> 00:18:23,000
+Now, I'm going to start out at 1440p.
+
+266
+00:18:23,000 --> 00:18:27,360
+It defaulted to balanced level upscaling with FSR.
+
+267
+00:18:27,360 --> 00:18:32,920
+Uh again, we won't have FSR 4 officially since this is a 6000 series GPU.
+
+268
+00:18:32,920 --> 00:18:37,520
+I know there's mods and things, but I'm going to stick to the official stuff here for
+
+269
+00:18:37,520 --> 00:18:39,840
+the purposes of testing this game.
+
+270
+00:18:39,840 --> 00:18:47,240
+And graphics preset did uh default to high again with ray tracing off, and I've manually
+
+271
+00:18:47,240 --> 00:18:49,520
+turned off post-processing again.
+
+272
+00:18:49,520 --> 00:18:53,200
+So, let's go ahead and see how we're going to do here.
+
+273
+00:18:53,200 --> 00:19:00,240
+So, looks like we're kind of around 70-ish FPS as we run down this pathway, and uh
+
+274
+00:19:00,240 --> 00:19:04,080
+I think we'll still have enemies down at the end of the pathway as well.
+
+275
+00:19:04,080 --> 00:19:05,960
+Uh so, we can give a look at that.
+
+276
+00:19:05,960 --> 00:19:13,200
+Uh my main thought so far is just that the FSR balanced on the 1440p output uh certainly
+
+277
+00:19:13,200 --> 00:19:18,640
+doesn't look amazing. Uh but we are able to get reasonable performance here other than
+
+278
+00:19:18,640 --> 00:19:22,100
+if you watch the GPU usage percentage, you
+
+279
+00:19:22,400 --> 00:19:24,603
+know, I'm staring at that rather than the combat again.
+
+280
+00:19:24,603 --> 00:19:29,400
+>> [laughter] >> Um I did briefly see, I think it was mostly a zone transition where
+
+281
+00:19:29,400 --> 00:19:33,240
+it did dip. Although I'm seeing 91% again there for a second.
+
+282
+00:19:33,240 --> 00:19:36,980
+So we're definitely seeing some um
+
+283
+00:19:37,200 --> 00:19:41,440
+uh little bits where where we could be seeing some CPU performance limitation, but it
+
+284
+00:19:41,440 --> 00:19:46,840
+certainly seems to be mostly GPU limited at these settings here.
+
+285
+00:19:46,840 --> 00:19:51,280
+So yeah, certainly performant enough there and that is the high graphics preset.
+
+286
+00:19:51,280 --> 00:19:57,120
+My main issue with this is that I don't like the look of balanced level FSR 3 upscaling.
+
+287
+00:19:57,120 --> 00:20:00,040
+I'm fine with it on FSR 4, but not with FSR 3.
+
+288
+00:20:00,040 --> 00:20:07,360
+So I'm going to move it up to quality and see if we're still able to be 60-ish FPS,
+
+289
+00:20:07,360 --> 00:20:11,600
+especially as we're in combat and I just noticed my health is like basically zero.
+
+290
+00:20:11,600 --> 00:20:16,080
+So I'll see about running around dodging the enemies for a minute here for benchmarky
+
+291
+00:20:16,080 --> 00:20:20,360
+purposes. Uh seems like we're 60-ish FPS.
+
+292
+00:20:20,360 --> 00:20:23,840
+I'm certain there's probably some areas in the game that would end up being harder than
+
+293
+00:20:23,840 --> 00:20:26,360
+that. Looks like there was some kind of explosion there.
+
+294
+00:20:26,360 --> 00:20:32,200
+And I noticed that the GPU usage percentage dropped for a minute and so did the um uh
+
+295
+00:20:32,200 --> 00:20:36,240
+so did the frame rate. So yeah, not quite holding to 60 FPS there.
+
+296
+00:20:36,240 --> 00:20:40,640
+And of course, if we try to move up to a native 1440p, I'm sure things aren't going
+
+297
+00:20:40,640 --> 00:20:47,880
+to be amazingly performant. Um so yeah, looking like 40-ish FPS with again
+
+298
+00:20:47,880 --> 00:20:51,560
+on a controller, I could do it especially if you wanted to keep the graphic settings
+
+299
+00:20:51,560 --> 00:20:56,280
+kind of high and didn't want to rely on upscaling and you have a 1440p display, but
+
+300
+00:20:56,280 --> 00:20:58,600
+I certainly wouldn't say this is ideal.
+
+301
+00:20:58,600 --> 00:21:03,040
+Maybe playable on a controller around 40 FPS in this style of a game, but yeah, not
+
+302
+00:21:03,040 --> 00:21:08,320
+ideal. Now I will try out lower graphic settings, but I also want to just be like, okay,
+
+303
+00:21:08,320 --> 00:21:12,440
+certainly a lot of people uh still are on 1080p displays, but especially when you're
+
+304
+00:21:12,440 --> 00:21:15,800
+buying 6000 series GPUs, what just happened to my video capture?
+
+305
+00:21:15,800 --> 00:21:21,040
+Why is it blue? Let's try changing the resolution again, and then back to 1080p.
+
+306
+00:21:21,040 --> 00:21:26,040
+Uh let's see what happens. Uh could be just capture card issues.
+
+307
+00:21:26,040 --> 00:21:27,520
+Now we're getting a black screen.
+
+308
+00:21:27,520 --> 00:21:30,760
+Am I going to have to re-record this uh video?
+
+309
+00:21:30,760 --> 00:21:35,700
+Let's Let's try one more time here, swapping the rendering resolution.
+
+310
+00:21:36,120 --> 00:21:38,180
+Back to 1080p.
+
+311
+00:21:38,400 --> 00:21:41,400
+See if we can actually get some sort of a capture happening.
+
+312
+00:21:41,400 --> 00:21:46,280
+There it is. All right. Capture card issues, not GPU issues, just to be clear.
+
+313
+00:21:46,280 --> 00:21:51,360
+So, we are at 1080p high settings native with FSR.
+
+314
+00:21:51,360 --> 00:21:55,440
+And let's reset the frame rate counters, and of course I get shot with an eye laser
+
+315
+00:21:55,440 --> 00:21:57,560
+while we reset the frame rate counters.
+
+316
+00:21:57,560 --> 00:22:01,480
+Fair enough, but we can run back down our benchmark pathway.
+
+317
+00:22:01,480 --> 00:22:05,080
+This This I think I've deemed as my benchmark for the game now.
+
+318
+00:22:05,080 --> 00:22:08,640
+>> [laughter] >> Seems like a convenient run down a straight line and then get some
+
+319
+00:22:08,640 --> 00:22:12,820
+enemies on screen. Okay, so native 1080p
+
+320
+00:22:13,080 --> 00:22:19,760
+at the high preset, no ray tracing, does seem to be a little under 60 FPS as we sprint
+
+321
+00:22:19,760 --> 00:22:25,060
+down here. I'm going to reset the frame rate averages as we get into combat.
+
+322
+00:22:25,240 --> 00:22:29,640
+Uh but again, combat doesn't seem like significantly lower performance-wise.
+
+323
+00:22:29,640 --> 00:22:34,280
+Certainly can dip a bit. I I again, I can see those occasional GPU percentage drops
+
+324
+00:22:34,280 --> 00:22:39,440
+where where it's possible that that Ryzen 5 5600X is putting up a little bit of an issue.
+
+325
+00:22:39,440 --> 00:22:42,200
+Yeah, it kind of looks like kind of mid-50s or so.
+
+326
+00:22:42,200 --> 00:22:47,320
+So, of course we could use upscaling to improve things, but uh well, maybe we'll do
+
+327
+00:22:47,320 --> 00:22:48,680
+that before I change graphic settings.
+
+328
+00:22:48,680 --> 00:22:53,840
+So, quality level upscaling at the high preset, uh does seem like it's going to improve
+
+329
+00:22:53,840 --> 00:22:56,180
+our frame rates pretty significantly.
+
+330
+00:22:56,320 --> 00:23:03,600
+Um but really I'd rather not use FSR uh older versions on a 1080p output unless
+
+331
+00:23:03,600 --> 00:23:05,200
+I'm uh kind of getting desperate.
+
+332
+00:23:05,200 --> 00:23:10,360
+So, I would certainly rather just lower uh graphic settings.
+
+333
+00:23:10,360 --> 00:23:15,760
+So, I'm going to go back to native 1080p and we're going to drop to the medium preset
+
+334
+00:23:15,760 --> 00:23:17,560
+and then we'll go from there if needed.
+
+335
+00:23:17,560 --> 00:23:24,720
+So, medium presets does seem to be a uh a lot closer to 60 FPS uh lock,
+
+336
+00:23:24,720 --> 00:23:30,400
+especially when we're GPU limited rather than the CPU um having some problems occasionally.
+
+337
+00:23:30,400 --> 00:23:38,000
+Yeah, it seems like we can be 60-ish FPS um for the most part uh at 1080p medium
+
+338
+00:23:38,000 --> 00:23:44,460
+settings. And of course, we could drop to the low settings uh as well.
+
+339
+00:23:44,520 --> 00:23:48,300
+So, let's do that. So, low settings.
+
+340
+00:23:48,960 --> 00:23:51,960
+Not doing a ton for the frame rate, still 60-ish.
+
+341
+00:23:51,960 --> 00:23:57,600
+And remember, we are still on the 5600X CPU, so this is not entirely isolated GPU testing.
+
+342
+00:23:57,600 --> 00:24:02,760
+I do think some of the issues we're seeing uh are occasional dips on the CPU performance.
+
+343
+00:24:02,760 --> 00:24:07,120
+Like we just saw that there um where the GPU percentage drops.
+
+344
+00:24:07,120 --> 00:24:11,440
+So, that's certainly uh I I think factoring into things.
+
+345
+00:24:11,440 --> 00:24:19,240
+Now, let's move up to 1440p output again now that we're on the low settings and um
+
+346
+00:24:19,240 --> 00:24:21,240
+So, uh we'll start with native.
+
+347
+00:24:21,240 --> 00:24:26,340
+So, 1440p low settings native 1440p.
+
+348
+00:24:26,440 --> 00:24:28,000
+Looks like we're kind of in the 40s.
+
+349
+00:24:28,000 --> 00:24:32,560
+Like you you could play like this um might not be preference.
+
+350
+00:24:32,560 --> 00:24:34,060
+Um
+
+351
+00:24:34,200 --> 00:24:39,080
+So, what can we do? Well, if we're on the 1440p display, unfortunately, we can't turn
+
+352
+00:24:39,080 --> 00:24:42,960
+things much lower. There's the handheld preset which games just a little bit more performance,
+
+353
+00:24:42,960 --> 00:24:47,840
+but not a ton. So, it does look like if you're on a 1440p display and chasing at least
+
+354
+00:24:47,840 --> 00:24:52,640
+60 FPS on a 6700 XT, upscaling it's going to be.
+
+355
+00:24:52,640 --> 00:24:55,820
+So, low settings with FSR quality
+
+356
+00:24:56,000 --> 00:25:01,120
+uh does seem to be getting us kind of into the low 70s, upper 60s, depending on exactly
+
+357
+00:25:01,120 --> 00:25:05,020
+what's happening. And um
+
+358
+00:25:05,080 --> 00:25:11,200
+So, yeah. Certainly can get to the uh uh reasonable frame rates for this, but it does
+
+359
+00:25:11,200 --> 00:25:15,480
+need to rely a bit on upscaling for the uh 1440p output.
+
+360
+00:25:15,480 --> 00:25:19,440
+All right, guys. I think that's what I've got time for in today's video.
+
+361
+00:25:19,440 --> 00:25:24,120
+Uh now, thoughts on the game so far is that I'm just really not uh far enough into the
+
+362
+00:25:24,120 --> 00:25:27,680
+game to really have any definitive uh like review of the game.
+
+363
+00:25:27,680 --> 00:25:33,020
+I am really still at the beginning, but I will say that personal preference-wise,
+
+364
+00:25:33,080 --> 00:25:37,760
+I'm a big fan of other Remedy games, including the previous Control.
+
+365
+00:25:37,760 --> 00:25:40,160
+Uh I like the Alan Wake games a lot.
+
+366
+00:25:40,160 --> 00:25:43,340
+And something about just the more open-world
+
+367
+00:25:43,360 --> 00:25:48,160
+sort of thing here as as as soon as I stepped out into the open world, and it was like,
+
+368
+00:25:48,160 --> 00:25:53,440
+"Activate some sensor towers on your map." I just instantly lost interest, cuz that
+
+369
+00:25:53,440 --> 00:25:59,600
+is not my style of game. So, I may still play this, cuz I think for what it is, it does
+
+370
+00:25:59,600 --> 00:26:01,040
+seem like it's doing a good job.
+
+371
+00:26:01,040 --> 00:26:05,600
+And I think for people who like more of that style of game, it might uh still be good.
+
+372
+00:26:05,600 --> 00:26:12,680
+But for me, from Remedy games, I'm more I would much more happy with like a linear narrative-driven
+
+373
+00:26:12,680 --> 00:26:17,400
+game uh as opposed to more uh open-worldy stuff uh like this.
+
+374
+00:26:17,400 --> 00:26:20,320
+But I think that's really more a personal preference thing rather than a review of the
+
+375
+00:26:20,320 --> 00:26:23,200
+game. And I'm not really far enough into the game to review it other than say that it's
+
+376
+00:26:23,200 --> 00:26:26,680
+not really grabbing my attention the way I hoped it would.
+
+377
+00:26:26,680 --> 00:26:28,640
+But like I said, that's probably a me thing.
+
+378
+00:26:28,640 --> 00:26:31,680
+Hopefully you guys found the video useful and or interesting, and you all have an excellent
+
+379
+00:26:31,680 --> 00:26:33,180
+day.
+

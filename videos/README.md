@@ -195,3 +195,46 @@ The consolidated picks live in [`../analysis/build-recommendation.md`](../analys
 | 193 | Ryzen 5 5600X3D vs Ryzen 7 5800X3D | Hardware Unboxed | 2023-08-22 | [note](193-hub-5600x3d-vs-5800x3d.md) |
 | 194 | Ryzen 7 9800X3D at native 4K (April Fools satire, real data) | Hardware Unboxed | 2025-04-01 | [note](194-hub-9800x3d-4k-satire.md) |
 | 195 | Best CPU deals, Black Friday 2026 | Hardware Unboxed | 2026-11-23 | [note](195-hub-best-cpu-deals-nov-2026.md) |
+| 197 | AMD GPU mindshare and other Q&A topics | Hardware Unboxed | 2026-11-14 | [note](197-hub-amd-gpu-reputation.md) |
+| 198 | How RTX 30 and Radeon GPUs aged (October 2026 Q&A, part 3) | Hardware Unboxed | 2026-10-17 | [note](198-hub-rtx-30-vs-radeon-aging.md) |
+| 199 | Control Resonant, RX 9070 XT vs RTX 5070 Ti at every preset | Daniel Owen | 2026-09-24 | [note](199-do-control-resonant-9070xt-vs-5070ti.md) |
+| 200 | WARDOGS PC performance (early access) | Daniel Owen | 2026-09-12 | [note](200-do-wardogs-performance.md) |
+| 201 | Control Resonant system requirements (September 2026) | Daniel Owen | 2026-09-10 | [note](201-do-control-resonant-requirements-sep.md) |
+| 202 | When a gaming PC becomes too old (July 2026 Q&A, part 2) | Hardware Unboxed | 2026-08-01 | [note](202-hub-when-is-a-gaming-pc-too-old.md) |
+| 203 | Gears of War: E-Day official PC system requirements | Daniel Owen | 2026-09-18 | [note](203-do-gears-e-day-requirements.md) |
+| 204 | Control Resonant on older PCs (Ryzen 5 5600X with RTX 3060, GTX 1070, RX 6700 XT) | Daniel Owen | 2026-09-23 | [note](204-do-control-resonant-older-pcs.md) |
+| 205 | Control Resonant PC performance (RTX 5090, 5070 Ti, 5060 Ti, RX 9060 XT) | Daniel Owen | 2026-09-22 | [note](205-do-control-resonant-performance.md) |
+| 206 | Fable PC system requirements | Daniel Owen | 2026-08-29 | [note](206-do-fable-requirements.md) |
+| 207 | Star Wars Zero Company PC performance | Daniel Owen | 2026-08-28 | [note](207-do-star-wars-zero-company-performance.md) |
+| 208 | Mortal Shell 2 PC performance | Daniel Owen | 2026-08-17 | [note](208-do-mortal-shell-2-performance.md) |
+| 209 | The Blood of Dawnwalker revised requirements (August 2026) | Daniel Owen | 2026-08-19 | [note](209-do-blood-of-dawnwalker-requirements-aug.md) |
+| 210 | Phantom Blade Zero PC system requirements | Daniel Owen | 2026-08-14 | [note](210-do-phantom-blade-zero-requirements.md) |
+| 211 | Gears of War: E-Day beta, RX 9070 XT vs RTX 5070 Ti at every preset | Daniel Owen | 2026-08-07 | [note](211-do-gears-e-day-beta-9070xt-vs-5070ti.md) |
+| 212 | Gears of War: E-Day open beta, CPU and GPU performance | Daniel Owen | 2026-08-06 | [note](212-do-gears-e-day-beta-performance.md) |
+| 213 | Beast of Reincarnation PC performance | Daniel Owen | 2026-08-04 | [note](213-do-beast-of-reincarnation-performance.md) |
+| 214 | Beast of Reincarnation system requirements (revised) | Daniel Owen | 2026-08-01 | [note](214-do-beast-of-reincarnation-requirements.md) |
+| 215 | Silent Hill Townfall system requirements | Daniel Owen | 2026-07-30 | [note](215-do-silent-hill-townfall-requirements.md) |
+| 216 | Corsair Cove PC performance | Daniel Owen | 2026-07-29 | [note](216-do-corsair-cove-performance.md) |
+| 217 | RX 9070 XT vs RTX 5070 Ti in Halo: Campaign Evolved | Daniel Owen | 2026-07-27 | [note](217-do-halo-campaign-evolved-9070xt-vs-5070ti.md) |
+| 218 | Halo: Campaign Evolved PC performance | Daniel Owen | 2026-07-23 | [note](218-do-halo-campaign-evolved-performance.md) |
+| 219 | RTX 5070 vs RTX 5070 Ti in 2026 games | Daniel Owen | 2026-07-20 | [note](219-do-rtx-5070-vs-5070-ti-2026.md) |
+| 220 | RX 9060 XT 16GB vs RTX 5060 Ti 16GB vs RX 9070 GRE 12GB in 2026 games | Daniel Owen | 2026-07-11 | [note](220-do-9060xt-vs-5060ti-vs-9070gre-2026.md) |
+| 221 | RX 9070 XT vs RTX 5070 Ti in Assassin's Creed Black Flag Resynced | Daniel Owen | 2026-07-09 | [note](221-do-ac-black-flag-resynced-9070xt-vs-5070ti.md) |
+| 222 | Best GPUs to buy in July 2026 at all price points | Daniel Owen | 2026-07-03 | [note](222-do-best-gpus-july-2026.md) |
+| 223 | RX 7800 XT vs RTX 4070 in 2026, with FSR 4 | Daniel Owen | 2026-07-05 | [note](223-do-rx-7800xt-vs-rtx-4070-2026.md) |
+| 224 | RX 9070 XT vs RTX 5070 Ti in 2026 | Daniel Owen | 2026-06-20 | [note](224-do-9070xt-vs-5070ti-2026.md) |
+| 225 | RX 9070 GRE 12GB vs RX 9070 vs RX 9070 XT | Daniel Owen | 2026-06-13 | [note](225-do-9070gre-vs-9070-vs-9070xt.md) |
+| 226 | Halo: Campaign Evolved system requirements | Daniel Owen | 2026-06-08 | [note](226-do-halo-campaign-evolved-requirements.md) |
+| 227 | Control Resonant system requirements (June 2026) | Daniel Owen | 2026-06-03 | [note](227-do-control-resonant-requirements-jun.md) |
+| 228 | RX 9070 GRE 12GB vs RTX 5060 Ti 16GB and RTX 5070 (launch review) | Daniel Owen | 2026-06-02 | [note](228-do-9070gre-vs-5060ti-vs-5070.md) |
+| 229 | RTX 5060 Ti 16GB vs RTX 5070 in 2026 games (VRAM vs FPS) | Daniel Owen | 2026-05-30 | [note](229-do-5060ti-16gb-vs-5070-2026.md) |
+| 230 | 007 First Light PC performance | Daniel Owen | 2026-05-26 | [note](230-do-007-first-light-performance.md) |
+| 231 | Is 8 GB of VRAM that bad in 2026? (RTX 5060 Ti 8 GB vs 16 GB) | Daniel Owen | 2026-05-23 | [note](231-do-8gb-vram-in-2026.md) |
+| 232 | RTX 5070 vs RX 9070 in 2026 games | Daniel Owen | 2026-05-22 | [note](232-do-rtx-5070-vs-rx-9070-2026.md) |
+| 233 | Subnautica 2 PC performance | Daniel Owen | 2026-05-16 | [note](233-do-subnautica-2-performance.md) |
+| 234 | Best GPUs to buy in May 2026 | Daniel Owen | 2026-05-19 | [note](234-do-best-gpus-may-2026.md) |
+| 235 | RX 9070 XT vs RTX 5070 Ti and RX 9060 XT vs RTX 5060 Ti in Forza Horizon 6 | Daniel Owen | 2026-05-15 | [note](235-do-forza-horizon-6-9070xt-vs-5070ti.md) |
+| 236 | Is buying an expensive PC stupid? | Daniel Owen | 2026-05-10 | [note](236-do-is-an-expensive-pc-stupid.md) |
+| 237 | Subnautica 2 system requirements analysis | Daniel Owen | 2026-05-03 | [note](237-do-subnautica-2-requirements.md) |
+| 238 | The Blood of Dawnwalker requirements (April 2026) | Daniel Owen | 2026-04-29 | [note](238-do-blood-of-dawnwalker-requirements-apr.md) |
+| 239 | Assassin's Creed Black Flag Resynced requirements | Daniel Owen | 2026-04-23 | [note](239-do-ac-black-flag-resynced-requirements.md) |

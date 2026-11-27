@@ -1,0 +1,708 @@
+1
+00:00:00,000 --> 00:00:07,480
+Subnautica 2 is immensely anticipated at number one on Steam database for most wish-listed
+
+2
+00:00:07,480 --> 00:00:10,560
+games, and the release date is coming soon.
+
+3
+00:00:10,560 --> 00:00:13,320
+And we now have the official PC system requirements.
+
+4
+00:00:13,320 --> 00:00:17,360
+Now, in and of themselves, they're not too offensive, but if you've been playing the
+
+5
+00:00:17,360 --> 00:00:22,360
+first game, which had these system requirements, then you will probably need to make
+
+6
+00:00:22,360 --> 00:00:25,360
+sure your system will be ready for Subnautica 2.
+
+7
+00:00:25,360 --> 00:00:31,080
+The original game ran on integrated graphics on an ancient Intel CPU.
+
+8
+00:00:31,080 --> 00:00:35,160
+And that's all it required to at least get into the game.
+
+9
+00:00:35,160 --> 00:00:40,800
+Now, we're running on a much newer game, and it's in Unreal Engine 5, which is not known
+
+10
+00:00:40,800 --> 00:00:42,800
+to be the most performant engine of all time.
+
+11
+00:00:42,800 --> 00:00:49,920
+Now, given Unreal Engine 5 game specs, seeing recent games like LEGO Batman system requirements
+
+12
+00:00:49,920 --> 00:00:55,320
+asking for frame gen just to hit 30 FPS, well, okay, well, I mean, on the minimum spec,
+
+13
+00:00:55,320 --> 00:00:59,160
+but anyway, the point is this seems less offensive than that.
+
+14
+00:00:59,160 --> 00:01:04,920
+But it is asking for a GTX 1660 to get 1080p low at 30 frames per second, which is a
+
+15
+00:01:04,920 --> 00:01:09,520
+huge step up compared to the first game, but that game is older, and we're moving to
+
+16
+00:01:09,520 --> 00:01:11,040
+newer graphics, newer engine, etc.
+
+17
+00:01:11,040 --> 00:01:15,400
+Just saying, keep an eye out, even if you've been playing the old game just fine.
+
+18
+00:01:15,400 --> 00:01:18,560
+Now, so what does this mean for you if you don't have one of these GPUs?
+
+19
+00:01:18,560 --> 00:01:23,360
+So, I recommend taking a look at the TechPowerUp relative performance chart cuz it has
+
+20
+00:01:23,360 --> 00:01:26,760
+most GPUs in it, and you can just kind of scroll up and down.
+
+21
+00:01:26,760 --> 00:01:32,400
+So, if we set that 1660 as the baseline for what does it take to get 1080p low settings
+
+22
+00:01:32,400 --> 00:01:36,560
+at 30 FPS? By the way, the system requirement chart doesn't mention upscaling, but that
+
+23
+00:01:36,560 --> 00:01:41,320
+doesn't always mean it's not relying on it, so that's a bit of a caveat, but anyway,
+
+24
+00:01:41,320 --> 00:01:46,700
+that's this baseline. So, the 5500 XT was listed as the AMD
+
+25
+00:01:47,120 --> 00:01:53,800
+card in that same tier, which is within, you know, 88% of the performance of the GTX
+
+26
+00:01:53,800 --> 00:01:58,200
+1660 on average. In some games, they can be, you know, one faster than the other, but
+
+27
+00:01:58,200 --> 00:02:01,560
+generally the 1660 is a little bit faster, but they are in a similar ballpark.
+
+28
+00:02:01,560 --> 00:02:03,720
+So, there's at least a reasonable pairing.
+
+29
+00:02:03,720 --> 00:02:10,840
+Now, if you have something like a 1650 Super or a 6500 XT or an RX 580 or
+
+30
+00:02:10,840 --> 00:02:15,080
+even a GTX 1060 6 GB version, you're not too far off.
+
+31
+00:02:15,080 --> 00:02:19,920
+Now, on some of these weaker GPUs though, you do need to keep an eye on the VRAM because
+
+32
+00:02:19,920 --> 00:02:25,959
+it is specifically stating that you would like 6 GB of VRAM minimum in order to run
+
+33
+00:02:25,959 --> 00:02:27,560
+the game even at low settings.
+
+34
+00:02:27,560 --> 00:02:31,520
+So, if you're below that, there's some question marks on the kind of experience that
+
+35
+00:02:31,520 --> 00:02:35,680
+you might have. Now, so those kind of match up.
+
+36
+00:02:35,680 --> 00:02:39,800
+So, I'll link this in the video description and you kind of have an idea of you know,
+
+37
+00:02:39,800 --> 00:02:44,080
+what that's going to get you and where your yours falls, you know, close to that.
+
+38
+00:02:44,080 --> 00:02:48,800
+Are you like on a 1070, which is a little bit more powerful or 1660 Super, just a little
+
+39
+00:02:48,800 --> 00:02:52,160
+bit more powerful, 3050's kind of in this ballpark.
+
+40
+00:02:52,160 --> 00:02:58,600
+Now, if we go to the recommended, which is for interestingly 1440p medium, a lot of
+
+41
+00:02:58,600 --> 00:03:02,160
+games stick to 1080p for their recommended specs.
+
+42
+00:03:02,160 --> 00:03:06,840
+So, I thought it was interesting that this is targeting 1440p, but once again, it could
+
+43
+00:03:06,840 --> 00:03:14,280
+be hiding some amount of upscaling, you know, DLSS, FSR, TSR, XeSS, something like that,
+
+44
+00:03:14,280 --> 00:03:18,280
+and just not mentioning it. So, I'm I'm just going to hold out that, you know, a lot
+
+45
+00:03:18,280 --> 00:03:21,800
+of times Unreal Engine 5 is relying on upscaling and not every system's requirement
+
+46
+00:03:21,800 --> 00:03:28,080
+chart makes that clear. Anyway, it is stating 1440p output at least settings, 60 FPS
+
+47
+00:03:28,080 --> 00:03:31,600
+on an RTX 3070 or an RX 6700 XT.
+
+48
+00:03:31,600 --> 00:03:35,519
+And this is, you know, a little more powerful than what you would expect from like a
+
+49
+00:03:35,519 --> 00:03:37,019
+PS5.
+
+50
+00:03:37,080 --> 00:03:43,560
+So, with that in mind, that I think makes sense if the PS5 version was targeting like
+
+51
+00:03:43,560 --> 00:03:49,160
+1080p or 1440p native maybe with some upscaling on top of it, then that's that.
+
+52
+00:03:49,160 --> 00:03:53,320
+Also, these are a reasonable pairing from similar specs-wise.
+
+53
+00:03:53,320 --> 00:03:58,680
+Now, so what does that mean it takes to jump all the way from 1080p low to 1440p medium
+
+54
+00:03:58,680 --> 00:04:03,120
+and from 30 FPS to 60 FPS? Well, just sticking to the same settings and resolution and
+
+55
+00:04:03,120 --> 00:04:06,720
+doubling the frame rate, you would expect to double the GPU performance.
+
+56
+00:04:06,720 --> 00:04:11,800
+And we're also increasing resolution and graphic settings from 1080p to 1440p and from
+
+57
+00:04:11,800 --> 00:04:17,640
+low to medium. So, you would actually expect them to ask for a more than doubling of
+
+58
+00:04:17,640 --> 00:04:21,079
+GPU performance. So, let's see where that gets us.
+
+59
+00:04:21,079 --> 00:04:24,760
+So, 1660 as the baseline, that's the 1080p low 30 FPS.
+
+60
+00:04:24,760 --> 00:04:28,919
+Now, we can scroll up and maybe you'll spot your GPU along the way.
+
+61
+00:04:28,919 --> 00:04:33,360
+And we'll go until we get to that 6700 XT and 3070.
+
+62
+00:04:33,360 --> 00:04:38,320
+Notice the 6700 XT is a little more than double the performance.
+
+63
+00:04:38,320 --> 00:04:43,760
+And then if we keep scrolling up, the 3070 is a little bit more powerful than that.
+
+64
+00:04:43,760 --> 00:04:46,840
+Uh so, we could set this as the baseline now.
+
+65
+00:04:46,840 --> 00:04:48,840
+Um and we can take a look at that.
+
+66
+00:04:48,840 --> 00:04:53,919
+So, with the 3070 falling within, you know, 16% or so of the performance, has less VRAM,
+
+67
+00:04:53,919 --> 00:04:56,620
+but usually a little bit more raw performance.
+
+68
+00:04:56,640 --> 00:04:59,919
+Now, um so, that that that's that.
+
+69
+00:04:59,919 --> 00:05:04,400
+So, does this make sense? Well, one thing to keep in mind with PC system requirements
+
+70
+00:05:04,400 --> 00:05:09,400
+is that usually by 30 FPS and 60 FPS, these aren't like benchmark numbers where they're
+
+71
+00:05:09,400 --> 00:05:13,560
+being super precise. They're giving you like a ballpark of performance.
+
+72
+00:05:13,560 --> 00:05:19,440
+So, if this was, you know, the minimum was in a 30-ish FPS, we're now getting 60-ish
+
+73
+00:05:19,440 --> 00:05:24,280
+FPS. So, that can absorb some of the like, well, I would expect it to be more like 250%
+
+74
+00:05:24,280 --> 00:05:29,560
+or 300% since it was moving up resolution and graphic settings and doubling the frame
+
+75
+00:05:29,560 --> 00:05:35,080
+rate. So, I just don't expect PC system requirements to be exactly that precise is I
+
+76
+00:05:35,080 --> 00:05:39,440
+I guess what I'm saying. Um now, one thing I wish they did here is give you an idea
+
+77
+00:05:39,440 --> 00:05:44,080
+of what it would take for like 1080p 60 FPS at medium settings.
+
+78
+00:05:44,080 --> 00:05:48,440
+But what we could at least say is somewhere in between the minimum and recommended,
+
+79
+00:05:48,440 --> 00:05:52,760
+and then also you could look at what if we just took the minimum and doubled it.
+
+80
+00:05:52,760 --> 00:05:55,920
+That would at least be getting you to 60-ish FPS.
+
+81
+00:05:55,920 --> 00:05:57,880
+So, what if we actually do that for a second?
+
+82
+00:05:57,880 --> 00:06:02,240
+So, I'm going to go back and set that 1660 as the baseline again, and we'll say uh if
+
+83
+00:06:02,240 --> 00:06:09,400
+we get to about double the performance, that would be around 60 FPS at the same um same
+
+84
+00:06:09,400 --> 00:06:14,360
+settings. Now, that's already jumping almost to 6700 XT, but if we go just reduce that
+
+85
+00:06:14,360 --> 00:06:21,120
+a little bit, you know maybe cards like a 5050, Arc B580, RTX 2080, even a 2070 Super
+
+86
+00:06:21,120 --> 00:06:27,120
+or something like that. That's probably what you'd be needing for about 1080p 60 FPS.
+
+87
+00:06:27,120 --> 00:06:31,320
+Um maybe at least at the low settings, but this is also another reason why I I there
+
+88
+00:06:31,320 --> 00:06:37,720
+could be some upscaling going on here, where maybe this 1440p medium actually has DLSS
+
+89
+00:06:37,720 --> 00:06:41,680
+quality involved, and maybe it's closer to an internal resolution of a little under
+
+90
+00:06:41,680 --> 00:06:43,560
+1080p, but then you have the upscale.
+
+91
+00:06:43,560 --> 00:06:46,600
+So, like I said, there could be some details hidden here.
+
+92
+00:06:46,600 --> 00:06:52,640
+Now, if we move up to the ultra spec, which is for 1440p at high graphic settings, they're
+
+93
+00:06:52,640 --> 00:06:57,680
+asking for another pretty big jump and still say staying at 60 FPS.
+
+94
+00:06:57,680 --> 00:07:01,360
+So, first of all, let's look at the amount of GPU horsepower that they're asking for.
+
+95
+00:07:01,360 --> 00:07:06,440
+Although, I'll also mention that their system RAM is jumping every time, too.
+
+96
+00:07:06,440 --> 00:07:10,960
+The minimum was at 12, recommended was at 16, and I think a lot of people with a modern
+
+97
+00:07:10,960 --> 00:07:15,400
+PC would have at least 16. Although, if you've been playing Subnautica 1 and on an older
+
+98
+00:07:15,400 --> 00:07:18,160
+system, maybe not. So, do keep an eye on that.
+
+99
+00:07:18,160 --> 00:07:21,360
+They're now jumping all the way up to 32 GB of system memory.
+
+100
+00:07:21,360 --> 00:07:27,000
+And while there are a few games that that do need more than 16, even if you close out
+
+101
+00:07:27,000 --> 00:07:29,400
+other background tasks, it's pretty rare.
+
+102
+00:07:29,400 --> 00:07:34,800
+So, it's possible that they're overstating the need for the 32 GB of system memory,
+
+103
+00:07:34,800 --> 00:07:36,919
+but that's just me speculating.
+
+104
+00:07:36,919 --> 00:07:40,280
+Anyway, they're jumping all the way up to a 4070 or 6900 XT.
+
+105
+00:07:40,280 --> 00:07:45,360
+So, let's set that 3070 as the baseline and and see what kind of a jump they're asking
+
+106
+00:07:45,360 --> 00:07:49,800
+for cuz they're staying at 1440p 60 FPS and just going from medium settings to high
+
+107
+00:07:49,800 --> 00:07:55,360
+settings. So, you wouldn't expect a massive jump and they're jumping from a 3070 up
+
+108
+00:07:55,360 --> 00:07:58,320
+to a 4070. So, how big of a jump is that?
+
+109
+00:07:58,320 --> 00:08:02,600
+So, 3070 is the baseline. Maybe you'll spot your GPU in here.
+
+110
+00:08:02,600 --> 00:08:07,720
+4070 is about a 30% jump. So, honestly, going from medium settings to high settings
+
+111
+00:08:07,720 --> 00:08:09,740
+at the same resolution,
+
+112
+00:08:09,960 --> 00:08:14,040
+um you know, a 30% jump, especially in Unreal Engine 5 where sometimes medium turns
+
+113
+00:08:14,040 --> 00:08:18,760
+off or at least significantly down some things like Lumen or Nanite and things like
+
+114
+00:08:18,760 --> 00:08:23,120
+that. Um I think a 30% jump is actually pretty reasonable.
+
+115
+00:08:23,120 --> 00:08:25,480
+So, that does seem to make sense to me.
+
+116
+00:08:25,480 --> 00:08:31,760
+Uh they're also pairing up the 4070 alongside a oops alongside a 6900 XT.
+
+117
+00:08:31,760 --> 00:08:37,440
+So, does that make sense? Well, 4070 is actually pretty close in performance to a 6900
+
+118
+00:08:37,440 --> 00:08:40,680
+XT. Uh so, that does make sense as a pairing.
+
+119
+00:08:40,680 --> 00:08:45,520
+The 6900 XT has more VRAM, but as long as you're not going past needing 12, which is
+
+120
+00:08:45,520 --> 00:08:49,280
+what the 4070 has, then that doesn't give you any actual advantages.
+
+121
+00:08:49,280 --> 00:08:51,520
+It only matters if you're needing more.
+
+122
+00:08:51,520 --> 00:08:57,080
+And they are specifically calling out 12 GB of VRAM for 1440p high settings.
+
+123
+00:08:57,080 --> 00:09:02,400
+So, it's possible 8 GB cards that have this performance level could struggle and there
+
+124
+00:09:02,400 --> 00:09:10,040
+are some. Like a 5060 Ti 8 GB is at least ballpark levels of the of 4070 performance.
+
+125
+00:09:10,040 --> 00:09:12,839
+It's a little bit weaker, but we're not way off.
+
+126
+00:09:12,839 --> 00:09:18,960
+And yet, it could end up struggling here if you go by them specifically stating 12 GB
+
+127
+00:09:18,960 --> 00:09:25,600
+of VRAM here. Now, if you want to jump up to 4K high settings staying at 60 FPS, they're
+
+128
+00:09:25,600 --> 00:09:32,520
+bumping up to 16 GB of GPU memory and they're jumping up from a 4070 to a 5070 Ti or
+
+129
+00:09:32,520 --> 00:09:35,760
+a 7900 XTX. So, what does that pairing look like?
+
+130
+00:09:35,760 --> 00:09:40,280
+So, the 4070 up to a 5070 Ti is a noticeable jump again.
+
+131
+00:09:40,280 --> 00:09:42,020
+It's 43%
+
+132
+00:09:42,840 --> 00:09:49,560
+although honestly jumping from 1440p to 4K, I mean 43% is not way off.
+
+133
+00:09:49,560 --> 00:09:52,400
+And again, these aren't specific benchmark results.
+
+134
+00:09:52,400 --> 00:09:58,680
+But like I said, there could be some hidden upscaling involved in these this chart that
+
+135
+00:09:58,680 --> 00:10:00,080
+they're not really showing us.
+
+136
+00:10:00,080 --> 00:10:03,240
+So, with that caveat, they're asking for about a 43% jump.
+
+137
+00:10:03,240 --> 00:10:07,120
+And is a 5070 Ti in the ballpark of 7900 XTX?
+
+138
+00:10:07,120 --> 00:10:14,160
+And the answer is yes. If we set the 5070 Ti as the baseline, then the 7900 XTX is generally
+
+139
+00:10:14,160 --> 00:10:18,320
+within a few percent of the performance if we're not talking heavy ray tracing and mostly
+
+140
+00:10:18,320 --> 00:10:19,920
+looking at rasterized performance here.
+
+141
+00:10:19,920 --> 00:10:25,360
+So, overall, their GPU pairings generally kind of make sense.
+
+142
+00:10:25,360 --> 00:10:30,920
+Similar performance between the AMD and Nvidia alternatives and the amount of power
+
+143
+00:10:30,920 --> 00:10:35,720
+they're asking for jumping up relative to the previous settings mostly makes sense as
+
+144
+00:10:35,720 --> 00:10:42,080
+well. So, the biggest things I would say that I would caution you as maybe just being
+
+145
+00:10:42,080 --> 00:10:46,440
+placeholders in the chart and not actually being necessary is whether or not you actually
+
+146
+00:10:46,440 --> 00:10:50,640
+need 32 GB of system memory. A lot of times you don't.
+
+147
+00:10:50,640 --> 00:10:57,760
+Um and then also the CPUs. So, it is the case sometimes that Unreal Engine 5
+
+148
+00:10:57,760 --> 00:10:59,400
+can be pretty heavy on the CPU.
+
+149
+00:10:59,400 --> 00:11:04,000
+But these seem like a bit overkill for just hitting 60 FPS to me.
+
+150
+00:11:04,000 --> 00:11:08,000
+So, often times these system requirements charts, I think at least, I'm not in in game
+
+151
+00:11:08,000 --> 00:11:15,240
+development, are probably based on test systems that they've been using and they might
+
+152
+00:11:15,240 --> 00:11:22,320
+have low-end PCs, kind of mid-range PCs, higher-end PCs, and then like super high-end
+
+153
+00:11:22,320 --> 00:11:29,839
+PCs. And as and they might not necessarily be um mixing and matching CPUs
+
+154
+00:11:29,839 --> 00:11:33,880
+and GPUs to stress exactly what you need on that end.
+
+155
+00:11:33,880 --> 00:11:39,000
+Now, I could be wrong on that, but in other words, I think sometimes system requirement
+
+156
+00:11:39,000 --> 00:11:44,240
+charts are really telling you what kind of GPU you need, and then they kind of overkill
+
+157
+00:11:44,240 --> 00:11:48,200
+the CPU that's paired with that, and it might not actually be needed.
+
+158
+00:11:48,200 --> 00:11:52,680
+Um which is why in benchmarking, which is different than this, uh oftentimes we would
+
+159
+00:11:52,680 --> 00:11:58,880
+pair a CPU with the highest end GPU and then run it at a low resolution in order to
+
+160
+00:11:58,880 --> 00:12:03,000
+check what CPU can actually reach that performance, and I'm not sure that's what this
+
+161
+00:12:03,000 --> 00:12:07,520
+is telling us. So, if you're worried about the CPUs here, I would say these are asking
+
+162
+00:12:07,520 --> 00:12:12,840
+for kind of big CPUs to hit 60 FPS, and it's possible that you do actually need them,
+
+163
+00:12:12,840 --> 00:12:16,880
+but sometimes that's overstated in these charts cuz they just happen to pair that with
+
+164
+00:12:16,880 --> 00:12:20,400
+the GPU uh when but I don't know, guys.
+
+165
+00:12:20,400 --> 00:12:26,280
+Um so so that is the one place where I'm like, I really doubt you need a 7900X 3D or
+
+166
+00:12:26,280 --> 00:12:30,280
+a 14900K just to hit 60 FPS uh 4K.
+
+167
+00:12:30,280 --> 00:12:35,960
+Scaling up resolution does not usually uh significantly increase the burden on the CPU.
+
+168
+00:12:35,960 --> 00:12:41,080
+So, that seems like a bit of nonsense, uh but otherwise from a GPU perspective, this
+
+169
+00:12:41,080 --> 00:12:43,400
+chart seems somewhat uh reasonable.
+
+170
+00:12:43,400 --> 00:12:46,480
+Like I said, if you've been playing the first game, though, there's a good chance you're
+
+171
+00:12:46,480 --> 00:12:53,520
+going to need a much higher end PC um if you uh haven't upgraded recently for a newer
+
+172
+00:12:53,520 --> 00:12:57,880
+game or anything like that. As a uh a little bit of other just kind of Subnautica 2
+
+173
+00:12:57,880 --> 00:13:03,440
+news while we're at it, there had been a lot of speculation about Unknown Worlds no
+
+174
+00:13:03,440 --> 00:13:09,240
+longer working with Krafton as the publisher um when they were removed from the Steam
+
+175
+00:13:09,240 --> 00:13:14,560
+page a while back, but Unknown Worlds has confirmed that Krafton is still co-publishing
+
+176
+00:13:14,560 --> 00:13:18,760
+stuff Subnautica 2. Anyway, let me know what you guys think in the comment section,
+
+177
+00:13:18,760 --> 00:13:21,740
+and I hope all of you have an excellent day.
+

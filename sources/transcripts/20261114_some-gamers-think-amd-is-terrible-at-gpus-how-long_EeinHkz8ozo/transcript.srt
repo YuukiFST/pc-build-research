@@ -1,0 +1,2424 @@
+1
+00:00:06,000 --> 00:00:07,500
+Welcome back to Hardware Unboxed.
+
+2
+00:00:07,500 --> 00:00:13,600
+The promised [music] part three of the November Q&A is here, so you can all just rejoice
+
+3
+00:00:13,600 --> 00:00:19,200
+in that knowledge, sit back, relax, and enjoy what's about to unfold.
+
+4
+00:00:19,200 --> 00:00:23,600
+But before that, today's video is brought to you by Sapphire and their Pulse range of
+
+5
+00:00:23,600 --> 00:00:28,200
+GPUs and motherboards. If you're a value-conscious builder looking for a great 1440p
+
+6
+00:00:28,200 --> 00:00:31,700
+gaming experience in a compact system, this is the range for you.
+
+7
+00:00:31,700 --> 00:00:36,500
+The Sapphire Pulse B850M Wi-Fi motherboard supports the latest Ryzen processors, PCIe
+
+8
+00:00:36,500 --> 00:00:39,500
+5.0, onboard Wi-Fi, and Bluetooth.
+
+9
+00:00:39,500 --> 00:00:44,700
+The matching two-and-a-half slot Sapphire Pulse Radeon RX 9070 GRE 12 GB graphics card
+
+10
+00:00:44,700 --> 00:00:49,700
+features Sapphire's Dual-X cooling, a dual-fan compact cooler that's perfect for smaller
+
+11
+00:00:49,700 --> 00:00:52,400
+builds while still offering excellent performance and value.
+
+12
+00:00:52,400 --> 00:00:56,500
+Despite its small size, the card runs very cool and quiet, which is important for more
+
+13
+00:00:56,500 --> 00:01:01,000
+compact builds. Sapphire's value-oriented pairing is a great option for those looking
+
+14
+00:01:01,000 --> 00:01:02,800
+at a mid-range gaming experience.
+
+15
+00:01:02,800 --> 00:01:06,800
+So for more information, please check the links in the video description.
+
+16
+00:01:10,300 --> 00:01:13,600
+All right, we'll start with a Discord question here.
+
+17
+00:01:13,600 --> 00:01:17,800
+So do you think NVIDIA may have to go with some
+
+18
+00:01:18,000 --> 00:01:24,700
+light AI performance cards similar to how they did LHR during the mining era?
+
+19
+00:01:25,100 --> 00:01:30,400
+>> Um well they can't they basically can't do this right because there's now gaming
+
+20
+00:01:30,400 --> 00:01:34,000
+features that use the AI processing capabilities.
+
+21
+00:01:34,000 --> 00:01:38,400
+>> Mhm. >> So with like the light hash rate cards, they could nerf mining performance
+
+22
+00:01:38,400 --> 00:01:40,400
+without really affecting gaming at all.
+
+23
+00:01:40,400 --> 00:01:43,300
+So it still made those cards like super viable for gaming.
+
+24
+00:01:43,300 --> 00:01:47,300
+I think people tested them and they found pretty much no difference between, you know,
+
+25
+00:01:47,300 --> 00:01:50,700
+gaming performance on the non-LHR and the LHR cards.
+
+26
+00:01:50,700 --> 00:01:56,100
+But if you nerfed the AI performance of a GeForce GPU, well then your upscaling would
+
+27
+00:01:56,100 --> 00:02:00,592
+run worse because that, you know, uses the tensor cores, same with like generation,
+
+28
+00:02:00,592 --> 00:02:05,892
+the models. And then obviously now Nvidia is offering like DLSS 5 technology that heavily
+
+29
+00:02:05,892 --> 00:02:08,292
+utilizes all the AI processing capability.
+
+30
+00:02:08,292 --> 00:02:13,792
+So if you made like a a light AI card, maybe there's some people that don't need any
+
+31
+00:02:13,792 --> 00:02:16,492
+of those features and they'd just be happy with, you know, the >> think you could call
+
+32
+00:02:16,492 --> 00:02:19,892
+it the Radeon version? >> Well, yeah, effectively, right?
+
+33
+00:02:19,892 --> 00:02:22,192
+Um so
+
+34
+00:02:22,392 --> 00:02:24,292
+people are going to be so mad at that.
+
+35
+00:02:24,292 --> 00:02:28,892
+They're going to be so mad. Anyway, um so yeah, I mean they they basically can't do
+
+36
+00:02:28,892 --> 00:02:33,092
+this. The the And whether they would want to, I'm not sure because I think with the
+
+37
+00:02:33,092 --> 00:02:35,492
+LHR stuff,
+
+38
+00:02:36,392 --> 00:02:41,592
+they made them because they weren't Were they Were they making more money off like an
+
+39
+00:02:41,592 --> 00:02:46,392
+the full mining version? I thought they were just kind of annoyed that you know, all
+
+40
+00:02:46,392 --> 00:02:49,492
+the AIBs and distributors and stuff were scalping cards.
+
+41
+00:02:49,492 --> 00:02:52,292
+>> Yeah, Nvidia wasn't on the ground floor for that.
+
+42
+00:02:52,292 --> 00:02:55,192
+>> Yeah, they weren't >> They've learnt.
+
+43
+00:02:55,192 --> 00:02:57,492
+>> That's right. >> adapted to their surroundings.
+
+44
+00:02:57,492 --> 00:03:01,892
+>> They weren't exactly circular financing the the coin miners.
+
+45
+00:03:01,892 --> 00:03:03,892
+>> like we didn't create that environment.
+
+46
+00:03:03,892 --> 00:03:07,992
+We didn't create that gold rush, but we sure as hell are going to create the next one.
+
+47
+00:03:07,992 --> 00:03:13,692
+>> Yeah, and so they can't really can't really limit AI when they're sort of all about
+
+48
+00:03:13,692 --> 00:03:20,092
+AI. >> No, they're sort of they're limiting the amount of CUDA cores they give you because
+
+49
+00:03:20,092 --> 00:03:25,792
+AI. >> Yeah, and Nvidia likes like let's be honest, Nvidia likes the situation where
+
+50
+00:03:25,792 --> 00:03:31,292
+they can sell you an RTX 5090 for $9,000 and then discontinue it to make a $16,000 Pro
+
+51
+00:03:31,292 --> 00:03:34,692
+GPU. Like that's a great situation for Nvidia.
+
+52
+00:03:34,692 --> 00:03:39,192
+They would love to be able to sell every GPU for $16,000 if they could, but they haven't
+
+53
+00:03:39,192 --> 00:03:43,392
+previously because there's only so much workstation demand historically, and so they have
+
+54
+00:03:43,392 --> 00:03:45,792
+to sell gaming GPUs at a lower price.
+
+55
+00:03:45,792 --> 00:03:47,592
+But right now they don't have to do that.
+
+56
+00:03:47,592 --> 00:03:50,292
+They can just sell cards for absurd prices.
+
+57
+00:03:50,292 --> 00:03:53,592
+Same with like 5080s being $2,000.
+
+58
+00:03:54,192 --> 00:03:56,892
+They don't care that people use them for AI instead of gaming.
+
+59
+00:03:56,892 --> 00:03:58,892
+That's a $2,000 sale for them.
+
+60
+00:03:58,892 --> 00:04:04,294
+So they've got no incentive whatsoever to make like a cheaper AI limited version for
+
+61
+00:04:04,294 --> 00:04:07,094
+customers. There's >> They've helped create the perfect storm for themselves.
+
+62
+00:04:07,094 --> 00:04:08,794
+>> Yeah, they don't they don't need to do that, so they won't.
+
+63
+00:04:08,794 --> 00:04:12,894
+And >> Mhm. >> apart from the fact that it it wouldn't work, they also won't do it.
+
+64
+00:04:12,894 --> 00:04:15,494
+So >> Mhm. >> that's currently the situation that we're in.
+
+65
+00:04:15,494 --> 00:04:17,294
+>> Mhm. This is a different question.
+
+66
+00:04:17,294 --> 00:04:21,794
+I quite like this. What's your take when you benchmark a game just in time for release
+
+67
+00:04:21,794 --> 00:04:27,894
+day and a couple of days later, sometimes even the same release day, there are new drivers
+
+68
+00:04:27,894 --> 00:04:30,594
+or game fixes that invalidate your data?
+
+69
+00:04:30,594 --> 00:04:32,094
+Like I said, interesting question.
+
+70
+00:04:32,094 --> 00:04:35,894
+I actually don't think this scenario plays out all that often.
+
+71
+00:04:35,894 --> 00:04:42,494
+It's actually very rare. What normally happens is AMD, for example, won't have a Radeon
+
+72
+00:04:42,494 --> 00:04:47,394
+driver ready for the game and Radeon performance looks a bit subpar, and then when the
+
+73
+00:04:47,394 --> 00:04:52,294
+game rolls out, either at the same time or a day later, they'll release a Radeon driver
+
+74
+00:04:52,294 --> 00:04:54,894
+that everyone then says, oh, your data's invalidated.
+
+75
+00:04:54,894 --> 00:04:57,094
+You should have waited until AMD got the driver out.
+
+76
+00:04:57,094 --> 00:05:00,094
+And then we test that driver and it makes zero difference.
+
+77
+00:05:00,094 --> 00:05:02,294
+That's what normally happens.
+
+78
+00:05:02,294 --> 00:05:04,094
+Um that's not to say that's what always happens.
+
+79
+00:05:04,094 --> 00:05:07,994
+Sometimes the scenario that you've laid out does happen, so the game either gets like
+
+80
+00:05:07,994 --> 00:05:11,594
+a day one patch that noticeably improves performance.
+
+81
+00:05:11,594 --> 00:05:16,794
+In those instances, I don't think it in it does in one way validate the invalidate the
+
+82
+00:05:16,794 --> 00:05:22,294
+data, but not totally because often the margins that we saw between various models and
+
+83
+00:05:22,294 --> 00:05:29,594
+various brands stays true. So if GeForce is 20% faster, it often remains 20%
+
+84
+00:05:29,594 --> 00:05:33,894
+faster. Not always. Sometimes a day one patch will correct like a bug with, say, Radeon
+
+85
+00:05:33,894 --> 00:05:38,094
+in that particular scenario. But again, we don't see that happen too often.
+
+86
+00:05:38,094 --> 00:05:44,194
+Like Borderlands 4, for example, it was like was it 6 months before we got proper performance
+
+87
+00:05:44,194 --> 00:05:49,394
+patches that solved issues with that game despite the fact that they swore that it was
+
+88
+00:05:49,394 --> 00:05:52,094
+optimized as optimized could be.
+
+89
+00:05:52,094 --> 00:05:57,194
+Um so usually, I would say the majority of the time what happens is the data we show
+
+90
+00:05:57,194 --> 00:06:00,694
+you pretty much holds true. Um it's very rare.
+
+91
+00:06:00,694 --> 00:06:06,395
+People think that the new driver does magical things and sometimes even people it and
+
+92
+00:06:06,395 --> 00:06:09,795
+they get better performance because either there was a problem with their system previously
+
+93
+00:06:09,795 --> 00:06:11,395
+or whatever.
+
+94
+00:06:11,495 --> 00:06:16,095
+You know, it can happen and my thoughts are when it does happen are oh bother, that's
+
+95
+00:06:16,095 --> 00:06:18,895
+annoying. But what do you do about that?
+
+96
+00:06:18,895 --> 00:06:25,395
+So if we're given early access to a game, you know, AMD has a driver, Nvidia has a driver
+
+97
+00:06:25,395 --> 00:06:32,595
+and we test it because more often than not it's useful information and even if the game
+
+98
+00:06:32,595 --> 00:06:38,295
+does get updated you sort of see where you know what it was coming from and yeah, but
+
+99
+00:06:38,295 --> 00:06:40,995
+it you know the data can get invalidated but that's true of everything.
+
+100
+00:06:40,995 --> 00:06:42,595
+It's like
+
+101
+00:06:42,795 --> 00:06:44,895
+when we get a product to review that can happen.
+
+102
+00:06:44,895 --> 00:06:49,295
+There have been instances where products have gotten better shortly after release because
+
+103
+00:06:49,295 --> 00:06:53,095
+of updated drivers or you know firmware or whatever it may be.
+
+104
+00:06:53,095 --> 00:06:56,195
+Even sometimes Windows updates can improve performance.
+
+105
+00:06:56,195 --> 00:06:57,695
+So
+
+106
+00:06:57,995 --> 00:06:59,895
+it's just a thing that you have to deal with.
+
+107
+00:06:59,895 --> 00:07:02,695
+Sometimes it happens well a lot of the time it doesn't happen.
+
+108
+00:07:02,695 --> 00:07:03,595
+That's probably the best way to put it.
+
+109
+00:07:03,595 --> 00:07:05,895
+Sometimes it happens, more often than not it doesn't happen.
+
+110
+00:07:05,895 --> 00:07:08,395
+It's like what you see is what you get.
+
+111
+00:07:08,395 --> 00:07:12,095
+Um but you know we've even seen 12 months down the track that you know driver updates
+
+112
+00:07:12,095 --> 00:07:19,495
+have improved things so >> Yeah, I think people potentially overestimate the what the
+
+113
+00:07:19,495 --> 00:07:24,495
+game ready drivers actually do in terms of performance for a lot of titles.
+
+114
+00:07:24,495 --> 00:07:29,395
+You know obviously Nvidia makes a list of all the games and AMD does this as well with
+
+115
+00:07:29,395 --> 00:07:31,795
+like this driver supports these games.
+
+116
+00:07:31,795 --> 00:07:37,295
+That doesn't mean that the driver prior to that version is broken in those games.
+
+117
+00:07:37,295 --> 00:07:42,895
+It just means that they've sort of validated that hey the the expected performance is
+
+118
+00:07:42,895 --> 00:07:44,495
+we've checked the game in this driver.
+
+119
+00:07:44,495 --> 00:07:46,795
+We know it works. We're going to make it game ready.
+
+120
+00:07:46,795 --> 00:07:50,795
+But with a lot of game development you know the developers are working to make these
+
+121
+00:07:50,795 --> 00:07:53,295
+games work on prior driver versions, right?
+
+122
+00:07:53,295 --> 00:07:59,595
+Because they're they're testing the games months before launch on some form of GPU driver.
+
+123
+00:07:59,595 --> 00:08:04,695
+So if you go back across history and you you actually start testing you know let's go
+
+124
+00:08:04,695 --> 00:08:09,297
+back one driver and then two drivers and three drivers prior to the ready driver, you'll
+
+125
+00:08:09,297 --> 00:08:13,097
+often find there's quite a lot of drivers that deliver basically the same performance,
+
+126
+00:08:13,097 --> 00:08:17,397
+but then there'll be one driver that if too far back, the game is like fully broken
+
+127
+00:08:17,397 --> 00:08:20,097
+or there's some major issue. >> performance degrades.
+
+128
+00:08:20,097 --> 00:08:24,097
+More often than not, what we actually see in those situations is is the latest driver.
+
+129
+00:08:24,097 --> 00:08:26,297
+So say they It's more like a hot fix.
+
+130
+00:08:26,297 --> 00:08:32,797
+So there'll be a a a maybe some certain models or certain configurations that are unstable
+
+131
+00:08:32,797 --> 00:08:36,197
+with the existing driver. >> graphical issues.
+
+132
+00:08:36,197 --> 00:08:40,297
+>> usually it's a stability thing or a visual thing that it solves more so than a performance
+
+133
+00:08:40,297 --> 00:08:45,497
+thing. We see that more often than not that that's what the the newer driver is addressing
+
+134
+00:08:45,497 --> 00:08:48,197
+rather than some big performance improvement.
+
+135
+00:08:48,197 --> 00:08:52,697
+Because yeah, by the time you get to that stage, it's rare that there'll just be oh,
+
+136
+00:08:52,697 --> 00:08:56,097
+overnight we solved this thing that gives you heaps of performance.
+
+137
+00:08:56,097 --> 00:09:01,297
+It's usually the game is quite Well, no, sometimes the game is quite well optimized
+
+138
+00:09:01,297 --> 00:09:06,897
+out of the box. Usually it's more of a Borderlands 4 situation where you know, months
+
+139
+00:09:06,897 --> 00:09:11,797
+after release they start to improve performance and that's when you see the data become
+
+140
+00:09:11,797 --> 00:09:16,997
+in you know, invalidated, but it was valid for all the people that bought the game straight
+
+141
+00:09:16,997 --> 00:09:22,097
+away and wanted to play it. Um >> Yeah, I think for some actual examples, I believe
+
+142
+00:09:22,097 --> 00:09:27,397
+with Forza Horizon 6 there was an Nvidia GPU driver that actually did improve performance
+
+143
+00:09:27,397 --> 00:09:31,897
+that was released maybe a day or two before the driver before the game was released,
+
+144
+00:09:31,897 --> 00:09:34,897
+but you did include that data in the final version.
+
+145
+00:09:34,897 --> 00:09:38,397
+>> I Yep. That happened with Doom as well, I'm pretty sure for AMD maybe.
+
+146
+00:09:38,397 --> 00:09:40,897
+>> Yeah, but then I think a game like Black Flag resynced.
+
+147
+00:09:40,897 --> 00:09:46,697
+There were there was a driver that was released shortly before the game came out again
+
+148
+00:09:46,697 --> 00:09:48,697
+um that didn't change the performance at all.
+
+149
+00:09:48,697 --> 00:09:52,997
+>> No, I had to go back and retest like I had to test entry level mid-range high-end
+
+150
+00:09:52,997 --> 00:09:59,797
+both brands to make sure >> Yeah, and and as well, I think with this situation of like
+
+151
+00:09:59,797 --> 00:10:04,197
+we might might make a performance review of the game and then suddenly something has
+
+152
+00:10:04,197 --> 00:10:07,497
+changed you know, at launch or something like that.
+
+153
+00:10:07,497 --> 00:10:12,898
+I think it is it does provide a good incentive for developers and all the driver manufac-
+
+154
+00:10:12,898 --> 00:10:17,098
+makers to have these things ready ahead of time.
+
+155
+00:10:17,098 --> 00:10:22,698
+Because you'd we've seen situations this year where AMD, for example, they don't have
+
+156
+00:10:22,698 --> 00:10:27,998
+a quote unquote game ready driver for a game when the game is actually launched.
+
+157
+00:10:27,998 --> 00:10:32,498
+So you you might have to wait like a week for the >> Was it the case of E Day the game
+
+158
+00:10:32,498 --> 00:10:36,698
+that they sup- >> Maybe >> There was there was some silly AMD >> Was it the Witcher
+
+159
+00:10:36,698 --> 00:10:41,898
+3 remaster? >> I think it Yes, yes, it was the Witcher 3 because that was absurd that
+
+160
+00:10:41,898 --> 00:10:46,498
+situation because a week before the game came out I had the working driver and again
+
+161
+00:10:46,498 --> 00:10:49,398
+it was less performance and more graphical glitches.
+
+162
+00:10:49,398 --> 00:10:54,598
+>> That's right. Yeah >> AMD provided me with a flawless driver, no crashing, no graphical
+
+163
+00:10:54,598 --> 00:10:59,498
+issues, and when the game came to market it was like 24 hours the existing driver had
+
+164
+00:10:59,498 --> 00:11:01,998
+like half the graphics missing.
+
+165
+00:11:01,998 --> 00:11:04,598
+>> Yeah. >> How does that situation happen?
+
+166
+00:11:04,598 --> 00:11:08,798
+>> So yeah, I think it it provides a good incentive because sure, we want our video
+
+167
+00:11:08,798 --> 00:11:12,898
+to accurately show the performance that you guys will be getting when you play the game,
+
+168
+00:11:12,898 --> 00:11:17,698
+but it is also sort of especially when we get early access to games which this is what
+
+169
+00:11:17,698 --> 00:11:18,798
+this is really applying to you, right?
+
+170
+00:11:18,798 --> 00:11:23,498
+Is the performance testing we do with the early access review copies of games.
+
+171
+00:11:23,498 --> 00:11:27,998
+It is also in some ways a review of the performance of the game.
+
+172
+00:11:27,998 --> 00:11:33,098
+Are we seeing good numbers, so good FPS across a wide range of cards or poor numbers?
+
+173
+00:11:33,098 --> 00:11:39,498
+And if the result is that one particular GPU brand is under performing or the performance
+
+174
+00:11:39,498 --> 00:11:45,898
+in general is bad, then that is giving an incentive to the developers to sort that sort
+
+175
+00:11:45,898 --> 00:11:50,198
+those things out so that reviewers cuz it's not just us doing the performance testing,
+
+176
+00:11:50,198 --> 00:11:55,198
+a lot of game reviews these days are done on PC copies, not not like in the old days
+
+177
+00:11:55,198 --> 00:11:58,998
+where everything was a console review and then the PC version would just come out and
+
+178
+00:11:58,998 --> 00:12:03,498
+it would be all sorts of ways of broken and no one had seen that beforehand because
+
+179
+00:12:03,498 --> 00:12:06,398
+there was they just didn't offer PC copies for review.
+
+180
+00:12:06,398 --> 00:12:10,098
+These days PC copies are quite readily available.
+
+181
+00:12:10,098 --> 00:12:14,499
+Um a a of a lot of these game developers are willing to give them for either performance
+
+182
+00:12:14,499 --> 00:12:16,299
+testing or just reviewing purposes.
+
+183
+00:12:16,299 --> 00:12:22,299
+And so it's in their best interest to make sure that there isn't some game fixing patch
+
+184
+00:12:22,299 --> 00:12:26,699
+on day one that avoids the review process because then reviewers are going to say stuff
+
+185
+00:12:26,699 --> 00:12:30,099
+like, well, this is broken, that's broken, the performance sucked, it was unoptimized,
+
+186
+00:12:30,099 --> 00:12:31,399
+which is not in their best interest.
+
+187
+00:12:31,399 --> 00:12:36,199
+And then similarly, if there was like Nvidia had their driver but AMD didn't and so
+
+188
+00:12:36,199 --> 00:12:42,799
+AMD underperformed in the charts, that's a signal to AMD to not release their drivers
+
+189
+00:12:42,799 --> 00:12:47,799
+late and so they don't have this situation where it appears as though in the performance
+
+190
+00:12:47,799 --> 00:12:50,599
+review of the game that GeForce is way better.
+
+191
+00:12:50,599 --> 00:12:53,599
+So that there is some incentive there for them to sort of solve those problems.
+
+192
+00:12:53,599 --> 00:12:57,699
+>> with AMD, they'll actually fix the driver but then not release it.
+
+193
+00:12:57,699 --> 00:13:00,299
+>> Yeah, which is just unbelievable stuff.
+
+194
+00:13:00,299 --> 00:13:04,999
+So yeah, it's obviously it's not ideal if things do get invalidated because of patches
+
+195
+00:13:04,999 --> 00:13:08,999
+and things like that. And that it has happened where across a review period there are
+
+196
+00:13:08,999 --> 00:13:11,299
+things that fix glitches and things like that.
+
+197
+00:13:11,299 --> 00:13:15,499
+So occasionally we do try and caveat some of the videos by saying, hey, we noticed this
+
+198
+00:13:15,499 --> 00:13:18,699
+issue but we were testing the review copy of the game.
+
+199
+00:13:18,699 --> 00:13:21,299
+We don't know whether this will be a solved issue.
+
+200
+00:13:21,299 --> 00:13:25,899
+And some developers are quite good in in giving you as part of a review guide a list
+
+201
+00:13:25,899 --> 00:13:30,399
+of known issues. So if you do come across, let's say there is a specific graphical glitch,
+
+202
+00:13:30,399 --> 00:13:33,699
+you can check it against the issues that they're saying they know about and they will
+
+203
+00:13:33,699 --> 00:13:37,999
+fix for the day one patch. They might not fix it of course because it's sort of a future
+
+204
+00:13:37,999 --> 00:13:42,999
+promise thing but if they're aware of it then it's probably going to there's they might
+
+205
+00:13:42,999 --> 00:13:46,399
+fix it essentially. >> Yeah, that's a good point to bring up because we often caveat
+
+206
+00:13:46,399 --> 00:13:50,999
+the reviews by saying or that the game reviews by saying, look, this is typically how
+
+207
+00:13:50,999 --> 00:13:57,899
+a 9070 XT will compare to a 5070 Ti but it's miles ahead or behind in this game suggesting
+
+208
+00:13:57,899 --> 00:14:00,599
+that one brand, you know, needs to optimize.
+
+209
+00:14:00,599 --> 00:14:04,299
+And we can see that by comparing when we do usually do those sort of tests.
+
+210
+00:14:04,299 --> 00:14:07,299
+It's like I think 40 to 50 GPUs.
+
+211
+00:14:07,299 --> 00:14:11,799
+So you get a good idea of what generations need work, you know, relative to where you'd
+
+212
+00:14:11,799 --> 00:14:17,301
+expect them to perform. So it's not like we just go, yep, you know, GeForce is 40 %
+
+213
+00:14:17,301 --> 00:14:21,001
+faster in this game. That's obviously going to be a thing that's, you know, stands for
+
+214
+00:14:21,001 --> 00:14:25,401
+months to come. And like there's clearly some work there that AMD need to do or vice
+
+215
+00:14:25,401 --> 00:14:30,501
+versa, however it plays out. So there are also things that we take note of because we
+
+216
+00:14:30,501 --> 00:14:35,501
+know roughly how everything should perform based on extensive past testing.
+
+217
+00:14:35,501 --> 00:14:40,001
+>> Yeah, and and as well, there there have been game releases where Nvidia, AMD, or
+
+218
+00:14:40,001 --> 00:14:45,701
+both of them have had like preview drivers available for the testing period.
+
+219
+00:14:45,701 --> 00:14:49,401
+So they'll have like the basically the like you saw saw with the Witcher 3 remaster
+
+220
+00:14:49,401 --> 00:14:54,101
+situation, you can reviewers can download an early version of the driver that will go
+
+221
+00:14:54,101 --> 00:14:59,101
+live on day one so that we're testing essentially the final version of that driver.
+
+222
+00:14:59,101 --> 00:15:02,801
+So I think with Gears of War E Day and especially with Nvidia titles where they've got
+
+223
+00:15:02,801 --> 00:15:06,801
+maybe a specific feature that's coming to that game, um they will have like an early
+
+224
+00:15:06,801 --> 00:15:08,301
+access for that driver version.
+
+225
+00:15:08,301 --> 00:15:13,401
+We see that quite commonly. And so even if you're sort of seeing, hey, you've released
+
+226
+00:15:13,401 --> 00:15:19,101
+your video on that game and then the driver comes out the next day, it might actually
+
+227
+00:15:19,101 --> 00:15:22,101
+be the case we've already tested using that driver.
+
+228
+00:15:22,101 --> 00:15:24,901
+Um and I think that's a really good way for these companies to go about things basically
+
+229
+00:15:24,901 --> 00:15:29,801
+is, you know, if they if they are going to have some day one driver patches, just make
+
+230
+00:15:29,801 --> 00:15:33,101
+it available during the review period of the game for reviewers.
+
+231
+00:15:33,101 --> 00:15:36,401
+Um it that's really beneficial to everyone, I think.
+
+232
+00:15:36,401 --> 00:15:39,201
+>> Mhm. All right, this will probably be a bit of a quick one.
+
+233
+00:15:39,201 --> 00:15:45,001
+Do you think it's still worth buying RDNA 2 GPUs after AMD gave RX 6000 series FSR 4
+
+234
+00:15:45,001 --> 00:15:46,501
+support?
+
+235
+00:15:46,601 --> 00:15:52,601
+It's certainly more worth it, but you know, RX 6600, I guess if you're getting that
+
+236
+00:15:52,601 --> 00:15:56,701
+dirt cheap and you want to play really basic games, they might still be worth buying.
+
+237
+00:15:56,701 --> 00:15:58,901
+Uh the higher end models can still be quite capable.
+
+238
+00:15:58,901 --> 00:16:02,201
+We've seen 6800 XTs, which is basically a 7800 XT.
+
+239
+00:16:02,201 --> 00:16:04,601
+They still perform quite well.
+
+240
+00:16:04,601 --> 00:16:10,901
+So adding FSR 4 support's great, but yeah, it's going to come down to the pricing and
+
+241
+00:16:10,901 --> 00:16:12,601
+I guess what's available in your region.
+
+242
+00:16:12,601 --> 00:16:14,201
+So you'll have to work that out.
+
+243
+00:16:14,201 --> 00:16:20,402
+Does a 6800 XT at this price make sense relative to what else you can buy.
+
+244
+00:16:20,402 --> 00:16:28,202
+But yeah, obviously in adding in important features like FSR 4 upscaling to those GPUs
+
+245
+00:16:28,202 --> 00:16:31,202
+certainly adds to them their viability.
+
+246
+00:16:31,502 --> 00:16:35,802
+>> Yeah, I mean this it's quite an old architecture now, so how many how how willing
+
+247
+00:16:35,802 --> 00:16:41,502
+are you to rush out and buy a used version of those cards is, you know, it's questionable
+
+248
+00:16:41,502 --> 00:16:45,102
+and especially because the used market a lot of things it does
+
+249
+00:16:45,202 --> 00:16:50,702
+often normalize to performance, so it may not be in your you know, your example of the
+
+250
+00:16:50,702 --> 00:16:56,902
+6800 XT being similar to a 7800 XT, it may not cost that much more to get a newer architecture,
+
+251
+00:16:56,902 --> 00:17:00,902
+so again in the past, you know, for a while now, well how many months?
+
+252
+00:17:00,902 --> 00:17:06,702
+A couple of months, you know, 7800 XT had access to FSR 4.1, the 6800 XT didn't.
+
+253
+00:17:06,702 --> 00:17:10,902
+So did that make it much more worth it to buy a 7800 XT probably during that time?
+
+254
+00:17:10,902 --> 00:17:14,502
+Now it makes a 6800 XT a bit more viable as well.
+
+255
+00:17:14,502 --> 00:17:18,502
+But again on the used market it really comes down to pricing and that sort of thing,
+
+256
+00:17:18,502 --> 00:17:21,802
+but [snorts] yeah, it makes it more viable, right?
+
+257
+00:17:21,802 --> 00:17:27,502
+Like I prior to this release I wouldn't have been rushing out to buy like a 6950 XT
+
+258
+00:17:27,502 --> 00:17:31,302
+for example. >> Again it comes down to price though, like if it was dirt cheap >> Yeah,
+
+259
+00:17:31,302 --> 00:17:35,902
+sure. >> you like I could I could forgo the newer upscaling model for that kind of discount.
+
+260
+00:17:35,902 --> 00:17:39,602
+So that's why it the best way you can answer the question is yeah, it's made them more
+
+261
+00:17:39,602 --> 00:17:43,702
+viable, but depending on the model and the price of the model whether or not you should
+
+262
+00:17:43,702 --> 00:17:47,502
+buy relative to what else is there is difficult to say.
+
+263
+00:17:47,502 --> 00:17:52,702
+>> Yeah, of course and like a 6600 is probably pretty slow in a lot of games, so even
+
+264
+00:17:52,702 --> 00:17:57,102
+though even though it has FSR 4.1 and yeah, you can do upscaling at 1080p and it doesn't
+
+265
+00:17:57,102 --> 00:18:03,302
+look like absolute garbage like it used to, um it's still not going to be you know,
+
+266
+00:18:03,302 --> 00:18:06,702
+there's other issues with that card that make it not as viable.
+
+267
+00:18:06,702 --> 00:18:09,002
+>> Yep, yeah, come down the price.
+
+268
+00:18:09,002 --> 00:18:13,302
+Despite AMD being very competitive with the past few generations, there's still a large
+
+269
+00:18:13,302 --> 00:18:16,802
+amount of gamers that think they're terrible at making GPUs.
+
+270
+00:18:16,802 --> 00:18:20,702
+How long until mind share starts to change?
+
+271
+00:18:20,702 --> 00:18:24,003
+Yeah, good question. I think
+
+272
+00:18:24,103 --> 00:18:29,703
+mindshare this generation has definitely improved in AMD's favor.
+
+273
+00:18:29,703 --> 00:18:32,803
+Previous generations it might have gone more the other way.
+
+274
+00:18:32,803 --> 00:18:38,103
+I think what we've said, and I think this is true, is you need consecutive generations
+
+275
+00:18:38,103 --> 00:18:42,703
+to be great success. And AMD's not being able to do that.
+
+276
+00:18:42,703 --> 00:18:48,103
+Whereas they did it with Ryzen and they did that, you know, they found avenues to success,
+
+277
+00:18:48,103 --> 00:18:52,603
+you know, different avenues. So when they weren't really competitive on at least gaming
+
+278
+00:18:52,603 --> 00:18:57,103
+performance, they still managed to appeal to gamers on mass by making them just dirt
+
+279
+00:18:57,103 --> 00:19:00,603
+cheap. Like you know, throwing 2700 X's out the door.
+
+280
+00:19:00,603 --> 00:19:04,203
+>> cheap, platform support, unlocked overclocking, all that stuff.
+
+281
+00:19:04,203 --> 00:19:08,503
+>> Yeah. So they they just got all their ducks in a row.
+
+282
+00:19:08,503 --> 00:19:12,903
+Everything you needed to make it a success, they basically ticked all those boxes.
+
+283
+00:19:12,903 --> 00:19:16,003
+Whereas with Radeon, they just they're not able to do that.
+
+284
+00:19:16,003 --> 00:19:19,203
+They just can't do it for for whatever for whatever reason.
+
+285
+00:19:19,203 --> 00:19:24,303
+Obviously they have, you know, very stiff competition with Nvidia, which is a big problem.
+
+286
+00:19:24,303 --> 00:19:29,403
+Whereas Intel was floundering about and have been really ever since.
+
+287
+00:19:29,403 --> 00:19:32,503
+Maybe Novalac will change that for the first time in a long time.
+
+288
+00:19:32,503 --> 00:19:37,403
+But Intel's been on struggle street and AMD just did everything did everything right
+
+289
+00:19:37,403 --> 00:19:39,503
+that they needed to do.
+
+290
+00:19:39,603 --> 00:19:42,603
+Yeah, much more powerful foe in Nvidia.
+
+291
+00:19:42,603 --> 00:19:47,103
+Yet despite that, they've still just managed to trip over themselves every few months.
+
+292
+00:19:47,103 --> 00:19:52,803
+They they seem to make a boneheaded decision um on the regular.
+
+293
+00:19:52,803 --> 00:19:58,703
+And we've talked about stuff like a a 9080 XT, whether that was a missed opportunity.
+
+294
+00:19:58,703 --> 00:20:01,903
+I think going back now and seeing how everything played out, they probably would release
+
+295
+00:20:01,903 --> 00:20:07,203
+that product. And that's more of a again, a mindshare halo type product.
+
+296
+00:20:07,203 --> 00:20:13,103
+So you know, if you look at benchmark charts as try and put yourself in the shoes of
+
+297
+00:20:13,103 --> 00:20:18,703
+a a normie type person, someone, you know, that's not a massive tech enthusiast, you look
+
+298
+00:20:18,703 --> 00:20:26,005
+at most charts where you can find charts and you'll see RTX 5090 and 4090
+
+299
+00:20:26,005 --> 00:20:33,105
+and 5080 and maybe 5070 Ti and then oh there's a Radeon GPU and that just makes
+
+300
+00:20:33,105 --> 00:20:37,005
+them look pretty crap. It's like if you're looking for a sports car you've finally got
+
+301
+00:20:37,005 --> 00:20:41,405
+sports car money and you're looking at maybe like towards a supercar and you feel like
+
+302
+00:20:41,405 --> 00:20:47,005
+brand here and then brand here like option one option two option three op and you get
+
+303
+00:20:47,005 --> 00:20:51,605
+down to like option seven you're like hmm they're all those last three options are pretty
+
+304
+00:20:51,605 --> 00:20:54,905
+similar money and this brand has a lot of the top options.
+
+305
+00:20:54,905 --> 00:20:55,805
+I think I'll go with one of them.
+
+306
+00:20:55,805 --> 00:21:00,505
+They seem to be the competent supercar maker and I guess that's the kind of thing that
+
+307
+00:21:00,505 --> 00:21:07,005
+plays out with GPUs when you see Nvidia GeForce dominating the top like five six spots
+
+308
+00:21:07,205 --> 00:21:11,405
+that's your mind share right there and AMD just for whatever reason hasn't been able
+
+309
+00:21:11,405 --> 00:21:14,805
+to crack into that and then there's all the other problems we haven't talked about like
+
+310
+00:21:14,805 --> 00:21:20,505
+you know not supporting products long enough or well enough or you know you can argue
+
+311
+00:21:20,505 --> 00:21:26,805
+till you're black and blue in the face about what the maintenance mode actually meant.
+
+312
+00:21:26,805 --> 00:21:30,505
+Doesn't matter. Like it's just an idiotic conversation to be had whether you're like
+
+313
+00:21:30,505 --> 00:21:32,605
+that's for the normal way that things happen.
+
+314
+00:21:32,605 --> 00:21:37,705
+It's just not a good look. Just it can be most normal people are not going to interpret
+
+315
+00:21:37,705 --> 00:21:40,905
+that the way that you think it's meant to be interpreted if you're defending AMD on
+
+316
+00:21:40,905 --> 00:21:45,605
+that one. You don't put something into maintenance mode that you want to continue supporting
+
+317
+00:21:45,605 --> 00:21:50,105
+at the forefront. It's not a not a good look not a good way of going about it and having
+
+318
+00:21:50,105 --> 00:21:56,205
+the split branch thing's not something you can your your competitor who's in a in an
+
+319
+00:21:56,205 --> 00:22:02,105
+advantageous position they're not doing split branch mode for their older products.
+
+320
+00:22:02,105 --> 00:22:04,905
+Just don't do dumb stuff like that.
+
+321
+00:22:04,905 --> 00:22:10,905
+But that's just one of countless examples of the way that AMD Radeon continue to fumble
+
+322
+00:22:10,905 --> 00:22:16,205
+the bag. Um >> Yeah and I think part of this question it it almost comes across as if
+
+323
+00:22:16,205 --> 00:22:21,805
+like maybe gamers were wrong to think that previous Radeon generations weren't great
+
+324
+00:22:21,805 --> 00:22:24,805
+and therefore you know when are we going to see the mind share happening because they've
+
+325
+00:22:24,805 --> 00:22:29,306
+been executing for a while but I think, if if a gamer is sort of looking at the past
+
+326
+00:22:29,306 --> 00:22:34,706
+couple of Radeon generations prior to RDNA 4, I don't think it's really all that outlandish
+
+327
+00:22:34,706 --> 00:22:38,406
+to say that they made some products that weren't very good.
+
+328
+00:22:38,406 --> 00:22:42,606
+And so it would be fair for a gamer to sort of say, well, GeForce was better.
+
+329
+00:22:42,606 --> 00:22:46,006
+I mean, and it it comes down to things like
+
+330
+00:22:46,106 --> 00:22:50,406
+in addition to all the stuff you mentioned, things like the 7900 XT having a really
+
+331
+00:22:50,406 --> 00:22:53,806
+terrible price upon release relative to its performance.
+
+332
+00:22:53,806 --> 00:22:58,406
+You know, the 7900 XTX underwhelming in terms of where it should have been in its performance,
+
+333
+00:22:58,406 --> 00:23:00,206
+where the expectations were and what it actually delivered.
+
+334
+00:23:00,206 --> 00:23:04,406
+And all all the stuff you covered in the review about how that advertised a certain
+
+335
+00:23:04,406 --> 00:23:07,906
+level of performance and it it did underperform that level.
+
+336
+00:23:07,906 --> 00:23:14,206
+The 7700 XT had issues. The 7600 had was just basically a re-release of a fairly underwhelming
+
+337
+00:23:14,206 --> 00:23:16,606
+product at a not not very good price.
+
+338
+00:23:16,606 --> 00:23:20,606
+And so And that's not even including all the features that they didn't support that
+
+339
+00:23:20,606 --> 00:23:23,206
+Nvidia had at the time, things like DLSS upscaling.
+
+340
+00:23:23,206 --> 00:23:28,406
+At the time, AMD was still on, you know, FSR 3 level technology, broken frame generation
+
+341
+00:23:28,406 --> 00:23:32,306
+in terms of frame pacing and stuff like that with their technology, a lack of a ray
+
+342
+00:23:32,306 --> 00:23:36,906
+reconstruction competitor. And so I think it was It's definitely fair to say that during
+
+343
+00:23:36,906 --> 00:23:41,506
+that generation, some people would have looked at AMD versus Nvidia and come to the
+
+344
+00:23:41,506 --> 00:23:44,906
+conclusion that the AMD product was not very good.
+
+345
+00:23:44,906 --> 00:23:47,006
+And so >> Or at the very least inferior.
+
+346
+00:23:47,006 --> 00:23:50,706
+>> Yeah, and so you can't you can't build mindshare
+
+347
+00:23:50,806 --> 00:23:55,106
+when you legitimately have products that are not worth buying.
+
+348
+00:23:55,106 --> 00:24:00,106
+Like you mindshare begins from people actually wanting to purchase their products.
+
+349
+00:24:00,106 --> 00:24:06,406
+And if you have a $900 7900 XT with lackluster features, it's not going to move the
+
+350
+00:24:06,406 --> 00:24:10,606
+needle, no matter how much of a AMD fanboy you are thinking that, oh, that was actually
+
+351
+00:24:10,606 --> 00:24:14,306
+a good product and it's it's aged well because it's now got FSR 4 and all that sort
+
+352
+00:24:14,306 --> 00:24:19,906
+of thing. At the time, you could understand perfectly well why GeForce was able to extend
+
+353
+00:24:19,906 --> 00:24:24,506
+their market share. And so as you said, they need to once they start executing on, you
+
+354
+00:24:24,506 --> 00:24:29,006
+know, not stuffing out the price, actually having the features, not just depreciating
+
+355
+00:24:29,006 --> 00:24:32,207
+the cards within a generation because they feel like it.
+
+356
+00:24:32,207 --> 00:24:35,507
+As soon as they stop doing that stuff, and they they have this generation where people
+
+357
+00:24:35,507 --> 00:24:39,807
+want to buy them, they've executed well, they customers feel like they've been supported
+
+358
+00:24:39,807 --> 00:24:43,607
+with additional features and stuff like that, and they do that for a few generations
+
+359
+00:24:43,607 --> 00:24:46,107
+in a row, that's when mindshare builds.
+
+360
+00:24:46,107 --> 00:24:50,007
+You know, in a few in a few generations time, if they keep executing, no one's going
+
+361
+00:24:50,007 --> 00:24:54,507
+to care that it took them five years to sort out upscaling on RDNA 2.
+
+362
+00:24:54,507 --> 00:24:56,107
+It's not going to matter anymore.
+
+363
+00:24:56,107 --> 00:25:00,207
+And so people aren't going to be like, oh yeah, but you know, how bad was AMD in 2020?
+
+364
+00:25:00,207 --> 00:25:02,908
+Like it'd be irrelevant in 2030 if they keep executing.
+
+365
+00:25:02,908 --> 00:25:05,107
+So that's how that's how mindshare is built.
+
+366
+00:25:05,107 --> 00:25:09,007
+That's what they did with Ryzen and but they as you've pointed out, they haven't been
+
+367
+00:25:09,007 --> 00:25:13,707
+able to do that. It's only been one generation here and there that sort of has captured
+
+368
+00:25:13,707 --> 00:25:18,007
+people's attention. Um hopefully they're in a better position now, but again, it's it's
+
+369
+00:25:18,007 --> 00:25:22,307
+AMD, so we have no idea. They could just do AMD stuff as we've said.
+
+370
+00:25:22,307 --> 00:25:24,107
+>> All right, interesting question here, Tim.
+
+371
+00:25:24,107 --> 00:25:28,007
+Do you think manufacturer exclusive features are a thing of the past with AI helping
+
+372
+00:25:28,007 --> 00:25:30,307
+reverse engineering features?
+
+373
+00:25:30,307 --> 00:25:34,408
+Like we have DLSS on AMD now for an example.
+
+374
+00:25:34,807 --> 00:25:39,207
+>> This has been a really interesting development
+
+375
+00:25:39,307 --> 00:25:45,807
+because one way of looking at it right is Nvidia has sold cards, like graphics cards,
+
+376
+00:25:45,807 --> 00:25:51,307
+for the last I don't know, seven or eight years now based on exclusive features, ray
+
+377
+00:25:51,307 --> 00:25:53,908
+tracing, DLSS, frame generation, etc., right?
+
+378
+00:25:53,908 --> 00:25:59,307
+>> Mhm. >> At the same time, Nvidia has been pushing AI super hard.
+
+379
+00:25:59,307 --> 00:26:04,408
+>> Mhm. >> Data centers, workstation products, everything's AI now.
+
+380
+00:26:04,408 --> 00:26:08,908
+>> Mhm. >> And it's come to the point where the thing that they were using to sell their
+
+381
+00:26:08,908 --> 00:26:13,408
+gaming graphics cards has been undermined by their own technology.
+
+382
+00:26:13,408 --> 00:26:17,908
+>> Mhm. >> Because Claude Code or whatever is enabling people to get things like DLSS
+
+383
+00:26:17,908 --> 00:26:23,408
+5, you know, DLSS upscaling working on AMD GPUs
+
+384
+00:26:23,908 --> 00:26:28,807
+is built on Nvidia hardware. >> Yeah, I mean it goes further than it will it undermines
+
+385
+00:26:28,807 --> 00:26:33,009
+even the AI side of things, like the CUDA architecture and stuff and progress for that.
+
+386
+00:26:33,009 --> 00:26:38,309
+So, it's probably even more significant, the consequences for them.
+
+387
+00:26:38,309 --> 00:26:41,109
+But yeah, I mean um what was the question?
+
+388
+00:26:41,109 --> 00:26:44,809
+What do you think of those exclusive features to moving forward?
+
+389
+00:26:44,809 --> 00:26:51,109
+>> Yeah, I think it's going to be very difficult to offer an exclusive feature.
+
+390
+00:26:51,109 --> 00:26:52,709
+I mean it depends in certain ways, right?
+
+391
+00:26:52,709 --> 00:26:57,009
+Because obviously there's going to be the the easy first party way.
+
+392
+00:26:57,009 --> 00:27:02,609
+Like AMD is not going to suddenly allow you to use DLSS as an official Radeon software
+
+393
+00:27:02,609 --> 00:27:05,509
+feature because it's intellectual property theft.
+
+394
+00:27:05,509 --> 00:27:09,809
+They're not going to do it. They're not going to ship you the DLSS DLL that's required.
+
+395
+00:27:09,809 --> 00:27:13,209
+Not going to happen. So you're always going to need to use some sort of mod or tool
+
+396
+00:27:13,209 --> 00:27:16,609
+to enable that feature, which is never going to be as seamless.
+
+397
+00:27:16,609 --> 00:27:18,509
+Like it's easy to do. >> Mhm.
+
+398
+00:27:18,509 --> 00:27:22,709
+>> You know, unlocking frame generation is trivial on a 30 series card.
+
+399
+00:27:22,709 --> 00:27:26,609
+But if we're talking about like a casual gamer that doesn't know about these things,
+
+400
+00:27:26,609 --> 00:27:31,909
+doesn't want to rename files or use mods, it it's going to be the inferior option.
+
+401
+00:27:31,909 --> 00:27:35,109
+But it's going to be possible as well.
+
+402
+00:27:35,109 --> 00:27:40,009
+So I I think it's going to be a situation where yeah, it's it's not going to be something
+
+403
+00:27:40,009 --> 00:27:45,009
+that you're going to be able to sell cards on as much because a DLSS exclusive feature
+
+404
+00:27:45,009 --> 00:27:47,709
+may just run on on Radeon cards via a mod.
+
+405
+00:27:47,709 --> 00:27:53,009
+And then within their own ecosystem, I think it'll be pretty much impossible for hardware
+
+406
+00:27:53,009 --> 00:27:56,209
+for software features to be locked to certain architectures or generations.
+
+407
+00:27:56,209 --> 00:28:00,009
+I think things like frame generation, there's no excuse for that being locked to the
+
+408
+00:28:00,009 --> 00:28:03,809
+40 and 50 series either. >> I think that's the bigger issue.
+
+409
+00:28:03,809 --> 00:28:10,909
+It's the mere existence or the ability to run these features on these older
+
+410
+00:28:10,909 --> 00:28:17,809
+GPUs where it it highlights that these loyal customers haven't been as well supported
+
+411
+00:28:17,809 --> 00:28:22,509
+as they could have been. Cuz people get really annoyed when like let's just say frame
+
+412
+00:28:22,509 --> 00:28:26,309
+generation, for example, not that I personally would be annoyed about that, but let's
+
+413
+00:28:26,309 --> 00:28:30,409
+just say you were annoyed that you couldn't use frame generation on your what you still
+
+414
+00:28:30,409 --> 00:28:34,510
+consider to be relatively new and certainly expensive product, right?
+
+415
+00:28:34,510 --> 00:28:39,410
+>> Mhm. >> But you're you're told that there's no possible way to support it, can't
+
+416
+00:28:39,410 --> 00:28:43,710
+be done because unfortunately the product that you purchased a few years ago, we didn't
+
+417
+00:28:43,710 --> 00:28:45,210
+have that level of technology, right?
+
+418
+00:28:45,210 --> 00:28:48,310
+You don't have the hardware support to run it.
+
+419
+00:28:48,310 --> 00:28:52,310
+If you did and if we could do it, we'd offer it.
+
+420
+00:28:52,310 --> 00:28:56,310
+And then you find out that's all [laughter] and it does [clears throat] work.
+
+421
+00:28:56,310 --> 00:28:58,810
+Pretty pissed off. >> that's what that is legit what has happened.
+
+422
+00:28:58,810 --> 00:29:01,310
+>> So that undermines the mind share.
+
+423
+00:29:01,310 --> 00:29:03,710
+Like when you find out like this happens to anyone, right?
+
+424
+00:29:03,710 --> 00:29:09,610
+You buy a product and then you find it like say you've always bought brand this brand
+
+425
+00:29:09,610 --> 00:29:14,210
+that makes toasters, right? You're like love my toaster from this brand, okay?
+
+426
+00:29:14,210 --> 00:29:18,210
+And then you finally have one and this happens to people all the time, it breaks.
+
+427
+00:29:18,210 --> 00:29:21,310
+>> Mhm. >> Oh, no big deal. It's still got two years warranty.
+
+428
+00:29:21,310 --> 00:29:25,010
+I'll send it back to company and they treat you like crap.
+
+429
+00:29:25,010 --> 00:29:28,710
+They're like oh, you there's a finger mark on the top of it.
+
+430
+00:29:28,710 --> 00:29:31,010
+Warranty voided, sorry, you know.
+
+431
+00:29:31,010 --> 00:29:34,410
+Yeah, they'll they'll come with some BS excuse, right?
+
+432
+00:29:34,410 --> 00:29:37,910
+And then that just completely erodes your trust in that brand and you're not buying
+
+433
+00:29:37,910 --> 00:29:40,010
+toaster from this brand anymore.
+
+434
+00:29:40,010 --> 00:29:41,310
+So you buy [snorts] from different brands.
+
+435
+00:29:41,310 --> 00:29:43,510
+>> all those toaster purchases out the window.
+
+436
+00:29:43,510 --> 00:29:45,910
+>> Done so. But you hear about this all the time, right?
+
+437
+00:29:45,910 --> 00:29:49,710
+Someone buys a radio on GPU and for whatever reason there was a compatibility issue
+
+438
+00:29:49,710 --> 00:29:56,210
+with it because there's people that insist that 970 XTs can't play games that I've tested
+
+439
+00:29:56,510 --> 00:29:59,810
+inside and out, can't find a problem with but maybe there is a compatibility problem
+
+440
+00:29:59,810 --> 00:30:04,010
+with their system or maybe the driver wasn't installed correctly, who knows?
+
+441
+00:30:04,010 --> 00:30:07,210
+But their trust and confidence in the brand is completely shattered now because they
+
+442
+00:30:07,210 --> 00:30:10,610
+couldn't play their favorite games so they're never buying a radio on GPU again, which
+
+443
+00:30:10,610 --> 00:30:12,810
+is why you want to avoid those sort of problems.
+
+444
+00:30:12,810 --> 00:30:18,510
+But then when it's something you know they were actively screwing you over on >> Mhm.
+
+445
+00:30:18,510 --> 00:30:22,810
+>> to try and incentivize you to buy the new product like a planned obsolescence thing
+
+446
+00:30:22,810 --> 00:30:26,610
+or you know when a company just decides they're not supporting that software anymore,
+
+447
+00:30:26,610 --> 00:30:30,710
+oh sorry, you got to pay you know another $150 to get the new version that has this
+
+448
+00:30:30,710 --> 00:30:34,310
+one thing that you might need or whatever, just annoys you.
+
+449
+00:30:34,310 --> 00:30:37,712
+>> Mhm. >> So think that is a bigger issue is the fact that people have been told for
+
+450
+00:30:37,712 --> 00:30:42,012
+so long there are technical reasons for why this can't happen.
+
+451
+00:30:42,012 --> 00:30:46,112
+Kind of like what AMD tried to set with the AM4 socket by splitting it halfway down
+
+452
+00:30:46,112 --> 00:30:49,412
+the middle because of technical reasons, boss sizes.
+
+453
+00:30:49,412 --> 00:30:53,412
+>> Yeah, sure. >> Which we just called BS from the word go.
+
+454
+00:30:53,412 --> 00:30:57,312
+And thankfully AMD didn't do a radio on there.
+
+455
+00:30:57,312 --> 00:31:00,112
+>> Well, I think there's another layer to what you're saying though as well because
+
+456
+00:31:00,112 --> 00:31:05,812
+what Nvidia has done is they've locked a feature like frame generation to newer GPUs
+
+457
+00:31:05,812 --> 00:31:08,312
+to sell you just on the frame generation feature.
+
+458
+00:31:08,312 --> 00:31:12,012
+But then they've also used that to claim that the new products are faster in ways that
+
+459
+00:31:12,012 --> 00:31:14,612
+we think is inaccurate and misleading.
+
+460
+00:31:14,612 --> 00:31:19,412
+But they clearly, in my opinion, looking back on everything now now that we know that
+
+461
+00:31:19,412 --> 00:31:23,912
+frame generation works quite well in the 30 series, it makes a lot of that marketing
+
+462
+00:31:23,912 --> 00:31:29,712
+seems so much more scummy in my opinion because they're saying things like okay, well
+
+463
+00:31:29,712 --> 00:31:34,712
+the the the 4070 or whatever is so much better than a 3070 because you get a small amount
+
+464
+00:31:34,712 --> 00:31:37,612
+of extra actual real performance in the GPU.
+
+465
+00:31:37,612 --> 00:31:41,912
+But then look at the chart. It's like hugely faster because of frame generation.
+
+466
+00:31:41,912 --> 00:31:45,812
+And of course there's no way to run frame generation on the 3070.
+
+467
+00:31:45,812 --> 00:31:50,212
+So you're always going to get this like even if you think that like the only thing that
+
+468
+00:31:50,212 --> 00:31:53,312
+matters is the frame rate. You don't you don't care about latency or whatever and that
+
+469
+00:31:53,312 --> 00:31:57,712
+matters to you. You would have seen those two charts and gone 4070 is more than twice
+
+470
+00:31:57,712 --> 00:32:00,812
+as fast than a 3070 in terms of the thing that >> chart is telling you?
+
+471
+00:32:00,812 --> 00:32:05,612
+>> things that matter to me. Only to then later find out that actually the margin between
+
+472
+00:32:05,612 --> 00:32:10,112
+those two products shrinks massively when both products run the same feature.
+
+473
+00:32:10,112 --> 00:32:15,212
+>> Is that like a scam? Is that Is that Is that deceiving the customer?
+
+474
+00:32:15,212 --> 00:32:17,312
+You're going out of your way to deceive them.
+
+475
+00:32:17,312 --> 00:32:19,612
+Yeah. It's It's that at a minimum.
+
+476
+00:32:19,612 --> 00:32:25,212
+>> So this is going to be a problem if they're trying to limit features in this way
+
+477
+00:32:25,212 --> 00:32:27,512
+and that can be easily unlocked by things like Claude.
+
+478
+00:32:27,512 --> 00:32:34,612
+And I think I think they've run into this problem with DLSS 5 where they were originally
+
+479
+00:32:34,612 --> 00:32:37,612
+planning in my opinion This is my speculative opinion on this.
+
+480
+00:32:37,612 --> 00:32:39,713
+But >> You're going to say it was their next killer feature >> sell GPUs.
+
+481
+00:32:39,713 --> 00:32:42,513
+You're absolutely right. >> Well, I think they were going to do that, but I think that
+
+482
+00:32:42,513 --> 00:32:46,313
+obviously it was being released on the 50 series, right?
+
+483
+00:32:46,313 --> 00:32:50,113
+And they were only I think they were only going to offer it on the 50 series as sort
+
+484
+00:32:50,113 --> 00:32:53,613
+of like, hey guys, like if you want to if you want to access new rendering, it's not
+
+485
+00:32:53,613 --> 00:32:56,413
+like a new generation thing like >> was going to be a starting point, then the next
+
+486
+00:32:56,413 --> 00:32:57,913
+generation would do it better.
+
+487
+00:32:57,913 --> 00:33:02,613
+>> Yeah, exactly. Or there'll be some exclusive like mode or whatever that would run.
+
+488
+00:33:02,613 --> 00:33:09,213
+But then with the DLSS 5 era, what we saw is that it was actually enabled on cards via
+
+489
+00:33:09,213 --> 00:33:11,413
+mods before the official launch.
+
+490
+00:33:11,413 --> 00:33:15,513
+And then once modders realized that they could just use the DLL file on the 50 series,
+
+491
+00:33:15,513 --> 00:33:19,113
+they started going through and being like, well, we put this in OptiScaler now, so let's
+
+492
+00:33:19,113 --> 00:33:22,113
+start unlocking it in or in Reno DX or whatever.
+
+493
+00:33:22,113 --> 00:33:26,613
+We'll let's start unlocking this on the 40 series, on the 30 series, on the 20 series.
+
+494
+00:33:26,613 --> 00:33:29,813
+Let's start let's start optimizing it for these architectures.
+
+495
+00:33:29,813 --> 00:33:35,313
+And so this whole this whole thing where Nvidia was probably going to at launch, because
+
+496
+00:33:35,313 --> 00:33:38,713
+this launch hadn't happened yet when all this was happening, at launch they were going
+
+497
+00:33:38,713 --> 00:33:42,613
+to go, if you want this cool new neural rendering feature, you have to use it on the
+
+498
+00:33:42,613 --> 00:33:44,913
+50 series. >> only they waited till they did that.
+
+499
+00:33:44,913 --> 00:33:45,613
+That would have been so funny.
+
+500
+00:33:45,613 --> 00:33:48,713
+>> They they can't they can't use that marketing angle anymore because it's just not
+
+501
+00:33:48,713 --> 00:33:51,013
+true. Because you can just use it on any GPU.
+
+502
+00:33:51,013 --> 00:33:55,813
+And sure, officially it's only supported on the 50 series, but can you really go hard
+
+503
+00:33:55,813 --> 00:34:01,213
+on marketing saying you must have a 50 series GPU to use neural rendering when anyone
+
+504
+00:34:01,213 --> 00:34:03,513
+can download a mod and use it?
+
+505
+00:34:03,513 --> 00:34:05,513
+So I think it really undermines these sorts of things.
+
+506
+00:34:05,513 --> 00:34:10,013
+And I I can see a future who knows whether this will actually happen.
+
+507
+00:34:10,013 --> 00:34:15,813
+Maybe we crystal ball it, where I think we're going to be heading back to the hardware
+
+508
+00:34:15,813 --> 00:34:19,613
+being more important. We've we've been in >> is a big problem for Nvidia.
+
+509
+00:34:19,613 --> 00:34:25,913
+>> Yeah, we've been in this era for the last maybe decade where major differences between
+
+510
+00:34:25,913 --> 00:34:29,313
+vendors have been or major differences between vendors and architectures and everything
+
+511
+00:34:29,313 --> 00:34:30,913
+has been the software support.
+
+512
+00:34:30,913 --> 00:34:34,013
+What what software features can you run on this GPU?
+
+513
+00:34:34,013 --> 00:34:37,713
+And they've tried to make up some hardware BS to sort of justify all those those decisions,
+
+514
+00:34:37,713 --> 00:34:43,314
+right? I think we're are to move away from software defining generations and having
+
+515
+00:34:43,314 --> 00:34:47,414
+things locked to each gen, like you go go to the new gen, you've got these new features
+
+516
+00:34:47,414 --> 00:34:52,114
+for you, to now how good is the hardware at running the features that you're offering,
+
+517
+00:34:52,114 --> 00:34:55,814
+which is the way things used to be the decade prior to this current decade.
+
+518
+00:34:55,814 --> 00:35:00,214
+>> Yeah, well if that's very bad news for AMD and Nvidia if that's the case because
+
+519
+00:35:00,214 --> 00:35:06,314
+as I just said, it's getting harder to offer new hardware that offers tangible performance
+
+520
+00:35:06,314 --> 00:35:11,214
+gains and not just how big those gains ultimately end up being, but the time which it
+
+521
+00:35:11,214 --> 00:35:15,114
+takes to offer those gains. Because you've got this business trying to generate money,
+
+522
+00:35:15,114 --> 00:35:19,314
+right? And the way it generates money is selling new products and it if you go from
+
+523
+00:35:19,314 --> 00:35:24,214
+new product every 12 months to new product every 3 years, every 4 years, every 5 years,
+
+524
+00:35:24,214 --> 00:35:27,014
+that's very bad for the business model.
+
+525
+00:35:27,014 --> 00:35:30,514
+Like very bad. And so
+
+526
+00:35:30,814 --> 00:35:35,614
+software was a way to try and help band-aid that problem, but if that band-aid gets
+
+527
+00:35:35,614 --> 00:35:38,714
+torn off and is no longer an option, then >> Yeah.
+
+528
+00:35:38,714 --> 00:35:43,314
+>> Nvidia becomes this company that they just trickle out new products once in a blue
+
+529
+00:35:43,314 --> 00:35:49,014
+moon and >> Yeah, same with like CUDA lock-in and stuff, you know, a lot of developers
+
+530
+00:35:49,014 --> 00:35:53,714
+who make, you know, workstation type applications or whatever have been like, well I'm
+
+531
+00:35:53,714 --> 00:35:57,314
+not going to I'm not going to leave the GeForce ecosystem because of CUDA, but then
+
+532
+00:35:57,314 --> 00:36:03,814
+if you can use Claude code on an Nvidia GPU in the cloud to you know, easily port that
+
+533
+00:36:03,814 --> 00:36:09,714
+to alternative GPU platforms, that vendor lock-in becomes non-existent.
+
+534
+00:36:09,714 --> 00:36:14,514
+And sure, okay, yes, you have to physically go and type in some prompts to Claude code
+
+535
+00:36:14,514 --> 00:36:16,814
+to unlock things, you know, port your code over.
+
+536
+00:36:16,814 --> 00:36:20,514
+It's not as seamless as just continuing to use Nvidia hardware and obviously it's like
+
+537
+00:36:20,514 --> 00:36:25,414
+enterprise scale operations, they don't you know, they typically just pay up the money
+
+538
+00:36:25,414 --> 00:36:28,714
+or whatever to keep in the ecosystem >> sort of they're getting less less interested
+
+539
+00:36:28,714 --> 00:36:31,214
+in being locked into Nvidia stuff and exploring other options.
+
+540
+00:36:31,214 --> 00:36:35,114
+>> exactly. If there's a more if there's a cheaper, more viable alternative and all
+
+541
+00:36:35,114 --> 00:36:39,214
+it requires is you doing some prompting to get your code working on a different platform,
+
+542
+00:36:39,214 --> 00:36:44,516
+it's very different to prior years where that you know, it required a significant code
+
+543
+00:36:44,516 --> 00:36:48,916
+refactoring. Like a lot of engineering effort, a lot of money that you have to spend
+
+544
+00:36:48,916 --> 00:36:54,116
+on it. >> NVIDIA's very big moat is being eroded fairly rapidly.
+
+545
+00:36:54,116 --> 00:36:57,516
+>> yeah, by themselves. >> Well, they've certainly played a role in it for sure.
+
+546
+00:36:57,516 --> 00:37:01,516
+>> I mean, you say you say play a role, they've they've created the AI ecosystem.
+
+547
+00:37:01,516 --> 00:37:05,416
+>> yeah, yeah, yep. >> So they have enabled the erosion of their own moat.
+
+548
+00:37:05,416 --> 00:37:08,716
+That's that is what what I see happening.
+
+549
+00:37:08,716 --> 00:37:12,816
+And I think it will be yeah, very interesting to see how those things go, whether or
+
+550
+00:37:12,816 --> 00:37:18,616
+not And I don't know whether gamers are going to gravitate towards of like go, okay,
+
+551
+00:37:18,616 --> 00:37:21,316
+I'm I I will upgrade cuz I like the official support.
+
+552
+00:37:21,316 --> 00:37:23,516
+I don't like using the mods. I don't like the unofficial side.
+
+553
+00:37:23,516 --> 00:37:28,816
+Maybe gamers will do that, but it certainly will have less importance.
+
+554
+00:37:28,816 --> 00:37:34,816
+>> Depends it depends on how easy the mods are to use and how well If you If you get
+
+555
+00:37:34,816 --> 00:37:39,516
+a program you download, you click a couple of buttons like an SCS killer type thing
+
+556
+00:37:39,516 --> 00:37:44,716
+>> Yeah. >> uh and it's very streamlined, very quick, they're definitely using it.
+
+557
+00:37:44,716 --> 00:37:48,516
+>> Yeah. >> Definitely. You probably get like plugins for like Steam or something or
+
+558
+00:37:48,516 --> 00:37:52,316
+you know, anyway. Um we'll see.
+
+559
+00:37:52,316 --> 00:37:58,516
+>> Yeah, it's very interesting, but um I kind of like I I kind of like the idea of hardware
+
+560
+00:37:58,516 --> 00:38:02,316
+being the most important. I've always found hardware the most interesting side of the
+
+561
+00:38:02,316 --> 00:38:05,516
+business, like just generally what we deal with.
+
+562
+00:38:05,516 --> 00:38:09,316
+>> it's because artificial lockdowns suck.
+
+563
+00:38:09,316 --> 00:38:11,316
+It's why you're not a big Apple fan, for example.
+
+564
+00:38:11,316 --> 00:38:17,216
+>> Yeah. Same as like you know, I I get the business model behind console exclusives.
+
+565
+00:38:17,216 --> 00:38:21,116
+Like a gamer is locked to PlayStation because they sell you the console for dirt cheap
+
+566
+00:38:21,116 --> 00:38:25,316
+and they make it back and so I understand that, but obviously from a gaming perspective,
+
+567
+00:38:25,316 --> 00:38:28,516
+any exclusive games that you can't run on all platforms is bad.
+
+568
+00:38:28,516 --> 00:38:32,516
+>> Mhm. >> And so I'd love an ecosystem where that isn't the case anymore and we just
+
+569
+00:38:32,516 --> 00:38:37,716
+go back to playing whatever game we want on the best possible hardware that will enable
+
+570
+00:38:37,716 --> 00:38:43,016
+the best gaming experience. I think that is the that is kind of what people say with
+
+571
+00:38:43,016 --> 00:38:45,716
+like the era of Linux gaming, the era of open source, right?
+
+572
+00:38:45,716 --> 00:38:48,917
+Like that's people have always wanted that for that reason.
+
+573
+00:38:48,917 --> 00:38:53,217
+But now we might be getting an era where you could just run any close source software
+
+574
+00:38:53,217 --> 00:38:56,617
+on anything. It's just like close source becomes open source almost.
+
+575
+00:38:56,617 --> 00:38:59,117
+And who knows? Who knows where things are going there, but it's interesting.
+
+576
+00:38:59,117 --> 00:39:03,917
+>> Mhm. Okay, that is going to do it for this month's series of Q&As.
+
+577
+00:39:03,917 --> 00:39:07,417
+A lot of fun, a lot of I I think there was a lot of different I was going to say a lot
+
+578
+00:39:07,417 --> 00:39:08,817
+of different questions that I paused.
+
+579
+00:39:08,817 --> 00:39:11,717
+Was there a lot of No, there was a lot of sort of different questions.
+
+580
+00:39:11,717 --> 00:39:15,717
+A lot of them were like crystal ball, what do we think's happening with like the G460
+
+581
+00:39:15,717 --> 00:39:20,617
+series and that sort of stuff, but that's to be expected because we got GeForce 50 series
+
+582
+00:39:20,617 --> 00:39:25,717
+dropping like flies like center, so But no, I I think it was quite diverse the range
+
+583
+00:39:25,717 --> 00:39:30,517
+of questions were asked. And I I certainly enjoyed the the conversations that came up
+
+584
+00:39:30,517 --> 00:39:32,517
+because of it. Anyway,
+
+585
+00:39:32,817 --> 00:39:34,417
+that's it. Like I said, we're done.
+
+586
+00:39:34,417 --> 00:39:37,817
+>> Yeah. >> You can go home. >> Yeah, I mean, if you want more of this type of content,
+
+587
+00:39:37,817 --> 00:39:41,517
+we obviously do our weekly podcast over on the Hardware Unboxed podcast channel, so
+
+588
+00:39:41,517 --> 00:39:45,517
+it's not always Q&A stuff. We usually just talk about the news or what we've been testing
+
+589
+00:39:45,517 --> 00:39:50,117
+or follow-ups to stuff that we've made content for or you know, user suggested stuff
+
+590
+00:39:50,117 --> 00:39:51,317
+from our Discord channel, whatever.
+
+591
+00:39:51,317 --> 00:39:55,417
+So if you enjoyed this type of format of us just having a chat, then always check out
+
+592
+00:39:55,417 --> 00:39:58,117
+the podcast. Um and what else?
+
+593
+00:39:58,117 --> 00:40:02,117
+If you want even more, monthly live streams that we offer via our Patreon page.
+
+594
+00:40:02,117 --> 00:40:06,817
+So if you sign up, you get access to as I said, like the Discord where you can I've
+
+595
+00:40:06,817 --> 00:40:10,017
+described it as bullying us, but maybe don't do too much of that.
+
+596
+00:40:10,017 --> 00:40:12,117
+Um >> Not many people take you up on of those, I would say.
+
+597
+00:40:12,117 --> 00:40:13,417
+>> don't, so that's that's good.
+
+598
+00:40:13,417 --> 00:40:17,417
+Um we've also got like BTS stuff from time to time.
+
+599
+00:40:17,417 --> 00:40:20,117
+Um yeah, the live streams, a few other things.
+
+600
+00:40:20,117 --> 00:40:22,817
+So it's yeah, it's worth checking out the Patreon if you want to support us.
+
+601
+00:40:22,817 --> 00:40:26,317
+Apart from that, we're done. As you said, I can go home now.
+
+602
+00:40:26,317 --> 00:40:30,817
+I can take that nice long drive and get out of here and >> Set sail, mate.
+
+603
+00:40:30,817 --> 00:40:34,417
+>> Yeah, should be nice. So >> on that note, I'm your host Steve.
+
+604
+00:40:34,417 --> 00:40:37,517
+>> I'm your host Tim. See you next time.
+
+605
+00:40:39,903 --> 00:40:41,403
+>> [music]
+
+606
+00:40:48,418 --> 00:40:49,918
+[music]
+

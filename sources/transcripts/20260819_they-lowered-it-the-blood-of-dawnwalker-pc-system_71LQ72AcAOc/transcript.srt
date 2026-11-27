@@ -1,0 +1,1140 @@
+1
+00:00:00,000 --> 00:00:05,040
+On September 2nd, we're getting the Blood of Dawn Walker, which is a highly anticipated
+
+2
+00:00:05,040 --> 00:00:12,080
+dark fantasy RPG that focuses on player choice, developed by some former Witcher 3 developers,
+
+3
+00:00:12,080 --> 00:00:15,280
+including a game director from Witcher 3.
+
+4
+00:00:15,280 --> 00:00:18,200
+So, a lot of people are highly anticipating this.
+
+5
+00:00:18,200 --> 00:00:24,040
+However, we had previously seen some system requirements that looked insane, not only
+
+6
+00:00:24,040 --> 00:00:28,800
+asking for things that literally don't make sense, like an RTX 5060 with at least 12
+
+7
+00:00:28,800 --> 00:00:34,520
+GB of VRAM, doesn't exist. Uh but also just generally these system requirements looked
+
+8
+00:00:34,520 --> 00:00:39,680
+insanely high. Uh not just in the GPUs, but also in the CPUs.
+
+9
+00:00:39,680 --> 00:00:44,480
+However, this was a Unreal Engine 5 game that was actually listing system requirements
+
+10
+00:00:44,480 --> 00:00:51,600
+based on no upscaling, whereas they have now released a new set of system requirements,
+
+11
+00:00:51,600 --> 00:00:59,360
+but these ones mention that upscaling is enabled on the system requirements list.
+
+12
+00:00:59,360 --> 00:01:04,839
+So, that explains a large part of why the GPUs they're asking for are now so much lower,
+
+13
+00:01:04,839 --> 00:01:08,680
+although there was probably some additional actual optimization happening there.
+
+14
+00:01:08,680 --> 00:01:14,360
+And also, I'm happy to notice that the CPU requirements have been significantly lowered
+
+15
+00:01:14,360 --> 00:01:20,000
+compared to the previous version of the system requirements, where just to get 60 FPS,
+
+16
+00:01:20,000 --> 00:01:23,580
+they were asking for a Ryzen 9 7900X
+
+17
+00:01:24,080 --> 00:01:30,360
+or an i5 13600, which is quite a bit to ask for for just 60 FPS at high settings.
+
+18
+00:01:30,360 --> 00:01:34,440
+Now, even if they're using upscaling now, which lowers the rendering resolution of the
+
+19
+00:01:34,440 --> 00:01:40,200
+game internally, that usually doesn't have a high impact on CPU performance.
+
+20
+00:01:40,200 --> 00:01:46,600
+So, either they were previously just misstating how high of CPUs you needed, or they
+
+21
+00:01:46,600 --> 00:01:51,240
+actually did some additional CPU optimization since those last requirements were put
+
+22
+00:01:51,240 --> 00:01:58,480
+up, um or possibly both. So, what we have now is very, very close to release
+
+23
+00:01:58,480 --> 00:02:01,640
+what they're actually telling us will be required.
+
+24
+00:02:01,640 --> 00:02:05,560
+And since I covered the old version of these, I think it's important that we now update
+
+25
+00:02:05,560 --> 00:02:10,240
+it with the newer ones. However, you may already be screaming, "They're saying there's
+
+26
+00:02:10,240 --> 00:02:15,560
+upscaling enabled, but they don't mention whether it's balanced, performance, quality.
+
+27
+00:02:15,560 --> 00:02:21,040
+What is it?" Well, uh you weren't the only person wondering that, so they got asked
+
+28
+00:02:21,040 --> 00:02:26,400
+that question on X saying, "What does with DLSS, FSR, XeSS technology enabled mean?
+
+29
+00:02:26,400 --> 00:02:29,440
+Does it mean quality, balanced, or performance?" Weird way to word it.
+
+30
+00:02:29,440 --> 00:02:34,440
+And the reply from Don Walker Game uh directly is balanced.
+
+31
+00:02:34,440 --> 00:02:40,720
+So, all of these system requirements are talking about using balanced upscaling.
+
+32
+00:02:40,720 --> 00:02:47,640
+Now, for me, if I'm using a 1080p output resolution, balanced upscaling is a little
+
+33
+00:02:47,640 --> 00:02:49,560
+more aggressive than I'd like to go.
+
+34
+00:02:49,560 --> 00:02:53,080
+I'd either like to play at native or maybe quality upscaling.
+
+35
+00:02:53,080 --> 00:03:00,320
+At 1440p, as long as it's FSR 4 or DLSS 4 or 4.5, I'm usually
+
+36
+00:03:00,320 --> 00:03:06,519
+okay using balanced. Um and then at 4K, I'm actually fine even going to performance
+
+37
+00:03:06,519 --> 00:03:11,560
+mode upscaling. So, using the balanced mode across the board here seems a bit odd, cuz
+
+38
+00:03:11,560 --> 00:03:17,400
+usually the higher uh resolution you're working with for the output, uh the more aggressive
+
+39
+00:03:17,400 --> 00:03:23,080
+you can go on the upscaling to still get a very close to native um output image quality.
+
+40
+00:03:23,080 --> 00:03:27,680
+And in general, I don't like putting out these system requirement lists just saying
+
+41
+00:03:27,680 --> 00:03:31,280
+with upscaling enabled and not mentioning that it's specifically balanced upscaling.
+
+42
+00:03:31,280 --> 00:03:34,680
+So, at least we did get a reply from the game developers.
+
+43
+00:03:34,680 --> 00:03:38,080
+But anyway, let's start actually digging into some of the details.
+
+44
+00:03:38,080 --> 00:03:39,900
+So, previously,
+
+45
+00:03:40,040 --> 00:03:46,959
+they said the minimum requirement for the game uh on the GPU side of things was a GTX
+
+46
+00:03:46,959 --> 00:03:54,760
+1070 or uh RTX 3050 or an RX Vega 56 or an Arc A580, they've now downgraded
+
+47
+00:03:54,760 --> 00:03:57,540
+that to a GTX 1060
+
+48
+00:03:57,760 --> 00:04:00,300
+or an RX 580.
+
+49
+00:04:00,520 --> 00:04:06,240
+And they're specifically saying this is for low minimum, the absolute minimum preset
+
+50
+00:04:06,240 --> 00:04:13,060
+to get 1080p 30 FPS, but 1080p kind of asterisked by balanced level upscaling.
+
+51
+00:04:13,120 --> 00:04:19,160
+So, what is that around like 630p, somewhere around there, but to an output of 1080p.
+
+52
+00:04:19,160 --> 00:04:24,800
+However, if you're on a GTX 1060 or RX 580, you don't have access to the newer versions
+
+53
+00:04:24,800 --> 00:04:26,940
+of FSR 4
+
+54
+00:04:27,280 --> 00:04:34,280
+of FSR, meaning FSR 4 or any DLSS version, meaning that balanced level upscaling to
+
+55
+00:04:34,280 --> 00:04:38,840
+a 1080p output using the technologies that these GPUs support is not going to look particularly
+
+56
+00:04:38,840 --> 00:04:42,820
+good. So, I'm going to say that this will be probably a pretty rough experience.
+
+57
+00:04:42,840 --> 00:04:46,820
+But, if you're using a GTX 1060 or RX 580
+
+58
+00:04:46,840 --> 00:04:52,800
+in big AAA Unreal Engine 5 games, I mean, it's not out of the norm to have a pretty
+
+59
+00:04:52,800 --> 00:04:55,980
+rough experience. Reminder, the GTX 1060
+
+60
+00:04:56,320 --> 00:05:02,180
+did release in July of 2016. So, it is now past its 10th birthday.
+
+61
+00:05:02,200 --> 00:05:06,680
+Um, and it was, you know, a $300 card 10 years ago.
+
+62
+00:05:06,680 --> 00:05:13,520
+So, it's, you know, I don't I don't think out of the normal expectation to have a rough
+
+63
+00:05:13,520 --> 00:05:17,720
+time in big AAA titles that are graphically demanding today.
+
+64
+00:05:17,720 --> 00:05:20,640
+Also, pairing it with the RX 580 does make sense.
+
+65
+00:05:20,640 --> 00:05:22,919
+They had similar performance levels.
+
+66
+00:05:22,919 --> 00:05:26,280
+And if you want to get an idea of, "Okay, I don't have the GPU that's being listed in
+
+67
+00:05:26,280 --> 00:05:30,840
+this chart." I'll link this TechPowerUp GPU relative performance chart in the video
+
+68
+00:05:30,840 --> 00:05:36,040
+description. You click on a GPU, and then it shows the relative performance of other
+
+69
+00:05:36,040 --> 00:05:43,680
+GPUs. So, for example, if you had a RX 5500 XT, that's within 3%
+
+70
+00:05:43,680 --> 00:05:45,880
+of the average performance of a 1060.
+
+71
+00:05:45,880 --> 00:05:51,640
+Although, I'll note that sometimes GPUs with newer architectures uh um outperform the
+
+72
+00:05:51,640 --> 00:05:57,280
+older architectures more than would be typical and listed in this kind of a chart in
+
+73
+00:05:57,280 --> 00:06:00,160
+newer games that are using newer technologies, etc.
+
+74
+00:06:00,160 --> 00:06:02,400
+So, this is just a general ballpark figure.
+
+75
+00:06:02,400 --> 00:06:07,480
+It's not going to be exact. If you have something like a GTX 1660, you're 17% faster
+
+76
+00:06:07,480 --> 00:06:13,760
+than that minimum spec. RTX 3050 is about 20% faster than a 1060, but would get you
+
+77
+00:06:13,760 --> 00:06:18,440
+access to DLSS. So, if you're relying on upscaling, you're going to be doing a whole
+
+78
+00:06:18,440 --> 00:06:22,720
+heck of a lot better there. So, that's the general idea.
+
+79
+00:06:22,720 --> 00:06:24,640
+Now, you can see where you fall here.
+
+80
+00:06:24,640 --> 00:06:29,280
+Now, they also mention a VRAM requirement of 6 GB or more.
+
+81
+00:06:29,280 --> 00:06:34,760
+So, even if you're in a similar GPU performance tier, but you're on a GPU that has a
+
+82
+00:06:34,760 --> 00:06:38,640
+4 GB version or something like that, you might still be out of spec.
+
+83
+00:06:38,640 --> 00:06:44,480
+I think some like there was a 1060 3 GB version, so this is going to want the 6 GB version.
+
+84
+00:06:44,480 --> 00:06:48,120
+I think the 580s had 4 GB and 8 GB versions.
+
+85
+00:06:48,120 --> 00:06:53,560
+I think even 5500 XTs and 6500 XTs had 4 GB and 8 GB versions.
+
+86
+00:06:53,560 --> 00:06:57,600
+So, even though you'd be meeting them in spec um performance-wise, make sure you have
+
+87
+00:06:57,600 --> 00:07:00,440
+that VRAM requirement as well.
+
+88
+00:07:00,440 --> 00:07:07,640
+Now, on the CPU side of things, they're asking for a Core i5 11400F or Ryzen 7 2700X,
+
+89
+00:07:07,640 --> 00:07:12,440
+which may be more than what you may have had if you actually built a system with these
+
+90
+00:07:12,440 --> 00:07:17,680
+GPUs in them. But, this is lower than what they had initially been asking for with the
+
+91
+00:07:17,680 --> 00:07:22,640
+old version of the chart where they asked for an i7 8700K or 3700X.
+
+92
+00:07:22,640 --> 00:07:28,640
+Well, this is actually kind of weird where Okay, 8700K, so older generation, but i7
+
+93
+00:07:28,640 --> 00:07:33,280
+and then now they're moving it to an i5, but an 11 series.
+
+94
+00:07:33,280 --> 00:07:36,960
+So, I'm actually not 100% sure how those line up gaming performance-wise.
+
+95
+00:07:36,960 --> 00:07:40,919
+I think the 11400F may be faster there.
+
+96
+00:07:40,919 --> 00:07:47,280
+But, the uh 2700X is certainly a step down from the 3700X that they were previously
+
+97
+00:07:47,280 --> 00:07:52,760
+asking for. Uh, now to actually hit, um, I think where people might be more happy with
+
+98
+00:07:52,760 --> 00:07:56,600
+the performance of the game, uh, here's the current version of the charts.
+
+99
+00:07:56,600 --> 00:08:03,880
+Uh, for 1080p 60 FPS at at least medium settings, they're asking for an RTX 2060
+
+100
+00:08:03,880 --> 00:08:09,300
+Super, a GTX 1070 Ti version, a RX 5700,
+
+101
+00:08:09,360 --> 00:08:16,680
+or an Intel Arc A750. And note, they are saying 8 GB or more of VRAM, which could possibly
+
+102
+00:08:16,680 --> 00:08:21,080
+be why cards like the 2060 non-Super would be left off this list because that was a
+
+103
+00:08:21,080 --> 00:08:27,000
+6 GB card. There was a somewhat obscure, uh, 12 GB version that launched way later during
+
+104
+00:08:27,000 --> 00:08:33,680
+the whole, uh, uh, uh, pandemic situation, but, um, mostly that was a, uh, the original
+
+105
+00:08:33,680 --> 00:08:38,400
+2060 was a 6 GB card, but the Super is a 8 GB card.
+
+106
+00:08:38,400 --> 00:08:41,599
+So, first let's jump back into the, uh, relative performance chart.
+
+107
+00:08:41,599 --> 00:08:45,480
+So, the 1060 set as our baseline for the minimum spec, we can scroll up, you might spot
+
+108
+00:08:45,480 --> 00:08:50,080
+your GPU along the way. How far do we have to go to get to a 2060 Super?
+
+109
+00:08:50,080 --> 00:08:53,880
+It's about a 67% in, uh, performance increase.
+
+110
+00:08:53,880 --> 00:08:55,720
+Oh, jeez, it had to be those numbers.
+
+111
+00:08:55,720 --> 00:09:00,440
+Um, so, one thing I'll note is that it doesn't really make sense to go from 30 FPS to
+
+112
+00:09:00,440 --> 00:09:07,640
+60 FPS and from low settings to medium settings if we're only getting a 67% performance
+
+113
+00:09:07,640 --> 00:09:09,240
+bump, not at least a doubling.
+
+114
+00:09:09,240 --> 00:09:15,200
+What that could mean, and I would actually hope is the case, is that this 1080p 30 recommendation
+
+115
+00:09:15,200 --> 00:09:21,440
+is actually averaging closer to 40 FPS or so, um, rather than actually being locked
+
+116
+00:09:21,440 --> 00:09:26,280
+at 30. Remember, uh, system requirements charts aren't actually performance benchmarks.
+
+117
+00:09:26,280 --> 00:09:30,480
+saying that these get exactly 30 F or 60, it's a ballpark figure.
+
+118
+00:09:30,480 --> 00:09:34,320
+So, hopefully that means that the minimum spec was overstated a little bit.
+
+119
+00:09:34,320 --> 00:09:39,240
+If you can get away with less than doubling the performance to increase the uh, uh,
+
+120
+00:09:39,240 --> 00:09:43,920
+graphics preset as well as get up to averaging around 60 FPS.
+
+121
+00:09:43,920 --> 00:09:49,080
+So, that is you know, a potential possibility there.
+
+122
+00:09:49,080 --> 00:09:56,140
+Now, if I set the 2060 Super as the baseline now, this is an 8 GB card from 2019.
+
+123
+00:09:56,280 --> 00:10:01,340
+So, we're talking 7-year-old GPU at this point launched at $400.
+
+124
+00:10:01,880 --> 00:10:06,000
+And are the cards they're putting next to it ones that make sense?
+
+125
+00:10:06,000 --> 00:10:10,920
+Well, they're saying that they're pairing it with a 1070 Ti.
+
+126
+00:10:10,920 --> 00:10:13,800
+Are those in the same kind of performance ballpark?
+
+127
+00:10:13,800 --> 00:10:16,520
+Well, honestly closer than I thought they were.
+
+128
+00:10:16,520 --> 00:10:21,280
+The 1070 Ti when I check it here is reaching 89% of the performance of a 2060 Super.
+
+129
+00:10:21,280 --> 00:10:24,740
+So, it's not completely out of the ballpark
+
+130
+00:10:25,600 --> 00:10:29,320
+of the 2060 Super here. Although, sometimes this relative performance chart has things
+
+131
+00:10:29,320 --> 00:10:32,240
+that don't make a ton of sense to me because I don't think the 1070 Ti was actually
+
+132
+00:10:32,240 --> 00:10:38,680
+that close to a 1080. So, it's possible that the older GPUs are maybe having some funny
+
+133
+00:10:38,680 --> 00:10:40,720
+business going on in the relative performance chart.
+
+134
+00:10:40,720 --> 00:10:44,280
+It's not a perfect tool, just gives us ballpark figures.
+
+135
+00:10:44,280 --> 00:10:48,920
+RX 5700 or Arc A750, how do those fall?
+
+136
+00:10:48,920 --> 00:10:51,380
+Arc A750
+
+137
+00:10:51,720 --> 00:10:59,600
+RX 5700 Okay, RX 5700 is kind of in this 92% of the performance of the 2060 Super here.
+
+138
+00:10:59,600 --> 00:11:05,800
+Um And then the Arc Are we getting an A750 anywhere in this general ballpark?
+
+139
+00:11:05,800 --> 00:11:09,240
+Arc A750 about 12% faster than the 2060 Super.
+
+140
+00:11:09,240 --> 00:11:14,720
+So, while there's a bit of a range here from the 1070 Ti up to the Arc A750 with the
+
+141
+00:11:14,720 --> 00:11:20,160
+2060 Super kind of in the middle of that range, these aren't completely wildly out of
+
+142
+00:11:20,160 --> 00:11:24,720
+place to say that they're all in a generally 60-ish FPS result.
+
+143
+00:11:24,720 --> 00:11:28,320
+Maybe some of these are getting more like a 65 or 70 FPS result.
+
+144
+00:11:28,320 --> 00:11:30,680
+Maybe some are more like a 55 FPS result.
+
+145
+00:11:30,680 --> 00:11:35,880
+But they you know, they're reasonable to put in a similar class of performance even
+
+146
+00:11:35,880 --> 00:11:37,560
+if you're not saying they're getting exactly the same.
+
+147
+00:11:37,560 --> 00:11:39,920
+And note that 8 GB requirement.
+
+148
+00:11:39,920 --> 00:11:46,760
+Now remember previously they were saying 12 GB for high settings at native 1080p.
+
+149
+00:11:46,760 --> 00:11:50,520
+So like like I said, they've they've downgraded the requirements, but they've also changed
+
+150
+00:11:50,520 --> 00:11:55,920
+it down from high to medium. And also now with this is with balanced upscaling enabled.
+
+151
+00:11:55,920 --> 00:12:02,280
+Notice that to get 60 FPS here the CPUs are jumping up considerably from the 30 FPS
+
+152
+00:12:02,280 --> 00:12:08,200
+requirement. So I think that a 2700X or an 11400F probably are not capable of holding
+
+153
+00:12:08,200 --> 00:12:13,680
+60 FPS in Unreal Engine 5 when you get to densely populated NPC environments.
+
+154
+00:12:13,680 --> 00:12:19,440
+Often times the CPU can limit the performance pretty significantly on on lower end CPUs.
+
+155
+00:12:19,440 --> 00:12:25,280
+So I would I would definitely suspect that these minimum CPUs will not get you a 60
+
+156
+00:12:25,280 --> 00:12:28,360
+FPS average in more CPU demanding areas.
+
+157
+00:12:28,360 --> 00:12:35,000
+But a 5700X probably can cuz I test out a 5600X a lot in a lot of Unreal Engine 5 games.
+
+158
+00:12:35,000 --> 00:12:42,480
+And usually the 5600X can average around 60 FPS in the most demanding areas, but sometimes
+
+159
+00:12:42,480 --> 00:12:44,280
+dips a little bit below that.
+
+160
+00:12:44,280 --> 00:12:47,000
+5700X gives you a little bit more headroom there.
+
+161
+00:12:47,000 --> 00:12:48,780
+Also 11700K.
+
+162
+00:12:50,360 --> 00:12:54,780
+So to give you an idea of what that's asking for, the Ryzen 7 5700X
+
+163
+00:12:55,080 --> 00:12:57,960
+is an eight-core 16 thread CPU.
+
+164
+00:12:57,960 --> 00:13:04,080
+Now this came out in 2022, but that's cuz it came out after the 5800X which was kind
+
+165
+00:13:04,080 --> 00:13:08,280
+of a very similar performing one that came out a year or two previously.
+
+166
+00:13:08,280 --> 00:13:10,920
+And this is within a few percent of that.
+
+167
+00:13:10,920 --> 00:13:13,020
+Came out at $299.
+
+168
+00:13:13,240 --> 00:13:19,440
+Now note that previously in the old version of the requirements, they had asked for
+
+169
+00:13:19,440 --> 00:13:23,960
+anything they listed at 60 FPS in the old version of the requirements was asking for
+
+170
+00:13:23,960 --> 00:13:28,180
+at least a Ryzen 9 7900X.
+
+171
+00:13:28,600 --> 00:13:35,840
+The Ryzen 9 7900X is a 12-core 24-thread CPU that was beyond what most people
+
+172
+00:13:35,840 --> 00:13:39,500
+were looking for for a gaming CPU and came out at $550
+
+173
+00:13:39,840 --> 00:13:41,540
+in 2022.
+
+174
+00:13:41,640 --> 00:13:45,720
+So, that's again one of the reasons why a lot of people, myself included, were like,
+
+175
+00:13:45,720 --> 00:13:50,060
+"What? That seems crazy if you need at least at least a 7900X
+
+176
+00:13:50,120 --> 00:13:55,160
+just to hit 60 FPS in this game." But, like I said, they have lowered the CPU requirements
+
+177
+00:13:55,160 --> 00:13:59,920
+considerably, which, like I said, won't shouldn't be affected by the upscaling change.
+
+178
+00:13:59,920 --> 00:14:04,840
+So, either they've optimized the CPU side or found more of what actually makes sense
+
+179
+00:14:04,840 --> 00:14:08,400
+on the CPU side. Maybe they were overstating them previously, but the point is this
+
+180
+00:14:08,400 --> 00:14:15,560
+is a lot more reasonable. Um Now, with that being said, what about for 1440p
+
+181
+00:14:15,560 --> 00:14:20,160
+60 at high settings? Now, I like that this is what they've done for recommended, by
+
+182
+00:14:20,160 --> 00:14:27,400
+the way, because I think in the current PC landscape, a lot of people who are
+
+183
+00:14:27,400 --> 00:14:34,720
+more into PC hardware, etc., have moved to 1440p monitors, would want at least
+
+184
+00:14:34,720 --> 00:14:41,240
+60 FPS if not higher. And in Unreal Engine 5 specifically, the high preset is often
+
+185
+00:14:41,240 --> 00:14:47,480
+times the most optimal preset if you're not tweaking individual settings, but just choosing
+
+186
+00:14:47,480 --> 00:14:54,560
+a overall graphics preset, high is often times the best choice to balance the graphics
+
+187
+00:14:54,560 --> 00:14:56,680
+that you're getting with the performance that you're getting.
+
+188
+00:14:56,680 --> 00:15:00,640
+Where usually beyond that you get significantly diminishing returns.
+
+189
+00:15:00,640 --> 00:15:04,240
+And below that, sometimes you lose out on some of the more advanced lighting features
+
+190
+00:15:04,240 --> 00:15:08,440
+and things like that in a pretty and draw distances in a pretty noticeable way.
+
+191
+00:15:08,440 --> 00:15:15,440
+So, 1440p 60 for high, I do like them listing that as the recommended spec.
+
+192
+00:15:15,440 --> 00:15:18,720
+And remember though that that is with balanced upscaling.
+
+193
+00:15:18,720 --> 00:15:23,880
+Now, on a 1440p output with newer upscalers, I don't mind balanced upscaling, but it
+
+194
+00:15:23,880 --> 00:15:26,520
+would be nice to know what it would take to hit it natively.
+
+195
+00:15:26,520 --> 00:15:30,200
+Now, I also like that they are not upping the CPU requirement here.
+
+196
+00:15:30,200 --> 00:15:35,240
+This is good because usually increasing the resolution doesn't have much impact on the
+
+197
+00:15:35,240 --> 00:15:39,240
+CPU, and going from medium settings to high settings, some of those have a little bit
+
+198
+00:15:39,240 --> 00:15:41,200
+of a hit on the CPU, but usually not significant.
+
+199
+00:15:41,200 --> 00:15:44,600
+So, I hate when system requirements charts do a huge jump for something like this, which
+
+200
+00:15:44,600 --> 00:15:46,400
+probably doesn't seem needed.
+
+201
+00:15:46,400 --> 00:15:48,800
+Um so, they're keeping the same CPUs here.
+
+202
+00:15:48,800 --> 00:15:53,440
+Um notice they're also keeping system RAM at 16 GB across the board.
+
+203
+00:15:53,440 --> 00:15:57,560
+Uh we're um they had done that previously as well, but some games have stated needing
+
+204
+00:15:57,560 --> 00:16:00,400
+more than 16 GB of system RAM when you don't actually need it.
+
+205
+00:16:00,400 --> 00:16:05,600
+So, um with RAM prices where they are today, I I do applaud that at least.
+
+206
+00:16:05,600 --> 00:16:08,920
+Uh VRAM, they're saying you're still good with an 8 GB card even though we've moved
+
+207
+00:16:08,920 --> 00:16:13,720
+up to high settings in 1440p, albeit with balanced up-scaling, so we're still below
+
+208
+00:16:13,720 --> 00:16:16,520
+a 1080p internal rendering resolution.
+
+209
+00:16:16,520 --> 00:16:23,440
+Now, they're saying an RTX 4060, RX 7600 XT, or Arc B580 should be able to get the job
+
+210
+00:16:23,440 --> 00:16:27,440
+done. So, let's take a quick look at the relative performance chart where we are leaving
+
+211
+00:16:27,440 --> 00:16:29,720
+the 2060 Super as the baseline.
+
+212
+00:16:29,720 --> 00:16:33,440
+Initially, that was for your medium settings at 1080p 60.
+
+213
+00:16:33,440 --> 00:16:38,160
+So, now we're looking at staying at 60 FPS, uh but increasing the resolution from 1080p
+
+214
+00:16:38,160 --> 00:16:43,560
+to 1440p, both with balanced up-scaling, but at least it's a matched up-scaling, um
+
+215
+00:16:43,560 --> 00:16:46,720
+and then increasing graphic settings from medium to high.
+
+216
+00:16:46,720 --> 00:16:51,580
+So, that takes us up to the RTX 4060.
+
+217
+00:16:51,600 --> 00:16:54,520
+Um again, you may spot your your GPU along the way here.
+
+218
+00:16:54,520 --> 00:17:00,360
+So, the RTX 4060, uh it's about a 36% performance increase they're asking for here.
+
+219
+00:17:00,360 --> 00:17:06,760
+And we're doing a bit of a bump to graphic settings, bit of a bump to um uh the resolution.
+
+220
+00:17:06,760 --> 00:17:12,560
+So, I it makes sense to ask for, you know, 30 40% uh um additional performance could
+
+221
+00:17:12,560 --> 00:17:17,480
+make sense here. If I set the 4060 as the baseline now, I do think that the cards that
+
+222
+00:17:17,480 --> 00:17:20,860
+they matched it with, this by the way was a
+
+223
+00:17:21,199 --> 00:17:29,360
+June 2023 graphics card that launched at $300, 8 GB VRAM, 4060 here, the B580
+
+224
+00:17:29,360 --> 00:17:31,640
+is actually right in line with its performance.
+
+225
+00:17:31,640 --> 00:17:37,640
+The 7600 XT is as well. You know, game by game these cards can see a 10 or 15% performance
+
+226
+00:17:37,640 --> 00:17:42,640
+swing in any direction, but on average they are typically in a similar performance tier.
+
+227
+00:17:42,640 --> 00:17:46,200
+So again, that makes some sense that they'd pair them like this.
+
+228
+00:17:46,200 --> 00:17:54,040
+Um and then the last thing they're giving us is for 4K 60 at ultra settings.
+
+229
+00:17:54,040 --> 00:17:58,000
+However, that is still apparently with balanced upscaling.
+
+230
+00:17:58,000 --> 00:18:02,760
+Now, this is one of the ones that made headlines when the original system requirements
+
+231
+00:18:02,760 --> 00:18:08,160
+launched because when they were talking about 4K 60 at ultra, they put a 5090 in the
+
+232
+00:18:08,160 --> 00:18:10,640
+system requirement chart and a lot of people freaked out.
+
+233
+00:18:10,640 --> 00:18:15,120
+But one thing I pointed out in this video is that that's not out of the norm for Unreal
+
+234
+00:18:15,120 --> 00:18:22,440
+Engine 5 games. Native 4K 60 at max settings in UE5 games tends to be incredibly demanding
+
+235
+00:18:22,440 --> 00:18:28,600
+and hitting 60 FPS barely on a 5090 is not unusual for those settings in an UE5 game.
+
+236
+00:18:28,600 --> 00:18:32,480
+I'm not saying that's a good thing, I'm just saying it's not actually unusual.
+
+237
+00:18:32,480 --> 00:18:37,760
+It's just that usually they expect you to be upscaling if you're playing at 4K even
+
+238
+00:18:37,760 --> 00:18:44,800
+on high-end hardware. So now they are listing with the balanced upscaling 4K 60 ultra.
+
+239
+00:18:44,800 --> 00:18:50,180
+They're saying you should have at least a 4070 Ti or an RX 970.
+
+240
+00:18:50,240 --> 00:18:55,440
+I'm also not sure about them needing to increase the CPU requirements to 7800 X3D or
+
+241
+00:18:55,440 --> 00:18:57,600
+a 12700K. That's certainly a big jump.
+
+242
+00:18:57,600 --> 00:19:04,320
+However, if their ultra preset is including hardware-based lumen, that oftentimes does
+
+243
+00:19:04,320 --> 00:19:10,520
+significantly increase the burden on the CPU if there's some form of ray tracing involved.
+
+244
+00:19:10,520 --> 00:19:14,360
+Now, different versions of Unreal Engine can uh and I'm not sure which version they're
+
+245
+00:19:14,360 --> 00:19:18,720
+on uh cuz you know, there's a lot of different versions of Unreal Engine 5 uh have better
+
+246
+00:19:18,720 --> 00:19:21,040
+CPU optimizations than others.
+
+247
+00:19:21,040 --> 00:19:26,000
+So, it's potentially the case that you actually would need a heavy-duty CPU beyond what
+
+248
+00:19:26,000 --> 00:19:30,960
+they were listing previously if this preset jump is including hardware ray tracing or
+
+249
+00:19:30,960 --> 00:19:35,600
+something similar that would actually have a huge uh CPU burden on on some versions
+
+250
+00:19:35,600 --> 00:19:39,800
+of UE5. They're also saying your VRAM should jump to at least 12 GB.
+
+251
+00:19:39,800 --> 00:19:43,600
+Um, although you can stay at uh 16 GB of system RAM.
+
+252
+00:19:43,600 --> 00:19:46,960
+Now, 4070 Ti and 9070. So, what are we looking at here?
+
+253
+00:19:46,960 --> 00:19:48,920
+So, again, you may spot your yours along the way.
+
+254
+00:19:48,920 --> 00:19:51,880
+We're leaving the 4060 as the baseline for now.
+
+255
+00:19:51,880 --> 00:19:53,920
+Uh let's scroll up to a 4070 Ti.
+
+256
+00:19:53,920 --> 00:19:57,800
+So, you may spot yours along the way, which would give you additional performance beyond
+
+257
+00:19:57,800 --> 00:20:01,360
+what they were uh suggesting for 1440p60 high.
+
+258
+00:20:01,360 --> 00:20:06,120
+And we keep scrolling up, keep scrolling up, keep scrolling up, keep scrolling up.
+
+259
+00:20:06,120 --> 00:20:11,160
+Again, you may spot yours here, but 4070 Ti we're looking at an 85% uh performance boost
+
+260
+00:20:11,160 --> 00:20:14,280
+and the 9070 would be about doubling the performance.
+
+261
+00:20:14,280 --> 00:20:20,400
+Uh if I set the 4070 Ti as the baseline, we're now talking about a 12 GB GPU uh that
+
+262
+00:20:20,400 --> 00:20:27,800
+launched in January of 2023. So, about uh what, 3 and 1/2 years old now, if I can remember
+
+263
+00:20:27,800 --> 00:20:31,960
+uh what year it is. Um, and it launched at $800.
+
+264
+00:20:31,960 --> 00:20:37,680
+So, this was certainly um an expensive graphics card 3 years ago, but things honestly
+
+265
+00:20:37,680 --> 00:20:39,960
+haven't come a long way since then performance-wise.
+
+266
+00:20:39,960 --> 00:20:45,920
+The 9070, you can currently get um in the $600 range right now and it's still the current
+
+267
+00:20:45,920 --> 00:20:51,600
+generation from AMD. And they 9070 is generally faster, but you know, within about 10%
+
+268
+00:20:51,600 --> 00:20:56,960
+or so of performance. Um, and you know, would support uh you know, FSR 4 upscaling,
+
+269
+00:20:56,960 --> 00:21:02,360
+etc., which would probably get you a pretty good image quality output on the 4K uh upscale,
+
+270
+00:21:02,360 --> 00:21:04,520
+but remember this is with upscaling enabled.
+
+271
+00:21:04,520 --> 00:21:08,400
+So, that's it. That's what we've got for Blood of Dawn Walker.
+
+272
+00:21:08,400 --> 00:21:13,840
+system requirements. um I've been looking at the kind of graphics trailers, etc.
+
+273
+00:21:13,840 --> 00:21:17,560
+I mean, it looks uh like it could uh be pretty solid.
+
+274
+00:21:17,560 --> 00:21:21,240
+There's a lot of foliage and draw distance, which can be very heavy.
+
+275
+00:21:21,240 --> 00:21:24,760
+Looks like there's also going to be some city environments that could have a lot of
+
+276
+00:21:24,760 --> 00:21:31,240
+um NPCs, etc., which can be heavy on the CPU side of things uh in Unreal Engine 5.
+
+277
+00:21:31,240 --> 00:21:33,800
+So, there's a lot of things that look pretty heavy here.
+
+278
+00:21:33,800 --> 00:21:35,360
+The game does look pretty interesting.
+
+279
+00:21:35,360 --> 00:21:37,800
+Again, good pedigree from the game devs, all of that.
+
+280
+00:21:37,800 --> 00:21:39,480
+So, let me know what you guys think.
+
+281
+00:21:39,480 --> 00:21:42,320
+Uh I should probably benchmark this one when it launches.
+
+282
+00:21:42,320 --> 00:21:45,960
+However, I'll also be starting uh my next school year teaching, cuz remember I do still
+
+283
+00:21:45,960 --> 00:21:50,440
+teach math full-time. So, uh we'll see what timing uh looks like there.
+
+284
+00:21:50,440 --> 00:21:53,080
+But, uh hopefully I'll have a chance to benchmark it when it launches.
+
+285
+00:21:53,080 --> 00:21:55,820
+Hope all of you have an excellent day.
+

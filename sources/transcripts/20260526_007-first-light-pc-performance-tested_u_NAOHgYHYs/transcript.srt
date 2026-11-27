@@ -1,0 +1,1456 @@
+1
+00:00:00,000 --> 00:00:04,720
+I've played the first few hours of 007 First Light on a variety of PC hardware from
+
+2
+00:00:04,720 --> 00:00:10,560
+high-end to low-end to modern mid-range at a variety of resolutions graphic settings.
+
+3
+00:00:10,560 --> 00:00:13,840
+We're going to talk about my findings in this video.
+
+4
+00:00:13,840 --> 00:00:19,360
+Now, right what you're seeing right now is the game at maximum settings at 1440p native
+
+5
+00:00:19,360 --> 00:00:23,520
+rendering resolution. And when I say maximum settings, I mean currently.
+
+6
+00:00:23,520 --> 00:00:28,360
+The game has promised to have a path tracing update coming in the future, but it does
+
+7
+00:00:28,360 --> 00:00:31,760
+not uh it's not ready for the game's launch date.
+
+8
+00:00:31,760 --> 00:00:34,840
+So right now, we're at all ultra settings.
+
+9
+00:00:34,840 --> 00:00:36,880
+Let's talk about that for a second.
+
+10
+00:00:36,880 --> 00:00:39,840
+One thing is I don't absolutely love the graphics menu here.
+
+11
+00:00:39,840 --> 00:00:42,040
+That's not that big of a deal, but I'll mention it.
+
+12
+00:00:42,040 --> 00:00:46,400
+So, like texture quality, if I want to adjust it, I click on it and then it gets me
+
+13
+00:00:46,400 --> 00:00:48,560
+a drop-down menu to choose from.
+
+14
+00:00:48,560 --> 00:00:52,560
+I would rather just have it say texture quality with all of the options down beneath
+
+15
+00:00:52,560 --> 00:00:55,440
+it. Uh so we don't need these nested menus.
+
+16
+00:00:55,440 --> 00:00:56,800
+That's not that big of a deal.
+
+17
+00:00:56,800 --> 00:01:01,520
+But anyway, uh another thing is there doesn't appear to be like an overall graphics
+
+18
+00:01:01,520 --> 00:01:04,120
+settings uh option uh selector.
+
+19
+00:01:04,120 --> 00:01:08,600
+So if I want to change graphic settings, I change everything individually.
+
+20
+00:01:08,600 --> 00:01:11,360
+There doesn't seem to be any kind of presets.
+
+21
+00:01:11,360 --> 00:01:16,960
+Now on the GPUs I've I've tried this game on and on a couple of different PCs, everything
+
+22
+00:01:16,960 --> 00:01:19,200
+seems to just default to high settings.
+
+23
+00:01:19,200 --> 00:01:20,680
+Uh and then you can change them manually.
+
+24
+00:01:20,680 --> 00:01:24,160
+What you're looking at now is me having selected ultra for everything.
+
+25
+00:01:24,160 --> 00:01:28,640
+Now when you're in gameplay and not out in the main menu, you can't adjust certain things.
+
+26
+00:01:28,640 --> 00:01:33,440
+Like here I can't adjust level of detail, uh but I can adjust um the other options.
+
+27
+00:01:33,440 --> 00:01:35,960
+I also can't adjust volumetric effects quality.
+
+28
+00:01:35,960 --> 00:01:38,840
+So those you need to be back in the menu to change.
+
+29
+00:01:38,840 --> 00:01:42,520
+Uh and there's not like a ton of graphic settings, which isn't um necessarily a good
+
+30
+00:01:42,520 --> 00:01:43,920
+thing or bad thing, just mentioning that.
+
+31
+00:01:43,920 --> 00:01:47,640
+You So you've got texture quality, texture filter, level of detail, terrain quality,
+
+32
+00:01:47,640 --> 00:01:52,360
+shadow quality, volumetric fog quality, volumetric effects quality, global global illumination
+
+33
+00:01:52,360 --> 00:01:54,640
+quality, and reflection quality.
+
+34
+00:01:54,640 --> 00:01:58,040
+And then there's all your post-processing effects like motion blur, which I'm going
+
+35
+00:01:58,040 --> 00:01:59,880
+to leave on just to trigger you.
+
+36
+00:01:59,880 --> 00:02:05,880
+Anyway, so at ultra settings, kind of depending on the scene in the game, I can be anywhere
+
+37
+00:02:05,880 --> 00:02:12,959
+from like mid 40s up to a little over 60 FPS on a mid-range modern GPU.
+
+38
+00:02:12,959 --> 00:02:16,680
+This is the 960 XT 16 GB version.
+
+39
+00:02:16,680 --> 00:02:21,400
+We'll look at some Nvidia hardware and some you know, all all sorts of levels of systems,
+
+40
+00:02:21,400 --> 00:02:25,360
+but this is just kind of starting out here to get an idea of trying to play the game
+
+41
+00:02:25,360 --> 00:02:28,040
+on a modern mid-range GPU at 1440p.
+
+42
+00:02:28,040 --> 00:02:33,200
+And this is a kind of typical mission and I'm hovering around the 50 FPS mark.
+
+43
+00:02:33,200 --> 00:02:37,480
+So, honestly, what that means to me is on a variable refresh rate display in a single-player
+
+44
+00:02:37,480 --> 00:02:42,600
+game, you could choose to just max out the graphic settings and kind of be hovering
+
+45
+00:02:42,600 --> 00:02:47,160
+in that 50-ish. Sometimes you're over 60 depends on what's going on situation.
+
+46
+00:02:47,160 --> 00:02:48,980
+Although cutscenes
+
+47
+00:02:49,320 --> 00:02:55,320
+definitely do often dip significantly below this for performance, but again, on variable
+
+48
+00:02:55,320 --> 00:02:59,680
+refresh rate display, I don't really mind that because I'm not playing the cutscene.
+
+49
+00:02:59,680 --> 00:03:02,239
+It can run a lot lower if it wants to.
+
+50
+00:03:02,239 --> 00:03:07,200
+And there will be individual moments of gameplay that are also, like I said, a lot more
+
+51
+00:03:07,200 --> 00:03:11,440
+demanding. But this kind of 50-ish feels fairly typical.
+
+52
+00:03:11,440 --> 00:03:16,120
+Now, one reason I'm starting out on the AMD GPU is I just want to mention that I wanted
+
+53
+00:03:16,120 --> 00:03:21,200
+to find out if the game supported FSR 4 because they didn't call that out in the system
+
+54
+00:03:21,200 --> 00:03:26,760
+requirements list. Now, it does have an FSR option, but it doesn't specifically say
+
+55
+00:03:26,760 --> 00:03:34,000
+if it's FSR 3 or FSR 4. However, if I do go into using FSR, here I'm going to performance
+
+56
+00:03:34,000 --> 00:03:36,200
+mode because I want to check a couple of things.
+
+57
+00:03:36,200 --> 00:03:43,080
+One is does the driver tell me that it has the FSR 4 driver override happening?
+
+58
+00:03:43,080 --> 00:03:46,300
+And it's saying the upgrade is inactive,
+
+59
+00:03:46,560 --> 00:03:50,080
+which could indicate that well, first of all, it definitely indicates that if the game
+
+60
+00:03:50,080 --> 00:03:56,280
+is running FSR 3.1, Uh it's it's uh doesn't seem to be because the driver upgrade isn't
+
+61
+00:03:56,280 --> 00:04:00,520
+working. In other In other words, no indication that the upgrade is working, and there's
+
+62
+00:04:00,520 --> 00:04:03,880
+also no indication that it's just running FSR 4 in the game.
+
+63
+00:04:03,880 --> 00:04:08,959
+And then also from the visual quality standpoint, if I kind of look at details uh in
+
+64
+00:04:08,959 --> 00:04:13,480
+motion, I'm using performance mode upscaling here on a 1440p output, which is very aggressive.
+
+65
+00:04:13,480 --> 00:04:20,760
+So, older versions of FSR uh have a very uh telltale sign of uh instability.
+
+66
+00:04:20,760 --> 00:04:25,320
+Like, if you look at the trees and foliage and the little like uh ropes on the fence
+
+67
+00:04:25,320 --> 00:04:28,000
+and things like that, there's a lot of breakup there.
+
+68
+00:04:28,000 --> 00:04:33,120
+Uh so, this doesn't appear to be FSR 4 what from uh what I'm seeing here.
+
+69
+00:04:33,120 --> 00:04:35,040
+It doesn't seem to have those visual characteristics.
+
+70
+00:04:35,040 --> 00:04:37,600
+Again, looking at the grass and things like that.
+
+71
+00:04:37,600 --> 00:04:40,080
+Anyway, so that's a a little bit of a bummer there.
+
+72
+00:04:40,080 --> 00:04:43,280
+And um just thought I would call that out.
+
+73
+00:04:43,280 --> 00:04:45,040
+Maybe that that'll get support soon.
+
+74
+00:04:45,040 --> 00:04:47,200
+And there's always OptiScaler and things like that.
+
+75
+00:04:47,200 --> 00:04:51,640
+But, if you're just playing the game at launch, it seems like it's an older version
+
+76
+00:04:51,640 --> 00:04:55,880
+of FSR here. Now, if we go back to native resolution though, I am, like I said, still
+
+77
+00:04:55,880 --> 00:05:03,840
+hanging out around uh 50-ish FPS at all of the uh ultra settings in this mission area.
+
+78
+00:05:03,840 --> 00:05:08,680
+Now, I'm going to exit back to the menu so we can adjust the graphic settings down a
+
+79
+00:05:08,680 --> 00:05:12,260
+little bit um to kind of look at the scalability.
+
+80
+00:05:12,360 --> 00:05:17,340
+I've applied all low settings, but it's still at native 1440p.
+
+81
+00:05:17,480 --> 00:05:21,480
+And I've restarted the game, although I did try loading in without restarting the game
+
+82
+00:05:21,480 --> 00:05:25,120
+after going back to main menu to adjust the settings that couldn't be adjusted in game.
+
+83
+00:05:25,120 --> 00:05:26,560
+And it does seem to be the same.
+
+84
+00:05:26,560 --> 00:05:31,040
+So, I think if you go back to the menu and load back in, you don't have to fully restart,
+
+85
+00:05:31,040 --> 00:05:34,640
+as far as I can tell from a quick glance, uh for everything to perform and look the
+
+86
+00:05:34,640 --> 00:05:39,320
+same. Anyway, uh so, one thing I want to mention is I don't think this game has a ton
+
+87
+00:05:39,320 --> 00:05:43,160
+of scalability from a graphic settings performance standpoint.
+
+88
+00:05:43,160 --> 00:05:46,880
+Notice that we are up around 70-ish now instead of in the low 50s.
+
+89
+00:05:46,880 --> 00:05:48,720
+So, there's certainly some scalability.
+
+90
+00:05:48,720 --> 00:05:52,760
+It's not nothing. But, it's not like a ton.
+
+91
+00:05:52,760 --> 00:05:57,400
+You can't like double performance from going from ultra down to low.
+
+92
+00:05:57,400 --> 00:06:02,720
+And that can be an issue as far as trying to scale down to lower graphics cards, which
+
+93
+00:06:02,720 --> 00:06:06,240
+we'll look at in a later section of this video.
+
+94
+00:06:06,240 --> 00:06:10,520
+Uh but, the overall game itself, even at the ultra settings, isn't as demanding as like
+
+95
+00:06:10,520 --> 00:06:13,280
+a maxed-out settings UE5 game or something like that.
+
+96
+00:06:13,280 --> 00:06:17,200
+So, there's just not as much um you know, scalability there as there could be.
+
+97
+00:06:17,200 --> 00:06:21,919
+So, at all low settings, uh the game also still looks like, you know, okay.
+
+98
+00:06:21,919 --> 00:06:24,160
+I think we've still captured the overall visual design.
+
+99
+00:06:24,160 --> 00:06:28,720
+Now, one thing I'll I'll notice though, so look at these shadows on the ground here.
+
+100
+00:06:28,720 --> 00:06:32,300
+Uh now, watch me pan back and forth really quickly.
+
+101
+00:06:32,360 --> 00:06:36,419
+Do you notice that it takes them a second to pop back into place?
+
+102
+00:06:37,360 --> 00:06:40,240
+I find that to be a bit distracting on these settings.
+
+103
+00:06:40,240 --> 00:06:45,040
+So, uh that can be a bit distracting and um overall in this game, I think even when
+
+104
+00:06:45,040 --> 00:06:49,560
+I'm at the ultra settings, I sometimes feel like uh when I pan the camera quickly, some
+
+105
+00:06:49,560 --> 00:06:52,200
+things take a second to pop back into place.
+
+106
+00:06:52,200 --> 00:06:56,240
+I just think it's more uh exaggerated at these low settings.
+
+107
+00:06:56,240 --> 00:06:57,360
+Uh so, I'm showing that there.
+
+108
+00:06:57,360 --> 00:07:01,360
+So, that's just a little bit of a, you know, visual quality uh critique I maybe have
+
+109
+00:07:01,360 --> 00:07:08,560
+here on that. Uh so, anyway, that is the um uh the the kind of the scalability thoughts
+
+110
+00:07:08,560 --> 00:07:11,840
+I have on this. But, overall, it's pretty performant.
+
+111
+00:07:11,840 --> 00:07:16,160
+Now, let's go ahead and switch in a Nvidia equivalent GPU to this one, which would be
+
+112
+00:07:16,160 --> 00:07:20,040
+the 5060 Ti 16 GB, and have a look at that.
+
+113
+00:07:20,040 --> 00:07:25,720
+All right, this is the 5060 Ti 16 GB on 1440p ultra settings.
+
+114
+00:07:25,720 --> 00:07:30,000
+So, just like we started the video with on the AMD GPU, as I kind of walk around the
+
+115
+00:07:30,000 --> 00:07:33,600
+same thing, I know I'm not doing exact side-by-side benchmark capture.
+
+116
+00:07:33,600 --> 00:07:38,360
+I will say that this one seems to dip into the upper 40s at times, whereas I didn't
+
+117
+00:07:38,360 --> 00:07:40,919
+uh remember seeing that on the AMD alternative.
+
+118
+00:07:40,919 --> 00:07:43,480
+It seemed to stay more in the low 50s.
+
+119
+00:07:43,480 --> 00:07:48,040
+So, maybe a few FPS advantage there AMD wise, but I'm not really doing the side-by-side
+
+120
+00:07:48,040 --> 00:07:52,800
+capture. So, don't and I wouldn't make too big of a deal out of it since it seems like
+
+121
+00:07:52,800 --> 00:07:57,680
+a couple FPS anyway. Seems like overall broadly similar performance on the two.
+
+122
+00:07:57,680 --> 00:08:02,640
+I will say that the biggest difference seems to be again those feature support.
+
+123
+00:08:02,640 --> 00:08:06,320
+And this does seem to be an Nvidia sponsored title.
+
+124
+00:08:06,320 --> 00:08:11,520
+They have some like deals going bundling with their GeForce now and some giveaways and
+
+125
+00:08:11,520 --> 00:08:17,520
+all all sorts of stuff. So, uh that being the case, notice that we do have the newer
+
+126
+00:08:17,520 --> 00:08:24,440
+versions of DLSS supported here with DLSS 4.5 and actually a better than usual implementation
+
+127
+00:08:24,440 --> 00:08:29,120
+of it because a lot of games are still relying on the driver level override for like
+
+128
+00:08:29,120 --> 00:08:34,320
+the dynamic 6X up to 6X frame generation and all of that, but that seems to be natively
+
+129
+00:08:34,320 --> 00:08:39,599
+integrated into this game's menu without having to go through the driver override.
+
+130
+00:08:39,599 --> 00:08:43,240
+Before we look at frame gen, if we just go to the resolution scaling side of things,
+
+131
+00:08:43,240 --> 00:08:48,320
+one thing I've noticed with this game though is that you don't get a lot of a performance
+
+132
+00:08:48,320 --> 00:08:53,360
+boost out of using the DLSS scaling in this game.
+
+133
+00:08:53,360 --> 00:08:59,720
+Notice that this is DLSS quality and I still haven't really gone over 60 FPS here compared
+
+134
+00:08:59,720 --> 00:09:02,600
+to just playing at the native 1440p ultra.
+
+135
+00:09:02,600 --> 00:09:06,080
+Now, when I look down here instead of dipping into the upper 40s, I'm now you know,
+
+136
+00:09:06,080 --> 00:09:11,280
+in the upper 50s or so, but it's not like a huge performance scaling, whereas in some
+
+137
+00:09:11,280 --> 00:09:15,320
+game engines like in Unreal Engine 5, native resolution's really hard to run, but you
+
+138
+00:09:15,320 --> 00:09:17,680
+get a big boost out of the upscaling.
+
+139
+00:09:17,680 --> 00:09:23,400
+This seems to be just not quite that same level of scaling once you kick on the upscaling.
+
+140
+00:09:23,400 --> 00:09:28,280
+If I go all the way down to performance mode upscaling on the 1440p output we get up
+
+141
+00:09:28,280 --> 00:09:33,520
+into the 70s. Now, you might have been like, wait, when the AMD GPU used FSR, didn't
+
+142
+00:09:33,520 --> 00:09:38,600
+it go over 100 FPS? Well, yeah, and the Nvidia GPU can do that too, but remember that
+
+143
+00:09:38,600 --> 00:09:43,960
+we're looking at FSR presumably three or two up against the DLSS 4.5.
+
+144
+00:09:43,960 --> 00:09:48,240
+So, the performance mode upscaling here from the Nvidia GPU, if we look at the things
+
+145
+00:09:48,240 --> 00:09:53,360
+that broke up a lot on the AM on the older FSR upscaling like the trees in the background
+
+146
+00:09:53,360 --> 00:10:00,200
+there, the uh uh like the rope on the flags, if I look at the vegetation here, that
+
+147
+00:10:00,200 --> 00:10:04,360
+all looks a lot more put together, although again, you don't get as large of a performance
+
+148
+00:10:04,360 --> 00:10:07,960
+boost out of it. So, I'm just noticing that the DLSS upscaling doesn't seem to have
+
+149
+00:10:07,960 --> 00:10:14,360
+as huge of a performance boost here as we might get out of some other games and engines.
+
+150
+00:10:14,360 --> 00:10:19,320
+Now, as a direct comparison though, remember that the FSR upscaling, cuz it's an older
+
+151
+00:10:19,320 --> 00:10:23,520
+version, it's not FSR 4, can actually run on the Nvidia GPU if we want it to.
+
+152
+00:10:23,520 --> 00:10:25,640
+I can go back to the performance mode on that.
+
+153
+00:10:25,640 --> 00:10:28,840
+And notice you do get that like over 100 FPS now.
+
+154
+00:10:28,840 --> 00:10:33,080
+But again, as we look at the tree in the background, the you know, the ropes and things
+
+155
+00:10:33,080 --> 00:10:38,640
+in the background, especially in motion, uh the foliage and things like that here, it's
+
+156
+00:10:38,640 --> 00:10:42,520
+certainly a lot less stable. But if you were just chasing performance and didn't care
+
+157
+00:10:42,520 --> 00:10:46,600
+about the image quality, you can enable the older versions of FSR on the Nvidia GPU,
+
+158
+00:10:46,600 --> 00:10:48,440
+too. The option's available to you.
+
+159
+00:10:48,440 --> 00:10:51,680
+It's just, yeah, there's certainly a visual penalty for doing that.
+
+160
+00:10:51,680 --> 00:10:55,800
+And again, remember that you if you on that AMD GPUs that support it, you can use OptiScaler
+
+161
+00:10:55,800 --> 00:10:58,920
+and things like that to to get FSR 4 into the game.
+
+162
+00:10:58,920 --> 00:11:03,760
+Um it's just annoying that it's not integrated in, and this is an Nvidia-sponsored title,
+
+163
+00:11:03,760 --> 00:11:11,120
+and hmm question mark. Anyway, um now, that being said, for the end user, it is nice
+
+164
+00:11:11,120 --> 00:11:16,360
+to have at least on the DLSS side the the more advanced upscaling versions.
+
+165
+00:11:16,360 --> 00:11:21,160
+Now, on the frame generation side of thing, yeah, it supports all the way up to 6X.
+
+166
+00:11:21,160 --> 00:11:24,960
+Just remember that when you're kicking on something like this, it's like, yeah, I'm
+
+167
+00:11:24,960 --> 00:11:27,780
+getting almost 300 frames per second,
+
+168
+00:11:28,000 --> 00:11:31,000
+but like, you know, it it's not actual performance.
+
+169
+00:11:31,000 --> 00:11:34,760
+The game isn't actually rendering the game faster, it's not more responsive or anything
+
+170
+00:11:34,760 --> 00:11:39,760
+like that. It's a good motion smoothing technology that's nice to have on a high refresh
+
+171
+00:11:39,760 --> 00:11:43,200
+rate display. Um, so I think it's good to have that feature.
+
+172
+00:11:43,200 --> 00:11:47,080
+It's nice to have it. Just remember that you shouldn't think of this as the performance
+
+173
+00:11:47,080 --> 00:11:49,480
+of the game, uh, in my opinion.
+
+174
+00:11:49,480 --> 00:11:55,360
+But the game is performing enough here that if I'm, um, uh, just, uh, playing the game
+
+175
+00:11:55,360 --> 00:11:59,280
+with a decent baseline of performance and then kick on the frame gen on a high refresh
+
+176
+00:11:59,280 --> 00:12:01,960
+rate display, I think it does work out pretty well.
+
+177
+00:12:01,960 --> 00:12:08,940
+I think we should go ahead and check out a lower-end system, uh, with my RTX 3060.
+
+178
+00:12:09,080 --> 00:12:13,560
+If you bought a PC about 5 years ago, there's a good chance this is what you got, and
+
+179
+00:12:13,560 --> 00:12:15,680
+there's a good chance you might still be using it.
+
+180
+00:12:15,680 --> 00:12:20,440
+This is a RTX 3060 12 GB with a Ryzen 5 5600X.
+
+181
+00:12:20,440 --> 00:12:22,560
+So, I also switched out the the PCs.
+
+182
+00:12:22,560 --> 00:12:24,640
+We're no longer on a high-end platform.
+
+183
+00:12:24,640 --> 00:12:30,160
+This is a full-on, uh, you know, 5-year-old gaming PC that's pretty typical to what
+
+184
+00:12:30,160 --> 00:12:33,760
+a lot of people may have, and this is actually ultra settings still.
+
+185
+00:12:33,760 --> 00:12:39,960
+So, this is the maximum settings, but on the RTX 3060, uh, and it's also at 1080p now
+
+186
+00:12:39,960 --> 00:12:46,240
+instead of 1440p. So, this is 1080p max settings, and, uh, you know, we're at like 40-ish
+
+187
+00:12:46,240 --> 00:12:52,320
+FPS. Now, we'll also look at adjusting some settings down, but like I mentioned, this
+
+188
+00:12:52,320 --> 00:12:58,480
+game doesn't seem to benefit a ton from the, uh, DLSS resolution scaling like you might
+
+189
+00:12:58,480 --> 00:13:01,040
+expect from like Unreal Engine 5 games and such.
+
+190
+00:13:01,040 --> 00:13:05,240
+So, uh, if I go all the way down, uh, well, first let's start out actually with quality.
+
+191
+00:13:05,240 --> 00:13:11,240
+So, uh, quality at 1080p tends to be what I, uh, usually like to do, uh, if I'm going
+
+192
+00:13:11,240 --> 00:13:13,160
+to use resolution scaling at 1080p.
+
+193
+00:13:13,160 --> 00:13:17,640
+But you can see we're still kind of just moved into like the upper 40s instead of the
+
+194
+00:13:17,640 --> 00:13:22,720
+mid 40s. So, we gained a little bit, but certainly not a ton.
+
+195
+00:13:22,720 --> 00:13:27,760
+And then if I go more aggressive on it, it it just doesn't scale like a ton.
+
+196
+00:13:27,760 --> 00:13:34,980
+I can go to balanced here and we're now in Yeah, kind of the the lower to mid-50s.
+
+197
+00:13:35,040 --> 00:13:40,120
+Okay, getting there. And then I could go all the way to performance mode, but remember
+
+198
+00:13:40,120 --> 00:13:44,800
+on 1080p output, we're at like 540p internal rendering resolution trying to go to a
+
+199
+00:13:44,800 --> 00:13:50,680
+1080p output here. And notice that I'm still not quite hitting 60 FPS, and it does not
+
+200
+00:13:50,680 --> 00:13:55,120
+seem to be a CPU limitation. The GPU is still using all of its power.
+
+201
+00:13:55,120 --> 00:14:02,200
+It's showing 99% utilization, and none of the CPU cores are completely um uh full,
+
+202
+00:14:02,200 --> 00:14:07,040
+although there is one hitting If you look at that that uh CPU 12 there, it's getting
+
+203
+00:14:07,040 --> 00:14:12,760
+closer on 70% utilization. So, we do want to keep an eye on that uh 5600X, but this
+
+204
+00:14:12,760 --> 00:14:15,320
+doesn't seem to be a CPU limitation.
+
+205
+00:14:15,320 --> 00:14:19,080
+So, this is what I noticed. I actually played the first couple hours of the game on
+
+206
+00:14:19,080 --> 00:14:21,680
+this PC just to get a feel for what it's like.
+
+207
+00:14:21,680 --> 00:14:28,320
+And what I noticed is um no matter how hard I push the DLSS uh resolution scaling, I
+
+208
+00:14:28,320 --> 00:14:33,400
+couldn't get a huge uh enough of a performance boost out of it uh to allow me to like
+
+209
+00:14:33,400 --> 00:14:36,600
+just max the game out otherwise on the graphic settings.
+
+210
+00:14:36,600 --> 00:14:42,800
+Now, the other issue though is, like I said, that the um uh the actual graphic settings
+
+211
+00:14:42,800 --> 00:14:47,080
+themselves don't have a huge amount of scalability here.
+
+212
+00:14:47,080 --> 00:14:52,120
+Although, there's something. So, if we uh adjust certain things down, like maybe we'll
+
+213
+00:14:52,120 --> 00:14:58,480
+leave texture quality and texture filtering up at ultra uh because uh this GPU does
+
+214
+00:14:58,480 --> 00:15:02,360
+have 12 GB of VRAM, so it's nice to at least keep the textures up.
+
+215
+00:15:02,360 --> 00:15:06,560
+Uh I'm going to go ahead and turn everything else down to low.
+
+216
+00:15:06,560 --> 00:15:09,320
+And it will gain us performance.
+
+217
+00:15:09,320 --> 00:15:12,560
+I don't want to act like this is not going to gain gain us performance.
+
+218
+00:15:12,560 --> 00:15:16,680
+Um I'll go back to the native resolution for now though, and then we'll play around
+
+219
+00:15:16,680 --> 00:15:18,080
+with the DLSS a little bit though.
+
+220
+00:15:18,080 --> 00:15:24,260
+So, we'll turn the DLSS off. Uh Uh, let's go ahead and jump back into that mission.
+
+221
+00:15:24,280 --> 00:15:29,000
+And it's not going to be like uh, a incredible performance boost.
+
+222
+00:15:29,000 --> 00:15:35,240
+This is just where some games offer a lot of uh, scaling on the graphic settings.
+
+223
+00:15:35,240 --> 00:15:39,120
+And then when you combine that with the resolution scaling, you get uh, huge performance
+
+224
+00:15:39,120 --> 00:15:41,960
+differences. Remember this is back to the native 1080p.
+
+225
+00:15:41,960 --> 00:15:47,480
+I turned the scaling off, but notice that we're still uh, you know, well under 60 FPS.
+
+226
+00:15:47,480 --> 00:15:54,000
+So, there's just not that huge amount of uh, scalability on offer there.
+
+227
+00:15:54,000 --> 00:16:00,520
+Now, if I do also then kick on the DLSS uh, upscaling and we could go to uh, let's start
+
+228
+00:16:00,520 --> 00:16:02,720
+start at the quality setting.
+
+229
+00:16:02,720 --> 00:16:08,680
+Uh, you know, you would hope that if you're on mostly low settings other than textures
+
+230
+00:16:08,680 --> 00:16:14,400
+and then using 720p internal rendering resolution to a 1080p output, I would kind of
+
+231
+00:16:14,400 --> 00:16:17,560
+hope that I could be at 60 FPS at least here.
+
+232
+00:16:17,560 --> 00:16:19,280
+And I'm just not getting that.
+
+233
+00:16:19,280 --> 00:16:25,080
+So, that's what I mean about there's just not quite as much scalability here as I might
+
+234
+00:16:25,080 --> 00:16:30,520
+like. If I go all the way down to performance mode DLSS, so now we're at 540p internal
+
+235
+00:16:30,520 --> 00:16:33,960
+rendering resolution uh, going out to a 1080p output.
+
+236
+00:16:33,960 --> 00:16:37,960
+By the way, I do have the DLSS uh, overlay indicator thing enabled for that here.
+
+237
+00:16:37,960 --> 00:16:42,839
+So, 540p internal going out to the um, uh, 1080p output.
+
+238
+00:16:42,839 --> 00:16:47,320
+Yeah, now I am over 60 FPS, um, kind of mid-60s.
+
+239
+00:16:47,320 --> 00:16:51,760
+It does drop a bit at times, but remember most of the settings are on low now and it's
+
+240
+00:16:51,760 --> 00:16:55,040
+got that 540p internal rendering resolution.
+
+241
+00:16:55,040 --> 00:17:01,760
+Now, like I mentioned before, uh, even though FSR looks a lot worse uh, visually cuz
+
+242
+00:17:01,760 --> 00:17:06,000
+it's the older versions, you do get more performance out of it.
+
+243
+00:17:06,000 --> 00:17:11,160
+So, if I go to the performance mode uh, FSR, I'm now getting more performance boost,
+
+244
+00:17:11,160 --> 00:17:12,560
+but not as much as you might expect.
+
+245
+00:17:12,560 --> 00:17:16,760
+And actually, that's where we're starting to hit what I'm seeing to be limitations on
+
+246
+00:17:16,760 --> 00:17:19,680
+the CPU or just underlying platform.
+
+247
+00:17:19,680 --> 00:17:22,400
+Uh, Cuz remember I went back to my older 5600X.
+
+248
+00:17:22,400 --> 00:17:28,240
+So we can see the GPU usage is now dropping well below 99% as we push into the 80-ish
+
+249
+00:17:28,240 --> 00:17:34,360
+FPS range. So what this is showing me is I think the limits of this like Ryzen 5600X
+
+250
+00:17:34,360 --> 00:17:40,320
+base system do seem to be kind of into the mid-70s to low-80s.
+
+251
+00:17:40,320 --> 00:17:44,480
+And remember this is an environment that has a lot of these enemies involved.
+
+252
+00:17:44,480 --> 00:17:49,960
+So another reason you might not see a lot of scaling from resolution scaling is if you're
+
+253
+00:17:49,960 --> 00:17:54,520
+just CPU limited. So we're definitely seeing some of that although it did have a bit
+
+254
+00:17:54,520 --> 00:17:57,680
+more headroom beyond what the DLSS upscaling was getting us.
+
+255
+00:17:57,680 --> 00:18:04,760
+If I go to like FSR quality, notice that the GPU is now mostly utilized usually in
+
+256
+00:18:04,760 --> 00:18:10,360
+at least the mid-90% range. So this seems to be about the performance limit that we
+
+257
+00:18:10,360 --> 00:18:16,160
+could get. Although that FSR older FSR quality upscaling here certainly gets us a lot
+
+258
+00:18:16,160 --> 00:18:19,640
+more you know visual artifacting on the grass and things like that.
+
+259
+00:18:19,640 --> 00:18:24,560
+But if you're just chasing performance on an older system, you do get more from that
+
+260
+00:18:24,560 --> 00:18:28,640
+FSR upscaling than you do from the newer versions of DLSS.
+
+261
+00:18:28,640 --> 00:18:31,440
+Anyway, so that's where we're at on the older system.
+
+262
+00:18:31,440 --> 00:18:36,480
+It's perfectly usable. You can absolutely play the game like this and I was enjoying
+
+263
+00:18:36,480 --> 00:18:40,080
+playing the first couple hours of the game on the system.
+
+264
+00:18:40,080 --> 00:18:44,260
+But it is what it is. Now if I try to go up to a 1440p
+
+265
+00:18:45,200 --> 00:18:47,800
+and and and I'm at native resolution here.
+
+266
+00:18:47,800 --> 00:18:52,020
+This is what it looks like. So this is now native 1440p
+
+267
+00:18:52,640 --> 00:18:56,640
+at the like I said mostly low settings other than the textures and stuff.
+
+268
+00:18:56,640 --> 00:18:58,800
+And yeah, it's kind of in the 30s or so.
+
+269
+00:18:58,800 --> 00:19:03,560
+So it's not great. Definitely need to also rely on some resolution scaling.
+
+270
+00:19:03,560 --> 00:19:08,240
+And again the DLSS resolution scaling even if I go all the way to performance mode on
+
+271
+00:19:08,240 --> 00:19:12,840
+the 1440p output, we're just not seeing the huge performance gains that you usually
+
+272
+00:19:12,840 --> 00:19:15,920
+do by going all the way down to performance mode upscaling.
+
+273
+00:19:15,920 --> 00:19:19,520
+We're We're still actually only into the mid-40s or so here.
+
+274
+00:19:19,520 --> 00:19:22,880
+So, that's one of the problems I think of trying to play this game on the older system
+
+275
+00:19:22,880 --> 00:19:28,960
+on a on a 1440p monitor is we're just not getting huge amounts of scaling out of this.
+
+276
+00:19:28,960 --> 00:19:36,440
+Now, if I do switch over to the FSR upscaling, even at at the quality setting, interestingly,
+
+277
+00:19:36,440 --> 00:19:40,600
+I am closer to 60 FPS here. Although, again, we're starting to get a little bit more
+
+278
+00:19:40,600 --> 00:19:43,920
+of the breakup and things from the older versions of FSR that you spot.
+
+279
+00:19:43,920 --> 00:19:48,960
+So, if you are trying to get more performance, and you know, you can only turn the graphic
+
+280
+00:19:48,960 --> 00:19:53,640
+settings so low, and there's not a huge amount of scalability, the old you know, the
+
+281
+00:19:53,640 --> 00:19:58,320
+older FSR upscaling certainly takes a visual hit, but it does get you more performance.
+
+282
+00:19:58,320 --> 00:20:06,280
+If you're trying to play at like 60 FPS on a um on an older system on a 1440p monitor,
+
+283
+00:20:06,280 --> 00:20:11,600
+uh yeah, the quality level FSR upscale does get us there even when the performance mode
+
+284
+00:20:11,600 --> 00:20:14,600
+DLSS being it's one of the newer versions didn't.
+
+285
+00:20:14,600 --> 00:20:18,440
+All right, let's now check out some higher-end systems before we're done.
+
+286
+00:20:18,440 --> 00:20:23,840
+So, back to the high-end platform 9800X 3D and all that, and back to a high-end GPU.
+
+287
+00:20:23,840 --> 00:20:29,880
+This actually now a 5070 Ti, and this is the game at ultra settings, so completely maxed
+
+288
+00:20:29,880 --> 00:20:32,680
+out, at least until they do the path tracing update.
+
+289
+00:20:32,680 --> 00:20:36,480
+At 1440p, no upscaling. So, this is native 1440p.
+
+290
+00:20:36,480 --> 00:20:38,640
+So, again, this is one of the things about this game.
+
+291
+00:20:38,640 --> 00:20:42,880
+So, a lot of games like if you compare this to like a big new Unreal Engine 5 game,
+
+292
+00:20:42,880 --> 00:20:48,860
+there are games where at the maximum settings at native 1440p,
+
+293
+00:20:48,920 --> 00:20:53,800
+a 5070 Ti is actually nowhere near this like 80 to 90 FPS range that we're in.
+
+294
+00:20:53,800 --> 00:20:59,160
+So, this game doesn't necessarily have like a super demanding ultra settings mode, especially
+
+295
+00:20:59,160 --> 00:21:01,800
+to play at native resolution compared to a lot of games.
+
+296
+00:21:01,800 --> 00:21:06,640
+It's just like I said, there's not like a huge amount of scalability down for the lower-end
+
+297
+00:21:06,640 --> 00:21:13,160
+cards. is kind of how I would characterize the performance and scalability.
+
+298
+00:21:13,160 --> 00:21:19,160
+Uh now, so obviously you can just play the game at native 1440p on on the 570 Ti, you
+
+299
+00:21:19,160 --> 00:21:25,680
+could kick on frame generation if you want to fill out your monitors max refresh rate
+
+300
+00:21:25,680 --> 00:21:29,760
+or something like that. You could also of course do the DLSS upscaling, although to
+
+301
+00:21:29,760 --> 00:21:35,660
+be honest, I would probably just go with DLAA so you get higher quality anti-aliasing
+
+302
+00:21:35,760 --> 00:21:41,160
+and you know performance just drops like one or two FPS not not a ton compared to um
+
+303
+00:21:41,160 --> 00:21:46,440
+the non-DLAA method. So honestly, if I was playing this on a 1440p display on the 570
+
+304
+00:21:46,440 --> 00:21:53,480
+Ti, I would probably be playing it like this and maybe with like a 2x frame gen
+
+305
+00:21:53,480 --> 00:21:56,840
+if on a higher refresh rate display just to kind of smooth it out.
+
+306
+00:21:56,840 --> 00:22:02,840
+We've got a good enough base frame rate from which this will still feel pretty responsive
+
+307
+00:22:02,840 --> 00:22:08,840
+and all of that. So that's probably what I'd be doing on this GPU on a 1440p display.
+
+308
+00:22:08,840 --> 00:22:13,120
+Now we can also take a look at so what if we're on a 4K display?
+
+309
+00:22:13,120 --> 00:22:15,020
+So at 4K,
+
+310
+00:22:15,160 --> 00:22:20,800
+if we're using the native resolution max settings, now we're not at 60 FPS.
+
+311
+00:22:20,800 --> 00:22:25,760
+So this is kind of you know upper to mid 40s at ultra settings.
+
+312
+00:22:25,760 --> 00:22:30,720
+Now usually native 4K isn't going to be my choice generally.
+
+313
+00:22:30,720 --> 00:22:35,440
+So if we go to a performance mode upscale, let's see where that gets us.
+
+314
+00:22:35,440 --> 00:22:40,960
+So performance mode upscaling is getting us back into like that kind of mid 80s or so
+
+315
+00:22:40,960 --> 00:22:44,440
+range and with DLSS 4.5 it looks pretty good.
+
+316
+00:22:44,440 --> 00:22:48,520
+Now that those some of those tree leaves in the background right above my character's
+
+317
+00:22:48,520 --> 00:22:52,400
+head here do look a little bit flickery.
+
+318
+00:22:52,400 --> 00:22:58,760
+So it's not perfect. Again, if I switch back to not using the resolution scaling you'll
+
+319
+00:22:58,760 --> 00:23:02,360
+see that that tree certainly looks more stable at the native resolution.
+
+320
+00:23:02,360 --> 00:23:07,200
+although again, you know, dropping to 50 FPS now, so certainly a performance hit.
+
+321
+00:23:07,200 --> 00:23:11,440
+Now, if we don't want to go all the way to the performance mode upscaling, we could
+
+322
+00:23:11,440 --> 00:23:16,800
+go ahead and check out. So, what if we were just using like quality mode upscaling?
+
+323
+00:23:16,800 --> 00:23:21,720
+So, quality upscaling, that tree looks a lot more put together, and I'm actually into
+
+324
+00:23:21,720 --> 00:23:25,560
+the you know, 70 or so FPS range.
+
+325
+00:23:25,560 --> 00:23:31,880
+So, I'm thinking that if I was playing on the 5070 Ti on a 4K display, I'd probably
+
+326
+00:23:31,880 --> 00:23:36,680
+be around here. This seems like pretty good base frame rate for a single player game.
+
+327
+00:23:36,680 --> 00:23:39,920
+Could kick on frame gen after this to kind of smooth things out since you already have
+
+328
+00:23:39,920 --> 00:23:42,480
+a decent baseline of performance.
+
+329
+00:23:42,480 --> 00:23:45,720
+And like I said, going all the way down to the performance mode did seem to be affecting
+
+330
+00:23:45,720 --> 00:23:49,440
+the some of that foliage and and things like that.
+
+331
+00:23:49,440 --> 00:23:53,960
+Um, so anyway, should we check out the 5090 before we go?
+
+332
+00:23:53,960 --> 00:23:59,800
+Might as well. All right, we're now looking at the RTX 5090 in the 9800 X3D system.
+
+333
+00:23:59,800 --> 00:24:02,440
+So, you throw all the money at the PC, how does it run?
+
+334
+00:24:02,440 --> 00:24:08,760
+Well, starting out at 1440p ultra settings, you can see that we are at like 130 something
+
+335
+00:24:08,760 --> 00:24:13,600
+FPS. So, yeah, obviously it does run well.
+
+336
+00:24:13,600 --> 00:24:18,220
+And then if we go ahead and go up to 4K resolution,
+
+337
+00:24:18,280 --> 00:24:24,200
+um, we are hitting around, you know, mid-80s up up into the 90s FPS range.
+
+338
+00:24:24,200 --> 00:24:30,280
+So, even at the native 4K resolution, things are going pretty smoothly on it.
+
+339
+00:24:30,280 --> 00:24:32,600
+Um, and again, you might be like, well, yeah, it's a 5090.
+
+340
+00:24:32,600 --> 00:24:37,040
+Well, there are definitely games that are only at like 60 FPS or even below at maximum
+
+341
+00:24:37,040 --> 00:24:43,400
+settings on the 5090. So, don't just assume every single game would be.
+
+342
+00:24:43,400 --> 00:24:46,960
+And of course, we could use resolution scaling from here and all that.
+
+343
+00:24:46,960 --> 00:24:48,800
+Don't judge my gameplay too bad right now, guys.
+
+344
+00:24:48,800 --> 00:24:50,880
+I'm I'm like talking and recording the video.
+
+345
+00:24:50,880 --> 00:24:54,560
+Anyway, overall like thoughts on the game?
+
+346
+00:24:54,560 --> 00:24:59,740
+I definitely enjoy it. I'm only a few hours in, so I'm not like
+
+347
+00:24:59,760 --> 00:25:04,800
+in a position to give you a full review of the entire game yet at this point in time.
+
+348
+00:25:04,800 --> 00:25:09,520
+You know, from a performance standpoint, like I said, I think that on its maximum settings,
+
+349
+00:25:09,520 --> 00:25:15,720
+it's actually less demanding at native resolution than a lot of other recent titles.
+
+350
+00:25:15,720 --> 00:25:19,680
+Um, especially things like, you know, Unreal Engine games maxed out at their native
+
+351
+00:25:19,680 --> 00:25:24,760
+res and things like that. But, it also doesn't necessarily scale as low as a bunch of
+
+352
+00:25:24,760 --> 00:25:28,040
+other recent games can scale.
+
+353
+00:25:28,040 --> 00:25:30,720
+And so, there's kind of that that trade-off either way.
+
+354
+00:25:30,720 --> 00:25:35,520
+Like I said, the resolution scaling, especially on the DLSS side, doesn't give a huge
+
+355
+00:25:35,520 --> 00:25:37,660
+amount of,
+
+356
+00:25:37,760 --> 00:25:40,880
+you know, performance boost compared to what we've seen some other games and some other
+
+357
+00:25:40,880 --> 00:25:46,000
+engines. And I don't like that they seem to have not supported FSR 4.
+
+358
+00:25:46,000 --> 00:25:50,800
+I will also mention that I'm reviewing this game a couple of days before it launches,
+
+359
+00:25:50,800 --> 00:25:54,680
+so maybe something could change in the meantime.
+
+360
+00:25:54,680 --> 00:26:00,640
+So, do keep that in mind that this is not the game on the actual full launch date.
+
+361
+00:26:00,640 --> 00:26:05,960
+This is a couple of days before I did get review access to the game ahead of time, and
+
+362
+00:26:05,960 --> 00:26:08,120
+that's what you're seeing here.
+
+363
+00:26:08,120 --> 00:26:12,600
+So, hopefully you guys found the video useful and or interesting and have an excellent
+
+364
+00:26:12,600 --> 00:26:14,100
+day.
+

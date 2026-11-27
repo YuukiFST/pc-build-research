@@ -1,0 +1,1184 @@
+1
+00:00:00,320 --> 00:00:07,680
+The RTX 5090 and a 9800X 3D on a 4K output trying to run at native resolution maxed
+
+2
+00:00:07,680 --> 00:00:13,880
+out in Gears of War E-Days built-in benchmark tool gets absolutely destroyed averaging
+
+3
+00:00:13,880 --> 00:00:20,240
+around 30 frames per second, but the game can turn down graphic settings significantly
+
+4
+00:00:20,240 --> 00:00:25,840
+from here. So, I'm also going to test out some more mid-range hardware, some older hardware,
+
+5
+00:00:25,840 --> 00:00:30,000
+and I'll keep messing around with the 5090 to try to figure out at what settings can
+
+6
+00:00:30,000 --> 00:00:36,960
+you actually get a good experience on a 5090 because at the ludicrous graphic settings,
+
+7
+00:00:36,960 --> 00:00:41,800
+which is what this is named, it's named the ludicrous preset.
+
+8
+00:00:41,800 --> 00:00:46,200
+So, they're indicating this is for future hardware and you certainly see that here.
+
+9
+00:00:46,200 --> 00:00:50,720
+It's extremely demanding. Now, that being said, it does look nice.
+
+10
+00:00:50,720 --> 00:00:56,480
+I mean, there's hardware-based lumen for ray-traced shadows and lighting.
+
+11
+00:00:56,480 --> 00:01:03,120
+It has nanite. It has the megalights for tons of light sources and everything like that,
+
+12
+00:01:03,120 --> 00:01:10,480
+but yeah, at ludicrous settings, native 4K using DLAA, this does crush
+
+13
+00:01:10,480 --> 00:01:14,160
+even a 5090, but most people don't have a 5090.
+
+14
+00:01:14,160 --> 00:01:17,840
+Let's talk the kind of system that a lot of people may have.
+
+15
+00:01:17,840 --> 00:01:24,280
+Let's try out a modern system, but at um uh you know, kind of a mid-range GPU.
+
+16
+00:01:24,280 --> 00:01:31,480
+So, this is a RTX 5060 Ti 16 GB version and this is what the game Let me turn this
+
+17
+00:01:31,480 --> 00:01:35,920
+down here. Uh this is what the game defaults to when you load it up.
+
+18
+00:01:35,920 --> 00:01:40,840
+So, this default settings is high settings rather than ludicrous.
+
+19
+00:01:40,840 --> 00:01:43,240
+So, it goes high, ultra, ludicrous.
+
+20
+00:01:43,240 --> 00:01:48,480
+So, this is two notches down and in most Unreal Engine 5 games, the high settings preset
+
+21
+00:01:48,480 --> 00:01:54,160
+tends to be the most optimal preset for a balance between the graphics that you're getting
+
+22
+00:01:54,160 --> 00:01:55,800
+and the performance that that getting.
+
+23
+00:01:55,800 --> 00:01:59,560
+Also, this game really wants to rely on dynamic resolution scaling.
+
+24
+00:01:59,560 --> 00:02:05,479
+Here, you can see that it's targeting 60 FPS and using about 80% internal rendering
+
+25
+00:02:05,479 --> 00:02:09,800
+resolution to hit it on the high preset on a 1440p output.
+
+26
+00:02:09,800 --> 00:02:12,760
+Now, 80% internal resolution is actually pretty good.
+
+27
+00:02:12,760 --> 00:02:16,180
+Like, DLSS quality is about 68%
+
+28
+00:02:16,360 --> 00:02:17,800
+internal rendering resolution.
+
+29
+00:02:17,800 --> 00:02:19,959
+So, this is actually above DLSS quality.
+
+30
+00:02:19,959 --> 00:02:22,480
+It's close to native resolution.
+
+31
+00:02:22,480 --> 00:02:26,240
+And that gets us to a little over 60 FPS average.
+
+32
+00:02:26,240 --> 00:02:30,160
+And again, the dynamic resolution scale is trying to target 60 FPS there.
+
+33
+00:02:30,160 --> 00:02:35,880
+This is the default out-of-the-box experience on a 5060 Ti 16 GB.
+
+34
+00:02:35,880 --> 00:02:42,720
+Now, if we go over to um targeting 90 FPS on the same system.
+
+35
+00:02:42,720 --> 00:02:48,880
+So, this is still high preset 5060 Ti and it's dynamic resolution scaling, but now I
+
+36
+00:02:48,880 --> 00:02:53,480
+told it to target 90. You can either target 30, 60, or 90.
+
+37
+00:02:53,480 --> 00:02:58,959
+Uh you can see that it is able to get to around 90 FPS, but now it's pushing the internal
+
+38
+00:02:58,959 --> 00:03:03,720
+resolution scale very low. We're down to around 50%.
+
+39
+00:03:03,720 --> 00:03:07,280
+Now, 50% would be performance mode DLSS.
+
+40
+00:03:07,280 --> 00:03:10,420
+So, we're essentially looking at 1440p
+
+41
+00:03:10,480 --> 00:03:16,080
+DLSS performance mode on the high preset to hit hit around 90 FPS.
+
+42
+00:03:16,080 --> 00:03:18,400
+And you can see it doesn't always get there.
+
+43
+00:03:18,400 --> 00:03:21,200
+Sometimes it's kind of more in the mid-80s.
+
+44
+00:03:21,200 --> 00:03:23,600
+Um so, it's kind of interesting.
+
+45
+00:03:23,600 --> 00:03:28,920
+If you just want 60 FPS on the high preset, you can actually be above DLSS quality.
+
+46
+00:03:28,920 --> 00:03:34,760
+Whereas, if you're trying to get to 90 or 100 FPS, not even performance mode DLSS gets
+
+47
+00:03:34,760 --> 00:03:38,200
+you there. And you can start to see there's a lot of breakup in the grass now and things
+
+48
+00:03:38,200 --> 00:03:42,720
+like that. So, there's some noticeable loss to the image quality by going this aggressive
+
+49
+00:03:42,720 --> 00:03:48,720
+on the upscale. So, I would say that Gears of War E-Day has this weird balance between
+
+50
+00:03:48,720 --> 00:03:55,360
+like if you want to hit around 60 FPS, you can do it [clears throat] without crazy aggressive
+
+51
+00:03:55,360 --> 00:04:00,920
+upscaling, but if you want to get like 100 FPS or more, it gets really, really difficult.
+
+52
+00:04:00,920 --> 00:04:03,320
+Uh let me go to an even older system.
+
+53
+00:04:03,320 --> 00:04:10,360
+So, with an RTX 3060 12 GB, and now I'm going to also go to an older CPU with the Ryzen
+
+54
+00:04:10,360 --> 00:04:12,220
+5 5600X.
+
+55
+00:04:12,400 --> 00:04:17,440
+So, this is a you know, if you built a mid-range PC 5 years ago kind of system.
+
+56
+00:04:17,440 --> 00:04:19,760
+Now, this is also what the game defaults to.
+
+57
+00:04:19,760 --> 00:04:25,160
+defaults to the medium preset, and um I'm on a 1080p output now.
+
+58
+00:04:25,160 --> 00:04:28,400
+So, I went with 1080p display, what's the default experience?
+
+59
+00:04:28,400 --> 00:04:34,560
+So, the default experience is it targets uh 60 FPS dynamic resolution scaling uh to
+
+60
+00:04:34,560 --> 00:04:36,280
+get there on the medium preset.
+
+61
+00:04:36,280 --> 00:04:41,040
+Now, it hangs out around 70% dynamic resolution scaling.
+
+62
+00:04:41,040 --> 00:04:44,040
+So, that would be around DLSS quality.
+
+63
+00:04:44,040 --> 00:04:47,880
+DLSS quality is a uh about 68%.
+
+64
+00:04:47,880 --> 00:04:53,880
+Also, I've used a registry edit on this PC to enable the DLSS uh overlay uh for developer
+
+65
+00:04:53,880 --> 00:04:56,400
+tools, so you can see the internal resolution here.
+
+66
+00:04:56,400 --> 00:04:59,340
+So, like right now, it's at about 626p
+
+67
+00:04:59,440 --> 00:05:05,240
+uh trying to reconstruct a 1080p output using DLSS DLSS preset K, and it is hanging
+
+68
+00:05:05,240 --> 00:05:09,400
+out around 60 FPS um when it does that.
+
+69
+00:05:09,400 --> 00:05:16,080
+So, uh basically, like I said, you can get around 60 FPS, and the game really wants
+
+70
+00:05:16,080 --> 00:05:22,120
+to default to a 60 FPS target with dynamic resolution scaling to get there.
+
+71
+00:05:22,120 --> 00:05:28,919
+And so, the older mid you know, 5-year-old mid-range PC can get to 60 FPS, but you may
+
+72
+00:05:28,919 --> 00:05:31,980
+have also noticed that the CPU
+
+73
+00:05:32,040 --> 00:05:35,640
+was working really hard to get there.
+
+74
+00:05:35,640 --> 00:05:38,100
+So, I want to
+
+75
+00:05:38,160 --> 00:05:43,600
+take a look at that again, because let's actually replay the same benchmark, and I want
+
+76
+00:05:43,600 --> 00:05:45,520
+you to take a look at the CPU cores.
+
+77
+00:05:45,520 --> 00:05:53,060
+So, the CPU cores frequently are near 100% and you can see that the GPU utilization
+
+78
+00:05:53,080 --> 00:05:59,000
+sometimes does dip to around 90% or even down into the 80% range where we can see that
+
+79
+00:05:59,000 --> 00:06:02,100
+it's actually the Ryzen 5 5600X
+
+80
+00:06:02,200 --> 00:06:06,920
+that can often be the limiting factor in this performance here.
+
+81
+00:06:06,920 --> 00:06:08,900
+So, the 3060
+
+82
+00:06:08,920 --> 00:06:16,240
+and the Ryzen 5 5600X are both being challenged just to maintain that 60 FPS
+
+83
+00:06:16,240 --> 00:06:21,160
+average here. So, it's very possible that if you have a more powerful GPU but you still
+
+84
+00:06:21,160 --> 00:06:23,660
+have an older gen CPU,
+
+85
+00:06:23,720 --> 00:06:29,800
+it's very, very possible that you're actually running into CPU limitations in this game.
+
+86
+00:06:29,800 --> 00:06:35,400
+And you can see that the CPU game frames, which are in yellow here, and the GPU game
+
+87
+00:06:35,400 --> 00:06:41,400
+frames, which are in blue, are averaging about the same but you can see that the CPU
+
+88
+00:06:41,400 --> 00:06:45,640
+game frames definitely dip below the blue line at times.
+
+89
+00:06:45,640 --> 00:06:52,720
+So, at these settings, it's a very much a balance between the CPU and GPU struggling
+
+90
+00:06:52,720 --> 00:06:55,240
+to maintain that 60 FPS line.
+
+91
+00:06:55,240 --> 00:07:00,440
+So, do keep that in mind. Now, I also wanted to check out what would we get at native
+
+92
+00:07:00,440 --> 00:07:04,000
+1080p on the RTX 3060 on this system?
+
+93
+00:07:04,000 --> 00:07:08,040
+Because since we were somewhat CPU limited, I was I was actually wondering, do we really
+
+94
+00:07:08,040 --> 00:07:13,640
+need the resolution scaling or we just going to be just you know, can the GPU get to
+
+95
+00:07:13,640 --> 00:07:17,000
+60 FPS but it was just the CPU holding us back?
+
+96
+00:07:17,000 --> 00:07:22,640
+No, that's not the case. So, here I'm using DLAA for high quality native anti-aliasing
+
+97
+00:07:22,640 --> 00:07:26,220
+at a 1080p output and you can see with the registry
+
+98
+00:07:26,600 --> 00:07:29,960
+edit overlay here that it is maintaining a native 1080p.
+
+99
+00:07:29,960 --> 00:07:33,640
+There have been some games that fake resolution so I use this sometimes to check for
+
+100
+00:07:33,640 --> 00:07:36,800
+that. But we are doing a 1080p output.
+
+101
+00:07:36,800 --> 00:07:39,960
+But yeah, you can see we're averaging more like in the 40s now.
+
+102
+00:07:39,960 --> 00:07:43,880
+But you can see that the CPU is still working very, very hard to keep up here.
+
+103
+00:07:43,880 --> 00:07:50,360
+So, uh um yeah, we end up with about a, you know, kind of mid-40s average at medium
+
+104
+00:07:50,360 --> 00:07:55,240
+settings, 1080p native on the RTX 3060.
+
+105
+00:07:55,240 --> 00:08:02,680
+So, uh really does seem like at least a DLSS quality-ish kind of um rendering
+
+106
+00:08:02,680 --> 00:08:07,880
+resolution seems to be necessary on the 3060 if you want to stay at the medium preset
+
+107
+00:08:07,880 --> 00:08:09,560
+and not go even lower than that.
+
+108
+00:08:09,560 --> 00:08:15,240
+I did also test out just staying uh instead of using dynamic resolution, using just
+
+109
+00:08:15,240 --> 00:08:21,640
+DLSS quality. So, this is the RTX 3060 with fixed rendering resolution at DLSS quality.
+
+110
+00:08:21,640 --> 00:08:25,980
+You can see the internal rendering resolution is fixed at 721p
+
+111
+00:08:26,400 --> 00:08:31,200
+um with the 1080p output, and we are averaging around 60 FPS here.
+
+112
+00:08:31,200 --> 00:08:35,960
+But again, there can be times where look, the GPU is actually dipping below 90% here
+
+113
+00:08:35,960 --> 00:08:40,099
+quite a bit, and the CPU is absolutely
+
+114
+00:08:40,159 --> 00:08:43,440
+hammered uh close to 100% utilization.
+
+115
+00:08:43,440 --> 00:08:50,920
+So, we are absolutely bouncing between being GPU limited and CPU limited at DLSS quality
+
+116
+00:08:50,920 --> 00:08:58,240
+1080p um output here. So, anyway, basically, you can play this game
+
+117
+00:08:58,240 --> 00:09:03,520
+on a 5-year-old mid-range, lower mid-range system, which is what this is, and if you
+
+118
+00:09:03,520 --> 00:09:10,200
+use DLSS quality or so to target a 1080p output, you can get to around 60 FPS, but even
+
+119
+00:09:10,200 --> 00:09:16,880
+if you were willing to go more aggressive on the upscaling, the CPU uh is already CPU
+
+120
+00:09:16,880 --> 00:09:19,280
+uh CPU-limited at around 60 FPS.
+
+121
+00:09:19,280 --> 00:09:23,760
+So, you can't really get much higher than this, and if you have a higher-end GPU on
+
+122
+00:09:23,760 --> 00:09:29,120
+a Ry uh uh you know, Ryzen 5000 series CPU, you're going to have trouble getting frame
+
+123
+00:09:29,120 --> 00:09:33,320
+rates above 60 FPS. So, it's very possible that people's performance issues in this
+
+124
+00:09:33,320 --> 00:09:38,080
+game uh are CPU-limited. Now, I should also mention, this is an open beta.
+
+125
+00:09:38,080 --> 00:09:42,160
+Uh the game doesn't come out till October, so it's possible there will be additional
+
+126
+00:09:42,160 --> 00:09:46,240
+performance optimizations before this game fully launches.
+
+127
+00:09:46,240 --> 00:09:52,200
+Uh now I want to jump back into talking about the RTX 5090 because I found it absolutely
+
+128
+00:09:52,200 --> 00:09:53,700
+fascinating
+
+129
+00:09:53,840 --> 00:09:57,280
+how uh difficult to run the game was.
+
+130
+00:09:57,280 --> 00:10:02,400
+So, one thing I wanted to test out was what if we just used the high settings instead
+
+131
+00:10:02,400 --> 00:10:08,440
+of the ludicrous settings? Um so, back to the RTX 5090, back to a 4K target, and this
+
+132
+00:10:08,440 --> 00:10:14,080
+is native 4K again. Uh but I wanted to look at the high preset rather than the ludicrous
+
+133
+00:10:14,080 --> 00:10:19,240
+preset because honestly, the high preset still looks very good, and it's a much more
+
+134
+00:10:19,240 --> 00:10:24,480
+optimal choice when it comes to a balance between the graphics that you're getting and
+
+135
+00:10:24,480 --> 00:10:26,920
+the um performance that you're getting.
+
+136
+00:10:26,920 --> 00:10:33,960
+So, if we just go with the high settings at native 4K using DLAA, you can see that we're
+
+137
+00:10:33,960 --> 00:10:41,080
+doing a lot better here. Um it's uh averaging uh you know, 70-ish FPS or
+
+138
+00:10:41,080 --> 00:10:44,080
+so, you know, it varies moment by moment here.
+
+139
+00:10:44,080 --> 00:10:48,640
+Uh also notice that it says we're GPU bound like 20% of the time, but the CPU shows
+
+140
+00:10:48,640 --> 00:10:50,680
+no signs of being CPU limited here.
+
+141
+00:10:50,680 --> 00:10:57,040
+So, as far as I can tell, that's just kind of weirdly bugged about how GPU bound we
+
+142
+00:10:57,040 --> 00:11:03,720
+are. That That certainly seems to be um uh it certainly seems to be GPU bound here rather
+
+143
+00:11:03,720 --> 00:11:09,760
+than CPU bound. Uh now, you can see the CPU game frames are in yellow here, and they're
+
+144
+00:11:09,760 --> 00:11:14,760
+generally over 120 FPS with moments where they dip.
+
+145
+00:11:14,760 --> 00:11:20,240
+Uh whereas the GPU um rendering is kind of the blue lines here.
+
+146
+00:11:20,240 --> 00:11:25,200
+Now, you can see that the CPU render does kind of bounce below and above that.
+
+147
+00:11:25,200 --> 00:11:30,920
+So, I'm I'm curious what the difference here is between the CPU render and the CPU game.
+
+148
+00:11:30,920 --> 00:11:35,040
+Um and that has something to do with Wyatt saying that we're not GPU bound all of the
+
+149
+00:11:35,040 --> 00:11:40,520
+time, but, um, certainly seems like the GPU is the limiting factor here, and we could
+
+150
+00:11:40,520 --> 00:11:45,040
+use resolution scaling and stuff like that to ease the burden on the GPU and get more
+
+151
+00:11:45,040 --> 00:11:51,520
+frames. So, interesting there, um, with uh, how the CPU is playing into this.
+
+152
+00:11:51,520 --> 00:11:56,480
+Now, uh, if we want to push higher than this, uh, we're going to also look at what were
+
+153
+00:11:56,480 --> 00:11:58,600
+the default settings for the 5090.
+
+154
+00:11:58,600 --> 00:12:03,120
+So, when I started this game on the 5090, this is what it defaulted to.
+
+155
+00:12:03,120 --> 00:12:10,040
+So, it defaulted to the ultra preset, um, with dynamic resolution scaling.
+
+156
+00:12:10,040 --> 00:12:15,920
+So, the ultra preset dynamic resolution scaling using DLSS, and you can see that it
+
+157
+00:12:15,920 --> 00:12:21,720
+has to use a little bit of resolution scaling to target 60 FPS, but not a lot.
+
+158
+00:12:21,720 --> 00:12:27,080
+So, you can average around 60 FPS on the ultra preset.
+
+159
+00:12:27,080 --> 00:12:32,400
+It's the ludicrous preset that gets absolutely ridiculous.
+
+160
+00:12:32,400 --> 00:12:38,880
+Also, it defaults to having, um, the hair, uh, hair strand system turned off even on
+
+161
+00:12:38,880 --> 00:12:41,560
+a 5090. So, just mentioning that.
+
+162
+00:12:41,560 --> 00:12:46,680
+So, I will do some tests here with the hair strands turned on and the hair strands turned
+
+163
+00:12:46,680 --> 00:12:51,720
+off, um, just to kind of play around with that and and al- also look at some, uh, other
+
+164
+00:12:51,720 --> 00:12:56,400
+settings and all of that. But, yeah, this is how the, uh, game defaulted.
+
+165
+00:12:56,400 --> 00:13:02,200
+So, you can see it stays over 90% rendering resolution most of the time to hit 60 FPS
+
+166
+00:13:02,200 --> 00:13:06,240
+on a 4K output on the 5090. This is a 5090, though.
+
+167
+00:13:06,240 --> 00:13:11,480
+So, uh, anyway, you can see here that the hair strands did, uh, uh, default to off.
+
+168
+00:13:11,480 --> 00:13:17,320
+Um, anyway, now that was, like I said, dynamic resolution targeting 60.
+
+169
+00:13:17,320 --> 00:13:20,960
+So, I did test out a bunch of other stuff here.
+
+170
+00:13:20,960 --> 00:13:28,200
+Um, let's see. So, I did look at, um, what if I wanted to
+
+171
+00:13:28,200 --> 00:13:31,720
+actually test out the limits of the CPU because how it kept saying that we were not
+
+172
+00:13:31,720 --> 00:13:36,080
+super GPU bound, that it was more CPU bound, I did want to just explore that a little
+
+173
+00:13:36,080 --> 00:13:40,440
+bit. So, I actually did some 1080p DLSS performance testing.
+
+174
+00:13:40,440 --> 00:13:46,360
+Um just to really see about more of the limits of the 9800X3D side of things.
+
+175
+00:13:46,360 --> 00:13:52,320
+Uh so, what you're looking at now is the 5090 and the 9800X3D, but back to the ludic-
+
+176
+00:13:52,320 --> 00:13:56,080
+ludicrous settings and I turned the hair strands on and all of that.
+
+177
+00:13:56,080 --> 00:14:02,560
+So, this is completely maxed out settings, but using 1080p output and DLSS performance.
+
+178
+00:14:02,560 --> 00:14:08,120
+So, it's at we're at only a 540p internal rendering resolution because I wanted to see
+
+179
+00:14:08,120 --> 00:14:11,440
+how fast can the CPU go at max settings in this game?
+
+180
+00:14:11,440 --> 00:14:15,920
+And you can see that it hangs out averaging over 100 FPS, but it certainly has moments
+
+181
+00:14:15,920 --> 00:14:21,080
+where it dips under 100 FPS. Uh and the GPU usage drops at those same moments.
+
+182
+00:14:21,080 --> 00:14:24,080
+You can tell that we we are CPU limited at those times.
+
+183
+00:14:24,080 --> 00:14:27,080
+Like, we're at like 80-something percent GPU utilization right now.
+
+184
+00:14:27,080 --> 00:14:32,520
+So, we're certainly seeing the limits, it seems like, of the 9800X3D here.
+
+185
+00:14:32,520 --> 00:14:36,480
+Um although no particular core looks completely maxed out.
+
+186
+00:14:36,480 --> 00:14:40,440
+We do have one core that gets fairly highly utilized.
+
+187
+00:14:40,440 --> 00:14:44,720
+Um and the GPU power uh you know, usage is dropping and stuff.
+
+188
+00:14:44,720 --> 00:14:48,600
+So, we're indicating the GPU is not the limiting factor here.
+
+189
+00:14:48,600 --> 00:14:53,780
+Um Anyway, so, it looks like even a 9800X3D
+
+190
+00:14:53,920 --> 00:14:58,320
+has trouble averaging well over 100 FPS.
+
+191
+00:14:58,320 --> 00:15:03,320
+We can see the average game CPU frame rate comes out to about 120.
+
+192
+00:15:03,320 --> 00:15:10,280
+Uh so, like I said, this game seems to be very heavy on the CPU, especially at um uh
+
+193
+00:15:10,280 --> 00:15:11,680
+you know, the absolute max settings.
+
+194
+00:15:11,680 --> 00:15:16,000
+But, I was also curious, what if I just went to ultra and turned the hair strands off,
+
+195
+00:15:16,000 --> 00:15:19,560
+which uh I think can be heavy on the CPU.
+
+196
+00:15:19,560 --> 00:15:25,640
+So, this is still 1080p uh DLSS performance mode on the with the 5090 paired with the
+
+197
+00:15:25,640 --> 00:15:31,680
+9800X3D because I wanted to see, okay, ludicrous settings are clearly targeting future
+
+198
+00:15:31,680 --> 00:15:33,960
+hardware. What about ultra settings?
+
+199
+00:15:33,960 --> 00:15:36,400
+How does it look on the CPU side of things?
+
+200
+00:15:36,400 --> 00:15:38,220
+So, 9800X3D
+
+201
+00:15:38,920 --> 00:15:43,560
+um with the ultra preset and with the hair strand system turned off.
+
+202
+00:15:43,560 --> 00:15:49,180
+Um still not like amazingly high frame rates on the 9800X3D.
+
+203
+00:15:49,520 --> 00:15:54,280
+Uh you can see that the GPU usage is dropping, its power usage is dropping, so we're
+
+204
+00:15:54,280 --> 00:15:59,120
+definitely seeing the limits of the 9800X3D platform here.
+
+205
+00:15:59,120 --> 00:16:04,960
+Um and yeah, it's you know, averaging over 100 FPS, but there's certainly moments here
+
+206
+00:16:04,960 --> 00:16:07,760
+where it's dipping. It like it dipped below 100 there at times.
+
+207
+00:16:07,760 --> 00:16:12,120
+The 1% lows here show it showing is uh around 80 or so.
+
+208
+00:16:12,120 --> 00:16:17,200
+So, yeah, this game can certainly be very heavy on the CPU as well.
+
+209
+00:16:17,200 --> 00:16:21,840
+So, if you're getting rough performance in this game, uh certainly consider it could
+
+210
+00:16:21,840 --> 00:16:24,320
+be the CPU, not just your GPU.
+
+211
+00:16:24,320 --> 00:16:31,720
+Now, I did test out some other um uh settings like what about 4K ultra
+
+212
+00:16:31,720 --> 00:16:38,240
+settings, DLSS performance mode, and with the hair strand system turned off.
+
+213
+00:16:38,240 --> 00:16:45,000
+So, this is the 5090 on um uh you know, settings that you might use.
+
+214
+00:16:45,000 --> 00:16:51,760
+DLSS performance on a 4K output is reasonable, especially if I was targeting multiplayer.
+
+215
+00:16:51,760 --> 00:16:56,880
+I turned the hair strand system off, uh and I turned on, like I said, DLSS performance
+
+216
+00:16:56,880 --> 00:16:59,600
+ultra preset rather than ludicrous.
+
+217
+00:16:59,600 --> 00:17:04,280
+And I mean, like it's not that it's unplayable or anything.
+
+218
+00:17:04,280 --> 00:17:09,439
+It's just I kind of hoped for more out of a 5090 and 9800X3D here.
+
+219
+00:17:09,439 --> 00:17:16,319
+So, we're averaging 90-ish FPS with it certainly in the 80s um uh, a good chunk of the
+
+220
+00:17:16,319 --> 00:17:22,199
+time as well. And yeah, sure it's ultra settings, but it is DLSS performance and you're
+
+221
+00:17:22,199 --> 00:17:25,640
+starting to see on the grass and things like that a lot of breakup here.
+
+222
+00:17:25,640 --> 00:17:31,640
+So I can I can actually for sure see issues with the performance mode upscale.
+
+223
+00:17:31,640 --> 00:17:36,600
+And yet we're still not getting like amazingly high frame rates and it's a 5090 and
+
+224
+00:17:36,600 --> 00:17:38,100
+9800X3D.
+
+225
+00:17:38,320 --> 00:17:44,080
+So I was also curious, um, about doing more of like DLSS balanced.
+
+226
+00:17:44,080 --> 00:17:48,000
+Um, uh, but with the maximum settings.
+
+227
+00:17:48,000 --> 00:17:50,880
+So uh, in other words, what if we did go with the ludicrous settings?
+
+228
+00:17:50,880 --> 00:17:55,560
+So I did I was just curious about the ludicrous settings cuz they're absolutely crazy.
+
+229
+00:17:55,560 --> 00:17:58,760
+So here we're looking at the ludicrous settings.
+
+230
+00:17:58,760 --> 00:18:02,280
+Um, and this is with DLSS balanced.
+
+231
+00:18:02,280 --> 00:18:05,520
+Remember at native we were getting only around 30 FPS.
+
+232
+00:18:05,520 --> 00:18:07,080
+So this is ludicrous settings.
+
+233
+00:18:07,080 --> 00:18:10,760
+I did want hair strands on cuz I wanted just maxing this game out.
+
+234
+00:18:10,760 --> 00:18:14,280
+So this is ludicrous settings, hair strands on.
+
+235
+00:18:14,280 --> 00:18:19,320
+Does DLSS balanced mode so that we still get, uh, you know, a little more detail on
+
+236
+00:18:19,320 --> 00:18:22,680
+the grass and fine fine details with the resolution here.
+
+237
+00:18:22,680 --> 00:18:24,280
+Does it get us around 60 FPS?
+
+238
+00:18:24,280 --> 00:18:28,140
+And it does. But that means that an RTX 5090
+
+239
+00:18:28,200 --> 00:18:35,280
+on a 4K output has to go DLSS balanced mode to average and not still completely maintain
+
+240
+00:18:35,280 --> 00:18:40,920
+cuz we're like mid-50s here, around 60 FPS if we're completely maxing this thing out.
+
+241
+00:18:40,920 --> 00:18:45,820
+So, um, yeah, this game can absolutely
+
+242
+00:18:46,240 --> 00:18:49,380
+hammer a 5090 and 9800X3D
+
+243
+00:18:49,640 --> 00:18:54,440
+even if you're using a reasonable amount of upscaling on [laughter] a 4K output.
+
+244
+00:18:54,440 --> 00:19:02,320
+So, um, yeah, anyway. Now, the default experience, uh,
+
+245
+00:19:02,320 --> 00:19:06,560
+you know, like I said, defaulted around 60 FPS on the 5090.
+
+246
+00:19:06,560 --> 00:19:13,960
+I was also curious uh, if I went with a 90 FPS resolution target
+
+247
+00:19:13,960 --> 00:19:18,720
+with dynamic resolution scaling, what would it do but at these completely maximum settings?
+
+248
+00:19:18,720 --> 00:19:22,480
+So, this is the ludicrous settings, hair strands on.
+
+249
+00:19:22,480 --> 00:19:28,000
+I set it for a dynamic resolution target of 90 FPS, but it just can't do it.
+
+250
+00:19:28,000 --> 00:19:34,560
+Um it it looks like the limit to their dynamic resolution scaling is 50%, so DLSS performance
+
+251
+00:19:34,560 --> 00:19:37,400
+mode, and it just doesn't get us to 90 FPS here.
+
+252
+00:19:37,400 --> 00:19:44,680
+It gets us closer to 70 at times, uh but it just really doesn't reach uh it doesn't
+
+253
+00:19:44,680 --> 00:19:47,560
+reach anywhere near the 90 FPS target.
+
+254
+00:19:47,560 --> 00:19:54,880
+Now, that being said, I was curious what would happen if I tried out ultra performance
+
+255
+00:19:54,880 --> 00:19:59,040
+mode upscaling. So, let me find my file for that one.
+
+256
+00:19:59,040 --> 00:20:04,240
+Okay, so let's go DLSS ultra performance mode uh and see what happens.
+
+257
+00:20:04,240 --> 00:20:10,080
+So, ludicrous settings, DLSS ultra performance mode, and away we go.
+
+258
+00:20:10,080 --> 00:20:17,160
+So, we can get to around 90 FPS if we're using ultra performance upscaling
+
+259
+00:20:17,160 --> 00:20:21,840
+at max settings on the 5090 and 9800X 3D.
+
+260
+00:20:21,840 --> 00:20:28,640
+Now, the ultra performance upscale does not look amazing here, you know, like uh newer
+
+261
+00:20:28,640 --> 00:20:34,760
+versions of DLSS put up a good fight, but you know, I I didn't I don't think most people
+
+262
+00:20:34,760 --> 00:20:37,440
+on a 5090 want to be using ultra performance mode.
+
+263
+00:20:37,440 --> 00:20:41,280
+So, yeah, these you start to see a lot of breakup and like that that blood splatter
+
+264
+00:20:41,280 --> 00:20:43,680
+over here when you look at the grass and things like that.
+
+265
+00:20:43,680 --> 00:20:48,720
+So, um it's kind of amazing what DLSS can do with ultra performance mode these days,
+
+266
+00:20:48,720 --> 00:20:54,760
+which is 720p internal rendering resolution trying to target a 4K output, uh but if
+
+267
+00:20:54,760 --> 00:21:00,520
+we look at uh anything discluded here, the blood on the ground there, all of that, like
+
+268
+00:21:00,520 --> 00:21:04,280
+uh these shadows and blood splatter there, there's certainly a lot of breakup in it.
+
+269
+00:21:04,280 --> 00:21:08,800
+So, you can see the flaws in the image, and we're at we are averaging about 90 FPS there,
+
+270
+00:21:08,800 --> 00:21:11,960
+though at completely max settings, hair strands on, all of that.
+
+271
+00:21:11,960 --> 00:21:18,580
+So, yeah, this game is extremely demanding at its maximum settings,
+
+272
+00:21:18,600 --> 00:21:24,920
+and it's still pretty demanding at its high settings, but you could at least get a reasonable
+
+273
+00:21:24,920 --> 00:21:27,920
+experience on a card like a 560 Ti.
+
+274
+00:21:27,920 --> 00:21:34,160
+You can play it on an RTX 3060, but the CPU side of things is certainly something to
+
+275
+00:21:34,160 --> 00:21:40,520
+keep an eye on. And like I said, as of now, the game requires ray tracing hardware.
+
+276
+00:21:40,520 --> 00:21:46,360
+So, I think that's part of the issue here is how demanding that hardware-based ray tracing
+
+277
+00:21:46,360 --> 00:21:48,880
+is to have it on at all times.
+
+278
+00:21:48,880 --> 00:21:53,280
+Uh so, anyway, let me know what kind of performance you guys are getting here.
+
+279
+00:21:53,280 --> 00:21:57,880
+I know I didn't test out, you know, like a lot of people want to see like the 5070 Ti,
+
+280
+00:21:57,880 --> 00:22:02,600
+9070 XT. Maybe if I have time, I can get those in a head-to-head or something like that.
+
+281
+00:22:02,600 --> 00:22:07,040
+But, this was the testing I was able to do in the first few hours of the open beta being
+
+282
+00:22:07,040 --> 00:22:11,640
+out. Now, I say open beta, next week is a completely open beta where anybody can just
+
+283
+00:22:11,640 --> 00:22:13,520
+download the beta and have it.
+
+284
+00:22:13,520 --> 00:22:17,480
+This week, it's more of a sort of open beta.
+
+285
+00:22:17,480 --> 00:22:22,040
+You can either have Game Pass, which could get you access to it, or you can pre-order
+
+286
+00:22:22,040 --> 00:22:26,600
+the game like on Steam, and then you get access to the multiplayer beta.
+
+287
+00:22:26,600 --> 00:22:31,160
+So, this weekend, it's kind of an early access open beta for people who have pre-ordered
+
+288
+00:22:31,160 --> 00:22:37,760
+or have Game Pass, whereas next weekend, you'll be able to get access if you don't have
+
+289
+00:22:37,760 --> 00:22:40,960
+Game Pass or a pre-order. Like I said, let me know what you guys are thinking about
+
+290
+00:22:40,960 --> 00:22:42,680
+the performance in the comment section.
+
+291
+00:22:42,680 --> 00:22:45,600
+I will mention that I've just been using the built-in benchmark tool.
+
+292
+00:22:45,600 --> 00:22:50,760
+I have not been doing live gameplay, so maybe you'll have better results in live gameplay,
+
+293
+00:22:50,760 --> 00:22:54,240
+or maybe worse. So, like I said, I have more exploring to do here.
+
+294
+00:22:54,240 --> 00:22:58,920
+I might do a second video with things like the 9070 XT and 5070 Ti, etc., if I have
+
+295
+00:22:58,920 --> 00:23:02,560
+time. Let me know if you're interested in that, and I hope all of you have an excellent
+
+296
+00:23:02,560 --> 00:23:04,060
+day.
+

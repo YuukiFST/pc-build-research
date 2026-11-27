@@ -1,0 +1,756 @@
+1
+00:00:00,280 --> 00:00:04,880
+We now have PC system requirements for Fable, which, you know, I think it's been designed
+
+2
+00:00:04,880 --> 00:00:09,680
+to miss the GTA 6 release date, so they were probably fairly ready to go with releasing
+
+3
+00:00:09,680 --> 00:00:14,640
+Fable and then avoid GTA 6. Now it's coming out in February of next year.
+
+4
+00:00:14,640 --> 00:00:18,280
+Uh but they already have the PC system requirements ready to go now, so we can take
+
+5
+00:00:18,280 --> 00:00:25,840
+a look. We also have a work-in-progress build showing the medium PC graphic settings,
+
+6
+00:00:25,840 --> 00:00:31,120
+uh which is really cool. Uh because now when we see the recommended system requirements,
+
+7
+00:00:31,120 --> 00:00:35,360
+uh which are targeting the medium graphics preset, uh this is it.
+
+8
+00:00:35,360 --> 00:00:36,920
+This is what we're looking at.
+
+9
+00:00:36,920 --> 00:00:40,000
+Now commenting on the graphics, I think it looks fine.
+
+10
+00:00:40,000 --> 00:00:44,760
+Um but I will say that when I first saw this game shown off years ago, I was more blown
+
+11
+00:00:44,760 --> 00:00:48,400
+away by the graphics than what we're seeing here in this combat gameplay footage.
+
+12
+00:00:48,400 --> 00:00:52,360
+I don't know if that's just that my perception has changed over time as other games
+
+13
+00:00:52,360 --> 00:00:59,160
+have come out with with um uh you know, good-looking graphics or um or what, but uh
+
+14
+00:00:59,160 --> 00:01:03,400
+I will say this looks fine, but doesn't completely blow me away, at least at these medium
+
+15
+00:01:03,400 --> 00:01:08,640
+settings. Uh one thing I do like here is that they are using their own proprietary game
+
+16
+00:01:08,640 --> 00:01:10,800
+engine rather than using Unreal Engine.
+
+17
+00:01:10,800 --> 00:01:14,000
+So this is not yet another UE5 game.
+
+18
+00:01:14,000 --> 00:01:15,680
+This is using the Forza engine.
+
+19
+00:01:15,680 --> 00:01:17,760
+This is made by Playground Games.
+
+20
+00:01:17,760 --> 00:01:22,280
+Um so Forza Horizon 6 I thought was a pretty well-optimized title.
+
+21
+00:01:22,280 --> 00:01:25,920
+Uh however, that's a race car game and I do think that the actual player characters
+
+22
+00:01:25,920 --> 00:01:31,160
+in that game uh look uh particularly bad, especially the uh animation and such, I don't
+
+23
+00:01:31,160 --> 00:01:36,760
+know. Uh so uh this is clearly taking a different look, a different use case on it.
+
+24
+00:01:36,760 --> 00:01:41,720
+Obviously doing uh you know, medieval fantasy RPG rather than uh racing.
+
+25
+00:01:41,720 --> 00:01:45,760
+So that's it. That's what the medium graphic settings look like when we interpret the
+
+26
+00:01:45,760 --> 00:01:48,600
+PC system requirements, which we have here.
+
+27
+00:01:48,600 --> 00:01:51,880
+But let's start on the low end and there's a few things I just want to point out in
+
+28
+00:01:51,880 --> 00:01:54,720
+general that don't make a ton of sense.
+
+29
+00:01:54,720 --> 00:01:59,040
+Uh for For thing, the RTX 5050 for the low settings don't make doesn't make any sense
+
+30
+00:01:59,040 --> 00:02:01,200
+compared to the other GPUs that they're listing there.
+
+31
+00:02:01,200 --> 00:02:04,280
+I think I know why it's there though, more on that in a second.
+
+32
+00:02:04,280 --> 00:02:10,640
+Um and then also I do like that they say that you only need 16 GB of RAM even for 4K
+
+33
+00:02:10,640 --> 00:02:15,280
+ultra settings. So there they seem to be conscious of how expensive RAM is right now
+
+34
+00:02:15,280 --> 00:02:19,840
+and not just automatically saying 32 if you don't actually necessarily need it.
+
+35
+00:02:19,840 --> 00:02:24,440
+And they are saying that you could get by with 12 GB of system RAM and 6 GB of VRAM
+
+36
+00:02:24,440 --> 00:02:27,959
+for the low settings. Now, uh let's take a look at this.
+
+37
+00:02:27,959 --> 00:02:31,520
+The low settings are targeting 1080p 30 FPS.
+
+38
+00:02:31,520 --> 00:02:37,400
+Uh the CPU they're asking for is a Ryzen 5 2600 or an Intel i7 6850K and they're saying
+
+39
+00:02:37,400 --> 00:02:42,800
+you get 30 FPS out of that. Uh whereas if you jump up to the recommended spec which
+
+40
+00:02:42,800 --> 00:02:47,360
+has a 60 FPS mode, uh Ryzen 5 5600 could do the job.
+
+41
+00:02:47,360 --> 00:02:51,320
+Ryzen 5 5600 is a bit more powerful than what you see in like a PlayStation 5.
+
+42
+00:02:51,320 --> 00:02:55,080
+So I would say I would hope there's actually a little headroom there to even be above
+
+43
+00:02:55,080 --> 00:02:58,800
+60 FPS since the consoles probably have a 60 FPS mode.
+
+44
+00:02:58,800 --> 00:03:01,440
+Um that's handled on a weaker CPU.
+
+45
+00:03:01,440 --> 00:03:04,260
+The Intel version being the i5 11600KF.
+
+46
+00:03:04,519 --> 00:03:10,400
+But on the CPU side of things, I don't like that they continue to step up the CPU demands
+
+47
+00:03:10,400 --> 00:03:16,680
+as they go up to 1440p 60 FPS and 4K 60 FPS because increasing resolution does not tend
+
+48
+00:03:16,680 --> 00:03:20,680
+to put increased burden at least in any significant degree on the CPU.
+
+49
+00:03:20,680 --> 00:03:24,640
+So I feel like they're probably overstating the system requirements to hit 60 FPS at
+
+50
+00:03:24,640 --> 00:03:30,840
+those higher resolutions. Unless the high and ultra settings uh really ramp up things
+
+51
+00:03:30,840 --> 00:03:36,040
+like crowd density or maybe turn on a ray tracing mode that has a um that has the CPU
+
+52
+00:03:36,040 --> 00:03:38,200
+heavily involved in building the BVH structure.
+
+53
+00:03:38,200 --> 00:03:43,760
+So I mean there's reasons why that could be required, but this feels like something
+
+54
+00:03:43,760 --> 00:03:47,640
+a lot of system requirements do which is bump up the CPUs needlessly.
+
+55
+00:03:47,640 --> 00:03:53,480
+If you can hit 60 FPS with the Ryzen 5 5600 at medium settings at 1200p, uh you should
+
+56
+00:03:53,480 --> 00:03:59,000
+be able to uh probably be pretty similar frame rates at 1440p or 4K, um even if you
+
+57
+00:03:59,000 --> 00:04:00,600
+bump up the graphic settings a bit.
+
+58
+00:04:00,600 --> 00:04:03,080
+So, that that that doesn't feel great.
+
+59
+00:04:03,080 --> 00:04:06,080
+Uh also, let's talk about these low-end GPUs.
+
+60
+00:04:06,080 --> 00:04:12,320
+So, for 1080p 30 FPS at low settings, RTX 2060, RX 6600, and Intel A580 all make sense
+
+61
+00:04:12,320 --> 00:04:17,320
+to group together to me, but the RTX 5050 is significantly more powerful than all three
+
+62
+00:04:17,320 --> 00:04:22,000
+of those GPUs. Uh let's pull up the TechPowerUp relative performance chart.
+
+63
+00:04:22,000 --> 00:04:26,080
+Uh and this is where if you don't have one of the GPUs listed, you can take a look,
+
+64
+00:04:26,080 --> 00:04:31,840
+and you might find your GPU, and then you have a an idea of how your scales relative
+
+65
+00:04:31,840 --> 00:04:35,280
+to the ones in the video. So, I'm going to click on the RTX 2060.
+
+66
+00:04:35,280 --> 00:04:40,960
+Uh that's going to set that as the baseline, and we also know that it was a 2019 January
+
+67
+00:04:40,960 --> 00:04:45,600
+2019 card launched at about $350, 6GB of VRAM.
+
+68
+00:04:45,600 --> 00:04:49,680
+And like I said, it's pretty close in performance to the Intel Arc A580 on average,
+
+69
+00:04:49,680 --> 00:04:54,480
+RX 6600 about 11% faster. So, those are all in the same kind of ballpark.
+
+70
+00:04:54,480 --> 00:04:58,760
+And if you have cards like uh you know, a 5700 XT you're a little more powerful than
+
+71
+00:04:58,760 --> 00:05:01,680
+that, GTX 1080 is actually pretty close even.
+
+72
+00:05:01,680 --> 00:05:05,440
+Although, some games now uh use like mesh shaders and things which don't run as well
+
+73
+00:05:05,440 --> 00:05:08,520
+on the uh you know, 10 series compared to the 20 series.
+
+74
+00:05:08,520 --> 00:05:11,720
+Um but anyway, uh here we are with that.
+
+75
+00:05:11,720 --> 00:05:14,440
+But, notice the RTX 5050 just doesn't really fit in.
+
+76
+00:05:14,440 --> 00:05:18,360
+If I scroll up, and again, you maybe you'll spot yours along the way, uh you can see
+
+77
+00:05:18,360 --> 00:05:23,680
+that the RTX 5050 is on average 43% more powerful than that 2060.
+
+78
+00:05:23,680 --> 00:05:25,480
+Uh I did a little math here offscreen.
+
+79
+00:05:25,480 --> 00:05:29,940
+If we take the 30 FPS, and we increase it by 43%,
+
+80
+00:05:30,080 --> 00:05:32,240
+I'd be up to uh well, about 43.
+
+81
+00:05:32,240 --> 00:05:39,840
+In other words, I would expect that if the uh RTX 2060 is averaging around 30 FPS,
+
+82
+00:05:39,840 --> 00:05:45,520
+that the RTX 5050 would actually be averaging closer to 40 to 45 FPS.
+
+83
+00:05:45,520 --> 00:05:49,920
+So, that's actually what I think is happening here uh is that I'm noticing they put
+
+84
+00:05:49,920 --> 00:05:54,040
+an RTX 50 series GPU in all of the columns.
+
+85
+00:05:54,040 --> 00:05:59,320
+So, I think that they just put the lowest RTX 50 series GPU in this column cuz they
+
+86
+00:05:59,320 --> 00:06:03,720
+wanted a current generation Nvidia GPU in every column.
+
+87
+00:06:03,720 --> 00:06:10,320
+Um but I think that the actual 1080p 30 low is for the RTX 2060 and the 5050 would,
+
+88
+00:06:10,320 --> 00:06:14,360
+like I said, probably be closer to 40 to 45 FPS.
+
+89
+00:06:14,360 --> 00:06:18,200
+Uh remember that in PC system requirements charts, these frame rate numbers they give
+
+90
+00:06:18,200 --> 00:06:22,320
+you is a ballpark figure. It's not like you're looking at a benchmark chart where they're
+
+91
+00:06:22,320 --> 00:06:25,240
+saying these get exactly that FPS number.
+
+92
+00:06:25,240 --> 00:06:28,520
+Um Anyway, let's look at the recommended.
+
+93
+00:06:28,520 --> 00:06:33,880
+So, this is medium settings at either 1440p 30 or 1200p 60.
+
+94
+00:06:33,880 --> 00:06:37,760
+This is another place that I don't think makes a lot of sense because if you're getting
+
+95
+00:06:37,760 --> 00:06:45,220
+30 FPS at 1440p, you would not double your frame rate by going down to 1200p.
+
+96
+00:06:45,400 --> 00:06:50,440
+Uh so, this is one of the cases where I think what they're actually saying here is that
+
+97
+00:06:50,440 --> 00:06:57,520
+these GPUs they're listing, the 6700 XT, 960 XT, 3060 Ti, and 560, can't give you
+
+98
+00:06:57,520 --> 00:07:01,960
+60 FPS at native 1440p medium settings.
+
+99
+00:07:01,960 --> 00:07:05,620
+But, if you resolution scaled to 1200p,
+
+100
+00:07:05,840 --> 00:07:10,320
+then you could get 60 FPS. That's how I would read this, which means that you're probably
+
+101
+00:07:10,320 --> 00:07:16,400
+actually significantly above 30 FPS uh when you're playing at native 1440p.
+
+102
+00:07:16,400 --> 00:07:20,600
+It's just that you would need a bit of resolution scaling to actually lock to 30.
+
+103
+00:07:20,600 --> 00:07:24,800
+That's how I'm going to interpret what they're giving us here if I try to make it make
+
+104
+00:07:24,800 --> 00:07:28,680
+sense. Also, sometimes we just get PC system requirements that just don't make any sense.
+
+105
+00:07:28,680 --> 00:07:31,440
+They list list GPUs that don't even exist, etc.
+
+106
+00:07:31,440 --> 00:07:35,880
+So, sometimes I read too much into them, but that's how I would read this.
+
+107
+00:07:35,880 --> 00:07:42,300
+Uh and again, to show you a little bit of math on that, 1200 out of 1440 is about 83%.
+
+108
+00:07:42,360 --> 00:07:48,400
+Um so, what that means is it'd be what would usually be considered an 83% of the native
+
+109
+00:07:48,400 --> 00:07:55,440
+resolution. To put that in context, DLSS quality or FSR quality is about 67% of the
+
+110
+00:07:55,440 --> 00:08:00,940
+native resolution. So, this is actually above quality level upscaling.
+
+111
+00:08:01,000 --> 00:08:05,720
+If you were doing this as a 1200p upscale to a 1440p output.
+
+112
+00:08:05,720 --> 00:08:09,480
+So, that means if you're using quality level upscaling, you should actually do even
+
+113
+00:08:09,480 --> 00:08:12,620
+better than what they're showing here for the 1200p.
+
+114
+00:08:12,680 --> 00:08:16,840
+Anyway, now some of you are going to be like, but you know, it doesn't really work like
+
+115
+00:08:16,840 --> 00:08:19,600
+that because it we should be talking about pixel count.
+
+116
+00:08:19,600 --> 00:08:24,840
+Usually with resolution scaling like how we talk about with DLSS and FSR and how Unreal
+
+117
+00:08:24,840 --> 00:08:29,240
+Engine talks about resolution scaling, they usually talk about it as per axis.
+
+118
+00:08:29,240 --> 00:08:34,120
+So, this would be 83% per axis, which means the total pixel count would actually be
+
+119
+00:08:34,120 --> 00:08:36,880
+you would square the linear scale factor.
+
+120
+00:08:36,880 --> 00:08:39,840
+So, it would actually be about 69% of the pixels.
+
+121
+00:08:39,840 --> 00:08:42,979
+But, we would usually call that 83%
+
+122
+00:08:43,039 --> 00:08:48,440
+of the resolution in most game engines and upscalers like DLSS and FSR.
+
+123
+00:08:48,440 --> 00:08:52,440
+Anyway, so that's how I would try to make sense out of that.
+
+124
+00:08:52,440 --> 00:08:58,000
+Now, the GPUs are an RTX 5060, 3060 Ti, 960 XT, and 6700 XT and they're saying you want
+
+125
+00:08:58,000 --> 00:09:04,360
+at least 8GB of VRAM. If we compare that to the minimum spec, which was an RTX 2060.
+
+126
+00:09:04,360 --> 00:09:08,400
+If we continue to scroll up, remember the the RTX 5050 seemed a little out of place
+
+127
+00:09:08,400 --> 00:09:12,480
+there. We don't have to go too much farther to get to the RTX 3060 Ti.
+
+128
+00:09:12,480 --> 00:09:17,260
+63% above what they're listing at the minimum spec.
+
+129
+00:09:18,360 --> 00:09:23,400
+Which could actually indicate that the minimum isn't really just 30 FPS either.
+
+130
+00:09:23,400 --> 00:09:27,920
+It could be closer to 40 or something because they're saying you can go from 1080p 30
+
+131
+00:09:27,920 --> 00:09:32,280
+at low to 1200p at medium and get to 60 FPS.
+
+132
+00:09:32,280 --> 00:09:37,440
+But, going from a 2060 to a 3060 Ti isn't doubling your performance.
+
+133
+00:09:37,440 --> 00:09:42,240
+Which is what you would need just to go from 30 to 60 even without in a resolution and
+
+134
+00:09:42,240 --> 00:09:46,520
+graphic setting increase. So, it's possible that those low settings are actually going
+
+135
+00:09:46,520 --> 00:09:48,880
+to give you better than 30 FPS.
+
+136
+00:09:48,880 --> 00:09:53,160
+Maybe they're closer to 40 and maybe that 50/50 is actually closer to like 50 FPS, just
+
+137
+00:09:53,160 --> 00:09:57,800
+not 60. Anyway, 3060 Ti and 6700 XT make sense to pair together.
+
+138
+00:09:57,800 --> 00:10:02,120
+They generally have pretty similar performance other than in ray tracing workloads.
+
+139
+00:10:02,120 --> 00:10:05,200
+And I would doubt I would doubt the medium settings here are probably involving ray
+
+140
+00:10:05,200 --> 00:10:11,520
+tracing. The 5060 is within 11% of that, so that also makes sense here.
+
+141
+00:10:11,520 --> 00:10:13,720
+So, I do think that those make sense.
+
+142
+00:10:13,720 --> 00:10:20,080
+9060 XT also in the same ballpark about 15% more powerful than a 3060 Ti.
+
+143
+00:10:20,080 --> 00:10:25,720
+So, all of those kind of make sense to give you roughly the same performance.
+
+144
+00:10:25,720 --> 00:10:32,200
+Now, if you want to go for high settings 1440p 60, and like I said, they don't mention
+
+145
+00:10:32,200 --> 00:10:37,880
+upscaling here and the fact that they had 1200p and 1440p listed here to me sounded
+
+146
+00:10:37,880 --> 00:10:42,480
+like talking about upscaling at 1200p to a 1440p output.
+
+147
+00:10:42,480 --> 00:10:46,839
+I'm assuming they're talking about native 1440p high settings at 60 here.
+
+148
+00:10:46,839 --> 00:10:53,080
+Now, they're jumping all the way up to a 5070, a 3080 Ti, a 9070 or a 7900 XT and they
+
+149
+00:10:53,080 --> 00:10:56,080
+say you want at least 12 GB of VRAM.
+
+150
+00:10:56,080 --> 00:11:00,920
+That is a big VRAM jump. Also, it's a big performance jump.
+
+151
+00:11:00,920 --> 00:11:02,600
+Let's look at how big that performance jump is.
+
+152
+00:11:02,600 --> 00:11:09,720
+So, from a 3060 Ti up to like a 3080 Ti or 5070, let's scroll
+
+153
+00:11:09,720 --> 00:11:13,160
+up here. So, again, you might spot your GPU along the way.
+
+154
+00:11:13,160 --> 00:11:16,260
+So, a 3080 Ti
+
+155
+00:11:16,480 --> 00:11:23,680
+is about 60% more powerful than a 3060 Ti and a 5070 about 65% more powerful than a
+
+156
+00:11:23,680 --> 00:11:28,440
+3060 Ti. So, that is pretty healthy jump that they're asking for there in addition to
+
+157
+00:11:28,440 --> 00:11:34,720
+the increased VRAM. And if I set the 5070 as the baseline now, those GPUs pair up pretty
+
+158
+00:11:34,720 --> 00:11:39,560
+well. The 3080 Ti reaches 97% of the performance of the 5070 on average, so those are
+
+159
+00:11:39,560 --> 00:11:42,240
+pretty close. So, those make sense.
+
+160
+00:11:42,240 --> 00:11:45,120
+Um that is a a pretty big jump.
+
+161
+00:11:45,120 --> 00:11:50,800
+Now, in uh Forza Forza Horizon 6, the higher graphic settings certainly do actually
+
+162
+00:11:50,800 --> 00:11:55,080
+use quite a bit of VRAM. So, I think that could be happening here is it could be a pretty
+
+163
+00:11:55,080 --> 00:11:59,680
+VRAM hungry engine and this could really be pushing you up to 12 GB.
+
+164
+00:11:59,680 --> 00:12:05,840
+Uh now, the AMD 970 and 7900 XT um actually really do kind of make sense here.
+
+165
+00:12:05,840 --> 00:12:09,800
+The 970 is about 10% more powerful than a 5070 on average.
+
+166
+00:12:09,800 --> 00:12:15,040
+The 7900 XT is, you know, 13% more powerful than a 5070 on average.
+
+167
+00:12:15,040 --> 00:12:18,120
+Uh so, those make a lot of sense to pair together.
+
+168
+00:12:18,120 --> 00:12:24,640
+And then, they're saying for ultra settings, you'd want to go up to a 5080 or 4080 and
+
+169
+00:12:24,640 --> 00:12:30,080
+have at least 16 GB of VRAM and that's for 4K 60 at ultra settings.
+
+170
+00:12:30,080 --> 00:12:37,000
+So, 5070 is the baseline. If we scroll up, uh 4080 it's about 31% more powerful.
+
+171
+00:12:37,000 --> 00:12:41,000
+5080 is about 48% more powerful.
+
+172
+00:12:41,000 --> 00:12:45,000
+Um so, that's a pretty big jump there for the 5080 at least.
+
+173
+00:12:45,000 --> 00:12:49,400
+The 4080 is less of a jump, so it's interesting that you're going from high settings
+
+174
+00:12:49,400 --> 00:12:52,760
+to ultra settings and from 1440p all the way up to 4K.
+
+175
+00:12:52,760 --> 00:12:57,680
+So, I do kind of question whether we have any resolution scaling on that 4K.
+
+176
+00:12:57,680 --> 00:13:04,720
+Um maybe. Or maybe this 1440p 60 is actually more like 1440p 70 or
+
+177
+00:13:04,720 --> 00:13:10,760
+even 80. Uh and then you don't need quite as big of a jump uh to hold closer to a 60
+
+178
+00:13:10,760 --> 00:13:14,520
+FPS line at 4K. So, something like that could be happening.
+
+179
+00:13:14,520 --> 00:13:19,400
+Um I'm also noticing that they don't list in any AMD GPU in this category.
+
+180
+00:13:19,400 --> 00:13:25,280
+Um that's interesting. I'm wondering if the ultra settings are including any kind of
+
+181
+00:13:25,280 --> 00:13:27,280
+heavy ray tracing or anything like that.
+
+182
+00:13:27,280 --> 00:13:34,280
+We do know that the uh Forza Horizon 6 does have a lot of ray tracing modes included.
+
+183
+00:13:34,280 --> 00:13:36,680
+Um so, it's possible that this would have ray tracing as well.
+
+184
+00:13:36,680 --> 00:13:41,960
+So, that's what we've got. Remember the recommended uh was going off of these medium
+
+185
+00:13:41,960 --> 00:13:46,280
+graphic settings. Um if you kind of want to judge that.
+
+186
+00:13:46,280 --> 00:13:51,760
+Uh like I said, I think it looks fine, uh but isn't really blowing me away or anything
+
+187
+00:13:51,760 --> 00:13:55,280
+like that. Let me know what you guys think about these system requirements in the comment
+
+188
+00:13:55,280 --> 00:13:59,600
+section, and I hope all of you found the video useful and or interesting, and have an
+
+189
+00:13:59,600 --> 00:14:01,500
+excellent day.
+

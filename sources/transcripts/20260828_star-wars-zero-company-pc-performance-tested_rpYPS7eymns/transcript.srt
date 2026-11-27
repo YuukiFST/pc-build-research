@@ -1,0 +1,632 @@
+1
+00:00:00,000 --> 00:00:04,560
+I actually didn't think I'd have time to make this video because my daughter was sick
+
+2
+00:00:04,560 --> 00:00:09,240
+today. However, she was so sick she was just napping on the couch with a fever.
+
+3
+00:00:09,240 --> 00:00:15,600
+I had a mini PC nearby that has an RTX 4060 in it and I like XCOM and I like Star Wars,
+
+4
+00:00:15,600 --> 00:00:20,400
+so I fired up the game and unfortunately this is the result.
+
+5
+00:00:20,400 --> 00:00:27,640
+So, this is the game at 1440p native resolution but only at medium graphics preset
+
+6
+00:00:27,640 --> 00:00:34,480
+and you can see that I'm hanging out around 30-ish FPS with 1% lows in the teens.
+
+7
+00:00:34,480 --> 00:00:38,880
+And if you look at the frame time graph, you can see constant stuttering.
+
+8
+00:00:38,880 --> 00:00:45,900
+So, this, like I said, is just a medium settings at 1440p native resolution
+
+9
+00:00:46,120 --> 00:00:52,440
+on an RTX 4060. Now, like I said, this isn't my usual performance testing setup because
+
+10
+00:00:52,440 --> 00:00:57,760
+honestly I really was just planning to play this game while my daughter was sick rather
+
+11
+00:00:57,760 --> 00:01:02,440
+than actually make a review video on it, but I captured some footage of the performance
+
+12
+00:01:02,440 --> 00:01:06,440
+cuz it was so egregious and now that my wife's home to keep an eye on my daughter, [laughter]
+
+13
+00:01:06,440 --> 00:01:11,920
+I'm hopping over here to quickly warn you about the health check on the game performance-wise.
+
+14
+00:01:11,920 --> 00:01:18,840
+So, the mini PC has a RTX 4060 but it is a desktop GPU, although it's a very small one.
+
+15
+00:01:18,840 --> 00:01:22,360
+So, you can see its temperatures are fairly high.
+
+16
+00:01:22,360 --> 00:01:28,280
+So, there is that but performance-wise, even you know, if it clocked a little higher
+
+17
+00:01:28,280 --> 00:01:32,320
+with better temperatures, it's not going to save it from the 30 FPS average we're seeing
+
+18
+00:01:32,320 --> 00:01:39,240
+here these huge stutters. Also, the PC does have a 16-core 32-thread fairly powerful
+
+19
+00:01:39,240 --> 00:01:41,660
+Ryzen 9 7940HX
+
+20
+00:01:41,880 --> 00:01:48,360
+processor which has 32 GB of DDR5, although it's laptop memory 5200, so it's not the
+
+21
+00:01:48,360 --> 00:01:55,160
+fastest memory or anything, but we're talking a reasonably powerful PC here at least
+
+22
+00:01:55,160 --> 00:01:58,800
+on par with a typical Steam user.
+
+23
+00:01:58,800 --> 00:02:02,420
+Uh and like I said, medium settings, 1440p.
+
+24
+00:02:02,520 --> 00:02:07,800
+Now, you could try to excuse this as a game where, you know, like, 30 FPS is fine.
+
+25
+00:02:07,800 --> 00:02:10,200
+It's slow-paced turn-based combat.
+
+26
+00:02:10,200 --> 00:02:12,200
+And I do want to push it back against that a little bit.
+
+27
+00:02:12,200 --> 00:02:18,280
+For one thing, um if it was a smooth 30 FPS, that's one thing.
+
+28
+00:02:18,280 --> 00:02:21,360
+But do you see the frame time graph as I'm playing?
+
+29
+00:02:21,360 --> 00:02:25,640
+It's stuttering all over the place, and I don't think we're like running out of VRAM,
+
+30
+00:02:25,640 --> 00:02:29,959
+first of all. It's Yeah, it's native 1440p, but it's not like I'm trying 4K here.
+
+31
+00:02:29,959 --> 00:02:32,760
+And it's also only the medium graphic settings.
+
+32
+00:02:32,760 --> 00:02:37,040
+And the per process usage for VRAM on the GPU only shows 6 GB here.
+
+33
+00:02:37,040 --> 00:02:38,640
+Uh so, I don't think these are VRAM issues.
+
+34
+00:02:38,640 --> 00:02:41,480
+It's just performance issues on the game.
+
+35
+00:02:41,480 --> 00:02:44,440
+Um and yeah, that is what it is.
+
+36
+00:02:44,440 --> 00:02:48,480
+Now, obviously, I don't have to stick to native resolution.
+
+37
+00:02:48,480 --> 00:02:52,200
+Uh but also, I want to mention that there are scenes in this game where you're not in
+
+38
+00:02:52,200 --> 00:02:55,600
+this turn-based uh combat style screen.
+
+39
+00:02:55,600 --> 00:03:01,200
+There's also, you know, cut scenes and, you know, walking around and things like that.
+
+40
+00:03:01,200 --> 00:03:02,840
+Uh so, uh here, actually, you know what?
+
+41
+00:03:02,840 --> 00:03:04,280
+Let's take a take a look at this one here.
+
+42
+00:03:04,280 --> 00:03:08,840
+So, uh there definitely are areas of the game where you kind of navigate around the
+
+43
+00:03:08,840 --> 00:03:12,959
+map between encounters. You have third-person control of the camera.
+
+44
+00:03:12,959 --> 00:03:16,160
+Now, in this one, I've switched to DLSS balanced.
+
+45
+00:03:16,160 --> 00:03:19,320
+So, this is 1440p medium settings.
+
+46
+00:03:19,320 --> 00:03:24,000
+And I had to go to DLSS balanced to try to get around 60 FPS.
+
+47
+00:03:24,000 --> 00:03:29,200
+Uh but you can see that the 1% lows are still around 40 or so, and the frame time graph
+
+48
+00:03:29,200 --> 00:03:33,519
+doesn't look that smooth. Uh you can see that it also goes into these, you know, cut
+
+49
+00:03:33,519 --> 00:03:37,519
+scenes and things like that. And oftentimes, there's little bits of stutters as it transitions
+
+50
+00:03:37,519 --> 00:03:44,720
+in and out of that. So, just overall, it's just a really kind of stuttery, janky,
+
+51
+00:03:44,720 --> 00:03:51,320
+unsmooth experience. And again, I feel like playing at medium settings with DLSS balanced
+
+52
+00:03:51,320 --> 00:03:58,400
+on an RTX 4060, uh I would hope to at least have a smooth 60-ish FPS.
+
+53
+00:03:58,400 --> 00:04:03,000
+But even though I'm averaging near 60, it does dip below that, and the 1% lows, like
+
+54
+00:04:03,000 --> 00:04:05,200
+I'm showing here, are in the 30s.
+
+55
+00:04:05,200 --> 00:04:10,959
+Even just standing still, doing very little, you can see spikes on the frame time graph.
+
+56
+00:04:10,959 --> 00:04:15,400
+When I blow up with the grenade here, you can see that the frame rate momentarily absolutely
+
+57
+00:04:15,400 --> 00:04:20,640
+dips. And again, I get it, it's turn-based combat, but it just makes the overall feeling
+
+58
+00:04:20,640 --> 00:04:26,800
+of even turning the camera and choosing your moves and things like that feel very stuttery
+
+59
+00:04:26,800 --> 00:04:28,500
+and unsmooth.
+
+60
+00:04:28,680 --> 00:04:30,360
+I'll show a little bit more gameplay here.
+
+61
+00:04:30,360 --> 00:04:35,640
+This is still the 1440p medium settings DLSS balanced.
+
+62
+00:04:35,640 --> 00:04:43,000
+Which, like I said, I would hope that an RTX 4060 would be able to handle that smoothly.
+
+63
+00:04:43,000 --> 00:04:46,520
+These settings are staying within the VRAM capacity and all that.
+
+64
+00:04:46,520 --> 00:04:48,760
+But you can see the spikes on the frame time graph.
+
+65
+00:04:48,760 --> 00:04:52,360
+You can see the 1% lows. It just isn't a smooth experience.
+
+66
+00:04:52,360 --> 00:04:55,400
+Now, that being said, I think, like, graphically, the game looks fine.
+
+67
+00:04:55,400 --> 00:04:59,520
+And for even for this style of game, I think it looks particularly good.
+
+68
+00:04:59,520 --> 00:05:02,400
+But at these graphic settings, by the way, you'll notice also when there's like scene
+
+69
+00:05:02,400 --> 00:05:06,600
+transitions, but I feel like it takes a a second for some of the other textures and
+
+70
+00:05:06,600 --> 00:05:11,280
+things to kind of load in. So, I do find that a little bit distracting at these settings
+
+71
+00:05:11,280 --> 00:05:16,200
+as well. But again, we're in this cutscene, stutter, stutter, stutter, 30 FPS in the
+
+72
+00:05:16,200 --> 00:05:22,440
+1% lows. It's just not a a great experience here.
+
+73
+00:05:22,440 --> 00:05:26,919
+Now, there was one setting that one of the negative reviews called out that I wanted
+
+74
+00:05:26,919 --> 00:05:31,320
+to play with a little bit, which is the environmental detail.
+
+75
+00:05:31,320 --> 00:05:35,120
+So, when you look at the bottom of these settings, there is this environment geometric
+
+76
+00:05:35,120 --> 00:05:37,780
+uh geometry detail,
+
+77
+00:05:38,480 --> 00:05:42,600
+which says enables virtualized high-fidelity geometry for environment meshes.
+
+78
+00:05:42,600 --> 00:05:47,080
+Turning this off may improve frame rates on older graphics cards.
+
+79
+00:05:47,080 --> 00:05:53,160
+4060 is not that old, uh but can reduce the visual quality of shadows and object details.
+
+80
+00:05:53,160 --> 00:05:58,040
+Newer graphics cards are unlikely to see a performance benefit from turning this off.
+
+81
+00:05:58,040 --> 00:06:01,760
+Now, the reason I wanted to test this out is if we go over to the uh Steam reviews,
+
+82
+00:06:01,760 --> 00:06:04,520
+and here's the system requirements if you're interested here.
+
+83
+00:06:04,520 --> 00:06:10,040
+So, I'm well above the minimum, although uh 4060 isn't as powerful as a 3080.
+
+84
+00:06:10,040 --> 00:06:14,720
+Uh so, that is below the recommended, but the recommended is for 1440p at high settings,
+
+85
+00:06:14,720 --> 00:06:19,919
+and I was just trying to play it uh medium settings, and even uh was willing to kick
+
+86
+00:06:19,919 --> 00:06:27,000
+on some resolution scaling. Um anyway, uh the reviews are mostly positive, and my I
+
+87
+00:06:27,000 --> 00:06:31,200
+would also say the game itself, if you're reviewing the gameplay et cetera, uh what
+
+88
+00:06:31,200 --> 00:06:36,000
+I've played of it so far seems solid if you like the, you know, XCOM style stuff and
+
+89
+00:06:36,000 --> 00:06:40,720
+and all that. But, if I sort for the negative reviews, you'll notice that the negative
+
+90
+00:06:40,720 --> 00:06:45,880
+reviews are specifically, almost all of them, based on the performance.
+
+91
+00:06:45,880 --> 00:06:50,960
+So, like, "Absolutely phenomenal game that I'm giving a thumbs down until the egregious
+
+92
+00:06:50,960 --> 00:06:57,440
+performance issues are corrected." Um And you can see that a lot of these uh reviews
+
+93
+00:06:57,440 --> 00:07:00,600
+calling out the performance have reasonable systems.
+
+94
+00:07:00,600 --> 00:07:05,160
+Uh one thing I By the way, can I just mention that I really like that Steam allows reviews
+
+95
+00:07:05,160 --> 00:07:08,600
+to be tagged with the PC specs now, so you can actually have an idea when people are
+
+96
+00:07:08,600 --> 00:07:12,520
+saying the performance sucks, you can actually look at what their system is.
+
+97
+00:07:12,520 --> 00:07:19,440
+Uh so, you know, this is a user with a uh Ryzen 7 9700X eight-core CPU, 30 uh 1 GB of
+
+98
+00:07:19,440 --> 00:07:23,620
+RAM. That's a little odd. Uh and then 960XT
+
+99
+00:07:23,840 --> 00:07:29,440
+uh 8 GB version, so modern mid-range GPU with actually a pretty above-average processor,
+
+100
+00:07:29,440 --> 00:07:36,940
+32 GB of uh uh RAM. Uh we even have performance complaints from somebody with a 9950X3D,
+
+101
+00:07:37,160 --> 00:07:41,620
+32 GB of RAM, and an RTX 5090.
+
+102
+00:07:41,680 --> 00:07:48,980
+Um performance concerns uh from somebody with a 4070 Ti super and a 7800 X3D processor.
+
+103
+00:07:49,000 --> 00:07:51,200
+Uh with uh it's reporting 63.
+
+104
+00:07:51,200 --> 00:07:52,800
+That must be what's available or whatever.
+
+105
+00:07:52,800 --> 00:07:56,500
+Obviously probably 64 GB RAM uh configuration.
+
+106
+00:07:56,760 --> 00:08:00,020
+Again, uh performance complaints
+
+107
+00:08:00,200 --> 00:08:04,200
+um uh from somebody with an RTX 5080 and a 9800 X3D.
+
+108
+00:08:04,200 --> 00:08:06,040
+So, there's a lot of performance complaints here.
+
+109
+00:08:06,040 --> 00:08:13,260
+Now, one of these uh reviews did call out that this specific
+
+110
+00:08:13,360 --> 00:08:18,520
+uh setting helped them quite a bit uh uh with the environmental detail.
+
+111
+00:08:18,520 --> 00:08:20,600
+So, I did want to just test that out and see what happened.
+
+112
+00:08:20,600 --> 00:08:27,800
+So, in this scene uh before clicking this button um I was getting around 60 FPS.
+
+113
+00:08:27,800 --> 00:08:34,919
+And then I did try out turning off the environmental uh detail and actually did
+
+114
+00:08:34,919 --> 00:08:38,000
+notice that the performance spiked around 80 FPS.
+
+115
+00:08:38,000 --> 00:08:42,800
+So, when standing still, it seemed like, "Holy crap, is this the Is this the solution
+
+116
+00:08:42,800 --> 00:08:46,680
+to the performance in the game?" Uh tried turning it back off again to see, "Wow, does
+
+117
+00:08:46,680 --> 00:08:50,280
+it really drop back to around 60?" Yes.
+
+118
+00:08:50,280 --> 00:08:51,780
+However,
+
+119
+00:08:51,920 --> 00:08:58,040
+uh when I actually try moving the camera around, it didn't hold to that like 80 FPS
+
+120
+00:08:58,040 --> 00:08:59,600
+that we were seeing with it enabled.
+
+121
+00:08:59,600 --> 00:09:02,839
+So, uh here I go ahead and turn it back on.
+
+122
+00:09:02,839 --> 00:09:04,880
+Uh oh, sorry, turn it back off.
+
+123
+00:09:04,880 --> 00:09:08,920
+And then once again see performance jump to around 80 FPS.
+
+124
+00:09:08,920 --> 00:09:13,720
+Uh however, once I actually start panning the camera around, uh you can see that I'm
+
+125
+00:09:13,720 --> 00:09:17,760
+still getting uh frame time spikes, 1% lows around 28.
+
+126
+00:09:17,760 --> 00:09:22,080
+Momentarily the frame rate uh is in the upper 70s when I'm standing still, but as soon
+
+127
+00:09:22,080 --> 00:09:26,560
+as I move the camera, it dips to around uh under 60 even at times.
+
+128
+00:09:26,560 --> 00:09:29,720
+Uh so, this is what I mean. You see how when I'm moving the camera around, we're getting
+
+129
+00:09:29,720 --> 00:09:32,320
+all of these frame time spikes.
+
+130
+00:09:32,320 --> 00:09:34,960
+Uh and this is even with that environmental detail turned down.
+
+131
+00:09:34,960 --> 00:09:39,680
+So, anyway, this is just a short performance review of this game.
+
+132
+00:09:39,680 --> 00:09:43,640
+It's not up to my usual standards where I test out tons of hardware and all that.
+
+133
+00:09:43,640 --> 00:09:49,120
+Uh I was taking care of my sick daughter today, so I didn't want to be down uh in my
+
+134
+00:09:49,120 --> 00:09:54,200
+basement with all my uh computers for for testing and capturing uh my usual footage
+
+135
+00:09:54,200 --> 00:09:59,200
+and all of that. Um As I wanted to stay nearby here, so I was playing on this mini PC.
+
+136
+00:09:59,200 --> 00:10:05,440
+But like I said, it's an RTX 4060 with a 16-core 32-thread relatively uh modern processor,
+
+137
+00:10:05,440 --> 00:10:07,720
+32 GB of memory and all that.
+
+138
+00:10:07,720 --> 00:10:12,160
+And sure, you can play the game with balanced upscaling at medium settings targeting
+
+139
+00:10:12,160 --> 00:10:17,240
+1440p and get around 60 FPS, especially if you turn down the environmental detail.
+
+140
+00:10:17,240 --> 00:10:21,400
+But as soon as you're moving the camera around and stuff, it's just really stuttery.
+
+141
+00:10:21,400 --> 00:10:27,320
+And I really think that 1440p at medium graphic settings, uh if I wanted to play at
+
+142
+00:10:27,320 --> 00:10:32,440
+native resolution, should really be getting me uh better than just hanging out here
+
+143
+00:10:32,440 --> 00:10:35,120
+below 30 FPS much of the time.
+
+144
+00:10:35,120 --> 00:10:40,600
+Um yeah, just overall really not happy with both the overall performance level, like
+
+145
+00:10:40,600 --> 00:10:47,680
+the average frame rates, uh but especially upset about the stuttery nature
+
+146
+00:10:47,680 --> 00:10:54,800
+of the game. Um it just really makes even a a uh a low frame rate uh feel worse
+
+147
+00:10:54,800 --> 00:11:00,160
+because, like I said, in this style of gameplay, I could get used to a low frame rate
+
+148
+00:11:00,160 --> 00:11:03,360
+if it was consistent and smooth.
+
+149
+00:11:03,360 --> 00:11:09,160
+Um but with a frame time graph like this, uh I just I I I honestly think I'm just going
+
+150
+00:11:09,160 --> 00:11:10,839
+to refund the game, to [laughter] be honest.
+
+151
+00:11:10,839 --> 00:11:18,000
+Anyway, uh but overall, like I said, reviews are overall uh very high critic reviews.
+
+152
+00:11:18,000 --> 00:11:21,720
+The Steam reviews are also mostly positive.
+
+153
+00:11:21,720 --> 00:11:27,839
+Um it's just the um negative reviews are almost all about performance rather than the
+
+154
+00:11:27,839 --> 00:11:33,440
+quality of the game itself. So, if you don't mind a game that uh has low performance
+
+155
+00:11:33,440 --> 00:11:39,480
+then um and especially inconsistent and stuttery frame rates then you know, go for it.
+
+156
+00:11:39,480 --> 00:11:44,600
+But if you want smooth gameplay, I can't recommend.
+
+157
+00:11:44,600 --> 00:11:46,520
+All right, that's what I've got for you guys today.
+
+158
+00:11:46,520 --> 00:11:51,700
+I hope you found the video useful and or interesting and you'll have an excellent day.
+

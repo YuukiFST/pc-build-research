@@ -1,0 +1,884 @@
+1
+00:00:00,160 --> 00:00:06,400
+With the opening of pre-orders, Phantom Blade Zero has also released the PC system requirements
+
+2
+00:00:06,400 --> 00:00:08,960
+and an 11minute gameplay trailer.
+
+3
+00:00:08,960 --> 00:00:12,960
+Now, this game is developed in Unreal Engine 5.
+
+4
+00:00:12,960 --> 00:00:18,640
+However, I did find this statement from the developers where they seem very cognizant
+
+5
+00:00:18,640 --> 00:00:24,320
+of how expensive hardware is right now and that players are concerned about not wanting
+
+6
+00:00:24,320 --> 00:00:27,439
+to upgrade their system to play new games.
+
+7
+00:00:27,439 --> 00:00:32,000
+uh with this article saying that the developers won't lock players out of Phantom Blade
+
+8
+00:00:32,000 --> 00:00:38,399
+Zero as dev vows low-end hardware and Steam Deck optimization where they specifically
+
+9
+00:00:38,399 --> 00:00:42,800
+acknowledge this quote from the developers this year the hardware price is going up
+
+10
+00:00:42,800 --> 00:00:46,879
+and people who want to replace their hardware may postpone their plan to upgrade their
+
+11
+00:00:46,879 --> 00:00:52,399
+equipment. So we think we need to let the game be played by as many players as possible
+
+12
+00:00:52,399 --> 00:00:55,039
+without reducing the quality.
+
+13
+00:00:55,039 --> 00:01:00,719
+They also talked about trying to have Steam Deck support uh if possible all of that.
+
+14
+00:01:00,719 --> 00:01:07,200
+So the developers do seem at least aware of the situation and are promising work on
+
+15
+00:01:07,200 --> 00:01:11,040
+optimization but you know promises and what actually happens.
+
+16
+00:01:11,040 --> 00:01:13,200
+We do have to see how this goes.
+
+17
+00:01:13,200 --> 00:01:16,320
+Now some people I think thought this was more of a Soulslike game.
+
+18
+00:01:16,320 --> 00:01:18,880
+It seems to be a little more actionyheavy.
+
+19
+00:01:18,880 --> 00:01:23,439
+Uh this 11-minute gameplay trailer does say it was captured on the PlayStation 5.
+
+20
+00:01:23,439 --> 00:01:27,920
+So you can get a look at kind of what the PS5 version of the game looks like.
+
+21
+00:01:27,920 --> 00:01:32,799
+And it does seem to be running at 60 fps, albeit looks like a good amount of upscaling
+
+22
+00:01:32,799 --> 00:01:37,119
+happening. You can see uh some things on the ground popping in and out of view.
+
+23
+00:01:37,119 --> 00:01:42,479
+So, you know, there's obviously some uh turning down of uh how far they could have pushed
+
+24
+00:01:42,479 --> 00:01:46,799
+things, I think, um for optimization purposes, but I think that's what a lot of people
+
+25
+00:01:46,799 --> 00:01:52,079
+are wanting. Now, with all of that in mind, they have also promised that this game will
+
+26
+00:01:52,079 --> 00:01:56,000
+feature ray tracing uh which we knew from the start.
+
+27
+00:01:56,000 --> 00:02:00,960
+So, because seven months ago, we actually got this little Nvidia features uh RTX on,
+
+28
+00:02:00,960 --> 00:02:05,920
+RTX off where you can see that they talk about ray traced reflections in the water and
+
+29
+00:02:05,920 --> 00:02:12,160
+things like that. But interestingly on the developers actual website in addition to
+
+30
+00:02:12,160 --> 00:02:20,459
+a rayracing recommended specification they've also posted a pathracing recommended specification.
+
+31
+00:02:20,560 --> 00:02:25,120
+So I hadn't heard the game would feature path tracing but they're releasing a path tracing
+
+32
+00:02:25,120 --> 00:02:30,640
+recommended spec. So that seems to be the case that they will be supporting that.
+
+33
+00:02:30,640 --> 00:02:34,640
+Now I had to go to the developers website to find that information.
+
+34
+00:02:34,640 --> 00:02:40,160
+If you just check on their Steam page, they just have a minimum and recommended spec,
+
+35
+00:02:40,160 --> 00:02:44,879
+which thankfully is a lot lower than what they're showing for the ray tracing and path
+
+36
+00:02:44,879 --> 00:02:49,599
+tracing. And the specs uh for minimum and recommended on their website do match what
+
+37
+00:02:49,599 --> 00:02:56,239
+we're seeing on Steam. And this game does have an October 28th release date.
+
+38
+00:02:56,239 --> 00:03:02,080
+So, let's go ahead and dive into what the system requirements are telling us.
+
+39
+00:03:02,080 --> 00:03:06,319
+So, the developers are saying that they're, you know, thinking about people on lower-end
+
+40
+00:03:06,319 --> 00:03:08,640
+hardware being able to play the game.
+
+41
+00:03:08,640 --> 00:03:16,000
+And they're promising that if you have a GTX 1660 6 GB or an AMD RX 5500
+
+42
+00:03:16,000 --> 00:03:21,519
+XT 8 GB version, I believe there were also 4 GB versions of that card, uh, that you
+
+43
+00:03:21,519 --> 00:03:23,519
+will be able to play the game.
+
+44
+00:03:23,519 --> 00:03:29,680
+However, they're noting it's for 1080p output resolution with upscaling enabled.
+
+45
+00:03:29,680 --> 00:03:34,780
+They're not noting what level of upscaling, and that's just to hit 30fps.
+
+46
+00:03:35,040 --> 00:03:40,239
+So, you can play the game on pretty modest hardware, but again, they're targeting 30
+
+47
+00:03:40,239 --> 00:03:44,959
+fps with upscaling to get there on just a 1080p output.
+
+48
+00:03:44,959 --> 00:03:50,560
+Now, their recommended spec, I do like that they're targeting 1440p here for recommended
+
+49
+00:03:50,560 --> 00:03:55,120
+cuz I think uh you know, a lot of PC gamers have moved to a 1440p display, although
+
+50
+00:03:55,120 --> 00:03:57,280
+1080p is still quite popular.
+
+51
+00:03:57,280 --> 00:04:01,200
+and they're targeting 60fps. And this being the kind of game I'd probably play on a
+
+52
+00:04:01,200 --> 00:04:05,360
+controller, 60 fps seems pretty uh good target for me.
+
+53
+00:04:05,360 --> 00:04:08,400
+Uh but again, that is with upscaling enabled here.
+
+54
+00:04:08,400 --> 00:04:14,560
+They're targeting an RTX 3060Ti 8 GB or RX6700 XT 12 GB card.
+
+55
+00:04:14,560 --> 00:04:17,919
+So indicating that an 8 GB card should be able to play the game.
+
+56
+00:04:17,919 --> 00:04:22,000
+And from a system RAM standpoint, which didn't used to be that big of a deal, but with
+
+57
+00:04:22,000 --> 00:04:26,800
+prices now uh being what they are, it's become a bigger deal.
+
+58
+00:04:26,800 --> 00:04:31,919
+uh they're looking at 16 gigabytes of system memory should be okay even for the recommended
+
+59
+00:04:31,919 --> 00:04:40,160
+spec and the CPU side of things on the minimum AMD Ryzen 5 3600 or Core i78700
+
+60
+00:04:40,160 --> 00:04:45,600
+K and recommended jumping to an i5 10600 K or Ryzen 5 5600X.
+
+61
+00:04:45,600 --> 00:04:52,320
+Now, if you're not sure what that means, the Ryzen 5 3600 was a mid-range six core 12thread
+
+62
+00:04:52,320 --> 00:04:59,600
+CPU from 2019. So, we're talking 7 years ago and it launched at about $200.
+
+63
+00:04:59,600 --> 00:05:02,000
+Now, that's the minimum spec CPU.
+
+64
+00:05:02,000 --> 00:05:09,199
+Uh, the recommended CPU moving to Ryzen 5 5600X, which is one generation newer, still
+
+65
+00:05:09,199 --> 00:05:16,080
+6 core, 12thread, but did get a noticeable bump in gaming performance um uh generationally
+
+66
+00:05:16,080 --> 00:05:21,680
+there. Uh, that was a 2020 CPU and coming in at $299.
+
+67
+00:05:21,680 --> 00:05:26,720
+there was a price bump, although uh you could get these for a little over $100 for quite
+
+68
+00:05:26,720 --> 00:05:31,600
+a while there. So, the price did of course uh come down over time.
+
+69
+00:05:31,600 --> 00:05:38,960
+Now, relative to like gaming consoles, the Ryzen 5 3600 is fairly
+
+70
+00:05:38,960 --> 00:05:44,000
+comparable to the gaming performance you get out of the like PlayStation 5 CPU.
+
+71
+00:05:44,000 --> 00:05:48,080
+Although it's not uh an exact hardware match, the actual gaming performance tends to
+
+72
+00:05:48,080 --> 00:05:53,440
+be pretty close. Although in some games the uh console optimizations seem to hold up
+
+73
+00:05:53,440 --> 00:05:56,800
+a little bit better on the CPU side than what we see on PC.
+
+74
+00:05:56,800 --> 00:05:59,340
+Uh the uh 5600X
+
+75
+00:05:59,600 --> 00:06:04,560
+uh has a bit more raw gaming power than the PlayStation 5 would.
+
+76
+00:06:04,560 --> 00:06:09,520
+But um yeah, like I said, sometimes the console optimization eats into that advantage
+
+77
+00:06:09,520 --> 00:06:13,360
+a little bit. So that's what you're looking at on the CPU side of things.
+
+78
+00:06:13,360 --> 00:06:17,360
+Now, if you're looking at the uh recommended GPUs, you're like, "Okay, neat.
+
+79
+00:06:17,360 --> 00:06:20,479
+That's not what I have, so I have no idea where I stand.
+
+80
+00:06:20,479 --> 00:06:23,840
+Let's take a look at that. So, I recommend, and I'll link in the video description,
+
+81
+00:06:23,840 --> 00:06:28,560
+the Tech PowerUp relative performance chart as not something that tells you exactly
+
+82
+00:06:28,560 --> 00:06:32,400
+how you'll perform in that specific game or how GPUs would line up to each other in
+
+83
+00:06:32,400 --> 00:06:38,240
+this specific game, but more of you can click on like the minimum GPU and then get an
+
+84
+00:06:38,240 --> 00:06:41,360
+idea of where your GPU is relative to that.
+
+85
+00:06:41,360 --> 00:06:45,280
+So, for example, they're recommending the GTX 1660.
+
+86
+00:06:45,280 --> 00:06:48,240
+And if we click on that, that's a 100% baseline.
+
+87
+00:06:48,240 --> 00:06:54,639
+Now, you can tell that if you have an RTX 3050 8 GB version, that you're at uh 102%
+
+88
+00:06:54,639 --> 00:06:59,360
+of the performance. In other words, 2% faster on average, or in other words, about the
+
+89
+00:06:59,360 --> 00:07:06,560
+same. So, uh if you have a 3050, you would also expect to be at about 1080p 30fps
+
+90
+00:07:06,560 --> 00:07:11,759
+with upscaling. Although being on the 30 series means you could use DLSS upscaling whereas
+
+91
+00:07:11,759 --> 00:07:19,039
+the 1660 would probably be using either FSR or using Unreal Engine's TSR for the upscaling.
+
+92
+00:07:19,039 --> 00:07:24,880
+Uh in that case uh the 5500 XT from AMD is also listed here.
+
+93
+00:07:24,880 --> 00:07:30,479
+And interestingly that's generally a bit slower than a 1660 although uh here they have
+
+94
+00:07:30,479 --> 00:07:33,360
+it reaching 88% of the performance.
+
+95
+00:07:33,360 --> 00:07:36,560
+So it's still in a pretty similar performance ballpark.
+
+96
+00:07:36,560 --> 00:07:42,560
+So, in other words, uh, you know, if the 5500 XT is averaging about 30 FPS, uh, according
+
+97
+00:07:42,560 --> 00:07:48,240
+to their minimum spec, then maybe the 1660 is actually closer to like, you know, 35
+
+98
+00:07:48,240 --> 00:07:53,199
+FPS or 40. And in general, it's important to read these system requirements charts as
+
+99
+00:07:53,199 --> 00:07:57,120
+not really saying you'll average 30 in a benchmark chart.
+
+100
+00:07:57,120 --> 00:08:02,160
+It's more like a typical experience will be in like the 30 to 40 FPS range here.
+
+101
+00:08:02,160 --> 00:08:06,879
+And you know, maybe even there's some dips into the 20s uh in the more demanding scenes.
+
+102
+00:08:06,879 --> 00:08:12,479
+Same way the 60 fps target also shouldn't be read as like an exact benchmark average.
+
+103
+00:08:12,479 --> 00:08:18,080
+It's more like a general experience uh if they're even that accurate overall.
+
+104
+00:08:18,080 --> 00:08:23,360
+Although again, these developers were talking specifically about a look at uh optimization
+
+105
+00:08:23,360 --> 00:08:26,879
+and trying to make sure low-end hardware could play the game.
+
+106
+00:08:26,879 --> 00:08:31,440
+Now, the main thing that I'm kind of uh disappointed about here is that they're not
+
+107
+00:08:31,440 --> 00:08:35,680
+telling us at what graphic settings you could be doing this.
+
+108
+00:08:35,680 --> 00:08:41,120
+Now, speculation wise, I would say minimum is probably the lowest settings with upscaling
+
+109
+00:08:41,120 --> 00:08:44,560
+enabled just to hit that 30fps 1080p.
+
+110
+00:08:44,560 --> 00:08:48,640
+Hopefully, it's closer to a 40ish average, and they're just writing 30.
+
+111
+00:08:48,640 --> 00:08:53,360
+That would be nice cuz I do find 40 a lot more playable than 30 personally.
+
+112
+00:08:53,360 --> 00:08:58,880
+Um, uh, on the recommended spec, again, they're not giving specific graphics settings
+
+113
+00:08:58,880 --> 00:09:05,440
+targets here. Uh, but I would expect these to be something close to the console equivalent
+
+114
+00:09:05,440 --> 00:09:11,839
+settings, which on PC Unreal Engine 5 games tends to be somewhere kind of between the
+
+115
+00:09:11,839 --> 00:09:17,519
+medium and high preset. Although individual settings can be adjusted very differently.
+
+116
+00:09:17,519 --> 00:09:21,440
+um it doesn't always line up to a particular preset, but I'd kind of imagine we were
+
+117
+00:09:21,440 --> 00:09:23,920
+somewhere in that medium to high.
+
+118
+00:09:23,920 --> 00:09:28,560
+And then with upscaling, but again, they don't even say what level of upscaling.
+
+119
+00:09:28,560 --> 00:09:33,760
+It could actually be some games um are targeted based off of dynamic resolution scaling
+
+120
+00:09:33,760 --> 00:09:40,160
+where you go with a 60fps target and then the level of upscaling involved uh varies
+
+121
+00:09:40,160 --> 00:09:43,200
+based on the gameplay scene and how demanding it is.
+
+122
+00:09:43,200 --> 00:09:47,360
+So, it's possible that that's what they're going for here, and that's why they're not
+
+123
+00:09:47,360 --> 00:09:49,920
+uh listing a specific level of upscaling.
+
+124
+00:09:49,920 --> 00:09:54,320
+Of course, it could also be performance mode upscaling all the time just to hit that.
+
+125
+00:09:54,320 --> 00:09:58,000
+Uh, we don't really know. So, these aren't the best system requirements or at least
+
+126
+00:09:58,000 --> 00:10:00,880
+most informative system requirements I've ever seen.
+
+127
+00:10:00,880 --> 00:10:06,320
+Now, where does the 3060 Ti and 6T700 XT fall relative to the minimum spec?
+
+128
+00:10:06,320 --> 00:10:10,800
+Uh, well, if we keep the 1660 locked as the minimum spec, now maybe you'll see your
+
+129
+00:10:10,800 --> 00:10:14,800
+GPU along the way. So, if you have something like a, you know, a 1080, you're actually
+
+130
+00:10:14,800 --> 00:10:20,800
+well above the minimum spec. Or a 2060, you're well above the minimum spec um by 32%
+
+131
+00:10:20,800 --> 00:10:25,760
+there. Or RTX 2070, you're actually 50% over the minimum spec, but we're still not to
+
+132
+00:10:25,760 --> 00:10:32,079
+the recommended spec yet. An RTX 3060 is 66% above the minimum spec.
+
+133
+00:10:32,079 --> 00:10:36,800
+Uh the 5050 is 89% above the minimum spec.
+
+134
+00:10:36,800 --> 00:10:40,779
+uh the 3060 Ti is 215%
+
+135
+00:10:40,880 --> 00:10:47,839
+of the minimum spec or in other words 2.15 times the performance or a 115% performance
+
+136
+00:10:47,839 --> 00:10:52,560
+increase. So about a little over double the performance of the minimum spec.
+
+137
+00:10:52,560 --> 00:10:58,000
+Um which kind of makes sense I guess based on what we're looking at here because we're
+
+138
+00:10:58,000 --> 00:11:03,680
+going from 30 fps to 60 fps. We're also increasing resolution from 1080p to 1440p.
+
+139
+00:11:03,680 --> 00:11:08,959
+But since some unspecified level of upscaling is involved here, uh we don't know if
+
+140
+00:11:08,959 --> 00:11:13,920
+this 1440p is with more aggressive upscaling like performance mode and the 1080p output
+
+141
+00:11:13,920 --> 00:11:16,240
+was with more like quality or balanced.
+
+142
+00:11:16,240 --> 00:11:21,920
+So it's hard to really factor in the resolution into this when there's unspecified levels
+
+143
+00:11:21,920 --> 00:11:25,680
+of internal rendering resolution involved.
+
+144
+00:11:25,680 --> 00:11:30,160
+Uh, again, I'm also speculating that we're getting a graphic settings increase from
+
+145
+00:11:30,160 --> 00:11:34,079
+low to at least medium here, but again, that's just kind of speculation given that it's
+
+146
+00:11:34,079 --> 00:11:40,079
+the recommended spec. Also, the 3060Ti and 6T700 XT are generally a bit more powerful
+
+147
+00:11:40,079 --> 00:11:43,600
+than the GPU inside a PlayStation 5 base console.
+
+148
+00:11:43,600 --> 00:11:48,720
+Uh, so that's um why I would also suspect you're getting similar graphics settings to
+
+149
+00:11:48,720 --> 00:11:52,240
+what you're seeing in like that PS5 trailer would be my guess here.
+
+150
+00:11:52,240 --> 00:11:57,839
+Now, the 3060 Ti is just an 8 GB card, even though the 6T700 XT has more, and they're
+
+151
+00:11:57,839 --> 00:12:00,560
+also generally very close in performance.
+
+152
+00:12:00,560 --> 00:12:04,640
+Now, if you turned on the ray tracing mode, and we we know the game will have a ray
+
+153
+00:12:04,640 --> 00:12:07,120
+tracing mode in this generation of hardware.
+
+154
+00:12:07,120 --> 00:12:14,320
+AMD generally lagged behind. Um, but I imagine the 3060 Ti is probably also not
+
+155
+00:12:14,320 --> 00:12:16,720
+like super great for the ray tracing mode here.
+
+156
+00:12:16,720 --> 00:12:20,940
+Although it's not very far off of the RTX 5060,
+
+157
+00:12:21,040 --> 00:12:24,399
+uh, which is only about 11% faster than the 3060Ti.
+
+158
+00:12:24,399 --> 00:12:28,560
+That shows how little generational improvement we had at the low end for quite a while
+
+159
+00:12:28,560 --> 00:12:35,680
+here, where the 30 series 60Ti is uh almost on par with the 50 series 60
+
+160
+00:12:35,680 --> 00:12:40,959
+nonTI class. But anyway, that's kind [laughter] of beyond the point of today's video.
+
+161
+00:12:40,959 --> 00:12:46,800
+Uh but remember that if we now move up into the um uh ray tracing recommended spec,
+
+162
+00:12:46,800 --> 00:12:50,160
+they do list the RTX 5060 there.
+
+163
+00:12:50,160 --> 00:12:57,519
+Although note that that's dropping down to 1080p, albeit 60fps with upscaling enabled.
+
+164
+00:12:57,519 --> 00:13:03,920
+Uh whereas the 3060 Ti is being listed for 1440p with 60 fps.
+
+165
+00:13:03,920 --> 00:13:06,480
+Also with unknown levels of upscaling enabled.
+
+166
+00:13:06,480 --> 00:13:11,600
+So, uh, hard to make too much of a hard claim off of any of that.
+
+167
+00:13:11,600 --> 00:13:18,160
+Now, for the path tracing mode, they're only giving us a recommendation for 4K with
+
+168
+00:13:18,160 --> 00:13:21,360
+upscaling. So, 4K 60 with upscaling.
+
+169
+00:13:21,360 --> 00:13:26,560
+I would imagine for 4K path tracing, this is probably performance mode upscaling.
+
+170
+00:13:26,560 --> 00:13:32,240
+Now, the good news is at 4K output resolution, performance mode upscaling with the latest
+
+171
+00:13:32,240 --> 00:13:37,820
+models of DLSS, and this game has been confirmed to uh support DLSS 4.5,
+
+172
+00:13:37,839 --> 00:13:40,480
+um does look pretty good in its performance mode.
+
+173
+00:13:40,480 --> 00:13:44,399
+So, um I do imagine this would look pretty decent.
+
+174
+00:13:44,399 --> 00:13:49,279
+Um sometimes you get uh kind of boiling in the path tracing and things like that.
+
+175
+00:13:49,279 --> 00:13:54,160
+like you can pick apart some of the uh issues from uh going into performance mode upscaling
+
+176
+00:13:54,160 --> 00:13:56,800
+here, but it generally looks pretty well put together.
+
+177
+00:13:56,800 --> 00:14:02,399
+Uh and they're recommending an RTX 5080, which is a pretty big jump from what we're
+
+178
+00:14:02,399 --> 00:14:04,399
+seeing on the other recommendations.
+
+179
+00:14:04,399 --> 00:14:09,839
+However, again, note that it's moving up from 1080p or 1440p uh all the way up to 4K,
+
+180
+00:14:09,839 --> 00:14:12,399
+which is a lot more pixels to drive.
+
+181
+00:14:12,399 --> 00:14:16,480
+Um and like I said, I would imagine that's probably the performance mode upscaling.
+
+182
+00:14:16,480 --> 00:14:22,480
+Now, I haven't seen any footage of what the um full path tracing mode might look like
+
+183
+00:14:22,480 --> 00:14:25,019
+because again, the seven-month-old
+
+184
+00:14:25,120 --> 00:14:31,279
+uh RTX inside the game video uh wasn't specifically calling anything path tracing.
+
+185
+00:14:31,279 --> 00:14:36,079
+So, I don't know if they just decided to rename what they were already showing as path
+
+186
+00:14:36,079 --> 00:14:41,279
+tracing um or if they actually did additional features here than what they were doing
+
+187
+00:14:41,279 --> 00:14:48,399
+previously. Uh it it's um hard to say, but in the previous video here, they
+
+188
+00:14:48,399 --> 00:14:52,959
+weren't talking about ray traced global illumination uh which would generally be part
+
+189
+00:14:52,959 --> 00:14:57,199
+of your path what what usually gets called path tracing uh in games.
+
+190
+00:14:57,199 --> 00:15:01,120
+So I I have a feeling things got pushed a little further than what we saw in that initial
+
+191
+00:15:01,120 --> 00:15:07,839
+trailer, but maybe not. Um now uh overall, what do I think about this?
+
+192
+00:15:07,839 --> 00:15:13,519
+Well, it's nice that they're at least talking about at least paying lip service to the
+
+193
+00:15:13,519 --> 00:15:19,839
+fact that lower-end players, Steam Deck, etc., uh, are worried about Unreal Engine 5
+
+194
+00:15:19,839 --> 00:15:21,760
+games running well on their systems.
+
+195
+00:15:21,760 --> 00:15:26,320
+And so, they're at least acknowledging that that's a focus in their development.
+
+196
+00:15:26,320 --> 00:15:28,800
+Uh, and that's a really good sign.
+
+197
+00:15:28,800 --> 00:15:33,040
+Uh, that being said, it's hard to tell exactly where we are based on just these system
+
+198
+00:15:33,040 --> 00:15:38,160
+requirements since they're not telling us what sort of graphic settings they're at.
+
+199
+00:15:38,160 --> 00:15:42,639
+And again, 1080p with upscaling just to hit 30 fps.
+
+200
+00:15:42,639 --> 00:15:44,880
+Like, it's nice that you can get into the game.
+
+201
+00:15:44,880 --> 00:15:47,440
+Um, I'm hoping that that 30 is really more like a 40.
+
+202
+00:15:47,440 --> 00:15:51,279
+And I'm also hoping this is one of the games where the lowest settings don't look truly
+
+203
+00:15:51,279 --> 00:15:53,360
+awful, which is often the case these days.
+
+204
+00:15:53,360 --> 00:15:56,240
+Often times low settings actually look kind of completely fine.
+
+205
+00:15:56,240 --> 00:16:02,320
+Uh, like I said, we do have this 11 minutes of gameplay uh that they said was recorded
+
+206
+00:16:02,320 --> 00:16:09,440
+on a PlayStation 5. And I would speculate that their recommended specs, the 3060 Ti
+
+207
+00:16:09,440 --> 00:16:15,920
+and 6700 XT are something like what we're seeing here probably from a graphic settings
+
+208
+00:16:15,920 --> 00:16:22,139
+perspective. uh since those are roughly uh you know PS5ish
+
+209
+00:16:22,240 --> 00:16:29,360
+in performance generally they have a bit more of a uh raw performance uh advantage over
+
+210
+00:16:29,360 --> 00:16:35,680
+the PS5 but you know sometimes PS5 settings are dialed in a little bit better uh that
+
+211
+00:16:35,680 --> 00:16:38,560
+kind of thing. So overall that's what we've got.
+
+212
+00:16:38,560 --> 00:16:42,160
+Looks like there's a little bit of stuttering and hitching visible there in the PS5
+
+213
+00:16:42,160 --> 00:16:47,279
+transition into this scene. Um, maybe not too bad, but you you can see a little stutter
+
+214
+00:16:47,279 --> 00:16:51,519
+right there. So, it could be a capture artifact from the video, but this is their own
+
+215
+00:16:51,519 --> 00:16:57,360
+uh gameplay trailer. So, uh anyway, so being Unreal Engine 5, there's the overall performance
+
+216
+00:16:57,360 --> 00:17:00,160
+level, and then there's also is it stuttery?
+
+217
+00:17:00,160 --> 00:17:04,000
+That kind of thing. Um, we'll have to we'll have to see.
+
+218
+00:17:04,000 --> 00:17:05,760
+So, that's what I've got for you guys today.
+
+219
+00:17:05,760 --> 00:17:09,039
+I am interested in benchmarking the game when it releases.
+
+220
+00:17:09,039 --> 00:17:10,959
+Let me know if you're interested in seeing that.
+
+221
+00:17:10,959 --> 00:17:15,419
+Like I said, it looks like we're out for a October 28th release date.
+

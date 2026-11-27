@@ -1,0 +1,1648 @@
+1
+00:00:00,000 --> 00:00:03,640
+Today I'm testing out the PC performance of Corsair Cove.
+
+2
+00:00:03,640 --> 00:00:06,880
+Now, this game comes out on the 31st, so I did get review access.
+
+3
+00:00:06,880 --> 00:00:11,600
+Now, my review is mostly on PC performance rather than the game itself, but I'll usually
+
+4
+00:00:11,600 --> 00:00:15,080
+give some comments on, you know, thoughts on the game as well.
+
+5
+00:00:15,080 --> 00:00:19,840
+Now, this is a pirate game, but don't be thinking gameplay like Assassin's Creed Black
+
+6
+00:00:19,840 --> 00:00:22,720
+Flag. Instead, be thinking city builder.
+
+7
+00:00:22,720 --> 00:00:25,760
+This reminds me a lot of when I used to play like Tropico.
+
+8
+00:00:25,760 --> 00:00:28,360
+I think they're You know, I haven't looked too much into the development of the game,
+
+9
+00:00:28,360 --> 00:00:33,120
+but I do actually believe some of the uh developers are behind some of the Tropico games
+
+10
+00:00:33,120 --> 00:00:36,800
+as well, actually. Uh so, you build a pirate base.
+
+11
+00:00:36,800 --> 00:00:42,000
+So, this is like a city building type game um where, you know, I started out with a
+
+12
+00:00:42,000 --> 00:00:45,160
+a shipwreck down here, and I've built up this base since then.
+
+13
+00:00:45,160 --> 00:00:48,720
+This is the result of, I don't know, I've probably been playing about 8 hours or so.
+
+14
+00:00:48,720 --> 00:00:51,440
+And I have found the, you know, gameplay pretty addictive.
+
+15
+00:00:51,440 --> 00:00:55,600
+Like, I I meant to just play for an hour or two and then start my PC performance review,
+
+16
+00:00:55,600 --> 00:00:59,040
+but then I was like, you know, my base should probably get a little bigger to capture
+
+17
+00:00:59,040 --> 00:01:02,120
+the performance, right? And I just kind of kept playing and playing and playing.
+
+18
+00:01:02,120 --> 00:01:07,120
+So, now it's a a day later, and I'm like, okay, I should actually do the PC performance
+
+19
+00:01:07,120 --> 00:01:09,520
+review. So, I am enjoying the game.
+
+20
+00:01:09,520 --> 00:01:12,200
+Now, this is made with Unreal Engine 5.
+
+21
+00:01:12,200 --> 00:01:15,320
+Uh so, uh that was one of my thoughts on the performance here.
+
+22
+00:01:15,320 --> 00:01:19,680
+Is this style of game might not be the type that everybody thinks might be challenging
+
+23
+00:01:19,680 --> 00:01:23,880
+on a PC. Now, I'm actually starting out on a super high-end PC.
+
+24
+00:01:23,880 --> 00:01:29,840
+This is a 5090 and a 9800X 3D, and while my performance is fine, I'm at around 90 FPS
+
+25
+00:01:29,840 --> 00:01:36,880
+right now. This is max settings 4K, and you know, I am below 100 FPS uh on a
+
+26
+00:01:36,880 --> 00:01:41,880
+RTX 5090 in this kind of like city builder type of game, you know, that is, I think,
+
+27
+00:01:41,880 --> 00:01:45,120
+one of the things about Unreal Engine 5, right?
+
+28
+00:01:45,120 --> 00:01:49,320
+Uh now, of course, I'll be testing this out on lower-end hardware as well and adjusting
+
+29
+00:01:49,320 --> 00:01:54,120
+graphic settings. I'm just starting out at its maximum possible, you know, experience,
+
+30
+00:01:54,120 --> 00:01:56,360
+and then we'll kind of go down from there.
+
+31
+00:01:56,360 --> 00:01:58,400
+Now, I did try it out on my Steam Deck.
+
+32
+00:01:58,400 --> 00:02:03,360
+I was hoping this would work okay on a Steam Deck and um it it really didn't.
+
+33
+00:02:03,360 --> 00:02:08,560
+I Even at the lowest possible settings and using upscaling, I was below 30 FPS.
+
+34
+00:02:08,560 --> 00:02:10,160
+Everything was blurry. It was hard to play.
+
+35
+00:02:10,160 --> 00:02:15,080
+So, I'd hoped that this might be the kind of game I could do uh on my Steam Deck, but
+
+36
+00:02:15,080 --> 00:02:19,240
+really just kind of wasn't. Now, let's talk a little bit about some thoughts on the
+
+37
+00:02:19,240 --> 00:02:21,920
+overall graphics and things like that.
+
+38
+00:02:21,920 --> 00:02:26,000
+Um on the high-end hardware before we then test out some uh lower system.
+
+39
+00:02:26,000 --> 00:02:31,400
+So, one thing you'll see is that Unreal Engine 5 does allow this to, you know, as you
+
+40
+00:02:31,400 --> 00:02:36,280
+zoom in and get close to the base, like there is a pretty considerable amount of detail
+
+41
+00:02:36,280 --> 00:02:41,640
+going on here. Now, you wouldn't really be looking at it this closely for actual gameplay.
+
+42
+00:02:41,640 --> 00:02:46,920
+This is more just kind of for fun, but, you know, like my little uh pig dude drinking
+
+43
+00:02:46,920 --> 00:02:48,680
+drinking his rum there and all that.
+
+44
+00:02:48,680 --> 00:02:51,800
+So, there's some kind of fun stuff here.
+
+45
+00:02:51,800 --> 00:02:57,240
+Um By the way, just if you're kind of looking around at what's going on, um so, uh like
+
+46
+00:02:57,240 --> 00:02:58,520
+notice all the zip lines and stuff.
+
+47
+00:02:58,520 --> 00:03:02,239
+So, I think what kind of sets this as a city builder a little bit apart gameplay-wise
+
+48
+00:03:02,239 --> 00:03:05,160
+is that you can build up onto the cliff faces.
+
+49
+00:03:05,160 --> 00:03:09,480
+So, buildings can be placed on flat areas, but there's not a lot of flat areas.
+
+50
+00:03:09,480 --> 00:03:14,800
+A lot of the uh buildings are built up on the uh the cliffs themselves, so you can build
+
+51
+00:03:14,800 --> 00:03:19,560
+kind of zip lines between them and any think about like a supply lines and things like
+
+52
+00:03:19,560 --> 00:03:25,000
+that. Like you can see that this supply line for my uh uh bread here is coming pretty
+
+53
+00:03:25,000 --> 00:03:32,480
+far, so uh it's kind of red and slow, so I could maybe improve my uh strategic positioning
+
+54
+00:03:32,480 --> 00:03:34,920
+of all that. So, uh that's one thing.
+
+55
+00:03:34,920 --> 00:03:40,040
+Now, you will notice performance-wise that there can be some um differences based on
+
+56
+00:03:40,040 --> 00:03:43,320
+this is how I kind of be zoomed out for most gameplay.
+
+57
+00:03:43,320 --> 00:03:46,920
+Uh but if I zoom in really close to look at things, you can see that performance does
+
+58
+00:03:46,920 --> 00:03:53,200
+get a bit lower. I'm now at about 79 FPS, whereas out here, uh you know, I'm at about
+
+59
+00:03:53,200 --> 00:03:56,040
+100 FPS if I'm zoomed far out.
+
+60
+00:03:56,040 --> 00:04:00,640
+So, um typical gameplay, I'm probably looking more like this where it's kind of more
+
+61
+00:04:00,640 --> 00:04:04,580
+around 80 or so. But again, this is on a 5090.
+
+62
+00:04:04,600 --> 00:04:08,880
+Now, performance-wise on the 5090, I found that, you know, that First of all, this kind
+
+63
+00:04:08,880 --> 00:04:12,000
+of game you don't really need that high of frame rates.
+
+64
+00:04:12,000 --> 00:04:19,400
+Um but uh I did still go ahead and rely on DLSS quality to get over 100 FPS at,
+
+65
+00:04:19,400 --> 00:04:22,440
+you know, max settings at 4K, but still on a 5090.
+
+66
+00:04:22,440 --> 00:04:27,240
+So, like I said, the the it might be a little more demanding than you would expect necessarily
+
+67
+00:04:27,240 --> 00:04:29,960
+at at this kind of game. >> [gasps] >> Also, let me just talk a little bit about some
+
+68
+00:04:29,960 --> 00:04:33,680
+graphical stuff I noticed. So, so you can freely adjust the camera.
+
+69
+00:04:33,680 --> 00:04:37,520
+Now, I want you to tell me with the shadows, are you noticing something a little bit
+
+70
+00:04:37,520 --> 00:04:39,760
+weird about the shadows right now?
+
+71
+00:04:39,760 --> 00:04:43,520
+Cuz I'm noticing something kind of weird about the shadows right now.
+
+72
+00:04:43,520 --> 00:04:46,520
+So, as I move the model, let me pause the game for a second.
+
+73
+00:04:46,520 --> 00:04:48,500
+As I move the model,
+
+74
+00:04:48,520 --> 00:04:56,000
+uh the shadows move as if I'm turning like a model on a desk with a fixed light source
+
+75
+00:04:56,000 --> 00:05:00,200
+as opposed to turning a camera in a living world.
+
+76
+00:05:00,200 --> 00:05:03,860
+In other words, the the shadow position
+
+77
+00:05:04,000 --> 00:05:08,919
+seems to be like there's a sun in a fixed position, but when I rotate the camera, I'm
+
+78
+00:05:08,919 --> 00:05:14,400
+actually rotating the world relative to the sun, but the sun is staying in place.
+
+79
+00:05:14,400 --> 00:05:16,680
+So, that just feels weird to me.
+
+80
+00:05:16,680 --> 00:05:19,680
+Um I don't think that that's like uh I don't know.
+
+81
+00:05:19,680 --> 00:05:25,560
+It It's certainly unrealistic to how a camera rotating should work relative to the the
+
+82
+00:05:25,560 --> 00:05:30,520
+light. Also, despite this using Unreal Engine 5, which uh I think depending on how you
+
+83
+00:05:30,520 --> 00:05:35,280
+use features like Nanite and stuff like this, I still get some amount of pop-in as I
+
+84
+00:05:35,280 --> 00:05:39,960
+move. So, like like right here, you can tell there's a uh like if I look at this area
+
+85
+00:05:39,960 --> 00:05:43,400
+and I I kind of go in and out, you can see that there's some like pop-in there happening
+
+86
+00:05:43,400 --> 00:05:48,280
+with the models and model detail and shadows and things like that uh despite this being
+
+87
+00:05:48,280 --> 00:05:50,960
+at max settings. So, there's still some amount of pop in and things.
+
+88
+00:05:50,960 --> 00:05:54,160
+It doesn't really distract from the gameplay, but I was thinking they're using Unreal
+
+89
+00:05:54,160 --> 00:05:57,320
+Engine 5 and it's not the most performant thing in the world.
+
+90
+00:05:57,320 --> 00:06:02,000
+So, um maybe we'd at least uh have no pop in or something like that.
+
+91
+00:06:02,000 --> 00:06:08,440
+That's not quite the case. Um so, other thoughts just if you're curious on gameplay
+
+92
+00:06:08,440 --> 00:06:12,160
+and such. So, you can zoom out and there's actually like a world map where you can send
+
+93
+00:06:12,160 --> 00:06:15,080
+ships out on missions to do quests.
+
+94
+00:06:15,080 --> 00:06:19,200
+Uh if you're hoping for big ship battles and things like that, I'll say that the battles
+
+95
+00:06:19,200 --> 00:06:23,919
+are actually done more in like a turn-based card system with dice rolls.
+
+96
+00:06:23,919 --> 00:06:27,400
+Uh so, it's not really like real-time combat or anything like that.
+
+97
+00:06:27,400 --> 00:06:30,000
+So, I think that'll be hit or miss for some people.
+
+98
+00:06:30,000 --> 00:06:32,440
+Now, I know this is a bit more of a niche kind of gameplay.
+
+99
+00:06:32,440 --> 00:06:38,280
+However, if you are interested in getting it, I did get mine through Gamesplanet and
+
+100
+00:06:38,280 --> 00:06:43,280
+I'm a Gamesplanet affiliate and I do have a promo code Corsair Daniel, which will get
+
+101
+00:06:43,280 --> 00:06:46,880
+you 33% off the game. This is a Steam key.
+
+102
+00:06:46,880 --> 00:06:51,520
+And I reject working with most key selling sites cuz oftentimes they're gray markets
+
+103
+00:06:51,520 --> 00:06:53,919
+where you're not sure everything's above the board.
+
+104
+00:06:53,919 --> 00:06:58,320
+Whereas Gamesplanet sources their keys directly from game publishers.
+
+105
+00:06:58,320 --> 00:07:02,200
+So, the people who make the game are actually getting paid for it and there's no gray
+
+106
+00:07:02,200 --> 00:07:07,880
+market or >> [laughter] >> frankly illegal things happening regarding the game keys
+
+107
+00:07:07,880 --> 00:07:13,360
+or anything like that. So, you can can get 33% off with promo code Corsair Daniel.
+
+108
+00:07:13,360 --> 00:07:15,640
+Uh if you are interested in the game.
+
+109
+00:07:15,640 --> 00:07:17,919
+Uh this is not a sponsored review or anything though.
+
+110
+00:07:17,919 --> 00:07:19,840
+I want to I want to be 100% clear on that.
+
+111
+00:07:19,840 --> 00:07:24,200
+I do have the affiliate with the Gamesplanet if you're interested, um but this is not
+
+112
+00:07:24,200 --> 00:07:27,880
+like a sponsored, you know, positive review of the game or anything like that.
+
+113
+00:07:27,880 --> 00:07:31,240
+This is just one of my typical PC performance reviews.
+
+114
+00:07:31,240 --> 00:07:39,280
+Anyway, so there's that. Overall, like I said, um 5090 like of course it performs okay,
+
+115
+00:07:39,280 --> 00:07:42,840
+um but I was maybe hoping for better and didn't run well on my Steam Deck.
+
+116
+00:07:42,840 --> 00:07:46,640
+I didn't capture any footage, but it was it was not worth playing on a Steam Deck.
+
+117
+00:07:46,640 --> 00:07:51,040
+Uh let's pop into more of a typical mid-range PC and see how things go.
+
+118
+00:07:51,040 --> 00:07:56,560
+So, starting it up on an RTX 3060 and Ryzen 5 5600X base system, one thing I'll mention
+
+119
+00:07:56,560 --> 00:08:00,120
+is when you start the game, it will just ask you to do you want to find the best graphic
+
+120
+00:08:00,120 --> 00:08:02,920
+settings for the system and apply them.
+
+121
+00:08:02,920 --> 00:08:07,640
+So, I'll hit yes on that. So, we'll start out with just the default experience based
+
+122
+00:08:07,640 --> 00:08:10,840
+on what the game determines would match the hardware.
+
+123
+00:08:10,840 --> 00:08:17,800
+Notice my CPU cores are all at 100% right now, but it doesn't say that there's shaders
+
+124
+00:08:17,800 --> 00:08:23,000
+compiling right now. So, in a lot of games, um especially Unreal Engine 5, I notice
+
+125
+00:08:23,000 --> 00:08:27,760
+that whether or not they tell you they're pre-compiling shaders, they are.
+
+126
+00:08:27,760 --> 00:08:31,500
+So, notice that now these cores have dipped significantly.
+
+127
+00:08:31,560 --> 00:08:35,300
+So, I think we've completed the shader pre-compilation.
+
+128
+00:08:35,360 --> 00:08:40,120
+Uh so, let's go ahead and take a look at what um you know, graphic settings it defaulted
+
+129
+00:08:40,120 --> 00:08:44,520
+to. I'll also mention, you know, like so why did I choose an RTX 3060?
+
+130
+00:08:44,520 --> 00:08:47,400
+Uh it's still the most popular desktop GPU on Steam.
+
+131
+00:08:47,400 --> 00:08:52,640
+Sometimes the 4060 laptop GPU pop beats it in overall popularity.
+
+132
+00:08:52,640 --> 00:08:59,680
+Um and then like a six-core CPU is also uh the top for uh you know,
+
+133
+00:08:59,680 --> 00:09:01,080
+typical Steam hardware survey.
+
+134
+00:09:01,080 --> 00:09:03,960
+So, this is kind of a uh typical Steam user build.
+
+135
+00:09:03,960 --> 00:09:09,280
+I'm on a 1440p display, but we can use upscaling or test out 1080p if we want.
+
+136
+00:09:09,280 --> 00:09:15,540
+Uh so, defaults here look like uh we defaulted to DLSS quality
+
+137
+00:09:15,560 --> 00:09:19,960
+uh rather than native resolution, which on a 1440p display for the 3060, I think is
+
+138
+00:09:19,960 --> 00:09:24,960
+reasonable. And it looks like we're at mostly medium settings.
+
+139
+00:09:24,960 --> 00:09:29,480
+So, it looks like we went with medium other than mesh shadow level of detail looks like
+
+140
+00:09:29,480 --> 00:09:32,580
+is at high. Um
+
+141
+00:09:32,600 --> 00:09:36,000
+So, that's the automatically determined graphic settings.
+
+142
+00:09:36,000 --> 00:09:41,640
+Let's go ahead and uh pop into the actual gameplay and see how that goes.
+
+143
+00:09:41,640 --> 00:09:44,980
+We can see CPU cores spike as we
+
+144
+00:09:45,600 --> 00:09:47,600
+you know, load into the map, which makes sense.
+
+145
+00:09:47,600 --> 00:09:52,240
+I am curious actually on the CPU performance here where we're going to be at with that
+
+146
+00:09:52,240 --> 00:09:57,000
+because um this kind of game can be you know, this it's very simulation heavy.
+
+147
+00:09:57,000 --> 00:10:04,120
+So the CPU can be just as important or more important than the GPU as far as
+
+148
+00:10:04,120 --> 00:10:06,640
+the overall performance that we get.
+
+149
+00:10:06,640 --> 00:10:09,720
+Also looks like I'm it might have kicked on Vsync by default.
+
+150
+00:10:09,720 --> 00:10:13,880
+Reminder to check the frame time graph to check for gameplay smoothness.
+
+151
+00:10:13,880 --> 00:10:20,360
+If you're watching my video footage, it could look like it has motion shutter or screen
+
+152
+00:10:20,360 --> 00:10:26,160
+tearing because I capture on a second PC using an HDMI capture card at 60 FPS, but if
+
+153
+00:10:26,160 --> 00:10:31,480
+I unlock the frame rate, then the gameplay doesn't match up to that and it's not variable
+
+154
+00:10:31,480 --> 00:10:34,160
+refresh rate on capturing or YouTube videos.
+
+155
+00:10:34,160 --> 00:10:36,120
+So you could see screen tearing or motion shutter.
+
+156
+00:10:36,120 --> 00:10:42,160
+So definitely get the frame time graph for overall judging the smoothness.
+
+157
+00:10:42,160 --> 00:10:45,320
+All right, we are into the game.
+
+158
+00:10:45,320 --> 00:10:49,560
+So let's go ahead and kind of get into the base here.
+
+159
+00:10:49,560 --> 00:10:54,160
+See how things are going. Looks like we are definitely going below the 60 FPS.
+
+160
+00:10:54,160 --> 00:10:55,660
+Um
+
+161
+00:10:56,120 --> 00:10:59,160
+So also I'll just turn off the Vsync lock anyway.
+
+162
+00:10:59,160 --> 00:11:03,680
+So if we go over 60 FPS that it allows us to.
+
+163
+00:11:03,680 --> 00:11:08,600
+So turn off Vsync and we have no frame rate limiter.
+
+164
+00:11:08,600 --> 00:11:11,440
+Double checking frame gen defaulted to off.
+
+165
+00:11:11,440 --> 00:11:13,720
+Okay, so everything looks good here.
+
+166
+00:11:13,720 --> 00:11:19,120
+I'm going to go ahead and hit the average FPS result here, which shows up in the middle.
+
+167
+00:11:19,120 --> 00:11:22,880
+The one over here is the 1% lows and then this is the current frame rate.
+
+168
+00:11:22,880 --> 00:11:24,760
+You can see the loading of all the CPU cores.
+
+169
+00:11:24,760 --> 00:11:30,480
+It's six core 12 thread CPU. So first let's kind of just go into the base area, fly
+
+170
+00:11:30,480 --> 00:11:36,040
+around the camera. Looks like we dip into you know, the upper 40s at at times with that.
+
+171
+00:11:36,040 --> 00:11:38,760
+If we zoom in uh super close.
+
+172
+00:11:38,760 --> 00:11:42,000
+Again, probably wouldn't do this much uh when actually playing the game.
+
+173
+00:11:42,000 --> 00:11:44,680
+More just to admire what's happening.
+
+174
+00:11:44,680 --> 00:11:46,180
+Um
+
+175
+00:11:46,240 --> 00:11:51,000
+Uh that's what we see. Okay, GPU usage is still seeming to mostly be the limiting factor.
+
+176
+00:11:51,000 --> 00:11:54,000
+I was curious on the CPU, but right now I have things paused.
+
+177
+00:11:54,000 --> 00:11:58,320
+I'm going to go to turn the gameplay up to 3x speed, which is the max speed, and I was
+
+178
+00:11:58,320 --> 00:12:03,560
+curious what that would do. Uh so, we did momentarily see the GPU usage drop, which
+
+179
+00:12:03,560 --> 00:12:08,880
+indicated it might have momentarily hit some uh CPU limitation, but now we're back to
+
+180
+00:12:08,880 --> 00:12:15,040
+99% GPU, so indicating that it is still the GPU limiting the performance here, not the
+
+181
+00:12:15,040 --> 00:12:18,660
+uh 5600X CPU.
+
+182
+00:12:18,880 --> 00:12:25,560
+So, uh I do actually wonder if I go all the way down to performance mode DLSS, actually
+
+183
+00:12:25,560 --> 00:12:30,880
+even ultra performance mode. Uh my goal here is to reduce the burden on the GPU and
+
+184
+00:12:30,880 --> 00:12:35,120
+see if we can shift the burden to where the CPU becomes the limiting factor.
+
+185
+00:12:35,120 --> 00:12:37,240
+Uh to see how far the 5600X can go.
+
+186
+00:12:37,240 --> 00:12:42,200
+If this doesn't work, I might put in a more powerful GPU with the same CPU uh to try
+
+187
+00:12:42,200 --> 00:12:45,320
+to find the limits of the 5600X in this game.
+
+188
+00:12:45,320 --> 00:12:48,760
+Okay, so we're now on to ultra performance mode upscaling.
+
+189
+00:12:48,760 --> 00:12:50,260
+Um
+
+190
+00:12:50,880 --> 00:12:53,680
+So, I'm resetting the averages and such.
+
+191
+00:12:53,680 --> 00:12:59,040
+Still looks for the most part like we are GPU limited though, rather than CPU limited.
+
+192
+00:12:59,040 --> 00:13:03,960
+Although, you can see we're getting pretty close on both cuz the CPU cores are nearly
+
+193
+00:13:03,960 --> 00:13:09,640
+maxed out. Um so, I I don't think we'd have much more headroom than this, but it appears
+
+194
+00:13:09,640 --> 00:13:16,760
+to still be uh still be mostly GPU limited as as far as I can
+
+195
+00:13:16,760 --> 00:13:21,020
+tell here. Um okay, so I mean
+
+196
+00:13:21,040 --> 00:13:23,960
+this is not a game where you need a high frame rate to enjoy it.
+
+197
+00:13:23,960 --> 00:13:28,520
+I certainly wouldn't want to be on on ultra performance mode upscaling for actual gameplay.
+
+198
+00:13:28,520 --> 00:13:32,800
+Uh I think quality or maybe balanced is about as far as I'd want to go for 1440p.
+
+199
+00:13:32,800 --> 00:13:35,080
+So, let's try 1440p balanced.
+
+200
+00:13:35,080 --> 00:13:38,440
+Again, it's kind of defaulted to mostly medium settings.
+
+201
+00:13:38,440 --> 00:13:40,700
+Uh seems like we're
+
+202
+00:13:40,840 --> 00:13:44,960
+close to 60 FPS under, you know, spanning around.
+
+203
+00:13:44,960 --> 00:13:51,000
+We dip into the 50s or so. Um seems usable enough.
+
+204
+00:13:51,000 --> 00:13:56,160
+I will see at these say at these medium settings the pop-in on the shadows and such
+
+205
+00:13:56,160 --> 00:14:00,440
+certainly does seem more noticeable than what we were seeing on the uh max settings.
+
+206
+00:14:00,440 --> 00:14:05,800
+But, how is combat? So, >> [laughter] >> let's see if any of my ships have arrived at
+
+207
+00:14:05,800 --> 00:14:10,680
+uh a uh event location. So, okay.
+
+208
+00:14:10,680 --> 00:14:14,280
+So, I'm at a treasury cave. So, I will show you guys what combat looks like in this
+
+209
+00:14:14,280 --> 00:14:17,860
+game. So, you can send ships out on events.
+
+210
+00:14:18,680 --> 00:14:22,320
+And it's a bit more uh so, I'll reset frame rates for combat.
+
+211
+00:14:22,320 --> 00:14:26,800
+But, first of all, you don't need a high frame rate for combat because it is very clearly
+
+212
+00:14:26,800 --> 00:14:30,400
+just like a turn-based kind of card system sort of.
+
+213
+00:14:30,400 --> 00:14:34,360
+So, you you see what the enemy is doing on this side.
+
+214
+00:14:34,360 --> 00:14:39,680
+Um so, they're going to uh attack uh with one to four damage to supplies.
+
+215
+00:14:39,680 --> 00:14:44,800
+You can lose damage on like your ship health, uh your crew, or your supplies.
+
+216
+00:14:44,800 --> 00:14:47,800
+Supplies are used to play your turns.
+
+217
+00:14:47,800 --> 00:14:52,920
+Um and then it'll also uh deal one to four damage to crew.
+
+218
+00:14:52,920 --> 00:14:55,760
+So, then I have these options to choose from.
+
+219
+00:14:55,760 --> 00:15:00,600
+And their effects are also based on a dice roll and certain things that you do can get
+
+220
+00:15:00,600 --> 00:15:03,400
+like uh more dice to roll on your turn.
+
+221
+00:15:03,400 --> 00:15:05,400
+So, that can boost those effects.
+
+222
+00:15:05,400 --> 00:15:08,480
+Uh you have various stats here along with your ship.
+
+223
+00:15:08,480 --> 00:15:12,440
+Um uh your ship stats are affected by the crew members that you get.
+
+224
+00:15:12,440 --> 00:15:17,000
+And like back at your base, certain types of crew with higher stats require certain
+
+225
+00:15:17,000 --> 00:15:20,040
+resources for upkeep, et cetera, that kind of thing.
+
+226
+00:15:20,040 --> 00:15:23,640
+And the captain that you send on your ship also has certain bonuses and things like
+
+227
+00:15:23,640 --> 00:15:26,440
+that. So, that's a bit of how this side of the gameplay works.
+
+228
+00:15:26,440 --> 00:15:31,440
+Um if I uh So, each of these the number on top is like how many supplies it will use
+
+229
+00:15:31,440 --> 00:15:36,120
+to to do this. So, um if this is going to attack my crew, I don't want to lose my crew.
+
+230
+00:15:36,120 --> 00:15:37,560
+So, do I have prevent So, okay.
+
+231
+00:15:37,560 --> 00:15:40,120
+So, this will prevent three to six damage to crew.
+
+232
+00:15:40,120 --> 00:15:42,440
+The three to six is based on the dice roll.
+
+233
+00:15:42,440 --> 00:15:46,680
+Um so, that should most likely protect my crew and also gain some charts.
+
+234
+00:15:46,680 --> 00:15:50,200
+So, in this phase of the battle, I'm trying to gain charts because I'm charting out
+
+235
+00:15:50,200 --> 00:15:54,360
+a treasure cove. If I was in a ship-to-ship battle, it might be more about doing damage
+
+236
+00:15:54,360 --> 00:15:56,640
+to the enemy ship, that kind of thing.
+
+237
+00:15:56,640 --> 00:15:59,600
+Um So, anyway. So, that that that's the idea here.
+
+238
+00:15:59,600 --> 00:16:03,240
+So, I got nine out of 20 uh charts and I protected my crew.
+
+239
+00:16:03,240 --> 00:16:04,760
+They're going to deal damage to my crew.
+
+240
+00:16:04,760 --> 00:16:09,080
+So, I'm going to look for preventing damage to crew while I gain some charts.
+
+241
+00:16:09,080 --> 00:16:12,120
+Um But again, these are costing supplies.
+
+242
+00:16:12,120 --> 00:16:17,240
+So, if you uh lose supplies too far, you can switch from battle actions to support actions,
+
+243
+00:16:17,240 --> 00:16:21,920
+where these are more about um gaining supplies back but at the cost of taking some amount
+
+244
+00:16:21,920 --> 00:16:28,080
+of damage. Um so, that's generally how the uh mission-based gameplay works.
+
+245
+00:16:28,080 --> 00:16:30,760
+So, it's not like super exciting or anything.
+
+246
+00:16:30,760 --> 00:16:33,800
+Uh so far, it hasn't seemed particularly deep.
+
+247
+00:16:33,800 --> 00:16:38,680
+Um Uh it seems like usually there's like a best choice to make.
+
+248
+00:16:38,680 --> 00:16:42,040
+I'm not really paying too much attention right now, but you kind of get the idea.
+
+249
+00:16:42,040 --> 00:16:43,540
+Uh
+
+250
+00:16:45,040 --> 00:16:50,760
+So, you can see there's a these like sort of mildly animated background screens based
+
+251
+00:16:50,760 --> 00:16:54,839
+on what you're doing. But performance-wise, and this is mostly a performance review,
+
+252
+00:16:54,839 --> 00:17:00,880
+you can see that performance in these types of events are actually uh is actually higher
+
+253
+00:17:00,880 --> 00:17:06,600
+than um the performance that you would get uh in the actual like city-building gameplay.
+
+254
+00:17:06,600 --> 00:17:10,760
+So, in other words, from a performance standpoint, you don't really need to worry too
+
+255
+00:17:10,760 --> 00:17:14,959
+much about the uh uh crew situation.
+
+256
+00:17:14,959 --> 00:17:20,720
+Um Sorry, the uh the uh mission-based situation, it's more performant and it's kind
+
+257
+00:17:20,720 --> 00:17:23,319
+of turn-based, so wouldn't worry too much about that.
+
+258
+00:17:23,319 --> 00:17:25,959
+All right, I think I'm actually going to switch hardware now.
+
+259
+00:17:25,959 --> 00:17:31,320
+I want to stay on this Ryzen 5 5600X and put in a higher-end GPU, so we can see what
+
+260
+00:17:31,320 --> 00:17:37,720
+sort of CPU limitations we reach on this kind of, you know, uh 5-year-old mid-range
+
+261
+00:17:37,720 --> 00:17:43,000
+CPU that I think is uh similar to what a lot of people actually have in their systems.
+
+262
+00:17:43,000 --> 00:17:48,160
+Hey, I noticed it actually does tell you it's compiling shaders right down here on that
+
+263
+00:17:48,160 --> 00:17:52,840
+load screen. So, it does give you warning, it's not just noticing the loaded CPU cores,
+
+264
+00:17:52,840 --> 00:17:57,680
+so that's good. Uh anyway, uh this is still the Ryzen 5 5600X, but I've added in an
+
+265
+00:17:57,680 --> 00:18:02,800
+RTX 4070 Super, uh which is more powerful than the 3060 we were using there.
+
+266
+00:18:02,800 --> 00:18:07,600
+The idea here is to do still a somewhat realistic build rather than like pairing the
+
+267
+00:18:07,600 --> 00:18:15,440
+590 with the 5600X, but seeing how CPU limited you might become on this type of a card.
+
+268
+00:18:15,440 --> 00:18:21,000
+Um, so yeah, just trying to see how much uh CPU limitations could happen here.
+
+269
+00:18:21,000 --> 00:18:25,000
+Now, I am going to auto-determine the best graphic settings for this system.
+
+270
+00:18:25,000 --> 00:18:27,720
+I'm just curious what it defaults to.
+
+271
+00:18:27,720 --> 00:18:33,720
+Looks like on this 4070-based system, um I'm wondering if it's just leaving my most
+
+272
+00:18:33,720 --> 00:18:37,960
+recent uh DLSS setting or if it really defaulted to this, cuz I remember on the 3060
+
+273
+00:18:37,960 --> 00:18:43,680
+it was defaulting to DLSS quality, but I'd been using that previously on my um 590.
+
+274
+00:18:43,680 --> 00:18:46,960
+So, anyway, I'm not sure if that's part of the default settings, but it looks like the
+
+275
+00:18:46,960 --> 00:18:53,520
+default uh graphic settings went pretty much up to the maximum other than mesh shadow
+
+276
+00:18:53,520 --> 00:19:00,080
+level of detail uh was left at high uh rather than going up to very high.
+
+277
+00:19:00,080 --> 00:19:05,120
+So, this is at nearly maximum settings, um but starting out with DLSS balanced.
+
+278
+00:19:05,120 --> 00:19:07,860
+Uh again, I have the display set to 1440p.
+
+279
+00:19:08,320 --> 00:19:11,700
+And let's go ahead and load into the game.
+
+280
+00:19:12,040 --> 00:19:18,960
+And get an idea for performance on this CPU and GPU combo cuz like I said I'm I'm interested
+
+281
+00:19:18,960 --> 00:19:22,280
+to see what CPU limits we might hit.
+
+282
+00:19:22,280 --> 00:19:29,040
+Okay, so I am seeing what I thought we might see which is notice my seat my GPU usage
+
+283
+00:19:29,040 --> 00:19:32,040
+is in the 70 something percent range.
+
+284
+00:19:32,040 --> 00:19:37,920
+So this is indicating that the GPU is having to wait around for something else in the
+
+285
+00:19:37,920 --> 00:19:40,600
+system. Now you could call it a CPU limitation.
+
+286
+00:19:40,600 --> 00:19:45,800
+Now we don't see any particular CPU core at 100% right now, but sometimes it could be
+
+287
+00:19:45,800 --> 00:19:49,760
+somewhere in like the cache or like the you know RAM or whatever.
+
+288
+00:19:49,760 --> 00:19:54,720
+The point is the GPU is certainly waiting around for the underlying platform which is
+
+289
+00:19:54,720 --> 00:19:56,300
+a 5600X
+
+290
+00:19:56,520 --> 00:20:00,520
+and a you know 32 GB of DDR4 memory.
+
+291
+00:20:00,520 --> 00:20:05,880
+Let's go into the city here. We can see CPU usage certainly goes up into the 80 something
+
+292
+00:20:05,880 --> 00:20:10,760
+percent range. Now this is still on pause for the actual city movement and stuff.
+
+293
+00:20:10,760 --> 00:20:15,800
+So let's hit play on that. Um see if that has any impact.
+
+294
+00:20:15,800 --> 00:20:19,640
+So yeah, we're certainly CPU limited right now.
+
+295
+00:20:19,640 --> 00:20:24,280
+Again GPU usage down in the 70 to 80% range.
+
+296
+00:20:24,280 --> 00:20:30,280
+Um but the frame rate overall is around 70-ish and the frame time graph doesn't look
+
+297
+00:20:30,280 --> 00:20:35,280
+terrible or anything. I've got the averages going now as I kind of just pan around the
+
+298
+00:20:35,280 --> 00:20:42,320
+city. So yeah, looks like a you know Ryzen 5 5600X you know 5 year old or 5 or
+
+299
+00:20:42,320 --> 00:20:49,160
+6 year old you know mid-range CPU 6 core 12 thread handles the game well enough.
+
+300
+00:20:49,160 --> 00:20:51,680
+I don't think you need a high frame rate in this kind of game.
+
+301
+00:20:51,680 --> 00:20:56,880
+So this certainly seems to be getting us at least you know 60 to 70 FPS.
+
+302
+00:20:56,880 --> 00:21:02,800
+Now my base certainly hasn't you know spanned the entire island yet and there's probably
+
+303
+00:21:02,800 --> 00:21:05,440
+larger map sizes available and things like that.
+
+304
+00:21:05,440 --> 00:21:11,040
+But this is like I said about 8 hours or so of building up a base and, you know, panning
+
+305
+00:21:11,040 --> 00:21:12,840
+around here, things seem okay.
+
+306
+00:21:12,840 --> 00:21:17,400
+And, like I said, this is at pretty much defaulting to max settings on the GPU side
+
+307
+00:21:17,400 --> 00:21:19,840
+of things with that 4070 Super.
+
+308
+00:21:19,840 --> 00:21:20,880
+So, remember how to interpret this.
+
+309
+00:21:20,880 --> 00:21:24,840
+The 4070 Super would be careful capable of even higher frame rates.
+
+310
+00:21:24,840 --> 00:21:27,920
+It's just being held back by the underlying system.
+
+311
+00:21:27,920 --> 00:21:31,640
+So, if I was in this actual situation, if I was actually using this PC, I would back
+
+312
+00:21:31,640 --> 00:21:34,160
+off on the resolution scaling.
+
+313
+00:21:34,160 --> 00:21:38,160
+Uh uh maybe actually even going up to using DLAA.
+
+314
+00:21:38,160 --> 00:21:43,340
+So, using native 1440p with high-quality anti-aliasing.
+
+315
+00:21:43,560 --> 00:21:47,360
+Uh rather than resolution scaling, let's see how it holds up here.
+
+316
+00:21:47,360 --> 00:21:52,680
+So, now we can see the GPU utilization is uh pretty much maxed out.
+
+317
+00:21:52,680 --> 00:21:57,760
+So, now we're seeing the limits of the um of the 4070 Super GPU.
+
+318
+00:21:57,760 --> 00:22:05,000
+So, basically, at maximum settings 1440p or nearly maximum settings 1440p at native
+
+319
+00:22:05,000 --> 00:22:11,980
+resolution using DLAA, which is a heavy, but high-quality native resolution anti-aliasing,
+
+320
+00:22:12,000 --> 00:22:14,040
+uh we can see that we're around 60 FPS.
+
+321
+00:22:14,040 --> 00:22:19,280
+So, to max this game out on the GPU side of things at 1440p, it looks like about a 4070
+
+322
+00:22:19,280 --> 00:22:22,320
+Super level to hit around 60 FPS.
+
+323
+00:22:22,320 --> 00:22:27,320
+Again, remember the screen tearing stuff here is uh a result of the capture not being
+
+324
+00:22:27,320 --> 00:22:31,160
+locked to uh 60. Okay, so that's pretty much that.
+
+325
+00:22:31,160 --> 00:22:35,760
+Now, if I scroll in and, you know, look closely at the uh details.
+
+326
+00:22:35,760 --> 00:22:39,840
+Actually, still looks like we're holding um pretty close to around 60 FPS or so.
+
+327
+00:22:39,840 --> 00:22:43,460
+So, not not too much uh issues there or anything.
+
+328
+00:22:43,840 --> 00:22:47,120
+Um on the VRAM side of things, nothing looks looks too crazy.
+
+329
+00:22:47,120 --> 00:22:50,000
+Looks like we're well below 8 GB of VRAM.
+
+330
+00:22:50,000 --> 00:22:53,320
+So, that doesn't seem to be an issue here uh at this time.
+
+331
+00:22:53,320 --> 00:22:56,880
+So, all right. Uh I think that's pretty good.
+
+332
+00:22:56,880 --> 00:23:00,440
+Uh I think the next thing I'd want to test before we finish up is what about a really
+
+333
+00:23:00,440 --> 00:23:05,160
+low-end system? Actually, looking at the system requirements for the game, the minimum
+
+334
+00:23:05,160 --> 00:23:09,480
+requirement is a GTX 1660 Super, which I don't have.
+
+335
+00:23:09,480 --> 00:23:16,360
+However, I do actually think I still have a 1070 in my closet somewhere, which is very,
+
+336
+00:23:16,360 --> 00:23:20,000
+very similar overall performance to a 1660 Super.
+
+337
+00:23:20,000 --> 00:23:22,460
+So, I think we'll try out the 1070
+
+338
+00:23:22,880 --> 00:23:26,320
+as like a minimum spec for the game and see how that runs.
+
+339
+00:23:26,320 --> 00:23:28,240
+All right, we're on the GTX 1070.
+
+340
+00:23:28,240 --> 00:23:33,360
+Now, I did get a warning about the drivers because the 1070, the 10 series Nvidia cards,
+
+341
+00:23:33,360 --> 00:23:38,760
+they get security updates now with the drivers, but they don't get like game-ready drivers.
+
+342
+00:23:38,760 --> 00:23:43,360
+So, it's potential that we could experience issues that are related to just the drivers
+
+343
+00:23:43,360 --> 00:23:47,840
+being so old on this kind of card, but again, we're kind of testing what this is like
+
+344
+00:23:47,840 --> 00:23:53,080
+on an older PC. So, I'm going to auto determine the graphic settings and we'll see what
+
+345
+00:23:53,080 --> 00:23:58,960
+we get. I still have the monitor set to 1440p, but of course, we can um uh turn down
+
+346
+00:23:58,960 --> 00:24:01,360
+the rendering resolution and all that.
+
+347
+00:24:01,360 --> 00:24:08,400
+Uh like I said, this is around equivalent to the minimum uh GPU on their system requirements.
+
+348
+00:24:08,400 --> 00:24:12,660
+Looking like it's trying to default to medium-ish settings.
+
+349
+00:24:12,680 --> 00:24:19,200
+Um although with the TSR, uh you know, Unreal Engine 5 uh anti-aliasing it can also
+
+350
+00:24:19,200 --> 00:24:24,080
+be used for upscaling, looks like defaulting to the minimum screen resolution.
+
+351
+00:24:24,080 --> 00:24:29,740
+So, medium settings, but we're going to be at very low rendering resolution.
+
+352
+00:24:30,200 --> 00:24:37,840
+Let's go ahead and just load in and see how it looks and plays on these settings.
+
+353
+00:24:37,840 --> 00:24:42,120
+Okay, so I mean, the first thing I notice is that at this low of a rendering resolution,
+
+354
+00:24:42,120 --> 00:24:45,720
+things certainly look um extremely blurry.
+
+355
+00:24:45,720 --> 00:24:50,600
+So, >> [laughter] >> uh very, very blurry, which could even affect gameplay a bit.
+
+356
+00:24:50,600 --> 00:24:54,900
+Uh frame rates though are you know, 40-something-ish,
+
+357
+00:24:55,200 --> 00:25:02,080
+which I think for this type of game, um I could play it at 40-ish FPS.
+
+358
+00:25:02,080 --> 00:25:08,120
+Like it's uh really like there's a lot of just kind of sitting at a very fairly static-looking
+
+359
+00:25:08,120 --> 00:25:11,000
+scene and you just kind of pan the camera a little bit.
+
+360
+00:25:11,000 --> 00:25:17,120
+So, um I would consider the frame rate playable, but the how blurry that is using TSR
+
+361
+00:25:17,120 --> 00:25:20,400
+at that low of a render percent is my problem.
+
+362
+00:25:20,400 --> 00:25:25,160
+Now, whoa, uh accidentally went beyond 100% didn't notice the slider works like that.
+
+363
+00:25:25,160 --> 00:25:27,820
+So, here um
+
+364
+00:25:27,880 --> 00:25:31,220
+let's uh go to like 67%
+
+365
+00:25:31,360 --> 00:25:37,800
+68% uh maybe to avoid memes uh cuz that would be closer to, you know, what you would
+
+366
+00:25:37,800 --> 00:25:40,760
+think of as like quality-level upscaling.
+
+367
+00:25:40,760 --> 00:25:42,260
+However,
+
+368
+00:25:42,480 --> 00:25:49,640
+um using TSR rather than DLSS uh cuz we're on a 10 series card, so no DLSS support.
+
+369
+00:25:49,640 --> 00:25:52,520
+Uh certainly not going to get the same level of image quality.
+
+370
+00:25:52,520 --> 00:25:56,560
+Okay, this gets us to around 30-ish FPS.
+
+371
+00:25:56,560 --> 00:26:02,640
+Now, remember we are on a trying to do a 1440p output, which may be a little bit uh
+
+372
+00:26:02,640 --> 00:26:08,200
+too much. If we swit uh switch to a 1080p output, it might be a little bit more fair
+
+373
+00:26:08,200 --> 00:26:14,300
+for this class of hardware. Uh so, let's find the 1920 by 1080
+
+374
+00:26:14,520 --> 00:26:19,040
+and see if we're doing any better at those settings.
+
+375
+00:26:19,040 --> 00:26:24,640
+Okay, so we're at 1080p but trying to be at 100% rendering resolution and again at kind
+
+376
+00:26:24,640 --> 00:26:28,000
+of those default graphic settings which came out at around medium.
+
+377
+00:26:28,000 --> 00:26:34,720
+So, yeah, it looks like this minimum type of GPU that they had on the system requirements
+
+378
+00:26:34,720 --> 00:26:36,740
+seem to be for
+
+379
+00:26:36,840 --> 00:26:44,960
+30-ish FPS at 1080p medium settings, but certainly not locking to 30 FPS.
+
+380
+00:26:44,960 --> 00:26:49,840
+If I bring this down to let's try like 80% or so resolution, let's see if we can at
+
+381
+00:26:49,840 --> 00:26:53,580
+least stay over 30. Um
+
+382
+00:26:53,640 --> 00:26:57,600
+seems like we we do stay closer to locking 30.
+
+383
+00:26:57,600 --> 00:27:04,400
+It's not perfect. Now, a lot of games I would not even consider playing at 30 FPS, but
+
+384
+00:27:04,400 --> 00:27:10,968
+if you're on a super old hardware and you know, uh it's an Unreal Engine 5 game.
+
+385
+00:27:10,968 --> 00:27:15,440
+>> [laughter] >> Um and this is not the kind of game where you actually need a very
+
+386
+00:27:15,440 --> 00:27:17,920
+high frame rate to play it. This is certainly that.
+
+387
+00:27:17,920 --> 00:27:19,440
+Now, I just realized everything's paused.
+
+388
+00:27:19,440 --> 00:27:23,880
+Let's actually play at 3x speed, but it seems like performance stays about the same.
+
+389
+00:27:23,880 --> 00:27:28,720
+So, I think it's really the simulation work on the CPU that maybe goes up a bit as you
+
+390
+00:27:28,720 --> 00:27:31,000
+uh get everything going into motion.
+
+391
+00:27:31,000 --> 00:27:37,840
+Um so, yeah, seems like 30-ish FPS at a little at upscaled 1080p output.
+
+392
+00:27:37,840 --> 00:27:43,240
+Now, if we did turn everything down all the way to just uh let's just do everything
+
+393
+00:27:43,240 --> 00:27:46,529
+down to minimums. >> [laughter]
+
+394
+00:27:46,600 --> 00:27:48,680
+>> Oh, we can just turn off shadows.
+
+395
+00:27:48,680 --> 00:27:52,640
+We can just uh really destroy the visual quality.
+
+396
+00:27:52,640 --> 00:27:56,240
+But, I'm guessing we will get uh quite a bit of performance out of it.
+
+397
+00:27:56,240 --> 00:27:58,720
+I'll try to go back up to 100% resolution.
+
+398
+00:27:58,720 --> 00:28:02,780
+So, can we at least do native 1080p?
+
+399
+00:28:02,840 --> 00:28:06,200
+Um but at minimum settings, see what that gets us.
+
+400
+00:28:06,200 --> 00:28:10,360
+So, yeah, you can tell the the shadows and things are basically just gone.
+
+401
+00:28:10,360 --> 00:28:12,760
+Um but we're back to around 40 or so FPS.
+
+402
+00:28:12,760 --> 00:28:18,720
+So, I mean, there's a lot of scalability here to run the game on the lower-end hardware,
+
+403
+00:28:18,720 --> 00:28:22,620
+but you certainly lose a lot of the visual appeal.
+
+404
+00:28:22,640 --> 00:28:27,320
+And I'm not chasing like amazing frame rates, but like I said, this is is pretty old
+
+405
+00:28:27,320 --> 00:28:30,360
+uh hardware and all that. So, all right.
+
+406
+00:28:30,360 --> 00:28:34,400
+I think we ran through a good number of kind of systems, get an idea for the overall
+
+407
+00:28:34,400 --> 00:28:38,280
+feel of the game. Like I said, uh I'm enjoying it.
+
+408
+00:28:38,280 --> 00:28:39,600
+I'm actually going to keep playing here.
+
+409
+00:28:39,600 --> 00:28:43,920
+I've got that like one more turn kind of um feel out of it for sure.
+
+410
+00:28:43,920 --> 00:28:48,320
+So, I will keep playing it. Uh hopefully you guys have some idea of how PC performance
+
+411
+00:28:48,320 --> 00:28:51,520
+looks on a variety of hardware now, and I hope you guys found the video useful and or
+
+412
+00:28:51,520 --> 00:28:54,580
+interesting, and have an excellent day.
+

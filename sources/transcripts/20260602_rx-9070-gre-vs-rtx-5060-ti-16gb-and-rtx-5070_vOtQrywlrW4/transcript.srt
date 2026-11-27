@@ -1,0 +1,1340 @@
+1
+00:00:00,160 --> 00:00:04,560
+AMD is launching the 9070 GRE to the global market.
+
+2
+00:00:04,560 --> 00:00:08,240
+It's been available in the China region for around a year.
+
+3
+00:00:08,240 --> 00:00:14,160
+It's a 12 gigabyte product with a cut down compute unit and memory bandwidth uh compared
+
+4
+00:00:14,160 --> 00:00:19,680
+to the other 9070 cards which also are 16 GB versus the 12 on the GRE.
+
+5
+00:00:19,680 --> 00:00:26,800
+Now, AMD wants to heavily market this as an alternative to Nvidia's 5060 Ti 16 GB version.
+
+6
+00:00:26,800 --> 00:00:32,800
+And to be fair, that is its closest price competitor going by the 9070 GRE's promised
+
+7
+00:00:32,800 --> 00:00:37,680
+MSRP of 550, which for the sake of a day one review, I have to just kind of say that's
+
+8
+00:00:37,680 --> 00:00:42,239
+what they say it'll cost and we'll have to see how it plays out in the actual market.
+
+9
+00:00:42,239 --> 00:00:47,039
+Now, the problem though isn't the 5060Ti 16 GB.
+
+10
+00:00:47,039 --> 00:00:48,879
+It does do well in that matchup.
+
+11
+00:00:48,879 --> 00:00:56,079
+I have it averaging 19% faster than the 5060 Ti 16 GB in my testing with the worst
+
+12
+00:00:56,079 --> 00:01:01,840
+result for the 9070 GRE just being in a path tracing test in Cyberpunk 2077 where the
+
+13
+00:01:01,840 --> 00:01:05,920
+5060Ti really wasn't getting a high enough frame rate where I would really recommend
+
+14
+00:01:05,920 --> 00:01:12,720
+using those settings anyway. No, the problem for the 970 GRE is if you compare it against
+
+15
+00:01:12,720 --> 00:01:19,759
+Nvidia's RTX 5070, which like the GRE has 12 GB of VRAM,
+
+16
+00:01:19,759 --> 00:01:24,000
+although it does cost a bit more than the 9070 GRE.
+
+17
+00:01:24,000 --> 00:01:29,920
+In this matchup, the GRE gets a few wins, but they're very rare, and on average, the
+
+18
+00:01:29,920 --> 00:01:34,320
+5070 is definitely faster, although it costs more.
+
+19
+00:01:34,320 --> 00:01:38,479
+Uh here's how it breaks down as a percentage difference in all of the tests that I ran
+
+20
+00:01:38,479 --> 00:01:44,079
+here. My tests are all focusing on either games uh big games from 2026 or some of the
+
+21
+00:01:44,079 --> 00:01:48,560
+biggest games from 2025. So I test the latest games and I test a variety of graphics
+
+22
+00:01:48,560 --> 00:01:52,720
+settings uh at 1440p both native and with upscaling.
+
+23
+00:01:52,720 --> 00:01:57,840
+I always do the maximum preset native and with upscaling and I do the uh like a a setting
+
+24
+00:01:57,840 --> 00:02:02,880
+or two down on the presets native and with upscaling in most of the tests here.
+
+25
+00:02:02,880 --> 00:02:04,079
+That's kind of what you're looking at.
+
+26
+00:02:04,079 --> 00:02:08,399
+On average, I had the 5070 5% faster using the geomine.
+
+27
+00:02:08,399 --> 00:02:11,280
+It had a uh outlier result of path tracing.
+
+28
+00:02:11,280 --> 00:02:17,760
+That was a 43% lead. And actually, the 5070 was fast enough there where it was usable
+
+29
+00:02:17,760 --> 00:02:22,319
+with balanced upscaling on the RT Overdrive preset in Cyberpunk 2077.
+
+30
+00:02:22,319 --> 00:02:25,680
+It was averaging about 60 FPS in the built-in benchmark.
+
+31
+00:02:25,680 --> 00:02:28,959
+Now, there's some areas of the game that are a little more demanding than the built-in
+
+32
+00:02:28,959 --> 00:02:31,599
+benchmark, but it was a usable setting.
+
+33
+00:02:31,599 --> 00:02:36,160
+Now AMD generally does well in Call of Duty and that's where I saw the GRE get its biggest
+
+34
+00:02:36,160 --> 00:02:41,519
+leads at 10 and 11%. Uh in in uh various settings in that game.
+
+35
+00:02:41,519 --> 00:02:47,280
+Now again in the actual market the pricing on these competitors uh does have the uh
+
+36
+00:02:47,280 --> 00:02:53,360
+5060 Ti 16 GB is the closerric competitor coming in at $570 for its lower price models
+
+37
+00:02:53,360 --> 00:02:54,560
+and then it goes up from there.
+
+38
+00:02:54,560 --> 00:02:58,000
+And again, the GRE is meant to be 550.
+
+39
+00:02:58,000 --> 00:03:05,280
+And the RTX 5070 is coming in at about $600 for its lowest price models
+
+40
+00:03:05,280 --> 00:03:09,180
+and more commonly is available closer to $630.
+
+41
+00:03:09,280 --> 00:03:14,640
+I'll be honest, I'd been seeing it coming in at $ 630 for a long time, and these $600
+
+42
+00:03:14,640 --> 00:03:19,680
+priced options seem to have shown up right as they were promising this launch.
+
+43
+00:03:19,680 --> 00:03:26,720
+So, uh, was this actually a direct, uh, you know, pricing, uh, correction or or, you
+
+44
+00:03:26,720 --> 00:03:29,200
+know, specifically targeted at the GRE?
+
+45
+00:03:29,200 --> 00:03:35,040
+That's a question. So, uh, we might look at like $600 or $630 and kind of analyze both
+
+46
+00:03:35,040 --> 00:03:38,959
+of those options uh, from a value perspective here.
+
+47
+00:03:38,959 --> 00:03:45,360
+Uh, so let's take a look at how this breaks down in kind of the average uh, differences.
+
+48
+00:03:45,360 --> 00:03:52,640
+So, if we look at this up against the 5060 Ti 16 GB, which is its closest priced competitor,
+
+49
+00:03:52,640 --> 00:03:58,159
+uh we're seeing that the GRE is priced at 96% of the price.
+
+50
+00:03:58,159 --> 00:04:05,040
+It's 19% faster. So, if you then divide the performance ratio by the price ratio, you
+
+51
+00:04:05,040 --> 00:04:08,159
+get the price toerformance ratio.
+
+52
+00:04:08,159 --> 00:04:15,500
+And basically we see that the GRE is offering about 23% better performance per dollar
+
+53
+00:04:15,519 --> 00:04:22,560
+uh than the 5060Ti 16 GB. Although it does have less VRAM, but it has more
+
+54
+00:04:22,560 --> 00:04:24,960
+performance and a slightly lower price.
+
+55
+00:04:24,960 --> 00:04:30,639
+Uh when looking at it against the RTX 5070, we'll take two different pricings into account.
+
+56
+00:04:30,639 --> 00:04:35,040
+The most common price I've seen on the lowest models for the 5070 recently has been
+
+57
+00:04:35,040 --> 00:04:36,540
+$630.
+
+58
+00:04:36,720 --> 00:04:42,479
+And if I look at it that way, then 550 uh compared to 630 means that the GRE is priced
+
+59
+00:04:42,479 --> 00:04:46,240
+at about 87% of the price of a 5070.
+
+60
+00:04:46,240 --> 00:04:52,800
+And if I look at the performance ratio, it reaches about 95% of the performance on average.
+
+61
+00:04:52,800 --> 00:05:00,160
+Which means if we divide those, we see that the GRE offers about 9% better uh performance
+
+62
+00:05:00,160 --> 00:05:07,199
+per dollar as a value ratio. Now, we could also look at it based on the current lowest
+
+63
+00:05:07,199 --> 00:05:12,000
+pricing I'm seeing right now, which does have some 5070s at $600.
+
+64
+00:05:12,000 --> 00:05:14,000
+Like I said, that's not typical.
+
+65
+00:05:14,000 --> 00:05:18,000
+I've been over the last few months monitoring pricing ever since everything went way
+
+66
+00:05:18,000 --> 00:05:23,039
+up with the V when uh you know, RAM pricing went up and 630 has been much more common.
+
+67
+00:05:23,039 --> 00:05:29,520
+But today, which is uh on May 30th, I'm filming this and this video can go live on June
+
+68
+00:05:29,520 --> 00:05:31,120
+1st, I believe, is when you'll see it.
+
+69
+00:05:31,120 --> 00:05:33,120
+So, there's a couple of days in between.
+
+70
+00:05:33,120 --> 00:05:37,520
+So maybe something changes in the meantime, but I am seeing some $600 available.
+
+71
+00:05:37,520 --> 00:05:42,960
+So if we look at it that way, 550 out of 600 is about 92% of the price.
+
+72
+00:05:42,960 --> 00:05:46,400
+Uh and then like I said, it reaches about 95% of the performance.
+
+73
+00:05:46,400 --> 00:05:52,560
+So if we divide the performance per dollar, uh get that ratio, that's about 4% better
+
+74
+00:05:52,560 --> 00:05:58,720
+uh performance per dollar. Now, while it is better either by 4% or 9% depending on which
+
+75
+00:05:58,720 --> 00:06:02,960
+price number you take into account for the 5070, and all of this is assuming that the
+
+76
+00:06:02,960 --> 00:06:06,560
+9070 GRE actually hits its $550 price point.
+
+77
+00:06:06,560 --> 00:06:12,319
+Uh, that basically means also here they're both 12 GB cards, so that's not really advantage
+
+78
+00:06:12,319 --> 00:06:17,120
+either way. Although Nvidia does tend to be slightly more efficient with its VRAM usage,
+
+79
+00:06:17,120 --> 00:06:20,560
+so there could be edge cases where that helps it out.
+
+80
+00:06:20,560 --> 00:06:27,280
+Um, but anyway, uh, it's not a huge performance per dollar advantage for the 9070 GRE
+
+81
+00:06:27,280 --> 00:06:32,800
+against the 5070. And that's a downside because Nvidia has the mind share leadership,
+
+82
+00:06:32,800 --> 00:06:37,120
+the market share leadership, and quite frankly does have a better feature set.
+
+83
+00:06:37,120 --> 00:06:42,880
+DLSS is better than FSR, even if FSR has been coming a long way.
+
+84
+00:06:42,880 --> 00:06:46,080
+Uh, more games have DLSS support.
+
+85
+00:06:46,080 --> 00:06:52,400
+uh Nvidia's frame generation situation has better frame pacing and supports bigger multiples
+
+86
+00:06:52,400 --> 00:06:58,080
+like uh the actual image quality of the DLSS upscaling against FSR upscaling is still
+
+87
+00:06:58,080 --> 00:07:03,039
+a little bit of an edge for DLSS even if FSR4.1 has come a long way.
+
+88
+00:07:03,039 --> 00:07:09,520
+So, for all of those reasons, I would easily pay an extra 9% uh to get an otherwise
+
+89
+00:07:09,520 --> 00:07:14,319
+equivalent same VRAM, you know, slightly more performance, you know, you get you get
+
+90
+00:07:14,319 --> 00:07:21,840
+the idea, right? So, in general, once AMD can hit a 20 to 30% performance
+
+91
+00:07:21,840 --> 00:07:26,639
+per dollar advantage, I start to lean in the direction of the AMD GPU, especially if
+
+92
+00:07:26,639 --> 00:07:29,360
+they offer like more VRAM or something like that.
+
+93
+00:07:29,360 --> 00:07:35,520
+But when they're this close, I just I can't really recommend uh you know, saving a tiny
+
+94
+00:07:35,520 --> 00:07:41,360
+bit of money to get the 9070 GRE instead of a 5070 when the 5070 on average is faster
+
+95
+00:07:41,360 --> 00:07:44,400
+and with a better feature set and has the same amount of VRAM.
+
+96
+00:07:44,400 --> 00:07:47,360
+And if you're really going to compare it, Nvidia tends to be a little more efficient
+
+97
+00:07:47,360 --> 00:07:52,319
+on its VRAM uh compression or however it's taking advantage of it when I look at them
+
+98
+00:07:52,319 --> 00:07:58,400
+uh tested side by side. So, that's really most of my thoughts here when it comes down
+
+99
+00:07:58,400 --> 00:08:04,720
+to the 9070 GRE. It does provide a significant uh you significantly better performance
+
+100
+00:08:04,720 --> 00:08:09,599
+per dollar compared to the 5060 Ti 16 GB, but that's like the worst performance per
+
+101
+00:08:09,599 --> 00:08:13,199
+dollar card in Nvidia's uh lineup in this price point.
+
+102
+00:08:13,199 --> 00:08:17,680
+And the 5070 just makes a lot more sense anyway when comparing the two.
+
+103
+00:08:17,680 --> 00:08:21,360
+So, that's the problem is I would just buy the 5070 instead.
+
+104
+00:08:21,360 --> 00:08:26,240
+Now, I also prepared some sideby-side footage if you want to see how all of these tests
+
+105
+00:08:26,240 --> 00:08:31,440
+actually played out. Uh, so one thing you'll notice is I also have some tests that aren't
+
+106
+00:08:31,440 --> 00:08:36,399
+even on these bar graphs because there are some games that uh I don't like this by the
+
+107
+00:08:36,399 --> 00:08:41,120
+way, but it is what it is. There are some games that have launched this year, big games
+
+108
+00:08:41,120 --> 00:08:45,519
+with path tracing modes that just don't let you enable them on AMD GPUs.
+
+109
+00:08:45,519 --> 00:08:47,040
+That's what you're seeing here.
+
+110
+00:08:47,040 --> 00:08:51,920
+So, uh, path tracing in Resident Evil Reququum 1440p max plus path tracing with DLSS
+
+111
+00:08:51,920 --> 00:08:55,519
+balance. The 5070 is kind of usable at 51 FPS.
+
+112
+00:08:55,519 --> 00:09:00,160
+It's also pushing up against its 12 GB VRAMm uh, you know, buffer.
+
+113
+00:09:00,160 --> 00:09:02,160
+Some people might play this way.
+
+114
+00:09:02,160 --> 00:09:04,000
+Uh, some people might prefer not to.
+
+115
+00:09:04,000 --> 00:09:09,200
+In a single player game, I could see, you know, this being considered somewhat usable
+
+116
+00:09:09,200 --> 00:09:13,120
+to some people, even if a lot of people would chase a higher frame rate.
+
+117
+00:09:13,120 --> 00:09:16,399
+And again, just not an option that you get on the 9070 GRE.
+
+118
+00:09:16,399 --> 00:09:21,519
+If we go to the otherwise maxed out settings with 1440p max plus RT high rather than
+
+119
+00:09:21,519 --> 00:09:26,880
+path tracing at native resolution, the 9070 GRE and the 5070 are basically tied at 50
+
+120
+00:09:26,880 --> 00:09:30,959
+and 49 FPS with the 5060 Ti at 44.
+
+121
+00:09:30,959 --> 00:09:35,120
+The 12 GB cards seem to be struggling here compared to the card with 16.
+
+122
+00:09:35,120 --> 00:09:39,839
+So, this does seem to be a situation where you're going over 12 GB of VRAM.
+
+123
+00:09:39,839 --> 00:09:43,519
+And I think that's why the two 12 gigabyte cards basically tie is because they're both
+
+124
+00:09:43,519 --> 00:09:50,000
+having to slow down and uh access system memory uh in 1440p max settings are too high.
+
+125
+00:09:50,000 --> 00:09:54,880
+So the same ones we were just at but enabling DLSS and FSR4 at the balanced settings.
+
+126
+00:09:54,880 --> 00:10:02,399
+Uh we now see the 5070 taking the lead at 95 fps, the GRE at 87 and the 5060 Ti 16 GB
+
+127
+00:10:02,399 --> 00:10:07,040
+at 75. So starting to hit more of what you would expect kind of from their relative
+
+128
+00:10:07,040 --> 00:10:10,800
+performance differentials. All of them giving you a good experience here.
+
+129
+00:10:10,800 --> 00:10:15,279
+But again, the 5070 uh is giving the best result.
+
+130
+00:10:15,279 --> 00:10:21,279
+Now, if you want to play at the normal settings, which uh uh also with RT turned off,
+
+131
+00:10:21,279 --> 00:10:24,880
+but at native resolution, all these GPUs are doing good job.
+
+132
+00:10:24,880 --> 00:10:31,440
+Uh 84 FPS on the 5060 Ti 16 GB, but the GRE is 27% faster at 107.
+
+133
+00:10:31,440 --> 00:10:35,680
+And the 5070 is only a little bit ahead, basically tied, but a little bit ahead with
+
+134
+00:10:35,680 --> 00:10:42,880
+the GRE at 109 FPS. So again, up against the 5060 Ti, the GRE
+
+135
+00:10:42,880 --> 00:10:46,880
+is looking pretty good here. But compared with the 5070, it's like, eh.
+
+136
+00:10:46,880 --> 00:10:50,959
+Uh, now if we switch over to Pragmata, another big release from this year, this is another
+
+137
+00:10:50,959 --> 00:10:55,600
+game that offers a path tracing mode for uh Nvidia users and doesn't allow you to enable
+
+138
+00:10:55,600 --> 00:10:59,760
+it for anybody else, which again is a game practice that I don't support.
+
+139
+00:10:59,760 --> 00:11:02,880
+I don't like that this is the case, but it is the case.
+
+140
+00:11:02,880 --> 00:11:06,079
+And the 5070 actually averages 59 FPS in my test.
+
+141
+00:11:06,079 --> 00:11:09,600
+Although the more open areas, like you're seeing right here, can average into the lower
+
+142
+00:11:09,600 --> 00:11:14,160
+50s. It's pretty usable for a single player experience if you choose to go that route
+
+143
+00:11:14,160 --> 00:11:18,720
+for maximum visual quality. Also, the path tracing does look significantly better than
+
+144
+00:11:18,720 --> 00:11:20,640
+the ray tracing in this game.
+
+145
+00:11:20,640 --> 00:11:24,959
+Now, if we do turn off path tracing and just look at ray tracing at native resolution
+
+146
+00:11:24,959 --> 00:11:30,000
+at 1440p, we're seeing uh the 5060Ti hit 77 FPS.
+
+147
+00:11:30,000 --> 00:11:34,720
+The GRE is 30% faster at 100 and the 5070 is basically tied but technically winning
+
+148
+00:11:34,720 --> 00:11:40,160
+at 101 FPS. So, again, another situation where the GRE is looking pretty great against
+
+149
+00:11:40,160 --> 00:11:46,079
+the 5060 Ti. Uh but the 5070 pulls a little bit ahead and offers, you know, more supported
+
+150
+00:11:46,079 --> 00:11:52,079
+features in the game. If we kick on balance level upscaling on that same preset uh with
+
+151
+00:11:52,079 --> 00:11:57,680
+DLSS and FSR4 is supported here and FSR4 is looking really good in the sidebysides.
+
+152
+00:11:57,680 --> 00:12:04,399
+It holds up very well. Uh we see the GRE 23% ahead of the 5060 Ti at 129 FPS versus
+
+153
+00:12:04,399 --> 00:12:08,639
+105, but the 5070 is in the lead at 132.
+
+154
+00:12:08,639 --> 00:12:12,480
+Again, not a mind-blowing difference over the GRE, but it is winning.
+
+155
+00:12:12,480 --> 00:12:14,880
+It does cost a little bit more though.
+
+156
+00:12:14,880 --> 00:12:20,000
+Now, if we look at the balanced preset at native resolution, balanced is the name of
+
+157
+00:12:20,000 --> 00:12:21,519
+the graphics preset in the game.
+
+158
+00:12:21,519 --> 00:12:26,160
+It's not using upscaling. And this also turns ray tracing off.
+
+159
+00:12:26,160 --> 00:12:33,200
+Uh, we now see the GRE at 114 FPS, putting it 25% ahead of the 5060Ti 16 GB, which is
+
+160
+00:12:33,200 --> 00:12:39,600
+hitting 91 FPS. The 5070 is in the lead at 118 FPS.
+
+161
+00:12:39,600 --> 00:12:42,880
+So, again, 4 FPS lead over the 9070 GRE.
+
+162
+00:12:42,880 --> 00:12:45,040
+It's not a ton, but it is winning.
+
+163
+00:12:45,040 --> 00:12:50,880
+Uh, we could also kick on balanced level upscaling with DLSS and FSR4 on that same balanced
+
+164
+00:12:50,880 --> 00:12:55,680
+preset. Uh, and now we're seeing 118 FPS on the 5060 Ti.
+
+165
+00:12:55,680 --> 00:13:01,760
+Uh, the GRE is hitting 148 FPS, putting it 25% ahead of the 5060 Ti.
+
+166
+00:13:01,760 --> 00:13:07,200
+And actually now it is 2 FPS ahead of the 5070, which is hitting 146.
+
+167
+00:13:07,200 --> 00:13:12,320
+So, you know, the upscaling, the FSR and the DLSS, they don't always have exactly the
+
+168
+00:13:12,320 --> 00:13:17,360
+same, you know, even uh performance hit uh comparative to each other.
+
+169
+00:13:17,360 --> 00:13:21,040
+So, sometimes, uh, you know, you can see the lead swing a bit when you're upscaling,
+
+170
+00:13:21,040 --> 00:13:23,920
+which is one reason why I test it, cuz a lot of people do use upscaling when playing
+
+171
+00:13:23,920 --> 00:13:29,360
+the game. Uh, a path tracing test that actually will allow you to enable it on AMD GPUs
+
+172
+00:13:29,360 --> 00:13:36,000
+is Cyberpunk 2077, where the GRE hits 42 FPS, which uh only leaves it at 89% of the
+
+173
+00:13:36,000 --> 00:13:38,240
+5060 Ti, which is hitting 47.
+
+174
+00:13:38,240 --> 00:13:41,600
+And the 5070 is actually very usable here at 60 FPS.
+
+175
+00:13:41,600 --> 00:13:45,600
+Also, the image quality looks way better on the Nvidia GPUs because they have ray reconstruction
+
+176
+00:13:45,600 --> 00:13:50,880
+in this game, which is AMD's ray regeneration is not supported there uh in Cyberpunk.
+
+177
+00:13:50,880 --> 00:13:55,279
+Uh, one of the biggest releases of the year is Fortza Horizon 6 at its maximum settings
+
+178
+00:13:55,279 --> 00:13:58,160
+at native resolution. Extreme plus RT.
+
+179
+00:13:58,160 --> 00:14:05,360
+Uh, the GRE is 9% ahead of the 5060Ti at 48 versus 44 and the 5070 is at 52.
+
+180
+00:14:05,360 --> 00:14:07,120
+Uh, putting it in the lead here.
+
+181
+00:14:07,120 --> 00:14:10,480
+So, we're seeing all of the GPUs a little more compressed against each other.
+
+182
+00:14:10,480 --> 00:14:15,839
+And there's some signs that we might be up against a 12 GB VRAM barrier.
+
+183
+00:14:15,839 --> 00:14:18,639
+Uh, but it's really really borderline.
+
+184
+00:14:18,639 --> 00:14:24,160
+If we kick on DLSS and FSR4 at the balanced settings, uh, but otherwise sticking to
+
+185
+00:14:24,160 --> 00:14:29,519
+the Extreme Plum preset, uh, we see all the GPUs a lot more performant now.
+
+186
+00:14:29,519 --> 00:14:36,560
+74 FPS on the GRE, putting it 9% ahead of the 5060Ti, but the 5070 is hitting 81 FPS.
+
+187
+00:14:36,560 --> 00:14:42,079
+So, it is definitely noticeably faster uh, in this test, although all of them are very,
+
+188
+00:14:42,079 --> 00:14:46,160
+very usable here. Again, all of these GPUs, by the way, I think are very usable on a
+
+189
+00:14:46,160 --> 00:14:49,920
+1440p monitor. whichever one you get, you can see that they are doing well, all of them
+
+190
+00:14:49,920 --> 00:14:53,760
+in all of the latest games. Um, but it's again trying to hunt down so which one are
+
+191
+00:14:53,760 --> 00:14:56,000
+you going to buy if they all have a pretty similar price.
+
+192
+00:14:56,000 --> 00:15:00,880
+Uh, 1440p extreme without any ray tracing but at the native resolution is 93 FPS on
+
+193
+00:15:00,880 --> 00:15:06,880
+the GRE which puts it 18% ahead of the 5060Ti and actually exactly matches the performance
+
+194
+00:15:06,880 --> 00:15:11,680
+of the 5070 in this test. Both of those hitting 93.
+
+195
+00:15:11,680 --> 00:15:15,279
+So evenly matched there when we turned off the ray tracing.
+
+196
+00:15:15,279 --> 00:15:19,600
+Uh, so looks like the RT in this game may have uh been a little more Nvidia favored
+
+197
+00:15:19,600 --> 00:15:21,519
+compared to AMD since when we turned it off.
+
+198
+00:15:21,519 --> 00:15:25,440
+The uh the GRE kind of pulled ahead relative to the Nvidia GPUs.
+
+199
+00:15:25,440 --> 00:15:31,519
+Kicking on FSR4 and DLSS for at the balanced preset gets the GRE up to 110 FPS, putting
+
+200
+00:15:31,519 --> 00:15:35,680
+it 11% faster than the 5060 Ti, which is at 99.
+
+201
+00:15:35,680 --> 00:15:38,880
+And the 5070 is coming in at 113.
+
+202
+00:15:38,880 --> 00:15:42,639
+So again, pretty close to the GRE, but a little bit ahead.
+
+203
+00:15:42,639 --> 00:15:46,160
+Uh again, all of them getting very very high frame rates here.
+
+204
+00:15:46,160 --> 00:15:48,959
+So good experience on all of them for sure.
+
+205
+00:15:48,959 --> 00:15:54,480
+In Crimson Desert, the maximum settings, even using DLSS and FSR4 at the balance setting,
+
+206
+00:15:54,480 --> 00:15:58,079
+when you turn on ray reconstruction or ray regeneration in this game, it turns on like
+
+207
+00:15:58,079 --> 00:16:02,720
+a hidden upgraded uh ray tracing setting, which is very demanding.
+
+208
+00:16:02,720 --> 00:16:08,240
+And uh in combination with the otherwise maxed out cinematic preset at 1440p, none of
+
+209
+00:16:08,240 --> 00:16:09,839
+the GPUs do really well here.
+
+210
+00:16:09,839 --> 00:16:16,800
+It's 39 uh versus 34 uh putting 15% lead for the GRE against the 5060Ti, but the 5070
+
+211
+00:16:16,800 --> 00:16:19,199
+is furthest in the lead at 44.
+
+212
+00:16:19,199 --> 00:16:23,440
+Uh if we just go to the native resolution at the ultra preset, which by the way does
+
+213
+00:16:23,440 --> 00:16:24,800
+still include some ray tracing.
+
+214
+00:16:24,800 --> 00:16:28,079
+It's just not that hidden extra heavy ray tracing setting.
+
+215
+00:16:28,079 --> 00:16:33,519
+Um now we're seeing 65 fps on the GRE, which puts it 16% ahead of the 5060Ti, which
+
+216
+00:16:33,519 --> 00:16:38,880
+is getting 56, but the 5070 takes a a bigger lead at 73 FPS.
+
+217
+00:16:38,880 --> 00:16:43,120
+This is one of the games that give a little bit more of a lead to Nvidia relative to
+
+218
+00:16:43,120 --> 00:16:47,040
+AMD uh compared to a lot of the other games that we're testing.
+
+219
+00:16:47,040 --> 00:16:51,759
+And that's just how it is. Game byame, engine by engine, sometimes uh one GPU vendor
+
+220
+00:16:51,759 --> 00:16:57,839
+or the other kind of outperforms compared to the average results at uh DLSS and FSR4
+
+221
+00:16:57,839 --> 00:16:59,279
+balanced on the Ultra preset.
+
+222
+00:16:59,279 --> 00:17:04,319
+We're seeing 86 FPS on the GRE, putting it 23% ahead of the 70 FPS that I'm seeing on
+
+223
+00:17:04,319 --> 00:17:10,720
+the 5060 Ti 16 GB. and the 5070 is furthest in the lead at 90 frames per second.
+
+224
+00:17:10,720 --> 00:17:16,559
+So again, not like a huge advantage for the 5070, but it definitely is the one taking
+
+225
+00:17:16,559 --> 00:17:19,360
+the lead here um in this game.
+
+226
+00:17:19,360 --> 00:17:24,640
+Now looking at Call of Duty Black Ops 7 at 1440p native resolution, but the preset name
+
+227
+00:17:24,640 --> 00:17:31,039
+is balanced. Uh we're seeing 198 FPS on the GRE, putting it 38% ahead of the 5060 Ti,
+
+228
+00:17:31,039 --> 00:17:36,000
+and it's also noticeably ahead of the 5070 here, uh which is hitting 178 FPS.
+
+229
+00:17:36,000 --> 00:17:38,960
+Uh this is pretty normal for Call of Duty.
+
+230
+00:17:38,960 --> 00:17:45,200
+Call of Duty tends to overperform on AMD relative to Nvidia uh compared to like the
+
+231
+00:17:45,200 --> 00:17:49,760
+average result you typically see typically see across a wide variety of games.
+
+232
+00:17:49,760 --> 00:17:51,919
+But it's a game played by a lot of people.
+
+233
+00:17:51,919 --> 00:17:54,000
+So it makes sense to show the results here.
+
+234
+00:17:54,000 --> 00:18:00,160
+DLSS and FSR4 balanced uh on the balanced preset push it up to 217 FPS on the GRE putting
+
+235
+00:18:00,160 --> 00:18:04,559
+it 35% ahead of the 5060 Ti which is at 161 FPS.
+
+236
+00:18:04,559 --> 00:18:07,440
+and the 5070 is hitting 193 FPS.
+
+237
+00:18:07,440 --> 00:18:12,880
+So again, you can hit high frame rates on all of these GPUs, but the AMD GPU does have
+
+238
+00:18:12,880 --> 00:18:15,600
+a standout performance in this particular game.
+
+239
+00:18:15,600 --> 00:18:20,400
+So if this is one you play a lot, uh you might factor that into your decision-making.
+
+240
+00:18:20,400 --> 00:18:26,080
+Battlefield 6, on the other hand, does seem to be um a good showing for the 5070 relative
+
+241
+00:18:26,080 --> 00:18:29,600
+to the GRE. Uh the GRE is hitting 84 FPS.
+
+242
+00:18:29,600 --> 00:18:34,559
+The 5060 Ti has a nice result at 69, but the GRE is 22% ahead.
+
+243
+00:18:34,559 --> 00:18:38,559
+And the 5070 hits 92 frames per second.
+
+244
+00:18:38,559 --> 00:18:42,960
+Um, so again, 92 versus 84. It's not a mindblowing difference, but it is one of the
+
+245
+00:18:42,960 --> 00:18:45,520
+larger leads we've seen for the 5070.
+
+246
+00:18:45,520 --> 00:18:50,880
+And again, just um, uh, if you're playing Battlefield 6 most of the time, you might
+
+247
+00:18:50,880 --> 00:18:55,919
+take that into account. uh you know uh if we kick on the balanced level upscaling uh
+
+248
+00:18:55,919 --> 00:19:02,960
+for DLSS and FSR on the overkill preset here uh the 9070 GRE hits 115 FPS putting
+
+249
+00:19:02,960 --> 00:19:06,880
+it 17% ahead of the 5060Ti 16 GB.
+
+250
+00:19:06,880 --> 00:19:11,120
+Uh and the 5070 on the other hand reaches 129 FPS.
+
+251
+00:19:11,120 --> 00:19:17,280
+So again uh pretty uh good lead here for the 5070 at least relative to what we've been
+
+252
+00:19:17,280 --> 00:19:22,480
+seeing in most of the games. Um, one of the more noticeable advantages at 1440p medium
+
+253
+00:19:22,480 --> 00:19:25,360
+settings, things kind of contract a little bit.
+
+254
+00:19:25,360 --> 00:19:32,000
+Uh, and we see the GRE at 140 versus 110 on the 5060 Ti, giving it a 27% lead.
+
+255
+00:19:32,000 --> 00:19:37,440
+And the 5070 hits 145 FPS. So, it is still beating the GRE, but not by as wide of a
+
+256
+00:19:37,440 --> 00:19:40,400
+percentage differential as we saw at the overkill settings.
+
+257
+00:19:40,400 --> 00:19:44,240
+By the way, this is another reason why I like to test out more than one graphics preset
+
+258
+00:19:44,240 --> 00:19:47,919
+in games because a lot of times people don't play at the maximum preset.
+
+259
+00:19:47,919 --> 00:19:52,559
+And I've noticed in a lot of games, different presets actually scale differently between
+
+260
+00:19:52,559 --> 00:19:56,559
+GPUs and GPU vendors. Um, so that's one reason why I like to test that.
+
+261
+00:19:56,559 --> 00:19:57,840
+Again, same thing with upscaling.
+
+262
+00:19:57,840 --> 00:20:01,280
+So looking at that here on the medium preset with DLSS, and I forgot to mention it,
+
+263
+00:20:01,280 --> 00:20:03,760
+but FSR balanced. I didn't type the FSR out there.
+
+264
+00:20:03,760 --> 00:20:10,480
+Whatever. 177 FPS versus 5060 Ti hitting 144, so 23% lead for the GRE.
+
+265
+00:20:10,480 --> 00:20:17,600
+And the 5070 hits 185 FPS. Uh, so in Battlefield 6, it does seem like the
+
+266
+00:20:17,600 --> 00:20:21,679
+uh Nvidia GPUs take a bit um more of a lead than they do in some other games.
+
+267
+00:20:21,679 --> 00:20:26,320
+Thought I'd test out another popular and fairly recent, so could be a little more graphically
+
+268
+00:20:26,320 --> 00:20:31,520
+demanding uh multiplayer title with Marvel Rivals at 1440p ultra settings.
+
+269
+00:20:31,520 --> 00:20:38,000
+We see 68 FPS on the GRE uh versus 55 on the 5060 Ti, 24% lead for the GRE, and the
+
+270
+00:20:38,000 --> 00:20:43,679
+5070 hits 71 FPS. So, not a huge lead over the GRE, but it is technically winning.
+
+271
+00:20:43,679 --> 00:20:46,880
+Now, I didn't test out upscaling in this game head-to-head here.
+
+272
+00:20:46,880 --> 00:20:51,360
+I actually did test it, but when looking at my footage, I realized I think I had accidentally
+
+273
+00:20:51,360 --> 00:20:55,120
+enabled FSR3 rather than FSR4 on my GRE.
+
+274
+00:20:55,120 --> 00:21:00,320
+And I didn't have time to retest it uh in time to get this video out as a day one review.
+
+275
+00:21:00,320 --> 00:21:04,320
+So, I took out the upscaling results on this particular head-to-head because FSR3 does
+
+276
+00:21:04,320 --> 00:21:08,559
+perform differently than FSR4, and I didn't want to have that mess up the results.
+
+277
+00:21:08,559 --> 00:21:15,600
+1440p medium settings was 105 FPS versus 87 on the 5060Ti, giving the GRE a 21% advantage.
+
+278
+00:21:15,600 --> 00:21:22,480
+And the 5070 hit 118 frames per second, uh, which is noticeably faster than the GRE.
+
+279
+00:21:22,480 --> 00:21:28,320
+Uh, in last year's game of the year at 1440p epic settings, none of the GPUs are doing
+
+280
+00:21:28,320 --> 00:21:30,400
+a great job at native resolution.
+
+281
+00:21:30,400 --> 00:21:37,440
+the GRE hitting 46 FPS, putting it 24% faster than the 37 FPS on the 5060Ti
+
+282
+00:21:37,440 --> 00:21:40,720
+16 gigabyte, and the 5070 hits 48.
+
+283
+00:21:40,720 --> 00:21:43,280
+So, 2 FPS faster than the GRE.
+
+284
+00:21:43,280 --> 00:21:45,600
+Not a mind-blowing lead or anything like that.
+
+285
+00:21:45,600 --> 00:21:48,880
+But I also don't think I would be using these settings since all of them are reaching
+
+286
+00:21:48,880 --> 00:21:54,480
+fairly low frame rates. Using DLSS and FSR4 at the balanced preset, and I'm glad this
+
+287
+00:21:54,480 --> 00:21:59,679
+game does have FSR4 now. At launch, there was no FSR of any kind supported in the game.
+
+288
+00:21:59,679 --> 00:22:02,799
+Uh although it did have XCSS if I remember correctly.
+
+289
+00:22:02,799 --> 00:22:05,520
+Anyway, uh DLSS FSR4 balance.
+
+290
+00:22:05,520 --> 00:22:09,120
+We're seeing 76 FPS versus 5060Ti at 64.
+
+291
+00:22:09,120 --> 00:22:12,559
+So 19% lead for the GRE. 5070 at 78.
+
+292
+00:22:12,559 --> 00:22:15,679
+And all of them are now well comfortably over 60 FPS.
+
+293
+00:22:15,679 --> 00:22:19,679
+And this would be a very reasonable way to actually play the game on these GPUs.
+
+294
+00:22:19,679 --> 00:22:24,320
+Now, if you prefer to play at native resolution, the medium preset gets very similar
+
+295
+00:22:24,320 --> 00:22:28,400
+performance to what we saw from the epic preset with balanced upscaling.
+
+296
+00:22:28,400 --> 00:22:30,780
+Uh we're seeing 65,77
+
+297
+00:22:30,799 --> 00:22:38,400
+and 82 FPS respectively. The GRE is getting 18% lead over the 5060Ti and the 5070
+
+298
+00:22:38,400 --> 00:22:42,559
+again at 82 FPS compared to 77 FPS on the GRE.
+
+299
+00:22:42,559 --> 00:22:46,000
+Not a mind-blowing lead, but it is definitely a lead.
+
+300
+00:22:46,000 --> 00:22:49,360
+And if you really want a high refresh rate experience, you could play at the medium
+
+301
+00:22:49,360 --> 00:22:52,000
+preset and use balanced level upscaling.
+
+302
+00:22:52,000 --> 00:22:55,200
+Again, DLSS and FSR4 supported here.
+
+303
+00:22:55,200 --> 00:23:02,720
+Uh, and we're seeing 113 FPS from the GRE, which is 12% faster than the 5060Ti at 101.
+
+304
+00:23:02,720 --> 00:23:07,840
+And the 5070 is hitting 119. I did notice that all of the results kind of compressed
+
+305
+00:23:07,840 --> 00:23:12,000
+in here a little bit. So, it's possible we're starting to see uh somewhat of a system
+
+306
+00:23:12,000 --> 00:23:15,760
+limitation or something like that uh kind of mix into it there.
+
+307
+00:23:15,760 --> 00:23:20,720
+So again, uh you can look at the side by sides of of all of the results and everything
+
+308
+00:23:20,720 --> 00:23:26,720
+um and make the comparisons, but I really kind of led the video with the final conclusion.
+
+309
+00:23:26,720 --> 00:23:34,240
+Uh the final conclusion is that the 9070 GRE is noticeably faster and provides significantly
+
+310
+00:23:34,240 --> 00:23:41,520
+better value than its closest priced Nvidia competitor, which is the 5060Ti 16 GB.
+
+311
+00:23:41,520 --> 00:23:47,919
+It's on average 19% faster and costs slightly less, although basically the same price.
+
+312
+00:23:47,919 --> 00:23:52,640
+That is if the promised MSRP is what we end up seeing on the actual market.
+
+313
+00:23:52,640 --> 00:23:58,559
+But the uh elephant in the room is that the 5070 doesn't cost all that much more once
+
+314
+00:23:58,559 --> 00:24:00,960
+you're already spending this kind of money.
+
+315
+00:24:00,960 --> 00:24:07,760
+And in that matchup, the GRE just uh, you know, averages uh averages slower.
+
+316
+00:24:07,760 --> 00:24:13,679
+The 5070 is averaging 5% faster in my testing, but many of the results are closer to
+
+317
+00:24:13,679 --> 00:24:20,720
+10% faster. And in uh feature sets like path tracing, the 5070 isn't great for path
+
+318
+00:24:20,720 --> 00:24:23,360
+tracing, but it's also not unusable.
+
+319
+00:24:23,360 --> 00:24:27,760
+And in those situations, it gets significantly better results.
+
+320
+00:24:27,760 --> 00:24:33,760
+And just in general, the Nvidia feature set is just noticeably better in most cases.
+
+321
+00:24:33,760 --> 00:24:40,720
+And so with that being said, on the actual market, if I could uh spend a little bit
+
+322
+00:24:40,720 --> 00:24:47,039
+more and get a 5070 instead of the 9070 GRE, I do think it would be worth it to do so.
+
+323
+00:24:47,039 --> 00:24:54,080
+But if my absolute maximum budget did hold me to cards like the um uh
+
+324
+00:24:54,080 --> 00:25:01,360
+you know the the 5060 Ti 16 GB from Nvidia uh versus the um uh
+
+325
+00:25:01,360 --> 00:25:05,679
+9070 GRE. So, in other words, if you had to choose between these two that are at the
+
+326
+00:25:05,679 --> 00:25:11,840
+closest match in price, the 9070 GRE is a better option than the 5060Ti 16 GB.
+
+327
+00:25:11,840 --> 00:25:16,320
+It's just if you can spend a little bit more to get the 5070, I I do think it's worth
+
+328
+00:25:16,320 --> 00:25:20,799
+doing it to get that little additional performance uh and the Nvidia feature set at
+
+329
+00:25:20,799 --> 00:25:23,039
+exactly the same VRAMm capacity.
+
+330
+00:25:23,039 --> 00:25:24,880
+All right, that's my overall thoughts here.
+
+331
+00:25:24,880 --> 00:25:30,799
+If you want a head-to-head against uh AMD's lineup, I am planning on doing uh some head-to-heads
+
+332
+00:25:30,799 --> 00:25:36,960
+uh against like the 9070, maybe the 960 uh XT16 GB, things like that.
+
+333
+00:25:36,960 --> 00:25:41,520
+And I've been doing some other head-to-head comparisons of these kind of mid-range GPUs
+
+334
+00:25:41,520 --> 00:25:44,960
+as well. So, you could look at the channel for those things and stay tuned for more.
+
+335
+00:25:44,960 --> 00:25:50,140
+Uh, hope you guys found the video useful andor interesting and you have an excellent
+

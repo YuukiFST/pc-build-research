@@ -1,0 +1,1028 @@
+1
+00:00:00,320 --> 00:00:06,160
+It's official, the Assassin's Creed Black Flag remake called Resynced is launching on
+
+2
+00:00:06,160 --> 00:00:13,240
+July 9th including on PC and it looks like the game has been entirely rebuilt
+
+3
+00:00:13,240 --> 00:00:19,560
+in the latest version of Ubisoft's Anvil engine and that should come with tons of major
+
+4
+00:00:19,560 --> 00:00:22,360
+graphical updates. There's also some gameplay changes.
+
+5
+00:00:22,360 --> 00:00:26,160
+I will have the official post source in the video description.
+
+6
+00:00:26,160 --> 00:00:28,720
+But this channel is mostly about PC stuff.
+
+7
+00:00:28,720 --> 00:00:33,360
+So let's look at the graphical and technological enhancements and then look at the PC
+
+8
+00:00:33,360 --> 00:00:37,560
+system requirements. So they are saying that it is built from the ground up on the latest
+
+9
+00:00:37,560 --> 00:00:44,240
+evolution of Ubisoft's proprietary Anvil engine used in Assassin's Creed Shadows.
+
+10
+00:00:44,240 --> 00:00:50,280
+So Assassin's Creed Shadows looked really nice as and it had a really interactive physics-based
+
+11
+00:00:50,280 --> 00:00:55,640
+environment. All of that so it was pretty impressive from a technical standpoint.
+
+12
+00:00:55,640 --> 00:00:59,600
+Although there is a performance cost that comes along with that.
+
+13
+00:00:59,600 --> 00:01:05,080
+This does include ray-traced lighting with global illumination and reflections.
+
+14
+00:01:05,080 --> 00:01:11,880
+Now it does support a fallback for the lighting if you're on a GPU that doesn't have
+
+15
+00:01:11,880 --> 00:01:14,080
+a hardware ray-tracing acceleration.
+
+16
+00:01:14,080 --> 00:01:18,740
+So like a GTX 1660 is listed as the minimum requirements.
+
+17
+00:01:18,760 --> 00:01:23,120
+So you can run the game and this is similar to Assassin's Creed Shadows where there's
+
+18
+00:01:23,120 --> 00:01:28,500
+a fallback for hardware that doesn't have ray-traced acceleration.
+
+19
+00:01:28,560 --> 00:01:32,680
+Now they're saying optimized performance with 60 FPS options on consoles.
+
+20
+00:01:32,680 --> 00:01:35,760
+But if you want to turn up some of the ray-tracing features etc.
+
+21
+00:01:35,760 --> 00:01:39,280
+on consoles, they do drop below 60 FPS.
+
+22
+00:01:39,280 --> 00:01:44,400
+And graphic assets are built from the ground up to support micro polygon and physically
+
+23
+00:01:44,400 --> 00:01:50,320
+based rendering pipelines. So micro polygon is kind of like I understand this has been
+
+24
+00:01:50,320 --> 00:01:55,840
+pretty similar to what like Unreal Engine does with their Nanite system.
+
+25
+00:01:55,840 --> 00:01:58,840
+But this is you know obviously not using Unreal Engine 5.
+
+26
+00:01:58,840 --> 00:02:03,960
+It's using the Anvil engine. So, it's the idea that it should be able to scale the level
+
+27
+00:02:03,960 --> 00:02:11,040
+of detail uh pretty much with infinite accuracy as needed rather than having like specifically
+
+28
+00:02:11,040 --> 00:02:15,280
+popping in different levels of detail for those uh assets.
+
+29
+00:02:15,280 --> 00:02:20,120
+And they will have a fully modernized water at rendering and simulation.
+
+30
+00:02:20,120 --> 00:02:25,600
+Also, later they mentioned things about like uh real-time time of day and weather effects
+
+31
+00:02:25,600 --> 00:02:31,080
+and things like that, making the uh being out there on the sea uh have the Caribbean
+
+32
+00:02:31,080 --> 00:02:33,680
+become a character in its own right.
+
+33
+00:02:33,680 --> 00:02:38,280
+Uh anyway, the point is there is a lot more destructibility, physics, all sorts of things.
+
+34
+00:02:38,280 --> 00:02:41,600
+So, this does seem like a pretty major update to the game.
+
+35
+00:02:41,600 --> 00:02:47,120
+Uh looks like it's really rebuilding stuff rather than just um you know, doing a minor
+
+36
+00:02:47,120 --> 00:02:49,640
+update to what was already there.
+
+37
+00:02:49,640 --> 00:02:53,000
+And now we have the PC system requirements.
+
+38
+00:02:53,000 --> 00:02:56,920
+Now, when we take a look at this, it's going to be important to notice a couple of things.
+
+39
+00:02:56,920 --> 00:03:02,480
+Number one, I wish they had updated uh updated uploaded a higher resolution version
+
+40
+00:03:02,480 --> 00:03:03,920
+of the system requirements list.
+
+41
+00:03:03,920 --> 00:03:06,120
+It's a little bit pixelated looking.
+
+42
+00:03:06,120 --> 00:03:13,000
+Other than that, though, I would say note that they are using upscaling in this chart.
+
+43
+00:03:13,000 --> 00:03:16,480
+Now, first I was going to be annoyed and say that they just said, "Oh, it's using dynamic
+
+44
+00:03:16,480 --> 00:03:21,920
+resolution." and then doesn't tell us, but then further down, it mentions the the upscaler
+
+45
+00:03:21,920 --> 00:03:29,320
+preset. So, you can see that the minimum settings are for 1080p 30 FPS output
+
+46
+00:03:29,320 --> 00:03:36,600
+at the low visual preset, but with balanced upscaling to hit that 1080p output.
+
+47
+00:03:36,600 --> 00:03:38,320
+That's how I would read that.
+
+48
+00:03:38,320 --> 00:03:45,880
+And to get there, they're saying that you could use a GTX 1660 or RX 5500 XT or
+
+49
+00:03:45,880 --> 00:03:52,520
+Intel Arc A, not B, 580. Now, notice that they're kind of putting an asterisk on the
+
+50
+00:03:52,520 --> 00:03:59,200
+standard ray tracing. So, the idea here is that this would be software-based ray tracing
+
+51
+00:03:59,200 --> 00:04:04,940
+or precomputed lighting as a fallback compared to the hardware-accelerated
+
+52
+00:04:06,360 --> 00:04:10,840
+ray tracing that you'd be using on the GPUs that are capable of doing that.
+
+53
+00:04:10,840 --> 00:04:17,920
+Cuz the GTX 1660 and the RX 5500 XT are not capable of hardware-accelerated ray tracing.
+
+54
+00:04:17,920 --> 00:04:22,840
+Now, if you're somebody who doesn't have one of the specific GPUs being listed, you
+
+55
+00:04:22,840 --> 00:04:26,400
+might be like, "Well, where does that leave me?" So, another source I'll put in the
+
+56
+00:04:26,400 --> 00:04:29,960
+video description is the TechPowerUp relative performance chart.
+
+57
+00:04:29,960 --> 00:04:34,919
+In this, you click on the GPU that's listed in the systems requirements chart, like
+
+58
+00:04:34,919 --> 00:04:40,360
+the GTX 1660, and now we can not only get information about that GPU, but we can see
+
+59
+00:04:40,360 --> 00:04:45,480
+how it generally compares performance-wise to other GPUs.
+
+60
+00:04:45,480 --> 00:04:52,160
+So, the GTX 1660, like how does that compare to that 5500 XT that we just saw it listed
+
+61
+00:04:52,160 --> 00:04:57,480
+next to? Well, generally the 5500 XT, according to this chart, is within about 88% of
+
+62
+00:04:57,480 --> 00:05:01,400
+the performance. In other words, they're in a similar ballpark.
+
+63
+00:05:01,400 --> 00:05:05,480
+Remember, systems requirements charts are not benchmarks saying that these get exactly
+
+64
+00:05:05,480 --> 00:05:09,200
+the same performance. They're saying that they're going to fall roughly into the same
+
+65
+00:05:09,200 --> 00:05:14,880
+performance tier. Also, in specific games, in specific engines, uh sometimes it would
+
+66
+00:05:14,880 --> 00:05:18,880
+fall off of what is the typical result being shown in this chart.
+
+67
+00:05:18,880 --> 00:05:21,500
+Where does Intel's A580
+
+68
+00:05:21,520 --> 00:05:27,200
+fall in this as well? Well, the A580 is generally about 43% more performant than the
+
+69
+00:05:27,200 --> 00:05:33,640
+GTX 1660. So, that's actually a pretty wide variance within GPUs in here.
+
+70
+00:05:33,640 --> 00:05:37,440
+Now, that could mean that they perform similarly in this game, but like I said, it can
+
+71
+00:05:37,440 --> 00:05:41,320
+also mean that there's just a lot of variance there, and these are the GPUs that they
+
+72
+00:05:41,320 --> 00:05:49,200
+tested from Nvidia, AMD, and Intel, and they were around 30 FPS at 1080p low settings,
+
+73
+00:05:49,200 --> 00:05:54,480
+but it's possible that the weakest one here is like right barely hugging that 30 FPS
+
+74
+00:05:54,480 --> 00:05:56,480
+average and falling below it.
+
+75
+00:05:56,480 --> 00:06:02,040
+Uh whereas maybe something like the Arc A580 is actually more at like 40-ish FPS, but
+
+76
+00:06:02,040 --> 00:06:04,680
+they would still put it in this general category.
+
+77
+00:06:04,680 --> 00:06:07,720
+That's how we interpret system requirements charts.
+
+78
+00:06:07,720 --> 00:06:15,200
+Now, notice they say that your CPU should also be at least an i7 8700K or Ryzen 5 3600.
+
+79
+00:06:15,200 --> 00:06:20,160
+Ryzen 5 3600 is similar in gaming performance to what you'd get out of the the CPUs
+
+80
+00:06:20,160 --> 00:06:23,200
+in like a PlayStation 5 or an Xbox.
+
+81
+00:06:23,200 --> 00:06:26,600
+Uh so, that's kind of I think why they're targeting that.
+
+82
+00:06:26,600 --> 00:06:30,000
+Now, notice they're saying that it could get you 30 FPS, but these CPUs would probably
+
+83
+00:06:30,000 --> 00:06:37,200
+like be over 30 FPS, but uh in fact, the Ryzen 5 3600 is even still listed for
+
+84
+00:06:37,200 --> 00:06:43,760
+60 FPS. Although, they're saying that the 8700K might not be good enough and they're
+
+85
+00:06:43,760 --> 00:06:45,860
+jumping up to a 10600K.
+
+86
+00:06:46,160 --> 00:06:52,080
+So, there's some questions on um whether that 8700K is good enough for 60 FPS.
+
+87
+00:06:52,080 --> 00:06:57,720
+Now, honestly, if the 3600 can get you to uh 60-ish FPS, I would imagine that this one's
+
+88
+00:06:57,720 --> 00:07:02,280
+not not too far off of that, but anyway, that's what we get out of the system requirements
+
+89
+00:07:02,280 --> 00:07:05,400
+chart. Now, it'd be it'll be nice to benchmark the game when it launches, but we can't
+
+90
+00:07:05,400 --> 00:07:10,840
+do that yet. Now, if you want to get 60 FPS and move up from the low settings to the
+
+91
+00:07:10,840 --> 00:07:15,720
+medium settings, and now have standard ray tracing actually do hardware accelerated
+
+92
+00:07:15,720 --> 00:07:20,680
+ray tracing, but you're still relying on balanced level upscaling to get there, they're
+
+93
+00:07:20,680 --> 00:07:26,800
+now moving up to cards like the RTX 3060 12 GB or an 8 GB GPU should be fine cuz they're
+
+94
+00:07:26,800 --> 00:07:33,900
+also listing the RX 6600XT 8 GB, and there's also the Intel Arc B580.
+
+95
+00:07:34,280 --> 00:07:40,800
+So, uh if we go back to this 1660, which was our baseline before, we can now go up and
+
+96
+00:07:40,800 --> 00:07:46,560
+see if we can find these GPUs, but also remember your GPU could be somewhere in here.
+
+97
+00:07:46,560 --> 00:07:50,640
+This is where you could spot yours if it's not one of the ones specifically being listed.
+
+98
+00:07:50,640 --> 00:07:56,400
+So like if you have an RTX 3050, you're closer to the minimum spec rather than that
+
+99
+00:07:56,400 --> 00:07:59,320
+recommended, you know, 1080p 60 spec.
+
+100
+00:07:59,320 --> 00:08:03,880
+If we climb, you know, if you have a card like a 1080, that's actually, you know, doing
+
+101
+00:08:03,880 --> 00:08:09,480
+okay here. 2060, you're still short of the recommendation, but not by much.
+
+102
+00:08:09,480 --> 00:08:17,000
+And now we're jumping up to like there's that 6600 XT and the RTX 3060 12 GB.
+
+103
+00:08:17,000 --> 00:08:22,960
+So that's about a 60-something percent performance jump in order to double the frame
+
+104
+00:08:22,960 --> 00:08:24,960
+rate and increase graphic settings.
+
+105
+00:08:24,960 --> 00:08:31,520
+Interesting. So in other words, that to me is a sign that these cards that are listed
+
+106
+00:08:31,520 --> 00:08:36,919
+at 30 FPS might actually be getting closer to 40-ish FPS.
+
+107
+00:08:36,919 --> 00:08:40,039
+And then they're just not really getting you to 60.
+
+108
+00:08:40,039 --> 00:08:44,039
+And so to get to 60, you don't need a true doubling of performance.
+
+109
+00:08:44,039 --> 00:08:49,920
+That's how I would read this chart and how often times system requirements charts work.
+
+110
+00:08:49,920 --> 00:08:51,520
+Anyway, so that's getting you there.
+
+111
+00:08:51,520 --> 00:08:54,960
+I'm going to set these as the baseline now, so you can get an idea of what other GPUs
+
+112
+00:08:54,960 --> 00:08:59,640
+would be similar in performance to cards like the 3060 12 GB.
+
+113
+00:08:59,640 --> 00:09:05,240
+Well, again, that 6600 XT that they listed is generally pretty neck and neck on performance.
+
+114
+00:09:05,240 --> 00:09:08,560
+Although when ray tracing is involved, sometimes it falls further behind.
+
+115
+00:09:08,560 --> 00:09:13,880
+Interestingly, these are listed as um still being roughly similar performance in this
+
+116
+00:09:13,880 --> 00:09:18,960
+game. The Arc B580 is generally more powerful than a 3060, but not by a lot.
+
+117
+00:09:18,960 --> 00:09:23,080
+Here we're seeing about a 17% average performance increase.
+
+118
+00:09:23,080 --> 00:09:28,020
+This would also be similar to if you had an RTX 5050 or an RTX 2080.
+
+119
+00:09:28,160 --> 00:09:34,560
+Radeon RX 7600, 2070 Super, 1080 Ti, Arc A770, these are all in this kind of ballpark,
+
+120
+00:09:34,560 --> 00:09:39,320
+and you could kind of go down a little bit as well to like a 2070, RX 6600.
+
+121
+00:09:39,320 --> 00:09:42,720
+You're in a similar kind of performance tier here.
+
+122
+00:09:42,720 --> 00:09:50,040
+Okay, so what if you wanted to get 1440p 60 FPS at high visual preset, still
+
+123
+00:09:50,040 --> 00:09:52,000
+using the standard ray tracing though.
+
+124
+00:09:52,000 --> 00:09:57,960
+There is a higher setting. But now notice they're also reducing the reliance on upscaling.
+
+125
+00:09:57,960 --> 00:10:02,840
+It's now going to quality level upscaling as opposed to balanced.
+
+126
+00:10:02,840 --> 00:10:09,160
+And also with the higher output at 1440p, uh quality level upscaling from newer upscalers
+
+127
+00:10:09,160 --> 00:10:16,360
+like uh DLSS 4, uh FSR 4, uh quality level upscaling 1440p generally looks really
+
+128
+00:10:16,360 --> 00:10:21,800
+good. So, um less reliant on upscaling, higher output, higher graphic settings, still
+
+129
+00:10:21,800 --> 00:10:27,520
+standard ray tracing. Now, one thing to note is they are asking for a higher end CPU,
+
+130
+00:10:27,520 --> 00:10:32,960
+jumping up to the 11600K, which is generally not much more performant than the 10600K.
+
+131
+00:10:32,960 --> 00:10:38,240
+But the Ryzen 5 5600X is generally uh noticeably faster than a 3600.
+
+132
+00:10:38,240 --> 00:10:40,600
+So, that is increasing that a little bit.
+
+133
+00:10:40,600 --> 00:10:45,000
+So, keep an eye on the CPU. We'll have to test it out in actual gameplay and see how
+
+134
+00:10:45,000 --> 00:10:50,920
+important that is. Uh but the GPUs are jumping up considerably to the 3080, uh which
+
+135
+00:10:50,920 --> 00:10:56,120
+is a 10 GB car card, or the 6800XT from AMD, which is 16 GB card.
+
+136
+00:10:56,120 --> 00:10:58,440
+So, it looks like 10 GB would be fine.
+
+137
+00:10:58,440 --> 00:11:01,560
+Unclear if eight would still be fine or not.
+
+138
+00:11:01,560 --> 00:11:04,880
+Maybe these settings at this resolution is too much.
+
+139
+00:11:04,880 --> 00:11:09,320
+Um Now, how does that go uh you know, performance-wise?
+
+140
+00:11:09,320 --> 00:11:13,080
+Well, if we leave this 3060 as the baseline, we can go ahead and scroll up.
+
+141
+00:11:13,080 --> 00:11:19,080
+Maybe you'll spot your GPU along the way, scrolling past cards like even a 2080 Ti or
+
+142
+00:11:19,080 --> 00:11:20,620
+a 560,
+
+143
+00:11:20,680 --> 00:11:27,160
+uh past the 9060 XT, past the 3070 Ti, past the 560 Ti even.
+
+144
+00:11:27,160 --> 00:11:31,240
+Remember, the 3080 is getting a little old now, but it's still more raw performance
+
+145
+00:11:31,240 --> 00:11:33,520
+than a 560 Ti. So, keep that in mind.
+
+146
+00:11:33,520 --> 00:11:37,680
+It's also pretty neck and neck with cards like a 4070.
+
+147
+00:11:37,680 --> 00:11:40,720
+So, I'm going to set the 3080 as the baseline now.
+
+148
+00:11:40,720 --> 00:11:46,280
+So, the 3080, uh which was a pretty high-end GPU, but launched back in 2020, so it is
+
+149
+00:11:46,280 --> 00:11:50,120
+getting to uh close to 6 years old now at this point.
+
+150
+00:11:50,120 --> 00:11:54,600
+Uh but, like I said, it's a bit older, but still very competitive with a 4070.
+
+151
+00:11:54,600 --> 00:11:57,800
+Even a 4070 Super is not much more powerful.
+
+152
+00:11:57,800 --> 00:12:01,360
+Um the 3080TI wasn't even that much more powerful, either.
+
+153
+00:12:01,360 --> 00:12:04,000
+And even the 3090 wasn't that much more powerful.
+
+154
+00:12:04,000 --> 00:12:08,720
+So, back in the 30 series, the 80 class cards were near the top of the line.
+
+155
+00:12:08,720 --> 00:12:11,240
+The 90 class wasn't much more powerful.
+
+156
+00:12:11,240 --> 00:12:16,960
+So, do keep that in mind. Even new cards like the 5070 aren't that much more powerful.
+
+157
+00:12:16,960 --> 00:12:19,140
+Same thing with like a 4070TI.
+
+158
+00:12:19,440 --> 00:12:24,640
+And 9070, okay, we're starting to get into like 26% more powerful, but we're not like
+
+159
+00:12:24,640 --> 00:12:28,440
+worlds apart here. So, that's the kind of performance we're talking about when we talk
+
+160
+00:12:28,440 --> 00:12:34,000
+about a 3080. Also pretty close performance with a 7800 XT and a 6800 XT.
+
+161
+00:12:34,000 --> 00:12:37,280
+Remember, the 6800 XT was the one that was actually listed.
+
+162
+00:12:37,280 --> 00:12:42,480
+Now, 6800 XT generally is pretty close to the performance of a 3080 when there's not
+
+163
+00:12:42,480 --> 00:12:46,240
+heavy ray tracing involved. There's some ray tracing involved here, but they're still
+
+164
+00:12:46,240 --> 00:12:47,560
+listing them in the same class.
+
+165
+00:12:47,560 --> 00:12:52,680
+That's a sign that it's probably not like uh super demanding ray tracing.
+
+166
+00:12:52,680 --> 00:12:58,120
+And the big downside of the 6800 XT here would be that it doesn't support FSR 4.
+
+167
+00:12:58,120 --> 00:13:01,880
+Now, the game does, uh but this card doesn't.
+
+168
+00:13:01,880 --> 00:13:03,720
+So, that's kind of the downside here.
+
+169
+00:13:03,720 --> 00:13:06,100
+Cards like a bit less
+
+170
+00:13:07,480 --> 00:13:11,000
+raw performance, but usually better when ray tracing is involved.
+
+171
+00:13:11,000 --> 00:13:14,160
+That might catch up, and then you'd have that FSR 4 support.
+
+172
+00:13:14,160 --> 00:13:16,080
+So, you wouldn't be too far off here.
+
+173
+00:13:16,080 --> 00:13:21,800
+So, those are the kinds of uh GPUs we'd be thinking about for 1440p high settings with
+
+174
+00:13:21,800 --> 00:13:26,000
+the standard ray tracing and quality upscaling involved.
+
+175
+00:13:26,000 --> 00:13:30,160
+The biggest advantage for the 3080 here, I think, being that with upscaling involved,
+
+176
+00:13:30,160 --> 00:13:35,760
+uh newer DLSS versions are going to put in a lot of work here from a image quality perspective.
+
+177
+00:13:35,760 --> 00:13:39,720
+Now, that brings us uh to the extreme setting.
+
+178
+00:13:39,720 --> 00:13:45,480
+Now, they jump all the way up to 4K 60 at the ultra preset, jumping up from high to
+
+179
+00:13:45,480 --> 00:13:50,680
+ultra, and the ray tracing is going from standard to extended.
+
+180
+00:13:50,680 --> 00:13:54,840
+I believe the extended ray tracing um adds is where they start getting the ray traced
+
+181
+00:13:54,840 --> 00:13:58,680
+reflections, and I think some of the other features could be higher quality and stuff
+
+182
+00:13:58,680 --> 00:14:02,200
+like that, too. So, there's a lot jumping up here.
+
+183
+00:14:02,200 --> 00:14:06,560
+Uh now, they're jumping all the way to a 4090 or a 7900 XTX.
+
+184
+00:14:06,560 --> 00:14:11,840
+Whoa. Okay, first of all, that's a bit of a weird pairing, especially when we're talking
+
+185
+00:14:11,840 --> 00:14:14,160
+about heavy ray tracing involved.
+
+186
+00:14:14,160 --> 00:14:19,560
+And they're also mentioning only quality upscaling, which at 4K, honestly, often times
+
+187
+00:14:19,560 --> 00:14:22,720
+I would go to balanced to performance mode, especially if we're talking about newer
+
+188
+00:14:22,720 --> 00:14:25,640
+upscalers like DLSS 4 or FSR 4.
+
+189
+00:14:25,640 --> 00:14:30,040
+So, there's a lot of room to upscale more aggressively here.
+
+190
+00:14:30,040 --> 00:14:35,120
+So, I would say that if you don't have these, but you were planning on playing at 4K,
+
+191
+00:14:35,120 --> 00:14:39,520
+I mean, maybe upscale a little more aggressively and slightly turn down the ray tracing,
+
+192
+00:14:39,520 --> 00:14:41,120
+and you're probably going to be fine.
+
+193
+00:14:41,120 --> 00:14:45,720
+Now, let's also look at this pairing, 7900 XTX versus 4090.
+
+194
+00:14:45,720 --> 00:14:47,760
+If we look at that performance-wise.
+
+195
+00:14:47,760 --> 00:14:50,280
+Okay, so we got the 3080 as the baseline.
+
+196
+00:14:50,280 --> 00:14:55,100
+Let's go up. We can see we're passing cards like the 4070 Ti, 9070,
+
+197
+00:14:55,160 --> 00:15:01,560
+uh 9070 XT, and then that's getting into pretty close performance to a 7900 XTX.
+
+198
+00:15:01,560 --> 00:15:03,320
+So, I'm going to set that as the baseline now.
+
+199
+00:15:03,320 --> 00:15:09,600
+Now, the 7900 XTX 24 GB card, it is very powerful, came out in 2022, near the end of
+
+200
+00:15:09,600 --> 00:15:16,720
+the year. Now, this, raw performance-wise, is within the same ballpark as newer GPUs
+
+201
+00:15:16,720 --> 00:15:21,520
+from AMD like the 9070 XT, uh newer GPUs like the 5070 Ti.
+
+202
+00:15:21,520 --> 00:15:23,520
+These are all in the same kind of performance tier.
+
+203
+00:15:23,520 --> 00:15:26,480
+Same thing as like a 4080 or 4080 Super.
+
+204
+00:15:26,480 --> 00:15:29,880
+Even the 5080 wasn't a big performance jump here.
+
+205
+00:15:29,880 --> 00:15:33,320
+So, we're not too far off that performance ballpark.
+
+206
+00:15:33,320 --> 00:15:36,240
+Notice the 4090 though is a bit of a jump.
+
+207
+00:15:36,240 --> 00:15:39,500
+Generally 30% more powerful.
+
+208
+00:15:39,520 --> 00:15:41,440
+And that's usually in rasterized performance.
+
+209
+00:15:41,440 --> 00:15:44,760
+Ray tracing would usually push its lead even further.
+
+210
+00:15:44,760 --> 00:15:48,760
+So, that's what I'm saying about this being Sorry, this being a little bit of an odd
+
+211
+00:15:48,760 --> 00:15:52,400
+pairing for the 4090 against that 7900 XTX.
+
+212
+00:15:52,400 --> 00:15:56,720
+Now, sometimes AMD GPUs kind of over perform in certain games.
+
+213
+00:15:56,720 --> 00:16:00,200
+Sometimes Assassin's Creed games are even one of those.
+
+214
+00:16:00,200 --> 00:16:03,960
+So, that could be related, but again this is with pushing the ray tracing features.
+
+215
+00:16:03,960 --> 00:16:07,200
+So, I just find that a little bit of an unusual pairing.
+
+216
+00:16:07,200 --> 00:16:10,320
+Now, there's some other good news is my kind of minor notes.
+
+217
+00:16:10,320 --> 00:16:14,880
+Dedicated handheld presets. So, if you're planning on playing on a handheld, there could
+
+218
+00:16:14,880 --> 00:16:19,000
+probably be some like lower than low settings that can be enabled to make this run well
+
+219
+00:16:19,000 --> 00:16:21,480
+on like a Steam Deck. That kind of a thing.
+
+220
+00:16:21,480 --> 00:16:25,680
+They do mention ultra-wide resolution support as well as HDR.
+
+221
+00:16:25,680 --> 00:16:28,120
+And they do mention a built-in benchmark tool.
+
+222
+00:16:28,120 --> 00:16:33,080
+So, you can bet that I will be running this through some benchmarks on a variety of
+
+223
+00:16:33,080 --> 00:16:38,040
+hardware at launch. And so, good stuff.
+
+224
+00:16:38,040 --> 00:16:43,200
+They're mentioning all the latest upscalers including XCS S3 as well as FSR 4 and DLSS
+
+225
+00:16:43,200 --> 00:16:46,960
+4.5. So, we should have all that kind of support we're looking for.
+
+226
+00:16:46,960 --> 00:16:52,440
+Now, as just kind of a minor note at the end here, I'll say that these are the Assassin's
+
+227
+00:16:52,440 --> 00:16:57,760
+Creed Shadows PC system requirements, which we could kind of look at as a comparison
+
+228
+00:16:57,760 --> 00:17:03,960
+point. Um since Black Flag is being done on that same engine.
+
+229
+00:17:03,960 --> 00:17:07,160
+And is another, you know, recent release.
+
+230
+00:17:07,160 --> 00:17:08,900
+So, comparison-wise,
+
+231
+00:17:09,199 --> 00:17:11,640
+there are definitely some differences.
+
+232
+00:17:11,640 --> 00:17:17,400
+I actually think overall, it kind of looks like Shadows was asking for more.
+
+233
+00:17:17,400 --> 00:17:24,680
+Like if you look at the 1080p 60 FPS medium settings, this was a 3060 Ti and a 6700
+
+234
+00:17:24,680 --> 00:17:31,760
+XT, whereas on the Black Flag re-synced, we're seeing a 3060 non-Ti and
+
+235
+00:17:31,760 --> 00:17:38,320
+a 6600 XT, which is actually a pretty big performance difference if you want to actually
+
+236
+00:17:38,320 --> 00:17:41,320
+look at the relative performance there.
+
+237
+00:17:41,320 --> 00:17:43,220
+Like the 3060
+
+238
+00:17:43,320 --> 00:17:49,880
+is a pretty big step down from the 3060 Ti from raw performance standpoint.
+
+239
+00:17:49,880 --> 00:17:55,200
+Now it gets more VRAM, but the 3060 Ti is like 30% faster.
+
+240
+00:17:55,200 --> 00:17:58,760
+So and the 6700 XT is kind of up there as well.
+
+241
+00:17:58,760 --> 00:18:04,680
+So in other words, it does look like according to the system requirements, at least
+
+242
+00:18:04,680 --> 00:18:11,000
+at certain settings, it could be the case that Black Flag re-synced is more performant
+
+243
+00:18:11,000 --> 00:18:15,960
+than Assassin's Creed Shadows, but system requirements charts aren't the same thing
+
+244
+00:18:15,960 --> 00:18:20,720
+as benchmarks. So that would be an interesting thing to look at once we actually get
+
+245
+00:18:20,720 --> 00:18:25,480
+the game in order to to benchmark, but just interesting to note.
+
+246
+00:18:25,480 --> 00:18:31,360
+Another thing I'll note is that the storage is 65 GB, which well, it's not nothing,
+
+247
+00:18:31,360 --> 00:18:34,760
+is smaller than a lot of recent releases.
+
+248
+00:18:34,760 --> 00:18:40,240
+Notice games like Assassin's Creed Shadows was asking for more storage space.
+
+249
+00:18:40,240 --> 00:18:42,400
+Did they not actually list it here though?
+
+250
+00:18:42,400 --> 00:18:45,560
+Huh, interesting. But anyway, it was definitely more than that.
+
+251
+00:18:45,560 --> 00:18:49,400
+Like a lot of games these days are pushing like 100 GB plus.
+
+252
+00:18:49,400 --> 00:18:52,640
+So at least that's not an insane storage size.
+
+253
+00:18:52,640 --> 00:18:55,800
+Although they are saying SSD is required.
+
+254
+00:18:55,800 --> 00:18:59,600
+Now you could probably still play the game on a hard disk, but you might see issues
+
+255
+00:18:59,600 --> 00:19:03,920
+with load times or assets not streaming in properly and potentially some hitching when
+
+256
+00:19:03,920 --> 00:19:07,920
+that's the case. All right, let me know what you guys think in the comments section
+
+257
+00:19:07,920 --> 00:19:11,100
+and I hope all of you have an excellent day.
+

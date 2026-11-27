@@ -1,0 +1,1720 @@
+1
+00:00:00,000 --> 00:00:02,840
+All right, I just fired up Subnautica 2.
+
+2
+00:00:02,840 --> 00:00:07,080
+I just launched the little life pod at the beginning and we're testing out how the game
+
+3
+00:00:07,080 --> 00:00:13,200
+is running on an RTX 3060 12 GB and Ryzen 5 5600X to get it started.
+
+4
+00:00:13,200 --> 00:00:16,000
+Now, why do I usually start with this one testing games?
+
+5
+00:00:16,000 --> 00:00:19,680
+Well, it's I think a lot like what a lot of people are actually playing games on on
+
+6
+00:00:19,680 --> 00:00:24,960
+PC, which is kind of you built a mid-range system 5 years ago, which would now be fairly
+
+7
+00:00:24,960 --> 00:00:27,510
+low-end, but it's what you're using, right?
+
+8
+00:00:27,510 --> 00:00:31,880
+[laughter] Um, it's also, you know, uh, the CPU is a little better than what you'd get
+
+9
+00:00:31,880 --> 00:00:36,560
+in like a current gen console, the GPU is slightly weaker, but you know, it supports
+
+10
+00:00:36,560 --> 00:00:41,240
+better upscaling. So, I think it's just like generally uh, pretty good idea of how this
+
+11
+00:00:41,240 --> 00:00:46,160
+uh, performs on on realistic uh, components for a lot of people.
+
+12
+00:00:46,160 --> 00:00:52,400
+So, that's what we're testing out here and initially I set it to a 1440p monitor output,
+
+13
+00:00:52,400 --> 00:00:56,280
+but let the game decide what the visual settings are going to be.
+
+14
+00:00:56,280 --> 00:01:00,320
+I also noticed I'm wearing a green shirt on a green screen background and that looks
+
+15
+00:01:00,320 --> 00:01:04,720
+really interesting. Anyway, um, so, let's see where we're at.
+
+16
+00:01:04,720 --> 00:01:11,320
+So far, holding to around 60 FPS, but at what sorts of settings?
+
+17
+00:01:11,320 --> 00:01:15,640
+Well, once I um, get control here, let's take a look.
+
+18
+00:01:15,640 --> 00:01:19,240
+Okay, drip uh, dipped slightly under 60.
+
+19
+00:01:19,240 --> 00:01:26,480
+Uh, so, the game defaulted when I set it to a 1440p monitor output uh, to using TSR
+
+20
+00:01:26,480 --> 00:01:30,760
+upscaling. So, that's uh, the one that's kind of built into Unreal Engine and it doesn't
+
+21
+00:01:30,760 --> 00:01:34,880
+usually look as good as DLSS, so I'll probably swap that over, but first we're just
+
+22
+00:01:34,880 --> 00:01:38,800
+looking at what's the game's like when you just turn it on and don't touch the graphic
+
+23
+00:01:38,800 --> 00:01:41,240
+settings on this kind of a system.
+
+24
+00:01:41,240 --> 00:01:44,360
+Uh, it says frame rate target at 60 FPS.
+
+25
+00:01:44,360 --> 00:01:47,000
+So, this looks like probably dynamic resolution scaling.
+
+26
+00:01:47,000 --> 00:01:49,400
+It says set the frame rate you would like to achieve.
+
+27
+00:01:49,400 --> 00:01:54,280
+TSR upscaling will adjust internal resolution between the minimum internal resolution
+
+28
+00:01:54,280 --> 00:01:59,520
+and the maximum internal resolution so the frame rate is above this target.
+
+29
+00:01:59,520 --> 00:02:04,720
+Okay, so this is basically uh if we're doing that, it looks like it allows it go to
+
+30
+00:02:04,720 --> 00:02:09,679
+to go down to performance mode upscaling, which would be 50% per axis, 25% of the total
+
+31
+00:02:09,679 --> 00:02:13,560
+pixels, and then maximum internal resolution, which looks like it's set to 100.
+
+32
+00:02:13,560 --> 00:02:20,400
+However, it also has TSR upscaling quality, uh which is um Okay, actually, so that would
+
+33
+00:02:20,400 --> 00:02:25,800
+be setting it manually. So, this is then um actually looks like choosing a range, and
+
+34
+00:02:25,800 --> 00:02:28,680
+quality is between 50% and 75%.
+
+35
+00:02:28,680 --> 00:02:32,720
+So, it looks like between performance mode and actually above what would usually be
+
+36
+00:02:32,720 --> 00:02:35,280
+considered quality mode, which would be 66%.
+
+37
+00:02:35,280 --> 00:02:37,959
+So, interesting, that's what it defaulted to.
+
+38
+00:02:37,959 --> 00:02:43,640
+Um and I think I'm going to go ahead and actually go ahead and switch to using DLSS
+
+39
+00:02:43,640 --> 00:02:46,180
+with a balanced upscale
+
+40
+00:02:46,240 --> 00:02:50,880
+uh for uh that's about 58% internal resolution per axis.
+
+41
+00:02:50,880 --> 00:02:54,160
+So, we'll kind of just shoot for that cuz I think it's going to look better than TSR
+
+42
+00:02:54,160 --> 00:02:59,519
+does. And it looks like the quality preset defaulted to medium settings, uh which just
+
+43
+00:02:59,519 --> 00:03:01,280
+sets medium across the board.
+
+44
+00:03:01,280 --> 00:03:05,519
+So, defaulted to medium settings with some dynamic resolution scaling.
+
+45
+00:03:05,519 --> 00:03:09,160
+I'm going to switch it to DLSS balanced, see what that gets us.
+
+46
+00:03:09,160 --> 00:03:11,560
+And looking like that did actually drop performance.
+
+47
+00:03:11,560 --> 00:03:15,600
+So, it looks like it was getting pretty aggressive with the upscale in order to hit
+
+48
+00:03:15,600 --> 00:03:20,239
+the um uh to to hit the 60-ish FPS output target.
+
+49
+00:03:20,239 --> 00:03:22,440
+So, that's a little bit disappointing.
+
+50
+00:03:22,440 --> 00:03:26,920
+I wonder if I go to performance mode upscaling on DLSS if it'll get us back to where
+
+51
+00:03:26,920 --> 00:03:33,120
+we were, cuz that's allowing uh to drop to that 50% per axis scale, which it was probably
+
+52
+00:03:33,120 --> 00:03:37,680
+doing with TSR. All right, yeah, that gets us back to about where we were on the uh
+
+53
+00:03:37,680 --> 00:03:43,280
+default settings, but now we're using DLSS to hit the uh the upscale, so I think it's
+
+54
+00:03:43,280 --> 00:03:48,080
+going to look a little bit better uh than we were getting with the TSR, which I did
+
+55
+00:03:48,080 --> 00:03:52,200
+find to look a little bit blurry uh for my tastes.
+
+56
+00:03:52,200 --> 00:03:56,880
+Now, this still isn't amazing cuz we're at a 720p internal rendering resolution to hit
+
+57
+00:03:56,880 --> 00:04:03,200
+that 1440p output. By the way, I do have the DLSS like overlay enabled that lets you
+
+58
+00:04:03,200 --> 00:04:07,920
+see the internal rendering resolution and the output resolution as well as the DLSS
+
+59
+00:04:07,920 --> 00:04:14,840
+preset. So, it looks like it's using preset K, which is not like the newer DLSS 4.5
+
+60
+00:04:14,840 --> 00:04:22,000
+like presets L or M, which probably is for the best on a 30 series GPU anyway.
+
+61
+00:04:22,000 --> 00:04:23,720
+Uh despite having gone to the performance mode.
+
+62
+00:04:23,720 --> 00:04:28,860
+Anyway, all right. So, looking like we're hitting mid-50s
+
+63
+00:04:29,080 --> 00:04:34,240
+when I was out of water. Okay, underwater seems like performance is a bit better here
+
+64
+00:04:34,240 --> 00:04:38,320
+and it actually is over 60 FPS, which is nice.
+
+65
+00:04:38,320 --> 00:04:40,880
+I think the game looks quite nice.
+
+66
+00:04:40,880 --> 00:04:45,760
+I think that um I really like what they've done with the color scheme here.
+
+67
+00:04:45,760 --> 00:04:49,040
+I think it'd be easy to have it not not pop the way it does here.
+
+68
+00:04:49,040 --> 00:04:53,600
+So, that's pretty cool. And I'm also not really paying any attention to the gameplay
+
+69
+00:04:53,600 --> 00:04:58,620
+to be 100% honest. I don't usually play um
+
+70
+00:04:58,640 --> 00:05:01,120
+this type of, you know, survival crafting game.
+
+71
+00:05:01,120 --> 00:05:03,080
+I know they're incredibly popular.
+
+72
+00:05:03,080 --> 00:05:07,460
+It's not really my thing. Better come up for oxygen so I don't die.
+
+73
+00:05:07,560 --> 00:05:14,440
+All right. So, yeah, it looks like once I'm actually in the um in the water type environment
+
+74
+00:05:14,440 --> 00:05:19,360
+where I imagine most of the gameplay happens, I think things look pretty good and performance,
+
+75
+00:05:19,360 --> 00:05:27,360
+like I said, did go ahead and get us closer to that um uh you know, above 60 FPS
+
+76
+00:05:27,360 --> 00:05:30,919
+kind of mode. So, with that in mind, I'm actually curious.
+
+77
+00:05:30,919 --> 00:05:34,760
+So, what if I did kind of back off a little bit on the upscale a little bit?
+
+78
+00:05:34,760 --> 00:05:40,720
+If we went back to that balance mode, which is more where I like to be on a 1440p output
+
+79
+00:05:40,720 --> 00:05:45,880
+um for this kind of hardware, let's see if that gets us actually closer to that 60 line.
+
+80
+00:05:45,880 --> 00:05:50,360
+I don't mind on a variable refresh rate display kind of bouncing in kind of the mid-50s
+
+81
+00:05:50,360 --> 00:05:55,120
+or so. So, seems pretty good.
+
+82
+00:05:55,120 --> 00:05:57,960
+Again, I'm not really paying any attention to what I'm doing here.
+
+83
+00:05:57,960 --> 00:06:00,240
+Okay, that was is is that an oxygen?
+
+84
+00:06:00,240 --> 00:06:03,760
+Can I get oxygen? No, guess I'm going to have to go back up.
+
+85
+00:06:03,760 --> 00:06:06,360
+Am I about to die? I think I'm about to die.
+
+86
+00:06:06,360 --> 00:06:09,260
+All right. I'll get there. Okay.
+
+87
+00:06:09,480 --> 00:06:13,520
+All right, when you stare up at the sky, looks like I can get like 80 FPS, nice.
+
+88
+00:06:13,520 --> 00:06:15,660
+All right, >> [laughter] >> anyway.
+
+89
+00:06:16,600 --> 00:06:18,680
+All right, so like I said, this is not really about the gameplay.
+
+90
+00:06:18,680 --> 00:06:21,240
+This is more just kind of seeing what sort of performance we get.
+
+91
+00:06:21,240 --> 00:06:25,080
+So, let's play around with some graphics settings here.
+
+92
+00:06:25,080 --> 00:06:31,080
+So, it looks like one option for 1440p output is, you know, DLSS balanced medium settings
+
+93
+00:06:31,080 --> 00:06:35,640
+and you're kind of 60-ish FPS going down to performance mode upscale makes a little
+
+94
+00:06:35,640 --> 00:06:40,120
+bit nicer. If you want to be a little less aggressive on the upscale, we could go to
+
+95
+00:06:40,120 --> 00:06:44,400
+quality upscaling. Uh see what that gets us.
+
+96
+00:06:44,400 --> 00:06:45,900
+And
+
+97
+00:06:46,240 --> 00:06:48,000
+yeah, still not disastrous or anything.
+
+98
+00:06:48,000 --> 00:06:51,040
+We're kind of still still mostly in the mid-50s.
+
+99
+00:06:51,040 --> 00:06:56,360
+Like I said, I've no idea like later in the game how much more or less demanding things
+
+100
+00:06:56,360 --> 00:07:01,120
+could get, so you can always um adjust a bit from there, but this seems pretty playable
+
+101
+00:07:01,120 --> 00:07:08,600
+at around 60-ish FPS in what I would assume to be mostly standard-ish gameplay
+
+102
+00:07:08,600 --> 00:07:14,160
+type environment. Looks like we uh looks like when I'm up here and looking out at this
+
+103
+00:07:14,160 --> 00:07:17,800
+thing, um performance dropped a a bit.
+
+104
+00:07:17,800 --> 00:07:22,160
+Um but not too crazy. Okay, am I being killed by the wildlife here?
+
+105
+00:07:22,160 --> 00:07:23,960
+Is is is that what's happening [laughter] here?
+
+106
+00:07:23,960 --> 00:07:26,840
+Is that fish attacking me? I don't even know.
+
+107
+00:07:26,840 --> 00:07:30,160
+All right, so let's go ahead and look at some other settings options.
+
+108
+00:07:30,160 --> 00:07:33,800
+So, one thing could be I think a lot of people on this kind of hardware might not be
+
+109
+00:07:33,800 --> 00:07:38,320
+at uh 1440p, so it looks like the game defaulted to windowed full screen where I wouldn't
+
+110
+00:07:38,320 --> 00:07:43,960
+be able to adjust the output res, but if I switch over to uh full screen exclusive.
+
+111
+00:07:43,960 --> 00:07:48,140
+We can drop down to 1080p. So, 1080p
+
+112
+00:07:49,120 --> 00:07:53,340
+let's see how we're doing. Stick to DLSS quality initially,
+
+113
+00:07:53,600 --> 00:07:55,520
+but then we'll see how we we go from there.
+
+114
+00:07:55,520 --> 00:07:58,420
+So, 1080p DLSS quality
+
+115
+00:07:58,640 --> 00:08:00,140
+and
+
+116
+00:08:00,720 --> 00:08:02,920
+game's kind of adjusting to it.
+
+117
+00:08:02,920 --> 00:08:06,720
+All right, yeah, this looks much more at home for this type of hardware.
+
+118
+00:08:06,720 --> 00:08:10,680
+Looks like now we're up more like 70-ish FPS.
+
+119
+00:08:10,680 --> 00:08:15,320
+And I'm getting damaged by this fish creature, which is nice.
+
+120
+00:08:15,320 --> 00:08:17,680
+So, this seems pretty dang good there.
+
+121
+00:08:17,680 --> 00:08:22,200
+Now, we could look at going all the way up to DLAA.
+
+122
+00:08:22,200 --> 00:08:27,140
+So, this would be native 1080p with a fairly expensive anti-aliasing,
+
+123
+00:08:27,240 --> 00:08:30,000
+which generally looks better than TAA.
+
+124
+00:08:30,000 --> 00:08:32,280
+But also is a little bit more costly.
+
+125
+00:08:32,280 --> 00:08:38,280
+Okay, and that gets us to you know, 60-ish FPS with certainly some dips into the the
+
+126
+00:08:38,280 --> 00:08:43,680
+50s. So, definitely playable on a variable refresh rate display.
+
+127
+00:08:43,680 --> 00:08:48,440
+Does this just have an Okay, so if I just turn upscaling off, I'm going to assume that
+
+128
+00:08:48,440 --> 00:08:51,620
+this probably goes to a just a native TAA
+
+129
+00:08:52,000 --> 00:08:54,720
+despite it not specifying that.
+
+130
+00:08:54,720 --> 00:08:56,740
+And if we do that
+
+131
+00:08:58,280 --> 00:09:01,120
+looks like we're actually still kind of similar performance kind of in the mid-50s.
+
+132
+00:09:01,120 --> 00:09:05,839
+So, I actually wonder if it's using TSR for the AA, which would also be a bit heavier
+
+133
+00:09:05,839 --> 00:09:12,560
+than a more classic TAA. Anyway, the point is looks like the 1080p medium runs at a
+
+134
+00:09:12,560 --> 00:09:18,280
+little under 60 FPS if you're trying to run it in native 1080p, which is completely
+
+135
+00:09:18,280 --> 00:09:23,080
+playable. But, you know, not like super amazing performance.
+
+136
+00:09:23,080 --> 00:09:26,440
+So, now let's look at changing some of the actual graphics presets.
+
+137
+00:09:26,440 --> 00:09:29,600
+So, one option would be to just go down to low.
+
+138
+00:09:29,600 --> 00:09:31,980
+If we go down to low
+
+139
+00:09:32,440 --> 00:09:35,480
+we should restart the game. So, I will do so.
+
+140
+00:09:35,480 --> 00:09:39,560
+All right, I've restarted after setting the low settings.
+
+141
+00:09:39,560 --> 00:09:41,920
+Let's double-check everything stayed put.
+
+142
+00:09:41,920 --> 00:09:45,360
+I noticed sometimes in games when you change the graphics preset, it also adjusts your
+
+143
+00:09:45,360 --> 00:09:48,400
+upscaling stuff. So, good to double-check all of that.
+
+144
+00:09:48,400 --> 00:09:52,680
+So, yeah, upscaling is still off, but we have turned all the graphics down to low.
+
+145
+00:09:52,680 --> 00:09:56,240
+So, basically, this is the best performance we're going to be able to get out of a native
+
+146
+00:09:56,240 --> 00:09:59,520
+1080p. And let's see how we do.
+
+147
+00:09:59,520 --> 00:10:02,720
+Oh, I just let myself run out of oxygen, guys.
+
+148
+00:10:02,720 --> 00:10:05,360
+Clearly a skill issue. I have been re-printed though.
+
+149
+00:10:05,360 --> 00:10:09,480
+It's a good thing that you're able to just uh re-print yourself when you die.
+
+150
+00:10:09,480 --> 00:10:13,240
+Um which is nice, just like how it works in the real world.
+
+151
+00:10:13,240 --> 00:10:16,360
+All right. Um does it There's the door.
+
+152
+00:10:16,360 --> 00:10:17,520
+Okay, [laughter] you got to find the door.
+
+153
+00:10:17,520 --> 00:10:19,440
+I'm clearly not very good at these.
+
+154
+00:10:19,440 --> 00:10:23,560
+All right, so looks like we dipped into the 50s kind of out there again when I first
+
+155
+00:10:23,560 --> 00:10:26,160
+opened the door down under the water though.
+
+156
+00:10:26,160 --> 00:10:29,480
+Uh seems to be mostly over 60-ish FPS.
+
+157
+00:10:29,480 --> 00:10:36,400
+All right, so yeah, seems like you can play it 60-something FPS average uh at the low
+
+158
+00:10:36,400 --> 00:10:41,760
+settings native 1080p. And then, of course, upscaling's available then if you want to
+
+159
+00:10:41,760 --> 00:10:48,000
+push things further. So, let's say we wanted to go DLSS quality on the low settings.
+
+160
+00:10:48,000 --> 00:10:52,520
+Uh if we're kind of chasing performance on this type of system at a bit of a cost to
+
+161
+00:10:52,520 --> 00:10:54,940
+the overall visual quality.
+
+162
+00:10:54,960 --> 00:10:58,680
+Um Unreal Engine usually gets a lot out of resolution scaling and yeah, it does seem
+
+163
+00:10:58,680 --> 00:11:02,920
+to be the case here. Now, another thing is I'm also testing out the CPU, right?
+
+164
+00:11:02,920 --> 00:11:07,320
+So, we're on the uh Ryzen 5 5600X and I want I like to check if it seems like we're
+
+165
+00:11:07,320 --> 00:11:09,800
+hitting any sort of CPU or system limitations.
+
+166
+00:11:09,800 --> 00:11:11,480
+It doesn't seem to be the case.
+
+167
+00:11:11,480 --> 00:11:16,960
+GPU usage is still high. Uh the GPU uh wattage is still high and none of the cores are
+
+168
+00:11:16,960 --> 00:11:22,120
+showing any signs uh the CPU cores are showing any sign of being like completely maxed
+
+169
+00:11:22,120 --> 00:11:26,000
+out. There's some pretty high in the upper 70s to 80s.
+
+170
+00:11:26,000 --> 00:11:29,480
+And again, I'm staring at the frame rate [laughter] counter just letting myself run
+
+171
+00:11:29,480 --> 00:11:32,640
+out of oxygen. Oh my goodness, guys.
+
+172
+00:11:32,640 --> 00:11:35,617
+Anyway, like said, this is not about the gameplay.
+
+173
+00:11:35,617 --> 00:11:37,980
+>> [laughter] >> We're testing the performance.
+
+174
+00:11:38,280 --> 00:11:43,640
+Okay. Um at these settings, I held a well over 60 FPS is kind of jumping into the water
+
+175
+00:11:43,640 --> 00:11:46,160
+there um rather than dipping into the 50s or so.
+
+176
+00:11:46,160 --> 00:11:50,960
+So, yeah, it seems I can get good performance out of this type of hardware um at least
+
+177
+00:11:50,960 --> 00:11:53,240
+good enough to enjoy this kind of game.
+
+178
+00:11:53,240 --> 00:11:57,400
+And there's that. I think even at the low settings, you get a lot of the, you know,
+
+179
+00:11:57,400 --> 00:12:02,040
+nice bright color and all of that uh which I think is what's really a lot of the visual
+
+180
+00:12:02,040 --> 00:12:04,920
+design here is um driving off of.
+
+181
+00:12:04,920 --> 00:12:09,720
+Now, let's go ahead and just try kicking everything up to epic settings uh and just
+
+182
+00:12:09,720 --> 00:12:14,480
+see what happens. So, um again, restarting the game is going to be the best practice,
+
+183
+00:12:14,480 --> 00:12:20,360
+so I'll do so. All right, restarted at DLSS quality but epic settings to see if you
+
+184
+00:12:20,360 --> 00:12:26,280
+could get by with the uh maximum graphic settings however using some upscaling to try
+
+185
+00:12:26,280 --> 00:12:31,240
+to get there. And let's go ahead and jump into the water hitting down into the mid 30s
+
+186
+00:12:31,240 --> 00:12:35,880
+uh getting back up to around 40 but still kind of upper 30s at times.
+
+187
+00:12:35,880 --> 00:12:40,320
+Um yeah, so I mean, if you're the kind of person who's fine playing at the like 30 to
+
+188
+00:12:40,320 --> 00:12:46,000
+40 FPS range and would rather turn up all the graphic settings and enjoy all of the
+
+189
+00:12:46,000 --> 00:12:50,480
+uh you know, effects and things that come with that, it seems like you're able to do
+
+190
+00:12:50,480 --> 00:12:55,480
+that as long as you're okay with using quality level upscaling on the 1080p output.
+
+191
+00:12:55,480 --> 00:13:00,920
+Um which is uh you know, okay on the newer versions of DLSS.
+
+192
+00:13:00,920 --> 00:13:03,400
+Um this is again using preset K.
+
+193
+00:13:03,400 --> 00:13:05,160
+So, yeah, a bit of a trade-off here.
+
+194
+00:13:05,160 --> 00:13:09,920
+It's not completely unusable and I will go up for air this time.
+
+195
+00:13:09,920 --> 00:13:11,904
+Uh I'm not going to die. Okay.
+
+196
+00:13:11,904 --> 00:13:13,404
+>> [laughter]
+
+197
+00:13:13,839 --> 00:13:15,339
+>> Um
+
+198
+00:13:15,360 --> 00:13:17,440
+Anyway, so yeah, that's what that looks like there.
+
+199
+00:13:17,440 --> 00:13:22,240
+If I was trying to run it at completely native epic settings, so if we turn the upscaling
+
+200
+00:13:22,240 --> 00:13:26,000
+off, uh let's go ahead and see what happens here.
+
+201
+00:13:26,000 --> 00:13:29,940
+I'm guessing it's not going to be pretty from a performance standpoint.
+
+202
+00:13:30,120 --> 00:13:34,160
+Um yeah, so we're under 30 FPS, well under it.
+
+203
+00:13:34,160 --> 00:13:35,560
+I would not deem that playable.
+
+204
+00:13:35,560 --> 00:13:40,160
+So, I would say at least with the quality level upscaling, you get to the kind of frame
+
+205
+00:13:40,160 --> 00:13:44,160
+rates where some people are okay with it, although a lot of people wouldn't be.
+
+206
+00:13:44,160 --> 00:13:46,600
+Um if you're on that uh epic preset.
+
+207
+00:13:46,600 --> 00:13:51,040
+Um so, yeah, there's that. We'll test out high settings and then try out some other
+
+208
+00:13:51,040 --> 00:13:55,080
+computer hardware um uh to round out the video.
+
+209
+00:13:55,080 --> 00:13:59,080
+So, again, switching graphic settings, I will also restart the game.
+
+210
+00:13:59,080 --> 00:14:05,040
+All right, so now we are at the high settings but using DLSS quality at least initially.
+
+211
+00:14:05,040 --> 00:14:09,720
+I've noticed in a lot of Unreal Engine 5 games, high seems to be kind of the sweet spot
+
+212
+00:14:09,720 --> 00:14:14,840
+between getting most of the visual quality you get out of epic but with significantly
+
+213
+00:14:14,840 --> 00:14:19,880
+better performance. And oftentimes medium turns down a lot of the major features enough
+
+214
+00:14:19,880 --> 00:14:25,720
+that you do take a bit of a more noticeable uh uh you know, penalty to the visuals.
+
+215
+00:14:25,720 --> 00:14:31,520
+So, anyway, let's see how high does using DLSS quality for just a 1080p output uh and
+
+216
+00:14:31,520 --> 00:14:37,520
+see how that goes. All right, so if I jump on out here, looks like we can dip under
+
+217
+00:14:37,520 --> 00:14:41,839
+60. Um but now that I'm under the water, wow, performance seems actually so much better
+
+218
+00:14:41,839 --> 00:14:46,240
+than I expected that I'm going to check if it actually even saved the graphic settings.
+
+219
+00:14:46,240 --> 00:14:49,200
+Okay, yeah, high preset, DLSS quality.
+
+220
+00:14:49,200 --> 00:14:52,280
+Okay, so high seems to work a lot better than epic.
+
+221
+00:14:52,280 --> 00:14:58,520
+And like I said, that tends to be the case with a lot of Unreal Engine 5 games um where
+
+222
+00:14:58,520 --> 00:15:03,200
+high is um if you're just choosing from presets rather than customizing everything,
+
+223
+00:15:03,200 --> 00:15:06,120
+high often uh is a pretty good choice.
+
+224
+00:15:06,120 --> 00:15:10,320
+So, actually looking like um good performance here.
+
+225
+00:15:10,320 --> 00:15:14,640
+So, if you're on a 1080p display with this kind of hardware, I think using quality level
+
+226
+00:15:14,640 --> 00:15:19,920
+upscaling to allow the high preset is probably going to be a pretty good choice.
+
+227
+00:15:19,920 --> 00:15:23,200
+Now, I'm going to go ahead and test out some other PC hardware.
+
+228
+00:15:23,200 --> 00:15:27,720
+I know that this is not a the most thorough test of the entire game, but like I said,
+
+229
+00:15:27,720 --> 00:15:30,720
+I don't know how far you'd have to play to find what's the most demanding area and all
+
+230
+00:15:30,720 --> 00:15:32,120
+of that. So, this is what it is.
+
+231
+00:15:32,120 --> 00:15:35,240
+I imagine there will be some areas that perform worse than this, but you can certainly
+
+232
+00:15:35,240 --> 00:15:37,720
+turn down settings with a bit of headroom there.
+
+233
+00:15:37,720 --> 00:15:40,120
+So, let's go ahead and switch up the hardware.
+
+234
+00:15:40,120 --> 00:15:44,920
+Now, I'm curious for fans of the original Subnautica who are on a much older system
+
+235
+00:15:44,920 --> 00:15:51,320
+how it would go. So, this is a GTX 1060 now and I'm trying to play at 1080p low settings.
+
+236
+00:15:51,320 --> 00:15:55,160
+Looking like at native resolution here, we're below 30 FPS.
+
+237
+00:15:55,160 --> 00:15:57,960
+So, we're definitely going to have to kick on upscaling.
+
+238
+00:15:57,960 --> 00:16:00,760
+Obviously, no DLSS supported on GTX cards.
+
+239
+00:16:00,760 --> 00:16:02,900
+We'll rely on TSR.
+
+240
+00:16:03,120 --> 00:16:08,880
+I guess try it out to hit the target frame rate at 60, but let's maybe well, we'll allow
+
+241
+00:16:08,880 --> 00:16:12,720
+it to go to the quality. Let's see how that does.
+
+242
+00:16:12,720 --> 00:16:18,560
+Looks like that gets us okay, into the 40s, 50s or so.
+
+243
+00:16:18,560 --> 00:16:23,160
+Okay, yeah, mid 40s here. So, definitely not locking to 60 and not always even in the
+
+244
+00:16:23,160 --> 00:16:29,839
+50s, but perhaps playable. Let's see if we could go a little bit more aggressive on
+
+245
+00:16:29,839 --> 00:16:30,880
+that. I guess that's this way.
+
+246
+00:16:30,880 --> 00:16:36,400
+Let's go to performance. So, give it basically hold everything to 50% per axis.
+
+247
+00:16:36,400 --> 00:16:42,800
+So, that's 540p on the 1080p output we're attempting to do and see what it does.
+
+248
+00:16:42,800 --> 00:16:45,120
+Yeah, it seems like it was already holding pretty low.
+
+249
+00:16:45,120 --> 00:16:48,040
+So, that didn't get us a lot that we weren't getting before.
+
+250
+00:16:48,040 --> 00:16:50,760
+Definitely hits down into the 40s at times.
+
+251
+00:16:50,760 --> 00:16:55,600
+So, okay, not amazing, but you could play the game.
+
+252
+00:16:55,600 --> 00:17:00,520
+Certainly not going to be locking to 60 FPS though, no matter how low you turn the settings.
+
+253
+00:17:00,520 --> 00:17:03,280
+All right, let's try out some more powerful hardware.
+
+254
+00:17:03,280 --> 00:17:07,400
+Okay, so I moved to my high-end PC and I'm trying to run the game.
+
+255
+00:17:07,400 --> 00:17:10,740
+I just installed it. I put in a
+
+256
+00:17:11,959 --> 00:17:16,760
+with the latest graphics drivers and I just keep getting this error warning that the
+
+257
+00:17:16,760 --> 00:17:22,319
+game didn't close properly and then I try to start up the game and it fails to start
+
+258
+00:17:22,319 --> 00:17:26,199
+and I've restarted the PC. So, that kind of sucks.
+
+259
+00:17:26,199 --> 00:17:28,000
+Again, I'm on the latest drivers.
+
+260
+00:17:28,000 --> 00:17:29,680
+Um I'm going to try this same PC.
+
+261
+00:17:29,680 --> 00:17:36,400
+It's a 9800X3D based uh platform and try a Nvidia GPU, see if that works out.
+
+262
+00:17:36,400 --> 00:17:39,520
+I don't know. So, I'm having some crashing issues here.
+
+263
+00:17:39,520 --> 00:17:46,640
+All right, I just fired it up on a 5060 Ti 16 GB on the same PC, the 9800X3D benchmarking
+
+264
+00:17:46,640 --> 00:17:49,120
+system that I use to test out a bunch of games.
+
+265
+00:17:49,120 --> 00:17:51,380
+Let's see if it launches.
+
+266
+00:17:52,160 --> 00:17:55,200
+Okay, it's giving me the warning that it might not have closed right last time, but
+
+267
+00:17:55,200 --> 00:17:58,440
+again, that was on the uh AMD's GPU.
+
+268
+00:17:58,440 --> 00:18:03,880
+So, let's see. Okay, we're getting the splash screen now that I wasn't getting to with
+
+269
+00:18:03,880 --> 00:18:08,280
+the 960 XT. So, I don't have a lot of time to troubleshoot this right now.
+
+270
+00:18:08,280 --> 00:18:11,720
+I've actually about to have to take my daughters to a uh little kid birthday party at
+
+271
+00:18:11,720 --> 00:18:15,560
+the skating rink. Anyway, uh but looks like we're actually getting to compile all the
+
+272
+00:18:15,560 --> 00:18:18,360
+shaders and all that. So, not sure what was going on there.
+
+273
+00:18:18,360 --> 00:18:21,160
+Maybe you guys could let me know in the comment section if you're running an AMD system
+
+274
+00:18:21,160 --> 00:18:27,040
+with any issues. Um but uh I'll let the shaders compile and then we'll get some uh a
+
+275
+00:18:27,040 --> 00:18:30,920
+benchmarking on this GPU. All right, I hopped into the game.
+
+276
+00:18:30,920 --> 00:18:38,560
+It looks like it has defaulted back to 1440p medium settings with the TSR
+
+277
+00:18:38,560 --> 00:18:41,960
+quality targeting a 60 FPS output.
+
+278
+00:18:41,960 --> 00:18:46,000
+Uh so, looks like it defaulted to the same thing that we got on the RTX 3060 base system.
+
+279
+00:18:46,000 --> 00:18:50,240
+It also looks like my save game was basically running out of oxygen, so I'm dead.
+
+280
+00:18:50,240 --> 00:18:55,600
+Uh anyway, so I wonder if it actually does take into account your system when it sets
+
+281
+00:18:55,600 --> 00:18:59,560
+the the like, you know, default starting settings or if it just starts at medium settings
+
+282
+00:18:59,560 --> 00:19:05,480
+for everybody. Interesting. Uh now, I'm going to go ahead and turn off the upscaling
+
+283
+00:19:05,480 --> 00:19:10,460
+just to get an idea of how does this perform at native medium 1440p
+
+284
+00:19:10,560 --> 00:19:15,100
+on a 5060 Ti 16 GB at 1440p.
+
+285
+00:19:15,920 --> 00:19:21,400
+So, looking like we're 60-ish FPS, dips a little bit in the 50s with that big jump down,
+
+286
+00:19:21,400 --> 00:19:23,720
+and then a lot better underwater.
+
+287
+00:19:23,720 --> 00:19:28,200
+So, yeah, it looks like the medium settings are certainly going to be capable of 60
+
+288
+00:19:28,200 --> 00:19:33,060
+FPS or better on this class of hardware even at a native 1440p.
+
+289
+00:19:33,160 --> 00:19:38,840
+Now, let's go ahead and kick on DLSS balanced on the 1440p output and see if that gets
+
+290
+00:19:38,840 --> 00:19:41,600
+us a nice high frame rate experience.
+
+291
+00:19:41,600 --> 00:19:48,480
+Um yeah, it looks like that gets us up well over 80 in this kind of area at least.
+
+292
+00:19:48,480 --> 00:19:52,240
+90-ish now, so gets you a lot of head room, I think.
+
+293
+00:19:52,240 --> 00:19:55,480
+About 80 staring over here when there's more geometry and all that.
+
+294
+00:19:55,480 --> 00:19:59,520
+Looks like upper 70s now. All right, so I think that's one option for how to play the
+
+295
+00:19:59,520 --> 00:20:05,480
+game though, but like I said, I think high settings are often a better more optimal
+
+296
+00:20:05,480 --> 00:20:09,160
+way to set the Unreal Engine settings.
+
+297
+00:20:09,160 --> 00:20:11,800
+So, I'm going to do that, restart the game real quick.
+
+298
+00:20:11,800 --> 00:20:13,760
+All right, just fired it back up.
+
+299
+00:20:13,760 --> 00:20:21,200
+This is the 1440p output but DLSS balanced on the high preset
+
+300
+00:20:21,200 --> 00:20:26,280
+and on the 5060TI 16 GB. Let's go ahead and kind of average it out.
+
+301
+00:20:26,280 --> 00:20:33,600
+Looks like getting us well over 60 FPS, but that is with the
+
+302
+00:20:33,600 --> 00:20:36,960
+reliance on the upscaling with the DLSS balanced.
+
+303
+00:20:36,960 --> 00:20:43,400
+So, if we go ahead and turn upscaling off, so native 1440p high settings, I have a feeling
+
+304
+00:20:43,400 --> 00:20:48,600
+that we are not going to be over 60 FPS, but kind of yeah, 40s-ish.
+
+305
+00:20:48,600 --> 00:20:51,064
+Looks like I let myself die again.
+
+306
+00:20:51,064 --> 00:20:54,040
+>> [laughter] >> Keep looking at the frame rate counter, not the oxygen counter.
+
+307
+00:20:54,040 --> 00:20:57,680
+Oh, well. Here we go. Respawning up here.
+
+308
+00:20:57,680 --> 00:21:00,480
+Looks like we're we're kind of in the 40s up there.
+
+309
+00:21:00,480 --> 00:21:01,980
+Underwater,
+
+310
+00:21:02,360 --> 00:21:05,680
+yeah, it can be upper 40s to low 50s or so.
+
+311
+00:21:05,680 --> 00:21:11,320
+All right, interesting. So, that's one option for how to play, I guess, on the high
+
+312
+00:21:11,320 --> 00:21:15,400
+settings. Now, we could look at what if we were playing at 1080p.
+
+313
+00:21:15,400 --> 00:21:19,840
+So, do that, we got to go full screen and then switch it to 1080p.
+
+314
+00:21:19,840 --> 00:21:23,580
+So, 1080p native resolution,
+
+315
+00:21:23,600 --> 00:21:28,680
+high settings, let's see how it goes on 5060 Ti class hardware.
+
+316
+00:21:28,680 --> 00:21:30,860
+Hoping we're 60-ish
+
+317
+00:21:31,160 --> 00:21:35,960
+or over. Um and looks like we are indeed over.
+
+318
+00:21:35,960 --> 00:21:42,520
+So, kind of 70s-ish at the high settings, native 1080p on this kind of hardware.
+
+319
+00:21:42,520 --> 00:21:49,160
+And let's go ahead and see if we wanted to use like DLSS quality on the 1080p output,
+
+320
+00:21:49,160 --> 00:21:56,520
+which um ever since we moved to DLSS 4 versions, um I've generally felt to be
+
+321
+00:21:56,520 --> 00:21:59,000
+uh somewhat acceptable. Okay, quality.
+
+322
+00:21:59,000 --> 00:22:02,480
+There we go. It's taking a little while to switch that setting, but all right.
+
+323
+00:22:02,480 --> 00:22:07,820
+So, DLSS quality, high settings, 1080p output.
+
+324
+00:22:09,200 --> 00:22:13,520
+And that does give us more like that 90 to 100-ish kind of frame rate that a lot of
+
+325
+00:22:13,520 --> 00:22:18,080
+people are looking for for a really responsive feeling uh setup.
+
+326
+00:22:18,080 --> 00:22:20,040
+So, all right. So, there is that.
+
+327
+00:22:20,040 --> 00:22:23,320
+I don't like having to rely on upscaling to get there, but it does let you stay at the
+
+328
+00:22:23,320 --> 00:22:27,200
+high preset rather than dropping down to medium.
+
+329
+00:22:27,200 --> 00:22:35,060
+Uh and let's go ahead and take a look at what if we did want to play on the epic settings.
+
+330
+00:22:35,800 --> 00:22:39,800
+Apply and again, it would be best to restart, so I will.
+
+331
+00:22:39,800 --> 00:22:47,360
+All right. So, this is now 1080p with DLSS quality upscaling on the epic preset.
+
+332
+00:22:47,360 --> 00:22:54,200
+And it's looking like that that's going to be getting us kind of 60-ish FPS.
+
+333
+00:22:54,200 --> 00:22:59,880
+Now, you know, the epic settings are clearly not the optimal uh preset choice.
+
+334
+00:22:59,880 --> 00:23:01,880
+I I that would be very, very clear here.
+
+335
+00:23:01,880 --> 00:23:05,680
+Although, if you stare at the the blank sky, you get like 90 FPS now.
+
+336
+00:23:05,680 --> 00:23:10,560
+All right. Um so, the point is, yeah, it looks like you can be getting, you know, 60
+
+337
+00:23:10,560 --> 00:23:13,880
+FPS at the max settings at 1080p, but only relying on upscaling.
+
+338
+00:23:13,880 --> 00:23:16,080
+So, that's not super amazing.
+
+339
+00:23:16,080 --> 00:23:21,680
+Uh but, like I said, the high preset tends to be a much better uh choice for a uh more
+
+340
+00:23:21,680 --> 00:23:25,360
+optimal trade-off between visuals and performance.
+
+341
+00:23:25,360 --> 00:23:28,720
+So, now if I try native 1080p, let's see how we do.
+
+342
+00:23:28,720 --> 00:23:32,520
+So, epic settings at native 1080p, yeah, I'm down around 40.
+
+343
+00:23:32,520 --> 00:23:39,160
+So, this is a 560 Ti, 16 GB. So, pretty uh expensive GPU these days, actually.
+
+344
+00:23:39,160 --> 00:23:42,560
+Um so, anyway, that's that's a thought.
+
+345
+00:23:42,560 --> 00:23:49,560
+So, um anyway, uh what if we were trying 1440p at the uh epic preset?
+
+346
+00:23:49,560 --> 00:23:53,960
+I'm guessing we're going to drop to around 30 FPS until I use upscaling.
+
+347
+00:23:53,960 --> 00:23:56,080
+Uh but, then we will test out that upscaling.
+
+348
+00:23:56,080 --> 00:23:58,240
+So, let that settle in for a second.
+
+349
+00:23:58,240 --> 00:24:01,000
+Yeah, it looks like around 30-ish FPS.
+
+350
+00:24:01,000 --> 00:24:04,560
+It does drop below it at maximum settings 1440p.
+
+351
+00:24:04,560 --> 00:24:11,120
+So, maxing out this game, as with most Unreal Engine 5 games, is very, very demanding.
+
+352
+00:24:11,120 --> 00:24:17,040
+Now, if I try DLSS balanced, let's see if that lets us use the epic preset if we want
+
+353
+00:24:17,040 --> 00:24:19,940
+to uh with reliance on upscaling.
+
+354
+00:24:20,160 --> 00:24:21,660
+And
+
+355
+00:24:21,920 --> 00:24:24,960
+uh it's it's playable here. We're 50-ish.
+
+356
+00:24:24,960 --> 00:24:29,440
+So, not amazing. So, yeah, it looks like the epic preset is probably something to stay
+
+357
+00:24:29,440 --> 00:24:33,600
+away from unless you're on very, very powerful hardware.
+
+358
+00:24:33,600 --> 00:24:39,960
+Um but, uh the high settings and medium settings were a reasonable choice, and I'm dead.
+
+359
+00:24:39,960 --> 00:24:43,680
+So, let's try one more set of hardware before we go.
+
+360
+00:24:43,680 --> 00:24:47,040
+I decided to try another AMD GPU to see if I'd have better luck.
+
+361
+00:24:47,040 --> 00:24:51,200
+This is the 970 XT, and it is launching the game.
+
+362
+00:24:51,200 --> 00:24:54,040
+We're compiling shaders, so seems like it's working.
+
+363
+00:24:54,040 --> 00:24:58,120
+So, not quite sure what was going on with my 960 XT.
+
+364
+00:24:58,120 --> 00:25:00,640
+Again, no time to troubleshoot that at the moment.
+
+365
+00:25:00,640 --> 00:25:03,040
+It seemed to be running other games okay.
+
+366
+00:25:03,040 --> 00:25:07,760
+So, weird, but it does seem like at least the other AMD GPU I'm having time to try in
+
+367
+00:25:07,760 --> 00:25:09,440
+this video does seem to be working.
+
+368
+00:25:09,440 --> 00:25:14,800
+So, there's that. All right, sure enough, the 970 XT seems to be working absolutely
+
+369
+00:25:14,800 --> 00:25:18,360
+fine. And let's go ahead and see what graphics settings we're at.
+
+370
+00:25:18,360 --> 00:25:21,700
+So, 1440p, it's on TSR.
+
+371
+00:25:21,960 --> 00:25:25,920
+Ooh, do we not have any FSR support in this game?
+
+372
+00:25:25,920 --> 00:25:27,200
+So, that's a little bit annoying.
+
+373
+00:25:27,200 --> 00:25:32,640
+So, it'd be nice to see FSR 4 support, but that would require at least FSR 3.1 in order
+
+374
+00:25:32,640 --> 00:25:36,280
+for the driver upgrade to work even if they didn't have native support, but I'm not
+
+375
+00:25:36,280 --> 00:25:39,040
+seeing any FSR toggle here available at all.
+
+376
+00:25:39,040 --> 00:25:42,200
+So, it looks like if we're going to be upscaling, we would be relying on TSR, which
+
+377
+00:25:42,200 --> 00:25:44,640
+does not look as good as FSR 4.
+
+378
+00:25:44,640 --> 00:25:47,760
+Uh let's go ahead and turn upscaling off first, then.
+
+379
+00:25:47,760 --> 00:25:54,560
+We're at the epic preset, which at 1440p we saw was absolutely uh destroying my 5060
+
+380
+00:25:54,560 --> 00:25:59,240
+Ti 16 GB. Um at native resolution, it was below 30 FPS.
+
+381
+00:25:59,240 --> 00:26:02,720
+970 XT seems to be at least able to hit in the mid-40s.
+
+382
+00:26:02,720 --> 00:26:09,760
+But yeah, the native 1440p epic preset seems to be extremely demanding uh
+
+383
+00:26:09,760 --> 00:26:14,360
+even on hardware as strong as a 970 XT, which uh generally is similar power to like
+
+384
+00:26:14,360 --> 00:26:17,840
+a 5070 Ti if you're more familiar with the Nvidia cards.
+
+385
+00:26:17,840 --> 00:26:19,280
+Okay, so that's pretty demanding.
+
+386
+00:26:19,280 --> 00:26:26,800
+Now, if we use upscaling again with TSR at the uh uh target frame rate for 60,
+
+387
+00:26:26,800 --> 00:26:33,680
+we're at the quality, which lets it looks like it can go down uh min 50, max 75.
+
+388
+00:26:33,680 --> 00:26:39,640
+Okay. All right, so that at least allows it to try to target 60 FPS, and it looks like
+
+389
+00:26:39,640 --> 00:26:43,720
+it does hold over it. Again, looks a little blurry compared to what I think we'd be
+
+390
+00:26:43,720 --> 00:26:45,560
+getting if I had FSR 4 support.
+
+391
+00:26:45,560 --> 00:26:49,400
+So, that's a bit annoying. Now, the game is still early access, it's not fully launched.
+
+392
+00:26:49,400 --> 00:26:55,600
+I get it, but still um my understanding is it's fairly simple to add FSR to Unreal Engine
+
+393
+00:26:55,600 --> 00:26:58,523
+games. So, um, it'd be nice if they throw that in here.
+
+394
+00:26:58,523 --> 00:27:02,680
+[laughter] Uh, so other than that, that that being a bit annoying, let's go ahead and
+
+395
+00:27:02,680 --> 00:27:08,560
+test out high settings, which again, I think are much more optimal from a performance
+
+396
+00:27:08,560 --> 00:27:12,880
+standpoint here, and I'll restart the game for that to have effect.
+
+397
+00:27:12,880 --> 00:27:14,160
+All right, restarted the game.
+
+398
+00:27:14,160 --> 00:27:20,380
+We are on the high preset with upscaling turned off, so trying for a native 1440p
+
+399
+00:27:20,600 --> 00:27:24,240
+on the high preset, and this seems to be going well.
+
+400
+00:27:24,240 --> 00:27:29,200
+So, looks like, uh, upper, uh, 80s or so to the 90s.
+
+401
+00:27:29,200 --> 00:27:32,920
+So, yeah, looks like you can play it just native res, high settings, and everything
+
+402
+00:27:32,920 --> 00:27:38,480
+will look pretty good, uh, which is nice, especially since the upscaling situation isn't
+
+403
+00:27:38,480 --> 00:27:41,920
+amazing, looks like, for AMD users at this moment.
+
+404
+00:27:41,920 --> 00:27:43,880
+So, hopefully they get that added in.
+
+405
+00:27:43,880 --> 00:27:48,920
+Uh, if I did try out the upscaling with TSR on the quality setting, uh, let's see where
+
+406
+00:27:48,920 --> 00:27:56,080
+that gets us. Um, so that's now getting us over 100 FPS, but, um,
+
+407
+00:27:56,080 --> 00:28:01,440
+again, TSR doesn't look as good as the newer like DLSS or FSR upscales.
+
+408
+00:28:01,440 --> 00:28:06,160
+So, uh, considering the performance was so good just at native, I might choose to stick
+
+409
+00:28:06,160 --> 00:28:09,960
+there myself since, uh, it doesn't really need the upscaling and are limited to the
+
+410
+00:28:09,960 --> 00:28:14,120
+TSR. All right, I think that's all the time I have for today's testing.
+
+411
+00:28:14,120 --> 00:28:21,440
+Um, overall thoughts are pretty much that the game does become is playable on the
+
+412
+00:28:21,440 --> 00:28:26,440
+lower tier hardware. Uh, like cards as old as the 1060 certainly aren't going to be
+
+413
+00:28:26,440 --> 00:28:31,120
+a 60 FPS experience, uh, but as long as you're on like a 3060 or so, seems like you
+
+414
+00:28:31,120 --> 00:28:35,800
+can get a reasonable experience at 1080p and 1440p if you stick to the lower graphic
+
+415
+00:28:35,800 --> 00:28:39,440
+settings, especially if you're willing to rely on upscaling.
+
+416
+00:28:39,440 --> 00:28:45,120
+Uh, cards like the 560 Ti also do fine, at least the high settings, but, uh, yeah, the
+
+417
+00:28:45,120 --> 00:28:49,040
+epic preset in this game does seem to be pretty crazy demanding.
+
+418
+00:28:49,040 --> 00:28:54,080
+So, mostly just stay away from using the epic preset and I think you'll have a reasonable
+
+419
+00:28:54,080 --> 00:28:57,080
+experience on modern hardware.
+
+420
+00:28:57,080 --> 00:29:01,400
+It was annoying to see that we don't have any FSR 4 support and that one of the two
+
+421
+00:29:01,400 --> 00:29:04,360
+AMD GPUs I was trying was having crashing issues.
+
+422
+00:29:04,360 --> 00:29:07,520
+So, hopefully they look into their AMD support a little bit.
+
+423
+00:29:07,520 --> 00:29:11,880
+That's my overall thoughts. Obviously, I'm not playing a huge amount of the game.
+
+424
+00:29:11,880 --> 00:29:15,320
+But but based on what I'm seeing, I actually really like the visual design.
+
+425
+00:29:15,320 --> 00:29:17,740
+Very colorful.
+
+426
+00:29:18,200 --> 00:29:22,280
+Looks nice. So, I think it looks nice for what we're getting.
+
+427
+00:29:22,280 --> 00:29:25,640
+But yeah, the move to Unreal Engine 5 certainly did increase performance cost compared
+
+428
+00:29:25,640 --> 00:29:29,360
+to the first game. But like I said, the visuals do seem to look nice.
+
+429
+00:29:29,360 --> 00:29:31,320
+Just stay away from that epic preset.
+
+430
+00:29:31,320 --> 00:29:34,700
+Hope you guys enjoyed the video and have an excellent day.
+

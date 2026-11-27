@@ -1,0 +1,1444 @@
+1
+00:00:00,000 --> 00:00:06,440
+AMD now has three different 9070 cards with the GRE coming in with 12 GB of VRAM now
+
+2
+00:00:06,440 --> 00:00:11,200
+up against the 9070 with 16 and the 9070 XT which also has 16.
+
+3
+00:00:11,200 --> 00:00:14,240
+And that VRAM matters, which we're seeing in this test.
+
+4
+00:00:14,240 --> 00:00:20,080
+This is Resident Evil Requiem at 1440p max settings plus RT high and we can see that
+
+5
+00:00:20,080 --> 00:00:26,120
+the cards that have more than 12 GB are trying to allocate it and they're winning by
+
+6
+00:00:26,120 --> 00:00:28,680
+a larger than expected percentage difference.
+
+7
+00:00:28,680 --> 00:00:34,040
+If you want the short version of this video, the 9070 is on average in my testing about
+
+8
+00:00:34,040 --> 00:00:42,040
+20% faster than the GRE model and the 9070 XT version is about 28%
+
+9
+00:00:42,040 --> 00:00:47,760
+faster than the GRE model, but you can see that there's certain games where the 16 GB
+
+10
+00:00:47,760 --> 00:00:54,200
+cards get these huge advantages and that's when the 12 GB of VRAM isn't cutting it.
+
+11
+00:00:54,200 --> 00:00:58,680
+And that's what we're seeing here, why the 9070's winning by 30% and the XT version
+
+12
+00:00:58,680 --> 00:01:01,380
+is winning winning by 42%.
+
+13
+00:01:01,480 --> 00:01:06,400
+Now, we also have to factor in value looking at current pricing on the market.
+
+14
+00:01:06,400 --> 00:01:10,360
+The 9070 XT can actually be found in the United States with a couple of models as low
+
+15
+00:01:10,360 --> 00:01:17,080
+as $650 brand new right now. Now, if you look at the GRE, it's come in at its MSRP of
+
+16
+00:01:17,080 --> 00:01:24,520
+550, but you can also find 9070 non-GREs and non-XTs, just the baseline 9070
+
+17
+00:01:24,520 --> 00:01:29,600
+coming in at 600. So, when you're looking at a price to performance ratio, you know,
+
+18
+00:01:29,600 --> 00:01:36,640
+600 versus 550, you're only spending 9% more money to get the 9070 with 16 GB of
+
+19
+00:01:36,640 --> 00:01:41,360
+VRAM compared to the GRE, although a lot of them are coming in at 630, which would still
+
+20
+00:01:41,360 --> 00:01:46,520
+put it at 15% more money. But again, more than 15% performance advantage and you get
+
+21
+00:01:46,520 --> 00:01:51,400
+33% more VRAM. Now, if we look at the XT version, which like I said, there's models
+
+22
+00:01:51,400 --> 00:01:58,160
+at 650 right now, up against the GRE, we're talking 18% more money to get significantly
+
+23
+00:01:58,160 --> 00:02:04,360
+more performance and VRAM, things are looking a bit difficult for the GRE.
+
+24
+00:02:04,360 --> 00:02:07,960
+Now, if you're interested in price to performance ratios, one thing I noticed that's
+
+25
+00:02:07,960 --> 00:02:14,040
+really cool at Jawa.gg, I was actually looking at their shopping their custom PCs and
+
+26
+00:02:14,040 --> 00:02:17,959
+they actually have a price to performance metric on these builds.
+
+27
+00:02:17,959 --> 00:02:23,720
+Now, I know that none of these kinds of metrics can be perfect, but it's you know, it's
+
+28
+00:02:23,720 --> 00:02:28,360
+it's boiling down, you know, CPU performance, GPU performance, all sorts of things into
+
+29
+00:02:28,360 --> 00:02:31,320
+a certain number up against the price of the PC.
+
+30
+00:02:31,320 --> 00:02:32,600
+So, obviously, there's more to it than that.
+
+31
+00:02:32,600 --> 00:02:38,800
+You should do more research, but it does help you instantly spot when a PC might be
+
+32
+00:02:38,800 --> 00:02:43,720
+a better deal than others. I oftentimes have my students ask me like, "Can I get anything
+
+33
+00:02:43,720 --> 00:02:48,840
+for $500 for a gaming PC cuz that's like my budget or do I have to get a console?" Well,
+
+34
+00:02:48,840 --> 00:02:52,440
+PC like this one, which is ranked pretty high in their price to performance, is getting
+
+35
+00:02:52,440 --> 00:02:57,080
+you a 2070 Super, which will keep up with what the like a PS5 can do, but with better
+
+36
+00:02:57,080 --> 00:03:04,800
+upscaling using DLSS, and the Ryzen 5 3600 does meet about the same performance as the
+
+37
+00:03:04,800 --> 00:03:08,360
+you know, CPUs in the gaming consoles.
+
+38
+00:03:08,360 --> 00:03:12,600
+And not only that, but it's on a motherboard that can get upgraded to much faster gaming
+
+39
+00:03:12,600 --> 00:03:15,959
+CPUs in the future if you you know, save up a little bit more money.
+
+40
+00:03:15,959 --> 00:03:19,600
+And with that note, you can also upgrade the GPUs as well in the future once you have
+
+41
+00:03:19,600 --> 00:03:24,320
+a faster CPU to keep up. So, that's some of the advantages of going that PC route.
+
+42
+00:03:24,320 --> 00:03:26,680
+So, anyway, I think that's a really cool thing to check out.
+
+43
+00:03:26,680 --> 00:03:30,440
+Huge thank you to Jawa for sponsoring this part of today's video, and I can even get
+
+44
+00:03:30,440 --> 00:03:34,320
+you $10 off your first purchase using code Owen10.
+
+45
+00:03:34,320 --> 00:03:38,560
+You don't have to buy entire pre pre-built systems, although you certainly can.
+
+46
+00:03:38,560 --> 00:03:43,680
+There's also individual components, and you can fund your upgrade by turning your old
+
+47
+00:03:43,680 --> 00:03:48,280
+gear into that extra cash. You can create your own listings, set your own prices, become
+
+48
+00:03:48,280 --> 00:03:52,360
+a Jawa seller. It could even be a side business, but also, you can take the maximum
+
+49
+00:03:52,360 --> 00:03:57,520
+convenience option, click the get an instant offer, and sell your GPU or CPU to Jawa.
+
+50
+00:03:57,520 --> 00:04:00,480
+Uh you can get an instant offer today clicking that button.
+
+51
+00:04:00,480 --> 00:04:01,920
+Uh super convenient with that.
+
+52
+00:04:01,920 --> 00:04:03,800
+There's tons of great user reviews.
+
+53
+00:04:03,800 --> 00:04:07,200
+And again, uh click follow the sponsored link in the video description and/or pinned
+
+54
+00:04:07,200 --> 00:04:11,320
+comment and use code Owen10 for $10 off your first purchase.
+
+55
+00:04:11,320 --> 00:04:13,320
+Uh but back into the testing.
+
+56
+00:04:13,320 --> 00:04:17,440
+So, there are going to be a lot of summary graphs at the end if that's all you're interested
+
+57
+00:04:17,440 --> 00:04:23,120
+in. However, I do think it's worth actually taking a look at the in-game testing.
+
+58
+00:04:23,120 --> 00:04:25,960
+And I do testing a little different than a lot of other places do.
+
+59
+00:04:25,960 --> 00:04:28,120
+I don't just test each game once.
+
+60
+00:04:28,120 --> 00:04:32,680
+I touch test each game at a variety of graphics settings to give you a better idea of
+
+61
+00:04:32,680 --> 00:04:37,040
+how it might work. Cuz if I only tested RE Requiem at its max settings like we're seeing
+
+62
+00:04:37,040 --> 00:04:41,760
+here, then you'd get that blown-out advantage for the 16 GB cards, but that might not
+
+63
+00:04:41,760 --> 00:04:44,520
+actually be the settings that you would use.
+
+64
+00:04:44,520 --> 00:04:49,880
+Uh so, this is 1440p max settings with RT high, and we're seeing a 30% advantage for
+
+65
+00:04:49,880 --> 00:04:52,520
+the 970 and a 42% advantage for the XT.
+
+66
+00:04:52,520 --> 00:04:57,400
+It's 71 FPS versus 65 versus 50 for that GRE model.
+
+67
+00:04:57,400 --> 00:05:01,280
+But like I said, uh we can test out some other settings.
+
+68
+00:05:01,280 --> 00:05:05,400
+This is now uh those same settings, but using FSR 4 balance.
+
+69
+00:05:05,400 --> 00:05:07,520
+And FSR 4 looks quite good here.
+
+70
+00:05:07,520 --> 00:05:11,200
+And now notice that the VRAM is a little bit more under control.
+
+71
+00:05:11,200 --> 00:05:15,440
+Uh running the upscaling, lowering that internal rendering resolution does reduce VRAM
+
+72
+00:05:15,440 --> 00:05:18,160
+usage. And now we're hitting 87 FPS on the GRE.
+
+73
+00:05:18,160 --> 00:05:21,600
+The 970 is hitting 106, which is a 22% lead.
+
+74
+00:05:21,600 --> 00:05:26,320
+Uh and the 970 XT is uh hitting a 31% lead at 114 FPS.
+
+75
+00:05:26,320 --> 00:05:31,560
+But not quite as much of that crazy blown-out advantage from the VRAM issue.
+
+76
+00:05:31,560 --> 00:05:37,640
+Now, if we drop to the normal preset and turn ray tracing off, then the 12 GB seems
+
+77
+00:05:37,640 --> 00:05:41,040
+completely fine. There's no issues even at native resolution.
+
+78
+00:05:41,040 --> 00:05:48,160
+We're at 107 FPS on the GRE. The 970 is at uh taking a 21% lead at 129 FPS and the
+
+79
+00:05:48,160 --> 00:05:55,320
+XT version is hitting 138 frames per second giving it a 29% advantage over the
+
+80
+00:05:55,320 --> 00:05:59,960
+GRE, but remember it doesn't cost 29% more money on the current market.
+
+81
+00:05:59,960 --> 00:06:05,960
+So, now another game where I noticed that at its maximum preset we're having VRAM problems
+
+82
+00:06:05,960 --> 00:06:13,040
+is Forza Horizon 6. If we go to 1440p extreme plus RT settings, we can see that
+
+83
+00:06:13,040 --> 00:06:19,160
+the 970 hit 60 FPS and the 970 XT hit 69 FPS, which is very nice.
+
+84
+00:06:19,160 --> 00:06:26,640
+That puts the XT 44% faster than the GRE, which is only hitting 48 and the 970's 25%
+
+85
+00:06:26,640 --> 00:06:31,400
+faster than the GRE version. So, you can see once again the leads are blown out more
+
+86
+00:06:31,400 --> 00:06:36,919
+than you would expect and when you kick on FSR 4 balanced, it does not get the VRAM
+
+87
+00:06:36,919 --> 00:06:43,320
+below 12 GB, which means that the 970 970 XT take an even larger performance lead because
+
+88
+00:06:43,320 --> 00:06:47,680
+they're able to accelerate quicker with the up-scale, whereas the GRE is still choking
+
+89
+00:06:47,680 --> 00:06:51,360
+on trying to access system memory, which is slowing everything down.
+
+90
+00:06:51,360 --> 00:06:57,480
+GRE still hit 74 FPS, but the 970's hitting 102, which is a 38% lead and the XT version's
+
+91
+00:06:57,480 --> 00:07:02,880
+hitting 110, which is a 49% lead over the GRE.
+
+92
+00:07:02,880 --> 00:07:08,560
+Now, at 1440p extreme settings, it's still possible we're seeing some issues with the
+
+93
+00:07:08,560 --> 00:07:15,720
+12 GB card because we're still seeing a 28% lead for the 970 at 119 FPS versus
+
+94
+00:07:15,720 --> 00:07:23,160
+93 and the 970 XT version is hitting 127 frames per second,
+
+95
+00:07:23,160 --> 00:07:25,140
+which is a 37%
+
+96
+00:07:25,160 --> 00:07:31,240
+advantage over the GRE version and you can see as the race runs that the, you know,
+
+97
+00:07:31,240 --> 00:07:34,960
+VRAM counter starts to allocate a little bit more as you go.
+
+98
+00:07:34,960 --> 00:07:40,840
+Kicking on the balanced level FSR 4 up-scaling, again this is with the ray tracing off
+
+99
+00:07:40,840 --> 00:07:47,040
+now, but at 1440p extreme settings, the GRE is hitting 110 FPS, the 9070 is hitting
+
+100
+00:07:47,040 --> 00:07:54,200
+142, putting it 29% faster, and the 9070 XT version is hitting 149
+
+101
+00:07:54,200 --> 00:08:01,480
+FPS, getting a 35% lead. Um so, again, it really looks like the uh 12 GB of VRAM
+
+102
+00:08:01,480 --> 00:08:05,160
+could be causing issues in Forza Horizon 6.
+
+103
+00:08:05,160 --> 00:08:09,040
+Now, Pragmata is another big release of 2026.
+
+104
+00:08:09,040 --> 00:08:14,040
+I'm focusing on newer releases in my testing, and at the maximum preset, which does
+
+105
+00:08:14,040 --> 00:08:18,440
+include ray tracing, and the preset is called quality, this at native resolution, quality
+
+106
+00:08:18,440 --> 00:08:23,160
+is just the name of the preset, the GRE is doing fine at 100 FPS.
+
+107
+00:08:23,160 --> 00:08:30,200
+Uh the 9070 is 20% faster at 120, and the 9070 XT is hitting 130, putting it 30% faster
+
+108
+00:08:30,200 --> 00:08:37,360
+than the GRE. If we kick on FSR 4 balanced on this same preset, we now reach 129 FPS
+
+109
+00:08:37,360 --> 00:08:44,400
+on the GRE, 153 FPS on the 9070, which makes it 19% faster than the GRE, and we
+
+110
+00:08:44,400 --> 00:08:51,680
+hit 162 frames per second on the XT version, uh putting it 26% faster
+
+111
+00:08:51,680 --> 00:08:58,440
+than that 9070 GRE. So, you can certainly hit high frame rates on all these GPUs, and
+
+112
+00:08:58,440 --> 00:09:03,400
+we're probably not choking on the 12 GB, although you can see the VRAM allocation start
+
+113
+00:09:03,400 --> 00:09:06,960
+to tick over that, and this is a fairly short benchmark run, so it's possible we could
+
+114
+00:09:06,960 --> 00:09:10,720
+have ran into some issues uh with a longer play through.
+
+115
+00:09:10,720 --> 00:09:15,120
+Now, if we go down to the balanced preset, which does not enable ray tracing, and this
+
+116
+00:09:15,120 --> 00:09:20,600
+is still native 1440p, it's just the name of the preset is balanced, uh we're hitting
+
+117
+00:09:20,600 --> 00:09:27,680
+114 FPS on the GRE, the 9070 hits 138 FPS, making it 21% faster than
+
+118
+00:09:27,680 --> 00:09:32,600
+the GRE, and the XT hits 148, which is 30% faster than the GRE.
+
+119
+00:09:32,600 --> 00:09:39,000
+If we kick on FSR 4 balanced on the balanced preset with a 1440p output, we're now getting
+
+120
+00:09:39,000 --> 00:09:46,520
+148 FPS on the GRE. The 9070 non-XT and non-GRE is at 176
+
+121
+00:09:46,520 --> 00:09:50,400
+FPS, putting it 19% faster than the GRE version.
+
+122
+00:09:50,400 --> 00:09:57,760
+And the XT version is hitting 185, putting it 25% faster than that new 9070
+
+123
+00:09:57,760 --> 00:10:02,280
+GRE version. Let's test out another game.
+
+124
+00:10:02,280 --> 00:10:06,240
+Um so, in this case, this is the oldest game in my test suite, but I did want to look
+
+125
+00:10:06,240 --> 00:10:10,920
+at a game that allowed path tracing to be enabled on AMD GPUs just to see how they'd
+
+126
+00:10:10,920 --> 00:10:13,320
+fare with a path tracing workload.
+
+127
+00:10:13,320 --> 00:10:20,560
+Um and uh 1440p RT overdrive with FSR 4 balanced, the GRE hits 42 FPS, the 9070
+
+128
+00:10:20,560 --> 00:10:26,880
+hits 48, putting it 14% faster than the GRE, and the XT version hit 54 FPS, putting
+
+129
+00:10:26,880 --> 00:10:31,580
+it 29% faster than the GRE version.
+
+130
+00:10:31,720 --> 00:10:37,680
+Now, if we switch over to Crimson Desert, another big release of 2026, at their maximum
+
+131
+00:10:37,680 --> 00:10:42,480
+settings, even with FSR 4 balanced, all of these GPUs are struggling.
+
+132
+00:10:42,480 --> 00:10:48,160
+Uh 1440p cinematic plus the ray regen with FSR 4 balanced, and the ray regen uh turns
+
+133
+00:10:48,160 --> 00:10:51,360
+on a higher level of ray tracing than the game normally uses.
+
+134
+00:10:51,360 --> 00:10:56,920
+Uh we're hitting 39 FPS on the GRE, 46 on the 9070, which makes it 18% faster than the
+
+135
+00:10:56,920 --> 00:11:03,520
+GRE, and 51% faster, uh sorry, 51 FPS on the XT version, putting it 31% faster than
+
+136
+00:11:03,520 --> 00:11:08,200
+the GRE. Now, if we turn off that ray regeneration and turn off the upscaling and go
+
+137
+00:11:08,200 --> 00:11:12,200
+down to the ultra preset, all of the GPUs are a lot more comfortable.
+
+138
+00:11:12,200 --> 00:11:19,839
+The GRE is hitting 65 FPS, the 9070 is at 75, putting it 15% faster than the GRE,
+
+139
+00:11:19,839 --> 00:11:26,320
+and the XT is at 81 FPS, putting it 25% faster than the GRE, and there's no sign of
+
+140
+00:11:26,320 --> 00:11:30,760
+12 GB of VRAM causing any sorts of issues in this game.
+
+141
+00:11:30,760 --> 00:11:35,800
+So, this looks like one of the newer releases where 12 GB cards should be okay.
+
+142
+00:11:35,800 --> 00:11:42,280
+Now, if we kick on FSR 4 balanced on the ultra preset with the 1440p output, uh we're
+
+143
+00:11:42,280 --> 00:11:45,240
+hitting 86 FPS now on the GRE.
+
+144
+00:11:45,240 --> 00:11:50,080
+Uh 100 FPS on the 9070, making it 16% faster than the GRE.
+
+145
+00:11:50,080 --> 00:11:56,360
+And the XT is 107 FPS, putting it 24% faster than the GRE.
+
+146
+00:11:56,360 --> 00:11:58,000
+So, all of them hitting high frame rates.
+
+147
+00:11:58,000 --> 00:12:00,760
+Although, I don't love the look of upscaling in this game.
+
+148
+00:12:00,760 --> 00:12:05,040
+I find the foliage moves a lot and looks really kind of smeary with upscaling.
+
+149
+00:12:05,040 --> 00:12:10,720
+Now, Call of Duty: Black Ops 7 at 1440p balanced, to be clear, this is native resolution.
+
+150
+00:12:10,720 --> 00:12:13,240
+It's just the preset named balanced.
+
+151
+00:12:13,240 --> 00:12:20,760
+Uh we're getting 198 FPS on the GRE, 233 on the 9070, which is 18% faster than the GRE.
+
+152
+00:12:20,760 --> 00:12:25,600
+And the XT is hitting 243, making it 23% faster than the GRE.
+
+153
+00:12:25,600 --> 00:12:30,720
+And it's possible there's maybe even a little CPU limitation on the 9070 XT, which is
+
+154
+00:12:30,720 --> 00:12:36,760
+why it's kind of having its lead compressed a little bit here relative to the 9070 non-XT.
+
+155
+00:12:36,760 --> 00:12:42,200
+Uh if we kick on FSR 4 balanced on that balanced preset, we now see the leads compress
+
+156
+00:12:42,200 --> 00:12:46,440
+a little bit more again. It's cuz I think we're starting to top out even on a on a 9800X
+
+157
+00:12:46,440 --> 00:12:50,560
+3D CPU, we're starting to at least at times hit some CPU limitations.
+
+158
+00:12:50,560 --> 00:12:53,920
+It's 217 FPS versus 242 and 255.
+
+159
+00:12:53,920 --> 00:12:56,360
+The 9070 is 12% faster than the GRE.
+
+160
+00:12:56,360 --> 00:12:58,800
+And the XT is 18% faster than the GRE.
+
+161
+00:12:58,800 --> 00:13:03,320
+But again, I think at certain moments in the benchmark, there's some CPU limitations.
+
+162
+00:13:03,320 --> 00:13:07,800
+So, we're not seeing the faster cards stretch as much as they could on higher graphic
+
+163
+00:13:07,800 --> 00:13:15,420
+settings. But Battlefield 6 at 1440p overkill settings, we're seeing 84 FPS on the GRE.
+
+164
+00:13:15,440 --> 00:13:21,120
+And the 9070 reaches 100 FPS, putting it 19% faster than the GRE.
+
+165
+00:13:21,120 --> 00:13:26,240
+The XT version hits 106 FPS, making it 26% faster than the GRE.
+
+166
+00:13:26,240 --> 00:13:32,040
+And once again, with the lead between the XT and the and the non-XT a little bit compressed
+
+167
+00:13:32,040 --> 00:13:37,080
+here, it's possible that there's a little bit of CPU limitation happening in this game
+
+168
+00:13:37,080 --> 00:13:40,840
+at these high settings with rather high frame rates as well.
+
+169
+00:13:40,840 --> 00:13:47,400
+If we kick on FSR balanced on the overkill preset with a 1440p output, the GRE is hitting
+
+170
+00:13:47,400 --> 00:13:55,280
+115 FPS, the 970 hits 133 FPS, making it 16% faster than the GRE.
+
+171
+00:13:55,280 --> 00:14:01,400
+And the XT version is hitting 139 FPS, making it 21% faster than the GRE.
+
+172
+00:14:01,400 --> 00:14:05,200
+And again, it's possible that like I said, we're seeing a little bit of compression
+
+173
+00:14:05,200 --> 00:14:09,320
+in the um how fast they could they could hit there on the CPU.
+
+174
+00:14:09,320 --> 00:14:13,800
+Now, if we drop to the medium settings, it also relieves some burden on the CPU as well
+
+175
+00:14:13,800 --> 00:14:18,960
+as well as the GPU. So, overall frame rates do jump still pretty considerably.
+
+176
+00:14:18,960 --> 00:14:26,000
+We're at 140 FPS on the GRE, 166 on the 970, making it 19% faster than the GRE.
+
+177
+00:14:26,000 --> 00:14:28,620
+And the XT version hits 175,
+
+178
+00:14:28,800 --> 00:14:31,760
+making it 25% faster than the GRE.
+
+179
+00:14:31,760 --> 00:14:34,160
+And I mean, all of them are hitting high frame rates in this game.
+
+180
+00:14:34,160 --> 00:14:38,720
+And this isn't native resolution, but now if we switch on FSR balanced on the medium
+
+181
+00:14:38,720 --> 00:14:46,360
+preset with a 1440p output, we're now at 177 FPS on the GRE, the 970
+
+182
+00:14:46,360 --> 00:14:51,360
+hits 208 FPS, making it 18% faster than the GRE.
+
+183
+00:14:51,360 --> 00:14:58,820
+And the XT version hits 214 FPS, making it 21% faster than the GRE.
+
+184
+00:14:58,880 --> 00:15:05,360
+And again, overall, they're all hitting very high frame rates, but the um GRE again,
+
+185
+00:15:05,360 --> 00:15:09,920
+not quite as fast as it's 16 GB counterparts, although we didn't see issues with the
+
+186
+00:15:09,920 --> 00:15:15,520
+12 GB in that game. Marvel Rivals was another multiplayer game that I tested here.
+
+187
+00:15:15,520 --> 00:15:21,700
+And at 1440p ultra native resolution, the GRE is hitting 68 FPS.
+
+188
+00:15:21,720 --> 00:15:23,840
+Then 1 FPS would have been a lot nicer.
+
+189
+00:15:23,840 --> 00:15:31,560
+Uh the 9070 hits 80 FPS, which is 18% faster than the GRE, and the XT version hits 85,
+
+190
+00:15:31,560 --> 00:15:35,200
+making it 25% faster than the GRE.
+
+191
+00:15:35,200 --> 00:15:42,320
+If we go down to the medium preset, the GRE hits 105 FPS, the 9070 hits 124, making
+
+192
+00:15:42,320 --> 00:15:49,960
+it 18% faster than the GRE, and the XT hits 130 FPS, making it 24%
+
+193
+00:15:49,960 --> 00:15:54,400
+faster than the GRE. Uh I'm not showing the upscaled results in this game because when
+
+194
+00:15:54,400 --> 00:15:57,720
+I was looking at the side-by-side footage, I realized that I think when I tested the
+
+195
+00:15:57,720 --> 00:16:03,840
+GRE, uh it was using FSR 3 rather than FSR 4, and those do also have different performance
+
+196
+00:16:03,840 --> 00:16:07,920
+profiles, not just different image quality, so I didn't want to mix those up.
+
+197
+00:16:07,920 --> 00:16:11,560
+Now, another big release of 2026 is Subnautica 2.
+
+198
+00:16:11,560 --> 00:16:16,440
+At 1440p medium settings, we hit 93 FPS on the GRE.
+
+199
+00:16:16,440 --> 00:16:23,520
+Uh the 9070 hits 107 FPS, making it 15% faster than the GRE, and the XT version hits
+
+200
+00:16:23,520 --> 00:16:29,440
+114 FPS, making it 23% faster than the GRE.
+
+201
+00:16:29,440 --> 00:16:36,880
+Um I also tested out the uh upscaling on the medium preset here, and
+
+202
+00:16:36,880 --> 00:16:42,360
+uh this game didn't feature FSR of any kind, so I had to rely on Unreal Engine's TSR
+
+203
+00:16:42,360 --> 00:16:48,160
+upscaling. If I set it to its 59% uh scaling, that's about the same internal rendering
+
+204
+00:16:48,160 --> 00:16:53,600
+resolution as FSR balanced, and we get 144 FPS on the GRE.
+
+205
+00:16:53,600 --> 00:16:59,480
+The 9070 hits 158 FPS, which is 10% faster, and the XT is hitting 162, which is 13%
+
+206
+00:16:59,480 --> 00:17:03,120
+faster. And again, there's signs that at these high frame rates, we're hitting some
+
+207
+00:17:03,120 --> 00:17:07,760
+CPU limitations. Uh so, that's why these cards are a little more compressed together
+
+208
+00:17:07,760 --> 00:17:13,240
+on that result. Um last year's game of the year uses Unreal Engine 5, and at native
+
+209
+00:17:13,240 --> 00:17:17,839
+resolution 1440p max settings at the epic preset, it's pretty demanding.
+
+210
+00:17:17,839 --> 00:17:24,880
+46 FPS on the GRE, 56 on the 9070, making it 22% faster, and 60 FPS on the
+
+211
+00:17:24,880 --> 00:17:30,380
+XT, making it 30% faster than the 9070 GRE.
+
+212
+00:17:30,520 --> 00:17:35,400
+Now, no signs of going over 12 GB of VRAM here though, so there at least there's that.
+
+213
+00:17:35,400 --> 00:17:42,480
+If we kick on FSR 4 balanced on the epic preset, uh still a 1440p output, we get
+
+214
+00:17:42,480 --> 00:17:50,280
+76 FPS now on the GRE, the 9070 hits 90 FPS, making it 18% faster than the GRE,
+
+215
+00:17:50,280 --> 00:17:55,640
+and the XT version hits 94, making it 24% faster than the GRE, and it's possible we're
+
+216
+00:17:55,640 --> 00:17:59,200
+hitting a little bit of CPU limitation with these big crowds in this scene and these
+
+217
+00:17:59,200 --> 00:18:03,680
+higher frame rates. Uh so, I think the XT version didn't quite stretch its legs as far
+
+218
+00:18:03,680 --> 00:18:10,080
+as it could have. Um now, 1440p medium settings at native resolution, I actually get
+
+219
+00:18:10,080 --> 00:18:14,480
+pretty similar results to what we're seeing on the upscaled uh epic settings.
+
+220
+00:18:14,480 --> 00:18:21,280
+Uh here we're seeing 77 FPS on the GRE, the 9070 hits 96 FPS, making it 25% faster than
+
+221
+00:18:21,280 --> 00:18:28,360
+the GRE, and the XT version hits 101 FPS, making it 31% faster than the
+
+222
+00:18:28,360 --> 00:18:29,860
+GRE.
+
+223
+00:18:29,960 --> 00:18:35,680
+I also tested out the medium settings with FSR 4 balanced, and now the GRE hits 113
+
+224
+00:18:35,680 --> 00:18:43,040
+FPS, the 9070 hits 137 FPS, making it 21% faster than the GRE, and the XT version
+
+225
+00:18:43,040 --> 00:18:47,560
+only hits 139 FPS. I mean, only like it's a good frame rate, but it's not much faster
+
+226
+00:18:47,560 --> 00:18:52,920
+than the 9070 non-XT. So, again, it's possible that with all these crowds and things
+
+227
+00:18:52,920 --> 00:18:56,640
+and hitting the higher frame rates that we are seeing a little bit of system or CPU
+
+228
+00:18:56,640 --> 00:19:02,520
+limitation, uh causing the XT version not to fully stretch its its legs there.
+
+229
+00:19:02,520 --> 00:19:06,720
+Now, let's go ahead and summarize some of these results, but also I should probably
+
+230
+00:19:06,720 --> 00:19:11,000
+mention which uh specific GPU models was I testing here.
+
+231
+00:19:11,000 --> 00:19:17,280
+Uh I got a review sample from AMD for the 970 GRE and it was the Sapphire pulse version.
+
+232
+00:19:17,280 --> 00:19:20,520
+I do run everything at the they're out of the box settings.
+
+233
+00:19:20,520 --> 00:19:23,840
+I don't do any custom overclocks or anything like that.
+
+234
+00:19:23,840 --> 00:19:29,100
+The 970 non-XT and non-GRE just the baseline 970
+
+235
+00:19:29,120 --> 00:19:35,560
+is an Acer Nitro that I got as a review sample when the 970s first launched from AMD
+
+236
+00:19:35,560 --> 00:19:39,240
+and then I have actually from ASRock.
+
+237
+00:19:39,240 --> 00:19:43,560
+I was actually given this as a review sample by ASRock when they launched their Monster
+
+238
+00:19:43,560 --> 00:19:50,720
+Hunter Wilds edition of the 970 XT and so that was the version that I was testing here.
+
+239
+00:19:50,720 --> 00:19:53,680
+So given all of that bumped my microphone.
+
+240
+00:19:53,680 --> 00:19:57,400
+Given that you know there you know slightly different cooler models and each one can
+
+241
+00:19:57,400 --> 00:19:59,640
+have slightly different boosts and everything like that.
+
+242
+00:19:59,640 --> 00:20:03,240
+When you're looking at the percentage differences in all of these do keep in mind that
+
+243
+00:20:03,240 --> 00:20:07,480
+you know different cooler models can have you know you know two or three percent differences
+
+244
+00:20:07,480 --> 00:20:10,880
+and things like that. So if you're hung up on like I saw somebody else is testing and
+
+245
+00:20:10,880 --> 00:20:13,120
+it was two percent faster than what you saw here.
+
+246
+00:20:13,120 --> 00:20:14,120
+You know that can be an issue.
+
+247
+00:20:14,120 --> 00:20:19,520
+Also the the set of games that I test can also be different than the set of games that
+
+248
+00:20:19,520 --> 00:20:23,160
+other people test. Like I said, I like to test newer games.
+
+249
+00:20:23,160 --> 00:20:28,360
+So games from 2026 and some of the bigger hits of 2025 and then I also like to test
+
+250
+00:20:28,360 --> 00:20:32,800
+a variety of graphics settings because sometimes well if you're on a 12 gigabyte card
+
+251
+00:20:32,800 --> 00:20:36,360
+you might not use the maximum preset if you're having issues on that, right?
+
+252
+00:20:36,360 --> 00:20:40,240
+Anyway, so with all of that being said this is all of the tests just looking at head
+
+253
+00:20:40,240 --> 00:20:43,440
+to head of the 970 against the 970 GRE.
+
+254
+00:20:43,440 --> 00:20:47,080
+The 970's in green, the GRE is in red.
+
+255
+00:20:47,080 --> 00:20:50,680
+Now looking at this is kind of neat like you see the overall frame rate and all of that,
+
+256
+00:20:50,680 --> 00:20:53,560
+but at the same time it can be a little hard to process.
+
+257
+00:20:53,560 --> 00:20:56,520
+So I also like to make graphs like this.
+
+258
+00:20:56,520 --> 00:21:03,360
+So this is showing the percentage advantage for the 970 over the 970 GRE in each of
+
+259
+00:21:03,360 --> 00:21:09,000
+the tests that I ran and you can see that in certain tests, there's kind of this like
+
+260
+00:21:09,000 --> 00:21:13,280
+oversized lead compared to what you would generally expect.
+
+261
+00:21:13,280 --> 00:21:19,960
+The geo mean of these results is that the 970 is on average 20% faster, but you can
+
+262
+00:21:19,960 --> 00:21:27,040
+see some results where it's closer to 25, 30, even 38% faster, and those
+
+263
+00:21:27,040 --> 00:21:34,080
+are the situations where it's very likely that the um uh 12 GB of VRAM on the GRE
+
+264
+00:21:34,080 --> 00:21:39,800
+was slowing it down, but then when we're not running into those uh issues, it's closer
+
+265
+00:21:39,800 --> 00:21:47,040
+to like an 18 or 19% lead, and then the overall average is pulled up to about 20% faster
+
+266
+00:21:47,040 --> 00:21:51,480
+um uh when you know, a typical result when you're not VRAM limited would probably be
+
+267
+00:21:51,480 --> 00:21:55,480
+more like in the, you know, 18% or so range.
+
+268
+00:21:55,480 --> 00:21:59,120
+Uh the geo mean is pretty resistant to outliers, so they don't have a huge effect on
+
+269
+00:21:59,120 --> 00:22:02,320
+it here, but that's kind of the overall result.
+
+270
+00:22:02,320 --> 00:22:07,240
+Now, uh remember though that if we compare their prices on the actual market, I can
+
+271
+00:22:07,240 --> 00:22:14,320
+get a Radeon RX 970 for, you know, uh $600 on the US market, 16 GB of
+
+272
+00:22:14,320 --> 00:22:19,320
+VRAM, whereas the GRE, the lowest price I can find is 550.
+
+273
+00:22:19,320 --> 00:22:26,560
+So, if we divide those, that's 9% more money, but you're getting 20% more performance,
+
+274
+00:22:26,560 --> 00:22:31,600
+and you're getting uh 33% more VRAM, or 4 GB more VRAM.
+
+275
+00:22:31,600 --> 00:22:34,400
+However, you want to think about it, and what you're really buying there is some peace
+
+276
+00:22:34,400 --> 00:22:38,360
+of mind to not worry so much about what graphics settings that you're choosing.
+
+277
+00:22:38,360 --> 00:22:45,320
+So, if you're deciding between the 970 and the 970 GRE, the 970 is just strictly better
+
+278
+00:22:45,320 --> 00:22:49,680
+value in every sense of the word, cuz I mean, they're both AMD cards, so they have the
+
+279
+00:22:49,680 --> 00:22:55,360
+same feature set. One has more VRAM and more performance, and more performance per dollar,
+
+280
+00:22:55,360 --> 00:23:00,280
+because well, it costs more money, uh you're spending less of a percent increase on
+
+281
+00:23:00,280 --> 00:23:05,720
+money than you are getting in terms of percentage faster overall.
+
+282
+00:23:05,720 --> 00:23:12,560
+Now, if we look at the 9070 XT compared to the 9070 GRE, again, you can look at the
+
+283
+00:23:12,560 --> 00:23:14,880
+you know, frame rate in all of the tests.
+
+284
+00:23:14,880 --> 00:23:20,520
+In this case, the XT version is in green and the GRE version is in red.
+
+285
+00:23:20,520 --> 00:23:23,840
+You can see that like overall, they're capable of reaching high frame rates in all the
+
+286
+00:23:23,840 --> 00:23:27,840
+games. It's not like the GRE is a slow graphics card or anything.
+
+287
+00:23:27,840 --> 00:23:34,720
+But again, if we look at the percentage advantage, I have the 9070 XT 28% faster than
+
+288
+00:23:34,720 --> 00:23:40,880
+the GRE, which okay, it's like that's pretty noticeable, right?
+
+289
+00:23:40,880 --> 00:23:46,080
+28% more performance is definitely something you would notice while gaming.
+
+290
+00:23:46,080 --> 00:23:49,600
+And some of these tests, it's over 40% faster.
+
+291
+00:23:49,600 --> 00:23:54,800
+I mean, in Forza Horizon 6 at the extreme plus RT with upscaling at the balance setting,
+
+292
+00:23:54,800 --> 00:24:00,840
+it's nearly 50% faster because the GRE version is running out of VRAM.
+
+293
+00:24:00,840 --> 00:24:04,680
+The XT version is not running out of VRAM and it's reaching good performance at those
+
+294
+00:24:04,680 --> 00:24:09,080
+settings. So, we're not just seeing the 12 GB struggle at unrealistic settings.
+
+295
+00:24:09,080 --> 00:24:10,920
+These are realistic settings.
+
+296
+00:24:10,920 --> 00:24:16,640
+And again, on the current market, if I want a 9070 XT in the United States, I have at
+
+297
+00:24:16,640 --> 00:24:19,980
+least two models available at $650.
+
+298
+00:24:20,440 --> 00:24:27,440
+At $650, when we divide that, we're seeing 18% more money, but you're getting for that
+
+299
+00:24:27,440 --> 00:24:34,600
+18% more money 28% more performance and the additional VRAM, which pays
+
+300
+00:24:34,600 --> 00:24:39,160
+off in being able to use graphics settings that the GRE can't.
+
+301
+00:24:39,160 --> 00:24:42,960
+Now, now we're talking, you know, a $100 difference between the two.
+
+302
+00:24:42,960 --> 00:24:48,080
+So, some buyers might just not be able to stretch that $100 more, but you're certainly
+
+303
+00:24:48,080 --> 00:24:54,520
+seeing that if you can stretch the extra $100, you probably should because you get better
+
+304
+00:24:54,520 --> 00:24:57,560
+price to performance and that additional VRAM.
+
+305
+00:24:57,560 --> 00:24:59,680
+So, it absolutely makes sense.
+
+306
+00:24:59,680 --> 00:25:06,720
+All of this really looks so bad for the 970 GRE that I struggle to figure out why
+
+307
+00:25:06,720 --> 00:25:09,120
+AMD launched it at this price.
+
+308
+00:25:09,120 --> 00:25:14,960
+If they had launched it at $499, some things suddenly make a lot more sense.
+
+309
+00:25:14,960 --> 00:25:22,180
+So, if we add in some more lines here, if we look at for example, uh 650 versus 500,
+
+310
+00:25:22,600 --> 00:25:28,240
+you're now seeing 30% more money to buy the XT version and you're getting about 30%
+
+311
+00:25:28,240 --> 00:25:31,920
+more performance. You're also getting more VRAM, so it still doesn't look great for
+
+312
+00:25:31,920 --> 00:25:38,520
+the GRE, but you know, a $150 difference, 30% more money, about 30% more performance,
+
+313
+00:25:38,520 --> 00:25:40,880
+it's at least starting to make a little more sense.
+
+314
+00:25:40,880 --> 00:25:48,040
+And if we look at 600 versus 500, if we're comparing the 970 to the 970
+
+315
+00:25:48,040 --> 00:25:54,720
+GRE, you're now spending about 20% more money to get about 20% more performance and
+
+316
+00:25:54,720 --> 00:26:01,840
+additional VRAM. So, still, even at $500, the GRE has about the even
+
+317
+00:26:01,840 --> 00:26:07,200
+price to performance, but offers you less VRAM, which in the end I would kind of put
+
+318
+00:26:07,200 --> 00:26:12,600
+the nudge still towards spending the extra money if you've got it on the 970 or the
+
+319
+00:26:12,600 --> 00:26:18,040
+XT version, but at least price to performance-wise, it would scale about evenly if it
+
+320
+00:26:18,040 --> 00:26:19,940
+cost $500.
+
+321
+00:26:19,960 --> 00:26:24,720
+Now, if they could get it down to 450, you're starting to actually account for the lack
+
+322
+00:26:24,720 --> 00:26:29,520
+of VRAM. So, now let's look at this as what if it was 650 versus 450?
+
+323
+00:26:29,520 --> 00:26:35,600
+Well, now you'd be having to spend 44% more money to get the XT version to get more
+
+324
+00:26:35,600 --> 00:26:38,200
+VRAM and about 30% more performance.
+
+325
+00:26:38,200 --> 00:26:42,080
+So, you're starting to get better performance per dollar at if the GRE was priced at
+
+326
+00:26:42,080 --> 00:26:47,600
+450 and it might incentivize you to live with the less VRAM and you're talking $200
+
+327
+00:26:47,600 --> 00:26:51,280
+difference anyways, so it might be just some buyers just couldn't make that jump.
+
+328
+00:26:51,280 --> 00:26:58,120
+If we looked at the you know, 600 for the 9070 versus 450 on the GRE, now you're spending
+
+329
+00:26:58,120 --> 00:27:02,720
+33% more money to get about 20% more performance, but also more VRAM.
+
+330
+00:27:02,720 --> 00:27:08,000
+And again, $150 apart might be separating out those buyers a little bit, that kind of
+
+331
+00:27:08,000 --> 00:27:15,680
+thing. So, I really think to even consider the GRE, it should have been priced at 500,
+
+332
+00:27:15,680 --> 00:27:17,880
+and that's an absolute ceiling.
+
+333
+00:27:17,880 --> 00:27:21,520
+To actually make it somewhat exciting-ish.
+
+334
+00:27:21,520 --> 00:27:25,520
+I mean, exciting's probably the wrong word, but at least offering better performance
+
+335
+00:27:25,520 --> 00:27:28,360
+per dollar given that it has less VRAM.
+
+336
+00:27:28,360 --> 00:27:32,200
+A 450 price I think would have made a lot a lot more sense.
+
+337
+00:27:32,200 --> 00:27:37,560
+So, honestly, I'm trying to figure out what AMD was thinking because it's not like this
+
+338
+00:27:37,560 --> 00:27:40,200
+wouldn't have been something they would have known.
+
+339
+00:27:40,200 --> 00:27:47,240
+I'm not sure if maybe they are maybe AMD knows something we don't, and maybe 9070s and
+
+340
+00:27:47,240 --> 00:27:51,440
+9070 XTs are expected to have their prices go up soon.
+
+341
+00:27:51,440 --> 00:27:56,680
+Um and then maybe the GRE will then offer better value.
+
+342
+00:27:56,680 --> 00:28:01,520
+But if you're cutting the VRAM capacity theoretically to offer better value when VRAM
+
+343
+00:28:01,520 --> 00:28:07,800
+is expensive, then offering the same price to performance would be a bare minimum and
+
+344
+00:28:07,800 --> 00:28:09,880
+still kind of insulting. And they didn't even do that.
+
+345
+00:28:09,880 --> 00:28:12,800
+It just offers worse price to performance.
+
+346
+00:28:12,800 --> 00:28:16,960
+Now, if you want to see how the GRE stacks up against its Nvidia competition, you could
+
+347
+00:28:16,960 --> 00:28:20,120
+look at my video comparing it directly with the 5070.
+
+348
+00:28:20,120 --> 00:28:22,220
+Uh now, the 5070
+
+349
+00:28:22,320 --> 00:28:26,920
+currently costs $600 for the lowest price models.
+
+350
+00:28:26,920 --> 00:28:31,840
+And so, it is more expensive than the GRE, but it's also faster and gives you the Nvidia
+
+351
+00:28:31,840 --> 00:28:36,840
+feature set. It matches its VRAM, but it's a pretty rough match up there as well.
+
+352
+00:28:36,840 --> 00:28:40,720
+And again, I already have a full head-to-head video if you're looking at that comparison.
+
+353
+00:28:40,720 --> 00:28:43,880
+Hopefully you guys found today's video useful and/or interesting.
+
+354
+00:28:43,880 --> 00:28:46,160
+Don't forget to check out Jawa.gg.
+
+355
+00:28:46,160 --> 00:28:51,200
+Lots of great user reviews. And again, uh these uh PCs that were built before prices
+
+356
+00:28:51,200 --> 00:28:55,240
+went insane uh can give you a lot more bang for the buck, and it's nice to see that
+
+357
+00:28:55,240 --> 00:29:00,760
+price to performance kind of feature to help you sort out uh you know, the um potential
+
+358
+00:29:00,760 --> 00:29:06,240
+gems from the uh less gems, you know, um as you're searching through the page and all
+
+359
+00:29:06,240 --> 00:29:12,360
+that. Uh lots of stuff at all sorts of prices, uh budget, uh mid-range, high-end, all
+
+360
+00:29:12,360 --> 00:29:14,680
+sorts of things, and individual components as well.
+
+361
+00:29:14,680 --> 00:29:19,580
+Hope you guys found the video useful and or interesting, and have an excellent day.
+

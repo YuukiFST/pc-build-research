@@ -1,0 +1,844 @@
+1
+00:00:00,280 --> 00:00:04,240
+All right, people were begging me to test the 970XT in Control Remastered, so here it
+
+2
+00:00:04,240 --> 00:00:08,880
+is. And I've tested it every single graphics preset, every single ray tracing preset,
+
+3
+00:00:08,880 --> 00:00:14,320
+every single non-ray tracing preset at native 1440p as well as with upscaling.
+
+4
+00:00:14,320 --> 00:00:19,840
+And it's more fun if there's competition, so I've also pitted it against the 5700 XT.
+
+5
+00:00:19,840 --> 00:00:25,480
+Now, the I should pause here though because the settings I'm showing here are the maximum
+
+6
+00:00:25,480 --> 00:00:30,160
+settings that each GPU can use in this game, but they're not quite identical.
+
+7
+00:00:30,160 --> 00:00:32,720
+So, this game features a full path tracing mode.
+
+8
+00:00:32,720 --> 00:00:35,640
+In this game, it's the RT Ultra preset.
+
+9
+00:00:35,640 --> 00:00:39,840
+So, this is the ultra normal settings plus RT Ultra.
+
+10
+00:00:39,840 --> 00:00:41,880
+And the 5700 XT can use that.
+
+11
+00:00:41,880 --> 00:00:46,320
+It also kicks on ray reconstruction and mega geometry.
+
+12
+00:00:46,320 --> 00:00:52,520
+However, on non-Nvidia GPUs, you can turn on almost all of the ray tracing settings.
+
+13
+00:00:52,520 --> 00:00:56,680
+The highest preset you can choose is high, but then you can manually change all the
+
+14
+00:00:56,680 --> 00:01:02,180
+other settings up to ultra except for the ultra ray traced transparencies.
+
+15
+00:01:02,200 --> 00:01:03,560
+You have to leave that at high.
+
+16
+00:01:03,560 --> 00:01:10,320
+The game says that RTX mega geometry is required for the ultra transparencies to work.
+
+17
+00:01:10,320 --> 00:01:16,160
+Now, also this game does feature ray reconstruction, which Nvidia GPUs can use for the
+
+18
+00:01:16,160 --> 00:01:18,880
+denoising during ray tracing.
+
+19
+00:01:18,880 --> 00:01:24,400
+And the AMD GPUs don't have ray regeneration in this game, so they have to use some
+
+20
+00:01:24,400 --> 00:01:27,880
+other unspecified denoiser here.
+
+21
+00:01:27,880 --> 00:01:31,040
+Anyway, so this is not apples-to-apples testing.
+
+22
+00:01:31,040 --> 00:01:35,120
+And this is also using balanced level upscaling just to get somewhere near playable
+
+23
+00:01:35,120 --> 00:01:41,640
+frame rates with the 5700 XT here averaging about 75 and the 970XT averaging kind of
+
+24
+00:01:41,640 --> 00:01:44,160
+in the in the mid-to-upper 40s.
+
+25
+00:01:44,160 --> 00:01:51,240
+So, I would say that the 5700 XT with upscaling can max this game out on a 1440p
+
+26
+00:01:51,240 --> 00:01:56,880
+display. However, the AMD GPU should probably back off of some of those ray tracing
+
+27
+00:01:56,880 --> 00:02:02,040
+settings. Now, to get to some apples uh to apples comparisons and then I'll make myself
+
+28
+00:02:02,040 --> 00:02:04,080
+tiny and out of the way unless needed.
+
+29
+00:02:04,080 --> 00:02:09,360
+Um this is setting everything basically to AMD's maximum settings.
+
+30
+00:02:09,360 --> 00:02:16,000
+So, basically on the 5700 XT I turned off the ultra transparencies for ray tracing and
+
+31
+00:02:16,000 --> 00:02:21,760
+I also turned off ray reconstruction just for this this particular side-by-side test.
+
+32
+00:02:21,760 --> 00:02:27,600
+Uh although it's still FSR versus DLSS so it's still not going to completely be uh identical.
+
+33
+00:02:27,600 --> 00:02:32,920
+The 5700 XT's 38% ahead at 66 versus 48 at those settings.
+
+34
+00:02:32,920 --> 00:02:40,280
+Now, uh I was curious if I was able to uh push the uh 9700 XT to 60-ish
+
+35
+00:02:40,280 --> 00:02:46,920
+FPS at those settings and I tried out going all the way to FSR 4 performance mode and
+
+36
+00:02:46,920 --> 00:02:49,440
+it's able to get around 60 FPS.
+
+37
+00:02:49,440 --> 00:02:54,040
+However, you know, I think that like the breakup in the chain-link fences and things
+
+38
+00:02:54,040 --> 00:02:58,720
+like that is more distracting than the benefits you get from pushing these ray tracing
+
+39
+00:02:58,720 --> 00:03:01,519
+settings this high. So, I don't like that.
+
+40
+00:03:01,519 --> 00:03:04,480
+Also, you can see my full benchmark run here on the right-hand side of the screen and
+
+41
+00:03:04,480 --> 00:03:05,920
+you can see that there are enemies here.
+
+42
+00:03:05,920 --> 00:03:10,480
+So, while I'm not engaging in the combat to help with um you know, gameplay being the
+
+43
+00:03:10,480 --> 00:03:15,519
+same every time, I am intentionally running through some combat uh for benchmarking
+
+44
+00:03:15,519 --> 00:03:20,200
+purposes to be uh you know, as accurate to gameplay as I can make it while still making
+
+45
+00:03:20,200 --> 00:03:25,080
+it um you know, uh about the same every single run.
+
+46
+00:03:25,080 --> 00:03:28,080
+Now, what you're seeing here is what if we try to do this at native resolution.
+
+47
+00:03:28,080 --> 00:03:33,959
+Now, this game forces you to either use FSR or DLSS even at native resolution for anti-aliasing.
+
+48
+00:03:33,959 --> 00:03:39,959
+This is so this is still FSR 4 versus DLSS 4.5 but at native and the 5700 XT has a 48%
+
+49
+00:03:39,959 --> 00:03:42,400
+advantage but it's 31 FPS versus 21.
+
+50
+00:03:42,400 --> 00:03:45,000
+So, I don't think anybody's really going to be using those settings.
+
+51
+00:03:45,000 --> 00:03:49,720
+So, now I'm turning it down to the RT high preset.
+
+52
+00:03:49,720 --> 00:03:52,200
+Uh back to still at native resolution though.
+
+53
+00:03:52,200 --> 00:03:59,040
+So, ultra settings with RT set to high, we do get the 5700 Ti at 48 FPS.
+
+54
+00:03:59,040 --> 00:04:02,680
+So, you know, playable but probably not the frame rates you're looking for.
+
+55
+00:04:02,680 --> 00:04:08,200
+It does give it a 55% advantage over the 9700 XT's 31 FPS.
+
+56
+00:04:08,200 --> 00:04:12,080
+But still, like I said, probably not the exact settings that you'd use.
+
+57
+00:04:12,080 --> 00:04:16,440
+You would probably at least use some upscaling even on the 5700 Ti here to if you are
+
+58
+00:04:16,440 --> 00:04:21,880
+going to use these presets. So, if I kick on FSR and DLSS balanced, that pushes the
+
+59
+00:04:21,880 --> 00:04:28,880
+5700 Ti up to 89 FPS. But the 9700 XT does now break the 60 FPS average here hitting
+
+60
+00:04:28,880 --> 00:04:30,380
+64.
+
+61
+00:04:30,400 --> 00:04:36,480
+So, the 5700 Ti has a 39% advantage, but if an AMD user did want to use the RT high
+
+62
+00:04:36,480 --> 00:04:42,480
+preset and was comfortable with balanced level upscaling and 60-ish FPS on a game that
+
+63
+00:04:42,480 --> 00:04:44,880
+a lot of people would probably be playing with a controller.
+
+64
+00:04:44,880 --> 00:04:47,360
+Honestly, it felt pretty playable here.
+
+65
+00:04:47,360 --> 00:04:53,320
+So, those that would be a setting that I think some 9700 XT users might consider using.
+
+66
+00:04:53,320 --> 00:04:58,960
+Now, if I drop down to the RT medium but still with the non-RT settings set to ultra
+
+67
+00:04:58,960 --> 00:05:06,560
+and go back to native resolution, it's 55 FPS on the 5700 Ti and 44
+
+68
+00:05:06,560 --> 00:05:12,200
+FPS on the 9700 XT. That gives the 5700 Ti a 25% advantage here.
+
+69
+00:05:12,200 --> 00:05:16,700
+So, you can see it as the ray tracing settings decrease,
+
+70
+00:05:16,760 --> 00:05:20,520
+the advantage for the 5700 Ti also decreases.
+
+71
+00:05:20,520 --> 00:05:24,020
+Although, it's still a significant advantage here at 25%.
+
+72
+00:05:24,080 --> 00:05:26,240
+But not frame rates we'd probably be using.
+
+73
+00:05:26,240 --> 00:05:29,360
+So, if you were going to use these settings, probably kick on some upscaling.
+
+74
+00:05:29,360 --> 00:05:31,480
+I went with the balanced preset.
+
+75
+00:05:31,480 --> 00:05:34,760
+And we can see that the 5700 Ti jumps to 96 FPS.
+
+76
+00:05:34,760 --> 00:05:38,600
+So, very, very playable as long as you're happy with the balanced level upscaling.
+
+77
+00:05:38,600 --> 00:05:41,280
+And the 9700 XT also jumps to 81 FPS.
+
+78
+00:05:41,280 --> 00:05:46,400
+So, these are probably more frame rates people would be happy with on both GPUs.
+
+79
+00:05:46,400 --> 00:05:50,840
+But it is a 19% advantage for the 5700 XT.
+
+80
+00:05:50,840 --> 00:05:54,000
+So, as long as you're okay with the balanced level upscaling, uh this would be a ray
+
+81
+00:05:54,000 --> 00:05:57,520
+tracing setting where I think you're still able to get, uh you know, pretty good frame
+
+82
+00:05:57,520 --> 00:06:00,920
+rates for a single player game that you might be using on a controller.
+
+83
+00:06:00,920 --> 00:06:05,440
+Now, what if we go to the RT low preset, although remember the rest of the graphic settings
+
+84
+00:06:05,440 --> 00:06:10,160
+are still set to ultra, so these are still some very high settings, uh and back to native
+
+85
+00:06:10,160 --> 00:06:16,280
+resolution. Well, neither GPU is able to average 60 FPS here, although we're pretty
+
+86
+00:06:16,280 --> 00:06:20,480
+close and on a variable refresh rate display, it's kind of, you know, it's it's fine.
+
+87
+00:06:20,480 --> 00:06:26,180
+Uh 58 versus 55, so the 5700 XT's lead has dropped to 5%.
+
+88
+00:06:26,280 --> 00:06:33,720
+So, again, as we drop the ray tracing settings, the advantage for the 5700 XT decreases.
+
+89
+00:06:33,720 --> 00:06:38,120
+Now, they're still weren't amazing frame rates, so I also tested that out with balanced
+
+90
+00:06:38,120 --> 00:06:44,160
+upscaling. So, if we use balanced upscaling with the RT low preset on the ultra uh non-RT
+
+91
+00:06:44,160 --> 00:06:51,640
+settings, we get to 102 FPS average on the 5700 XT and 94 FPS average on the 9700 XT.
+
+92
+00:06:51,640 --> 00:06:57,480
+So, it is a 9% lead for the 5700 XT, but both GPUs giving a um a pretty high frame rate
+
+93
+00:06:57,480 --> 00:07:01,840
+experience now for a, you know, single player, you know, likely to use a controller.
+
+94
+00:07:01,840 --> 00:07:03,840
+And a lot of people could use a mouse here, that's fine, too.
+
+95
+00:07:03,840 --> 00:07:08,760
+On a third-person melee combat game, personally, I I prefer controllers, but anyway.
+
+96
+00:07:08,760 --> 00:07:11,919
+Uh all right. Now, what if we just turn off the ray tracing?
+
+97
+00:07:11,919 --> 00:07:16,919
+Well, as soon as we turn off the ray tracing and go to native rendering resolution,
+
+98
+00:07:16,919 --> 00:07:21,720
+uh now we can get good native frame rates on this hardware, and we're at 84 FPS on the
+
+99
+00:07:21,720 --> 00:07:24,680
+9700 XT and 75 on the 5700 XT.
+
+100
+00:07:24,680 --> 00:07:28,919
+And notice that AMD now actually has a a noticeable lead at 12%.
+
+101
+00:07:28,919 --> 00:07:34,560
+So, with the ray tracing features enabled, the 5700 XT is faster, uh but with the ray
+
+102
+00:07:34,560 --> 00:07:41,160
+tracing features disabled, the 9700 XT is faster, especially at native resolution, although
+
+103
+00:07:41,160 --> 00:07:44,760
+remember we're going down different pathways with FSR and DLSS.
+
+104
+00:07:44,760 --> 00:07:49,880
+But I did notice that when I enabled balance level upscaling on the ultra settings,
+
+105
+00:07:49,880 --> 00:07:57,800
+the lead changed and I actually saw the 5700 XT pull ahead by 2% at 126 FPS versus 124.
+
+106
+00:07:57,800 --> 00:08:03,720
+Now, I'd class this as basically a tie, but with the 9700 XT lost its 12% lead.
+
+107
+00:08:03,720 --> 00:08:08,520
+So, it's interesting and we'll see this on the other presets which I will be testing
+
+108
+00:08:08,520 --> 00:08:13,880
+that at native non RT, the 9700 XT is definitely noticeably faster.
+
+109
+00:08:13,880 --> 00:08:17,680
+Whereas once we kick on the upscaling, that gap closes.
+
+110
+00:08:17,680 --> 00:08:22,200
+So, if we go to the high graphics preset and at native resolution, but remember it's
+
+111
+00:08:22,200 --> 00:08:28,440
+still not entirely apples to apples cuz this is FSR versus DLSS being used for anti-aliasing
+
+112
+00:08:28,440 --> 00:08:34,640
+even though it's native resolution, we have the 9700 XT at 100 FPS versus the 5700 XT
+
+113
+00:08:34,640 --> 00:08:40,479
+at 87 FPS. So, that's a 15% advantage for the 9700 XT.
+
+114
+00:08:40,479 --> 00:08:47,000
+So, noticeable lead there once again when it's RT off and at native rendering resolution.
+
+115
+00:08:47,000 --> 00:08:54,000
+However, when we kick on the balanced level upscaling as we see here, the gap closes
+
+116
+00:08:54,000 --> 00:09:01,280
+again. It's now 152 FPS on the 9700 XT and 153 FPS on the 5700 XT.
+
+117
+00:09:01,280 --> 00:09:07,280
+So, I would call this a tie although it's a 1 FPS and less than 1% but I rounded it
+
+118
+00:09:07,280 --> 00:09:13,839
+to 1% lead for the 5700 XT. So, I think it's kind of interesting that performance profile
+
+119
+00:09:13,839 --> 00:09:18,160
+and it's one reason why I test at native and upscaled resolutions is this is not the
+
+120
+00:09:18,160 --> 00:09:23,680
+first game where I've seen this where the lead changes or decreases or increases depending
+
+121
+00:09:23,680 --> 00:09:28,480
+on if you're playing at native or with upscaling depending on the you know, when we're
+
+122
+00:09:28,480 --> 00:09:34,160
+comparing the two GPUs. Now, what if we drop to the medium graphics preset and go back
+
+123
+00:09:34,160 --> 00:09:41,280
+to native resolution? Well, interestingly the 9700 XT's lead has actually grown to 22%
+
+124
+00:09:41,280 --> 00:09:48,800
+where at 117 FPS on the 9700 XT versus 96 FPS on the 5700 TI.
+
+125
+00:09:48,800 --> 00:09:52,060
+So, as we're dropping the presets here,
+
+126
+00:09:52,200 --> 00:09:58,520
+without the ray tracing enabled, we're seeing the 9700 XT's native resolution lead climbing.
+
+127
+00:09:58,520 --> 00:10:01,440
+Now, what about when we kick on the balanced level upscaling?
+
+128
+00:10:01,440 --> 00:10:05,480
+Well, once again, we see that that lead closes.
+
+129
+00:10:05,480 --> 00:10:10,080
+However, this time it's not the 5700 TI pulling ahead with upscaling, it's the 9700
+
+130
+00:10:10,080 --> 00:10:13,800
+XT. Although, once again, I would class this as a tie, really.
+
+131
+00:10:13,800 --> 00:10:21,480
+It's 173 FPS versus 171, giving a 1% advantage to the 9700 XT.
+
+132
+00:10:21,480 --> 00:10:26,000
+Now, remember, these are not completely apples-to-apples comparisons because you are
+
+133
+00:10:26,000 --> 00:10:30,920
+getting different images out of the two GPUs using the different upscaling algorithms.
+
+134
+00:10:30,920 --> 00:10:36,880
+So, while FSR 4 does look quite good, oftentimes DLSS 4.5 can have some image quality
+
+135
+00:10:36,880 --> 00:10:40,800
+advantages on certain things, but they're also, you know, it depends on what exactly
+
+136
+00:10:40,800 --> 00:10:41,960
+you're looking at in the scene.
+
+137
+00:10:41,960 --> 00:10:44,800
+It's not always as super clear-cut as that.
+
+138
+00:10:44,800 --> 00:10:49,020
+Now, if we go to the low preset, which is not the lowest preset,
+
+139
+00:10:49,120 --> 00:10:54,800
+we get 119 FPS on the 9700 XT versus 97 on the 5700 TI.
+
+140
+00:10:54,800 --> 00:11:00,560
+And you'll notice that they're weirdly similar in performance between the um uh the
+
+141
+00:11:00,560 --> 00:11:02,240
+low settings and the medium settings.
+
+142
+00:11:02,240 --> 00:11:03,839
+Didn't see much scaling there.
+
+143
+00:11:03,839 --> 00:11:05,760
+And this is back to the native resolution.
+
+144
+00:11:05,760 --> 00:11:08,720
+We see that 23% lead for the 9700 XT.
+
+145
+00:11:08,720 --> 00:11:13,160
+However, if we kick on the balanced level upscaling, once again, that gap closes, and
+
+146
+00:11:13,160 --> 00:11:19,280
+we're seeing 174 FPS on the 9700 XT versus 171 FPS on the 5700 TI.
+
+147
+00:11:19,280 --> 00:11:24,960
+So, once again, I'd call it a tie, although it's a 2% lead for the 9700 XT.
+
+148
+00:11:24,960 --> 00:11:28,520
+Although, I guess I could be mentioning more about the 1% lows where sometimes there's
+
+149
+00:11:28,520 --> 00:11:31,640
+some more interesting differences to compare and things like that.
+
+150
+00:11:31,640 --> 00:11:36,360
+If you curious, the underlying CPU here is the 9800X 3D.
+
+151
+00:11:36,360 --> 00:11:40,560
+Um so, if you're on lower-end CPUs, it's possible you won't be able to hit this high
+
+152
+00:11:40,560 --> 00:11:46,720
+of frame rates. Uh now, what about the handheld preset, which is the actual lowest preset
+
+153
+00:11:46,720 --> 00:11:54,080
+the game has to offer? Well, now we're hitting 137 FPS on the 970 XT and 109 FPS
+
+154
+00:11:54,080 --> 00:11:58,580
+on the 570 Ti. That pushes the lead to
+
+155
+00:12:00,120 --> 00:12:04,700
+So, once again, we're seeing a big lead at native non-RT
+
+156
+00:12:04,720 --> 00:12:10,520
+for the 970 XT and every time we pushed down the graphics preset, that lead seemed to
+
+157
+00:12:10,520 --> 00:12:15,680
+expand. Um however, once again, we can kick on upscaling.
+
+158
+00:12:15,680 --> 00:12:23,240
+So, kicking on balanced level upscaling, and it's now 187 FPS for the 970 XT
+
+159
+00:12:23,240 --> 00:12:30,360
+and 180 FPS for the 570 Ti. That's again pretty dang close, uh but
+
+160
+00:12:30,360 --> 00:12:34,400
+it is a 4% advantage for the 970 XT.
+
+161
+00:12:34,400 --> 00:12:40,839
+So, that is every single graphics preset this game has to offer, including some of the
+
+162
+00:12:40,839 --> 00:12:43,440
+ray tracing at some custom settings.
+
+163
+00:12:43,440 --> 00:12:47,760
+Now, I'm not doing every individual graphics setting tested separately.
+
+164
+00:12:47,760 --> 00:12:51,280
+That would just take way too much time and I wouldn't be able to get you the video out
+
+165
+00:12:51,280 --> 00:12:57,680
+in a timely manner. Uh but basically, uh it seems like we can summarize the findings
+
+166
+00:12:57,680 --> 00:13:02,520
+like this. When ray tracing is turned off and you're playing at native resolution, the
+
+167
+00:13:02,520 --> 00:13:07,360
+970 XT can have some noticeable advantages and the lower graphics preset you're using,
+
+168
+00:13:07,360 --> 00:13:09,080
+the bigger those advantages are.
+
+169
+00:13:09,080 --> 00:13:14,120
+However, when you're using upscaling, it basically turns back into a tie.
+
+170
+00:13:14,120 --> 00:13:19,440
+However, this is a game that features some extremely high-end and uh seems to be Nvidia
+
+171
+00:13:19,440 --> 00:13:25,880
+sponsored uh ray tracing stuff, and with those enabled, the 570 Ti has some pretty noticeable
+
+172
+00:13:25,880 --> 00:13:31,960
+advantages. And at the highest ray tracing preset, which is exclusive to the Nvidia
+
+173
+00:13:31,960 --> 00:13:38,160
+GPU, as long as you're okay with using upscaling on a 1440p display, it is usable on
+
+174
+00:13:38,160 --> 00:13:44,600
+the 570 Ti, whereas the highest ray tracing settings, even with upscaling, are not particularly
+
+175
+00:13:44,600 --> 00:13:50,320
+usable on the 970 XT. Um although I did show that if you go all the way to performance
+
+176
+00:13:50,320 --> 00:13:55,720
+mode upscaling on a 1440p output, you get to around 60 FPS with everything maxed other
+
+177
+00:13:55,720 --> 00:14:01,160
+than the ultra transparencies, which aren't available on AMD, but it was, you know,
+
+178
+00:14:01,160 --> 00:14:04,960
+I think too much of an image quality trade-off if you look at like the fencing and things
+
+179
+00:14:04,960 --> 00:14:09,920
+like that. I think it's more distracting than it's worth to get the RT features maxed
+
+180
+00:14:09,920 --> 00:14:13,960
+out. Overall on the performance of the game, you can see that there is actually a lot
+
+181
+00:14:13,960 --> 00:14:19,600
+of scalability here, where you can get, you know, handheld preset with balanced upscaling,
+
+182
+00:14:19,600 --> 00:14:25,040
+these GPUs are closing in on 200 FPS, not quite there, and you do need a CPU that it
+
+183
+00:14:25,040 --> 00:14:31,760
+can keep up. Whereas on the maximum settings at, you know, even with balanced level
+
+184
+00:14:31,760 --> 00:14:33,260
+upscaling,
+
+185
+00:14:33,280 --> 00:14:36,839
+it's definitely challenging both GPUs to be able to hit that.
+
+186
+00:14:36,839 --> 00:14:39,720
+So, there's a lot of scalability here.
+
+187
+00:14:39,720 --> 00:14:41,440
+I like that they can let you push things.
+
+188
+00:14:41,440 --> 00:14:44,480
+However, the game is still pretty heavy.
+
+189
+00:14:44,480 --> 00:14:49,680
+Now, I do have a my previous video testing this game does look at, you know, older GPUs
+
+190
+00:14:49,680 --> 00:14:57,280
+and CPUs, RTX 3060, even a GTX 1070, 6700 XT, stuff like that.
+
+191
+00:14:57,280 --> 00:15:00,960
+And you can see that this game is playable on that hardware.
+
+192
+00:15:00,960 --> 00:15:04,440
+The CPU can get pretty demanding, so I don't know.
+
+193
+00:15:04,440 --> 00:15:09,400
+I'm not going to Some people are screaming that this game is just completely unoptimized
+
+194
+00:15:09,400 --> 00:15:14,640
+because the maximum settings don't run well on even high-end hardware.
+
+195
+00:15:14,640 --> 00:15:19,280
+And I wouldn't go that far. I like games to allow you to push things as long as you
+
+196
+00:15:19,280 --> 00:15:22,760
+can scale them back to be playable on lower-end hardware.
+
+197
+00:15:22,760 --> 00:15:29,200
+And this game does scale back enough that you can get playable stuff, but you're generally
+
+198
+00:15:29,200 --> 00:15:31,520
+having to rely on upscaling to do so.
+
+199
+00:15:31,520 --> 00:15:35,500
+I do kind of wish that there was a little more scalability
+
+200
+00:15:35,600 --> 00:15:40,560
+than what's on offer here just for really low-end hardware cuz well they do offer this
+
+201
+00:15:40,560 --> 00:15:46,560
+handheld preset, notice that at native resolution, the handheld preset is still not
+
+202
+00:15:46,560 --> 00:15:51,160
+hitting like super high frame rates even on a 9070 XT and 5070 Ti, which I would class
+
+203
+00:15:51,160 --> 00:15:57,200
+as pretty high-end hardware and above what most people on Steam have performance-wise.
+
+204
+00:15:57,200 --> 00:16:01,960
+And you can see here that on a 5070 Ti at native resolution, the handheld preset was
+
+205
+00:16:01,960 --> 00:16:04,920
+only hitting a little over 100 FPS.
+
+206
+00:16:04,920 --> 00:16:09,640
+So, that's where I would kind of criticize the game as I think for a lot of the scalability,
+
+207
+00:16:09,640 --> 00:16:15,400
+there's resolution scaling kind of required to hit those higher frame rates especially
+
+208
+00:16:15,400 --> 00:16:18,840
+on lower-end hardware. So, there's that.
+
+209
+00:16:18,840 --> 00:16:21,840
+Anyway, let me know what you guys think in the comment section.
+
+210
+00:16:21,840 --> 00:16:25,680
+The game did release this morning, so you can now try it out for yourself if you're
+
+211
+00:16:25,680 --> 00:16:29,540
+interested, and I hope all of you have an excellent day.
+

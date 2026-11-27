@@ -1,0 +1,1468 @@
+1
+00:00:00,000 --> 00:00:05,040
+I want to be clear that this video is not intended to be a scary you away from 8 GB
+
+2
+00:00:05,040 --> 00:00:09,000
+GPUs video where we only test things out at maximum settings.
+
+3
+00:00:09,000 --> 00:00:15,240
+I'm going to intentionally also test out reduced settings in order to give a realistic
+
+4
+00:00:15,240 --> 00:00:18,620
+picture at what is the actual compromise
+
+5
+00:00:18,640 --> 00:00:21,960
+of using an 8 GB GPU in 2026.
+
+6
+00:00:21,960 --> 00:00:28,680
+Specifically, I have identical 5060 TIs here other than one is an 8 GB model and one
+
+7
+00:00:28,680 --> 00:00:33,800
+is a 16 GB model. They're both the same model from PNY on the coolers, so we can get
+
+8
+00:00:33,800 --> 00:00:40,480
+a direct comparison apples to apples other than just that VRAM difference.
+
+9
+00:00:40,480 --> 00:00:46,120
+Now, as you can see, my daughter gave me some stickers today, so enjoy.
+
+10
+00:00:46,120 --> 00:00:47,880
+That's That's what's going on [laughter] there.
+
+11
+00:00:47,880 --> 00:00:53,160
+But also as you can see, it can make a pretty dramatic difference when you're at certain
+
+12
+00:00:53,160 --> 00:00:55,720
+graphic settings that do go beyond 8 GB.
+
+13
+00:00:55,720 --> 00:00:59,280
+So another thing that we're looking at in this video for game selection is I wanted
+
+14
+00:00:59,280 --> 00:01:02,140
+to focus on literally in 2026.
+
+15
+00:01:02,400 --> 00:01:06,580
+So we're looking at the biggest games released in 2026
+
+16
+00:01:06,680 --> 00:01:11,440
+and we'll be looking at what I think if you're building a gaming PC in 2026 with this
+
+17
+00:01:11,440 --> 00:01:16,680
+you know, expensive this expensive hardware, a lot of people would be going for a 1440p
+
+18
+00:01:16,680 --> 00:01:21,440
+monitor, but might be using upscaling in order to get decent performance there, which
+
+19
+00:01:21,440 --> 00:01:24,280
+can actually reduce the amount of VRAM required.
+
+20
+00:01:24,280 --> 00:01:29,360
+So again, I'm trying to target the realistic use case you might have playing new games
+
+21
+00:01:29,360 --> 00:01:32,580
+on an 8 GB GPU in 2026.
+
+22
+00:01:32,720 --> 00:01:38,240
+Now, the biggest release so far this year is Resident Evil Requiem and we can see here
+
+23
+00:01:38,240 --> 00:01:45,560
+that yeah, you can reach absolutely solid frame rates on a 5060 Ti at the max settings
+
+24
+00:01:45,560 --> 00:01:51,680
+plus RT high using DLSS balance, which looks pretty good here on the 1440p output and
+
+25
+00:01:51,680 --> 00:01:55,840
+those same settings absolutely break on an 8 GB GPU.
+
+26
+00:01:55,840 --> 00:02:02,040
+You can see that the graphics just literally don't come out correctly in addition to
+
+27
+00:02:02,040 --> 00:02:07,380
+the performance penalty. We're at 75 FPS versus 47
+
+28
+00:02:07,400 --> 00:02:12,680
+leading to a 60% advantage for the 16 GB card, but realistically this isn't about the
+
+29
+00:02:12,680 --> 00:02:19,120
+performance difference so much as what you're getting is locked out of using these graphics
+
+30
+00:02:19,120 --> 00:02:23,320
+settings. That's what's happening if you're buying the 8 GB GPU.
+
+31
+00:02:23,320 --> 00:02:29,160
+Now, why I think it's really important to revisit this in 2026 is GPU pricing.
+
+32
+00:02:29,160 --> 00:02:35,320
+The thing is that memory prices have gone insane and that has led to the GPUs with more
+
+33
+00:02:35,320 --> 00:02:41,959
+VRAM getting price increases and it has also led to prioritizing specific models for
+
+34
+00:02:41,959 --> 00:02:43,459
+supply.
+
+35
+00:02:43,600 --> 00:02:48,680
+All signs point to the fact that Nvidia on their 8 GB cards has prioritized the 5060
+
+36
+00:02:48,680 --> 00:02:54,680
+Ti 8 GB. It's actually sitting right around its MSRP whereas all the other cards in
+
+37
+00:02:54,680 --> 00:03:00,440
+their lineup have gone significantly above MSRP some more so than others and the 16
+
+38
+00:03:00,440 --> 00:03:06,440
+GB 5060 Ti has been hit pretty much the worst other than once you start getting to like
+
+39
+00:03:06,440 --> 00:03:08,940
+5070 Ti and 5080
+
+40
+00:03:09,080 --> 00:03:15,440
+and up type products. So the 16 GB card currently I'm looking at $515 for the least
+
+41
+00:03:15,440 --> 00:03:18,540
+expensive one versus $380
+
+42
+00:03:18,760 --> 00:03:22,640
+on the 8 GB card. It's a pretty huge price difference.
+
+43
+00:03:22,640 --> 00:03:26,959
+Now, I should also mention that while I'm not testing it side by side in this video,
+
+44
+00:03:26,959 --> 00:03:34,160
+AMD does offer a 16 GB 960 XT which have not had quite the crazy price increase
+
+45
+00:03:34,160 --> 00:03:36,480
+that we've seen on the 5060 Ti models.
+
+46
+00:03:36,480 --> 00:03:38,820
+These are hitting about $440
+
+47
+00:03:38,959 --> 00:03:45,600
+and they do have roughly the same performance as a 5060 Ti like 5% slower and you know,
+
+48
+00:03:45,600 --> 00:03:49,760
+then there's the Nvidia feature set differences and all of that, but if you are looking
+
+49
+00:03:49,760 --> 00:03:54,320
+for a 16 GB card in this price range, you might want to research the 9600 XT a little
+
+50
+00:03:54,320 --> 00:03:58,800
+bit more. But again, the point in this video, why I'm matching the 5600 TI against the
+
+51
+00:03:58,800 --> 00:04:05,960
+5600 TI, is so that any differences that we see can be for sure because of
+
+52
+00:04:05,960 --> 00:04:11,640
+the VRAM difference. So, this is what it looks like if you load up the biggest release
+
+53
+00:04:11,640 --> 00:04:18,000
+of 2026 and you try to play it on a 1440p display with DLSS balanced at the maximum
+
+54
+00:04:18,000 --> 00:04:20,600
+graphics preset. Uh this is what you get.
+
+55
+00:04:20,600 --> 00:04:26,040
+You get a really good, very playable experience that looks that looks great on the 16-GB
+
+56
+00:04:26,040 --> 00:04:31,720
+card and you get a broken visual experience on the 8-GB card that also doesn't have
+
+57
+00:04:31,720 --> 00:04:36,560
+a lot of performance. You also might not even realize that the visuals are literally
+
+58
+00:04:36,560 --> 00:04:40,320
+broken. You might actually think the lighting in the game just looks bad.
+
+59
+00:04:40,320 --> 00:04:45,400
+But it doesn't look bad when it's working properly with enough VRAM.
+
+60
+00:04:45,400 --> 00:04:50,000
+And again, as I was showing in that intro shot, when you're getting into like this cut
+
+61
+00:04:50,000 --> 00:04:52,160
+scene here is where it becomes really apparent.
+
+62
+00:04:52,160 --> 00:04:56,080
+But again, if you didn't have the side-by-side, you might think that this is what the
+
+63
+00:04:56,080 --> 00:05:00,120
+game is supposed to look like and just think that honestly the graphics look really
+
+64
+00:05:00,120 --> 00:05:02,000
+bad, especially the lighting.
+
+65
+00:05:02,000 --> 00:05:06,840
+So, that's one of the issues that you run into on the 8-GB cards is sometimes it's actually
+
+66
+00:05:06,840 --> 00:05:09,840
+unclear what's causing your problem.
+
+67
+00:05:09,840 --> 00:05:14,400
+Now, I also wanted to look at what about trying to use native resolution on both GPUs.
+
+68
+00:05:14,400 --> 00:05:20,000
+And if you're trying to play at the max settings plus RT high on even the 16-GB card,
+
+69
+00:05:20,000 --> 00:05:22,120
+the native resolution is a bit too much.
+
+70
+00:05:22,120 --> 00:05:27,480
+But the DLSS balanced did look good, so I thought those were realistic settings to test.
+
+71
+00:05:27,480 --> 00:05:31,760
+Uh and that's the biggest thing is when we're having the problems on the 8-GB card,
+
+72
+00:05:31,760 --> 00:05:34,520
+is it at settings that would otherwise be usable?
+
+73
+00:05:34,520 --> 00:05:38,440
+That's a pretty big deal. Uh the other thing I wanted to test out was this game does
+
+74
+00:05:38,440 --> 00:05:40,800
+feature path tracing, so I did try that out.
+
+75
+00:05:40,800 --> 00:05:44,520
+It is broken on the 8-GB card and the performance is terrible.
+
+76
+00:05:44,520 --> 00:05:48,680
+Uh but as you can see on the right-hand side, it's not like the 5060 TI 16 GB is getting
+
+77
+00:05:48,680 --> 00:05:51,000
+an amazing path tracing experience here.
+
+78
+00:05:51,000 --> 00:05:54,800
+This is with balanced DLSS. You could go down to performance mode, pick up a little
+
+79
+00:05:54,800 --> 00:05:57,000
+more performance, and then maybe use frame gen.
+
+80
+00:05:57,000 --> 00:06:01,600
+So, in a single-player game, I know there are some people who would make that choice,
+
+81
+00:06:01,600 --> 00:06:06,400
+but I think overall, I'd probably steer clear of uh the path traced settings on the
+
+82
+00:06:06,400 --> 00:06:11,480
+5060 TI. But once again, that's what it looks [laughter] like side by side in that scene.
+
+83
+00:06:11,480 --> 00:06:16,480
+The lighting is just completely broken on the 8 GB card in addition to the issue uh
+
+84
+00:06:16,480 --> 00:06:18,680
+with just overall performance being low.
+
+85
+00:06:18,680 --> 00:06:23,960
+But this is what I mean about this this video is not intended to just be a scare video
+
+86
+00:06:23,960 --> 00:06:29,680
+flaming 8 GB cards. I really want to talk about the actual trade-offs that you're getting.
+
+87
+00:06:29,680 --> 00:06:34,600
+So, if you just switch down to the normal graphics preset, essentially medium, but that's
+
+88
+00:06:34,600 --> 00:06:40,600
+what this game calls it, uh and turn the ray tracing off, and play at 1440p native resolution,
+
+89
+00:06:40,600 --> 00:06:42,640
+both GPUs do absolutely fine.
+
+90
+00:06:42,640 --> 00:06:47,680
+Fine. We see a 2% performance difference, but I don't uh uh signs that that's probably
+
+91
+00:06:47,680 --> 00:06:51,760
+causing um you know, issues with the graphics or anything like that.
+
+92
+00:06:51,760 --> 00:06:57,200
+Uh so, it seems like a good experience on both GPUs here, and uh you could go ahead
+
+93
+00:06:57,200 --> 00:07:02,080
+and turn on, you know, balanced uh DLSS on top of these reduced settings.
+
+94
+00:07:02,080 --> 00:07:04,800
+And now we're getting 110 FPS versus 108 FPS.
+
+95
+00:07:04,800 --> 00:07:08,680
+It's just overall like a higher refresh rate experience on both cards.
+
+96
+00:07:08,680 --> 00:07:12,919
+So, uh what I really want to look at then is this.
+
+97
+00:07:12,919 --> 00:07:20,440
+So, when you're buying the 8 GB card instead of the 16 GB card, what does that mean?
+
+98
+00:07:20,440 --> 00:07:27,040
+What it really means is you would be playing at different settings than the 16 GB card.
+
+99
+00:07:27,040 --> 00:07:30,440
+So, this is more like what the difference in experience might be.
+
+100
+00:07:30,440 --> 00:07:35,640
+On the 16 GB card, I might go with the max settings RT high with DLSS balanced, whereas
+
+101
+00:07:35,640 --> 00:07:40,520
+on the 8 GB card, I might go with the normal settings RT off and DLSS balanced.
+
+102
+00:07:40,520 --> 00:07:44,360
+And yeah, it looks a little better on the right-hand side, but it's not like the left-hand
+
+103
+00:07:44,360 --> 00:07:49,880
+side actually looks that much worse or anything like that.
+
+104
+00:07:49,880 --> 00:07:54,440
+So, you know, it's nice to have the increased visual fidelity, but I'm not trying to
+
+105
+00:07:54,440 --> 00:07:57,920
+say that you just can't play games on the 8 GB card.
+
+106
+00:07:57,920 --> 00:08:04,200
+Now, another huge release for 2026 is Forza Horizon 6 and at its maximum settings, which
+
+107
+00:08:04,200 --> 00:08:10,080
+is called extreme plus RT and again using DLSS balanced on the 1440p output, once again,
+
+108
+00:08:10,080 --> 00:08:13,880
+the 16 GB card it does great, completely usable settings.
+
+109
+00:08:13,880 --> 00:08:17,000
+A lot of people might want to be have this be how you play the game.
+
+110
+00:08:17,000 --> 00:08:22,440
+Averages 70 FPS in the built-in benchmark, which is very reflective of the actual performance
+
+111
+00:08:22,440 --> 00:08:29,280
+throughout most of the game. And the 8 GB card is sitting down at 38 FPS and has some
+
+112
+00:08:29,280 --> 00:08:31,080
+stutters if you look at the frame time graph.
+
+113
+00:08:31,080 --> 00:08:37,099
+So, stuttery low frame rate on the 8 GB card, smooth
+
+114
+00:08:37,640 --> 00:08:44,360
+frame time graph, higher frame rate, very good for a racing game on the 16 GB card.
+
+115
+00:08:44,360 --> 00:08:46,400
+So, that is again the difference.
+
+116
+00:08:46,400 --> 00:08:51,880
+On the 16 GB card, you can absolutely play at the maximum graphics preset, maybe relying
+
+117
+00:08:51,880 --> 00:08:55,240
+on a bit of upscaling, which is looking really good these days, and have a very good
+
+118
+00:08:55,240 --> 00:08:59,360
+experience. Now, I did also want to test out what if you were trying to play at the
+
+119
+00:08:59,360 --> 00:09:04,400
+max settings without upscaling and then once again, it's a bit much for even the 16
+
+120
+00:09:04,400 --> 00:09:08,000
+GB card where it's averaging 45 FPS.
+
+121
+00:09:08,000 --> 00:09:14,040
+Now, the 8 GB card is only averaging 27, so it's a 67% advantage for the 16 GB card
+
+122
+00:09:14,040 --> 00:09:17,839
+here, but probably not the settings I would use on the 16 GB card.
+
+123
+00:09:17,839 --> 00:09:22,760
+But as I showed you at the beginning, using DLSS balanced on the 1440p output on the
+
+124
+00:09:22,760 --> 00:09:25,600
+16 GB card does enable the maximum settings.
+
+125
+00:09:25,600 --> 00:09:28,240
+You could absolutely use those settings.
+
+126
+00:09:28,240 --> 00:09:33,720
+Balanced DLSS on the newer DLSS models does look pretty good on the 1440p output.
+
+127
+00:09:33,720 --> 00:09:39,600
+So, these are realistic settings that are being compromised by the 8 GB card.
+
+128
+00:09:39,600 --> 00:09:45,400
+Now, if I notch back the graphic settings uh considerably, um by the way, the graphic
+
+129
+00:09:45,400 --> 00:09:50,000
+settings in this game, so extreme plus RT is the highest graphics uh preset in this
+
+130
+00:09:50,000 --> 00:09:57,400
+game. The next one down is ultra plus RT, and the next one down is high plus RT.
+
+131
+00:09:57,400 --> 00:10:01,600
+The next one down after that is just extreme that doesn't have the RT.
+
+132
+00:10:01,600 --> 00:10:06,000
+So, while this is called the extreme preset, and you actually count the number of graphic
+
+133
+00:10:06,000 --> 00:10:10,040
+settings, this is more like a medium graphic setting, just to be clear.
+
+134
+00:10:10,040 --> 00:10:15,960
+So, what we're looking at here, the 1440p extreme native resolution, uh is effectively
+
+135
+00:10:15,960 --> 00:10:19,400
+a middle graphics preset when you're just looking through the presets.
+
+136
+00:10:19,400 --> 00:10:25,500
+Anyway, uh we're getting 81 FPS on the 16 GB card at native 1440p.
+
+137
+00:10:25,560 --> 00:10:28,960
+Uh and the 8 GB card is actually doing pretty well at 63.
+
+138
+00:10:28,960 --> 00:10:34,000
+Now, the frame time graph is just a little bit spiky, not too bad, you could use it.
+
+139
+00:10:34,000 --> 00:10:38,640
+So, this is one of the games where instead of getting the graphics to break, uh it just
+
+140
+00:10:38,640 --> 00:10:44,080
+kind of seems to run slower. Um so, different game engines handle running out of VRAM
+
+141
+00:10:44,080 --> 00:10:47,920
+differently, but again, we're already like three or four notches down on the graphics
+
+142
+00:10:47,920 --> 00:10:53,960
+presets, and we're still seeing problems on the 8 GB card compared to the 16 GB card,
+
+143
+00:10:53,960 --> 00:10:58,240
+although it is now pretty usable despite a few little blips on the frame time graph
+
+144
+00:10:58,240 --> 00:11:00,880
+uh being just a little bit stuttery.
+
+145
+00:11:00,880 --> 00:11:06,520
+Now, uh if we go ahead and kick on the balanced level upscaling, on the extreme preset,
+
+146
+00:11:06,520 --> 00:11:11,160
+so the same preset, but now we're using the balanced upscale, we're now getting 102
+
+147
+00:11:11,160 --> 00:11:18,360
+FPS on the 16 GB card and 73 FPS on the 8 GB card, and the 8 GB card is still seeing
+
+148
+00:11:18,360 --> 00:11:22,920
+a few little blips on the frame time graph, uh whereas the frame time graph is looking
+
+149
+00:11:22,920 --> 00:11:26,760
+just perfectly buttery smooth on the 16 GB card.
+
+150
+00:11:26,760 --> 00:11:30,000
+Uh by the way, I've heard a lot of people complaining about stutters in this game, and
+
+151
+00:11:30,000 --> 00:11:35,600
+and while the open world can be stuttery even um when there isn't any VRAM issue, it
+
+152
+00:11:35,600 --> 00:11:38,320
+is more stuttery if you're going over your VRAM capacity.
+
+153
+00:11:38,320 --> 00:11:44,760
+So, I think some people may be experiencing stutters due to VRAM issues and may be unaware
+
+154
+00:11:44,760 --> 00:11:46,800
+that that's what's happening in this game.
+
+155
+00:11:46,800 --> 00:11:52,240
+Anyway, so this is absolutely playable on both and the stutters are pretty infrequent
+
+156
+00:11:52,240 --> 00:11:53,800
+and not that big on the 8 GB card.
+
+157
+00:11:53,800 --> 00:11:58,360
+So, you might actually use those settings or you could turn it down even more.
+
+158
+00:11:58,360 --> 00:12:02,480
+But, you can see this is a game where even several notches down on the graphics presets,
+
+159
+00:12:02,480 --> 00:12:05,440
+you're still experiencing 8 GB VRAM problems.
+
+160
+00:12:05,440 --> 00:12:09,800
+So, one way you might actually play this game is on the 16 GB card, you might be on
+
+161
+00:12:09,800 --> 00:12:16,480
+the maximum preset extreme plus RT at DLSS balanced and be averaging around 70 FPS.
+
+162
+00:12:16,480 --> 00:12:22,640
+On the 8 GB card, you might play at the extreme preset but with RT completely turned
+
+163
+00:12:22,640 --> 00:12:27,520
+off and using DLSS balanced and then you'd also be around 70 FPS.
+
+164
+00:12:27,520 --> 00:12:32,360
+Now, the built-in benchmark is not good at highlighting the graphical differences of
+
+165
+00:12:32,360 --> 00:12:35,880
+ray tracing in this game. So, I'll say that if you're looking at the two sides and you're
+
+166
+00:12:35,880 --> 00:12:40,440
+like they look the same, I'll say that in some scenes like this one, there's not a huge
+
+167
+00:12:40,440 --> 00:12:43,920
+difference with ray tracing in this game, but there are definitely some scenes where
+
+168
+00:12:43,920 --> 00:12:47,040
+the ray tracing actually does make a pretty big difference in the visuals.
+
+169
+00:12:47,040 --> 00:12:51,000
+So, just keep that in mind. So, again though, I'm not trying to scare you off.
+
+170
+00:12:51,000 --> 00:12:54,040
+This is not a a fear-mongering video.
+
+171
+00:12:54,040 --> 00:12:58,360
+I'm just trying to show like if you buy the 8 GB card, you will have to turn down certain
+
+172
+00:12:58,360 --> 00:13:02,320
+settings to get a good experience.
+
+173
+00:13:02,320 --> 00:13:06,120
+And in some scenes in this in this game, you're mostly just losing the ray tracing,
+
+174
+00:13:06,120 --> 00:13:09,400
+which in some scenes makes a pretty big difference, others it doesn't.
+
+175
+00:13:09,400 --> 00:13:12,520
+Another big release from this year is Pragmata.
+
+176
+00:13:12,520 --> 00:13:18,800
+At 1440p on its maximum graphics preset, although path tracing could be turned on individually
+
+177
+00:13:18,800 --> 00:13:20,880
+and I'm not doing that on this test.
+
+178
+00:13:20,880 --> 00:13:22,720
+I will show you that in a minute.
+
+179
+00:13:22,720 --> 00:13:26,120
+The quality preset is the name of the highest preset here.
+
+180
+00:13:26,120 --> 00:13:28,560
+It's and it does include ray tracing.
+
+181
+00:13:28,560 --> 00:13:30,480
+And by the way, this is native 1440p.
+
+182
+00:13:30,480 --> 00:13:32,560
+I'm not saying quality upscaling is being used.
+
+183
+00:13:32,560 --> 00:13:34,840
+I'm saying it's native 1440p.
+
+184
+00:13:34,840 --> 00:13:37,120
+And watch what happens to the visuals right now.
+
+185
+00:13:37,120 --> 00:13:38,720
+Look at the left-hand side of the screen.
+
+186
+00:13:38,720 --> 00:13:40,880
+The The graphics are broken again.
+
+187
+00:13:40,880 --> 00:13:45,040
+But again, you might not realize that if you were just playing the game on the 8 GB
+
+188
+00:13:45,040 --> 00:13:48,360
+card cuz yeah, there's a few little stutters on the frame time graph, but you might
+
+189
+00:13:48,360 --> 00:13:51,840
+just think it's a slightly stuttery game with bad lighting.
+
+190
+00:13:51,840 --> 00:13:56,800
+But in reality, it's actually a much smoother frame time graph if you have enough VRAM
+
+191
+00:13:56,800 --> 00:13:59,640
+and the lighting's not broken and looks a lot better.
+
+192
+00:13:59,640 --> 00:14:03,160
+So, the overall performance, if you just look at the average frame rate, is pretty much
+
+193
+00:14:03,160 --> 00:14:08,400
+the same, but the graphics are broken at times on the 8 GB card, and the frame rates
+
+194
+00:14:08,400 --> 00:14:11,240
+are high enough that those were absolutely usable settings.
+
+195
+00:14:11,240 --> 00:14:15,680
+We're not looking at unrealistic settings just to find it spilling over the VRAM.
+
+196
+00:14:15,680 --> 00:14:20,440
+Now, if you use balanced level of scaling, again, sometimes upscaling can reduce how
+
+197
+00:14:20,440 --> 00:14:23,720
+much VRAM is being used, and that's what we're looking at here.
+
+198
+00:14:23,720 --> 00:14:26,920
+Now, performance goes up. 105 FPS versus 104.
+
+199
+00:14:26,920 --> 00:14:30,520
+Again, the frame rates seem about the same, and right now you might be like, "Okay,
+
+200
+00:14:30,520 --> 00:14:34,440
+the visuals are looking about the same between the two." But once again, when we reach
+
+201
+00:14:34,440 --> 00:14:39,200
+this more open area as we turn into this tunnel, the graphics completely break on the
+
+202
+00:14:39,200 --> 00:14:43,880
+8 GB card again. And there was a big stutter as we transitioned into the new zone on
+
+203
+00:14:43,880 --> 00:14:46,680
+that card when there was not on the 16 GB card.
+
+204
+00:14:46,680 --> 00:14:49,860
+So, once again, even using upscaling,
+
+205
+00:14:50,280 --> 00:14:54,600
+we are seeing the 8 GB card be more stuttery and with broken visuals.
+
+206
+00:14:54,600 --> 00:14:58,680
+But again, it's performing well enough that somebody who bought that card might not
+
+207
+00:14:58,680 --> 00:15:01,320
+realize that the problem is their card.
+
+208
+00:15:01,320 --> 00:15:04,720
+They might just think the lighting looks bad and that the game is kind of stuttery.
+
+209
+00:15:04,720 --> 00:15:10,040
+And once again, that's one of the problems that you can run into on 8 GB cards.
+
+210
+00:15:10,040 --> 00:15:15,480
+Now, because the performance was so high at the maximum preset, I did try enabling path
+
+211
+00:15:15,480 --> 00:15:19,360
+tracing just to see if there was enough headroom for it.
+
+212
+00:15:19,360 --> 00:15:25,840
+Now, at balanced DLSS, the path tracing is like 50 FPS or so when you're in the more
+
+213
+00:15:25,840 --> 00:15:29,840
+closed-in environments and it drops into the lower 40s when you're in the more open
+
+214
+00:15:29,840 --> 00:15:33,040
+environments. Uh so, it's not an amazing experience.
+
+215
+00:15:33,040 --> 00:15:37,920
+You could go down to the performance mode upscaling, uh which is a little more aggressive
+
+216
+00:15:37,920 --> 00:15:41,360
+than I'd like to go uh to get a little more headroom than maybe use some frame gen.
+
+217
+00:15:41,360 --> 00:15:44,440
+So, it's not completely out of the realm of somebody using it, but again, it breaks
+
+218
+00:15:44,440 --> 00:15:48,400
+on the 8 GB card even though the performance numbers are actually higher on the 8 GB
+
+219
+00:15:48,400 --> 00:15:51,880
+card. By the way, that's one thing that's really important to look out for is when you're
+
+220
+00:15:51,880 --> 00:15:56,880
+just looking at benchmark graphs, you might not realize the 8 GB card is broken like
+
+221
+00:15:56,880 --> 00:16:02,400
+it is here. Um because in this case, the 8 GB card is faster than the 16 GB card by
+
+222
+00:16:02,400 --> 00:16:06,720
+9%. Whenever you see a significant performance advantage for the 8 GB card over the
+
+223
+00:16:06,720 --> 00:16:11,640
+16 GB one, uh assume the graphics are broken if you're looking at a bar chart.
+
+224
+00:16:11,640 --> 00:16:15,200
+Anyway, um so, what if we kick down the preset though?
+
+225
+00:16:15,200 --> 00:16:20,120
+So, if we go to the balanced preset, which again is more like a medium preset, but the
+
+226
+00:16:20,120 --> 00:16:23,360
+game just kind of uses unusual uh naming schemes.
+
+227
+00:16:23,360 --> 00:16:26,240
+Also, keep in mind that this is native resolution.
+
+228
+00:16:26,240 --> 00:16:27,880
+I'm not using balanced upscaling.
+
+229
+00:16:27,880 --> 00:16:30,920
+It's just the name of the graphics preset is called balanced.
+
+230
+00:16:30,920 --> 00:16:34,000
+And the balanced preset does not include ray tracing.
+
+231
+00:16:34,000 --> 00:16:39,000
+Um it uh in this case, now the GPUs are getting about the same performance.
+
+232
+00:16:39,000 --> 00:16:42,080
+Uh they're in the mid 90s, mid to low 90s.
+
+233
+00:16:42,080 --> 00:16:45,720
+And there's a little bit more of a frame time spike on the 8 GB card as we rounded that
+
+234
+00:16:45,720 --> 00:16:51,839
+corner. And we can see that the 16 GB card is allocating more than the 8 GB of VRAM.
+
+235
+00:16:51,839 --> 00:16:55,680
+Uh and that probably did contribute to that little spike as you loaded into the new
+
+236
+00:16:55,680 --> 00:17:01,040
+zone. But overall, the 8 GB card, the graphics don't look completely broken.
+
+237
+00:17:01,040 --> 00:17:03,320
+Um and the performance is pretty similar.
+
+238
+00:17:03,320 --> 00:17:06,240
+The frame time graph isn't quite as smooth though.
+
+239
+00:17:06,240 --> 00:17:10,360
+And this is on basically a medium type preset uh that we're looking at here.
+
+240
+00:17:10,360 --> 00:17:12,640
+But it's overall a pretty good experience.
+
+241
+00:17:12,640 --> 00:17:14,560
+Now, so, what does that mean?
+
+242
+00:17:14,560 --> 00:17:19,000
+So, how might you actually play this game if you bought the 8 GB card versus buying
+
+243
+00:17:19,000 --> 00:17:24,240
+the 16 GB card? Well, on the 8 GB card, you'd probably be at the balanced preset, and
+
+244
+00:17:24,240 --> 00:17:27,680
+you're getting a nice high frame rate, and everything's pretty good.
+
+245
+00:17:27,680 --> 00:17:32,240
+You get occasionally get a little bit more of a stutter as you load into a new zone.
+
+246
+00:17:32,240 --> 00:17:36,680
+Uh whereas on the 16 GB card, uh we can be at the quality preset, which includes ray
+
+247
+00:17:36,680 --> 00:17:41,320
+tracing, um which uh gets you, you know, some additional graphical features here.
+
+248
+00:17:41,320 --> 00:17:45,200
+And as we load this new zone, again, frame time spike on one side and not on the other.
+
+249
+00:17:45,200 --> 00:17:48,880
+Also, there are definitely some visual differences uh between these presets.
+
+250
+00:17:48,880 --> 00:17:52,360
+For example, you get a bunch of reflections and lighting on this metal here that you're
+
+251
+00:17:52,360 --> 00:17:55,400
+not getting here, um and and things like that.
+
+252
+00:17:55,400 --> 00:18:01,000
+So, while the graphics look fine on the balanced preset, uh there's definitely a trade-off
+
+253
+00:18:01,000 --> 00:18:05,600
+happening, right? But, I mean, the game looks fine on the balanced preset.
+
+254
+00:18:05,600 --> 00:18:07,160
+It looks completely okay, right?
+
+255
+00:18:07,160 --> 00:18:13,400
+So, you can absolutely still enjoy the game at a nice high frame rate, um and you just
+
+256
+00:18:13,400 --> 00:18:18,120
+like take a a little visual hit to the kinds of settings that you're going to be using,
+
+257
+00:18:18,120 --> 00:18:23,400
+and that's that. But, the first three games I test big games that I've tested of uh
+
+258
+00:18:23,400 --> 00:18:29,240
+you know, 2026 here all had pretty big issues on 8 GB cards, at least at certain presets.
+
+259
+00:18:29,240 --> 00:18:33,880
+However, that's not true of every big game released in 2026.
+
+260
+00:18:33,880 --> 00:18:40,200
+Uh Crimson Desert is another one of the biggest releases of 2026, and its maximum settings
+
+261
+00:18:40,200 --> 00:18:46,320
+don't run any faster on my uh 16 GB card, and there's uh really only about 7 GB of VRAM
+
+262
+00:18:46,320 --> 00:18:52,080
+being allocated here, but even using DLSS balanced, neither GPU has really the performance
+
+263
+00:18:52,080 --> 00:18:54,080
+for the maximum settings in this game.
+
+264
+00:18:54,080 --> 00:18:57,520
+If you turn ray reconstruction or ray regeneration on in this game, it kicks on like
+
+265
+00:18:57,520 --> 00:19:02,320
+a hidden higher ray tracing mode, uh which is incredibly demanding.
+
+266
+00:19:02,320 --> 00:19:07,600
+Now, if we just drop down to the ultra preset, both GPUs average pretty close to 60
+
+267
+00:19:07,600 --> 00:19:12,600
+FPS in this uh intro scene. By the way, this intro scene is very demanding, Lots of
+
+268
+00:19:12,600 --> 00:19:16,880
+foliage, lots of player characters, lots of lighting happening, things like that.
+
+269
+00:19:16,880 --> 00:19:19,640
+Um a lot of parts of the game uh perform a lot higher.
+
+270
+00:19:19,640 --> 00:19:23,760
+Um Anyway, native 1440p ultra, both GPUs are doing fine.
+
+271
+00:19:23,760 --> 00:19:26,480
+Close to, but not quite 60 FPS average.
+
+272
+00:19:26,480 --> 00:19:28,840
+Frame time graphs both look smooth.
+
+273
+00:19:28,840 --> 00:19:31,040
+Um I'm not seeing any visual differences.
+
+274
+00:19:31,040 --> 00:19:33,840
+No sign that we're allocating over 8 GB of VRAM.
+
+275
+00:19:33,840 --> 00:19:38,640
+So, this appears to be a game that runs absolutely fine on the 8 GB card.
+
+276
+00:19:38,640 --> 00:19:42,920
+I also tested it out with uh balanced level DLSS on the ultra preset, and now you're
+
+277
+00:19:42,920 --> 00:19:46,120
+getting 70 FPS matched on both GPUs.
+
+278
+00:19:46,120 --> 00:19:49,800
+Uh although to be honest, this is a game where I personally wouldn't use upscaling.
+
+279
+00:19:49,800 --> 00:19:53,480
+I would just turn down the graphic settings at native resolution until I hit my desired
+
+280
+00:19:53,480 --> 00:19:57,240
+frame rate. Uh cuz if you look at things like the grass right here, I just really think
+
+281
+00:19:57,240 --> 00:20:01,840
+a lot of the foliage and grass and fire and effects and things just look bad with upscaling
+
+282
+00:20:01,840 --> 00:20:03,920
+in this game. That's just kind of a side note.
+
+283
+00:20:03,920 --> 00:20:09,880
+But, as far as 8 GB versus 16 GB, Crimson Desert completely fine on the 8 GB card, no
+
+284
+00:20:09,880 --> 00:20:12,520
+matter what graphic settings I was testing out.
+
+285
+00:20:12,520 --> 00:20:16,880
+Uh another huge release uh of this year is Subnautica 2.
+
+286
+00:20:16,880 --> 00:20:20,960
+Now, it's technically still in early access, not fully released, but given that there's
+
+287
+00:20:20,960 --> 00:20:25,240
+hundreds of thousands of concurrent players, uh this is definitely a game that people
+
+288
+00:20:25,240 --> 00:20:27,640
+are buying and playing on their graphics cards.
+
+289
+00:20:27,640 --> 00:20:30,080
+So, uh completely fair to test out.
+
+290
+00:20:30,080 --> 00:20:35,200
+And it is Unreal Engine 5. And say what you want about Unreal Engine 5, it's actually
+
+291
+00:20:35,200 --> 00:20:37,440
+very efficient with VRAM usage.
+
+292
+00:20:37,440 --> 00:20:41,880
+The epic settings here are not going over 8 GB of VRAM, and the cards have pretty much
+
+293
+00:20:41,880 --> 00:20:46,720
+the same performance. Um but, that performance is low because this is epic settings
+
+294
+00:20:46,720 --> 00:20:49,640
+at native 1440p in an Unreal Engine 5 game.
+
+295
+00:20:49,640 --> 00:20:54,200
+That being said, if you kick on DLSS balanced on the epic preset, you're actually close
+
+296
+00:20:54,200 --> 00:20:56,800
+to a 60 FPS average on both cards.
+
+297
+00:20:56,800 --> 00:21:01,760
+But, once again, there's no sign of any advantage for the card having more than 8 GB
+
+298
+00:21:01,760 --> 00:21:06,800
+of VRAM because again, unless the game is needing more more 8 GB of VRAM, there is no
+
+299
+00:21:06,800 --> 00:21:12,080
+advantage to having it. It doesn't just increase your performance in games, it only
+
+300
+00:21:12,080 --> 00:21:16,920
+helps or really you should think of it as having more VRAM doesn't really help.
+
+301
+00:21:16,920 --> 00:21:19,720
+It's just that if you don't have enough, the game just kind of breaks.
+
+302
+00:21:19,720 --> 00:21:25,280
+That's what happens, right? Um Now, if you play at the medium settings, both GPUs are
+
+303
+00:21:25,280 --> 00:21:30,280
+good for well over 60 FPS at native 1440p resolution.
+
+304
+00:21:30,280 --> 00:21:35,040
+Uh and if you go ahead and kick on a balanced level upscaling on top of the medium preset,
+
+305
+00:21:35,040 --> 00:21:38,360
+both GPUs are good for well over 100 frames per second.
+
+306
+00:21:38,360 --> 00:21:42,840
+And that's what I've tested out for this video because again, this video is specifically
+
+307
+00:21:42,840 --> 00:21:45,780
+about games of 2026.
+
+308
+00:21:46,200 --> 00:21:48,760
+So, I could have tested out tons of older games.
+
+309
+00:21:48,760 --> 00:21:51,840
+I'm looking at the biggest releases of 2026.
+
+310
+00:21:51,840 --> 00:21:54,400
+So, how should we summarize the experience?
+
+311
+00:21:54,400 --> 00:21:59,840
+In three out of the five or if you want to think of it as 60% of the biggest releases
+
+312
+00:21:59,840 --> 00:22:08,040
+of 2026, there are graphical presets that work completely fine on this class of hardware
+
+313
+00:22:08,040 --> 00:22:12,600
+as long as you have enough VRAM, but they break on the 8 GB card.
+
+314
+00:22:12,600 --> 00:22:18,560
+So, it is absolutely true when people complain about putting 8 GB on a card of this
+
+315
+00:22:18,560 --> 00:22:23,600
+performance level. A card of this performance level can absolutely handle graphics that
+
+316
+00:22:23,600 --> 00:22:29,800
+use more than 8 GB of VRAM and hit high frame rates that a person very well might use.
+
+317
+00:22:29,800 --> 00:22:34,820
+And we saw that in three of the five biggest releases of the first half of 2026.
+
+318
+00:22:35,000 --> 00:22:39,760
+However, in every single one of them, you can just find some graphics settings that
+
+319
+00:22:39,760 --> 00:22:42,000
+work just fine on the 8 GB card.
+
+320
+00:22:42,000 --> 00:22:47,520
+And I think that that's really important when we do this kind of discussion because
+
+321
+00:22:47,520 --> 00:22:55,220
+um if you just focus on the negatives, I think you're not giving an accurate
+
+322
+00:22:55,280 --> 00:23:02,640
+information to people. So, you can play any game released in 2026 on an 8 GB
+
+323
+00:23:02,640 --> 00:23:09,680
+graphics card at graphic settings that look fine and at frame rates that are absolutely
+
+324
+00:23:09,680 --> 00:23:11,180
+satisfactory.
+
+325
+00:23:11,400 --> 00:23:18,360
+But, you are very, very likely to have problems if you just kick on the maximum preset,
+
+326
+00:23:18,360 --> 00:23:23,000
+kick on some upscaling, and on the 16-GB card you're fine, and on the 8-GB card you're
+
+327
+00:23:23,000 --> 00:23:28,480
+struggling. Also, like I said, you are sometimes having trouble identifying that that's
+
+328
+00:23:28,480 --> 00:23:34,240
+even happening, right? Where in certain games, like when I was looking at Pragmata,
+
+329
+00:23:34,240 --> 00:23:40,080
+we saw that there were graphic settings that actually seemed like they were fine.
+
+330
+00:23:40,080 --> 00:23:43,040
+The frame rate was actually good, right?
+
+331
+00:23:43,040 --> 00:23:45,280
+So, you have a good frame rate.
+
+332
+00:23:45,280 --> 00:23:49,640
+The game's a little stuttery, but not much, so you don't even realize the game's broken
+
+333
+00:23:49,640 --> 00:23:54,160
+because if you don't have this side-by-side to compare what it's supposed to look like,
+
+334
+00:23:54,160 --> 00:23:57,680
+you just think the game has terrible lighting and things like that.
+
+335
+00:23:57,680 --> 00:24:00,640
+This can also happen with happen with textures.
+
+336
+00:24:00,640 --> 00:24:04,960
+I didn't see it in these particular games I was testing, but in some games, you just
+
+337
+00:24:04,960 --> 00:24:09,280
+think the textures look terrible, but really it's just not loading in the higher resolution
+
+338
+00:24:09,280 --> 00:24:11,760
+textures cuz you don't have enough VRAM.
+
+339
+00:24:11,760 --> 00:24:16,120
+So, these are all the headaches that come along with these with buying the lower VRAM
+
+340
+00:24:16,120 --> 00:24:21,320
+card. I think it's also, in fairness, important to note that if what you mainly do with
+
+341
+00:24:21,320 --> 00:24:27,200
+your PC is play competitive online games, often times those work fine at their maximum
+
+342
+00:24:27,200 --> 00:24:31,960
+settings, or even if they don't, often times you wouldn't be using their maximum settings
+
+343
+00:24:31,960 --> 00:24:36,840
+for competitive advantage. So, like in a game like Call of Duty, yeah, the maximum settings
+
+344
+00:24:36,840 --> 00:24:39,760
+are absolutely going over 8 GB and causing problems.
+
+345
+00:24:39,760 --> 00:24:44,200
+However, most people playing a competitive game are going to turn down graphic settings
+
+346
+00:24:44,200 --> 00:24:47,080
+to improve visibility and improve frame rates.
+
+347
+00:24:47,080 --> 00:24:53,520
+So, in in that sense, what's my actual take on you're looking at the graphics card market,
+
+348
+00:24:53,520 --> 00:24:59,520
+and you're like, "Should I really spend that much more, or should I just get the 8 GB
+
+349
+00:24:59,520 --> 00:25:04,360
+card? I mean, I'm trying to just give you the honest answer.
+
+350
+00:25:04,360 --> 00:25:09,400
+The 8 GB card has problems, and those problems are getting more and more common.
+
+351
+00:25:09,400 --> 00:25:13,000
+But, every game can still be played on them.
+
+352
+00:25:13,000 --> 00:25:16,320
+You're just going to have to put in the work to find the settings that are best for
+
+353
+00:25:16,320 --> 00:25:20,000
+your card. And sometimes that will come with a visual trade-off, and you're going to
+
+354
+00:25:20,000 --> 00:25:24,040
+have to figure out what's going on if things aren't looking right in your game.
+
+355
+00:25:24,040 --> 00:25:28,480
+If you're mostly playing competitive online games, honestly probably not a big deal.
+
+356
+00:25:28,480 --> 00:25:35,520
+Um, and you know, if you do have to pick a card with more than 8 GB of VRAM, I did mention
+
+357
+00:25:35,520 --> 00:25:41,380
+that if you're buying in the new market, the 960 XT 16 GB version at 440
+
+358
+00:25:41,480 --> 00:25:47,220
+is a lot easier to stomach than the 5060 TI at 515.
+
+359
+00:25:47,680 --> 00:25:50,620
+It's not that much more than that $380
+
+360
+00:25:50,880 --> 00:25:58,000
+you know, 5060 TI. So, look, I can't in good conscience recommend anybody buy an
+
+361
+00:25:58,000 --> 00:26:04,600
+8 GB GPU in 2026. Games are just simply not designed around that VRAM capacity anymore.
+
+362
+00:26:04,600 --> 00:26:08,400
+But, they all offer scalability that will work.
+
+363
+00:26:08,400 --> 00:26:13,160
+So, if it's just not in your budget to go above that, then do what you got to do, especially
+
+364
+00:26:13,160 --> 00:26:16,480
+if you're more into the competitive gaming side of things and all that.
+
+365
+00:26:16,480 --> 00:26:21,060
+I'm just trying to give you the real experience of what it's like in 2026
+
+366
+00:26:21,200 --> 00:26:25,760
+on an 8 GB card since VRAM prices have gone through the roof.
+
+367
+00:26:25,760 --> 00:26:30,820
+Hope you guys found the video useful and or interesting, and you have an excellent day.
+

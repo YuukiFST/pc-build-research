@@ -1,0 +1,2132 @@
+1
+00:00:00,000 --> 00:00:04,320
+The 5070 versus the 9070 is a very important comparison to make, but also a difficult
+
+2
+00:00:04,320 --> 00:00:09,440
+one. Like, how do you factor in things like certain games just block out AMD from enabling
+
+3
+00:00:09,440 --> 00:00:13,840
+path tracing, so you can't even see how it performs, so I can't put those on a bar graph.
+
+4
+00:00:13,840 --> 00:00:16,760
+That's frustrating that some games do it, but they do.
+
+5
+00:00:16,760 --> 00:00:20,840
+Now, the 5070 itself is kind of borderline on the usability of the performance here,
+
+6
+00:00:20,840 --> 00:00:25,520
+but 50-ish FPS without frame gen using a reasonable amount of upscaling, make up your
+
+7
+00:00:25,520 --> 00:00:31,920
+mind. But, also AMD's offering 16 GB of VRAM uh as opposed to 12, which we can see in
+
+8
+00:00:31,920 --> 00:00:37,240
+this very same game gives the 9070 an outsized advantage when you're using settings
+
+9
+00:00:37,240 --> 00:00:43,560
+that are able to be played even at native resolution with high ray tracing settings.
+
+10
+00:00:43,560 --> 00:00:47,120
+But, of course, what if you just enable upscaling and then that gets the VRAM under
+
+11
+00:00:47,120 --> 00:00:50,080
+control? Or, what if you turn down the graphic settings?
+
+12
+00:00:50,080 --> 00:00:55,080
+And, I'm going to try to address all of these complicated situations in today's video,
+
+13
+00:00:55,080 --> 00:00:58,080
+focusing on the latest games of 2026.
+
+14
+00:00:58,080 --> 00:01:03,640
+There's going to be so many bar graphs, including uh ray tracing and no ray tracing,
+
+15
+00:01:03,640 --> 00:01:05,840
+in case you want to separate those out.
+
+16
+00:01:05,840 --> 00:01:08,800
+Uh we're also going to have a look at performance per dollar.
+
+17
+00:01:08,800 --> 00:01:12,400
+Where does that play out? And, that means we have to look at current pricing, because
+
+18
+00:01:12,400 --> 00:01:17,200
+neither of these GPUs and neither uh really any other GPU for that matter selling for
+
+19
+00:01:17,200 --> 00:01:22,800
+their MSRPs. Well, the 5070 launched at an MSRP of $550, the lowest price models are
+
+20
+00:01:22,800 --> 00:01:25,960
+currently coming in at 625, and it goes up from there.
+
+21
+00:01:25,960 --> 00:01:29,440
+This is in United States pricing, other regions could be different.
+
+22
+00:01:29,440 --> 00:01:37,560
+And, the RX 9070s come in 595 and up from there, and were meant to have a $550 MSRP.
+
+23
+00:01:37,560 --> 00:01:42,920
+So, neither one's at the MSRP, but the N- NVIDIA GPU has gone higher above MSRP.
+
+24
+00:01:42,920 --> 00:01:49,040
+In this video, I'm using the Acer Nitro for the RX 9070 from AMD.
+
+25
+00:01:49,040 --> 00:01:53,880
+Uh and, for the NVIDIA 5070, I'm using the Founders Edition.
+
+26
+00:01:53,880 --> 00:01:59,000
+Both of these were received as review samples when the cards originally launched.
+
+27
+00:01:59,000 --> 00:02:03,600
+Now, with the new market pricing so crazy, if you're looking to upgrade, you should
+
+28
+00:02:03,600 --> 00:02:08,080
+seriously consider the used market, and you should also consider selling your old hardware
+
+29
+00:02:08,080 --> 00:02:13,720
+to fund your upgrade. Both of those things can be done at Jawa.gg, and a huge thank
+
+30
+00:02:13,720 --> 00:02:16,680
+you to Jawa for sponsoring this part of today's video.
+
+31
+00:02:16,680 --> 00:02:20,440
+And you can use code Owen10 for $10 off your first purchase.
+
+32
+00:02:20,440 --> 00:02:25,480
+Now, at Jawa, you can buy individual components, and again, the used market often has
+
+33
+00:02:25,480 --> 00:02:28,959
+better pricing, significantly so, than the new market.
+
+34
+00:02:28,959 --> 00:02:33,520
+Um but also, you can get an entire pre-built system, and you can use their PC finder
+
+35
+00:02:33,520 --> 00:02:38,120
+to find the performance you want in specific games at specific resolutions.
+
+36
+00:02:38,120 --> 00:02:39,959
+Uh you can search for specific prices.
+
+37
+00:02:39,959 --> 00:02:43,920
+You can even shop by theme to make sure it's going to match your room.
+
+38
+00:02:43,920 --> 00:02:47,200
+Uh and you can, like I said, also look for individual components.
+
+39
+00:02:47,200 --> 00:02:50,880
+Funding your upgrade by selling your old hardware is also super simple, and there are
+
+40
+00:02:50,880 --> 00:02:55,959
+two great options. One option, click the get an instant offer button and sell directly
+
+41
+00:02:55,959 --> 00:03:00,840
+to Jawa. Uh you can do that with your GPU or your CPU and get an instant offer quickly
+
+42
+00:03:00,840 --> 00:03:04,680
+by clicking that button. This is the maximum convenience route, but if you'd like to
+
+43
+00:03:04,680 --> 00:03:09,239
+set your own price, you can create your own listings, become a Jawa verified seller.
+
+44
+00:03:09,239 --> 00:03:11,280
+It could even be your own side business.
+
+45
+00:03:11,280 --> 00:03:13,200
+There's tons of great reviews.
+
+46
+00:03:13,200 --> 00:03:17,360
+Check out the sponsored link in the video description and or pinned comment.
+
+47
+00:03:17,360 --> 00:03:20,800
+But let's get back to this actual head-to-head comparison.
+
+48
+00:03:20,800 --> 00:03:22,320
+So, how are we going to do this?
+
+49
+00:03:22,320 --> 00:03:27,200
+I could just jump into bar graphs, but I think we'll understand what's happening better
+
+50
+00:03:27,200 --> 00:03:33,320
+if we start with side-by-side footage, and then we'll circle back around to those uh
+
+51
+00:03:33,320 --> 00:03:38,880
+bar graphs at the end, because some of those bar graphs have weird numbers happening,
+
+52
+00:03:38,880 --> 00:03:41,800
+and we'll understand them better if we look at the side-by-side footage.
+
+53
+00:03:41,800 --> 00:03:44,480
+I'm going to uh make myself tiny and out of the way.
+
+54
+00:03:44,480 --> 00:03:52,160
+Uh and away we go. So, let's start with uh the biggest uh release so far in 2026,
+
+55
+00:03:52,160 --> 00:03:56,280
+and the testing in this video will be focused on newer games.
+
+56
+00:03:56,280 --> 00:03:58,420
+What's going on in 2026
+
+57
+00:03:58,680 --> 00:04:04,360
+and and at 2025. So Resident Evil Requiem is as far as I can tell so far the highest
+
+58
+00:04:04,360 --> 00:04:10,800
+selling game in 2026 and it does feature a really nice path tracing mode that does add
+
+59
+00:04:10,800 --> 00:04:17,680
+a lot visually to the game and I hate this but you're not even allowed to enable that
+
+60
+00:04:17,680 --> 00:04:22,280
+setting on any hardware besides Nvidia and I don't know why.
+
+61
+00:04:22,280 --> 00:04:25,640
+I don't know if this was some sponsorship deal behind the scenes or if they just rely
+
+62
+00:04:25,640 --> 00:04:30,880
+entirely on Nvidia's ray reconstruction and were too lazy to try to implement other
+
+63
+00:04:30,880 --> 00:04:37,880
+denoisers. Whatever the reason is, the 5070 can access this feature and AMD can't.
+
+64
+00:04:37,880 --> 00:04:43,640
+And the frame rate is about 50 FPS in the most demanding scenes which is usable if not
+
+65
+00:04:43,640 --> 00:04:49,680
+amazing and that's without that's DLSS balanced but not sorry not using any frame generation.
+
+66
+00:04:49,680 --> 00:04:53,919
+So something to weigh in. If you go to the next maxed out settings that both GPUs can
+
+67
+00:04:53,919 --> 00:05:00,880
+actually handle, now the 9070 is ahead by 33% and is averaging 65 FPS versus only 49
+
+68
+00:05:00,880 --> 00:05:03,680
+on the 5070. Why is this happening?
+
+69
+00:05:03,680 --> 00:05:07,400
+Let's pause for a second. It's a VRAM problem.
+
+70
+00:05:07,400 --> 00:05:12,460
+Notice that the AMD GPU here is allocating 1300
+
+71
+00:05:13,200 --> 00:05:20,080
+or in other words 13 gigabytes here of VRAM and the Nvidia GPU is trying to fill its
+
+72
+00:05:20,080 --> 00:05:24,520
+full 12 gigabytes but there's signs that it's running out because there's also a little
+
+73
+00:05:24,520 --> 00:05:30,360
+bit of extra system RAM being used here compared to the AMD card and we would not normally
+
+74
+00:05:30,360 --> 00:05:35,840
+expect the 9070 to have a 33% performance advantage but it is.
+
+75
+00:05:35,840 --> 00:05:42,240
+So this is what can happen when you run out of VRAM, it spills into system memory and
+
+76
+00:05:42,240 --> 00:05:46,240
+this slows everything down. It can slow things down, it It cause missing textures, it
+
+77
+00:05:46,240 --> 00:05:49,440
+can cause stutters, it sometimes crashes.
+
+78
+00:05:49,440 --> 00:05:53,320
+The way it presents itself in every game can be different, but it is a real problem
+
+79
+00:05:53,320 --> 00:05:57,740
+and it's not just at 4K. We're seeing this at 1440p.
+
+80
+00:05:57,880 --> 00:06:02,080
+And yeah, it's at completely maxed out settings other than path tracing and it's at
+
+81
+00:06:02,080 --> 00:06:06,320
+native resolution, which might not be the settings you would use, but they are usable
+
+82
+00:06:06,320 --> 00:06:11,480
+settings. The 9070 is averaging over 60 FPS here and I'm testing one of the more demanding
+
+83
+00:06:11,480 --> 00:06:16,880
+areas of the game. A bunch of this game is enclosed off areas in small hallways and
+
+84
+00:06:16,880 --> 00:06:19,000
+rooms where the frame rates are actually much higher.
+
+85
+00:06:19,000 --> 00:06:25,400
+So, this is actually very usable as a choice and so it's not an unrealistic setting
+
+86
+00:06:25,400 --> 00:06:27,840
+where we're going over 12 GB of VRAM.
+
+87
+00:06:27,840 --> 00:06:32,400
+And the game does pop up a warning when you try to use these settings on the 5070.
+
+88
+00:06:32,400 --> 00:06:36,720
+Now, that being said, you don't have to use these settings.
+
+89
+00:06:36,720 --> 00:06:41,640
+That's why this comparison gets so complicated because if you use balanced upscaling,
+
+90
+00:06:41,640 --> 00:06:44,520
+this supports DLSS and FSR 4.
+
+91
+00:06:44,520 --> 00:06:51,560
+Um then the 9070 drops to a 12% lead, which is much more typical of a result and
+
+92
+00:06:51,560 --> 00:06:56,560
+we can see that we are now staying right under that 12 GB of VRAM.
+
+93
+00:06:56,560 --> 00:07:01,240
+So, the 5070 is okay and so now we're seeing the actual raw power difference between
+
+94
+00:07:01,240 --> 00:07:05,840
+the two cards. That being said, even with the ray tracing high enabled here, the 9070
+
+95
+00:07:05,840 --> 00:07:11,360
+is still winning by 12%. It's 106 FPS versus 95 and the FSR 4 upscale does look pretty
+
+96
+00:07:11,360 --> 00:07:16,120
+good here. Now, another option is just to turn graphic settings down including turning
+
+97
+00:07:16,120 --> 00:07:22,680
+ray tracing off. If you do that, just playing at the normal preset with RT off, this
+
+98
+00:07:22,680 --> 00:07:29,360
+is now 129 FPS for the 9070 versus 109 FPS for the 5070.
+
+99
+00:07:29,360 --> 00:07:33,940
+It's an 18% advantage for the 9070
+
+100
+00:07:34,040 --> 00:07:37,760
+for AMD here and no upscaling required, right?
+
+101
+00:07:37,760 --> 00:07:42,400
+So, if you just choose to turn down the settings a bit, Um, get a lot more performance
+
+102
+00:07:42,400 --> 00:07:48,680
+there. Now, another big release, also from Capcom, shows the same thing that we saw
+
+103
+00:07:48,680 --> 00:07:55,200
+with RE Requiem. Pragmata offers path tracing, and it does make a big visual difference.
+
+104
+00:07:55,200 --> 00:07:57,760
+There's tons of reflective surfaces.
+
+105
+00:07:57,760 --> 00:08:01,120
+Uh, so it makes a big impact on the visuals for the game.
+
+106
+00:08:01,120 --> 00:08:05,560
+And when you're in the more closed-in areas, the 5070 can average in the mid-60s.
+
+107
+00:08:05,560 --> 00:08:10,040
+Although in the more open areas, it does drop a bit, which we'll see here as I come
+
+108
+00:08:10,040 --> 00:08:14,840
+out of this tunnel. And I can't give put this on a bar graph because the AMD GPU just
+
+109
+00:08:14,840 --> 00:08:18,080
+isn't offered this feature. I hate that they're not offered this feature.
+
+110
+00:08:18,080 --> 00:08:23,080
+I want Capcom to offer this feature to AMD GPUs, so we could at least see what the performance
+
+111
+00:08:23,080 --> 00:08:27,040
+is like. We can see here in the more open environment, the Nvidia GPU is dropping down
+
+112
+00:08:27,040 --> 00:08:33,000
+to the low 50s or so. Still playable, and it also a reasonable baseline for some frame
+
+113
+00:08:33,000 --> 00:08:37,680
+generation. Again, this is not using frame gen for the performance numbers, uh, since
+
+114
+00:08:37,680 --> 00:08:39,719
+that shouldn't be really viewed as performance.
+
+115
+00:08:39,719 --> 00:08:44,780
+But, it's a somewhat usable option for the 5070.
+
+116
+00:08:45,040 --> 00:08:50,839
+Now, at the maxed-out settings that both GPUs can support, which does include some ray
+
+117
+00:08:50,839 --> 00:08:57,880
+tracing just at a much lower quality, the 9070 is 19% ahead at 120 FPS
+
+118
+00:08:57,880 --> 00:09:02,880
+versus 101 FPS. And the game still looks quite good, but the path tracing mode does
+
+119
+00:09:02,880 --> 00:09:04,920
+look better, but it also runs a lot slower.
+
+120
+00:09:04,920 --> 00:09:08,360
+So, again, this is a really difficult comparison to make.
+
+121
+00:09:08,360 --> 00:09:11,680
+This is at native resolution, you don't really need upscaling to get a high frame rate
+
+122
+00:09:11,680 --> 00:09:13,960
+in this game unless you're using path tracing.
+
+123
+00:09:13,960 --> 00:09:19,080
+That being said, I did test out using DLSS and FSR 4, which are both supported in this
+
+124
+00:09:19,080 --> 00:09:24,480
+game at the balanced setting, which is my, um, I feel like for 1440p, the most aggressive
+
+125
+00:09:24,480 --> 00:09:27,280
+I'd like to go, to see what we would do to our frame rates.
+
+126
+00:09:27,280 --> 00:09:33,240
+It got the 9070 up to 153 FPS, and the 5070 is, uh, at 132.
+
+127
+00:09:33,240 --> 00:09:36,720
+So, that's a 16% advantage for the 9070.
+
+128
+00:09:36,720 --> 00:09:40,520
+But, I don't think the ray tracing looks very good when up scaled, so I wouldn't use
+
+129
+00:09:40,520 --> 00:09:44,120
+up scaling in this game unless I was using the path tracing.
+
+130
+00:09:44,120 --> 00:09:48,520
+Now, at the balanced preset, not up scaling, this is native resolution.
+
+131
+00:09:48,520 --> 00:09:50,920
+It's just the preset name is balanced.
+
+132
+00:09:50,920 --> 00:09:53,480
+Uh and this also turns ray tracing off.
+
+133
+00:09:53,480 --> 00:09:57,440
+So, this is RT off at, you know, what you might think of as like a medium preset if
+
+134
+00:09:57,440 --> 00:10:01,120
+this game named presets the way other games do.
+
+135
+00:10:01,120 --> 00:10:06,640
+Uh we're getting 138 FPS on the 9070 versus 118 on the 5070.
+
+136
+00:10:06,640 --> 00:10:11,360
+Uh so, that is a 17% advantage for AMD here.
+
+137
+00:10:11,360 --> 00:10:15,120
+Now, let's go ahead and take a look at if we did use up scaling.
+
+138
+00:10:15,120 --> 00:10:19,200
+Now, when the RT is turned off, I actually think the up scaling looks more acceptable.
+
+139
+00:10:19,200 --> 00:10:22,800
+It's just the ray tracing looks really bad up scaled in this game.
+
+140
+00:10:22,800 --> 00:10:28,320
+So, if we were using RT off on this balanced preset, then if we use balanced up scaling
+
+141
+00:10:28,320 --> 00:10:35,760
+with DLSS and FSR 4, which again are both supported here, uh we get AMD up to 176 FPS
+
+142
+00:10:35,760 --> 00:10:43,620
+up against 146 on the 5070. That's a 21% performance advantage uh for the 9070.
+
+143
+00:10:43,800 --> 00:10:48,400
+Now, because we're talking about path tracing, I'm going to throw in one test from an
+
+144
+00:10:48,400 --> 00:10:54,160
+older game. I know this video is meant to focus on games from 2026 or end of 2025, uh
+
+145
+00:10:54,160 --> 00:10:59,280
+but I did want a game where you can actually test path tracing on both GPUs to measure
+
+146
+00:10:59,280 --> 00:11:04,280
+the performance difference. Uh and Cyberpunk does give us that option.
+
+147
+00:11:04,280 --> 00:11:10,120
+That being said, the Nvidia GPU has ray reconstruction available here, whereas AMD has
+
+148
+00:11:10,120 --> 00:11:12,839
+FSR 4 up scaling, but no ray regeneration.
+
+149
+00:11:12,839 --> 00:11:16,880
+So, actually, when you look at the quality of the up scale and like the reflection in
+
+150
+00:11:16,880 --> 00:11:21,000
+this puddle here, you'll notice it looks way better on the Nvidia side.
+
+151
+00:11:21,000 --> 00:11:28,560
+So, uh also, the 5070 is 25% faster and does average 60 FPS with DLSS
+
+152
+00:11:28,560 --> 00:11:35,160
+balanced on the 5070 here. Um and by using the upscaling it mostly keeps you within
+
+153
+00:11:35,160 --> 00:11:37,920
+the 12 GB VRAM buffer as well.
+
+154
+00:11:37,920 --> 00:11:42,960
+Uh, so the path tracing mode here is a usable choice for the 5070 and it's 25% faster,
+
+155
+00:11:42,960 --> 00:11:48,280
+whereas the 970 sitting 48 FPS, it's a little more borderline and without ray reconstruction
+
+156
+00:11:48,280 --> 00:11:50,880
+it doesn't have quite as good of image quality.
+
+157
+00:11:50,880 --> 00:11:57,160
+Now, let's take a look at one of the newest releases of 2026 and I debated including
+
+158
+00:11:57,160 --> 00:12:02,040
+this or not because the game's actually just in early access, it's not fully released,
+
+159
+00:12:02,040 --> 00:12:06,800
+but considering the millions of sales and the hundreds of thousands of concurrent users
+
+160
+00:12:06,800 --> 00:12:11,520
+on Steam, this is clearly a game that people are playing regardless of whether or not
+
+161
+00:12:11,520 --> 00:12:15,440
+it, uh, let me go back for a second actually cuz I didn't mention the performance stats,
+
+162
+00:12:15,440 --> 00:12:18,120
+but I I was too long-winded about why I included the game.
+
+163
+00:12:18,120 --> 00:12:21,040
+Um, but anyway, it's clearly a game people are playing so ahead and tested it out.
+
+164
+00:12:21,040 --> 00:12:26,400
+So, Subnautica 2 at 1440p epic settings is the max settings, we're getting 42 FPS on
+
+165
+00:12:26,400 --> 00:12:31,960
+the 970 and 36 FPS on the 5070 which is 17% advantage for the 970, but I wouldn't use
+
+166
+00:12:31,960 --> 00:12:36,800
+these settings. Uh, the epic settings in this game are ridiculously demanding, just
+
+167
+00:12:36,800 --> 00:12:39,480
+don't use them. They're completely unoptimized.
+
+168
+00:12:39,480 --> 00:12:43,640
+Now, if you use upscaling, it can help.
+
+169
+00:12:43,640 --> 00:12:47,000
+Now, this is where I'm a little bit frustrated with this game.
+
+170
+00:12:47,000 --> 00:12:50,480
+I know it's in early access, but there's no FSR support at all.
+
+171
+00:12:50,480 --> 00:12:54,720
+So, if you're unless you're using like a mod like OptiScaler or something like that,
+
+172
+00:12:54,720 --> 00:12:59,920
+you're stuck with using temporal super resolution for AMD, which I can match the internal
+
+173
+00:12:59,920 --> 00:13:06,360
+rendering of DLSS, but I would much rather have FSR 4 uh, than use TSR.
+
+174
+00:13:06,360 --> 00:13:12,440
+Now, the 970's hitting 73 FPS, 5070's hitting 65 and the TSR upscale does look okay.
+
+175
+00:13:12,440 --> 00:13:14,520
+It's not a disaster or anything.
+
+176
+00:13:14,520 --> 00:13:19,839
+It's just a feature support issue where Nvidia does just have more feature support in
+
+177
+00:13:19,839 --> 00:13:24,440
+games than AMD does, especially if you're looking at more niche things or early access
+
+178
+00:13:24,440 --> 00:13:29,000
+titles and things like that. Now, if we dropped a medium settings, which are much more
+
+179
+00:13:29,000 --> 00:13:34,680
+optimized, the visuals still look pretty good and we're now hitting 107 FPS versus 81,
+
+180
+00:13:34,680 --> 00:13:37,600
+which gives the 970 a 32% advantage.
+
+181
+00:13:37,600 --> 00:13:41,760
+I did restart the game on both GPUs when applying the graphic settings.
+
+182
+00:13:41,760 --> 00:13:45,440
+So, I'm not quite sure why we're getting this big of a performance difference.
+
+183
+00:13:45,440 --> 00:13:49,280
+There's not seemingly any VRAM issues or anything like that.
+
+184
+00:13:49,280 --> 00:13:53,360
+It's just a huge performance advantage for AMD at the medium settings in this game.
+
+185
+00:13:53,360 --> 00:13:57,520
+Whatever, it's what we got. Now, if we kick on the balanced level upscaling on the medium
+
+186
+00:13:57,520 --> 00:13:59,320
+settings, now frame rates are great.
+
+187
+00:13:59,320 --> 00:14:04,800
+We're at 158 FPS on the 970 and 126 FPS on the 570.
+
+188
+00:14:04,800 --> 00:14:06,840
+So, you can play this game at a high frame rate if you want.
+
+189
+00:14:06,840 --> 00:14:09,120
+It's a 25% advantage for the 970.
+
+190
+00:14:09,120 --> 00:14:13,240
+So, still a better than expected advantage, but it's just how it is in some games at
+
+191
+00:14:13,240 --> 00:14:15,960
+certain settings and that's what we're seeing here.
+
+192
+00:14:15,960 --> 00:14:19,880
+There is the side-by-side footage and you know, you can take a look at if you feel like
+
+193
+00:14:19,880 --> 00:14:23,120
+the graphic settings applied correctly and all that, but I did restart the game.
+
+194
+00:14:23,120 --> 00:14:29,000
+Now, another huge release that just came out is Forza Horizon 6 at its maximum preset
+
+195
+00:14:29,000 --> 00:14:31,280
+including the maximum ray tracing preset.
+
+196
+00:14:31,280 --> 00:14:37,560
+Even with the maxed out ray tracing, the 970 is 15% faster than the 570 at 61 FPS versus
+
+197
+00:14:37,560 --> 00:14:43,839
+53. Both are playable and they're also playable at native resolution here even at the
+
+198
+00:14:43,839 --> 00:14:47,780
+complete maxed out settings including the maxed out ray tracing.
+
+199
+00:14:47,800 --> 00:14:52,040
+So, that's good. Now, that being said, you could use upscaling to significantly improve
+
+200
+00:14:52,040 --> 00:14:54,440
+the performance on both GPUs.
+
+201
+00:14:54,440 --> 00:14:58,720
+So, the power lines there didn't look great upscaled, but other than that, most things
+
+202
+00:14:58,720 --> 00:15:01,640
+look pretty good with upscaling in this game.
+
+203
+00:15:01,640 --> 00:15:05,760
+It also supports the latest upscalers for both and it's 102 FPS versus 84.
+
+204
+00:15:05,760 --> 00:15:10,060
+So, AMD actually gains an advantage here to 21%.
+
+205
+00:15:10,720 --> 00:15:14,960
+So, gets a little bit more of a performance boost out of the upscale.
+
+206
+00:15:14,960 --> 00:15:19,960
+It's possible that there's some VRAM concerns for the 570 here cuz we are on that kind
+
+207
+00:15:19,960 --> 00:15:23,080
+of 12 to 13 GB borderline there.
+
+208
+00:15:23,080 --> 00:15:28,800
+So, it's it That's also, you know, I'm I'm wondering if that had anything to do with
+
+209
+00:15:28,800 --> 00:15:30,800
+the 28% advantage here for the 9070.
+
+210
+00:15:30,800 --> 00:15:34,960
+Although, with turning the RT off, which is what we're looking at here, it doesn't seem
+
+211
+00:15:34,960 --> 00:15:37,240
+like we're over the VRAM limits.
+
+212
+00:15:37,240 --> 00:15:41,960
+So, it's a bit weird, but I am getting a 28% advantage here for the 9070.
+
+213
+00:15:41,960 --> 00:15:47,480
+Could just be a game that is, you know, just favoring the AMD GPU in this particular
+
+214
+00:15:47,480 --> 00:15:52,160
+matchup. 123 FPS giving it a pretty big advantage here.
+
+215
+00:15:52,160 --> 00:15:57,640
+Now, if we use the upscaling on the extreme without RT preset, we're now getting 149
+
+216
+00:15:57,640 --> 00:16:03,240
+FPS on the 9070. Now, the 5070 is still completely doing a great job at 117 FPS, but
+
+217
+00:16:03,240 --> 00:16:06,560
+it is a 27% advantage for the 9070.
+
+218
+00:16:06,560 --> 00:16:11,120
+That is pretty noticeable. Um so, really both GPUs are doing a great job in this game,
+
+219
+00:16:11,120 --> 00:16:14,040
+but it is a pretty big lead for AMD.
+
+220
+00:16:14,040 --> 00:16:18,240
+Uh even when that ray tracing was enabled, it had a had a noticeable lead.
+
+221
+00:16:18,240 --> 00:16:20,960
+And with RT off, it's a very significant lead.
+
+222
+00:16:20,960 --> 00:16:26,040
+Now, another huge release from 2026 is Crimson Desert.
+
+223
+00:16:26,040 --> 00:16:30,640
+Now, at its maximum settings, which includes cinematic, and if you turn on ray reconstruction
+
+224
+00:16:30,640 --> 00:16:36,120
+and/or ray regeneration, it act it turns on an even higher ray tracing setting.
+
+225
+00:16:36,120 --> 00:16:38,560
+And at native resolution, it's insanely demanding.
+
+226
+00:16:38,560 --> 00:16:43,560
+It's 22 FPS versus 20. So, yeah, the 9070 technically has a 10% advantage, but neither
+
+227
+00:16:43,560 --> 00:16:46,160
+GPU is usable at these settings.
+
+228
+00:16:46,160 --> 00:16:50,560
+So, I, you know, this isn't particularly meaningful.
+
+229
+00:16:50,560 --> 00:16:55,880
+Um now, if we kick on DLSS and FSR for balanced, it's still not how I'd want to play
+
+230
+00:16:55,880 --> 00:17:00,800
+the game. This does more than double the frame rates, but we're only getting to 46 versus
+
+231
+00:17:00,800 --> 00:17:06,040
+44. AMD's lead dropping to 5% two frames per second.
+
+232
+00:17:06,040 --> 00:17:09,839
+Now, there's visual differences, too, cuz ray regeneration and ray reconstruction have
+
+233
+00:17:09,839 --> 00:17:11,959
+very different visual profiles.
+
+234
+00:17:11,959 --> 00:17:17,140
+The AMD side looks a lot more pixelated, and the Nvidia side looks a lot more smoothed.
+
+235
+00:17:17,560 --> 00:17:22,680
+And so, yeah, there's definitely differences in in in the image quality that you're
+
+236
+00:17:22,680 --> 00:17:26,079
+getting out of those upscales, but neither one was particularly usable.
+
+237
+00:17:26,079 --> 00:17:30,520
+So, I wouldn't really worry too much about it on this particular game at those settings.
+
+238
+00:17:30,520 --> 00:17:33,360
+Now, if we go down to the ultra settings, which by the way do still include ray tracing,
+
+239
+00:17:33,360 --> 00:17:36,280
+this game just always has ray tracing turned on.
+
+240
+00:17:36,280 --> 00:17:39,720
+So, well, like in its main presets anyway.
+
+241
+00:17:39,720 --> 00:17:44,520
+So, the ultra settings do include ray tracing at 75 FPS versus 73.
+
+242
+00:17:44,520 --> 00:17:50,740
+3% lead for the 9070. So, this one's basically a tie and both have a good good performance
+
+243
+00:17:50,800 --> 00:17:54,800
+without needing upscaling. That being said, if you do choose to use upscaling, we're
+
+244
+00:17:54,800 --> 00:17:59,960
+now hitting 100 FPS on the 9070 and 90 FPS on the 5070.
+
+245
+00:17:59,960 --> 00:18:06,320
+It's an 11% advantage for the 9070 and both GPUs are having a nice high frame rate experience.
+
+246
+00:18:06,320 --> 00:18:08,920
+That being said, I don't like the look of the upscaling in this game.
+
+247
+00:18:08,920 --> 00:18:10,800
+I think the grass looks pretty bad.
+
+248
+00:18:10,800 --> 00:18:14,080
+I think the fire when you see it looks pretty bad upscaled.
+
+249
+00:18:14,080 --> 00:18:19,520
+So, personally, this is a game that I would play at native resolution without upscaling.
+
+250
+00:18:19,520 --> 00:18:22,360
+I do think it looks noticeably better.
+
+251
+00:18:22,360 --> 00:18:27,920
+Now, Call of Duty Black Ops 7 is another game where we can test out ray reconstruction
+
+252
+00:18:27,920 --> 00:18:32,960
+versus ray regeneration and it released towards the end of 2025, so I'm going to include
+
+253
+00:18:32,960 --> 00:18:37,840
+it in this video. Now, here the 9070 has an 83% advantage.
+
+254
+00:18:37,840 --> 00:18:39,800
+So, let's actually pause and talk.
+
+255
+00:18:39,800 --> 00:18:43,440
+Why? Is this a mistake? 83%? What is happening?
+
+256
+00:18:43,440 --> 00:18:49,640
+84 FPS versus 46? Well, what's happening is VRAM problems, it seems, because the AMD
+
+257
+00:18:49,640 --> 00:18:56,400
+GPU is having the system allocate almost 14 GB of VRAM.
+
+258
+00:18:56,400 --> 00:19:00,200
+The Nvidia GPU can't do that, so it's probably relying more on system memory.
+
+259
+00:19:00,200 --> 00:19:05,320
+Although there's not huge differences in the allocated system RAM, the per process usage
+
+260
+00:19:05,320 --> 00:19:11,720
+is actually about 2 GB higher than the per process usage on the AMD side of things.
+
+261
+00:19:11,720 --> 00:19:15,920
+Indicating that this is most likely a VRAM related problem.
+
+262
+00:19:15,920 --> 00:19:19,560
+It's the only thing that seems to make sense to explain this large of a performance
+
+263
+00:19:19,560 --> 00:19:26,880
+difference. Now, the AMD GPU is hitting 84 FPS as long as you're using FSR FSR 4 balanced.
+
+264
+00:19:26,880 --> 00:19:31,040
+So, this is usable, but I'm also noticing some other problems.
+
+265
+00:19:31,040 --> 00:19:35,880
+I don't think the AMD GPU is properly rendering all of the ray traced reflections.
+
+266
+00:19:35,880 --> 00:19:40,200
+And this was something I saw when I tested this game out when this when the ray regeneration
+
+267
+00:19:40,200 --> 00:19:46,960
+first launched. Um So, there's multiple places in this in the side by sides where I
+
+268
+00:19:46,960 --> 00:19:51,320
+just don't think the ray traced reflections are properly rendering on the AMD side.
+
+269
+00:19:51,320 --> 00:19:56,680
+So, yes, there's a huge performance advantage here for the AMD GPU, but there also seems
+
+270
+00:19:56,680 --> 00:19:59,060
+to be some visual issues.
+
+271
+00:19:59,200 --> 00:20:03,560
+And realistically, this is a multiplayer game where these aren't the settings I would
+
+272
+00:20:03,560 --> 00:20:05,960
+use anyway. So, I also wouldn't get overly hung up on it.
+
+273
+00:20:05,960 --> 00:20:10,200
+But I thought we should talk since this is by far the biggest performance difference
+
+274
+00:20:10,200 --> 00:20:12,280
+that we see between the two GPUs.
+
+275
+00:20:12,280 --> 00:20:14,760
+And there's weird things happening.
+
+276
+00:20:14,760 --> 00:20:18,120
+Anyway, again, look at the look at the ocean water right now and the differences in
+
+277
+00:20:18,120 --> 00:20:23,280
+the reflections. Anyway, if we drop down to the balanced settings, this is native resolution,
+
+278
+00:20:23,280 --> 00:20:27,000
+but just the balanced presets the name of the preset and turn the ray tracing off and
+
+279
+00:20:27,000 --> 00:20:31,320
+all that. This is more like how I think competitive players would play this game.
+
+280
+00:20:31,320 --> 00:20:38,480
+233 FPS versus 178. So, the 9070 still has a 31% advantage, but AMD usually has an unusually
+
+281
+00:20:38,480 --> 00:20:40,240
+high advantage in Call of Duty games.
+
+282
+00:20:40,240 --> 00:20:42,440
+So, this is expected behavior.
+
+283
+00:20:42,440 --> 00:20:47,280
+Whereas the 84% like I said was most likely due to a VRAM issue, but there were also
+
+284
+00:20:47,280 --> 00:20:50,760
+some rendering issues. So, anyway.
+
+285
+00:20:50,760 --> 00:20:56,520
+If we kick on balanced upscaling on top of the balanced preset, now frame rates go up
+
+286
+00:20:56,520 --> 00:21:01,940
+to 242 FPS versus 193. So, a 25% lead for the 9070.
+
+287
+00:21:02,000 --> 00:21:06,160
+It didn't gain a lot from the upscale indicating we were probably at at at times hitting
+
+288
+00:21:06,160 --> 00:21:10,120
+CPU related limits even though I'm on a 9800X 3D.
+
+289
+00:21:10,120 --> 00:21:14,520
+Uh so, it didn't scale quite as much just cuz we're starting pushing to such high frame
+
+290
+00:21:14,520 --> 00:21:18,200
+rates that you get some other system limitations affecting it, but it's still a 25%
+
+291
+00:21:18,200 --> 00:21:24,480
+lead here. Um Now, Battlefield 6 also released towards the end of 2025, but if I'm including
+
+292
+00:21:24,480 --> 00:21:28,520
+Call of Duty, I'm going to include this because I like it a lot better, honestly.
+
+293
+00:21:28,520 --> 00:21:32,080
+Now, to get a side-by-side footage in this one since there's no built-in benchmark,
+
+294
+00:21:32,080 --> 00:21:36,640
+I'm relying on the campaign, but the campaign still uses the the same graphical technology
+
+295
+00:21:36,640 --> 00:21:41,260
+and stuff like that. So, it should be uh pretty representative performance-wise.
+
+296
+00:21:41,560 --> 00:21:46,900
+Um now, the uh overkill settings, which are the max settings at native 1440p,
+
+297
+00:21:46,960 --> 00:21:53,120
+uh is a 9% advantage for the 9070 at 100 versus 92, um which is very, very usable.
+
+298
+00:21:53,120 --> 00:21:56,280
+That being said, if you do kick on balanced level upscaling, which is what we're looking
+
+299
+00:21:56,280 --> 00:22:02,460
+at next, uh the performance lead drops to 3% at 133 versus 129.
+
+300
+00:22:02,600 --> 00:22:08,040
+Uh so, definitely not as much of an advantage for the 9070 in this game as we've seen
+
+301
+00:22:08,040 --> 00:22:10,560
+in uh all of the other games.
+
+302
+00:22:10,560 --> 00:22:17,320
+Um but it is still at least a a small advantage, and both GPUs are getting really high
+
+303
+00:22:17,320 --> 00:22:21,160
+performance, so it's not anything, uh you know, to be concerned about one way or the
+
+304
+00:22:21,160 --> 00:22:25,040
+other. Now, if you drop down to the medium settings, which I think many people would
+
+305
+00:22:25,040 --> 00:22:29,280
+do for a competitive multiplayer game, frame rates do jump up considerably.
+
+306
+00:22:29,280 --> 00:22:36,520
+It's now 166 FPS versus 145 on the 5070, and it's increased to a 14% advantage
+
+307
+00:22:36,520 --> 00:22:42,720
+for the AMD GPU, which is more in line with what what we've uh seen as a more typical
+
+308
+00:22:42,720 --> 00:22:47,120
+uh performance lead. So, that's how it is in some games where certain graphics presets
+
+309
+00:22:47,120 --> 00:22:52,000
+scale better for one brand or the other, um and that's what we're seeing here.
+
+310
+00:22:52,000 --> 00:22:58,160
+If we kick on balanced level upscaling on top of the medium graphics preset, uh performance
+
+311
+00:22:58,160 --> 00:23:05,500
+goes way up. We're now up to 208 frames per second on the 90 70 and 185
+
+312
+00:23:05,520 --> 00:23:10,760
+on the 50 70. That's a 12% advantage for the 90 70, which again is a fairly typical
+
+313
+00:23:10,760 --> 00:23:15,440
+result from what we're seeing in most of these tests and is a nice super high frame
+
+314
+00:23:15,440 --> 00:23:19,160
+rate to you know enjoy the competitive gameplay here.
+
+315
+00:23:19,160 --> 00:23:22,680
+In my opinion if you're getting nearly 200 FPS and you don't get the kill, it's a skill
+
+316
+00:23:22,680 --> 00:23:29,000
+issue, not a hardware issue. Anyway, um uh so I did also want to test out one more competitive
+
+317
+00:23:29,000 --> 00:23:31,640
+multiplayer game and that had a built-in benchmark.
+
+318
+00:23:31,640 --> 00:23:36,320
+So this is Marvel Rivals. This is one of again an older game kind of released beginning
+
+319
+00:23:36,320 --> 00:23:40,960
+of 2025. Might have actually been the very end of 2024, but anyway, it's kind of a 2025
+
+320
+00:23:40,960 --> 00:23:46,160
+game. So a bit older here, but it's 101 FPS versus 89 at the max ultra preset.
+
+321
+00:23:46,160 --> 00:23:52,080
+13% advantage for the 90 70. This is also an Unreal Engine 5 game.
+
+322
+00:23:52,080 --> 00:23:57,280
+Um now if we kick on balanced level upscaling, I noticed that we didn't gain as much
+
+323
+00:23:57,280 --> 00:23:59,120
+performance as I would have expected.
+
+324
+00:23:59,120 --> 00:24:03,200
+It seemed a little bit weird, but hey, it is what it is and we're at 110 FPS versus
+
+325
+00:24:03,200 --> 00:24:09,880
+108. So the 50 70 seemed to scale gain a a bit more performance than the 90 70 did by
+
+326
+00:24:09,880 --> 00:24:14,920
+kicking on the upscale. Either way, you can play this game at the ultra preset with
+
+327
+00:24:14,920 --> 00:24:19,640
+upscaling at over 100 FPS, which for many people you're going to be perfectly happy
+
+328
+00:24:19,640 --> 00:24:21,680
+with that level of performance.
+
+329
+00:24:21,680 --> 00:24:25,880
+But if you're chasing for more and or you want to play at native resolution, you can
+
+330
+00:24:25,880 --> 00:24:29,040
+switch to the medium preset, which is what we're looking at here.
+
+331
+00:24:29,040 --> 00:24:34,200
+So if we drop down to the medium preset, we're now hitting 124 FPS on the 90 70 at native
+
+332
+00:24:34,200 --> 00:24:41,120
+resolution and the 50 70 at native 1440p medium settings hitting 118 frames per second.
+
+333
+00:24:41,120 --> 00:24:43,280
+So a 5% advantage for the 90 70.
+
+334
+00:24:43,280 --> 00:24:47,360
+So again a game where we're not seeing as large of a performance lead for the 90 70
+
+335
+00:24:47,360 --> 00:24:51,640
+compared to the 50 70 down into the single digits here.
+
+336
+00:24:51,640 --> 00:24:56,560
+Um and if we kick on the DLSS and FSR 4 at the balanced settings, actually it's now
+
+337
+00:24:56,560 --> 00:25:01,640
+basically a tie, but the 5070 does technically take the lead by one frame per second,
+
+338
+00:25:01,640 --> 00:25:06,800
+which is less than 1% advantage, but did barely round up to 1% lead instead of a 0%
+
+339
+00:25:06,800 --> 00:25:11,480
+lead. So, there you go. Uh it's now 170 and 171.
+
+340
+00:25:11,480 --> 00:25:13,480
+So, nice high frame rate experience.
+
+341
+00:25:13,480 --> 00:25:15,880
+Most people are going to have good uh competitive experience here.
+
+342
+00:25:15,880 --> 00:25:20,720
+Obviously, you could still turn down to even even lower settings uh if you're like like
+
+343
+00:25:20,720 --> 00:25:26,920
+ultra competitive about it. And uh in the spirit of uh including a few games from last
+
+344
+00:25:26,920 --> 00:25:30,680
+year to get to 10 big releases cuz 2026 isn't even half over yet.
+
+345
+00:25:30,680 --> 00:25:33,680
+So, there weren't 10 big games for me to include here.
+
+346
+00:25:33,680 --> 00:25:38,880
+Um I figured we might as well include the game of the year winner from 2025 from most
+
+347
+00:25:38,880 --> 00:25:44,600
+media outlets. Um and uh at 1440p epic settings, we're at the max settings here.
+
+348
+00:25:44,600 --> 00:25:48,920
+56 FPS versus 48, it's 17% lead for the 9070.
+
+349
+00:25:48,920 --> 00:25:53,080
+And I'd want a little bit of a higher frame rate even for this style of game.
+
+350
+00:25:53,080 --> 00:25:56,760
+Uh kicking on balance level upscaling, and when the game launched, there was no FSR
+
+351
+00:25:56,760 --> 00:26:00,240
+support, but the game has been patched and now have FSR 4 support.
+
+352
+00:26:00,240 --> 00:26:03,520
+So, that's nice. But I'll mention it is just another one of those things where sometimes
+
+353
+00:26:03,520 --> 00:26:05,080
+games launch without FSR support.
+
+354
+00:26:05,080 --> 00:26:07,720
+That was annoying at launch, but it is there now.
+
+355
+00:26:07,720 --> 00:26:15,520
+Um we're getting 91 FPS versus 78, which is again a 17% advantage uh for the 9070
+
+356
+00:26:15,520 --> 00:26:19,920
+over the 5070. Staying consistent with the percentage advantage, but much higher frame
+
+357
+00:26:19,920 --> 00:26:21,680
+rate. That would be a good way to play the game.
+
+358
+00:26:21,680 --> 00:26:26,200
+If you prefer native resolution, the medium settings do also get a very similar frame
+
+359
+00:26:26,200 --> 00:26:29,240
+rate to what we were seeing with upscaling on the max settings.
+
+360
+00:26:29,240 --> 00:26:33,680
+Uh we're at 96 FPS on the 9070 versus 82 on the 5070.
+
+361
+00:26:33,680 --> 00:26:37,760
+Definitely enough high enough frame rate to thoroughly enjoy this style of gameplay.
+
+362
+00:26:37,760 --> 00:26:40,640
+Uh and things still look pretty good at the medium settings.
+
+363
+00:26:40,640 --> 00:26:45,240
+And we're getting a 17% advantage, so staying real consistent there with 17% lead for
+
+364
+00:26:45,240 --> 00:26:50,920
+the 9070 in this game. Now, if we are on the medium preset, but also use the balance
+
+365
+00:26:50,920 --> 00:26:58,360
+level upscaling, this is now getting us 137 FPS on the 9070 and 119 FPS on the 5070
+
+366
+00:26:58,360 --> 00:27:02,840
+has dropped to a 15% lead, but still pretty close to what we were seeing on the other
+
+367
+00:27:02,840 --> 00:27:08,060
+settings we tested. And again, the FSR 4 up scale looks pretty good here.
+
+368
+00:27:08,560 --> 00:27:10,320
+Frame rates look pretty good overall.
+
+369
+00:27:10,320 --> 00:27:15,800
+It was just annoying at launch not have FSR 4 support or any FSR support at all.
+
+370
+00:27:15,800 --> 00:27:22,280
+But anyway, so let's go ahead and now switch to a bit of a summary of my overall thoughts
+
+371
+00:27:22,280 --> 00:27:24,060
+on this comparison.
+
+372
+00:27:24,200 --> 00:27:26,520
+Now that we've seen all of the details.
+
+373
+00:27:26,520 --> 00:27:34,360
+So the average frame rate for both GPUs in all tests is displayed here.
+
+374
+00:27:34,360 --> 00:27:36,740
+And if we look at this
+
+375
+00:27:37,680 --> 00:27:40,520
+how should we interpret this, right?
+
+376
+00:27:40,520 --> 00:27:42,020
+So
+
+377
+00:27:42,040 --> 00:27:45,320
+it's hard to get a lot out of this kind of a graph.
+
+378
+00:27:45,320 --> 00:27:47,240
+There's just a lot going on, right?
+
+379
+00:27:47,240 --> 00:27:51,560
+So I mean one thing you can look at is that, you know, there's the 50 FPS line right
+
+380
+00:27:51,560 --> 00:27:55,760
+there and the vast majority of everything was over that and the only things that weren't
+
+381
+00:27:55,760 --> 00:28:02,440
+were just like the super heavy like max settings in UE5 games or like path tracing,
+
+382
+00:28:02,440 --> 00:28:07,760
+you know, and that that or the, you know, super heavy ray regeneration or ray reconstruction
+
+383
+00:28:07,760 --> 00:28:11,520
+in Crimson Desert. So both are getting a good result and you can see that usually red
+
+384
+00:28:11,520 --> 00:28:15,680
+bar above green bar. So, you know, 9070s generally ahead.
+
+385
+00:28:15,680 --> 00:28:19,680
+But I often prefer to look at this style of graph for the comparison.
+
+386
+00:28:19,680 --> 00:28:26,480
+So this is a percentage difference graph instead of a frame rate graph.
+
+387
+00:28:26,480 --> 00:28:30,920
+So remember in all of the side by sides I was saying which GPU is faster by what percent?
+
+388
+00:28:30,920 --> 00:28:34,200
+So this has all of those tests summarized here.
+
+389
+00:28:34,200 --> 00:28:39,480
+Now on this crazy high 83% advantage, that was that weird Call of Duty test where it
+
+390
+00:28:39,480 --> 00:28:43,320
+was probably VRAM related, but there also seemed to be some graphical issues.
+
+391
+00:28:43,320 --> 00:28:48,300
+But overall, the performance advantage I'm defining in terms of the 9070
+
+392
+00:28:48,400 --> 00:28:53,360
+and the geometric mean gives it a 16% advantage overall.
+
+393
+00:28:53,360 --> 00:28:58,600
+The geo mean is more resistant to outliers, so this 83 isn't really doing much to that
+
+394
+00:28:58,600 --> 00:29:00,960
+overall average since I'm using the geo mean.
+
+395
+00:29:00,960 --> 00:29:05,720
+So, a geo mean of each GPU's overall frame rate average and then divide and we get the
+
+396
+00:29:05,720 --> 00:29:10,120
+16% advantage for the 9070 is what we're looking at here.
+
+397
+00:29:10,120 --> 00:29:14,800
+Uh we can see that the uh 5070 only wins in path tracing and then I guess technically
+
+398
+00:29:14,800 --> 00:29:19,560
+had a 1% lead in Marvel Rivals at medium settings with balanced upscaling.
+
+399
+00:29:19,560 --> 00:29:26,480
+So, generally the 9070 is faster and it uh on average is about 16% faster.
+
+400
+00:29:26,480 --> 00:29:31,680
+I will note that when I originally reviewed these GPUs, I had it at 11% faster.
+
+401
+00:29:31,680 --> 00:29:35,680
+Now, this is a different set of games, so you know, you would expect there to maybe
+
+402
+00:29:35,680 --> 00:29:39,800
+be some differences, but I thought it's interesting that I'm now seeing the uh lead
+
+403
+00:29:39,800 --> 00:29:42,880
+grow a bit for the 9070 a year later.
+
+404
+00:29:42,880 --> 00:29:47,480
+Um but it's not the exact same suite of games tested, so I wouldn't necessarily say
+
+405
+00:29:47,480 --> 00:29:52,200
+that's a sign of like aging with, you know, fine wine, etc., that kind of thing.
+
+406
+00:29:52,200 --> 00:29:57,160
+Now, I know some people are going to prefer to separate ray tracing from uh not ray
+
+407
+00:29:57,160 --> 00:30:00,600
+tracing. Personally, I think that's a bit outdated.
+
+408
+00:30:00,600 --> 00:30:05,280
+Like, I'm just testing out games at like their max preset and a notch down and some
+
+409
+00:30:05,280 --> 00:30:09,640
+games just always have ray tracing on now, although it's not a lot, and most games,
+
+410
+00:30:09,640 --> 00:30:13,600
+though not all, are releasing with some sort of ray tracing support.
+
+411
+00:30:13,600 --> 00:30:18,960
+And AMD is not even really that behind in ray tracing other than path tracing uh performance-wise.
+
+412
+00:30:18,960 --> 00:30:22,480
+So, to me it's just another graphic setting that's near the top of the graphic settings
+
+413
+00:30:22,480 --> 00:30:26,200
+list in a lot of games, so I don't see a big need to separate it out.
+
+414
+00:30:26,200 --> 00:30:29,120
+That being said, if you do, here you go.
+
+415
+00:30:29,120 --> 00:30:33,240
+So, here's the average FPS of all the ray tracing enabled tests.
+
+416
+00:30:33,240 --> 00:30:37,360
+Um if you want to look at the average FPS for each kind of all summarized here.
+
+417
+00:30:37,360 --> 00:30:41,520
+And you can see that the ray tracing is usable frame rates in the the majority of situations
+
+418
+00:30:41,520 --> 00:30:45,880
+where we're well above that kind of 50 FPS bar that you're seeing down at the bottom.
+
+419
+00:30:45,880 --> 00:30:50,440
+Um and then if we want to look at it more as the percentage differential, here's what
+
+420
+00:30:50,440 --> 00:30:54,160
+I mean about like it's kind of pointless to sort of separate it out.
+
+421
+00:30:54,160 --> 00:30:59,120
+Uh if I look at just the ray tracing tests, the 9070's averaging 15% faster instead
+
+422
+00:30:59,120 --> 00:31:05,400
+of 16% faster. That's it. Again, by using the geo mean, this uh 83 isn't having a huge
+
+423
+00:31:05,400 --> 00:31:10,120
+impact on it. Um you know, we have some other results that are also, you know, in in
+
+424
+00:31:10,120 --> 00:31:13,800
+the teens. Like we didn't see a huge difference between the ray tracing performance
+
+425
+00:31:13,800 --> 00:31:16,280
+in most games when it was RT on and RT off.
+
+426
+00:31:16,280 --> 00:31:21,480
+It's just like the AMD's 9000 series has caught up pretty well on normal ray tracing.
+
+427
+00:31:21,480 --> 00:31:24,640
+It's just the path tracing where it's fallen behind.
+
+428
+00:31:24,640 --> 00:31:25,960
+We can see that in Cyberpunk.
+
+429
+00:31:25,960 --> 00:31:29,680
+And then remember there were the games with path tracing modes that AMD just wasn't
+
+430
+00:31:29,680 --> 00:31:35,000
+allowed to turn on by the game developers, which I think is dumb and annoying, but is
+
+431
+00:31:35,000 --> 00:31:38,760
+still the case and a factor you could consider when buying the GPUs.
+
+432
+00:31:38,760 --> 00:31:42,240
+Now, if we separate it out from no ray tracing, I don't want to see any ray tracing
+
+433
+00:31:42,240 --> 00:31:46,880
+in my benchmarks. Okay. The 9070 averages 16% faster.
+
+434
+00:31:46,880 --> 00:31:49,560
+So, same result. Okay, there it is.
+
+435
+00:31:49,560 --> 00:31:55,760
+Um now if you uh want to look at it as the average frame rate with no ray tracing enabled,
+
+436
+00:31:55,760 --> 00:31:57,920
+here's what it looks like, okay?
+
+437
+00:31:57,920 --> 00:31:59,920
+And you can compare those results.
+
+438
+00:31:59,920 --> 00:32:02,600
+All right. So, what's my overall thoughts?
+
+439
+00:32:02,600 --> 00:32:06,680
+Well, there's one more thing that we could look at, which factors in the pricing, right?
+
+440
+00:32:06,680 --> 00:32:13,760
+So, this is uh if you take the geometric mean of all of the FPS numbers we got for
+
+441
+00:32:13,760 --> 00:32:16,460
+my 9070, it's 103.
+
+442
+00:32:16,800 --> 00:32:21,040
+Uh the geometric mean for all of the frame rate numbers we got for the 5070 in all of
+
+443
+00:32:21,040 --> 00:32:27,760
+those benchmarks is 89. So, if I take each GPU's average frame rate and divide it by
+
+444
+00:32:27,760 --> 00:32:33,080
+its price, I'm just using the lowest price currently available new in the US market,
+
+445
+00:32:33,080 --> 00:32:40,880
+so 625 for the 5070 and 595 for the 9070, Uh then we're getting um
+
+446
+00:32:40,880 --> 00:32:42,380
+0.17
+
+447
+00:32:42,520 --> 00:32:45,000
+for the 9070. Now, what does this mean?
+
+448
+00:32:45,000 --> 00:32:46,600
+This is performance per dollar.
+
+449
+00:32:46,600 --> 00:32:52,220
+It's frames per dollar. So, basically, uh you get 0.17
+
+450
+00:32:52,280 --> 00:32:59,240
+frames per dollar on the 9070 and you get 0.14 frames per dollar on the 5070.
+
+451
+00:32:59,240 --> 00:33:04,240
+And then, if I divide the frames per dollar by the uh you know, frames per dollar here,
+
+452
+00:33:04,240 --> 00:33:08,320
+we can get a value percentage advantage for the 9070.
+
+453
+00:33:08,320 --> 00:33:16,540
+So, uh if you want to try to summarize all of the numbers into a percentage value advantage,
+
+454
+00:33:16,640 --> 00:33:18,940
+we get about 21.5%.
+
+455
+00:33:20,040 --> 00:33:23,580
+So, the 9070 offers 21.5%
+
+456
+00:33:24,040 --> 00:33:28,120
+better value in terms of frames per dollar.
+
+457
+00:33:28,120 --> 00:33:31,480
+That's one way, again, you can compare the GPUs.
+
+458
+00:33:31,480 --> 00:33:36,320
+But, like I said at the beginning, just looking at the frames per dollar uh kind of
+
+459
+00:33:36,320 --> 00:33:41,480
+ignores things like the uh you know, what if you did want to play, you know, Resident
+
+460
+00:33:41,480 --> 00:33:45,880
+Evil Requiem at about 50 FPS, kick on some frame gen, and you want to enjoy the path
+
+461
+00:33:45,880 --> 00:33:48,320
+traced you know, settings and something like that.
+
+462
+00:33:48,320 --> 00:33:51,480
+That's not factored into this calculation, right?
+
+463
+00:33:51,480 --> 00:33:57,440
+Uh there's also um uh you know, the games like Subnautica 2 that doesn't currently have
+
+464
+00:33:57,440 --> 00:33:59,200
+FSR 4 support, which is annoying.
+
+465
+00:33:59,200 --> 00:34:02,800
+Now, you can mod it in with OptiScaler or something like that, but still, it's annoying,
+
+466
+00:34:02,800 --> 00:34:07,240
+right? Uh so, there are things that don't show up in this kind of a stat.
+
+467
+00:34:07,240 --> 00:34:10,899
+And that's why I thought it was important to look through all the side-by-sides
+
+468
+00:34:10,919 --> 00:34:18,000
+um and uh get a full idea of what it's like to actually use these GPUs.
+
+469
+00:34:18,000 --> 00:34:21,720
+You'll notice all of my testing focused on 1440p in this video cuz I think that's going
+
+470
+00:34:21,720 --> 00:34:26,560
+to be the most common uh target for these types of GPUs.
+
+471
+00:34:26,560 --> 00:34:30,560
+Also, upscaling on a 1440p output would be similar numbers to what you'd get out of
+
+472
+00:34:30,560 --> 00:34:34,240
+a 1080p native test, so it's kind of sort of taken care of there.
+
+473
+00:34:34,240 --> 00:34:38,639
+And if you're like, "What if I used 4K?" Well, if you look at my like a 1440p results,
+
+474
+00:34:38,639 --> 00:34:42,919
+it's kind of like what you'd get at DLSS quality or balanced on a on a 4K display.
+
+475
+00:34:42,919 --> 00:34:48,800
+So, I thought for focusing on 1440p, but looking at more settings uh with more um upscaling
+
+476
+00:34:48,800 --> 00:34:52,120
+and different graphics settings tested would be better than just testing like native
+
+477
+00:34:52,120 --> 00:34:54,360
+resolution max settings on different resolutions.
+
+478
+00:34:54,360 --> 00:34:59,840
+So, I thought this would be more helpful uh use of my testing time I had available.
+
+479
+00:34:59,840 --> 00:35:06,000
+Anyway, so in the end though, you're going to be looking at the GPU market, which one
+
+480
+00:35:06,000 --> 00:35:10,020
+do you buy? And man,
+
+481
+00:35:11,080 --> 00:35:14,080
+it's still not like a completely obvious call.
+
+482
+00:35:14,080 --> 00:35:18,120
+I know some people are just screaming the 9070 is obviously better.
+
+483
+00:35:18,120 --> 00:35:24,120
+And it's obviously faster in just about every situation, um but okay, you know, I am
+
+484
+00:35:24,120 --> 00:35:27,520
+the kind of single-player gamer that might play the path trace settings in Resident
+
+485
+00:35:27,520 --> 00:35:29,760
+Evil Requiem. I'm that kind of guy.
+
+486
+00:35:29,760 --> 00:35:35,240
+Uh also, uh like frame generation, I don't include it in these tests because it's not
+
+487
+00:35:35,240 --> 00:35:37,560
+performance, but it is a nice-to-have feature.
+
+488
+00:35:37,560 --> 00:35:42,200
+And Nvidia does not only have better frame pacing, and the whole point of frame generation
+
+489
+00:35:42,200 --> 00:35:45,760
+is motion smoothing. Uh so, frame pacing's pretty important.
+
+490
+00:35:45,760 --> 00:35:48,680
+So, Nvidia's frame generation does have better frame pacing.
+
+491
+00:35:48,680 --> 00:35:53,760
+It also has multi-frame generation support, and not dynamic multi-frame generation support.
+
+492
+00:35:53,760 --> 00:35:59,060
+So, there are some arguments to be made in favor of the 5070.
+
+493
+00:35:59,280 --> 00:36:05,600
+Uh that being said, we also saw situations where having the additional VRAM absolutely
+
+494
+00:36:05,600 --> 00:36:07,920
+mattered for the AMD GPU, right?
+
+495
+00:36:07,920 --> 00:36:14,320
+Um you know, these uh these settings in Resident Evil Requiem are completely usable,
+
+496
+00:36:14,320 --> 00:36:18,120
+and we're running over 12 GB of VRAM, and it's causing problems.
+
+497
+00:36:18,120 --> 00:36:22,880
+Uh in the future, this is likely to become more common, not less common.
+
+498
+00:36:22,880 --> 00:36:25,600
+So, that's definitely something to consider.
+
+499
+00:36:25,600 --> 00:36:31,600
+Also, image quality-wise, I do still think DLSS has a bit of an edge over FSR 4.1, but
+
+500
+00:36:31,600 --> 00:36:37,120
+FSR 4.1 does look pretty good and it's usable enough that it's really only in the detailed
+
+501
+00:36:37,120 --> 00:36:41,040
+side-by-side. So, it's not as big of an advantage as we used to see when it was like
+
+502
+00:36:41,040 --> 00:36:47,120
+DLSS 3 versus FSR 2, it was just huge advantage Nvidia.
+
+503
+00:36:47,120 --> 00:36:49,520
+It's much smaller advantage now.
+
+504
+00:36:49,520 --> 00:36:52,700
+Um so, you know, it's
+
+505
+00:36:52,880 --> 00:36:55,660
+it's something to consider. So, honestly,
+
+506
+00:36:55,840 --> 00:37:00,760
+I've got to say uh I would probably lean 90/70 here.
+
+507
+00:37:00,760 --> 00:37:07,600
+It costs less, you get the 16 GB of VRAM, and the performance advantage is pretty noticeable.
+
+508
+00:37:07,600 --> 00:37:13,480
+When the performance per dollar advantage for AMD goes over 20%, I usually start to
+
+509
+00:37:13,480 --> 00:37:19,240
+kind of lean in that direction since it uh uh starts to kind of make up for some of
+
+510
+00:37:19,240 --> 00:37:25,000
+those feature differences, but also though um in this case you're also getting additional
+
+511
+00:37:25,000 --> 00:37:27,520
+VRAM, which is kind of nice, too.
+
+512
+00:37:27,520 --> 00:37:32,560
+Uh and like I said, FSR 4 is looking pretty good against DLSS now, and the ray tracing
+
+513
+00:37:32,560 --> 00:37:35,200
+disadvantages uh are are not too bad.
+
+514
+00:37:35,200 --> 00:37:40,920
+Now, it's really just those path tracing modes, and the 50/70 for path tracing is not
+
+515
+00:37:40,920 --> 00:37:45,880
+amazing. It's borderline usable if you use enough upscaling, right?
+
+516
+00:37:45,880 --> 00:37:52,960
+So, um I'm leaning 90/70 here if you were asking me, but my goal here isn't to tell
+
+517
+00:37:52,960 --> 00:37:58,000
+you which GPU to buy, it's to give you all of the information for you to decide what
+
+518
+00:37:58,000 --> 00:38:03,760
+you're valuing more. Are you more in it for the raw performance and the additional VRAM,
+
+519
+00:38:03,760 --> 00:38:09,000
+or are you probably going to be playing um you know, uh the path tracing modes with
+
+520
+00:38:09,000 --> 00:38:14,040
+like, you know, 50-ish FPS upscaled and then kick on some frame gen from there, you
+
+521
+00:38:14,040 --> 00:38:17,320
+know, if if that calls to you more you just prefer the Nvidia brand.
+
+522
+00:38:17,320 --> 00:38:22,880
+Look, I'm not going to tell you what to buy, I'm just telling you the this is the comparison.
+
+523
+00:38:22,880 --> 00:38:27,240
+You've got all the information you should need now to make your decision, but also seriously
+
+524
+00:38:27,240 --> 00:38:29,200
+consider just checking out the used market.
+
+525
+00:38:29,200 --> 00:38:31,920
+Like I'm not even just saying this due to a sponsorship.
+
+526
+00:38:31,920 --> 00:38:36,106
+Like the new market on GPUs right now not necessarily the best option.
+
+527
+00:38:36,106 --> 00:38:40,800
+[laughter] So you could check out Jawa.gg in that sponsored link in the video description
+
+528
+00:38:40,800 --> 00:38:45,320
+and remember you can use code Owen10 for $10 off your first purchase.
+
+529
+00:38:45,320 --> 00:38:49,080
+And even if you're buying the new GPUs, think about selling your old hardware to fund
+
+530
+00:38:49,080 --> 00:38:52,720
+that upgrade with either the instant offer for maximum convenience or creating your
+
+531
+00:38:52,720 --> 00:38:55,360
+own listings and setting your own prices.
+
+532
+00:38:55,360 --> 00:38:59,120
+I hope all of you found the video useful and or interesting and you have an excellent
+
+533
+00:38:59,120 --> 00:39:00,620
+day.
+

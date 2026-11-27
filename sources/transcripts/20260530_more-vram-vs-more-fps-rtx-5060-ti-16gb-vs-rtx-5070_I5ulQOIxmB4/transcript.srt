@@ -1,0 +1,988 @@
+1
+00:00:00,000 --> 00:00:05,240
+The current graphics card pricing puts buyers on Nvidia's lineup into a weird predicament
+
+2
+00:00:05,240 --> 00:00:11,680
+where the 5060 Ti 16 GB and the 5070, which has 12 GB, aren't that different in price,
+
+3
+00:00:11,680 --> 00:00:16,240
+which means the same buyer might be looking at both of these cards and wondering, "Should
+
+4
+00:00:16,240 --> 00:00:22,760
+I go for more performance with the 5070 or go for more VRAM with the 5060 Ti 16 GB?"
+
+5
+00:00:22,760 --> 00:00:26,400
+And I know some people are going to be screaming at their screens about look at the
+
+6
+00:00:26,400 --> 00:00:29,200
+AMD options with the 970 16 GB.
+
+7
+00:00:29,200 --> 00:00:34,760
+I already did in separate videos, so take a look at those, and I'm doing additional
+
+8
+00:00:34,760 --> 00:00:38,480
+updated head-to-head comparisons if I haven't updated the comparison with specific GPUs
+
+9
+00:00:38,480 --> 00:00:41,040
+you're looking for. Stay tuned to the channel.
+
+10
+00:00:41,040 --> 00:00:44,800
+Anyway, the point is here that this is something people might be encountering.
+
+11
+00:00:44,800 --> 00:00:49,840
+And at the settings we're looking at here, the 16 GB are actually, you know, paying
+
+12
+00:00:49,840 --> 00:00:53,000
+off a bit for the 5060 Ti 16 GB.
+
+13
+00:00:53,000 --> 00:00:58,480
+Resident Evil Requiem at its max preset plus RT high does try to allocate more than
+
+14
+00:00:58,480 --> 00:01:05,760
+12 GB of VRAM, which causes the 12 GB 5070 to have to use more system memory, and accessing
+
+15
+00:01:05,760 --> 00:01:10,920
+system memory is slower than accessing the the GPU memory directly on the GPU with the
+
+16
+00:01:10,920 --> 00:01:13,120
+VRAM, and that slows things down.
+
+17
+00:01:13,120 --> 00:01:20,200
+So, in this case, the 5070 is only 11% faster, but that's not typical.
+
+18
+00:01:20,200 --> 00:01:23,040
+What you're seeing here is what if I kick on DLSS balance?
+
+19
+00:01:23,040 --> 00:01:27,560
+This lowers the internal rendering resolution of the game, which uses slightly less
+
+20
+00:01:27,560 --> 00:01:34,880
+VRAM. Now, the 5070 is 27% faster, which is more like what you would expect from a typical
+
+21
+00:01:34,880 --> 00:01:37,560
+performance difference between these two GPUs.
+
+22
+00:01:37,560 --> 00:01:44,760
+You can see that now even the 16 GB card isn't trying to go over 12 GB of VRAM, and
+
+23
+00:01:44,760 --> 00:01:50,280
+so that's helping the 5070 hit its normal performance advantage over the 5060 Ti 16
+
+24
+00:01:50,280 --> 00:01:55,680
+GB. So, this is an example of what you can see in some of the latest games.
+
+25
+00:01:55,680 --> 00:02:02,200
+Yes, at their max settings at 1440p, at settings that are reasonable to consider using,
+
+26
+00:02:02,200 --> 00:02:08,600
+you can go over 12 GB of VRAM, but usually only some very minor settings tweaks, maybe
+
+27
+00:02:08,600 --> 00:02:13,440
+using a bit more upscaling or turning down textures slightly, you know, certain graphics
+
+28
+00:02:13,440 --> 00:02:17,720
+settings can just gain you that slight little bit of VRAM, uh and it gets you back to
+
+29
+00:02:17,720 --> 00:02:22,840
+where you would want to be. Now, in the actual specific price difference between these
+
+30
+00:02:22,840 --> 00:02:26,800
+cards in the US market at least, I know worldwide can be different.
+
+31
+00:02:26,800 --> 00:02:30,860
+Uh the 5060 Ti 16 GB is $570
+
+32
+00:02:31,720 --> 00:02:35,480
+for the lowest price models, and then it goes up from there, at least the models that
+
+33
+00:02:35,480 --> 00:02:38,940
+are actually in stock. Whereas for the 5070s,
+
+34
+00:02:39,000 --> 00:02:43,880
+um today I found a couple right at $600, but I'll say that that's atypical.
+
+35
+00:02:43,880 --> 00:02:50,000
+Usually, you're seeing $630 and up, uh which is where most of the models are at.
+
+36
+00:02:50,000 --> 00:02:56,880
+So, uh one way to look at this comparison is uh kind of a performance per dollar perspective,
+
+37
+00:02:56,880 --> 00:02:59,080
+but then how do you factor in that VRAM, right?
+
+38
+00:02:59,080 --> 00:03:03,239
+That's really what this video is about, and like I said, the AMD comparisons will be
+
+39
+00:03:03,239 --> 00:03:07,480
+addressed separately, uh cuz honestly, some people are just going to be like, "Look,
+
+40
+00:03:07,480 --> 00:03:08,800
+I just want to stick with NVIDIA.
+
+41
+00:03:08,800 --> 00:03:11,880
+Do I get this one or get that one?" That's who this video is catered to.
+
+42
+00:03:11,880 --> 00:03:14,680
+There's other ones with the uh other comparisons.
+
+43
+00:03:14,680 --> 00:03:19,440
+Uh so, overall in my testing, and this is completely updated testing, um and this is
+
+44
+00:03:19,440 --> 00:03:25,280
+focusing on games released in 2026 or a few of the popular games released in 2025.
+
+45
+00:03:25,280 --> 00:03:28,760
+So, we're looking at fresh games, which will be like, you know, the most demanding,
+
+46
+00:03:28,760 --> 00:03:31,880
+most likely to maybe use a lot more VRAM, all of that.
+
+47
+00:03:31,880 --> 00:03:38,800
+Um and I'm seeing that the 5070 geomean averages out to 26% faster than the 5060 Ti
+
+48
+00:03:38,800 --> 00:03:45,120
+16 GB, but you can certainly see some outlier results where it has less of a performance
+
+49
+00:03:45,120 --> 00:03:51,280
+advantage, and those are frequently situations where the game is wanting to go over
+
+50
+00:03:51,280 --> 00:03:56,080
+12 GB VRAM, so it absolutely is causing a problem.
+
+51
+00:03:56,080 --> 00:04:00,480
+Now, when you're looking at that though, it can be helpful to see, but was that at settings
+
+52
+00:04:00,480 --> 00:04:03,400
+that I would actually want to use anyway?
+
+53
+00:04:03,400 --> 00:04:10,160
+So, if we look at this, this is the average FPS um for each GPU in each of these tests.
+
+54
+00:04:10,160 --> 00:04:15,200
+I'm using red for the 5070 and green for the 5060 Ti 16 GB.
+
+55
+00:04:15,200 --> 00:04:18,400
+And one thing I I wanted to do with my testing that might be a little different than
+
+56
+00:04:18,400 --> 00:04:23,640
+what you see with a lot of other channels is rather than focusing on testing um you
+
+57
+00:04:23,640 --> 00:04:29,200
+know, a billion games where they're all at like their ultra settings, um I like to test
+
+58
+00:04:29,200 --> 00:04:32,440
+a a good number of games. I think we got like nine or 10 games here all released in
+
+59
+00:04:32,440 --> 00:04:39,200
+the last a year. But, I tried to test out multiple settings on each game where I look
+
+60
+00:04:39,200 --> 00:04:42,880
+at the max setting, but also the max setting with upscaling.
+
+61
+00:04:42,880 --> 00:04:48,200
+And I also look at some sort of reduced overall graphics preset at both native and with
+
+62
+00:04:48,200 --> 00:04:52,960
+upscaling because that can look at more like how people might actually play the games.
+
+63
+00:04:52,960 --> 00:05:00,280
+And also, especially when VRAM could be an issue, sometimes the card with more VRAM
+
+64
+00:05:00,280 --> 00:05:04,919
+has a bigger advantage when you're at max settings native resolution, but if those aren't
+
+65
+00:05:04,919 --> 00:05:07,720
+the settings you would actually use and you would actually turn things down a bit to
+
+66
+00:05:07,720 --> 00:05:12,160
+get more actual performance, then the performance difference swings the other way.
+
+67
+00:05:12,160 --> 00:05:16,520
+So, that's what I'm focusing on doing here is trying to get a broad variety of tests
+
+68
+00:05:16,520 --> 00:05:22,160
+in each game at max settings, a reduced preset, as well as native resolution and upscaling
+
+69
+00:05:22,160 --> 00:05:24,760
+for both of those preset choices.
+
+70
+00:05:24,760 --> 00:05:31,919
+And as you can see here, um in general, the 5070's red bar is significantly higher than
+
+71
+00:05:31,919 --> 00:05:37,040
+the green bar, right? And we can see that when those gaps are, you know, closing a bit,
+
+72
+00:05:37,040 --> 00:05:41,960
+oftentimes that's happening at places where the overall frame rates are a bit lower.
+
+73
+00:05:41,960 --> 00:05:47,640
+But, I still think that digesting a big bar graph like this can still be a little bit
+
+74
+00:05:47,640 --> 00:05:52,080
+hard to process. So, the plan for the rest of the video here is I actually want to look
+
+75
+00:05:52,080 --> 00:05:57,320
+through each of these tests in more detail as a side-by-side comparison, so you can
+
+76
+00:05:57,320 --> 00:06:02,840
+kind of process what we're seeing, and then come back at the end for my final thoughts
+
+77
+00:06:02,840 --> 00:06:08,560
+on should you spend a bit extra money to get less VRAM but more performance based on
+
+78
+00:06:08,560 --> 00:06:12,800
+all of this testing. All right, so let's start out with what's so far the biggest release
+
+79
+00:06:12,800 --> 00:06:18,360
+of 2026. This is Resident Evil 4 Remake at 1440p max settings plus path tracing with
+
+80
+00:06:18,360 --> 00:06:23,680
+DLSS balanced kicking in, and I do think we could be seeing some issues with the 12
+
+81
+00:06:23,680 --> 00:06:29,080
+GB card cuz we would normally expect more than a 21% advantage, but it is still a 21%
+
+82
+00:06:29,080 --> 00:06:34,040
+advantage. It's hitting a 51 FPS average, which is a lot more usable than the 42 FPS
+
+83
+00:06:34,040 --> 00:06:39,760
+on the 5060 Ti 16 GB, and I'd rather use 50-ish FPS as a baseline to kick on some frame
+
+84
+00:06:39,760 --> 00:06:42,440
+gen and smooth things out than I would 40.
+
+85
+00:06:42,440 --> 00:06:46,840
+So, that's the win there for the 5070 even if I may or may not have actually used the
+
+86
+00:06:46,840 --> 00:06:49,440
+path tracing preset there. It's kind of borderline.
+
+87
+00:06:49,440 --> 00:06:55,040
+At max settings native resolution, but not path tracing, it's RT high, we definitely
+
+88
+00:06:55,040 --> 00:07:00,600
+see us go over 12 GB of VRAM, but the 5070 still stays ahead by 11%.
+
+89
+00:07:00,600 --> 00:07:06,120
+Now, sometimes you can see texture issues pop up or some stutters pop up in games where
+
+90
+00:07:06,120 --> 00:07:12,440
+this is happening. Notice the 1% lows are not really an advantage on the 5070 there,
+
+91
+00:07:12,440 --> 00:07:17,919
+so it's a little bit less smooth of an experience, but kicking on DLSS balanced now
+
+92
+00:07:17,919 --> 00:07:24,280
+gets the 5070 up to its 27% advantage, which again is closer in line to that 26% average
+
+93
+00:07:24,280 --> 00:07:28,040
+geo mean, which is what we would expect from a typical result here.
+
+94
+00:07:28,040 --> 00:07:33,560
+So, it's no sign of the VRAM capacity causing problems here, and it's 95 FPS versus
+
+95
+00:07:33,560 --> 00:07:38,640
+75. So, both GPUs give a good experience at these settings, but the 5070 definitely
+
+96
+00:07:38,640 --> 00:07:42,020
+gives a better experience at these settings.
+
+97
+00:07:42,360 --> 00:07:47,760
+Now, if we go ahead and go to a reduced preset, this is the normal preset, kind of like
+
+98
+00:07:47,760 --> 00:07:52,920
+a medium settings preset, and turning ray tracing off at native resolution, we're getting
+
+99
+00:07:52,920 --> 00:07:57,960
+109 FPS versus 84, which is a 30% advantage for the 5070.
+
+100
+00:07:57,960 --> 00:08:03,960
+Uh, so again, you would prefer the, uh, additional performance here uh, to the additional
+
+101
+00:08:03,960 --> 00:08:08,360
+VRAM on the, uh, 5060 Ti 16 GB.
+
+102
+00:08:08,360 --> 00:08:14,320
+Um, jumping ahead, if we look at Pragmata, uh, if we try to do path tracing on the maximum
+
+103
+00:08:14,320 --> 00:08:19,400
+preset with DLSS balance, the 5070 is 31% faster at a 59 FPS average.
+
+104
+00:08:19,400 --> 00:08:22,560
+It's actually pretty usable here for a single player game.
+
+105
+00:08:22,560 --> 00:08:26,240
+Although the more open areas dipped around 50 FPS, which is what you're seeing at this
+
+106
+00:08:26,240 --> 00:08:29,560
+current stage in the, uh, little benchmark pass that I do.
+
+107
+00:08:29,560 --> 00:08:33,599
+Uh, so usable path tracing settings here on the 5070, and I definitely prefer the extra
+
+108
+00:08:33,599 --> 00:08:38,760
+performance. Uh, at the non-path maximum preset, this is native resolution, quality
+
+109
+00:08:38,760 --> 00:08:40,200
+is just the name of the preset.
+
+110
+00:08:40,200 --> 00:08:43,360
+This is not quality upscaling, and this does include ray tracing.
+
+111
+00:08:43,360 --> 00:08:49,860
+The 12 GB card seems fine with a 31% advantage at 101 FPS versus 77.
+
+112
+00:08:49,960 --> 00:08:56,520
+If we kick on DLSS balance, it's now 132 FPS versus 125, uh, sorry, 105, which is a
+
+113
+00:08:56,520 --> 00:08:59,860
+26% advantage for the 5070.
+
+114
+00:08:59,960 --> 00:09:04,760
+And if we use the balanced preset at native resolution, balanced is the name of the
+
+115
+00:09:04,760 --> 00:09:09,320
+preset. It's more like a medium settings preset, and it does turn off the game's ray
+
+116
+00:09:09,320 --> 00:09:16,760
+tracing. Uh, we're still seeing the 5070 at a 30% advantage at 118 FPS versus 91.
+
+117
+00:09:16,760 --> 00:09:21,520
+And if you kick on balanced level upscaling on the balanced graphics preset, we're now
+
+118
+00:09:21,520 --> 00:09:28,600
+hitting 146 FPS versus 118. The 5070 has a 24% performance lead,
+
+119
+00:09:28,600 --> 00:09:32,600
+which dropped a little bit. Now, it's possible as you start to get into higher frame
+
+120
+00:09:32,600 --> 00:09:36,960
+rates that you start to see some underlying system limitations, even though I'm using
+
+121
+00:09:36,960 --> 00:09:41,960
+a 9800 X3D here and all of that, where sometimes a GPU just struggles to stretch to
+
+122
+00:09:41,960 --> 00:09:47,760
+its full performance advantage as you just start to reach other system limitations at
+
+123
+00:09:47,760 --> 00:09:50,600
+moments in within your benchmark pass.
+
+124
+00:09:50,600 --> 00:09:56,240
+Taking another look at a path tracing benchmark, this is Cyberpunk 2077 at 1440p RT
+
+125
+00:09:56,240 --> 00:10:01,920
+overdrive with DLSS balanced, and in the built-in benchmark, the 5070 does get 60 FPS
+
+126
+00:10:01,920 --> 00:10:06,960
+average, which is 28% faster than the 5060 Ti 16 GB at 47.
+
+127
+00:10:06,960 --> 00:10:10,840
+Now, there are sections of the game where sometimes VRAM can become a bit bit of an
+
+128
+00:10:10,840 --> 00:10:15,840
+issue, but you can always tweak settings and with the balanced level upscaling, it usually
+
+129
+00:10:15,840 --> 00:10:22,440
+holds up pretty well. Now, with Forza Horizon 6 at the maximum preset at native resolution,
+
+130
+00:10:22,440 --> 00:10:28,920
+this is extreme preset plus the RT, at all of the max RT settings, it's 52 FPS versus
+
+131
+00:10:28,920 --> 00:10:33,100
+44. The 5070 is 18% faster.
+
+132
+00:10:33,200 --> 00:10:37,120
+Now, that's not the big leap that we would expect, and there's some signs of this going
+
+133
+00:10:37,120 --> 00:10:43,160
+over 12 GB of VRAM at times. So, this is a situation where I think the 5070 is being
+
+134
+00:10:43,160 --> 00:10:46,240
+a little bit held back by its VRAM capacity.
+
+135
+00:10:46,240 --> 00:10:50,320
+Although, sometimes games just scale kind of weirdly, especially the Forza games, so
+
+136
+00:10:50,320 --> 00:10:53,680
+it might just be a game where we just architecturally just don't get as big of a lead
+
+137
+00:10:53,680 --> 00:10:56,040
+here, even if it's not VRAM related.
+
+138
+00:10:56,040 --> 00:11:01,040
+I tried kicking on DLSS balanced to see if that changed anything, and it got the 5070
+
+139
+00:11:01,040 --> 00:11:05,640
+to a 19% advantage at 81 FPS versus 68.
+
+140
+00:11:05,640 --> 00:11:08,000
+So, both are getting a good experience here.
+
+141
+00:11:08,000 --> 00:11:14,680
+Um yeah, I'm not seeing them go over 12 GB of VRAM, but they're right on that borderline.
+
+142
+00:11:14,680 --> 00:11:18,440
+So, yeah, maybe this is a game where you just don't see a ton of scaling versus it being
+
+143
+00:11:18,440 --> 00:11:22,240
+an actual VRAM issue, but it's certainly on that borderline.
+
+144
+00:11:22,240 --> 00:11:28,160
+At the extreme settings, but without any ray tracing at native 1440p, it's 93 FPS versus
+
+145
+00:11:28,160 --> 00:11:35,840
+79. That's an 18% advantage for the 5070, and again, it doesn't seem to be VRAM related
+
+146
+00:11:35,840 --> 00:11:39,680
+why we're having less of an advantage than usual at these settings cuz it's looking
+
+147
+00:11:39,680 --> 00:11:44,240
+like 10 GB of VRAM actually being allocated here.
+
+148
+00:11:44,240 --> 00:11:49,560
+And so, with that in mind, it seems like Forza Horizon 6 might just not give a big scaling
+
+149
+00:11:49,560 --> 00:11:53,040
+advantage to the 5070 compared to what some other games do.
+
+150
+00:11:53,040 --> 00:11:59,960
+Uh at the 1440p extreme settings plus DLSS balanced, I got 113 FPS versus 99, which
+
+151
+00:11:59,960 --> 00:12:03,500
+was a 14% advantage for the 5070.
+
+152
+00:12:03,640 --> 00:12:08,560
+Um in Crimson Desert at its max settings plus ray reconstruction at native resolution,
+
+153
+00:12:08,560 --> 00:12:12,840
+neither GPU does well. It's 20 FPS versus 15.
+
+154
+00:12:12,840 --> 00:12:16,980
+However, that is a 33% advantage for the 5070.
+
+155
+00:12:17,360 --> 00:12:24,520
+Uh if I kick on DLSS balanced, uh it goes up to 44 FPS versus 34, which is a 29% advantage
+
+156
+00:12:24,520 --> 00:12:30,080
+to the 5070. We're not seeing any signs of VRAM being an issue here, only seeing around
+
+157
+00:12:30,080 --> 00:12:33,400
+uh seven or so GB being allocated.
+
+158
+00:12:33,400 --> 00:12:38,720
+At 1440p ultra settings, uh we're seeing 73 FPS versus 56.
+
+159
+00:12:38,720 --> 00:12:43,080
+So, here definitely a case where the 30% performance advantage for the 5070 uh would
+
+160
+00:12:43,080 --> 00:12:48,360
+be preferable uh to the additional VRAM, and we are nowhere near 12 GB of VRAM, again
+
+161
+00:12:48,360 --> 00:12:54,720
+hanging out closer to seven. Um using DLSS balanced on the ultra preset gets us to 90
+
+162
+00:12:54,720 --> 00:12:59,200
+FPS versus 70, 29% advantage to the 5070.
+
+163
+00:12:59,200 --> 00:13:05,240
+And again, no sign that we're anywhere near 12 GB of VRAM being a limit limiting factor.
+
+164
+00:13:05,240 --> 00:13:11,220
+Call of Duty: Black Ops 7 has a extreme preset plus RT high plus ray reconstruction
+
+165
+00:13:11,240 --> 00:13:15,640
+uh preset that uh might be going over 12 GB of VRAM.
+
+166
+00:13:15,640 --> 00:13:19,960
+Uh however, it also is only hitting 46 FPS versus 35.
+
+167
+00:13:19,960 --> 00:13:25,200
+So, 31% advantage to the 5070, and these are not the settings that you would use in
+
+168
+00:13:25,200 --> 00:13:30,280
+this kind of game at all cuz those are not frame rates you want in a competitive multiplayer
+
+169
+00:13:30,280 --> 00:13:35,560
+environment. Uh settings more like what you might actually use, so 1440p balanced preset
+
+170
+00:13:35,560 --> 00:13:42,840
+at native resolution, it's 178 FPS versus 143, 24% advantage to the 5070.
+
+171
+00:13:42,840 --> 00:13:49,280
+And if we use DLSS balanced on the balanced preset, it's now 193 FPS versus 161, which
+
+172
+00:13:49,280 --> 00:13:52,860
+is a 20% advantage to the 5070.
+
+173
+00:13:53,200 --> 00:14:00,360
+At Battlefield 6 1440p overkill settings, we're seeing 92 FPS versus 69, and while 69
+
+174
+00:14:00,360 --> 00:14:04,840
+is nice, the 5070 is 33% faster.
+
+175
+00:14:04,840 --> 00:14:09,080
+Uh and we're not seeing signs of 12 GB being a limiting factor here.
+
+176
+00:14:09,080 --> 00:14:15,400
+Uh if I kick DLSS balanced onto that overkill preset, we're now 129 FPS versus 98, which
+
+177
+00:14:15,400 --> 00:14:22,200
+is a 32% advantage for the 5070, and again, no signs of 12 GB being a limiting factor
+
+178
+00:14:22,200 --> 00:14:26,880
+here. At 1440p medium settings, which might be more like how you would play this as
+
+179
+00:14:26,880 --> 00:14:33,000
+a competitive multiplayer game, uh it's 145 FPS versus 110, that's a 32% advantage for
+
+180
+00:14:33,000 --> 00:14:39,040
+the 5070. And if we kick on 1440p medium settings with DLSS balanced upscaling, it's
+
+181
+00:14:39,040 --> 00:14:45,580
+185 FPS versus 144, that's a 28% advantage for the 5070.
+
+182
+00:14:45,880 --> 00:14:51,360
+Uh in Marvel Rivals, to take a look at another multiplayer title, 1440p ultra 71 FPS
+
+183
+00:14:51,360 --> 00:14:57,520
+versus 55 is a 29% advantage for the 5070, and no signs of VRAM being an issue.
+
+184
+00:14:57,520 --> 00:15:03,800
+Uh with DLSS balanced on the 1440p ultra preset, it's 108 FPS versus 88, 23% advantage
+
+185
+00:15:03,800 --> 00:15:07,080
+for the 5070 with no signs of VRAM being an issue.
+
+186
+00:15:07,080 --> 00:15:13,880
+And 1440p medium settings native resolution, it's 118 FPS versus 87, 36% advantage for
+
+187
+00:15:13,880 --> 00:15:17,000
+the 5070 with no signs of VRAM being an issue.
+
+188
+00:15:17,000 --> 00:15:24,400
+And at 1440p medium DLSS balanced, it is 171 FPS versus 132, 30% advantage to the 570
+
+189
+00:15:24,400 --> 00:15:28,000
+with once again no sign of VRAM being an issue.
+
+190
+00:15:28,000 --> 00:15:33,520
+Clear last year's game of the year, 1440p epic settings are pretty hard to run at native
+
+191
+00:15:33,520 --> 00:15:36,440
+resolution. We're getting 48 FPS versus 37.
+
+192
+00:15:36,440 --> 00:15:42,080
+It's a 30% advantage to the 570 and no signs of 12 GB of VRAM being an issue, although
+
+193
+00:15:42,080 --> 00:15:46,960
+we're definitely over 8. Uh and then if we kick on DLSS balanced on the epic preset,
+
+194
+00:15:46,960 --> 00:15:52,840
+we're now at 78 FPS versus 64, 22% lead for the 570 and again no no sign of VRAM being
+
+195
+00:15:52,840 --> 00:15:59,600
+an issue. At 1440p native but at medium preset, it's now 82 FPS versus 65, which is
+
+196
+00:15:59,600 --> 00:16:06,080
+a 26% advantage for the 570. And at 1440p medium settings with DLSS balanced, it's all
+
+197
+00:16:06,080 --> 00:16:11,840
+the way up to 119 FPS versus 101, which is a 18% advantage for the 570 and once again
+
+198
+00:16:11,840 --> 00:16:14,480
+no sign of VRAM being an issue.
+
+199
+00:16:14,480 --> 00:16:18,960
+All right, that is all of the tests that I ran for this updated look at the 570 versus
+
+200
+00:16:18,960 --> 00:16:26,200
+the 5060 Ti 16 GB. And like I said, overall the 570 averages 26% faster.
+
+201
+00:16:26,200 --> 00:16:32,560
+We see a handful of cases where it we're going over 12 GB of VRAM, but very, very minor
+
+202
+00:16:32,560 --> 00:16:37,120
+tweaks to the graphic settings like just using some upscaling if you were at native
+
+203
+00:16:37,120 --> 00:16:40,960
+or you know, sometimes you can tweak a texture setting or something like that down just
+
+204
+00:16:40,960 --> 00:16:45,280
+one notch to gain back a little bit of headroom and then it seems to be fine.
+
+205
+00:16:45,280 --> 00:16:52,040
+Now, for more long-term thinking, the number of games that could go over 12 GB at their
+
+206
+00:16:52,040 --> 00:16:57,040
+upper level presets will probably grow, especially as we move into the next console
+
+207
+00:16:57,040 --> 00:17:00,120
+cycle, which is probably coming within the next year or two.
+
+208
+00:17:00,120 --> 00:17:05,600
+As you get PS6 games, the PS6 will probably have a lot more than 12 GB of memory that
+
+209
+00:17:05,600 --> 00:17:10,160
+will allocate to VRAM related tasks, which might correspond then to the maximum presets
+
+210
+00:17:10,160 --> 00:17:15,079
+in upcoming titles. And so I would imagine that the number of games that would want
+
+211
+00:17:15,079 --> 00:17:19,959
+to have more than 12 GB of VRAM for the maximum presets is going to grow in the near
+
+212
+00:17:19,959 --> 00:17:25,720
+future. However, um I think that the next generation of games will also definitely be
+
+213
+00:17:25,720 --> 00:17:28,079
+cross-platform for quite a few years.
+
+214
+00:17:28,079 --> 00:17:31,500
+We might have the most extended cross-generation
+
+215
+00:17:32,000 --> 00:17:35,720
+uh that we've ever seen. That would be my prediction.
+
+216
+00:17:35,720 --> 00:17:39,840
+And with that in mind, I would imagine that, you know, if a game developer is targeting
+
+217
+00:17:39,840 --> 00:17:47,080
+the PS6 and the PS5, you know, the PS5 has 12-ish uh uh GB of memory
+
+218
+00:17:47,080 --> 00:17:50,320
+that it usually get allocated toward VRAM-related tasks.
+
+219
+00:17:50,320 --> 00:17:54,640
+So, I would imagine that your PS5-ish type settings would probably play extremely well
+
+220
+00:17:54,640 --> 00:17:56,360
+on a 5070 in the near future.
+
+221
+00:17:56,360 --> 00:18:02,600
+So, here's what I would say. Well, I would certainly prefer a card to have 16 GB over
+
+222
+00:18:02,600 --> 00:18:08,120
+12, and we are seeing signs of 12 already causing issues at certain settings.
+
+223
+00:18:08,120 --> 00:18:14,600
+In the vast majority of situations currently, it is still better to have 26% more performance
+
+224
+00:18:14,600 --> 00:18:18,360
+than it is to have the 16 GB of VRAM versus the 12.
+
+225
+00:18:18,360 --> 00:18:20,320
+Ideally, you would have both.
+
+226
+00:18:20,320 --> 00:18:26,520
+And again, I have done a different video where I compare the 9070 against the 5070 in
+
+227
+00:18:26,520 --> 00:18:33,160
+the latest games, and the 9070 is um right here in the same kind of pricing ballpark.
+
+228
+00:18:33,160 --> 00:18:35,600
+So, that's definitely worth checking out.
+
+229
+00:18:35,600 --> 00:18:39,680
+So, if you're willing to consider the AMD option, you might be able to get more performance
+
+230
+00:18:39,680 --> 00:18:46,760
+even than a 5070 along with the 16 GB of VRAM and around the same kind of price point.
+
+231
+00:18:46,760 --> 00:18:51,400
+So, worth checking that out. Again, that video will talk more about the pros and cons
+
+232
+00:18:51,400 --> 00:18:56,200
+of AMD versus Nvidia and all of those sorts of things, cuz then you have to start factoring
+
+233
+00:18:56,200 --> 00:19:00,520
+all of that in. So, I encourage you to what maybe watch that as a follow-up video.
+
+234
+00:19:00,520 --> 00:19:04,200
+But, if you're on the I'm just going to buy Nvidia side, and you're looking at around
+
+235
+00:19:04,200 --> 00:19:11,240
+the $600 price point, um if I was buying an Nvidia GPU around $600, I would buy
+
+236
+00:19:11,240 --> 00:19:15,600
+the 5070 over the the 5060 TI 16 GB.
+
+237
+00:19:15,600 --> 00:19:21,240
+Um Now, if you want a lower budget card that gets 16 GB, you might look into the 960
+
+238
+00:19:21,240 --> 00:19:26,200
+XT 16 GB, and I have been doing some updated testing on that as well, and expect some
+
+239
+00:19:26,200 --> 00:19:32,040
+updated head-to-head performance um looking at the 960 XT 16 GB against some of these
+
+240
+00:19:32,040 --> 00:19:35,920
+cards. Um and if that video is not out by the time you're watching this one, you could
+
+241
+00:19:35,920 --> 00:19:39,720
+look at some of my previous testing of the 960 XT 16 GB.
+
+242
+00:19:39,720 --> 00:19:44,200
+Um it's just that's about a year old, but honestly, you know, newer games doesn't necessarily
+
+243
+00:19:44,200 --> 00:19:47,400
+get that much different results than the older ones, but it's nice to update them with
+
+244
+00:19:47,400 --> 00:19:52,240
+my thoughts on current market pricing, which certainly has changed.
+
+245
+00:19:52,240 --> 00:19:56,760
+All right, hope you guys found the video useful and or interesting.
+
+246
+00:19:56,760 --> 00:20:00,160
+Uh let me know what you think in the comments section, and I hope all of you have an
+
+247
+00:20:00,160 --> 00:20:02,060
+excellent day.
+

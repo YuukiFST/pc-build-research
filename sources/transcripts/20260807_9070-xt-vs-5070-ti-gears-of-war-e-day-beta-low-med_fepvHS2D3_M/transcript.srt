@@ -1,0 +1,1632 @@
+1
+00:00:00,000 --> 00:00:03,320
+Before we get into the AMD versus Nvidia battle, I actually just want to look at some
+
+2
+00:00:03,320 --> 00:00:05,760
+of the scaling of the graphic settings in this game.
+
+3
+00:00:05,760 --> 00:00:12,360
+And I will be testing at low, medium, high, ultra, ludicrous, and ludicrous plus the
+
+4
+00:00:12,360 --> 00:00:15,480
+optional hair strands and turning variable rate shading off.
+
+5
+00:00:15,480 --> 00:00:20,080
+And I'll do all of those at both native resolution and upscaled.
+
+6
+00:00:20,080 --> 00:00:23,800
+So, we'll get all of that on the 5700 XT and the 9700 XT.
+
+7
+00:00:23,800 --> 00:00:28,200
+But first, I want to look at the scaling of the graphic settings just on one GPU against
+
+8
+00:00:28,200 --> 00:00:32,520
+itself. I'll make myself tiny and out of the way so you can look at the visuals because
+
+9
+00:00:32,520 --> 00:00:39,720
+I think maximum ludicrous preset in this game, it absolutely destroys GPUs.
+
+10
+00:00:39,720 --> 00:00:46,080
+But even on the minimum graphics preset, it still retains most of the overall visual
+
+11
+00:00:46,080 --> 00:00:51,160
+look of the game. Sure, there's some downgrades, but what I want to emphasize here is
+
+12
+00:00:51,160 --> 00:00:54,780
+that while this game can absolutely destroy
+
+13
+00:00:54,840 --> 00:01:00,080
+GPUs and CPUs on its maximum settings, you don't have to play at the maximum settings.
+
+14
+00:01:00,080 --> 00:01:06,280
+So, pausing here for a second to look at it, we can see that at native 1440p on a 5700
+
+15
+00:01:06,280 --> 00:01:11,920
+XT at the maximum settings in the game including the optional hair strands which defaulted
+
+16
+00:01:11,920 --> 00:01:17,200
+to off even when I was on a 5900, and variable rate shading turned off which defaults
+
+17
+00:01:17,200 --> 00:01:22,720
+to on. So, the manually setting everything to the maximum preset and the manual little
+
+18
+00:01:22,720 --> 00:01:28,920
+options there, you can see that this game just absolutely destroys the 5700 XT hitting
+
+19
+00:01:28,920 --> 00:01:32,480
+under 30 FPS average at 27 FPS.
+
+20
+00:01:32,480 --> 00:01:35,620
+And on the minimum settings at native 1440p,
+
+21
+00:01:35,880 --> 00:01:41,440
+we're getting 105 FPS. So, that's almost four times the performance when you go down
+
+22
+00:01:41,440 --> 00:01:44,880
+to low instead of the maximum preset.
+
+23
+00:01:44,880 --> 00:01:48,800
+And so, I think that's important to note when you then look at the visuals side by side
+
+24
+00:01:48,800 --> 00:01:51,800
+and you can see that low doesn't completely destroy the visuals.
+
+25
+00:01:51,800 --> 00:01:56,120
+Now, I still don't think that low is the optimal a spot.
+
+26
+00:01:56,120 --> 00:02:01,360
+So, let's compare a few other things, but also want to talk about using resolution scaling
+
+27
+00:02:01,360 --> 00:02:03,400
+as well as native resolution.
+
+28
+00:02:03,400 --> 00:02:08,920
+So, if we switch to using DLSS balanced, now you can see that the ludicrous settings
+
+29
+00:02:08,920 --> 00:02:11,160
+aren't completely out of the question.
+
+30
+00:02:11,160 --> 00:02:13,840
+Maybe if you're playing like the single-player campaign.
+
+31
+00:02:13,840 --> 00:02:16,520
+And remember that this is a multiplayer open beta.
+
+32
+00:02:16,520 --> 00:02:19,680
+The game still has a couple more months of optimization they could do.
+
+33
+00:02:19,680 --> 00:02:21,760
+So, keep all of that in mind.
+
+34
+00:02:21,760 --> 00:02:27,600
+But, you can average 56 FPS using DLSS balanced on a 1440p output using the complete
+
+35
+00:02:27,600 --> 00:02:33,840
+maxed out settings. Meanwhile, on the minimum settings, you can also use DLSS balanced
+
+36
+00:02:33,840 --> 00:02:39,800
+and now reach about 130 FPS. So, now it's not quite that like four times the performance.
+
+37
+00:02:39,800 --> 00:02:42,040
+It's a little over double the performance.
+
+38
+00:02:42,040 --> 00:02:47,320
+But, notice that the GPU is being underutilized here on the right-hand side of the screen
+
+39
+00:02:47,320 --> 00:02:52,680
+with its usage percentage. What this means is that at these lowest settings with upscaling,
+
+40
+00:02:52,680 --> 00:02:57,480
+actually the 9800X3D CPU is reaching its performance limit.
+
+41
+00:02:57,480 --> 00:03:01,760
+So, you can become CPU-limited when you're trying to chase high frame rates by lowering
+
+42
+00:03:01,760 --> 00:03:05,760
+graphic settings even on the fastest gaming CPUs.
+
+43
+00:03:05,760 --> 00:03:11,480
+Now, what we're looking at next is when I was using maximum settings, I was using the
+
+44
+00:03:11,480 --> 00:03:14,440
+optional hair strands which default to off.
+
+45
+00:03:14,440 --> 00:03:20,080
+I had that turned on and variable rate shading I had turned off which defaults to on.
+
+46
+00:03:20,080 --> 00:03:23,560
+So, on the right we're looking at the actual ludicrous preset with hair strands off
+
+47
+00:03:23,560 --> 00:03:28,959
+and VRS on. And on the left is hair strands on manually turned on and VRS manually turned
+
+48
+00:03:28,959 --> 00:03:32,580
+off. But, other than that, we're at native 1440p.
+
+49
+00:03:32,720 --> 00:03:37,800
+And when I'm doing the native testing here, I'm using TSR which is Unreal Engine's high-quality
+
+50
+00:03:37,800 --> 00:03:40,680
+uh TAA solution rather than using DLAA.
+
+51
+00:03:40,680 --> 00:03:45,120
+And the reason is I'm going to be doing the AMD versus Nvidia comparison where at native
+
+52
+00:03:45,120 --> 00:03:48,959
+resolution I want to use something they can both use which is native TSR.
+
+53
+00:03:48,959 --> 00:03:55,480
+Whereas, we'll also look at upscaling using FSR 4 versus DLSS, and um that will be using
+
+54
+00:03:55,480 --> 00:04:00,520
+their respective upscaling. So, this is to get an apples-to-apples comparison here.
+
+55
+00:04:00,520 --> 00:04:03,000
+I can see it's only a one FPS difference.
+
+56
+00:04:03,000 --> 00:04:06,760
+Uh now, what I'm going to look at is more of the performance preset scaling.
+
+57
+00:04:06,760 --> 00:04:11,080
+So, on the left, I have the ludicrous preset, which defaults to the hair strands off
+
+58
+00:04:11,080 --> 00:04:14,840
+and VRS on. So, I'm just going to do the the default preset now for the ludicrous on
+
+59
+00:04:14,840 --> 00:04:19,320
+the left. And on the right, we have the ultra preset.
+
+60
+00:04:19,320 --> 00:04:22,440
+So, notice that the performance difference here is huge.
+
+61
+00:04:22,440 --> 00:04:27,560
+It's basically doubling the performance when you go from the ludicrous preset to the
+
+62
+00:04:27,560 --> 00:04:30,160
+ultra preset, which is one step down.
+
+63
+00:04:30,160 --> 00:04:36,560
+So, for the vast majority of situations, other than future hardware generations, I think
+
+64
+00:04:36,560 --> 00:04:40,720
+the highest settings most people should consider in this game is ultra, cuz you can
+
+65
+00:04:40,720 --> 00:04:44,320
+see you basically double your performance compared to ludicrous.
+
+66
+00:04:44,320 --> 00:04:49,400
+And now, you can actually get nearly 60 FPS average on the 5070 Ti here.
+
+67
+00:04:49,400 --> 00:04:52,960
+So, it's still a very heavy preset, don't get me wrong.
+
+68
+00:04:52,960 --> 00:04:57,160
+But also, when you look at the side-by-sides here, I feel like the visuals look very,
+
+69
+00:04:57,160 --> 00:05:01,680
+very similar. So, I think ludicrous is just allowing really high levels of ray tracing
+
+70
+00:05:01,680 --> 00:05:05,600
+that are maybe unnecessary to get good visual quality.
+
+71
+00:05:05,600 --> 00:05:10,000
+Now, I will mention that when you use DLSS balanced on those same presets, ludicrous
+
+72
+00:05:10,000 --> 00:05:14,760
+on the left and ultra on the right, there's less of a performance scaling, but it's
+
+73
+00:05:14,760 --> 00:05:17,320
+still a 72% performance gain.
+
+74
+00:05:17,320 --> 00:05:21,880
+Uh we're going from 57 FPS on the left, where the ludicrous setting is at least now
+
+75
+00:05:21,880 --> 00:05:25,240
+something you might use maybe if you were in the single-player campaign or something
+
+76
+00:05:25,240 --> 00:05:30,160
+like that, uh to 98 FPS on the ultra settings with DLSS balanced.
+
+77
+00:05:30,160 --> 00:05:33,960
+So, that's a 72% performance improvement.
+
+78
+00:05:33,960 --> 00:05:36,080
+Um uh again, by by switching.
+
+79
+00:05:36,080 --> 00:05:39,880
+Now, we had a larger performance improvement when we weren't using upscaling.
+
+80
+00:05:39,880 --> 00:05:44,040
+Part of that could be that when we're upscaling here, we could at times start to reach
+
+81
+00:05:44,040 --> 00:05:46,720
+more CPU limitations on the higher frame rates.
+
+82
+00:05:46,720 --> 00:05:52,320
+Remember, this game's very heavy even on a 9800X3D CPU, but it could also just be that
+
+83
+00:05:52,320 --> 00:05:54,820
+certain things like ray tracing
+
+84
+00:05:55,000 --> 00:05:59,000
+are very per pixel. So when you lower the internal rendering resolution, sometimes you
+
+85
+00:05:59,000 --> 00:06:03,760
+gain more performance the heavier the ray tracing setting was relative to when it's
+
+86
+00:06:03,760 --> 00:06:09,080
+a little bit lighter. Now we're going to look at the ultra settings versus the high
+
+87
+00:06:09,080 --> 00:06:14,000
+settings. We've got ultra on the left and high on the right to continue to see how much
+
+88
+00:06:14,000 --> 00:06:19,120
+performance do you gain when you go one notch down on the graphics presets.
+
+89
+00:06:19,120 --> 00:06:25,200
+So the ultra settings at native TSR 1440p, we can see is around 60 FPS.
+
+90
+00:06:25,200 --> 00:06:27,640
+It's 58 by the end of the benchmark run.
+
+91
+00:06:27,640 --> 00:06:33,760
+And by dropping to the high preset, we reach 77, which is a 33% performance gain.
+
+92
+00:06:33,760 --> 00:06:37,640
+And I think you guys would agree when you look at the side-by-side footage, it still
+
+93
+00:06:37,640 --> 00:06:40,880
+really seems to capture most of the visual look of the game.
+
+94
+00:06:40,880 --> 00:06:45,880
+So I would say that this is another one of the Unreal Engine 5 games where the high
+
+95
+00:06:45,880 --> 00:06:52,940
+graphics preset is probably the best choice for the balance between performance
+
+96
+00:06:53,000 --> 00:06:59,680
+and visual look of the game. So using the high preset is probably the way to go for
+
+97
+00:06:59,680 --> 00:07:04,240
+most people unless you're on really old hardware and you might just need to chase every
+
+98
+00:07:04,240 --> 00:07:10,360
+bit of performance you can. Um but remember sometimes things scale differently when
+
+99
+00:07:10,360 --> 00:07:13,480
+you're using upscaling versus when you're playing at native.
+
+100
+00:07:13,480 --> 00:07:18,440
+So using DLSS balanced, but now still with ultra on the left and high on the right,
+
+101
+00:07:18,440 --> 00:07:23,800
+now I'm only seeing an increase of performance by 16%, but I'm starting to see definite
+
+102
+00:07:23,800 --> 00:07:28,960
+signs of CPU limitation with the GPU usage dropping on the right.
+
+103
+00:07:28,960 --> 00:07:34,760
+So remember, even though I'm on a 9800X3D here, once you start getting over 100 FPS
+
+104
+00:07:34,760 --> 00:07:37,740
+in this game, even the 9800X3D
+
+105
+00:07:37,840 --> 00:07:42,400
+starts to struggle at times to maintain much over 100 FPS.
+
+106
+00:07:42,400 --> 00:07:46,480
+So that's where using upscaling and things like that will relieve the burden on the
+
+107
+00:07:46,480 --> 00:07:51,900
+GPU, but if your CPU can't keep up, and it might not even if you have a 9800X3D,
+
+108
+00:07:52,920 --> 00:07:56,080
+you can stop seeing any more performance scaling.
+
+109
+00:07:56,080 --> 00:08:00,200
+So, we're only getting 16% performance improvement here, but I think that's because
+
+110
+00:08:00,200 --> 00:08:06,720
+we're starting to run into the limitations of the 9800X3D platform, rather than because
+
+111
+00:08:06,720 --> 00:08:12,000
+the high versus me you know, sorry, ultra versus high wouldn't have given more if the
+
+112
+00:08:12,000 --> 00:08:18,480
+CPU could keep up. Next, I wanted to look at the high settings versus the medium settings,
+
+113
+00:08:18,480 --> 00:08:21,200
+and we're back to native resolution now.
+
+114
+00:08:21,200 --> 00:08:25,840
+So, the high preset on the left and the medium preset on the right, you can see that
+
+115
+00:08:25,840 --> 00:08:28,000
+I'm only gaining 10% performance.
+
+116
+00:08:28,000 --> 00:08:34,440
+We're going from 77 to 85. Now, I still think the medium settings keep up fairly well
+
+117
+00:08:34,440 --> 00:08:38,560
+with the overall look of the game and all that, but there's certainly some things notched
+
+118
+00:08:38,560 --> 00:08:43,159
+down here, and so I think that the high settings, that's where I was saying where I
+
+119
+00:08:43,159 --> 00:08:47,480
+think the high settings is kind of the sweet spot if you're not optimizing every individual
+
+120
+00:08:47,480 --> 00:08:51,800
+setting. If you're just choosing a graphics preset, I think the high settings is the
+
+121
+00:08:51,800 --> 00:08:56,839
+best balance where we gained a lot of performance compared to ultra, and that gained
+
+122
+00:08:56,839 --> 00:09:01,040
+tons of performance compared to ludicrous, but by going from high down to medium, you
+
+123
+00:09:01,040 --> 00:09:04,040
+don't gain that much more additional performance.
+
+124
+00:09:04,040 --> 00:09:09,720
+So, it seems like probably stop turning things down at high unless you need to go all
+
+125
+00:09:09,720 --> 00:09:12,280
+the way down to low. More on that in a second.
+
+126
+00:09:12,280 --> 00:09:15,680
+Although, I also want to caution again with the upscaling.
+
+127
+00:09:15,680 --> 00:09:19,680
+So, here's using DLSS balanced, and now we can see high versus medium, I'm only gaining
+
+128
+00:09:19,680 --> 00:09:25,160
+7% performance turning it down, but once again, the CPU limitations are starting to
+
+129
+00:09:25,160 --> 00:09:28,160
+show up, actually on both sides here.
+
+130
+00:09:28,160 --> 00:09:31,800
+Um, but it's it's stopping us from seeing additional performance scaling.
+
+131
+00:09:31,800 --> 00:09:35,720
+So, this is another place you may be in in this game cuz let's say you're on a a powerful
+
+132
+00:09:35,720 --> 00:09:40,720
+CPU than a 9800X3D, which is where most people would be, then even as you're trying
+
+133
+00:09:40,720 --> 00:09:44,680
+to turn down graphic settings and use upscaling, you might not be seeing a lot of additional
+
+134
+00:09:44,680 --> 00:09:48,240
+performance because you could be CPU limited.
+
+135
+00:09:48,240 --> 00:09:53,040
+So, uh that's another reason why you only want to turn down the settings and use resolution
+
+136
+00:09:53,040 --> 00:09:58,800
+scaling so much because eventually you just stop gaining performance by relieving burden
+
+137
+00:09:58,800 --> 00:10:03,480
+on the GPU, and the graphic settings do, as you turn them down, relieve some burden
+
+138
+00:10:03,480 --> 00:10:05,880
+on the CPU as well, but only so much.
+
+139
+00:10:05,880 --> 00:10:10,480
+There's less scalability on the CPU side than there is on the GPU side.
+
+140
+00:10:10,480 --> 00:10:14,200
+Uh so, next I wanted to look at what if you did want to go all the way down to the low
+
+141
+00:10:14,200 --> 00:10:16,680
+settings instead of the medium settings.
+
+142
+00:10:16,680 --> 00:10:22,360
+Now, back to native 1440p, so there's less CPU limitation, not necessarily none, but
+
+143
+00:10:22,360 --> 00:10:28,000
+less CPU limitation affecting the results, I'm getting an additional 24% performance
+
+144
+00:10:28,000 --> 00:10:31,120
+scaling by going down to low settings from the medium settings.
+
+145
+00:10:31,120 --> 00:10:34,520
+I'm going from 85 FPS average to 105.
+
+146
+00:10:34,520 --> 00:10:39,960
+So, with that in mind, um I would say that, well, I think high is the sweet spot for
+
+147
+00:10:39,960 --> 00:10:42,360
+people with pretty good hardware.
+
+148
+00:10:42,360 --> 00:10:47,720
+If you're on the just the lowest-end system, going all the way down to low does get
+
+149
+00:10:47,720 --> 00:10:52,400
+you an additional noticeable performance jump, so you might want to consider doing it.
+
+150
+00:10:52,400 --> 00:10:57,040
+And like I said, you know, if you look at medium versus low side by side, you still
+
+151
+00:10:57,040 --> 00:11:00,720
+capture the overall general look of the game.
+
+152
+00:11:00,720 --> 00:11:05,040
+There's certainly some downgrades, but like, you know, it it it's not We're far from
+
+153
+00:11:05,040 --> 00:11:08,040
+the days where low settings just like turn off shadows.
+
+154
+00:11:08,040 --> 00:11:11,320
+You're in complete potato mode that looks like utter trash.
+
+155
+00:11:11,320 --> 00:11:16,600
+Now, that being said, if we kick on the balanced level upscaling, um and then look at
+
+156
+00:11:16,600 --> 00:11:20,000
+medium versus low, now I'm only seeing a 7% performance gain.
+
+157
+00:11:20,000 --> 00:11:25,600
+It's 122 FPS versus 130, but again, the reason is we're mostly CPU limited.
+
+158
+00:11:25,600 --> 00:11:29,520
+And this is where you really need to be careful if you're on a low-end system because
+
+159
+00:11:29,520 --> 00:11:35,400
+if you're on a low-end system, uh it's possible that both your GPU and your CPU are
+
+160
+00:11:35,400 --> 00:11:41,360
+struggling here. So, pay attention, maybe run the benchmark a few times that like, do
+
+161
+00:11:41,360 --> 00:11:46,720
+you actually need to turn down settings further, or you just no longer gaining any performance
+
+162
+00:11:46,720 --> 00:11:51,840
+because you're CPU limited. Now, there are some CPU gains to be had going from medium
+
+163
+00:11:51,840 --> 00:11:57,560
+to low as well. Um but like, in other words, resolution scaling and things like that,
+
+164
+00:11:57,560 --> 00:12:02,320
+turning down settings, uh can only do so much, especially resolution scaling, cuz you're
+
+165
+00:12:02,320 --> 00:12:05,240
+reducing the burden on your GPU, but not your CPU.
+
+166
+00:12:05,240 --> 00:12:11,400
+So, if your CPU is the limiting factor, uh then you can uh you know, stop seeing any
+
+167
+00:12:11,400 --> 00:12:18,720
+performance gains. Now, we are about to hit into the uh AMD versus Nvidia segment
+
+168
+00:12:18,720 --> 00:12:22,840
+of the video, so I should probably talk about which specific cards am I testing.
+
+169
+00:12:22,840 --> 00:12:26,160
+So, my 5700 XT is an ASUS Prime model.
+
+170
+00:12:26,160 --> 00:12:30,360
+I run it out of the out of the back box settings, and I received it as a review sample.
+
+171
+00:12:30,360 --> 00:12:34,080
+And then, my 9700 XT is also running at its out of the box settings.
+
+172
+00:12:34,080 --> 00:12:35,800
+I also received it as a review sample.
+
+173
+00:12:35,800 --> 00:12:40,440
+This one I got from ASRock. Uh they sent me their Monster Hunter Wilds Edition.
+
+174
+00:12:40,440 --> 00:12:43,880
+So, that's the 9700 XT that is being tested here.
+
+175
+00:12:43,880 --> 00:12:49,080
+Both are on the same 9800 X3D platform and have the latest driver updates as of the
+
+176
+00:12:49,080 --> 00:12:54,400
+time of this filming. And remember, this is pre-release software, open beta, all of
+
+177
+00:12:54,400 --> 00:12:59,040
+that. That being said, I have tested this game at every graphics preset, starting with
+
+178
+00:12:59,040 --> 00:13:02,120
+low, then we'll go to medium, then we'll go to high, then we'll go to ultra, then we'll
+
+179
+00:13:02,120 --> 00:13:06,120
+go to ludicrous, then we'll go to ludicrous plus manually turning on hair strands and
+
+180
+00:13:06,120 --> 00:13:13,440
+turning off VRS. And we'll do all of that at native resolution as well as upscaled uh
+
+181
+00:13:13,440 --> 00:13:17,640
+resolution. When we're doing native, it'll be using TSR, since they can both run it,
+
+182
+00:13:17,640 --> 00:13:19,720
+so it's an apples-to-apples comparison.
+
+183
+00:13:19,720 --> 00:13:25,600
+And when we're doing upscaling, it'll be FSR 4 versus DLSS, and um using again the the
+
+184
+00:13:25,600 --> 00:13:27,400
+version that's integrated into the game.
+
+185
+00:13:27,400 --> 00:13:30,320
+But, um so, that's all of that.
+
+186
+00:13:30,320 --> 00:13:35,440
+Now, uh over here, I'll have the average FPS results compared relative to each other
+
+187
+00:13:35,440 --> 00:13:38,440
+with percentages, and away we go.
+
+188
+00:13:38,440 --> 00:13:42,400
+Also, note that you should be using the frame time graph to monitor for stutters and
+
+189
+00:13:42,400 --> 00:13:48,760
+smoothness. The video footage itself is captured on a uh second PC using an HDMI capture
+
+190
+00:13:48,760 --> 00:13:54,760
+card, so that the capture quality and the um performance impact of capturing is not
+
+191
+00:13:54,760 --> 00:13:56,920
+happening on the benchmark PC.
+
+192
+00:13:56,920 --> 00:14:03,360
+But, because we're capturing 60 FPS locked video feed on variable refresh rate gameplay,
+
+193
+00:14:03,360 --> 00:14:09,040
+you can see stutters, judders, and screen tearing that would not be present when actually
+
+194
+00:14:09,040 --> 00:14:13,400
+playing the game. So, don't judge smoothness by what it visually looks like.
+
+195
+00:14:13,400 --> 00:14:16,680
+That's not what you would see in person when playing the game.
+
+196
+00:14:16,680 --> 00:14:19,320
+You should be judging it based on the frame time graph.
+
+197
+00:14:19,320 --> 00:14:26,800
+Also, one last note, um my AMD GPU wasn't uh reporting its usage accurately to MSI Afterburner,
+
+198
+00:14:26,800 --> 00:14:32,560
+so I have used the AMD driver software to report the GPU utilization, and placed it
+
+199
+00:14:32,560 --> 00:14:37,839
+in a similar position here. I know it's smaller text, uh but it was reporting it more
+
+200
+00:14:37,839 --> 00:14:42,560
+accurately. So, since we are running into CPU limits at time in this game, I thought
+
+201
+00:14:42,560 --> 00:14:47,640
+it would be important to make sure we had an accurate measurement of the GPU utilization.
+
+202
+00:14:47,640 --> 00:14:49,880
+Uh anyway, with that being said, let's roll.
+
+203
+00:14:49,880 --> 00:14:56,240
+So, at the low settings, 1440p native TSR, so it's an apples-to-apples comparison, we're
+
+204
+00:14:56,240 --> 00:14:58,060
+seeing the
+
+205
+00:14:58,080 --> 00:15:05,800
+taking a 12% lead. It's at 118 FPS versus 105 FPS.
+
+206
+00:15:05,800 --> 00:15:12,880
+Now, because we are over 100 FPS, it's uh showing potentially some signs
+
+207
+00:15:12,880 --> 00:15:16,520
+of CPU limitations, but not much.
+
+208
+00:15:16,520 --> 00:15:20,680
+Um cuz at the low settings, it does relieve some of the burden on the CPU.
+
+209
+00:15:20,680 --> 00:15:26,240
+So, in most scenes here, there is still additional headroom, but there are moments like
+
+210
+00:15:26,240 --> 00:15:30,320
+right here where you do see the GPUs not being fully utilized.
+
+211
+00:15:30,320 --> 00:15:34,520
+Um and so, that can be indicating CPU limitations at that moment.
+
+212
+00:15:34,520 --> 00:15:41,000
+And there are differences in CPU overhead between AMD drivers and Nvidia drivers.
+
+213
+00:15:41,000 --> 00:15:47,000
+So, it is uh possible sometimes that that uh reduced driver overhead on AMD is helping
+
+214
+00:15:47,000 --> 00:15:50,200
+out in some of these cases, which is completely fair cuz that's something that you would
+
+215
+00:15:50,200 --> 00:15:55,720
+run into on these systems. Uh now, staying at the low graphics preset, but it's now
+
+216
+00:15:55,720 --> 00:16:00,840
+no longer completely apples to apples because we're upscaling and we're using FSR versus
+
+217
+00:16:00,840 --> 00:16:04,480
+DLSS, and this game does ship with FSR 4.
+
+218
+00:16:04,480 --> 00:16:07,280
+Um so, we're looking at balanced level upscaling.
+
+219
+00:16:07,280 --> 00:16:11,280
+So, there are some differences in the image quality of the upscalers, and you can look
+
+220
+00:16:11,280 --> 00:16:14,960
+at the side-by-side and decide if you feel like it's particularly noticeable.
+
+221
+00:16:14,960 --> 00:16:19,760
+I certainly feel like both of them look uh pretty solid here, although the grass doesn't
+
+222
+00:16:19,760 --> 00:16:24,360
+look amazing on either one. You can certainly tell some differences uh whether you're
+
+223
+00:16:24,360 --> 00:16:26,360
+using native resolution or not.
+
+224
+00:16:26,360 --> 00:16:32,200
+Um where uh here, you know, the grass and things like that don't look amazing uh with
+
+225
+00:16:32,200 --> 00:16:35,200
+upscaling. But we're now seeing basically tied performance.
+
+226
+00:16:35,200 --> 00:16:39,560
+101% versus 100%, 131 FPS versus 130.
+
+227
+00:16:39,560 --> 00:16:44,000
+Uh but again, I think we're also slamming into CPU limitations at times.
+
+228
+00:16:44,000 --> 00:16:49,280
+Um so, that's also, I think, uh affecting these results.
+
+229
+00:16:49,280 --> 00:16:52,560
+Now, uh let's move up to the medium graphics preset.
+
+230
+00:16:52,560 --> 00:16:57,800
+So, at the medium graphics preset, back to native TSR, so this is an apples-to-apples
+
+231
+00:16:57,800 --> 00:17:01,080
+comparison. They're both receiving the same workload.
+
+232
+00:17:01,080 --> 00:17:08,640
+Uh we're now at 93 FPS on the 9700 XT versus 85 FPS on the 5700 TI,
+
+233
+00:17:08,640 --> 00:17:13,600
+which is giving the 9700 XT a 9% advantage.
+
+234
+00:17:13,600 --> 00:17:18,720
+So, uh you can see that you can play this game at fairly high frame rates at native
+
+235
+00:17:18,720 --> 00:17:23,199
+1440p and the medium preset doesn't look terrible or anything.
+
+236
+00:17:23,199 --> 00:17:28,640
+Although, uh I do think the high preset will end up being a better choice for these
+
+237
+00:17:28,640 --> 00:17:34,040
+classes of GPUs. And using upscaling to boost performance as long as your CPU can keep
+
+238
+00:17:34,040 --> 00:17:36,440
+up, uh might also be a good choice.
+
+239
+00:17:36,440 --> 00:17:41,200
+So, remember, if your system isn't getting near the this performance, uh if you have
+
+240
+00:17:41,200 --> 00:17:47,960
+the same GPUs, if you don't have a 9800 X3D or other similar um super fast gaming CPU,
+
+241
+00:17:47,960 --> 00:17:50,760
+uh that could be part of the issue.
+
+242
+00:17:50,760 --> 00:17:56,720
+Um anyway, so medium settings, but now using FSR and DLSS at the balanced preset.
+
+243
+00:17:56,720 --> 00:18:00,200
+So, now you can spot the visual differences, etc.
+
+244
+00:18:00,200 --> 00:18:04,120
+I do think those like iron grates and things like that are looking a little more put
+
+245
+00:18:04,120 --> 00:18:07,800
+together on the right-hand side of the screen, but I actually think in some cases the
+
+246
+00:18:07,800 --> 00:18:12,080
+grass is looking a little bit less blurred on the left-hand side of the screen.
+
+247
+00:18:12,080 --> 00:18:14,280
+So, sometimes there can be some pros and cons.
+
+248
+00:18:14,280 --> 00:18:18,440
+Either way, I think they both look acceptable, even though I can see some issues with
+
+249
+00:18:18,440 --> 00:18:21,640
+the upscale on both, especially the grass.
+
+250
+00:18:21,640 --> 00:18:24,360
+Um we're seeing a 3% lead for the 9700 XT.
+
+251
+00:18:24,360 --> 00:18:27,980
+It's 126 FPS versus 122.
+
+252
+00:18:28,160 --> 00:18:34,200
+And both of them are slamming into some CPU limitation here, even with the 9800 X3D.
+
+253
+00:18:34,200 --> 00:18:38,480
+So, really, if you try medium settings with balanced upscaling, but you don't have a
+
+254
+00:18:38,480 --> 00:18:43,360
+super fast CPU, it's likely that you're not going to be seeing this performance level,
+
+255
+00:18:43,360 --> 00:18:44,600
+uh even if you have these GPUs.
+
+256
+00:18:44,600 --> 00:18:49,960
+So, if you have like a 5700 XT, but you have like a Ryzen 5800X CPU or something like
+
+257
+00:18:49,960 --> 00:18:51,960
+that, it might not be keeping up.
+
+258
+00:18:51,960 --> 00:18:57,200
+Um now, let's switch to the high graphics preset, which I think is the sweet spot for
+
+259
+00:18:57,200 --> 00:19:02,040
+this class of GPU. So, high settings, native TSR.
+
+260
+00:19:02,040 --> 00:19:04,840
+So, they're doing apples-to-apples workload here.
+
+261
+00:19:04,840 --> 00:19:11,400
+We can see that it's 83 FPS on the 9700 XT versus 77 FPS on the 5700 XT.
+
+262
+00:19:11,400 --> 00:19:18,640
+That does mean that the 9070 XT is taking an 8% advantage in this apples-to-apples comparison
+
+263
+00:19:18,640 --> 00:19:23,160
+here. And like I said, I really do think that this is probably the sweet spot.
+
+264
+00:19:23,160 --> 00:19:27,640
+And honestly, if your CPU is not super powerful, you might even just play at native
+
+265
+00:19:27,640 --> 00:19:32,240
+resolution like this because using the upscaling as I've mentioned before is going to
+
+266
+00:19:32,240 --> 00:19:36,920
+reduce the burden on the CPU uh sorry on the GPU, but not on the CPU.
+
+267
+00:19:36,920 --> 00:19:44,440
+So, if even a 9800X3D struggles to do much over 100 FPS average here, um then the
+
+268
+00:19:44,440 --> 00:19:50,160
+um if you're on a less powerful CPU, uh kicking on the upscaling here might not get
+
+269
+00:19:50,160 --> 00:19:54,800
+you a big boost. Now, that being said, because I am using a 9800X3D, there is certainly
+
+270
+00:19:54,800 --> 00:19:58,640
+some performance scaling to be had by also kicking on the upscaling.
+
+271
+00:19:58,640 --> 00:20:01,680
+So, here we're doing FSR versus DLSS balanced.
+
+272
+00:20:01,680 --> 00:20:05,040
+Again, not an apples-to-apples image quality output.
+
+273
+00:20:05,040 --> 00:20:07,720
+You can look for those side-by-side differences.
+
+274
+00:20:07,720 --> 00:20:13,960
+Um and we're seeing it's 121 FPS now for the 9070 XT and 114 for the 5070TI.
+
+275
+00:20:13,960 --> 00:20:16,960
+It's a 6% lead for the 9070 XT.
+
+276
+00:20:16,960 --> 00:20:20,640
+Again, I think there's some CPU limitations factored in here.
+
+277
+00:20:20,640 --> 00:20:25,900
+And again, AMD's driver overhead tends to be less on the CPU.
+
+278
+00:20:25,960 --> 00:20:30,080
+Uh so, I think that um that could be factoring into the results.
+
+279
+00:20:30,080 --> 00:20:34,280
+Um difficult to pin that down specifically just on on this style of testing.
+
+280
+00:20:34,280 --> 00:20:37,120
+I'm trying to show all the CPU cores and all of that.
+
+281
+00:20:37,120 --> 00:20:40,000
+Uh so, you can monitor those differences as well.
+
+282
+00:20:40,000 --> 00:20:45,640
+Uh but anyway, long story short, you can average around 120 FPS at these settings, but
+
+283
+00:20:45,640 --> 00:20:48,840
+even the 9800X3D is kind of capping out about here.
+
+284
+00:20:48,840 --> 00:20:54,280
+So, uh if you have a less powerful CPU, you might not upscale as aggressively here um
+
+285
+00:20:54,280 --> 00:20:55,840
+cuz you might not get the performance out of it.
+
+286
+00:20:55,840 --> 00:20:58,400
+Now, let's switch to the ultra preset.
+
+287
+00:20:58,400 --> 00:21:04,480
+So, ultra preset back to native TSR, so apples-to-apples comparison again.
+
+288
+00:21:04,480 --> 00:21:06,720
+And the average around 60 FPS.
+
+289
+00:21:06,720 --> 00:21:13,200
+The 970 XT actually averages 60 FPS, whereas the 570 Ti averages 58.
+
+290
+00:21:13,200 --> 00:21:18,600
+So, we have a 2 FPS or 3% advantage for the 970 XT here.
+
+291
+00:21:18,600 --> 00:21:21,560
+And so, you know, this is fine.
+
+292
+00:21:21,560 --> 00:21:26,600
+And if your CPU can't do much more than 60 FPS, which is the case on like uh some of
+
+293
+00:21:26,600 --> 00:21:31,360
+the like like I tested out the Ryzen 5 5600X in this game, and it really did top out
+
+294
+00:21:31,360 --> 00:21:37,080
+around 60 or 70 FPS. So, if you have a powerful GPU like this, but you upgraded an older
+
+295
+00:21:37,080 --> 00:21:42,560
+CPU platform like a Ryzen 5 5600X, it's possible that you just play it ultra native
+
+296
+00:21:42,560 --> 00:21:46,520
+TSR and not upscale and not turn down settings cuz your CPU couldn't keep up if you
+
+297
+00:21:46,520 --> 00:21:47,920
+turned anything down anyway, right?
+
+298
+00:21:47,920 --> 00:21:52,080
+So, there's reasons why you might select this, but I think for most people, the high
+
+299
+00:21:52,080 --> 00:21:54,320
+high preset was a better choice.
+
+300
+00:21:54,320 --> 00:22:00,000
+Um now, if we keep to the ultra preset, but now kick on FSR and DLSS to the balanced
+
+301
+00:22:00,000 --> 00:22:04,240
+level, uh so, again, look for the image quality differences and all of that.
+
+302
+00:22:04,240 --> 00:22:06,360
+It's not exactly apples and apples workload.
+
+303
+00:22:06,360 --> 00:22:12,200
+We're now hitting 101 frames per second on the 970 XT and 98 frames per second on the
+
+304
+00:22:12,200 --> 00:22:16,480
+570 Ti. Uh it's a 3% lead for the 970 XT.
+
+305
+00:22:16,480 --> 00:22:23,400
+So, again, if you are um uh if you have a fast enough CPU to keep up, this could be
+
+306
+00:22:23,400 --> 00:22:28,240
+a realistic way to play the game rather than high settings with upscaling, maybe ultra
+
+307
+00:22:28,240 --> 00:22:33,280
+settings with upscaling cuz you do still average around 100 FPS here, uh which I think
+
+308
+00:22:33,280 --> 00:22:37,760
+would feel pretty smooth and like I said, at least the 9800 XT can't do much faster
+
+309
+00:22:37,760 --> 00:22:42,240
+here. I'm curious if maybe some of the high-end Intel CPUs Sometimes there's games that
+
+310
+00:22:42,240 --> 00:22:47,040
+scale better on Intel than AMD even if the 9800 XT usually has the lead on average in
+
+311
+00:22:47,040 --> 00:22:52,080
+specific games. Now, I don't have a high-end Intel CPU platform to test out, so that's
+
+312
+00:22:52,080 --> 00:22:54,960
+one thing I'm curious about here, but I don't know for sure.
+
+313
+00:22:54,960 --> 00:22:58,560
+And now, let's go all the way up to the ludicrous preset.
+
+314
+00:22:58,560 --> 00:23:02,880
+Like I said, I don't think many people should use the ludicrous preset.
+
+315
+00:23:02,880 --> 00:23:08,120
+Um I think this would make sense on future GPUs if you're coming back to this game at
+
+316
+00:23:08,120 --> 00:23:12,680
+some time in the future or maybe if you're using a 5090 but not on 4K, maybe you're
+
+317
+00:23:12,680 --> 00:23:14,900
+using it at a 1440p
+
+318
+00:23:14,920 --> 00:23:17,960
+you know, but even then you're not getting super high frame rate.
+
+319
+00:23:17,960 --> 00:23:24,320
+So, ludicrous settings native TSR, this is where the 5070 Ti pulls ahead by 33% but
+
+320
+00:23:24,320 --> 00:23:27,640
+not at usable frame rates. It's 28 versus 21.
+
+321
+00:23:27,640 --> 00:23:32,600
+So, this is not settings anybody would realistically use but at these settings the 5070
+
+322
+00:23:32,600 --> 00:23:38,920
+Ti is 33% faster. I think that's a sign that this is an extremely heavy ray tracing
+
+323
+00:23:38,920 --> 00:23:41,520
+workload. All of these settings have ray tracing by the way.
+
+324
+00:23:41,520 --> 00:23:45,040
+This game requires hardware RT to run at all.
+
+325
+00:23:45,040 --> 00:23:49,560
+Um but I think this is probably taking the megalight stuff and just letting it run like
+
+326
+00:23:49,560 --> 00:23:56,200
+completely maxed out and so it's a really heavy ray tracing workload is my assumption
+
+327
+00:23:56,200 --> 00:24:01,640
+of what's happening here. Now, that being said, if you use upscaling on the ludicrous
+
+328
+00:24:01,640 --> 00:24:08,600
+preset on a 1440p output uh the 5070 Ti can almost average 60 FPS.
+
+329
+00:24:08,600 --> 00:24:12,160
+So, maybe if you're in the single player campaign and you really want it all the eye
+
+330
+00:24:12,160 --> 00:24:14,120
+candy, you could consider it.
+
+331
+00:24:14,120 --> 00:24:20,760
+Uh 57 FPS average which makes it 19% faster than the 9070 XT which is only hitting 48.
+
+332
+00:24:20,760 --> 00:24:26,120
+Um but honestly, when I look at the side-by-side footage of like the ludicrous preset
+
+333
+00:24:26,120 --> 00:24:32,440
+against the ultra preset I feel like running the ultra preset at native resolution looks
+
+334
+00:24:32,440 --> 00:24:37,400
+better than running the ludicrous preset with balanced upscaling and they achieve about
+
+335
+00:24:37,400 --> 00:24:42,720
+the same frame rate. So, that's where I'm saying that this ludicrous preset, I mean,
+
+336
+00:24:42,720 --> 00:24:45,800
+is ludicrous, right? I think it's named appropriately.
+
+337
+00:24:45,800 --> 00:24:50,680
+So, um just be aware that this is really something to just stay away from.
+
+338
+00:24:50,680 --> 00:24:52,800
+It it it doesn't make a lot of sense.
+
+339
+00:24:52,800 --> 00:24:57,600
+Like I said, maybe come back to this in uh, in the future on future hardware.
+
+340
+00:24:57,600 --> 00:25:03,640
+Um, now this is the ludicrous preset but with me manually enabling the hair strand system
+
+341
+00:25:03,640 --> 00:25:06,480
+and turning off variable rate shading.
+
+342
+00:25:06,480 --> 00:25:11,600
+Uh, which variable rate shading defaults to on and the hair strands defaults to off
+
+343
+00:25:11,600 --> 00:25:15,680
+even when I'm on like, uh, 5090 and ask for the default settings.
+
+344
+00:25:15,680 --> 00:25:20,960
+So this is the truly maxed out manually enabling certain things or disabling certain
+
+345
+00:25:20,960 --> 00:25:25,800
+things at native TSR and now we're at 21 FPS versus 27.
+
+346
+00:25:25,800 --> 00:25:31,000
+It's a 29% advantage for the 5070 Ti but again I just really don't think this makes
+
+347
+00:25:31,000 --> 00:25:35,160
+a lot of sense. Now I'm also noticing in this benchmark I'm not seeing a lot of hair.
+
+348
+00:25:35,160 --> 00:25:39,600
+So maybe if you were playing the single player game and there were like, uh, close-ups
+
+349
+00:25:39,600 --> 00:25:44,920
+on characters who have hair or something like that, maybe this would make a bigger difference
+
+350
+00:25:44,920 --> 00:25:49,660
+to the overall performance. Um, but overall I didn't see much of a difference,
+
+351
+00:25:49,840 --> 00:25:53,280
+uh, hair strands on versus off on the ludicrous preset at least.
+
+352
+00:25:53,280 --> 00:25:59,280
+Um, anyway, now if I take those same settings, ludicrous preset with hair strands on
+
+353
+00:25:59,280 --> 00:26:03,320
+and variable rate shading turned off but we also kick on the upscaling with FSR and
+
+354
+00:26:03,320 --> 00:26:10,280
+DLSS balanced, uh, we're at 47 FPS on the 9070 XT and 56 FPS on the 5070 Ti.
+
+355
+00:26:10,280 --> 00:26:14,600
+So again, pretty similar to what we saw with the variable rate shading on and the hair
+
+356
+00:26:14,600 --> 00:26:17,720
+strands off. So not a huge difference there.
+
+357
+00:26:17,720 --> 00:26:24,360
+Um, like I said, 56 FPS versus 47 so it's a 19% advantage for the 5070 Ti.
+
+358
+00:26:24,360 --> 00:26:29,400
+Um, so overall though, like I said, probably not the settings I would choose at least
+
+359
+00:26:29,400 --> 00:26:32,240
+for this open beta which is multiplayer focused.
+
+360
+00:26:32,240 --> 00:26:37,120
+Single player campaign, I mean I'd be more open to considering it but like I said, I
+
+361
+00:26:37,120 --> 00:26:40,940
+think running at a higher resolution like native 1440p,
+
+362
+00:26:41,120 --> 00:26:45,040
+uh, at the ultra preset could make more sense than using balanced upscaling to hit the
+
+363
+00:26:45,040 --> 00:26:52,840
+ludicrous preset. Uh, would probably be my preference, uh, even in a single player experience.
+
+364
+00:26:52,840 --> 00:26:57,040
+But anyway, the open beta may not represent the full experience.
+
+365
+00:26:57,040 --> 00:27:00,240
+So, what are my final thoughts after this testing?
+
+366
+00:27:00,240 --> 00:27:05,520
+So, first of all, on the AMD versus Nvidia thing, we saw that at the ludicrous preset,
+
+367
+00:27:05,520 --> 00:27:10,240
+which my suspicion is that that's running insane levels of ray tracing, but I'm honestly
+
+368
+00:27:10,240 --> 00:27:12,320
+it's just a suspicion. I don't really know.
+
+369
+00:27:12,320 --> 00:27:16,680
+But for whatever reason, the ludicrous preset is a lot faster on the Nvidia hardware
+
+370
+00:27:16,680 --> 00:27:22,440
+than the AMD hardware, but it's so slow on both, it's probably not worth considering
+
+371
+00:27:22,440 --> 00:27:27,840
+using. So, on all of the other graphics presets that actually run at frame rates that
+
+372
+00:27:27,840 --> 00:27:33,900
+are worth using, the 7900 XT had various levels of advantage.
+
+373
+00:27:34,080 --> 00:27:40,800
+Um And so, this does seem to be in general an AMD favored title other than the ludicrous
+
+374
+00:27:40,800 --> 00:27:43,680
+preset, but again, probably wouldn't use that anyway.
+
+375
+00:27:43,680 --> 00:27:46,760
+I think it's named well as ludicrous.
+
+376
+00:27:46,760 --> 00:27:51,400
+So, anyway, as far as the overall optimization of the game and all of that, I will say
+
+377
+00:27:51,400 --> 00:27:58,520
+that um if your CPU can keep up, then like achieving 90 to 100
+
+378
+00:27:58,520 --> 00:28:04,320
+FPS on this class of hardware can happen at the higher ultra presets, you know, use
+
+379
+00:28:04,320 --> 00:28:07,280
+a little bit of upscaling. It's not crazy to get there.
+
+380
+00:28:07,280 --> 00:28:12,320
+Where I'm actually a little bit more concerned with this game is with the CPU because
+
+381
+00:28:12,320 --> 00:28:19,360
+if even a 7900 X3D is kind of struggling to to average much over 120 FPS, it's hard
+
+382
+00:28:19,360 --> 00:28:21,560
+to chase super high frame rates.
+
+383
+00:28:21,560 --> 00:28:27,100
+And then, when I was testing out on my previous video with the Ryzen 5 5600X,
+
+384
+00:28:27,160 --> 00:28:30,760
+that was struggling to average much over 60 FPS.
+
+385
+00:28:30,760 --> 00:28:36,160
+So, like I'm worried that a lot of people are going to not have a CPU that can keep
+
+386
+00:28:36,160 --> 00:28:38,400
+up with the frame rates that they want to hit.
+
+387
+00:28:38,400 --> 00:28:44,560
+That being said, I do think that the graphic scaling on the GPU side, the high preset
+
+388
+00:28:44,560 --> 00:28:48,200
+is probably the best choice if you're just picking an overall preset.
+
+389
+00:28:48,200 --> 00:28:51,160
+You don't gain much more by going down to medium.
+
+390
+00:28:51,160 --> 00:28:55,480
+The low setting should be considered on low-end hardware, but in that case your CPU
+
+391
+00:28:55,480 --> 00:28:56,960
+might not be able to keep up anyway.
+
+392
+00:28:56,960 --> 00:29:02,400
+So, uh make make of that what you will, but also remember this is an open beta.
+
+393
+00:29:02,400 --> 00:29:07,040
+The game doesn't actually release until October, so this may not represent the final
+
+394
+00:29:07,040 --> 00:29:11,920
+performance of the game. Games don't always get more optimized in the last couple months
+
+395
+00:29:11,920 --> 00:29:15,320
+before launch, but sometimes they do and sometimes pretty considerably.
+
+396
+00:29:15,320 --> 00:29:20,440
+So, um do keep that in mind. This is not the full release version of the game.
+
+397
+00:29:20,440 --> 00:29:22,880
+We're just taking a look at what we have now.
+
+398
+00:29:22,880 --> 00:29:24,640
+Also, this was the built-in benchmark.
+
+399
+00:29:24,640 --> 00:29:27,600
+I'm not using live gameplay to test this out.
+
+400
+00:29:27,600 --> 00:29:32,160
+Uh so, there could be some differences there as well, but they shipped this with a built-in
+
+401
+00:29:32,160 --> 00:29:33,960
+benchmark tool for monitoring performance.
+
+402
+00:29:33,960 --> 00:29:38,120
+So, that seemed like a reasonable thing to use to monitor the performance, but the performance
+
+403
+00:29:38,120 --> 00:29:43,960
+is definitely heavy. Um ignore the ludicrous preset for the most part and keep an eye
+
+404
+00:29:43,960 --> 00:29:50,520
+on your CPU uh because you might be CPU limited on a lot of setups and graphic settings
+
+405
+00:29:50,520 --> 00:29:54,280
+combinations. So, especially if you're enabling upscaling and you don't feel like you're
+
+406
+00:29:54,280 --> 00:29:57,920
+getting any more performance, you're probably CPU limited.
+
+407
+00:29:57,920 --> 00:30:01,200
+Anyway, hope you guys have found the video useful and or interesting and you all have
+
+408
+00:30:01,200 --> 00:30:03,140
+an excellent day.
+

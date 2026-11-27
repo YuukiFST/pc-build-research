@@ -1,0 +1,1048 @@
+1
+00:00:00,000 --> 00:00:05,400
+War Dogs does have a potato mode, which is what it mostly defaulted to when I started
+
+2
+00:00:05,400 --> 00:00:08,640
+it up on an RTX 3060 and Ryzen 5 5600X.
+
+3
+00:00:08,640 --> 00:00:13,160
+This is 1080p DLSS quality, although I'm going to test other settings and other entire
+
+4
+00:00:13,160 --> 00:00:15,960
+systems, including higher-end stuff than this.
+
+5
+00:00:15,960 --> 00:00:19,960
+But, I do like to get a general idea for how does the game perform if somebody built
+
+6
+00:00:19,960 --> 00:00:25,600
+a mid-range PC 5 years ago and they're still using it, which is what a lot of people
+
+7
+00:00:25,600 --> 00:00:28,640
+are doing if you look at the Steam hardware survey.
+
+8
+00:00:28,640 --> 00:00:33,840
+Also, this was a little bit of a difficult video to test out because of how bad the
+
+9
+00:00:33,840 --> 00:00:39,640
+servers were on the first day, but I did now manage to get into enough games to get
+
+10
+00:00:39,640 --> 00:00:43,520
+you guys some footage. Now, as soon as you actually get in the helicopter start moving
+
+11
+00:00:43,520 --> 00:00:48,440
+at some speed, you can see that the frame rates are dipping into kind of the 70s even
+
+12
+00:00:48,440 --> 00:00:51,840
+at times, and you can see the CPU's working pretty hard here.
+
+13
+00:00:51,840 --> 00:00:57,720
+And as we get into this area with a lot more players, the 1% lows are dropping and and
+
+14
+00:00:57,720 --> 00:01:00,440
+we are becoming CPU limited at times.
+
+15
+00:01:00,440 --> 00:01:07,720
+see the GPU usage is dropping well below 100% utilization, and the CPU usage does
+
+16
+00:01:07,720 --> 00:01:14,100
+spike. So, I just got shot out of the helicopter, but the point is the Ryzen 5 5600X
+
+17
+00:01:14,240 --> 00:01:17,200
+was struggling there at those settings.
+
+18
+00:01:17,200 --> 00:01:21,720
+Also, you're seeing like my first match here where I had absolutely no idea what was
+
+19
+00:01:21,720 --> 00:01:28,425
+happening. >> [laughter] >> I had not even like bought stuff, you know, to use.
+
+20
+00:01:28,425 --> 00:01:30,800
+>> [laughter] >> Because like I said, didn't know what was happening.
+
+21
+00:01:30,800 --> 00:01:35,080
+I did start to enjoy the game more and have more fun as I did actually play a few matches
+
+22
+00:01:35,080 --> 00:01:38,000
+and get more happening. But, let's look at some other settings.
+
+23
+00:01:38,000 --> 00:01:43,360
+So, that was the Ryzen 5 5600X and RTX 3060 at its default settings, which was 1080p
+
+24
+00:01:43,360 --> 00:01:46,240
+DLSS quality at essentially potato mode.
+
+25
+00:01:46,240 --> 00:01:50,360
+But, since I was getting CPU limited at times, I actually thought, you know, we could
+
+26
+00:01:50,360 --> 00:01:53,240
+probably turn up the graphic settings.
+
+27
+00:01:53,240 --> 00:01:57,620
+So, I decided to go up to the medium preset at 1080p.
+
+28
+00:01:57,640 --> 00:01:59,360
+And that's what you're seeing here.
+
+29
+00:01:59,360 --> 00:02:02,720
+This is also the native resolution.
+
+30
+00:02:02,720 --> 00:02:04,640
+Wait, actually no, this is DLSS quality.
+
+31
+00:02:04,640 --> 00:02:07,320
+I I did test out native resolution, but this is DLSS quality.
+
+32
+00:02:07,320 --> 00:02:09,920
+You can see the internal rendering resolution here.
+
+33
+00:02:09,920 --> 00:02:14,840
+Uh so, here I am flying in 1080p medium settings DLSS quality.
+
+34
+00:02:14,840 --> 00:02:21,240
+Again, the GPU can get good frame rates at times depending on what's happening.
+
+35
+00:02:21,240 --> 00:02:27,240
+But as you're in more populated areas, flying across the countryside and things, um
+
+36
+00:02:27,240 --> 00:02:31,120
+performance can dip. Here you can see I'm kind of in the 70s or so.
+
+37
+00:02:31,120 --> 00:02:35,880
+Uh we can skip forward a little bit until I get into a little more populated area.
+
+38
+00:02:35,880 --> 00:02:38,160
+You can see big frame time spike there.
+
+39
+00:02:38,160 --> 00:02:42,040
+So, the game does have shader compilation, but there's still some traversal stutter
+
+40
+00:02:42,040 --> 00:02:46,560
+when you load into different areas or maybe some missed shaders on the compilation.
+
+41
+00:02:46,560 --> 00:02:50,640
+Uh here I was realizing I didn't have a parachute.
+
+42
+00:02:50,640 --> 00:02:52,840
+So, this was me learning the game.
+
+43
+00:02:52,840 --> 00:02:56,320
+So, was a bit of a learning curve, did get revived here.
+
+44
+00:02:56,320 --> 00:03:01,200
+I'm running around kind of a uh a base area, so lots of players here.
+
+45
+00:03:01,200 --> 00:03:03,840
+You can see the CPU is just going nuts.
+
+46
+00:03:03,840 --> 00:03:07,600
+Uh can mostly stay over 60 FPS, but it does dip.
+
+47
+00:03:07,600 --> 00:03:13,239
+So, really if you're on a older CPU, I do think that when you're in more populated areas
+
+48
+00:03:13,239 --> 00:03:17,880
+in this game, it's probably going to be a a CPU issue more than anything else.
+
+49
+00:03:17,880 --> 00:03:20,760
+And with that said, sometimes you can actually then turn up the GPU.
+
+50
+00:03:20,760 --> 00:03:26,560
+Like I decided to actually move up to 1440p at medium settings, but with DLSS balanced,
+
+51
+00:03:26,560 --> 00:03:32,519
+uh because I could give the GPU a little bit more work to do um since when I was really
+
+52
+00:03:32,519 --> 00:03:35,300
+dipping in performance, it was oftentimes
+
+53
+00:03:35,320 --> 00:03:37,040
+uh more on the CPU side of things.
+
+54
+00:03:37,040 --> 00:03:41,800
+So, you can see here I'm kind of hanging out 60-ish, but it is dropping here.
+
+55
+00:03:41,800 --> 00:03:44,640
+Like here I'm only down about 50 or so.
+
+56
+00:03:44,640 --> 00:03:50,040
+Uh because um like I said, now I've increased the burden on the GPU and then the CPU
+
+57
+00:03:50,040 --> 00:03:51,640
+does still get hit hard at times.
+
+58
+00:03:51,640 --> 00:03:58,520
+So, here I am jumping out of the vehicle and this time I actually deployed my parachute.
+
+59
+00:03:58,520 --> 00:04:02,280
+And I did it in time not to crash into the ground and immediately die.
+
+60
+00:04:02,280 --> 00:04:08,480
+So, that was definitely me taking a step up in the world here in my in my skills in
+
+61
+00:04:08,480 --> 00:04:14,480
+the game and even got into like trying to help revive somebody except somebody else
+
+62
+00:04:14,480 --> 00:04:17,959
+revived him first cuz I had the slow revive thing.
+
+63
+00:04:17,959 --> 00:04:20,220
+But I did start eventually
+
+64
+00:04:20,239 --> 00:04:22,560
+getting a little more into the game here.
+
+65
+00:04:22,560 --> 00:04:26,120
+But you can see as I'm kind of running around here with some characters in the area,
+
+66
+00:04:26,120 --> 00:04:28,680
+but I'm not in like a base that's super crowded.
+
+67
+00:04:28,680 --> 00:04:31,800
+I'm kind of hanging out in the 70s or so.
+
+68
+00:04:31,800 --> 00:04:35,919
+And like I said, CPU's working hard, but I'm kind of balanced between GPU limited and
+
+69
+00:04:35,919 --> 00:04:43,360
+CPU limited at these 1440p medium DLSS balance settings on the RTX 3060.
+
+70
+00:04:43,360 --> 00:04:50,240
+So, what's the game like if you're on a more modern mid-range system, although RTX 5070s
+
+71
+00:04:50,240 --> 00:04:53,040
+are getting more expensive. Hopefully hopefully you got one back when it was still what
+
+72
+00:04:53,040 --> 00:04:55,160
+I would consider a mid-range price.
+
+73
+00:04:55,160 --> 00:05:02,560
+Well, the game defaults to high settings with DLSS quality and I was on a 1440p
+
+74
+00:05:02,560 --> 00:05:05,440
+output for testing out the RTX 5070.
+
+75
+00:05:05,440 --> 00:05:09,840
+I will say the game does look significantly better at the high preset I think than it
+
+76
+00:05:09,840 --> 00:05:13,600
+does at the medium and especially compared to the potato preset.
+
+77
+00:05:13,600 --> 00:05:19,520
+I still don't think this is like a great looking game um graphically, but like I mean
+
+78
+00:05:19,520 --> 00:05:21,840
+I don't think that's really what it's going for.
+
+79
+00:05:21,840 --> 00:05:26,680
+The graphics are serviceable to the gameplay, but there is a lot of pop in as you're
+
+80
+00:05:26,680 --> 00:05:29,520
+flying around even on the high settings.
+
+81
+00:05:29,520 --> 00:05:34,400
+Um you know, the assets aren't the most highly detailed amazing looking stuff in the
+
+82
+00:05:34,400 --> 00:05:40,760
+world. But as far as performance goes, now I'm also moved to a higher end CPU.
+
+83
+00:05:40,760 --> 00:05:46,440
+So, this is a 9800X 3D. So, we're saying if your CPU can keep up, what kind of performance
+
+84
+00:05:46,440 --> 00:05:54,080
+can we get on the RTX 5070? So, as we're flying at pretty high speeds here in the helicopter,
+
+85
+00:05:54,080 --> 00:06:00,040
+uh you can see I'm able to hold mostly over 100 FPS, and I did deploy my parachute on
+
+86
+00:06:00,040 --> 00:06:02,160
+time here, didn't just die on the [laughter] landing.
+
+87
+00:06:02,160 --> 00:06:06,880
+Look at me go. And running around here, yeah, a little over 100 FPS.
+
+88
+00:06:06,880 --> 00:06:10,800
+It can go uh under it at times depending on what is exactly happening here.
+
+89
+00:06:10,800 --> 00:06:15,200
+I decided to run into one of the base areas, see what happened, but since the CP you
+
+90
+00:06:15,200 --> 00:06:17,280
+can keep up here, this actually isn't that bad.
+
+91
+00:06:17,280 --> 00:06:23,160
+So, I think the base areas were really just struggling on the RTX 3060 and Ryzen 5 5600X
+
+92
+00:06:23,160 --> 00:06:27,020
+base system because of that Ryzen 5 5600X.
+
+93
+00:06:27,160 --> 00:06:32,040
+Um so, with a CPU that can keep up, the base isn't that um hard to deal with.
+
+94
+00:06:32,040 --> 00:06:38,680
+So, the game defaulted to 1440p high DLSS quality, and I think it's uh putting up uh
+
+95
+00:06:38,680 --> 00:06:43,800
+you know, well over 100 FPS average, which I think for the style of gameplay here and
+
+96
+00:06:43,800 --> 00:06:49,379
+everything, uh was certainly not what was holding back my gameplay skills.
+
+97
+00:06:49,379 --> 00:06:51,080
+>> [laughter] >> Uh let's just put it that way.
+
+98
+00:06:51,080 --> 00:06:56,600
+So, um I did still get occasional weird stutters and things, uh so not sure if those
+
+99
+00:06:56,600 --> 00:07:00,280
+would completely smooth out if you played enough matches, if they're shader compilation
+
+100
+00:07:00,280 --> 00:07:04,600
+related. >> [snorts] >> Um I did eventually come back and kill this guy, by the way,
+
+101
+00:07:04,600 --> 00:07:08,000
+in this game. I don't know if we'll we'll see any of the footage, but I I did get that
+
+102
+00:07:08,000 --> 00:07:12,840
+guy back. Uh let's show um what if I wanted to play at high settings, but actually at
+
+103
+00:07:12,840 --> 00:07:19,520
+native resolution? So, is this game completely reliant on upscaling for decent performance?
+
+104
+00:07:19,520 --> 00:07:24,500
+Well, high settings, 1440p native resolution with DLAA,
+
+105
+00:07:24,520 --> 00:07:29,040
+and [snorts] so, that's even more costly than just using like a TAA, and let's see what
+
+106
+00:07:29,040 --> 00:07:34,240
+we're doing. Well, in the um main, you know, spawn location, I was over 100 FPS.
+
+107
+00:07:34,240 --> 00:07:36,120
+Let's see how we do in the helicopter.
+
+108
+00:07:36,120 --> 00:07:39,040
+Well, that helicopter decided to set back down.
+
+109
+00:07:39,040 --> 00:07:43,520
+Uh but once I got back in another helicopter that decided to actually take me towards
+
+110
+00:07:43,520 --> 00:07:48,960
+the base. You can see that while we're flying, you know, it's under 100 FPS, but kind
+
+111
+00:07:48,960 --> 00:07:52,960
+of in the uh 70s to 80s most of the time.
+
+112
+00:07:52,960 --> 00:07:55,760
+You can see the 1% lows here at 70.
+
+113
+00:07:55,760 --> 00:08:02,840
+Um and then as we get into the actual um area, my helicopter driver was not the most
+
+114
+00:08:02,840 --> 00:08:06,440
+skilled there. So, he he flipped his helicopter over.
+
+115
+00:08:06,440 --> 00:08:10,400
+Uh we can see now that I'm on the ground here uh without too much happening and all
+
+116
+00:08:10,400 --> 00:08:15,760
+that. Um well over 100 FPS and like I said, this is native resolution now.
+
+117
+00:08:15,760 --> 00:08:19,760
+Uh let's see. Is Is this the life where I actually went back in uh Yeah, okay.
+
+118
+00:08:19,760 --> 00:08:21,760
+So, I I did Wait. Wait. Wait.
+
+119
+00:08:21,760 --> 00:08:24,400
+Can we actually show me get a kill here for a second?
+
+120
+00:08:24,400 --> 00:08:27,800
+I I came back and tried to kill the guy who had got me on the previous life.
+
+121
+00:08:27,800 --> 00:08:33,120
+So, he he peaked me again when I was pre-firing him and I did get the kill and looted
+
+122
+00:08:33,120 --> 00:08:38,640
+the corpse to then go on and and die cuz I didn't know how to use his SMG very well.
+
+123
+00:08:38,640 --> 00:08:45,720
+But was averaging 100 FPS overall for the 1440p high settings gameplay on the
+
+124
+00:08:45,720 --> 00:08:50,800
+RTX 5070. So, since the high settings were actually doing so well, I decided to try
+
+125
+00:08:50,800 --> 00:08:56,360
+cranking it up to overkill and actually try to overkill at native resolution.
+
+126
+00:08:56,360 --> 00:09:03,440
+So, this is the RTX 5070 DLAA, so full native 1440p with the expensive anti-aliasing
+
+127
+00:09:03,440 --> 00:09:06,839
+at overkill maximum graphics preset.
+
+128
+00:09:06,839 --> 00:09:12,720
+And flying in on the helicopter, you know, 1% lows dip a little below 60, but they're
+
+129
+00:09:12,720 --> 00:09:18,360
+hanging out right around 60 and kind of in the 70s or so as we're flying around over
+
+130
+00:09:18,360 --> 00:09:23,120
+the scenery. Overkill does look better than high, but I still don't think even at the
+
+131
+00:09:23,120 --> 00:09:29,280
+maximum settings the game is um uh you know, particularly impressive graphically or
+
+132
+00:09:29,280 --> 00:09:32,600
+anything like that. By the way, with this whole video, keep in mind that this is an
+
+133
+00:09:32,600 --> 00:09:35,280
+early access build of the game.
+
+134
+00:09:35,280 --> 00:09:39,560
+And so, you know, I'm I'm sure there's room for performance and graphics to improve
+
+135
+00:09:39,560 --> 00:09:42,240
+over time. You can see that I'm getting into this more populated area.
+
+136
+00:09:42,240 --> 00:09:45,800
+Performance did dip below 60 at times.
+
+137
+00:09:45,800 --> 00:09:52,480
+However, I am kind of averaging in the 80-ish range now.
+
+138
+00:09:52,480 --> 00:09:56,080
+And I did decide to benchmark this game despite it being early access because it has
+
+139
+00:09:56,080 --> 00:09:58,160
+over 300,000 concurrent players.
+
+140
+00:09:58,160 --> 00:10:01,280
+So, clearly lots of people are interested in playing this game right now.
+
+141
+00:10:01,280 --> 00:10:04,480
+So, I thought you guys might be interested in what kind of performance we're getting
+
+142
+00:10:04,480 --> 00:10:06,320
+in case you're interested in buying it.
+
+143
+00:10:06,320 --> 00:10:11,240
+And I just whiffed way too many shots cuz I'm not used to these guns or the recoil.
+
+144
+00:10:11,240 --> 00:10:12,760
+And then the guy behind me shot me.
+
+145
+00:10:12,760 --> 00:10:17,000
+So, not the most impressive gameplay in the world, but we were averaging actually around
+
+146
+00:10:17,000 --> 00:10:22,080
+80 FPS or so on those max settings at native resolution.
+
+147
+00:10:22,080 --> 00:10:28,040
+But, I decided to try out those overkill settings but with DLSS balanced on the 1440p
+
+148
+00:10:28,040 --> 00:10:33,240
+output before putting that 5070 away and trying something else.
+
+149
+00:10:33,240 --> 00:10:37,200
+So, I died here pretty quick, but I got revived.
+
+150
+00:10:37,200 --> 00:10:43,280
+Look at me go. Self-healing and we're you know, well over 100 FPS, although this probably
+
+151
+00:10:43,280 --> 00:10:45,440
+isn't the most demanding area.
+
+152
+00:10:45,440 --> 00:10:49,920
+So, I decided to run in, see what we could get going here.
+
+153
+00:10:49,920 --> 00:10:54,200
+Found an enemy behind this ledge, shot at him.
+
+154
+00:10:54,200 --> 00:10:59,160
+He went back and I figured he might just be hiding behind this this ledge.
+
+155
+00:10:59,160 --> 00:11:03,200
+So, let's just push him. And loot the corpse.
+
+156
+00:11:03,200 --> 00:11:07,839
+So, kill confirmed. By the way, in this game, if you haven't actually played it, you
+
+157
+00:11:07,839 --> 00:11:09,720
+earn money for doing all sorts of things.
+
+158
+00:11:09,720 --> 00:11:13,120
+Revives, getting kills, just being in the zone.
+
+159
+00:11:13,120 --> 00:11:15,880
+It's like a king of the hill to help your team get points.
+
+160
+00:11:15,880 --> 00:11:17,800
+And you can loot your enemies.
+
+161
+00:11:17,800 --> 00:11:19,800
+Now, when you respawn, you respawn with nothing.
+
+162
+00:11:19,800 --> 00:11:21,980
+So, you have to purchase
+
+163
+00:11:22,480 --> 00:11:26,040
+whatever you want to bring with you from a vendor at the start.
+
+164
+00:11:26,040 --> 00:11:31,080
+So, if you buy better gear, then you risk losing that cuz if If die with your gear,
+
+165
+00:11:31,080 --> 00:11:33,200
+you don't keep it. You have to repurchase it.
+
+166
+00:11:33,200 --> 00:11:36,720
+Now, it's pretty easy to earn money, and you don't even have to get kills to earn money.
+
+167
+00:11:36,720 --> 00:11:38,800
+There's lots of other ways to do it.
+
+168
+00:11:38,800 --> 00:11:41,360
+Um so, it's kind of an interesting gameplay loop.
+
+169
+00:11:41,360 --> 00:11:45,160
+I did start to get to get more into it the more I was playing.
+
+170
+00:11:45,160 --> 00:11:49,600
+Still haven't played enough to have got a feel for the aim or >> [laughter] >> the map
+
+171
+00:11:49,600 --> 00:11:52,648
+or anything here. So, like I said, don't judge too harshly.
+
+172
+00:11:52,648 --> 00:11:57,480
+>> [snorts] >> Uh but, was actually having some more fun here uh as we got into it.
+
+173
+00:11:57,480 --> 00:12:04,720
+And um I think I managed to take out the guy gunning on on this um uh vehicle here.
+
+174
+00:12:04,720 --> 00:12:07,640
+So, got got another kill there with my looted weapon.
+
+175
+00:12:07,640 --> 00:12:09,040
+Or at least I thought I got that one.
+
+176
+00:12:09,040 --> 00:12:12,040
+Maybe I got got one later. Maybe he comes back around.
+
+177
+00:12:12,040 --> 00:12:16,280
+Um the point is I did start to enjoy the gameplay a little bit more.
+
+178
+00:12:16,280 --> 00:12:19,320
+Oh, I think I killed the guy uh parachuting down there, too.
+
+179
+00:12:19,320 --> 00:12:24,800
+Anyway, uh so, all around 120 FPS average from this gameplay.
+
+180
+00:12:24,800 --> 00:12:26,200
+It obviously does dip below that.
+
+181
+00:12:26,200 --> 00:12:32,440
+1% lows are 79. And remember, you do need a CPU that can keep up with it uh to keep
+
+182
+00:12:32,440 --> 00:12:38,960
+those frame rates high. But, if your CPU can keep up, uh then you do have um pretty
+
+183
+00:12:38,960 --> 00:12:41,480
+good frame rates on the GPU side with the 5070 here.
+
+184
+00:12:41,480 --> 00:12:46,360
+Again, this is the absolute maximum settings uh overkill, but with DLSS balanced.
+
+185
+00:12:46,360 --> 00:12:48,160
+But, I think that's looking pretty decent there.
+
+186
+00:12:48,160 --> 00:12:51,480
+Got got that guy, too. All right.
+
+187
+00:12:51,480 --> 00:12:58,800
+Uh so, I did also test out the 5090 just because it was in my system, and I wanted to
+
+188
+00:12:58,800 --> 00:13:04,300
+uh see what the game looked like completely maxed out at native 4K overkill.
+
+189
+00:13:04,320 --> 00:13:10,440
+So, this is native 4K overkill settings uh on the RTX 5090.
+
+190
+00:13:10,440 --> 00:13:17,000
+Now, in a lot of Unreal Engine 5 games, if you max them out at native 4K resolution,
+
+191
+00:13:17,000 --> 00:13:21,520
+uh you're actually not even going to be much over 60 FPS, or in some games you're even
+
+192
+00:13:21,520 --> 00:13:23,920
+below 60 FPS, even on a 5090.
+
+193
+00:13:23,920 --> 00:13:29,360
+So, it's not taking it for granted that you can just max out any game even on a 5090
+
+194
+00:13:29,360 --> 00:13:32,120
+if you're look talking about native 4K resolution.
+
+195
+00:13:32,120 --> 00:13:39,240
+However, here flying over in the helicopter um you know 90 something FPS.
+
+196
+00:13:39,240 --> 00:13:41,440
+Uh here you're seeing the game completely maxed out.
+
+197
+00:13:41,440 --> 00:13:45,720
+Like I said, you it does look a lot better at the maximum settings um but you can see
+
+198
+00:13:45,720 --> 00:13:51,000
+there's a lot of pop in and the shadows drawing in uh as you do traverse especially
+
+199
+00:13:51,000 --> 00:13:52,600
+noticeable on the helicopter.
+
+200
+00:13:52,600 --> 00:13:57,040
+It's not quite as noticeable when you're on on foot uh running around and things like
+
+201
+00:13:57,040 --> 00:14:04,200
+that but um uh as we get more into the uh base area I uh don't pull my parachute in
+
+202
+00:14:04,200 --> 00:14:09,000
+time and I'm I'm still just terrible at this game, guys.
+
+203
+00:14:09,000 --> 00:14:13,100
+Uh so anyway, uh back to the spawn point
+
+204
+00:14:13,240 --> 00:14:17,840
+I decided that um we already kind of had a rough idea of how the performance was.
+
+205
+00:14:17,840 --> 00:14:22,360
+So, what if I left it at the maximum settings uh but didn't uh stubbornly stick to native
+
+206
+00:14:22,360 --> 00:14:29,839
+resolution here? Try out DLSS performance at 4K uh but also with the overkill settings
+
+207
+00:14:29,839 --> 00:14:34,920
+on the 5090 and uh decided to you know see see what we'd get there.
+
+208
+00:14:34,920 --> 00:14:40,000
+Well, here I'm getting kind of 130 some FPS as we go.
+
+209
+00:14:40,000 --> 00:14:42,360
+Um but it's not like a super high frame rate.
+
+210
+00:14:42,360 --> 00:14:48,660
+Now, it is the maximum overkill settings and this time I carefully deployed my parachute.
+
+211
+00:14:48,845 --> 00:14:51,280
+>> [laughter] >> I'm so bad at this game.
+
+212
+00:14:51,280 --> 00:14:56,720
+It is getting fun, though. Uh and I am um starting to understand it a little bit better
+
+213
+00:14:56,720 --> 00:14:59,700
+but anyway. Um
+
+214
+00:14:59,760 --> 00:15:05,040
+uh yeah, so on the ground here frame rates kind of 130 average.
+
+215
+00:15:05,040 --> 00:15:08,720
+On the ground it tends to be a little bit higher than that.
+
+216
+00:15:08,720 --> 00:15:14,440
+Uh but the the frame rates can vary pretty significantly based on what's going on and
+
+217
+00:15:14,440 --> 00:15:20,240
+especially on the CPU side. So, if you want some kind of final thoughts on this, that's
+
+218
+00:15:20,240 --> 00:15:24,640
+really it is that I think if people are going to have uh significant performance issues
+
+219
+00:15:24,640 --> 00:15:28,680
+in this game, it's probably be going to going to be if your CPU can't keep up, especially
+
+220
+00:15:28,680 --> 00:15:31,920
+since the graphics are able to go down to potato mode.
+
+221
+00:15:31,920 --> 00:15:38,640
+So, I like when especially when competitive games do allow a potato mode because then
+
+222
+00:15:38,640 --> 00:15:40,240
+I think a lot more people can get into it.
+
+223
+00:15:40,240 --> 00:15:45,760
+It's it really scalable on the GPU side, but the By the way, look at those big frame
+
+224
+00:15:45,760 --> 00:15:47,200
+time spikes I just got right here.
+
+225
+00:15:47,200 --> 00:15:50,800
+So, so there are some random frame time spikes that you get.
+
+226
+00:15:50,800 --> 00:15:52,300
+Um
+
+227
+00:15:52,480 --> 00:15:57,160
+Man, I I got the kill assist on that, but the recoil I I got to learn these guns a little
+
+228
+00:15:57,160 --> 00:16:01,320
+better something or maybe get some more attachments or something, but Anyway, overall
+
+229
+00:16:01,320 --> 00:16:03,200
+did start enjoying the gameplay.
+
+230
+00:16:03,200 --> 00:16:07,440
+I I like I said, CPU's the hardest hit when you're in areas with a lot of people, but
+
+231
+00:16:07,440 --> 00:16:11,080
+pretty scalable on the GPU. The graphics aren't really anything special, but I don't
+
+232
+00:16:11,080 --> 00:16:13,920
+think that's really the selling point of the game.
+
+233
+00:16:13,920 --> 00:16:17,200
+Um and that's my thoughts on it so far.
+
+234
+00:16:17,200 --> 00:16:23,360
+So, um I think it's worth checking out if you're interested in like um Battlefield,
+
+235
+00:16:23,360 --> 00:16:26,640
+but way slower than Battlefield 6.
+
+236
+00:16:26,640 --> 00:16:28,720
+Um a little bit more tactical here.
+
+237
+00:16:28,720 --> 00:16:32,839
+I like the proximity voice letting you kind of work with whoever you're with.
+
+238
+00:16:32,839 --> 00:16:37,520
+Uh I never played Arma games, but apparently this is very similar to the King of the
+
+239
+00:16:37,520 --> 00:16:43,080
+Hill mode on Arma and this is kind of a similar uh well, heavily inspired by that is
+
+240
+00:16:43,080 --> 00:16:49,700
+apparently um the deal, but I do like the money mechanic
+
+241
+00:16:49,760 --> 00:16:53,440
+rewarding all different play styles, but for doing things that are contributing to the
+
+242
+00:16:53,440 --> 00:16:58,080
+team like me reviving this guy here and I didn't buy the the fast revive kit.
+
+243
+00:16:58,080 --> 00:17:00,320
+So, it's taking a while here.
+
+244
+00:17:00,320 --> 00:17:03,720
+Uh but as I do this revive, you get, you know, you earn some money for that.
+
+245
+00:17:03,720 --> 00:17:06,520
+So, it does a good job of rewarding team play.
+
+246
+00:17:06,520 --> 00:17:12,160
+Um and then having the permanent money cuz the money does carry beyond each individual
+
+247
+00:17:12,160 --> 00:17:14,640
+match. It's kind of an interesting mechanic.
+
+248
+00:17:14,640 --> 00:17:19,480
+So, uh kind of cool stuff. Um but yeah, you can see the graphics aren't crazy special
+
+249
+00:17:19,480 --> 00:17:22,880
+or anything. There was that those reflections were kind of wobbly there and all that,
+
+250
+00:17:22,880 --> 00:17:24,920
+but um, not really the point of the game.
+
+251
+00:17:24,920 --> 00:17:27,720
+I think I'll stop rando rambling here.
+
+252
+00:17:27,720 --> 00:17:33,400
+Although, is this where I run out of uh, bullets and just start um, running at enemies?
+
+253
+00:17:33,400 --> 00:17:35,560
+And I'm trying to figure out if there was a melee button.
+
+254
+00:17:35,560 --> 00:17:39,480
+I I think maybe we'll leave it at that cuz I think that's what I start doing here.
+
+255
+00:17:39,480 --> 00:17:43,200
+Is I just start running around in these sunflowers.
+
+256
+00:17:43,200 --> 00:17:47,040
+Um, trying to draw out the enemy from my teammate and I kept hitting different buttons
+
+257
+00:17:47,040 --> 00:17:48,520
+to see if there was a melee attack.
+
+258
+00:17:48,520 --> 00:17:50,937
+I'm not sure if you need to buy a melee weapon or something.
+
+259
+00:17:50,937 --> 00:17:55,800
+[laughter] Uh, but this is uh, not the way to play the game, but I was just screwing
+
+260
+00:17:55,800 --> 00:18:02,072
+around seeing what would happen if I uh, ran at them with my gun and no bullets and
+
+261
+00:18:02,072 --> 00:18:03,840
+>> [laughter] >> just to see what would happen.
+
+262
+00:18:03,840 --> 00:18:08,380
+Hope you guys found the video useful and or interesting and have an excellent day.
+

@@ -1,0 +1,688 @@
+1
+00:00:00,000 --> 00:00:05,280
+I sometimes worry that the way PC hardware reviews are done is misleading to the actual
+
+2
+00:00:05,280 --> 00:00:10,240
+experience of using that hardware because we set everything at the exact same settings
+
+3
+00:00:10,240 --> 00:00:14,080
+and then measure frame rate differences, which is what you're seeing here.
+
+4
+00:00:14,080 --> 00:00:19,800
+The $2,400 PC is running at almost three times the frame rate as the $700 PC when you're
+
+5
+00:00:19,800 --> 00:00:25,400
+using the same resolution for native 1440p and the quality graphics preset, which in
+
+6
+00:00:25,400 --> 00:00:28,840
+Pragmata is the highest graphics preset available.
+
+7
+00:00:28,840 --> 00:00:33,280
+Individual settings can be turned higher, but the point is this probably isn't how you
+
+8
+00:00:33,280 --> 00:00:35,520
+would use either of these GPUs.
+
+9
+00:00:35,520 --> 00:00:41,440
+On the $700 PC, you would probably turn down graphic settings or maybe use upscaling.
+
+10
+00:00:41,440 --> 00:00:45,360
+And then on the $2,400 PC, you might increase graphic settings.
+
+11
+00:00:45,360 --> 00:00:49,840
+This game offers a path tracing mode that makes things look a lot better or maybe you
+
+12
+00:00:49,840 --> 00:00:53,800
+have, you know, other settings, maybe you'd increase the resolution, that kind of thing.
+
+13
+00:00:53,800 --> 00:01:00,960
+So, instead, we could switch to changing the settings and looking at the experiential
+
+14
+00:01:00,960 --> 00:01:03,280
+difference, which is what we're seeing now.
+
+15
+00:01:03,280 --> 00:01:08,280
+Now, the apples-to-apples comparisons make complete sense from a scientific standpoint,
+
+16
+00:01:08,280 --> 00:01:12,320
+but from the end user perspective, I think it's important to sometimes step back and
+
+17
+00:01:12,320 --> 00:01:18,440
+look at something like this. So, now we're looking at 1440p with DLSS balanced upscaling,
+
+18
+00:01:18,440 --> 00:01:23,080
+still using the highest preset in the game and getting a pretty good experience on the
+
+19
+00:01:23,080 --> 00:01:27,840
+$700 PC now, and it still looks like a pretty good output even using DLSS balanced at
+
+20
+00:01:27,840 --> 00:01:34,240
+1440p. Where on the $2,400 PC, I've actually also kicked on DLSS balanced because then
+
+21
+00:01:34,240 --> 00:01:39,200
+that enables me to kick on path tracing, which means that now as we jump down in here
+
+22
+00:01:39,200 --> 00:01:44,440
+and you start to see reflections on the vehicle windows and we'll see some puddles coming
+
+23
+00:01:44,440 --> 00:01:45,440
+up here and things like that.
+
+24
+00:01:45,440 --> 00:01:47,040
+You'll get much nicer reflections.
+
+25
+00:01:47,040 --> 00:01:50,840
+You're also still getting a higher frame rate on the $2,400 PC.
+
+26
+00:01:50,840 --> 00:01:54,320
+We're now talking more like upper 70s compared to like the lower 60s.
+
+27
+00:01:54,320 --> 00:01:57,040
+They're both having a pretty good experience here.
+
+28
+00:01:57,040 --> 00:02:01,800
+So, this is where I think sometimes it's important to take the step back and look at
+
+29
+00:02:01,800 --> 00:02:04,880
+this. Uh but what systems am I actually testing?
+
+30
+00:02:04,880 --> 00:02:10,039
+More on that in a second, but first, I throw away money constantly by rejecting VPN
+
+31
+00:02:10,039 --> 00:02:14,000
+sponsorships because the first thing I check when they reach out to me is do they have
+
+32
+00:02:14,000 --> 00:02:16,720
+an independently audited no logs policy?
+
+33
+00:02:16,720 --> 00:02:21,760
+Because the privacy aspect of the VPN is one of the main reasons you get the VPN in
+
+34
+00:02:21,760 --> 00:02:25,400
+the first place. So, if you just have a trust me, bro policy and not independently audited
+
+35
+00:02:25,400 --> 00:02:28,040
+no logs policy, that's it. I'm not working with you.
+
+36
+00:02:28,040 --> 00:02:33,040
+Proton VPN checks that box as well as all the other things that I value and I think
+
+37
+00:02:33,040 --> 00:02:34,959
+you would value in a VPN service.
+
+38
+00:02:34,959 --> 00:02:39,760
+My main use case is for getting compatibility with like outside libraries from other
+
+39
+00:02:39,760 --> 00:02:42,440
+countries in streaming services like Netflix.
+
+40
+00:02:42,440 --> 00:02:44,240
+There's good compatibility there.
+
+41
+00:02:44,240 --> 00:02:48,600
+I know a lot of people are super interested in protecting themselves when using peer-to-peer
+
+42
+00:02:48,600 --> 00:02:51,800
+file sharing services, downloading torrents, etc.
+
+43
+00:02:51,800 --> 00:02:54,720
+and this has that covered as well.
+
+44
+00:02:54,720 --> 00:02:58,600
+And then there's also just nice to have features like built-in integrated ad blocking,
+
+45
+00:02:58,600 --> 00:03:01,120
+all of that cuz the internet sucks without ad blockers.
+
+46
+00:03:01,120 --> 00:03:02,880
+Although, you know, disable it on my videos, right?
+
+47
+00:03:02,880 --> 00:03:04,519
+Just whatever, guys. You do you.
+
+48
+00:03:04,519 --> 00:03:10,080
+Uh now, there's also a high-speed connection up to 22 gigabit per second with a VPN
+
+49
+00:03:10,080 --> 00:03:15,600
+accelerator that can boost speeds by up to 400% and they have over 20,000 servers in
+
+50
+00:03:15,600 --> 00:03:20,360
+over 140 countries. So, Proton VPN has you covered, especially if you're somebody who
+
+51
+00:03:20,360 --> 00:03:25,480
+values privacy above all. Check the sponsored link in the video description and/or pinned
+
+52
+00:03:25,480 --> 00:03:31,200
+comment for a great deal. Now, for the $700 PC, I'm going to say I I put together a
+
+53
+00:03:31,200 --> 00:03:36,959
+PC Part Picker list and then I built something close to this with parts I actually had,
+
+54
+00:03:36,959 --> 00:03:40,000
+but just to kind of hit the same kind of relative performance.
+
+55
+00:03:40,000 --> 00:03:42,180
+So, for about $700,
+
+56
+00:03:42,320 --> 00:03:45,500
+uh this is a Ryzen 5 5600
+
+57
+00:03:45,560 --> 00:03:51,560
+uh with a B550 motherboard. Uh it's got uh some DDR4 memory, which allows you to save
+
+58
+00:03:51,560 --> 00:03:56,000
+some money there. Uh you can fit in a very small SSD here.
+
+59
+00:03:56,000 --> 00:04:00,160
+SSD prices have gone insane. And the main thing that is affecting the performance here
+
+60
+00:04:00,160 --> 00:04:05,240
+in this review is the GPU. This is an RTX 3060 12 GB, which you can get on the used
+
+61
+00:04:05,240 --> 00:04:08,980
+market for around 12 Sorry, around $200.
+
+62
+00:04:09,000 --> 00:04:12,680
+And then again, these not the exact case and power supply that I'm using here, but I'm
+
+63
+00:04:12,680 --> 00:04:17,160
+just kind of slotting in like $50 case, $50 power supply just to kind of get the general
+
+64
+00:04:17,160 --> 00:04:22,400
+idea. But So, these aren't the exact models of of every specific component I had on
+
+65
+00:04:22,400 --> 00:04:26,000
+hand to build, but this gives you a general idea of what we were looking at there and
+
+66
+00:04:26,000 --> 00:04:28,520
+why I called it about a $700 PC.
+
+67
+00:04:28,520 --> 00:04:36,000
+Whereas on the high-end system, we're looking at 9800X 3D with a big cooler on it,
+
+68
+00:04:36,000 --> 00:04:38,620
+um B850 motherboard,
+
+69
+00:04:38,680 --> 00:04:45,760
+big nice 32 GB of DDR5 memory, which these days is like incredibly expensive,
+
+70
+00:04:45,760 --> 00:04:50,240
+a nice big SSD, and a 5070 Ti graphics card.
+
+71
+00:04:50,240 --> 00:04:52,800
+Now, the biggest thing affecting the performance that we're actually looking here is
+
+72
+00:04:52,800 --> 00:04:57,600
+the 5070 Ti graphics card. Anyway, so that's the rough idea of the kind of systems I'm
+
+73
+00:04:57,600 --> 00:05:02,160
+testing here. They're again not the exact components I had on hand, but pretty close
+
+74
+00:05:02,160 --> 00:05:04,200
+match as far as the performance would go.
+
+75
+00:05:04,200 --> 00:05:10,040
+To get an idea of why I'm calling this a $700 PC versus a $2400 PC for the purposes
+
+76
+00:05:10,040 --> 00:05:15,240
+of the video. Now, as I said, it's oftentimes interesting to look at them running at
+
+77
+00:05:15,240 --> 00:05:18,080
+different settings to get an idea of what it'd be like to use it.
+
+78
+00:05:18,080 --> 00:05:23,040
+So, let's look at one more in Pragmata and then we'll look at a couple of other games.
+
+79
+00:05:23,040 --> 00:05:26,520
+So here, another difference might be the resolution.
+
+80
+00:05:26,520 --> 00:05:32,040
+So on our $700 PC, this is now 1080p with DLSS quality.
+
+81
+00:05:32,040 --> 00:05:35,160
+Still at that higher higher quality preset though.
+
+82
+00:05:35,160 --> 00:05:40,480
+And then on the right with the $2400 PC, you could be looking at playing on a 4K monitor.
+
+83
+00:05:40,480 --> 00:05:45,080
+Now here, I'm using the quality preset without path tracing, but using DLSS performance
+
+84
+00:05:45,080 --> 00:05:48,040
+to get a a nice high frame rate experience.
+
+85
+00:05:48,040 --> 00:05:52,640
+Now, again, if you're on a higher refresh rate display, not refresh rate, but sorry,
+
+86
+00:05:52,640 --> 00:05:57,040
+higher resolution display right now while you're watching this, you can probably tell
+
+87
+00:05:57,040 --> 00:05:59,520
+there is a big resolution difference between these.
+
+88
+00:05:59,520 --> 00:06:03,400
+If you're on mobile, you can pinch to zoom, so even if you're not on a high-res display,
+
+89
+00:06:03,400 --> 00:06:05,080
+you can kind of zoom in a little bit for yourself.
+
+90
+00:06:05,080 --> 00:06:09,640
+And you can see, you definitely get something for the money on the $2,400 PC, but the
+
+91
+00:06:09,640 --> 00:06:12,520
+$700 PC can still absolutely play this game.
+
+92
+00:06:12,520 --> 00:06:17,680
+And if it's targeting 1080p monitor, you can still have well over 60 FPS.
+
+93
+00:06:17,680 --> 00:06:21,440
+You're having a good time. And sure, you get a lot more resolution, and you get some
+
+94
+00:06:21,440 --> 00:06:24,280
+better frame rate on the right-hand side.
+
+95
+00:06:24,280 --> 00:06:27,440
+Let's go ahead and take a look at another game here.
+
+96
+00:06:27,440 --> 00:06:29,360
+So, last year's game of the year winner.
+
+97
+00:06:29,360 --> 00:06:36,440
+And again, if you test it out at the matching settings, so this is 1440p epic native
+
+98
+00:06:36,440 --> 00:06:43,560
+resolution, then your 3060 12 GB is only able to get a little over 20 FPS, and
+
+99
+00:06:43,560 --> 00:06:48,160
+the 5700 XT base system is now hitting around 60 FPS.
+
+100
+00:06:48,160 --> 00:06:51,060
+Again, native, maxed out 1440p.
+
+101
+00:06:51,520 --> 00:06:55,560
+But, like I said, that's probably actually not how you're going to use either of these
+
+102
+00:06:55,560 --> 00:07:01,200
+systems. On the RTX By the way, also, notice that now they're both using the same underlying
+
+103
+00:07:01,200 --> 00:07:02,960
+underlying high-end platform.
+
+104
+00:07:02,960 --> 00:07:07,080
+I've just directly comparing comparing the GPUs here.
+
+105
+00:07:07,080 --> 00:07:10,600
+So, that is a slight change compared to the pragmatic testing, just as a heads-up.
+
+106
+00:07:10,600 --> 00:07:15,280
+But anyway, now we're switching into what might be more realistic settings to use.
+
+107
+00:07:15,280 --> 00:07:22,320
+So, if you're on a 1440p monitor with both of these GPUs on the RTX 3060, you would
+
+108
+00:07:22,320 --> 00:07:28,840
+probably be using DLSS balanced and on the medium preset to hit around 60 FPS.
+
+109
+00:07:28,840 --> 00:07:33,560
+Whereas on the 5700 XT, I'd probably stay at the epic preset, and I'd just use some
+
+110
+00:07:33,560 --> 00:07:36,080
+upscaling rather than playing at native resolution.
+
+111
+00:07:36,080 --> 00:07:41,720
+If you use DLSS balanced, for example, you're now hitting around 90 FPS on that.
+
+112
+00:07:41,720 --> 00:07:48,000
+And yeah, I'd absolutely rather play the game at 90 FPS at you know, the epic preset.
+
+113
+00:07:48,000 --> 00:07:53,080
+But if you look at it, the 1440p DLSS balanced medium preset looks pretty similar and
+
+114
+00:07:53,080 --> 00:07:57,720
+you're still getting over 60 FPS in a single-player game having a pretty good time.
+
+115
+00:07:57,720 --> 00:08:02,680
+Like I said in Pragmata, you can also check out different monitor resolutions.
+
+116
+00:08:02,680 --> 00:08:07,680
+So if you're on a 1080p monitor and you stick to DLSS quality medium preset, you can
+
+117
+00:08:07,680 --> 00:08:12,720
+actually be happily playing the game at over 70 FPS whereas you'd actually be at a very
+
+118
+00:08:12,720 --> 00:08:18,720
+similar frame rate if you're trying to play the game at 4K on the 5070 Ti at the epic
+
+119
+00:08:18,720 --> 00:08:24,960
+preset. So epic preset 4K with DLSS performance is hitting about 74 FPS here whereas
+
+120
+00:08:24,960 --> 00:08:29,280
+we're at 73 at 1080p DLSS quality medium preset here.
+
+121
+00:08:29,280 --> 00:08:33,680
+And this is what I mean about like the frame rate difference is nice at match settings
+
+122
+00:08:33,680 --> 00:08:37,159
+to capture the difference between the GPUs, but now you can actually visually see how
+
+123
+00:08:37,159 --> 00:08:43,000
+that might translate to your actual experience playing the game, which is really a different
+
+124
+00:08:43,000 --> 00:08:48,600
+thing, right? Now that being said, I'm not trying to convince you that the $200 GPU
+
+125
+00:08:48,600 --> 00:08:54,880
+or $700 PC is just as good as the $2400 PC or $1000 GPU.
+
+126
+00:08:54,880 --> 00:08:59,480
+It's certainly not. You get something for your money with that upgrade, but I do want
+
+127
+00:08:59,480 --> 00:09:04,080
+to make sure we all remember that you can play games on this kind of a system.
+
+128
+00:09:04,080 --> 00:09:11,680
+I generally test out RTX 3060 and Ryzen 5 5600X based system with
+
+129
+00:09:11,680 --> 00:09:17,680
+every big major game release and every single one of them has been completely playable
+
+130
+00:09:17,680 --> 00:09:22,240
+since the 3060 launched going on what, 6 years ago now.
+
+131
+00:09:22,240 --> 00:09:27,839
+So for example, Resident Evil Requiem, I tested out this city area, which is one of
+
+132
+00:09:27,839 --> 00:09:33,560
+the more demanding areas of the game and I could play it just fine at reasonable graphics
+
+133
+00:09:33,560 --> 00:09:39,240
+settings at over 70 FPS Uh even in this kind of more demanding area of the game.
+
+134
+00:09:39,240 --> 00:09:43,120
+No, you're not maxing everything out with path tracing, but everything still looks pretty
+
+135
+00:09:43,120 --> 00:09:48,760
+nice. Um Crimson Desert was one where I did have to go down to low settings at 1080p
+
+136
+00:09:48,760 --> 00:09:53,240
+if I wanted the more forested areas, lots of foliage and things like that to stay over
+
+137
+00:09:53,240 --> 00:10:00,280
+60 FPS, but I could still play over 60 FPS, and I could use higher settings if I
+
+138
+00:10:00,280 --> 00:10:03,440
+um uh if I didn't need to lock over 60 FPS.
+
+139
+00:10:03,440 --> 00:10:07,040
+If you're on a variable refresh rate display, uh you know, dipping into the 50s could
+
+140
+00:10:07,040 --> 00:10:09,080
+be fine at some lower settings.
+
+141
+00:10:09,080 --> 00:10:13,440
+Uh but again, could absolutely play the game at reasonable looking settings.
+
+142
+00:10:13,440 --> 00:10:17,600
+Um another one I just tested out recently was Windlands, which is still in early access,
+
+143
+00:10:17,600 --> 00:10:20,440
+so probably not as optimized it could possibly be.
+
+144
+00:10:20,440 --> 00:10:24,720
+And this is one where the system did struggle to uh I guess you could turn off the sound
+
+145
+00:10:24,720 --> 00:10:29,240
+on that one. Anyway, this is one where it did struggle a bit to like actually lock over
+
+146
+00:10:29,240 --> 00:10:33,840
+60 FPS, but on a variable refresh rate display, the occasional dips into the upper 50s
+
+147
+00:10:33,840 --> 00:10:36,440
+um would be uh completely fine.
+
+148
+00:10:36,440 --> 00:10:41,720
+So, again, the purpose of this video isn't to say that you should absolutely never spend
+
+149
+00:10:41,720 --> 00:10:44,080
+more money on the PC. That's not what I'm saying.
+
+150
+00:10:44,080 --> 00:10:49,560
+I'm just saying that often times the difference isn't what you see in just like a percentage
+
+151
+00:10:49,560 --> 00:10:54,520
+differential on a chart like this, where we see the uh the 3060 set as the baseline
+
+152
+00:10:54,520 --> 00:10:59,640
+100%, 570 Ti is 275%, so it's almost three times as fast.
+
+153
+00:10:59,640 --> 00:11:03,839
+It is. It absolutely is. But you're probably [snorts] not going to use the same graphics
+
+154
+00:11:03,839 --> 00:11:09,800
+settings. So, realistically on the 570 Ti, you probably either end up at a higher resolution
+
+155
+00:11:09,800 --> 00:11:14,320
+or a slightly higher frame rate with higher graphics settings, and on the 3060, you
+
+156
+00:11:14,320 --> 00:11:20,240
+probably end up at a lower resolution and or lower uh graphic settings, but maybe not
+
+157
+00:11:20,240 --> 00:11:25,240
+as much lower of a frame rate as you might think uh compared to that apples app uh to
+
+158
+00:11:25,240 --> 00:11:27,560
+apples sort of um locked in testing.
+
+159
+00:11:27,560 --> 00:11:33,200
+So, to be clear, I will continue to do my main graphics card reviews at matching the
+
+160
+00:11:33,200 --> 00:11:38,080
+settings and measuring the performance percentage differential because that's the best
+
+161
+00:11:38,080 --> 00:11:44,160
+way to do it for a you know scientific metric saying exactly how these compare.
+
+162
+00:11:44,160 --> 00:11:47,820
+But I think doing these types of comparisons
+
+163
+00:11:48,080 --> 00:11:52,320
+make sense from time to time to remind you you might actually end up playing at about
+
+164
+00:11:52,320 --> 00:11:59,040
+70 FPS on both GPUs just with you know more resolution and graphic effects on that one,
+
+165
+00:11:59,040 --> 00:12:01,440
+right? [laughter] That could be the the difference.
+
+166
+00:12:01,440 --> 00:12:04,160
+Now what you do with that extra power is also completely up to you.
+
+167
+00:12:04,160 --> 00:12:07,800
+Some of you would never turn on path tracing, you just take the higher frame rate, right?
+
+168
+00:12:07,800 --> 00:12:09,680
+So it's up to you what you do with that extra performance.
+
+169
+00:12:09,680 --> 00:12:14,280
+Just remember that it's it's changing the experience in a way that's different than
+
+170
+00:12:14,280 --> 00:12:16,720
+just this many more FPS, right?
+
+171
+00:12:16,720 --> 00:12:20,320
+Hope you guys found the video useful and or interesting and I hope you all have an excellent
+
+172
+00:12:20,320 --> 00:12:21,820
+day.
+

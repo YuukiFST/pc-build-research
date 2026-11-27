@@ -1,0 +1,1540 @@
+1
+00:00:00,000 --> 00:00:05,760
+With the 7800XT now having official FSR 4 support, I think it's time for me to update
+
+2
+00:00:05,760 --> 00:00:10,860
+my head-to-head comparison of the 7800XT against the 4070.
+
+3
+00:00:10,880 --> 00:00:18,920
+And with a focus on native resolution as well as FSR upscaling with the new four update
+
+4
+00:00:18,920 --> 00:00:25,440
+for the 7000 series cards compared with the Nvidia DLSS, there'll be both ray tracing
+
+5
+00:00:25,440 --> 00:00:30,880
+and non-ray tracing tests native as well as non-native test max settings where we might
+
+6
+00:00:30,880 --> 00:00:37,280
+see VRAM become an issue cuz the 4070 has 12 GB as well as reduced settings where it
+
+7
+00:00:37,280 --> 00:00:43,020
+might be less of an issue and give less of an advantage to the 16 GB 7800XT.
+
+8
+00:00:43,280 --> 00:00:48,800
+Representing the GPUs in this head-to-head battle, we have the Founders Edition RTX
+
+9
+00:00:48,800 --> 00:00:53,120
+4070 which I received as a review sample at launch in 2023.
+
+10
+00:00:53,120 --> 00:00:55,840
+These cards are about 3 years old at this point.
+
+11
+00:00:55,840 --> 00:01:03,120
+And representing the 7800XT, I have the PowerColor Red Devil which I also received
+
+12
+00:01:03,120 --> 00:01:09,000
+as a review sample. So as far as you know cooler model versus cooler model goes, I am
+
+13
+00:01:09,000 --> 00:01:11,720
+running both of these at their out-of-the-box settings.
+
+14
+00:01:11,720 --> 00:01:17,080
+So might give a few percent of a factory overclock to that Red Devil as opposed to the
+
+15
+00:01:17,080 --> 00:01:22,000
+stock settings on the 4070. So do factor that into any of your interpretation of these
+
+16
+00:01:22,000 --> 00:01:25,400
+results. But these are the GPUs that I have.
+
+17
+00:01:25,400 --> 00:01:30,880
+Now this does show the average FPS in every single test that I ran focusing on the latest
+
+18
+00:01:30,880 --> 00:01:38,360
+games of 2025 and 2026 at a variety of settings native and otherwise RT and otherwise.
+
+19
+00:01:38,360 --> 00:01:44,600
+But it's a lot to look at. So I think we're going to start out instead with some side-by-sides
+
+20
+00:01:44,600 --> 00:01:50,680
+and then we'll break down all of the results into a variety of graphs to really think
+
+21
+00:01:50,680 --> 00:01:55,880
+about all of the differences between these two cards and look at which one is aging
+
+22
+00:01:55,880 --> 00:02:02,320
+better so far, the feature set from Nvidia or the VRAM from AMD.
+
+23
+00:02:02,320 --> 00:02:06,880
+I'm going to ash wrinkle myself a little bit out of the way unless otherwise needed
+
+24
+00:02:06,880 --> 00:02:10,200
+and let's go ahead and run the benchmarks.
+
+25
+00:02:10,200 --> 00:02:16,320
+So the best-selling game so far of 2026 is Resident Evil Requiem and at 1440p max settings
+
+26
+00:02:16,320 --> 00:02:24,200
+plus high ray tracing, the 4070 is 9% faster, but it's 48 FPS versus 44.
+
+27
+00:02:24,200 --> 00:02:30,000
+So neither one of them is unplayable, but they're also probably not the settings at
+
+28
+00:02:30,000 --> 00:02:35,320
+which you would choose to play, which is why my testing in this video will not just
+
+29
+00:02:35,320 --> 00:02:39,480
+be focusing on max settings native resolution.
+
+30
+00:02:39,480 --> 00:02:45,880
+Now that we have FSR 4 support on the 7800 XT officially through the driver, we can
+
+31
+00:02:45,880 --> 00:02:51,280
+enable that and get a very comparable image quality to what we're getting from DLSS
+
+32
+00:02:51,280 --> 00:02:56,240
+in the same game. Both are running at balanced upscaling with a 1440p output.
+
+33
+00:02:56,240 --> 00:03:01,080
+Now notice that the max settings plus RT is very usable on both GPUs.
+
+34
+00:03:01,080 --> 00:03:08,080
+The 7800 XT reaching 72 FPS and the 4070 reaching 82 giving it a 14% advantage.
+
+35
+00:03:08,080 --> 00:03:13,280
+So notice that its lead grew when enabling the the upscaling.
+
+36
+00:03:13,280 --> 00:03:19,000
+Now if we just go to the normal graphics preset at native resolution and turn ray tracing
+
+37
+00:03:19,000 --> 00:03:26,320
+off, both of these GPUs perform very similarly at 92 FPS on the 7800 XT
+
+38
+00:03:26,320 --> 00:03:33,480
+and 93 FPS on the 4070. So really you're getting about the same experience on both GPUs
+
+39
+00:03:33,480 --> 00:03:37,200
+and this is an argument that a lot of people have for you don't need to use ray tracing
+
+40
+00:03:37,200 --> 00:03:39,920
+in max settings and that's absolutely true.
+
+41
+00:03:39,920 --> 00:03:44,840
+You don't need to. However, another one of the top-selling games of the year is Forza
+
+42
+00:03:44,840 --> 00:03:50,560
+Horizon 6 and the ray tracing can make a big difference in certain scenes of this game.
+
+43
+00:03:50,560 --> 00:03:57,760
+So if we use its max extreme preset plus RT at native resolution, uh we're seeing 39
+
+44
+00:03:57,760 --> 00:04:05,080
+FPS on the 7800 XT versus 44 FPS on the 4070, giving the 4070 a 13% lead despite
+
+45
+00:04:05,080 --> 00:04:09,880
+there being some spikes in its frame time graph, showing that the uh 4070 is having
+
+46
+00:04:09,880 --> 00:04:13,760
+some VRAM issues despite the higher overall frame rate.
+
+47
+00:04:13,760 --> 00:04:20,959
+Now, if we kick on DLSS and FSR 4 at the balanced preset, uh the 4070 increases
+
+48
+00:04:20,959 --> 00:04:23,299
+its lead to 20%,
+
+49
+00:04:23,680 --> 00:04:31,000
+uh but both GPUs are now 60 FPS or better with the 7800 XT reaching 60 FPS and the
+
+50
+00:04:31,000 --> 00:04:36,840
+4070 reaching 72. I'm also noticing that the frame time graph has smoothed out quite
+
+51
+00:04:36,840 --> 00:04:42,520
+a bit now for the 4070, although in my experience on longer play sessions, you can still
+
+52
+00:04:42,520 --> 00:04:45,800
+have some issues on the 12 GB at those settings.
+
+53
+00:04:45,800 --> 00:04:52,080
+If we turn off the ray tracing and just use the extreme preset, now the 7800 XT takes
+
+54
+00:04:52,080 --> 00:05:00,380
+a lead by 7% at 88 FPS versus 82 FPS on the 4070.
+
+55
+00:05:00,720 --> 00:05:04,840
+So, you could certainly get by here at native resolution at these settings and the game
+
+56
+00:05:04,840 --> 00:05:10,040
+still looks quite good. Again, having the RT on does really help with certain reflections
+
+57
+00:05:10,040 --> 00:05:12,360
+and lighting and things in certain scenes.
+
+58
+00:05:12,360 --> 00:05:17,520
+Um and you can of course turn on the DLSS and FSR 4 balanced on the extreme settings
+
+59
+00:05:17,520 --> 00:05:23,919
+without ray tracing. That gets the 7800 XT up to 98 FPS and the 4070 goes up to 101
+
+60
+00:05:23,919 --> 00:05:28,160
+FPS and now the 4070's taking the lead by 3%.
+
+61
+00:05:28,160 --> 00:05:35,080
+So, while the FSR 4 upscaling is supported on the 7800 XT, it's not as fast as its older
+
+62
+00:05:35,080 --> 00:05:41,400
+FSR 3 upscaling and it takes a bigger hit than the newer uh 9000 series AMD cards uh
+
+63
+00:05:41,400 --> 00:05:46,720
+when enabling it. Um so, it can sometimes lose that lead when enabling the upscaling.
+
+64
+00:05:46,720 --> 00:05:52,120
+Now, Pragmata is another big release uh this year and at quality preset, which is its
+
+65
+00:05:52,120 --> 00:05:57,800
+highest graphics preset and does turn on ray tracing by default, the 4070 has the lead,
+
+66
+00:05:57,800 --> 00:06:04,240
+but only by 4% and they both GPUs are doing well at native resolution here, 86 FPS on
+
+67
+00:06:04,240 --> 00:06:10,000
+the 4070 and 83 FPS on the 7800 XT.
+
+68
+00:06:10,000 --> 00:06:16,200
+Now, we can kick on DLSS and FSR 4 balanced upscaling here and now the 4070 reaches
+
+69
+00:06:16,200 --> 00:06:23,360
+116 FPS. The 7800 XT is looking good with 102 FPS.
+
+70
+00:06:23,360 --> 00:06:29,919
+The FSR 4 upscale is also looking good producing very good image quality, but the 4070
+
+71
+00:06:29,919 --> 00:06:36,720
+is 14% ahead now. So again, it is the case that FSR 4 upscaling is now a better match
+
+72
+00:06:36,720 --> 00:06:41,880
+for DLSS's image quality, but the 7800 XT takes a bit of a performance hit relatively
+
+73
+00:06:41,880 --> 00:06:49,120
+to use it. Pragmata at 1440p balanced, this is native resolution, just the balanced
+
+74
+00:06:49,120 --> 00:06:55,720
+graphics preset, which turns off ray tracing by default, now shows the 7800 XT reaching
+
+75
+00:06:55,720 --> 00:07:00,120
+99 FPS, whereas the 4070 is hitting 101.
+
+76
+00:07:00,120 --> 00:07:04,480
+So, I mean, it's a 2% lead for the 4070, but it's basically a tie.
+
+77
+00:07:04,480 --> 00:07:10,120
+You're having a good experience on both GPUs at native resolution, no upscaling really
+
+78
+00:07:10,120 --> 00:07:13,880
+required, although you could of course use it anyway.
+
+79
+00:07:13,880 --> 00:07:19,560
+And if we kick on DLSS and FSR 4 at the balanced graphic settings, the 7800 XT is now
+
+80
+00:07:19,560 --> 00:07:27,440
+hitting 121 FPS and the 4070 is hitting 128 putting it 6% faster than the 7800 XT.
+
+81
+00:07:27,440 --> 00:07:33,400
+So, its lead grows a little bit again relatively when we kick on the upscaling due to
+
+82
+00:07:33,400 --> 00:07:38,800
+that increased performance cost on the 7800 XT upscaling, but both GPUs are over 120
+
+83
+00:07:38,800 --> 00:07:42,840
+FPS here. They're both having a good experience and have good image quality.
+
+84
+00:07:42,840 --> 00:07:47,720
+Uh I did want to look at a game that supports path tracing on both GPUs.
+
+85
+00:07:47,720 --> 00:07:51,320
+Uh so, we're going back to an older game for this test, but I still think it's one of
+
+86
+00:07:51,320 --> 00:07:54,160
+the best path tracing experiences.
+
+87
+00:07:54,160 --> 00:08:00,560
+Cyberpunk 2077 at 1440p RT overdrive with DLSS and FSR 4 balance, it's 30 FPS versus
+
+88
+00:08:00,560 --> 00:08:06,760
+53 on the 4070. So, the 4070 dominates in path tracing, also has better image quality
+
+89
+00:08:06,760 --> 00:08:09,220
+because it has ray reconstruction,
+
+90
+00:08:09,440 --> 00:08:15,040
+uh which gets a much better output image than just normal FSR 4 without ray regeneration
+
+91
+00:08:15,040 --> 00:08:18,280
+or anything like that on the 7800 XT.
+
+92
+00:08:18,280 --> 00:08:22,160
+Another one of the most popular games, I think it's so far number two for best sellers
+
+93
+00:08:22,160 --> 00:08:28,560
+for 2026 is Crimson Desert. And at its ultra preset, which does include ray tracing,
+
+94
+00:08:28,560 --> 00:08:34,159
+it's 62 FPS on the 7800 XT versus 63 on the 4070.
+
+95
+00:08:34,159 --> 00:08:41,500
+So, really basically a tie. Uh um 2% lead technically for the 4070.
+
+96
+00:08:41,640 --> 00:08:47,160
+Uh now, you can kick on DLSS and FSR 4 at the balanced preset, and we're now seeing
+
+97
+00:08:47,160 --> 00:08:53,560
+77 FPS on the 7800 XT versus 79 FPS on the 4070.
+
+98
+00:08:53,560 --> 00:08:57,800
+So, still pretty close to a tie, 3% lead on the 4070.
+
+99
+00:08:57,800 --> 00:09:03,200
+And honestly, I don't really like the look of FSR or DLSS in this game.
+
+100
+00:09:03,200 --> 00:09:05,839
+I think that the grass looks really blurred together.
+
+101
+00:09:05,839 --> 00:09:08,520
+There's a lot of moving foliage and things in this game.
+
+102
+00:09:08,520 --> 00:09:13,040
+So, this is a game where I'd actually definitely prefer to leave upscaling turned off,
+
+103
+00:09:13,040 --> 00:09:17,800
+whereas in many games I'd actually prefer to use it for the uh performance boost.
+
+104
+00:09:17,800 --> 00:09:23,280
+Uh Call of Duty Black Ops 7 at 1440p balanced with uh balanced level upscaling gives
+
+105
+00:09:23,280 --> 00:09:28,800
+the lead to the 4070 by 7%. I'm using these uh aggressively turned down and upscaled
+
+106
+00:09:28,800 --> 00:09:32,920
+settings for the competitive title, uh since I think most people will do that to get
+
+107
+00:09:32,920 --> 00:09:36,520
+the uh performance boost and competitive advantage.
+
+108
+00:09:36,520 --> 00:09:41,400
+But both GPUs are getting nearly 200 FPS, so you can have a good experience in both
+
+109
+00:09:41,400 --> 00:09:44,240
+cases in this game at these settings.
+
+110
+00:09:44,240 --> 00:09:50,400
+Uh Battlefield 6 1440p overkill settings, 74 FPS on both GPUs.
+
+111
+00:09:50,400 --> 00:09:55,360
+This is completely a tie. Uh now, just a testing note, I do test out these single-player
+
+112
+00:09:55,360 --> 00:10:00,960
+campaign for my benchmarking in this just because it's really hard to get uh matched
+
+113
+00:10:00,960 --> 00:10:05,200
+footage on the uh multiplayer, which is I think where most people be spending their
+
+114
+00:10:05,200 --> 00:10:08,120
+time, but it's the same, you know, graphics engine, etc.
+
+115
+00:10:08,120 --> 00:10:12,440
+So, I think it's still fairly representative as far as the performance and performance
+
+116
+00:10:12,440 --> 00:10:18,880
+difference between the GPUs. Uh now, if you kick on DLSS and FSR uh at the balanced
+
+117
+00:10:18,880 --> 00:10:26,120
+settings here, uh we're now at 109 FPS on the 4070 with the overkill settings and 92
+
+118
+00:10:26,120 --> 00:10:33,160
+FPS on the 7800 XT. So, objectively, both of them are doing a good job getting a good
+
+119
+00:10:33,160 --> 00:10:37,960
+uh uh experience, but the 4070 is now 18% faster.
+
+120
+00:10:37,960 --> 00:10:43,200
+So, this is definitely a game where we're seeing that uh additional upscaling overhead
+
+121
+00:10:43,200 --> 00:10:49,520
+uh for the 7000 series compared to uh the Nvidia GPU uh taking a toll on the relative
+
+122
+00:10:49,520 --> 00:10:54,600
+performance. Now, if we drop down to the medium preset at native 1440p, interestingly,
+
+123
+00:10:54,600 --> 00:10:59,839
+the 7800 XT now has the lead, and you might play a game like this at reduced settings.
+
+124
+00:10:59,839 --> 00:11:04,680
+It's hitting 133 FPS versus 124 on the 4070.
+
+125
+00:11:04,680 --> 00:11:11,280
+So, 7% lead if you're playing the uh medium settings at native resolution on the 7800
+
+126
+00:11:11,280 --> 00:11:18,600
+XT versus the 4070. But, what if we kick on FSR and DLSS at the balanced settings?
+
+127
+00:11:18,600 --> 00:11:22,640
+Again, we get a performance boost on both, and both are still getting very good FPS
+
+128
+00:11:22,640 --> 00:11:26,460
+at 144 for the 7800 XT and 162
+
+129
+00:11:26,480 --> 00:11:33,520
+uh for the 4070, but it's now switched from a 7% lead on the 7800 XT to a 13% lead
+
+130
+00:11:33,520 --> 00:11:38,120
+on the 4070 when we've switched to using upscaling compared to native.
+
+131
+00:11:38,120 --> 00:11:45,200
+Again, seeing that that FSR 4 upscaling does take that a little extra hit.
+
+132
+00:11:45,200 --> 00:11:50,400
+Marvel Rivals is another popular multiplayer game and this one is pretty recent and
+
+133
+00:11:50,400 --> 00:11:53,680
+features a built-in benchmark, so I thought it'd be a good one to include and still
+
+134
+00:11:53,680 --> 00:11:56,280
+has a lot of active players on Steam.
+
+135
+00:11:56,280 --> 00:12:03,720
+And we're at 1440p ultra settings, 61 FPS on the 7800 XT 4070 hitting 65
+
+136
+00:12:03,720 --> 00:12:07,840
+FPS. That's a 7% lead for Nvidia in this test.
+
+137
+00:12:07,840 --> 00:12:12,360
+But this is a multiplayer competitive game, so I don't think most people would be playing
+
+138
+00:12:12,360 --> 00:12:14,960
+at native resolution at ultra settings.
+
+139
+00:12:14,960 --> 00:12:17,600
+If you're using the ultra settings, you might want to kick on upscaling.
+
+140
+00:12:17,600 --> 00:12:24,120
+And if we use DLSS and FSR 4 at the balance settings, we're getting 78 FPS on the 7800
+
+141
+00:12:24,120 --> 00:12:27,600
+XT versus 95 FPS on the 4070.
+
+142
+00:12:27,600 --> 00:12:32,680
+So the 4070's lead has grown from 7% to 22% now.
+
+143
+00:12:32,680 --> 00:12:39,440
+Again, seeing that increased overhead on the FSR 4 upscaling on the 7000 series card.
+
+144
+00:12:39,440 --> 00:12:43,880
+That being said though, the output image looks good and I'll also note that the 4070
+
+145
+00:12:43,880 --> 00:12:50,160
+I think defaulted to DLSS CNN model rather than the transformer model in this game.
+
+146
+00:12:50,160 --> 00:12:57,640
+1440p medium settings native resolution is 97 FPS on the 7800 XT versus 99
+
+147
+00:12:57,640 --> 00:13:02,400
+FPS on the 4070. That's a 2% for Nvidia, so basically a tie here.
+
+148
+00:13:02,400 --> 00:13:06,080
+And it's a high enough frame rate that you might just play at native resolution medium
+
+149
+00:13:06,080 --> 00:13:12,200
+settings. But again, being a competitive title, you might do reduced settings and upscaling.
+
+150
+00:13:12,200 --> 00:13:17,800
+So if we then kick on DLSS and FSR at the balance settings.
+
+151
+00:13:17,800 --> 00:13:22,640
+And again, DLSS defaults to the CNN model in this game, which is lighter weight, but
+
+152
+00:13:22,640 --> 00:13:26,160
+also doesn't have quite as good as image quality as the transformer model.
+
+153
+00:13:26,160 --> 00:13:31,720
+But it leads to quite the large performance leads because CNN model is faster to run
+
+154
+00:13:31,720 --> 00:13:38,400
+than the transformer model. So, it's now 149 FPS versus 113 FPS on the 7800 XT.
+
+155
+00:13:38,400 --> 00:13:41,160
+That's a 32% lead for the 4070.
+
+156
+00:13:41,160 --> 00:13:44,520
+Quick testing note on the models that we're using here.
+
+157
+00:13:44,520 --> 00:13:48,960
+I left both GPUs just doing whatever the game defaults to and whatever the driver defaults
+
+158
+00:13:48,960 --> 00:13:51,480
+to because that's the out-of-the-box experience.
+
+159
+00:13:51,480 --> 00:13:53,720
+Now, Subnautica 2 doesn't have a full release yet.
+
+160
+00:13:53,720 --> 00:13:57,240
+It's still early access, but it has a lot of sales and a lot of players.
+
+161
+00:13:57,240 --> 00:14:00,240
+So, at 1440p medium settings, I tested it out.
+
+162
+00:14:00,240 --> 00:14:06,960
+The 7800 XT is actually 15% faster at 85 FPS versus 74.
+
+163
+00:14:06,960 --> 00:14:11,040
+So, both of them still getting a good experience here, but definitely a noticeable advantage
+
+164
+00:14:11,040 --> 00:14:16,160
+for the 7800 XT in this game at these medium graphic settings.
+
+165
+00:14:16,160 --> 00:14:20,880
+Now, for upscaling testing, this is a game that does not support FSR at all.
+
+166
+00:14:20,880 --> 00:14:26,120
+So, I used Unreal Engine's TSR upscaling and set it to about the same internal rendering
+
+167
+00:14:26,120 --> 00:14:33,200
+resolution as DLSS balanced. And now the 7800 XT has a 16% lead at 134 versus 116.
+
+168
+00:14:33,200 --> 00:14:39,320
+Both have a very high frame rate, but notice that this game I would have to use a mod
+
+169
+00:14:39,320 --> 00:14:43,360
+to use something like OptiScaler or something like that if I wanted to get FSR into
+
+170
+00:14:43,360 --> 00:14:47,800
+this game. So, that's another one of the things is that sometimes games have better
+
+171
+00:14:47,800 --> 00:14:50,400
+support for DLSS than they do for FSR.
+
+172
+00:14:50,400 --> 00:14:54,800
+Although, most games have FSR support at this point, at least newer releases.
+
+173
+00:14:54,800 --> 00:15:00,160
+Subnautica 2 at 1440p epic settings doesn't get a very good frame rate on either GPU.
+
+174
+00:15:00,160 --> 00:15:03,920
+It's playable depending on your experience, but not the settings I would choose to play
+
+175
+00:15:03,920 --> 00:15:10,820
+at. It's 46 FPS versus 41. Still a big lead for the 7800 XT at 12%.
+
+176
+00:15:11,360 --> 00:15:15,640
+Um so, there's that, but like I said, probably not the settings I would choose to play
+
+177
+00:15:15,640 --> 00:15:20,280
+at. So, if I was going to use the epic settings on these GPUs, I would use upscaling.
+
+178
+00:15:20,280 --> 00:15:26,080
+Again, it's going to be DLSS up against TSR upscaling set to a similar internal rendering
+
+179
+00:15:26,080 --> 00:15:27,580
+resolution
+
+180
+00:15:27,600 --> 00:15:30,440
+since the game does not have the FSR 4 support.
+
+181
+00:15:30,440 --> 00:15:38,000
+So, the 7800 XT takes a 9% lead at these settings at 72 FPS uh versus
+
+182
+00:15:38,000 --> 00:15:44,640
+66 FPS. So, both are usable on the epic preset as long as you use the upscaling.
+
+183
+00:15:44,640 --> 00:15:47,920
+Uh like I said, or you could go back to the medium preset.
+
+184
+00:15:47,920 --> 00:15:52,440
+Uh last year's game of the year, at least from most outlets, was Claire Obscure Expedition
+
+185
+00:15:52,440 --> 00:15:58,760
+33, which is an Unreal Engine 5 game and at native 1440p at epic settings, it's a bit
+
+186
+00:15:58,760 --> 00:16:05,400
+rough. 43 FPS versus 41, 5% lead for the 7800 XT, but once again, while you could play
+
+187
+00:16:05,400 --> 00:16:11,000
+at these frame rates, it would probably not the frame rates I would choose to use.
+
+188
+00:16:11,000 --> 00:16:17,000
+Uh so, one option is to use upscaling, and this game does support DLSS and FSR 4 uh
+
+189
+00:16:17,000 --> 00:16:22,200
+at the balanced settings, and the lead has now swung from an AMD lead to an Nvidia lead,
+
+190
+00:16:22,200 --> 00:16:27,920
+now a 6% lead for the 4070 at 71 FPS versus 67.
+
+191
+00:16:27,920 --> 00:16:31,560
+Oh my goodness, FPS on the 7800 XT.
+
+192
+00:16:31,560 --> 00:16:37,520
+And um so, you know, uh it kind of, like I said, switches from AMD lead to Nvidia lead
+
+193
+00:16:37,520 --> 00:16:42,560
+when you kick on the the upscaling, once again seeing that increased overhead on the
+
+194
+00:16:42,560 --> 00:16:48,600
+7000 series running FSR 4. Okay, so that's a detailed look at the side-by-side footage
+
+195
+00:16:48,600 --> 00:16:50,560
+so you can see the image quality.
+
+196
+00:16:50,560 --> 00:16:55,360
+Overall, FSR 4 is looking really good on the 7800 XT.
+
+197
+00:16:55,360 --> 00:17:01,760
+It's very competitive with DLSS upscaling, uh and while I'd still give the latest DLSS
+
+198
+00:17:01,760 --> 00:17:05,640
+models a slight image quality edge, you really have to look for it.
+
+199
+00:17:05,640 --> 00:17:12,920
+So, uh we're at a point now where previously I would avoid using FSR 3 at 1440p output
+
+200
+00:17:12,920 --> 00:17:19,439
+if at all possible, and I would definitely not go beyond the quality level upscaling
+
+201
+00:17:19,439 --> 00:17:21,880
+uh unless I absolutely had to.
+
+202
+00:17:21,880 --> 00:17:28,600
+Now with this FSR 4 support on the 7800 XT, I would happily enable it even at 1440p
+
+203
+00:17:28,600 --> 00:17:32,120
+and even going as far as a balanced setting.
+
+204
+00:17:32,120 --> 00:17:39,000
+But because the 7000 series doesn't accelerate that AI inference as quickly as the newer
+
+205
+00:17:39,000 --> 00:17:45,040
+9000 series AMD cards or as fast as Nvidia's cards do, it does take those performance
+
+206
+00:17:45,040 --> 00:17:50,040
+hits. So that's where we can now start sorting things out.
+
+207
+00:17:50,040 --> 00:17:55,760
+So this was the average FPS in all of the tests, but this is a lot to look at.
+
+208
+00:17:55,760 --> 00:18:00,680
+So I think that this might be a little bit more helpful and then we'll sort some things
+
+209
+00:18:00,680 --> 00:18:06,660
+out from there. So this is the percentage differential in each test.
+
+210
+00:18:06,760 --> 00:18:08,500
+The positive
+
+211
+00:18:08,760 --> 00:18:12,460
+values have been assigned as advantage 4070
+
+212
+00:18:12,560 --> 00:18:19,600
+and the negative values is the percentage deficit for the 4070 when it trails the 7800
+
+213
+00:18:19,600 --> 00:18:26,480
+XT. Now if you do a geomean of the FPS in all the tests on both GPUs and then divide
+
+214
+00:18:26,480 --> 00:18:33,600
+them, the 4070 came out on average 6% faster overall when including all of the
+
+215
+00:18:33,600 --> 00:18:40,480
+tests. Now that includes upscaling and native max settings as well as reduced settings.
+
+216
+00:18:40,480 --> 00:18:43,480
+Some games have ray tracing, some don't.
+
+217
+00:18:43,480 --> 00:18:49,160
+So this is just everything. This is a a good mix of things you might be doing on these.
+
+218
+00:18:49,160 --> 00:18:54,160
+And if we do switch back to the overall you know average FPS results, you can see that
+
+219
+00:18:54,160 --> 00:18:59,600
+in the vast majority of these tests and settings, frame rates are at least playable
+
+220
+00:18:59,600 --> 00:19:04,160
+and sometimes quite fast. Although certain ones were low enough that you might not choose
+
+221
+00:19:04,160 --> 00:19:08,040
+to use them, especially some of the native resolution max settings tests.
+
+222
+00:19:08,040 --> 00:19:12,480
+But a lot of these tests were usable ways somebody might play the games.
+
+223
+00:19:12,480 --> 00:19:18,160
+Now I know that some people who bought the 7800 XT argued that they would only use native
+
+224
+00:19:18,160 --> 00:19:23,480
+resolution anyway, and they're annoyed that I'm testing out the FSR 4, you know, as
+
+225
+00:19:23,480 --> 00:19:26,920
+as part of this. So, uh I've got that for you here, too.
+
+226
+00:19:26,920 --> 00:19:33,080
+So, if you look at just native resolution, the uh but still include all of the tests,
+
+227
+00:19:33,080 --> 00:19:36,420
+and some of these games do include ray tracing,
+
+228
+00:19:36,440 --> 00:19:42,400
+um uh this is now giving us an advantage for the 7800 XT, but it's literally less than
+
+229
+00:19:42,400 --> 00:19:45,240
+1%. It's It's not even quite half a percent.
+
+230
+00:19:45,240 --> 00:19:47,720
+So, I would call it basically a tie.
+
+231
+00:19:47,720 --> 00:19:53,660
+So, at native resolution in some of the more popular games from 2025 and 2026,
+
+232
+00:19:53,800 --> 00:19:57,560
+uh the GPUs basically come out to a tie.
+
+233
+00:19:57,560 --> 00:20:03,480
+Um And if we want to look at the average FPS at native resolution only, this is what
+
+234
+00:20:03,480 --> 00:20:08,680
+it looks like, and you can see that at native resolution, uh some of the results are
+
+235
+00:20:08,680 --> 00:20:14,720
+falling below 50 FPS. Uh so, there are certainly cases where you would need to either
+
+236
+00:20:14,720 --> 00:20:20,000
+turn down graphic settings or use upscaling to have what I would consider a good experience.
+
+237
+00:20:20,000 --> 00:20:24,720
+Um Now, I know some people are still screaming at me, and they're saying, "I bought
+
+238
+00:20:24,720 --> 00:20:30,680
+the 7800 XT to not only play at native resolution, but also without ray tracing." So,
+
+239
+00:20:30,680 --> 00:20:32,724
+I've got that for you, too, guys, okay?
+
+240
+00:20:32,724 --> 00:20:35,200
+[laughter] Um I'm not going to tell you how to interpret the results.
+
+241
+00:20:35,200 --> 00:20:38,880
+I'm just going to give you all of the sorted out different results.
+
+242
+00:20:38,880 --> 00:20:45,600
+So, if you want only native resolution 1440p and no ray tracing included at all, this
+
+243
+00:20:45,600 --> 00:20:53,760
+is what it looks like, and on average, the 7800 XT comes out 3% faster in these tests.
+
+244
+00:20:53,760 --> 00:20:59,120
+Uh if you want to look at the average FPS in all of these, uh then it looks like this.
+
+245
+00:20:59,120 --> 00:21:05,640
+This is again native resolution only with no ray tracing, and you can see that generally
+
+246
+00:21:05,640 --> 00:21:13,080
+the results are well over 50 FPS, although uh Subnautica 2 at native 1440p at epic settings
+
+247
+00:21:13,080 --> 00:21:17,720
+was probably not particularly usable and neither was Claire Obscure Expedition 33 at
+
+248
+00:21:17,720 --> 00:21:20,220
+epic settings with native resolution.
+
+249
+00:21:20,280 --> 00:21:26,240
+Probably unsurprisingly those are are some of our Unreal Engine 5 tests at native max
+
+250
+00:21:26,240 --> 00:21:32,600
+settings tends to be pretty difficult to run even at without hardware based ray tracing.
+
+251
+00:21:32,600 --> 00:21:39,040
+Um Now another way that we could separate out the results though is to only focus on
+
+252
+00:21:39,040 --> 00:21:45,600
+upscaled results because honestly with the newer versions of DLSS and now with FSR 4
+
+253
+00:21:45,600 --> 00:21:52,320
+support available on the 7800 XT it's actually very likely the case that most people
+
+254
+00:21:52,320 --> 00:21:59,640
+would consider using upscaling because it gives you more performance at you know
+
+255
+00:21:59,640 --> 00:22:04,880
+either very slightly reduced image quality or in some cases better than a native TAA
+
+256
+00:22:04,880 --> 00:22:10,760
+experience with these newer versions of FSR and DLSS and so if we separated out for
+
+257
+00:22:10,760 --> 00:22:17,220
+that only upscaling no native resolution included so this is all
+
+258
+00:22:17,640 --> 00:22:24,680
+the FSR 4 on the 7800 XT and this is on the DLSS stuff it's just
+
+259
+00:22:24,680 --> 00:22:27,040
+whatever DLSS version the game defaulted to.
+
+260
+00:22:27,040 --> 00:22:31,640
+Now the reason I did that again if you didn't hear it during the side-by-side testing
+
+261
+00:22:31,640 --> 00:22:36,040
+is I was focusing on the default out of the box experience on both GPUs.
+
+262
+00:22:36,040 --> 00:22:40,860
+Now that FSR 4 is supported the the upscaling
+
+263
+00:22:41,240 --> 00:22:47,320
+override to FSR 4 upscaling in the AMD driver software is enabled by default when I
+
+264
+00:22:47,320 --> 00:22:53,600
+installed it. So that's the default experience and the Nvidia default in its app seems
+
+265
+00:22:53,600 --> 00:22:57,320
+to be just to let the game choose which version of DLSS is being used.
+
+266
+00:22:57,320 --> 00:23:03,200
+So I'm not forcing it to use the latest uh of DLSS and even if I was, then you'd have
+
+267
+00:23:03,200 --> 00:23:08,840
+to decide which preset, like preset L or M or you know, all okay and all sorts of things.
+
+268
+00:23:08,840 --> 00:23:12,800
+So, I'm just leaving this as a kind of representing the out-of-the-box upscaling experience
+
+269
+00:23:12,800 --> 00:23:17,200
+on both of these GPUs now that FSR 4 is available.
+
+270
+00:23:17,200 --> 00:23:24,040
+And in that case, in these testings of the latest games of 2025 and 2026, the 4070 is
+
+271
+00:23:24,040 --> 00:23:26,920
+actually averaging 17% faster.
+
+272
+00:23:26,920 --> 00:23:33,080
+And like I said, I think that's because the uh running FSR 4 on the 7800 XT does just
+
+273
+00:23:33,080 --> 00:23:40,120
+take a big performance hit um compared to using the uh 9000 series cards or you
+
+274
+00:23:40,120 --> 00:23:42,840
+know, Nvidia's cards when running the later models.
+
+275
+00:23:42,840 --> 00:23:46,960
+Uh the biggest lead here is certainly this uh path tracing result, where that's more
+
+276
+00:23:46,960 --> 00:23:49,840
+about the path tracing than about the upscaling.
+
+277
+00:23:49,840 --> 00:23:55,240
+And then um in Marvel Rivals, there's bigger results because this game seemed to default
+
+278
+00:23:55,240 --> 00:24:02,160
+to using the older CNN model, uh which of DLSS, which is more performant than the newer
+
+279
+00:24:02,160 --> 00:24:05,600
+um transformer models. So, I think that's why we saw that.
+
+280
+00:24:05,600 --> 00:24:09,440
+But no matter how you look at it or separate it out, it does seem to be the case that
+
+281
+00:24:09,440 --> 00:24:15,040
+the 4070, if you're you playing with upscaling uh at the at the newer models, is certainly
+
+282
+00:24:15,040 --> 00:24:18,480
+offering a performance advantage over the 7800 XT.
+
+283
+00:24:18,480 --> 00:24:25,120
+If we look at the average FPS when using DLSS and FSR 4 uh balance settings at 1440p
+
+284
+00:24:25,120 --> 00:24:32,200
+output in all of these games, um then you can really see that these GPUs, this
+
+285
+00:24:32,200 --> 00:24:35,120
+is some kind of good news. These GPUs are still hanging in there.
+
+286
+00:24:35,120 --> 00:24:39,000
+They're 3 years old, and they are still playing the latest games.
+
+287
+00:24:39,000 --> 00:24:43,160
+I'm testing the biggest AAA releases of 2025 and 2026.
+
+288
+00:24:43,160 --> 00:24:46,920
+And as long as you're willing to kick on some upscaling, you can pretty much max these
+
+289
+00:24:46,920 --> 00:24:50,240
+games out other than maybe path tracing.
+
+290
+00:24:50,240 --> 00:24:55,320
+Uh the 4070 is able to average a little over 50 FPS there, which you could use as a
+
+291
+00:24:55,320 --> 00:24:59,920
+baseline for frame gen, so it's it's kind it kind of borderline.
+
+292
+00:24:59,920 --> 00:25:05,640
+Uh and AMD's 7800 XT is certainly out of the question on the uh path tracing experience.
+
+293
+00:25:05,640 --> 00:25:10,880
+Uh but even most of these games with ray tracing did actually perform well at least
+
+294
+00:25:10,880 --> 00:25:13,760
+when upscaling on the 7800 XT.
+
+295
+00:25:13,760 --> 00:25:19,600
+Um so really uh showing that I think both of these GPUs have actually aged pretty well
+
+296
+00:25:19,600 --> 00:25:23,360
+um as far as keeping up with the latest games, at least if you're willing to use upscaling,
+
+297
+00:25:23,360 --> 00:25:29,000
+and the 7800 XT has now got a better uh quality upscaling available, which is nice.
+
+298
+00:25:29,000 --> 00:25:33,560
+Um now, the last way of filtering out the data that I'm going to look at, and there's
+
+299
+00:25:33,560 --> 00:25:39,440
+not a lot of tests that that meet this criteria, is okay, what if you're only looking
+
+300
+00:25:39,440 --> 00:25:41,440
+at the Nvidia kind of feature set?
+
+301
+00:25:41,440 --> 00:25:45,480
+What if you bought your 4070 because you're going to be only be playing with ray tracing
+
+302
+00:25:45,480 --> 00:25:49,480
+and upscaling? That's it. You're just only doing ray tracing and upscaling.
+
+303
+00:25:49,480 --> 00:25:54,000
+So if I take out all of the native resolution games, and if I take away everything that
+
+304
+00:25:54,000 --> 00:25:56,920
+didn't have ray tracing, uh this is what we look at.
+
+305
+00:25:56,920 --> 00:26:04,360
+We're left with these five tests, uh and it's a 23% advantage for the 4070.
+
+306
+00:26:04,360 --> 00:26:09,400
+Now, there is this outlier result of Cyberpunk's path tracing, but hey, you know, it
+
+307
+00:26:09,400 --> 00:26:13,960
+wasn't completely unusable. Little over 50 FPS average.
+
+308
+00:26:13,960 --> 00:26:17,840
+Some people might choose to do that plus some frame gen as the baseline.
+
+309
+00:26:17,840 --> 00:26:25,200
+Uh so, that's that. Um and then if you look at the average FPS if we're only doing uh
+
+310
+00:26:25,200 --> 00:26:30,840
+the upscaling plus ray tracing, uh this is what that looks like, and like I said, the
+
+311
+00:26:30,840 --> 00:26:36,640
+results are fairly usable. Um uh pretty much everything's usable on the 4070.
+
+312
+00:26:36,640 --> 00:26:39,040
+The Cyberpunk path tracing's a little borderline.
+
+313
+00:26:39,040 --> 00:26:41,040
+Everything else is quite good.
+
+314
+00:26:41,040 --> 00:26:46,360
+Uh so anyway, I like I said, I have sorted out all of the results in so many different
+
+315
+00:26:46,360 --> 00:26:51,000
+ways to hopefully make everybody uh happy for what they were looking for, whether it
+
+316
+00:26:51,000 --> 00:26:55,520
+was with upscaling or without or with ray tracing or without, or only with upscaling,
+
+317
+00:26:55,520 --> 00:26:57,960
+or only with ray tracing and upscaling.
+
+318
+00:26:57,960 --> 00:27:03,680
+We had all of those results. Uh so, how do you know, what's the overall like kind of
+
+319
+00:27:03,680 --> 00:27:09,360
+summary of my thoughts on this updated head-to-head, which ones aged better, that kind
+
+320
+00:27:09,360 --> 00:27:15,920
+of a thing. So, when buying these GPUs, I think there was a lot of discussion around
+
+321
+00:27:15,920 --> 00:27:19,900
+12 you know, what's better for future-proofing?
+
+322
+00:27:19,960 --> 00:27:26,480
+The 16 GB of VRAM from AMD, but they had worse ray tracing performance and a much worse
+
+323
+00:27:26,480 --> 00:27:33,640
+quality upscaler, or buying the 4070, which had a better quality upscaler and had
+
+324
+00:27:33,640 --> 00:27:38,320
+better ray tracing performance, but again, only 12 GB of VRAM and there was questions
+
+325
+00:27:38,320 --> 00:27:42,120
+of you know, how long before that started causing some problems.
+
+326
+00:27:42,120 --> 00:27:47,800
+Uh well, in our testing here, there certainly are some cases where the 12 GB at max
+
+327
+00:27:47,800 --> 00:27:51,040
+settings does cause some problems.
+
+328
+00:27:51,040 --> 00:27:55,840
+Saw a little bit of stuttering at times in in Forza Horizon 6 at max settings on the
+
+329
+00:27:55,840 --> 00:28:02,280
+12 GB card, for example. So, people who are worried about 12 GB causing some problems,
+
+330
+00:28:02,280 --> 00:28:07,320
+you know, have been proven correct in certain games at certain settings, but I would
+
+331
+00:28:07,320 --> 00:28:13,160
+say that the vast majority of games, even at max settings, are still okay at 1440p with
+
+332
+00:28:13,160 --> 00:28:17,600
+a 12 GB card, especially if you're going to also use some upscaling.
+
+333
+00:28:17,600 --> 00:28:22,800
+Uh however, in every game, if you're willing to turn down graphic settings, you're fine
+
+334
+00:28:22,800 --> 00:28:29,200
+on the 12 GB card. So, I don't think the 12 GB over the last 3 years has aged poorly,
+
+335
+00:28:29,200 --> 00:28:32,640
+although it certainly has presented some problems.
+
+336
+00:28:32,640 --> 00:28:36,800
+Now, upscaling, let's take that into account.
+
+337
+00:28:36,800 --> 00:28:43,120
+For the last 3 years, 4070 users have been enjoying good quality upscaling with DLSS
+
+338
+00:28:43,120 --> 00:28:50,760
+3, and then got a major improvement with DLSS 4 and now 4.5
+
+339
+00:28:50,760 --> 00:28:55,240
+and they've got day one support for those upgrades when they were implemented.
+
+340
+00:28:55,240 --> 00:29:02,840
+The 7800 XT has just until a couple weeks ago been living with FSR 3 upscaling
+
+341
+00:29:02,840 --> 00:29:09,680
+despite AMD launching FSR 4 on their 9000 series cards quite a while ago, over a year
+
+342
+00:29:09,680 --> 00:29:17,840
+ago now. Um so I would say that from an upscaling perspective the 4070
+
+343
+00:29:17,840 --> 00:29:24,080
+has certainly had the better deal of things throughout these last 3 years, although
+
+344
+00:29:24,080 --> 00:29:28,880
+it's really nice to see that the 7800 XT now has FSR 4 support.
+
+345
+00:29:28,880 --> 00:29:34,520
+We also see that it takes a major performance hit relative to the 4070 when using it.
+
+346
+00:29:34,520 --> 00:29:41,360
+So I would say that upscaling wise it's nice that the 7800 XT now has FSR 4 support,
+
+347
+00:29:41,360 --> 00:29:44,520
+but if you're going to be playing with upscaling which one has aged better?
+
+348
+00:29:44,520 --> 00:29:50,920
+The 4070 has. Um also there's like access to things like ray reconstruction which we're
+
+349
+00:29:50,920 --> 00:29:56,680
+not seeing on the 7800 XT and as far as other features and things like that the DLSS
+
+350
+00:29:56,680 --> 00:29:58,520
+frame generation features etc.
+
+351
+00:29:58,520 --> 00:30:02,320
+are also better overall still as well.
+
+352
+00:30:02,320 --> 00:30:04,260
+Now the
+
+353
+00:30:04,360 --> 00:30:07,800
+how about the ray tracing argument between these cards?
+
+354
+00:30:07,800 --> 00:30:13,120
+Well, it's kind of interesting because a lot of games are launching with ray tracing
+
+355
+00:30:13,120 --> 00:30:17,200
+but many of the games that do launch with ray tracing seem to have more of like consoles
+
+356
+00:30:17,200 --> 00:30:18,480
+in mind when they're doing it.
+
+357
+00:30:18,480 --> 00:30:24,680
+So in other words like actually a lot of games with ray tracing recently like Resident
+
+358
+00:30:24,680 --> 00:30:30,760
+Evil Requiem, Forza Horizon 6, Pragmata, things like that, Crimson Desert, they all
+
+359
+00:30:30,760 --> 00:30:37,840
+actually perform pretty well on the 7800 XT although they perform better on the 4070.
+
+360
+00:30:37,840 --> 00:30:43,360
+So the 4070 certainly has aged better from a ray tracing standpoint and a lot of games
+
+361
+00:30:43,360 --> 00:30:48,200
+have offered ray tracing um over the last few years.
+
+362
+00:30:48,200 --> 00:30:54,000
+But like I said, the 7800 XT, especially when it has uh access to FSR 4 now, can actually
+
+363
+00:30:54,000 --> 00:30:57,640
+still give you a usable experience in a lot of those games that do offer ray tracing
+
+364
+00:30:57,640 --> 00:31:01,520
+by default. And a lot of the games don't push ray tracing super hard.
+
+365
+00:31:01,520 --> 00:31:05,840
+Um I I think, like I said, because some of them have like consoles in mind, like maybe
+
+366
+00:31:05,840 --> 00:31:09,800
+the ray tracing features that is designed around like the PS5 Pro or something like
+
+367
+00:31:09,800 --> 00:31:15,960
+that. Um Anyway, so I think that's my overall thoughts for the video.
+
+368
+00:31:15,960 --> 00:31:20,920
+Um and I think the the real final thought is I think if you bought either one of these
+
+369
+00:31:20,920 --> 00:31:26,600
+GPUs 3 years ago, uh you're still able to play the latest games at good frame rates
+
+370
+00:31:26,600 --> 00:31:30,800
+and good settings. So I think [laughter] anybody who bought these could be fairly happy
+
+371
+00:31:30,800 --> 00:31:36,480
+with the result. Although at the time, my general preference was if the prices are equal,
+
+372
+00:31:36,480 --> 00:31:40,760
+I would take the 4070 cuz I'd rather have the feature set than the VRAM cuz I thought
+
+373
+00:31:40,760 --> 00:31:47,920
+that at least over the next few years, that would um be of better use uh than the additional
+
+374
+00:31:47,920 --> 00:31:51,200
+VRAM in most situations at 1440p.
+
+375
+00:31:51,200 --> 00:31:55,360
+And I do think that this testing has borne that out.
+
+376
+00:31:55,360 --> 00:32:00,960
+Although, like I said, there are some cases where 12 GB has shown problems at certain
+
+377
+00:32:00,960 --> 00:32:07,360
+settings. It's certainly not uh that common for it to be an issue yet, about 3 years
+
+378
+00:32:07,360 --> 00:32:09,160
+into the lifespan of the products.
+
+379
+00:32:09,160 --> 00:32:12,880
+So I know I got a lot of criticism from some people in the comment section and even
+
+380
+00:32:12,880 --> 00:32:18,920
+some other YouTubers and things when uh I generally said I'd take a 4070 over 7800 XT
+
+381
+00:32:18,920 --> 00:32:23,280
+for the feature set. Uh and um you know, like I said, I I I think both of these have
+
+382
+00:32:23,280 --> 00:32:26,680
+done well, and both of these are still GPUs you can definitely enjoy gaming on.
+
+383
+00:32:26,680 --> 00:32:32,080
+But I do think the 4070s have the slightly better experience over the last 3 years,
+
+384
+00:32:32,080 --> 00:32:36,000
+at least in my opinion. You could let me know what you think in the comment section,
+
+385
+00:32:36,000 --> 00:32:39,340
+and I hope all of you have an excellent day.
+

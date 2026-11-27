@@ -1,0 +1,680 @@
+1
+00:00:00,400 --> 00:00:03,800
+Before we get into the AMD versus Nvidia content, I want to talk a little bit about
+
+2
+00:00:03,800 --> 00:00:06,120
+the graphic scaling in this game.
+
+3
+00:00:06,120 --> 00:00:10,760
+So, if you look at the ultra preset versus the low preset, so the highest settings versus
+
+4
+00:00:10,760 --> 00:00:16,920
+the lowest settings available in this game, I only found a 34% scalability in this section
+
+5
+00:00:16,920 --> 00:00:20,680
+of the game that I'm testing, which is one of the most demanding sections of the game.
+
+6
+00:00:20,680 --> 00:00:24,920
+I went with this section where you're in the scorpion tank, there's lots of enemy vehicles,
+
+7
+00:00:24,920 --> 00:00:28,080
+lots of enemies. There's lots of friendly NPCs.
+
+8
+00:00:28,080 --> 00:00:32,080
+So, this is one of the most demanding areas of the game and at ultra native TAA on the
+
+9
+00:00:32,080 --> 00:00:38,360
+5070 Ti 1440 pm at 61 FPS and going down to low settings only got me to 82, which is
+
+10
+00:00:38,360 --> 00:00:41,900
+only 34% improvement in performance.
+
+11
+00:00:41,920 --> 00:00:45,920
+If you go down to the high settings, which are now on the right versus ultra on the
+
+12
+00:00:45,920 --> 00:00:50,800
+left, so one notch down from max, you actually gain 23% performance.
+
+13
+00:00:50,800 --> 00:00:56,040
+So, I really find that like most Unreal Engine 5 games, honestly, the high graphics
+
+14
+00:00:56,040 --> 00:01:00,520
+preset is the sweet spot between visuals and performance if you're just going to pick
+
+15
+00:01:00,520 --> 00:01:03,000
+an overall preset and roll with it.
+
+16
+00:01:03,000 --> 00:01:10,040
+That got me 75 FPS at native 1440 ptaa on the 5070 Ti versus the
+
+17
+00:01:10,040 --> 00:01:16,800
+61 FPS on the ultra preset. Now, really high is where you get a big chunk of the performance
+
+18
+00:01:16,800 --> 00:01:21,120
+gain from turning things down and you don't get much more by going to medium.
+
+19
+00:01:21,120 --> 00:01:26,480
+Here you're looking at the high preset on the left and the medium preset on the right,
+
+20
+00:01:26,480 --> 00:01:34,200
+both at native TAA again. And here I'm getting 75 FPS on the high preset and only 77
+
+21
+00:01:34,200 --> 00:01:40,080
+FPS on the medium preset. That's only a 2 FPS or 3% performance improvement here, which
+
+22
+00:01:40,080 --> 00:01:43,880
+isn't much. Now, granted, there's some run-to-run variance in this test scene.
+
+23
+00:01:43,880 --> 00:01:48,120
+This is not a built-in benchmark and there's a lot going on, but the run-to-run variance
+
+24
+00:01:48,120 --> 00:01:54,680
+is a couple percent at most. So, really there's just not a lot of scalability, at least
+
+25
+00:01:54,680 --> 00:01:58,520
+in this scene, when dropping from high to medium.
+
+26
+00:01:58,520 --> 00:02:04,680
+So, overall, it looks like high is the sweet spot, but as is also the case with most
+
+27
+00:02:04,680 --> 00:02:09,360
+Unreal Engine 5 games, I found that there's more performance to be had from resolution
+
+28
+00:02:09,360 --> 00:02:13,120
+scaling than there is from adjusting the normal graphic settings.
+
+29
+00:02:13,120 --> 00:02:17,880
+Here we're looking at the ultra preset again, native TAA on the left and DLSS balanced
+
+30
+00:02:17,880 --> 00:02:23,959
+on the right, and we're going from 61 FPS all the way to 101 FPS average, which is a
+
+31
+00:02:23,959 --> 00:02:29,760
+66% performance improvement just by resolution scaling, significantly better than by
+
+32
+00:02:29,760 --> 00:02:32,920
+going all the way down to the minimum graphics preset.
+
+33
+00:02:32,920 --> 00:02:36,800
+So, that certainly seems to be the way to go for performance improvements here, although
+
+34
+00:02:36,800 --> 00:02:41,240
+obviously you could combine the two and go with like high with resolution scaling.
+
+35
+00:02:41,240 --> 00:02:45,920
+Uh but anyway, this video is going to be looking at the 970 XT versus the 570 Ti, and
+
+36
+00:02:45,920 --> 00:02:51,440
+before we get further into that, uh I do want to mention that I got my key for the game
+
+37
+00:02:51,440 --> 00:02:54,000
+at Games Planet. I am a Games Planet affiliate.
+
+38
+00:02:54,000 --> 00:02:57,840
+There will be a link in the description, and I can get you 10% off through that link.
+
+39
+00:02:57,840 --> 00:03:01,720
+So, if you are considering getting this game, hey, I could save you money.
+
+40
+00:03:01,720 --> 00:03:04,600
+Uh I do get a cut of that, but at no additional cost to you.
+
+41
+00:03:04,600 --> 00:03:09,800
+It's a win-win. I reject most key selling sites who have offered affiliate deals or
+
+42
+00:03:09,800 --> 00:03:14,920
+sponsorship deals because many of them are gray markets, whereas Games Planet I thoroughly
+
+43
+00:03:14,920 --> 00:03:18,239
+researched. They source their keys directly from the game publishers.
+
+44
+00:03:18,239 --> 00:03:21,080
+So, people who make the game are actually getting paid.
+
+45
+00:03:21,080 --> 00:03:22,760
+Everything's above the board.
+
+46
+00:03:22,760 --> 00:03:27,160
+This particular game has the key available on the Windows Store rather than Steam, so
+
+47
+00:03:27,160 --> 00:03:31,840
+do be aware of that. It's also on the UK site for Games Planet rather than the US site,
+
+48
+00:03:31,840 --> 00:03:35,560
+uh but my activation worked completely fine in the US on my PC.
+
+49
+00:03:35,560 --> 00:03:38,959
+I had no issues with that. So, anyway, there will be links in the video description
+
+50
+00:03:38,959 --> 00:03:43,160
+if you want to take a look at the game uh and get a discount on it.
+
+51
+00:03:43,160 --> 00:03:48,560
+Now, let's look at the 970 XT versus the 570 Ti, um and we'll look at all of those things
+
+52
+00:03:48,560 --> 00:03:54,640
+I just tested, ultra, high, medium, and low, both at native resolution and up scaled
+
+53
+00:03:54,640 --> 00:04:00,760
+for all of those settings. Now for the 9070 XT, I've got the ASRock Monster Hunter Wilds
+
+54
+00:04:00,760 --> 00:04:03,480
+Edition which I received as a review sample.
+
+55
+00:04:03,480 --> 00:04:11,080
+And for the 5070 TI, I have the ASUS Prime model which I also received as a review sample.
+
+56
+00:04:11,080 --> 00:04:14,000
+And both of them are at their out of the box settings.
+
+57
+00:04:14,000 --> 00:04:18,120
+Overall test plus platform system specs are in the video description.
+
+58
+00:04:18,120 --> 00:04:23,280
+Everything's high-end 9800 XT 3D so we should be looking at GPU limited performance
+
+59
+00:04:23,280 --> 00:04:26,800
+here rather than the rest of the system becoming a bottleneck.
+
+60
+00:04:26,800 --> 00:04:33,919
+Let's go ahead and hit play. So here I'm getting 58 FPS average at native TAA
+
+61
+00:04:33,919 --> 00:04:38,520
+max settings ultra preset. The only thing I changed by the way is I turned off motion
+
+62
+00:04:38,520 --> 00:04:43,720
+blur. It's There's no option to turn off chromatic aberration or film grain which would
+
+63
+00:04:43,720 --> 00:04:46,480
+be really nice. Although you can modify the any files.
+
+64
+00:04:46,480 --> 00:04:49,680
+I was would not I was leaving that alone here.
+
+65
+00:04:49,680 --> 00:04:54,320
+Anyway, 58 FPS on the 9070 XT versus 61 FPS on the 5070 TI.
+
+66
+00:04:54,320 --> 00:05:01,320
+So it's pretty close but it is a 3 FPS or 5% lead for the 5070 TI at max settings native
+
+67
+00:05:01,320 --> 00:05:07,800
+TAA 1440p in this game. I'm using native TAA since they can both use it whereas now
+
+68
+00:05:07,800 --> 00:05:12,560
+we'll look at upscaling where there's going to be FSR versus DLSS so there can be some
+
+69
+00:05:12,560 --> 00:05:18,560
+image quality differences. I know the gameplay footage is not exactly identical so it's
+
+70
+00:05:18,560 --> 00:05:23,760
+hard to you know particularly pick apart any little minor graphical differences but
+
+71
+00:05:23,760 --> 00:05:27,680
+you get a general feel. Both of them do look pretty good here.
+
+72
+00:05:27,680 --> 00:05:29,180
+So
+
+73
+00:05:29,280 --> 00:05:33,440
+but yeah, it's not completely apples to apples but it is what you would use when using
+
+74
+00:05:33,440 --> 00:05:39,080
+these GPUs. At these settings with FSR and DLSS both set to balance which in this game
+
+75
+00:05:39,080 --> 00:05:43,800
+by the way they options menu calls it high rather than balanced but it's 100 FPS versus
+
+76
+00:05:43,800 --> 00:05:49,520
+101. So basically a tie. The 5070 TI is 1 FPS and 1% ahead.
+
+77
+00:05:49,520 --> 00:05:53,600
+Switching back to native TAA, so it's once again an apples-to-apples comparison, but
+
+78
+00:05:53,600 --> 00:05:57,800
+going down to the high preset rather than the ultra, which like I said, if you're just
+
+79
+00:05:57,800 --> 00:06:02,120
+picking a graphics preset to use without adjusting individual settings separately, is
+
+80
+00:06:02,120 --> 00:06:07,320
+probably the most optimal choice between visuals and performance.
+
+81
+00:06:07,320 --> 00:06:13,600
+We're now hitting 74 FPS on the 970 XT versus 75 FPS on the 5070 Ti.
+
+82
+00:06:13,600 --> 00:06:21,240
+So, basically a tie. Once again, it's a 1% and 1 FPS advantage for the 5070 Ti.
+
+83
+00:06:21,240 --> 00:06:23,280
+Both of them getting pretty solid performance here.
+
+84
+00:06:23,280 --> 00:06:27,320
+Although, I did notice that the 5070 Ti has a little bit larger lead in the 1% lows,
+
+85
+00:06:27,320 --> 00:06:31,240
+which is that third FPS number if you're looking at the stats at the top.
+
+86
+00:06:31,240 --> 00:06:37,360
+Now, if we stay at the high preset, but now go to FSR and DLSS at the balance setting,
+
+87
+00:06:37,360 --> 00:06:43,360
+which again in this game they call the high setting for whatever reason, we see that
+
+88
+00:06:43,360 --> 00:06:50,960
+the 970 XT seems to scale better than the 5070 Ti when using its respective upscaling
+
+89
+00:06:50,960 --> 00:06:58,040
+um option. It's hitting 125 FPS versus 116 FPS on the 5070 Ti.
+
+90
+00:06:58,040 --> 00:07:04,280
+So, it's still rather close, but it's moved to an 8% lead for the 970 XT.
+
+91
+00:07:04,280 --> 00:07:08,560
+So, you know, both are absolutely playable and all that, but it did scale better and
+
+92
+00:07:08,560 --> 00:07:11,680
+now it also has the lead in the 1% lows.
+
+93
+00:07:11,680 --> 00:07:17,440
+If we go back to native resolution with TAA's for once again an apples-to-apples comparison,
+
+94
+00:07:17,440 --> 00:07:24,600
+this time at the medium preset, both GPUs are averaging exactly 77 FPS.
+
+95
+00:07:24,600 --> 00:07:28,400
+So, complete tie here at the medium preset.
+
+96
+00:07:28,400 --> 00:07:32,440
+This is one reason why I test a bunch of settings too, is because sometimes one GPU
+
+97
+00:07:32,440 --> 00:07:37,000
+has an advantage at one set of graphic settings, and another GPU has an advantage at
+
+98
+00:07:37,000 --> 00:07:38,600
+a different set of graphic settings.
+
+99
+00:07:38,600 --> 00:07:43,600
+So, I'm going to test all of the presets here as well as native versus upscaling, but
+
+100
+00:07:43,600 --> 00:07:49,960
+at native medium settings, uh we're seeing a tie with 77 FPS for both.
+
+101
+00:07:49,960 --> 00:07:56,560
+And then switching over to FSR and DLSS balanced, we once again see that the 9070 XT
+
+102
+00:07:56,560 --> 00:08:02,640
+scales a little faster once using upscaling despite having been exactly tied at their
+
+103
+00:08:02,640 --> 00:08:10,040
+native resolutions. It's 129 FPS on the 9070 XT versus 118 FPS on the 5700
+
+104
+00:08:10,040 --> 00:08:14,120
+XT. So, it's now almost reached a double-digit lead in percentages.
+
+105
+00:08:14,120 --> 00:08:20,280
+It's a 11 FPS lead, but a 9% performance lead for that 9070 XT.
+
+106
+00:08:20,280 --> 00:08:23,440
+And once again, I I do want to stress that this is a very demanding scene with all of
+
+107
+00:08:23,440 --> 00:08:28,280
+the vehicles, uh multiple enemy and friendly NPCs, all of that.
+
+108
+00:08:28,280 --> 00:08:31,840
+So, uh pretty demanding area of the game.
+
+109
+00:08:31,840 --> 00:08:37,360
+Uh if we go to the low preset now, which is the lowest graphics preset that is available,
+
+110
+00:08:37,360 --> 00:08:42,240
+uh and also switch back to native TAA once again for an apples-to-apples comparison,
+
+111
+00:08:42,240 --> 00:08:48,200
+we once again have an exact tie with 82 FPS on both.
+
+112
+00:08:48,200 --> 00:08:54,280
+Um so, good frame rates uh if we're, you know, native TAA, although again not getting
+
+113
+00:08:54,280 --> 00:08:57,720
+huge amounts of scaling going from uh ultra all the way down here to low.
+
+114
+00:08:57,720 --> 00:09:02,839
+That's why I said uh that I thought high was going to be the um optimal choice if you're
+
+115
+00:09:02,839 --> 00:09:05,680
+just picking a graphics preset overall.
+
+116
+00:09:05,680 --> 00:09:11,240
+Uh but, as I also said, the resolution scaling is really where you get most of the performance
+
+117
+00:09:11,240 --> 00:09:17,040
+gains here. So, by going to the low preset with FSR and DLSS at balanced, so now we're
+
+118
+00:09:17,040 --> 00:09:20,960
+looking for you're trying to, you know, turn the graphic settings down and use resolution
+
+119
+00:09:20,960 --> 00:09:25,800
+scaling to get all the performance that you can, uh we're now seeing that the 9070 XT
+
+120
+00:09:25,800 --> 00:09:31,960
+is at 136 FPS versus the 5700 XT at 127 FPS.
+
+121
+00:09:31,960 --> 00:09:39,040
+So, the 9070 XT here has a 7% advantage uh over the 5700 Ti and
+
+122
+00:09:39,040 --> 00:09:43,720
+nine frames per second. So, again, it's not exactly apples-to-apples because there are
+
+123
+00:09:43,720 --> 00:09:47,980
+differences in the image quality of the FSR versus DLSS.
+
+124
+00:09:48,000 --> 00:09:50,480
+Um but overall, that's what we get.
+
+125
+00:09:50,480 --> 00:09:57,080
+So, that is all of the graphics presets tested at both native resolution and with upscaling
+
+126
+00:09:57,080 --> 00:10:02,520
+enabled. Overall thoughts are that the 5700 Ti had the slight advantage when at the
+
+127
+00:10:02,520 --> 00:10:07,640
+maximum settings, uh but uh once things are turned down a bit, it looks like at native
+
+128
+00:10:07,640 --> 00:10:13,040
+resolution, it's pretty much a tie, but the AMD GPU is scaling a little bit faster when
+
+129
+00:10:13,040 --> 00:10:18,600
+resolution scaling. However, again, that then brings into the, you know, slight differences
+
+130
+00:10:18,600 --> 00:10:23,120
+in image quality, things like that, which is beyond the scope of this video to make
+
+131
+00:10:23,120 --> 00:10:29,440
+a detailed claim. Uh in general, usually DLSS does have a bit of an edge image quality-wise.
+
+132
+00:10:29,440 --> 00:10:34,440
+Uh but with FSR 4, uh you know, the the gap has closed significantly to where I think
+
+133
+00:10:34,440 --> 00:10:36,480
+both are looking pretty solid here.
+
+134
+00:10:36,480 --> 00:10:41,320
+And at high settings with upscaling, which is how I'd probably play it on both GPUs
+
+135
+00:10:41,320 --> 00:10:47,880
+personally for good frame rates and still pretty decent visuals, um you know, uh it's
+
+136
+00:10:47,880 --> 00:10:53,240
+uh 8% lead for the 9700 XT and both are near 120 FPS, so pretty good experience for
+
+137
+00:10:53,240 --> 00:10:55,560
+a single-player shooter, uh I think.
+
+138
+00:10:55,560 --> 00:10:58,400
+Especially when that, you know, personally, I would actually play this game on a controller
+
+139
+00:10:58,400 --> 00:11:02,680
+just cuz it's Halo and to me, Halo feels right on a controller, whereas basically any
+
+140
+00:11:02,680 --> 00:11:06,080
+other first-person shooter I would on a PC I would play with the mouse.
+
+141
+00:11:06,080 --> 00:11:09,560
+I know some of you are going to be like, "Blasphemy that I'm suggesting using a controller."
+
+142
+00:11:09,560 --> 00:11:13,720
+But Halo just feels right on a controller if you grew up spending thousands of hours
+
+143
+00:11:13,720 --> 00:11:15,312
+playing Halo on a controller anyway.
+
+144
+00:11:15,312 --> 00:11:18,360
+[laughter] All right, guys, that is that.
+
+145
+00:11:18,360 --> 00:11:23,400
+Other than I guess we could talk about, you know, uh on the US market right now, 9700
+
+146
+00:11:23,400 --> 00:11:29,760
+XT is cost $700 and go up from there, whereas 5700 Ti's in the current market are nearly
+
+147
+00:11:29,760 --> 00:11:32,600
+$1,000. That's not a 5700 Ti.
+
+148
+00:11:32,600 --> 00:11:35,760
+Uh or so these are $950 and up.
+
+149
+00:11:35,760 --> 00:11:41,440
+So, there's certainly a big price difference um in the current US market for about the
+
+150
+00:11:41,440 --> 00:11:43,920
+same performance in this game.
+
+151
+00:11:43,920 --> 00:11:47,720
+But, this is just one game. I have videos testing them out in other recent games as
+
+152
+00:11:47,720 --> 00:11:51,160
+well as, you know, big head-to-heads with tons of games in them.
+
+153
+00:11:51,160 --> 00:11:56,800
+And it like I said, I usually test out multiple settings and native resolution and resolution
+
+154
+00:11:56,800 --> 00:12:01,440
+scaling uh to get a better fuller picture of how people might actually use these GPUs.
+
+155
+00:12:01,440 --> 00:12:05,560
+And again, if you are interested in the game, you could check out the GamesPlanet link.
+
+156
+00:12:05,560 --> 00:12:09,440
+Uh now, my thoughts on the game overall as a just a reminder if you didn't watch my
+
+157
+00:12:09,440 --> 00:12:13,400
+first video testing this out on a variety of hardware, uh that was more of a gameplay
+
+158
+00:12:13,400 --> 00:12:18,080
+test rather than the side-by-side benchmarks, uh is I'm disappointed that there's no
+
+159
+00:12:18,080 --> 00:12:20,560
+split-screen multiplayer for the PC version.
+
+160
+00:12:20,560 --> 00:12:26,960
+There is on consoles. Uh for me, if this game is going to again also not have PvP multiplayer,
+
+161
+00:12:26,960 --> 00:12:32,240
+then um the kind of couch co-op situation is how I played the original Halo.
+
+162
+00:12:32,240 --> 00:12:37,800
+So, um you know, I actually did want to do a bit of that try it out with my kids, maybe
+
+163
+00:12:37,800 --> 00:12:40,240
+have a friend over play it, that kind of thing.
+
+164
+00:12:40,240 --> 00:12:43,320
+And yes, you can plug a PC into a TV and use controllers.
+
+165
+00:12:43,320 --> 00:12:48,760
+So, like uh that's I I think it's ridiculous that they don't include split-screen multiplayer
+
+166
+00:12:48,760 --> 00:12:53,240
+in a Halo campaign uh >> [laughter] >> on the PC version for some reason.
+
+167
+00:12:53,240 --> 00:12:58,280
+So, that's my biggest you know, personal complaint about the game.
+
+168
+00:12:58,280 --> 00:13:02,880
+Um so, there's that. I can get you a bit of a discount if you are interested.
+
+169
+00:13:02,880 --> 00:13:06,680
+Uh and anyway, I hope you guys found the video useful and or interesting.
+
+170
+00:13:06,680 --> 00:13:09,860
+And I hope you have an excellent day.
+

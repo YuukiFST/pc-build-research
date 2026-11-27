@@ -1,0 +1,976 @@
+1
+00:00:00,000 --> 00:00:01,600
+Here's the short version of the video.
+
+2
+00:00:01,600 --> 00:00:06,960
+If you're looking to get a high performance 1440p gaming build right now with the best
+
+3
+00:00:06,960 --> 00:00:13,680
+value in mind, the RX 9070 at $580 is currently the best deal.
+
+4
+00:00:13,680 --> 00:00:19,880
+However, the 5070 Ti had been up around $1,000 for the last several months and there's
+
+5
+00:00:19,880 --> 00:00:23,020
+currently one available at $860,
+
+6
+00:00:23,360 --> 00:00:29,360
+which is the best deal on a high performance I'd say enthusiast tier card, especially
+
+7
+00:00:29,360 --> 00:00:33,960
+this is getting you into the Nvidia feature set and 16 GB of VRAM.
+
+8
+00:00:33,960 --> 00:00:40,560
+You'd be very happy with this at 1440p and can even do a good job in a 4K based build.
+
+9
+00:00:40,560 --> 00:00:45,320
+But if you're a little more budget conscious, but also want enough VRAM to not have
+
+10
+00:00:45,320 --> 00:00:53,240
+to upgrade your GPU anytime soon, the 9060 XT 16 GB is great for 1080p and 1440p
+
+11
+00:00:53,240 --> 00:00:57,440
+builds. We'll have a little more reliance on upscaling and occasionally turning down
+
+12
+00:00:57,440 --> 00:01:03,160
+graphic settings compared to the 9070 on or the 5070 Ti option, but will still be at
+
+13
+00:01:03,160 --> 00:01:08,640
+very high graphic settings and very nice frame rates for a long time.
+
+14
+00:01:08,640 --> 00:01:15,960
+And if you have a lower budget than $400, you are unfortunately getting into VRAM constraints.
+
+15
+00:01:15,960 --> 00:01:21,840
+Cards like the 5060 Ti 8 GB version are probably the most performance per dollar out
+
+16
+00:01:21,840 --> 00:01:26,800
+of the bunch and you can get that as low as 370 right now and I think that makes more
+
+17
+00:01:26,800 --> 00:01:34,560
+sense than getting the 8 GB 9060 XT from AMD, but honestly, once you're below $400,
+
+18
+00:01:34,560 --> 00:01:39,720
+your best bet in terms of value is probably looking at the used market and if you can
+
+19
+00:01:39,720 --> 00:01:46,080
+get a 3080 with either 10 or 12 GB, there was a 12 GB model, but you know, they're a
+
+20
+00:01:46,080 --> 00:01:49,880
+less frequently available. They weren't produced in as much quantity.
+
+21
+00:01:49,880 --> 00:01:55,160
+The 3080 10 GB, if you can get it in that 300-ish dollar range, is probably your best
+
+22
+00:01:55,160 --> 00:02:02,040
+bet because really anything um below the $400 mark in the used market is starting to
+
+23
+00:02:02,040 --> 00:02:04,920
+get you into 8 GB territory and giving you some problems.
+
+24
+00:02:04,920 --> 00:02:09,479
+And unfortunately, the Intel options with more than 8 GB aren't offering very good performance
+
+25
+00:02:09,479 --> 00:02:11,640
+per dollar in the current market.
+
+26
+00:02:11,640 --> 00:02:16,280
+Now, I'm going to justify all of these choices, but first, I have thrown away so much
+
+27
+00:02:16,280 --> 00:02:20,160
+money over the years by rejecting VPN sponsors, and that's because the first thing I
+
+28
+00:02:20,160 --> 00:02:23,280
+check is do they offer an independently audited no-logs policy.
+
+29
+00:02:23,280 --> 00:02:27,000
+If they don't, that's it. I'm not working with them because one of the main reasons
+
+30
+00:02:27,000 --> 00:02:30,520
+you want a VPN in the first place is for increased privacy.
+
+31
+00:02:30,520 --> 00:02:35,400
+Proton VPN checks that box as well as everything else you're looking for in a high-quality
+
+32
+00:02:35,400 --> 00:02:42,160
+VPN service. My main use case for VPNs is for accessing the libraries to streaming services
+
+33
+00:02:42,160 --> 00:02:47,480
+and game services uh that don't exist in my country, but do exist in others.
+
+34
+00:02:47,480 --> 00:02:52,400
+Now, a lot of you are looking for protection when doing peer-to-peer file sharing, torrenting,
+
+35
+00:02:52,400 --> 00:02:57,880
+etc. has great support for that, as well as a kill switch that's convenient to use.
+
+36
+00:02:57,880 --> 00:03:04,640
+Uh there's also great speeds with over 22 GB per seconds up to uh in 20,000 servers
+
+37
+00:03:04,640 --> 00:03:11,000
+in 145 countries. It really has everything you need, and you can access all of that
+
+38
+00:03:11,000 --> 00:03:15,959
+with a great discount by following my link in the video description and or pinned comment.
+
+39
+00:03:15,959 --> 00:03:19,360
+And it's less than the price of a cup of coffee per month.
+
+40
+00:03:19,360 --> 00:03:24,120
+So, let's justify my recommendations I made at the start as well as maybe give you some
+
+41
+00:03:24,120 --> 00:03:31,920
+alternative choices. I do think the RX 6970 with its 16 GB of VRAM for $580,
+
+42
+00:03:31,920 --> 00:03:39,000
+and with VRAM being as expensive as it is right now, uh this is a pretty good deal that
+
+43
+00:03:39,000 --> 00:03:44,680
+will give you enough VRAM and enough performance for happy 1440p gaming for a long time.
+
+44
+00:03:44,680 --> 00:03:51,320
+And AMD's FSR 4 upscaling has done a very good job at not quite matching the latest
+
+45
+00:03:51,320 --> 00:03:56,080
+versions of DLSS, but reaching that good enough quality to where you can kick on the
+
+46
+00:03:56,080 --> 00:03:59,880
+upscaling without feeling like you're getting a huge loss to image quality and have
+
+47
+00:03:59,880 --> 00:04:03,680
+a good experience. I still overall prefer Nvidia's feature set.
+
+48
+00:04:03,680 --> 00:04:08,760
+They have better path tracing support, better frame pacing when using frame generation,
+
+49
+00:04:08,760 --> 00:04:13,720
+etc. However, let's look at the competition and the pricing.
+
+50
+00:04:13,720 --> 00:04:20,720
+So, AMD's closest price competitor here is the 5070 from Nvidia, which I could pull
+
+51
+00:04:20,720 --> 00:04:27,200
+up and show that the lowest price models are coming in at $600 and they go up swiftly
+
+52
+00:04:27,200 --> 00:04:31,919
+from there. So, it's about the same price, but a little bit more expensive, but you're
+
+53
+00:04:31,919 --> 00:04:36,200
+getting 12 GB of VRAM and actually noticeably less performance.
+
+54
+00:04:36,200 --> 00:04:42,280
+Since my last buying guide, I've actually retested the 970 up against the 5070 in a
+
+55
+00:04:42,280 --> 00:04:48,160
+bunch of tests at 1440p, both native resolution and with upscaling at both maximum graphic
+
+56
+00:04:48,160 --> 00:04:52,880
+settings with ray tracing as well as reduced settings without ray tracing in the latest
+
+57
+00:04:52,880 --> 00:04:56,240
+games and popular games of 2025 and 2026.
+
+58
+00:04:56,240 --> 00:05:01,560
+I've actually found that AMD's 970 has expanded its lead compared to what I saw in launch
+
+59
+00:05:01,560 --> 00:05:04,820
+reviews. I had it at a 16%
+
+60
+00:05:05,040 --> 00:05:11,560
+geomean advantage over the 5070 in my testing, and that's for a lower price and with
+
+61
+00:05:11,560 --> 00:05:19,260
+more VRAM. So, that's why I'm saying that the 970 is the best value choice for a
+
+62
+00:05:19,480 --> 00:05:24,960
+very high performance 1440p build while still focused on value.
+
+63
+00:05:24,960 --> 00:05:28,840
+Now, that being said, I think the 5070 still performs admirably.
+
+64
+00:05:28,840 --> 00:05:33,640
+There were a few cases where you saw the 970 get a blowout win because the 5070 was
+
+65
+00:05:33,640 --> 00:05:37,600
+running out of VRAM. So, you will have to manage the VRAM situation a little more closely
+
+66
+00:05:37,600 --> 00:05:42,880
+on the 5070, but honestly, it's not that big of a headache and most games at 1440p,
+
+67
+00:05:42,880 --> 00:05:47,280
+especially if you're using DLSS, won't be going over the 12 GB.
+
+68
+00:05:47,280 --> 00:05:50,840
+However, some games do, it's a little bit more of a headache and it's just something
+
+69
+00:05:50,840 --> 00:05:52,400
+to keep your eye on with longevity.
+
+70
+00:05:52,400 --> 00:05:56,640
+It also has less overall performance, but like I said, better like frame generation
+
+71
+00:05:56,640 --> 00:06:02,080
+feature set. Um it's better at path tracing, although it's a little borderline for path
+
+72
+00:06:02,080 --> 00:06:06,840
+tracing. It's not unusable. So, in other words, I'm not saying don't buy a 5070.
+
+73
+00:06:06,840 --> 00:06:14,000
+I'm just saying the 9070 does offer a very attractive price point for its VRAM
+
+74
+00:06:14,000 --> 00:06:18,200
+capacity and performance in the current market and it overall gets my recommendation
+
+75
+00:06:18,200 --> 00:06:25,280
+for best value. Now, let's look both up and down in terms of where your budget is at.
+
+76
+00:06:25,280 --> 00:06:32,560
+So, beyond this price point from AMD, you could go into the 9070 XT and
+
+77
+00:06:32,560 --> 00:06:38,640
+I've actually tested those out again recently and there's not a huge performance gap
+
+78
+00:06:38,640 --> 00:06:43,720
+between the two. TechPowerUp has a 12% lead for the 9070 XT.
+
+79
+00:06:43,720 --> 00:06:49,080
+In my most recent testing at 1440p resolution, I actually had it as a little less than
+
+80
+00:06:49,080 --> 00:06:55,800
+10% at 1440p. I think Hardware Unboxed's latest testing I think had a 10% lead.
+
+81
+00:06:55,800 --> 00:06:59,760
+So, it can depend on the exact games you're testing and the resolutions.
+
+82
+00:06:59,760 --> 00:07:04,240
+At 4K resolution, I think it does expand to more like a 12% lead.
+
+83
+00:07:04,240 --> 00:07:10,200
+But, I think a lot of games are still on 1440p or upscaling when using 4K, in which
+
+84
+00:07:10,200 --> 00:07:16,080
+case you're getting less than a 10% or about a 10% performance jump to get the XT version.
+
+85
+00:07:16,080 --> 00:07:22,240
+But, if we look at pricing, the 9070 XT does jump pretty noticeably in pricing.
+
+86
+00:07:22,240 --> 00:07:29,440
+You're jumping up to $690 or about $700 or even higher for most models on that.
+
+87
+00:07:29,440 --> 00:07:33,300
+So, 690 versus 580.
+
+88
+00:07:33,520 --> 00:07:40,060
+So, you're spending about 19% more money for about 10% more performance.
+
+89
+00:07:40,080 --> 00:07:45,440
+So, that's where I'm still thinking from a value proposition, the 9070 gets you a similar
+
+90
+00:07:45,440 --> 00:07:50,920
+experience uh to the 9070 XT for over a $100 discount.
+
+91
+00:07:50,920 --> 00:07:53,760
+Uh it's not a meaningfully different experience.
+
+92
+00:07:53,760 --> 00:07:58,480
+Uh so, that's why I'd currently recommend the 9070 overspending the additional money
+
+93
+00:07:58,480 --> 00:08:05,800
+on the 9070 XT. If you want to spend more money than um this $580 9070,
+
+94
+00:08:05,800 --> 00:08:10,600
+I think that would be better spent going all the way up to the 5070 TI.
+
+95
+00:08:10,600 --> 00:08:16,680
+Uh for one thing, uh it's getting you a a better deal on the 5070 TI than we've had
+
+96
+00:08:16,680 --> 00:08:21,460
+for a long time. Now, there was a time where you could get them for $750.
+
+97
+00:08:21,480 --> 00:08:28,160
+They did sit at their MSRP for at least several months in 2025.
+
+98
+00:08:28,160 --> 00:08:35,479
+However, for pretty much all of 2026, they've been sitting at around $1,000 plus
+
+99
+00:08:35,479 --> 00:08:38,080
+and only occasionally dipping below that.
+
+100
+00:08:38,080 --> 00:08:40,280
+Well, this is one of those occasions.
+
+101
+00:08:40,280 --> 00:08:44,960
+Uh there's currently an $860 5070 TI in stock.
+
+102
+00:08:44,960 --> 00:08:50,920
+And so, while that's still not getting you a massive overall performance boost uh over
+
+103
+00:08:50,920 --> 00:08:55,640
+the 9070 baseline, TechPowerUp has it about 17% faster.
+
+104
+00:08:55,640 --> 00:09:01,120
+That's similar to what I see in my testing and that kind of 15 to 20% faster range.
+
+105
+00:09:01,120 --> 00:09:04,380
+Uh the main difference is that the 5070 TI
+
+106
+00:09:04,400 --> 00:09:08,880
+uh is getting you back into that Nvidia ecosystem with the better frame pacing on its
+
+107
+00:09:08,880 --> 00:09:13,520
+frame generation. There's also better uh multiple options and dynamic frame generation
+
+108
+00:09:13,520 --> 00:09:19,200
+modes. And also, the 5070 TI is good enough at path tracing at 1440p that I think it's
+
+109
+00:09:19,200 --> 00:09:22,360
+actually a very usable experience.
+
+110
+00:09:22,360 --> 00:09:29,040
+Um and so, you're kind of starting to get into a new class of experiences now available.
+
+111
+00:09:29,040 --> 00:09:34,760
+Uh whereas I felt like with the 9070 XT, it's pretty much a lot like a 9070, not really
+
+112
+00:09:34,760 --> 00:09:37,180
+opening up a lot of new opportunities.
+
+113
+00:09:37,240 --> 00:09:43,480
+So the 5070 Ti isn't great value still as in terms of just performance per dollar at
+
+114
+00:09:43,480 --> 00:09:44,980
+$860
+
+115
+00:09:45,240 --> 00:09:52,560
+versus the $580 price point. You're spending 48% more money to
+
+116
+00:09:52,560 --> 00:09:56,360
+not get anywhere near a 48% performance improvement.
+
+117
+00:09:56,360 --> 00:10:03,540
+Again, that's why I said the 9070 is the best value option for a high-end 1440p build.
+
+118
+00:10:03,640 --> 00:10:08,180
+But if you want to go to like an enthusiast tier product,
+
+119
+00:10:08,640 --> 00:10:13,280
+you know, if you actually are interested in things like path tracing and you want to
+
+120
+00:10:13,280 --> 00:10:19,040
+try out the Nvidia feature set overall, this is a better deal than we usually get recently
+
+121
+00:10:19,040 --> 00:10:23,920
+on a 5070 Ti and it does open up those experiences and I think some people would be
+
+122
+00:10:23,920 --> 00:10:28,760
+willing to throw that additional money at the build to get that.
+
+123
+00:10:28,760 --> 00:10:33,900
+So it's certainly not as good of a value performance per dollar as the 9070,
+
+124
+00:10:34,120 --> 00:10:36,600
+but it does open up some of those new opportunities.
+
+125
+00:10:36,600 --> 00:10:42,280
+So I think it's worth considering and specifically as far as high-end GPUs go, it's
+
+126
+00:10:42,280 --> 00:10:44,600
+the most expensive one that I think makes any sense.
+
+127
+00:10:44,600 --> 00:10:49,060
+Cuz if we go past the 5070 Ti, we
+
+128
+00:10:49,200 --> 00:10:53,380
+go up to cards like the 5080 which are nearly $1,300
+
+129
+00:10:53,680 --> 00:10:58,120
+and then the 5090 is coming in at $4,000.
+
+130
+00:10:58,120 --> 00:11:03,080
+So I mean the 5090 is an amazing 4K GPU if you have $4,000 to spend on it and that's
+
+131
+00:11:03,080 --> 00:11:05,520
+something you can reasonably do financially, cool.
+
+132
+00:11:05,520 --> 00:11:09,080
+Do that. It's the ultimate extreme performance GPU.
+
+133
+00:11:09,080 --> 00:11:13,940
+I think you'll be very happy with it, but I think that's just out of most people's consideration.
+
+134
+00:11:14,120 --> 00:11:19,520
+So for most people the 5070 Ti at its current slightly discounted at least compared
+
+135
+00:11:19,520 --> 00:11:24,440
+to normal price is the best option because the 5080 still only has 16 GB of VRAM.
+
+136
+00:11:24,440 --> 00:11:29,660
+It does not offer any additional features compared to 5070 Ti and at $1,260
+
+137
+00:11:30,400 --> 00:11:32,460
+uh $860,
+
+138
+00:11:33,080 --> 00:11:40,200
+Um you're spending 47% more money to get about 15% more performance cuz it
+
+139
+00:11:40,200 --> 00:11:45,920
+really is only about 15% more performance, no additional features for gaming, uh and
+
+140
+00:11:45,920 --> 00:11:51,760
+no more VRAM. So, uh that's where the high-end Nvidia cards really top out in terms
+
+141
+00:11:51,760 --> 00:11:56,120
+of it's actually worth spending a potentially worth spending the money on them.
+
+142
+00:11:56,120 --> 00:12:04,260
+So, summary so far for high-end 1440p gaming with the best value, RX 970 at $580.
+
+143
+00:12:04,560 --> 00:12:11,680
+Uh for enthusiast level 1440p gaming, um the uh 570 Ti is going
+
+144
+00:12:11,680 --> 00:12:15,280
+to be about where value starts to get really, really diminishing.
+
+145
+00:12:15,280 --> 00:12:20,960
+So, now let's go into those uh justifications for the um if if you don't have the budget
+
+146
+00:12:20,960 --> 00:12:29,020
+to go with the $580 card, uh why did I suggest the RX 960 XT 16GB at $420?
+
+147
+00:12:29,520 --> 00:12:36,800
+Um I don't love this card at $420 and like compared to the um the $580
+
+148
+00:12:36,800 --> 00:12:38,300
+970,
+
+149
+00:12:38,360 --> 00:12:41,040
+it's actually better performance per dollar.
+
+150
+00:12:41,040 --> 00:12:47,700
+You're getting more performance per dollar by getting the $580 970 compared to the $420
+
+151
+00:12:47,720 --> 00:12:53,720
+960 XT cuz you're spending 38% more money uh for what actually comes out to be about
+
+152
+00:12:53,720 --> 00:13:02,020
+50% more performance. Um if you look at the 960 XT 16GB up against the 970,
+
+153
+00:13:02,640 --> 00:13:07,080
+it is about a 50% performance jump to get that 970.
+
+154
+00:13:07,080 --> 00:13:14,040
+And like I said, at 38% more money, the 570 uh sorry, the 970, excuse me, is offering
+
+155
+00:13:14,040 --> 00:13:16,520
+actually better performance per dollar.
+
+156
+00:13:16,520 --> 00:13:23,440
+Uh same amount of VRAM. Uh but if you just don't have the budget to go to the $580 card,
+
+157
+00:13:23,440 --> 00:13:29,640
+that's why we're now considering the 960 XT 16GB simply because it still offers enough
+
+158
+00:13:29,640 --> 00:13:35,880
+performance at 1440p and 1080p to be a very good experience.
+
+159
+00:13:35,880 --> 00:13:41,280
+You'll just more more frequently have to turn things down from the maximum graphic settings
+
+160
+00:13:41,280 --> 00:13:45,840
+or use a little more aggressive upscaling or use upscaling a little more frequently.
+
+161
+00:13:45,840 --> 00:13:49,700
+But it's still overall very good experience
+
+162
+00:13:50,240 --> 00:13:56,400
+on a 1440p or 1080p display and with its 16 GB of VRAM you're not having to babysit
+
+163
+00:13:56,400 --> 00:14:02,680
+the graphic settings um compared to the 8 GB cards, which are really what you'll get
+
+164
+00:14:02,680 --> 00:14:04,880
+if you go any lower in price.
+
+165
+00:14:04,880 --> 00:14:08,520
+If we look at the current market, that's kind of the problem.
+
+166
+00:14:08,520 --> 00:14:15,640
+So the 9060XT 16 GB, like I said, comes in at $420 plus, but if we go with the
+
+167
+00:14:15,640 --> 00:14:22,160
+8 GB version, you only drop to $360 and some of them are even closing in on $400.
+
+168
+00:14:22,160 --> 00:14:26,440
+So if you save just a little bit more money, you cut your VRAM in half and there are
+
+169
+00:14:26,440 --> 00:14:30,920
+a lot of games where you're having to babysit your VRAM on 8 GB cards and it's just
+
+170
+00:14:30,920 --> 00:14:33,320
+getting more and more and more frequent.
+
+171
+00:14:33,320 --> 00:14:39,080
+You can still do it, but it's annoying to already be kind of outdated when you build
+
+172
+00:14:39,080 --> 00:14:42,240
+your new PC or buy your new GPU upgrade.
+
+173
+00:14:42,240 --> 00:14:47,839
+Those of you who are more focused on e-sports titles rather than AAA single player games
+
+174
+00:14:47,839 --> 00:14:51,280
+though will have less of an issue on the 8 GB cards.
+
+175
+00:14:51,280 --> 00:14:56,000
+So that's something to factor into your decision making and the Nvidia competition is
+
+176
+00:14:56,000 --> 00:15:04,320
+just terribly priced. The 5060TI 16 GB is a bit faster than the 9060 XT 16 GB
+
+177
+00:15:04,320 --> 00:15:08,460
+and it has the better Nvidia feature set, but it's coming in at $555,
+
+178
+00:15:08,480 --> 00:15:16,339
+so it's basically the same price as the 9070 and the 9070 crushes the 5060TI 16 GB.
+
+179
+00:15:16,360 --> 00:15:21,140
+So that's where that comes in um recommendation-wise.
+
+180
+00:15:21,520 --> 00:15:29,520
+Now the other option though is to spend even less and drop to the 5060 Ti 8 GB.
+
+181
+00:15:29,520 --> 00:15:32,640
+Um and that's coming in at $370 plus.
+
+182
+00:15:32,640 --> 00:15:39,680
+Because it's so close in price to the 960 XT 8 GB, between the two 8 GB cards, the 5060
+
+183
+00:15:39,680 --> 00:15:43,560
+is a slightly faster card, gets you the Nvidia feature set.
+
+184
+00:15:43,560 --> 00:15:50,920
+Uh so, between the two, I would recommend uh the 5060 Ti um 8 GB over the 960
+
+185
+00:15:50,920 --> 00:15:57,560
+XT 8 GB. Although the 960 XT 8 GB does give you of of the full 16 PCIe lanes, so when
+
+186
+00:15:57,560 --> 00:15:59,960
+you're spilling over VRAM, that can help.
+
+187
+00:15:59,960 --> 00:16:05,000
+I would just say uh stay in your VRAM capacity on the 5060 Ti 8 GB and you'll get a
+
+188
+00:16:05,000 --> 00:16:08,040
+slightly faster card with a slightly better feature set.
+
+189
+00:16:08,040 --> 00:16:11,220
+Uh that's available, like I said, at $370
+
+190
+00:16:11,360 --> 00:16:18,400
+right now. Um and so, if you have to drop below $400, this is probably the best
+
+191
+00:16:18,400 --> 00:16:23,360
+option. Now, why is this the best option below $400 in the new market?
+
+192
+00:16:23,360 --> 00:16:28,320
+Uh well, because if you drop below this to like the 5060 non-Ti, it doesn't save you
+
+193
+00:16:28,320 --> 00:16:33,520
+very much money. It's $340 instead of $370, and it's noticeably faster.
+
+194
+00:16:33,520 --> 00:16:38,900
+So, the 5060 Ti 8 GB is a better deal than the 5060 non-Ti.
+
+195
+00:16:39,080 --> 00:16:40,860
+And then the 5050
+
+196
+00:16:40,880 --> 00:16:45,720
+is still almost $300, and it's just not very fast.
+
+197
+00:16:45,720 --> 00:16:50,480
+Um if we look at the relative performance here uh on these kinds of cards, if you look
+
+198
+00:16:50,480 --> 00:16:52,180
+at the 5050
+
+199
+00:16:52,440 --> 00:16:59,560
+uh compared to these other options, uh the 5060 uh Ti 8 GB is almost 50%
+
+200
+00:16:59,560 --> 00:17:06,640
+faster than that 5050, and the 5050 is um not even saving you $100 to drop down to that.
+
+201
+00:17:06,640 --> 00:17:12,959
+So, I mean, uh I don't really recommend the 5050, and then the 5060 non-Ti, compared
+
+202
+00:17:12,959 --> 00:17:19,959
+to the 5060 Ti 8 GB, um the 5060 Ti 8 GB is about 15% faster, but it's not that much
+
+203
+00:17:19,959 --> 00:17:23,720
+more money to get it. So, I I do think that that's still worth it.
+
+204
+00:17:23,720 --> 00:17:27,920
+Uh, if you're having to buy in the new market, because my honest answer for if you're
+
+205
+00:17:27,920 --> 00:17:33,840
+having to spend less than $400 is that while this video is focused on the new market,
+
+206
+00:17:33,840 --> 00:17:39,960
+I do think that starting to look into your local used market or even buying online from
+
+207
+00:17:39,960 --> 00:17:46,560
+uh, various online used markets, uh, you can sometimes get cards like the 3080 10 GB
+
+208
+00:17:46,560 --> 00:17:52,200
+or sometimes even find the 12 GB versions, uh, which are less common but do exist uh,
+
+209
+00:17:52,200 --> 00:17:55,760
+for a little over $300 on a used 3080.
+
+210
+00:17:55,760 --> 00:17:59,320
+And while you're buying a card that's pretty old at this point, uh, if you're having
+
+211
+00:17:59,320 --> 00:18:04,800
+to buy around $300, it's getting you more performance and more VRAMs, so you wouldn't
+
+212
+00:18:04,800 --> 00:18:07,840
+be having to struggle with those 8 GB cards.
+
+213
+00:18:07,840 --> 00:18:12,220
+So, if you see like a card like a 5050 coming in at nearly $300,
+
+214
+00:18:12,320 --> 00:18:17,000
+and then you compare it to a 3080 in terms of overall performance, if we set set that
+
+215
+00:18:17,000 --> 00:18:22,840
+5050 as the baseline, uh, and compare it to a 3080, there's a pretty big performance
+
+216
+00:18:22,840 --> 00:18:30,040
+gap. The 3080, uh, is actually faster than the 5060 Ti uh, uh, 8 and 16 GB versions.
+
+217
+00:18:30,040 --> 00:18:33,760
+It's 65% faster than an RTX 5050.
+
+218
+00:18:33,760 --> 00:18:37,880
+Now, it doesn't give you Nvidia's frame generation, although you could still use AMD's
+
+219
+00:18:37,880 --> 00:18:42,080
+frame generation on the um, uh, uh, Nvidia GPUs.
+
+220
+00:18:42,080 --> 00:18:45,280
+It does still give you access to the newer upscaling models.
+
+221
+00:18:45,280 --> 00:18:48,920
+We take a bit more of a performance hit on the 30 series cards compared to the 50 series
+
+222
+00:18:48,920 --> 00:18:55,080
+cards, but still with this much performance advantage already, uh, having to uh, do
+
+223
+00:18:55,080 --> 00:18:58,520
+less babysitting of VRAM, I think can be worth it.
+
+224
+00:18:58,520 --> 00:19:02,120
+Although, keep in mind in the used market, you are dealing with things like potential
+
+225
+00:19:02,120 --> 00:19:06,320
+scams, out being out of warranty, all those kinds of things.
+
+226
+00:19:06,320 --> 00:19:09,600
+So, that's why my videos generally focus on the new market.
+
+227
+00:19:09,600 --> 00:19:16,200
+Um, but if you're going below $400 in uh, in uh, the current GPU landscape, you're really
+
+228
+00:19:16,200 --> 00:19:19,760
+kind of in a hard place, all right?
+
+229
+00:19:19,760 --> 00:19:24,680
+So, I think I've backed up all of the recommendations I made in this video.
+
+230
+00:19:24,680 --> 00:19:28,320
+Hopefully, you found those recommendations useful.
+
+231
+00:19:28,320 --> 00:19:33,840
+And as always, I want to remind you that if you're happy with your current GPU performance
+
+232
+00:19:33,840 --> 00:19:38,680
+or if upgrading your GPU isn't getting you a significant performance jump, like at least
+
+233
+00:19:38,680 --> 00:19:43,880
+a 50% jump, you might want to consider just hanging on to what you already have.
+
+234
+00:19:43,880 --> 00:19:49,240
+Although, if you're waiting for prices to go down, like I said, the current rumors and
+
+235
+00:19:49,240 --> 00:19:54,440
+forecasts from analysts are not for prices to go down anytime soon, for them probably
+
+236
+00:19:54,440 --> 00:19:59,760
+to actually continue to increase throughout at least the rest of this year, if not even
+
+237
+00:19:59,760 --> 00:20:01,920
+the following year or two as well.
+
+238
+00:20:01,920 --> 00:20:05,080
+Although, nobody can actually for sure predict the future.
+
+239
+00:20:05,080 --> 00:20:09,400
+Who knows? Maybe the whole AI thing goes bust and suddenly everything's discounted.
+
+240
+00:20:09,400 --> 00:20:13,680
+But, we can't know for sure that that will happen, and current analysts are predicting
+
+241
+00:20:13,680 --> 00:20:19,520
+prices on anything with RAM in it to go up, not down, over the next year or two.
+
+242
+00:20:19,520 --> 00:20:23,080
+All right, hopefully guys found the video useful and or interesting.
+
+243
+00:20:23,080 --> 00:20:27,640
+Don't forget to check out that awesome deal on a Proton VPN down below, and I hope all
+
+244
+00:20:27,640 --> 00:20:30,340
+of you have an excellent day.
+

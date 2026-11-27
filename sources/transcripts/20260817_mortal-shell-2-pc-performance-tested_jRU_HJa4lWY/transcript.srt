@@ -1,0 +1,1884 @@
+1
+00:00:00,000 --> 00:00:01,600
+All right, shaders are compiling.
+
+2
+00:00:01,600 --> 00:00:04,120
+Hopefully, that means we won't have a ton of stutters.
+
+3
+00:00:04,120 --> 00:00:09,560
+This is an Unreal Engine 5 game, but there's not a lot of information on what kind of
+
+4
+00:00:09,560 --> 00:00:12,240
+performance to expect from the game developer.
+
+5
+00:00:12,240 --> 00:00:16,360
+If I check their Steam page, there's a minimum system requirement.
+
+6
+00:00:16,360 --> 00:00:20,440
+There's no recommended, and even the minimum doesn't tell you what sort of performance
+
+7
+00:00:20,440 --> 00:00:26,320
+to expect from that. So, it does say the minimum GPU should be an RTX 2060 Super or
+
+8
+00:00:26,320 --> 00:00:31,960
+a Radeon RX 6600, but other than that and that the CPU should be at least a 10700K or
+
+9
+00:00:31,960 --> 00:00:36,360
+Ryzen 5 3600. It's like, what sort of performance will we getting from the minimum?
+
+10
+00:00:36,360 --> 00:00:38,720
+I don't know. Like I said, it's a UE5 game.
+
+11
+00:00:38,720 --> 00:00:40,520
+Now, I'm interested in this game.
+
+12
+00:00:40,520 --> 00:00:43,240
+I didn't really like the first one, only played it a little bit, and then I think I
+
+13
+00:00:43,240 --> 00:00:48,240
+refunded it. I like FromSoftware titles, but a lot of these Souls-like games don't really
+
+14
+00:00:48,240 --> 00:00:52,360
+grab me. Lies of P has been one of the only non-FromSoftware ones I actually ended up
+
+15
+00:00:52,360 --> 00:00:57,760
+really liking. Uh however, Mortal Shell 2 is coming out to really strong reviews out
+
+16
+00:00:57,760 --> 00:01:02,840
+of the gate with a lot of people saying it's up there with games like Lies of P as one
+
+17
+00:01:02,840 --> 00:01:06,800
+of the best non-FromSoftware Souls-like titles.
+
+18
+00:01:06,800 --> 00:01:11,920
+Uh looking like it's off to a decent start on Steam database for player counts.
+
+19
+00:01:11,920 --> 00:01:15,120
+Uh looks like it's still heading up in the first hour or so.
+
+20
+00:01:15,120 --> 00:01:20,040
+And this is despite the fact that the people playing today had to pay an extra $10 for
+
+21
+00:01:20,040 --> 00:01:25,600
+like early access kind of situation where it's $50 for the game, but if you want to
+
+22
+00:01:25,600 --> 00:01:30,880
+play uh before the 20th, uh you pay $60, which would as what I did cuz I'm sure I can
+
+23
+00:01:30,880 --> 00:01:34,880
+get at least the extra $10 out of making this video out of it content-wise, and the
+
+24
+00:01:34,880 --> 00:01:39,160
+content will perform better if I get it out there as early as possible.
+
+25
+00:01:39,160 --> 00:01:44,640
+But it is one of those uh pay for some advanced access type games, which it's kind of
+
+26
+00:01:44,640 --> 00:01:49,400
+annoying, but I guess I get why developers want to get as much money out of people as
+
+27
+00:01:49,400 --> 00:01:53,520
+possible. There is an open beta, though, which I haven't checked out yet cuz for performance
+
+28
+00:01:53,520 --> 00:01:57,840
+reasons, I've noticed sometimes beta test versions aren't the full release version of
+
+29
+00:01:57,840 --> 00:02:01,640
+the game. So, I did want to give it a fair shake here.
+
+30
+00:02:01,640 --> 00:02:06,880
+Now, since there's not much in the way of, like I said, recommended system requirements,
+
+31
+00:02:06,880 --> 00:02:12,120
+I'm going to go with a system that's slightly above their minimum requirement and is
+
+32
+00:02:12,120 --> 00:02:15,080
+pretty well in line with the Steam hardware survey.
+
+33
+00:02:15,080 --> 00:02:18,520
+So, like I'm going to use an RTX 3060 to start out.
+
+34
+00:02:18,520 --> 00:02:23,760
+Now, then we'll try some more advanced systems like a more modern mid-range system.
+
+35
+00:02:23,760 --> 00:02:28,959
+This is more like somebody built the lower mid-range PC 5 years ago and is still using
+
+36
+00:02:28,959 --> 00:02:33,040
+it, which I think it as you can see here is pretty typical of the Steam hardware survey.
+
+37
+00:02:33,040 --> 00:02:38,120
+And I'll go with the CPU that's a bit above what their minimum requirement is.
+
+38
+00:02:38,120 --> 00:02:40,600
+Their minimum is Ryzen 5 3600.
+
+39
+00:02:40,600 --> 00:02:45,800
+I'm going to go with a Ryzen 5 5600X, which is one generation newer.
+
+40
+00:02:45,800 --> 00:02:50,840
+Um and so, that's a good simulation, like I said, of somebody built a mid-range PC 5
+
+41
+00:02:50,840 --> 00:02:54,360
+years ago and is still using it trying to play this game.
+
+42
+00:02:54,360 --> 00:02:56,720
+Looks like it's starting with a pre-rendered cinematic.
+
+43
+00:02:56,720 --> 00:03:00,680
+So, I'm not going to judge the performance off that, but some UE5 games get bad frame
+
+44
+00:03:00,680 --> 00:03:06,720
+pacing on the pre-rendered video and this looks like to be a pretty stable 60 FPS.
+
+45
+00:03:06,720 --> 00:03:11,880
+So, seems like they at least got the pre-rendered video correct at least on my setup
+
+46
+00:03:11,880 --> 00:03:16,320
+here unlike actually a surprising number of games.
+
+47
+00:03:16,320 --> 00:03:20,040
+I'll mention this option because I think it might affect performance that there's two
+
+48
+00:03:20,040 --> 00:03:22,560
+camera styles, action and immersive.
+
+49
+00:03:22,560 --> 00:03:26,800
+Looks like immersive was the default, but action pulls the camera back to provide greater
+
+50
+00:03:26,800 --> 00:03:28,920
+awareness during exploration and combat.
+
+51
+00:03:28,920 --> 00:03:32,360
+Uh pulling the camera back can sometimes increase performance demand.
+
+52
+00:03:32,360 --> 00:03:33,440
+So, I think I'm going to do that.
+
+53
+00:03:33,440 --> 00:03:37,920
+Plus, if it gives me better awareness during exploration and combat, that sounds like
+
+54
+00:03:37,920 --> 00:03:41,400
+the way to go for what could be a difficult game.
+
+55
+00:03:41,400 --> 00:03:46,200
+I'd like to start judging games initially based on their default out of the box settings.
+
+56
+00:03:46,200 --> 00:03:50,480
+Now, I've set this to a 1080p display given that we're testing out the older mid-range
+
+57
+00:03:50,480 --> 00:03:55,880
+system with the RTX 3060. And the out-of-the-box experience the game defaulted to for
+
+58
+00:03:55,880 --> 00:04:01,620
+somebody who just starts playing the game and doesn't adjust settings was balanced DLSS
+
+59
+00:04:01,840 --> 00:04:06,520
+with Vsync turned on. Now, I'm going to turn that off, which means you may see screen
+
+60
+00:04:06,520 --> 00:04:11,920
+tearing and motion jitter artifacts because I'm capturing on a second PC through HDMI
+
+61
+00:04:11,920 --> 00:04:18,040
+capture 60 FPS capture and if our footage is not linked to exactly 60 FPS, that can
+
+62
+00:04:18,040 --> 00:04:22,040
+create motion jitter. So, make sure that you're judging smoothness by this frame time
+
+63
+00:04:22,040 --> 00:04:26,480
+graph where blips and stutters on the frame time graph are showing whether the game
+
+64
+00:04:26,480 --> 00:04:29,919
+play smooth or not, not the actual video feed that you're watching.
+
+65
+00:04:29,919 --> 00:04:33,960
+So, do be careful with that and it defaulted to a 60 FPS frame limit.
+
+66
+00:04:33,960 --> 00:04:38,560
+I'm going to go ahead and turn the frame limit off.
+
+67
+00:04:38,560 --> 00:04:42,960
+There we go, unlimited so we can measure the full performance that the game is able
+
+68
+00:04:42,960 --> 00:04:46,100
+to get. It looks like there is frame generation.
+
+69
+00:04:46,200 --> 00:04:53,480
+It looks like on it does support turning on FSR frame generation um on a
+
+70
+00:04:53,480 --> 00:04:59,960
+Nvidia GPU, but it looks like if I do that, it pushes me out of the DLSS upscaling pathway.
+
+71
+00:04:59,960 --> 00:05:04,919
+Now, I'm going to go ahead and leave frame generation off because I mean, that's just
+
+72
+00:05:04,919 --> 00:05:08,600
+my preference for how to play, but also we're trying to measure performance and frame
+
+73
+00:05:08,600 --> 00:05:13,240
+generation is really more of an optional motion smoothing technology, not a performance
+
+74
+00:05:13,240 --> 00:05:20,560
+technology. The quality settings defaulted to medium settings and um
+
+75
+00:05:20,560 --> 00:05:25,440
+looks like it defaults to chromatic aberration, film grain, lens flares on.
+
+76
+00:05:25,440 --> 00:05:27,600
+Although, it does default to motion blur off.
+
+77
+00:05:27,600 --> 00:05:30,160
+So, some people will be happy to see that.
+
+78
+00:05:30,160 --> 00:05:34,320
+I may at some point turn off chromatic aberration, film grain, but I do like to start
+
+79
+00:05:34,320 --> 00:05:37,720
+out by just playing exactly how things were defaulted to.
+
+80
+00:05:37,720 --> 00:05:43,440
+The only thing I changed were the 60 FPS lock stuff so we can fully monitor the performance
+
+81
+00:05:43,440 --> 00:05:45,480
+settings. So, we're going to apply that.
+
+82
+00:05:45,480 --> 00:05:50,880
+So, basically it defaults to medium settings uh with DLSS balanced.
+
+83
+00:05:50,880 --> 00:05:57,640
+Now, speaking of DLSS, I have the developer um DLSS overlay turned on, and it shows
+
+84
+00:05:57,640 --> 00:06:00,720
+that it's using DLSS preset K.
+
+85
+00:06:00,720 --> 00:06:03,280
+So, that is one of the transformer models.
+
+86
+00:06:03,280 --> 00:06:08,240
+So, it's not one of those new games that's shipping with the older versions uh of of
+
+87
+00:06:08,240 --> 00:06:13,160
+DLSS like pre-transformer model like we saw with Beast of Reincarnation, for example.
+
+88
+00:06:13,160 --> 00:06:16,040
+All right. So, I just got control of the camera.
+
+89
+00:06:16,040 --> 00:06:19,800
+There's a little bit of cutscene stuff at the beginning, panning around.
+
+90
+00:06:19,800 --> 00:06:25,800
+I'm getting actually nearly 100 FPS, and I was curious because on this kind of a system,
+
+91
+00:06:25,800 --> 00:06:31,240
+I'm using an older CPU as well as a GPU, which would be the kind of the limiting factor.
+
+92
+00:06:31,240 --> 00:06:36,400
+Looks like we're mostly GPU limited here, although the GPU can drop to around 90% usage
+
+93
+00:06:36,400 --> 00:06:42,320
+at times. We could be also nearing the limits of the uh CPU or underlying platform,
+
+94
+00:06:42,320 --> 00:06:44,240
+however you want to think about that as well.
+
+95
+00:06:44,240 --> 00:06:49,440
+Uh but, yeah. Out-of-the-box are defaulting to around 100 FPS at least in this opening
+
+96
+00:06:49,440 --> 00:06:55,640
+area. Although, keep in mind, this is using DLSS balanced on the medium graphics preset.
+
+97
+00:06:55,640 --> 00:06:59,640
+Um but, overall, if I'm looking for performance at out-of-the-box settings, things look
+
+98
+00:06:59,640 --> 00:07:03,840
+uh pretty solid at least in this initial waking up area.
+
+99
+00:07:03,840 --> 00:07:08,160
+Uh so, I'll play a little bit more, see if I I I'm imagining I might get into more demanding
+
+100
+00:07:08,160 --> 00:07:11,360
+areas. Although, there's already a lot of foliage and stuff, which can sometimes be
+
+101
+00:07:11,360 --> 00:07:15,000
+one of the more demanding uh performance things in games.
+
+102
+00:07:15,000 --> 00:07:17,320
+Well, I'm definitely not very far into the game.
+
+103
+00:07:17,320 --> 00:07:21,080
+I think this is actually a good place to talk about performance because I found an area
+
+104
+00:07:21,080 --> 00:07:24,919
+that has a lot more NPCs, and there's a fire and things like that.
+
+105
+00:07:24,919 --> 00:07:29,640
+But, I'm also not in combat, so I can kind of uh stop for a second, play with graphic
+
+106
+00:07:29,640 --> 00:07:37,280
+settings, and such. Uh so, also, like kind of kind of liking the creepy like [laughter]
+
+107
+00:07:37,280 --> 00:07:42,600
+weird bagpipe music uh around Not that I I the music, but like I like the uh the feel
+
+108
+00:07:42,600 --> 00:07:45,760
+they're going for here uh with this kind of a setting.
+
+109
+00:07:45,760 --> 00:07:49,000
+You're definitely kind of wondering what is happening here, why are they all in the
+
+110
+00:07:49,000 --> 00:07:51,440
+the robes with the flowers and kind of weirdness happening.
+
+111
+00:07:51,440 --> 00:07:56,200
+But the point is you can see performance here is a lot tougher than where we were earlier.
+
+112
+00:07:56,200 --> 00:08:00,000
+If I stand still, you can see I'm around like 89 FPS or so.
+
+113
+00:08:00,000 --> 00:08:07,560
+If I'm running around, it does dip to closer to 80, even into the 70s and such.
+
+114
+00:08:07,560 --> 00:08:12,760
+And you can see that the CPU cores can be worked a lot harder here as well.
+
+115
+00:08:12,760 --> 00:08:17,120
+A lot of times with Unreal Engine 5, you get a lot more NPCs on screen and it can stress
+
+116
+00:08:17,120 --> 00:08:22,000
+the CPU a bit. And you can see as I'm running around here, the GPU utilization does
+
+117
+00:08:22,000 --> 00:08:28,440
+drop below 90% a lot of the time, indicating that it's either a CPU limitation or some
+
+118
+00:08:28,440 --> 00:08:31,520
+other underlying system, like streaming in stuff, whatever.
+
+119
+00:08:31,520 --> 00:08:37,979
+Something that's not the GPUs fault, it's the underlying system,
+
+120
+00:08:38,560 --> 00:08:45,400
+CPU, RAM, storage, all that kind of stuff, PCIE bus, cash, somewhere in there, that's
+
+121
+00:08:45,400 --> 00:08:50,960
+the limiting factor. So it's looking like this Ryzen 5 5600X based system is going to
+
+122
+00:08:50,960 --> 00:08:58,760
+top out in areas with a lot more NPCs somewhere in that kind of 80-ish FPS range.
+
+123
+00:08:58,760 --> 00:09:01,400
+The average, by the way, is the middle FPS number.
+
+124
+00:09:01,400 --> 00:09:03,440
+The one on the far right is the 1% lows.
+
+125
+00:09:03,440 --> 00:09:07,680
+You can also see things can get a little bit stuttery when you're especially more system
+
+126
+00:09:07,680 --> 00:09:11,280
+limited and not um GPU limited.
+
+127
+00:09:11,280 --> 00:09:15,000
+GPU limited behavior tends to be a little bit smoother when you look at the frame time
+
+128
+00:09:15,000 --> 00:09:20,920
+graph and the 1% lows here. Now, because performance is still fairly good though, especially,
+
+129
+00:09:20,920 --> 00:09:25,080
+you know, regarding the hardware we have, I'm going to go ahead and adjust to native
+
+130
+00:09:25,080 --> 00:09:27,560
+resolution rather than be at the default settings.
+
+131
+00:09:27,560 --> 00:09:32,160
+Remember, defaulted to DLSS balanced, which by the way, again, if you look at this DLSS
+
+132
+00:09:32,160 --> 00:09:36,400
+overlay I've enabled right here, you can see the input resolution and then it's outputting
+
+133
+00:09:36,400 --> 00:09:42,240
+a 1080p image through DLSS. So, that was really at 630p internally being upscaled to
+
+134
+00:09:42,240 --> 00:09:49,240
+a 1080p output. Um what I'm going to do now is switch it to native 1080p, but still
+
+135
+00:09:49,240 --> 00:09:54,240
+using DLSS to do it, meaning it'll be DLAA, even though this game just calls it DLSS
+
+136
+00:09:54,240 --> 00:09:56,900
+native. That's effectively DLAA.
+
+137
+00:09:56,920 --> 00:10:01,640
+Uh so, you're just using DLSS algorithm for high-quality anti-aliasing, but this is
+
+138
+00:10:01,640 --> 00:10:06,000
+going to be a full native 1080p resolution for the GPU.
+
+139
+00:10:06,000 --> 00:10:09,960
+And if I do that, it's looking like at least standing still, we are around 60 FPS, and
+
+140
+00:10:09,960 --> 00:10:13,400
+here you can confirm cuz some games I've noticed have faked this.
+
+141
+00:10:13,400 --> 00:10:16,240
+They don't actually give you the resolution they say in the menu.
+
+142
+00:10:16,240 --> 00:10:23,560
+It is 1080p in to 1080p out. So, this is actually native 1080p here uh using
+
+143
+00:10:23,560 --> 00:10:28,800
+DLAA. And yeah, it's looking like we're averaging around 60 FPS when I'm standing still
+
+144
+00:10:28,800 --> 00:10:33,240
+here. As I run around, we can see it puts additional stress on the system.
+
+145
+00:10:33,240 --> 00:10:38,240
+And uh still hangs out close to 60, although we can see the 1% lows do drop actually
+
+146
+00:10:38,240 --> 00:10:41,960
+into the mid-30s, so it's not perfectly smooth.
+
+147
+00:10:41,960 --> 00:10:43,460
+Um
+
+148
+00:10:43,720 --> 00:10:46,480
+but like I said, this is a lot of NPCs on screen.
+
+149
+00:10:46,480 --> 00:10:48,960
+There's the fire, all of that.
+
+150
+00:10:48,960 --> 00:10:55,360
+Okay, so that's I think a good um approximation of what's going on on this kind of a
+
+151
+00:10:55,360 --> 00:11:00,760
+platform because I know I'm not super far in the game, uh but this for what tends to
+
+152
+00:11:00,760 --> 00:11:04,880
+stress Unreal Engine, I I think it's a pretty good test here with all these uh NPCs
+
+153
+00:11:04,880 --> 00:11:08,480
+and whatnot on the screen. So, I think this might be a good place to be testing out
+
+154
+00:11:08,480 --> 00:11:11,839
+some more uh PCs, other systems.
+
+155
+00:11:11,839 --> 00:11:15,600
+Okay, compiling shaders on the next system, but what did I choose?
+
+156
+00:11:15,600 --> 00:11:18,200
+Well, if we look back at the Steam Hardware Survey again, we already tested the most
+
+157
+00:11:18,200 --> 00:11:22,980
+popular GPU, which is the 3060, but the most popular current-generation
+
+158
+00:11:23,280 --> 00:11:29,040
+uh GPU is the RTX 5070. And right next to me, I actually have a PC I'm working on a
+
+159
+00:11:29,040 --> 00:11:34,280
+review for. It'll probably be published within the next few days, but uh, a bit of a
+
+160
+00:11:34,280 --> 00:11:36,480
+white background here, so flashbang warning.
+
+161
+00:11:36,480 --> 00:11:38,120
+Uh, this is the store page for it.
+
+162
+00:11:38,120 --> 00:11:41,080
+Now, uh, this has a 5070 in it.
+
+163
+00:11:41,080 --> 00:11:46,360
+It's kind of a small compact PC, not as small as like a Steam Machine, uh, but this
+
+164
+00:11:46,360 --> 00:11:50,120
+has a 5070 in it, so I'll be using this to run the test since I already have that set
+
+165
+00:11:50,120 --> 00:11:55,560
+up. And um, I have the version with 64 GB of RAM and a 2 TB SSD.
+
+166
+00:11:55,560 --> 00:11:59,120
+One thing I'll mention in the review is I think that it would make more sense to save
+
+167
+00:11:59,120 --> 00:12:04,520
+money in the current RAM and storage pricing economy to use 32 GB of system RAM and
+
+168
+00:12:04,520 --> 00:12:09,400
+1 TB SSD, but just mentioning why this is kind of a little overbuilt is that's the review
+
+169
+00:12:09,400 --> 00:12:13,800
+sample that was sent me. Interesting note on the CPU in this system is I think uh, to
+
+170
+00:12:13,800 --> 00:12:19,840
+preserve the size and power draw of the system, uh, they're using a mobile CPU, but
+
+171
+00:12:19,840 --> 00:12:26,920
+it's the uh, AMD Ryzen 9 9955 HX 3D, uh, which is the 16-core
+
+172
+00:12:26,920 --> 00:12:32,520
+32-thread X3D CPU. So, it's like the highest end mobile CPU you can get that's pretty
+
+173
+00:12:32,520 --> 00:12:38,360
+close in performance uh, to the desktop 9000 X3D based uh, CPU.
+
+174
+00:12:38,360 --> 00:12:43,160
+So, this is a much higher-end CPU-based platform, but kind of an interesting little
+
+175
+00:12:43,160 --> 00:12:46,640
+uh, mobile desktop hybrid kind of system.
+
+176
+00:12:46,640 --> 00:12:48,680
+So, that's what I'm testing out next.
+
+177
+00:12:48,680 --> 00:12:51,040
+Let's see if these shaders are Shaders are almost compiled.
+
+178
+00:12:51,040 --> 00:12:55,360
+They are going a lot faster since the CPU has compiled these shaders and this is a 16-core
+
+179
+00:12:55,360 --> 00:13:00,040
+32-thread uh, setup. All right, just popped in on the new system.
+
+180
+00:13:00,040 --> 00:13:01,200
+Let's go ahead and take a look.
+
+181
+00:13:01,200 --> 00:13:06,640
+So, what did it default to? And I did ask it to reset to default settings, and it has
+
+182
+00:13:06,640 --> 00:13:11,360
+defaulted once again to medium settings with DLSS balanced.
+
+183
+00:13:11,360 --> 00:13:16,040
+So, it's seeming like that might not be taking into account what sort of PC you have.
+
+184
+00:13:16,040 --> 00:13:19,680
+It might just be it always defaults to those settings.
+
+185
+00:13:19,680 --> 00:13:23,280
+Uh, not completely sure based on just testing out two PCs, but it certainly seems to
+
+186
+00:13:23,280 --> 00:13:28,760
+be the case. Uh, now I'm once again going to turn off Vsync and the frame rate limiter,
+
+187
+00:13:28,760 --> 00:13:31,840
+which means that you may see screen tearing, motion stutter, etc.
+
+188
+00:13:31,840 --> 00:13:34,800
+in the footage since we're capturing at 60 FPS.
+
+189
+00:13:34,800 --> 00:13:37,480
+Um frame generation is off here.
+
+190
+00:13:37,480 --> 00:13:43,560
+Like I said, medium settings and all that um are the uh defaults here.
+
+191
+00:13:43,560 --> 00:13:46,840
+Now, one thing I want to look at is uh resolution.
+
+192
+00:13:46,840 --> 00:13:52,440
+So, this is on a 4K setup, which might be a bit much, but then again, uh we're medium
+
+193
+00:13:52,440 --> 00:13:59,600
+settings DLSS balanced. So, uh let's play this for for a minute and see how that goes.
+
+194
+00:13:59,600 --> 00:14:04,400
+Whoa, I had inverted camera controls and it did not uh carry that over with my with
+
+195
+00:14:04,400 --> 00:14:06,760
+my cloud save. So, let me fix that.
+
+196
+00:14:06,760 --> 00:14:08,880
+Okay, back to inverted camera controls.
+
+197
+00:14:08,880 --> 00:14:14,160
+All right. So, again, this is just medium settings DLSS balanced, but with a 4K output.
+
+198
+00:14:14,160 --> 00:14:19,640
+So, significantly heavier workload here, but we're on the higher-end PC with the 5070
+
+199
+00:14:19,640 --> 00:14:24,360
+and the mobile X3D uh based CPU.
+
+200
+00:14:24,360 --> 00:14:28,400
+Um And we can also just out of interest since I'm working on the review, take a look
+
+201
+00:14:28,400 --> 00:14:33,320
+at like uh you know, temperatures, all that on on the system and fan noise doesn't sound
+
+202
+00:14:33,320 --> 00:14:35,120
+too too loud or anything either.
+
+203
+00:14:35,120 --> 00:14:38,800
+And we notice that this area wasn't as demanding as when we get down there to that bonfire
+
+204
+00:14:38,800 --> 00:14:41,120
+type area. So, I'm going to get down there.
+
+205
+00:14:41,120 --> 00:14:45,120
+Doesn't take long to get it and I'll I kind of sprint on the way so we can look at how
+
+206
+00:14:45,120 --> 00:14:46,960
+things stream in and everything.
+
+207
+00:14:46,960 --> 00:14:50,600
+But yeah, it's looking like we're averaging nearly 100 FPS.
+
+208
+00:14:50,600 --> 00:14:55,800
+Okay, now running around this bonfire area, things certainly are more demanding here.
+
+209
+00:14:55,800 --> 00:15:01,720
+So, this is more demanding, uh but we're kind of looking like in the mid-80s or so on
+
+210
+00:15:01,720 --> 00:15:06,560
+that. And here, it's looking like we're still more GPU limited uh with the GPU usage
+
+211
+00:15:06,560 --> 00:15:11,540
+staying around uh 98%. I saw it briefly dip to 96%.
+
+212
+00:15:11,800 --> 00:15:17,520
+Uh but that seems to be um yeah, a a few flashes where it's probably streaming something
+
+213
+00:15:17,520 --> 00:15:23,960
+in and it drops uh a little bit under the 98%, but uh overall, looking like yeah, kind
+
+214
+00:15:23,960 --> 00:15:25,880
+of averaging around 92 FPS here.
+
+215
+00:15:25,880 --> 00:15:31,600
+1% lows can dip into the 50s, but this does seem like a good kind of stress test area
+
+216
+00:15:31,600 --> 00:15:33,360
+for doing some of the testing.
+
+217
+00:15:33,360 --> 00:15:37,160
+So, with that in mind, I think it's going to make sense to test out a few other things.
+
+218
+00:15:37,160 --> 00:15:43,280
+One thing is just if I wanted to be playing a little bit higher graphic settings, I
+
+219
+00:15:43,280 --> 00:15:47,240
+think would make sense. But before we adjust graphic settings, we're all restart the
+
+220
+00:15:47,240 --> 00:15:51,060
+game. I think I want to check out
+
+221
+00:15:51,360 --> 00:15:55,840
+just different resolutions cuz on a 5070, I think a lot of people would be playing at
+
+222
+00:15:55,840 --> 00:15:59,760
+1440p and not 720p. Here Here we go.
+
+223
+00:15:59,760 --> 00:16:01,940
+So, let's set it to 1440p.
+
+224
+00:16:02,080 --> 00:16:04,300
+This is DLSS
+
+225
+00:16:04,720 --> 00:16:06,120
+looks like it went down to performance mode.
+
+226
+00:16:06,120 --> 00:16:07,120
+That might have been my mistake.
+
+227
+00:16:07,120 --> 00:16:11,080
+Okay, so 1440p DLSS balanced medium settings.
+
+228
+00:16:11,080 --> 00:16:15,560
+My guess is we'll start to see more of the CPU limitation here, but perhaps not.
+
+229
+00:16:15,560 --> 00:16:18,280
+Yeah, looks like this CPU is way more capable.
+
+230
+00:16:18,280 --> 00:16:22,540
+We're up here around 140 FPS with
+
+231
+00:16:22,720 --> 00:16:28,720
+still 97% GPU utilization. So, things looking pretty solid here.
+
+232
+00:16:28,720 --> 00:16:32,160
+1% low is a lot better now as well.
+
+233
+00:16:32,160 --> 00:16:35,920
+So, yeah, looks like if you wanted to be pretty performant on this type of a system,
+
+234
+00:16:35,920 --> 00:16:40,600
+can absolutely do that. But I think we have the headroom to push graphic settings on
+
+235
+00:16:40,600 --> 00:16:42,520
+this style of game that I'd play with a controller.
+
+236
+00:16:42,520 --> 00:16:46,280
+Like I'm fine I don't need 140 FPS necessarily.
+
+237
+00:16:46,280 --> 00:16:48,240
+I could push graphic settings a bit.
+
+238
+00:16:48,240 --> 00:16:50,560
+Or we could turn off the resolution scaling.
+
+239
+00:16:50,560 --> 00:16:54,640
+So, let's go up to native resolution before we adjust the other graphic settings.
+
+240
+00:16:54,640 --> 00:16:56,540
+Keep it at 1440p.
+
+241
+00:16:56,760 --> 00:16:59,300
+Let's go with
+
+242
+00:16:59,360 --> 00:17:05,980
+DLSS at the native. So, this is a native 1440p medium settings.
+
+243
+00:17:06,800 --> 00:17:10,860
+Let's see how that goes. Resetting the averages and all that.
+
+244
+00:17:11,839 --> 00:17:16,880
+Looks like we are yeah, around 90 FPS or so.
+
+245
+00:17:16,880 --> 00:17:20,280
+Native 1440p, but it is only the medium settings.
+
+246
+00:17:20,280 --> 00:17:25,800
+Now, in most Unreal Engine 5 games, I've noticed that the high graphic settings tend
+
+247
+00:17:25,800 --> 00:17:33,040
+to be kind of the sweet spot between uh completely overdone maximum settings and um
+
+248
+00:17:33,040 --> 00:17:35,720
+the uh you know, lower settings where you lose some resolution.
+
+249
+00:17:35,720 --> 00:17:39,080
+It looks like hardware ray tracing is also available, but currently turned off.
+
+250
+00:17:39,080 --> 00:17:42,840
+So, let's go up to the high settings at native.
+
+251
+00:17:42,840 --> 00:17:47,680
+I'll apply this, but I'm also going to restart the game just to be uh you know, thorough
+
+252
+00:17:47,680 --> 00:17:51,000
+cuz some games need a a restart to fully apply things.
+
+253
+00:17:51,000 --> 00:17:57,840
+All right. So, full restart on the game, 1440p native, DLAA, and with uh high settings,
+
+254
+00:17:57,840 --> 00:18:00,320
+but hardware ray tracing is not turned on.
+
+255
+00:18:00,320 --> 00:18:05,080
+That is set to off. We'll start this uh run down to the bonfire again.
+
+256
+00:18:05,080 --> 00:18:11,000
+Looks like sprinting down uh we're at like 90-something FPS range, although the frame
+
+257
+00:18:11,000 --> 00:18:14,320
+time graph doesn't look amazing while we're sprint sprinting down here.
+
+258
+00:18:14,320 --> 00:18:17,380
+So, uh that's interesting.
+
+259
+00:18:17,600 --> 00:18:19,520
+Maybe if I if I stand still it's a little better.
+
+260
+00:18:19,520 --> 00:18:24,240
+Yeah, so that might be kind of stressing out streaming things in uh as I sprint.
+
+261
+00:18:24,240 --> 00:18:29,800
+Uh interesting on that. Like I said, I did restart the game fully to give it a chance
+
+262
+00:18:29,800 --> 00:18:35,120
+um to apply everything. So, yeah, it's looking like overall the high settings with the
+
+263
+00:18:35,120 --> 00:18:42,200
+hardware RT turned off, but native 1440p on the 5070 is pretty solid here in
+
+264
+00:18:42,200 --> 00:18:44,800
+the upper 70s or so around the bonfire.
+
+265
+00:18:44,800 --> 00:18:48,280
+The overall run down to the bonfire and now around it it's kind of averaging in the
+
+266
+00:18:48,280 --> 00:18:54,600
+mid 80s. Seems fairly solid and then using DLSS, if I did want to go down to the uh
+
+267
+00:18:54,600 --> 00:18:59,200
+balance level up scale at these high settings, I think we'll probably still be in pretty
+
+268
+00:18:59,200 --> 00:19:05,080
+good shape. And yeah, actually looking like we're averaging well over 100 FPS here even
+
+269
+00:19:05,080 --> 00:19:10,760
+around the bonfire, like 120, 130 or so on that.
+
+270
+00:19:10,760 --> 00:19:15,000
+Now, maybe before we start testing out the hardware ray tracing, which it looks like
+
+271
+00:19:15,000 --> 00:19:19,600
+we might have the performance headroom to do, let's try going all the way up to ultra.
+
+272
+00:19:19,600 --> 00:19:22,960
+Does it go beyond ultra? It looks like ultra is the top end preset here.
+
+273
+00:19:22,960 --> 00:19:25,580
+So, we're up to ultra settings.
+
+274
+00:19:26,560 --> 00:19:28,060
+Um
+
+275
+00:19:28,200 --> 00:19:32,880
+and I'm going to go ahead and restart the game to be sure that they applied properly.
+
+276
+00:19:32,880 --> 00:19:38,640
+All right, full game restart native 1440p with DLAA ultra settings, which is the max
+
+277
+00:19:38,640 --> 00:19:43,120
+preset other than I have hardware RT currently turned off.
+
+278
+00:19:43,120 --> 00:19:49,840
+And I will say that in a lot of Unreal Engine 5 games, you do not average over 60 FPS
+
+279
+00:19:49,840 --> 00:19:53,400
+on a 5070 on the ultra preset.
+
+280
+00:19:53,400 --> 00:19:57,240
+Even games that don't even offer the hardware-based ray tracing.
+
+281
+00:19:57,240 --> 00:20:00,600
+Again, sprinting in right now, the frame time graph still looks a little slow.
+
+282
+00:20:00,600 --> 00:20:04,000
+It could be that it's loading into the area and would smooth out a little bit.
+
+283
+00:20:04,000 --> 00:20:05,720
+And if I stand still, that's a bit smoother.
+
+284
+00:20:05,720 --> 00:20:10,760
+So, I'm still noticing that little bit of spikiness to the frame time graph, but the
+
+285
+00:20:10,760 --> 00:20:13,920
+game play feels fairly smooth though still.
+
+286
+00:20:13,920 --> 00:20:17,300
+Uh now, as I run around the bonfire
+
+287
+00:20:17,360 --> 00:20:24,720
+at the native 1440p ultra but no hardware RT, it does look like we're hitting around
+
+288
+00:20:24,720 --> 00:20:31,000
+60 FPS on that. So, it's looking like 60 FPS at ultra settings as long as you don't
+
+289
+00:20:31,000 --> 00:20:35,920
+turn on the hardware-based RT is completely doable on the 5070.
+
+290
+00:20:35,920 --> 00:20:39,560
+Like I said, a lot of UE5 games, that's not necessarily the case.
+
+291
+00:20:39,560 --> 00:20:43,280
+Now, before I turn on the hardware RT, let's also try out the ultra settings with a
+
+292
+00:20:43,280 --> 00:20:44,720
+little bit of resolution scaling.
+
+293
+00:20:44,720 --> 00:20:47,500
+So, let's go to balanced DLSS
+
+294
+00:20:47,840 --> 00:20:54,160
+uh with the ultra preset. So, balanced DLSS ultra preset, running around the bonfire,
+
+295
+00:20:54,160 --> 00:21:00,600
+lots of NPCs, all of that, uh seems to be averaging nearly a Oh, got a big stutter there
+
+296
+00:21:00,600 --> 00:21:03,480
+for a second. So, not quite sure what that was about.
+
+297
+00:21:03,480 --> 00:21:07,840
+That's the first major stutter I've seen and I'm still just running around the bonfire.
+
+298
+00:21:07,840 --> 00:21:12,280
+Um but UE5 games do occasionally be stuttery.
+
+299
+00:21:12,280 --> 00:21:16,440
+I don't know if a random shader happened to pop up there that we hadn't seen yet.
+
+300
+00:21:16,440 --> 00:21:24,120
+Um so yeah, it looks like pretty solid average FPS numbers here with DLSS kicked on.
+
+301
+00:21:24,120 --> 00:21:28,800
+Now, let's take a look at what if we turn on the hardware-based ray tracing.
+
+302
+00:21:28,800 --> 00:21:33,400
+So, that can often be a pretty heavy setting, but we'll we'll have a look.
+
+303
+00:21:33,400 --> 00:21:37,240
+And I do want to restart the game before judging it.
+
+304
+00:21:37,240 --> 00:21:43,720
+All right, so this is native 1440p DLAA ultra settings with hardware ray tracing turned
+
+305
+00:21:43,720 --> 00:21:47,800
+on. So, we are now completely maxing out the game at native 1440p.
+
+306
+00:21:47,800 --> 00:21:50,020
+This is still that 5070-based
+
+307
+00:21:50,080 --> 00:21:54,400
+pre-built system and running on down here.
+
+308
+00:21:54,400 --> 00:21:59,160
+Again, the sprint does seem to be stressing something out a little bit on that frame
+
+309
+00:21:59,160 --> 00:22:03,080
+time graph. Again, when I when I settle down and kind of stand still, things look a
+
+310
+00:22:03,080 --> 00:22:05,720
+little bit smoother there on the frame time graph.
+
+311
+00:22:05,720 --> 00:22:09,160
+There's small blips, but they're certainly visible there.
+
+312
+00:22:09,160 --> 00:22:11,400
+Now, I'm going to go ahead and run down.
+
+313
+00:22:11,400 --> 00:22:15,860
+But, like I said, ultra settings with hardware RT
+
+314
+00:22:16,000 --> 00:22:22,280
+uh at native 1440p in most UE5 games are not going to be near 60 FPS here.
+
+315
+00:22:22,280 --> 00:22:28,080
+And honestly, I'm not seeing much less performance with the hardware RT turned on than
+
+316
+00:22:28,080 --> 00:22:29,720
+what we were seeing with it turned off.
+
+317
+00:22:29,720 --> 00:22:35,680
+So, that's interesting. Um now, if we do kick on some upscaling as we run around the
+
+318
+00:22:35,680 --> 00:22:40,360
+bonfire, go to the balanced up scale, I think we should be seeing pretty good performance
+
+319
+00:22:40,360 --> 00:22:42,560
+here. And that does seem to be the case.
+
+320
+00:22:42,560 --> 00:22:45,600
+Restarting the averages, running around the bonfire.
+
+321
+00:22:45,600 --> 00:22:52,280
+And yeah, we're still um pretty dang close to 100 FPS or so on these completely maxed
+
+322
+00:22:52,280 --> 00:22:56,240
+out settings, 1440p output with DLSS balanced.
+
+323
+00:22:56,240 --> 00:22:59,920
+Ooh, there's that big stutter again though as I run around the bonfire.
+
+324
+00:22:59,920 --> 00:23:03,560
+Um we should have already compiled all the shaders in the area.
+
+325
+00:23:03,560 --> 00:23:06,560
+So, I wonder if that's more of some sort of a traversal thing.
+
+326
+00:23:06,560 --> 00:23:09,480
+I'm hoping that's not going to be a recurring thing throughout the game.
+
+327
+00:23:09,480 --> 00:23:12,680
+It's actually Maybe they're just trying to be true to FromSoftware titles because in
+
+328
+00:23:12,680 --> 00:23:18,440
+most like Dark Souls games, Elden Ring, all that, you get these random big stutters
+
+329
+00:23:18,440 --> 00:23:24,000
+um out of out of nowhere and it's not shader compilation cuz they're repeatable.
+
+330
+00:23:24,000 --> 00:23:26,880
+So, but this is UE5 and it's a different developer.
+
+331
+00:23:26,880 --> 00:23:31,800
+So, that's interesting. They're wearing masks under these uh uh interesting robes and
+
+332
+00:23:31,800 --> 00:23:35,560
+whatnot. This is certainly some uh creepy vibes here when you think about it.
+
+333
+00:23:35,560 --> 00:23:39,240
+Uh anyway, let's [laughter] go ahead and actually test out 4K.
+
+334
+00:23:39,240 --> 00:23:43,760
+This is actually so performant that I want to try out the maximum settings at 4K.
+
+335
+00:23:43,760 --> 00:23:48,760
+Uh this is 4K DLSS balanced. Although, actually I usually do performance uh upscaling
+
+336
+00:23:48,760 --> 00:23:56,740
+on 4K. So, DLSS performance 4K output uh ultra settings hardware RT on on the 5070.
+
+337
+00:23:59,360 --> 00:24:00,860
+And
+
+338
+00:24:01,160 --> 00:24:06,000
+it looks like we're over 60 FPS even around this bonfire type area.
+
+339
+00:24:06,000 --> 00:24:09,680
+So, look, I realize that I'm obviously barely even starting the game.
+
+340
+00:24:09,680 --> 00:24:14,080
+So, certainly there could be areas that get really open, maybe are more demanding than
+
+341
+00:24:14,080 --> 00:24:17,640
+what we're seeing here, uh which is completely fine.
+
+342
+00:24:17,640 --> 00:24:23,880
+Um but, I would say that this is performant enough in this area that I would say that
+
+343
+00:24:23,880 --> 00:24:28,840
+there's some headroom for performance to go down in heavier areas and I would stay still
+
+344
+00:24:28,840 --> 00:24:35,240
+be um pretty solid especially for a UE5 game here at maxed out settings with the hardware
+
+345
+00:24:35,240 --> 00:24:37,880
+RT turned on uh and all of that.
+
+346
+00:24:37,880 --> 00:24:39,760
+So, yeah, I'd say this is pretty performant.
+
+347
+00:24:39,760 --> 00:24:45,840
+Even the 5070 max settings 4K DLSS performance mode seems to be doing all right.
+
+348
+00:24:45,840 --> 00:24:51,680
+Now, obviously if I was trying to do native 4K, I'm sure that we would uh not be doing
+
+349
+00:24:51,680 --> 00:24:53,900
+quite as well on a 5070.
+
+350
+00:24:54,000 --> 00:24:55,500
+Um
+
+351
+00:24:55,680 --> 00:24:56,720
+so, we could take a look at that.
+
+352
+00:24:56,720 --> 00:25:00,200
+Yeah, so we're know in in more like the 30s, but it is a 5070.
+
+353
+00:25:00,200 --> 00:25:05,240
+This is now max settings native 4K resolution, which is a bit much.
+
+354
+00:25:05,240 --> 00:25:10,560
+All right, I do want to try out an AMD GPU and also go a little lower than the 5070
+
+355
+00:25:10,560 --> 00:25:13,600
+cuz even though that's pretty popular, a lot of people might have something a little
+
+356
+00:25:13,600 --> 00:25:19,560
+bit less performant. It has passed my main AMD GPU test in these videos, which is making
+
+357
+00:25:19,560 --> 00:25:24,640
+sure it has a new enough version of FSR installed for the FSR 4 upgrade to work in the
+
+358
+00:25:24,640 --> 00:25:30,440
+driver software and that does show up with the active check mark, so we seem to be good.
+
+359
+00:25:30,440 --> 00:25:33,800
+So, good news for the AMD gamers out there.
+
+360
+00:25:33,800 --> 00:25:38,720
+Uh default settings once again went to medium with balanced level upscaling and I turned
+
+361
+00:25:38,720 --> 00:25:42,600
+off the Vsync and frame rate limiting, but other than that that's all I've done.
+
+362
+00:25:42,600 --> 00:25:47,040
+Might as well go ahead and run around with these settings before we test out some other
+
+363
+00:25:47,040 --> 00:25:53,360
+stuff since it is the default and I am defaulting to sorry not defaulting to, but I
+
+364
+00:25:53,360 --> 00:25:56,280
+chose to use 1440p resolution for this GPU.
+
+365
+00:25:56,280 --> 00:25:59,840
+This is the 960 XT 16 GB version.
+
+366
+00:25:59,840 --> 00:26:04,000
+Uh the 960 XT very similar to the 560 Ti performance-wise.
+
+367
+00:26:04,000 --> 00:26:10,400
+560 Ti on average is maybe somewhere between 5 and 10% faster, but it's not a huge difference.
+
+368
+00:26:10,400 --> 00:26:13,560
+I'm going to make sure the bagpipes aren't too loud for us here.
+
+369
+00:26:13,560 --> 00:26:16,900
+Okay, getting into this area.
+
+370
+00:26:17,040 --> 00:26:22,000
+And yeah, at these settings, which is balanced FSR 4 upscaling, which is looking pretty
+
+371
+00:26:22,000 --> 00:26:26,140
+solid here and medium graphics preset.
+
+372
+00:26:26,160 --> 00:26:30,840
+Uh yeah, averaging over 100 FPS or so, so pretty solid on that.
+
+373
+00:26:30,840 --> 00:26:36,080
+And the underlying platform here is no longer the little um uh no, I was going to say
+
+374
+00:26:36,080 --> 00:26:41,040
+mini PC, but it's sort of a smallish PC that I was reviewing.
+
+375
+00:26:41,040 --> 00:26:46,760
+This is now my benchmarking system with the 9800 X3D and 32 GB of system RAM.
+
+376
+00:26:46,760 --> 00:26:51,280
+But yeah, it looks like at the default settings we'll be getting over 100 FPS on a 1440p
+
+377
+00:26:51,280 --> 00:26:53,600
+display, which looks pretty solid.
+
+378
+00:26:53,600 --> 00:26:59,140
+Before I go off of the medium settings, let's check out just using native resolution
+
+379
+00:26:59,560 --> 00:27:06,480
+on the FSR pathway. So, we're using kind of like DLAA, but this is like the FSR version
+
+380
+00:27:06,480 --> 00:27:12,800
+of that, where it'll be native 1440p medium settings and using FSR 4 algorithm for a
+
+381
+00:27:12,800 --> 00:27:15,840
+really high-quality anti-aliasing treatment.
+
+382
+00:27:15,840 --> 00:27:22,000
+And it is looking like we're averaging around 60 mid-60s or so at those settings.
+
+383
+00:27:22,000 --> 00:27:28,280
+So, I definitely see think that there's headroom to try out some more aggressive settings.
+
+384
+00:27:28,280 --> 00:27:32,520
+And since the ultra settings ran so well on the 5070, now the 5070 is a more expensive
+
+385
+00:27:32,520 --> 00:27:34,640
+and higher-tier GPU for sure.
+
+386
+00:27:34,640 --> 00:27:39,680
+I am going to go ahead and try it out though, going all the way up to max settings even
+
+387
+00:27:39,680 --> 00:27:44,480
+with hardware RT on, because I think we're going to do reasonably well, especially if
+
+388
+00:27:44,480 --> 00:27:46,400
+we allow a little bit of upscaling.
+
+389
+00:27:46,400 --> 00:27:49,800
+I will restart the game for best practices here.
+
+390
+00:27:49,800 --> 00:27:57,040
+All right. So, after a restart, we're now native FSR 4 1440p output and input and
+
+391
+00:27:57,040 --> 00:28:00,120
+ultra settings with hardware ray tracing turned on.
+
+392
+00:28:00,120 --> 00:28:04,960
+And we're just on the mid-range 960 XT 16 GB.
+
+393
+00:28:04,960 --> 00:28:10,120
+So, not super powerful hardware, although it is a, you know, current generation GPU,
+
+394
+00:28:10,120 --> 00:28:13,120
+which is newer than what a lot of people may actually be using.
+
+395
+00:28:13,120 --> 00:28:15,960
+Looks like in this area we're averaging mid-50s.
+
+396
+00:28:15,960 --> 00:28:21,120
+I have a feeling when we get down to our friendly little bonfire down there that will
+
+397
+00:28:21,120 --> 00:28:26,000
+decrease FPS a little bit. I would guess to around 50 or so.
+
+398
+00:28:26,000 --> 00:28:29,200
+But, let's go ahead and see what it's actually like when we get down there.
+
+399
+00:28:29,200 --> 00:28:33,460
+But, this is completely maxed out settings at native 1440p.
+
+400
+00:28:33,760 --> 00:28:38,400
+And it's looking like we're averaging, yeah, looks like kind of mid-40s here as we run
+
+401
+00:28:38,400 --> 00:28:42,120
+around. I'll I'll reset the frame rate average around the bonfire.
+
+402
+00:28:42,120 --> 00:28:45,920
+And as I run around, it is, yeah, kind of mid-40s or so.
+
+403
+00:28:45,920 --> 00:28:49,800
+But, I have a feeling that means that if we just kick on a little bit of FSR, we could
+
+404
+00:28:49,800 --> 00:28:52,040
+play at the maximum settings.
+
+405
+00:28:52,040 --> 00:28:53,540
+Um
+
+406
+00:28:53,560 --> 00:28:57,760
+otherwise, besides the upscale, and FSR 4 looks pretty solid.
+
+407
+00:28:57,760 --> 00:29:02,680
+So, yeah, that got us all the way up to in the mid-70s or so.
+
+408
+00:29:02,680 --> 00:29:06,880
+So, you could definitely play the game at max settings with a little bit of upscaling,
+
+409
+00:29:06,880 --> 00:29:10,480
+or even at native if you're okay with the mid-40s, which on a controller isn't the end
+
+410
+00:29:10,480 --> 00:29:15,960
+of the world, but I'd probably try to do something a little bit more optimal than that.
+
+411
+00:29:15,960 --> 00:29:22,240
+Uh now, I am curious if I just turn off the hardware-based ray tracing, how much our
+
+412
+00:29:22,240 --> 00:29:24,380
+performance changes.
+
+413
+00:29:24,520 --> 00:29:30,680
+So, turning off the hardware-based ray tracing, it doesn't seem to be having um huge
+
+414
+00:29:30,680 --> 00:29:32,920
+performance differences, really.
+
+415
+00:29:32,920 --> 00:29:38,080
+I I I could even try going back to uh native resolution on the FSR here.
+
+416
+00:29:38,080 --> 00:29:40,800
+Ah, stop going TSR. There we go.
+
+417
+00:29:40,800 --> 00:29:44,600
+I don't know why, but somehow the way it highlights the the thing that I'm selecting
+
+418
+00:29:44,600 --> 00:29:46,860
+in the menu is throwing me off in this game.
+
+419
+00:29:46,860 --> 00:29:51,160
+[laughter] Um I always think I'm on a different thing than what I'm actually on.
+
+420
+00:29:51,160 --> 00:29:56,280
+So, yeah, it doesn't seem like the hardware-based RT on or off is making a huge difference
+
+421
+00:29:56,280 --> 00:30:00,560
+in the performance, at least in this area of the game I'm in now, which does have reflective
+
+422
+00:30:00,560 --> 00:30:05,960
+puddles and things, so um anyway, it seems like it should be doing something in this
+
+423
+00:30:05,960 --> 00:30:09,640
+scene, but doesn't seem to have a major performance impact one way or the other.
+
+424
+00:30:09,640 --> 00:30:12,740
+Same kind of thing I saw when testing out the 5070.
+
+425
+00:30:12,840 --> 00:30:17,120
+So, I do want to also try just going down to high settings with the hardware RT off,
+
+426
+00:30:17,120 --> 00:30:21,720
+and I will restart the game and all that just to make sure everything applied properly.
+
+427
+00:30:21,720 --> 00:30:26,920
+Okay, so we're now looking at high settings, hardware RT turned off, and we're at native
+
+428
+00:30:26,920 --> 00:30:33,560
+resolution using the FSR 4 for a high-quality anti-aliasing solution at native 1440p
+
+429
+00:30:33,560 --> 00:30:40,160
+resolution. And I'm hoping that at these high settings, we can maintain a 60-ish average
+
+430
+00:30:40,160 --> 00:30:46,120
+um even on a 960 XT, uh because, you know, dropping down a little bit from those ultra
+
+431
+00:30:46,120 --> 00:30:49,640
+settings, turn the hardware RT off, even though it didn't seem to have a huge performance
+
+432
+00:30:49,640 --> 00:30:53,400
+demand, and kind of repeat our run down here.
+
+433
+00:30:53,400 --> 00:30:56,800
+This kind of area, like I said, performance certainly seems higher.
+
+434
+00:30:56,800 --> 00:31:01,760
+We're averaging around 70, but get lots of NPCs on screen with the fire effects and
+
+435
+00:31:01,760 --> 00:31:05,480
+all of that, with the reflections in the puddles, this seems like a pretty decent stress
+
+436
+00:31:05,480 --> 00:31:10,400
+test, and we're averaging a little under 60 in this area.
+
+437
+00:31:10,400 --> 00:31:13,600
+the averages now that we're in this area just for that.
+
+438
+00:31:13,600 --> 00:31:15,360
+And yeah, it looks pretty close to 60.
+
+439
+00:31:15,360 --> 00:31:19,440
+So, like I said, I there's no way for this day one kind of performance review that I
+
+440
+00:31:19,440 --> 00:31:24,960
+can play enough of the game to get an idea for what how the entire game performs, but
+
+441
+00:31:24,960 --> 00:31:31,160
+fire on screen, ton of NPCs, reflective puddles, lots of foliage and trees, this is
+
+442
+00:31:31,160 --> 00:31:36,720
+usually a fairly demanding type of scene, and we're hitting around 60 at high settings
+
+443
+00:31:36,720 --> 00:31:40,220
+with native 1440p on the like FSR
+
+444
+00:31:41,800 --> 00:31:46,160
+quality, and run around and maybe give some final thoughts, because I think I I think
+
+445
+00:31:46,160 --> 00:31:49,580
+I've got enough data here for a conclusion.
+
+446
+00:31:49,760 --> 00:31:54,440
+Which is basically, based on what I'm able to test in this video, as Unreal Engine 5
+
+447
+00:31:54,440 --> 00:31:58,720
+games go, this does not seem to be one of the more demanding ones.
+
+448
+00:31:58,720 --> 00:32:01,520
+There's a frame time spike right there, though.
+
+449
+00:32:01,520 --> 00:32:05,680
+We saw that on a completely different PC with the 5070 as well in this sort of an area.
+
+450
+00:32:05,680 --> 00:32:09,560
+So, it doesn't seem to be immune to some random stutters.
+
+451
+00:32:09,560 --> 00:32:14,160
+They don't seem to be shader compilation as far as I can tell, because it does seem
+
+452
+00:32:14,160 --> 00:32:17,000
+to repeat in the same areas at times.
+
+453
+00:32:17,000 --> 00:32:18,480
+So, could be more of a traversal thing.
+
+454
+00:32:18,480 --> 00:32:22,640
+I don't know if I'm passing some kind of boundary line where it loads in.
+
+455
+00:32:22,640 --> 00:32:26,980
+So, my guess would be on a long play through, you are going to get a few random,
+
+456
+00:32:27,560 --> 00:32:31,040
+you know, stutter spikes and things like that.
+
+457
+00:32:31,040 --> 00:32:34,920
+But, overall, just performance-wise, so when you aren't hitting one of those little
+
+458
+00:32:34,920 --> 00:32:40,120
+stutters, it seems like you're able to get pretty decent performance out of this game.
+
+459
+00:32:40,120 --> 00:32:46,080
+Um uh so even older mid-range systems should be able to play it, and the newer systems
+
+460
+00:32:46,080 --> 00:32:49,600
+even playing at higher resolutions, especially if you're willing to use upscaling, but
+
+461
+00:32:49,600 --> 00:32:56,160
+also doesn't seem like you require upscaling to get around a 60 FPS experience uh even
+
+462
+00:32:56,160 --> 00:33:00,240
+at high settings here on like a 960 XT, which like I said for Nvidia users, it's more
+
+463
+00:33:00,240 --> 00:33:02,960
+like a 560 Ti kind of use case.
+
+464
+00:33:02,960 --> 00:33:07,440
+And in this kind of stress-testy sort of area with all the NPCs, fire, all of that,
+
+465
+00:33:07,440 --> 00:33:13,480
+around 60 FPS. So I would say that performance-wise, I don't really have um concerns
+
+466
+00:33:13,480 --> 00:33:16,200
+based on what I've seen, but like I said, this is [clears throat] just the intro area
+
+467
+00:33:16,200 --> 00:33:20,960
+of the game, best I can do uh for this type of day one performance review though.
+
+468
+00:33:20,960 --> 00:33:25,320
+Uh I'm interested enough in this game that I think I am going to continue playing it,
+
+469
+00:33:25,320 --> 00:33:30,120
+um but uh obviously wouldn't be able to get you that in a day one performance view.
+
+470
+00:33:30,120 --> 00:33:33,240
+Hopefully you guys found the video useful and or interesting, and you all have an excellent
+
+471
+00:33:33,240 --> 00:33:34,740
+day.
+

@@ -1,0 +1,828 @@
+1
+00:00:00,000 --> 00:00:04,840
+Control Resonant is finally releasing on September 24th and we now have the official
+
+2
+00:00:04,840 --> 00:00:10,960
+PC system requirements. We've seen footage of the game running and I really like Remedy
+
+3
+00:00:10,960 --> 00:00:16,200
+as a developer. The first Alan Wake is it one of my top 10 games of all time.
+
+4
+00:00:16,200 --> 00:00:22,000
+Also liked Alan Wake 2, liked the first Control and Alan Wake 2 is I would say still
+
+5
+00:00:22,000 --> 00:00:26,640
+one of the best looking games graphically that is out there.
+
+6
+00:00:26,640 --> 00:00:32,480
+So, there's a bit of a question what are you going to need in order to run Control Resonant?
+
+7
+00:00:32,480 --> 00:00:35,120
+Well, here's what we have from the developers.
+
+8
+00:00:35,120 --> 00:00:38,120
+Now, there's a lot I like about this system requirements chart.
+
+9
+00:00:38,120 --> 00:00:41,960
+Not saying the game's going to be easy to run, but there's a lot I like about it.
+
+10
+00:00:41,960 --> 00:00:45,880
+Uh, for one thing, it doesn't leave us wondering are they use upscaling and if they
+
+11
+00:00:45,880 --> 00:00:49,680
+are at what settings? Now, some people are going to be irritated that they're using
+
+12
+00:00:49,680 --> 00:00:52,960
+upscaling in the PC requirements chart at all.
+
+13
+00:00:52,960 --> 00:00:55,680
+Uh, but at least they are telling us specifically what it's for.
+
+14
+00:00:55,680 --> 00:01:01,200
+Not only that, but they're actually using what I would consider the appropriate level
+
+15
+00:01:01,200 --> 00:01:05,920
+of upscaling if you're going to use it for each output resolution.
+
+16
+00:01:05,920 --> 00:01:09,000
+Uh, for 1080p they're using quality level upscaling.
+
+17
+00:01:09,000 --> 00:01:13,640
+For 1440p they're using balanced upscaling and for 4K output they're using performance
+
+18
+00:01:13,640 --> 00:01:18,240
+upscaling, which does tend to be my if you're going to use upscaling what's probably
+
+19
+00:01:18,240 --> 00:01:20,520
+the sweet spot for that resolution.
+
+20
+00:01:20,520 --> 00:01:25,960
+Um, obviously less upscaling better image quality output, but with the latest versions
+
+21
+00:01:25,960 --> 00:01:31,620
+of upscaling in this game does feature an Nvidia's new DLSS 4.5 Ray Reconstruction
+
+22
+00:01:31,800 --> 00:01:34,480
+uh, as well as just upscaling with DLSS 4.5.
+
+23
+00:01:34,480 --> 00:01:38,920
+They also do call out FSR 4.1 uh, support as well.
+
+24
+00:01:38,920 --> 00:01:44,440
+Um, with these latest versions like performance upscaling to 4K output does look very
+
+25
+00:01:44,440 --> 00:01:49,120
+good. So, well I understand people who want to see what is it like at native resolution.
+
+26
+00:01:49,120 --> 00:01:54,840
+I at least think these were appropriate choices for what they're um, shooting for here.
+
+27
+00:01:54,840 --> 00:02:00,080
+Now, uh, overall to play the game another thing I'm liking is that the CPU requirements
+
+28
+00:02:00,080 --> 00:02:03,920
+do not look like they're going to be anything too crazy, and that's not always a given
+
+29
+00:02:03,920 --> 00:02:08,560
+nowadays. For example, I just finished benchmarking the Blood of Dawn Walker, and that
+
+30
+00:02:08,560 --> 00:02:14,280
+absolutely hammers the CPU, but that's Unreal Engine 5, and we still have Remedy using
+
+31
+00:02:14,280 --> 00:02:20,160
+their own Northlight engine, which love to see people using their actual own technology.
+
+32
+00:02:20,160 --> 00:02:24,800
+So, on the CPU side of things, let's just say that to get at least 60 FPS, even at the
+
+33
+00:02:24,800 --> 00:02:29,760
+maximum settings with path tracing and everything, and sometimes ray tracing and path
+
+34
+00:02:29,760 --> 00:02:33,640
+tracing does have additional CPU burden, they're saying you would just need a Ryzen
+
+35
+00:02:33,640 --> 00:02:35,459
+7 3700X,
+
+36
+00:02:35,800 --> 00:02:43,260
+which while it's an 8-core 16-thread CPU, it's the 3700X that came out in July of 2019.
+
+37
+00:02:43,560 --> 00:02:48,200
+So, we're talking over 7 years old now at this point, and came out at a little over
+
+38
+00:02:48,200 --> 00:02:55,160
+$300 at the time. It has broadly similar gaming performance to what you'd see from like
+
+39
+00:02:55,160 --> 00:03:01,360
+a PlayStation 5, etc. Not identical, but gaming performance-wise similar enough that
+
+40
+00:03:01,360 --> 00:03:03,760
+I like to see that on the PC as well.
+
+41
+00:03:03,760 --> 00:03:08,000
+You should be able to get at least 60 FPS out of that kind of CPU, which means that
+
+42
+00:03:08,000 --> 00:03:10,920
+if you have something better, you can likely shoot for higher frame rates, assuming
+
+43
+00:03:10,920 --> 00:03:18,040
+the GPU can keep up. Now, for 1080p 30 FPS with quality level
+
+44
+00:03:18,040 --> 00:03:23,000
+up scaling, so 720p internal rendering resolution at the low graphics preset with ray
+
+45
+00:03:23,000 --> 00:03:29,560
+tracing turned off, they're asking for at least 6 GB of VRAM and a GTX 1070 Radeon RX
+
+46
+00:03:29,560 --> 00:03:35,280
+5600XT or Intel Arc A580. Now, I do want to mention something about the low graphics
+
+47
+00:03:35,280 --> 00:03:39,200
+preset here. Now, I'm not saying that this footage is on the low graphics preset or
+
+48
+00:03:39,200 --> 00:03:42,959
+anything like that. We don't know what system this was running on or anything, but I
+
+49
+00:03:42,959 --> 00:03:49,440
+will say that in Remedy's previous game, Alan Wake 2, the low graphics preset honestly
+
+50
+00:03:49,440 --> 00:03:53,440
+looks better than a lot of games at their maximum graphics preset.
+
+51
+00:03:53,440 --> 00:03:57,560
+So, I wouldn't get too hung up on names like high, medium, low.
+
+52
+00:03:57,560 --> 00:04:01,760
+Now, I can't guarantee that that's also going to be the case in this game, uh but at
+
+53
+00:04:01,760 --> 00:04:06,560
+least in Alan Wake 2, we saw that the low settings still actually looked very, very
+
+54
+00:04:06,560 --> 00:04:13,320
+good. So, um anyway, with that in mind, these GPUs, do these make sense to pair up together,
+
+55
+00:04:13,320 --> 00:04:16,480
+all of that, and what if you don't have those GPUs?
+
+56
+00:04:16,480 --> 00:04:20,239
+So, I highly recommend taking a look at TechPowerUp's relative performance chart.
+
+57
+00:04:20,239 --> 00:04:23,720
+I will link this in the video description, where you can not only learn about the GPUs,
+
+58
+00:04:23,720 --> 00:04:29,200
+like the GTX 1070 is an 8 GB GPU, although they said 6 GB would be fine for these settings.
+
+59
+00:04:29,200 --> 00:04:33,040
+It came out in 2016, so this is over a decade old at this point.
+
+60
+00:04:33,040 --> 00:04:34,940
+Came out at $379.
+
+61
+00:04:35,520 --> 00:04:38,880
+Uh but not only that, you can find out how does your GPU compare?
+
+62
+00:04:38,880 --> 00:04:40,560
+So, that's how we use this relative performance chart.
+
+63
+00:04:40,560 --> 00:04:44,919
+If I set that as the 100% baseline, then we can check things like does pairing up an
+
+64
+00:04:44,919 --> 00:04:47,640
+RX 5600 XT with this make sense in the chart?
+
+65
+00:04:47,640 --> 00:04:51,560
+Well, that's within about 9% of the performance on average, not necessarily in this
+
+66
+00:04:51,560 --> 00:04:55,640
+particular game. So, this is not a perfect chart for any individual game or anything
+
+67
+00:04:55,640 --> 00:04:58,000
+like that, but gives us good ballpark figures.
+
+68
+00:04:58,000 --> 00:05:05,120
+It does seem like a reasonable pairing, and we have the Intel Arc A580, about 24%
+
+69
+00:05:05,120 --> 00:05:09,840
+faster than the GTX 1070 on average, but in individual games it can vary.
+
+70
+00:05:09,840 --> 00:05:16,040
+So, I would say that these are at least ballpark similar offerings, um uh performance-wise,
+
+71
+00:05:16,040 --> 00:05:20,320
+so it's not un uh you know, unreasonable to pair them together, like we see with uh
+
+72
+00:05:20,320 --> 00:05:28,240
+some games. Now, that's for 30 FPS with upscaling at the low settings with RT off.
+
+73
+00:05:28,240 --> 00:05:31,040
+Now, I've heard some people talk about uh I think the developers have mentioned they're
+
+74
+00:05:31,040 --> 00:05:33,080
+trying to target Steam Deck support and everything.
+
+75
+00:05:33,080 --> 00:05:35,040
+We'll have to see if they're able to do it.
+
+76
+00:05:35,040 --> 00:05:38,000
+Remember, Steam Deck's even below 1080p resolution.
+
+77
+00:05:38,000 --> 00:05:42,000
+It's actually significantly less pixels, and on something like that, it wouldn't surprise
+
+78
+00:05:42,000 --> 00:05:46,400
+me if they were pushing like performance mode upscaling even with the lower output resolution,
+
+79
+00:05:46,400 --> 00:05:50,240
+and maybe there's some lower than low settings they could activate for a Steam Deck
+
+80
+00:05:50,240 --> 00:05:51,480
+mode or something. I don't know.
+
+81
+00:05:51,480 --> 00:05:52,840
+We'll have to see if they pull it off.
+
+82
+00:05:52,840 --> 00:05:58,080
+I'd be uh impressed if it came out looking good and performing well on a Steam Deck,
+
+83
+00:05:58,080 --> 00:06:04,040
+but we'll have to see. Now, they move up to 1440p resolution for the recommended, which
+
+84
+00:06:04,040 --> 00:06:08,400
+I actually kind of like. Now, it's with the balanced level upscaling, but with a 60
+
+85
+00:06:08,400 --> 00:06:13,080
+FPS target, it's at the medium graphics preset with ray tracing turned off.
+
+86
+00:06:13,080 --> 00:06:18,120
+Again, going by Alan Wake 2, uh medium preset looks very good.
+
+87
+00:06:18,120 --> 00:06:23,600
+Like I said, it's a very looking good looking game and even at low settings looks better
+
+88
+00:06:23,600 --> 00:06:26,440
+than some games on their max and medium, same deal.
+
+89
+00:06:26,440 --> 00:06:30,600
+Looks uh generally quite good going off their previous work.
+
+90
+00:06:30,600 --> 00:06:37,000
+Now, they're pairing up an RTX 3060 Ti, an RX 6700 XT, or an Intel Arc B580, and they're
+
+91
+00:06:37,000 --> 00:06:41,760
+asking for at least 8 GB of VRAM, but noticeably not stepping up the CPUs too far up
+
+92
+00:06:41,760 --> 00:06:44,960
+from Horizon 5 3500 to a 3700X.
+
+93
+00:06:44,960 --> 00:06:48,880
+So, definitely stepping it up, but um like I said, not asking for anything too crazy
+
+94
+00:06:48,880 --> 00:06:55,320
+on the CPU side. So, from the minimum spec GTX 1070, if we scroll up, again, you might
+
+95
+00:06:55,320 --> 00:06:57,760
+spot yours along the way somewhere.
+
+96
+00:06:57,760 --> 00:07:02,200
+Maybe you have like a 2070. Well, you're above the min spec, but you're not to recommended
+
+97
+00:07:02,200 --> 00:07:04,840
+yet. Uh maybe you have an RTX 3060.
+
+98
+00:07:04,840 --> 00:07:09,620
+Well, you're well above the minimum spec, so maybe you're getting close to 60 FPS-ish
+
+99
+00:07:09,880 --> 00:07:14,120
+uh if you're using 1080p and some upscaling, but probably not that 1440p, right?
+
+100
+00:07:14,120 --> 00:07:18,320
+And then we can keep going. Again, maybe you'll spot your GPU along the way.
+
+101
+00:07:18,320 --> 00:07:20,360
+Uh eventually we get to the 3060 Ti.
+
+102
+00:07:20,360 --> 00:07:25,800
+So, it's not quite double the performance of a 1070, but in some newer games, actually
+
+103
+00:07:25,800 --> 00:07:30,600
+it can be. The 10 series doesn't always respond well to the entire full DX12 feature
+
+104
+00:07:30,600 --> 00:07:34,600
+set, that kind of thing. Still, let's set the 3060 Ti as the baseline.
+
+105
+00:07:34,600 --> 00:07:40,520
+So, it's saying 60 FPS at a 1440p output, but with balanced level upscaling on this
+
+106
+00:07:40,520 --> 00:07:47,600
+GPU. This card came out in December of 2020 uh for $400 and was called out as pretty
+
+107
+00:07:47,600 --> 00:07:51,200
+good value at the time and I think it's held up pretty well considering cards like the
+
+108
+00:07:51,200 --> 00:07:58,160
+4060 were actually slower than the 3060 Ti and even a 5060 is barely faster.
+
+109
+00:07:58,160 --> 00:08:02,320
+It's within spitting distance like 11% of a 3060 Ti.
+
+110
+00:08:02,320 --> 00:08:08,360
+Now they paired it with a 6700 XT from AMD and those do generally have roughly the same
+
+111
+00:08:08,360 --> 00:08:13,000
+performance. 6700 XT has more VRAM so that helps in certain cases but they are saying
+
+112
+00:08:13,000 --> 00:08:16,200
+8 GB should be fine here for these settings.
+
+113
+00:08:16,200 --> 00:08:21,400
+Um and if you're using ray tracing 3060 Ti tends to have an advantage if it doesn't
+
+114
+00:08:21,400 --> 00:08:24,200
+run out of VRAM but this is with RT off here.
+
+115
+00:08:24,200 --> 00:08:27,880
+They're also pairing up the Intel Arc B580 there.
+
+116
+00:08:27,880 --> 00:08:34,000
+Now their next column moves all the way up to 4K resolution with performance mode upscaling
+
+117
+00:08:34,000 --> 00:08:39,880
+although targeting 60 FPS and they're also moving up to the high graphics preset.
+
+118
+00:08:39,880 --> 00:08:44,360
+Uh speaking of previous games like Alan Wake 2, they did just have like a low medium
+
+119
+00:08:44,360 --> 00:08:48,560
+high. It wasn't a game that went all also up to like ultra and epic and all of that.
+
+120
+00:08:48,560 --> 00:08:53,240
+So this is likely the maximum preset but with the ray tracing turned off and they're
+
+121
+00:08:53,240 --> 00:08:59,640
+asking for an RTX 3080 or an RX 6800 XT and you will be wanting at least 10 GB of VRAM
+
+122
+00:08:59,640 --> 00:09:01,960
+according to the system requirements chart.
+
+123
+00:09:01,960 --> 00:09:07,600
+So if we move up from the 3060 Ti and we try to get to an RTX 3080 again maybe you'll
+
+124
+00:09:07,600 --> 00:09:11,440
+spot your GPU along the way and you could also think okay so if I have something more
+
+125
+00:09:11,440 --> 00:09:17,000
+powerful than this 3060 Ti and you're playing on 1440p cuz they do just jump to 4K all
+
+126
+00:09:17,000 --> 00:09:21,360
+of a sudden, you could be like okay so now I'm going to average better than 60 FPS at
+
+127
+00:09:21,360 --> 00:09:26,040
+these settings or you could turn the settings up to high instead of medium or you could
+
+128
+00:09:26,040 --> 00:09:31,280
+use less upscaling maybe go to quality maybe even native resolution if we go far enough
+
+129
+00:09:31,280 --> 00:09:35,839
+right? So that's how you can read the system requirements chart here as we go up and
+
+130
+00:09:35,839 --> 00:09:38,120
+we keep going and we find the 3080.
+
+131
+00:09:38,120 --> 00:09:42,960
+It's asking for about 44% more performance than what we were doing for the 1440p with
+
+132
+00:09:42,960 --> 00:09:44,920
+balanced upscaling at medium.
+
+133
+00:09:44,920 --> 00:09:50,920
+So, if I set the RTX 3080 as the baseline, that was a 10 GB GPU that came out in September
+
+134
+00:09:50,920 --> 00:09:52,540
+of 2020.
+
+135
+00:09:52,680 --> 00:09:56,880
+So, about 6 years old now. It's launch price was $700.
+
+136
+00:09:56,880 --> 00:10:01,400
+However, then the crypto boom happened and they usually cost like $1400 for the next
+
+137
+00:10:01,400 --> 00:10:08,360
+year. But anyway, um RTX 3080 is around the same performance as the 6800 XT which was
+
+138
+00:10:08,360 --> 00:10:13,480
+listed alongside it. Other than when you're using ray tracing, but this has RT off.
+
+139
+00:10:13,480 --> 00:10:16,560
+And so, I think that's a pretty reasonable pairing there.
+
+140
+00:10:16,560 --> 00:10:20,400
+Again, maybe you have other cards in this ballpark of performance.
+
+141
+00:10:20,400 --> 00:10:24,920
+RTX 4070, 6950 XT, 4070 Super.
+
+142
+00:10:24,920 --> 00:10:29,520
+These are all pretty close. Even a 3080 Ti and even the 3090 wasn't much faster than
+
+143
+00:10:29,520 --> 00:10:34,520
+a 3080. This was back before the 90 class had a huge advantage over the 80 class like
+
+144
+00:10:34,520 --> 00:10:35,760
+we started seeing in the future.
+
+145
+00:10:35,760 --> 00:10:41,560
+In fact, even the most popular 50 series GPU on Steam, the RTX 5070, only about 14%
+
+146
+00:10:41,560 --> 00:10:47,960
+faster than a 3080. So, the 3080 was another one that kind of really has aged well as
+
+147
+00:10:47,960 --> 00:10:51,800
+long as you're within the 10 GB VRAM buffer from a raw performance standpoint.
+
+148
+00:10:51,800 --> 00:10:56,880
+You haven't got a lot out of the next a few generations in the same price point at least.
+
+149
+00:10:56,880 --> 00:11:02,880
+Um so, the next thing they give us is the ray tracing and path tracing requirements.
+
+150
+00:11:02,880 --> 00:11:07,080
+Now, I don't think we're going to see a lot of people who would want to play at 1080p
+
+151
+00:11:07,080 --> 00:11:12,680
+30 FPS at low graphics with just to get low ray tracing in there.
+
+152
+00:11:12,680 --> 00:11:16,839
+But they that's also with quality level upscaling, but they're at least telling us what
+
+153
+00:11:16,839 --> 00:11:21,240
+you would want which is an RTX 2060 Super which is very similar in performance to a
+
+154
+00:11:21,240 --> 00:11:28,320
+2070 non-super, RX 6600 which is a little less powerful than like an RTX 3060,
+
+155
+00:11:28,320 --> 00:11:30,980
+or an Intel Arc A580.
+
+156
+00:11:31,160 --> 00:11:36,120
+Now, something that I think might be worth doing would be playing at 1440p with ray
+
+157
+00:11:36,120 --> 00:11:41,800
+tracing. Um and if you could hit 60 FPS, so maybe let's talk a bit about that.
+
+158
+00:11:41,800 --> 00:11:46,280
+Another thing that could be interesting here is we can get an idea of how demanding
+
+159
+00:11:46,280 --> 00:11:49,480
+is the uh ray tracing medium setting.
+
+160
+00:11:49,480 --> 00:11:54,560
+Because notice they do give us 1440p 60 with balanced upscaling at medium settings,
+
+161
+00:11:54,560 --> 00:12:00,680
+but with RT off. And they also give us 1440p 60 FPS balanced upscaling medium settings,
+
+162
+00:12:00,680 --> 00:12:04,800
+but also with RT medium. So we can actually directly compare those.
+
+163
+00:12:04,800 --> 00:12:09,040
+For one thing, it looks like you'll need to to go up to 10 GB of VRAM instead of eight.
+
+164
+00:12:09,040 --> 00:12:13,520
+So the RT will probably add on another gigabyte or two of VRAM usage.
+
+165
+00:12:13,520 --> 00:12:20,400
+And they're jumping from a 3060 Ti up to a 4070 Ti or from a 6700 XT up to a 9070.
+
+166
+00:12:20,400 --> 00:12:25,120
+So it looks like they're asking a considerable amount of additional performance to hit
+
+167
+00:12:25,120 --> 00:12:27,640
+that medium ray tracing target.
+
+168
+00:12:27,640 --> 00:12:33,520
+How much specifically? Uh well, let's go back to setting the 3060 Ti as the baseline
+
+169
+00:12:33,520 --> 00:12:39,640
+and then we can compare. So [snorts] if we set the 3060 Ti as a baseline and then we
+
+170
+00:12:39,640 --> 00:12:43,040
+check how far do we have to go to get to that 4070 Ti.
+
+171
+00:12:43,040 --> 00:12:45,760
+Again, maybe you'll spot your GPU along the way.
+
+172
+00:12:45,760 --> 00:12:50,880
+Uh the 4070 Ti is about 66% more performance.
+
+173
+00:12:50,880 --> 00:12:56,760
+It also is fairly close in performance to a 9070, although the 9070 is more powerful.
+
+174
+00:12:56,760 --> 00:13:01,080
+Um although when we're talking ray tracing, especially if it happens to be a more Nvidia
+
+175
+00:13:01,080 --> 00:13:04,960
+favored ray tracing implementation, sometimes there can be a little bit larger gaps,
+
+176
+00:13:04,960 --> 00:13:10,720
+but AMD's 9000 series did take a uh big step forward in ray tracing performance.
+
+177
+00:13:10,720 --> 00:13:18,800
+So 4070 Ti and 9070, like I said, that's going to be like a uh 60 to 80% jump in performance.
+
+178
+00:13:18,800 --> 00:13:23,720
+Uh looks like uh performance demand in order to kick on that medium ray tracing setting,
+
+179
+00:13:23,720 --> 00:13:25,640
+at least according to the system requirements chart.
+
+180
+00:13:25,640 --> 00:13:29,760
+Which remember, these aren't really benchmarks, so like maybe this one's averaging 65
+
+181
+00:13:29,760 --> 00:13:32,840
+and this one's actually averaging 60 or or vice versa, right?
+
+182
+00:13:32,840 --> 00:13:34,800
+They're not exact benchmark numbers.
+
+183
+00:13:34,800 --> 00:13:39,680
+They're ballpark figures. Okay, we also have the path tracing.
+
+184
+00:13:39,680 --> 00:13:46,000
+So, uh 4K 60 FPS performance mode upscaling, high graphics preset, but also with the
+
+185
+00:13:46,000 --> 00:13:50,240
+high ray tracing, which we I'm guessing that by kicking up to high ray tracing, it's
+
+186
+00:13:50,240 --> 00:13:55,040
+now considered path tracing. They're asking for an RTX 5080, and they're also asking
+
+187
+00:13:55,040 --> 00:13:59,320
+for 12 GB of VRAM. Once again, we can do a somewhat interesting thing, which is compared
+
+188
+00:13:59,320 --> 00:14:06,120
+to the RT off version. 4K 60 FPS performance mode upscaling with high graphics preset,
+
+189
+00:14:06,120 --> 00:14:09,480
+RT off versus RT high path tracing.
+
+190
+00:14:09,480 --> 00:14:15,440
+They're asking you to go from a 3080 and 10 GB of VRAM to a 5080 and at least 12 GB
+
+191
+00:14:15,440 --> 00:14:21,160
+of VRAM. So, it looks like the RT high is going to ask for at least two more GB of VRAM.
+
+192
+00:14:21,160 --> 00:14:25,080
+And uh 3080 to 5080, what kind of performance jump are we looking at?
+
+193
+00:14:25,080 --> 00:14:29,520
+So, let me set the 3080 as the baseline here, and we can compare.
+
+194
+00:14:29,520 --> 00:14:36,120
+So, looks like from a 3080 to a 5080, maybe you'll spot your GPU along the way, is a
+
+195
+00:14:36,120 --> 00:14:40,360
+69% performance uh increase. Nice.
+
+196
+00:14:40,360 --> 00:14:46,200
+So, they're asking for about 70% more performance if you want to kick on path tracing
+
+197
+00:14:46,200 --> 00:14:50,320
+uh from a 30 series uh 3080 up to that 5080.
+
+198
+00:14:50,320 --> 00:14:54,839
+So, we have at least some idea of what the performance is going to look like here.
+
+199
+00:14:54,839 --> 00:14:58,800
+We'll have to see if this actually plays out with reality when the game comes out.
+
+200
+00:14:58,800 --> 00:15:02,680
+I am planning on buying it, and therefore might as well do a benchmarking video when
+
+201
+00:15:02,680 --> 00:15:08,120
+it comes out. Uh cuz like I said, I am a huge fan of the Alan Wake and Control games.
+
+202
+00:15:08,120 --> 00:15:13,560
+Um like I said, they're promising DLSS 4.5 and FSR 4.1 upscaling and frame generation,
+
+203
+00:15:13,560 --> 00:15:17,200
+although they are specifying that frame generation was not used for the performance
+
+204
+00:15:17,200 --> 00:15:21,680
+numbers they're giving in the system requirements, ray tracing and path tracing support,
+
+205
+00:15:21,680 --> 00:15:25,320
+um HDR, ultra wide display support, all that good stuff.
+
+206
+00:15:25,320 --> 00:15:29,020
+And like I said, the game does come out on September 24th.
+
+207
+00:15:29,080 --> 00:15:34,300
+Hopefully you guys found the video useful and or interesting and have an excellent day.
+
