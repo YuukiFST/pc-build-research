@@ -22,8 +22,11 @@ The user sends YouTube links (sometimes a pasted transcript), and each video bec
 1. **Transcribe.** Run the `youtube-transcript` skill with `--out sources/transcripts`.
    - `no-captions`: rerun with `--lang en` first, since videos that declare no language report `no-captions` even when auto-captions exist (video 18).
      Still none: use the user's pasted text if any, and note in the video note that the official transcript is pending.
+   - **Any video left without an official transcript** (`no-captions`, HTTP 429, cookie errors, any other failure) is saved in `videos/pending-transcripts.md` in the same session: reserve the next note number, fill the row (ID, channel, date, title, status with the exact error), add the number to the pending-transcripts line in the analysis **Open items**, and commit.
+     Get channel, title and date with `uvx yt-dlp --skip-download --print "%(channel)s | %(title)s | %(upload_date)s"`; this works even when captions fail.
+     Never drop a link the user sent: once its transcript downloads, write the note under the reserved number and remove the row.
    - Pasted transcript without a link: find the URL with `yt-dlp --flat-playlist --print "%(id)s | %(channel)s | %(title)s" "ytsearch5:<channel> <topic>"`, fetch it, and confirm the text matches before using it.
-   - Done when the video's folder exists in `sources/transcripts/`, or the pending item is noted.
+   - Done when the video's folder exists in `sources/transcripts/`, or the video has its row in `videos/pending-transcripts.md`.
 2. **Read the whole transcript**, past the intro and the conclusion. Long transcripts need several `Read` calls with `offset`.
 3. **Write the note** `videos/NN-slug.md`, NN sequential. Follow the existing notes' format (e.g. `videos/14-b850-roundup-sub-200.md`): metadata, test setup, benchmark tables, creator's conclusions, relevance to the build.
    - Done when **every number the creator presents** sits in a table: FPS, 1% low, %, °C, W, dB, MHz, score, price with currency and date.
